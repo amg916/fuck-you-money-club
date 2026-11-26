@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Billers, EDI vendors and RCM consultants converge on one operating rule: the remittance explains every dollar, and the operator who reads group codes, CARCs and RARCs controls cash. CO is the provider's write-off, PR is what the patient may owe, and CO45 is the normal contractual adjustment, while 16, 29 and 197 are action items. On the mechanics side, an 835 is a plain tilde-and-asterisk text file whose CLP, SVC, CAS, TRN and PLB segments must balance: charged minus adjustments equals paid, and the TRN trace number ties the ERA to the EFT deposit. The Claim Game reports a 60-day remittance audit that cut accounts receivable 30 to 40 percent. Practitioners split on autoposting trust, whether CO45 signals a write-off or a non-covered service, and whether RARCs only appear on denials. [Michael Roberts — HolIPG8-TV8 @ 00:02:04]
+Billers, EDI vendors and RCM consultants converge on one operating rule: the remittance explains every dollar, and the operator who reads group codes, CARCs and RARCs controls cash. CO is the provider's write-off, PR is what the patient may owe, and CO45 is the normal contractual adjustment, while 16, 29 and 197 are action items. On the mechanics side, an 835 is a plain tilde-and-asterisk text file whose CLP, SVC, CAS, TRN and PLB segments must balance: charged minus adjustments equals paid, and the TRN trace number ties the ERA to the EFT deposit. The Claim Game reports a 60-day remittance audit that cut accounts receivable 30 to 40 percent. Practitioners split on autoposting trust, whether CO45 signals a write-off or a non-covered service, and whether RARCs only appear on denials. [Michael Roberts — HolIPG8-TV8 @ 00:02:04] [FE6Ns41GFH0 @ 00:15:52]
 
 ### Key Metrics
 
@@ -29,13 +29,13 @@ On reason codes the consensus is a two-layer read, never one code in isolation. 
 
 | Consensus Point | What Practitioners Agree On | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
-| CO versus PR group code split on every adjustment line | CO is a contractual write-off the patient cannot be billed; PR is deductible, coinsurance, copay or non-covered | Never move a CO dollar to the patient ledger; only PR amounts reach the patient balance | Health Weave RCM LLC ([bPFE9F4Y_Y4 @ 00:02:43]) |
-| CO45 is the routine contractual adjustment on paid claims | CO45 appears on paid claims 99.99 percent of the time as the leftover contractual amount | Write off the leftover above the allowed amount instead of chasing it as a denial | PKR Vibes Career & Growth ([72PuS1BX6_s @ 00:12:52]) |
-| CARC gives the what, RARC gives the why or next step | CARC 27 says coverage terminated; RARC N130 says consult plan benefit documents for dates | Read the remark code to find exactly where to look before calling or appealing | AarkNine Healthcare ([3HP5mg0UdCw @ 00:23:14]) |
-| Every claim must balance before a single dollar is posted | Billed charge minus contractual adjustment minus patient responsibility should equal the payment | If the numbers do not balance, do not force them; investigate first | Health Weave RCM LLC ([bPFE9F4Y_Y4 @ 00:06:33]) |
-| The TRN trace number links remittance to bank deposit | TRN carries the check or EFT number that matches the ERA to the deposit | Reconcile by trace number so no remittance sits without its matching money | Michael Roberts ([HolIPG8-TV8 @ 00:00:55]) |
-| A zero paid amount is not automatically a denial | Zero-paid lines carrying PR1 are being applied to the patient deductible, not denied | Bill the patient the deductible amount and write off only the CO45 portion | Inlera University ([-zx82Gn2h04 @ 00:00:19]) |
-| Contract and fee schedule outrank the remittance as truth | The remittance is a source of truth, but the contract and fee schedule are the ultimate truth | Match every remittance against the contract to catch payer underpayments early | The Claim Game X Practice Solutions ([FE6Ns41GFH0 @ 00:15:52]) |
+| CO versus PR group code split on every adjustment line | CO is a contractual write-off the patient cannot be billed; PR is deductible, coinsurance, copay or non-covered | Never move a CO dollar to the patient ledger; only PR amounts reach the patient balance | [Health Weave RCM LLC — bPFE9F4Y_Y4 @ 00:02:43] |
+| CO45 is the routine contractual adjustment on paid claims | CO45 appears on paid claims 99.99 percent of the time as the leftover contractual amount | Write off the leftover above the allowed amount instead of chasing it as a denial | [PKR Vibes Career & Growth — 72PuS1BX6_s @ 00:12:52] |
+| CARC gives the what, RARC gives the why or next step | CARC 27 says coverage terminated; RARC N130 says consult plan benefit documents for dates | Read the remark code to find exactly where to look before calling or appealing | [AarkNine Healthcare — 3HP5mg0UdCw @ 00:23:14] |
+| Every claim must balance before a single dollar is posted | Billed charge minus contractual adjustment minus patient responsibility should equal the payment | If the numbers do not balance, do not force them; investigate first | [Health Weave RCM LLC — bPFE9F4Y_Y4 @ 00:06:33] |
+| The TRN trace number links remittance to bank deposit | TRN carries the check or EFT number that matches the ERA to the deposit | Reconcile by trace number so no remittance sits without its matching money | [Michael Roberts — HolIPG8-TV8 @ 00:00:55] |
+| A zero paid amount is not automatically a denial | Zero-paid lines carrying PR1 are being applied to the patient deductible, not denied | Bill the patient the deductible amount and write off only the CO45 portion | [Inlera University — -zx82Gn2h04 @ 00:00:19] |
+| Contract and fee schedule outrank the remittance as truth | The remittance is a source of truth, but the contract and fee schedule are the ultimate truth | Match every remittance against the contract to catch payer underpayments early | [The Claim Game X Practice Solutions — FE6Ns41GFH0 @ 00:15:52] |
 
 ## Exact Street Mechanics, Tools & Numbers: Reading the 835 and Posting to the Penny
 
@@ -49,13 +49,13 @@ Posting is where the decoding becomes cash control, and the speakers want proof 
 
 | Segment or Tool | What It Carries or Does | Exact Numbers Taught | Expert Source |
 | --- | --- | --- | --- |
-| BPR payment segment near the top of the 835 | Carries the total of the whole check or EFT for the file | Sample shows $1,250 sent by ACH on November 5th | Michael Roberts ([HolIPG8-TV8 @ 00:00:33]) |
-| TRN trace number segment following the payment line | Holds the check or EFT number used to match the ERA to the deposit | One trace number ties each remittance to its bank deposit | Michael Roberts ([HolIPG8-TV8 @ 00:00:55]) |
-| CAS adjustment segments on each service line | Group code plus reason code plus amount explaining every unpaid dollar | CO45 $60 written off and PR2 $20 coinsurance on a $200 charge | Michael Roberts ([HolIPG8-TV8 @ 00:01:39]) |
-| PLB provider-level adjustment at the bottom of the ERA | Recoupments taken from the whole payment rather than from one claim | $100 billed, $80 paid, $70 check, with the missing $10 buried in PLB | The Claim Game X Practice Solutions ([FE6Ns41GFH0 @ 00:08:18]) |
-| REF healthcare policy identification segment in Loop 2110 | REF01 qualifier plus REF02 identifier for each paid service line | F8 qualifier pairs with patient control number 123456789 in the sample | Vikash Learning ([MWf66u11yb8 @ 00:05:04]) |
-| EDI Power Reader desktop application from EMS | Collapses loops into linear claim and detail grids with sorting, filters and export | Demo claim for Mitch Miller broke out into five procedure lines | EDI PowerTools by EMS Healthcare Informatics ([JfPjIRaIz-o @ 00:15:52]) |
-| CMS-1500 denial map for professional claims | Box 23 for authorization, box 21 and 24E for diagnosis, 24D for CPT or modifier, box 33 billing provider | Form has 33 numbered boxes; read only those tied to the denial | JobRath ([I__wJbnhlTw @ 00:05:59]) |
+| BPR payment segment near the top of the 835 | Carries the total of the whole check or EFT for the file | Sample shows $1,250 sent by ACH on November 5th | [Michael Roberts — HolIPG8-TV8 @ 00:00:33] |
+| TRN trace number segment following the payment line | Holds the check or EFT number used to match the ERA to the deposit | One trace number ties each remittance to its bank deposit | [Michael Roberts — HolIPG8-TV8 @ 00:00:55] |
+| CAS adjustment segments on each service line | Group code plus reason code plus amount explaining every unpaid dollar | CO45 $60 written off and PR2 $20 coinsurance on a $200 charge | [Michael Roberts — HolIPG8-TV8 @ 00:01:39] |
+| PLB provider-level adjustment at the bottom of the ERA | Recoupments taken from the whole payment rather than from one claim | $100 billed, $80 paid, $70 check, with the missing $10 buried in PLB | [The Claim Game X Practice Solutions — FE6Ns41GFH0 @ 00:08:18] |
+| REF healthcare policy identification segment in Loop 2110 | REF01 qualifier plus REF02 identifier for each paid service line | F8 qualifier pairs with patient control number 123456789 in the sample | [Vikash Learning — MWf66u11yb8 @ 00:05:04] |
+| EDI Power Reader desktop application from EMS | Collapses loops into linear claim and detail grids with sorting, filters and export | Demo claim for Mitch Miller broke out into five procedure lines | [EDI PowerTools by EMS Healthcare Informatics — JfPjIRaIz-o @ 00:15:52] |
+| CMS-1500 denial map for professional claims | Box 23 for authorization, box 21 and 24E for diagnosis, 24D for CPT or modifier, box 33 billing provider | Form has 33 numbered boxes; read only those tied to the denial | [JobRath — I__wJbnhlTw @ 00:05:59] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ The third split is human judgment versus machine throughput, and who to call whe
 
 | Disagreement | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| What CO45 actually signals on a remittance line | Normal contractual write-off where the charge exceeded the contracted amount | Paired with M15, signals a non-covered service bundled into another service | Health Weave RCM LLC ([bPFE9F4Y_Y4 @ 00:03:54]); Vikash Learning ([MWf66u11yb8 @ 00:02:00]) |
-| What remark code MA18 means when it appears | Medicare crossover to supplementary insurance on a paid CO45 claim, not a denial | Late filing adjustment that underlines a CARC 29 timely filing denial | PKR Vibes Career & Growth ([72PuS1BX6_s @ 00:21:45]); AarkNine Healthcare ([3HP5mg0UdCw @ 00:19:55]) |
-| Which group prefix carries a timely filing denial | Some insurers send the timely filing denial under the CO prefix | Other insurers send the same timely filing denial under a PI prefix | PKR Vibes Career & Growth ([72PuS1BX6_s @ 00:07:46]) |
-| Whether the CARC or the RARC drives the work | Remark code is the priority because it shows the exact potential cause | CARC is mandatory on every adjustment while the RARC is technically optional | PKR Vibes Career & Growth ([72PuS1BX6_s @ 00:16:03]); AarkNine Healthcare ([3HP5mg0UdCw @ 00:27:24]) |
-| Who catches formatting and posting errors before they cost money | Elite analyst spots formatting failures on the raw claim before the clearinghouse | Six software agents run posting while finance owns write-offs, refunds and disputes | RCMOpsPro ([Y-cwIjpRq9w @ 00:01:10]); InfiMed Health ([uO7nW5fy5Y4 @ 00:02:06]) |
-| How to resolve a confusing remittance from a payer | Call a representative for smaller insurers whose remittance layouts are hard to read | Skip routine calls and use Availity, Optum or Navanet portals instead | Medical Billing Maven ([GhRz1M9lxtc @ 00:10:03]); The Claim Game X Practice Solutions ([b2mkUKtTWnE @ 00:10:28]) |
-| How deep an operator must go into raw 835 structure | Insert carriage returns at each tilde in a text editor and parse by spec | Skip memorizing loop 2100 and work from printed EOB and ERA component guides | EDI PowerTools by EMS Healthcare Informatics ([JfPjIRaIz-o @ 00:05:09]); The Claim Game X Practice Solutions ([b2mkUKtTWnE @ 00:16:11]) |
+| What CO45 actually signals on a remittance line | Normal contractual write-off where the charge exceeded the contracted amount | Paired with M15, signals a non-covered service bundled into another service | [Health Weave RCM LLC — bPFE9F4Y_Y4 @ 00:03:54]; [Vikash Learning — MWf66u11yb8 @ 00:02:00] |
+| What remark code MA18 means when it appears | Medicare crossover to supplementary insurance on a paid CO45 claim, not a denial | Late filing adjustment that underlines a CARC 29 timely filing denial | [PKR Vibes Career & Growth — 72PuS1BX6_s @ 00:21:45]; [AarkNine Healthcare — 3HP5mg0UdCw @ 00:19:55] |
+| Which group prefix carries a timely filing denial | Some insurers send the timely filing denial under the CO prefix | Other insurers send the same timely filing denial under a PI prefix | [PKR Vibes Career & Growth — 72PuS1BX6_s @ 00:07:46] |
+| Whether the CARC or the RARC drives the work | Remark code is the priority because it shows the exact potential cause | CARC is mandatory on every adjustment while the RARC is technically optional | [PKR Vibes Career & Growth — 72PuS1BX6_s @ 00:16:03]; [AarkNine Healthcare — 3HP5mg0UdCw @ 00:27:24] |
+| Who catches formatting and posting errors before they cost money | Elite analyst spots formatting failures on the raw claim before the clearinghouse | Six software agents run posting while finance owns write-offs, refunds and disputes | [RCMOpsPro — Y-cwIjpRq9w @ 00:01:10]; [InfiMed Health — uO7nW5fy5Y4 @ 00:02:06] |
+| How to resolve a confusing remittance from a payer | Call a representative for smaller insurers whose remittance layouts are hard to read | Skip routine calls and use Availity, Optum or Navanet portals instead | [Medical Billing Maven — GhRz1M9lxtc @ 00:10:03]; [The Claim Game X Practice Solutions — b2mkUKtTWnE @ 00:10:28] |
+| How deep an operator must go into raw 835 structure | Insert carriage returns at each tilde in a text editor and parse by spec | Skip memorizing loop 2100 and work from printed EOB and ERA component guides | [EDI PowerTools by EMS Healthcare Informatics — JfPjIRaIz-o @ 00:05:09]; [The Claim Game X Practice Solutions — b2mkUKtTWnE @ 00:16:11] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ Upstream, the failures are structural and the economics compound. RCMOpsPro repo
 
 | Failure Mode | What Went Wrong | Economic Hit Or Fix | Expert Source |
 | --- | --- | --- | --- |
-| PLB provider level adjustment missed at the bottom of the 835 | Check came in smaller than its claims because a $25 overpayment recovery came off the top | Deposit and postings never reconcile until every provider level adjustment is worked | Michael Roberts ([HolIPG8-TV8 @ 00:02:04]); Health Weave RCM LLC ([bPFE9F4Y_Y4 @ 00:09:51]) |
-| Autoposting set and forgotten on incoming ERA files | Billed $100, paid 80, but the check was $70 with $10 buried in PLB | Mishandled recoupments leave billing ledgers a total mess by the end of the year | The Claim Game X Practice Solutions ([FE6Ns41GFH0 @ 00:08:18]) |
-| Contractual write-off billed straight to the patient | CO confused with PR so a provider write-off lands on the patient statement | Bill only PR amounts and never bill a patient for a contractual write-off | Health Weave RCM LLC ([bPFE9F4Y_Y4 @ 00:03:18]) |
-| Patient billed before the secondary payer finishes processing | Primary leftover deductible, coinsurance or copay billed to the patient too early | Practice collects money the secondary would have paid and then must refund it | Health Weave RCM LLC ([bPFE9F4Y_Y4 @ 00:08:25]) |
-| Secondary insurance mapped wrong into the outgoing 837 file | EHR mapping fails to place secondary insurance in the required loop and segment | Claim instantly crashes unless aggressive internal edit checks catch it first | RCMOpsPro ([0ElxFXefBcA @ 00:01:03]) |
-| Professional and facility claims billed out of sync | CMS-1500 billed with an inpatient POS code but matching UB-04 never billed | Payer flags the mismatch and denies both claims instantly with no partial payment | RCMOpsPro ([Y-cwIjpRq9w @ 00:01:10]) |
-| Claim batch filed past the payer timely filing deadline | Software glitch or staffing shortage pushes claims a week late into CARC 29 | Substantial chunk of monthly revenue becomes write-offs the clinic cannot collect | AarkNine Healthcare ([3HP5mg0UdCw @ 00:09:40]) |
+| PLB provider level adjustment missed at the bottom of the 835 | Check came in smaller than its claims because a $25 overpayment recovery came off the top | Deposit and postings never reconcile until every provider level adjustment is worked | [Michael Roberts — HolIPG8-TV8 @ 00:02:04]; [Health Weave RCM LLC — bPFE9F4Y_Y4 @ 00:09:51] |
+| Autoposting set and forgotten on incoming ERA files | Billed $100, paid 80, but the check was $70 with $10 buried in PLB | Mishandled recoupments leave billing ledgers a total mess by the end of the year | [The Claim Game X Practice Solutions — FE6Ns41GFH0 @ 00:08:18] |
+| Contractual write-off billed straight to the patient | CO confused with PR so a provider write-off lands on the patient statement | Bill only PR amounts and never bill a patient for a contractual write-off | [Health Weave RCM LLC — bPFE9F4Y_Y4 @ 00:03:18] |
+| Patient billed before the secondary payer finishes processing | Primary leftover deductible, coinsurance or copay billed to the patient too early | Practice collects money the secondary would have paid and then must refund it | [Health Weave RCM LLC — bPFE9F4Y_Y4 @ 00:08:25] |
+| Secondary insurance mapped wrong into the outgoing 837 file | EHR mapping fails to place secondary insurance in the required loop and segment | Claim instantly crashes unless aggressive internal edit checks catch it first | [RCMOpsPro — 0ElxFXefBcA @ 00:01:03] |
+| Professional and facility claims billed out of sync | CMS-1500 billed with an inpatient POS code but matching UB-04 never billed | Payer flags the mismatch and denies both claims instantly with no partial payment | [RCMOpsPro — Y-cwIjpRq9w @ 00:01:10] |
+| Claim batch filed past the payer timely filing deadline | Software glitch or staffing shortage pushes claims a week late into CARC 29 | Substantial chunk of monthly revenue becomes write-offs the clinic cannot collect | [AarkNine Healthcare — 3HP5mg0UdCw @ 00:09:40] |
 
 > **OPERATOR GATE — No Batch Closes Until The Money Proves Out**
 > 

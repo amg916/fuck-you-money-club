@@ -61,7 +61,7 @@
   "title": "UNCLAIMED PROPERTY RECOVERY",
   "subtitle": "Free State Searches, Capped Finder Fees, Skip-Traced Heirs, Licensed Claim Filing, Bankruptcy and Royalty Recoveries, and Holder Audit Defense",
   "chapter_count": 12,
-  "total_word_count": 75383,
+  "total_word_count": 75631,
   "expert_youtube_link_count": 205,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:03Z",
+  "updated_at": "2026-11-26T23:39:54Z",
   "provenance_verification": {
     "volume_id": "vol-007-unclaimed-property-recovery",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "eb21e3dc6cb6fbb773282d1d9166b02148bd790858ea6ce35ccb28e8b9bfeb0a",
+    "content_sha256": "9a487747d76d3ca33cfc0953228b8a35bcf24ba66fedbc8686140bfc1082a640",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 679,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 208,
+      "operator_plays": 12,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "fade07e9913970254a4cbdf40886d541c34ed40cd665884aa5ac437ddfc0f32e",
+    "claim_ledger_sha256": "17809ba767aab8829066534b9436e67dae46e910b28236fa02d0325407d03c09",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Practitioners agree the asset class is custodial money: holders unable to deliver wages, deposits, or securities must se",
+        "claim_excerpt": "Licensed asset locators, sometimes called heir finders, do legitimately exist and are regulated in most states, typicall",
         "references": [
           {
             "channel": "Hoang Le CFP, EA, Real Estate Agent",
             "video_id": "kZMkghcevh8",
             "cited_sec": 423,
             "ceil_bound": 498,
-            "lexical_overlap": 41
+            "lexical_overlap": 33
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "State-Held Unclaimed Property Pool More than $70 billion Hoang Le's figure for money sitting in state treasuries waiting",
+        "claim_excerpt": "You need to make them your best friend when you're running this business, because they can either make your life a bless",
         "references": [
           {
-            "channel": "Hoang Le CFP, EA, Real Estate Agent",
-            "video_id": "kZMkghcevh8",
-            "cited_sec": 0,
-            "ceil_bound": 498,
-            "lexical_overlap": 29
+            "channel": "Surplus Funds 101",
+            "video_id": "-VDHxOAAA7A",
+            "cited_sec": 315,
+            "ceil_bound": 367,
+            "lexical_overlap": 16
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Typical vs Average Claim Size $100 median vs $2,080 average Money Missed cites NAUPA data showing a handful of very larg",
+        "claim_excerpt": "Get good at becoming friends with the state unclaimed property office, because they can either make your life a blessing",
         "references": [
           {
-            "channel": "Money Missed",
-            "video_id": "sfcrjWHv_7k",
-            "cited_sec": 39,
-            "ceil_bound": 874,
-            "lexical_overlap": 12
+            "channel": "Surplus Funds 101",
+            "video_id": "-VDHxOAAA7A",
+            "cited_sec": 315,
+            "ceil_bound": 367,
+            "lexical_overlap": 23
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Registered Finder Fee Caps Commonly 10% to 30% Money Missed reports most states register paid finder services and cap wh",
+        "claim_excerpt": "In the world of unclaimed property, a warrant is essentially a check or payment instrument issued by the state once your",
         "references": [
           {
-            "channel": "Money Missed",
-            "video_id": "sfcrjWHv_7k",
-            "cited_sec": 737,
-            "ceil_bound": 874,
-            "lexical_overlap": 14
+            "channel": "Guide Gurus",
+            "video_id": "yLgvruGuIx0",
+            "cited_sec": 48,
+            "ceil_bound": 131,
+            "lexical_overlap": 19
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "State-Level Claim Payout Window 16 to 120 days Eric Richardson's typical payout range on state-level unclaimed funds cla",
+        "claim_excerpt": "Some states have programs that automatically look to return it, but you don't have to wait for a phone call to figure ou",
         "references": [
           {
-            "channel": "Money Making Juggernaut",
-            "video_id": "7WZONOtYbjc",
-            "cited_sec": 156,
-            "ceil_bound": 490,
-            "lexical_overlap": 22
+            "channel": "InvestigateTV",
+            "video_id": "IhEPmIRt3Ak",
+            "cited_sec": 150,
+            "ceil_bound": 238,
+            "lexical_overlap": 20
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "555e5e966890afca176fd64f"
   }
 }

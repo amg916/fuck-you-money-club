@@ -61,7 +61,7 @@
   "title": "DATA-MINED QUI TAM, SEC & IRS WHISTLEBLOWER ANALYTICS",
   "subtitle": "Silence, Seal Discipline, and First-to-File Speed: How Relators, Data Miners, and Bounty Counsel Turn Lawfully Held Evidence Into 15 to 30 Percent Awards Across the False Claims Act, SEC, CFTC, and IRS Form 211 Programs",
   "chapter_count": 12,
-  "total_word_count": 75343,
+  "total_word_count": 75801,
   "expert_youtube_link_count": 213,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:41:26Z",
+  "updated_at": "2026-11-26T23:39:58Z",
   "provenance_verification": {
     "volume_id": "vol-048-qui-tam-sec-and-irs-whistleblower-analytics",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "4bc2132902ff8b4cdd885a2384d5c6da4d317605bae822df282910df93cc7421",
+    "content_sha256": "22fe3b5252e38efc7196e9b040d2a393bd6e480d495d0f34cdcf5db81ea5ce01",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 683,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 213,
+      "operator_plays": 11,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "2df7f30d40be9b53e20697c06853fa0b9ae0bed4398ce5fd13bdb6b0b81f6c4c",
+    "claim_ledger_sha256": "5122a517d7b94776cf26444dfba442c45c2219d727325980cae87a1d3385ac90",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Practitioners across fourteen channels converge on a single engine: a lie connected to a federal dollar, enforced throug",
-        "references": [
-          {
-            "channel": "Andrew Jonathan Hillman",
-            "video_id": "AcMsQCQm5QI",
-            "cited_sec": 114,
-            "ceil_bound": 430,
-            "lexical_overlap": 31
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Relator Share of Government Recovery 15% to 30% of whatever the government recovers Hamilton and Newman state the whistl",
+        "claim_excerpt": "Um and then the whistleblower is entitled to 15 to 30% of whatever the government recovers and that that can be recovery",
         "references": [
           {
             "channel": "Justia",
             "video_id": "HocnawRgrAA",
             "cited_sec": 311,
             "ceil_bound": 3958,
-            "lexical_overlap": 16
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Per-Claim Penalty on Top of Treble Damages $13,000 to $27,000 per claim plus 3x the claim value Penalty stack quoted by ",
-        "references": [
-          {
-            "channel": "Justia",
-            "video_id": "HocnawRgrAA",
-            "cited_sec": 1437,
-            "ceil_bound": 3958,
-            "lexical_overlap": 26
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "DOJ Intervention Decision Time About 11 months across all cases Current average time for intervention decisions reported",
-        "references": [
-          {
-            "channel": "Phillips & Cohen LLP",
-            "video_id": "5-ptDaAQkvI",
-            "cited_sec": 2247,
-            "ceil_bound": 5353,
             "lexical_overlap": 12
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "FY2025 FCA Recoveries and Filings $6.8B recovered, over $5.7B from healthcare, 1,297 qui tam suits filed Andrew Jonathan",
+        "claim_excerpt": "So, for example, like PPP loan fraud, data mining outsiders, the government's paying 10%, not 15 to, you know, to 30%.",
         "references": [
           {
-            "channel": "Andrew Jonathan Hillman",
-            "video_id": "AcMsQCQm5QI",
-            "cited_sec": 58,
-            "ceil_bound": 430,
+            "channel": "Justia",
+            "video_id": "HocnawRgrAA",
+            "cited_sec": 1927,
+            "ceil_bound": 3958,
             "lexical_overlap": 16
           }
         ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "one of the things I've learned is that fraudsters are incredibly inventive and imaginative if there's a way to cheat the",
+        "references": [
+          {
+            "channel": "Brown, LLC - A Premier Whistleblower Law Firm",
+            "video_id": "3ugChIElhkM",
+            "cited_sec": 40,
+            "ceil_bound": 831,
+            "lexical_overlap": 20
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "so you know think about how dirty your hands are before you start down this process.",
+        "references": [
+          {
+            "channel": "Brown, LLC - A Premier Whistleblower Law Firm",
+            "video_id": "3ugChIElhkM",
+            "cited_sec": 600,
+            "ceil_bound": 831,
+            "lexical_overlap": 10
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "the reality is that if the government intervenes for many defendant it's simply going to be game over they're going to b",
+        "references": [
+          {
+            "channel": "Phillips & Cohen LLP",
+            "video_id": "5-ptDaAQkvI",
+            "cited_sec": 641,
+            "ceil_bound": 5353,
+            "lexical_overlap": 26
+          }
+        ]
       }
-    ]
+    ],
+    "builder_source_sha256": "e958989ed62ca74a8b8675f8"
   }
 }

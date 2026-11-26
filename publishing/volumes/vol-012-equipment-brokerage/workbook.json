@@ -85,7 +85,7 @@
       "worksheet_id": "ws-02",
       "number": 2,
       "title": "Auction Bidding Discipline and Undercarriage-Fluid Inspection Log",
-      "purpose": "Build a repeatable auction discipline and a measured inspection log for tracked machines, covering platform terms, landed cost, comps and hard stops, shortlist bidding, identity checks, pickup logistics, consignment expectations, undercarriage scoring, cover-up detection, and oil sampling, so no money moves on a machine you have not priced and proven.",
+      "purpose": "Build a repeatable auction discipline and a measured inspection log for tracked machines, covering platform terms, landed cost, comps and hard stops, shortlist bidding, identity checks, pickup logistics, consignment expectations, undercarriage scoring, cover-up detection, and oil sampling, so no money moves on a machine you have not priced and proven. [Practitioner — UnNSCtlW-0k @ 00:33:18]",
       "chapter_ref": "Q3-Q4",
       "instructions": [
         "Choose one live or upcoming auction lot and use it as the working case for every field on this sheet.",
@@ -162,7 +162,7 @@
       "worksheet_id": "ws-03",
       "number": 3,
       "title": "Lien Clearance, Fraud Screening, and Finance Referral Desk",
-      "purpose": "Prove every machine is free of liens and every payment is real, then stand up a finance referral desk that sources deals through vendors, CPAs, and bankers, qualifies lenders by phone, collects performance deposits, and projects realistic commissions per funded deal instead of chasing the largest spread anyone has claimed.",
+      "purpose": "Prove every machine is free of liens and every payment is real, then stand up a finance referral desk that sources deals through vendors, CPAs, and bankers, qualifies lenders by phone, collects performance deposits, and projects realistic commissions per funded deal instead of chasing the largest spread anyone has claimed. [p-1FbIYoOCs @ 00:04:07] [YMlvhwGhlyU @ 00:10:07]",
       "chapter_ref": "Q5-Q6",
       "instructions": [
         "Run the debtor-name UCC search and the separate secured-party search on a real pending deal before completing the lien fields.",
@@ -239,7 +239,7 @@
       "worksheet_id": "ws-04",
       "number": 4,
       "title": "Rental Utilization, Equipment Costing, and Heavy-Haul Quoting",
-      "purpose": "Convert every rental unit, owned machine, and oversize move into hard numbers so utilization bands, bare hourly costs, permit clocks, and escort charges are priced before a contract is signed or a load is booked.",
+      "purpose": "Convert every rental unit, owned machine, and oversize move into hard numbers so utilization bands, bare hourly costs, permit clocks, and escort charges are priced before a contract is signed or a load is booked. [Lx3Lqgr9q3w @ 00:02:22] [XbLz7kvZIwc @ 00:05:39] [Q00deIDcQRw @ 00:02:05] [8CoH6zx1FWE @ 00:02:11]",
       "chapter_ref": "Q7-Q8",
       "instructions": [
         "Pull twelve months of rental contracts and calculate time utilization per unit before touching any rate, because the cost clock never stops ticking even on idle days.",
@@ -271,7 +271,7 @@
           "name": "idle_quarter_review",
           "type": "text",
           "prompt": "Run a Monday days-out check on every unit, flag any machine that has sat idle for a full quarter, and record whether you will sell it, reposition it, or bundle it, along with the date of that decision.",
-          "example": "Marginomics runs a Monday days-out check, sells any machine idle for a full quarter, and banks a $4K monthly wear reserve [Marginomics — Lx3Lqgr9q3w @ 00:07:04]. My compact track loader sat 94 days with no contract, so it goes to sale. Mr. Margins warns that price-slashing to reach 80 percent is a trap [Mr. Margins — YzDJ7sPjIt0 @ 00:13:21]."
+          "example": "Marginomics runs a Monday days-out check, sells any machine idle for a full quarter, and banks a $4K monthly wear reserve [Marginomics — Lx3Lqgr9q3w @ 00:07:04]. My compact track loader sat idle for a full quarter with no contract, so it goes to sale. Mr. Margins warns that price-slashing to reach 80 percent is a trap [Mr. Margins — YzDJ7sPjIt0 @ 00:13:21]."
         },
         {
           "name": "owned_equipment_hourly_cost",
@@ -316,7 +316,7 @@
       "worksheet_id": "ws-05",
       "number": 5,
       "title": "Carrier Compliance, Broker Vetting, and CNC Purchase Economics",
-      "purpose": "Protect freight-dependent equipment deals from broker failure and status errors, and size any CNC machine purchase against real machine-hour profit, survival cash, and under-power proof before money moves.",
+      "purpose": "Protect freight-dependent equipment deals from broker failure and status errors, and size any CNC machine purchase against real machine-hour profit, survival cash, and under-power proof before money moves. [Plain Finance — 9kP-CdkchRk @ 00:02:57] [BoQ7bHu0IZE @ 00:03:02]",
       "chapter_ref": "Q9-Q10",
       "instructions": [
         "Verify broker security by phone with the bond agency every time, because no alert arrives when a bond drains below the federal floor.",

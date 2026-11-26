@@ -61,7 +61,7 @@
   "title": "SELF-FUNDED HEALTH, PBM & WORKERS' COMP ARBITRAGE",
   "subtitle": "Surplus Splits, Laser Counters, Captive Pools, PBM Spread Audits, Medicare-Plus Pricing, Broker Pay Disclosure, Gag-Clause Attestations, and Workers' Comp Mod and Lien Recovery",
   "chapter_count": 12,
-  "total_word_count": 75041,
+  "total_word_count": 75513,
   "expert_youtube_link_count": 214,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:41:11Z",
+  "updated_at": "2026-11-26T23:39:57Z",
   "provenance_verification": {
     "volume_id": "vol-040-self-funded-erisa-pbm-and-workers-comp-arbitrage",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "c7c72826aab41cd825e4150e1777f29e0dea9a0c6ce3a99c59a6b6a4cc3e86df",
+    "content_sha256": "123f8d45360c4fd101d15af6a5f680aae902c4cd7dc95236cee7805cfc88fc2a",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 684,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 214,
+      "operator_plays": 11,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "89a54de3835003906c2c08abfc8fb2c5bc5663418f6e3cb4a0b603b49fb560d6",
+    "claim_ledger_sha256": "c14a215daa5749ae2d619df93f619d5cd13edc1c4fbb401b92f04fd58f9711d1",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Practitioners across benefits brokerages, stop-loss carriers and healthcare finance channels converge on one architectur",
-        "references": [
-          {
-            "channel": "Tyler Dutchover",
-            "video_id": "ExcUj28jzzc",
-            "cited_sec": 227,
-            "ceil_bound": 351,
-            "lexical_overlap": 52
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Level-Funded Share of Lives in 50-500 Employee Groups About 10% ten years ago to 45% today Dr. Eric Bricker describes le",
+        "claim_excerpt": "Not crediting back to the employer, is $560,000. So, just keep in mind that if this group had been self-funded with 120 ",
         "references": [
           {
             "channel": "AHealthcareZ - Healthcare Finance Explained",
             "video_id": "wshiRRBh4Gs",
-            "cited_sec": 306,
+            "cited_sec": 249,
             "ceil_bound": 580,
-            "lexical_overlap": 24
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Level-Funded Surplus Refund Split 50% to 80% of the leftover claims fund Share of an unused claims fund returned as cash",
-        "references": [
-          {
-            "channel": "Tyler Dutchover",
-            "video_id": "ExcUj28jzzc",
-            "cited_sec": 227,
-            "ceil_bound": 351,
             "lexical_overlap": 26
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Carrier Load on Level-Funded Premium About 25% above expected cost Matt Roy says carriers price admin, ISL, ASL and clai",
+        "claim_excerpt": "So, if you're using Cigna, you got to use Express Scripts. If you're using Aetna, you got to use CVS Caremark. If you're",
         "references": [
           {
-            "channel": "Blue Ocean Benefits & Consulting",
-            "video_id": "D23XjGg7o_g",
-            "cited_sec": 315,
-            "ceil_bound": 461,
-            "lexical_overlap": 20
+            "channel": "AHealthcareZ - Healthcare Finance Explained",
+            "video_id": "wshiRRBh4Gs",
+            "cited_sec": 92,
+            "ceil_bound": 580,
+            "lexical_overlap": 17
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Self-Funded Plan Spend Going to Claims 60% to 70% of total plan spend Spencer Smith's estimate for small to midsize self",
+        "claim_excerpt": "Some carriers require that every employee fills out a number of questions called an Individual Medical Questionnaire, an",
+        "references": [
+          {
+            "channel": "Warp",
+            "video_id": "XHSDGFk6y94",
+            "cited_sec": 128,
+            "ceil_bound": 203,
+            "lexical_overlap": 26
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "If I go self-funded, about 60 to 70% of my plan is now variable and therefore manageable and I can do something about it",
         "references": [
           {
             "channel": "Self-Funded",
             "video_id": "VPeObJ32l7M",
-            "cited_sec": 100,
+            "cited_sec": 216,
             "ceil_bound": 284,
-            "lexical_overlap": 17
+            "lexical_overlap": 8
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "The insurance company actually splits that surplus with you. Depending on your specific contract, you get anywhere betwe",
+        "references": [
+          {
+            "channel": "Tyler Dutchover",
+            "video_id": "ExcUj28jzzc",
+            "cited_sec": 227,
+            "ceil_bound": 351,
+            "lexical_overlap": 25
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "b04b900d2f2a766d8ed33a15"
   }
 }

@@ -29,18 +29,18 @@ Demand and distribution recur even in the fastest launch playbooks. Iman Gadzhi 
 
 | Operating choice | Practitioner execution | Expert Source |
 | --- | --- | --- |
-| Define the niche around one identifiable customer group | Build the first ten or so products for the same type of buyer. | Tatyana Savage ([TGNTFquVxZU @ 00:02:36]) |
-| Choose an ordinary skill that another person needs | Use cooking, Canva, or family activities instead of demanding a revolutionary idea. | Baddie In Business ([EZ9234g-l7Q @ 00:03:33]) |
-| Find the overlap between knowledge, solved problems, and purchases | Use the three-circle exercise before researching whether buyers already spend money. | Rochelle Be ([4e4pRrWsJvU @ 00:05:18]) |
-| Make the digital handoff repeatable after the purchase | Deliver a website template customers can customize and launch without individual assistance. | Hamza Ehsan ([ZjJ_Y1iTxws @ 00:01:08]) |
-| Research buyer problems through conversations rather than assumptions | Ask poll voters what actual problem caused them to select their answer. | Richard Yu ([cv0y7oCllek @ 00:01:55]) |
-| Package useful outcomes around recurring needs buyers recognize | Consider planners, resume kits, AI prompts, and meal plans as example categories. | sivra studio ([HQygShA8LBg @ 00:00:20]) |
+| Define the niche around one identifiable customer group | Build the first ten or so products for the same type of buyer. | [Tatyana Savage — TGNTFquVxZU @ 00:02:36] |
+| Choose an ordinary skill that another person needs | Use cooking, Canva, or family activities instead of demanding a revolutionary idea. | [Baddie In Business — EZ9234g-l7Q @ 00:03:33] |
+| Find the overlap between knowledge, solved problems, and purchases | Use the three-circle exercise before researching whether buyers already spend money. | [Rochelle Be — 4e4pRrWsJvU @ 00:05:18] |
+| Make the digital handoff repeatable after the purchase | Deliver a website template customers can customize and launch without individual assistance. | [Hamza Ehsan — ZjJ_Y1iTxws @ 00:01:08] |
+| Research buyer problems through conversations rather than assumptions | Ask poll voters what actual problem caused them to select their answer. | [Richard Yu — cv0y7oCllek @ 00:01:55] |
+| Package useful outcomes around recurring needs buyers recognize | Consider planners, resume kits, AI prompts, and meal plans as example categories. | [sivra studio — HQygShA8LBg @ 00:00:20] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
 The original-product route can begin with research, a document, and a simple design system. Rochelle Be uses Etsy for research and Everbe to inspect products, prices, review counts, bestseller badges, sales, and the revenue and conversion figures the tool displays. Their sequence is to establish demand and then make the target customer more specific, not to spend weeks inside Canva before deciding what to sell [4e4pRrWsJvU @ 00:07:37]. Baddie In Business demonstrates a concrete manual build: draft the UGC brand-email resource in Word, copy it into a Canva ebook template, duplicate a page whose layout already works, separate fashion and beauty contacts, and export the finished document as a PDF. The formatting demonstration is quick, but they explicitly say finding the email addresses took longer than assembling the document [EZ9234g-l7Q @ 00:08:43]. Their AI-led version asks Trend assist AI for problems facing parents, narrows those into product ideas and titles, and requests an ebook around the chosen topic [D237D2sGBRs @ 00:05:43]. Sandra Di uses AI differently: give the design assistant material already created, then request product mockups and sales page copy rather than simply asking a topic prompt to create the whole offer [N7Va9OQSsno @ 00:05:01]. These are distinct production routes with named inputs and visible outputs.
 
-The done-for-you route starts with a different asset. Ceostacks opens the Digital Wealth Academy vault, follows a template link into Canva, edits and renames the products, and lists the resulting offers on their store. They connect this move into low-ticket products with their first $5,000 week; their separate holiday bundle contains twelve products priced at $47, with individual resale at $47 or more presented as an option [UE0ReGj5sjU @ 00:06:39]. Baddie In Business's Shopify walkthrough separates the product listing from file delivery: install Digital Downloads, add the PDF as an asset, attach it to the product, and save so the buyer receives the ebook by email after purchase [QopRRjoOyyg @ 00:09:09]. Charlie Chang demonstrates another handoff in Hostinger: choose a digital product, upload the cover image and file, set a price, and configure the download link's availability. Their example selects seven days and then connects a payment method such as Stripe or PayPal [M_CZeA9sJJM @ 00:16:18]. Rochelle Be offers a different starting-cost structure through Payhip's free plan, which they describe as taking five percent when a sale occurs rather than charging an upfront subscription [4e4pRrWsJvU @ 00:11:47]. The concrete platform choices differ, but each walkthrough includes an actual checkout and delivery mechanism.
+The done-for-you route starts with a different asset. Ceostacks opens the Digital Wealth Academy vault, follows a template link into Canva, edits and renames the products, and lists the resulting offers on their store. They connect this move into low-ticket products with their first $5,000 week; their separate holiday bundle contains twelve products priced at $47, with individual resale at $47 or more presented as an option [UE0ReGj5sjU @ 00:06:39]. Baddie In Business's Shopify walkthrough separates the product listing from file delivery: install Digital Downloads, add the PDF as an asset, attach it to the product, and save so the buyer receives the ebook by email after purchase [QopRRjoOyyg @ 00:09:09]. Charlie Chang demonstrates another handoff in Hostinger: choose a digital product, upload the cover image and file, set a price, and configure the download link's availability. Their example selects seven days and then connects a payment method such as Stripe or PayPal [M_CZeA9sJJM @ 00:16:18]. Rochelle Be offers a different starting-cost structure through Payhip's free plan, which they describe as taking five percent when a sale occurs rather than charging an upfront subscription [4e4pRrWsJvU @ 00:11:47]. The concrete platform choices differ, but each walkthrough includes an actual checkout and delivery mechanism. [cv0y7oCllek @ 00:03:35]
 
 Selling mechanics split into email nurture, partner distribution, and premium presentation. Rochelle Be's automated sequence runs six emails over a week: welcome and deliver the freebie, share a personal story, develop problem awareness, teach something useful, show transformation, and make the direct offer. They also describe an additional incentive email using a discount, bonus, or other reason to purchase [4e4pRrWsJvU @ 00:24:30]. Iman Gadzhi starts influencer partnerships with commission rather than an upfront fee, quoting thirty to sixty percent of each sale. The creator supplies the product while the influencer supplies an audience; promotion then follows a three-story sequence moving from a poll to method and results to a call to action [A-yBamfrXQs @ 00:27:40]. Neil Patel's premium version uses Webinar Jam, a PowerPoint presentation, substantial teaching, a sales pitch, and questions at the end. Their stated presentation target is at least ninety minutes, including at least forty minutes of education and twenty minutes of selling [dU4rWLHAcoo @ 00:12:23]. Patel also reports preprogramming appreciative purchase messages into the webinar chat before showing the buy button again [dU4rWLHAcoo @ 00:19:34]. Their selling system thus includes staged chat activity alongside the presentation, while Be's centers on email and Gadzhi's on borrowed audience relationships.
 
@@ -48,13 +48,13 @@ Selling mechanics split into email nurture, partner distribution, and premium pr
 
 | Execution task | Exact operating detail | Expert Source |
 | --- | --- | --- |
-| Inspect existing demand before choosing the final product | Use Etsy and Everbe to examine prices, reviews, sales, and revenue figures. | Rochelle Be ([4e4pRrWsJvU @ 00:08:36]) |
-| Turn an existing written resource into a downloadable PDF | Copy Word content into Canva and duplicate finished layouts for subsequent pages. | Baddie In Business ([EZ9234g-l7Q @ 00:08:43]) |
-| Rebrand the resale products before listing them individually | Follow the template link into Canva, then edit and rename the products. | Ceostacks ([UE0ReGj5sjU @ 00:07:00]) |
-| Connect the Shopify listing to automatic digital delivery | Install Digital Downloads, add the PDF asset, attach it, and save. | Baddie In Business ([QopRRjoOyyg @ 00:09:09]) |
-| Configure the file link and payment collection together | Chang selects seven-day download access and then configures Stripe or PayPal. | Charlie Chang ([M_CZeA9sJJM @ 00:16:18]) |
-| Build the partner offer around sales-based compensation first | Gadzhi quotes thirty to sixty percent commission without an upfront payment. | Iman Gadzhi ([A-yBamfrXQs @ 00:27:40]) |
-| Separate premium webinar teaching from the explicit sales pitch | Patel specifies ninety minutes overall, forty teaching, twenty pitching, plus questions. | Neil Patel ([dU4rWLHAcoo @ 00:12:41]) |
+| Inspect existing demand before choosing the final product | Use Etsy and Everbe to examine prices, reviews, sales, and revenue figures. | [Rochelle Be — 4e4pRrWsJvU @ 00:08:36] |
+| Turn an existing written resource into a downloadable PDF | Copy Word content into Canva and duplicate finished layouts for subsequent pages. | [Baddie In Business — EZ9234g-l7Q @ 00:08:43] |
+| Rebrand the resale products before listing them individually | Follow the template link into Canva, then edit and rename the products. | [Ceostacks — UE0ReGj5sjU @ 00:07:00] |
+| Connect the Shopify listing to automatic digital delivery | Install Digital Downloads, add the PDF asset, attach it, and save. | [Baddie In Business — QopRRjoOyyg @ 00:09:09] |
+| Configure the file link and payment collection together | Chang selects seven-day download access and then configures Stripe or PayPal. | [Charlie Chang — M_CZeA9sJJM @ 00:16:18] |
+| Build the partner offer around sales-based compensation first | Gadzhi quotes thirty to sixty percent commission without an upfront payment. | [Iman Gadzhi — A-yBamfrXQs @ 00:27:40] |
+| Separate premium webinar teaching from the explicit sales pitch | Patel specifies ninety minutes overall, forty teaching, twenty pitching, plus questions. | [Neil Patel — dU4rWLHAcoo @ 00:12:41] |
 
 **SOP — Standard Operating Procedure**
 
@@ -91,13 +91,13 @@ Price and support produce the sharpest model contrast. Neil Patel initially teac
 
 | First practitioner position | Contrasting practitioner position | Expert Source |
 | --- | --- | --- |
-| Ceostacks promotes resale rights to bypass original product creation. | Savage argues reselling the same marketing course lacks independent organic demand. | Ceostacks ([UE0ReGj5sjU @ 00:02:20]); Tatyana Savage ([TGNTFquVxZU @ 00:04:52]) |
-| Rochelle Be discourages long-term Etsy selling because of price pressure. | Savage reports relying entirely on Etsy search optimization without social promotion. | Rochelle Be ([4e4pRrWsJvU @ 00:12:22]); Tatyana Savage ([TGNTFquVxZU @ 00:14:09]) |
-| Baddie In Business rejects Gumroad's stated ten-percent sales charge. | Victor Jaro personally uses Gumroad and describes it as a good experience. | Baddie In Business ([EZ9234g-l7Q @ 00:12:50]); Victor Jaro ([DUY7O02C0Ps @ 00:02:21]) |
-| Rochelle Be prioritizes search discovery and warming buyers through email. | Richard Yu prioritizes Instagram's short-content path to low-priced digital purchases. | Rochelle Be ([4e4pRrWsJvU @ 00:20:49]); Richard Yu ([cv0y7oCllek @ 00:04:56]) |
-| Charlie Chang recommends repurposing one video across several social platforms. | Hamza Ehsan reports better consistency and growth after focusing on one platform. | Charlie Chang ([M_CZeA9sJJM @ 00:19:39]); Hamza Ehsan ([ZjJ_Y1iTxws @ 00:05:30]) |
-| Patel describes a money-back promise within the premium webinar offer. | Yu says their own guarantee-heavy positioning lost effectiveness and advocates proof instead. | Neil Patel ([dU4rWLHAcoo @ 00:17:39]); Richard Yu ([cv0y7oCllek @ 00:08:31]) |
-| Gadzhi says specialized AI can supply research and complete product copy. | Sandra Di uses existing expertise and materials, with AI supporting packaging. | Iman Gadzhi ([A-yBamfrXQs @ 00:18:53]); Sandra Di ([N7Va9OQSsno @ 00:05:01]) |
+| Ceostacks promotes resale rights to bypass original product creation. | Savage argues reselling the same marketing course lacks independent organic demand. | [Ceostacks — UE0ReGj5sjU @ 00:02:20]; [Tatyana Savage — TGNTFquVxZU @ 00:04:52] |
+| Rochelle Be discourages long-term Etsy selling because of price pressure. | Savage reports relying entirely on Etsy search optimization without social promotion. | [Rochelle Be — 4e4pRrWsJvU @ 00:12:22]; [Tatyana Savage — TGNTFquVxZU @ 00:14:09] |
+| Baddie In Business rejects Gumroad's stated ten-percent sales charge. | Victor Jaro personally uses Gumroad and describes it as a good experience. | [Baddie In Business — EZ9234g-l7Q @ 00:12:50]; [Victor Jaro — DUY7O02C0Ps @ 00:02:21] |
+| Rochelle Be prioritizes search discovery and warming buyers through email. | Richard Yu prioritizes Instagram's short-content path to low-priced digital purchases. | [Rochelle Be — 4e4pRrWsJvU @ 00:20:49]; [Richard Yu — cv0y7oCllek @ 00:04:56] |
+| Charlie Chang recommends repurposing one video across several social platforms. | Hamza Ehsan reports better consistency and growth after focusing on one platform. | [Charlie Chang — M_CZeA9sJJM @ 00:19:39]; [Hamza Ehsan — ZjJ_Y1iTxws @ 00:05:30] |
+| Patel describes a money-back promise within the premium webinar offer. | Yu says their own guarantee-heavy positioning lost effectiveness and advocates proof instead. | [Neil Patel — dU4rWLHAcoo @ 00:17:39]; [Richard Yu — cv0y7oCllek @ 00:08:31] |
+| Gadzhi says specialized AI can supply research and complete product copy. | Sandra Di uses existing expertise and materials, with AI supporting packaging. | [Iman Gadzhi — A-yBamfrXQs @ 00:18:53]; [Sandra Di — N7Va9OQSsno @ 00:05:01] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -111,13 +111,13 @@ Measure what actually happened rather than treating traffic or a launch headline
 
 | Experienced failure or bottleneck | Reported response or economics check | Expert Source |
 | --- | --- | --- |
-| Instrumental income swung from several thousand dollars to a few hundred. | Ehsan moved toward website templates serving businesses with a must-solve problem. | Hamza Ehsan ([ZjJ_Y1iTxws @ 00:02:21]) |
-| The first two paid Notion templates produced no sales. | Jaro recommends market research before investing hours in another paid template. | Victor Jaro ([DUY7O02C0Ps @ 00:02:42]) |
-| Customers repeatedly asked how to download or edit their purchases. | Savage added instructions inside files and FAQs within the product listing images. | Tatyana Savage ([TGNTFquVxZU @ 00:12:49]) |
-| Plans to record expenses at month-end repeatedly went unfinished. | Savage adopted Xero and describes connecting bank transactions for expense organization. | Tatyana Savage ([TGNTFquVxZU @ 00:10:13]) |
-| A client's digital buyers did not become their coaching customers. | The redesign changed front-end positioning to address the coaching buyer directly. | Your Content Empire ([JTj-M2M-XOU @ 00:18:48]) |
-| Complicated acquisition funnels absorbed effort without materially moving revenue. | Yu reports sharper content and simpler checkout paths as the productive change. | Richard Yu ([cv0y7oCllek @ 00:03:48]) |
-| High traffic did not produce meaningful income in early businesses. | Patel identifies failure to convert visitors as their major early business mistake. | Neil Patel ([dU4rWLHAcoo @ 00:32:23]) |
+| Instrumental income swung from several thousand dollars to a few hundred. | Ehsan moved toward website templates serving businesses with a must-solve problem. | [Hamza Ehsan — ZjJ_Y1iTxws @ 00:02:21] |
+| The first two paid Notion templates produced no sales. | Jaro recommends market research before investing hours in another paid template. | [Victor Jaro — DUY7O02C0Ps @ 00:02:42] |
+| Customers repeatedly asked how to download or edit their purchases. | Savage added instructions inside files and FAQs within the product listing images. | [Tatyana Savage — TGNTFquVxZU @ 00:12:49] |
+| Plans to record expenses at month-end repeatedly went unfinished. | Savage adopted Xero and describes connecting bank transactions for expense organization. | [Tatyana Savage — TGNTFquVxZU @ 00:10:13] |
+| A client's digital buyers did not become their coaching customers. | The redesign changed front-end positioning to address the coaching buyer directly. | [Your Content Empire — JTj-M2M-XOU @ 00:18:48] |
+| Complicated acquisition funnels absorbed effort without materially moving revenue. | Yu reports sharper content and simpler checkout paths as the productive change. | [Richard Yu — cv0y7oCllek @ 00:03:48] |
+| High traffic did not produce meaningful income in early businesses. | Patel identifies failure to convert visitors as their major early business mistake. | [Neil Patel — dU4rWLHAcoo @ 00:32:23] |
 
 > **OPERATOR GATE — Checks drawn from practitioner reversals**
 > 

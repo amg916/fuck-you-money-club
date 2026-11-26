@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Eric Richardson and David Wilkerson put jurisdiction knowledge, understandable paperwork, organized follow-up, and calm conversations ahead of elaborate branding. Richardson builds county expertise around sale results, claim instructions, existing claims, and liens; Wilkerson explains distinct California, Delaware, and New Mexico operating requirements. Their execution includes number validation, proof packets, CRM reminders, local notary coverage, and measured assistant performance. Wilkerson reports a 10% Delaware commission cap, recommends weekly notary recruiting, and evaluates cancellations against an eight-week sales average. Their approaches differ on first-call objectives, fee presentation, and how quickly to invest in software. Heir Hunters adds the competitive Norman Hunt search, Cambridge college-servant history, and Mary Jean Gurnie's labor-intensive estate: 15 heirs sharing an estate valued at £13,000. [Surplus Funds 101 — ASO1JUOWTjA @ 00:06:17]
+Eric Richardson and David Wilkerson put jurisdiction knowledge, understandable paperwork, organized follow-up, and calm conversations ahead of elaborate branding. Richardson builds county expertise around sale results, claim instructions, existing claims, and liens; Wilkerson explains distinct California, Delaware, and New Mexico operating requirements. Their execution includes number validation, proof packets, CRM reminders, local notary coverage, and measured assistant performance. Wilkerson reports a 10% Delaware commission cap, recommends weekly notary recruiting, and evaluates cancellations against an eight-week sales average. Their approaches differ on first-call objectives, fee presentation, and how quickly to invest in software. Heir Hunters adds the competitive Norman Hunt search, Cambridge college-servant history, and Mary Jean Gurnie's labor-intensive estate: 15 heirs sharing an estate valued at £13,000. [Surplus Funds 101 — ASO1JUOWTjA @ 00:06:17] [Money Making Juggernaut — DMdtmrWAO6c @ 00:03:51]
 
 ### Key Metrics
 
@@ -29,12 +29,12 @@ Heir Hunters follows a different recovery job through Norman Hunt's family, with
 
 | Operator task and working scope | Practitioner instruction and reason for doing the work | Expert Source |
 | --- | --- | --- |
-| Learn the sale calendar and locate the county's published results | Find tax, sheriff, or foreclosure sales, then email or call when the list is missing. | Money Making Juggernaut ([FNbqvZGEzeE @ 00:00:38]) |
-| Read the claim form before offering to complete someone else's recovery | Identify supporting documents and understand the instructions rather than asking a claimant to trust unfamiliar paperwork. | Money Making Juggernaut ([FNbqvZGEzeE @ 00:01:53]) |
-| Check existing claims through the process Richardson describes for foreclosure | Use the case number for judicial proceedings; contact the trustee when investigating a nonjudicial foreclosure. | Money Making Juggernaut ([FNbqvZGEzeE @ 00:03:02]) |
-| Investigate property liens before treating the advertised surplus as available | Richardson warns that liens can reduce the surplus or wipe it out entirely, then directs operators to recorder searches. | Money Making Juggernaut ([FNbqvZGEzeE @ 00:03:30]) |
-| Keep the initial recovery business focused on one manageable specialty | Wilkerson recommends one niche in one state instead of scattering attention across multiple states and recovery categories. | Surplus Funds 101 ([XHOqG0CY1KA @ 00:13:10]) |
-| Follow Norman Hunt's family records into Cambridge university employment | Frederick's clerk work followed Walter and Fanny's college service; the episode identifies Fanny as a bedmaker. | Heir Hunters ([rvjn6936-aM @ 00:10:45]) |
+| Learn the sale calendar and locate the county's published results | Find tax, sheriff, or foreclosure sales, then email or call when the list is missing. | [Money Making Juggernaut — FNbqvZGEzeE @ 00:00:38] |
+| Read the claim form before offering to complete someone else's recovery | Identify supporting documents and understand the instructions rather than asking a claimant to trust unfamiliar paperwork. | [Money Making Juggernaut — FNbqvZGEzeE @ 00:01:53] |
+| Check existing claims through the process Richardson describes for foreclosure | Use the case number for judicial proceedings; contact the trustee when investigating a nonjudicial foreclosure. | [Money Making Juggernaut — FNbqvZGEzeE @ 00:03:02] |
+| Investigate property liens before treating the advertised surplus as available | Richardson warns that liens can reduce the surplus or wipe it out entirely, then directs operators to recorder searches. | [Money Making Juggernaut — FNbqvZGEzeE @ 00:03:30] |
+| Keep the initial recovery business focused on one manageable specialty | Wilkerson recommends one niche in one state instead of scattering attention across multiple states and recovery categories. | [Surplus Funds 101 — XHOqG0CY1KA @ 00:13:10] |
+| Follow Norman Hunt's family records into Cambridge university employment | Frederick's clerk work followed Walter and Fanny's college service; the episode identifies Fanny as a bedmaker. | [Heir Hunters — rvjn6936-aM @ 00:10:45] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,14 +48,14 @@ Wilkerson's basic CRM routine is deliberately manual: take handwritten notes dur
 
 | Execution component and concrete working detail | Exact mechanic, tool choice, or numerical example | Expert Source |
 | --- | --- | --- |
-| Use the California registration letter and identification mailing described | Wilkerson prints and signs the letter, supplies a driver's-license copy, and follows the state's mailing instructions. | Surplus Funds 101 ([_8vyoTSh7Rs @ 00:07:29]) |
-| Build a Delaware package around the paperwork supplied by the state | Use the drafted paperwork; Wilkerson describes digital upload and a bulk-data request route alongside manual searching. | Surplus Funds 101 ([TTfaOSBvLDc @ 00:07:42]) |
-| Assemble New Mexico leads manually and keep both agreement types | Wilkerson describes manual aggregation, a state-drafted disclosure agreement, and a claimant agreement supplied by the investigator. | Surplus Funds 101 ([6yIKsJMj6Gk @ 00:06:41]) |
-| Complete claimant fields and obtain usable copies of identification | Record the current address and preferred contact details; Wilkerson demonstrates iPhone Notes document scanning for missing scanner equipment. | Surplus Funds 101 ([_RTcaTMOwlY @ 00:13:27]) |
-| Choose named skip-tracing options according to Wilkerson's stated preferences | Wilkerson lists True People Search, Been Verified, and Batch Leads, identifying Batch Leads as their favorite of those three. | Surplus Funds 101 ([ApkuK7OOL9w @ 00:04:45]) |
-| Separate business calling from the operator's personal telephone number | Wilkerson names free Google Voice and describes rented area-specific numbers costing approximately one to three dollars monthly. | Surplus Funds 101 ([ApkuK7OOL9w @ 00:05:01]) |
-| Track outbound activity without buying another specialized reporting platform | Use Google Sheets for dials, talk time, appointments, generated leads, lead incubation time, and signed contracts. | Surplus Funds 101 ([XHOqG0CY1KA @ 00:12:03]) |
-| Keep replenishing the notary roster instead of relying on one contact | Schedule 15 to 30 minutes weekly in Google Calendar, with notifications and reminders for recruiting replacement notaries. | Surplus Funds 101 ([Qn63DtrxFts @ 00:02:01]) |
+| Use the California registration letter and identification mailing described | Wilkerson prints and signs the letter, supplies a driver's-license copy, and follows the state's mailing instructions. | [Surplus Funds 101 — _8vyoTSh7Rs @ 00:07:29] |
+| Build a Delaware package around the paperwork supplied by the state | Use the drafted paperwork; Wilkerson describes digital upload and a bulk-data request route alongside manual searching. | [Surplus Funds 101 — TTfaOSBvLDc @ 00:07:42] |
+| Assemble New Mexico leads manually and keep both agreement types | Wilkerson describes manual aggregation, a state-drafted disclosure agreement, and a claimant agreement supplied by the investigator. | [Surplus Funds 101 — 6yIKsJMj6Gk @ 00:06:41] |
+| Complete claimant fields and obtain usable copies of identification | Record the current address and preferred contact details; Wilkerson demonstrates iPhone Notes document scanning for missing scanner equipment. | [Surplus Funds 101 — _RTcaTMOwlY @ 00:13:27] |
+| Choose named skip-tracing options according to Wilkerson's stated preferences | Wilkerson lists True People Search, Been Verified, and Batch Leads, identifying Batch Leads as their favorite of those three. | [Surplus Funds 101 — ApkuK7OOL9w @ 00:04:45] |
+| Separate business calling from the operator's personal telephone number | Wilkerson names free Google Voice and describes rented area-specific numbers costing approximately one to three dollars monthly. | [Surplus Funds 101 — ApkuK7OOL9w @ 00:05:01] |
+| Track outbound activity without buying another specialized reporting platform | Use Google Sheets for dials, talk time, appointments, generated leads, lead incubation time, and signed contracts. | [Surplus Funds 101 — XHOqG0CY1KA @ 00:12:03] |
+| Keep replenishing the notary roster instead of relying on one contact | Schedule 15 to 30 minutes weekly in Google Calendar, with notifications and reminders for recruiting replacement notaries. | [Surplus Funds 101 — Qn63DtrxFts @ 00:02:01] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ Wilkerson's software advice contains two operating paths rather than a single sp
 
 | Decision where the approaches genuinely differ | Side-by-side practitioner positions and stated trade-offs | Expert Source |
 | --- | --- | --- |
-| Present the fee as a percentage or show the dollar calculation | Richardson favors percentage-only telephone discussion; Wilkerson's agreement example explicitly displays $10,000 multiplied by 20%, producing $2,000. | Money Making Juggernaut ([DMdtmrWAO6c @ 00:12:40]); Surplus Funds 101 ([_RTcaTMOwlY @ 00:14:33]) |
-| Choose direct disclosure or Richardson's more mysterious opening style | Richardson says withholding the amount and describing an open claim can accelerate signatures while increasing skepticism. | Money Making Juggernaut ([DMdtmrWAO6c @ 00:08:28]) |
-| Use proof delivery or a signing appointment as the immediate destination | Richardson seeks an email or mailing address first; Wilkerson describes offering two appointment times after explaining signing. | Money Making Juggernaut ([DMdtmrWAO6c @ 00:07:39]); Surplus Funds 101 ([XHOqG0CY1KA @ 00:10:50]) |
-| Compare Delaware's stated commission ceiling with New Mexico's reported flexibility | Wilkerson reports Delaware at 10%, New Mexico without a cap, and a personal New Mexico preference against exceeding 40% or 50%. | Surplus Funds 101 ([TTfaOSBvLDc @ 00:05:14]); Surplus Funds 101 ([6yIKsJMj6Gk @ 00:03:26]) |
-| Begin with free infrastructure or pay for more operating leverage | Wilkerson offers free starting platforms but personally uses upgraded HubSpot and advocates paying for tools that save time. | Surplus Funds 101 ([Gk0D4wVEXmc @ 00:04:05]); Surplus Funds 101 ([ApkuK7OOL9w @ 00:03:27]) |
-| Treat weekend availability as a restriction or a usable prospecting window | Wilkerson initially doubted weekend calling while employed elsewhere, then described Saturday and especially Sunday contact rates favorably. | Surplus Funds 101 ([JmuqGo9wYkg @ 00:01:27]) |
-| Use AI as a rehearsal partner rather than the homeowner's caller | Richardson rejects robot-voice trust building, recommending AI preparation, practice objections, and analysis while preserving human conversations. | Money Making Juggernaut ([DMdtmrWAO6c @ 00:15:07]) |
+| Present the fee as a percentage or show the dollar calculation | Richardson favors percentage-only telephone discussion; Wilkerson's agreement example explicitly displays $10,000 multiplied by 20%, producing $2,000. | [Money Making Juggernaut — DMdtmrWAO6c @ 00:12:40]; [Surplus Funds 101 — _RTcaTMOwlY @ 00:14:33] |
+| Choose direct disclosure or Richardson's more mysterious opening style | Richardson says withholding the amount and describing an open claim can accelerate signatures while increasing skepticism. | [Money Making Juggernaut — DMdtmrWAO6c @ 00:08:28] |
+| Use proof delivery or a signing appointment as the immediate destination | Richardson seeks an email or mailing address first; Wilkerson describes offering two appointment times after explaining signing. | [Money Making Juggernaut — DMdtmrWAO6c @ 00:07:39]; [Surplus Funds 101 — XHOqG0CY1KA @ 00:10:50] |
+| Compare Delaware's stated commission ceiling with New Mexico's reported flexibility | Wilkerson reports Delaware at 10%, New Mexico without a cap, and a personal New Mexico preference against exceeding 40% or 50%. | [Surplus Funds 101 — TTfaOSBvLDc @ 00:05:14]; [Surplus Funds 101 — 6yIKsJMj6Gk @ 00:03:26] |
+| Begin with free infrastructure or pay for more operating leverage | Wilkerson offers free starting platforms but personally uses upgraded HubSpot and advocates paying for tools that save time. | [Surplus Funds 101 — Gk0D4wVEXmc @ 00:04:05]; [Surplus Funds 101 — ApkuK7OOL9w @ 00:03:27] |
+| Treat weekend availability as a restriction or a usable prospecting window | Wilkerson initially doubted weekend calling while employed elsewhere, then described Saturday and especially Sunday contact rates favorably. | [Surplus Funds 101 — JmuqGo9wYkg @ 00:01:27] |
+| Use AI as a rehearsal partner rather than the homeowner's caller | Richardson rejects robot-voice trust building, recommending AI preparation, practice objections, and analysis while preserving human conversations. | [Money Making Juggernaut — DMdtmrWAO6c @ 00:15:07] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,14 +112,14 @@ Heir Hunters supplies both research reversals and disappointing economics. In No
 
 | Failure mode or bottleneck the practitioner identifies | Reported experience, response, or economic distinction | Expert Source |
 | --- | --- | --- |
-| An apparently receptive seller becomes frightened by complicated paperwork | Wilkerson lost the transaction after presenting an eight-page agreement and subsequently sought a simpler document structure. | Surplus Funds 101 ([_RTcaTMOwlY @ 00:02:14]) |
-| Sticky-note customer management causes actual missed business and lost money | Wilkerson reports personal losses from disorganization and identifies CRM software as something they would not cancel. | Surplus Funds 101 ([ES6y4iF-bBM @ 00:01:16]) |
-| A regular notary can stop offering the weekday availability needed | Wilkerson called a notary who had taken a day job after real-estate work declined and could only offer weekends. | Surplus Funds 101 ([Qn63DtrxFts @ 00:02:34]) |
-| Another investigator's signed agreement becomes an actual obstacle to proceeding | Wilkerson ended a call after learning the claimant had signed elsewhere and invited later contact if recovery failed. | Surplus Funds 101 ([t4w_wFimZ9A @ 00:04:00]) |
-| High apparent sales with repeated cancellations can conceal weak explanations | Wilkerson's illustrative high-cancellation scenario prompts scrutiny of transparency, agreement terms, and resistance arising before the notary arrives. | Surplus Funds 101 ([foMCyYJ4LgY @ 00:06:03]) |
-| New Mexico's stated holding-period exception remained unclear after attempted contact | Wilkerson reported an attorney-letter exception but had not clarified whether a power-of-attorney form could satisfy it. | Surplus Funds 101 ([6yIKsJMj6Gk @ 00:05:30]) |
-| Foreign birth initially points researchers toward an unnecessary overseas search | Gareth Langford stood down the American agent after discovering that Mary Jean's family records were principally in England. | Heir Hunters ([rvjn6936-aM @ 00:20:08]) |
-| Extensive successful genealogy still produces an estate value below expectations | Fraser and Fraser located 15 heirs, but Gareth Langford described the £13,000 estate value as disappointing. | Heir Hunters ([rvjn6936-aM @ 00:32:51]) |
+| An apparently receptive seller becomes frightened by complicated paperwork | Wilkerson lost the transaction after presenting an eight-page agreement and subsequently sought a simpler document structure. | [Surplus Funds 101 — _RTcaTMOwlY @ 00:02:14] |
+| Sticky-note customer management causes actual missed business and lost money | Wilkerson reports personal losses from disorganization and identifies CRM software as something they would not cancel. | [Surplus Funds 101 — ES6y4iF-bBM @ 00:01:16] |
+| A regular notary can stop offering the weekday availability needed | Wilkerson called a notary who had taken a day job after real-estate work declined and could only offer weekends. | [Surplus Funds 101 — Qn63DtrxFts @ 00:02:34] |
+| Another investigator's signed agreement becomes an actual obstacle to proceeding | Wilkerson ended a call after learning the claimant had signed elsewhere and invited later contact if recovery failed. | [Surplus Funds 101 — t4w_wFimZ9A @ 00:04:00] |
+| High apparent sales with repeated cancellations can conceal weak explanations | Wilkerson's illustrative high-cancellation scenario prompts scrutiny of transparency, agreement terms, and resistance arising before the notary arrives. | [Surplus Funds 101 — foMCyYJ4LgY @ 00:06:03] |
+| New Mexico's stated holding-period exception remained unclear after attempted contact | Wilkerson reported an attorney-letter exception but had not clarified whether a power-of-attorney form could satisfy it. | [Surplus Funds 101 — 6yIKsJMj6Gk @ 00:05:30] |
+| Foreign birth initially points researchers toward an unnecessary overseas search | Gareth Langford stood down the American agent after discovering that Mary Jean's family records were principally in England. | [Heir Hunters — rvjn6936-aM @ 00:20:08] |
+| Extensive successful genealogy still produces an estate value below expectations | Fraser and Fraser located 15 heirs, but Gareth Langford described the £13,000 estate value as disappointing. | [Heir Hunters — rvjn6936-aM @ 00:32:51] |
 
 > **OPERATOR GATE — Checks tied to the practitioners' actual bottlenecks**
 > 

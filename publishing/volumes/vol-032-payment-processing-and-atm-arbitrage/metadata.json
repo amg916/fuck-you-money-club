@@ -61,7 +61,7 @@
   "title": "ISO PAYMENT PROCESSING & ATM ARBITRAGE",
   "subtitle": "Board Merchants on Interchange Plus, Capture Level 3 Savings, Pass Fees Through Compliant Dual Pricing, Protect a Vested Residual Book, Defend High-Risk Accounts with Chargeback Alerts, and Build Location-First ATM Routes on Signed Agreements and Disciplined Vault Cash",
   "chapter_count": 12,
-  "total_word_count": 77579,
+  "total_word_count": 77800,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:55Z",
+  "updated_at": "2026-11-26T23:39:56Z",
   "provenance_verification": {
     "volume_id": "vol-032-payment-processing-and-atm-arbitrage",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "7944a80d8cc89f9173e4fd2b689bdbd287ed332ed2b6667b96ae0e34dedb3d75",
+    "content_sha256": "cd7a1ef4d0547ca92dcddd72fb88e86787989992e654904d8fbd1e099306c03e",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 679,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 208,
+      "operator_plays": 12,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "aba8c68a646051eebec48aa990f1d8224e38d40c233573c3abddd95ee82c3417",
+    "claim_ledger_sha256": "a0e8f1dfd7eb7b0e83ffc95ff9ce47bd9cbc3628199ff27a30b65942f9320ed3",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Merchant-services operators describe card acceptance as a fee-splitting machine: issuing banks collect interchange, Visa",
+        "claim_excerpt": "Unless you want to be responsible for moving the money around and following strict regulations, then selling through an ",
+        "references": [
+          {
+            "channel": "Joe Wagner | Merchant Services & Passive Income",
+            "video_id": "6dCPtuCCcvw",
+            "cited_sec": 61,
+            "ceil_bound": 147,
+            "lexical_overlap": 20
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Every time someone swipes, the issuing bank checks for available funds and then releases the money. They collect a fee c",
         "references": [
           {
             "channel": "Joe Wagner | Merchant Services & Passive Income",
             "video_id": "N58l9UMrKHY",
             "cited_sec": 33,
             "ceil_bound": 257,
-            "lexical_overlap": 43
+            "lexical_overlap": 35
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Agent Residual on a $20,000-per-Month Merchant $224 per month ($2,688 per year, $26,880 over 10 years) Mario's cafe exam",
+        "claim_excerpt": "Let's just assume that the split is 80/20. So, 80% goes to you and 20% goes to your partner. So, 80% of 280 bucks is $22",
         "references": [
           {
             "channel": "Residual Builders",
             "video_id": "lubvPaxm55o",
             "cited_sec": 265,
             "ceil_bound": 981,
-            "lexical_overlap": 25
+            "lexical_overlap": 12
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Durbin Regulated Debit Interchange Cap 0.05% of the transaction plus 21 cents plus 1 cent for fraud protection Cap appli",
+        "claim_excerpt": "You have to constantly fill it up with cash or find somebody to fill it up with cash. Many times the business owners wil",
         "references": [
           {
-            "channel": "All Things Money",
-            "video_id": "F87ku5Df-mA",
-            "cited_sec": 61,
-            "ceil_bound": 242,
-            "lexical_overlap": 24
+            "channel": "Residual Builders",
+            "video_id": "lubvPaxm55o",
+            "cited_sec": 502,
+            "ceil_bound": 981,
+            "lexical_overlap": 22
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Proposed Fed Cut to the Debit Cap 21 cents down to 14.4 cents, a 31% revenue hit Kevin Von Holten says banks already ove",
+        "claim_excerpt": "We're just going to charge you the cost of the card, and I'm going to add 0.60% as my own profit margin on top of that c",
         "references": [
           {
-            "channel": "Cornerstone Advisors",
-            "video_id": "FwB1KshUr5A",
-            "cited_sec": 75,
-            "ceil_bound": 227,
-            "lexical_overlap": 14
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Card-Present vs Card-Not-Present Rate Bands About 1.25% to 2% card-present; about 2% to 3.5% card-not-present Bryan Mann",
-        "references": [
-          {
-            "channel": "BancardSales",
-            "video_id": "nLfsn6tUZh4",
-            "cited_sec": 284,
-            "ceil_bound": 727,
-            "lexical_overlap": 16
+            "channel": "Residual Builders",
+            "video_id": "r78HBt5LE9U",
+            "cited_sec": 528,
+            "ceil_bound": 695,
+            "lexical_overlap": 9
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "25e75371b62942dd44d2409c"
   }
 }

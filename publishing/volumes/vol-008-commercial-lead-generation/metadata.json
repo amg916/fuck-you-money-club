@@ -61,7 +61,7 @@
   "title": "COMMERCIAL LEAD GENERATION",
   "subtitle": "Own the Asset, Price Backward from Buyer ROAS, and Touch Every Lead in Minutes - Pay-Per-Lead Arbitrage, Waterfall-Verified Lists, Protected Sending Fleets, One-to-One Consent and Ping-Post Routing from the Operators Who Run Them",
   "chapter_count": 12,
-  "total_word_count": 72096,
+  "total_word_count": 72518,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:08Z",
+  "updated_at": "2026-11-26T23:39:54Z",
   "provenance_verification": {
     "volume_id": "vol-008-commercial-lead-generation",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "7ee66891d52ef11b9d6df5a594c419dfb20611be829788ca3fac37141fbd625f",
+    "content_sha256": "9bc228c63ab3f63be19cf215cbc4205d736dee53dee627592023b8d6dae68df2",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 721,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 208,
+      "operator_plays": 54,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "8518dd5a64d15e80f91cfc0ad01187804814e735e9d191e99027a54de6c625fa",
+    "claim_ledger_sha256": "65e27d4de7145fd95d9a623cc5033b41d316a17e939fb4246d33ffcdc41fd607",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Operators who left retainers agree that the money in commercial lead generation comes from owned assets: one niche, one ",
+        "claim_excerpt": "It's a speed-to-lead problem.",
         "references": [
           {
             "channel": "Billy Robinson",
             "video_id": "-_uHG2CwBjA",
             "cited_sec": 90,
             "ceil_bound": 734,
-            "lexical_overlap": 22
+            "lexical_overlap": 4
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Pay-per-lead scale after leaving retainers $80K/month agency to $250K/month in lead sales Robinson scaled from a roughly",
+        "claim_excerpt": "We're not a custom agency.",
+        "references": [
+          {
+            "channel": "Ruben Frederic",
+            "video_id": "B6M6968u10c",
+            "cited_sec": 772,
+            "ceil_bound": 1764,
+            "lexical_overlap": 3
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "That's the trap of the retainer model.",
         "references": [
           {
             "channel": "Billy Robinson",
             "video_id": "NStq42nosUk",
-            "cited_sec": 369,
+            "cited_sec": 55,
             "ceil_bound": 443,
-            "lexical_overlap": 19
+            "lexical_overlap": 3
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Buyer ROAS floor used to set lead price 2x to 3x minimum client ROAS Ceroy, reporting $600K a month, works every lead pr",
+        "claim_excerpt": "I own it all.",
         "references": [
           {
-            "channel": "Hunter Ceroy",
-            "video_id": "0Cfp-Fc0sag",
-            "cited_sec": 27,
-            "ceil_bound": 509,
-            "lexical_overlap": 7
+            "channel": "Leadbase",
+            "video_id": "4npGl2BQhgg",
+            "cited_sec": 343,
+            "ceil_bound": 621,
+            "lexical_overlap": 1
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Unit margin on $1k of lead spend $1,400 profit on $2,400 revenue (58% margin) At a $25 CPL, $1k of spend buys 40 leads s",
+        "claim_excerpt": "Building a call center is hard.",
         "references": [
           {
-            "channel": "Kelly Joseph",
-            "video_id": "muQkzU3fXJY",
-            "cited_sec": 353,
-            "ceil_bound": 2899,
-            "lexical_overlap": 14
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "20-client pay-per-lead P&L $75K/month revenue, just under $40K cost, $35K profit Costs are media 25K, AI 500, GHL 300, c",
-        "references": [
-          {
-            "channel": "Billy Robinson",
-            "video_id": "-_uHG2CwBjA",
-            "cited_sec": 609,
-            "ceil_bound": 734,
-            "lexical_overlap": 27
+            "channel": "Cameron England",
+            "video_id": "yRgel0EBz2s",
+            "cited_sec": 778,
+            "ceil_bound": 1070,
+            "lexical_overlap": 6
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "ee01806bad6d499ca2516511"
   }
 }

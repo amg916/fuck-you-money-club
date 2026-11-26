@@ -61,7 +61,7 @@
   "title": "SPECIALTY FINANCE BROKERAGE",
   "subtitle": "Score the File, Match the One Lender Whose Credit Box Fits, and Get Paid at Funding: Points and Packaging Deposits, Dealer-Channel Equipment Deals, Lifetime Factoring Residuals, SBA and DSCR Underwriting Math, MCA Takeout Ladders, and Capital-Stack Placement",
   "chapter_count": 12,
-  "total_word_count": 75593,
+  "total_word_count": 75991,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:23Z",
+  "updated_at": "2026-11-26T23:39:55Z",
   "provenance_verification": {
     "volume_id": "vol-014-specialty-finance-brokerage",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "32233ea62cf4db4d25a30c483fd2c6b5193dcbf9547bd620cc221c2d45163c21",
+    "content_sha256": "259be4074a240270ef144af6c8371327dcc766d486451beabf09249aa2ca06ff",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 704,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 216,
+      "operator_plays": 29,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "7fa0a9321bff36c1ae5924764b7f5150619d88955c49a86a7bec5db7f60c40c6",
+    "claim_ledger_sha256": "6ffd25a952c1e2346a7926ff3406e0bca614940ef53b110bea261dfc2fbd6029",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Practitioners converge on one model: the commercial loan broker never lends a dollar of their own money, matches borrowe",
+        "claim_excerpt": "A pipeline full of weak files is not an asset, it's a time trash. A smaller pipeline of qualified, fundable, well-matche",
+        "references": [
+          {
+            "channel": "Commercial Loan Broker Institute",
+            "video_id": "3V8HTzwHS90",
+            "cited_sec": 698,
+            "ceil_bound": 759,
+            "lexical_overlap": 23
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Not every lender is going to fit every client; in fact most clients are going to be a best fit for just one or two or th",
+        "references": [
+          {
+            "channel": "Commercial Loan Broker Institute",
+            "video_id": "-HZRdtDpSRo",
+            "cited_sec": 144,
+            "ceil_bound": 249,
+            "lexical_overlap": 12
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "The broker typically only gets paid when the deal actually funds. Not just for trying, only for closing the deal.",
         "references": [
           {
             "channel": "Commercial Loan Broker Institute",
             "video_id": "v3GnrXphwvM",
             "cited_sec": 117,
             "ceil_bound": 765,
-            "lexical_overlap": 36
+            "lexical_overlap": 15
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Typical broker fee range across most products 1% to 6% of the total loan amount, up to 15% in certain cases Shane Walton",
+        "claim_excerpt": "Many new brokers try to scale the first variable, their conversations, before they can reliably and consistently close.",
         "references": [
           {
             "channel": "Commercial Loan Broker Institute",
-            "video_id": "3V8HTzwHS90",
-            "cited_sec": 218,
-            "ceil_bound": 759,
-            "lexical_overlap": 16
+            "video_id": "FnBYMtrQW9M",
+            "cited_sec": 722,
+            "ceil_bound": 1168,
+            "lexical_overlap": 15
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Commission on a $2 million commercial loan at 1.5 points $30,000 on one deal Walton contrasts this with a $400,000 resid",
+        "claim_excerpt": "Are you comfortable with variable income? Because one month you might make 30,000, another 50,000, and another 5,000.",
         "references": [
           {
             "channel": "Commercial Loan Broker Institute",
-            "video_id": "v3GnrXphwvM",
-            "cited_sec": 250,
-            "ceil_bound": 765,
-            "lexical_overlap": 11
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Factoring brokerage residual 10% to 15% of the monthly factor fees Paid whenever the client pulls on the factor line, so",
-        "references": [
-          {
-            "channel": "Commercial Loan Broker Institute",
-            "video_id": "3V8HTzwHS90",
-            "cited_sec": 458,
-            "ceil_bound": 759,
-            "lexical_overlap": 19
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Per-deal and monthly closing target 2 to 5 closed deals a month at $5,000 to $10,000 per deal John Neufer's personal ben",
-        "references": [
-          {
-            "channel": "John Neufer",
-            "video_id": "uqs40-CCDSc",
-            "cited_sec": 638,
-            "ceil_bound": 777,
-            "lexical_overlap": 13
+            "video_id": "WUTiN5zYjnU",
+            "cited_sec": 744,
+            "ceil_bound": 949,
+            "lexical_overlap": 8
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "a1af3bc96c9ef5999736281d"
   }
 }

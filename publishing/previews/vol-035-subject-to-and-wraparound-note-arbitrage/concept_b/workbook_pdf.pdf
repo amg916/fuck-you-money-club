@@ -53,7 +53,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3692 >>
+<< /Length 3703 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -65,33 +65,33 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-01) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Document the underlying loan, the wrap structure that rides on it, and the seller pitch that puts the deal) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (under contract, so the spread is earned on the full balance and every payment, recording, and called-loan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (decision is written down before closing.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q1-Q2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Pull every underlying loan figure from the lender itself, using an authorization to release, before entering any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (number in this worksheet.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Work the spread math on the full balance, comparing a separate second lien against an all-inclusive wrap on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (the same numbers.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Write the payment waterfall so a servicer pays the underlying lender first and the wrap holder last, every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (single month.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Name the called-loan plan with a refinance path, reserves, and a dated timeline before signing any purchase) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (agreement.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Treat disclosure as the core of the business: explain the existing mortgage and the due-on-sale clause to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (the buyer in writing, up front and again at closing.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: underlying_loan_profile) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: Record the live underlying loan you intend to wrap or take subject-to: lender, current principal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (balance, note rate, monthly payment, remaining term, and whether the note carries a due-on-sale clause.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (State how you verified each figure directly with the lender.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: Virginia Beach 3bd/1ba preforeclosure: $119,000 principal, $1,100 PITI, ARV $230,000 to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm ($240,000. A bankruptcy discharge made every missed payment due, so the reinstatement came to $46,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (and roughly $50,000 to get in, confirmed with an authorization to release form signed by the seller [kris) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (haskins - DhOoZcypJCM @ 00:07:25]. Lender figures only, no seller estimates.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Name: spread_on_full_balance) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Prompt: Compare the income from carrying a separate second lien against an all-inclusive wrap on the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (decision is written down before closing. [Flipping Mastery TV - rYMNGajRMfo @ 00:05:58] [fNubolIgxnE @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 530.92 Tm (00:03:56] [Practitioner - DhOoZcypJCM @ 00:07:06]) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 508.70 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 477.05 Tm (Q1-Q2) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 454.82 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Pull every underlying loan figure from the lender itself, using an authorization to release, before entering any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (number in this worksheet.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Work the spread math on the full balance, comparing a separate second lien against an all-inclusive wrap on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (the same numbers.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Write the payment waterfall so a servicer pays the underlying lender first and the wrap holder last, every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (single month.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (Name the called-loan plan with a refinance path, reserves, and a dated timeline before signing any purchase) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (agreement.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (Treat disclosure as the core of the business: explain the existing mortgage and the due-on-sale clause to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 286.15 Tm (the buyer in writing, up front and again at closing.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 263.92 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Name: underlying_loan_profile) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Prompt: Record the live underlying loan you intend to wrap or take subject-to: lender, current principal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (balance, note rate, monthly payment, remaining term, and whether the note carries a due-on-sale clause.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (State how you verified each figure directly with the lender.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Example: Virginia Beach 3bd/1ba preforeclosure: $119,000 principal, $1,100 PITI, ARV $230,000 to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm ($240,000. A bankruptcy discharge made every missed payment due, so the reinstatement came to $46,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (and roughly $50,000 to get in, confirmed with an authorization to release form signed by the seller [kris) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (haskins - DhOoZcypJCM @ 00:07:25]. Lender figures only, no seller estimates.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Name: spread_on_full_balance) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Type: textarea) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 2 of 85) Tj ET
 endstream
 endobj
@@ -99,53 +99,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 5281 >>
+<< /Length 5357 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (same deal. Show the rate earned on the equity portion and the rate gap earned on the underlying balance,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (and explain which structure you will use.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Underlying $80,000 at 4%. A $20,000 second at 6% earns 6% only on the second. An all-inclusive) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (wrap for $100,000 at 6% earns 6% on the $20,000 equity plus the 2% difference on the first $80,000 [kris) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (haskins - kM__5b36grI @ 00:10:56]. Decision: write the all-inclusive wrap so the spread runs on the full) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (balance.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: full_cycle_profit_model) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Model the full-cycle profit of your wrap: down payment collected, monthly spread multiplied across) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (the balloon term, and the gap between the wrap balance and the underlying balance at payoff. Total all three) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (and state the balloon length you assumed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: $300,000 underlying at 3.5% wrapped into a $350,000 sale at 5% with $10,000 down. Monthly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (spread $531.75 over a 10-year balloon equals $63,810 cash flow; balance gap at payoff $52,415.31. Total) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (about $126,000 [Chris Goff - X_UODDIMvFs @ 00:05:32]. Every component traces to the amortization) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (schedule, not a rounded guess, and the balloon date is written into the note.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: mirror_vs_equity_wrap) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Decide whether you are buying on a mirror wrap or selling on an equity wrap, or both. Record the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (equity position, the price markup, and the interest rate markup that turns a thin-equity acquisition into a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (full-balance spread on resale.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Little or no equity on entry, so buy on a mirror wrap, then sell on an equity wrap that marks up) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (both price and rate [kris haskins - kM__5b36grI @ 00:13:02]. High-end check: a $2,400 all-inclusive) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (payment that rents for only $2,500 fails as a rental, but an owner-carry wrap with a raised rate catches $400) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (to $600 monthly.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: acquisition_stance) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: State your acquisition stance on wraps. Note where respected operators disagree about buying on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (a wrap versus selling on one, which side you are taking on this deal, and what structure you will use instead) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (if you refuse to buy on a wrap.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Pace Morby: never buy on a wrap, sell on a wrap [Pace Morby - hTxjhDN2Cyo @ 00:05:25]; he) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (prefers split-note hybrids on the acquisition. Brian Gibbons issues a different warning and says never sell on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (a seller-held wrap. My stance: acquire subject-to with a separate seller note, then dispose on a wrap routed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (through a third-party servicer.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: security_instrument_and_recording) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Identify exactly what gets recorded at the county and what stays unrecorded. Name the security) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (instrument, the wraparound rider attached to it, and who holds the original note, so nobody mistakes a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (notarized note for recorded security. Confirm the closer agrees.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: Recorded: deed of trust with the all-inclusive wraparound rider as the security instrument.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Unrecorded: the wrap note, held in the original by the holder. People notarize notes and record them, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (those do not mean anything; a mortgage or deed of trust is required [kris haskins - kM__5b36grI @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (00:16:52]. Closer confirmed the rider before signing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: servicer_waterfall) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Compare the income from carrying a separate second lien against an all-inclusive wrap on the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (same deal. Show the rate earned on the equity portion and the rate gap earned on the underlying balance,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (and explain which structure you will use.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Underlying $80,000 at 4%. A $20,000 second at 6% earns 6% only on the second. An all-inclusive) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (wrap for $100,000 at 6% earns 6% on the $20,000 equity plus the 2% difference on the first $80,000 [kris) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (haskins - kM__5b36grI @ 00:10:56]. Decision: write the all-inclusive wrap so the spread runs on the full) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (balance.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: full_cycle_profit_model) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Model the full-cycle profit of your wrap: down payment collected, monthly spread multiplied across) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (the balloon term, and the gap between the wrap balance and the underlying balance at payoff. Total all three) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (and state the balloon length you assumed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: $300,000 underlying at 3.5% wrapped into a $350,000 sale at 5% with $10,000 down. Monthly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (spread $531.75 over a 10-year balloon equals $63,810 cash flow; balance gap at payoff $52,415.31. Total) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (about $126,000 [Chris Goff - X_UODDIMvFs @ 00:05:32]. Every component traces to the amortization) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (schedule, not a rounded guess, and the balloon date is written into the note.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: mirror_vs_equity_wrap) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Decide whether you are buying on a mirror wrap or selling on an equity wrap, or both. Record the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (equity position, the price markup, and the interest rate markup that turns a thin-equity acquisition into a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (full-balance spread on resale.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Little or no equity on entry, so buy on a mirror wrap, then sell on an equity wrap that marks up) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (both price and rate [kris haskins - kM__5b36grI @ 00:13:02]. High-end check: a $2,400 all-inclusive) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (payment that rents for only $2,500 fails as a rental, but an owner-carry wrap with a raised rate catches $400) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (to $600 monthly.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: acquisition_stance) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: State your acquisition stance on wraps. Note where respected operators disagree about buying on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (a wrap versus selling on one, which side you are taking on this deal, and what structure you will use instead) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (if you refuse to buy on a wrap.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Pace Morby: never buy on a wrap, sell on a wrap [Pace Morby - hTxjhDN2Cyo @ 00:05:25]; he) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (prefers split-note hybrids on the acquisition. Brian Gibbons issues a different warning and says never sell on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (a seller-held wrap. My stance: acquire subject-to with a separate seller note, then dispose on a wrap routed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (through a third-party servicer.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: security_instrument_and_recording) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Identify exactly what gets recorded at the county and what stays unrecorded. Name the security) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (instrument, the wraparound rider attached to it, and who holds the original note, so nobody mistakes a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (notarized note for recorded security. Confirm the closer agrees.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: Recorded: deed of trust with the all-inclusive wraparound rider as the security instrument.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Unrecorded: the wrap note, held in the original by the holder. People notarize notes and record them, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (those do not mean anything; a mortgage or deed of trust is required [kris haskins - kM__5b36grI @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (00:16:52]. Closer confirmed the rider before signing.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 3 of 85) Tj ET
 endstream
 endobj
@@ -153,49 +153,50 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 4930 >>
+<< /Length 5001 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Name the loan servicer who will collect every buyer payment, and write out the payment order: who) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (gets paid first, who gets paid last, and how you will receive proof that the underlying lender was paid each) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (month without relying on the seller.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Buyer pays the servicer; the servicer pays the mortgage company first and pays the wrap holder) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (whatever is left over, which the industry calls its fraud preventer [Scott Horne's Owner Finance Network -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (VDXOvtqzbZk @ 00:07:47]. Just paying the seller and hoping the seller pays carries real risk, and an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (escrow company speeds the process.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: due_on_sale_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Write the exact plan you will execute if the underlying lender calls the loan due. Include the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (refinance path, the reserves set aside, and the timeline, and confirm whether the loan is assumable or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (carries a due-on-sale clause before you sign anything.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Called-loan plan named in advance: refinance path, cash reserves, and a dated timeline [Tim) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Talks Real Estate - Dklhw3jMfVo @ 00:05:31]. Loan carries a due-on-sale clause; the textbook case warns) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (there is a lot of risk unless the loan is assumable with no such clause. Disclosure handled up front, since) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (90% of the wrap business is proper disclosure.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: lender_access_package) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: List the documents you collected to speak with the seller's mortgage company before closing, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (record the arrears, reinstatement, and payoff figures you obtained. Note whether escrow is open and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (whether the title report is in hand, and list any issues it shows.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Lender access package assembled first: the seller's SSN, an authorization to release, and a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (notarized limited POA [kris haskins - FybFcuS9T7s @ 00:06:23]. No move-out date promised until escrow) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (opened and the title report arrived, because Morby says 99% of the reports he sees show issues. Opening) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (escrow is where the challenges actually start.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: seller_pitch_and_entry_fee) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Script your seller pitch and score your entry fee. Show the seller's retail-sale cost, your cash offer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (anchor, the takeover terms you will offer, and every dollar of cash needed to get in as a percentage of value,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (scored against a 25% ceiling.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Owes $160,000, comps $260,000. Entry: $8,000 commission, $4,000 TC plus closing, $15,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (wholesale fee, $5,000 to the seller, so $32,000 out of $192,000 scores 16%, under the 25% ceiling [Flipping) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Mastery TV - rYMNGajRMfo @ 00:02:27]. Pitch: a retail listing costs about 10% in commissions and closing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (costs; taking over payments hands the seller a small check instead.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 176.12 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (Complete only when all ten fields hold lender-verified figures, the security instrument and wraparound rider) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (are identified for recording, a servicer is named to pay the underlying lender first, the called-loan plan lists) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (refinance path, reserves, and timeline, and the entry fee scores under the 25% ceiling.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: servicer_waterfall) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Name the loan servicer who will collect every buyer payment, and write out the payment order: who) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (gets paid first, who gets paid last, and how you will receive proof that the underlying lender was paid each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (month without relying on the seller.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Buyer pays the servicer; the servicer pays the mortgage company first and pays the wrap holder) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (whatever is left over, which the industry calls its fraud preventer [Scott Horne's Owner Finance Network -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (VDXOvtqzbZk @ 00:07:47]. Just paying the seller and hoping the seller pays carries real risk, and an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (escrow company speeds the process.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: due_on_sale_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Write the exact plan you will execute if the underlying lender calls the loan due. Include the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (refinance path, the reserves set aside, and the timeline, and confirm whether the loan is assumable or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (carries a due-on-sale clause before you sign anything.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Called-loan plan named in advance: refinance path, cash reserves, and a dated timeline [Tim) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Talks Real Estate - Dklhw3jMfVo @ 00:05:31]. Loan carries a due-on-sale clause; the textbook case warns) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (there is a lot of risk unless the loan is assumable with no such clause. Disclosure handled up front, since) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (90% of the wrap business is proper disclosure.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: lender_access_package) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: List the documents you collected to speak with the seller's mortgage company before closing, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (record the arrears, reinstatement, and payoff figures you obtained. Note whether escrow is open and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (whether the title report is in hand, and list any issues it shows.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Lender access package assembled first: the seller's SSN, an authorization to release, and a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (notarized limited POA [kris haskins - FybFcuS9T7s @ 00:06:23]. No move-out date promised until escrow) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (opened and the title report arrived, because Morby says 99% of the reports he sees show issues. Opening) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (escrow is where the challenges actually start.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: seller_pitch_and_entry_fee) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Script your seller pitch and score your entry fee. Show the seller's retail-sale cost, your cash offer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (anchor, the takeover terms you will offer, and every dollar of cash needed to get in as a percentage of value,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (scored against a 25% ceiling.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Owes $160,000, comps $260,000. Entry: $8,000 commission, $4,000 TC plus closing, $15,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (wholesale fee, $5,000 to the seller, so $32,000 out of $192,000 scores 16%, under the 25% ceiling [Flipping) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Mastery TV - rYMNGajRMfo @ 00:02:27]. Pitch: a retail listing costs about 10% in commissions and closing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (costs; taking over payments hands the seller a small check instead.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 160.90 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (Complete only when all ten fields hold lender-verified figures, the security instrument and wraparound rider) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (are identified for recording, a servicer is named to pay the underlying lender first, the called-loan plan lists) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 98.80 Tm (refinance path, reserves, and timeline, and the entry fee scores under the 25% ceiling.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 4 of 85) Tj ET
 endstream
 endobj
@@ -226,7 +227,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
 endobj
 17 0 obj
-<< /Length 3680 >>
+<< /Length 3709 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -238,33 +239,33 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-02) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Price the resale wrap for spread, down payment, and cash flow, then negotiate seller-finance terms on price,) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (down payment, rate, and length, so both sides of the deal are underwritten against rent, buyer affordability,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (and the payment path to the underlying lender.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q3-Q4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Structure the monthly payment first and rent-test it against local market rent before setting the wrap price or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (note rate.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Vet every non-qualifying buyer for affordability of the full payment, not just the down payment, before selling) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (to them.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Use plain seller language: describe seller financing with the existing loan staying in place and principal only) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (payments.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Negotiate all four terms together, conceding price only when the seller gives terms in exchange.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (Fund a 12-month escrow prepay for taxes and insurance from the buyer's down payment and route lender) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (payments so the seller is never a pass-through.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 294.37 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Name: sub_to_wrap_entry_profit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Prompt: Compare the buyer's down payment on your wrap against your own cash in on the subject-to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (acquisition. Record the underlying rate, your all-in basis, the wrap price, the wrap note amount and rate, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (the entry profit before cash flow.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Example: Tampa sub-to at 2.75%, $330,000 all-in, $40,000 of operator cash. Resold on a $400,000 wrap) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (with a $350,000 note at 7% and a $50,000 down payment, so $10,000 is made before the house starts cash) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (flowing [Dom Inglese - Lv34MZLHg1I @ 00:03:24]. Monthly spread is upside on top of an entry that already) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (paid.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Name: total_collections_projection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Prompt: Project total collections over the full life of the wrap note: sale price, down payment, note amount,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (rate, and amortization. Then discount the total for time value of money and compare it against the equity you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (and the payment path to the underlying lender. [Propelio TV - pCK7ihJF_-Q @ 00:21:46] [XRyBErGyKgQ @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 530.92 Tm (00:11:22] [dzuLMB2Szxc @ 00:01:46] [Ke0nzzYXEfk @ 00:01:58] [MeNrueZIYeE @ 00:04:27]) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 508.70 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 477.05 Tm (Q3-Q4) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 454.82 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Structure the monthly payment first and rent-test it against local market rent before setting the wrap price or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (note rate.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Vet every non-qualifying buyer for affordability of the full payment, not just the down payment, before selling) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (to them.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Use plain seller language: describe seller financing with the existing loan staying in place and principal only) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (payments.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (Negotiate all four terms together, conceding price only when the seller gives terms in exchange.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Fund a 12-month escrow prepay for taxes and insurance from the buyer's down payment and route lender) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (payments so the seller is never a pass-through.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: sub_to_wrap_entry_profit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: Compare the buyer's down payment on your wrap against your own cash in on the subject-to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (acquisition. Record the underlying rate, your all-in basis, the wrap price, the wrap note amount and rate, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (the entry profit before cash flow.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: Tampa sub-to at 2.75%, $330,000 all-in, $40,000 of operator cash. Resold on a $400,000 wrap) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (with a $350,000 note at 7% and a $50,000 down payment, so $10,000 is made before the house starts cash) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (flowing [Dom Inglese - Lv34MZLHg1I @ 00:03:24]. Monthly spread is upside on top of an entry that already) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (paid.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Name: total_collections_projection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Prompt: Project total collections over the full life of the wrap note: sale price, down payment, note amount,) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 6 of 85) Tj ET
 endstream
 endobj
@@ -272,53 +273,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
 endobj
 19 0 obj
-<< /Length 5030 >>
+<< /Length 5125 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (actually gave up.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: $100,000 sale, $10,000 down, $90,000 at 9.5% over 30 years: $142,377 of total collections on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm ($20,000 of equity, discounted a third to a half for time value of money [Propelio TV - pCK7ihJF_-Q @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (00:16:10]. A higher underlying rate still works: a $64,000 underlying at 9.5% costs $539 while a $90,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (wrap at 9% brings $724.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: buyer_payment_vs_rent) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Set the wrap payment by structuring the monthly number first, then rent-test it. Record the local) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (market rent, the proposed monthly payment, the note rate you will not lead with, and whether the payment) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (would sit unsold at that level.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Talk about the monthly payment, not the interest rate, and benchmark it against local rent; 9% is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (possible [Caleb Christopher - UOyoE5Fc7VE @ 00:02:24]. Fail case: wraps priced at $6,000 a month in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm ($3,500 rent areas sit unsold. Pass case: Nick Disney's typical $150,000 note at 10.9%, about $1,400) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (monthly over 30 years.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: buyer_affordability_vetting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Describe how you vetted the non-qualifying buyer for affordability of the full payment before selling) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (the property. Identify the buyer profile, the income documentation you reviewed, and why a bank turned this) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (buyer down. Note any red flags that remain open.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Buyer is a penalty box buyer: ITIN holder with a cash job, not bankable [Dom Inglese -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (StKrDLiCONM @ 00:04:00]. Affordability vetted against the full wrap payment, not just the down payment,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (before any sale. Down payment funds a 12-month escrow prepay for taxes and insurance at closing, so the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (first year of escrow cannot lapse.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: seller_language) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Write the exact words you will use with the seller to describe the structure. Avoid jargon that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (confuses, record the phrase you will use for the existing loan staying in place, and note how you describe) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (the payments.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Never say wrap or subject-to; call it seller financing where the existing loan stays in place,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (because a confused mind says no [Creative Finance Playbook - u3lV-kVx-LU @ 00:02:36]. On) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (free-and-clear deals, write principal only payments, never zero percent, in every written offer and on every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (seller call, exactly as Pace Morby teaches.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: four_terms_negotiation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: Lay out the four negotiable terms on a seller-finance deal: price, down payment, interest rate, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (length. Show what the seller asked for, what you offered in exchange, and how paying the seller's number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (bought you better terms.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Susan, I would be willing to come up to your number if you would be willing to give me terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm ([Pace Morby - 6FXApQ1y2KE @ 00:06:35]. Result: mobile home closed at $110K, principal-only, $10K) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (down split into two $5K installments, $375 a month, against a best cash offer of $57K. Price conceded;) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (terms won.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: note_rate_and_balloon) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (rate, and amortization. Then discount the total for time value of money and compare it against the equity you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (actually gave up.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: $100,000 sale, $10,000 down, $90,000 at 9.5% over 30 years: $142,377 of total collections on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm ($20,000 of equity, discounted a third to a half for time value of money [Propelio TV - pCK7ihJF_-Q @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (00:16:10]. A higher underlying rate still works: a $64,000 underlying at 9.5% costs $539 while a $90,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (wrap at 9% brings $724.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: buyer_payment_vs_rent) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Set the wrap payment by structuring the monthly number first, then rent-test it. Record the local) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (market rent, the proposed monthly payment, the note rate you will not lead with, and whether the payment) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (would sit unsold at that level.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Talk about the monthly payment, not the interest rate, and benchmark it against local rent; 9% is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (possible [Caleb Christopher - UOyoE5Fc7VE @ 00:02:24]. Fail case: wraps priced at $6,000 a month in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm ($3,500 rent areas sit unsold. Pass case: Nick Disney's typical $150,000 note at 10.9%, about $1,400) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (monthly over 30 years.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: buyer_affordability_vetting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Describe how you vetted the non-qualifying buyer for affordability of the full payment before selling) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (the property. Identify the buyer profile, the income documentation you reviewed, and why a bank turned this) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (buyer down. Note any red flags that remain open.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Buyer is a penalty box buyer: ITIN holder with a cash job, not bankable [Dom Inglese -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (StKrDLiCONM @ 00:04:00]. Affordability vetted against the full wrap payment, not just the down payment,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (before any sale. Down payment funds a 12-month escrow prepay for taxes and insurance at closing, so the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (first year of escrow cannot lapse.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: seller_language) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Write the exact words you will use with the seller to describe the structure. Avoid jargon that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (confuses, record the phrase you will use for the existing loan staying in place, and note how you describe) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (the payments.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Never say wrap or subject-to; call it seller financing where the existing loan stays in place,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (because a confused mind says no [Creative Finance Playbook - u3lV-kVx-LU @ 00:02:36]. On) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (free-and-clear deals, write principal only payments, never zero percent, in every written offer and on every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (seller call, exactly as Pace Morby teaches.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: four_terms_negotiation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Lay out the four negotiable terms on a seller-finance deal: price, down payment, interest rate, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (length. Show what the seller asked for, what you offered in exchange, and how paying the seller's number) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (bought you better terms.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: Susan, I would be willing to come up to your number if you would be willing to give me terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm ([Pace Morby - 6FXApQ1y2KE @ 00:06:35]. Result: mobile home closed at $110K, principal-only, $10K) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (down split into two $5K installments, $375 a month, against a best cash offer of $57K. Price conceded;) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (terms won.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: note_rate_and_balloon) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 7 of 85) Tj ET
 endstream
 endobj
@@ -326,48 +327,49 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
 endobj
 21 0 obj
-<< /Length 4739 >>
+<< /Length 4800 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Choose the rate and balloon on the seller note and defend both. Compare a principal-only note) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (against a 6 to 9 percent note with a 5 to 7 year balloon, and record your extension clause or refinance plan.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Key & Capital models 6-9% rates with 5-7 year balloons and refuses any balloon shorter than 12) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (months and builds in an extension clause, refinance plan, or fully amortizing note [Key & Capital -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (dzuLMB2Szxc @ 00:10:38]. Pace counters that a high note rate tells the buyer to refinance the seller out) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (fast, while 0% locks the price.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: bank_vs_seller_payment) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Run the bank-versus-seller payment comparison on the same property. Record the financed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (amount, the bank rate and payment, the seller rate and payment, the monthly savings, and the total savings) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (over your expected hold period. Note the cash a bank requires down.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: $300K Dallas duplex, 20% down, $240K financed on a 30-year amortization: bank at 7.32% runs) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm ($1,649 a month, seller at 6% runs $1,439, saving $210 monthly, $2,520 yearly, and $12,600 over 5 years) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm ([Key & Capital - dzuLMB2Szxc @ 00:04:24]. A bank wants 30-35% down; Pace's average all-in entry is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (about 8%.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: assignment_fee_and_cash_on_cash) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Price the assignment fee and the expected return. Record net monthly cash flow after the seller) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (payment, taxes, insurance, and reserves, apply the per-hundred-dollar fee rule, and confirm the deal clears) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (your cash-on-cash target minimum before signing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Rule of thumb: $2,000 of assignment fee per $100 of net monthly cash flow, or $5,000 per $100 at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (0% interest [Flipping Mastery TV - MeNrueZIYeE @ 00:24:45]. A deal netting $500 a month supports a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm ($10K fee. Target 30%+ cash-on-cash, and never be the party that writes the first check.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: servicing_and_payment_control) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Decide how the underlying lender gets paid on your wrap and who controls that flow. Choose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (between a servicer, a clearing house that sends receipts, or direct payment, and confirm the seller never) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (acts as a pass-through.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Never let the seller act as a pass-through; pay the original lender directly or through a clearing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (house that sends receipts [Caleb Christopher - UBngwrCrCxM @ 00:05:36]. Horne Real Estate Law always) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (uses a servicer, reporting due-on-sale in 13 cases out of 10,000 deals, while Nick Disney pays lenders) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (directly. Chosen path: servicer with monthly receipts.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 221.80 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (Complete only when the wrap payment passes a local rent test, the buyer affordability file covers the full) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (payment, the seller note has a rate and balloon with an extension or refinance plan, the payment path to the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (underlying lender bypasses the seller, and the 12-month escrow prepay is funded at closing.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.47 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 105.82 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Choose the rate and balloon on the seller note and defend both. Compare a principal-only note) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (against a 6 to 9 percent note with a 5 to 7 year balloon, and record your extension clause or refinance plan.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Key & Capital models 6-9% rates with 5-7 year balloons and refuses any balloon shorter than 12) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (months and builds in an extension clause, refinance plan, or fully amortizing note [Key & Capital -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (dzuLMB2Szxc @ 00:10:38]. Pace counters that a high note rate tells the buyer to refinance the seller out) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (fast, while 0% locks the price.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: bank_vs_seller_payment) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Run the bank-versus-seller payment comparison on the same property. Record the financed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (amount, the bank rate and payment, the seller rate and payment, the monthly savings, and the total savings) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (over your expected hold period. Note the cash a bank requires down.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: $300K Dallas duplex, 20% down, $240K financed on a 30-year amortization: bank at 7.32% runs) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm ($1,649 a month, seller at 6% runs $1,439, saving $210 monthly, $2,520 yearly, and $12,600 over 5 years) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm ([Key & Capital - dzuLMB2Szxc @ 00:04:24]. A bank wants 30-35% down; Pace's average all-in entry is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (about 8%.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: assignment_fee_and_cash_on_cash) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Price the assignment fee and the expected return. Record net monthly cash flow after the seller) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (payment, taxes, insurance, and reserves, apply the per-hundred-dollar fee rule, and confirm the deal clears) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (your cash-on-cash target minimum before signing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Rule of thumb: $2,000 of assignment fee per $100 of net monthly cash flow, or $5,000 per $100 at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (0% interest [Flipping Mastery TV - MeNrueZIYeE @ 00:24:45]. A deal netting $500 a month supports a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm ($10K fee. Target 30%+ cash-on-cash, and never be the party that writes the first check.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: servicing_and_payment_control) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Decide how the underlying lender gets paid on your wrap and who controls that flow. Choose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (between a servicer, a clearing house that sends receipts, or direct payment, and confirm the seller never) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (acts as a pass-through.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Never let the seller act as a pass-through; pay the original lender directly or through a clearing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (house that sends receipts [Caleb Christopher - UBngwrCrCxM @ 00:05:36]. Horne Real Estate Law always) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (uses a servicer, reporting due-on-sale in 13 cases out of 10,000 deals, while Nick Disney pays lenders) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (directly. Chosen path: servicer with monthly receipts.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 206.57 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (Complete only when the wrap payment passes a local rent test, the buyer affordability file covers the full) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (payment, the seller note has a rate and balloon with an extension or refinance plan, the payment path to the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (underlying lender bypasses the seller, and the 12-month escrow prepay is funded at closing.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 122.25 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 90.60 Tm ([ ] Action checklist not supplied.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 8 of 85) Tj ET
 endstream
 endobj
@@ -396,7 +398,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 3541 >>
+<< /Length 3566 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -408,7 +410,7 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-03) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Layer the subject-to loan, the seller equity note, and any private money into one hybrid, then document the) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (timing, insurance, entity, and cure steps that keep the due-on-sale clause from turning a rare call into a lost) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (property.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (property. [epnA26NInuc @ 00:01:59]) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q5-Q6) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
@@ -568,7 +570,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
 endobj
 33 0 obj
-<< /Length 3920 >>
+<< /Length 3945 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -581,7 +583,7 @@ BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Stress-test a subject-to or wrap file against the ways these deals go sideways: seller bankruptcy clawbacks,) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (insurance trip switches, misdirected closing packets, and called notes. Then lock down the closing table,) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (Texas disclosure timing, and year-one installment-sale tax so the deal survives title, the lender, and Form) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 530.92 Tm (6252.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 530.92 Tm (6252. [YY7F8y8K0cU @ 00:08:36]) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 508.70 Tm (Chapter Ref) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 477.05 Tm (Q7-Q8) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 454.82 Tm (Instructions) Tj ET
@@ -742,7 +744,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
 endobj
 41 0 obj
-<< /Length 3770 >>
+<< /Length 3821 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -755,32 +757,32 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 605.83 Tm (ws-05) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (Decide whether an owner-carry sale falls under Dodd-Frank, document the eight ability-to-repay factors with) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 536.73 Tm (a licensed originator, and board the note with a licensed servicer whose fee schedule, payment waterfall,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (document audit, and payoff verification make the paper compliant, collectible, and sellable.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 499.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (Q9-Q10) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 413.75 Tm (Start with occupancy: identify who will actually live in the property before choosing an exemption lane,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 398.52 Tm (because the name on the deed never decides coverage.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 383.30 Tm (Engage a licensed mortgage loan originator for any file that cannot clearly use an exemption, and keep the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 368.07 Tm (originator's work product in the permanent loan file.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 352.85 Tm (Calculate debt-to-income and residual income from documented figures, and decline any buyer who passes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 337.62 Tm (the ratio but cannot carry the full payment month to month.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 322.40 Tm (Compare at least two servicers by laying each fee schedule over its servicing agreement, then confirm the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 307.17 Tm (payment waterfall pays the underlying lien before anyone else.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 291.95 Tm (Audit the note, notary block, and recording proof before boarding, and obtain every payoff figure directly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 276.72 Tm (from the lender or that lender's own servicer.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 254.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 222.85 Tm (Name: occupancy_coverage_test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 207.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 192.40 Tm (Prompt: Determine whether Dodd-Frank applies by recording the buyer's true intended occupancy, not the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 177.17 Tm (name on the deed. Note whether a buyer LLC, relative, or investor story is involved, and whether a signed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 161.95 Tm (business-purpose acknowledgment limits residence to fourteen days yearly.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 146.72 Tm (Example: Buyer asked to close in an LLC and described the house as an investment, but a follow-up call) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 131.50 Tm (revealed the buyer's sister would live there full time. Occupancy purpose decides coverage, so the file was) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 116.27 Tm (treated as a primary-residence owner-carry loan and routed for a full ability-to-repay review [William) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 101.05 Tm (Bronchick - ZGvGq-_10yA @ 00:37:21].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 85.82 Tm (Name: exemption_lane) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 70.60 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (document audit, and payoff verification make the paper compliant, collectible, and sellable. [dzuLMB2Szxc) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 506.27 Tm (@ 00:08:31] [Paperstac - XRyBErGyKgQ @ 00:13:25]) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 484.05 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 452.40 Tm (Q9-Q10) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 430.17 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 398.52 Tm (Start with occupancy: identify who will actually live in the property before choosing an exemption lane,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 383.30 Tm (because the name on the deed never decides coverage.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 368.07 Tm (Engage a licensed mortgage loan originator for any file that cannot clearly use an exemption, and keep the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 352.85 Tm (originator's work product in the permanent loan file.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 337.62 Tm (Calculate debt-to-income and residual income from documented figures, and decline any buyer who passes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 322.40 Tm (the ratio but cannot carry the full payment month to month.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 307.17 Tm (Compare at least two servicers by laying each fee schedule over its servicing agreement, then confirm the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 291.95 Tm (payment waterfall pays the underlying lien before anyone else.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 276.72 Tm (Audit the note, notary block, and recording proof before boarding, and obtain every payoff figure directly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 261.50 Tm (from the lender or that lender's own servicer.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 239.27 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 207.62 Tm (Name: occupancy_coverage_test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 192.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 177.17 Tm (Prompt: Determine whether Dodd-Frank applies by recording the buyer's true intended occupancy, not the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 161.95 Tm (name on the deed. Note whether a buyer LLC, relative, or investor story is involved, and whether a signed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 146.72 Tm (business-purpose acknowledgment limits residence to fourteen days yearly.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 131.50 Tm (Example: Buyer asked to close in an LLC and described the house as an investment, but a follow-up call) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 116.27 Tm (revealed the buyer's sister would live there full time. Occupancy purpose decides coverage, so the file was) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 101.05 Tm (treated as a primary-residence owner-carry loan and routed for a full ability-to-repay review [William) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 85.82 Tm (Bronchick - ZGvGq-_10yA @ 00:37:21].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 70.60 Tm (Name: exemption_lane) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 18 of 85) Tj ET
 endstream
 endobj
@@ -788,53 +790,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
 endobj
 43 0 obj
-<< /Length 5463 >>
+<< /Length 5449 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Identify which exemption lane, if any, this sale uses. State whether the seller is a natural person,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (estate, or trust using the one-property pass, or counts toward three deals in twelve months, and confirm) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (balloon and adjustment-cap limits.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Seller is an individual carrying a second deal this year, so the three-property lane applies. The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (note runs fixed for at least five years, has no negative amortization, caps adjustments at 2% per year and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (6% lifetime, and carries no balloon. Outside Texas, processing the buyer on the first deal is still standard) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm ([Scott Horne's Owner Finance Network - 1WQyfpf7efQ @ 00:02:17].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: originator_engagement) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Record the licensed mortgage loan originator engaged for this file, the fee and who pays it, the time) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (required, and which tasks they completed, including the application, documentation of the eight factors, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (the printed disclosure stack.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Engaged an originator down the hall for $500 and roughly 40 minutes of work. The originator took) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (the buyer's application, documented all eight ability-to-repay factors, and printed the full disclosure stack for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (signing. Even where an originator is optional, using one kills the borrower's later excuse and protects the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (seller [William Bronchick - ZGvGq-_10yA @ 00:32:42].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: dti_and_residual) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Calculate the buyer's back-end debt-to-income ratio and monthly residual income after the full wrap) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (payment. Compare the ratio to the 43% line and your personal screen, then explain whether family size or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (living costs make the file fail anyway.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Back-end DTI came in at 41%, under the 43% line yet well above the three-to-one personal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (screen of about 33%. With four children in California and only about $500 left each month, the buyer passes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (the ratio and still fails residual income, so the file is declined [Sub2Investor - 1oenw8zc-5s @ 00:24:46].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: eight_factor_file) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: List the evidence stored for each of the eight ability-to-repay factors, where the written file lives, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (the retention date at least three years after consummation, so documented diligence survives a counterclaim) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (or foreclosure defense raised years later.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Pay stubs, bank statements, credit report, debt list, and a written DTI and residual worksheet sit in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (one labeled folder per factor, copied to the servicer. Considering the factors without documentation does not) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (hold up, and borrowers can raise the failure as a foreclosure defense for the life of the loan [William) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Bronchick - MNznbFmtOwI @ 00:18:16].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: thin_credit_conditions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: For ITIN, cash-income, or blank-credit buyers, list the income documentation accepted and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (conditions requiring twelve months of recurring monthly bills paid, such as utilities, phone, rent, or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (subscriptions, that establish payment behavior before final approval.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: Penalty box buyer with an ITIN and documented cash-job income. Approval was conditioned on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (twelve months of proof that utilities, a phone plan, rent and two online subscriptions were paid every month.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Those receipts establish payment behavior that a blank credit report cannot show and go into the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (underwriting file [Sub2Investor - 1oenw8zc-5s @ 00:21:46].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: servicer_selection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Identify which exemption lane, if any, this sale uses. State whether the seller is a natural person,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (estate, or trust using the one-property pass, or counts toward three deals in twelve months, and confirm) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (balloon and adjustment-cap limits.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Seller is an individual carrying a second deal this year, so the three-property lane applies. The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (note runs fixed for at least five years, has no negative amortization, caps adjustments at 2% per year and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (6% lifetime, and carries no balloon. Outside Texas, processing the buyer on the first deal is still standard) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm ([Scott Horne's Owner Finance Network - 1WQyfpf7efQ @ 00:02:17].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: originator_engagement) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Record the licensed mortgage loan originator engaged for this file, the fee and who pays it, the time) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (required, and which tasks they completed, including the application, documentation of the eight factors, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (the printed disclosure stack.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Engaged an originator down the hall for $500 and roughly 40 minutes of work. The originator took) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (the buyer's application, documented all eight ability-to-repay factors, and printed the full disclosure stack for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (signing. Even where an originator is optional, using one kills the borrower's later excuse and protects the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (seller [William Bronchick - ZGvGq-_10yA @ 00:32:42].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: dti_and_residual) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Calculate the buyer's back-end debt-to-income ratio and monthly residual income after the full wrap) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (payment. Compare the ratio to the 43% line and your personal screen, then explain whether family size or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (living costs make the file fail anyway.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Back-end DTI came in at 41%, under the 43% line yet well above the three-to-one personal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (screen of about 33%. With four children in California and only about $500 left each month, the buyer passes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (the ratio and still fails residual income, so the file is declined [Sub2Investor - 1oenw8zc-5s @ 00:24:46].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: eight_factor_file) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: List the evidence stored for each of the eight ability-to-repay factors, where the written file lives, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (the retention date at least three years after consummation, so documented diligence survives a counterclaim) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (or foreclosure defense raised years later.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Pay stubs, bank statements, credit report, debt list, and a written DTI and residual worksheet sit in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (one labeled folder per factor, copied to the servicer. Considering the factors without documentation does not) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (hold up, and borrowers can raise the failure as a foreclosure defense for the life of the loan [William) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Bronchick - MNznbFmtOwI @ 00:18:16].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: thin_credit_conditions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: For ITIN, cash-income, or blank-credit buyers, list the income documentation accepted and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (conditions requiring twelve months of recurring monthly bills paid, such as utilities, phone, rent, or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (subscriptions, that establish payment behavior before final approval.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: Penalty box buyer with an ITIN and documented cash-job income. Approval was conditioned on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (twelve months of proof that utilities, a phone plan, rent and two online subscriptions were paid every month.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Those receipts establish payment behavior that a blank credit report cannot show and go into the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (underwriting file [Sub2Investor - 1oenw8zc-5s @ 00:21:46].) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 19 of 85) Tj ET
 endstream
 endobj
@@ -842,49 +844,50 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
 endobj
 45 0 obj
-<< /Length 4926 >>
+<< /Length 4997 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Name the licensed servicer boarding this note and the model chosen, full-service or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (client-managed. Record the quoted monthly fee, the fee schedule laid line by line over the servicing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (agreement, and any add-on charges discovered before signing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Client-managed servicer quoted $25 per loan per month. Laying the servicer's full fee schedule) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (over the servicing agreement line by line revealed monthly add-ons that pushed the true cost toward $40 to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm ($45, so the quote was renegotiated toward the $30 standard before the note was boarded [7e Investments -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (SZhJFIusBp4 @ 00:03:22].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: payment_waterfall) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Map the servicer's payment waterfall for every buyer payment. Record the check-clearing hold, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (underlying lien paid first, escrow moved into trust, the servicing fee deducted, and the remainder forwarded) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (to the investor, with receipts sent.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Buyer pays by check; the servicer holds it four days to clear, then pays the underlying lien holder,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (moves the tax and insurance escrow into a trust account, deducts its fee, and forwards the remainder to the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (investor. The seller is never a pass-through, which is why servicers call this the fraud preventer [Scott) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Horne's Owner Finance Network - adTW0EyLeRk @ 00:09:56].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: note_document_audit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Audit the note package before boarding or buying. Check note length, the notary block, recording) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (proof for the security instrument, and every material term, then decide whether a borrower-signed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (addendum fixes gaps or a full reclose is required.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Promissory note ran four pages, notary block completed, and the deed of trust recorded with the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (county. One material term was missing, so the borrower signed an addendum rather than redoing the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (documents, since only an incorrect interest rate or P&I amount forces a full redo of the package [Note) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Investing & Seller Financing - JKP Holdings - uKK5_EVlvus @ 00:09:09].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: payoff_verification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Record how the underlying lien payoff and arrears figures were obtained. Name the lender or its) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (servicer contacted directly, the date, the amount quoted, and the confirmation method, rejecting any figure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (relayed through a third party.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: A third party emailed a payoff letter with new wiring details, and it was set aside. The payoff was) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (requested directly from the underlying lender's servicer, confirmed by callback to the number on the original) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (loan statement, and matched to the servicing ledger, because payoff fraud happens out there every day) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm ([Scott Horne's Owner Finance Network - adTW0EyLeRk @ 00:16:51].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 176.12 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (Do not fund or board the note until true occupancy is documented, the exemption lane or originator file is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (complete, DTI and residual income both pass, all eight factors are stored for at least three years, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (servicer fee schedule matches the agreement, and every payoff figure came directly from the lender.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: servicer_selection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Name the licensed servicer boarding this note and the model chosen, full-service or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (client-managed. Record the quoted monthly fee, the fee schedule laid line by line over the servicing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (agreement, and any add-on charges discovered before signing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Client-managed servicer quoted $25 per loan per month. Laying the servicer's full fee schedule) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (over the servicing agreement line by line revealed monthly add-ons that pushed the true cost toward $40 to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm ($45, so the quote was renegotiated toward the $30 standard before the note was boarded [7e Investments -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (SZhJFIusBp4 @ 00:03:22].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: payment_waterfall) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Map the servicer's payment waterfall for every buyer payment. Record the check-clearing hold, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (underlying lien paid first, escrow moved into trust, the servicing fee deducted, and the remainder forwarded) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (to the investor, with receipts sent.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Buyer pays by check; the servicer holds it four days to clear, then pays the underlying lien holder,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (moves the tax and insurance escrow into a trust account, deducts its fee, and forwards the remainder to the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (investor. The seller is never a pass-through, which is why servicers call this the fraud preventer [Scott) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Horne's Owner Finance Network - adTW0EyLeRk @ 00:09:56].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: note_document_audit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Audit the note package before boarding or buying. Check note length, the notary block, recording) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (proof for the security instrument, and every material term, then decide whether a borrower-signed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (addendum fixes gaps or a full reclose is required.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Promissory note ran four pages, notary block completed, and the deed of trust recorded with the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (county. One material term was missing, so the borrower signed an addendum rather than redoing the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (documents, since only an incorrect interest rate or P&I amount forces a full redo of the package [Note) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Investing & Seller Financing - JKP Holdings - uKK5_EVlvus @ 00:09:09].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: payoff_verification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Record how the underlying lien payoff and arrears figures were obtained. Name the lender or its) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (servicer contacted directly, the date, the amount quoted, and the confirmation method, rejecting any figure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (relayed through a third party.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: A third party emailed a payoff letter with new wiring details, and it was set aside. The payoff was) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (requested directly from the underlying lender's servicer, confirmed by callback to the number on the original) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (loan statement, and matched to the servicing ledger, because payoff fraud happens out there every day) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm ([Scott Horne's Owner Finance Network - adTW0EyLeRk @ 00:16:51].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 160.90 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (Do not fund or board the note until true occupancy is documented, the exemption lane or originator file is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (complete, DTI and residual income both pass, all eight factors are stored for at least three years, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 98.80 Tm (servicer fee schedule matches the agreement, and every payoff figure came directly from the lender.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 20 of 85) Tj ET
 endstream
 endobj
@@ -915,7 +918,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
 endobj
 49 0 obj
-<< /Length 3855 >>
+<< /Length 3890 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -927,33 +930,33 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-06) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Source and price discounted or non-performing mortgage notes with disciplined diligence, resolve defaults) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (through the borrower rather than foreclosure, and plan liquidity exits through full sales, partials, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (marketplace listings so capital is recovered while the tail of the note stays in your hands.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q11-Q12) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Log the sourcing channel and contact for every note, including servicers, foreclosure attorneys, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (marketplace auctions, so repeat off-market supply can be tracked and worked again.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Finish diligence on people, property, and paperwork inside the 14 to 21 day window, and kill the bid if any of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (the three remains open when the window closes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Price every bid off the lower of unpaid balance or property value, and confirm the deal still pays at partial) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (recovery rather than full reperformance.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Plan the borrower resolution before closing on the note, including rapport steps, intel targets, delegated) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (authority, and the modification rate you are prepared to write.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Model every partial and marketplace exit with all balances and default scenarios written out, and verify) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (vesting, recording, and seasoning before any collateral changes hands.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: note_sourcing_channel) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: List the sourcing channel for this note, such as a loan servicer, foreclosure attorney, marketplace) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (auction, or direct seller. Record the contact, how they learned the portfolio was for sale, and the season the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (listing surfaced.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: Lead came from a foreclosure attorney who handles defaults for several note-owning investors) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (and mentioned one was closing a fund. Servicers are a parallel off-market feed because they know which) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (clients are selling portfolios, and the auction watch list gets extra attention from Thanksgiving on every year) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm ([Fusion Notes - PXDW2SqUfMA @ 00:01:36].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Name: three_ps_diligence) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Prompt: Track due diligence on the three Ps, people, property, and paperwork, inside the 14 to 21 day) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (marketplace listings so capital is recovered while the tail of the note stays in your hands. [Sierra Davis -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 530.92 Tm (UimgP_cJydU @ 00:37:13] [DEk2gIFHJiM @ 00:20:18] [XRyBErGyKgQ @ 00:11:22] [Cal Ewing -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 515.70 Tm (LCY-eZOK6gw @ 00:09:51] [XsNZ5SQXdCI @ 00:41:16]) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 493.47 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 461.82 Tm (Q11-Q12) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 439.60 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Log the sourcing channel and contact for every note, including servicers, foreclosure attorneys, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (marketplace auctions, so repeat off-market supply can be tracked and worked again.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Finish diligence on people, property, and paperwork inside the 14 to 21 day window, and kill the bid if any of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (the three remains open when the window closes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Price every bid off the lower of unpaid balance or property value, and confirm the deal still pays at partial) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (recovery rather than full reperformance.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Plan the borrower resolution before closing on the note, including rapport steps, intel targets, delegated) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (authority, and the modification rate you are prepared to write.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 286.15 Tm (Model every partial and marketplace exit with all balances and default scenarios written out, and verify) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 270.92 Tm (vesting, recording, and seasoning before any collateral changes hands.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 248.70 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Name: note_sourcing_channel) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Prompt: List the sourcing channel for this note, such as a loan servicer, foreclosure attorney, marketplace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (auction, or direct seller. Record the contact, how they learned the portfolio was for sale, and the season the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (listing surfaced.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Example: Lead came from a foreclosure attorney who handles defaults for several note-owning investors) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (and mentioned one was closing a fund. Servicers are a parallel off-market feed because they know which) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (clients are selling portfolios, and the auction watch list gets extra attention from Thanksgiving on every year) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm ([Fusion Notes - PXDW2SqUfMA @ 00:01:36].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Name: three_ps_diligence) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 22 of 85) Tj ET
 endstream
 endobj
@@ -961,53 +964,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R >>
 endobj
 51 0 obj
-<< /Length 5236 >>
+<< /Length 5281 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (window. Record the BPO value, insurance status, current taxes, borrower intel, and the date diligence) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (finished or the bid was killed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Day 9 of a 21-day window: BPO returned, hazard insurance confirmed active on the property, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (county taxes current. The borrower's default traced to a life event, a job loss, and rapport calls suggest a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (path back to paying. Paperwork review is the remaining gate before the bid is locked [Sierra Davis -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (UimgP_cJydU @ 00:33:40].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: bid_price_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Show the bid math. Record unpaid principal balance, property value, the lower of the two, your price) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (in cents on the dollar, and the recovery you need, confirming the bid still pays if the loan never fully) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (reperforms.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: UPB of $100,000 against a $140,000 property value, so pricing runs off the $100,000 UPB. Bid set) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (at 55 cents, $55,000, under the 60-cent ceiling so that even a 70-cent recovery still pays. A price that only) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (works at full reperformance gets killed before submission to the seller [FIXnotes | Non-Performing Note) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Investing - lxjMbDIOEGw @ 00:04:18].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: legacy_coupon_adjustment) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: If the note carries a legacy 3 to 5 percent coupon, explain how your price absorbs a likely borrower) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (reinstatement and a weaker low-coupon resale, and state the modification rate you would write if the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (borrower needs one.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Note carries a 3.75% legacy rate, so the borrower can likely afford to reinstate, which kills most of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (the upside. The bid was cut to price in a reinstatement and a weaker resale of low-coupon paper, and any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (new modification written on this loan starts at 9% or higher [FIXnotes | Non-Performing Note Investing -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (lxjMbDIOEGw @ 00:07:28].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: resolution_path) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Choose the primary resolution path through the borrower, such as forbearance, modification, or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (resale, before foreclosure. Record rapport-building steps, intel gathered on the life event behind the default,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (delegated authority held, and the target modification turnaround.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Holding delegated authority from the servicer, the modification was prepped the same day as the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (borrower call and sent with the servicer's ACH authorization form. The goal is a modified, reperforming loan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (within about 30 days, built on rapport and intel rather than a rushed foreclosure filing on day one [FIXnotes |) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Non-Performing Note Investing - 5H6jVWw2QK0 @ 00:02:02].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: pay_history_read) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Summarize 12 to 24 months of pay history alongside the servicing notes. Flag rolling 30s or rolling) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (60s, record what the notes reveal about borrower intent, and state the price adjustment those patterns justify) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (on this note.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: Eighteen months of ledger show rolling 30s with no 60s, so the price was knocked down rather) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (than walked. The servicing notes mattered more: on a comparable file, a four-years-delinquent contract for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (deed with a $40,000 payoff sold for about $30,000 because the notes showed the borrower would sign a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (deed in lieu [Paperstac - VkGqESM8fdY @ 00:03:17].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: partial_sizing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Track due diligence on the three Ps, people, property, and paperwork, inside the 14 to 21 day) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (window. Record the BPO value, insurance status, current taxes, borrower intel, and the date diligence) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (finished or the bid was killed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Day 9 of a 21-day window: BPO returned, hazard insurance confirmed active on the property, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (county taxes current. The borrower's default traced to a life event, a job loss, and rapport calls suggest a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (path back to paying. Paperwork review is the remaining gate before the bid is locked [Sierra Davis -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (UimgP_cJydU @ 00:33:40].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: bid_price_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Show the bid math. Record unpaid principal balance, property value, the lower of the two, your price) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (in cents on the dollar, and the recovery you need, confirming the bid still pays if the loan never fully) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (reperforms.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: UPB of $100,000 against a $140,000 property value, so pricing runs off the $100,000 UPB. Bid set) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (at 55 cents, $55,000, under the 60-cent ceiling so that even a 70-cent recovery still pays. A price that only) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (works at full reperformance gets killed before submission to the seller [FIXnotes | Non-Performing Note) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Investing - lxjMbDIOEGw @ 00:04:18].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: legacy_coupon_adjustment) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: If the note carries a legacy 3 to 5 percent coupon, explain how your price absorbs a likely borrower) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (reinstatement and a weaker low-coupon resale, and state the modification rate you would write if the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (borrower needs one.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Note carries a 3.75% legacy rate, so the borrower can likely afford to reinstate, which kills most of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (the upside. The bid was cut to price in a reinstatement and a weaker resale of low-coupon paper, and any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (new modification written on this loan starts at 9% or higher [FIXnotes | Non-Performing Note Investing -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (lxjMbDIOEGw @ 00:07:28].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: resolution_path) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Choose the primary resolution path through the borrower, such as forbearance, modification, or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (resale, before foreclosure. Record rapport-building steps, intel gathered on the life event behind the default,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (delegated authority held, and the target modification turnaround.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Holding delegated authority from the servicer, the modification was prepped the same day as the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (borrower call and sent with the servicer's ACH authorization form. The goal is a modified, reperforming loan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (within about 30 days, built on rapport and intel rather than a rushed foreclosure filing on day one [FIXnotes |) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Non-Performing Note Investing - 5H6jVWw2QK0 @ 00:02:02].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: pay_history_read) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: Summarize 12 to 24 months of pay history alongside the servicing notes. Flag rolling 30s or rolling) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (60s, record what the notes reveal about borrower intent, and state the price adjustment those patterns justify) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (on this note.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: Eighteen months of ledger show rolling 30s with no 60s, so the price was knocked down rather) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (than walked. The servicing notes mattered more: on a comparable file, a four-years-delinquent contract for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (deed with a $40,000 payoff sold for about $30,000 because the notes showed the borrower would sign a) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 23 of 85) Tj ET
 endstream
 endobj
@@ -1015,48 +1018,50 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 53 0 R >>
 endobj
 53 0 obj
-<< /Length 4747 >>
+<< /Length 4908 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Size any partial sale to your cash and yield target. Record the monthly payment, number of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (payments sold, total payments in the block, the price paid, the resulting partial-buyer yield, and the tail you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (keep after reassignment.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: From an $86,900 note at 9.5%, the next 96 of 176 payments were sold for $47,615, giving the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (partial buyer a 13.3% yield. When the block is paid, the note reassigns and the seller is still owed $47,249,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (preserving the tail while raising cash today for the next acquisition [Paperstac - UwiEQOh84Y4 @ 00:17:14].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: default_split_model) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Before selling a partial, model how payoff, auction, and REO outcomes split between the partial) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (investor and the tail holder. Record the reassignment balance, entitlement balance, and current UPB, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (who receives proceeds in each scenario.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: An IRA investor paid 55,000 for the next 120 payments on a mobile-home note, earning 10.48%,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (while the tail is valued at 95,402 at full term. The split sheet shows who is paid first on an early payoff, at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (auction, or after an REO resale, tracking all three balances [Cal Ewing - LCY-eZOK6gw @ 00:12:50].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: wrap_note_first_position) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: If the note being sold or partialed is a wrap, document the title run, the underlying lien disclosed to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (the buyer, and how partial proceeds pay that lien off so the paper moves into first position before trading.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Wrap note sits over a small underlying first. Title was run, the underlying lien was disclosed in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (writing to the partial buyer, and the partial proceeds are wired straight to that lien's payoff so the wrap note) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (moves to first position, since partials on wraps can otherwise get sticky [Paperstac - 5bOm5hdSRXc @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (00:07:29].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: marketplace_listing_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Before listing or bidding on a marketplace, verify rate, UPB, origination date, and last pay date,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (confirm FBO vesting wording, address, and signer with a screenshot, and record whether assignments and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (deeds are recorded and the seasoning months.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Indicative bid locked off verified rate, UPB, origination date and last pay date, with no blanket) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm ($20,000 lowball. FBO wording, address and signer were screenshotted before collateral went to the auditor.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (With 14 months of seasoning, offers should improve over a one-payment note, and every assignment is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (recorded [Paperstac - MkofIE1Xq0o @ 00:04:12].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 221.80 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (Do not wire purchase funds or sell any partial until diligence on people, property, and paperwork closed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (inside the window, the bid pays at partial recovery, a licensed servicer is boarded at closing, default splits) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (are modeled for every scenario, and vesting, assignments, and deeds are verified and recorded.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.47 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 105.82 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (deed in lieu [Paperstac - VkGqESM8fdY @ 00:03:17].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: partial_sizing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Size any partial sale to your cash and yield target. Record the monthly payment, number of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (payments sold, total payments in the block, the price paid, the resulting partial-buyer yield, and the tail you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (keep after reassignment.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: From an $86,900 note at 9.5%, the next 96 of 176 payments were sold for $47,615 while keeping) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (the reassignment tail. When the block is paid, the note reassigns and the seller is still owed $47,249,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (preserving the tail while raising cash today for the next acquisition [Paperstac - UwiEQOh84Y4 @ 00:17:14].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: default_split_model) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Before selling a partial, model how payoff, auction, and REO outcomes split between the partial) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (investor and the tail holder. Record the reassignment balance, entitlement balance, and current UPB, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (who receives proceeds in each scenario.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: An IRA investor paid 55,000 for the next 120 payments on a mobile-home note, earning 10.48%,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (while the tail is valued at 95,402 at full term. The split sheet shows who is paid first on an early payoff, at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (auction, or after an REO resale, tracking all three balances [Cal Ewing - LCY-eZOK6gw @ 00:12:50].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: wrap_note_first_position) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: If the note being sold or partialed is a wrap, document the title run, the underlying lien disclosed to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (the buyer, and how partial proceeds pay that lien off so the paper moves into first position before trading.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Wrap note sits over a small underlying first. Title was run, the underlying lien was disclosed in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (writing to the partial buyer, and the partial proceeds are wired straight to that lien's payoff so the wrap note) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (moves to first position, since partials on wraps can otherwise get sticky [Paperstac - 5bOm5hdSRXc @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (00:07:29].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: marketplace_listing_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Before listing or bidding on a marketplace, verify rate, UPB, origination date, and last pay date,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (confirm FBO vesting wording, address, and signer with a screenshot, and record whether assignments and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (deeds are recorded and the seasoning months.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Indicative bid locked off verified rate, UPB, origination date and last pay date, with no blanket) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm ($20,000 lowball. FBO wording, address and signer were screenshotted before collateral went to the auditor.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (With 14 months of seasoning, offers should improve over a one-payment note, and every assignment is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (recorded [Paperstac - MkofIE1Xq0o @ 00:04:12].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 191.35 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (Do not wire purchase funds or sell any partial until diligence on people, property, and paperwork closed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (inside the window, the bid pays at partial recovery, a licensed servicer is boarded at closing, default splits) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (are modeled for every scenario, and vesting, assignments, and deeds are verified and recorded.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 107.02 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 75.37 Tm ([ ] Action checklist not supplied.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 24 of 85) Tj ET
 endstream
 endobj
@@ -1765,10 +1770,10 @@ endobj
 << /Type /Annot /Subtype /Link /Rect [138.57 479.82 359.19 490.32] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=YY7F8y8K0cU&t=516s) >> >>
 endobj
 130 0 obj
-<< /Type /Annot /Subtype /Link /Rect [69.58 319.60 289.71 330.10] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=rYMNGajRMfo&t=147s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [69.58 319.60 289.71 330.10] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=rYMNGajRMfo&t=358s) >> >>
 endobj
 131 0 obj
-<< /Type /Annot /Subtype /Link /Rect [138.57 307.27 358.70 317.77] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=rYMNGajRMfo&t=147s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [138.57 307.27 358.70 317.77] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=rYMNGajRMfo&t=358s) >> >>
 endobj
 132 0 obj
 << /Type /Annot /Subtype /Link /Rect [69.58 147.05 284.08 157.55] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=X4XzY55e_n4&t=70s) >> >>
@@ -1780,7 +1785,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [126 0 R 127 0 R 128 0 R 129 0 R 130 0 R 131 0 R 132 0 R 133 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 135 0 R >>
 endobj
 135 0 obj
-<< /Length 5153 >>
+<< /Length 5103 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -1811,13 +1816,13 @@ BT /F1 8.5 Tf 1 0 0 1 54.00 432.52 Tm (Video Id: rYMNGajRMfo) Tj ET
 BT /F1 8.5 Tf 1 0 0 1 54.00 420.20 Tm (Title: How To Explain A Subject To Offer to A Real Estate Agent) Tj ET
 BT /F1 8.5 Tf 1 0 0 1 54.00 407.87 Tm (Channel: Flipping Mastery TV) Tj ET
 BT /F1 8.5 Tf 1 0 0 1 54.00 395.55 Tm (Author: Flipping Mastery TV) Tj ET
-BT /F1 8.5 Tf 1 0 0 1 54.00 383.22 Tm (Text: That is $32,000 cash out of $192,000, a 16 percent entry fee, and anything under 25 percent is a high score.) Tj ET
-BT /F1 8.5 Tf 1 0 0 1 54.00 370.90 Tm (Tip: That is $32,000 cash out of $192,000, a 16 percent entry fee, and anything under 25 percent is a high score.) Tj ET
-BT /F1 8.5 Tf 1 0 0 1 54.00 358.57 Tm (Timestamp: 147) Tj ET
-BT /F1 8.5 Tf 1 0 0 1 54.00 346.25 Tm (Timestamp Seconds: 147) Tj ET
-BT /F1 8.5 Tf 1 0 0 1 54.00 333.92 Tm (Timestamp Label: [00:02:27]) Tj ET
-BT /F1 8.5 Tf 1 0 0 1 54.00 321.60 Tm (Url: https://www.youtube.com/watch?v=rYMNGajRMfo&t=147s) Tj ET
-BT /F1 8.5 Tf 1 0 0 1 54.00 309.27 Tm (Markdown: [00:02:27]\(https://www.youtube.com/watch?v=rYMNGajRMfo&t=147s\)) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 54.00 383.22 Tm (Text: Your total cost for this deal is $192,000, with $32,000 in cash on top of $160,000.) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 54.00 370.90 Tm (Tip: Your total cost for this deal is $192,000, with $32,000 in cash on top of $160,000.) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 54.00 358.57 Tm (Timestamp: 358) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 54.00 346.25 Tm (Timestamp Seconds: 358) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 54.00 333.92 Tm (Timestamp Label: [00:05:58]) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 54.00 321.60 Tm (Url: https://www.youtube.com/watch?v=rYMNGajRMfo&t=358s) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 54.00 309.27 Tm (Markdown: [00:05:58]\(https://www.youtube.com/watch?v=rYMNGajRMfo&t=358s\)) Tj ET
 BT /F1 8.5 Tf 1 0 0 1 54.00 296.95 Tm (Epistemic Status: attributed_practitioner_claim) Tj ET
 BT /F1 8.5 Tf 1 0 0 1 54.00 284.62 Tm (Relevance: Verbatim practitioner testimony from Chapter Q2.) Tj ET
 BT /F1 8.5 Tf 1 0 0 1 54.00 272.30 Tm (Source Type: video_pro_tip) Tj ET
@@ -5704,7 +5709,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [548 0 R 549 0 R 550 0 R 551 0 R 552 0 R 553 0 R 554 0 R 555 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 557 0 R >>
 endobj
 557 0 obj
-<< /Length 4921 >>
+<< /Length 4959 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -5747,10 +5752,10 @@ BT /F1 8.5 Tf 1 0 0 1 54.00 268.45 Tm (Video Id: UwiEQOh84Y4) Tj ET
 BT /F1 8.5 Tf 1 0 0 1 54.00 256.12 Tm (Title: Partial Mortgage Note Training with Fred & Tracy Rewey) Tj ET
 BT /F1 8.5 Tf 1 0 0 1 54.00 243.80 Tm (Channel: Paperstac) Tj ET
 BT /F1 8.5 Tf 1 0 0 1 54.00 231.47 Tm (Author: Paperstac) Tj ET
-BT /F1 8.5 Tf 1 0 0 1 54.00 219.15 Tm (Text: We bought the $54,000 note at 11.5% for $47,500, sold the next 279 payments for $51,000, netted $3,500, and kept 79) Tj ET
-BT /F1 8.5 Tf 1 0 0 1 54.00 206.82 Tm (payments.) Tj ET
-BT /F1 8.5 Tf 1 0 0 1 54.00 194.50 Tm (Tip: We bought the $54,000 note at 11.5% for $47,500, sold the next 279 payments for $51,000, netted $3,500, and kept 79) Tj ET
-BT /F1 8.5 Tf 1 0 0 1 54.00 182.17 Tm (payments.) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 54.00 219.15 Tm (Text: We bought the $54,000 note for $47,500, sold the next 279 payments for $51,000 at an 11.7% investor return, netted $3,500,) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 54.00 206.82 Tm (and kept 79 payments.) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 54.00 194.50 Tm (Tip: We bought the $54,000 note for $47,500, sold the next 279 payments for $51,000 at an 11.7% investor return, netted $3,500, and) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 54.00 182.17 Tm (kept 79 payments.) Tj ET
 BT /F1 8.5 Tf 1 0 0 1 54.00 169.85 Tm (Timestamp: 1685) Tj ET
 BT /F1 8.5 Tf 1 0 0 1 54.00 157.52 Tm (Timestamp Seconds: 1685) Tj ET
 BT /F1 8.5 Tf 1 0 0 1 54.00 145.20 Tm (Timestamp Label: [00:28:05]) Tj ET
@@ -6136,596 +6141,596 @@ xref
 0000001209 00000 n 
 0000002056 00000 n 
 0000002202 00000 n 
-0000005946 00000 n 
-0000006094 00000 n 
-0000011428 00000 n 
-0000011576 00000 n 
-0000016559 00000 n 
-0000016707 00000 n 
-0000017576 00000 n 
-0000017724 00000 n 
-0000021457 00000 n 
-0000021605 00000 n 
-0000026688 00000 n 
-0000026836 00000 n 
-0000031628 00000 n 
-0000031776 00000 n 
-0000032499 00000 n 
-0000032647 00000 n 
-0000036241 00000 n 
-0000036389 00000 n 
-0000041623 00000 n 
-0000041771 00000 n 
-0000046670 00000 n 
-0000046818 00000 n 
-0000047542 00000 n 
-0000047690 00000 n 
-0000051663 00000 n 
-0000051811 00000 n 
-0000057333 00000 n 
-0000057481 00000 n 
-0000062504 00000 n 
-0000062652 00000 n 
-0000063522 00000 n 
-0000063670 00000 n 
-0000067493 00000 n 
-0000067641 00000 n 
-0000073157 00000 n 
-0000073305 00000 n 
-0000078284 00000 n 
-0000078432 00000 n 
-0000079302 00000 n 
-0000079450 00000 n 
-0000083358 00000 n 
-0000083506 00000 n 
-0000088795 00000 n 
-0000088943 00000 n 
-0000093743 00000 n 
-0000093891 00000 n 
-0000094615 00000 n 
-0000094791 00000 n 
-0000094968 00000 n 
-0000095145 00000 n 
-0000095323 00000 n 
-0000095498 00000 n 
-0000095673 00000 n 
-0000095873 00000 n 
-0000101227 00000 n 
-0000101403 00000 n 
-0000101580 00000 n 
-0000101756 00000 n 
-0000101933 00000 n 
-0000102109 00000 n 
-0000102286 00000 n 
-0000102486 00000 n 
-0000107756 00000 n 
-0000107932 00000 n 
-0000108109 00000 n 
-0000108285 00000 n 
-0000108462 00000 n 
-0000108638 00000 n 
-0000108815 00000 n 
-0000108991 00000 n 
-0000109168 00000 n 
-0000109382 00000 n 
-0000114510 00000 n 
-0000114685 00000 n 
-0000114861 00000 n 
-0000115036 00000 n 
-0000115212 00000 n 
-0000115388 00000 n 
-0000115565 00000 n 
-0000115765 00000 n 
-0000121162 00000 n 
-0000121338 00000 n 
-0000121515 00000 n 
-0000121691 00000 n 
-0000121868 00000 n 
-0000122043 00000 n 
-0000122219 00000 n 
-0000122393 00000 n 
-0000122567 00000 n 
-0000122781 00000 n 
-0000127966 00000 n 
-0000128143 00000 n 
-0000128321 00000 n 
-0000128498 00000 n 
-0000128676 00000 n 
-0000128854 00000 n 
-0000129033 00000 n 
-0000129241 00000 n 
-0000134406 00000 n 
-0000134584 00000 n 
-0000134763 00000 n 
-0000134940 00000 n 
-0000135118 00000 n 
-0000135296 00000 n 
-0000135475 00000 n 
-0000135652 00000 n 
-0000135830 00000 n 
-0000136054 00000 n 
-0000141168 00000 n 
-0000141345 00000 n 
-0000141523 00000 n 
-0000141700 00000 n 
-0000141878 00000 n 
-0000142054 00000 n 
-0000142231 00000 n 
-0000142439 00000 n 
-0000147655 00000 n 
-0000147832 00000 n 
-0000148010 00000 n 
-0000148187 00000 n 
-0000148365 00000 n 
-0000148542 00000 n 
-0000148720 00000 n 
-0000148896 00000 n 
-0000149073 00000 n 
-0000149297 00000 n 
-0000154504 00000 n 
-0000154681 00000 n 
-0000154859 00000 n 
-0000155037 00000 n 
-0000155216 00000 n 
-0000155394 00000 n 
-0000155573 00000 n 
-0000155748 00000 n 
-0000155924 00000 n 
-0000156148 00000 n 
-0000161411 00000 n 
-0000161587 00000 n 
-0000161764 00000 n 
-0000161941 00000 n 
-0000162119 00000 n 
-0000162296 00000 n 
-0000162474 00000 n 
-0000162682 00000 n 
-0000167859 00000 n 
-0000168036 00000 n 
-0000168214 00000 n 
-0000168391 00000 n 
-0000168569 00000 n 
-0000168747 00000 n 
-0000168926 00000 n 
-0000169103 00000 n 
-0000169281 00000 n 
-0000169505 00000 n 
-0000174560 00000 n 
-0000174738 00000 n 
-0000174917 00000 n 
-0000175094 00000 n 
-0000175272 00000 n 
-0000175449 00000 n 
-0000175627 00000 n 
-0000175804 00000 n 
-0000175981 00000 n 
-0000176205 00000 n 
-0000181266 00000 n 
-0000181443 00000 n 
-0000181621 00000 n 
-0000181798 00000 n 
-0000181976 00000 n 
-0000182154 00000 n 
-0000182333 00000 n 
-0000182541 00000 n 
-0000187758 00000 n 
-0000187935 00000 n 
-0000188113 00000 n 
-0000188291 00000 n 
-0000188470 00000 n 
-0000188647 00000 n 
-0000188825 00000 n 
-0000189002 00000 n 
-0000189180 00000 n 
-0000189404 00000 n 
-0000194608 00000 n 
-0000194785 00000 n 
-0000194963 00000 n 
-0000195141 00000 n 
-0000195320 00000 n 
-0000195498 00000 n 
-0000195677 00000 n 
-0000195853 00000 n 
-0000196030 00000 n 
-0000196254 00000 n 
-0000201382 00000 n 
-0000201559 00000 n 
-0000201737 00000 n 
-0000201914 00000 n 
-0000202092 00000 n 
-0000202270 00000 n 
-0000202449 00000 n 
-0000202657 00000 n 
-0000207871 00000 n 
-0000208049 00000 n 
-0000208228 00000 n 
-0000208406 00000 n 
-0000208585 00000 n 
-0000208763 00000 n 
-0000208942 00000 n 
-0000209119 00000 n 
-0000209297 00000 n 
-0000209521 00000 n 
-0000214506 00000 n 
-0000214682 00000 n 
-0000214859 00000 n 
-0000215036 00000 n 
-0000215214 00000 n 
-0000215391 00000 n 
-0000215569 00000 n 
-0000215745 00000 n 
-0000215921 00000 n 
-0000216145 00000 n 
-0000221027 00000 n 
-0000221204 00000 n 
-0000221382 00000 n 
-0000221559 00000 n 
-0000221737 00000 n 
-0000221914 00000 n 
-0000222092 00000 n 
-0000222300 00000 n 
-0000227505 00000 n 
-0000227682 00000 n 
-0000227860 00000 n 
-0000228037 00000 n 
-0000228215 00000 n 
-0000228392 00000 n 
-0000228570 00000 n 
-0000228748 00000 n 
-0000228927 00000 n 
-0000229151 00000 n 
-0000234169 00000 n 
-0000234346 00000 n 
-0000234524 00000 n 
-0000234701 00000 n 
-0000234879 00000 n 
-0000235056 00000 n 
-0000235234 00000 n 
-0000235410 00000 n 
-0000235586 00000 n 
-0000235810 00000 n 
-0000240791 00000 n 
-0000240969 00000 n 
-0000241148 00000 n 
-0000241324 00000 n 
-0000241501 00000 n 
-0000241678 00000 n 
-0000241856 00000 n 
-0000242064 00000 n 
-0000247091 00000 n 
-0000247268 00000 n 
-0000247446 00000 n 
-0000247623 00000 n 
-0000247801 00000 n 
-0000247979 00000 n 
-0000248158 00000 n 
-0000248336 00000 n 
-0000248515 00000 n 
-0000248739 00000 n 
-0000253892 00000 n 
-0000254068 00000 n 
-0000254245 00000 n 
-0000254422 00000 n 
-0000254600 00000 n 
-0000254778 00000 n 
-0000254957 00000 n 
-0000255133 00000 n 
-0000255310 00000 n 
-0000255534 00000 n 
-0000260766 00000 n 
-0000260943 00000 n 
-0000261121 00000 n 
-0000261298 00000 n 
-0000261476 00000 n 
-0000261652 00000 n 
-0000261829 00000 n 
-0000262037 00000 n 
-0000267382 00000 n 
-0000267559 00000 n 
-0000267737 00000 n 
-0000267915 00000 n 
-0000268094 00000 n 
-0000268271 00000 n 
-0000268449 00000 n 
-0000268626 00000 n 
-0000268804 00000 n 
-0000269028 00000 n 
-0000274152 00000 n 
-0000274330 00000 n 
-0000274509 00000 n 
-0000274686 00000 n 
-0000274864 00000 n 
-0000275041 00000 n 
-0000275219 00000 n 
-0000275395 00000 n 
-0000275571 00000 n 
-0000275795 00000 n 
-0000281241 00000 n 
-0000281417 00000 n 
-0000281594 00000 n 
-0000281771 00000 n 
-0000281949 00000 n 
-0000282125 00000 n 
-0000282302 00000 n 
-0000282510 00000 n 
-0000287700 00000 n 
-0000287876 00000 n 
-0000288053 00000 n 
-0000288231 00000 n 
-0000288410 00000 n 
-0000288587 00000 n 
-0000288765 00000 n 
-0000288941 00000 n 
-0000289117 00000 n 
-0000289341 00000 n 
-0000294512 00000 n 
-0000294689 00000 n 
-0000294867 00000 n 
-0000295043 00000 n 
-0000295220 00000 n 
-0000295396 00000 n 
-0000295573 00000 n 
-0000295781 00000 n 
-0000301158 00000 n 
-0000301335 00000 n 
-0000301513 00000 n 
-0000301690 00000 n 
-0000301868 00000 n 
-0000302044 00000 n 
-0000302221 00000 n 
-0000302396 00000 n 
-0000302572 00000 n 
-0000302796 00000 n 
-0000308258 00000 n 
-0000308435 00000 n 
-0000308613 00000 n 
-0000308790 00000 n 
-0000308968 00000 n 
-0000309145 00000 n 
-0000309323 00000 n 
-0000309531 00000 n 
-0000314776 00000 n 
-0000314953 00000 n 
-0000315131 00000 n 
-0000315308 00000 n 
-0000315486 00000 n 
-0000315663 00000 n 
-0000315841 00000 n 
-0000316017 00000 n 
-0000316193 00000 n 
-0000316417 00000 n 
-0000321817 00000 n 
-0000321994 00000 n 
-0000322172 00000 n 
-0000322349 00000 n 
-0000322527 00000 n 
-0000322703 00000 n 
-0000322880 00000 n 
-0000323088 00000 n 
-0000328295 00000 n 
-0000328470 00000 n 
-0000328646 00000 n 
-0000328823 00000 n 
-0000329001 00000 n 
-0000329178 00000 n 
-0000329356 00000 n 
-0000329564 00000 n 
-0000335055 00000 n 
-0000335231 00000 n 
-0000335408 00000 n 
-0000335585 00000 n 
-0000335763 00000 n 
-0000335940 00000 n 
-0000336118 00000 n 
-0000336295 00000 n 
-0000336473 00000 n 
-0000336697 00000 n 
-0000342012 00000 n 
-0000342189 00000 n 
-0000342367 00000 n 
-0000342544 00000 n 
-0000342722 00000 n 
-0000342898 00000 n 
-0000343075 00000 n 
-0000343283 00000 n 
-0000348867 00000 n 
-0000349044 00000 n 
-0000349222 00000 n 
-0000349399 00000 n 
-0000349577 00000 n 
-0000349753 00000 n 
-0000349930 00000 n 
-0000350107 00000 n 
-0000350285 00000 n 
-0000350509 00000 n 
-0000356013 00000 n 
-0000356190 00000 n 
-0000356368 00000 n 
-0000356545 00000 n 
-0000356723 00000 n 
-0000356900 00000 n 
-0000357078 00000 n 
-0000357286 00000 n 
-0000362590 00000 n 
-0000362767 00000 n 
-0000362945 00000 n 
-0000363121 00000 n 
-0000363298 00000 n 
-0000363474 00000 n 
-0000363651 00000 n 
-0000363828 00000 n 
-0000364006 00000 n 
-0000364230 00000 n 
-0000369505 00000 n 
-0000369682 00000 n 
-0000369860 00000 n 
-0000370037 00000 n 
-0000370215 00000 n 
-0000370393 00000 n 
-0000370572 00000 n 
-0000370780 00000 n 
-0000376396 00000 n 
-0000376572 00000 n 
-0000376749 00000 n 
-0000376926 00000 n 
-0000377104 00000 n 
-0000377281 00000 n 
-0000377459 00000 n 
-0000377637 00000 n 
-0000377816 00000 n 
-0000378040 00000 n 
-0000383199 00000 n 
-0000383377 00000 n 
-0000383556 00000 n 
-0000383732 00000 n 
-0000383909 00000 n 
-0000384085 00000 n 
-0000384262 00000 n 
-0000384470 00000 n 
-0000389677 00000 n 
-0000389855 00000 n 
-0000390034 00000 n 
-0000390210 00000 n 
-0000390387 00000 n 
-0000390565 00000 n 
-0000390744 00000 n 
-0000390920 00000 n 
-0000391097 00000 n 
-0000391321 00000 n 
-0000396705 00000 n 
-0000396882 00000 n 
-0000397060 00000 n 
-0000397237 00000 n 
-0000397415 00000 n 
-0000397592 00000 n 
-0000397770 00000 n 
-0000397978 00000 n 
-0000403504 00000 n 
-0000403681 00000 n 
-0000403859 00000 n 
-0000404036 00000 n 
-0000404214 00000 n 
-0000404391 00000 n 
-0000404569 00000 n 
-0000404746 00000 n 
-0000404923 00000 n 
-0000405147 00000 n 
-0000410455 00000 n 
-0000410632 00000 n 
-0000410810 00000 n 
-0000410987 00000 n 
-0000411165 00000 n 
-0000411342 00000 n 
-0000411520 00000 n 
-0000411728 00000 n 
-0000417047 00000 n 
-0000417224 00000 n 
-0000417402 00000 n 
-0000417579 00000 n 
-0000417757 00000 n 
-0000417934 00000 n 
-0000418112 00000 n 
-0000418290 00000 n 
-0000418469 00000 n 
-0000418693 00000 n 
-0000423996 00000 n 
-0000424173 00000 n 
-0000424351 00000 n 
-0000424528 00000 n 
-0000424706 00000 n 
-0000424883 00000 n 
-0000425061 00000 n 
-0000425269 00000 n 
-0000430301 00000 n 
-0000430477 00000 n 
-0000430654 00000 n 
-0000430831 00000 n 
-0000431009 00000 n 
-0000431187 00000 n 
-0000431366 00000 n 
-0000431543 00000 n 
-0000431721 00000 n 
-0000431945 00000 n 
-0000437323 00000 n 
-0000437500 00000 n 
-0000437678 00000 n 
-0000437855 00000 n 
-0000438033 00000 n 
-0000438210 00000 n 
-0000438388 00000 n 
-0000438565 00000 n 
-0000438743 00000 n 
-0000438967 00000 n 
-0000444215 00000 n 
-0000444391 00000 n 
-0000444568 00000 n 
-0000444746 00000 n 
-0000444925 00000 n 
-0000445103 00000 n 
-0000445282 00000 n 
-0000445459 00000 n 
-0000445636 00000 n 
-0000445860 00000 n 
-0000451156 00000 n 
-0000451333 00000 n 
-0000451511 00000 n 
-0000451689 00000 n 
-0000451868 00000 n 
-0000452045 00000 n 
-0000452223 00000 n 
-0000452431 00000 n 
-0000457432 00000 n 
-0000457610 00000 n 
-0000457789 00000 n 
-0000457966 00000 n 
-0000458144 00000 n 
-0000458322 00000 n 
-0000458501 00000 n 
-0000458679 00000 n 
-0000458858 00000 n 
-0000459082 00000 n 
-0000464057 00000 n 
-0000464234 00000 n 
-0000464412 00000 n 
-0000464589 00000 n 
-0000464767 00000 n 
-0000464944 00000 n 
-0000465122 00000 n 
-0000465330 00000 n 
-0000470479 00000 n 
-0000470656 00000 n 
-0000470834 00000 n 
-0000471011 00000 n 
-0000471189 00000 n 
-0000471366 00000 n 
-0000471544 00000 n 
-0000471721 00000 n 
-0000471899 00000 n 
-0000472123 00000 n 
-0000477193 00000 n 
-0000477369 00000 n 
-0000477546 00000 n 
-0000477723 00000 n 
-0000477901 00000 n 
-0000478079 00000 n 
-0000478258 00000 n 
-0000478435 00000 n 
-0000478612 00000 n 
-0000478836 00000 n 
-0000483945 00000 n 
-0000484123 00000 n 
-0000484302 00000 n 
-0000484477 00000 n 
-0000484653 00000 n 
-0000484830 00000 n 
-0000485008 00000 n 
-0000485216 00000 n 
-0000490276 00000 n 
-0000490452 00000 n 
-0000490629 00000 n 
-0000490805 00000 n 
+0000005957 00000 n 
+0000006105 00000 n 
+0000011515 00000 n 
+0000011663 00000 n 
+0000016717 00000 n 
+0000016865 00000 n 
+0000017734 00000 n 
+0000017882 00000 n 
+0000021644 00000 n 
+0000021792 00000 n 
+0000026970 00000 n 
+0000027118 00000 n 
+0000031971 00000 n 
+0000032119 00000 n 
+0000032842 00000 n 
+0000032990 00000 n 
+0000036609 00000 n 
+0000036757 00000 n 
+0000041991 00000 n 
+0000042139 00000 n 
+0000047038 00000 n 
+0000047186 00000 n 
+0000047910 00000 n 
+0000048058 00000 n 
+0000052056 00000 n 
+0000052204 00000 n 
+0000057726 00000 n 
+0000057874 00000 n 
+0000062897 00000 n 
+0000063045 00000 n 
+0000063915 00000 n 
+0000064063 00000 n 
+0000067937 00000 n 
+0000068085 00000 n 
+0000073587 00000 n 
+0000073735 00000 n 
+0000078785 00000 n 
+0000078933 00000 n 
+0000079803 00000 n 
+0000079951 00000 n 
+0000083894 00000 n 
+0000084042 00000 n 
+0000089376 00000 n 
+0000089524 00000 n 
+0000094485 00000 n 
+0000094633 00000 n 
+0000095357 00000 n 
+0000095533 00000 n 
+0000095710 00000 n 
+0000095887 00000 n 
+0000096065 00000 n 
+0000096240 00000 n 
+0000096415 00000 n 
+0000096615 00000 n 
+0000101969 00000 n 
+0000102145 00000 n 
+0000102322 00000 n 
+0000102498 00000 n 
+0000102675 00000 n 
+0000102851 00000 n 
+0000103028 00000 n 
+0000103228 00000 n 
+0000108498 00000 n 
+0000108674 00000 n 
+0000108851 00000 n 
+0000109027 00000 n 
+0000109204 00000 n 
+0000109380 00000 n 
+0000109557 00000 n 
+0000109733 00000 n 
+0000109910 00000 n 
+0000110124 00000 n 
+0000115252 00000 n 
+0000115427 00000 n 
+0000115603 00000 n 
+0000115778 00000 n 
+0000115954 00000 n 
+0000116130 00000 n 
+0000116307 00000 n 
+0000116507 00000 n 
+0000121904 00000 n 
+0000122080 00000 n 
+0000122257 00000 n 
+0000122433 00000 n 
+0000122610 00000 n 
+0000122785 00000 n 
+0000122961 00000 n 
+0000123135 00000 n 
+0000123309 00000 n 
+0000123523 00000 n 
+0000128708 00000 n 
+0000128885 00000 n 
+0000129063 00000 n 
+0000129240 00000 n 
+0000129418 00000 n 
+0000129596 00000 n 
+0000129775 00000 n 
+0000129983 00000 n 
+0000135148 00000 n 
+0000135326 00000 n 
+0000135505 00000 n 
+0000135682 00000 n 
+0000135860 00000 n 
+0000136038 00000 n 
+0000136217 00000 n 
+0000136394 00000 n 
+0000136572 00000 n 
+0000136796 00000 n 
+0000141910 00000 n 
+0000142087 00000 n 
+0000142265 00000 n 
+0000142442 00000 n 
+0000142620 00000 n 
+0000142796 00000 n 
+0000142973 00000 n 
+0000143181 00000 n 
+0000148397 00000 n 
+0000148574 00000 n 
+0000148752 00000 n 
+0000148929 00000 n 
+0000149107 00000 n 
+0000149284 00000 n 
+0000149462 00000 n 
+0000149638 00000 n 
+0000149815 00000 n 
+0000150039 00000 n 
+0000155196 00000 n 
+0000155373 00000 n 
+0000155551 00000 n 
+0000155729 00000 n 
+0000155908 00000 n 
+0000156086 00000 n 
+0000156265 00000 n 
+0000156440 00000 n 
+0000156616 00000 n 
+0000156840 00000 n 
+0000162103 00000 n 
+0000162279 00000 n 
+0000162456 00000 n 
+0000162633 00000 n 
+0000162811 00000 n 
+0000162988 00000 n 
+0000163166 00000 n 
+0000163374 00000 n 
+0000168551 00000 n 
+0000168728 00000 n 
+0000168906 00000 n 
+0000169083 00000 n 
+0000169261 00000 n 
+0000169439 00000 n 
+0000169618 00000 n 
+0000169795 00000 n 
+0000169973 00000 n 
+0000170197 00000 n 
+0000175252 00000 n 
+0000175430 00000 n 
+0000175609 00000 n 
+0000175786 00000 n 
+0000175964 00000 n 
+0000176141 00000 n 
+0000176319 00000 n 
+0000176496 00000 n 
+0000176673 00000 n 
+0000176897 00000 n 
+0000181958 00000 n 
+0000182135 00000 n 
+0000182313 00000 n 
+0000182490 00000 n 
+0000182668 00000 n 
+0000182846 00000 n 
+0000183025 00000 n 
+0000183233 00000 n 
+0000188450 00000 n 
+0000188627 00000 n 
+0000188805 00000 n 
+0000188983 00000 n 
+0000189162 00000 n 
+0000189339 00000 n 
+0000189517 00000 n 
+0000189694 00000 n 
+0000189872 00000 n 
+0000190096 00000 n 
+0000195300 00000 n 
+0000195477 00000 n 
+0000195655 00000 n 
+0000195833 00000 n 
+0000196012 00000 n 
+0000196190 00000 n 
+0000196369 00000 n 
+0000196545 00000 n 
+0000196722 00000 n 
+0000196946 00000 n 
+0000202074 00000 n 
+0000202251 00000 n 
+0000202429 00000 n 
+0000202606 00000 n 
+0000202784 00000 n 
+0000202962 00000 n 
+0000203141 00000 n 
+0000203349 00000 n 
+0000208563 00000 n 
+0000208741 00000 n 
+0000208920 00000 n 
+0000209098 00000 n 
+0000209277 00000 n 
+0000209455 00000 n 
+0000209634 00000 n 
+0000209811 00000 n 
+0000209989 00000 n 
+0000210213 00000 n 
+0000215198 00000 n 
+0000215374 00000 n 
+0000215551 00000 n 
+0000215728 00000 n 
+0000215906 00000 n 
+0000216083 00000 n 
+0000216261 00000 n 
+0000216437 00000 n 
+0000216613 00000 n 
+0000216837 00000 n 
+0000221719 00000 n 
+0000221896 00000 n 
+0000222074 00000 n 
+0000222251 00000 n 
+0000222429 00000 n 
+0000222606 00000 n 
+0000222784 00000 n 
+0000222992 00000 n 
+0000228197 00000 n 
+0000228374 00000 n 
+0000228552 00000 n 
+0000228729 00000 n 
+0000228907 00000 n 
+0000229084 00000 n 
+0000229262 00000 n 
+0000229440 00000 n 
+0000229619 00000 n 
+0000229843 00000 n 
+0000234861 00000 n 
+0000235038 00000 n 
+0000235216 00000 n 
+0000235393 00000 n 
+0000235571 00000 n 
+0000235748 00000 n 
+0000235926 00000 n 
+0000236102 00000 n 
+0000236278 00000 n 
+0000236502 00000 n 
+0000241483 00000 n 
+0000241661 00000 n 
+0000241840 00000 n 
+0000242016 00000 n 
+0000242193 00000 n 
+0000242370 00000 n 
+0000242548 00000 n 
+0000242756 00000 n 
+0000247783 00000 n 
+0000247960 00000 n 
+0000248138 00000 n 
+0000248315 00000 n 
+0000248493 00000 n 
+0000248671 00000 n 
+0000248850 00000 n 
+0000249028 00000 n 
+0000249207 00000 n 
+0000249431 00000 n 
+0000254584 00000 n 
+0000254760 00000 n 
+0000254937 00000 n 
+0000255114 00000 n 
+0000255292 00000 n 
+0000255470 00000 n 
+0000255649 00000 n 
+0000255825 00000 n 
+0000256002 00000 n 
+0000256226 00000 n 
+0000261458 00000 n 
+0000261635 00000 n 
+0000261813 00000 n 
+0000261990 00000 n 
+0000262168 00000 n 
+0000262344 00000 n 
+0000262521 00000 n 
+0000262729 00000 n 
+0000268074 00000 n 
+0000268251 00000 n 
+0000268429 00000 n 
+0000268607 00000 n 
+0000268786 00000 n 
+0000268963 00000 n 
+0000269141 00000 n 
+0000269318 00000 n 
+0000269496 00000 n 
+0000269720 00000 n 
+0000274844 00000 n 
+0000275022 00000 n 
+0000275201 00000 n 
+0000275378 00000 n 
+0000275556 00000 n 
+0000275733 00000 n 
+0000275911 00000 n 
+0000276087 00000 n 
+0000276263 00000 n 
+0000276487 00000 n 
+0000281933 00000 n 
+0000282109 00000 n 
+0000282286 00000 n 
+0000282463 00000 n 
+0000282641 00000 n 
+0000282817 00000 n 
+0000282994 00000 n 
+0000283202 00000 n 
+0000288392 00000 n 
+0000288568 00000 n 
+0000288745 00000 n 
+0000288923 00000 n 
+0000289102 00000 n 
+0000289279 00000 n 
+0000289457 00000 n 
+0000289633 00000 n 
+0000289809 00000 n 
+0000290033 00000 n 
+0000295204 00000 n 
+0000295381 00000 n 
+0000295559 00000 n 
+0000295735 00000 n 
+0000295912 00000 n 
+0000296088 00000 n 
+0000296265 00000 n 
+0000296473 00000 n 
+0000301850 00000 n 
+0000302027 00000 n 
+0000302205 00000 n 
+0000302382 00000 n 
+0000302560 00000 n 
+0000302736 00000 n 
+0000302913 00000 n 
+0000303088 00000 n 
+0000303264 00000 n 
+0000303488 00000 n 
+0000308950 00000 n 
+0000309127 00000 n 
+0000309305 00000 n 
+0000309482 00000 n 
+0000309660 00000 n 
+0000309837 00000 n 
+0000310015 00000 n 
+0000310223 00000 n 
+0000315468 00000 n 
+0000315645 00000 n 
+0000315823 00000 n 
+0000316000 00000 n 
+0000316178 00000 n 
+0000316355 00000 n 
+0000316533 00000 n 
+0000316709 00000 n 
+0000316885 00000 n 
+0000317109 00000 n 
+0000322509 00000 n 
+0000322686 00000 n 
+0000322864 00000 n 
+0000323041 00000 n 
+0000323219 00000 n 
+0000323395 00000 n 
+0000323572 00000 n 
+0000323780 00000 n 
+0000328987 00000 n 
+0000329162 00000 n 
+0000329338 00000 n 
+0000329515 00000 n 
+0000329693 00000 n 
+0000329870 00000 n 
+0000330048 00000 n 
+0000330256 00000 n 
+0000335747 00000 n 
+0000335923 00000 n 
+0000336100 00000 n 
+0000336277 00000 n 
+0000336455 00000 n 
+0000336632 00000 n 
+0000336810 00000 n 
+0000336987 00000 n 
+0000337165 00000 n 
+0000337389 00000 n 
+0000342704 00000 n 
+0000342881 00000 n 
+0000343059 00000 n 
+0000343236 00000 n 
+0000343414 00000 n 
+0000343590 00000 n 
+0000343767 00000 n 
+0000343975 00000 n 
+0000349559 00000 n 
+0000349736 00000 n 
+0000349914 00000 n 
+0000350091 00000 n 
+0000350269 00000 n 
+0000350445 00000 n 
+0000350622 00000 n 
+0000350799 00000 n 
+0000350977 00000 n 
+0000351201 00000 n 
+0000356705 00000 n 
+0000356882 00000 n 
+0000357060 00000 n 
+0000357237 00000 n 
+0000357415 00000 n 
+0000357592 00000 n 
+0000357770 00000 n 
+0000357978 00000 n 
+0000363282 00000 n 
+0000363459 00000 n 
+0000363637 00000 n 
+0000363813 00000 n 
+0000363990 00000 n 
+0000364166 00000 n 
+0000364343 00000 n 
+0000364520 00000 n 
+0000364698 00000 n 
+0000364922 00000 n 
+0000370197 00000 n 
+0000370374 00000 n 
+0000370552 00000 n 
+0000370729 00000 n 
+0000370907 00000 n 
+0000371085 00000 n 
+0000371264 00000 n 
+0000371472 00000 n 
+0000377088 00000 n 
+0000377264 00000 n 
+0000377441 00000 n 
+0000377618 00000 n 
+0000377796 00000 n 
+0000377973 00000 n 
+0000378151 00000 n 
+0000378329 00000 n 
+0000378508 00000 n 
+0000378732 00000 n 
+0000383891 00000 n 
+0000384069 00000 n 
+0000384248 00000 n 
+0000384424 00000 n 
+0000384601 00000 n 
+0000384777 00000 n 
+0000384954 00000 n 
+0000385162 00000 n 
+0000390369 00000 n 
+0000390547 00000 n 
+0000390726 00000 n 
+0000390902 00000 n 
+0000391079 00000 n 
+0000391257 00000 n 
+0000391436 00000 n 
+0000391612 00000 n 
+0000391789 00000 n 
+0000392013 00000 n 
+0000397397 00000 n 
+0000397574 00000 n 
+0000397752 00000 n 
+0000397929 00000 n 
+0000398107 00000 n 
+0000398284 00000 n 
+0000398462 00000 n 
+0000398670 00000 n 
+0000404196 00000 n 
+0000404373 00000 n 
+0000404551 00000 n 
+0000404728 00000 n 
+0000404906 00000 n 
+0000405083 00000 n 
+0000405261 00000 n 
+0000405438 00000 n 
+0000405615 00000 n 
+0000405839 00000 n 
+0000411147 00000 n 
+0000411324 00000 n 
+0000411502 00000 n 
+0000411679 00000 n 
+0000411857 00000 n 
+0000412034 00000 n 
+0000412212 00000 n 
+0000412420 00000 n 
+0000417739 00000 n 
+0000417916 00000 n 
+0000418094 00000 n 
+0000418271 00000 n 
+0000418449 00000 n 
+0000418626 00000 n 
+0000418804 00000 n 
+0000418982 00000 n 
+0000419161 00000 n 
+0000419385 00000 n 
+0000424688 00000 n 
+0000424865 00000 n 
+0000425043 00000 n 
+0000425220 00000 n 
+0000425398 00000 n 
+0000425575 00000 n 
+0000425753 00000 n 
+0000425961 00000 n 
+0000430993 00000 n 
+0000431169 00000 n 
+0000431346 00000 n 
+0000431523 00000 n 
+0000431701 00000 n 
+0000431879 00000 n 
+0000432058 00000 n 
+0000432235 00000 n 
+0000432413 00000 n 
+0000432637 00000 n 
+0000438015 00000 n 
+0000438192 00000 n 
+0000438370 00000 n 
+0000438547 00000 n 
+0000438725 00000 n 
+0000438902 00000 n 
+0000439080 00000 n 
+0000439257 00000 n 
+0000439435 00000 n 
+0000439659 00000 n 
+0000444907 00000 n 
+0000445083 00000 n 
+0000445260 00000 n 
+0000445438 00000 n 
+0000445617 00000 n 
+0000445795 00000 n 
+0000445974 00000 n 
+0000446151 00000 n 
+0000446328 00000 n 
+0000446552 00000 n 
+0000451848 00000 n 
+0000452025 00000 n 
+0000452203 00000 n 
+0000452381 00000 n 
+0000452560 00000 n 
+0000452737 00000 n 
+0000452915 00000 n 
+0000453123 00000 n 
+0000458124 00000 n 
+0000458302 00000 n 
+0000458481 00000 n 
+0000458658 00000 n 
+0000458836 00000 n 
+0000459014 00000 n 
+0000459193 00000 n 
+0000459371 00000 n 
+0000459550 00000 n 
+0000459774 00000 n 
+0000464787 00000 n 
+0000464964 00000 n 
+0000465142 00000 n 
+0000465319 00000 n 
+0000465497 00000 n 
+0000465674 00000 n 
+0000465852 00000 n 
+0000466060 00000 n 
+0000471209 00000 n 
+0000471386 00000 n 
+0000471564 00000 n 
+0000471741 00000 n 
+0000471919 00000 n 
+0000472096 00000 n 
+0000472274 00000 n 
+0000472451 00000 n 
+0000472629 00000 n 
+0000472853 00000 n 
+0000477923 00000 n 
+0000478099 00000 n 
+0000478276 00000 n 
+0000478453 00000 n 
+0000478631 00000 n 
+0000478809 00000 n 
+0000478988 00000 n 
+0000479165 00000 n 
+0000479342 00000 n 
+0000479566 00000 n 
+0000484675 00000 n 
+0000484853 00000 n 
+0000485032 00000 n 
+0000485207 00000 n 
+0000485383 00000 n 
+0000485560 00000 n 
+0000485738 00000 n 
+0000485946 00000 n 
+0000491006 00000 n 
+0000491182 00000 n 
+0000491359 00000 n 
+0000491535 00000 n 
 trailer
 << /Size 598 /Root 1 0 R >>
 startxref
-491433
+492163
 %%EOF

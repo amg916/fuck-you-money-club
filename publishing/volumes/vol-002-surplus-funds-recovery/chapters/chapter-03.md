@@ -12,7 +12,7 @@ Free lists start with county searches, but the working lead comes from the recor
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Tarrant reconstruction example | $27,748.92 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Next Level VA — 2e4YGOesnUY @ 01:06:23] |
+| Tarrant reconstruction example | $27,748.92 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Next Level VA — 2e4YGOesnUY @ 01:06:23] [Practitioner — 2e4YGOesnUY @ 00:01:57] |
 | Texas preliminary proceeds | $17,933 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Texas FundFinding — 8UHfSY8oKfQ @ 00:06:40] |
 | Manual weekly research workload | 10 to 20 hours per week or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alfred Taren — YCb5jYZX_A8 @ 00:05:10] |
 | Judicial claim work budget | $2,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bob Diamond - America's Tax Sale Attorney — 4O5XeYwMAts @ 00:03:29] |
@@ -29,12 +29,12 @@ Learn how one county actually conducts sales before treating every foreclosure s
 
 | Source route | What the practitioner actually does | Expert Source |
 | --- | --- | --- |
-| Search county and state alongside overages or excess funds terminology. | Open the county result and follow links to a PDF or Excel spreadsheet. | Bob Diamond - America's Tax Sale Attorney ([4O5XeYwMAts @ 00:00:31]) |
-| Use downloading, emailing, and calling as separate county acquisition routes. | Request the list directly when the county website does not produce a downloadable version. | Next Level VA ([2e4YGOesnUY @ 00:14:16]) |
-| Include a year with the county, state, and excess proceeds search. | Follow property tax and tax sale links to reach the county's available proceeds report. | Overage Acquisition ([6UiKunbtUa0 @ 00:01:10]) |
-| Read the tax deed surplus list as an initial research source. | Check each property's ownership and claim activity because the listed amount can change. | Alfred Taren ([YCb5jYZX_A8 @ 00:01:10]) |
-| Read Sumter's multiple owner-address lines as parts of one property record. | Continue across to application number, sale date, surplus, parcel number, and current claim information. | Tax Deed Surplus & Lien-Research Records ([CFpu36h1xpA @ 00:00:21]) |
-| Build county knowledge around sales schedules, results, instructions, and claim forms. | Use the county website or ask the county when the required information is missing. | Money Making Juggernaut ([FNbqvZGEzeE @ 00:00:38]) |
+| Search county and state alongside overages or excess funds terminology. | Open the county result and follow links to a PDF or Excel spreadsheet. | [Bob Diamond - America's Tax Sale Attorney — 4O5XeYwMAts @ 00:00:31] |
+| Use downloading, emailing, and calling as separate county acquisition routes. | Request the list directly when the county website does not produce a downloadable version. | [Next Level VA — 2e4YGOesnUY @ 00:14:16] |
+| Include a year with the county, state, and excess proceeds search. | Follow property tax and tax sale links to reach the county's available proceeds report. | [Overage Acquisition — 6UiKunbtUa0 @ 00:01:10] |
+| Read the tax deed surplus list as an initial research source. | Check each property's ownership and claim activity because the listed amount can change. | [Alfred Taren — YCb5jYZX_A8 @ 00:01:10] |
+| Read Sumter's multiple owner-address lines as parts of one property record. | Continue across to application number, sale date, surplus, parcel number, and current claim information. | [Tax Deed Surplus & Lien-Research Records — CFpu36h1xpA @ 00:00:21] |
+| Build county knowledge around sales schedules, results, instructions, and claim forms. | Use the county website or ask the county when the required information is missing. | [Money Making Juggernaut — FNbqvZGEzeE @ 00:00:38] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -42,18 +42,18 @@ When the list is not posted, ask for the records in language the office can answ
 
 The Florida demonstrations turn an auction calendar into a working set of records. In Polk, Tax Deed Surplus & Lien-Research Records opens overbids, gets a sale date from the auction calendar, and selects May 18. Because the resulting view also includes later auctions, the demonstration filters the date column back to May 18 and the status column to sold. It then compares base bids with highest bids: $6,500 against $15,000, and $8,900 against $42,000. Opening View exposes the sale documents, with surplus letters or existing claims potentially under other documents. In Alachua, the same channel reports no online surplus list and instead opens a past auction date. The first filter is third-party bidder rather than certificate holder; the displayed example has a $644 opening bid and a $61,300 high bid. The next instruction is to download the property information report and examine mortgages or liens that may consume proceeds. Taren applies a related document-based method to court foreclosures: search the case number and retrieve the final judgment, certificate of sale, and certificate of disbursements. The documents establish debt, sale price, and what was paid out or remains. Tax Deed Surplus & Lien-Research Records [y94Ncg0WHn0 @ 00:01:10] [SGYpi5oeqOc @ 00:00:35]; Alfred Taren [YCb5jYZX_A8 @ 00:02:58].
 
-Build the worksheet from the fields the sale and property records actually supply. Mark at Texas FundFinding uses Excel and begins with the auction date, later replacing it with the date the district clerk received the funds. Their other columns cover suit or case number, defendants, address, legal description, parcel number, sold price, minimum bid, additional taxes, and notes. The proceeds calculation uses sale price less minimum bid and other taxes owing, not the minimum bid alone. Nicole demonstrates a different Texas reconstruction in Tarrant: follow the account number into the tax assessor's payment history, open the receipt showing Tarrant County as payer, and note the former owner and $13,251.08 paid for taxes, penalties, interest, and attorney fees. Search that owner's name in the clerk's real-estate records, download the constable deed, and obtain the $41,000 sold price; Nicole reports $27,748.92 in surplus. Foreclose Houston supplies a mortgage-history alternative inside its login: select the county and sale month, choose sold to third parties, and submit the results. The displayed opening and final bids identify possible proceeds, and the service supports Excel export. These are three specific assembly methods, with different inputs and different research still to perform. Texas FundFinding [8UHfSY8oKfQ @ 00:00:56]; Next Level VA [2e4YGOesnUY @ 01:04:00]; Foreclose Houston [1s34X61MrsA @ 00:01:36].
+Build the worksheet from the fields the sale and property records actually supply. Mark at Texas FundFinding uses Excel and begins with the auction date, later replacing it with the date the district clerk received the funds. Their other columns cover suit or case number, defendants, address, legal description, parcel number, sold price, minimum bid, additional taxes, and notes. The proceeds calculation uses sale price less minimum bid and other taxes owing, not the minimum bid alone. Nicole demonstrates a different Texas reconstruction in Tarrant: follow the account number into the tax assessor's payment history, open the receipt showing Tarrant County as payer, and note the former owner and $13,251.08 paid for taxes, penalties, interest, and attorney fees. Search that owner's name in the clerk's real-estate records, download the constable deed, and obtain the $41,000 sold price; Nicole reports $27,748.92 in surplus. Foreclose Houston supplies a mortgage-history alternative inside its login: select the county and sale month, choose sold to third parties, and submit the results. The displayed opening and final bids identify possible proceeds, and the service supports Excel export. These are three specific assembly methods, with different inputs and different research still to perform. Texas FundFinding [8UHfSY8oKfQ @ 00:00:56]; Next Level VA [2e4YGOesnUY @ 01:04:00]; Foreclose Houston [1s34X61MrsA @ 00:01:36]. [Next Level VA — 2e4YGOesnUY @ 01:06:23]
 
 **Exact navigation and extraction moves demonstrated across county and auction sources.**
 
 | Working source | Execution and information extracted | Expert Source |
 | --- | --- | --- |
-| Ask the records custodian for a current foreclosure and tax-sale surplus list. | Include case number, prior owner, amount held, and electronic delivery in the request. | Surplus Funds Secrets ([v0-thxE7IK4 @ 00:05:18]) |
-| Use Polk overbids with the exact auction date and sold status selected. | Compare base and highest bids, then open the sale documents for surplus letters and claims. | Tax Deed Surplus & Lien-Research Records ([y94Ncg0WHn0 @ 00:01:10]) |
-| Use a past Alachua auction when no surplus list appears online. | Find third-party sales and obtain property information reports to examine mortgages and other liens. | Tax Deed Surplus & Lien-Research Records ([SGYpi5oeqOc @ 00:00:35]) |
-| Copy Marion's tax deed number from the spreadsheet into its document search. | Select tax deed ID, open tax collector search, and generate the ownership report's complete PDF. | Tax Deed Surplus & Lien-Research Records ([JP-3QXkQsUM @ 00:00:18]) |
-| Open Bid for Assets county tax sales and a county auction folder. | Read sold-property records; alternatively use Grant Street Group's auction portal and previous auction results. | Overage Acquisition ([6UiKunbtUa0 @ 00:05:52]) |
-| Filter Foreclose Houston's mortgage history by county, sale date, and third-party buyer. | Submit the search to inspect opening and final bids, with Excel export also available. | Foreclose Houston ([1s34X61MrsA @ 00:01:36]) |
+| Ask the records custodian for a current foreclosure and tax-sale surplus list. | Include case number, prior owner, amount held, and electronic delivery in the request. | [Surplus Funds Secrets — v0-thxE7IK4 @ 00:05:18] |
+| Use Polk overbids with the exact auction date and sold status selected. | Compare base and highest bids, then open the sale documents for surplus letters and claims. | [Tax Deed Surplus & Lien-Research Records — y94Ncg0WHn0 @ 00:01:10] |
+| Use a past Alachua auction when no surplus list appears online. | Find third-party sales and obtain property information reports to examine mortgages and other liens. | [Tax Deed Surplus & Lien-Research Records — SGYpi5oeqOc @ 00:00:35] |
+| Copy Marion's tax deed number from the spreadsheet into its document search. | Select tax deed ID, open tax collector search, and generate the ownership report's complete PDF. | [Tax Deed Surplus & Lien-Research Records — JP-3QXkQsUM @ 00:00:18] |
+| Open Bid for Assets county tax sales and a county auction folder. | Read sold-property records; alternatively use Grant Street Group's auction portal and previous auction results. | [Overage Acquisition — 6UiKunbtUa0 @ 00:05:52] |
+| Filter Foreclose Houston's mortgage history by county, sale date, and third-party buyer. | Submit the search to inspect opening and final bids, with Excel export also available. | [Foreclose Houston — 1s34X61MrsA @ 00:01:36] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ Mortgage bid gaps receive different treatment across the demonstrations. Foreclo
 
 | Playbook and attraction | Tradeoff or contrasting practitioner approach | Expert Source |
 | --- | --- | --- |
-| Diamond highlights quick Google searches and freely available county overage leads. | Fullmer calls easily accessed online lists the most competitive method because many operators work them. | Bob Diamond - America's Tax Sale Attorney ([4O5XeYwMAts @ 00:00:00]); Nick Fullmer- Overage Syndicate ([HAQgKtwkxuE @ 00:07:54]) |
-| Fullmer prefers building lists directly from tax-sale and foreclosure auction activity. | The lower-competition attraction comes with more time and effort than downloading or buying lists. | Nick Fullmer- Overage Syndicate ([HAQgKtwkxuE @ 00:09:36]) |
-| Joffrey uses free county records and requests instead of buying special leads. | Taren promotes researched lead software after describing substantial weekly manual research and skip-tracing time. | Surplus Funds Secrets ([v0-thxE7IK4 @ 00:00:00]); Alfred Taren ([YCb5jYZX_A8 @ 00:05:10]) |
-| Nicole describes older lists as less crowded after other asset locators abandon them. | Older records also leave fewer unprocessed claims and require research into whether proceeds remain available. | Next Level VA ([2e4YGOesnUY @ 00:36:16]) |
-| Richardson offers unclaimed county funds and bankruptcy funds as additional sourcing territory. | Nicole recommends beginners pursue one category and separates non-real-estate funds from tax-overage research. | Money Making Juggernaut ([7oTjcr1c2u8 @ 00:08:34]); Next Level VA ([2e4YGOesnUY @ 00:07:45]) |
-| Mark uses legal descriptions frequently and says their parcel-number column is used less. | Overage Acquisition emphasizes the parcel number as the starting point for owner and address research. | Texas FundFinding ([8UHfSY8oKfQ @ 00:02:16]); Overage Acquisition ([6UiKunbtUa0 @ 00:04:54]) |
+| Diamond highlights quick Google searches and freely available county overage leads. | Fullmer calls easily accessed online lists the most competitive method because many operators work them. | [Bob Diamond - America's Tax Sale Attorney — 4O5XeYwMAts @ 00:00:00]; [Nick Fullmer- Overage Syndicate — HAQgKtwkxuE @ 00:07:54] |
+| Fullmer prefers building lists directly from tax-sale and foreclosure auction activity. | The lower-competition attraction comes with more time and effort than downloading or buying lists. | [Nick Fullmer- Overage Syndicate — HAQgKtwkxuE @ 00:09:36] |
+| Joffrey uses free county records and requests instead of buying special leads. | Taren promotes researched lead software after describing substantial weekly manual research and skip-tracing time. | [Surplus Funds Secrets — v0-thxE7IK4 @ 00:00:00]; [Alfred Taren — YCb5jYZX_A8 @ 00:05:10] |
+| Nicole describes older lists as less crowded after other asset locators abandon them. | Older records also leave fewer unprocessed claims and require research into whether proceeds remain available. | [Next Level VA — 2e4YGOesnUY @ 00:36:16] |
+| Richardson offers unclaimed county funds and bankruptcy funds as additional sourcing territory. | Nicole recommends beginners pursue one category and separates non-real-estate funds from tax-overage research. | [Money Making Juggernaut — 7oTjcr1c2u8 @ 00:08:34]; [Next Level VA — 2e4YGOesnUY @ 00:07:45] |
+| Mark uses legal descriptions frequently and says their parcel-number column is used less. | Overage Acquisition emphasizes the parcel number as the starting point for owner and address research. | [Texas FundFinding — 8UHfSY8oKfQ @ 00:02:16]; [Overage Acquisition — 6UiKunbtUa0 @ 00:04:54] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ Availability and recovery expense are separate checks from obtaining the list. N
 
 | Observed trap or bottleneck | Practitioner response or economics check | Expert Source |
 | --- | --- | --- |
-| A South Texas district clerk says the office maintains no excess-proceeds list. | Mark builds an Excel list from past auctions rather than waiting for that office to supply one. | Texas FundFinding ([8UHfSY8oKfQ @ 00:00:17]) |
-| Additional taxes outside the foreclosure suit can reduce the apparent bid spread. | Mark adds those taxes to the minimum bid before subtracting total taxes from sale price. | Texas FundFinding ([8UHfSY8oKfQ @ 00:08:14]) |
-| San Diego's assessor result provides an address but withholds the owner name. | Nicole uses the treasurer-tax collector's pay-bill search with the mailing address to obtain it. | Next Level VA ([2e4YGOesnUY @ 00:51:09]) |
-| A third-party mortgage buyer can still pay less than the final judgment. | Taren filters for third-party sales first and then checks sale price against the judgment. | Alfred Taren ([YCb5jYZX_A8 @ 00:02:25]) |
-| A published name and amount do not establish funds still held for recovery. | Joffrey checks remaining money, unsatisfied debts, filing deadlines, and the person entitled to claim. | Surplus Funds Secrets ([v0-thxE7IK4 @ 00:06:31]) |
-| Free lead acquisition does not eliminate later judicial claim work expenses. | Diamond reports a usual $2,500 budget for that work, distinct from the administrative form route. | Bob Diamond - America's Tax Sale Attorney ([4O5XeYwMAts @ 00:03:29]) |
+| A South Texas district clerk says the office maintains no excess-proceeds list. | Mark builds an Excel list from past auctions rather than waiting for that office to supply one. | [Texas FundFinding — 8UHfSY8oKfQ @ 00:00:17] |
+| Additional taxes outside the foreclosure suit can reduce the apparent bid spread. | Mark adds those taxes to the minimum bid before subtracting total taxes from sale price. | [Texas FundFinding — 8UHfSY8oKfQ @ 00:08:14] |
+| San Diego's assessor result provides an address but withholds the owner name. | Nicole uses the treasurer-tax collector's pay-bill search with the mailing address to obtain it. | [Next Level VA — 2e4YGOesnUY @ 00:51:09] |
+| A third-party mortgage buyer can still pay less than the final judgment. | Taren filters for third-party sales first and then checks sale price against the judgment. | [Alfred Taren — YCb5jYZX_A8 @ 00:02:25] |
+| A published name and amount do not establish funds still held for recovery. | Joffrey checks remaining money, unsatisfied debts, filing deadlines, and the person entitled to claim. | [Surplus Funds Secrets — v0-thxE7IK4 @ 00:06:31] |
+| Free lead acquisition does not eliminate later judicial claim work expenses. | Diamond reports a usual $2,500 budget for that work, distinct from the administrative form route. | [Bob Diamond - America's Tax Sale Attorney — 4O5XeYwMAts @ 00:03:29] |
 
 > **OPERATOR GATE — Four practitioner checks before pursuing the record**
 > 

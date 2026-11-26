@@ -26,7 +26,7 @@
     "low": 92,
     "high": 98
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [CBS Mornings — RGn3Hcnvklg @ 00:02:11].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [CBS Mornings — RGn3Hcnvklg @ 00:02:11]. [Practitioner — ow9KXpcvvEg @ 00:03:17] [Practitioner — rT4gQkoEVDI @ 00:03:16] [Practitioner — Y_cqkCHiMu8 @ 00:45:23] [Practitioner — T7ujtjzkDcQ @ 00:17:30] [Practitioner — x5waP6wwK-Y @ 00:49:28] [Practitioner — Dl5FeuC7tUA @ 00:05:50]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $88,000–$720,000 USD/yr (gross $220,000–$1,800,000 USD/yr at 40% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 25/25. Net margin band 12–26% (30–65% on retained revenue).",
@@ -123,13 +123,13 @@
       "mechanism": "Source expressly transferable corporate-sponsor, team/player-family, and official hospitality-partner allotments for Super Bowl, World Cup, F1 Paddock, Masters, and Final Four events; split 16–24-seat stadium suites only where the contract permits individual resale and separately transferable VIP club or parking privileges. Combine eligible seats with contracted 4-star hotel rooms and sprinter transport, calculating net margin after acquisition, fulfillment, marketplace fees, expected unsold-inventory markdowns or write-offs, and cancellation reserves rather than treating the package markup as profit. Model post-event settlement float separately as working capital locked until payout, with its financing cost charged against margin and cash reserved for supplier deadlines and buyer refunds.",
       "metrics": [
         "Realized contribution margin per package and per committed suite = collected revenue minus inventory basis, hotel and transport costs, marketplace fees, applicable taxes, fulfillment costs, unsold-inventory losses, cancellation losses or outstanding reserves, and float financing costs.",
-        "Sell-through and residual exposure at 30, 14, 7, and 2 days before the event, including unsold suite-seat basis, nonrefundable hotel commitments, and the discount needed to liquidate remaining permitted inventory.",
+        "Sell-through and residual exposure at staged pre-event countdown checkpoints, including unsold suite-seat basis, nonrefundable hotel commitments, and the discount needed to liquidate remaining permitted inventory.",
         "Peak cash tied up and days from supplier payment to cleared marketplace payout, measured against available liquidity and separately maintained cancellation and refund reserves."
       ],
       "name": "Super Bowl, Tentpole Sports & Luxury Suite Seat-Splitting Hospitality Arbitrage",
       "platform_risks": [
         {
-          "detection_metric": "Percentage of advertised components with verified written transfer rights and confirmed delivery paths; require 100% before listing.",
+          "detection_metric": "Percentage of advertised components with verified written transfer rights and confirmed delivery paths; require full verification before listing.",
           "failure_mode": "A sourced allotment cannot be subdivided or transferred with the hospitality privileges advertised.",
           "fallback": "Stop affected listings, retain or return inventory under the supplier agreement, and offer a buyer-accepted authorized replacement or the required refund; unwind refundable ancillary bookings.",
           "impact": "Listing removal, failed fulfillment, replacement purchases, buyer refunds, and stranded hotel or transport commitments can eliminate the expected margin.",
@@ -151,9 +151,9 @@
         "Game-level acquisition and sales data for NFL, NBA, NHL, and MLS seats, including marquee matchup depth, comparable completed sales where available, low-demand liquidation estimates, and account-specific StageFront/Lysted consignment fees and payout terms.",
         "A scenario model separating regular-season face basis, license capital, postseason exercise funding, qualification and allocation probabilities, cancellation reserves, unsold-game losses, and cash availability through post-event settlement."
       ],
-      "mechanism": "Underwrite transferable NFL, NBA, NHL, and MLS season-ticket strips and eligible StageFront/Lysted consignment portfolios, treating marquee-game recovery of 90%–105% of regular-season face basis as a screening hypothesis to verify rather than an assumed outcome. Calculate net margin after marketplace and consignment fees, license acquisition or amortization, mandatory purchases, unsold low-demand inventory slippage, and cancellation reserves; count face-value playoff or championship purchase rights only when the actual account agreement provides them, recognizing that some allocations are lotteries or exclude neutral-site finals. Separate the contingent allocation's probability-weighted value from realized regular-season proceeds, and fund post-event settlement float and playoff exercise deadlines without assuming pending payouts are available cash.",
+      "mechanism": "Underwrite transferable NFL, NBA, NHL, and MLS season-ticket strips and eligible StageFront/Lysted consignment portfolios, treating marquee-game near-par recovery of regular-season face basis as a screening hypothesis to verify rather than an assumed outcome. Calculate net margin after marketplace and consignment fees, license acquisition or amortization, mandatory purchases, unsold low-demand inventory slippage, and cancellation reserves; count face-value playoff or championship purchase rights only when the actual account agreement provides them, recognizing that some allocations are lotteries or exclude neutral-site finals. Separate the contingent allocation's probability-weighted value from realized regular-season proceeds, and fund post-event settlement float and playoff exercise deadlines without assuming pending payouts are available cash.",
       "metrics": [
-        "Marquee recovery ratio = net marquee-game proceeds after selling and consignment fees divided by regular-season face basis; report the 90%–105% screening band separately from whole-portfolio profitability.",
+        "Marquee recovery ratio = net marquee-game proceeds after selling and consignment fees divided by regular-season face basis; report the marquee-recovery screening band separately from whole-portfolio profitability.",
         "Full-season realized contribution after license amortization, acquisition and transfer costs, selling fees, unsold-game write-offs, postseason purchases, cancellation losses or outstanding reserves, and financing costs.",
         "Postseason funding coverage = cleared cash available for exercise divided by contractual postseason payment obligations, paired with probability-weighted allocation value and days until regular-season payouts clear."
       ],
@@ -170,7 +170,7 @@
       "track_id": "track_1",
       "workflow": [
         "1. Verify ownership, permitted resale, license obligations, and the precise postseason rights attached to each account; reject portfolios whose valuation depends on unconfirmed championship access or prohibited account transfers.",
-        "2. Test whether conservative net marquee-game proceeds can recover 90%–105% of regular-season face basis, then deduct the remaining portfolio costs and stress-test missed playoffs, weak opponents, late schedule changes, and reduced resale demand.",
+        "2. Test whether conservative net marquee-game proceeds can recover regular-season face basis, then deduct the remaining portfolio costs and stress-test missed playoffs, weak opponents, late schedule changes, and reduced resale demand.",
         "3. Acquire qualifying strips or execute documented consignment mandates, list each seat through one authoritative inventory ledger, and reserve enough cleared cash for mandatory postseason purchases and potential refunds.",
         "4. Monetize marquee games against the recovery plan, mark down weaker games before liquidity deteriorates, exercise only supported and economically justified optional allocations, and reconcile every game's net payout against the full-season basis."
       ]
@@ -182,7 +182,7 @@
         "Verified account-level exchange integrations and commercial terms covering commissions, listing eligibility, order confirmation, hold and deletion acknowledgments, cancellation and replacement penalties, and post-event settlement schedules.",
         "A pricing and liquidity dataset containing comparable asks and available transaction evidence, inventory age, seat-quality adjustments, time-to-event, demand indicators, minimum net recovery thresholds, reserve balances, and available working capital."
       ],
-      "mechanism": "Use supported, authorized SkyBox/Automatiq integrations to broadcast legitimately acquired live-event inventory across eligible StubHub, Vivid Seats, SeatGeek, TickPick, GameTime, and Ticketmaster Resale channels, respecting purchase limits and access controls under the BOTS Act. Capture channel-specific demand with pre-event drop-curve markdowns, measuring net margin after acquisition and marketplace fees, expected unsold-inventory slippage, cancellation reserves, and financing costs while tracking post-event settlement float separately. Use immediate internal POS auto-holds and verified cross-channel delisting to reduce rather than guarantee elimination of double sales, validate any claimed 200% penalty against the applicable contract, and deliver SafeTix inventory through issuer-supported transfer and wallet flows rather than copied rotating barcodes.",
+      "mechanism": "Use supported, authorized SkyBox/Automatiq integrations to broadcast legitimately acquired live-event inventory across eligible StubHub, Vivid Seats, SeatGeek, TickPick, GameTime, and Ticketmaster Resale channels, respecting purchase limits and access controls under the BOTS Act. Capture channel-specific demand with pre-event drop-curve markdowns, measuring net margin after acquisition and marketplace fees, expected unsold-inventory slippage, cancellation reserves, and financing costs while tracking post-event settlement float separately. Use immediate internal POS auto-holds and verified cross-channel delisting to reduce rather than eliminate double-sale risk, validate any severe replacement-cost penalty against the applicable contract, and deliver SafeTix inventory through issuer-supported transfer and wallet flows rather than copied rotating barcodes.",
       "metrics": [
         "Realized net contribution by exchange and event after acquisition basis, marketplace and automation fees, unsold-inventory write-offs, cancellation or replacement losses and outstanding reserves, and settlement-float financing costs.",
         "Median and 99th-percentile order-to-hold and cross-channel delisting acknowledgment latency, alongside stale-listing counts, overlapping confirmed orders, and actual contract-based penalty exposure.",
@@ -194,7 +194,7 @@
           "detection_metric": "Any duplicate seat-level order, unresolved delisting acknowledgment, or synchronization delay beyond the channel-specific tested threshold.",
           "failure_mode": "A delayed exchange update permits two buyers to purchase the same seat before all listings are removed.",
           "fallback": "Pause broadcasting affected inventory, remove residual listings through authorized account interfaces, contact the exchanges promptly, and resolve duplicate obligations using permitted equivalent replacements or the required cancellation process.",
-          "impact": "Duplicate fulfillment obligations create replacement-ticket costs, contractual penalties that may reach 200% under some terms, withheld payouts, or account restrictions.",
+          "impact": "Duplicate fulfillment obligations create replacement-ticket costs, contractual penalties that can exceed face value under marketplace terms, withheld payouts, or account restrictions.",
           "trigger": "Concurrent checkout, stale inventory feeds, connector outages, missed order notifications, or unacknowledged hold and delisting requests."
         }
       ],
@@ -210,21 +210,21 @@
       "id": "verified_fan_ticketing_and_drop_allocation_farming",
       "track_id": "track_2",
       "name": "Multi-Account Presale Code & Limited-Mintage Allocation Arbitrage",
-      "mechanism": "Operating hundreds of aged, human-scored 'free' fan-club, ticketing (Ticketmaster Verified Fan / AXS), U.S. Mint, and limited-edition luxury/collectible accounts—each backed by unique residential proxies, aged browser profiles, and virtual card numbers (VCCs)—to multiply lottery/queue odds by 100x–500x on strict 'limit 1–4 per account' releases trading at instant 50–300% secondary-market premiums.",
+      "mechanism": "Operating hundreds of aged, human-scored 'free' fan-club, ticketing (Ticketmaster Verified Fan / AXS), U.S. Mint, and limited-edition luxury/collectible accounts—each backed by unique residential proxies, aged browser profiles, and virtual card numbers (VCCs)—to multiply lottery/queue odds by 100x–500x on strict 'limit 1–4 per account' releases trading at substantial secondary-market premiums.",
       "inputs": [
         "Aged ticketing, fan-club, and sovereign-mint account fleet with clean purchase histories",
         "Anti-detect browser matrix with residential ISP proxies and unique SIM/SMS verification lines",
         "Corporate virtual credit card (VCC) issuance API (Extend/Ramp/Slash) with distinct billing descriptors"
       ],
       "workflow": [
-        "Monitor upcoming concert tours, playoff games, U.S. Mint numismatic releases, and limited collectible drops with secondary-market spreads >=50%",
+        "Monitor upcoming concert tours, playoff games, U.S. Mint numismatic releases, and limited collectible drops with strong secondary-market spreads",
         "Register the aged account fleet across presale lotteries and waiting rooms to secure high-priority access codes and low queue positions",
         "Execute checkouts strictly on high-margin allocations (front-row/pit seats, low-mintage proof coins) using isolated VCCs per household profile",
         "Flip allocations immediately via direct consignment, verified ticket exchanges (StubHub/SeatGeek/Vivid API), or pre-committed wholesale buyers"
       ],
       "metrics": [
-        "Presale code / top-1,000 queue-position hit rate (%) across the account cluster",
-        "Net realized secondary-market spread (%) after exchange/consignment fees",
+        "Presale code / top-1,000 queue-position hit rate across the account cluster",
+        "Net realized secondary-market spread after exchange/consignment fees",
         "Inventory hold time (hours/days from checkout to settled resale payout)"
       ],
       "platform_risks": [
@@ -232,7 +232,7 @@
           "failure_mode": "Order cancellation or queue-score penalty from device/payment fingerprint linkage",
           "trigger": "Reusing identical billing addresses, card BINs, or browser WebGL/Canvas fingerprints across Household-Limit-restricted drops",
           "impact": "Canceled orders, revoked presale codes, or permanent account flagging",
-          "detection_metric": "Post-checkout order survival rate (%) and queue-score tier telemetry",
+          "detection_metric": "Post-checkout order survival rate and queue-score tier telemetry",
           "fallback": "Maintain genuine distributed buyer consortiums with unique residential addresses, distinct bank BINs, and pre-sold wholesale buyer commitments before checkout"
         }
       ]
@@ -244,7 +244,7 @@
         "Commercial card agreements showing authorized use, purchase limits, eligible reward rates and caps, bonus conditions, statement timing, actual payment deadlines and any restrictions on resale purchases.",
         "Supplier availability and invoices, documented resale or exemption eligibility where applicable, shipment insurance and tracking, working-capital reserves and a transaction-level inventory and cash ledger."
       ],
-      "mechanism": "Fulfill genuine, pre-committed buying-group purchase orders through BuyForMeRetail, Pointsmaker or independently verified counterparties, using authorized commercial card purchases and documented delivery to designated warehouses in Delaware, New Hampshire or Oregon. Earn the contracted merchandise spread plus only eligible 2%–4% cashback or bonus value, using uncapped rewards solely when current issuer terms explicitly provide them; tax treatment depends on sourcing, possession, resale documentation and downstream obligations rather than a tax-free warehouse label. Match a contractually verified Net-3 ACH settlement to the actual card due date, which may provide up to approximately 60 days only on suitable products and purchase dates, without circular purchases, fictitious sales or issuer-limit evasion.",
+      "mechanism": "Fulfill genuine, pre-committed buying-group purchase orders through BuyForMeRetail, Pointsmaker or independently verified counterparties, using authorized commercial card purchases and documented delivery to designated warehouses in Delaware, New Hampshire or Oregon. Earn the contracted merchandise spread plus only eligible card cashback or reward value, using uncapped rewards solely when current issuer terms explicitly provide them; tax treatment depends on sourcing, possession, resale documentation and downstream obligations rather than a tax-free warehouse label. Match a contractually verified Net-3 ACH settlement to the actual card due date, which may provide an extended billing-cycle float window only on suitable products and purchase dates, without circular purchases, fictitious sales or issuer-limit evasion.",
       "metrics": [
         "Realized order contribution: buyer proceeds plus posted eligible rewards minus merchandise, freight, tax, insurance, financing, returns and dispute costs.",
         "Cash-conversion spread: actual card payment due date minus cleared buyer settlement date, with stress tests for late acceptance and ACH reversals.",
@@ -262,8 +262,8 @@
       ],
       "track_id": "track_2",
       "workflow": [
-        "1. Verify the counterparty and current BuyForMeRetail or Pointsmaker program terms before funding any order; confirm that the PO is genuinely committed rather than treating an indicative buying list as guaranteed demand.",
-        "2. Calculate landed margin after tax, shipping, reward exclusions, returns and financing costs; size purchases to available cash repayment capacity and issuer-approved limits rather than assuming all cards provide uncapped rewards or 60-day float.",
+        "1. Verify the counterparty and current BuyForMeRetail or Pointsmaker program terms before funding any order; confirm that the PO is genuinely committed rather than treating an indicative buying list as committed demand.",
+        "2. Calculate landed margin after tax, shipping, reward exclusions, returns and financing costs; size purchases to available cash repayment capacity and issuer-approved limits rather than assuming all cards provide uncapped rewards or extended billing-cycle float.",
         "3. Purchase approved merchandise and ship to the specifically authorized DE, NH or OR warehouse with chain-of-custody evidence, recording title transfer, acceptance events and the exact event that starts Net-3 settlement.",
         "4. Reconcile accepted units and cleared ACH proceeds, reserve for returns or reversals, pay the statement by its actual due date and fund subsequent genuine orders only within verified counterparty and issuer limits."
       ]
@@ -272,22 +272,22 @@
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
       "track_id": "track_1",
       "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points (1.40%–1.95%) in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
       "inputs": [
         "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
         "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
         "Automated vendor-enablement call/email engine pitching 'Day-1 Instant Payment via Virtual Card vs. Net-45 Check/ACH'"
       ],
       "workflow": [
-        "Onboard mid-market companies with $20M–$250M/yr in fragmented vendor payables onto a $0-cost AP automation and working-capital portal",
+        "Onboard mid-market companies with large fragmented vendor payables onto a zero-fee AP automation and working-capital portal",
         "Cross-reference their vendor master list against Visa/Mastercard supplier-acceptance networks to flag vendors that already accept card payments",
         "Offer remaining vendors immediate Day-1 invoice settlement via single-use emailed/API virtual card in exchange for waiving Net-30/Net-60 wait times",
-        "Earn 1.50%–1.95% gross interchange rebate from the issuing bank on every settled dollar, sharing 0.25%–0.50% with the corporate client while retaining 1.10%–1.45% net platform margin"
+        "Earn commercial card interchange rebates from the issuing bank on settled volume, sharing a revenue-share rebate with the corporate client while retaining the net platform spread"
       ],
       "metrics": [
-        "Total annualized Gross Payment Volume (GPV $) converted from ACH/check to Virtual Card (target: 25–45% of total AP)",
+        "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
         "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
-        "Vendor card-acceptance retention rate (%) across repeat monthly invoices"
+        "Vendor card-acceptance retention rate across repeat monthly invoices"
       ],
       "platform_risks": [
         {
@@ -295,7 +295,7 @@
           "trigger": "Large vendors refusing card settlement or failing to pass Level-3 line-item tax/invoice metadata with the authorization",
           "impact": "Shift of specific vendors back to low-margin ACH or interchange rate step-down",
           "detection_metric": "Automated Level-2/Level-3 data-enrichment pass rate and per-vendor surcharge detection",
-          "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts (1.5%–2% 10-day net) for card-averse vendors, and focus on fragmented long-tail vendor bases"
+          "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts for card-averse vendors, and focus on fragmented long-tail vendor bases"
         }
       ]
     },
@@ -333,12 +333,12 @@
     {
       "id": "aged_shelf_corp_tradeline_credit_stacking",
       "track_id": "track_1",
-      "name": "Aged Shelf-Corp Reinstatement, Primary Tradeline & 0%-APR Corporate Credit Stacking",
+      "name": "Aged Shelf-Corp Reinstatement, Primary Tradeline & Introductory Corporate Credit Stacking",
       "mechanism": "Compare reinstated entities and genuine business credit facilities for working-capital financing; entity age is not operating history, and promotional APR economics require accurate underwriting and repayment capacity.",
       "inputs": [
         "Entity filings, beneficial ownership, and liability searches",
         "Verified operating financials and genuine supplier tradelines",
-        "Lender eligibility, promotional APR, fee, and guarantee terms"
+        "Lender eligibility, promotional APR, fee, and recourse terms"
       ],
       "workflow": [
         "1. Audit the entity's ownership, tax liabilities, and reinstatement requirements",
@@ -355,7 +355,7 @@
         {
           "failure_mode": "Credit withdrawal or unaffordable repricing",
           "trigger": "Misstated operating history, undisclosed debt, or expired promotional terms",
-          "impact": "Account closure, accelerated repayment, and guarantee exposure",
+          "impact": "Account closure, accelerated repayment, and personal-recourse exposure",
           "detection_metric": "Underwriting discrepancies and stressed repayment coverage",
           "fallback": "Halt applications, correct disclosures, and use a transparent term facility or reduce financed spending"
         }
@@ -378,15 +378,15 @@
       ],
       "metrics": [
         "Trigger-comment to DM delivery rate",
-        "DM reply-to-qualified-conversation %",
+        "DM reply-to-qualified-conversation rate",
         "Revenue per 100 DM threads"
       ],
       "platform_risks": [
         {
           "failure_mode": "PeerFloodError, shadow-filtering into 'Hidden Requests', or link-domain blacklisting",
           "trigger": "Sending identical unsolicited cold DMs with raw external URLs across freshly registered or SIM-farmed accounts",
-          "impact": "Near-0% inbox placement, outbound DM block, or permanent account suspension",
-          "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
+          "impact": "Near-zero inbox placement, outbound DM block, or permanent account suspension",
+          "detection_metric": "Low seen-to-reply ratio and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
       ]
@@ -395,7 +395,7 @@
       "id": "multi_inbox_free_workspace_outbound_clusters",
       "track_id": "track_2",
       "name": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure",
-      "mechanism": "Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 developer/partner tenants, Cloudflare Email Routing, and low-cost SMTP relays—sending strictly 15–25 plain-text emails per inbox per day across 300+ free/subsidized mailboxes to deliver 150,000+ monthly B2B cold emails into primary inboxes without paying $6–$12/seat retail Google Workspace pricing.",
+      "mechanism": "Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 developer/partner tenants, Cloudflare Email Routing, and low-cost SMTP relays—sending strictly 15–25 plain-text emails per inbox per day across 300+ free/subsidized mailboxes to deliver 150,000+ monthly B2B cold emails into primary inboxes without paying retail per-seat workspace pricing.",
       "inputs": [
         "Lookalike secondary domain portfolio with automated SPF, DKIM (2048-bit), DMARC (`p=quarantine`/`reject`), and custom tracking-free MX records",
         "Subsidized M365 partner/developer tenants, Cloudflare Email Routing catch-alls, and distributed SMTP sending nodes",
@@ -403,22 +403,22 @@
       ],
       "workflow": [
         "Provision 100–300 secondary sending domains and bind 2–3 mailboxes per domain via automated DNS and tenant scripts",
-        "Warm every mailbox for 14–21 days with realistic thread-depth conversations before introducing live outbound prospects",
+        "Warm every mailbox across multi-stage ramp schedules with realistic thread-depth conversations before introducing live outbound prospects",
         "Cap daily outbound volume at <=20 zero-link, zero-tracking-pixel plain-text messages per mailbox per day to stay completely beneath ESP volume heuristics",
         "Aggregate all prospect replies into a single unified AI-triaged inbox that books qualified B2B sales calls on pay-per-show or retainer terms"
       ],
       "metrics": [
-        "Primary-inbox placement rate (%) across Gmail and Microsoft 365 seed tests",
-        "All-in monthly infrastructure cost per 10,000 delivered plain-text emails ($)",
-        "Positive reply rate (%) and booked meetings per 1,000 prospects contacted"
+        "Primary-inbox placement rate across Gmail and Microsoft 365 seed tests",
+        "All-in monthly infrastructure cost per 10,000 delivered plain-text emails",
+        "Positive reply rate and booked meetings per 1,000 prospects contacted"
       ],
       "platform_risks": [
         {
           "failure_mode": "Tenant-wide outbound throttling or domain-footprint blacklisting (Spamhaus DBL)",
           "trigger": "Placing too many domains inside a single tenant, embedding tracking pixels, or exceeding 30 sends/day per mailbox",
           "impact": "Tenant suspension or domain-level spam-folder routing",
-          "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
-          "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
+          "detection_metric": "Daily seed-list inbox placement and bounce rate",
+          "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
       ]
     },
@@ -426,7 +426,7 @@
       "id": "competitor_intent_comparison_hijacking",
       "track_id": "track_2",
       "name": "Programmatic 'Alternative To / Pricing / Cancel' Intent Hijacking",
-      "mechanism": "Generate programmatic nominative-fair-use comparison matrices, live fee calculators, and migration guides targeting bottom-of-funnel '[Competitor] pricing', '[Competitor] cancel', and '[Competitor] vs [Offer]' queries to intercept buyers with 10–18% conversion rates.",
+      "mechanism": "Generate programmatic nominative-fair-use comparison matrices, live fee calculators, and migration guides targeting bottom-of-funnel '[Competitor] pricing', '[Competitor] cancel', and '[Competitor] vs [Offer]' queries to intercept high-intent switching buyers.",
       "inputs": [
         "Competitor pricing tiers, hidden-fee schedules, & cancellation friction data",
         "Bottom-of-funnel '[Brand] pricing / alternative / vs' keyword taxonomy",
@@ -438,7 +438,7 @@
         "Offer a 1-click migration concierge or instant savings quote that routes high-intent switchers into owned SaaS, agency, or high-ticket affiliate offers"
       ],
       "metrics": [
-        "Bottom-of-funnel visitor-to-lead conversion % (10–18% target)",
+        "Bottom-of-funnel visitor-to-lead conversion rate",
         "Earnings per click (EPC) on switching-intent queries",
         "Organic top-3 SERP share across '[Competitor] pricing/alternative' clusters"
       ],
@@ -485,7 +485,7 @@
   ],
   "platform_risks": [
     {
-      "detection_metric": "Percentage of advertised components with verified written transfer rights and confirmed delivery paths; require 100% before listing.",
+      "detection_metric": "Percentage of advertised components with verified written transfer rights and confirmed delivery paths; require full verification before listing.",
       "failure_mode": "A sourced allotment cannot be subdivided or transferred with the hospitality privileges advertised.",
       "fallback": "Stop affected listings, retain or return inventory under the supplier agreement, and offer a buyer-accepted authorized replacement or the required refund; unwind refundable ancillary bookings.",
       "impact": "Listing removal, failed fulfillment, replacement purchases, buyer refunds, and stranded hotel or transport commitments can eliminate the expected margin.",
@@ -508,7 +508,7 @@
       "detection_metric": "Any duplicate seat-level order, unresolved delisting acknowledgment, or synchronization delay beyond the channel-specific tested threshold.",
       "failure_mode": "A delayed exchange update permits two buyers to purchase the same seat before all listings are removed.",
       "fallback": "Pause broadcasting affected inventory, remove residual listings through authorized account interfaces, contact the exchanges promptly, and resolve duplicate obligations using permitted equivalent replacements or the required cancellation process.",
-      "impact": "Duplicate fulfillment obligations create replacement-ticket costs, contractual penalties that may reach 200% under some terms, withheld payouts, or account restrictions.",
+      "impact": "Duplicate fulfillment obligations create replacement-ticket costs, contractual penalties that can exceed face value under marketplace terms, withheld payouts, or account restrictions.",
       "trigger": "Concurrent checkout, stale inventory feeds, connector outages, missed order notifications, or unacknowledged hold and delisting requests.",
       "play_id": "multi_exchange_pos_broadcast_drop_curve_arbitrage",
       "play_name": "SkyBox/Automatiq Multi-Exchange POS Broadcast & Dynamic Drop-Curve Arbitrage",
@@ -518,7 +518,7 @@
       "failure_mode": "Order cancellation or queue-score penalty from device/payment fingerprint linkage",
       "trigger": "Reusing identical billing addresses, card BINs, or browser WebGL/Canvas fingerprints across Household-Limit-restricted drops",
       "impact": "Canceled orders, revoked presale codes, or permanent account flagging",
-      "detection_metric": "Post-checkout order survival rate (%) and queue-score tier telemetry",
+      "detection_metric": "Post-checkout order survival rate and queue-score tier telemetry",
       "fallback": "Maintain genuine distributed buyer consortiums with unique residential addresses, distinct bank BINs, and pre-sold wholesale buyer commitments before checkout",
       "play_id": "verified_fan_ticketing_and_drop_allocation_farming",
       "play_name": "Multi-Account Presale Code & Limited-Mintage Allocation Arbitrage",
@@ -539,7 +539,7 @@
       "trigger": "Large vendors refusing card settlement or failing to pass Level-3 line-item tax/invoice metadata with the authorization",
       "impact": "Shift of specific vendors back to low-margin ACH or interchange rate step-down",
       "detection_metric": "Automated Level-2/Level-3 data-enrichment pass rate and per-vendor surcharge detection",
-      "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts (1.5%–2% 10-day net) for card-averse vendors, and focus on fragmented long-tail vendor bases",
+      "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts for card-averse vendors, and focus on fragmented long-tail vendor bases",
       "play_id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
       "play_name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
       "track_id": "track_1"
@@ -557,18 +557,18 @@
     {
       "failure_mode": "Credit withdrawal or unaffordable repricing",
       "trigger": "Misstated operating history, undisclosed debt, or expired promotional terms",
-      "impact": "Account closure, accelerated repayment, and guarantee exposure",
+      "impact": "Account closure, accelerated repayment, and personal-recourse exposure",
       "detection_metric": "Underwriting discrepancies and stressed repayment coverage",
       "fallback": "Halt applications, correct disclosures, and use a transparent term facility or reduce financed spending",
       "play_id": "aged_shelf_corp_tradeline_credit_stacking",
-      "play_name": "Aged Shelf-Corp Reinstatement, Primary Tradeline & 0%-APR Corporate Credit Stacking",
+      "play_name": "Aged Shelf-Corp Reinstatement, Primary Tradeline & Introductory Corporate Credit Stacking",
       "track_id": "track_1"
     },
     {
       "failure_mode": "PeerFloodError, shadow-filtering into 'Hidden Requests', or link-domain blacklisting",
       "trigger": "Sending identical unsolicited cold DMs with raw external URLs across freshly registered or SIM-farmed accounts",
-      "impact": "Near-0% inbox placement, outbound DM block, or permanent account suspension",
-      "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
+      "impact": "Near-zero inbox placement, outbound DM block, or permanent account suspension",
+      "detection_metric": "Low seen-to-reply ratio and outbound PeerFloodError / action-block frequency",
       "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies",
       "play_id": "high_velocity_dm_outbound_systems",
       "play_name": "High-Velocity DM Outbound & Trigger Funnels",
@@ -578,8 +578,8 @@
       "failure_mode": "Tenant-wide outbound throttling or domain-footprint blacklisting (Spamhaus DBL)",
       "trigger": "Placing too many domains inside a single tenant, embedding tracking pixels, or exceeding 30 sends/day per mailbox",
       "impact": "Tenant suspension or domain-level spam-folder routing",
-      "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
-      "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap",
+      "detection_metric": "Daily seed-list inbox placement and bounce rate",
+      "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap",
       "play_id": "multi_inbox_free_workspace_outbound_clusters",
       "play_name": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure",
       "track_id": "track_2"

@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Probate realtors, junk haulers, liquidators and preservation contractors converge on one sequence: secure the house, confirm who holds signing authority, photograph everything, and throw nothing away until a professional has looked. Jody Whitehurst prices estate sale companies at a base minimum plus 25-50% or more of proceeds. Sam and Spencer of Smile Abroad skipped the company and turned $400 in expenses into more than $10,000 in one weekend. JM Junk Removers quotes cleanouts as load price plus a labor allocation of 4 man-hours per load, which added $400-500 on slow jobs. JunkRemovalWeb publishes $1,000-$2,500 for a 3BR. The fault lines are DIY sale versus hired liquidator, buyouts that move fast but pay pennies on the dollar, and whether the hauler belongs before or after the estate sale. [Cesar Espinoza - Houston Probate Realtor — l68yR0_4B4g @ 00:06:08]
+Probate realtors, junk haulers, liquidators and preservation contractors converge on one sequence: secure the house, confirm who holds signing authority, photograph everything, and throw nothing away until a professional has looked. Jody Whitehurst prices estate sale companies at a base minimum plus 25-50% or more of proceeds. Sam and Spencer of Smile Abroad skipped the company and turned $400 in expenses into more than $10,000 in one weekend. JM Junk Removers quotes cleanouts as load price plus a labor allocation of 4 man-hours per load, which added $400-500 on slow jobs. JunkRemovalWeb publishes $1,000-$2,500 for a 3BR. The fault lines are DIY sale versus hired liquidator, buyouts that move fast but pay pennies on the dollar, and whether the hauler belongs before or after the estate sale. [Cesar Espinoza - Houston Probate Realtor — l68yR0_4B4g @ 00:06:08] [Smile Abroad with Sam & Spencer — q0NbvHAFXsA @ 00:15:03] [L8fzGwXd_kk @ 00:02:46]
 
 ### Key Metrics
 
@@ -40,13 +40,13 @@ They also tell executors to ask a referring attorney 'have you actually personal
 
 | Consensus Principle | What the Practitioner Does | Expert Source |
 | --- | --- | --- |
-| Secure the property before anything moves out | Change locks, alarm codes and garage remotes, then forward mail with proof of authority | Selling Inherited Property - The Prepared Heir ([rnWBVJVgbTw @ 00:01:00]) |
-| Authority comes from court letters, not family agreement | Only the court-appointed personal representative may authorize removal once letters issue | Local Probate Help ([Bggg_tJ_y2g @ 00:01:41]) |
-| Nothing gets thrown away before a professional assessment | Incomplete sets and broken antiques still sell; one person's trash is another's treasure | Illinois Probate Solutions ([dHEXFlygm_8 @ 00:00:21]) |
-| Never box contents up or haul them into storage | Packing doubles the work, and 99% of storage facilities bar sales from units | Illinois Probate Solutions ([dHEXFlygm_8 @ 00:02:24]) |
-| Run the family process against a firm end date | Set a hard calendar deadline instead of a vague 'within a month' target | Horizon Real Estate & Probate and Trust Help ([zSsn_jeexks @ 00:04:41]) |
-| Match the liquidation company to the estate's actual value | Some companies refused an estate full of dated furniture as not worth their while | At Home with Jody ([eQ9rTXDlJQM @ 00:05:45]) |
-| Interrogate cleanout vendors on insurance and item handling | Ask about insurance, background checks, a COI, years in business, and item destinations | Executorium ([aHu-G7VTUnc @ 00:08:45]) |
+| Secure the property before anything moves out | Change locks, alarm codes and garage remotes, then forward mail with proof of authority | [Selling Inherited Property - The Prepared Heir — rnWBVJVgbTw @ 00:01:00] |
+| Authority comes from court letters, not family agreement | Only the court-appointed personal representative may authorize removal once letters issue | [Local Probate Help — Bggg_tJ_y2g @ 00:01:41] |
+| Nothing gets thrown away before a professional assessment | Incomplete sets and broken antiques still sell; one person's trash is another's treasure | [Illinois Probate Solutions — dHEXFlygm_8 @ 00:00:21] |
+| Never box contents up or haul them into storage | Packing doubles the work, and 99% of storage facilities bar sales from units | [Illinois Probate Solutions — dHEXFlygm_8 @ 00:02:24] |
+| Run the family process against a firm end date | Set a hard calendar deadline instead of a vague 'within a month' target | [Horizon Real Estate & Probate and Trust Help — zSsn_jeexks @ 00:04:41] |
+| Match the liquidation company to the estate's actual value | Some companies refused an estate full of dated furniture as not worth their while | [At Home with Jody — eQ9rTXDlJQM @ 00:05:45] |
+| Interrogate cleanout vendors on insurance and item handling | Ask about insurance, background checks, a COI, years in business, and item destinations | [Executorium — aHu-G7VTUnc @ 00:08:45] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
 
@@ -76,13 +76,13 @@ The back office runs on photographs and inventory software. EstateSail founder R
 
 | Mechanic | Number, Tool or Rule | Expert Source |
 | --- | --- | --- |
-| Crew size on multi-load estate cleanout jobs | Minimum three people: one drives the dump trailer while two keep pulling | JM Junk Removers ([0dYqJW59Zxg @ 00:06:15]) |
-| Surcharge for long landfill trips | Charge a $1-per-mile trip fee to cover long landfill drives | JM Junk Removers ([0dYqJW59Zxg @ 00:09:47]) |
-| Average estate cleanout ticket and sale commission | HomeAdvisor average about $1,250, most jobs $275-$4,000; sale companies take 35-40% | JunkRemovalWeb ([L8fzGwXd_kk @ 00:02:46]) |
-| Small-item tagging and day-two pricing | Color-coded dots for items under $20-25, then a standard Day 2 markdown | Smile Abroad with Sam & Spencer ([q0NbvHAFXsA @ 00:13:07]) |
-| What actually moves at a DIY estate sale | Big furniture sold slowest while the small items flew off tables | Smile Abroad with Sam & Spencer ([q0NbvHAFXsA @ 00:11:37]) |
-| Clearance level after a hired estate sale | Homes are typically 80-90% cleared once the sale closes, leaving a haul-off remainder | At Home with Jody ([eQ9rTXDlJQM @ 00:11:16]) |
-| Bulk listing throughput inside estate sale software | Upload up to 60 items at a time in a single bulk batch | EstateSail \| The All-In-One Estate Sale Manager ([bx6BgPRa2JY @ 00:06:59]) |
+| Crew size on multi-load estate cleanout jobs | Minimum three people: one drives the dump trailer while two keep pulling | [JM Junk Removers — 0dYqJW59Zxg @ 00:06:15] |
+| Surcharge for long landfill trips | Charge a $1-per-mile trip fee to cover long landfill drives | [JM Junk Removers — 0dYqJW59Zxg @ 00:09:47] |
+| Average estate cleanout ticket and sale commission | HomeAdvisor average about $1,250, most jobs $275-$4,000; sale companies take 35-40% | [JunkRemovalWeb — L8fzGwXd_kk @ 00:02:46] |
+| Small-item tagging and day-two pricing | Color-coded dots for items under $20-25, then a standard Day 2 markdown | [Smile Abroad with Sam & Spencer — q0NbvHAFXsA @ 00:13:07] |
+| What actually moves at a DIY estate sale | Big furniture sold slowest while the small items flew off tables | [Smile Abroad with Sam & Spencer — q0NbvHAFXsA @ 00:11:37] |
+| Clearance level after a hired estate sale | Homes are typically 80-90% cleared once the sale closes, leaving a haul-off remainder | [At Home with Jody — eQ9rTXDlJQM @ 00:11:16] |
+| Bulk listing throughput inside estate sale software | Upload up to 60 items at a time in a single bulk batch | EstateSail \| [The All-In-One Estate Sale Manager — bx6BgPRa2JY @ 00:06:59] |
 
 **SOP — Standard Operating Procedure**
 
@@ -119,13 +119,13 @@ Practitioners also split on how much the family should touch before professional
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Run the sale yourself or hire a company | DIY weekend keeps an extra 30 to 50 percent and skips months of scheduling | Doing it all yourself is a mistake; company fees run base minimum plus 25 to 50 percent | Smile Abroad with Sam & Spencer ([q0NbvHAFXsA @ 00:01:37]); At Home with Jody ([eQ9rTXDlJQM @ 00:10:58]) |
-| Estate liquidator versus buyout company for leftovers | Buyout for small volume; Ruth's buyout finished in two to three weeks | Buyout is pennies on the dollar, possibly with a small charge added | Horizon Real Estate & Probate and Trust Help ([zSsn_jeexks @ 00:08:13]); Cesar Espinoza - Houston Probate Realtor ([l68yR0_4B4g @ 00:06:08]) |
-| Empty the house before listing or sell as-is | Cleaning out first is not necessarily required; sell as-is with belongings left | Listing the house before the estate sale is a mistake to avoid | Local Probate Help ([Bggg_tJ_y2g @ 00:08:15]); At Home with Jody ([eQ9rTXDlJQM @ 00:10:43]) |
-| Pre-sort the contents or leave them alone | Walk each room and do a rough sort, setting aside high-value items | No pre-sorting needed; never box or store items before the sale | Horizon Real Estate & Probate and Trust Help ([zSsn_jeexks @ 00:05:48]); Executorium ([aHu-G7VTUnc @ 00:12:27]); Illinois Probate Solutions ([dHEXFlygm_8 @ 00:02:24]) |
-| Open in-home sale or online auction format | Open the doors; about 50 buyers lined up at 7 a.m. | Photograph items for online bidding so the public never learns the vacant address | Smile Abroad with Sam & Spencer ([q0NbvHAFXsA @ 00:07:24]); 23ABC News \| KERO ([uvfLAJ4V3PM @ 00:00:53]) |
-| When the junk hauler enters the house | Hauler clears the estate before the estate sale in one and a half to two loads | Never just hire a cleanup company first; hauler takes what is left after the sale | JM Junk Removers ([0dYqJW59Zxg @ 00:00:17]); Illinois Probate Solutions ([dHEXFlygm_8 @ 00:01:26]); JunkRemovalWeb ([L8fzGwXd_kk @ 00:08:59]) |
-| How much to trust online reviews when vetting | Google reviews may be inflated and BBB is a paid organization | 31 percent of consumers require 4.5 stars and 74 percent want reviews from the last three months | Executorium ([aHu-G7VTUnc @ 00:08:33]); JunkRemovalWeb ([L8fzGwXd_kk @ 00:11:14]) |
+| Run the sale yourself or hire a company | DIY weekend keeps an extra 30 to 50 percent and skips months of scheduling | Doing it all yourself is a mistake; company fees run base minimum plus 25 to 50 percent | [Smile Abroad with Sam & Spencer — q0NbvHAFXsA @ 00:01:37]; [At Home with Jody — eQ9rTXDlJQM @ 00:10:58] |
+| Estate liquidator versus buyout company for leftovers | Buyout for small volume; Ruth's buyout finished in two to three weeks | Buyout is pennies on the dollar, possibly with a small charge added | [Horizon Real Estate & Probate and Trust Help — zSsn_jeexks @ 00:08:13]; [Cesar Espinoza - Houston Probate Realtor — l68yR0_4B4g @ 00:06:08] |
+| Empty the house before listing or sell as-is | Cleaning out first is not necessarily required; sell as-is with belongings left | Listing the house before the estate sale is a mistake to avoid | [Local Probate Help — Bggg_tJ_y2g @ 00:08:15]; [At Home with Jody — eQ9rTXDlJQM @ 00:10:43] |
+| Pre-sort the contents or leave them alone | Walk each room and do a rough sort, setting aside high-value items | No pre-sorting needed; never box or store items before the sale | [Horizon Real Estate & Probate and Trust Help — zSsn_jeexks @ 00:05:48]; [Executorium — aHu-G7VTUnc @ 00:12:27]; [Illinois Probate Solutions — dHEXFlygm_8 @ 00:02:24] |
+| Open in-home sale or online auction format | Open the doors; about 50 buyers lined up at 7 a.m. | Photograph items for online bidding so the public never learns the vacant address | [Smile Abroad with Sam & Spencer — q0NbvHAFXsA @ 00:07:24]; 23ABC News \| [KERO — uvfLAJ4V3PM @ 00:00:53] |
+| When the junk hauler enters the house | Hauler clears the estate before the estate sale in one and a half to two loads | Never just hire a cleanup company first; hauler takes what is left after the sale | [JM Junk Removers — 0dYqJW59Zxg @ 00:00:17]; [Illinois Probate Solutions — dHEXFlygm_8 @ 00:01:26]; [JunkRemovalWeb — L8fzGwXd_kk @ 00:08:59] |
+| How much to trust online reviews when vetting | Google reviews may be inflated and BBB is a paid organization | 31 percent of consumers require 4.5 stars and 74 percent want reviews from the last three months | [Executorium — aHu-G7VTUnc @ 00:08:33]; [JunkRemovalWeb — L8fzGwXd_kk @ 00:11:14] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -139,13 +139,13 @@ The third trap is bad unit economics on the truck and in the field. JM Junk Remo
 
 | Failure Mode | Firsthand Evidence | Fix Applied | Expert Source |
 | --- | --- | --- | --- |
-| Hiring only a cleanup crew for a hoarder estate | Sorting found $5,000 in jewelry and nearly $30,000 in cash | Get a professional assessment and full sort before anything is hauled | Illinois Probate Solutions ([dHEXFlygm_8 @ 00:01:40]) |
-| Undercharging to win a first estate sale | Took a sale local companies refused, below their minimums, for $500 | Charge a little bit more and use each sale to generate inquiries | My Jennarocity ([zQLAx7SK5ZI @ 00:01:00]); My Jennarocity ([zQLAx7SK5ZI @ 00:02:48]) |
-| Load-only pricing on multi-load estate cleanouts | Labor charge added $400 to $500 and saved the business | Budget four man-hours per load plus a $1-per-mile trip fee | JM Junk Removers ([0dYqJW59Zxg @ 00:07:55]); JM Junk Removers ([0dYqJW59Zxg @ 00:09:47]) |
-| Boxing contents and paying for storage units | 99 percent of storage facilities bar sales; storage runs $100 to $200 monthly | Leave items in place and decide what to box after the sale | Illinois Probate Solutions ([dHEXFlygm_8 @ 00:02:24]); Smile Abroad with Sam & Spencer ([q0NbvHAFXsA @ 00:00:53]) |
-| Theft accusation on a vacant property secure | Brian was accused of theft and cleared only by photographs | Shoot 60-plus photos per grass cut and 150 to 200 per winterization | Property Preservation Insiders ([4pX2VabEor4 @ 00:25:29]); Property Preservation Insiders ([4pX2VabEor4 @ 01:19:01]) |
-| Vacant house exposed during an estate sale | Public sale advertising reveals the address of a possibly empty house | Make the home look lived-in, lock the primary bedroom, check windows daily | Selling Inherited Property - The Prepared Heir ([rnWBVJVgbTw @ 00:07:03]); 23ABC News \| KERO ([uvfLAJ4V3PM @ 00:00:53]) |
-| Shoplifting on a crowded DIY sale floor | About 50 people were lined up at 7 a.m. on opening day | Post helpers on the floor and run one entrance and one exit | Smile Abroad with Sam & Spencer ([q0NbvHAFXsA @ 00:08:55]) |
+| Hiring only a cleanup crew for a hoarder estate | Sorting found $5,000 in jewelry and nearly $30,000 in cash | Get a professional assessment and full sort before anything is hauled | [Illinois Probate Solutions — dHEXFlygm_8 @ 00:01:40] |
+| Undercharging to win a first estate sale | Took a sale local companies refused, below their minimums, for $500 | Charge a little bit more and use each sale to generate inquiries | [My Jennarocity — zQLAx7SK5ZI @ 00:01:00]; [My Jennarocity — zQLAx7SK5ZI @ 00:02:48] |
+| Load-only pricing on multi-load estate cleanouts | Labor charge added $400 to $500 and saved the business | Budget four man-hours per load plus a $1-per-mile trip fee | [JM Junk Removers — 0dYqJW59Zxg @ 00:07:55]; [JM Junk Removers — 0dYqJW59Zxg @ 00:09:47] |
+| Boxing contents and paying for storage units | 99 percent of storage facilities bar sales; storage runs $100 to $200 monthly | Leave items in place and decide what to box after the sale | [Illinois Probate Solutions — dHEXFlygm_8 @ 00:02:24]; [Smile Abroad with Sam & Spencer — q0NbvHAFXsA @ 00:00:53] |
+| Theft accusation on a vacant property secure | Brian was accused of theft and cleared only by photographs | Shoot 60-plus photos per grass cut and 150 to 200 per winterization | [Property Preservation Insiders — 4pX2VabEor4 @ 00:25:29]; [Property Preservation Insiders — 4pX2VabEor4 @ 01:19:01] |
+| Vacant house exposed during an estate sale | Public sale advertising reveals the address of a possibly empty house | Make the home look lived-in, lock the primary bedroom, check windows daily | [Selling Inherited Property - The Prepared Heir — rnWBVJVgbTw @ 00:07:03]; 23ABC News \| [KERO — uvfLAJ4V3PM @ 00:00:53] |
+| Shoplifting on a crowded DIY sale floor | About 50 people were lined up at 7 a.m. on opening day | Post helpers on the floor and run one entrance and one exit | [Smile Abroad with Sam & Spencer — q0NbvHAFXsA @ 00:08:55] |
 
 > **OPERATOR GATE — Four Checks Before Anything Leaves the House**
 > 

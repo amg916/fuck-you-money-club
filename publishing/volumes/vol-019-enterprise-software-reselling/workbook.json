@@ -239,7 +239,7 @@
       "worksheet_id": "ws-04",
       "number": 4,
       "title": "SaaS Spend Control and Revenue Recognition Ledger",
-      "purpose": "Turn SaaS and licensing spend into a controlled, evidence-backed ledger, then make sure every resold dollar is recognized correctly as gross or net, ratably or on delivery, so margin reports and revenue statements hold up under review.",
+      "purpose": "Turn SaaS and licensing spend into a controlled, evidence-backed ledger, then make sure every resold dollar is recognized correctly as gross or net, ratably or on delivery, so margin reports and revenue statements hold up under review. [-5y55BOFAKA @ 00:02:15] [m365 Show — LGgw20GtaDQ @ 00:05:11] [chanimalvideos — hdz5UsJS-qY @ 00:40:02] [Practitioner — ViSmcebdPlM @ 00:03:24] [Practitioner — _pp2kmBgn7s @ 00:39:55]",
       "chapter_ref": "Q7-Q8",
       "instructions": [
         "Pull the last twelve months of SaaS invoices, corporate-card statements, and identity provider sign-in exports before filling any field.",
@@ -393,7 +393,7 @@
       "worksheet_id": "ws-06",
       "number": 6,
       "title": "Public Sector Vehicles, Vendor Risk, and Audit Defense Plan",
-      "purpose": "Build the public sector contract discipline and vendor risk controls that protect schedule pricing and cash, then prepare negotiation and audit defenses that preserve leverage before signature and margin after it.",
+      "purpose": "Build the public sector contract discipline and vendor risk controls that protect schedule pricing and cash, then prepare negotiation and audit defenses that preserve leverage before signature and margin after it. [LGgw20GtaDQ @ 00:09:23] [LGgw20GtaDQ @ 00:05:42] [-5y55BOFAKA @ 00:04:35] [SAMexpert TV – Microsoft Licensing and Cloud — 7shzxv1SUFc @ 00:34:43] [mR8B4VcLNjU @ 00:19:47]",
       "chapter_ref": "Q11-Q12",
       "instructions": [
         "List every public sector vehicle and multi-year commercial agreement, with current sales and expiration data.",
@@ -413,7 +413,7 @@
           "name": "iff_reporting_check",
           "type": "textarea",
           "prompt": "Describe how you calculate and report the Industrial Funding Fee each period. Confirm the fee is embedded in contract pricing, that open-market items and travel are excluded, and that every sale is reported under the correct SIN.",
-          "example": "The 0.75% Industrial Funding Fee is paid by the customer, embedded in contract pricing rather than shown as a line item, and remitted by the vendor [GSA (General Services Administration) — NVfgGOTkm4Q @ 00:02:34]. Our quarter: $212,000 in schedule sales, $9,500 of travel and open-market items stripped out, leaving $1,519 in IFF remitted under the correct SIN."
+          "example": "The 0.75% Industrial Funding Fee is paid by the customer, embedded in contract pricing rather than shown as a line item, and remitted by the vendor [GSA (General Services Administration) — NVfgGOTkm4Q @ 00:02:34]."
         },
         {
           "name": "price_reduction_guard",

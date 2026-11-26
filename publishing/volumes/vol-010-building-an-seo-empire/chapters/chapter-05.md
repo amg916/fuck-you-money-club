@@ -28,13 +28,13 @@ These transcripts present distinct backlink [acquisition workflows rather than a
 
 | Decision under review | Practitioner instruction and interpretation | Expert Source |
 | --- | --- | --- |
-| Whether the portfolio sites should be linked to one another | Keep the authoritative sites separate; the speaker identifies their interconnection as a footprint. | Grumpy SEO Guy ([ez24lr3G_Mc @ 00:05:19]) |
-| Which auction candidates deserve the first round of research | Open GoDaddy auction listings through expiredomains.net and sort by DP for different linking domains. | Grumpy SEO Guy ([ez24lr3G_Mc @ 00:12:20]) |
-| How much confidence to place in a domain being indexed | Indexing feels preferable to the speaker, but neither indexed nor unindexed status settles purchase suitability. | Grumpy SEO Guy ([ez24lr3G_Mc @ 00:15:16]) |
-| Whether earlier ownership concealed a different kind of website | Inspect at least one archived record from every available year rather than only recent snapshots. | Grumpy SEO Guy ([ez24lr3G_Mc @ 00:32:32]) |
-| Whether impressive authority metrics agree with the domain's actual content | Inspect ranking keywords because unrelated pages may be hidden beyond the visible homepage and blog. | Vasco's SEO Tips ([voMel_srl_w @ 00:10:23]) |
-| How to distinguish website authority from individual page authority | Domain Rating describes the website backlink profile; URL rating describes the individual page backlink profile. | Ahrefs ([C5ddo63kHHI @ 00:06:38]) |
-| How to avoid getting carried away during an extended auction | Know the intended spend and remember other domains exist instead of continually increasing the bid. | Grumpy SEO Guy ([ez24lr3G_Mc @ 00:40:14]) |
+| Whether the portfolio sites should be linked to one another | Keep the authoritative sites separate; the speaker identifies their interconnection as a footprint. | [Grumpy SEO Guy — ez24lr3G_Mc @ 00:05:19] |
+| Which auction candidates deserve the first round of research | Open GoDaddy auction listings through expiredomains.net and sort by DP for different linking domains. | [Grumpy SEO Guy — ez24lr3G_Mc @ 00:12:20] |
+| How much confidence to place in a domain being indexed | Indexing feels preferable to the speaker, but neither indexed nor unindexed status settles purchase suitability. | [Grumpy SEO Guy — ez24lr3G_Mc @ 00:15:16] |
+| Whether earlier ownership concealed a different kind of website | Inspect at least one archived record from every available year rather than only recent snapshots. | [Grumpy SEO Guy — ez24lr3G_Mc @ 00:32:32] |
+| Whether impressive authority metrics agree with the domain's actual content | Inspect ranking keywords because unrelated pages may be hidden beyond the visible homepage and blog. | [Vasco's SEO Tips — voMel_srl_w @ 00:10:23] |
+| How to distinguish website authority from individual page authority | Domain Rating describes the website backlink profile; URL rating describes the individual page backlink profile. | [Ahrefs — C5ddo63kHHI @ 00:06:38] |
+| How to avoid getting carried away during an extended auction | Know the intended spend and remember other domains exist instead of continually increasing the bid. | [Grumpy SEO Guy — ez24lr3G_Mc @ 00:40:14] |
 
 ## Turn a finding into coverage: reactive trends and durable data assets
 
@@ -48,13 +48,13 @@ These transcripts present distinct backlink [acquisition workflows rather than a
 
 | Campaign or asset decision | Execution described in the transcript | Expert Source |
 | --- | --- | --- |
-| Use the fuel shortage to investigate a related consumer search | Search electric car in Google Trends and identify the spike that becomes the campaign story. | Fery Kaszoni ([BpLuK4tA5zw @ 00:00:20]) |
-| Make the electric-car finding easy for a journalist to use | Include expert commentary, factual registration statistics, their sources, and images in the email package. | Fery Kaszoni ([BpLuK4tA5zw @ 00:01:52]) |
-| Find journalists already writing about the event behind the finding | Filter recent fuel-shortage coverage so the outreach offers an additional angle to an existing beat. | Fery Kaszoni ([BpLuK4tA5zw @ 00:03:10]) |
-| Repeat the trend-led approach around a different current event | Package the reported 184 percent join-union search increase as a screenshot and explanatory email. | Fery Kaszoni ([PUlSnyUHWbU @ 00:00:30]) |
-| Give different local publications their own version of the story | Create individual location releases and corresponding journalist lists rather than only one general announcement. | James Taylor SEO ([JKWFZj_AF8o @ 00:07:25]) |
-| Prefer the first fictional ReelRadar campaign for its topical coverage | Run the proprietary trailer-gap study first and retain the broader regional map for a second campaign. | Iron Goo ([Z5OwRBCX5ww @ 00:05:39]) |
-| Build a reference asset that journalists can continue finding later | Maintain an evergreen statistics resource with useful figures and references to the underlying sources. | James Taylor SEO ([JKWFZj_AF8o @ 00:07:56]) |
+| Use the fuel shortage to investigate a related consumer search | Search electric car in Google Trends and identify the spike that becomes the campaign story. | [Fery Kaszoni — BpLuK4tA5zw @ 00:00:20] |
+| Make the electric-car finding easy for a journalist to use | Include expert commentary, factual registration statistics, their sources, and images in the email package. | [Fery Kaszoni — BpLuK4tA5zw @ 00:01:52] |
+| Find journalists already writing about the event behind the finding | Filter recent fuel-shortage coverage so the outreach offers an additional angle to an existing beat. | [Fery Kaszoni — BpLuK4tA5zw @ 00:03:10] |
+| Repeat the trend-led approach around a different current event | Package the reported 184 percent join-union search increase as a screenshot and explanatory email. | [Fery Kaszoni — PUlSnyUHWbU @ 00:00:30] |
+| Give different local publications their own version of the story | Create individual location releases and corresponding journalist lists rather than only one general announcement. | [James Taylor SEO — JKWFZj_AF8o @ 00:07:25] |
+| Prefer the first fictional ReelRadar campaign for its topical coverage | Run the proprietary trailer-gap study first and retain the broader regional map for a second campaign. | [Iron Goo — Z5OwRBCX5ww @ 00:05:39] |
+| Build a reference asset that journalists can continue finding later | Maintain an evergreen statistics resource with useful figures and references to the underlying sources. | [James Taylor SEO — JKWFZj_AF8o @ 00:07:56] |
 
 **SOP — Standard Operating Procedure**
 
@@ -91,14 +91,14 @@ These transcripts present distinct backlink [acquisition workflows rather than a
 
 | Request workflow decision | Instruction or distinction reported by the practitioner | Expert Source |
 | --- | --- | --- |
-| Choose requests where the source can contribute relevant expertise | Pitch subjects connected to the source's knowledge rather than answering everything they partly understand. | Julian Goldie SEO ([LY7IFzytdLo @ 00:03:36]) |
-| Consider broader requests when their publication remains attractive | Taylor values some non-SEO requests because the resulting branded homepage links have authority and traffic. | James Taylor SEO ([tRq2jVJMTNQ @ 00:01:29]) |
-| Avoid overwhelming a solo operator with excessive incoming requests | The Optimist guest recommends starting with one notification daily and choosing fit over pitching volume. | Optimist - Growth-Focused Content Marketing Agency ([OvzerRoMcu8 @ 00:14:15]) |
-| Make the source's image available without relying on attachments | Put a headshot URL in the footer so the journalist can easily obtain the image. | James Taylor SEO ([tRq2jVJMTNQ @ 00:04:46]) |
-| Answer a request containing several separate questions in order | Quote each question and place its answer immediately after it to simplify the journalist's work. | Optimist - Growth-Focused Content Marketing Agency ([OvzerRoMcu8 @ 00:49:49]) |
-| Use Qwoted profiles as another route to journalist contact | Describe the source's expertise clearly because journalists can discover and approach sources through their profiles. | Visibility on Purpose ([B1uNyKgJlXc @ 00:08:55]) |
-| Outsource request responses using a writer with relevant prior experience | Goldie recommends experienced HARO help and describes adding a bonus for every link the worker lands. | Julian Goldie SEO ([m8uR1-8CGkg @ 00:05:21]) |
-| Find published coverage even when the writer sends no notification | Check backlinks, set alerts for the source's name, and record pitches in a tracking spreadsheet. | Visibility on Purpose ([B1uNyKgJlXc @ 00:13:05]) |
+| Choose requests where the source can contribute relevant expertise | Pitch subjects connected to the source's knowledge rather than answering everything they partly understand. | [Julian Goldie SEO — LY7IFzytdLo @ 00:03:36] |
+| Consider broader requests when their publication remains attractive | Taylor values some non-SEO requests because the resulting branded homepage links have authority and traffic. | [James Taylor SEO — tRq2jVJMTNQ @ 00:01:29] |
+| Avoid overwhelming a solo operator with excessive incoming requests | The Optimist guest recommends starting with one notification daily and choosing fit over pitching volume. | [Optimist - Growth-Focused Content Marketing Agency — OvzerRoMcu8 @ 00:14:15] |
+| Make the source's image available without relying on attachments | Put a headshot URL in the footer so the journalist can easily obtain the image. | [James Taylor SEO — tRq2jVJMTNQ @ 00:04:46] |
+| Answer a request containing several separate questions in order | Quote each question and place its answer immediately after it to simplify the journalist's work. | [Optimist - Growth-Focused Content Marketing Agency — OvzerRoMcu8 @ 00:49:49] |
+| Use Qwoted profiles as another route to journalist contact | Describe the source's expertise clearly because journalists can discover and approach sources through their profiles. | [Visibility on Purpose — B1uNyKgJlXc @ 00:08:55] |
+| Outsource request responses using a writer with relevant prior experience | Goldie recommends experienced HARO help and describes adding a bonus for every link the worker lands. | [Julian Goldie SEO — m8uR1-8CGkg @ 00:05:21] |
+| Find published coverage even when the writer sends no notification | Check backlinks, set alerts for the source's name, and record pitches in a tracking spreadsheet. | [Visibility on Purpose — B1uNyKgJlXc @ 00:13:05] |
 
 ## Scale the research, compare agency evidence, and report the outcome
 
@@ -112,14 +112,14 @@ These transcripts present distinct backlink [acquisition workflows rather than a
 
 | Agency and stated service fit | Evidence, service detail, or caution in the comparison | Expert Source |
 | --- | --- | --- |
-| B2B SEO.io for journalist outreach combined with expert commentary | The narrator reports medical backlinks for WinIt Clinic and distinguishes this SEO focus from full-service PR. | B2BSEOio ([P-NBpi1qUEo @ 00:00:39]) |
-| Dialed Labs for teams wanting hands-off journalist outreach work | The service researches requests, writes pitches, and tracks placements; publication timing is described as unpredictable. | B2BSEOio ([P-NBpi1qUEo @ 00:00:59]) |
-| Click Intelligence for scalable campaigns with white label packages | The narrator cites manual outreach and custom pitches, then asks viewers to confirm conflicting package-review details. | B2BSEOio ([P-NBpi1qUEo @ 00:01:38]); B2BSEOio ([P-NBpi1qUEo @ 00:02:01]) |
-| Reporter Outreach for editorial placements supported by public case studies | Placement tracking and replacement standards accompany case studies; the stated minimum engagement is three months. | B2BSEOio ([P-NBpi1qUEo @ 00:02:23]); B2BSEOio ([P-NBpi1qUEo @ 00:02:43]) |
-| Linkbuilder.io for a broader link building service rather than assumed HARO specialization | Confirm the current journalist-outreach offer because the comparison did not verify a dedicated HARO service page. | B2BSEOio ([P-NBpi1qUEo @ 00:03:04]) |
-| Link Doctor for HARO within a wider link building program | Published results cover broader SEO and link building; the narrator did not verify a HARO-specific case study. | B2BSEOio ([P-NBpi1qUEo @ 00:03:44]) |
-| SEO Skit for manual pitching across several journalist request platforms | The narrator reports claimed pitch results but flags differing review totals between service page and profile. | B2BSEOio ([P-NBpi1qUEo @ 00:04:05]); B2BSEOio ([P-NBpi1qUEo @ 00:04:27]) |
-| Search Brilliance for fixed-price HARO and Qwoted placement services | The comparison describes monitoring and live URL reports, while separating founder experience from newer marketplace results. | B2BSEOio ([P-NBpi1qUEo @ 00:04:47]) |
+| B2B SEO.io for journalist outreach combined with expert commentary | The narrator reports medical backlinks for WinIt Clinic and distinguishes this SEO focus from full-service PR. | [B2BSEOio — P-NBpi1qUEo @ 00:00:39] |
+| Dialed Labs for teams wanting hands-off journalist outreach work | The service researches requests, writes pitches, and tracks placements; publication timing is described as unpredictable. | [B2BSEOio — P-NBpi1qUEo @ 00:00:59] |
+| Click Intelligence for scalable campaigns with white label packages | The narrator cites manual outreach and custom pitches, then asks viewers to confirm conflicting package-review details. | [B2BSEOio — P-NBpi1qUEo @ 00:01:38]; [B2BSEOio — P-NBpi1qUEo @ 00:02:01] |
+| Reporter Outreach for editorial placements supported by public case studies | Placement tracking and replacement standards accompany case studies; the stated minimum engagement is three months. | [B2BSEOio — P-NBpi1qUEo @ 00:02:23]; [B2BSEOio — P-NBpi1qUEo @ 00:02:43] |
+| Linkbuilder.io for a broader link building service rather than assumed HARO specialization | Confirm the current journalist-outreach offer because the comparison did not verify a dedicated HARO service page. | [B2BSEOio — P-NBpi1qUEo @ 00:03:04] |
+| Link Doctor for HARO within a wider link building program | Published results cover broader SEO and link building; the narrator did not verify a HARO-specific case study. | [B2BSEOio — P-NBpi1qUEo @ 00:03:44] |
+| SEO Skit for manual pitching across several journalist request platforms | The narrator reports claimed pitch results but flags differing review totals between service page and profile. | [B2BSEOio — P-NBpi1qUEo @ 00:04:05]; [B2BSEOio — P-NBpi1qUEo @ 00:04:27] |
+| Search Brilliance for fixed-price HARO and Qwoted placement services | The comparison describes monitoring and live URL reports, while separating founder experience from newer marketplace results. | [B2BSEOio — P-NBpi1qUEo @ 00:04:47] |
 
 > **OPERATOR GATE — Checks the practitioners explicitly require before accepting the work**
 > 

@@ -8,7 +8,7 @@
       "chart_type": "process_flow",
       "caption": "Krause launches on hard freight, files authority for roughly $2,500 to $4,500 all-in, runs a stack near $300 a month, and funds the float before booking volume.",
       "assumptions_note": "Dollar figures are attributed practitioner claims. Startup cost excludes training. The $40,000 float assumes 10 loads a week, as Krause frames it.",
-      "note": "Sources - Matt Krause (afV63okbAMs, bP4Dnpd58PE) and The Finance Pro (29d2gRCN8Ng). [The Finance Pro — 29d2gRCN8Ng @ 00:16:15]",
+      "note": "Sources - Matt Krause (afV63okbAMs, bP4Dnpd58PE) and The Finance Pro (29d2gRCN8Ng). [The Finance Pro — 29d2gRCN8Ng @ 00:16:15] [bP4Dnpd58PE @ 00:16:10] [VD-td9ERDAU @ 00:07:18] [Matt Krause — afV63okbAMs @ 00:07:50]",
       "stages": [
         {
           "step": "01",
@@ -50,7 +50,7 @@
       "chart_type": "funnel",
       "caption": "Phone-built brokers win on volume and follow-up. One 'we don't use brokers' prospect became a $150 test load and roughly $20,000 a year in profit.",
       "assumptions_note": "Stages mix units (monthly touches, daily calls, touches per close, loads), so stage values show order of magnitude, not a single cohort conversion rate.",
-      "note": "Sources - Matt Krause (NF0itNMuQvY, r0gf3CDabxw) and FreightBrokers with Dennis Brown (BCLv7SfCxIo, kc6-g1EZ0Fk, knW5LzcUJIw). [FreightBrokers — knW5LzcUJIw @ 00:04:45]",
+      "note": "Sources - Matt Krause (NF0itNMuQvY, r0gf3CDabxw) and FreightBrokers with Dennis Brown (BCLv7SfCxIo, kc6-g1EZ0Fk, knW5LzcUJIw). [FreightBrokers — knW5LzcUJIw @ 00:04:45] [VD-td9ERDAU @ 00:06:11]",
       "stages": [
         {
           "label": "Monthly touches per yes",
@@ -97,7 +97,7 @@
       "chart_type": "waterfall",
       "caption": "Brokers pay a credit-driven percentage, not $75,000 in cash. Quotes run from $8,000 to $10,000 for sub-600 scores down to $975 at a 1.3% rate.",
       "assumptions_note": "Each step lands on a reported premium. Step sizes are the arithmetic gaps between those reported quotes, not separate practitioner figures.",
-      "note": "Sources - Surety Bonds Direct (tkM7CbVBoC0), Brandon Scott (lzC0i5OReRU), Brandon Manney The Mentor (BKciSMvLpD8) and Freight Broker TV (wSNSmdThc6A). [Truckadium — 1YErjMy4aFQ @ 00:02:02]",
+      "note": "Sources - Surety Bonds Direct (tkM7CbVBoC0), Brandon Scott (lzC0i5OReRU), Brandon Manney The Mentor (BKciSMvLpD8) and Freight Broker TV (wSNSmdThc6A). [Truckadium — 1YErjMy4aFQ @ 00:02:02] [Surety Bonds Direct — tkM7CbVBoC0 @ 00:01:35] [29d2gRCN8Ng @ 00:04:04] [bP4Dnpd58PE @ 00:31:39]",
       "bars": [
         {
           "label": "Sub-600 credit quote",
@@ -146,7 +146,7 @@
       "unit": "USD",
       "caption": "Authority is $300 per type, but the bond premium swings from $900 to $9,000 on owner credit and dominates the all-in launch bill.",
       "assumptions_note": "The 'typical' marker is a practitioner-named anchor where one exists (Scott's $3,000 quote, Krause's $3,500 band edge); otherwise it is the upper end of the reported range.",
-      "note": "Sources - The Broker Intellect (5TtQ4-VoZuI), Truckers Authority (jyVHYDl8PgQ), Matt Krause (afV63okbAMs, hhT4X32MspU) and Brandon Scott (lzC0i5OReRU). [The Broker Intellect — 5TtQ4-VoZuI @ 00:03:57]",
+      "note": "Sources - The Broker Intellect (5TtQ4-VoZuI), Truckers Authority (jyVHYDl8PgQ), Matt Krause (afV63okbAMs, hhT4X32MspU) and Brandon Scott (lzC0i5OReRU). [The Broker Intellect — 5TtQ4-VoZuI @ 00:03:57] [afV63okbAMs @ 00:05:35] [Matt Krause — afV63okbAMs @ 00:07:50] [The Broker Intellect — 5TtQ4-VoZuI @ 00:02:25]",
       "bars": [
         {
           "label": "Application fee per authority",
@@ -193,7 +193,7 @@
       "chart_type": "decision_tree",
       "caption": "Brown's startup rules - vet every party, hold a $100 floor, state 30-day terms, and keep 90%+ of time on prospecting - protect cash while 5-10 shippers build a six-figure book.",
       "assumptions_note": "Gate order is an editorial sequence. Each threshold is quoted from FreightBrokers sessions led by Dennis Brown.",
-      "note": "Source - FreightBrokers with Dennis Brown (UhCy0ncTrTI, j9lUdJynzFA, dciVQpw-BWM, kc6-g1EZ0Fk). [FreightBrokers — S0a8FejhkCA @ 00:45:28]",
+      "note": "Source - FreightBrokers with Dennis Brown (UhCy0ncTrTI, j9lUdJynzFA, dciVQpw-BWM, kc6-g1EZ0Fk). [FreightBrokers — S0a8FejhkCA @ 00:45:28] [An8HIad4rIg @ 00:05:24] [1YErjMy4aFQ @ 00:01:46]",
       "nodes": [
         {
           "gate": "G1",
@@ -229,7 +229,7 @@
       "chart_type": "org_architecture",
       "caption": "Double brokering cost an estimated $2 to $3 billion in 2024, and a $75,000 bond paid Convoy carriers under 10 cents on the dollar. Defense is verification, not insurance.",
       "assumptions_note": "No practitioner reported desk staffing levels, so headcount is left unspecified. Spokes are controls, not mandated roles.",
-      "note": "Sources - Double Broker Bounty Hunter (J96nZa6x_Ek, 3dI5z6SHDPc, 3WxrmhqpsyY), Highway (b-vDBH9GpuA, sKKld4Wdyqg), Overdrive with Hank Seaton (jnoJihiGSEA) and Freight 360 (uGu6NcZkt28). [Double Broker Bounty Hunter — 3WxrmhqpsyY @ 00:08:37]",
+      "note": "Sources - Double Broker Bounty Hunter (J96nZa6x_Ek, 3dI5z6SHDPc, 3WxrmhqpsyY), Highway (b-vDBH9GpuA, sKKld4Wdyqg), Overdrive with Hank Seaton (jnoJihiGSEA) and Freight 360 (uGu6NcZkt28). [Double Broker Bounty Hunter — 3WxrmhqpsyY @ 00:08:37] [Matt Krause — afV63okbAMs @ 00:29:48] [uHIZpxSLN-c @ 00:03:40] [Highway — b-vDBH9GpuA @ 00:01:33]",
       "center": {
         "role": "Carrier Vetting and Fraud Desk",
         "headcount": "Not reported by practitioners",
@@ -267,7 +267,7 @@
       "total_range": "40%-70% of load margin",
       "caption": "On a $300 margin at a 60% split the agent keeps $180 and the brokerage $120. The broker carries authority, bond, back office and credit risk.",
       "assumptions_note": "Percentages apply to margin only. Ask what comes out before and after the split - load board, software, insurance - since the headline rate is not take-home.",
-      "note": "Sources - Matt Krause (hhT4X32MspU) and FreightBrokers with Connor Harutyunyan of ALG (jgNUpO0VPws). [Matt Krause — hhT4X32MspU @ 00:01:29]",
+      "note": "Sources - Matt Krause (hhT4X32MspU) and FreightBrokers with Connor Harutyunyan of ALG (jgNUpO0VPws). [Matt Krause — hhT4X32MspU @ 00:01:29] [FreightBrokers — jgNUpO0VPws @ 01:04:08]",
       "buckets": [
         {
           "label": "Low-paying brokerages",
@@ -303,7 +303,7 @@
       "chart_type": "timeline_roadmap",
       "caption": "Brokers sit outside Carmack and contingent cargo only matches what the carrier carries; Peerless saw one $17,000 contingent payout in 45 years. Documents win claims.",
       "assumptions_note": "The weekly sequence is an editorial rollout. Clocks, tracker prices and payout figures are attributed practitioner claims.",
-      "note": "Sources - Freight 360 (qTcDOmwZMjI), LOGISTICS RISK EXPERT by Cassandra Gaines (Ig6sI3O1a14), CargoRex with Jared Palmer (xQYjaYAvyms) and Cargo Rant (NxIispBOkz8). [Freight 360 — qTcDOmwZMjI @ 00:14:27]",
+      "note": "Sources - Freight 360 (qTcDOmwZMjI), LOGISTICS RISK EXPERT by Cassandra Gaines (Ig6sI3O1a14), CargoRex with Jared Palmer (xQYjaYAvyms) and Cargo Rant (NxIispBOkz8). [Freight 360 — qTcDOmwZMjI @ 00:14:27] [Ig6sI3O1a14 @ 00:07:25] [CargoRex — xQYjaYAvyms @ 00:24:46] [An8HIad4rIg @ 00:10:17]",
       "weeks": [
         {
           "week": "Week 1",

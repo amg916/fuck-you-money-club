@@ -40,7 +40,7 @@
       ],
       "caption": "The launch order practitioners converge on: contract, credentials, insurance, cash reserves, then the first hire.",
       "assumptions_note": "Sequence reflects the operator gates as stated; Sarah Davis notes that at levels one and two a name, SSN and 1099 status were enough to get hired before any LLC or EIN.",
-      "note": "Sources - Medical Courier Connection (o1VRiVMJTpY @ 00:24:07, 00:14:00); Diamond Hunter Enterprises (zQaL3OdQ2D8 @ 00:04:29); Giganomic Era (2w9s8G4Gx9Q @ 00:00:41). [Giganomic Era — 2w9s8G4Gx9Q @ 00:00:41]"
+      "note": "Sources - Medical Courier Connection (o1VRiVMJTpY @ 00:24:07, 00:14:00); Diamond Hunter Enterprises (zQaL3OdQ2D8 @ 00:04:29); Giganomic Era (2w9s8G4Gx9Q @ 00:00:41). [Giganomic Era — 2w9s8G4Gx9Q @ 00:00:41] [2w9s8G4Gx9Q @ 00:04:55]"
     },
     {
       "diagram_id": "diag-02-nemt-foundation-dollar-stakes",
@@ -87,7 +87,7 @@
       ],
       "caption": "The LLC, EIN, Type 2 NPI, Medicaid enrollment and broker credentialing sequence, ranked by the dollars at stake at each gate.",
       "assumptions_note": "Stage values use the upper bound of each quoted range; the $45,000 figure is a single operator's reported loss, not an average.",
-      "note": "Sources - Geoff Cole (dLgmDQavyEU @ 00:05:52); Nemiton (qijT2a0o9VE @ 00:05:15); Medical Courier Connection (0eV-OzFHmX8 @ 00:05:40); Motivational Charles (pFLQ24hu-Ac @ 00:00:35). [Geoff Cole — dLgmDQavyEU @ 00:05:01]"
+      "note": "Sources - Geoff Cole (dLgmDQavyEU @ 00:05:52); Nemiton (qijT2a0o9VE @ 00:05:15); Medical Courier Connection (0eV-OzFHmX8 @ 00:05:40); Motivational Charles (pFLQ24hu-Ac @ 00:00:35). [Geoff Cole — dLgmDQavyEU @ 00:05:01] [qijT2a0o9VE @ 00:02:09]"
     },
     {
       "diagram_id": "diag-03-carrier-weekly-settlement",
@@ -183,7 +183,7 @@
       ],
       "caption": "Direct contracts set the floor; vehicle capacity widens the ceiling of what can be bid.",
       "assumptions_note": "Typical values are midpoints of each quoted range; the oxygen route weekly figure multiplies the quoted $131 per day by the 5 service days stated.",
-      "note": "Sources - Giganomic Era (YV5-h4wgh4Q @ 00:05:08); Giganomic Era retainer playbook; JT Automations (gpeFpvbyWg4 @ 00:04:02, 00:29:09). [Practitioner — gpeFpvbyWg4 @ 00:28:10]"
+      "note": "Sources - Giganomic Era (YV5-h4wgh4Q @ 00:05:08); Giganomic Era retainer playbook; JT Automations (gpeFpvbyWg4 @ 00:04:02, 00:29:09). [Practitioner — gpeFpvbyWg4 @ 00:28:10] [jv40GZPfRSc @ 00:03:15]"
     },
     {
       "diagram_id": "diag-05-route-profitability-gates",
@@ -256,7 +256,7 @@
       ],
       "caption": "One van becomes a business when every spoke is measured against the owner's trip selectivity.",
       "assumptions_note": "The $125,000 result came from a one-year test inside a five-vehicle fleet; the $500 weekly floor is Shantasia_RN's stated minimum, not disclosed earnings.",
-      "note": "Sources - ThatNEMTGirl (govQRXzu6Rg @ 00:01:22, 00:04:44); Shantasia_RN (3tRytphhdUU @ 00:01:00; Dr_9wzpyoaE @ 00:00:15); Nemt University (DoH4BLPOrvI @ 00:05:12). [RouteGenie — FBWU2kTGLwI @ 00:00:00]"
+      "note": "Sources - ThatNEMTGirl (govQRXzu6Rg @ 00:01:22, 00:04:44); Shantasia_RN (3tRytphhdUU @ 00:01:00; Dr_9wzpyoaE @ 00:00:15); Nemt University (DoH4BLPOrvI @ 00:05:12). [RouteGenie — FBWU2kTGLwI @ 00:00:00] [qceSg9X8F0E @ 00:03:45] [w246jND2Ahw @ 00:12:45]"
     },
     {
       "diagram_id": "diag-07-specialized-courier-pay-lanes",
@@ -329,7 +329,7 @@
       ],
       "caption": "Software, multi-load, verification and audit packets in sequence, as enforcement tightens around GPS-spoofed rides.",
       "assumptions_note": "Week labels sequence the work and are not practitioner-quoted durations; the denial and dispatch benchmarks are vendor and operator reports.",
-      "note": "Sources - Bambi (CbCgWxHPCxU @ 00:09:38; dxaejS8Bpis @ 00:00:15); RouteGenie (_mEgB7bAsFE @ 00:01:00; 382JPpV04Tg @ 00:01:09); SwiftAid Transport (YGC_f04Hg3g @ 00:08:34, 00:37:06); ZeitRide NEMT Software (ajqkD-2jPd8 @ 00:22:43). [RouteGenie — GWBpqyUYyjE @ 00:02:34]"
+      "note": "Sources - Bambi (CbCgWxHPCxU @ 00:09:38; dxaejS8Bpis @ 00:00:15); RouteGenie (_mEgB7bAsFE @ 00:01:00; 382JPpV04Tg @ 00:01:09); SwiftAid Transport (YGC_f04Hg3g @ 00:08:34, 00:37:06); ZeitRide NEMT Software (ajqkD-2jPd8 @ 00:22:43). [RouteGenie — GWBpqyUYyjE @ 00:02:34] [SwiftAid Transport — YGC_f04Hg3g @ 00:37:06]"
     }
   ]
 }

@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Community operators converge on simplicity, clear member direction, and recurring interaction, not merely accumulating lessons. Adnan Pilditch reports $45,000 in recurring revenue in 11 days, then describes onboarding repairs that reduced churn from 17% to 11%. Skool News demonstrates tier-specific courses, events, upgrades, and grandfathered pricing; Guides by Leonard connects Whop subscriptions to classroom access and timed lessons. The platform reviewers distinguish Skool's concentrated learning experience from Circle's customization, Whop's storefront, Mighty Networks' branded apps, and WordPress-based masterminds. The acquisition argument remains divided: Calvin Hollywood starts with a deliberately limited free community, while Brian O'Neill recommends one paid group for time-constrained operators. Doug Boughton removes nonpaying members and consolidates around implementation. Pricing, live-streaming, and customization claims also conflict across reviewers. [Tool Clash — kM_eK170wvg @ 00:01:33]
+Community operators converge on simplicity, clear member direction, and recurring interaction, not merely accumulating lessons. Adnan Pilditch reports $45,000 in recurring revenue in 11 days, then describes onboarding repairs that reduced churn from 17% to 11%. Skool News demonstrates tier-specific courses, events, upgrades, and grandfathered pricing; Guides by Leonard connects Whop subscriptions to classroom access and timed lessons. The platform reviewers distinguish Skool's concentrated learning experience from Circle's customization, Whop's storefront, Mighty Networks' branded apps, and WordPress-based masterminds. The acquisition argument remains divided: Calvin Hollywood starts with a deliberately limited free community, while Brian O'Neill recommends one paid group for time-constrained operators. Doug Boughton removes nonpaying members and consolidates around implementation. Pricing, live-streaming, and customization claims also conflict across reviewers. [Tool Clash — kM_eK170wvg @ 00:01:33] [Adnan Pilditch — mf1WAw0FyaI @ 00:02:27]
 
 ### Key Metrics
 
@@ -29,12 +29,12 @@ Choose the platform around the experience being sold. Click Guide positions Skoo
 
 | Practitioner Emphasis | Concrete Operating Pattern | Expert Source |
 | --- | --- | --- |
-| Replace a large but directionless room with clear membership expectations and leadership. | Pilditch rebuilt with invite-only paid access, clear onboarding, and simplicity instead of Discord chaos. | Adnan Pilditch ([mf1WAw0FyaI @ 00:01:07]) |
-| Keep conversation concentrated rather than distributing members across too many separate destinations. | Jones recommends simplifying community design rather than assuming another platform automatically creates engagement. | Carrie Melissa Jones ([Y-orRSmQnsQ @ 00:14:35]) |
-| Give members an ordered first move instead of another undirected collection of information. | Boughton reviews an onboarding assessment and supplies the member's initial business action sequence. | Doug Boughton ([8lz_gy-Osw8 @ 00:07:21]) |
-| Distinguish a shared-interest gathering from a paid experience aimed at becoming something. | Hollywood places coworking, training videos, meetups, and expert calls inside the paid transformation. | Calvin Hollywood ([tD2vZ__Ls7c @ 00:04:28]) |
-| Match the community platform to structured education or flexible membership monetization needs. | Ninja Guides favors Skool for interactive learning and Whop for gated access with external integrations. | Ninja Guides ([zeEpJKPKs_8 @ 00:05:39]) |
-| Design a mastermind around relevant peers, focused discussion spaces, and regular member gatherings. | WP Course Lab describes searchable member profiles, accountability pods, hot seats, and event reminders. | WP Course Lab ([HfjmXuo7-LQ @ 00:02:19]) |
+| Replace a large but directionless room with clear membership expectations and leadership. | Pilditch rebuilt with invite-only paid access, clear onboarding, and simplicity instead of Discord chaos. | [Adnan Pilditch — mf1WAw0FyaI @ 00:01:07] |
+| Keep conversation concentrated rather than distributing members across too many separate destinations. | Jones recommends simplifying community design rather than assuming another platform automatically creates engagement. | [Carrie Melissa Jones — Y-orRSmQnsQ @ 00:14:35] |
+| Give members an ordered first move instead of another undirected collection of information. | Boughton reviews an onboarding assessment and supplies the member's initial business action sequence. | [Doug Boughton — 8lz_gy-Osw8 @ 00:07:21] |
+| Distinguish a shared-interest gathering from a paid experience aimed at becoming something. | Hollywood places coworking, training videos, meetups, and expert calls inside the paid transformation. | [Calvin Hollywood — tD2vZ__Ls7c @ 00:04:28] |
+| Match the community platform to structured education or flexible membership monetization needs. | Ninja Guides favors Skool for interactive learning and Whop for gated access with external integrations. | [Ninja Guides — zeEpJKPKs_8 @ 00:05:39] |
+| Design a mastermind around relevant peers, focused discussion spaces, and regular member gatherings. | WP Course Lab describes searchable member profiles, accountability pods, hot seats, and event reminders. | [WP Course Lab — HfjmXuo7-LQ @ 00:02:19] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ Keep platform charges separate from the membership price being offered. Matt Cra
 
 | Mechanic or Number | Execution Detail | Expert Source |
 | --- | --- | --- |
-| Skool offers free entry with paid upgrades or two to three paid tiers. | Open group settings and pricing, then choose the business model before configuring its prices. | Skool News ([Oeug9IgSFXc @ 00:00:21]) |
-| Course access and calendar attendance can each depend on the member's selected tier. | Use private course access and event access settings to choose the corresponding qualifying membership tier. | Skool News ([Oeug9IgSFXc @ 00:01:44]) |
-| Whop's demonstrated $9.99 subscription bundles chat and course access into the paid product. | StartupWise finds no apps connected and explicitly adds both apps to the product configuration. | StartupWise ([hlptMoswKzI @ 00:04:03]) |
-| Leonard demonstrates lesson releases after 30 and 60 days since the member joined. | Enable drip feed for delayed lessons, leave immediate lessons unrestricted, and save the changes. | Guides by Leonard ([UVDszvU8i0o @ 00:01:09]) |
-| Crawford describes Hobby at $9 monthly with a 10% transaction fee on sales. | Their Hobby description includes unlimited members and courses but excludes custom URLs and affiliates. | Matt Crawford ([1Ch6SNdLTJY @ 00:00:47]) |
-| Boughton offers founding members $47 monthly or $284 for the entire membership year. | Their announced public pricing changes to $97 monthly or $1,000 annually after the invitation. | Doug Boughton ([8lz_gy-Osw8 @ 00:21:48]) |
+| Skool offers free entry with paid upgrades or two to three paid tiers. | Open group settings and pricing, then choose the business model before configuring its prices. | [Skool News — Oeug9IgSFXc @ 00:00:21] |
+| Course access and calendar attendance can each depend on the member's selected tier. | Use private course access and event access settings to choose the corresponding qualifying membership tier. | [Skool News — Oeug9IgSFXc @ 00:01:44] |
+| Whop's demonstrated $9.99 subscription bundles chat and course access into the paid product. | StartupWise finds no apps connected and explicitly adds both apps to the product configuration. | [StartupWise — hlptMoswKzI @ 00:04:03] |
+| Leonard demonstrates lesson releases after 30 and 60 days since the member joined. | Enable drip feed for delayed lessons, leave immediate lessons unrestricted, and save the changes. | [Guides by Leonard — UVDszvU8i0o @ 00:01:09] |
+| Crawford describes Hobby at $9 monthly with a 10% transaction fee on sales. | Their Hobby description includes unlimited members and courses but excludes custom URLs and affiliates. | [Matt Crawford — 1Ch6SNdLTJY @ 00:00:47] |
+| Boughton offers founding members $47 monthly or $284 for the entire membership year. | Their announced public pricing changes to $97 monthly or $1,000 annually after the invitation. | [Doug Boughton — 8lz_gy-Osw8 @ 00:21:48] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ The comparison claims also conflict on specific features and charges. Click Guid
 
 | One Practitioner Position | Contrasting Position | Expert Source |
 | --- | --- | --- |
-| Hollywood starts free to gain leadership experience and keeps the free content deliberately limited. | O'Neill favors one paid group for operators whose day jobs leave limited community-management time. | Calvin Hollywood ([tD2vZ__Ls7c @ 00:00:00]); Brian O'Neill ([TBf_yWZQ0e4 @ 00:00:33]) |
-| Skool News preserves free signup and introduces paid upgrades after the member enters. | Boughton invites existing members to paid standard access and removes people who decline. | Skool News ([Oeug9IgSFXc @ 00:06:20]); Doug Boughton ([8lz_gy-Osw8 @ 00:05:11]) |
-| Faith values Circle's custom domain and premium appearance for their planned education community. | WP Course Lab still treats Circle as rented and prefers Buddy Next on owned WordPress. | Faith the Creator ([YsMz6TkT0ac @ 00:03:20]); WP Course Lab ([HfjmXuo7-LQ @ 00:01:43]) |
-| Click Guide lists the absence of native live streaming among Skool's platform limitations. | Jones says both platforms support live streams but personally continues to use external Zoom events. | Click Guide ([F5Le0mxyMhg @ 00:02:11]); Carrie Melissa Jones ([Y-orRSmQnsQ @ 00:16:13]) |
-| Tool Clash describes one $99 Skool plan without a separate Skool transaction charge. | Crawford describes Hobby and Pro with respective transaction fees of 10% and 2.9%. | Tool Clash ([kM_eK170wvg @ 00:04:20]); Matt Crawford ([1Ch6SNdLTJY @ 00:00:47]) |
-| Faith describes Whop's marketplace trade-off as having zero customization and flexibility. | Tool Clash instead emphasizes Whop's customizable storefront, extensive apps, and developer integration options. | Faith the Creator ([YsMz6TkT0ac @ 00:04:28]); Tool Clash ([kM_eK170wvg @ 00:01:33]) |
+| Hollywood starts free to gain leadership experience and keeps the free content deliberately limited. | O'Neill favors one paid group for operators whose day jobs leave limited community-management time. | [Calvin Hollywood — tD2vZ__Ls7c @ 00:00:00]; [Brian O'Neill — TBf_yWZQ0e4 @ 00:00:33] |
+| Skool News preserves free signup and introduces paid upgrades after the member enters. | Boughton invites existing members to paid standard access and removes people who decline. | [Skool News — Oeug9IgSFXc @ 00:06:20]; [Doug Boughton — 8lz_gy-Osw8 @ 00:05:11] |
+| Faith values Circle's custom domain and premium appearance for their planned education community. | WP Course Lab still treats Circle as rented and prefers Buddy Next on owned WordPress. | [Faith the Creator — YsMz6TkT0ac @ 00:03:20]; [WP Course Lab — HfjmXuo7-LQ @ 00:01:43] |
+| Click Guide lists the absence of native live streaming among Skool's platform limitations. | Jones says both platforms support live streams but personally continues to use external Zoom events. | [Click Guide — F5Le0mxyMhg @ 00:02:11]; [Carrie Melissa Jones — Y-orRSmQnsQ @ 00:16:13] |
+| Tool Clash describes one $99 Skool plan without a separate Skool transaction charge. | Crawford describes Hobby and Pro with respective transaction fees of 10% and 2.9%. | [Tool Clash — kM_eK170wvg @ 00:04:20]; [Matt Crawford — 1Ch6SNdLTJY @ 00:00:47] |
+| Faith describes Whop's marketplace trade-off as having zero customization and flexibility. | Tool Clash instead emphasizes Whop's customizable storefront, extensive apps, and developer integration options. | [Faith the Creator — YsMz6TkT0ac @ 00:04:28]; [Tool Clash — kM_eK170wvg @ 00:01:33] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ Pricing controls can change the business underneath an apparently small interfac
 
 | Failure or Hazard | Practitioner Response or Check | Expert Source |
 | --- | --- | --- |
-| Pilditch reports members leaving when onboarding was unclear and their daily presence dropped. | They added a clear video, roadmap, inactivity messages, and a three-day member activation path. | Adnan Pilditch ([mf1WAw0FyaI @ 00:02:27]) |
-| Hollywood heard prospects postpone paid membership because they had not consumed the free material. | Their alternative limits free content to a lead magnet, member exchange, and perhaps one monthly call. | Calvin Hollywood ([tD2vZ__Ls7c @ 00:01:09]) |
-| Kev noticed free-academy members rarely returning after absences lasting more than two weeks. | That experience motivates their interest in inactivity triggers that send members a reminder message. | Kev Builds Apps ([7Yk9rP2fLuA @ 00:07:14]) |
-| Faith spent hundreds testing Kajabi and decided its design and automation limitations did not fit. | They describe moving their platform preference toward Circle's design, customization, and custom-domain options. | Faith the Creator ([YsMz6TkT0ac @ 00:02:03]); Faith the Creator ([YsMz6TkT0ac @ 00:02:48]) |
-| Skool News warns that saving the free model allows existing paying members to downgrade. | The presenters advise leaving successful paid groups alone when the new feature is unnecessary. | Skool News ([Oeug9IgSFXc @ 00:24:58]) |
-| Boughton describes close personal attention while the standard plan has fewer than 100 members. | They explicitly distinguish that present level of attention from what can continue as membership grows. | Doug Boughton ([8lz_gy-Osw8 @ 00:18:46]) |
+| Pilditch reports members leaving when onboarding was unclear and their daily presence dropped. | They added a clear video, roadmap, inactivity messages, and a three-day member activation path. | [Adnan Pilditch — mf1WAw0FyaI @ 00:02:27] |
+| Hollywood heard prospects postpone paid membership because they had not consumed the free material. | Their alternative limits free content to a lead magnet, member exchange, and perhaps one monthly call. | [Calvin Hollywood — tD2vZ__Ls7c @ 00:01:09] |
+| Kev noticed free-academy members rarely returning after absences lasting more than two weeks. | That experience motivates their interest in inactivity triggers that send members a reminder message. | [Kev Builds Apps — 7Yk9rP2fLuA @ 00:07:14] |
+| Faith spent hundreds testing Kajabi and decided its design and automation limitations did not fit. | They describe moving their platform preference toward Circle's design, customization, and custom-domain options. | [Faith the Creator — YsMz6TkT0ac @ 00:02:03]; [Faith the Creator — YsMz6TkT0ac @ 00:02:48] |
+| Skool News warns that saving the free model allows existing paying members to downgrade. | The presenters advise leaving successful paid groups alone when the new feature is unnecessary. | [Skool News — Oeug9IgSFXc @ 00:24:58] |
+| Boughton describes close personal attention while the standard plan has fewer than 100 members. | They explicitly distinguish that present level of attention from what can continue as membership grows. | [Doug Boughton — 8lz_gy-Osw8 @ 00:18:46] |
 
 > **OPERATOR GATE — Check the failure points these operators actually encountered**
 > 

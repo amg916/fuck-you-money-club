@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners converge on one test for resold software: control before transfer decides whether the deal books gross as principal or net as agent, and cash never equals revenue. Jobank CPA's ECC case shows a $500,000 GPU resale collapsing to a $75,000 commission once custody disappears, while credit risk and flash title prove nothing. The SaaS CFO, Concierge CPA, and Ledger & Logic all route upfront cash to deferred revenue and recognize ratably. Accounting and Auditing Hub reallocates a $600,000 bundle on $700,000 of standalone value, burying the setup fee in SaaS. Mechanics run through NetSuite ARM carve-outs, RSM's revenue rules, and Ordway's unified billing-revenue platform. The fights: ratable versus consumption recognition for usage commits, with Angela Louu and Devon Coombs warning that overage estimates, breakage, and SSP swings defy every revenue system they pitched. [Jobank CPA — KjWijHo8iMI @ 00:03:43]
+Practitioners converge on one test for resold software: control before transfer decides whether the deal books gross as principal or net as agent, and cash never equals revenue. Jobank CPA's ECC case shows a $500,000 GPU resale collapsing to a $75,000 commission once custody disappears, while credit risk and flash title prove nothing. The SaaS CFO, Concierge CPA, and Ledger & Logic all route upfront cash to deferred revenue and recognize ratably. Accounting and Auditing Hub reallocates a $600,000 bundle on $700,000 of standalone value, burying the setup fee in SaaS. Mechanics run through NetSuite ARM carve-outs, RSM's revenue rules, and Ordway's unified billing-revenue platform. The fights: ratable versus consumption recognition for usage commits, with Angela Louu and Devon Coombs warning that overage estimates, breakage, and SSP swings defy every revenue system they pitched. [Jobank CPA — KjWijHo8iMI @ 00:03:43] [KjWijHo8iMI @ 00:05:13] [-5y55BOFAKA @ 00:02:15]
 
 ### Key Metrics
 
@@ -14,7 +14,7 @@ Practitioners converge on one test for resold software: control before transfer 
 | --- | --- | --- | --- |
 | Gross-to-Net Collapse on Resold Element | $500,000 gross shrinks to $75,000 (15% net commission) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jobank CPA — KjWijHo8iMI @ 00:06:58] |
 | Revenue Lost to Weak Contract Management | 9.2% of annual revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ledger & Logic — lYs19gfynCE @ 00:03:51] |
-| Side-Letter Revenue Wipeout | $900,000 TCV deal recognized at $0 for the quarter; $75,000 catch-up on April 1 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jobank CPA — WeV8GbQwaPE @ 00:05:30] |
+| Side-Letter Revenue Wipeout | $900,000 TCV deal recognized at $0 for the quarter; $75,000 catch-up on April 1 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jobank CPA — WeV8GbQwaPE @ 00:05:30] [WeV8GbQwaPE @ 00:01:10] |
 | Typical Overage Estimate in Ratable Consumption Models | 30% overage tacked on and smoothed ratably | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ambition, Aligned with Devon Coombs — B4Ckh2wjlgc @ 00:03:39] |
 
 ## The Practitioner Consensus
@@ -29,13 +29,13 @@ Nobody trusts the price printed on the invoice. Suresh Perryami of Accounting an
 
 | Consensus Point | Operator Translation For Resold Software | Expert Source |
 | --- | --- | --- |
-| Control before transfer decides gross versus net revenue on resold SaaS | Principal books full gross billing; agent books only billing minus vendor cost as commission | Jobank CPA ([KjWijHo8iMI @ 00:01:17]) |
-| Agents recognize only their commission or fee, never the full sale | A platform that sets price and takes ownership first is probably the principal | 12th & Norwegian ([Q0XhS1B8mWE @ 00:16:35]) |
-| Invoicing or cash receipt never equals revenue recognition on subscriptions | Credit deferred revenue on the invoice, then recognize ratably in each month of term | The SaaS CFO ([p4KgISWaH6s @ 00:08:12]) |
-| Revenue follows performance, not cash, under the five-step ASC 606 model | Big Tech collects $120,000 upfront, recognizes zero on day one, then $10,000 monthly | Accounting: Concierge CPA ([I8dBdXuT7cA @ 00:11:38]) |
-| Invoice line prices must be reallocated on standalone selling prices every time | Bundled discount forces reallocation; the setup fee gets absorbed into SaaS over three years | Accounting and Auditing Hub ([-5y55BOFAKA @ 00:05:48]) |
-| Distinct promises must be separated before any price allocation happens | Software recognized ratably over twelve months while a one-time training fee books at completion | Ledger & Logic ([lYs19gfynCE @ 00:02:36]) |
-| Spreadsheets break under revenue scrutiny, so systematize before audits and fundraising | One fat-fingered cell can corrupt schedules, raise audit fees, and trigger a significant deficiency | Ordway ([vPpXI4fjA1A @ 00:08:00]) |
+| Control before transfer decides gross versus net revenue on resold SaaS | Principal books full gross billing; agent books only billing minus vendor cost as commission | [Jobank CPA — KjWijHo8iMI @ 00:01:17] |
+| Agents recognize only their commission or fee, never the full sale | A platform that sets price and takes ownership first is probably the principal | [12th & Norwegian — Q0XhS1B8mWE @ 00:16:35] |
+| Invoicing or cash receipt never equals revenue recognition on subscriptions | Credit deferred revenue on the invoice, then recognize ratably in each month of term | [The SaaS CFO — p4KgISWaH6s @ 00:08:12] |
+| Revenue follows performance, not cash, under the five-step ASC 606 model | Big Tech collects $120,000 upfront, recognizes zero on day one, then $10,000 monthly | [Accounting: Concierge CPA — I8dBdXuT7cA @ 00:11:38] |
+| Invoice line prices must be reallocated on standalone selling prices every time | Bundled discount forces reallocation; the setup fee gets absorbed into SaaS over three years | [Accounting and Auditing Hub — -5y55BOFAKA @ 00:05:48] |
+| Distinct promises must be separated before any price allocation happens | Software recognized ratably over twelve months while a one-time training fee books at completion | [Ledger & Logic — lYs19gfynCE @ 00:02:36] |
+| Spreadsheets break under revenue scrutiny, so systematize before audits and fundraising | One fat-fingered cell can corrupt schedules, raise audit fees, and trigger a significant deficiency | [Ordway — vPpXI4fjA1A @ 00:08:00] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ Once the math is right, practitioners push it into a system. CFO AI's NetSuite A
 
 | Mechanic | Exact Number, Setting, Or Rule | Expert Source |
 | --- | --- | --- |
-| ECC hybrid bundle element B resale of third-party server maker GPUs | $500,000 gross as principal versus $75,000 at a 15% net commission as agent | Jobank CPA ([KjWijHo8iMI @ 00:06:58]) |
-| Cloud Nova bundled three-year contract allocated on relative standalone selling prices | $600,000 paid against $700,000 standalone value; data migration books $85,800 at completion | Accounting and Auditing Hub ([-5y55BOFAKA @ 00:03:10]) |
-| SLA uptime penalty treated as variable consideration and then constrained | $20,000 yearly refund below 99.9% uptime; 99.99% history constrains the penalty to zero | Accounting and Auditing Hub ([-5y55BOFAKA @ 00:02:33]) |
-| NetSuite ARM carve-out and carve-in redistribution across bundled sales order lines | $800 carved out of the license into maintenance; $12,000 total revenue stays unchanged | CFO AI ([MAsF2w47iew @ 00:03:28]) |
-| Side-letter latency refund email attached to a three-year enterprise deal | $300,000 upfront cash credited to refund liability; $75,000 cumulative catch-up on April 1 | Jobank CPA ([WeV8GbQwaPE @ 00:05:30]) |
-| Consumption commit recognized ratably with estimated overage smoothing over the term | $100K paid for 120K in credits; a typical 30% overage estimated and smoothed ratably | Ambition, Aligned with Devon Coombs ([B4Ckh2wjlgc @ 00:03:39]) |
-| Weak contract management on mid-cycle upgrades, downgrades, and manual prorations | Average leakage of 9.2% of annual revenue through calculation errors and poor tracking | Ledger & Logic ([lYs19gfynCE @ 00:03:51]) |
+| ECC hybrid bundle element B resale of third-party server maker GPUs | $500,000 gross as principal versus $75,000 at a 15% net commission as agent | [Jobank CPA — KjWijHo8iMI @ 00:06:58] |
+| Cloud Nova bundled three-year contract allocated on relative standalone selling prices | $600,000 paid against $700,000 standalone value; data migration books $85,800 at completion | [Accounting and Auditing Hub — -5y55BOFAKA @ 00:03:10] |
+| SLA uptime penalty treated as variable consideration and then constrained | $20,000 yearly refund below 99.9% uptime; 99.99% history constrains the penalty to zero | [Accounting and Auditing Hub — -5y55BOFAKA @ 00:02:33] |
+| NetSuite ARM carve-out and carve-in redistribution across bundled sales order lines | $800 carved out of the license into maintenance; $12,000 total revenue stays unchanged | [CFO AI — MAsF2w47iew @ 00:03:28] |
+| Side-letter latency refund email attached to a three-year enterprise deal | $300,000 upfront cash credited to refund liability; $75,000 cumulative catch-up on April 1 | [Jobank CPA — WeV8GbQwaPE @ 00:05:30] |
+| Consumption commit recognized ratably with estimated overage smoothing over the term | $100K paid for 120K in credits; a typical 30% overage estimated and smoothed ratably | [Ambition, Aligned with Devon Coombs — B4Ckh2wjlgc @ 00:03:39] |
+| Weak contract management on mid-cycle upgrades, downgrades, and manual prorations | Average leakage of 9.2% of annual revenue through calculation errors and poor tracking | [Ledger & Logic — lYs19gfynCE @ 00:03:51] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ The tooling camps split three ways. Ordway's Dan Colbach, a former PwC auditor a
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Reseller gross versus net revenue call | Set the end price and take ownership before delivery, then book the full sale as principal | Price discretion shows market power but does not definitively prove control of hosted SaaS | 12th & Norwegian ([Q0XhS1B8mWE @ 00:16:20]); Jobank CPA ([KjWijHo8iMI @ 00:03:10]) |
-| Committed usage and credit deals | Ratable stand-ready recognition with an estimated 30% overage smoothed as variable consideration | Burn down credits as actually consumed and estimate breakage on unused balances | Ambition, Aligned with Devon Coombs ([B4Ckh2wjlgc @ 00:03:39]); Ambition, Aligned with Devon Coombs ([B4Ckh2wjlgc @ 00:36:08]) |
-| Mid-term contract modification true-ups | A downgrade triggers a cumulative catch-up recalculated as of the modification date | Minor term extensions or price tweaks just adjust the existing recognition pattern going forward | Ledger & Logic ([lYs19gfynCE @ 00:05:23]); 12th & Norwegian ([Q0XhS1B8mWE @ 00:17:29]) |
-| End date extension inside NetSuite ARM | Update all periods with one cumulative catch-up booked in the current period | Update remaining periods only, spreading unrecognized revenue over the months left | RSM US LLP ([Qxj-ooX7WrE @ 00:04:41]); RSM US LLP ([Qxj-ooX7WrE @ 00:05:12]) |
-| Monthly subscription revenue timing trigger | Recognize one hundred dollars per month when the customer pays for the subscription | Revenue follows performance, not cash, so upfront payments sit in deferred revenue first | Accounting Journal Entries ([SgRytNI-ALo @ 00:02:01]); Accounting: Concierge CPA ([I8dBdXuT7cA @ 00:03:18]) |
-| Onboarding, setup, and implementation fees | A provisioning-only setup fee is not distinct and gets absorbed into the SaaS allocation over 36 months | Bundled implementation running four months gets its own SSP slice and recognition schedule | Accounting and Auditing Hub ([-5y55BOFAKA @ 00:03:28]); Ordway ([vPpXI4fjA1A @ 00:10:52]) |
-| Where the revenue engine should live | One platform where billing and revenue were built together so contract changes flow straight through | A billing-side revenue sub-ledger that feeds only clean summarized entries into the ERP | Ordway ([vPpXI4fjA1A @ 00:12:36]); Ledger & Logic ([lYs19gfynCE @ 00:06:22]) |
+| Reseller gross versus net revenue call | Set the end price and take ownership before delivery, then book the full sale as principal | Price discretion shows market power but does not definitively prove control of hosted SaaS | [12th & Norwegian — Q0XhS1B8mWE @ 00:16:20]; [Jobank CPA — KjWijHo8iMI @ 00:03:10] |
+| Committed usage and credit deals | Ratable stand-ready recognition with an estimated 30% overage smoothed as variable consideration | Burn down credits as actually consumed and estimate breakage on unused balances | [Ambition, Aligned with Devon Coombs — B4Ckh2wjlgc @ 00:03:39]; [Ambition, Aligned with Devon Coombs — B4Ckh2wjlgc @ 00:36:08] |
+| Mid-term contract modification true-ups | A downgrade triggers a cumulative catch-up recalculated as of the modification date | Minor term extensions or price tweaks just adjust the existing recognition pattern going forward | [Ledger & Logic — lYs19gfynCE @ 00:05:23]; [12th & Norwegian — Q0XhS1B8mWE @ 00:17:29] |
+| End date extension inside NetSuite ARM | Update all periods with one cumulative catch-up booked in the current period | Update remaining periods only, spreading unrecognized revenue over the months left | [RSM US LLP — Qxj-ooX7WrE @ 00:04:41]; [RSM US LLP — Qxj-ooX7WrE @ 00:05:12] |
+| Monthly subscription revenue timing trigger | Recognize one hundred dollars per month when the customer pays for the subscription | Revenue follows performance, not cash, so upfront payments sit in deferred revenue first | [Accounting Journal Entries — SgRytNI-ALo @ 00:02:01]; [Accounting: Concierge CPA — I8dBdXuT7cA @ 00:03:18] |
+| Onboarding, setup, and implementation fees | A provisioning-only setup fee is not distinct and gets absorbed into the SaaS allocation over 36 months | Bundled implementation running four months gets its own SSP slice and recognition schedule | [Accounting and Auditing Hub — -5y55BOFAKA @ 00:03:28]; [Ordway — vPpXI4fjA1A @ 00:10:52] |
+| Where the revenue engine should live | One platform where billing and revenue were built together so contract changes flow straight through | A billing-side revenue sub-ledger that feeds only clean summarized entries into the ERP | [Ordway — vPpXI4fjA1A @ 00:12:36]; [Ledger & Logic — lYs19gfynCE @ 00:06:22] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ Spreadsheet-run revenue is where the economics bleed. Ledger & Logic puts weak c
 
 | Failure Mode | Reported Damage | Economics Check | Expert Source |
 | --- | --- | --- | --- |
-| Side email refund promise from sales | A $900,000 TCV deal booked as a $300,000 ARR boost shows $0 GAAP revenue for the quarter | Hold the cash in refund liability until the Q1 latency refund right lapses on April 1 | Jobank CPA ([WeV8GbQwaPE @ 00:01:10]) |
-| Reseller assumes principal status by default | Element B shrinks from $500,000 gross to a 15% net commission of $75,000 | Test custody, upfront inventory risk, and who hosts the software before booking gross | Jobank CPA ([KjWijHo8iMI @ 00:06:58]) |
-| Annual invoice credited straight to revenue | The full $12,000 one-year subscription lands in a single month on the P&L | Credit deferred revenue, then release $1,000 per month as the service is delivered | The SaaS CFO ([p4KgISWaH6s @ 00:05:05]) |
-| Manual handling of mid-cycle modifications | Weak contract management costs companies an average 9.2% of annual revenue | Route downgrades, prorations, and catch-ups through an automated revenue sub-ledger | Ledger & Logic ([lYs19gfynCE @ 00:03:51]) |
-| Spreadsheet revenue schedules under audit | Fat-fingered cells drive extra testing, higher audit fees, and a possible significant deficiency | Systematize before a financing round so a failed audit does not delay it six months | Ordway ([vPpXI4fjA1A @ 00:08:36]) |
-| Monthly retention masking multi-year renewal risk | Diligence asks why the May 2023 renewal rate hit 65% against 95% gross revenue retention | Track renewal rate on dollar and count basis in each customer anniversary month | The SaaS CFO ([G9iKRE0cqZU @ 00:02:54]) |
-| Usage estimates that no system can operationalize | $10 million-plus design efforts that were never auditable and never got executed | Check whether frequent overages mean the performance obligations were misidentified | Ambition, Aligned with Devon Coombs ([B4Ckh2wjlgc @ 00:42:36]) |
+| Side email refund promise from sales | A $900,000 TCV deal booked as a $300,000 ARR boost shows $0 GAAP revenue for the quarter | Hold the cash in refund liability until the Q1 latency refund right lapses on April 1 | [Jobank CPA — WeV8GbQwaPE @ 00:01:10] |
+| Reseller assumes principal status by default | Element B shrinks from $500,000 gross to a 15% net commission of $75,000 | Test custody, upfront inventory risk, and who hosts the software before booking gross | [Jobank CPA — KjWijHo8iMI @ 00:06:58] |
+| Annual invoice credited straight to revenue | The full $12,000 one-year subscription lands in a single month on the P&L | Credit deferred revenue, then release $1,000 per month as the service is delivered | [The SaaS CFO — p4KgISWaH6s @ 00:05:05] |
+| Manual handling of mid-cycle modifications | Weak contract management costs companies an average 9.2% of annual revenue | Route downgrades, prorations, and catch-ups through an automated revenue sub-ledger | [Ledger & Logic — lYs19gfynCE @ 00:03:51] |
+| Spreadsheet revenue schedules under audit | Fat-fingered cells drive extra testing, higher audit fees, and a possible significant deficiency | Systematize before a financing round so a failed audit does not delay it six months | [Ordway — vPpXI4fjA1A @ 00:08:36] |
+| Monthly retention masking multi-year renewal risk | Diligence asks why the May 2023 renewal rate hit 65% against 95% gross revenue retention | Track renewal rate on dollar and count basis in each customer anniversary month | [The SaaS CFO — G9iKRE0cqZU @ 00:02:54] |
+| Usage estimates that no system can operationalize | $10 million-plus design efforts that were never auditable and never got executed | Check whether frequent overages mean the performance obligations were misidentified | [Ambition, Aligned with Devon Coombs — B4Ckh2wjlgc @ 00:42:36] |
 
 > **OPERATOR GATE — Pre-Booking Gate for Resold and Bundled Software**
 > 

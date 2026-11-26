@@ -61,7 +61,7 @@
   "title": "INTELLECTUAL PROPERTY LICENSING",
   "subtitle": "Keep Title, Rent the Rights: Perceived Ownership on a $65 Provisional, 5% Royalty Anchors, 20-30 Company Outreach, Half-Projection Minimum Guarantees, Claim-Charted Portfolios, Audit Clauses and AI-Data Deletion Terms",
   "chapter_count": 12,
-  "total_word_count": 72115,
+  "total_word_count": 72559,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:20Z",
+  "updated_at": "2026-11-26T23:39:55Z",
   "provenance_verification": {
     "volume_id": "vol-013-intellectual-property-licensing",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "aaf19a35d1fdab9cdb7c2a76d17f21357f350dc18a32427e75532a6cacf1f82d",
+    "content_sha256": "3a327b6bf8ab0673461571eb64c29465a888912c7f3ea6997eafb66a1c08fb78",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 674,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 211,
+      "operator_plays": 4,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "d1289a4f9da7001c42b288bbc1b8d756dadf9a06d5663ba50e93e7016283e6e7",
+    "claim_ledger_sha256": "3d97abc6d18a85327fb125ccb09eae2d80d40f623d10af5b87346b21ed4aa3ac",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Patent attorneys, licensing coaches and product founders converge on one fork: make it yourself, sell the rights outrigh",
+        "claim_excerpt": "Don't rush into manufacturing just because you're excited. Don't manufacture just because someone told you this is a mil",
         "references": [
           {
             "channel": "Patent Question",
             "video_id": "E7nUaZBoVeI",
             "cited_sec": 311,
             "ceil_bound": 387,
-            "lexical_overlap": 33
+            "lexical_overlap": 12
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Inventor Royalty on Wholesale Sales 2 to 10% of wholesale sales Rich Goldstein's typical royalty range for licensed inve",
+        "claim_excerpt": "The consequences are brutal. A court can declare the trademark abandoned. The brand loses its legal protection and its p",
         "references": [
           {
-            "channel": "Patent Question",
-            "video_id": "dlTT-hWgkB8",
-            "cited_sec": 43,
-            "ceil_bound": 216,
-            "lexical_overlap": 24
+            "channel": "Cashix",
+            "video_id": "2dvDoXcllAw",
+            "cited_sec": 234,
+            "ceil_bound": 373,
+            "lexical_overlap": 23
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Quoted Royalty Rate Band 5 to 20% General royalty range for patent licenses, with the warning that substantial profits r",
+        "claim_excerpt": "When a mega brand pulls its license, the dependent manufacturing partner can lose 10% or more of its total revenue in a ",
         "references": [
           {
-            "channel": "UpCounsel",
-            "video_id": "wiI7fBL42Vg",
-            "cited_sec": 132,
-            "ceil_bound": 367,
-            "lexical_overlap": 14
+            "channel": "Cashix",
+            "video_id": "2dvDoXcllAw",
+            "cited_sec": 304,
+            "ceil_bound": 373,
+            "lexical_overlap": 17
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Venturing Inventory Float At least $250,000 floated, with retailers paying in 60 to 90 days Cash Stephen Key had to floa",
+        "claim_excerpt": "I can't give you more than five thousand dollars for it at this point, and so often with assignments you have a huge dis",
         "references": [
           {
-            "channel": "inventRightTV",
-            "video_id": "E5dH32uMqOY",
-            "cited_sec": 305,
-            "ceil_bound": 488,
-            "lexical_overlap": 20
+            "channel": "Eric Hanscom (ICIP)",
+            "video_id": "yUPS-UISPnQ",
+            "cited_sec": 339,
+            "ceil_bound": 675,
+            "lexical_overlap": 21
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Pure-Play Licensing EBITDA Margin 73 to 79% EBITDA range for a pure-play music IP licensing model with near-zero increme",
+        "claim_excerpt": "Somebody's going to come along with a similar technology and suddenly they're going to be there before you are, but with",
         "references": [
           {
-            "channel": "INDIAN MARKETS DECODED",
-            "video_id": "3P0vRsEmqtY",
-            "cited_sec": 242,
-            "ceil_bound": 303,
-            "lexical_overlap": 15
+            "channel": "Licensing Consulting Group",
+            "video_id": "0MpPL7OXNr4",
+            "cited_sec": 94,
+            "ceil_bound": 115,
+            "lexical_overlap": 16
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "8ea44131720efb114f4514ae"
   }
 }

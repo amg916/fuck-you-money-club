@@ -61,7 +61,7 @@
   "title": "LENDING & FLASH-FUNDING ARBITRAGE",
   "subtitle": "Back-to-back double closes, 1% transactional funding, Gator EMD chunks, title and wire controls, first-lien private money, exit-first bridge debt, and 0% business credit stacks",
   "chapter_count": 12,
-  "total_word_count": 74069,
+  "total_word_count": 74584,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:51Z",
+  "updated_at": "2026-11-26T23:39:56Z",
   "provenance_verification": {
     "volume_id": "vol-030-lending-and-flash-funding-arbitrage",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "ab132da845036892ad1c38907fc6532030c8eed3ef052a9d94517e123ca7cb22",
+    "content_sha256": "341e1d86309c7b4833107f699db6ffbf3ec9e18a5f5b3355f37ccd807b04068f",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 681,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 208,
+      "operator_plays": 14,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "32339c5b198eae422b1cedad2c6a51555dbcd1a760f06591621e3fb477ddde19",
+    "claim_ledger_sha256": "deabaedd9d051db859eaa382611c437b2a1f339ec629634be049e1824661f179",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Wholesalers, title operators and transactional lenders converge on one structure: two contracts, two independent back-to",
+        "claim_excerpt": "All deals must be closed independent of each other, which means closing A must close cash.",
         "references": [
           {
-            "channel": "Flip Lab",
-            "video_id": "Qk7hhsytc9Y",
-            "cited_sec": 410,
-            "ceil_bound": 562,
-            "lexical_overlap": 40
+            "channel": "Game Changer Real Estate Insights",
+            "video_id": "lLbfcHAX30o",
+            "cited_sec": 106,
+            "ceil_bound": 324,
+            "lexical_overlap": 13
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Transactional Funding Fee Range 1% to 3% of the purchase price, plus the wholesaler's closing costs Ricky's quoted rate ",
+        "claim_excerpt": "The investor contracted for a property with a 10-day inspection period, it was purchased and sold the same day within mi",
         "references": [
           {
-            "channel": "Flip Lab",
-            "video_id": "Qk7hhsytc9Y",
-            "cited_sec": 472,
-            "ceil_bound": 562,
-            "lexical_overlap": 24
+            "channel": "LearnREInvesting",
+            "video_id": "1ZAn99Atwe8",
+            "cited_sec": 137,
+            "ceil_bound": 197,
+            "lexical_overlap": 22
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Bright Closings Pricing Above $75,000 1% of purchase price plus $100 processing; flat $850 below $75,000 A $100,000 purc",
+        "claim_excerpt": "I've gotten a speaker phone call from an attorney and a seller because they went line by line item on the HUD statement ",
         "references": [
           {
-            "channel": "Jasper Cool",
-            "video_id": "EUE6UWl2qBA",
-            "cited_sec": 199,
-            "ceil_bound": 297,
-            "lexical_overlap": 19
+            "channel": "Closer Control",
+            "video_id": "qtTEzFSMqJg",
+            "cited_sec": 574,
+            "ceil_bound": 2080,
+            "lexical_overlap": 14
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Velocity Capital Upfront Initiation Fee $250, subtracted from the back-end fee when the deal closes Pete Russell added t",
+        "claim_excerpt": "The only upfront fee that we charge is whenever somebody submits a deal, there's a $250 initiation fee.",
         "references": [
           {
             "channel": "Closer Control",
             "video_id": "qtTEzFSMqJg",
             "cited_sec": 878,
             "ceil_bound": 2080,
-            "lexical_overlap": 26
+            "lexical_overlap": 13
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Minimum Non-Refundable Buyer Deposit $2,500 minimum; $5,000 up to $10,000 preferred Jerry Norton's requirement at contra",
+        "claim_excerpt": "This is really really important, the wrong title company will kill your deal.",
         "references": [
           {
             "channel": "Flipping Mastery TV",
             "video_id": "Jfl-5LgDTaM",
-            "cited_sec": 673,
+            "cited_sec": 580,
             "ceil_bound": 832,
-            "lexical_overlap": 15
+            "lexical_overlap": 7
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "e7139a5ef6b5bff71653e229"
   }
 }

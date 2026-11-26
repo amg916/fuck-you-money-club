@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-The shared operating priority is student progress, but the practitioners disagree about which delivery model produces it most reliably. Lydia Martin builds timed milestones and live implementation into cohorts; Justin Moore and Sunny Lenarduzzi combine on-demand instruction with live support. Brittany Darrington and Christina Rava favor testing live before automating, while Yulia Tarbath recommends evergreen for new health coaches. Martin reports over $200,000 from six Digital Clutter Cure launches; Moore reports falling enrollment after raising cohort tuition to $3,000. Bryan McAnulty offers rolling launches: accept purchases continuously, but release access on the next group start date. Kajabi walkthroughs show cohort-specific content and embedded calls, alongside notification and upgrade-cost concerns. Jessica Lackey puts the economic constraint plainly: size expenses for post-peak demand, not the largest launch. [Lydia Martin | Your Online Business Mentor — YiBzy9MyAzU @ 00:02:34]
+The shared operating priority is student progress, but the practitioners disagree about which delivery model produces it most reliably. Lydia Martin builds timed milestones and live implementation into cohorts; Justin Moore and Sunny Lenarduzzi combine on-demand instruction with live support. Brittany Darrington and Christina Rava favor testing live before automating, while Yulia Tarbath recommends evergreen for new health coaches. Martin reports over $200,000 from six Digital Clutter Cure launches; Moore reports falling enrollment after raising cohort tuition to $3,000. Bryan McAnulty offers rolling launches: accept purchases continuously, but release access on the next group start date. Kajabi walkthroughs show cohort-specific content and embedded calls, alongside notification and upgrade-cost concerns. Jessica Lackey puts the economic constraint plainly: size expenses for post-peak demand, not the largest launch. [Lydia Martin | Your Online Business Mentor — YiBzy9MyAzU @ 00:02:34] [34wXL0Dz4pI @ 00:03:44]
 
 ### Key Metrics
 
@@ -29,12 +29,12 @@ Feedback and a working sales process are the baseline before the automation prom
 
 | Operating choice | Practitioner mechanism | Expert Source |
 | --- | --- | --- |
-| Use live promotion when you want immediate audience interaction. | Darrington combines a webinar, challenge, or video series with broadcast emails and real-time engagement. | Brittany Darrington ([LhSL-O1SNLs @ 00:01:10]) |
-| Use an automated launch sequence after somebody opts in. | Darrington describes emails triggering automatically so the introduction continues regardless of the time of day. | Brittany Darrington ([LhSL-O1SNLs @ 00:01:41]) |
-| Keep prerecorded teaching inside a shared cohort learning experience. | Mighty Networks says students can study recorded material together and ask the surrounding group for help. | Mighty Networks ([vqAzq3wDXR4 @ 00:01:10]) |
-| Build the course around progress rather than another information library. | Martin asks which milestones students must reach and connects that design to clearer messaging and testimonials. | Lydia Martin \| Your Online Business Mentor ([YiBzy9MyAzU @ 00:05:26]) |
-| Pair on-demand instruction with a community and scheduled support. | Lenarduzzi describes a private member community plus one or two weekly calls where students learn from questions. | Sunny Lenarduzzi ([5gZxROuS5dQ @ 00:04:24]) |
-| Retain live office hours while moving knowledge transfer into recordings. | Moore estimates probably 80% of the cohort was knowledge transfer and reserves shared time for important issues. | Creator Debates: Make Smart Decisions ([k6ZAJQVLTGc @ 00:18:26]) |
+| Use live promotion when you want immediate audience interaction. | Darrington combines a webinar, challenge, or video series with broadcast emails and real-time engagement. | [Brittany Darrington — LhSL-O1SNLs @ 00:01:10] |
+| Use an automated launch sequence after somebody opts in. | Darrington describes emails triggering automatically so the introduction continues regardless of the time of day. | [Brittany Darrington — LhSL-O1SNLs @ 00:01:41] |
+| Keep prerecorded teaching inside a shared cohort learning experience. | Mighty Networks says students can study recorded material together and ask the surrounding group for help. | [Mighty Networks — vqAzq3wDXR4 @ 00:01:10] |
+| Build the course around progress rather than another information library. | Martin asks which milestones students must reach and connects that design to clearer messaging and testimonials. | Lydia Martin \| [Your Online Business Mentor — YiBzy9MyAzU @ 00:05:26] |
+| Pair on-demand instruction with a community and scheduled support. | Lenarduzzi describes a private member community plus one or two weekly calls where students learn from questions. | [Sunny Lenarduzzi — 5gZxROuS5dQ @ 00:04:24] |
+| Retain live office hours while moving knowledge transfer into recordings. | Moore estimates probably 80% of the cohort was knowledge transfer and reserves shared time for important issues. | [Creator Debates: Make Smart Decisions — k6ZAJQVLTGc @ 00:18:26] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ Platform selection follows the support experience being sold. Wealthy Coaches ce
 
 | Execution decision | Exact implementation or number | Expert Source |
 | --- | --- | --- |
-| Give a four-week cohort a defined and manageable milestone rhythm. | Martin recommends three milestones across four weeks and six milestones across an eight-week experience. | Lydia Martin \| Your Online Business Mentor ([vGWZU-6bK0Y @ 00:03:02]) |
-| Create the Kajabi cohort inside Courses instead of All Products. | Bernhard chooses Cohort, then either imports existing course material or starts a new course from scratch. | Chelsey Bernhard ([WizI3fDvSXQ @ 00:07:32]) |
-| Reuse a previous cohort without changing another group's existing material. | Skill Stack copies cohorts and demonstrates that the extra test module appears only in the selected cohort. | Skill Stack ([3SE22SX7AyE @ 00:02:32]) |
-| Remove launch-specific dates before automating proven videos and sales emails. | Darrington transfers working live assets into an evergreen sequence and recommends Kajabi pipelines for the automation. | Brittany Darrington ([LhSL-O1SNLs @ 00:04:18]) |
-| Keep accepting purchases while assigning access to the next intake. | McAnulty sets a launch date and changes it to the next date once the current group starts. | Heights Platform ([ItXsBT0Q4Vg @ 00:09:15]) |
-| Compare marketplace economics with the course-hosting arrangement you actually want. | Wealthy Coaches describes Maven instructor applications, an existing audience, and a 10% share of sales transactions. | Wealthy Coaches ([jgHPgSxHm2o @ 00:10:02]); Wealthy Coaches ([jgHPgSxHm2o @ 00:10:54]) |
+| Give a four-week cohort a defined and manageable milestone rhythm. | Martin recommends three milestones across four weeks and six milestones across an eight-week experience. | Lydia Martin \| [Your Online Business Mentor — vGWZU-6bK0Y @ 00:03:02] |
+| Create the Kajabi cohort inside Courses instead of All Products. | Bernhard chooses Cohort, then either imports existing course material or starts a new course from scratch. | [Chelsey Bernhard — WizI3fDvSXQ @ 00:07:32] |
+| Reuse a previous cohort without changing another group's existing material. | Skill Stack copies cohorts and demonstrates that the extra test module appears only in the selected cohort. | [Skill Stack — 3SE22SX7AyE @ 00:02:32] |
+| Remove launch-specific dates before automating proven videos and sales emails. | Darrington transfers working live assets into an evergreen sequence and recommends Kajabi pipelines for the automation. | [Brittany Darrington — LhSL-O1SNLs @ 00:04:18] |
+| Keep accepting purchases while assigning access to the next intake. | McAnulty sets a launch date and changes it to the next date once the current group starts. | [Heights Platform — ItXsBT0Q4Vg @ 00:09:15] |
+| Compare marketplace economics with the course-hosting arrangement you actually want. | Wealthy Coaches describes Maven instructor applications, an existing audience, and a 10% share of sales transactions. | [Wealthy Coaches — jgHPgSxHm2o @ 00:10:02]; [Wealthy Coaches — jgHPgSxHm2o @ 00:10:54] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ There is also a split over what stability looks like. Martin argues that two to 
 
 | Decision under dispute | Side-by-side practitioner positions | Expert Source |
 | --- | --- | --- |
-| Decide whether the first course should be sold live. | Rava wants preselling and live feedback first; Tarbath recommends evergreen for new health and wellness coaches. | Christina Rava ([75qWaUNMrnA @ 00:01:56]); Yulia Tarbath ([0vehUzoNDfU @ 00:08:11]) |
-| Decide whether different student stages create leverage or extra work. | McAnulty describes harder support across stages; Lenarduzzi describes experienced students mentoring newer members in evergreen delivery. | Heights Platform ([ItXsBT0Q4Vg @ 00:01:45]); Sunny Lenarduzzi ([5gZxROuS5dQ @ 00:00:44]) |
-| Choose between recurring cohort launches and continuous enrollment for stability. | Martin favors two to four refined cohorts yearly; Moore favors steady evergreen demand for easier revenue forecasting. | Lydia Martin \| Your Online Business Mentor ([YiBzy9MyAzU @ 00:06:07]); Creator Debates: Make Smart Decisions ([k6ZAJQVLTGc @ 00:09:49]) |
-| Keep the group start date without closing the purchasing window. | McAnulty's rolling launch accepts payment continuously while assigning new purchasers access on the next scheduled launch date. | Heights Platform ([ItXsBT0Q4Vg @ 00:07:18]) |
-| Move information transfer into recordings without removing all live help. | Moore retains regular office hours for evergreen students and plans fewer live cohorts rather than abandoning cohorts entirely. | Creator Debates: Make Smart Decisions ([k6ZAJQVLTGc @ 00:18:26]) |
-| Separate course support responsibilities from the service business during transition. | Egocheaga recommends phase-specific expertise and dedicated client success specialists for the course and for the services. | Laura Egocheaga ([LH_6YE9Bv8I @ 00:00:00]); Laura Egocheaga ([LH_6YE9Bv8I @ 00:01:26]) |
+| Decide whether the first course should be sold live. | Rava wants preselling and live feedback first; Tarbath recommends evergreen for new health and wellness coaches. | [Christina Rava — 75qWaUNMrnA @ 00:01:56]; [Yulia Tarbath — 0vehUzoNDfU @ 00:08:11] |
+| Decide whether different student stages create leverage or extra work. | McAnulty describes harder support across stages; Lenarduzzi describes experienced students mentoring newer members in evergreen delivery. | [Heights Platform — ItXsBT0Q4Vg @ 00:01:45]; [Sunny Lenarduzzi — 5gZxROuS5dQ @ 00:00:44] |
+| Choose between recurring cohort launches and continuous enrollment for stability. | Martin favors two to four refined cohorts yearly; Moore favors steady evergreen demand for easier revenue forecasting. | Lydia Martin \| [Your Online Business Mentor — YiBzy9MyAzU @ 00:06:07]; [Creator Debates: Make Smart Decisions — k6ZAJQVLTGc @ 00:09:49] |
+| Keep the group start date without closing the purchasing window. | McAnulty's rolling launch accepts payment continuously while assigning new purchasers access on the next scheduled launch date. | [Heights Platform — ItXsBT0Q4Vg @ 00:07:18] |
+| Move information transfer into recordings without removing all live help. | Moore retains regular office hours for evergreen students and plans fewer live cohorts rather than abandoning cohorts entirely. | [Creator Debates: Make Smart Decisions — k6ZAJQVLTGc @ 00:18:26] |
+| Separate course support responsibilities from the service business during transition. | Egocheaga recommends phase-specific expertise and dedicated client success specialists for the course and for the services. | [Laura Egocheaga — LH_6YE9Bv8I @ 00:00:00]; [Laura Egocheaga — LH_6YE9Bv8I @ 00:01:26] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ The workload reversal cuts both ways. Moore says their team puts everything into
 
 | Observed trap or reversal | Practitioner response or economic check | Expert Source |
 | --- | --- | --- |
-| Tuition increases eventually coincided with lower Brand Deal Wizard enrollment. | Moore reports growth after the $2,000 price and falling enrollment after moving tuition to $3,000. | Creator Debates: Make Smart Decisions ([k6ZAJQVLTGc @ 00:11:33]) |
-| Cohort demand can decline while the expanded staffing bill remains. | Lackey recommends sizing fixed marketing, administrative, and selling expenses for post-peak demand instead of peak enrollment. | Jessica Lackey ([he4Uj-EhNfI @ 00:17:18]) |
-| An administrator preview can make future course content appear unlocked. | Bernhard explains that administrators see everything and uses granted student access to inspect the actual locked experience. | Chelsey Bernhard ([WizI3fDvSXQ @ 00:13:35]) |
-| Automatic session recording does not mean automatic member email notification. | Bernhard reports no notification when the recording appears or when the live session schedule is changed. | Chelsey Bernhard ([WizI3fDvSXQ @ 00:05:30]) |
-| Purchased or gifted course access did not always produce student participation. | Martin reports unopened access and stalled lessons, then adds six weeks of live updates and co-working support. | Lydia Martin \| Your Online Business Mentor ([r0pYDowd3k0 @ 00:04:10]) |
-| Repeated live launches created exhaustion and disappointing enrollment for Tarbath. | Tarbath describes relief after switching to evergreen and emphasizes revising the offer while enrollment remains open. | Yulia Tarbath ([0vehUzoNDfU @ 00:03:46]) |
+| Tuition increases eventually coincided with lower Brand Deal Wizard enrollment. | Moore reports growth after the $2,000 price and falling enrollment after moving tuition to $3,000. | [Creator Debates: Make Smart Decisions — k6ZAJQVLTGc @ 00:11:33] |
+| Cohort demand can decline while the expanded staffing bill remains. | Lackey recommends sizing fixed marketing, administrative, and selling expenses for post-peak demand instead of peak enrollment. | [Jessica Lackey — he4Uj-EhNfI @ 00:17:18] |
+| An administrator preview can make future course content appear unlocked. | Bernhard explains that administrators see everything and uses granted student access to inspect the actual locked experience. | [Chelsey Bernhard — WizI3fDvSXQ @ 00:13:35] |
+| Automatic session recording does not mean automatic member email notification. | Bernhard reports no notification when the recording appears or when the live session schedule is changed. | [Chelsey Bernhard — WizI3fDvSXQ @ 00:05:30] |
+| Purchased or gifted course access did not always produce student participation. | Martin reports unopened access and stalled lessons, then adds six weeks of live updates and co-working support. | Lydia Martin \| [Your Online Business Mentor — r0pYDowd3k0 @ 00:04:10] |
+| Repeated live launches created exhaustion and disappointing enrollment for Tarbath. | Tarbath describes relief after switching to evergreen and emphasizes revising the offer while enrollment remains open. | [Yulia Tarbath — 0vehUzoNDfU @ 00:03:46] |
 
 > **OPERATOR GATE — Check demand, workload, access, and economics**
 > 

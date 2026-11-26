@@ -29,13 +29,13 @@ Where the class action wins, the practitioners agree on the profile: small, unif
 
 | Dimension | Mass Tort / MDL Track | Class Action Track | Expert Source |
 | --- | --- | --- | --- |
-| What the label actually describes | Mass tort is the type of injury hitting hundreds or thousands of people | Class action is one compensation method, alongside the MDL, for that injury | Randell C. Roberts ([ErJCmvkCs0o @ 00:00:00]) |
-| How many lawsuits sit on the docket | Numerous individual cases brought together to resolve common questions of fact or law | A single case where one person represents hundreds or thousands of people | ReelLawyers ([Kez8eHItKyc @ 00:00:04]) |
-| Lawyer, trial and verdict structure | Each person has their own attorney, own case and own individual trial | Just one lawyer, one case, one judge and jury, one verdict for everyone | Roberts & Roberts Law Firm ([XubmYzsLJEw @ 00:00:41]) |
-| How plaintiffs get into the case | Plaintiffs must opt in by filing their own lawsuits with their own attorney | Members are automatically included unless they opt out to file separate claims | Business Box ([ET5Xa_RCeM8 @ 00:01:51]) |
-| How the money gets split | Each plaintiff is compensated based on their specific medical records and damages | One big pool split across the class, usually the same amount regardless of harm | Legal Case Info ([GTVP4u5_otQ @ 00:02:16]) |
-| Best-fit harm profile | Many people suffering a similar injury, each still filing an individual lawsuit | Little harms to many people, like a three-dollar phone bill overcharge | The Brandi Law Firm ([luVb2J9MsQk @ 00:01:04]) |
-| Required similarity among plaintiffs | Does not require plaintiffs to be in similar situations; injuries can vary | All plaintiffs must be in similar situations and share one outcome | The Texas Hammer - Official Channel ([zQ_r4HK402Y @ 00:01:34]) |
+| What the label actually describes | Mass tort is the type of injury hitting hundreds or thousands of people | Class action is one compensation method, alongside the MDL, for that injury | [Randell C. Roberts — ErJCmvkCs0o @ 00:00:00] |
+| How many lawsuits sit on the docket | Numerous individual cases brought together to resolve common questions of fact or law | A single case where one person represents hundreds or thousands of people | [ReelLawyers — Kez8eHItKyc @ 00:00:04] |
+| Lawyer, trial and verdict structure | Each person has their own attorney, own case and own individual trial | Just one lawyer, one case, one judge and jury, one verdict for everyone | [Roberts & Roberts Law Firm — XubmYzsLJEw @ 00:00:41] |
+| How plaintiffs get into the case | Plaintiffs must opt in by filing their own lawsuits with their own attorney | Members are automatically included unless they opt out to file separate claims | [Business Box — ET5Xa_RCeM8 @ 00:01:51] |
+| How the money gets split | Each plaintiff is compensated based on their specific medical records and damages | One big pool split across the class, usually the same amount regardless of harm | [Legal Case Info — GTVP4u5_otQ @ 00:02:16] |
+| Best-fit harm profile | Many people suffering a similar injury, each still filing an individual lawsuit | Little harms to many people, like a three-dollar phone bill overcharge | [The Brandi Law Firm — luVb2J9MsQk @ 00:01:04] |
+| Required similarity among plaintiffs | Does not require plaintiffs to be in similar situations; injuries can vary | All plaintiffs must be in similar situations and share one outcome | [The Texas Hammer - Official Channel — zQ_r4HK402Y @ 00:01:34] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ On the client file, Joe Lyon gives the exact sequence once a case enters the MDL
 
 | Stage | Mechanic | Numbers / Operator Detail | Expert Source |
 | --- | --- | --- | --- |
-| Petition to the JPML | Either the defendant or the plaintiff asks the panel to establish an MDL | Panel of federal judges meets every other month in locations around the country | Searcy Law Video ([yIQ0NYXRsmQ @ 00:00:45]) |
-| Judge and venue selection | Parties recommend a judge who already has a case and argue locations | Panel has preferred judges and sometimes picks a venue with only one case | Searcy Law Video ([yIQ0NYXRsmQ @ 00:01:27]) |
-| Leadership appointment and funding | Judge names lead counsel, executive committee and plaintiffs' steering committee members | Executive committee usually four or five; steering committee up to 20 lawyers | Searcy Law Video ([yIQ0NYXRsmQ @ 00:03:21]) |
-| Plaintiff fact sheet intake | Concise discovery form covering usage dates, side effect onset and treating doctors | Built to categorize thousands of pending cases by similarities and dissimilarities | Attorney Joseph Lyon ([nUl1KZ2z_es @ 00:01:26]) |
-| Daubert science hearing | Court rules globally on whether the drug can cause the claimed disease | Answer decides whether individual cases continue or the whole litigation is dismissed | Attorney Joseph Lyon ([nUl1KZ2z_es @ 00:04:21]) |
-| Bellwether pool and trials | Representative claims pulled from thousands, records gathered, then tried to individual verdicts | Pool of 50 to 100 claims, maybe a few more, feeding a settlement matrix | Dolman Law Group ([qGQGuFYFCF8 @ 00:00:33]) |
-| Global resolution | Most cases end in global settlements rather than defendants risking more trial losses | Companies agree to pay billions divided among victims after bellwether test runs | Legal Case Info ([5BIMYhzNMzE @ 00:02:08]) |
+| Petition to the JPML | Either the defendant or the plaintiff asks the panel to establish an MDL | Panel of federal judges meets every other month in locations around the country | [Searcy Law Video — yIQ0NYXRsmQ @ 00:00:45] |
+| Judge and venue selection | Parties recommend a judge who already has a case and argue locations | Panel has preferred judges and sometimes picks a venue with only one case | [Searcy Law Video — yIQ0NYXRsmQ @ 00:01:27] |
+| Leadership appointment and funding | Judge names lead counsel, executive committee and plaintiffs' steering committee members | Executive committee usually four or five; steering committee up to 20 lawyers | [Searcy Law Video — yIQ0NYXRsmQ @ 00:03:21] |
+| Plaintiff fact sheet intake | Concise discovery form covering usage dates, side effect onset and treating doctors | Built to categorize thousands of pending cases by similarities and dissimilarities | [Attorney Joseph Lyon — nUl1KZ2z_es @ 00:01:26] |
+| Daubert science hearing | Court rules globally on whether the drug can cause the claimed disease | Answer decides whether individual cases continue or the whole litigation is dismissed | [Attorney Joseph Lyon — nUl1KZ2z_es @ 00:04:21] |
+| Bellwether pool and trials | Representative claims pulled from thousands, records gathered, then tried to individual verdicts | Pool of 50 to 100 claims, maybe a few more, feeding a settlement matrix | [Dolman Law Group — qGQGuFYFCF8 @ 00:00:33] |
+| Global resolution | Most cases end in global settlements rather than defendants risking more trial losses | Companies agree to pay billions divided among victims after bellwether test runs | [Legal Case Info — 5BIMYhzNMzE @ 00:02:08] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ On whether class actions belong in the playbook at all, the practitioners take o
 
 | Fault Line | Position A | Position B | Expert Source |
 | --- | --- | --- | --- |
-| What the term mass tort actually names in practice | A type of injury; class action and MDL are the compensation methods | Shorthand for multidistrict litigation with thousands of names filed in one district | Randell C. Roberts ([ErJCmvkCs0o @ 00:00:00]); Dolman Law Group ([qGQGuFYFCF8 @ 00:00:00]) |
-| Whether every MDL client actually gets an individual trial | Cases are sent back to the chosen courtroom for an individual verdict | Very few cases are tried; bellwether outcomes feed a settlement matrix for the rest | Roberts & Roberts Law Firm ([XubmYzsLJEw @ 00:02:01]); Dolman Law Group ([qGQGuFYFCF8 @ 00:01:22]) |
-| Whether a client's case is insulated from rulings in other cases | Client is not bound by what happens in other cases filed in the MDL | A global Daubert ruling on causation can dismiss the litigation as a whole | Randell C. Roberts ([ErJCmvkCs0o @ 00:02:20]); Attorney Joseph Lyon ([nUl1KZ2z_es @ 00:04:42]) |
-| Whether class actions deserve any place in the playbook | Choose the MDL or individual case over a class action whenever the option exists | Class action is the only check on small harms spread across a million people | Roberts & Roberts Law Firm ([XubmYzsLJEw @ 00:02:20]); The Brandi Law Firm ([luVb2J9MsQk @ 00:01:26]) |
-| How claimants enter each vehicle and get counted | Mass tort plaintiffs must opt in by filing their own individual lawsuits | Class members are automatically included unless they opt out; notices arrive by mail | Business Box ([ET5Xa_RCeM8 @ 00:01:51]); CW33 (KDAF) ([hSl_yaMfnv0 @ 00:00:38]) |
-| Where consolidated cases physically land for pretrial work | Cases from around the state are put into the same courtroom for efficiency | Federal judicial panel picks a venue, sometimes one nobody in the argument requested | The Brandi Law Firm ([luVb2J9MsQk @ 00:00:46]); Searcy Law Video ([yIQ0NYXRsmQ @ 00:02:13]) |
-| How similar plaintiffs must be before they can be grouped | Class action plaintiffs all have to be in similar situations to proceed together | Mass tort plaintiffs can differ by luck, health, and causation facts specific to each | The Texas Hammer - Official Channel ([zQ_r4HK402Y @ 00:01:34]); ReelLawyers ([Kez8eHItKyc @ 00:01:23]) |
+| What the term mass tort actually names in practice | A type of injury; class action and MDL are the compensation methods | Shorthand for multidistrict litigation with thousands of names filed in one district | [Randell C. Roberts — ErJCmvkCs0o @ 00:00:00]; [Dolman Law Group — qGQGuFYFCF8 @ 00:00:00] |
+| Whether every MDL client actually gets an individual trial | Cases are sent back to the chosen courtroom for an individual verdict | Very few cases are tried; bellwether outcomes feed a settlement matrix for the rest | [Roberts & Roberts Law Firm — XubmYzsLJEw @ 00:02:01]; [Dolman Law Group — qGQGuFYFCF8 @ 00:01:22] |
+| Whether a client's case is insulated from rulings in other cases | Client is not bound by what happens in other cases filed in the MDL | A global Daubert ruling on causation can dismiss the litigation as a whole | [Randell C. Roberts — ErJCmvkCs0o @ 00:02:20]; [Attorney Joseph Lyon — nUl1KZ2z_es @ 00:04:42] |
+| Whether class actions deserve any place in the playbook | Choose the MDL or individual case over a class action whenever the option exists | Class action is the only check on small harms spread across a million people | [Roberts & Roberts Law Firm — XubmYzsLJEw @ 00:02:20]; [The Brandi Law Firm — luVb2J9MsQk @ 00:01:26] |
+| How claimants enter each vehicle and get counted | Mass tort plaintiffs must opt in by filing their own individual lawsuits | Class members are automatically included unless they opt out; notices arrive by mail | [Business Box — ET5Xa_RCeM8 @ 00:01:51]; CW33 (KDAF) ([hSl_yaMfnv0 @ 00:00:38]) |
+| Where consolidated cases physically land for pretrial work | Cases from around the state are put into the same courtroom for efficiency | Federal judicial panel picks a venue, sometimes one nobody in the argument requested | [The Brandi Law Firm — luVb2J9MsQk @ 00:00:46]; [Searcy Law Video — yIQ0NYXRsmQ @ 00:02:13] |
+| How similar plaintiffs must be before they can be grouped | Class action plaintiffs all have to be in similar situations to proceed together | Mass tort plaintiffs can differ by luck, health, and causation facts specific to each | [The Texas Hammer - Official Channel — zQ_r4HK402Y @ 00:01:34]; [ReelLawyers — Kez8eHItKyc @ 00:01:23] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ The firsthand intake failures are about undervaluing the individual file. Seth S
 
 | Failure Mode | What Happened Or Was Warned | Economic Impact | Expert Source |
 | --- | --- | --- | --- |
-| Funding gap for leadership-level MDL litigation work | Leadership lawyers take money from their own pockets into a common fund | Firms lacking financial resources cannot hold committee seats or drive discovery | Searcy Law Video ([yIQ0NYXRsmQ @ 00:04:07]) |
-| Single-case economics collapse without any consolidation | Tremendous resources would be expended on one individual pharmaceutical case | Economics may not justify moving forward against the most powerful companies | Attorney Joseph Lyon ([nUl1KZ2z_es @ 00:00:44]) |
-| Global Daubert ruling on general causation science | Scientific hearing decides whether the particular drug can cause the disease | An adverse answer can get the litigation as a whole dismissed | Attorney Joseph Lyon ([nUl1KZ2z_es @ 00:04:42]) |
-| Unpredictable MDL venue assignment by the judicial panel | Order sent the docket somewhere nobody asked for at oral argument | Venue and judge assumptions built before the hearing can collapse after the order | Searcy Law Video ([yIQ0NYXRsmQ @ 00:02:13]) |
-| Bellwether outcomes swing the entire remaining inventory | A few hand-picked test trials make or break settlement talks for the rest | Remaining plaintiffs get valued off a matrix built from bellwether verdicts | Legal Case Info ([5BIMYhzNMzE @ 00:03:30]); Dolman Law Group ([qGQGuFYFCF8 @ 00:01:05]) |
-| Incomplete damages workup on an individual injury claim | Out-of-town attorneys ignored future medicals and downstream bills in the settlement | Client left without compensation for future care, still felt to this day | Dyer, Garofalo, Mann & Schultz ([N689ZxCIKNY @ 00:00:29]) |
-| State-court delay on the most basic rulings | Waiting two or three months just to get five minutes before the judge | Single-injury litigation bogs down compared with monthly MDL status conferences | Searcy Law Video ([yIQ0NYXRsmQ @ 00:04:39]) |
+| Funding gap for leadership-level MDL litigation work | Leadership lawyers take money from their own pockets into a common fund | Firms lacking financial resources cannot hold committee seats or drive discovery | [Searcy Law Video — yIQ0NYXRsmQ @ 00:04:07] |
+| Single-case economics collapse without any consolidation | Tremendous resources would be expended on one individual pharmaceutical case | Economics may not justify moving forward against the most powerful companies | [Attorney Joseph Lyon — nUl1KZ2z_es @ 00:00:44] |
+| Global Daubert ruling on general causation science | Scientific hearing decides whether the particular drug can cause the disease | An adverse answer can get the litigation as a whole dismissed | [Attorney Joseph Lyon — nUl1KZ2z_es @ 00:04:42] |
+| Unpredictable MDL venue assignment by the judicial panel | Order sent the docket somewhere nobody asked for at oral argument | Venue and judge assumptions built before the hearing can collapse after the order | [Searcy Law Video — yIQ0NYXRsmQ @ 00:02:13] |
+| Bellwether outcomes swing the entire remaining inventory | A few hand-picked test trials make or break settlement talks for the rest | Remaining plaintiffs get valued off a matrix built from bellwether verdicts | [Legal Case Info — 5BIMYhzNMzE @ 00:03:30]; [Dolman Law Group — qGQGuFYFCF8 @ 00:01:05] |
+| Incomplete damages workup on an individual injury claim | Out-of-town attorneys ignored future medicals and downstream bills in the settlement | Client left without compensation for future care, still felt to this day | [Dyer, Garofalo, Mann & Schultz — N689ZxCIKNY @ 00:00:29] |
+| State-court delay on the most basic rulings | Waiting two or three months just to get five minutes before the judge | Single-injury litigation bogs down compared with monthly MDL status conferences | [Searcy Law Video — yIQ0NYXRsmQ @ 00:04:39] |
 
 > **OPERATOR GATE — Pre-Commitment Checks Before Signing Into A Consolidated Docket**
 > 

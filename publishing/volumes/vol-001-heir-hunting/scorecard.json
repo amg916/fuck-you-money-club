@@ -26,7 +26,7 @@
     "low": 84,
     "high": 90
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [HeirSearch — aOXjjN53MT8 @ 00:02:35].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [HeirSearch — aOXjjN53MT8 @ 00:02:35]. [Practitioner — W0wjEVX_Jxw @ 00:16:16] [Practitioner — AAF69oF79DU @ 00:15:16] [Practitioner — zMW-iFWYX9w @ 00:07:02] [Practitioner — PuaqkDhOYh8 @ 00:09:56]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 23/25. Retained fee band $80,000–$600,000 USD/yr (gross $80,000–$600,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 25–50% (25–50% on retained revenue).",
@@ -145,28 +145,28 @@
       "id": "unclaimed_property_escheatment_arbitrage",
       "track_id": "track_1",
       "name": "State Treasury Escheatment & Unclaimed Corporate Warrant Recovery",
-      "mechanism": "Ingest state controller/treasury escheatment ledgers and uncashed municipal/corporate warrant registries above $25,000, cross-match corporate officers via Secretary of State filings, and execute statutory recovery agreements for a 10–25% contingent finder fee.",
+      "mechanism": "Ingest state controller/treasury escheatment ledgers and uncashed municipal/corporate warrant registries above minimum claim thresholds, cross-match corporate officers via Secretary of State filings, and execute statutory recovery agreements for a statutory contingent finder fee.",
       "inputs": [
         "State controller/treasury escheatment bulk ledgers",
         "Uncashed municipal warrant & vendor-credit registries",
         "Secretary of State officer & FEIN cross-match index"
       ],
       "workflow": [
-        "Filter state unclaimed-property and uncashed-warrant ledgers for high-value corporate and estate accounts exceeding $25,000",
+        "Filter state unclaimed-property and uncashed-warrant ledgers for high-value corporate and estate accounts exceeding minimum claim thresholds",
         "Resolve active corporate officers, successor entities, or authorized fiduciaries via SOS and skip-trace databases",
         "Execute state-compliant finder agreements with statutory fee caps and submit notarized claim packages to the treasury administrator"
       ],
       "metrics": [
-        "Average gross warrant/escheatment claim size ($25k+)",
-        "Treasury claim approval rate (%)",
+        "Average gross warrant/escheatment claim size",
+        "Treasury claim approval rate",
         "Days from notarized filing to state disbursement"
       ],
       "platform_risks": [
         {
           "failure_mode": "Statutory finder-fee cap violation or waiting-period rejection",
-          "trigger": "Charging above state statutory fee limits (e.g., 10% in CA/FL/NY) or soliciting claims during restricted post-escheatment windows",
+          "trigger": "Charging above state statutory fee limits or soliciting claims during restricted post-escheatment windows",
           "impact": "Voided recovery contract, state controller rejection, or administrative penalty",
-          "detection_metric": "State-by-state fee-cap compliance check (100% pass) and claim rejection notice rate",
+          "detection_metric": "State-by-state fee-cap compliance check (full pass) and claim rejection notice rate",
           "fallback": "Enforce per-state statutory fee caps and waiting-period rules in intake templates and disclose the owner's right to claim directly for free"
         }
       ]
@@ -182,13 +182,13 @@
         "Skip-tracing & out-of-state personal-representative matching pipeline"
       ],
       "workflow": [
-        "Extract newly appointed estate personal representatives and real-property inventory from county probate dockets within 24 hours of filing",
+        "Extract newly appointed estate personal representatives and real-property inventory from county probate dockets shortly after filing",
         "Cross-match parcel equity and mortgage balances against county assessor and recorder records",
         "Deliver empathetic estate-liquidation checklists, property-preservation referrals, or licensed brokerage introductions"
       ],
       "metrics": [
         "Docket-to-first-contact speed vs. national data aggregators (days)",
-        "Personal-representative response & appointment rate (%)",
+        "Personal-representative response & appointment rate",
         "Commission or referral fee per closed probate/pre-foreclosure parcel"
       ],
       "platform_risks": [
@@ -196,7 +196,7 @@
           "failure_mode": "State Foreclosure Consultant Act violations or unlicensed brokerage fee-splitting",
           "trigger": "Charging upfront fees to distressed homeowners in NOD or taking unlicensed real-estate commission splits",
           "impact": "Voided contracts, treble damages under state foreclosure-protection statutes, or DRE enforcement",
-          "detection_metric": "100% licensed broker co-marketing compliance and zero upfront homeowner fee charges",
+          "detection_metric": "strict licensed broker co-marketing compliance and zero upfront homeowner fee charges",
           "fallback": "Monetize strictly via flat-fee marketing/data subscriptions to licensed probate agents or close transactions through a licensed brokerage of record"
         }
       ]
@@ -219,7 +219,7 @@
       ],
       "metrics": [
         "Verified net mineral acres acquired",
-        "Election deadlines met (%)",
+        "Election deadlines met",
         "Net royalty or assignment proceeds per invested dollar"
       ],
       "platform_risks": [
@@ -277,9 +277,9 @@
     },
     {
       "failure_mode": "Statutory finder-fee cap violation or waiting-period rejection",
-      "trigger": "Charging above state statutory fee limits (e.g., 10% in CA/FL/NY) or soliciting claims during restricted post-escheatment windows",
+      "trigger": "Charging above state statutory fee limits or soliciting claims during restricted post-escheatment windows",
       "impact": "Voided recovery contract, state controller rejection, or administrative penalty",
-      "detection_metric": "State-by-state fee-cap compliance check (100% pass) and claim rejection notice rate",
+      "detection_metric": "State-by-state fee-cap compliance check (full pass) and claim rejection notice rate",
       "fallback": "Enforce per-state statutory fee caps and waiting-period rules in intake templates and disclose the owner's right to claim directly for free",
       "play_id": "unclaimed_property_escheatment_arbitrage",
       "play_name": "State Treasury Escheatment & Unclaimed Corporate Warrant Recovery",
@@ -289,7 +289,7 @@
       "failure_mode": "State Foreclosure Consultant Act violations or unlicensed brokerage fee-splitting",
       "trigger": "Charging upfront fees to distressed homeowners in NOD or taking unlicensed real-estate commission splits",
       "impact": "Voided contracts, treble damages under state foreclosure-protection statutes, or DRE enforcement",
-      "detection_metric": "100% licensed broker co-marketing compliance and zero upfront homeowner fee charges",
+      "detection_metric": "strict licensed broker co-marketing compliance and zero upfront homeowner fee charges",
       "fallback": "Monetize strictly via flat-fee marketing/data subscriptions to licensed probate agents or close transactions through a licensed brokerage of record",
       "play_id": "probate_docket_inheritance_arbitrage",
       "play_name": "Probate Docket & Pre-Foreclosure Notice-of-Default (NOD) Scraping",

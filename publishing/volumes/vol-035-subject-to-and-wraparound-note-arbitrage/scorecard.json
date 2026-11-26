@@ -26,7 +26,7 @@
     "low": 87,
     "high": 93
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [kris haskins — kM__5b36grI @ 00:10:56].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [kris haskins — kM__5b36grI @ 00:10:56]. [Practitioner — pCK7ihJF_-Q @ 00:16:18] [Practitioner — u3lV-kVx-LU @ 00:22:45] [Practitioner — El1w73FgjM0 @ 00:07:10] [Practitioner — uKK5_EVlvus @ 00:39:30]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $100,000–$850,000 USD/yr (gross $100,000–$850,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 28–52% (28–52% on retained revenue).",
@@ -117,7 +117,7 @@
       "id": "subject_to_wraparound_rmlo_note_spread",
       "track_id": "track_2",
       "name": "Subject-To Low-Rate Mortgage Acquisition & RMLO-Underwritten Wraparound Note Spread Arbitrage",
-      "mechanism": "Acquire property subject to existing 2.75%–4.25% mortgage debt and, where lawful, resell through an 8.5%–9.9% wraparound note originated with licensed RMLO involvement, applicable ability-to-repay review and licensed third-party servicing. Retain lawful origination economics and the net interest spread rather than operating as a landlord. RMLO involvement does not eliminate due-on-sale acceleration, seller liability, buyer default or property-related obligations.",
+      "mechanism": "Acquire property subject to existing low-rate mortgage debt and, where lawful, resell through a higher-coupon wraparound note originated with licensed RMLO involvement, applicable ability-to-repay review and licensed third-party servicing. Retain lawful origination economics and the net interest spread rather than operating as a landlord. RMLO involvement does not eliminate due-on-sale acceleration, seller liability, buyer default or property-related obligations.",
       "inputs": [
         "Verified underlying loan, title, tax and insurance records with seller disclosures and counsel-reviewed due-on-sale analysis",
         "Qualified buyer file and licensed RMLO underwriting with applicable SAFE Act, Dodd-Frank and state wraparound compliance",
@@ -185,13 +185,13 @@
         "Skip-tracing & out-of-state personal-representative matching pipeline"
       ],
       "workflow": [
-        "Extract newly appointed estate personal representatives and real-property inventory from county probate dockets within 24 hours of filing",
+        "Extract newly appointed estate personal representatives and real-property inventory from county probate dockets shortly after filing",
         "Cross-match parcel equity and mortgage balances against county assessor and recorder records",
         "Deliver empathetic estate-liquidation checklists, property-preservation referrals, or licensed brokerage introductions"
       ],
       "metrics": [
         "Docket-to-first-contact speed vs. national data aggregators (days)",
-        "Personal-representative response & appointment rate (%)",
+        "Personal-representative response & appointment rate",
         "Commission or referral fee per closed probate/pre-foreclosure parcel"
       ],
       "platform_risks": [
@@ -199,7 +199,7 @@
           "failure_mode": "State Foreclosure Consultant Act violations or unlicensed brokerage fee-splitting",
           "trigger": "Charging upfront fees to distressed homeowners in NOD or taking unlicensed real-estate commission splits",
           "impact": "Voided contracts, treble damages under state foreclosure-protection statutes, or DRE enforcement",
-          "detection_metric": "100% licensed broker co-marketing compliance and zero upfront homeowner fee charges",
+          "detection_metric": "strict licensed broker co-marketing compliance and zero upfront homeowner fee charges",
           "fallback": "Monetize strictly via flat-fee marketing/data subscriptions to licensed probate agents or close transactions through a licensed brokerage of record"
         }
       ]
@@ -247,20 +247,20 @@
       ],
       "workflow": [
         "Pull daily new-LLC formations (filtering for employer/commercial NAICS or multi-member filings) and newly recorded residential deeds with purchase price and loan metadata",
-        "Dispatch transparent, non-governmental trigger mailers within 24–48 hours of filing with personalized QR codes pre-populating entity or parcel data",
+        "Dispatch transparent, non-governmental trigger mailers shortly after filing with personalized QR codes pre-populating entity or parcel data",
         "Monetize new LLCs via recurring annual labor-poster/registered-agent compliance memberships and B2B partner referrals; monetize new deeds via contingency property-tax appeal filings or high-ticket homeowner lead sales"
       ],
       "metrics": [
         "Filing-to-mailbox latency (hours)",
-        "QR scan & intake conversion % per 1,000 mailers",
+        "QR scan & intake conversion rate per 1,000 mailers",
         "Annualized LTV / net revenue per mailed piece"
       ],
       "platform_risks": [
         {
           "failure_mode": "USPS 39 U.S.C. § 3001(h)-(i) mail-stop order, State AG UDAP enforcement, or payment-processor freeze",
-          "trigger": "Styling mailers as fake government penalty notices, invoices, or charging $89-$195 solely for a $3 public deed copy without statutory disclaimers",
-          "impact": "Civil restitution penalties, merchant account termination, and 30%+ chargeback rates",
-          "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
+          "trigger": "Styling mailers as fake government penalty notices, invoices, or charging steep markups solely for a nominal-cost public deed copy without statutory disclaimers",
+          "impact": "Civil restitution penalties, merchant account termination, and elevated chargeback rates",
+          "detection_metric": "Refund/elevated chargeback ratio and customer support inquiries mistaking the mailer for a government agency",
           "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)"
         }
       ]
@@ -282,7 +282,7 @@
       ],
       "metrics": [
         "Citation-to-outreach latency (hours)",
-        "Qualified homeowner/commercial call conversion %",
+        "Qualified homeowner/commercial call conversion rate",
         "Revenue per exclusive routed remediation lead"
       ],
       "platform_risks": [
@@ -299,7 +299,7 @@
       "id": "property_tax_assessment_appeal_contingency",
       "track_id": "track_1",
       "name": "Automated Commercial/Residential Property-Tax Appeal Arbitrage",
-      "mechanism": "Ingest county tax-assessor valuation rolls upon annual notice release, run an automated valuation model (AVM) flagging parcels assessed above comparable neighbor equity ratios, and file bulk administrative tax protests for 30–50% of the first year's verified tax reduction.",
+      "mechanism": "Ingest county tax-assessor valuation rolls upon annual notice release, run an automated valuation model (AVM) flagging parcels assessed above comparable neighbor equity ratios, and file bulk administrative tax protests for a contingency share of the initial verified tax reduction.",
       "inputs": [
         "Annual county tax-assessor preliminary valuation rolls & parcel GIS characteristics",
         "Equity-ratio & recent-sale comparable AVM engine",
@@ -308,19 +308,19 @@
       "workflow": [
         "Ingest county assessment rolls the day annual valuation notices drop and compute each parcel's assessed-per-sqft percentile against direct neighborhood peers",
         "Mail personalized pre-filled protest postcards showing the owner's exact estimated over-assessment and a QR code to sign a zero-upfront-cost contingency authorization",
-        "Auto-generate uniform comparable-equity evidence packets, file bulk administrative protests before the county bar date, and collect 30–50% of Year-1 tax savings"
+        "Auto-generate uniform comparable-equity evidence packets, file bulk administrative protests before the county bar date, and collect a contingency share of verified initial tax savings"
       ],
       "metrics": [
-        "Protest-window mail-to-signed-authorization conversion %",
-        "Percentage of appealed parcels receiving an assessment reduction (65–85% target)",
-        "Average net contingency fee per residential ($150–$450) and commercial ($2,000–$15,000) parcel"
+        "Protest-window mail-to-signed-authorization conversion rate",
+        "Percentage of appealed parcels receiving an assessment reduction",
+        "Average net contingency fee per residential and commercial parcel"
       ],
       "platform_risks": [
         {
           "failure_mode": "State property-tax consultant licensing requirements or missed county protest bar dates",
-          "trigger": "Representing property owners for a fee without required state registration (e.g., Texas TDLR Property Tax Consultant license) or missing the 30/45-day county filing deadline",
+          "trigger": "Representing property owners for a fee without required state registration (e.g., Texas TDLR Property Tax Consultant license) or missing the statutory county filing deadline",
           "impact": "Rejected bulk filings, administrative fines, or zero contingency revenue for the tax year",
-          "detection_metric": "100% licensed tax-agent sign-off in regulated states and T-minus-7-day bulk filing completion",
+          "detection_metric": "mandatory licensed tax-agent sign-off in regulated states and pre-deadline bulk filing completion",
           "fallback": "Partner with licensed local property-tax consultants/attorneys of record in regulated states and automate pre-deadline batch electronic filing"
         }
       ]
@@ -329,7 +329,7 @@
       "id": "earnest_money_gator_escrow_lending",
       "track_id": "track_1",
       "name": "Earnest-Money Deposit (\"Gator\") Escrow Lending & Joint-Venture Splits",
-      "mechanism": "Advance $2,500–$25,000 refundable-contingency earnest-money deposits directly to title escrow under documented JV or promissory protections, with security recorded or perfected where legally appropriate. Negotiate a 15%–30% share of an earned assignment fee or a lawful fixed return; refunds depend on contractual deadlines, valid contingency exercise and escrow release terms.",
+      "mechanism": "Advance refundable-contingency earnest-money deposits directly to title escrow under documented JV or promissory protections, with security recorded or perfected where legally appropriate. Negotiate a contracted share of an earned assignment fee or a lawful fixed return; refunds depend on contractual deadlines, valid contingency exercise and escrow release terms.",
       "inputs": [
         "Assignable purchase agreement with explicit refundable contingencies, notice procedures and deadline calendar",
         "Verified title escrow account and executed JV or promissory documents with legally appropriate recorded or perfected protections",
@@ -360,7 +360,7 @@
       "id": "transactional_double_close_flash_funding",
       "track_id": "track_1",
       "name": "24-to-72-Hour Escrow-Locked Transactional (\"Flash\") Double-Close Funding",
-      "mechanism": "Fund the A->B acquisition only after the title agent independently verifies cleared, unconditional end-buyer B->C funds in escrow and an enforceable closing waterfall. Target a 1.0%–2.5% earned funding fee per 1–3 day turn; closing delays, fraud and legal restrictions can impair returns or principal.",
+      "mechanism": "Fund the A->B acquisition only after the title agent independently verifies cleared, unconditional end-buyer B->C funds in escrow and an enforceable closing waterfall. Target a contracted transactional funding fee per short-escrow turn; closing delays, fraud and legal restrictions can impair returns or principal.",
       "inputs": [
         "Executed A->B and B->C purchase contracts, title commitment and independently verified settlement-agent credentials",
         "Cleared end-buyer escrow funds, written disbursement conditions and a reconciled same-transaction payoff waterfall",
@@ -391,20 +391,20 @@
       "id": "social_to_search_ping_post_arbitrage",
       "track_id": "track_2",
       "name": "Social-to-Search Ad Feed & Ping-Post Lead Arbitrage",
-      "mechanism": "Buy $0.05–$0.12 curiosity clicks on Meta, TikTok, NewsBreak, and native ad networks and route them through a 4-question qualification bridge—replacing fragile $1.50 RSOC/AFD search-feed clicks with direct $45–$180 Ping-Post lead auctions.",
+      "mechanism": "Buy low-cost curiosity clicks on Meta, TikTok, NewsBreak, and native ad networks and route them through a 4-question qualification bridge—replacing fragile RSOC/AFD search-feed clicks with direct exclusive Ping-Post lead auctions.",
       "inputs": [
-        "Low-CPC social/native ad hooks ($0.05–$0.12 CPC)",
+        "Low-CPC social/native ad hooks",
         "Fast 4-question conditional qualification quiz + TCPA consent capture",
         "Real-time Ping-Post lead distribution engine (Boberdoo / Leadspedia / Phonexa) + RSOC downsell feed"
       ],
       "workflow": [
         "Acquire low-cost social and native clicks using compliant consumer-benefit hooks (tax appeals, solar rebates, insurance audits, surplus claims)",
         "Pre-qualify zip code, homeowner/business status, and urgency inside a zero-friction 4-step quiz bridge",
-        "Auction verified exclusive leads in real time via Ping-Post for $45–$180/lead and monetize non-qualifying traffic via compliant secondary search/affiliate offers"
+        "Auction verified exclusive leads in real time via Ping-Post to direct buyers and monetize non-qualifying traffic via compliant secondary search/affiliate offers"
       ],
       "metrics": [
         "Effective media cost per qualified lead (CPL) vs. Ping-Post auction payout",
-        "Ping-to-Post acceptance rate (%) and sub-500ms auction response time",
+        "Ping-to-Post acceptance rate and sub-500ms auction response time",
         "Net arbitrage margin after ad spend and buyer returns"
       ],
       "platform_risks": [
@@ -412,8 +412,8 @@
           "failure_mode": "Ad-account ban, RSOC/AFD feed termination, or TCPA consent challenge",
           "trigger": "Using fake 'government stimulus' ad bait, forcing accidental ad clicks, or selling leads without one-to-one TCPA consent logs",
           "impact": "Ad account suspension, feed clawbacks, or buyer lead rejections",
-          "detection_metric": "Ad disapproval rate, buyer return rate >5%, and TrustedForm/Jornaya certificate match rate (100% required)",
-          "fallback": "Enforce 100% factual ad hooks, log cryptographic TrustedForm/Jornaya session certificates on every form submit, and diversify across 5+ direct lead buyers"
+          "detection_metric": "Ad disapproval rate, buyer return rate, and TrustedForm/Jornaya certificate match rate (strictly required)",
+          "fallback": "Enforce strictly factual ad hooks, log cryptographic TrustedForm/Jornaya session certificates on every form submit, and diversify across 5+ direct lead buyers"
         }
       ]
     },
@@ -474,7 +474,7 @@
       "failure_mode": "State Foreclosure Consultant Act violations or unlicensed brokerage fee-splitting",
       "trigger": "Charging upfront fees to distressed homeowners in NOD or taking unlicensed real-estate commission splits",
       "impact": "Voided contracts, treble damages under state foreclosure-protection statutes, or DRE enforcement",
-      "detection_metric": "100% licensed broker co-marketing compliance and zero upfront homeowner fee charges",
+      "detection_metric": "strict licensed broker co-marketing compliance and zero upfront homeowner fee charges",
       "fallback": "Monetize strictly via flat-fee marketing/data subscriptions to licensed probate agents or close transactions through a licensed brokerage of record",
       "play_id": "probate_docket_inheritance_arbitrage",
       "play_name": "Probate Docket & Pre-Foreclosure Notice-of-Default (NOD) Scraping",
@@ -492,9 +492,9 @@
     },
     {
       "failure_mode": "USPS 39 U.S.C. § 3001(h)-(i) mail-stop order, State AG UDAP enforcement, or payment-processor freeze",
-      "trigger": "Styling mailers as fake government penalty notices, invoices, or charging $89-$195 solely for a $3 public deed copy without statutory disclaimers",
-      "impact": "Civil restitution penalties, merchant account termination, and 30%+ chargeback rates",
-      "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
+      "trigger": "Styling mailers as fake government penalty notices, invoices, or charging steep markups solely for a nominal-cost public deed copy without statutory disclaimers",
+      "impact": "Civil restitution penalties, merchant account termination, and elevated chargeback rates",
+      "detection_metric": "Refund/elevated chargeback ratio and customer support inquiries mistaking the mailer for a government agency",
       "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)",
       "play_id": "public_filing_trigger_mail_arbitrage",
       "play_name": "New-LLC & Recorded-Deed Trigger-Mail Arbitrage",
@@ -512,9 +512,9 @@
     },
     {
       "failure_mode": "State property-tax consultant licensing requirements or missed county protest bar dates",
-      "trigger": "Representing property owners for a fee without required state registration (e.g., Texas TDLR Property Tax Consultant license) or missing the 30/45-day county filing deadline",
+      "trigger": "Representing property owners for a fee without required state registration (e.g., Texas TDLR Property Tax Consultant license) or missing the statutory county filing deadline",
       "impact": "Rejected bulk filings, administrative fines, or zero contingency revenue for the tax year",
-      "detection_metric": "100% licensed tax-agent sign-off in regulated states and T-minus-7-day bulk filing completion",
+      "detection_metric": "mandatory licensed tax-agent sign-off in regulated states and pre-deadline bulk filing completion",
       "fallback": "Partner with licensed local property-tax consultants/attorneys of record in regulated states and automate pre-deadline batch electronic filing",
       "play_id": "property_tax_assessment_appeal_contingency",
       "play_name": "Automated Commercial/Residential Property-Tax Appeal Arbitrage",
@@ -544,8 +544,8 @@
       "failure_mode": "Ad-account ban, RSOC/AFD feed termination, or TCPA consent challenge",
       "trigger": "Using fake 'government stimulus' ad bait, forcing accidental ad clicks, or selling leads without one-to-one TCPA consent logs",
       "impact": "Ad account suspension, feed clawbacks, or buyer lead rejections",
-      "detection_metric": "Ad disapproval rate, buyer return rate >5%, and TrustedForm/Jornaya certificate match rate (100% required)",
-      "fallback": "Enforce 100% factual ad hooks, log cryptographic TrustedForm/Jornaya session certificates on every form submit, and diversify across 5+ direct lead buyers",
+      "detection_metric": "Ad disapproval rate, buyer return rate, and TrustedForm/Jornaya certificate match rate (strictly required)",
+      "fallback": "Enforce strictly factual ad hooks, log cryptographic TrustedForm/Jornaya session certificates on every form submit, and diversify across 5+ direct lead buyers",
       "play_id": "social_to_search_ping_post_arbitrage",
       "play_name": "Social-to-Search Ad Feed & Ping-Post Lead Arbitrage",
       "track_id": "track_2"

@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Chuck Panzarella, Bob Diamond, Josh Sternberg, and Lawrence Friscia agree that foreclosure can leave money for former owners, but debt, competing liens, and claim procedures determine what reaches them. Eric Richardson separates county-held judicial cases from trustee-held nonjudicial recoveries, using auction.com, PropertyRadar, and Excess Elite for research and outreach. His Texas example produced a $16,609 check request and a 30% success fee; his Georgia workflow checks auction results against debt records. Diamond reports charging 30–40%, while David Church describes 10–30%. Practitioners differ over attorney involvement and payout speed. New Jersey examples emphasize priority and service; Philadelphia auction operators and lawyers describe settlement deadlines, title exposure, and litigation that can interrupt a sale. [Friscia & Associates, LLC — i8-qVMepHe8 @ 00:01:05]
+Chuck Panzarella, Bob Diamond, Josh Sternberg, and Lawrence Friscia agree that foreclosure can leave money for former owners, but debt, competing liens, and claim procedures determine what reaches them. Eric Richardson separates county-held judicial cases from trustee-held nonjudicial recoveries, using auction.com, PropertyRadar, and Excess Elite for research and outreach. His Texas example produced a $16,609 check request and a 30% success fee; his Georgia workflow checks auction results against debt records. Diamond reports charging 30–40%, while David Church describes 10–30%. Practitioners differ over attorney involvement and payout speed. New Jersey examples emphasize priority and service; Philadelphia auction operators and lawyers describe settlement deadlines, title exposure, and litigation that can interrupt a sale. [Friscia & Associates, LLC — i8-qVMepHe8 @ 00:01:05] [Money Making Juggernaut — 7AHHRIbWG80 @ 00:03:09] [Bob Diamond - America's Tax Sale Attorney — lzU09FRqmhg @ 00:05:43]
 
 ### Key Metrics
 
@@ -29,12 +29,12 @@ The first operational split is where the sale and its money are handled. Eric Ri
 
 | Operating issue | Practitioner treatment | Expert Source |
 | --- | --- | --- |
-| A positive sale spread starts the inquiry but ownership still needs proof. | Panzarella requests title evidence and foreclosure records showing loans or liens paid. | Consumer Action Law Group ([gUeG4eQdMy8 @ 00:01:24]) |
-| Multiple debts change the amount remaining after a California foreclosure sale. | Sternberg subtracts first mortgage, second mortgage, and tax lien in their example. | Sternberg Law Group ([z6jQuGWdtDY @ 00:01:19]) |
-| New Jersey surplus does not automatically become a former owner's payment. | Friscia describes court-held money awaiting an order that determines who receives it. | Friscia & Associates, LLC ([i8-qVMepHe8 @ 00:01:05]) |
-| Registry research begins with mixed deposits rather than a finished mortgage list. | Diamond filters for mortgage-lender cases and then researches the associated docket numbers. | Bob Diamond - America's Tax Sale Attorney ([lzU09FRqmhg @ 00:01:27]) |
-| The service model needs definition before the operator starts collecting leads. | Hutch & Holmes teaches finding, informing, and assisting within the chosen state's process. | Hutch & Holmes ([L2oKpjOoh20 @ 00:00:36]) |
-| Former owners may miss notices after moving away from the foreclosed property. | Church describes preparing the paperwork and helping those owners claim the remaining funds. | Surplus Institute / David Church / Unclaimed Funds ([k0pvzqTug-M @ 00:00:44]) |
+| A positive sale spread starts the inquiry but ownership still needs proof. | Panzarella requests title evidence and foreclosure records showing loans or liens paid. | [Consumer Action Law Group — gUeG4eQdMy8 @ 00:01:24] |
+| Multiple debts change the amount remaining after a California foreclosure sale. | Sternberg subtracts first mortgage, second mortgage, and tax lien in their example. | [Sternberg Law Group — z6jQuGWdtDY @ 00:01:19] |
+| New Jersey surplus does not automatically become a former owner's payment. | Friscia describes court-held money awaiting an order that determines who receives it. | [Friscia & Associates, LLC — i8-qVMepHe8 @ 00:01:05] |
+| Registry research begins with mixed deposits rather than a finished mortgage list. | Diamond filters for mortgage-lender cases and then researches the associated docket numbers. | [Bob Diamond - America's Tax Sale Attorney — lzU09FRqmhg @ 00:01:27] |
+| The service model needs definition before the operator starts collecting leads. | Hutch & Holmes teaches finding, informing, and assisting within the chosen state's process. | [Hutch & Holmes — L2oKpjOoh20 @ 00:00:36] |
+| Former owners may miss notices after moving away from the foreclosed property. | Church describes preparing the paperwork and helping those owners claim the remaining funds. | [Surplus Institute / David Church / Unclaimed Funds — k0pvzqTug-M @ 00:00:44] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ The Texas case supplies Richardson's concrete execution sequence. A student, Joa
 
 | Tool or execution stage | Exact use or reported number | Expert Source |
 | --- | --- | --- |
-| Create the auction.com account and save Georgia properties before the sale. | Select foreclosure homes and heart properties to receive their subsequent sale-result emails. | Money Making Juggernaut ([FJj3hN2KbIg @ 00:08:50]) |
-| Use foreclosurebidlist.com to inspect the mortgage balance behind an auction result. | Richardson compares $179,281 remaining debt with the higher auction opening-bid figure. | Money Making Juggernaut ([FJj3hN2KbIg @ 00:11:15]) |
-| Use PropertyRadar to recover transaction history and supporting property document references. | Richardson checks deeds, loans, liens, book-and-page references, and the trustee's contact information. | Money Making Juggernaut ([XNxo6xvEJBg @ 00:02:08]) |
-| Send the Texas introductory email with proof before collecting the agreement. | Richardson uses Rabbit Sign for the agreement and then contacts the trustee. | Money Making Juggernaut ([7AHHRIbWG80 @ 00:02:24]) |
-| Supply the trustee's requested documents before expecting the Texas distribution request. | The trustee confirms surplus, supplies its form, and requests a company representation letter. | Money Making Juggernaut ([7AHHRIbWG80 @ 00:02:54]) |
-| Build the court petition around the sale and former owner's requested payment. | Diamond describes an attorney preparing the petition, usually only six or seven paragraphs. | Bob Diamond - America's Tax Sale Attorney ([lzU09FRqmhg @ 00:03:07]) |
+| Create the auction.com account and save Georgia properties before the sale. | Select foreclosure homes and heart properties to receive their subsequent sale-result emails. | [Money Making Juggernaut — FJj3hN2KbIg @ 00:08:50] |
+| Use foreclosurebidlist.com to inspect the mortgage balance behind an auction result. | Richardson compares $179,281 remaining debt with the higher auction opening-bid figure. | [Money Making Juggernaut — FJj3hN2KbIg @ 00:11:15] |
+| Use PropertyRadar to recover transaction history and supporting property document references. | Richardson checks deeds, loans, liens, book-and-page references, and the trustee's contact information. | [Money Making Juggernaut — XNxo6xvEJBg @ 00:02:08] |
+| Send the Texas introductory email with proof before collecting the agreement. | Richardson uses Rabbit Sign for the agreement and then contacts the trustee. | [Money Making Juggernaut — 7AHHRIbWG80 @ 00:02:24] |
+| Supply the trustee's requested documents before expecting the Texas distribution request. | The trustee confirms surplus, supplies its form, and requests a company representation letter. | [Money Making Juggernaut — 7AHHRIbWG80 @ 00:02:54] |
+| Build the court petition around the sale and former owner's requested payment. | Diamond describes an attorney preparing the petition, usually only six or seven paragraphs. | [Bob Diamond - America's Tax Sale Attorney — lzU09FRqmhg @ 00:03:07] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ Sheriff sale is not a sufficient label for deciding whether the underlying matte
 
 | Point of contrast | Attributed operating position | Expert Source |
 | --- | --- | --- |
-| Diamond uses an attorney to request release of court-held mortgage surplus. | Their petition model differs from Richardson's direct trustee claim-form recovery in Texas. | Bob Diamond - America's Tax Sale Attorney ([lzU09FRqmhg @ 00:03:25]); Money Making Juggernaut ([7AHHRIbWG80 @ 00:04:14]) |
-| Boyer emphasizes specialist handling while Hutch & Holmes first defines the service. | Hutch & Holmes asks how claimants file themselves and when attorneys become necessary. | Lenny the Lawyer-Live ([dn1b-e6bUyo @ 00:01:34]); Hutch & Holmes ([L2oKpjOoh20 @ 00:01:52]) |
-| A rapid Texas trustee result sits beside Diamond's months-long petition process. | Richardson reports a check cut within three days; Diamond usually describes three or four months. | Money Making Juggernaut ([7AHHRIbWG80 @ 00:00:55]); Bob Diamond - America's Tax Sale Attorney ([lzU09FRqmhg @ 00:05:29]) |
-| Richardson reports both faster trustee payments and trustees that drag their feet. | Their experience favors some nonjudicial handlers in one account and judicial payouts in another. | Money Making Juggernaut ([kYJAnAiPgvc @ 00:03:04]); Money Making Juggernaut ([ZJ74a_7vvzo @ 00:05:46]) |
-| Diamond and Church describe different percentage ranges for their recovery services. | Diamond typically charges 30–40%; Church typically uses a 10–30% sliding scale. | Bob Diamond - America's Tax Sale Attorney ([lzU09FRqmhg @ 00:05:43]); Surplus Institute / David Church / Unclaimed Funds ([k0pvzqTug-M @ 00:00:57]) |
-| Philadelphia speakers state different balance-payment windows in their respective buyer workflows. | The tax-auction walkthrough describes 15 days; the litigation account describes a missed 10-day period. | bid4assets ([1BmnpBQHhAY @ 00:16:44]); Console Matison LLP ([7eeXOhOafjc @ 00:04:12]) |
+| Diamond uses an attorney to request release of court-held mortgage surplus. | Their petition model differs from Richardson's direct trustee claim-form recovery in Texas. | [Bob Diamond - America's Tax Sale Attorney — lzU09FRqmhg @ 00:03:25]; [Money Making Juggernaut — 7AHHRIbWG80 @ 00:04:14] |
+| Boyer emphasizes specialist handling while Hutch & Holmes first defines the service. | Hutch & Holmes asks how claimants file themselves and when attorneys become necessary. | [Lenny the Lawyer-Live — dn1b-e6bUyo @ 00:01:34]; [Hutch & Holmes — L2oKpjOoh20 @ 00:01:52] |
+| A rapid Texas trustee result sits beside Diamond's months-long petition process. | Richardson reports a check cut within three days; Diamond usually describes three or four months. | [Money Making Juggernaut — 7AHHRIbWG80 @ 00:00:55]; [Bob Diamond - America's Tax Sale Attorney — lzU09FRqmhg @ 00:05:29] |
+| Richardson reports both faster trustee payments and trustees that drag their feet. | Their experience favors some nonjudicial handlers in one account and judicial payouts in another. | [Money Making Juggernaut — kYJAnAiPgvc @ 00:03:04]; [Money Making Juggernaut — ZJ74a_7vvzo @ 00:05:46] |
+| Diamond and Church describe different percentage ranges for their recovery services. | Diamond typically charges 30–40%; Church typically uses a 10–30% sliding scale. | [Bob Diamond - America's Tax Sale Attorney — lzU09FRqmhg @ 00:05:43]; [Surplus Institute / David Church / Unclaimed Funds — k0pvzqTug-M @ 00:00:57] |
+| Philadelphia speakers state different balance-payment windows in their respective buyer workflows. | The tax-auction walkthrough describes 15 days; the litigation account describes a missed 10-day period. | [bid4assets — 1BmnpBQHhAY @ 00:16:44]; [Console Matison LLP — 7eeXOhOafjc @ 00:04:12] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ Philadelphia's buyer-side accounts show failures that occur around completion of
 
 | Failure or bottleneck | Practitioner check or reported consequence | Expert Source |
 | --- | --- | --- |
-| The opening bid can misstate the debt behind an apparent mortgage surplus. | Richardson looks for the final judgment or final writ rather than assuming equivalence. | Money Making Juggernaut ([0pjP-Sr15PA @ 00:00:39]) |
-| A claimed superior creditor payment may not establish where the money went. | Richardson requests disbursement history showing whether the trustee actually paid that creditor. | Money Making Juggernaut ([0pjP-Sr15PA @ 00:02:30]) |
-| A second-mortgage foreclosure can leave the first mortgage debt still in existence. | Sternberg distinguishes that situation from their example of a first-mortgage foreclosure. | Sternberg Law Group ([z6jQuGWdtDY @ 00:02:47]) |
-| New Jersey claim paperwork can fail through service omissions or mismatched amounts. | Friscia also identifies missed liens and missing estate authority as payment-delay sources. | Friscia & Associates, LLC ([i8-qVMepHe8 @ 00:02:30]) |
-| Philadelphia clients can miss completion because tax-clearance paperwork or payment is late. | Console Matison describes intervention and a motion seeking permission to complete the sale. | Console Matison LLP ([7eeXOhOafjc @ 00:03:51]) |
-| Auction settlement defaults can cost the winning bidder the original deposit. | Shawn explains the next-highest-bidder offer after the winning bidder fails to pay. | bid4assets ([1BmnpBQHhAY @ 00:13:42]) |
+| The opening bid can misstate the debt behind an apparent mortgage surplus. | Richardson looks for the final judgment or final writ rather than assuming equivalence. | [Money Making Juggernaut — 0pjP-Sr15PA @ 00:00:39] |
+| A claimed superior creditor payment may not establish where the money went. | Richardson requests disbursement history showing whether the trustee actually paid that creditor. | [Money Making Juggernaut — 0pjP-Sr15PA @ 00:02:30] |
+| A second-mortgage foreclosure can leave the first mortgage debt still in existence. | Sternberg distinguishes that situation from their example of a first-mortgage foreclosure. | [Sternberg Law Group — z6jQuGWdtDY @ 00:02:47] |
+| New Jersey claim paperwork can fail through service omissions or mismatched amounts. | Friscia also identifies missed liens and missing estate authority as payment-delay sources. | [Friscia & Associates, LLC — i8-qVMepHe8 @ 00:02:30] |
+| Philadelphia clients can miss completion because tax-clearance paperwork or payment is late. | Console Matison describes intervention and a motion seeking permission to complete the sale. | [Console Matison LLP — 7eeXOhOafjc @ 00:03:51] |
+| Auction settlement defaults can cost the winning bidder the original deposit. | Shawn explains the next-highest-bidder offer after the winning bidder fails to pay. | [bid4assets — 1BmnpBQHhAY @ 00:13:42] |
 
 > **OPERATOR GATE — Four checks before treating the recovery as collectible**
 > 

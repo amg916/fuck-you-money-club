@@ -26,7 +26,7 @@
     "low": 87,
     "high": 93
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Miles & Money — Z7JVP9RYCwc @ 00:01:11].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Miles & Money — Z7JVP9RYCwc @ 00:01:11]. [Practitioner — w246jND2Ahw @ 00:06:36] [Practitioner — o1VRiVMJTpY @ 00:16:31] [Practitioner — v-IpSBjauKY @ 00:11:04] [Practitioner — QWuDUoAMiQU @ 00:01:59]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $112,500–$720,000 USD/yr (gross $250,000–$1,600,000 USD/yr at 45% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 12–24% (26.67–53.33% on retained revenue).",
@@ -161,7 +161,7 @@
         "4. Track service acceptance, payroll obligations, and authorized fee payments against contract terms"
       ],
       "metrics": [
-        "Compliant bids accepted (%)",
+        "Compliant bids accepted",
         "Net coordination margin per contract",
         "On-time service acceptance rate"
       ],
@@ -179,7 +179,7 @@
       "id": "government_rfp_subcontractor_brokerage",
       "track_id": "track_1",
       "name": "SAM.gov / Municipal RFP Scraping & Prime-Subcontractor Spread Arbitrage",
-      "mechanism": "Scrape federal SAM.gov, state procurement portals, and municipal bid boards for low-bid-density service solicitations (janitorial, grounds, courier, translation, IT staffing), pairing compliant proposal automation with vetted local fulfillment subcontractors for a 15–30% management spread.",
+      "mechanism": "Scrape federal SAM.gov, state procurement portals, and municipal bid boards for low-bid-density service solicitations (janitorial, grounds, courier, translation, IT staffing), pairing compliant proposal automation with vetted local fulfillment subcontractors for a contracted management spread.",
       "inputs": [
         "SAM.gov Contract Opportunities API & state/municipal e-procurement feeds",
         "Historical FPDS award pricing benchmark database",
@@ -188,19 +188,19 @@
       "workflow": [
         "Screen daily federal, state, and municipal RFPs/RFQs with <3 historical bidders and clear unit-price schedules",
         "Benchmark winning historical unit rates via FPDS/FOIA award records and lock in binding back-to-back quotes from insured local operators",
-        "Submit compliant bid packages and manage billing, insurance, and QA reporting while retaining a 15–30% prime-management or authorized broker spread"
+        "Submit compliant bid packages and manage billing, insurance, and QA reporting while retaining a contracted prime-management or authorized broker spread"
       ],
       "metrics": [
-        "Bid-to-award win rate (%) on low-competition solicitations",
-        "Net prime-to-subcontractor gross margin (15–30% target)",
+        "Bid-to-award win rate on low-competition solicitations",
+        "Net prime-to-subcontractor gross margin",
         "Contract renewal / option-year retention rate"
       ],
       "platform_risks": [
         {
           "failure_mode": "FAR 52.219-14 (Limitations on Subcontracting) violation or illegal pass-through scheme",
-          "trigger": "Bidding small-business set-aside contracts and subcontracting 100% of the work to non-similarly-situated entities without performing required prime share",
+          "trigger": "Bidding small-business set-aside contracts and subcontracting the entire scope of work to non-similarly-situated entities without performing required prime share",
           "impact": "Contract termination for default, False Claims Act liability, or SAM.gov debarment",
-          "detection_metric": "Subcontracted labor-cost percentage strictly within FAR 52.219-14 limits (<=50% for services unless partnering with similarly situated small businesses)",
+          "detection_metric": "Subcontracted labor-cost percentage strictly within FAR 52.219-14 limits (within statutory service caps unless partnering with similarly situated small businesses)",
           "fallback": "Bid unrestricted commercial/municipal contracts without set-aside caps, or team exclusively with 'similarly situated entities' under 13 CFR § 125.6"
         }
       ]
@@ -209,7 +209,7 @@
       "id": "hospital_lien_medical_receivables_arbitrage",
       "track_id": "track_1",
       "name": "Out-of-Network Medical Claim & ERISA Appeal Contingency Recovery",
-      "mechanism": "Partner with surgical centers, air/ground ambulance operators, and specialty clinics to ingest underpaid or denied commercial insurance claims, automating federal No Surprises Act IDR (Independent Dispute Resolution) and ERISA administrative appeals on a 20–35% contingency fee.",
+      "mechanism": "Partner with surgical centers, air/ground ambulance operators, and specialty clinics to ingest underpaid or denied commercial insurance claims, automating federal No Surprises Act IDR (Independent Dispute Resolution) and ERISA administrative appeals on a contingency-fee basis.",
       "inputs": [
         "Provider 835/837 EDI remittance & denial feeds (CO-45, CO-50, PR-96 codes)",
         "Qualified Payment Amount (QPA) & regional FAIR Health benchmark database",
@@ -217,20 +217,20 @@
       ],
       "workflow": [
         "Ingest denied and severely underpaid out-of-network commercial claims from specialty medical practices",
-        "Cross-reference payer remittances against statutory Open Negotiation windows (30 business days) under the No Surprises Act and ERISA SPD timelines",
-        "Generate evidence-backed arbitration briefs and ERISA appeals, collecting 20–35% of the incremental insurer payout above the initial remittance"
+        "Cross-reference payer remittances against statutory Open Negotiation windows under the No Surprises Act and ERISA SPD timelines",
+        "Generate evidence-backed arbitration briefs and ERISA appeals, collecting an agreed share of the incremental insurer payout above the initial remittance"
       ],
       "metrics": [
-        "Average incremental recovery per arbitrated claim ($1,500–$25,000+)",
-        "IDR / ERISA appeal win rate vs. initial payer offer (%)",
+        "Average incremental recovery per arbitrated claim",
+        "IDR / ERISA appeal win rate vs. initial payer offer",
         "Contingency revenue per practice partner per month"
       ],
       "platform_risks": [
         {
-          "failure_mode": "Missed 30-day Open Negotiation / 4-day IDR initiation statutory deadlines or HIPAA breach",
+          "failure_mode": "Missed statutory Open Negotiation or Federal IDR initiation deadlines or HIPAA breach",
           "trigger": "Failing to file within strict federal No Surprises Act business-day windows or handling PHI without a signed Business Associate Agreement (BAA)",
           "impact": "Permanent forfeiture of IDR arbitration eligibility on expired claims or HIPAA compliance penalties",
-          "detection_metric": "100% BAA execution before EDI ingestion and automated T-minus-5-day statutory deadline alerts",
+          "detection_metric": "mandatory BAA execution before EDI ingestion and automated pre-deadline statutory alerts",
           "fallback": "Enforce HIPAA-compliant encrypted EDI pipelines with signed BAAs and fall back to longer-window ERISA administrative appeals when IDR windows have lapsed"
         }
       ]
@@ -239,7 +239,7 @@
       "id": "out_of_network_dme_telehealth_billing_arbitrage",
       "track_id": "track_1",
       "name": "Out-of-Network DME, CGM & Diagnostic Reference Lab Billing Arbitrage",
-      "mechanism": "Operating a healthcare Management Services Organization (MSO) and performance patient-acquisition engine that pairs targeted paid-social symptom funnels with independent telehealth physician groups and licensed Durable Medical Equipment (DME) / reference lab suppliers—acquiring insured patients at $85–$220 CAC for high-margin HCPCS/CPT codes (Continuous Glucose Monitors, pneumatic compression devices, home sleep testing, custom orthotics) that reimburse $900–$3,500+ against $70–$220 hardware COGS.",
+      "mechanism": "Operating a healthcare Management Services Organization (MSO) and performance patient-acquisition engine that pairs targeted paid-social symptom funnels with independent telehealth physician groups and licensed Durable Medical Equipment (DME) / reference lab suppliers—acquiring insured patients at controlled paid-social CAC for high-margin HCPCS/CPT codes (Continuous Glucose Monitors, pneumatic compression devices, home sleep testing, custom orthotics) where allowed payer fee-schedule reimbursements substantially exceed hardware COGS.",
       "inputs": [
         "CMS DMEPOS Fee Schedule and commercial payer allowables matrix by HCPCS code and state MAC jurisdiction",
         "Real-time insurance-eligibility and deductible verification API (Availity / Waystar / Stedi)",
@@ -249,19 +249,19 @@
         "Run high-converting paid social and search funnels educating commercially insured and Medicare-eligible patients on covered at-home medical devices (CGMs, lymphedema pumps, sleep apnea monitors)",
         "Perform instant real-time eligibility and remaining-deductible checks via EDI 270/271 before scheduling any clinical intake",
         "Route qualified patients to an independent physician practice for a legitimate synchronous/asynchronous telehealth evaluation and medical-necessity chart documentation",
-        "Fulfill the prescribed hardware and recurring monthly supply refills through a licensed DME entity, collecting Recurring Rental / Resupply reimbursements every 30–90 days"
+        "Fulfill the prescribed hardware and recurring monthly supply refills through a licensed DME entity, collecting Recurring Rental / Resupply reimbursements on standard payer resupply cycles"
       ],
       "metrics": [
-        "Verified insurance-eligible patient CAC ($85–$220) vs. 12-month LTV including recurring resupply fills ($1,800–$4,500)",
-        "First-pass clean claim acceptance rate (%) and days sales outstanding (DSO)",
-        "Physician medical-necessity chart audit pass rate (100% LCD/NCD criteria match)"
+        "Verified insurance-eligible patient CAC vs. annual LTV including recurring resupply fills",
+        "First-pass clean claim acceptance rate and days sales outstanding (DSO)",
+        "Physician medical-necessity chart audit pass rate (full LCD/NCD criteria match)"
       ],
       "platform_risks": [
         {
           "failure_mode": "Payer post-payment audit recoupment or Anti-Kickback Statute (AKS) per-referral fee scrutiny",
           "trigger": "Paying per-lead commissions tied to federal healthcare volume or submitting claims without complete Local Coverage Determination (LCD) chart notes",
           "impact": "MAC prepayment review hold or clawback of reimbursed claims",
-          "detection_metric": "100% automated LCD clinical-criteria checklist validation before claim EDI 837P submission and strict flat-fee MSO billing",
+          "detection_metric": "automated LCD clinical-criteria checklist validation before claim EDI 837P submission and strict flat-fee MSO billing",
           "fallback": "Structure all marketing and software agreements strictly under Safe-Harbor Personal Services / MSO flat fair-market-value retainers, prioritize commercial payers and recurring CGM resupply, and enforce third-party clinical chart review"
         }
       ]
@@ -278,7 +278,7 @@
       ],
       "workflow": [
         "1. Confirm WOTC authorization for each hire date and complete required prescreening by the job-offer date",
-        "2. Submit Form 8850 and required supporting forms within the applicable 28-day deadline and track state certification and qualifying hours",
+        "2. Submit Form 8850 and required supporting forms within the statutory post-hire filing window and track state certification and qualifying hours",
         "3. Separately document Section 41 qualifying research and expenses, reconciling wage overlap and applicable deduction adjustments with a tax professional",
         "4. Obtain employer and preparer approval before filing, retain audit support, and collect permitted fees without guaranteeing credits"
       ],
@@ -303,7 +303,7 @@
       "name": "Multi-Location Google Business Profile (GBP) Local-Pack Grid Arbitrage",
       "mechanism": "Capture high-margin Google Maps 3-Pack calls across tier-2/3 metros by partnering with real, licensed local tradespeople to co-verify legitimate physical office/shop locations, wiring call-tracking numbers and review-automation workflows to monetize excess lead capacity.",
       "inputs": [
-        "Geo-grid rank tracker identifying low-review-count Map Pack gaps in $3k+ home/commercial verticals",
+        "Geo-grid rank tracker identifying low-review-count Map Pack gaps in high-ticket home/commercial verticals",
         "Joint-venture co-verification agreements with real brick-and-mortar licensed contractors",
         "Dynamic call routing (Ringba) + automated SMS post-job review velocity loop"
       ],
@@ -313,16 +313,16 @@
         "Optimize GBP primary/secondary categories, service-area pages, and automated customer review requests to lock top-3 Map Pack placement and bill per qualified call"
       ],
       "metrics": [
-        "Local Geo-Grid Top-3 share of voice (%)",
+        "Local Geo-Grid Top-3 share of voice",
         "Qualified inbound Map Pack calls per location per month",
-        "Net revenue per location ($1,500–$6,000/mo) and partner retention"
+        "Net revenue per location and partner retention"
       ],
       "platform_risks": [
         {
           "failure_mode": "Google Business Profile video-verification failure or network-wide account suspension",
           "trigger": "Creating fake storefront listings at UPS stores, virtual offices, or residential addresses without signage/licensing",
           "impact": "Immediate GBP suspension and loss of all accumulated reviews and Map Pack calls",
-          "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
+          "detection_metric": "complete physical signage, utility bill, and state contractor license verification readiness per profile",
           "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages"
         }
       ]
@@ -331,21 +331,21 @@
       "id": "rank_and_rent_pay_per_call_routing",
       "track_id": "track_2",
       "name": "Rank-and-Rent Digital Real Estate & Pay-Per-Call Routing",
-      "mechanism": "Build and rank local high-ticket service hubs (foundation repair, water restoration, probate liquidation, commercial roofing) wired to dynamic call-tracking switches (Ringba / Twilio) that auto-bill local operators $75–$300 per inbound call lasting over 90 seconds.",
+      "mechanism": "Build and rank local high-ticket service hubs (foundation repair, water restoration, probate liquidation, commercial roofing) wired to dynamic call-tracking switches (Ringba / Twilio) that auto-bill local operators per qualified inbound call exceeding the minimum duration threshold.",
       "inputs": [
         "City + high-ticket emergency/specialty service domain portfolio",
         "Ringba / Twilio dynamic number insertion (DNI) & IVR duration billing switch",
         "Co-verified local contractor partner agreements with card-on-file auto-recharge"
       ],
       "workflow": [
-        "Launch fast programmatic local service pages and cost calculators for high-ticket, high-urgency verticals ($5,000+ average job ticket)",
+        "Launch fast programmatic local service pages and cost calculators for high-ticket, high-urgency verticals",
         "Partner with a licensed brick-and-mortar operator in each city for legitimate Google Business Profile co-verification while retaining ownership of the domain and tracking numbers",
-        "Route inbound prospect calls through Ringba with a 90-second duration threshold, automatically charging the partner's card on file per qualified call"
+        "Route inbound prospect calls through Ringba with a minimum call-duration threshold, automatically charging the partner's card on file per qualified call"
       ],
       "metrics": [
-        "Inbound calls per site per month & % of calls >90 seconds",
-        "Revenue per qualified call ($75–$300) and contractor retention rate",
-        "Portfolio gross margin (80–90% once ranked)"
+        "Inbound calls per site per month & share of duration-qualified calls",
+        "Revenue per qualified call and contractor retention rate",
+        "Portfolio gross margin"
       ],
       "platform_risks": [
         {
@@ -361,7 +361,7 @@
       "id": "multi_inbox_free_workspace_outbound_clusters",
       "track_id": "track_2",
       "name": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure",
-      "mechanism": "Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 developer/partner tenants, Cloudflare Email Routing, and low-cost SMTP relays—sending strictly 15–25 plain-text emails per inbox per day across 300+ free/subsidized mailboxes to deliver 150,000+ monthly B2B cold emails into primary inboxes without paying $6–$12/seat retail Google Workspace pricing.",
+      "mechanism": "Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 developer/partner tenants, Cloudflare Email Routing, and low-cost SMTP relays—sending strictly 15–25 plain-text emails per inbox per day across 300+ free/subsidized mailboxes to deliver 150,000+ monthly B2B cold emails into primary inboxes without paying retail per-seat workspace pricing.",
       "inputs": [
         "Lookalike secondary domain portfolio with automated SPF, DKIM (2048-bit), DMARC (`p=quarantine`/`reject`), and custom tracking-free MX records",
         "Subsidized M365 partner/developer tenants, Cloudflare Email Routing catch-alls, and distributed SMTP sending nodes",
@@ -369,22 +369,22 @@
       ],
       "workflow": [
         "Provision 100–300 secondary sending domains and bind 2–3 mailboxes per domain via automated DNS and tenant scripts",
-        "Warm every mailbox for 14–21 days with realistic thread-depth conversations before introducing live outbound prospects",
+        "Warm every mailbox across multi-stage ramp schedules with realistic thread-depth conversations before introducing live outbound prospects",
         "Cap daily outbound volume at <=20 zero-link, zero-tracking-pixel plain-text messages per mailbox per day to stay completely beneath ESP volume heuristics",
         "Aggregate all prospect replies into a single unified AI-triaged inbox that books qualified B2B sales calls on pay-per-show or retainer terms"
       ],
       "metrics": [
-        "Primary-inbox placement rate (%) across Gmail and Microsoft 365 seed tests",
-        "All-in monthly infrastructure cost per 10,000 delivered plain-text emails ($)",
-        "Positive reply rate (%) and booked meetings per 1,000 prospects contacted"
+        "Primary-inbox placement rate across Gmail and Microsoft 365 seed tests",
+        "All-in monthly infrastructure cost per 10,000 delivered plain-text emails",
+        "Positive reply rate and booked meetings per 1,000 prospects contacted"
       ],
       "platform_risks": [
         {
           "failure_mode": "Tenant-wide outbound throttling or domain-footprint blacklisting (Spamhaus DBL)",
           "trigger": "Placing too many domains inside a single tenant, embedding tracking pixels, or exceeding 30 sends/day per mailbox",
           "impact": "Tenant suspension or domain-level spam-folder routing",
-          "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
-          "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
+          "detection_metric": "Daily seed-list inbox placement and bounce rate",
+          "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
       ]
     }
@@ -412,19 +412,19 @@
     },
     {
       "failure_mode": "FAR 52.219-14 (Limitations on Subcontracting) violation or illegal pass-through scheme",
-      "trigger": "Bidding small-business set-aside contracts and subcontracting 100% of the work to non-similarly-situated entities without performing required prime share",
+      "trigger": "Bidding small-business set-aside contracts and subcontracting the entire scope of work to non-similarly-situated entities without performing required prime share",
       "impact": "Contract termination for default, False Claims Act liability, or SAM.gov debarment",
-      "detection_metric": "Subcontracted labor-cost percentage strictly within FAR 52.219-14 limits (<=50% for services unless partnering with similarly situated small businesses)",
+      "detection_metric": "Subcontracted labor-cost percentage strictly within FAR 52.219-14 limits (within statutory service caps unless partnering with similarly situated small businesses)",
       "fallback": "Bid unrestricted commercial/municipal contracts without set-aside caps, or team exclusively with 'similarly situated entities' under 13 CFR § 125.6",
       "play_id": "government_rfp_subcontractor_brokerage",
       "play_name": "SAM.gov / Municipal RFP Scraping & Prime-Subcontractor Spread Arbitrage",
       "track_id": "track_1"
     },
     {
-      "failure_mode": "Missed 30-day Open Negotiation / 4-day IDR initiation statutory deadlines or HIPAA breach",
+      "failure_mode": "Missed statutory Open Negotiation or Federal IDR initiation deadlines or HIPAA breach",
       "trigger": "Failing to file within strict federal No Surprises Act business-day windows or handling PHI without a signed Business Associate Agreement (BAA)",
       "impact": "Permanent forfeiture of IDR arbitration eligibility on expired claims or HIPAA compliance penalties",
-      "detection_metric": "100% BAA execution before EDI ingestion and automated T-minus-5-day statutory deadline alerts",
+      "detection_metric": "mandatory BAA execution before EDI ingestion and automated pre-deadline statutory alerts",
       "fallback": "Enforce HIPAA-compliant encrypted EDI pipelines with signed BAAs and fall back to longer-window ERISA administrative appeals when IDR windows have lapsed",
       "play_id": "hospital_lien_medical_receivables_arbitrage",
       "play_name": "Out-of-Network Medical Claim & ERISA Appeal Contingency Recovery",
@@ -434,7 +434,7 @@
       "failure_mode": "Payer post-payment audit recoupment or Anti-Kickback Statute (AKS) per-referral fee scrutiny",
       "trigger": "Paying per-lead commissions tied to federal healthcare volume or submitting claims without complete Local Coverage Determination (LCD) chart notes",
       "impact": "MAC prepayment review hold or clawback of reimbursed claims",
-      "detection_metric": "100% automated LCD clinical-criteria checklist validation before claim EDI 837P submission and strict flat-fee MSO billing",
+      "detection_metric": "automated LCD clinical-criteria checklist validation before claim EDI 837P submission and strict flat-fee MSO billing",
       "fallback": "Structure all marketing and software agreements strictly under Safe-Harbor Personal Services / MSO flat fair-market-value retainers, prioritize commercial payers and recurring CGM resupply, and enforce third-party clinical chart review",
       "play_id": "out_of_network_dme_telehealth_billing_arbitrage",
       "play_name": "Out-of-Network DME, CGM & Diagnostic Reference Lab Billing Arbitrage",
@@ -454,7 +454,7 @@
       "failure_mode": "Google Business Profile video-verification failure or network-wide account suspension",
       "trigger": "Creating fake storefront listings at UPS stores, virtual offices, or residential addresses without signage/licensing",
       "impact": "Immediate GBP suspension and loss of all accumulated reviews and Map Pack calls",
-      "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
+      "detection_metric": "complete physical signage, utility bill, and state contractor license verification readiness per profile",
       "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages",
       "play_id": "google_maps_gbp_lead_gen_network",
       "play_name": "Multi-Location Google Business Profile (GBP) Local-Pack Grid Arbitrage",
@@ -474,8 +474,8 @@
       "failure_mode": "Tenant-wide outbound throttling or domain-footprint blacklisting (Spamhaus DBL)",
       "trigger": "Placing too many domains inside a single tenant, embedding tracking pixels, or exceeding 30 sends/day per mailbox",
       "impact": "Tenant suspension or domain-level spam-folder routing",
-      "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
-      "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap",
+      "detection_metric": "Daily seed-list inbox placement and bounce rate",
+      "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap",
       "play_id": "multi_inbox_free_workspace_outbound_clusters",
       "play_name": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure",
       "track_id": "track_2"

@@ -26,7 +26,7 @@
     "low": 78,
     "high": 84
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Steven Hatcher | Minerals Guy — WZxmCcTgeWk @ 00:03:16].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Steven Hatcher | Minerals Guy — WZxmCcTgeWk @ 00:03:16]. [Practitioner — QPk4GTvt5YU @ 00:05:55] [Practitioner — hIerB5MQ52U @ 00:08:25] [Practitioner — SAMqfyu0Ovo @ 00:04:42] [Practitioner — nn1juJ3_-WA @ 00:05:52] [Practitioner — mhaDQdLWgw0 @ 00:01:58]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 21/25. Retained fee band $30,000–$400,000 USD/yr (gross $30,000–$400,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 22/25. Net margin band 20–45% (20–45% on retained revenue).",
@@ -129,7 +129,7 @@
       ],
       "metrics": [
         "Verified net mineral acres acquired",
-        "Election deadlines met (%)",
+        "Election deadlines met",
         "Net royalty or assignment proceeds per invested dollar"
       ],
       "platform_risks": [
@@ -208,7 +208,7 @@
       "id": "ferc_grid_interconnection_queue_land_speculation",
       "track_id": "track_1",
       "name": "FERC / ISO Substation Interconnection Queue & Powered-Land Option Flipping",
-      "mechanism": "Overlay public interconnection queues with land-use and substation data to option potentially useful sites, treating queue position and nearby infrastructure as signals rather than guaranteed deliverable power.",
+      "mechanism": "Overlay public interconnection queues with land-use and substation data to option potentially useful sites, treating queue position and nearby infrastructure as signals rather than assured deliverable power.",
       "inputs": [
         "ISO and utility interconnection queues and study results",
         "Parcel zoning, transmission corridors, and substation maps",

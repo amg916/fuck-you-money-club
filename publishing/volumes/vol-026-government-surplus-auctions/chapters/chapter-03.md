@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Jeff of Auction Reviews With Jeff and Retired and Winging it, Sean Drake, and Cereal Marshmallows walk GSA, Florida county and state, and New Hampshire surplus lots and report what iron actually hammered for. Consensus: buy government-titled units over private consignment, because fleets retire on mileage or age with mandated maintenance, then inspect in person since everything sells as-is and often absolute. Street numbers: a 2018 Silverado at $6,750, 2014 and 2012 Chevys at $3,200, ex-cop Chargers and Impalas at $3,000 to $4,000, a 55,000-mile Merrimack unit at $6,500, Jeff's 2021 Explorer at $15,000 and their 2008 Malibu at $2,800. Fees swing from zero at the GSA Orlando sale to 2% on some agency lots. Friction points: Jeff leans toward GSA prices beating state sales, while Drake watched New Hampshire vehicles go sky high past their ceilings. [Sean Drake — ovCY1VA7klw @ 00:04:22]
+Jeff of Auction Reviews With Jeff and Retired and Winging it, Sean Drake, and Cereal Marshmallows walk GSA, Florida county and state, and New Hampshire surplus lots and report what iron actually hammered for. Consensus: buy government-titled units over private consignment, because fleets retire on mileage or age with mandated maintenance, then inspect in person since everything sells as-is and often absolute. Street numbers: a 2018 Silverado at $6,750, 2014 and 2012 Chevys at $3,200, ex-cop Chargers and Impalas at $3,000 to $4,000, a 55,000-mile Merrimack unit at $6,500, Jeff's 2021 Explorer at $15,000 and their 2008 Malibu at $2,800. Fees swing from zero at the GSA Orlando sale to 2% on some agency lots. Friction points: Jeff leans toward GSA prices beating state sales, while Drake watched New Hampshire vehicles go sky high past their ceilings. [Sean Drake — ovCY1VA7klw @ 00:04:22] [Auction Reviews With Jeff — YaIalHq0RVU @ 01:06:59] [pl4wTzpNWRQ @ 00:10:20] [Auction Reviews With Jeff — P82Ir2OeO50 @ 00:01:43]
 
 ### Key Metrics
 
@@ -29,13 +29,13 @@ Third, the practitioners treat sold-price history as the real weapon. Walking a 
 
 | Consensus Point | What The Practitioner Did Or Saw | Operator Takeaway | Expert Source |
 | --- | --- | --- | --- |
-| Buy government-titled units ahead of private consignment | Jeff has never bought a private car on the Florida lot and targets state cars first | Sort the whole lot by owner tag before opening any doors | Retired and Winging it ([pl4wTzpNWRQ @ 00:01:23]) |
-| Fleet retirement is driven by age or mileage limits | Jeff says agencies retire trucks on mileage or years while private sellers dump problem cars | Price retired fleet units as maintained and private units as unknown risk | Auction Reviews With Jeff ([cZOfyxWtGp8 @ 00:16:49]) |
-| Mandated maintenance stands behind the fleet units | Jeff's state job required scheduled service with records and supervisor follow-up calls | Expect service discipline but still verify every unit as-is yourself | Auction Reviews With Jeff ([E3mh6G6h8zM @ 00:23:14]) |
-| Attend the preview day in person every single month | The Friday before the first-Saturday sale unlocks cars so buyers can run engines and AC | Block the preview day on your calendar before each monthly sale | Retired and Winging it ([pl4wTzpNWRQ @ 00:05:17]) |
-| Units nobody started are a pure gamble at hammer | Sean Drake read high winning bid numbers on vehicles nobody started the previous day | Never bid on a unit you did not personally hear running | Sean Drake ([ovCY1VA7klw @ 00:04:06]) |
-| Absolute auctions remove any reserve safety net for bidders | Jeff notes the high bidder takes the unit no matter what at the county sale | Lock your written ceiling before the auctioneer reaches your lot number | Auction Reviews With Jeff ([6-YX9_QfY1A @ 00:08:57]) |
-| The same models recur so price history drives bidding | Jeff sees identical Elantras and Fusions return sale after sale at the GSA lot | Log every hammer price to set precise ceilings for the next sale | Auction Reviews With Jeff ([Vi6nU6UkkoQ @ 00:11:28]) |
+| Buy government-titled units ahead of private consignment | Jeff has never bought a private car on the Florida lot and targets state cars first | Sort the whole lot by owner tag before opening any doors | [Retired and Winging it — pl4wTzpNWRQ @ 00:01:23] |
+| Fleet retirement is driven by age or mileage limits | Jeff says agencies retire trucks on mileage or years while private sellers dump problem cars | Price retired fleet units as maintained and private units as unknown risk | [Auction Reviews With Jeff — cZOfyxWtGp8 @ 00:16:49] |
+| Mandated maintenance stands behind the fleet units | Jeff's state job required scheduled service with records and supervisor follow-up calls | Expect service discipline but still verify every unit as-is yourself | [Auction Reviews With Jeff — E3mh6G6h8zM @ 00:23:14] |
+| Attend the preview day in person every single month | The Friday before the first-Saturday sale unlocks cars so buyers can run engines and AC | Block the preview day on your calendar before each monthly sale | [Retired and Winging it — pl4wTzpNWRQ @ 00:05:17] |
+| Units nobody started are a pure gamble at hammer | Sean Drake read high winning bid numbers on vehicles nobody started the previous day | Never bid on a unit you did not personally hear running | [Sean Drake — ovCY1VA7klw @ 00:04:06] |
+| Absolute auctions remove any reserve safety net for bidders | Jeff notes the high bidder takes the unit no matter what at the county sale | Lock your written ceiling before the auctioneer reaches your lot number | [Auction Reviews With Jeff — 6-YX9_QfY1A @ 00:08:57] |
+| The same models recur so price history drives bidding | Jeff sees identical Elantras and Fusions return sale after sale at the GSA lot | Log every hammer price to set precise ceilings for the next sale | [Auction Reviews With Jeff — Vi6nU6UkkoQ @ 00:11:28] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ The field kit is cheap. Sitting in a 2019 F-150 XLT on the GSA lot, Jeff tells s
 
 | Unit / Lot | Sold Or Paid Price | Condition And Context | Expert Source |
 | --- | --- | --- | --- |
-| 2018 Chevrolet Silverado pickup at a Florida government sale | $6,750 hammer price read off the results | Top price in a five-truck Chevy cluster Jeff walked | Auction Reviews With Jeff ([P82Ir2OeO50 @ 00:01:43]) |
-| 2014 Silverado and 2012 Chevrolet pickups at the same sale | $3,200 each at the same government auction | Older pickups clustering at the bottom of the board | Auction Reviews With Jeff ([P82Ir2OeO50 @ 00:01:43]) |
-| 2007 Dodge Ram and 2011 Dodge Ram 1500 pickups | $4,800 and $3,800 respectively at hammer | Older Rams outbidding some newer Chevys on the same board | Auction Reviews With Jeff ([P82Ir2OeO50 @ 00:02:07]) |
-| Little two-wheel-drive Ranger at New Hampshire state surplus | $2,750 hammer at the live auction day | Drake's own ceiling was just under $2,000 for it | Sean Drake ([ovCY1VA7klw @ 00:02:13]) |
-| Town of Merrimack unit showing 55,000 miles | $6,500 sold after rapid-fire bid increments | Only needed a jump after repeated preview-day starts | Sean Drake ([ovCY1VA7klw @ 00:07:24]) |
-| 2021 Ford Explorer with under 50,000 miles | $15,000 paid by Jeff at auction | Brand new tires, runs perfect, interior in good shape | Auction Reviews With Jeff ([YaIalHq0RVU @ 01:06:59]) |
-| 2008 Chevy Malibu from a Florida state agency | $2,800 paid by Jeff for the car | Driven for several years and called a good car | Retired and Winging it ([pl4wTzpNWRQ @ 00:11:06]) |
+| 2018 Chevrolet Silverado pickup at a Florida government sale | $6,750 hammer price read off the results | Top price in a five-truck Chevy cluster Jeff walked | [Auction Reviews With Jeff — P82Ir2OeO50 @ 00:01:43] |
+| 2014 Silverado and 2012 Chevrolet pickups at the same sale | $3,200 each at the same government auction | Older pickups clustering at the bottom of the board | [Auction Reviews With Jeff — P82Ir2OeO50 @ 00:01:43] |
+| 2007 Dodge Ram and 2011 Dodge Ram 1500 pickups | $4,800 and $3,800 respectively at hammer | Older Rams outbidding some newer Chevys on the same board | [Auction Reviews With Jeff — P82Ir2OeO50 @ 00:02:07] |
+| Little two-wheel-drive Ranger at New Hampshire state surplus | $2,750 hammer at the live auction day | Drake's own ceiling was just under $2,000 for it | [Sean Drake — ovCY1VA7klw @ 00:02:13] |
+| Town of Merrimack unit showing 55,000 miles | $6,500 sold after rapid-fire bid increments | Only needed a jump after repeated preview-day starts | [Sean Drake — ovCY1VA7klw @ 00:07:24] |
+| 2021 Ford Explorer with under 50,000 miles | $15,000 paid by Jeff at auction | Brand new tires, runs perfect, interior in good shape | [Auction Reviews With Jeff — YaIalHq0RVU @ 01:06:59] |
+| 2008 Chevy Malibu from a Florida state agency | $2,800 paid by Jeff for the car | Driven for several years and called a good car | [Retired and Winging it — pl4wTzpNWRQ @ 00:11:06] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ Ex-police units split the field again. On the Retired and Winging It channel, Je
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Which venue lane to work first | GSA sale at Orlando Auto Auction with no buyer fees but mandatory pickup on the day of sale | Florida state and local monthly lot where a 2% buyer fee can apply depending on the agency | Auction Reviews With Jeff ([E3mh6G6h8zM @ 00:13:44]); Retired and Winging it ([pl4wTzpNWRQ @ 00:24:48]) |
-| Where hammer prices ran softer | Jeff judged GSA prices pretty decent and likely better than state sales, with analysis still pending | Sean Drake watched New Hampshire state vehicles go sky high, with Impalas around 3,000 dollars | Auction Reviews With Jeff ([cZOfyxWtGp8 @ 00:08:40]); Sean Drake ([ovCY1VA7klw @ 00:02:54]) |
-| Seller pedigree tolerance | Government fleet units only, because a private unit bought from an auction is too risky | Chase rare state units like an '89 Caprice cop car even when it is tagged no start | Auction Reviews With Jeff ([YaIalHq0RVU @ 00:48:56]); Cereal Marshmallows ([RvlA07ePLd4 @ 00:05:41]) |
-| Mileage ceiling on work units | Jeff walks away from a 2016 F-150 4x4 at 215,000 miles as simply too high | Jeff rates a 200,000-mile Transit 350 HD good for another 50,000 to 100,000 if engine and transmission are okay | Auction Reviews With Jeff ([YaIalHq0RVU @ 00:19:54]); Auction Reviews With Jeff ([P82Ir2OeO50 @ 00:15:38]) |
-| Ex-police modifications | Buy the unit with the fewest modifications, since a bumblebee FHP Crown Vic had to be repainted | Spotlights pull out and plug, and decals come off clean unless the agency scratched the paint | Retired and Winging it ([pl4wTzpNWRQ @ 00:09:33]); Auction Reviews With Jeff ([YaIalHq0RVU @ 00:41:24]) |
-| When to buy in the calendar | Target October through December, when prices tend to run a little lower at year end | Watch every monthly sale, because newer units typically go kind of high regardless | Auction Reviews With Jeff ([iauTGRI39kE @ 00:11:24]); Retired and Winging it ([pl4wTzpNWRQ @ 00:09:12]) |
-| Bidding environment | Jeff's no-pressure approach: pick your unit, bid on it, and stop exactly where you want | Live yard where bidders sit on units to claim them and one nose scratch can buy a vehicle | Auction Reviews With Jeff ([gIFFMdh2fBk @ 00:02:27]); Sean Drake ([ovCY1VA7klw @ 00:04:22]) |
+| Which venue lane to work first | GSA sale at Orlando Auto Auction with no buyer fees but mandatory pickup on the day of sale | Florida state and local monthly lot where a 2% buyer fee can apply depending on the agency | [Auction Reviews With Jeff — E3mh6G6h8zM @ 00:13:44]; [Retired and Winging it — pl4wTzpNWRQ @ 00:24:48] |
+| Where hammer prices ran softer | Jeff judged GSA prices pretty decent and likely better than state sales, with analysis still pending | Sean Drake watched New Hampshire state vehicles go sky high, with Impalas around 3,000 dollars | [Auction Reviews With Jeff — cZOfyxWtGp8 @ 00:08:40]; [Sean Drake — ovCY1VA7klw @ 00:02:54] |
+| Seller pedigree tolerance | Government fleet units only, because a private unit bought from an auction is too risky | Chase rare state units like an '89 Caprice cop car even when it is tagged no start | [Auction Reviews With Jeff — YaIalHq0RVU @ 00:48:56]; [Cereal Marshmallows — RvlA07ePLd4 @ 00:05:41] |
+| Mileage ceiling on work units | Jeff walks away from a 2016 F-150 4x4 at 215,000 miles as simply too high | Jeff rates a 200,000-mile Transit 350 HD good for another 50,000 to 100,000 if engine and transmission are okay | [Auction Reviews With Jeff — YaIalHq0RVU @ 00:19:54]; [Auction Reviews With Jeff — P82Ir2OeO50 @ 00:15:38] |
+| Ex-police modifications | Buy the unit with the fewest modifications, since a bumblebee FHP Crown Vic had to be repainted | Spotlights pull out and plug, and decals come off clean unless the agency scratched the paint | [Retired and Winging it — pl4wTzpNWRQ @ 00:09:33]; [Auction Reviews With Jeff — YaIalHq0RVU @ 00:41:24] |
+| When to buy in the calendar | Target October through December, when prices tend to run a little lower at year end | Watch every monthly sale, because newer units typically go kind of high regardless | [Auction Reviews With Jeff — iauTGRI39kE @ 00:11:24]; [Retired and Winging it — pl4wTzpNWRQ @ 00:09:12] |
+| Bidding environment | Jeff's no-pressure approach: pick your unit, bid on it, and stop exactly where you want | Live yard where bidders sit on units to claim them and one nose scratch can buy a vehicle | [Auction Reviews With Jeff — gIFFMdh2fBk @ 00:02:27]; [Sean Drake — ovCY1VA7klw @ 00:04:22] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ The economics failures come down to bid discipline. Sean Drake let a small milit
 
 | Trap | What The Practitioner Saw | Economics Check | Expert Source |
 | --- | --- | --- | --- |
-| Agency crews scratching paint while pulling decals | Jeff found Explorers and Tauruses where decal removal nicked or messed up the paint | A nick turns a free decal strip into a paint job, so price the paint in | Auction Reviews With Jeff ([YaIalHq0RVU @ 00:38:16]); Retired and Winging it ([pl4wTzpNWRQ @ 00:27:47]) |
-| Factory police paint schemes still on the unit | An early Crown Vic still in FHP bumblebee yellow and black had to be painted | Repainting a marked unit is a pain and eats into the discount | Retired and Winging it ([pl4wTzpNWRQ @ 00:09:55]) |
-| Stripped rear compartments on ex-police SUVs | Fort Myers former police Explorers were missing everything in the back | Know exactly what is missing and what it costs before bidding on a patrol unit | Auction Reviews With Jeff ([crmTu2-MhzI @ 00:06:34]) |
-| Absolute auction finality on every lot | Jeff flagged the sale as absolute, so the high bidder gets it no matter what | There is no reserve backstop, so the only ceiling is the one you set beforehand | Auction Reviews With Jeff ([6-YX9_QfY1A @ 00:08:57]) |
-| Same-day pickup and dead batteries at the GSA lot | The Orlando GSA sale requires pickup the day of sale, and many units sit with dead batteries | Line up transport and bring your own jump before bidding, since you have to be there anyway | Auction Reviews With Jeff ([E3mh6G6h8zM @ 00:13:44]); Auction Reviews With Jeff ([E3mh6G6h8zM @ 00:16:40]) |
-| Cosmetic prep masking real wear | GSA units arrived Armor All'd with cleaned tires, which Jeff read as an attempt to push prices up | Shine is not condition, so inspect under the gloss before setting a number | Auction Reviews With Jeff ([2Zb68VFEJ1c @ 00:09:49]) |
-| Patrol idle hours hiding behind the odometer | Jeff warns patrol cars may have been beat up and idled for thousands of hours | Factor idle time into the bid on any cruiser, not just the mileage reading | Retired and Winging it ([pl4wTzpNWRQ @ 00:17:03]); Sean Drake ([ovCY1VA7klw @ 00:03:12]) |
+| Agency crews scratching paint while pulling decals | Jeff found Explorers and Tauruses where decal removal nicked or messed up the paint | A nick turns a free decal strip into a paint job, so price the paint in | [Auction Reviews With Jeff — YaIalHq0RVU @ 00:38:16]; [Retired and Winging it — pl4wTzpNWRQ @ 00:27:47] |
+| Factory police paint schemes still on the unit | An early Crown Vic still in FHP bumblebee yellow and black had to be painted | Repainting a marked unit is a pain and eats into the discount | [Retired and Winging it — pl4wTzpNWRQ @ 00:09:55] |
+| Stripped rear compartments on ex-police SUVs | Fort Myers former police Explorers were missing everything in the back | Know exactly what is missing and what it costs before bidding on a patrol unit | [Auction Reviews With Jeff — crmTu2-MhzI @ 00:06:34] |
+| Absolute auction finality on every lot | Jeff flagged the sale as absolute, so the high bidder gets it no matter what | There is no reserve backstop, so the only ceiling is the one you set beforehand | [Auction Reviews With Jeff — 6-YX9_QfY1A @ 00:08:57] |
+| Same-day pickup and dead batteries at the GSA lot | The Orlando GSA sale requires pickup the day of sale, and many units sit with dead batteries | Line up transport and bring your own jump before bidding, since you have to be there anyway | [Auction Reviews With Jeff — E3mh6G6h8zM @ 00:13:44]; [Auction Reviews With Jeff — E3mh6G6h8zM @ 00:16:40] |
+| Cosmetic prep masking real wear | GSA units arrived Armor All'd with cleaned tires, which Jeff read as an attempt to push prices up | Shine is not condition, so inspect under the gloss before setting a number | [Auction Reviews With Jeff — 2Zb68VFEJ1c @ 00:09:49] |
+| Patrol idle hours hiding behind the odometer | Jeff warns patrol cars may have been beat up and idled for thousands of hours | Factor idle time into the bid on any cruiser, not just the mileage reading | [Retired and Winging it — pl4wTzpNWRQ @ 00:17:03]; [Sean Drake — ovCY1VA7klw @ 00:03:12] |
 
 > **OPERATOR GATE — Hard Stops Before The Bid Card Goes Up**
 > 

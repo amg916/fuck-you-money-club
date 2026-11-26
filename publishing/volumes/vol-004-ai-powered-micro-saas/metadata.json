@@ -61,7 +61,7 @@
   "title": "AI-POWERED MICRO SAAS",
   "subtitle": "Find Paid Pain, Build Narrow AI Tools, Secure Access, Meter Usage, and Keep Customers",
   "chapter_count": 12,
-  "total_word_count": 68403,
+  "total_word_count": 68614,
   "expert_youtube_link_count": 192,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:39:55Z",
+  "updated_at": "2026-11-26T23:39:54Z",
   "provenance_verification": {
     "volume_id": "vol-004-ai-powered-micro-saas",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "79028699a609bbd36212ce172705e3730fc8fc78a0d58ae29d0c353c3ddf2e99",
+    "content_sha256": "b13ab52b2c457f4eb9e3497995a15921da61a84c7174fe0263e1ca8ef3e51f50",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 679,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 145,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 192,
+      "operator_plays": 27,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "0daef358335918f8564bd31d34368ee5869489db640c1128e88a1a49398d8b9b",
+    "claim_ledger_sha256": "2172ccae1bd8cbe2da5c84299de1c9671a040ad2f06ad6bf05a32a82d0374532",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Start where people already spend money or repeatedly do work by hand. Rob Walling reports that 48% of surveyed founders ",
+        "claim_excerpt": "You're going to want to document every step precisely. You're going to want to separate judgment from mechanical tasks.",
         "references": [
           {
-            "channel": "Starter Story",
-            "video_id": "LRX8TWC2hTM",
-            "cited_sec": 138,
-            "ceil_bound": 727,
-            "lexical_overlap": 45
+            "channel": "Greg Isenberg",
+            "video_id": "9T1yWEq5kP0",
+            "cited_sec": 792,
+            "ceil_bound": 1540,
+            "lexical_overlap": 11
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Day-job problem discovery 48% Rob Walling attributes this share to founders finding a problem at their day job in a surv",
+        "claim_excerpt": "He doesn't choose a product and then figure out how to sell it. First he finds a proven content strategy and then he bui",
         "references": [
           {
-            "channel": "Rob Walling",
-            "video_id": "6sgCo6fMSGY",
-            "cited_sec": 58,
-            "ceil_bound": 2202,
-            "lexical_overlap": 15
+            "channel": "Brett Malinowski",
+            "video_id": "7MpAQeeep-U",
+            "cited_sec": 268,
+            "ceil_bound": 756,
+            "lexical_overlap": 17
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Subscribr pre-build sales $20,000 Gil reports selling 50 lifetime licenses before building, with delivery promised in 60",
+        "claim_excerpt": "We looked at all of our competitors' Trustpilot pages. We looked at their public roadmaps, and we've joined their Discor",
         "references": [
           {
             "channel": "Starter Story",
-            "video_id": "7KqlwjBM_tM",
-            "cited_sec": 334,
-            "ceil_bound": 993,
-            "lexical_overlap": 15
+            "video_id": "Nnpz1wsTjBI",
+            "cited_sec": 490,
+            "ceil_bound": 711,
+            "lexical_overlap": 21
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Screenshot One operating margins 40% to 60% The founder reports these profit margins alongside approximately two million",
+        "claim_excerpt": "Step one, you look for a popular tool and search social platforms like Twitter and Reddit with keywords like X alternati",
         "references": [
           {
             "channel": "Starter Story",
-            "video_id": "TCGXT7ySco8",
-            "cited_sec": 642,
-            "ceil_bound": 932,
+            "video_id": "_KaFS4Dxs5k",
+            "cited_sec": 189,
+            "ceil_bound": 635,
             "lexical_overlap": 16
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Google Sheets builder milestone $300 MRR after roughly one year AI Tomorrow Desk describes a no-code Google Sheets websi",
+        "claim_excerpt": "Before I build anything, I want to know where my customers are going to come from.",
         "references": [
           {
-            "channel": "AI Tomorrow Desk",
-            "video_id": "TzwPPvJaXCI",
-            "cited_sec": 16,
-            "ceil_bound": 125,
-            "lexical_overlap": 13
+            "channel": "Fomin Unscripted",
+            "video_id": "8lmA9UgwNQs",
+            "cited_sec": 142,
+            "ceil_bound": 271,
+            "lexical_overlap": 12
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "4f6738f12f03a653432dce6c"
   }
 }

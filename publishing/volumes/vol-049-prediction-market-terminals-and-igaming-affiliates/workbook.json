@@ -8,7 +8,7 @@
       "worksheet_id": "ws-01",
       "number": 1,
       "title": "Terminal Wiring and Cross-Venue Arbitrage Control Sheet",
-      "purpose": "Document how your prediction-market terminal connects to Kalshi and Polymarket, how it caches, authenticates, and emulates order types, how any LLM or bot is kept on a dry-run leash, and how every cross-venue pair is verified for equivalence, depth, latency, and exit before capital moves.",
+      "purpose": "Document how your prediction-market terminal connects to Kalshi and Polymarket, how it caches, authenticates, and emulates order types, how any LLM or bot is kept on a dry-run leash, and how every cross-venue pair is verified for equivalence, depth, latency, and exit before capital moves. [dvFmfWlkYq0 @ 00:03:58]",
       "chapter_ref": "Q1-Q2",
       "instructions": [
         "Complete every field using your live configuration, real stake sizes, and the exact venues you trade today, not the setup you plan to build later.",
@@ -85,7 +85,7 @@
       "worksheet_id": "ws-02",
       "number": 2,
       "title": "Pro Desk Microstructure and Venue Routing Ledger",
-      "purpose": "Measure where your book sits relative to the structural edge that pro desks harvest, decide your maker-versus-taker mix and niche, and route each contract category to the venue whose rules, fees, clearing structure, coupon, and liquidity actually fit the position you intend to hold.",
+      "purpose": "Measure where your book sits relative to the structural edge that pro desks harvest, decide your maker-versus-taker mix and niche, and route each contract category to the venue whose rules, fees, clearing structure, coupon, and liquidity actually fit the position you intend to hold. [CTUqmUHvd2Y @ 00:23:49] [AoLKXHhSRtM @ 00:05:14] [T6thRudYjsg @ 00:01:48]",
       "chapter_ref": "Q3-Q4",
       "instructions": [
         "Pull your actual fill history before answering so the longshot, maker, and fee fields reflect real trades rather than memory or intention.",
@@ -162,7 +162,7 @@
       "worksheet_id": "ws-03",
       "number": 3,
       "title": "Event-Contract Rulebook and Secure Odds Pipeline Checklist",
-      "purpose": "Screen every position and listing against insider, manipulation, mention-contract, state-litigation, and conflicts exposure under the CFTC framework, then prove that the odds feeds, API keys, and site-to-site tunnels behind your operation are fresh, trimmed, secret, matched on both peers, and verifiably passing traffic.",
+      "purpose": "Screen every position and listing against insider, manipulation, mention-contract, state-litigation, and conflicts exposure under the CFTC framework, then prove that the odds feeds, API keys, and site-to-site tunnels behind your operation are fresh, trimmed, secret, matched on both peers, and verifiably passing traffic. [uh3GgMs9ha8 @ 00:22:00] [PredictionNews — 7na4n6_OBK0 @ 00:28:37]",
       "chapter_ref": "Q5-Q6",
       "instructions": [
         "Complete the conduct fields before the infrastructure fields, because a clean data pipe does not rescue a trade that is barred by insider or manipulation rules.",
@@ -393,7 +393,7 @@
       "worksheet_id": "ws-06",
       "number": 6,
       "title": "Traffic Acquisition Audit and CFTC Counterparty Controls",
-      "purpose": "Audit the SEO, owned-audience and paid channels that bring depositing players, then confirm that every broker, FCM, perpetual venue and automated agent in the trading stack is registered, collateralized and controllable.",
+      "purpose": "Audit the SEO, owned-audience and paid channels that bring depositing players, then confirm that every broker, FCM, perpetual venue and automated agent in the trading stack is registered, collateralized and controllable. [OlzqNLFabLI @ 00:43:00]",
       "chapter_ref": "Q11-Q12",
       "instructions": [
         "Start with technical SEO and indexing status; no link or paid budget is approved until search engines see the content.",

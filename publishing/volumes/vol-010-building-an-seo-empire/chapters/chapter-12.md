@@ -28,12 +28,12 @@ These o[perators describe several ways to commercialize SEO work. Gautam Prachi 
 
 | Asset or decision | What the account teaches | Expert Source |
 | --- | --- | --- |
-| Build a portfolio that also provides a contact route | Use a Wix template to present services, publish work, and let prospects request a discovery conversation. | Gautam Prachi ([ctFRKtUiETo @ 00:01:20]) |
-| Limit the trial to an explicitly described service package | Optimize five to seven existing pages, then provide a website audit and keyword or blog-topic ideas. | Gautam Prachi ([ctFRKtUiETo @ 00:07:23]) |
-| Give away a business profile before discussing additional services | Use the free listing to establish trust, then follow up with services such as website development. | Ideal Directories ([nrI7go1wRl0 @ 00:02:35]) |
-| Build a calculator with outcomes tied to visitor answers | Assign numerical values to answer options so that the calculator can produce a personalized result. | Outgrow ([KfYMGwuZlKU @ 00:01:22]) |
-| Estimate a placement price before contacting the website owner | Enter the website address into the link price calculator, review the result, and use it in negotiations. | masudbcl ([lbSL3iPtyq8 @ 00:07:54]) |
-| Select backlink destinations according to their business contribution | Prioritize monetization pages and strategic articles rather than spreading an identical budget across arbitrary pages. | Collaborator ([7sg8dljI1yQ @ 00:08:34]) |
+| Build a portfolio that also provides a contact route | Use a Wix template to present services, publish work, and let prospects request a discovery conversation. | [Gautam Prachi — ctFRKtUiETo @ 00:01:20] |
+| Limit the trial to an explicitly described service package | Optimize five to seven existing pages, then provide a website audit and keyword or blog-topic ideas. | [Gautam Prachi — ctFRKtUiETo @ 00:07:23] |
+| Give away a business profile before discussing additional services | Use the free listing to establish trust, then follow up with services such as website development. | [Ideal Directories — nrI7go1wRl0 @ 00:02:35] |
+| Build a calculator with outcomes tied to visitor answers | Assign numerical values to answer options so that the calculator can produce a personalized result. | [Outgrow — KfYMGwuZlKU @ 00:01:22] |
+| Estimate a placement price before contacting the website owner | Enter the website address into the link price calculator, review the result, and use it in negotiations. | [masudbcl — lbSL3iPtyq8 @ 00:07:54] |
+| Select backlink destinations according to their business contribution | Prioritize monetization pages and strategic articles rather than spreading an identical budget across arbitrary pages. | [Collaborator — 7sg8dljI1yQ @ 00:08:34] |
 
 ## Connect repeatable search patterns to a product or service
 
@@ -47,12 +47,12 @@ These o[perators describe several ways to commercialize SEO work. Gautam Prachi 
 
 | Search pattern and page family | Content and commercial connection | Expert Source |
 | --- | --- | --- |
-| Answer cancellation questions using one reusable article page structure | Connect cancellation guides with related pricing and product articles through links inside the explanatory content. | Samik Choudhury ([xbFsXyB1UZo @ 00:04:26]) |
-| Publish integration pages for individual tools and tool pairs | Match the integration query with a product that actually performs the connection the searcher needs. | SaaS SEO Engine ([kBXz_ArlMVk @ 00:03:49]) |
-| Create moving-route pages and location-specific moving-company comparison pages | Supply route costs, FAQs, company ratings, and quotes that connect moving research with service selection. | Contentbase ([3Fkd3FP40iU @ 00:01:27]) |
-| Organize local service pages beneath state and broader hubs | Use breadcrumbs and hub links so the relationship between the movers section, states, and cities is visible. | SaaS SEO Engine ([kBXz_ArlMVk @ 00:06:13]) |
-| Expose existing technology data through searchable website-list page families | BuiltWith presents lists such as websites using Shopify, drawing on information already held in its database. | SaaS SEO Engine ([kBXz_ArlMVk @ 00:20:00]) |
-| Show usable templates that lead directly into product interaction | Canva matches template searches with designs visitors can customize, connecting the search result to software use. | SaaS SEO Engine ([kBXz_ArlMVk @ 00:16:37]) |
+| Answer cancellation questions using one reusable article page structure | Connect cancellation guides with related pricing and product articles through links inside the explanatory content. | [Samik Choudhury — xbFsXyB1UZo @ 00:04:26] |
+| Publish integration pages for individual tools and tool pairs | Match the integration query with a product that actually performs the connection the searcher needs. | [SaaS SEO Engine — kBXz_ArlMVk @ 00:03:49] |
+| Create moving-route pages and location-specific moving-company comparison pages | Supply route costs, FAQs, company ratings, and quotes that connect moving research with service selection. | [Contentbase — 3Fkd3FP40iU @ 00:01:27] |
+| Organize local service pages beneath state and broader hubs | Use breadcrumbs and hub links so the relationship between the movers section, states, and cities is visible. | [SaaS SEO Engine — kBXz_ArlMVk @ 00:06:13] |
+| Expose existing technology data through searchable website-list page families | BuiltWith presents lists such as websites using Shopify, drawing on information already held in its database. | [SaaS SEO Engine — kBXz_ArlMVk @ 00:20:00] |
+| Show usable templates that lead directly into product interaction | Canva matches template searches with designs visitors can customize, connecting the search result to software use. | [SaaS SEO Engine — kBXz_ArlMVk @ 00:16:37] |
 
 **SOP — Standard Operating Procedure**
 
@@ -89,12 +89,12 @@ These o[perators describe several ways to commercialize SEO work. Gautam Prachi 
 
 | Directory decision or working method | Speaker's implementation or commercial distinction | Expert Source |
 | --- | --- | --- |
-| Find a niche where existing location searches disappoint users | Look at community questions and inaccurate map results, then organize the specific places people are seeking. | Frey Chu ([NoUJBS6-yNQ @ 00:02:35]) |
-| Capture individual businesses directly from their own website pages | Search by location and topic, clean the business URL, choose categories, and save the listing. | Hyper-Niche Affiliate Directories & AI Tools ([oGsNm_jrtyw @ 00:00:17]) |
-| Clean scraped records before using them as directory inventory | Verify that the exported businesses actually belong to the intended category rather than publishing all returned records. | Frey Chu ([NoUJBS6-yNQ @ 00:12:47]) |
-| Separate paid prominence from premium features and lead sales | The business model explanation distinguishes recurring listings, upgraded profiles, qualified leads, advertising, affiliates, and membership access. | QUANTEVO ([JEma0TFSBVU @ 00:00:23]) |
-| Explain low current traffic before presenting the marketing plan | Acknowledge that the site is new, then discuss the concrete promotional activities intended to attract visitors. | Ideal Directories ([i6uh0q1WdLo @ 00:00:20]) |
-| Use a free listing to open a service relationship | Create an attractive business profile, send the link, and follow up with other digital marketing services. | Ideal Directories ([nrI7go1wRl0 @ 00:02:35]) |
+| Find a niche where existing location searches disappoint users | Look at community questions and inaccurate map results, then organize the specific places people are seeking. | [Frey Chu — NoUJBS6-yNQ @ 00:02:35] |
+| Capture individual businesses directly from their own website pages | Search by location and topic, clean the business URL, choose categories, and save the listing. | [Hyper-Niche Affiliate Directories & AI Tools — oGsNm_jrtyw @ 00:00:17] |
+| Clean scraped records before using them as directory inventory | Verify that the exported businesses actually belong to the intended category rather than publishing all returned records. | [Frey Chu — NoUJBS6-yNQ @ 00:12:47] |
+| Separate paid prominence from premium features and lead sales | The business model explanation distinguishes recurring listings, upgraded profiles, qualified leads, advertising, affiliates, and membership access. | [QUANTEVO — JEma0TFSBVU @ 00:00:23] |
+| Explain low current traffic before presenting the marketing plan | Acknowledge that the site is new, then discuss the concrete promotional activities intended to attract visitors. | [Ideal Directories — i6uh0q1WdLo @ 00:00:20] |
+| Use a free listing to open a service relationship | Create an attractive business profile, send the link, and follow up with other digital marketing services. | [Ideal Directories — nrI7go1wRl0 @ 00:02:35] |
 
 ## Purchase, operate, and sell web businesses through the reported processes
 
@@ -108,12 +108,12 @@ These o[perators describe several ways to commercialize SEO work. Gautam Prachi 
 
 | Transaction decision or operating consideration | What the speaker asks the operator to examine | Expert Source |
 | --- | --- | --- |
-| Budget for running the business after paying its purchase price | Leave additional capital available so the acquisition can be operated and developed rather than exhausting the budget. | Mike Swigunski ([w5fG8eKka5Y @ 00:04:47]) |
-| Read the public listing before unlocking more detailed information | Review earnings, the reason for selling, seller support, and whether the business appears to fit. | Mike Swigunski ([w5fG8eKka5Y @ 00:07:02]) |
-| Investigate the business independently despite the broker's vetting process | The undisclosed PBN incident illustrates why a buyer still needs to understand the actual business arrangements. | Jaryd Krause - Buying Online Businesses ([O0q1EG7DNIc @ 00:06:44]) |
-| Account for fees and the time needed for listing vetting | The review describes higher transaction fees and a vetting process that usually takes several weeks. | Amazon SEO Consultant ([Knzcwbb96v8 @ 00:05:43]) |
-| Request additional support when technical migration problems remain unresolved | The buyer account describes escalating an affiliate-related transfer problem after delays and lost earnings. | Jaryd Krause - Buying Online Businesses ([O0q1EG7DNIc @ 00:11:06]) |
-| Maintain native-language production capability for foreign-language content site operations | Hire writers, editors, and potentially a content manager who understand both the target language and its culture. | Empire Flippers ([i598iDr-y8E @ 00:05:44]) |
+| Budget for running the business after paying its purchase price | Leave additional capital available so the acquisition can be operated and developed rather than exhausting the budget. | [Mike Swigunski — w5fG8eKka5Y @ 00:04:47] |
+| Read the public listing before unlocking more detailed information | Review earnings, the reason for selling, seller support, and whether the business appears to fit. | [Mike Swigunski — w5fG8eKka5Y @ 00:07:02] |
+| Investigate the business independently despite the broker's vetting process | The undisclosed PBN incident illustrates why a buyer still needs to understand the actual business arrangements. | [Jaryd Krause - Buying Online Businesses — O0q1EG7DNIc @ 00:06:44] |
+| Account for fees and the time needed for listing vetting | The review describes higher transaction fees and a vetting process that usually takes several weeks. | [Amazon SEO Consultant — Knzcwbb96v8 @ 00:05:43] |
+| Request additional support when technical migration problems remain unresolved | The buyer account describes escalating an affiliate-related transfer problem after delays and lost earnings. | [Jaryd Krause - Buying Online Businesses — O0q1EG7DNIc @ 00:11:06] |
+| Maintain native-language production capability for foreign-language content site operations | Hire writers, editors, and potentially a content manager who understand both the target language and its culture. | [Empire Flippers — i598iDr-y8E @ 00:05:44] |
 
 > **OPERATOR GATE — Checks the practitioners explicitly ask operators to make**
 > 

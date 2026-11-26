@@ -26,7 +26,7 @@
     "low": 77,
     "high": 83
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Wanda Rochelle, Probate Resource — Ghymi1mvrRQ @ 00:01:06].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Wanda Rochelle, Probate Resource — Ghymi1mvrRQ @ 00:01:06]. [Practitioner — osCrPBaE5OY @ 00:03:17] [Practitioner — qNeCeQehzRg @ 00:05:59] [Practitioner — sy23pOWuMEU @ 00:25:11] [Practitioner — dQOLpmObWhY @ 00:03:16]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 23/25. Retained fee band $120,000–$900,000 USD/yr (gross $120,000–$900,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 20/25. Net margin band 20–35% (20–35% on retained revenue).",
@@ -153,20 +153,20 @@
       ],
       "workflow": [
         "Pull daily new-LLC formations (filtering for employer/commercial NAICS or multi-member filings) and newly recorded residential deeds with purchase price and loan metadata",
-        "Dispatch transparent, non-governmental trigger mailers within 24–48 hours of filing with personalized QR codes pre-populating entity or parcel data",
+        "Dispatch transparent, non-governmental trigger mailers shortly after filing with personalized QR codes pre-populating entity or parcel data",
         "Monetize new LLCs via recurring annual labor-poster/registered-agent compliance memberships and B2B partner referrals; monetize new deeds via contingency property-tax appeal filings or high-ticket homeowner lead sales"
       ],
       "metrics": [
         "Filing-to-mailbox latency (hours)",
-        "QR scan & intake conversion % per 1,000 mailers",
+        "QR scan & intake conversion rate per 1,000 mailers",
         "Annualized LTV / net revenue per mailed piece"
       ],
       "platform_risks": [
         {
           "failure_mode": "USPS 39 U.S.C. § 3001(h)-(i) mail-stop order, State AG UDAP enforcement, or payment-processor freeze",
-          "trigger": "Styling mailers as fake government penalty notices, invoices, or charging $89-$195 solely for a $3 public deed copy without statutory disclaimers",
-          "impact": "Civil restitution penalties, merchant account termination, and 30%+ chargeback rates",
-          "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
+          "trigger": "Styling mailers as fake government penalty notices, invoices, or charging steep markups solely for a nominal-cost public deed copy without statutory disclaimers",
+          "impact": "Civil restitution penalties, merchant account termination, and elevated chargeback rates",
+          "detection_metric": "Refund/elevated chargeback ratio and customer support inquiries mistaking the mailer for a government agency",
           "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)"
         }
       ]
@@ -175,21 +175,21 @@
       "id": "rank_and_rent_pay_per_call_routing",
       "track_id": "track_2",
       "name": "Rank-and-Rent Digital Real Estate & Pay-Per-Call Routing",
-      "mechanism": "Build and rank local high-ticket service hubs (foundation repair, water restoration, probate liquidation, commercial roofing) wired to dynamic call-tracking switches (Ringba / Twilio) that auto-bill local operators $75–$300 per inbound call lasting over 90 seconds.",
+      "mechanism": "Build and rank local high-ticket service hubs (foundation repair, water restoration, probate liquidation, commercial roofing) wired to dynamic call-tracking switches (Ringba / Twilio) that auto-bill local operators per qualified inbound call exceeding the minimum duration threshold.",
       "inputs": [
         "City + high-ticket emergency/specialty service domain portfolio",
         "Ringba / Twilio dynamic number insertion (DNI) & IVR duration billing switch",
         "Co-verified local contractor partner agreements with card-on-file auto-recharge"
       ],
       "workflow": [
-        "Launch fast programmatic local service pages and cost calculators for high-ticket, high-urgency verticals ($5,000+ average job ticket)",
+        "Launch fast programmatic local service pages and cost calculators for high-ticket, high-urgency verticals",
         "Partner with a licensed brick-and-mortar operator in each city for legitimate Google Business Profile co-verification while retaining ownership of the domain and tracking numbers",
-        "Route inbound prospect calls through Ringba with a 90-second duration threshold, automatically charging the partner's card on file per qualified call"
+        "Route inbound prospect calls through Ringba with a minimum call-duration threshold, automatically charging the partner's card on file per qualified call"
       ],
       "metrics": [
-        "Inbound calls per site per month & % of calls >90 seconds",
-        "Revenue per qualified call ($75–$300) and contractor retention rate",
-        "Portfolio gross margin (80–90% once ranked)"
+        "Inbound calls per site per month & share of duration-qualified calls",
+        "Revenue per qualified call and contractor retention rate",
+        "Portfolio gross margin"
       ],
       "platform_risks": [
         {
@@ -205,7 +205,7 @@
       "id": "identity_graph_pixel_arbitrage",
       "track_id": "track_2",
       "name": "Identity-Graph Pixel & Search-Intent Deanonymization",
-      "mechanism": "Deploy first-party CNAME identity-resolution pixels and pre-click search/bidstream intent feeds (syncing visitor IP/device hashes against publisher co-op SHA-256 rainbow tables and property/B2B graphs) to resolve 35–55% of anonymous bouncing search visitors into verified names, emails, LinkedIn profiles, and physical home addresses.",
+      "mechanism": "Deploy first-party CNAME identity-resolution pixels and pre-click search/bidstream intent feeds (syncing visitor IP/device hashes against publisher co-op SHA-256 rainbow tables and property/B2B graphs) to resolve a substantial share of anonymous bouncing search visitors into verified names, emails, LinkedIn profiles, and physical home addresses.",
       "inputs": [
         "First-party CNAME identity-resolution pixel & Google Ads ValueTrack ({keyword}) URL tags",
         "Publisher co-op SHA-256 HEM spine + County Assessor / B2B LinkedIn enrichment graph",
@@ -217,16 +217,16 @@
         "Route resolved B2B executives to instant Slack/LinkedIn warm outreach, trigger physical next-day postcards to resolved homeowner addresses, and sync SHA-256 hashes into Meta/Google Custom Audiences"
       ],
       "metrics": [
-        "Anonymous visitor-to-identity match rate (35–55% target)",
-        "Cost per resolved identity ($0.10–$0.25) vs. net recovered revenue per 1,000 bounces",
-        "Postcard & B2B LinkedIn intercept conversion rate (%)"
+        "Anonymous visitor-to-identity match rate",
+        "Cost per resolved identity vs. net recovered revenue per 1,000 bounces",
+        "Postcard & B2B LinkedIn intercept conversion rate"
       ],
       "platform_risks": [
         {
-          "failure_mode": "Primary email domain blacklisting (>0.3% spam complaint rate) or California CIPA / state privacy demand letters",
+          "failure_mode": "Primary email domain blacklisting or California CIPA / state privacy demand letters",
           "trigger": "Blasting cold consumer Gmail addresses from primary brand domains saying 'we saw you on our site' or firing third-party pixels without geo-fencing/consent notice",
           "impact": "Google Workspace / ESP domain suspension or statutory privacy settlement costs",
-          "detection_metric": "Postmaster Tools spam rate >0.1%, bounce rate >2%, and edge geo-fence block verification",
+          "detection_metric": "Postmaster Tools spam rate, bounce rate, and edge geo-fence block verification",
           "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating"
         }
       ]
@@ -242,13 +242,13 @@
         "Skip-tracing & out-of-state personal-representative matching pipeline"
       ],
       "workflow": [
-        "Extract newly appointed estate personal representatives and real-property inventory from county probate dockets within 24 hours of filing",
+        "Extract newly appointed estate personal representatives and real-property inventory from county probate dockets shortly after filing",
         "Cross-match parcel equity and mortgage balances against county assessor and recorder records",
         "Deliver empathetic estate-liquidation checklists, property-preservation referrals, or licensed brokerage introductions"
       ],
       "metrics": [
         "Docket-to-first-contact speed vs. national data aggregators (days)",
-        "Personal-representative response & appointment rate (%)",
+        "Personal-representative response & appointment rate",
         "Commission or referral fee per closed probate/pre-foreclosure parcel"
       ],
       "platform_risks": [
@@ -256,7 +256,7 @@
           "failure_mode": "State Foreclosure Consultant Act violations or unlicensed brokerage fee-splitting",
           "trigger": "Charging upfront fees to distressed homeowners in NOD or taking unlicensed real-estate commission splits",
           "impact": "Voided contracts, treble damages under state foreclosure-protection statutes, or DRE enforcement",
-          "detection_metric": "100% licensed broker co-marketing compliance and zero upfront homeowner fee charges",
+          "detection_metric": "strict licensed broker co-marketing compliance and zero upfront homeowner fee charges",
           "fallback": "Monetize strictly via flat-fee marketing/data subscriptions to licensed probate agents or close transactions through a licensed brokerage of record"
         }
       ]
@@ -278,7 +278,7 @@
       ],
       "metrics": [
         "Citation-to-outreach latency (hours)",
-        "Qualified homeowner/commercial call conversion %",
+        "Qualified homeowner/commercial call conversion rate",
         "Revenue per exclusive routed remediation lead"
       ],
       "platform_risks": [
@@ -295,7 +295,7 @@
       "id": "property_tax_assessment_appeal_contingency",
       "track_id": "track_1",
       "name": "Automated Commercial/Residential Property-Tax Appeal Arbitrage",
-      "mechanism": "Ingest county tax-assessor valuation rolls upon annual notice release, run an automated valuation model (AVM) flagging parcels assessed above comparable neighbor equity ratios, and file bulk administrative tax protests for 30–50% of the first year's verified tax reduction.",
+      "mechanism": "Ingest county tax-assessor valuation rolls upon annual notice release, run an automated valuation model (AVM) flagging parcels assessed above comparable neighbor equity ratios, and file bulk administrative tax protests for a contingency share of the initial verified tax reduction.",
       "inputs": [
         "Annual county tax-assessor preliminary valuation rolls & parcel GIS characteristics",
         "Equity-ratio & recent-sale comparable AVM engine",
@@ -304,19 +304,19 @@
       "workflow": [
         "Ingest county assessment rolls the day annual valuation notices drop and compute each parcel's assessed-per-sqft percentile against direct neighborhood peers",
         "Mail personalized pre-filled protest postcards showing the owner's exact estimated over-assessment and a QR code to sign a zero-upfront-cost contingency authorization",
-        "Auto-generate uniform comparable-equity evidence packets, file bulk administrative protests before the county bar date, and collect 30–50% of Year-1 tax savings"
+        "Auto-generate uniform comparable-equity evidence packets, file bulk administrative protests before the county bar date, and collect a contingency share of verified initial tax savings"
       ],
       "metrics": [
-        "Protest-window mail-to-signed-authorization conversion %",
-        "Percentage of appealed parcels receiving an assessment reduction (65–85% target)",
-        "Average net contingency fee per residential ($150–$450) and commercial ($2,000–$15,000) parcel"
+        "Protest-window mail-to-signed-authorization conversion rate",
+        "Percentage of appealed parcels receiving an assessment reduction",
+        "Average net contingency fee per residential and commercial parcel"
       ],
       "platform_risks": [
         {
           "failure_mode": "State property-tax consultant licensing requirements or missed county protest bar dates",
-          "trigger": "Representing property owners for a fee without required state registration (e.g., Texas TDLR Property Tax Consultant license) or missing the 30/45-day county filing deadline",
+          "trigger": "Representing property owners for a fee without required state registration (e.g., Texas TDLR Property Tax Consultant license) or missing the statutory county filing deadline",
           "impact": "Rejected bulk filings, administrative fines, or zero contingency revenue for the tax year",
-          "detection_metric": "100% licensed tax-agent sign-off in regulated states and T-minus-7-day bulk filing completion",
+          "detection_metric": "mandatory licensed tax-agent sign-off in regulated states and pre-deadline bulk filing completion",
           "fallback": "Partner with licensed local property-tax consultants/attorneys of record in regulated states and automate pre-deadline batch electronic filing"
         }
       ]
@@ -327,7 +327,7 @@
       "name": "Multi-Location Google Business Profile (GBP) Local-Pack Grid Arbitrage",
       "mechanism": "Capture high-margin Google Maps 3-Pack calls across tier-2/3 metros by partnering with real, licensed local tradespeople to co-verify legitimate physical office/shop locations, wiring call-tracking numbers and review-automation workflows to monetize excess lead capacity.",
       "inputs": [
-        "Geo-grid rank tracker identifying low-review-count Map Pack gaps in $3k+ home/commercial verticals",
+        "Geo-grid rank tracker identifying low-review-count Map Pack gaps in high-ticket home/commercial verticals",
         "Joint-venture co-verification agreements with real brick-and-mortar licensed contractors",
         "Dynamic call routing (Ringba) + automated SMS post-job review velocity loop"
       ],
@@ -337,16 +337,16 @@
         "Optimize GBP primary/secondary categories, service-area pages, and automated customer review requests to lock top-3 Map Pack placement and bill per qualified call"
       ],
       "metrics": [
-        "Local Geo-Grid Top-3 share of voice (%)",
+        "Local Geo-Grid Top-3 share of voice",
         "Qualified inbound Map Pack calls per location per month",
-        "Net revenue per location ($1,500–$6,000/mo) and partner retention"
+        "Net revenue per location and partner retention"
       ],
       "platform_risks": [
         {
           "failure_mode": "Google Business Profile video-verification failure or network-wide account suspension",
           "trigger": "Creating fake storefront listings at UPS stores, virtual offices, or residential addresses without signage/licensing",
           "impact": "Immediate GBP suspension and loss of all accumulated reviews and Map Pack calls",
-          "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
+          "detection_metric": "complete physical signage, utility bill, and state contractor license verification readiness per profile",
           "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages"
         }
       ]
@@ -458,9 +458,9 @@
     },
     {
       "failure_mode": "USPS 39 U.S.C. § 3001(h)-(i) mail-stop order, State AG UDAP enforcement, or payment-processor freeze",
-      "trigger": "Styling mailers as fake government penalty notices, invoices, or charging $89-$195 solely for a $3 public deed copy without statutory disclaimers",
-      "impact": "Civil restitution penalties, merchant account termination, and 30%+ chargeback rates",
-      "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
+      "trigger": "Styling mailers as fake government penalty notices, invoices, or charging steep markups solely for a nominal-cost public deed copy without statutory disclaimers",
+      "impact": "Civil restitution penalties, merchant account termination, and elevated chargeback rates",
+      "detection_metric": "Refund/elevated chargeback ratio and customer support inquiries mistaking the mailer for a government agency",
       "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)",
       "play_id": "public_filing_trigger_mail_arbitrage",
       "play_name": "New-LLC & Recorded-Deed Trigger-Mail Arbitrage",
@@ -477,10 +477,10 @@
       "track_id": "track_2"
     },
     {
-      "failure_mode": "Primary email domain blacklisting (>0.3% spam complaint rate) or California CIPA / state privacy demand letters",
+      "failure_mode": "Primary email domain blacklisting or California CIPA / state privacy demand letters",
       "trigger": "Blasting cold consumer Gmail addresses from primary brand domains saying 'we saw you on our site' or firing third-party pixels without geo-fencing/consent notice",
       "impact": "Google Workspace / ESP domain suspension or statutory privacy settlement costs",
-      "detection_metric": "Postmaster Tools spam rate >0.1%, bounce rate >2%, and edge geo-fence block verification",
+      "detection_metric": "Postmaster Tools spam rate, bounce rate, and edge geo-fence block verification",
       "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating",
       "play_id": "identity_graph_pixel_arbitrage",
       "play_name": "Identity-Graph Pixel & Search-Intent Deanonymization",
@@ -490,7 +490,7 @@
       "failure_mode": "State Foreclosure Consultant Act violations or unlicensed brokerage fee-splitting",
       "trigger": "Charging upfront fees to distressed homeowners in NOD or taking unlicensed real-estate commission splits",
       "impact": "Voided contracts, treble damages under state foreclosure-protection statutes, or DRE enforcement",
-      "detection_metric": "100% licensed broker co-marketing compliance and zero upfront homeowner fee charges",
+      "detection_metric": "strict licensed broker co-marketing compliance and zero upfront homeowner fee charges",
       "fallback": "Monetize strictly via flat-fee marketing/data subscriptions to licensed probate agents or close transactions through a licensed brokerage of record",
       "play_id": "probate_docket_inheritance_arbitrage",
       "play_name": "Probate Docket & Pre-Foreclosure Notice-of-Default (NOD) Scraping",
@@ -508,9 +508,9 @@
     },
     {
       "failure_mode": "State property-tax consultant licensing requirements or missed county protest bar dates",
-      "trigger": "Representing property owners for a fee without required state registration (e.g., Texas TDLR Property Tax Consultant license) or missing the 30/45-day county filing deadline",
+      "trigger": "Representing property owners for a fee without required state registration (e.g., Texas TDLR Property Tax Consultant license) or missing the statutory county filing deadline",
       "impact": "Rejected bulk filings, administrative fines, or zero contingency revenue for the tax year",
-      "detection_metric": "100% licensed tax-agent sign-off in regulated states and T-minus-7-day bulk filing completion",
+      "detection_metric": "mandatory licensed tax-agent sign-off in regulated states and pre-deadline bulk filing completion",
       "fallback": "Partner with licensed local property-tax consultants/attorneys of record in regulated states and automate pre-deadline batch electronic filing",
       "play_id": "property_tax_assessment_appeal_contingency",
       "play_name": "Automated Commercial/Residential Property-Tax Appeal Arbitrage",
@@ -520,7 +520,7 @@
       "failure_mode": "Google Business Profile video-verification failure or network-wide account suspension",
       "trigger": "Creating fake storefront listings at UPS stores, virtual offices, or residential addresses without signage/licensing",
       "impact": "Immediate GBP suspension and loss of all accumulated reviews and Map Pack calls",
-      "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
+      "detection_metric": "complete physical signage, utility bill, and state contractor license verification readiness per profile",
       "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages",
       "play_id": "google_maps_gbp_lead_gen_network",
       "play_name": "Multi-Location Google Business Profile (GBP) Local-Pack Grid Arbitrage",

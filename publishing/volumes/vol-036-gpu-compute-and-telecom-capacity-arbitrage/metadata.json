@@ -61,7 +61,7 @@
   "title": "GPU COMPUTE & TELECOM CAPACITY ARBITRAGE",
   "subtitle": "Renting VRAM Instead of Hashing, Pricing the Job Instead of the Hour, Keeping Neocloud GPUs Busy, Packing Tokens per Weight Read, and Clearing 10DLC Vetting and STIR/SHAKEN Before the Carrier Margin Disappears",
   "chapter_count": 12,
-  "total_word_count": 71928,
+  "total_word_count": 72283,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:41:03Z",
+  "updated_at": "2026-11-26T23:39:57Z",
   "provenance_verification": {
     "volume_id": "vol-036-gpu-compute-and-telecom-capacity-arbitrage",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "c08b616b9ea1a25051a1d57264e35dafa6a3de9138bffa3822846e4b770bd73a",
+    "content_sha256": "96914b06f1283581944fd264d275497c75a3cd505423543e75423085fb5583fe",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 685,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 211,
+      "operator_plays": 15,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "cbf7e308ebec46ccd74d5f46f1f827cbe9713b7cff2beae7df0e00f2209a4af4",
+    "claim_ledger_sha256": "08854e13790f15251e61bdd0b8abc86d0a5b22a41e100eb0f4c1d904497907c4",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Operators who moved from crypto mining to AI rentals agree the money now sits in renting VRAM, not hashing. Red Panda Mi",
-        "references": [
-          {
-            "channel": "Red Panda Mining",
-            "video_id": "mfQE_CptyLA",
-            "cited_sec": 266,
-            "ceil_bound": 1102,
-            "lexical_overlap": 37
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Marketplace cut on Vast, RunPod and ShadeForm About 25% of rental revenue Glover rates 25% as cheap because the marketpl",
-        "references": [
-          {
-            "channel": "Alec Glover",
-            "video_id": "iuLuDflfEE4",
-            "cited_sec": 918,
-            "ceil_bound": 1243,
-            "lexical_overlap": 15
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Salad 4090 net daily profit $2.92 per day 18 cents an hour ($4.32 a day), minus Salad's 10% fee and a 40-cent deduction ",
-        "references": [
-          {
-            "channel": "Modern Mining",
-            "video_id": "WJnsgbZsg0U",
-            "cited_sec": 2271,
-            "ceil_bound": 2864,
-            "lexical_overlap": 11
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "10x 170HX server earnings over about 24 hours $36.37 Ten CMP 170HX cards unlocked to 64 GB each, rented on SimplePod at ",
-        "references": [
-          {
-            "channel": "Red Panda Mining",
-            "video_id": "SJbOF9Ufm0Q",
-            "cited_sec": 490,
-            "ceil_bound": 878,
-            "lexical_overlap": 20
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Steady-state power load target 80% of rated capacity All power infrastructure, from PSUs to PDUs to rack circuits, sized",
+        "claim_excerpt": "You basically just want everything to be at a consistent 80% load.",
         "references": [
           {
             "channel": "Alec Glover",
             "video_id": "CgsDEFaGLJ0",
             "cited_sec": 1642,
             "ceil_bound": 3927,
+            "lexical_overlap": 7
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "So, I would say to anybody who's looking to do this and looking for something scalable, just go for the chassis immediat",
+        "references": [
+          {
+            "channel": "Alec Glover",
+            "video_id": "CgsDEFaGLJ0",
+            "cited_sec": 295,
+            "ceil_bound": 3927,
+            "lexical_overlap": 14
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "But when you think about not having to do any marketing, not having to do any sales, not having to do any support, 25% i",
+        "references": [
+          {
+            "channel": "Alec Glover",
+            "video_id": "iuLuDflfEE4",
+            "cited_sec": 934,
+            "ceil_bound": 1243,
+            "lexical_overlap": 12
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "GPU mining is dead, and it's not profitable at all, especially at any residential electric.",
+        "references": [
+          {
+            "channel": "Red Panda Mining",
+            "video_id": "mfQE_CptyLA",
+            "cited_sec": 266,
+            "ceil_bound": 1102,
+            "lexical_overlap": 7
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "So the rental rate is about the same or it is almost pretty much the same depending how much you rent it for.",
+        "references": [
+          {
+            "channel": "Red Panda Mining",
+            "video_id": "ET1JYocpu0M",
+            "cited_sec": 445,
+            "ceil_bound": 874,
             "lexical_overlap": 10
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "f0193b13591cb35b33483124"
   }
 }

@@ -230,7 +230,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
 endobj
 17 0 obj
-<< /Length 3723 >>
+<< /Length 3733 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -245,30 +245,30 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (Turn the third-party biomed playbook int
 BT /F1 10.5 Tf 1 0 0 1 54.00 536.73 Tm (from people, parts, and paperwork, and that every bench reading starts with a proven analyzer. This) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (worksheet sets rate cards, recurring memberships, contractor insurance, parts supplier vetting, service) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 506.27 Tm (report fields, bidding floors, and the electrical safety sequence and stop rules every technician follows.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 484.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 452.40 Tm (Q3-Q4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 430.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 398.52 Tm (Price every service line from your real costs of labor, parts, travel, and shipping before comparing your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 383.30 Tm (numbers to the practitioner benchmarks cited.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 368.07 Tm (Write each vetting and insurance check as a document you can file, so an auditor or customer can see proof) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 352.85 Tm (rather than a verbal promise.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 337.62 Tm (Record electrical safety limits as exact numbers with units, such as microamps, ohms, megohms, and amps,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 322.40 Tm (and never as general pass or fail notes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 307.17 Tm (Run the analyzer verification steps before filling in the test sequence field, and record the actual stud) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 291.95 Tm (readings you got on your own meter.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 276.72 Tm (Treat the stop rules as binding: any condition listed there halts the job until recalibration, service) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 261.50 Tm (intervention, or a root-cause repair is documented.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 239.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 207.62 Tm (Name: service_rate_card) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 192.40 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 177.17 Tm (Prompt: Build your service rate card line by line, separating labor, parts, travel, and shipping, and set your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 161.95 Tm (regular hourly rate, after-hours rate, and the travel threshold beyond which a customer pays an added trip) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 146.72 Tm (charge.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 131.50 Tm (Example: Jason of Bright Idea Dental Repair bills four lines, labor, parts, travel and shipping, at $175 an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 116.27 Tm (hour regular, $225 after hours, and $75 travel beyond 30 minutes [Better Biomed Channel - YXLWY7VHfxM) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 101.05 Tm (@ 00:35:36]. He launched on $8,000 of test gear and first priced at $150 an hour before raising to $175.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 85.82 Tm (Name: pm_membership) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 70.60 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 491.05 Tm ([ko-zuQ3-hHY @ 00:03:49]) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 468.82 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 437.17 Tm (Q3-Q4) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 414.95 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 383.30 Tm (Price every service line from your real costs of labor, parts, travel, and shipping before comparing your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 368.07 Tm (numbers to the practitioner benchmarks cited.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 352.85 Tm (Write each vetting and insurance check as a document you can file, so an auditor or customer can see proof) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 337.62 Tm (rather than a verbal promise.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 322.40 Tm (Record electrical safety limits as exact numbers with units, such as microamps, ohms, megohms, and amps,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 307.17 Tm (and never as general pass or fail notes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 291.95 Tm (Run the analyzer verification steps before filling in the test sequence field, and record the actual stud) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 276.72 Tm (readings you got on your own meter.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 261.50 Tm (Treat the stop rules as binding: any condition listed there halts the job until recalibration, service) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 246.27 Tm (intervention, or a root-cause repair is documented.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 224.05 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 192.40 Tm (Name: service_rate_card) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 177.17 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 161.95 Tm (Prompt: Build your service rate card line by line, separating labor, parts, travel, and shipping, and set your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 146.72 Tm (regular hourly rate, after-hours rate, and the travel threshold beyond which a customer pays an added trip) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 131.50 Tm (charge.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 116.27 Tm (Example: Jason of Bright Idea Dental Repair bills four lines, labor, parts, travel and shipping, at $175 an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 101.05 Tm (hour regular, $225 after hours, and $75 travel beyond 30 minutes [Better Biomed Channel - YXLWY7VHfxM) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 85.82 Tm (@ 00:35:36]. He launched on $8,000 of test gear and first priced at $150 an hour before raising to $175.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 70.60 Tm (Name: pm_membership) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 6 of 84) Tj ET
 endstream
 endobj
@@ -276,53 +276,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
 endobj
 19 0 obj
-<< /Length 5421 >>
+<< /Length 5337 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Design a recurring preventive maintenance membership for your clinic customers, stating the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (monthly price, what each visit includes, the revenue target per technician, and the part-time role you would) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (add so the shop can run without you.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Jason sells $200-a-month PM memberships and targets $4k a month per tech. To break the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (ceiling near $300k a year, the advice is to build the shop so it runs without the owner, adding a part-time) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (autoclave bench tech [Better Biomed Channel - YXLWY7VHfxM @ 00:16:13]. My target: twenty members) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (before hiring that bench tech.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: contractor_insurance) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: List the insurance and credential checks every subcontracted or 1099 technician must clear before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (going on site, and describe how you will document each check so a water-damage or liability claim never) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (lands on your company alone.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Before any 1099 contractor goes on site, confirm they carry their own insurance, because) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (water-damage liability already makes dental-service coverage hard to place [Better Biomed Channel -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (YXLWY7VHfxM @ 00:18:38]. My checklist: proof of the contractor's own policy on file, a signed scope of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (work, and a training record tied to our servicing procedures.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: parts_supplier_vetting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Write the vetting checklist you will apply to any remanufactured board, cable, or probe supplier,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (covering ISO 13485 scope, record retention, soldering certification, risk management, certificate verification,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (site visits, and references before a single part is installed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Summit Imaging says to vet suppliers for full-scope ISO 13485, not just brokering, plus retained) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (records, IPC soldering certification and risk management, then verify certificates on ISO boards and visit the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (site [TechNation TV - 7d4lxsuW9Xs @ 00:59:23]. Knockoff parts running at 60% of OEM performance inflate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (total cost of ownership through downtime, so cheap parts rarely stay cheap.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: service_report_fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Define the fields every service report must capture before a work order closes, including complaint) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (status, reportability review, device name, lot number, services performed, the technician, the date, related) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (test records, and any routing into corrective and preventive action.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Quality Systems Explained says to review each service report for complaint status and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (reportability, capturing device name, lot number, services done, performer, date and related test records) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm ([Quality Systems Explained - ohnyLE9h6ok @ 00:01:30]. Servicing personnel must be trained to the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (servicing procedures and understand customer requirements [Quality Systems Explained - ohnyLE9h6ok @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (00:01:10].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: contract_bidding_floor) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: Before bidding against an incumbent service provider, record the prior contract price, any rival) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (quote, and your true cost to deliver, then decide the floor below which you will walk away rather than absorb) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (losses.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: Better Biomed Channel warns that a rival quoting about half the prior price may be padding the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (books for a sale [Better Biomed Channel - UQh0OoupetI @ 00:01:21]; they underbid to secure the contract,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (which increases their valuation [Better Biomed Channel - UQh0OoupetI @ 00:01:43]. Contracts priced) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Design a recurring preventive maintenance membership for your clinic customers, stating the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (monthly price, what each visit includes, the revenue target per technician, and the part-time role you would) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (add so the shop can run without you.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Jason sells $200-a-month PM memberships and targets $4k a month per tech. To break the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (ceiling near $300k a year, the advice is to build the shop so it runs without the owner, adding a part-time) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (autoclave bench tech [Better Biomed Channel - YXLWY7VHfxM @ 00:16:13]. My target: twenty members) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (before hiring that bench tech.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: contractor_insurance) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: List the insurance and credential checks every subcontracted or 1099 technician must clear before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (going on site, and describe how you will document each check so a water-damage or liability claim never) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (lands on your company alone.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Before any 1099 contractor goes on site, confirm they carry their own insurance, because) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (water-damage liability already makes dental-service coverage hard to place [Better Biomed Channel -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (YXLWY7VHfxM @ 00:18:38]. My checklist: proof of the contractor's own policy on file, a signed scope of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (work, and a training record tied to our servicing procedures.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: parts_supplier_vetting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Write the vetting checklist you will apply to any remanufactured board, cable, or probe supplier,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (covering ISO 13485 scope, record retention, soldering certification, risk management, certificate verification,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (site visits, and references before a single part is installed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Summit Imaging says to vet suppliers for full-scope ISO 13485, not just brokering, plus retained) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (records, IPC soldering certification and risk management, then verify certificates on ISO boards and visit the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (site [TechNation TV - 7d4lxsuW9Xs @ 00:59:23]. Knockoff parts running at 60% of OEM performance inflate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (total cost of ownership through downtime, so cheap parts rarely stay cheap.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: service_report_fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Define the fields every service report must capture before a work order closes, including complaint) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (status, reportability review, device name, lot number, services performed, the technician, the date, related) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (test records, and any routing into corrective and preventive action.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Quality Systems Explained says to review each service report for complaint status and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (reportability, capturing device name, lot number, services done, performer, date and related test records) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm ([Quality Systems Explained - ohnyLE9h6ok @ 00:01:30]. Servicing personnel must be trained to the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (servicing procedures and understand customer requirements [Quality Systems Explained - ohnyLE9h6ok @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (00:01:10].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: contract_bidding_floor) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Before bidding against an incumbent service provider, record the prior contract price, any rival) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (quote, and your true cost to deliver, then decide the floor below which you will walk away rather than absorb) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (losses.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Better Biomed Channel warns that a rival quoting about half the prior price may be padding the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (books for a sale [Better Biomed Channel - UQh0OoupetI @ 00:01:21]; they underbid to secure the contract,) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 7 of 84) Tj ET
 endstream
 endobj
@@ -330,51 +330,51 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
 endobj
 21 0 obj
-<< /Length 4969 >>
+<< /Length 4963 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (below cost leave the eventual owner and the techs absorbing losses.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: analyzer_verification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Record how you prove your safety analyzer and test leads before trusting any reading, including the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (resistance stud value, the leakage stud value, the tolerance you accept, and what you do when a reading) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (drifts high.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Better Biomed Channel verifies meters against a 1 ohm stud and a 100 microamp stud, which) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (should land within about 0.5 microamp [Better Biomed Channel - HBf8beE8tGc @ 00:00:32]. If the 1 ohm) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (reading runs high, rotate the clamp to break surface oxidation and it should stabilize close to 1 ohm [Better) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Biomed Channel - HBf8beE8tGc @ 00:00:49].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: safety_test_sequence) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: List your fixed electrical safety test sequence in order, from mains voltage through protective earth,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (earth leakage, enclosure leakage, and applied-part leakage, and note the pass limit you will enforce at every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (step for each device type.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Josh Herzka's R Series defibrillator passed at 129 microamps earth leakage against a 500) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (microamp limit [Better Biomed Channel - Z56Xw5_JbNs @ 00:06:06], with 6.5 microamps single-fault) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (applied-part leakage against 50. AbishkarTECH reads mains first: a no-ground fault showed live-to-earth at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (53 and neutral-to-earth at 32 against under five [AbishkarTECH - rqUE2pFiqUI @ 00:00:44].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: insulation_and_current_draw) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Set your insulation resistance and current draw acceptance rules, including the test voltage, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (megohm value that fails a device, what an over-range reading means, and how you compare idle draw) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (against the manufacturer's rating.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: On the Fluke ESA620 at 250 V or 500 V DC, below 2 megohms fails, 1.5 megohms fails, and OL) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (over the 100 megohm range is good [AbishkarTECH - rqUE2pFiqUI @ 00:06:20]. The same analyzer read) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (0.2 A at idle, which may run higher under load, so cross-check the manufacturer's rating [AbishkarTECH -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (rqUE2pFiqUI @ 00:04:56].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: bench_stop_rules) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Write the stop rules for your bench, naming the conditions that halt a job until recalibration or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (service intervention, how you handle a no-power complaint beyond the fuse, and when automation can) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (replace a manual test.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Better Biomed Channel says never to close a no-power ticket on a fuse swap alone, because a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (band-aid fix always comes back [Better Biomed Channel - 7JgSRU2VyXE @ 00:08:14]. Isiah stops any job) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (showing out-of-tolerance readings or persistent boot alarms [MedDeviceEngineerX | Isiah - bLqvmql3QHs) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (@ 00:05:42]. Jamie Spragus simulated a full safety test in under two minutes [TechNation TV -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (x772T1-4M-Q @ 00:37:50].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 130.45 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 98.80 Tm (Worksheet 2 is complete only when the rate card shows all four billing lines, every contractor and parts) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 83.57 Tm (supplier check produces a filed document, the analyzer verification records actual 1 ohm and 100 microamp) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (which increases their valuation [Better Biomed Channel - UQh0OoupetI @ 00:01:43]. Contracts priced) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (below cost leave the eventual owner and the techs absorbing losses.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: analyzer_verification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Record how you prove your safety analyzer and test leads before trusting any reading, including the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (resistance stud value, the leakage stud value, the tolerance you accept, and what you do when a reading) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (drifts high.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Better Biomed Channel verifies meters against a 1 ohm stud and a 100 microamp stud, which) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (should land within about 0.5 microamp [Better Biomed Channel - HBf8beE8tGc @ 00:00:32]. If the 1 ohm) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (reading runs high, rotate the clamp to break surface oxidation and it should stabilize close to 1 ohm [Better) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Biomed Channel - HBf8beE8tGc @ 00:00:49].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: safety_test_sequence) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: List your fixed electrical safety test sequence in order, from mains voltage through protective earth,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (earth leakage, enclosure leakage, and applied-part leakage, and note the pass limit you will enforce at every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (step for each device type.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Josh Herzka's R Series defibrillator passed at 129 microamps earth leakage against a 500) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (microamp limit [Better Biomed Channel - Z56Xw5_JbNs @ 00:06:06], with 6.5 microamps single-fault) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (applied-part leakage against 50. AbishkarTECH reads mains first: a no-ground fault showed live-to-earth at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (53 and neutral-to-earth at 32 against under five [AbishkarTECH - rqUE2pFiqUI @ 00:00:44].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: insulation_and_current_draw) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Set your insulation resistance and current draw acceptance rules, including the test voltage, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (megohm value that fails a device, what an over-range reading means, and how you compare idle draw) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (against the manufacturer's rating.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: On the Fluke ESA620 at 250 V or 500 V DC, below 2 megohms fails, 1.5 megohms fails, and OL) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (over the 100 megohm range is good [AbishkarTECH - rqUE2pFiqUI @ 00:06:20]. The same analyzer read) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (0.2 A at idle, which may run higher under load, so cross-check the manufacturer's rating [AbishkarTECH -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (rqUE2pFiqUI @ 00:04:56].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: bench_stop_rules) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Write the stop rules for your bench, naming the conditions that halt a job until recalibration or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (service intervention, how you handle a no-power complaint beyond the fuse, and when automation can) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (replace a manual test.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Better Biomed Channel says never to close a no-power ticket on a fuse swap alone, because a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (band-aid fix always comes back [Better Biomed Channel - 7JgSRU2VyXE @ 00:08:14]. Isiah stops any job) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (showing out-of-tolerance readings or persistent boot alarms [MedDeviceEngineerX | Isiah - bLqvmql3QHs) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (@ 00:05:42]. Jamie Spragus simulated a full safety test in under two minutes [TechNation TV -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (x772T1-4M-Q @ 00:37:50].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 115.22 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 83.57 Tm (Worksheet 2 is complete only when the rate card shows all four billing lines, every contractor and parts) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 8 of 84) Tj ET
 endstream
 endobj
@@ -382,24 +382,25 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 23 0 R >>
 endobj
 23 0 obj
-<< /Length 1059 >>
+<< /Length 1212 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (stud readings, the safety sequence lists a numeric limit for each step, and the stop rules forbid closing any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (no-power ticket on a fuse swap alone.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 678.55 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 646.90 Tm ([ ] Action checklist not supplied.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 624.67 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 453.02 504.00 140.00 re S Q
-0.6 w 62.00 573.02 m 550.00 573.02 l S
-0.6 w 62.00 553.02 m 550.00 553.02 l S
-0.6 w 62.00 533.02 m 550.00 533.02 l S
-0.6 w 62.00 513.02 m 550.00 513.02 l S
-0.6 w 62.00 493.02 m 550.00 493.02 l S
-0.6 w 62.00 473.02 m 550.00 473.02 l S
-BT /F0 10 Tf 1 0 0 1 54.00 438.02 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 416.52 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (supplier check produces a filed document, the analyzer verification records actual 1 ohm and 100 microamp) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (stud readings, the safety sequence lists a numeric limit for each step, and the stop rules forbid closing any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (no-power ticket on a fuse swap alone.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 663.32 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 631.67 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 609.45 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 437.80 504.00 140.00 re S Q
+0.6 w 62.00 557.80 m 550.00 557.80 l S
+0.6 w 62.00 537.80 m 550.00 537.80 l S
+0.6 w 62.00 517.80 m 550.00 517.80 l S
+0.6 w 62.00 497.80 m 550.00 497.80 l S
+0.6 w 62.00 477.80 m 550.00 477.80 l S
+0.6 w 62.00 457.80 m 550.00 457.80 l S
+BT /F0 10 Tf 1 0 0 1 54.00 422.80 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 401.30 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 9 of 84) Tj ET
 endstream
 endobj
@@ -407,7 +408,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 3746 >>
+<< /Length 3771 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -421,7 +422,7 @@ BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (Prepare the regulatory backbone a resale, relabeling, or servicing business needs now that the QMSR) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 536.73 Tm (governs from February 2, 2026. Practitioners agree that certification buys no inspection exemption, risk is) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (the thread investigators pull, and the three-letter product code decides class, pathway, and cost. This) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 506.27 Tm (worksheet captures those decisions with dates, fees, and named owners.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 506.27 Tm (worksheet captures those decisions with dates, fees, and named owners. [GUA_JDVPQG0 @ 00:27:25]) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 484.05 Tm (Chapter Ref) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 452.40 Tm (Q5-Q6) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 430.17 Tm (Instructions) Tj ET
@@ -584,7 +585,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
 endobj
 33 0 obj
-<< /Length 3933 >>
+<< /Length 3958 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -596,7 +597,7 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-04) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Assemble the evidence trail that gets a 510\(k\) past the refuse-to-accept screen on the first pass, and set up) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (the recall, Part 806, and MAUDE discipline that protects a reseller or remanufacturer once product is in the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (field.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (field. [uNFHZlCznIw @ 00:06:19]) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q7-Q8) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
@@ -753,7 +754,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
 endobj
 41 0 obj
-<< /Length 3956 >>
+<< /Length 3925 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -765,33 +766,33 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-05) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Capture the helium, site safety, service contract, and laser compliance facts that decide whether a used) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (MRI, CT, or medical laser can be sold, shipped, and put to work without hidden costs or regulatory blocks.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q9-Q10) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Fill in one copy of this worksheet per imaging system or laser in the deal.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Record measured values, such as helium percentage and gauss line locations, rather than seller estimates.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Mark each item as verified or unverified, and do not quote a final price while any critical item is unverified.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Route electrical, blast-shield, and interlock questions to a biomed before anyone moves or powers the unit.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Attach license numbers, signed agreements, and survey results directly to the matching field.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 370.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Name: magnet_deinstall_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Prompt: Describe how the MRI magnet you are buying or selling will be deinstalled, stating plainly whether it) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (stays cold and energized or gets quenched. Name who signs off on the plan and what happens if helium) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (runs short.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Example: The 1.5T magnet ships cold and energized, never quenched, because quenching creates thermal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (shocks that can damage a system headed for the secondhand market [FGI - HPAddrORIJU @ 00:34:49].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Our lead engineer signs the plan. Helium supply is confirmed in writing with the contractor first, since) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (quenched facilities sat down for a protracted period waiting on refills [FGI - HPAddrORIJU @ 00:32:11].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Name: helium_cost_model) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Prompt: Enter the magnet's current helium level, its daily boil-off rate, and the replacement cost per liter you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (expect to pay. Calculate the refill exposure if the magnet quenched and the monthly boil-off cost you will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (build into price.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Example: Level reads 78 percent, above the 70 percent floor Block Imaging recommends [Block Imaging -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (_-e12TPIFxw @ 00:03:19]. At $20 to $30 a liter on roughly 2,000 liters, a quench risks $40,000 to $60,000 in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (helium alone [Block Imaging - _-e12TPIFxw @ 00:02:59]. This older unit boils off 5 to 10 liters daily, up to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm ($500 per day [MRIPETCTSOURCE - Bu466hadTu0 @ 00:00:40].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm ([je3P4ran5jk @ 00:09:44]) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q9-Q10) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Fill in one copy of this worksheet per imaging system or laser in the deal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Record measured values, such as helium percentage and gauss line locations, rather than seller estimates.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Mark each item as verified or unverified, and do not quote a final price while any critical item is unverified.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Route electrical, blast-shield, and interlock questions to a biomed before anyone moves or powers the unit.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Attach license numbers, signed agreements, and survey results directly to the matching field.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 355.27 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Name: magnet_deinstall_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Prompt: Describe how the MRI magnet you are buying or selling will be deinstalled, stating plainly whether it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (stays cold and energized or gets quenched. Name who signs off on the plan and what happens if helium) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (runs short.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Example: The 1.5T magnet ships cold and energized, never quenched, because quenching creates thermal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (shocks that can damage a system headed for the secondhand market [FGI - HPAddrORIJU @ 00:34:49].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Our lead engineer signs the plan. Helium supply is confirmed in writing with the contractor first, since) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (quenched facilities sat down for a protracted period waiting on refills [FGI - HPAddrORIJU @ 00:32:11].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Name: helium_cost_model) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Prompt: Enter the magnet's current helium level, its daily boil-off rate, and the replacement cost per liter you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (expect to pay. Calculate the refill exposure if the magnet quenched and the monthly boil-off cost you will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (build into price.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Example: Level reads 78 percent, above the 70 percent floor Block Imaging recommends [Block Imaging -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (_-e12TPIFxw @ 00:03:19]. At $20 to $30 a liter on roughly 2,000 liters, a quench risks $40,000 to $60,000 in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (helium alone [Block Imaging - _-e12TPIFxw @ 00:02:59]. This older unit boils off 5 to 10 liters daily, up to) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 18 of 84) Tj ET
 endstream
 endobj
@@ -799,53 +800,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
 endobj
 43 0 obj
-<< /Length 5440 >>
+<< /Length 5393 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: whole_system_inventory) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: List everything that ships with the imaging system beyond the magnet or gantry: coils, software,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (service records, room requirements, and ongoing support. Mark which items you have physically verified) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (and which still rest on the seller's word alone.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Verified: head, knee, and spine coils, software license, and five years of service records.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Unverified: shielding drawings for the buyer's room. MRIPETCTSOURCE stresses that a fill alone runs) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (1,200 to 1,500 liters, about $60,000 [MRIPETCTSOURCE - Bu466hadTu0 @ 00:00:40], so we price the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (whole system, not the magnet photo, and attach a three-year extended contract past warranty.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: ct_tube_and_service_terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: For any CT system in your deal, record the tube's age, scan history, and whether a replacement) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (tube is covered under the service agreement. Note whether the original manufacturer has issued an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (end-of-support letter limiting parts and engineering.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Tube is original with no replacement history logged. Block Imaging calls the tube or glassware a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (major component that drives the price of a service agreement [Block Imaging - 3203LTd64a8 @ 00:00:30],) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (so our quote includes tube coverage. The owner holds an OEM end-of-support letter, which makes the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (account a target for a customized extended agreement [Block Imaging - 3203LTd64a8 @ 00:01:33].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: mri_site_safety_survey) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Document the five gauss line survey for the buyer's site, including floors above and below the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (scanner. Record how Zone 3 entry will be screened and whether a whole-body ferrous-only detection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (system has been specified instead of hand wands.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Five gauss line metered on all three floors and taped on the floor before Zone 3 was defined,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (because the field bulges through floors and ceilings [Imaging Notes - fRqZHq_Gruc @ 00:06:22]. Zone 3) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (entry gets a whole-body ferrous-only detector; Posh notes metal detectors are not approved for MRI use and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (hand wands vary between users [Metrasens - DdLolB1kuRY @ 00:57:27].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: quench_pipe_and_accident_history) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Record the quench-pipe discharge detail for this specific scanner model and confirm it was not) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (copied from another manufacturer's job. Then log the MAUDE accident history search you ran, including the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (product code and date range used.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Quench-pipe detail drawn fresh for the Philips unit; Gilk has seen GE details pasted onto Philips) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (scanners even when the criteria did not match [FGI - HPAddrORIJU @ 00:13:58]. MAUDE search ran on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (product code LNH for the past five years, because searching MRI returns nothing while hundreds of MR) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (events are reported annually [Metrasens - DdLolB1kuRY @ 00:47:20].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: laser_inventory_record) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Create the intake record for each laser you acquire: wavelength, class, serial, service history, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (the trained medical laser safety officer responsible at the receiving site. Note any gaps that would block the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (facility from passing a CMS-grade inventory review.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Unit: 755/1064 hair removal platform, class confirmed from the label, two prior handpiece services.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (The buyer's MLSO is named on the record, because Dennis says a rental operator is not your LSO and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ($500 per day [MRIPETCTSOURCE - Bu466hadTu0 @ 00:00:40].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: whole_system_inventory) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: List everything that ships with the imaging system beyond the magnet or gantry: coils, software,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (service records, room requirements, and ongoing support. Mark which items you have physically verified) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (and which still rest on the seller's word alone.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Verified: head, knee, and spine coils, software license, and five years of service records.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Unverified: shielding drawings for the buyer's room. MRIPETCTSOURCE stresses that a fill alone runs) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (1,200 to 1,500 liters, about $60,000 [MRIPETCTSOURCE - Bu466hadTu0 @ 00:00:40], so we price the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (whole system, not the magnet photo, and attach a three-year extended contract past warranty.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: ct_tube_and_service_terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: For any CT system in your deal, record the tube's age, scan history, and whether a replacement) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (tube is covered under the service agreement. Note whether the original manufacturer has issued an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (end-of-support letter limiting parts and engineering.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Tube is original with no replacement history logged. Block Imaging calls the tube or glassware a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (major component that drives the price of a service agreement [Block Imaging - 3203LTd64a8 @ 00:00:30],) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (so our quote includes tube coverage. The owner holds an OEM end-of-support letter, which makes the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (account a target for a customized extended agreement [Block Imaging - 3203LTd64a8 @ 00:01:33].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: mri_site_safety_survey) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Document the five gauss line survey for the buyer's site, including floors above and below the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (scanner. Record how Zone 3 entry will be screened and whether a whole-body ferrous-only detection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (system has been specified instead of hand wands.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Five gauss line metered on all three floors and taped on the floor before Zone 3 was defined,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (because the field bulges through floors and ceilings [Imaging Notes - fRqZHq_Gruc @ 00:06:22]. Zone 3) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (entry gets a whole-body ferrous-only detector; Posh notes metal detectors are not approved for MRI use and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (hand wands vary between users [Metrasens - DdLolB1kuRY @ 00:57:27].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: quench_pipe_and_accident_history) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Record the quench-pipe discharge detail for this specific scanner model and confirm it was not) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (copied from another manufacturer's job. Then log the MAUDE accident history search you ran, including the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (product code and date range used.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Quench-pipe detail drawn fresh for the Philips unit; Gilk has seen GE details pasted onto Philips) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (scanners even when the criteria did not match [FGI - HPAddrORIJU @ 00:13:58]. MAUDE search ran on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (product code LNH for the past five years, because searching MRI returns nothing while hundreds of MR) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (events are reported annually [Metrasens - DdLolB1kuRY @ 00:47:20].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: laser_inventory_record) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Create the intake record for each laser you acquire: wavelength, class, serial, service history, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (the trained medical laser safety officer responsible at the receiving site. Note any gaps that would block the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (facility from passing a CMS-grade inventory review.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: Unit: 755/1064 hair removal platform, class confirmed from the label, two prior handpiece services.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 19 of 84) Tj ET
 endstream
 endobj
@@ -853,46 +854,47 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
 endobj
 45 0 obj
-<< /Length 4385 >>
+<< /Length 4535 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (laser safety program has to be internal [OR Today Magazine - 4yS9pDHEcIs @ 00:36:30]. Gap: no) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (blast-shield service log, so a biomed reviews it before resale.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: interlock_and_electrical_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Record the interlock and key codes found on arrival, the new codes assigned, and the date key) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (control was verified. Then document the electrical service the laser requires and confirm the destination) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (room supplies it without cheater cords.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Arrival code was 5678, the same one Dennis says everybody in the United States had [OR Today) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Magazine - 4yS9pDHEcIs @ 00:19:37]; reset and key control verified the same day. The unit needs a 50) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (amp plug, so the biomed confirmed the room before moving it, unlike the excimer laser that could not roll to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (the cath lab [TechNation TV - kBlmK6r6MgU @ 00:17:08].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: rental_technician_credentialing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: For every rental or leased laser technician entering the facility, record their laser operator credential) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (under your own procedures and the date the business associate agreement was signed. Note what case) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (data they may take for billing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Technician credentialed as a laser operator under our SOPs on June 2, with the signed BAA on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (file before any case data leaves for billing [OR Today Magazine - 4yS9pDHEcIs @ 00:37:22]. Certification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (check: we accept NCLC credentials, with a passing score of 70 and results in about two weeks [Laser) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Training - KPlnFyWRwTQ @ 00:06:16], not one-hour online certificates.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: jurisdiction_license_timeline) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: If the laser ships to a licensed jurisdiction, record the possession license number, the approval to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (acquire, and the expected lead times. State the earliest realistic delivery date and what payment terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (protect you until approval arrives.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Queensland buyer has no laser on site, so a possession license with a clinic-specific RSPP comes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (first, about 2 to 3 months plus 1 to 2 weeks for approval to acquire [K-Laser Australia - Hsmu9JQR5UM @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (00:04:36]. Delivery is not allowed without it [K-Laser Australia - Hsmu9JQR5UM @ 00:05:14], so the deposit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (stays refundable until the license number arrives.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 267.47 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (Done only when the magnet is confirmed cold and energized with helium above 70 percent, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (whole-system inventory is verified, the five gauss survey and LNH search are logged, laser codes are reset) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (with key control verified, and every operator credential, BAA, and possession license is on file.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 183.15 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 151.50 Tm ([ ] Action checklist not supplied.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 129.27 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (The buyer's MLSO is named on the record, because Dennis says a rental operator is not your LSO and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (laser safety program has to be internal [OR Today Magazine - 4yS9pDHEcIs @ 00:36:30]. Gap: no) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (blast-shield service log, so a biomed reviews it before resale.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: interlock_and_electrical_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Record the interlock and key codes found on arrival, the new codes assigned, and the date key) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (control was verified. Then document the electrical service the laser requires and confirm the destination) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (room supplies it without cheater cords.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Arrival code was 5678, the same one Dennis says everybody in the United States had [OR Today) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Magazine - 4yS9pDHEcIs @ 00:19:37]; reset and key control verified the same day. The unit needs a 50) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (amp plug, so the biomed confirmed the room before moving it, unlike the excimer laser that could not roll to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (the cath lab [TechNation TV - kBlmK6r6MgU @ 00:17:08].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: rental_technician_credentialing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: For every rental or leased laser technician entering the facility, record their laser operator credential) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (under your own procedures and the date the business associate agreement was signed. Note what case) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (data they may take for billing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Technician credentialed as a laser operator under our SOPs on June 2, with the signed BAA on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (file before any case data leaves for billing [OR Today Magazine - 4yS9pDHEcIs @ 00:37:22]. Certification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (check: we accept NCLC credentials, with a passing score of 70 and results in about two weeks [Laser) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Training - KPlnFyWRwTQ @ 00:06:16], not one-hour online certificates.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: jurisdiction_license_timeline) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: If the laser ships to a licensed jurisdiction, record the possession license number, the approval to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (acquire, and the expected lead times. State the earliest realistic delivery date and what payment terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (protect you until approval arrives.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Queensland buyer has no laser on site, so a possession license with a clinic-specific RSPP comes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (first, about 2 to 3 months plus 1 to 2 weeks for approval to acquire [K-Laser Australia - Hsmu9JQR5UM @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (00:04:36]. Delivery is not allowed without it [K-Laser Australia - Hsmu9JQR5UM @ 00:05:14], so the deposit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (stays refundable until the license number arrives.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Done only when the magnet is confirmed cold and energized with helium above 70 percent, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (whole-system inventory is verified, the five gauss survey and LNH search are logged, laser codes are reset) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (with key control verified, and every operator credential, BAA, and possession license is on file.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 114.05 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 20 of 84) Tj ET
 endstream
 endobj
@@ -2454,10 +2456,10 @@ endobj
 << /Type /Annot /Subtype /Link /Rect [138.57 541.45 360.60 551.95] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=x772T1-4M-Q&t=2270s) >> >>
 endobj
 204 0 obj
-<< /Type /Annot /Subtype /Link /Rect [69.58 381.22 286.89 391.72] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=x772T1-4M-Q&t=437s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [69.58 381.22 291.62 391.72] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=x772T1-4M-Q&t=2412s) >> >>
 endobj
 205 0 obj
-<< /Type /Annot /Subtype /Link /Rect [138.57 368.90 355.88 379.40] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=x772T1-4M-Q&t=437s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [138.57 368.90 360.60 379.40] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=x772T1-4M-Q&t=2412s) >> >>
 endobj
 206 0 obj
 << /Type /Annot /Subtype /Link /Rect [69.58 208.67 289.73 219.17] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Z56Xw5_JbNs&t=461s) >> >>
@@ -2469,7 +2471,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [201 0 R 202 0 R 203 0 R 204 0 R 205 0 R 206 0 R 207 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 209 0 R >>
 endobj
 209 0 obj
-<< /Length 4900 >>
+<< /Length 4956 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -2495,13 +2497,13 @@ BT /F1 8.5 Tf 1 0 0 1 54.00 494.15 Tm (Video Id: x772T1-4M-Q) Tj ET
 BT /F1 8.5 Tf 1 0 0 1 54.00 481.82 Tm (Title: ESA700 Series Electrical Safety Analyzers) Tj ET
 BT /F1 8.5 Tf 1 0 0 1 54.00 469.50 Tm (Channel: TechNation TV) Tj ET
 BT /F1 8.5 Tf 1 0 0 1 54.00 457.17 Tm (Author: TechNation TV) Tj ET
-BT /F1 8.5 Tf 1 0 0 1 54.00 444.85 Tm (Text: So, it has about a two hour battery life.) Tj ET
-BT /F1 8.5 Tf 1 0 0 1 54.00 432.52 Tm (Tip: So, it has about a two hour battery life.) Tj ET
-BT /F1 8.5 Tf 1 0 0 1 54.00 420.20 Tm (Timestamp: 437) Tj ET
-BT /F1 8.5 Tf 1 0 0 1 54.00 407.87 Tm (Timestamp Seconds: 437) Tj ET
-BT /F1 8.5 Tf 1 0 0 1 54.00 395.55 Tm (Timestamp Label: [00:07:17]) Tj ET
-BT /F1 8.5 Tf 1 0 0 1 54.00 383.22 Tm (Url: https://www.youtube.com/watch?v=x772T1-4M-Q&t=437s) Tj ET
-BT /F1 8.5 Tf 1 0 0 1 54.00 370.90 Tm (Markdown: [00:07:17]\(https://www.youtube.com/watch?v=x772T1-4M-Q&t=437s\)) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 54.00 444.85 Tm (Text: The ESA700 can be used unplugged on battery for at least two hours.) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 54.00 432.52 Tm (Tip: The ESA700 can be used unplugged on battery for at least two hours.) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 54.00 420.20 Tm (Timestamp: 2412) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 54.00 407.87 Tm (Timestamp Seconds: 2412) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 54.00 395.55 Tm (Timestamp Label: [00:40:12]) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 54.00 383.22 Tm (Url: https://www.youtube.com/watch?v=x772T1-4M-Q&t=2412s) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 54.00 370.90 Tm (Markdown: [00:40:12]\(https://www.youtube.com/watch?v=x772T1-4M-Q&t=2412s\)) Tj ET
 BT /F1 8.5 Tf 1 0 0 1 54.00 358.57 Tm (Epistemic Status: attributed_practitioner_claim) Tj ET
 BT /F1 8.5 Tf 1 0 0 1 54.00 346.25 Tm (Relevance: Verbatim practitioner testimony from Chapter Q4.) Tj ET
 BT /F1 8.5 Tf 1 0 0 1 54.00 333.92 Tm (Source Type: video_pro_tip) Tj ET
@@ -6098,584 +6100,584 @@ xref
 0000016882 00000 n 
 0000018111 00000 n 
 0000018259 00000 n 
-0000022035 00000 n 
-0000022183 00000 n 
-0000027657 00000 n 
-0000027805 00000 n 
-0000032827 00000 n 
-0000032975 00000 n 
-0000034087 00000 n 
-0000034235 00000 n 
-0000038034 00000 n 
-0000038182 00000 n 
-0000043626 00000 n 
-0000043774 00000 n 
-0000048900 00000 n 
-0000049048 00000 n 
-0000050180 00000 n 
-0000050328 00000 n 
-0000054314 00000 n 
-0000054462 00000 n 
-0000059802 00000 n 
-0000059950 00000 n 
-0000064714 00000 n 
-0000064862 00000 n 
-0000065586 00000 n 
-0000065734 00000 n 
-0000069743 00000 n 
-0000069891 00000 n 
-0000075384 00000 n 
-0000075532 00000 n 
-0000079970 00000 n 
-0000080118 00000 n 
-0000080778 00000 n 
-0000080926 00000 n 
-0000084847 00000 n 
-0000084995 00000 n 
-0000090514 00000 n 
-0000090662 00000 n 
-0000095509 00000 n 
-0000095657 00000 n 
-0000096381 00000 n 
-0000096557 00000 n 
-0000096734 00000 n 
-0000096910 00000 n 
-0000097087 00000 n 
-0000097262 00000 n 
-0000097438 00000 n 
-0000097638 00000 n 
-0000102970 00000 n 
-0000103146 00000 n 
-0000103323 00000 n 
-0000103498 00000 n 
-0000103674 00000 n 
-0000103849 00000 n 
-0000104025 00000 n 
-0000104225 00000 n 
-0000109854 00000 n 
-0000110030 00000 n 
-0000110207 00000 n 
-0000110383 00000 n 
-0000110560 00000 n 
-0000110735 00000 n 
-0000110911 00000 n 
-0000111087 00000 n 
-0000111263 00000 n 
-0000111477 00000 n 
-0000116955 00000 n 
-0000117131 00000 n 
-0000117308 00000 n 
-0000117483 00000 n 
-0000117659 00000 n 
-0000117834 00000 n 
-0000118010 00000 n 
-0000118210 00000 n 
-0000123695 00000 n 
-0000123870 00000 n 
-0000124046 00000 n 
-0000124221 00000 n 
-0000124397 00000 n 
-0000124573 00000 n 
-0000124750 00000 n 
-0000124950 00000 n 
-0000130108 00000 n 
-0000130283 00000 n 
-0000130459 00000 n 
-0000130636 00000 n 
-0000130814 00000 n 
-0000130991 00000 n 
-0000131169 00000 n 
-0000131345 00000 n 
-0000131522 00000 n 
-0000131744 00000 n 
-0000137023 00000 n 
-0000137200 00000 n 
-0000137378 00000 n 
-0000137555 00000 n 
-0000137733 00000 n 
-0000137910 00000 n 
-0000138088 00000 n 
-0000138264 00000 n 
-0000138440 00000 n 
-0000138664 00000 n 
-0000143976 00000 n 
-0000144154 00000 n 
-0000144333 00000 n 
-0000144511 00000 n 
-0000144690 00000 n 
-0000144867 00000 n 
-0000145045 00000 n 
-0000145253 00000 n 
-0000150611 00000 n 
-0000150788 00000 n 
-0000150966 00000 n 
-0000151143 00000 n 
-0000151321 00000 n 
-0000151497 00000 n 
-0000151674 00000 n 
-0000151850 00000 n 
-0000152027 00000 n 
-0000152251 00000 n 
-0000157502 00000 n 
-0000157678 00000 n 
-0000157855 00000 n 
-0000158032 00000 n 
-0000158210 00000 n 
-0000158386 00000 n 
-0000158563 00000 n 
-0000158771 00000 n 
-0000164123 00000 n 
-0000164301 00000 n 
-0000164480 00000 n 
-0000164657 00000 n 
-0000164835 00000 n 
-0000165012 00000 n 
-0000165190 00000 n 
-0000165367 00000 n 
-0000165545 00000 n 
-0000165769 00000 n 
-0000170971 00000 n 
-0000171148 00000 n 
-0000171326 00000 n 
-0000171503 00000 n 
-0000171681 00000 n 
-0000171858 00000 n 
-0000172036 00000 n 
-0000172213 00000 n 
-0000172390 00000 n 
-0000172614 00000 n 
-0000177873 00000 n 
-0000178049 00000 n 
-0000178226 00000 n 
-0000178402 00000 n 
-0000178579 00000 n 
-0000178756 00000 n 
-0000178934 00000 n 
-0000179142 00000 n 
-0000184166 00000 n 
-0000184344 00000 n 
-0000184523 00000 n 
-0000184701 00000 n 
-0000184880 00000 n 
-0000185058 00000 n 
-0000185237 00000 n 
-0000185414 00000 n 
-0000185592 00000 n 
-0000185816 00000 n 
-0000191091 00000 n 
-0000191269 00000 n 
-0000191448 00000 n 
-0000191626 00000 n 
-0000191805 00000 n 
-0000191982 00000 n 
-0000192160 00000 n 
-0000192337 00000 n 
-0000192514 00000 n 
-0000192738 00000 n 
-0000197837 00000 n 
-0000198013 00000 n 
-0000198190 00000 n 
-0000198367 00000 n 
-0000198545 00000 n 
-0000198722 00000 n 
-0000198900 00000 n 
-0000199076 00000 n 
-0000199292 00000 n 
-0000204108 00000 n 
-0000204287 00000 n 
-0000204465 00000 n 
-0000204644 00000 n 
-0000204821 00000 n 
-0000204999 00000 n 
-0000205176 00000 n 
-0000205354 00000 n 
-0000205570 00000 n 
-0000210524 00000 n 
-0000210701 00000 n 
-0000210879 00000 n 
-0000211056 00000 n 
-0000211234 00000 n 
-0000211411 00000 n 
-0000211589 00000 n 
-0000211766 00000 n 
-0000211944 00000 n 
-0000212168 00000 n 
-0000217230 00000 n 
-0000217408 00000 n 
-0000217587 00000 n 
-0000217763 00000 n 
-0000217940 00000 n 
-0000218117 00000 n 
-0000218295 00000 n 
-0000218471 00000 n 
-0000218648 00000 n 
-0000218872 00000 n 
-0000223855 00000 n 
-0000224032 00000 n 
-0000224210 00000 n 
-0000224386 00000 n 
-0000224563 00000 n 
-0000224740 00000 n 
-0000224918 00000 n 
-0000225093 00000 n 
-0000225309 00000 n 
-0000230319 00000 n 
-0000230497 00000 n 
-0000230674 00000 n 
-0000230852 00000 n 
-0000231029 00000 n 
-0000231207 00000 n 
-0000231384 00000 n 
-0000231562 00000 n 
-0000231778 00000 n 
-0000237196 00000 n 
-0000237373 00000 n 
-0000237551 00000 n 
-0000237727 00000 n 
-0000237904 00000 n 
-0000238081 00000 n 
-0000238259 00000 n 
-0000238436 00000 n 
-0000238614 00000 n 
-0000238838 00000 n 
-0000243895 00000 n 
-0000244073 00000 n 
-0000244252 00000 n 
-0000244430 00000 n 
-0000244609 00000 n 
-0000244787 00000 n 
-0000244966 00000 n 
-0000245144 00000 n 
-0000245323 00000 n 
-0000245547 00000 n 
-0000250565 00000 n 
-0000250743 00000 n 
-0000250922 00000 n 
-0000251100 00000 n 
-0000251279 00000 n 
-0000251457 00000 n 
-0000251636 00000 n 
-0000251812 00000 n 
-0000251988 00000 n 
-0000252212 00000 n 
-0000257292 00000 n 
-0000257470 00000 n 
-0000257649 00000 n 
-0000257827 00000 n 
-0000258006 00000 n 
-0000258184 00000 n 
-0000258363 00000 n 
-0000258571 00000 n 
-0000263795 00000 n 
-0000263972 00000 n 
-0000264150 00000 n 
-0000264327 00000 n 
-0000264505 00000 n 
-0000264683 00000 n 
-0000264862 00000 n 
-0000265041 00000 n 
-0000265220 00000 n 
-0000265444 00000 n 
-0000270701 00000 n 
-0000270878 00000 n 
-0000271056 00000 n 
-0000271233 00000 n 
-0000271411 00000 n 
-0000271587 00000 n 
-0000271764 00000 n 
-0000271972 00000 n 
-0000277219 00000 n 
-0000277396 00000 n 
-0000277574 00000 n 
-0000277751 00000 n 
-0000277929 00000 n 
-0000278106 00000 n 
-0000278284 00000 n 
-0000278460 00000 n 
-0000278637 00000 n 
-0000278861 00000 n 
-0000283920 00000 n 
-0000284098 00000 n 
-0000284277 00000 n 
-0000284455 00000 n 
-0000284634 00000 n 
-0000284813 00000 n 
-0000284993 00000 n 
-0000285171 00000 n 
-0000285349 00000 n 
-0000285573 00000 n 
-0000290831 00000 n 
-0000291008 00000 n 
-0000291186 00000 n 
-0000291363 00000 n 
-0000291541 00000 n 
-0000291719 00000 n 
-0000291898 00000 n 
-0000292106 00000 n 
-0000297018 00000 n 
-0000297195 00000 n 
-0000297373 00000 n 
-0000297550 00000 n 
-0000297728 00000 n 
-0000297906 00000 n 
-0000298085 00000 n 
-0000298262 00000 n 
-0000298440 00000 n 
-0000298664 00000 n 
-0000303862 00000 n 
-0000304040 00000 n 
-0000304219 00000 n 
-0000304397 00000 n 
-0000304576 00000 n 
-0000304753 00000 n 
-0000304931 00000 n 
-0000305106 00000 n 
-0000305282 00000 n 
-0000305506 00000 n 
-0000310595 00000 n 
-0000310773 00000 n 
-0000310952 00000 n 
-0000311130 00000 n 
-0000311309 00000 n 
-0000311487 00000 n 
-0000311666 00000 n 
-0000311874 00000 n 
-0000316812 00000 n 
-0000316990 00000 n 
-0000317169 00000 n 
-0000317347 00000 n 
-0000317526 00000 n 
-0000317703 00000 n 
-0000317881 00000 n 
-0000318058 00000 n 
-0000318236 00000 n 
-0000318460 00000 n 
-0000323451 00000 n 
-0000323628 00000 n 
-0000323806 00000 n 
-0000323983 00000 n 
-0000324161 00000 n 
-0000324338 00000 n 
-0000324516 00000 n 
-0000324694 00000 n 
-0000324873 00000 n 
-0000325097 00000 n 
-0000330322 00000 n 
-0000330499 00000 n 
-0000330677 00000 n 
-0000330854 00000 n 
-0000331032 00000 n 
-0000331208 00000 n 
-0000331385 00000 n 
-0000331560 00000 n 
-0000331736 00000 n 
-0000331960 00000 n 
-0000336949 00000 n 
-0000337127 00000 n 
-0000337306 00000 n 
-0000337483 00000 n 
-0000337661 00000 n 
-0000337839 00000 n 
-0000338018 00000 n 
-0000338226 00000 n 
-0000343197 00000 n 
-0000343375 00000 n 
-0000343554 00000 n 
-0000343732 00000 n 
-0000343911 00000 n 
-0000344088 00000 n 
-0000344266 00000 n 
-0000344444 00000 n 
-0000344623 00000 n 
-0000344847 00000 n 
-0000349920 00000 n 
-0000350097 00000 n 
-0000350275 00000 n 
-0000350453 00000 n 
-0000350632 00000 n 
-0000350809 00000 n 
-0000350987 00000 n 
-0000351162 00000 n 
-0000351378 00000 n 
-0000356544 00000 n 
-0000356722 00000 n 
-0000356898 00000 n 
-0000357075 00000 n 
-0000357251 00000 n 
-0000357428 00000 n 
-0000357604 00000 n 
-0000357781 00000 n 
-0000357997 00000 n 
-0000363316 00000 n 
-0000363493 00000 n 
-0000363671 00000 n 
-0000363847 00000 n 
-0000364024 00000 n 
-0000364202 00000 n 
-0000364381 00000 n 
-0000364589 00000 n 
-0000369914 00000 n 
-0000370092 00000 n 
-0000370271 00000 n 
-0000370448 00000 n 
-0000370626 00000 n 
-0000370802 00000 n 
-0000370979 00000 n 
-0000371157 00000 n 
-0000371336 00000 n 
-0000371560 00000 n 
-0000376961 00000 n 
-0000377138 00000 n 
-0000377316 00000 n 
-0000377492 00000 n 
-0000377669 00000 n 
-0000377847 00000 n 
-0000378026 00000 n 
-0000378202 00000 n 
-0000378379 00000 n 
-0000378603 00000 n 
-0000383745 00000 n 
-0000383922 00000 n 
-0000384100 00000 n 
-0000384277 00000 n 
-0000384455 00000 n 
-0000384633 00000 n 
-0000384812 00000 n 
-0000385020 00000 n 
-0000390212 00000 n 
-0000390390 00000 n 
-0000390569 00000 n 
-0000390746 00000 n 
-0000390924 00000 n 
-0000391100 00000 n 
-0000391277 00000 n 
-0000391485 00000 n 
-0000396784 00000 n 
-0000396962 00000 n 
-0000397141 00000 n 
-0000397318 00000 n 
-0000397496 00000 n 
-0000397673 00000 n 
-0000397851 00000 n 
-0000398027 00000 n 
-0000398204 00000 n 
-0000398428 00000 n 
-0000403625 00000 n 
-0000403801 00000 n 
-0000403978 00000 n 
-0000404154 00000 n 
-0000404331 00000 n 
-0000404507 00000 n 
-0000404684 00000 n 
-0000404892 00000 n 
-0000410253 00000 n 
-0000410430 00000 n 
-0000410608 00000 n 
-0000410785 00000 n 
-0000410963 00000 n 
-0000411139 00000 n 
-0000411316 00000 n 
-0000411492 00000 n 
-0000411669 00000 n 
-0000411893 00000 n 
-0000417058 00000 n 
-0000417234 00000 n 
-0000417411 00000 n 
-0000417588 00000 n 
-0000417766 00000 n 
-0000417942 00000 n 
-0000418119 00000 n 
-0000418327 00000 n 
-0000423627 00000 n 
-0000423804 00000 n 
-0000423982 00000 n 
-0000424159 00000 n 
-0000424337 00000 n 
-0000424514 00000 n 
-0000424692 00000 n 
-0000424900 00000 n 
-0000430295 00000 n 
-0000430472 00000 n 
-0000430650 00000 n 
-0000430826 00000 n 
-0000431003 00000 n 
-0000431181 00000 n 
-0000431360 00000 n 
-0000431537 00000 n 
-0000431715 00000 n 
-0000431939 00000 n 
-0000437302 00000 n 
-0000437478 00000 n 
-0000437655 00000 n 
-0000437832 00000 n 
-0000438010 00000 n 
-0000438187 00000 n 
-0000438365 00000 n 
-0000438573 00000 n 
-0000444040 00000 n 
-0000444218 00000 n 
-0000444397 00000 n 
-0000444575 00000 n 
-0000444754 00000 n 
-0000444931 00000 n 
-0000445109 00000 n 
-0000445286 00000 n 
-0000445464 00000 n 
-0000445688 00000 n 
-0000450987 00000 n 
-0000451163 00000 n 
-0000451340 00000 n 
-0000451516 00000 n 
-0000451693 00000 n 
-0000451870 00000 n 
-0000452048 00000 n 
-0000452256 00000 n 
-0000457427 00000 n 
-0000457603 00000 n 
-0000457780 00000 n 
-0000457957 00000 n 
-0000458135 00000 n 
-0000458313 00000 n 
-0000458492 00000 n 
-0000458670 00000 n 
-0000458849 00000 n 
-0000459073 00000 n 
-0000463920 00000 n 
-0000464097 00000 n 
-0000464275 00000 n 
-0000464453 00000 n 
-0000464632 00000 n 
-0000464809 00000 n 
-0000464987 00000 n 
-0000465162 00000 n 
-0000465338 00000 n 
-0000465562 00000 n 
-0000470681 00000 n 
-0000470858 00000 n 
-0000471036 00000 n 
-0000471213 00000 n 
-0000471391 00000 n 
-0000471569 00000 n 
-0000471748 00000 n 
-0000471956 00000 n 
-0000477161 00000 n 
-0000477338 00000 n 
-0000477516 00000 n 
-0000477694 00000 n 
-0000477873 00000 n 
-0000478050 00000 n 
-0000478228 00000 n 
-0000478405 00000 n 
-0000478583 00000 n 
-0000478807 00000 n 
-0000484074 00000 n 
-0000484252 00000 n 
-0000484431 00000 n 
-0000484609 00000 n 
-0000484788 00000 n 
-0000484980 00000 n 
+0000022045 00000 n 
+0000022193 00000 n 
+0000027583 00000 n 
+0000027731 00000 n 
+0000032747 00000 n 
+0000032895 00000 n 
+0000034160 00000 n 
+0000034308 00000 n 
+0000038132 00000 n 
+0000038280 00000 n 
+0000043724 00000 n 
+0000043872 00000 n 
+0000048998 00000 n 
+0000049146 00000 n 
+0000050278 00000 n 
+0000050426 00000 n 
+0000054437 00000 n 
+0000054585 00000 n 
+0000059925 00000 n 
+0000060073 00000 n 
+0000064837 00000 n 
+0000064985 00000 n 
+0000065709 00000 n 
+0000065857 00000 n 
+0000069835 00000 n 
+0000069983 00000 n 
+0000075429 00000 n 
+0000075577 00000 n 
+0000080165 00000 n 
+0000080313 00000 n 
+0000080973 00000 n 
+0000081121 00000 n 
+0000085042 00000 n 
+0000085190 00000 n 
+0000090709 00000 n 
+0000090857 00000 n 
+0000095704 00000 n 
+0000095852 00000 n 
+0000096576 00000 n 
+0000096752 00000 n 
+0000096929 00000 n 
+0000097105 00000 n 
+0000097282 00000 n 
+0000097457 00000 n 
+0000097633 00000 n 
+0000097833 00000 n 
+0000103165 00000 n 
+0000103341 00000 n 
+0000103518 00000 n 
+0000103693 00000 n 
+0000103869 00000 n 
+0000104044 00000 n 
+0000104220 00000 n 
+0000104420 00000 n 
+0000110049 00000 n 
+0000110225 00000 n 
+0000110402 00000 n 
+0000110578 00000 n 
+0000110755 00000 n 
+0000110930 00000 n 
+0000111106 00000 n 
+0000111282 00000 n 
+0000111458 00000 n 
+0000111672 00000 n 
+0000117150 00000 n 
+0000117326 00000 n 
+0000117503 00000 n 
+0000117678 00000 n 
+0000117854 00000 n 
+0000118029 00000 n 
+0000118205 00000 n 
+0000118405 00000 n 
+0000123890 00000 n 
+0000124065 00000 n 
+0000124241 00000 n 
+0000124416 00000 n 
+0000124592 00000 n 
+0000124768 00000 n 
+0000124945 00000 n 
+0000125145 00000 n 
+0000130303 00000 n 
+0000130478 00000 n 
+0000130654 00000 n 
+0000130831 00000 n 
+0000131009 00000 n 
+0000131186 00000 n 
+0000131364 00000 n 
+0000131540 00000 n 
+0000131717 00000 n 
+0000131939 00000 n 
+0000137218 00000 n 
+0000137395 00000 n 
+0000137573 00000 n 
+0000137750 00000 n 
+0000137928 00000 n 
+0000138105 00000 n 
+0000138283 00000 n 
+0000138459 00000 n 
+0000138635 00000 n 
+0000138859 00000 n 
+0000144171 00000 n 
+0000144349 00000 n 
+0000144528 00000 n 
+0000144706 00000 n 
+0000144885 00000 n 
+0000145062 00000 n 
+0000145240 00000 n 
+0000145448 00000 n 
+0000150806 00000 n 
+0000150983 00000 n 
+0000151161 00000 n 
+0000151338 00000 n 
+0000151516 00000 n 
+0000151692 00000 n 
+0000151869 00000 n 
+0000152045 00000 n 
+0000152222 00000 n 
+0000152446 00000 n 
+0000157697 00000 n 
+0000157873 00000 n 
+0000158050 00000 n 
+0000158227 00000 n 
+0000158405 00000 n 
+0000158581 00000 n 
+0000158758 00000 n 
+0000158966 00000 n 
+0000164318 00000 n 
+0000164496 00000 n 
+0000164675 00000 n 
+0000164852 00000 n 
+0000165030 00000 n 
+0000165207 00000 n 
+0000165385 00000 n 
+0000165562 00000 n 
+0000165740 00000 n 
+0000165964 00000 n 
+0000171166 00000 n 
+0000171343 00000 n 
+0000171521 00000 n 
+0000171698 00000 n 
+0000171876 00000 n 
+0000172053 00000 n 
+0000172231 00000 n 
+0000172408 00000 n 
+0000172585 00000 n 
+0000172809 00000 n 
+0000178068 00000 n 
+0000178244 00000 n 
+0000178421 00000 n 
+0000178597 00000 n 
+0000178774 00000 n 
+0000178951 00000 n 
+0000179129 00000 n 
+0000179337 00000 n 
+0000184361 00000 n 
+0000184539 00000 n 
+0000184718 00000 n 
+0000184896 00000 n 
+0000185075 00000 n 
+0000185253 00000 n 
+0000185432 00000 n 
+0000185609 00000 n 
+0000185787 00000 n 
+0000186011 00000 n 
+0000191286 00000 n 
+0000191464 00000 n 
+0000191643 00000 n 
+0000191821 00000 n 
+0000192000 00000 n 
+0000192177 00000 n 
+0000192355 00000 n 
+0000192532 00000 n 
+0000192709 00000 n 
+0000192933 00000 n 
+0000198032 00000 n 
+0000198208 00000 n 
+0000198385 00000 n 
+0000198562 00000 n 
+0000198740 00000 n 
+0000198917 00000 n 
+0000199095 00000 n 
+0000199271 00000 n 
+0000199487 00000 n 
+0000204303 00000 n 
+0000204482 00000 n 
+0000204660 00000 n 
+0000204839 00000 n 
+0000205017 00000 n 
+0000205196 00000 n 
+0000205373 00000 n 
+0000205551 00000 n 
+0000205767 00000 n 
+0000210777 00000 n 
+0000210954 00000 n 
+0000211132 00000 n 
+0000211309 00000 n 
+0000211487 00000 n 
+0000211664 00000 n 
+0000211842 00000 n 
+0000212019 00000 n 
+0000212197 00000 n 
+0000212421 00000 n 
+0000217483 00000 n 
+0000217661 00000 n 
+0000217840 00000 n 
+0000218016 00000 n 
+0000218193 00000 n 
+0000218370 00000 n 
+0000218548 00000 n 
+0000218724 00000 n 
+0000218901 00000 n 
+0000219125 00000 n 
+0000224108 00000 n 
+0000224285 00000 n 
+0000224463 00000 n 
+0000224639 00000 n 
+0000224816 00000 n 
+0000224993 00000 n 
+0000225171 00000 n 
+0000225346 00000 n 
+0000225562 00000 n 
+0000230572 00000 n 
+0000230750 00000 n 
+0000230927 00000 n 
+0000231105 00000 n 
+0000231282 00000 n 
+0000231460 00000 n 
+0000231637 00000 n 
+0000231815 00000 n 
+0000232031 00000 n 
+0000237449 00000 n 
+0000237626 00000 n 
+0000237804 00000 n 
+0000237980 00000 n 
+0000238157 00000 n 
+0000238334 00000 n 
+0000238512 00000 n 
+0000238689 00000 n 
+0000238867 00000 n 
+0000239091 00000 n 
+0000244148 00000 n 
+0000244326 00000 n 
+0000244505 00000 n 
+0000244683 00000 n 
+0000244862 00000 n 
+0000245040 00000 n 
+0000245219 00000 n 
+0000245397 00000 n 
+0000245576 00000 n 
+0000245800 00000 n 
+0000250818 00000 n 
+0000250996 00000 n 
+0000251175 00000 n 
+0000251353 00000 n 
+0000251532 00000 n 
+0000251710 00000 n 
+0000251889 00000 n 
+0000252065 00000 n 
+0000252241 00000 n 
+0000252465 00000 n 
+0000257545 00000 n 
+0000257723 00000 n 
+0000257902 00000 n 
+0000258080 00000 n 
+0000258259 00000 n 
+0000258437 00000 n 
+0000258616 00000 n 
+0000258824 00000 n 
+0000264048 00000 n 
+0000264225 00000 n 
+0000264403 00000 n 
+0000264580 00000 n 
+0000264758 00000 n 
+0000264936 00000 n 
+0000265115 00000 n 
+0000265294 00000 n 
+0000265473 00000 n 
+0000265697 00000 n 
+0000270954 00000 n 
+0000271131 00000 n 
+0000271309 00000 n 
+0000271486 00000 n 
+0000271664 00000 n 
+0000271840 00000 n 
+0000272017 00000 n 
+0000272225 00000 n 
+0000277472 00000 n 
+0000277649 00000 n 
+0000277827 00000 n 
+0000278004 00000 n 
+0000278182 00000 n 
+0000278359 00000 n 
+0000278537 00000 n 
+0000278713 00000 n 
+0000278890 00000 n 
+0000279114 00000 n 
+0000284173 00000 n 
+0000284351 00000 n 
+0000284530 00000 n 
+0000284708 00000 n 
+0000284887 00000 n 
+0000285066 00000 n 
+0000285246 00000 n 
+0000285424 00000 n 
+0000285602 00000 n 
+0000285826 00000 n 
+0000291084 00000 n 
+0000291261 00000 n 
+0000291439 00000 n 
+0000291616 00000 n 
+0000291794 00000 n 
+0000291972 00000 n 
+0000292151 00000 n 
+0000292359 00000 n 
+0000297271 00000 n 
+0000297448 00000 n 
+0000297626 00000 n 
+0000297803 00000 n 
+0000297981 00000 n 
+0000298159 00000 n 
+0000298338 00000 n 
+0000298515 00000 n 
+0000298693 00000 n 
+0000298917 00000 n 
+0000304115 00000 n 
+0000304293 00000 n 
+0000304472 00000 n 
+0000304650 00000 n 
+0000304829 00000 n 
+0000305006 00000 n 
+0000305184 00000 n 
+0000305359 00000 n 
+0000305535 00000 n 
+0000305759 00000 n 
+0000310848 00000 n 
+0000311026 00000 n 
+0000311205 00000 n 
+0000311383 00000 n 
+0000311562 00000 n 
+0000311740 00000 n 
+0000311919 00000 n 
+0000312127 00000 n 
+0000317065 00000 n 
+0000317243 00000 n 
+0000317422 00000 n 
+0000317600 00000 n 
+0000317779 00000 n 
+0000317956 00000 n 
+0000318134 00000 n 
+0000318311 00000 n 
+0000318489 00000 n 
+0000318713 00000 n 
+0000323704 00000 n 
+0000323881 00000 n 
+0000324059 00000 n 
+0000324236 00000 n 
+0000324414 00000 n 
+0000324591 00000 n 
+0000324769 00000 n 
+0000324947 00000 n 
+0000325126 00000 n 
+0000325350 00000 n 
+0000330575 00000 n 
+0000330752 00000 n 
+0000330930 00000 n 
+0000331107 00000 n 
+0000331285 00000 n 
+0000331461 00000 n 
+0000331638 00000 n 
+0000331813 00000 n 
+0000331989 00000 n 
+0000332213 00000 n 
+0000337202 00000 n 
+0000337380 00000 n 
+0000337559 00000 n 
+0000337736 00000 n 
+0000337914 00000 n 
+0000338092 00000 n 
+0000338271 00000 n 
+0000338479 00000 n 
+0000343450 00000 n 
+0000343628 00000 n 
+0000343807 00000 n 
+0000343985 00000 n 
+0000344164 00000 n 
+0000344341 00000 n 
+0000344519 00000 n 
+0000344697 00000 n 
+0000344876 00000 n 
+0000345100 00000 n 
+0000350173 00000 n 
+0000350350 00000 n 
+0000350528 00000 n 
+0000350706 00000 n 
+0000350885 00000 n 
+0000351062 00000 n 
+0000351240 00000 n 
+0000351415 00000 n 
+0000351631 00000 n 
+0000356797 00000 n 
+0000356975 00000 n 
+0000357151 00000 n 
+0000357328 00000 n 
+0000357504 00000 n 
+0000357681 00000 n 
+0000357857 00000 n 
+0000358034 00000 n 
+0000358250 00000 n 
+0000363569 00000 n 
+0000363746 00000 n 
+0000363924 00000 n 
+0000364100 00000 n 
+0000364277 00000 n 
+0000364455 00000 n 
+0000364634 00000 n 
+0000364842 00000 n 
+0000370167 00000 n 
+0000370345 00000 n 
+0000370524 00000 n 
+0000370701 00000 n 
+0000370879 00000 n 
+0000371055 00000 n 
+0000371232 00000 n 
+0000371410 00000 n 
+0000371589 00000 n 
+0000371813 00000 n 
+0000377214 00000 n 
+0000377391 00000 n 
+0000377569 00000 n 
+0000377745 00000 n 
+0000377922 00000 n 
+0000378100 00000 n 
+0000378279 00000 n 
+0000378455 00000 n 
+0000378632 00000 n 
+0000378856 00000 n 
+0000383998 00000 n 
+0000384175 00000 n 
+0000384353 00000 n 
+0000384530 00000 n 
+0000384708 00000 n 
+0000384886 00000 n 
+0000385065 00000 n 
+0000385273 00000 n 
+0000390465 00000 n 
+0000390643 00000 n 
+0000390822 00000 n 
+0000390999 00000 n 
+0000391177 00000 n 
+0000391353 00000 n 
+0000391530 00000 n 
+0000391738 00000 n 
+0000397037 00000 n 
+0000397215 00000 n 
+0000397394 00000 n 
+0000397571 00000 n 
+0000397749 00000 n 
+0000397926 00000 n 
+0000398104 00000 n 
+0000398280 00000 n 
+0000398457 00000 n 
+0000398681 00000 n 
+0000403878 00000 n 
+0000404054 00000 n 
+0000404231 00000 n 
+0000404407 00000 n 
+0000404584 00000 n 
+0000404760 00000 n 
+0000404937 00000 n 
+0000405145 00000 n 
+0000410506 00000 n 
+0000410683 00000 n 
+0000410861 00000 n 
+0000411038 00000 n 
+0000411216 00000 n 
+0000411392 00000 n 
+0000411569 00000 n 
+0000411745 00000 n 
+0000411922 00000 n 
+0000412146 00000 n 
+0000417311 00000 n 
+0000417487 00000 n 
+0000417664 00000 n 
+0000417841 00000 n 
+0000418019 00000 n 
+0000418195 00000 n 
+0000418372 00000 n 
+0000418580 00000 n 
+0000423880 00000 n 
+0000424057 00000 n 
+0000424235 00000 n 
+0000424412 00000 n 
+0000424590 00000 n 
+0000424767 00000 n 
+0000424945 00000 n 
+0000425153 00000 n 
+0000430548 00000 n 
+0000430725 00000 n 
+0000430903 00000 n 
+0000431079 00000 n 
+0000431256 00000 n 
+0000431434 00000 n 
+0000431613 00000 n 
+0000431790 00000 n 
+0000431968 00000 n 
+0000432192 00000 n 
+0000437555 00000 n 
+0000437731 00000 n 
+0000437908 00000 n 
+0000438085 00000 n 
+0000438263 00000 n 
+0000438440 00000 n 
+0000438618 00000 n 
+0000438826 00000 n 
+0000444293 00000 n 
+0000444471 00000 n 
+0000444650 00000 n 
+0000444828 00000 n 
+0000445007 00000 n 
+0000445184 00000 n 
+0000445362 00000 n 
+0000445539 00000 n 
+0000445717 00000 n 
+0000445941 00000 n 
+0000451240 00000 n 
+0000451416 00000 n 
+0000451593 00000 n 
+0000451769 00000 n 
+0000451946 00000 n 
+0000452123 00000 n 
+0000452301 00000 n 
+0000452509 00000 n 
+0000457680 00000 n 
+0000457856 00000 n 
+0000458033 00000 n 
+0000458210 00000 n 
+0000458388 00000 n 
+0000458566 00000 n 
+0000458745 00000 n 
+0000458923 00000 n 
+0000459102 00000 n 
+0000459326 00000 n 
+0000464173 00000 n 
+0000464350 00000 n 
+0000464528 00000 n 
+0000464706 00000 n 
+0000464885 00000 n 
+0000465062 00000 n 
+0000465240 00000 n 
+0000465415 00000 n 
+0000465591 00000 n 
+0000465815 00000 n 
+0000470934 00000 n 
+0000471111 00000 n 
+0000471289 00000 n 
+0000471466 00000 n 
+0000471644 00000 n 
+0000471822 00000 n 
+0000472001 00000 n 
+0000472209 00000 n 
+0000477414 00000 n 
+0000477591 00000 n 
+0000477769 00000 n 
+0000477947 00000 n 
+0000478126 00000 n 
+0000478303 00000 n 
+0000478481 00000 n 
+0000478658 00000 n 
+0000478836 00000 n 
+0000479060 00000 n 
+0000484327 00000 n 
+0000484505 00000 n 
+0000484684 00000 n 
+0000484862 00000 n 
+0000485041 00000 n 
+0000485233 00000 n 
 trailer
 << /Size 594 /Root 1 0 R >>
 startxref
-487203
+487456
 %%EOF

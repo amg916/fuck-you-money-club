@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Capital One Shopping practitioners converge on one point: the default 0.5 to 2 percent portal rate is noise, and the money sits in targeted offers and the $80 referral bonus. Michael Martinez banked over $500 in three months by browsing a merchant, logging out, and returning a day later to offers like $45 back on $75 and $160 back on $200; Nate Bind collected $80 on a $1 Finish Line donation after a 90-day wait. Payouts land only as gift cards, take one to three months, and tracking breaks if orders are edited or competing extensions run. On the points side, Mark Reese and AskSebby treat transfer partners as the high-value exit but only above a cents-per-point hurdle, while Ben Hedges shows promotional transfer bonuses, such as 80 percent to IHG, can flip weak partners into worthwhile ones. [Eli — L5V4-qjpKSw @ 00:02:52]
+Capital One Shopping practitioners converge on one point: the default 0.5 to 2 percent portal rate is noise, and the money sits in targeted offers and the $80 referral bonus. Michael Martinez banked over $500 in three months by browsing a merchant, logging out, and returning a day later to offers like $45 back on $75 and $160 back on $200; Nate Bind collected $80 on a $1 Finish Line donation after a 90-day wait. Payouts land only as gift cards, take one to three months, and tracking breaks if orders are edited or competing extensions run. On the points side, Mark Reese and AskSebby treat transfer partners as the high-value exit but only above a cents-per-point hurdle, while Ben Hedges shows promotional transfer bonuses, such as 80 percent to IHG, can flip weak partners into worthwhile ones. [Eli — L5V4-qjpKSw @ 00:02:52] [CDTjD80PdZk @ 00:19:45] [CDTjD80PdZk @ 00:11:36]
 
 ### Key Metrics
 
@@ -29,13 +29,13 @@ On the points side, the consensus is that transferable bank currencies are the f
 
 | Consensus Point | What Practitioners Actually Do | Expert Source |
 | --- | --- | --- |
-| Portal access requires no Capital One card or bank account | Anyone installs the free extension and app; portal cash back runs separately from card-linked Capital One Offers | Twin Finances ([OxMh5dpHvJk @ 00:00:30]) |
-| Default portal rates are thin and barely move the needle | Base earn runs half a percent to 2 percent, so operators hunt the targeted for you offers instead | Michael Martinez ([CDTjD80PdZk @ 00:03:14]) |
-| Targeted offers are where the outsized returns actually show up | Spend $100 on tickets or a Hertz rental for $100 back, plus 70 percent back on Klook | UpgradedPoints ([kiOoNZghrGk @ 00:00:43]) |
-| Payouts come only as store gift cards, never PayPal or bank cash | Redeem into retailers already in rotation; Walmart and eBay sit among the listed gift card options | Thrive Media ([PtqbX-LQUjE @ 00:02:19]) |
-| The extension must show the offer activated before checkout or nothing earns | Click the extension before paying and confirm the offer is lit up, otherwise the purchase earns nothing | Eli ([L5V4-qjpKSw @ 00:03:27]) |
-| Bank point transfers only flow one direction and cannot be reversed | Points move out to airlines and hotels, never back, so itinerary research always comes before transferring | Mark Reese ([ae1WayyrwnE @ 00:08:29]) |
-| A partner transfer must clear a cents-per-point hurdle to be worth doing | Only transfer above 2 cents per point; the Grand Hyatt Vail ski night priced out at 2.2 cents | AskSebby ([Uvyem-_QFhI @ 00:09:00]) |
+| Portal access requires no Capital One card or bank account | Anyone installs the free extension and app; portal cash back runs separately from card-linked Capital One Offers | [Twin Finances — OxMh5dpHvJk @ 00:00:30] |
+| Default portal rates are thin and barely move the needle | Base earn runs half a percent to 2 percent, so operators hunt the targeted for you offers instead | [Michael Martinez — CDTjD80PdZk @ 00:03:14] |
+| Targeted offers are where the outsized returns actually show up | Spend $100 on tickets or a Hertz rental for $100 back, plus 70 percent back on Klook | [UpgradedPoints — kiOoNZghrGk @ 00:00:43] |
+| Payouts come only as store gift cards, never PayPal or bank cash | Redeem into retailers already in rotation; Walmart and eBay sit among the listed gift card options | [Thrive Media — PtqbX-LQUjE @ 00:02:19] |
+| The extension must show the offer activated before checkout or nothing earns | Click the extension before paying and confirm the offer is lit up, otherwise the purchase earns nothing | [Eli — L5V4-qjpKSw @ 00:03:27] |
+| Bank point transfers only flow one direction and cannot be reversed | Points move out to airlines and hotels, never back, so itinerary research always comes before transferring | [Mark Reese — ae1WayyrwnE @ 00:08:29] |
+| A partner transfer must clear a cents-per-point hurdle to be worth doing | Only transfer above 2 cents per point; the Grand Hyatt Vail ski night priced out at 2.2 cents | [AskSebby — Uvyem-_QFhI @ 00:09:00] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ On transfers, the mechanics are portal clicks plus arithmetic. Reese's five-step
 
 | Mechanic or Tool | Exact Numbers and Execution | Expert Source |
 | --- | --- | --- |
-| Targeted offer trigger through browse-and-leave intent signaling | Search GNC, Vitamin Shop and Lucky Vitamin, click whey protein, log out; $45 back on $75 appeared | Michael Martinez ([CDTjD80PdZk @ 00:09:30]) |
-| Referral bonus minimum purchase using a one-dollar charity donation | Finish Line JD Foundation $1 donation in November paid an $80 bonus on February 27 | Nate Bind ([1FoepUfDsnE @ 00:01:19]) |
-| Referral bonus terms on a fresh device and account | Install within seven days, spend $10 within 30 days, keep permissions on, US only | Eli ([L5V4-qjpKSw @ 00:02:17]) |
-| Event ticket offer checked against a Rakuten fallback rate | First game tickets cost $266 and earned $100 back; second game only got 6 percent on Rakuten | Michael Martinez ([CDTjD80PdZk @ 00:14:48]) |
-| Rental car offer booked direct while keeping loyalty earning intact | A $150 Hertz rental booked directly through the portal still earned Hertz points plus $100 back | UpgradedPoints ([kiOoNZghrGk @ 00:00:59]) |
-| Transfer bonus math applied to a weak hotel currency | An 80 percent Chase-to-IHG bonus lifts roughly 0.6 cents per point to 1.08 cents | Ben Hedges ([3sY2v2Stv7c @ 00:01:36]) |
-| Card-linked offer management across a large card wallet | CardPointers extension auto-adds Amex, Chase, Bank of America and Citi offers with no bank logins | Max Miles Points ([i4N6SEsh28c @ 00:04:02]) |
+| Targeted offer trigger through browse-and-leave intent signaling | Search GNC, Vitamin Shop and Lucky Vitamin, click whey protein, log out; $45 back on $75 appeared | [Michael Martinez — CDTjD80PdZk @ 00:09:30] |
+| Referral bonus minimum purchase using a one-dollar charity donation | Finish Line JD Foundation $1 donation in November paid an $80 bonus on February 27 | [Nate Bind — 1FoepUfDsnE @ 00:01:19] |
+| Referral bonus terms on a fresh device and account | Install within seven days, spend $10 within 30 days, keep permissions on, US only | [Eli — L5V4-qjpKSw @ 00:02:17] |
+| Event ticket offer checked against a Rakuten fallback rate | First game tickets cost $266 and earned $100 back; second game only got 6 percent on Rakuten | [Michael Martinez — CDTjD80PdZk @ 00:14:48] |
+| Rental car offer booked direct while keeping loyalty earning intact | A $150 Hertz rental booked directly through the portal still earned Hertz points plus $100 back | [UpgradedPoints — kiOoNZghrGk @ 00:00:59] |
+| Transfer bonus math applied to a weak hotel currency | An 80 percent Chase-to-IHG bonus lifts roughly 0.6 cents per point to 1.08 cents | [Ben Hedges — 3sY2v2Stv7c @ 00:01:36] |
+| Card-linked offer management across a large card wallet | CardPointers extension auto-adds Amex, Chase, Bank of America and Citi offers with no bank logins | [Max Miles Points — i4N6SEsh28c @ 00:04:02] |
 
 **SOP — Standard Operating Procedure**
 
@@ -74,7 +74,7 @@ On transfers, the mechanics are portal clicks plus arithmetic. Reese's five-step
 
 > **INSIDER PRO-TIPS — Operator Edges That Move The Payout**
 > 
-> Small habits separate the operators collecting $100-plus targeted offers from the ones taking 1 percent and missing postings.
+> Small habits separate the operators collecting $100-plus targeted offers from the ones taking 1 percent and missing postings. [Michael Martinez — CDTjD80PdZk @ 00:12:30] [Michael Martinez — CDTjD80PdZk @ 00:13:11]
 > - Watch the inbox, not just the home screen: Martinez says emailed targeted offers run even higher than the ones shown on the extension home screen, and Eli says to switch the marketing emails on [Michael Martinez — CDTjD80PdZk @ 00:03:42]
 > - Run Capital One Shopping and Rakuten in two separate browsers so the two extensions never compete and void each other's rewards [Michael Martinez — CDTjD80PdZk @ 00:12:44]
 > - Make a small test purchase at a store first to confirm tracking works before attempting a large purchase there [Twin Finances — OxMh5dpHvJk @ 00:03:36]
@@ -92,13 +92,13 @@ On the points side, the disagreement is about when to leave the bank portal. Mar
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Capital One Shopping operating posture overall | Passive set-it-and-forget-it extension for coupons, price comparisons, and small rewards | Opportunistic hunting that activates only strong targeted offers and ignores default rates | Thrive Media ([PtqbX-LQUjE @ 00:01:46]); Michael Martinez ([CDTjD80PdZk @ 00:05:50]) |
-| How to trigger a targeted offer | Browse merchant inside the portal, click products, log out, recheck email for two days | Visit the store itself for five minutes, then return to Capital One and refresh | Michael Martinez ([CDTjD80PdZk @ 00:09:30]); Nate Bind ([ILSF_d9HX5I @ 00:02:59]) |
-| Cart trick versus organic targeting luck | Load the cart, abandon checkout, and wait hours to days for an inbox offer | Shop normally and let targeting land unprompted, like the 90% back at Kes | Eli ([L5V4-qjpKSw @ 00:03:27]); Twin Finances ([OxMh5dpHvJk @ 00:02:46]) |
-| Which shopping portal gets everyday spend | Rakuten as the everyday primary driver earning cash, Amex points, or Bilt points | Capital One Shopping reserved for big-ticket purchases backed by a strong targeted offer | Michael Martinez ([CDTjD80PdZk @ 00:21:12]); Ben Hedges ([3sY2v2Stv7c @ 00:08:02]) |
-| Where gift card rewards get redeemed | Funnel Home Depot and Lowe's gift cards straight into weekly renovation purchases | Pool the balance into one large Marriott gift card that pays for another trip | Michael Martinez ([CDTjD80PdZk @ 00:18:50]); UpgradedPoints ([kiOoNZghrGk @ 00:02:02]) |
-| Transfer to partner versus bank portal booking | Transfer when partner miles price below portal points, as 40K United versus 46K Chase | Book through the bank portal when it needs fewer points, as 104K versus 145K | Mark Reese ([ae1WayyrwnE @ 00:13:36]); AskSebby ([Uvyem-_QFhI @ 00:09:00]) |
-| Hotel channel after transferring hotel points | Book Marriott directly so elite status benefits like room upgrades actually apply | Book through the Chase travel portal and usually forfeit any Marriott status perks | Ben Hedges ([3sY2v2Stv7c @ 00:04:59]) |
+| Capital One Shopping operating posture overall | Passive set-it-and-forget-it extension for coupons, price comparisons, and small rewards | Opportunistic hunting that activates only strong targeted offers and ignores default rates | [Thrive Media — PtqbX-LQUjE @ 00:01:46]; [Michael Martinez — CDTjD80PdZk @ 00:05:50] |
+| How to trigger a targeted offer | Browse merchant inside the portal, click products, log out, recheck email for two days | Visit the store itself for five minutes, then return to Capital One and refresh | [Michael Martinez — CDTjD80PdZk @ 00:09:30]; [Nate Bind — ILSF_d9HX5I @ 00:02:59] |
+| Cart trick versus organic targeting luck | Load the cart, abandon checkout, and wait hours to days for an inbox offer | Shop normally and let targeting land unprompted, like the 90% back at Kes | [Eli — L5V4-qjpKSw @ 00:03:27]; [Twin Finances — OxMh5dpHvJk @ 00:02:46] |
+| Which shopping portal gets everyday spend | Rakuten as the everyday primary driver earning cash, Amex points, or Bilt points | Capital One Shopping reserved for big-ticket purchases backed by a strong targeted offer | [Michael Martinez — CDTjD80PdZk @ 00:21:12]; [Ben Hedges — 3sY2v2Stv7c @ 00:08:02] |
+| Where gift card rewards get redeemed | Funnel Home Depot and Lowe's gift cards straight into weekly renovation purchases | Pool the balance into one large Marriott gift card that pays for another trip | [Michael Martinez — CDTjD80PdZk @ 00:18:50]; [UpgradedPoints — kiOoNZghrGk @ 00:02:02] |
+| Transfer to partner versus bank portal booking | Transfer when partner miles price below portal points, as 40K United versus 46K Chase | Book through the bank portal when it needs fewer points, as 104K versus 145K | [Mark Reese — ae1WayyrwnE @ 00:13:36]; [AskSebby — Uvyem-_QFhI @ 00:09:00] |
+| Hotel channel after transferring hotel points | Book Marriott directly so elite status benefits like room upgrades actually apply | Book through the Chase travel portal and usually forfeit any Marriott status perks | [Ben Hedges — 3sY2v2Stv7c @ 00:04:59] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ On the points side, the traps are rule changes and irreversible clicks. Cal Bart
 
 | Failure Mode | What Happened Firsthand | Economics Check Or Fix | Expert Source |
 | --- | --- | --- | --- |
-| Editing an order after checkout completes | Lowe's rep switched delivery to in-store pickup, altering the $250-for-$200 offer transaction | Never tweak orders after checkout; keep screenshots ready to dispute the missing reward | Michael Martinez ([CDTjD80PdZk @ 00:17:44]) |
-| Competing shopping extensions running together | Rakuten or Honey alongside Capital One Shopping can void each other so neither pays | Disable competitors or split Capital One and Rakuten into two separate browsers | Michael Martinez ([CDTjD80PdZk @ 00:12:44]) |
-| Extension not activated at the checkout | Extension showing red instead of activated means the purchase earns nothing at all | Confirm the offer is lit up before spending; otherwise do not spend any money | Nate Bind ([1FoepUfDsnE @ 00:02:52]); Eli ([L5V4-qjpKSw @ 00:03:27]) |
-| Gift-card-only payout with long lag | Rewards arrive only as store gift cards after about a month, sometimes 90 days | Pick redemption stores you already shop; hotel offers pay only after the stay | Twin Finances ([OxMh5dpHvJk @ 00:00:59]); Michael Martinez ([CDTjD80PdZk @ 00:19:45]) |
-| Booking status hotels through a bank portal | Marriott Gold booked via Chase travel portal at the W in DC, got the worst room | Transfer points and book direct whenever elite status benefits are part of the value | Ben Hedges ([3sY2v2Stv7c @ 00:05:12]) |
-| Card rental insurance claims dragging for months | One glass chip claim on a European rental took eight months and eight rounds | Watch the October 1, 2024 Chase underwriter switch before dropping paid primary coverage | Joe Barreto ([YKkt6aTmI3c @ 00:01:22]) |
-| Business card bonus clawback and overspend | Chase can take the 70,000 Hyatt bonus back if the account closes within six months | Only chase $7,000 in three months with spend you would do anyway | Paul's Points ([iwdIgYSyL9s @ 00:01:03]) |
+| Editing an order after checkout completes | Lowe's rep switched delivery to in-store pickup, altering the $250-for-$200 offer transaction | Never tweak orders after checkout; keep screenshots ready to dispute the missing reward | [Michael Martinez — CDTjD80PdZk @ 00:17:44] |
+| Competing shopping extensions running together | Rakuten or Honey alongside Capital One Shopping can void each other so neither pays | Disable competitors or split Capital One and Rakuten into two separate browsers | [Michael Martinez — CDTjD80PdZk @ 00:12:44] |
+| Extension not activated at the checkout | Extension showing red instead of activated means the purchase earns nothing at all | Confirm the offer is lit up before spending; otherwise do not spend any money | [Nate Bind — 1FoepUfDsnE @ 00:02:52]; [Eli — L5V4-qjpKSw @ 00:03:27] |
+| Gift-card-only payout with long lag | Rewards arrive only as store gift cards after about a month, sometimes 90 days | Pick redemption stores you already shop; hotel offers pay only after the stay | [Twin Finances — OxMh5dpHvJk @ 00:00:59]; [Michael Martinez — CDTjD80PdZk @ 00:19:45] |
+| Booking status hotels through a bank portal | Marriott Gold booked via Chase travel portal at the W in DC, got the worst room | Transfer points and book direct whenever elite status benefits are part of the value | [Ben Hedges — 3sY2v2Stv7c @ 00:05:12] |
+| Card rental insurance claims dragging for months | One glass chip claim on a European rental took eight months and eight rounds | Watch the October 1, 2024 Chase underwriter switch before dropping paid primary coverage | [Joe Barreto — YKkt6aTmI3c @ 00:01:22] |
+| Business card bonus clawback and overspend | Chase can take the 70,000 Hyatt bonus back if the account closes within six months | Only chase $7,000 in three months with spend you would do anyway | [Paul's Points — iwdIgYSyL9s @ 00:01:03] |
 
 > **OPERATOR GATE — Lock the Reward Before a Dollar Moves**
 > 

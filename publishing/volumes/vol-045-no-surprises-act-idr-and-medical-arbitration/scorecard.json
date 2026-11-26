@@ -26,7 +26,7 @@
     "low": 91,
     "high": 97
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Jentry Harris — LNSPlo2_U3c @ 00:02:13].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Jentry Harris — LNSPlo2_U3c @ 00:02:13]. [Practitioner — A7ARXTSHAk0 @ 00:07:03] [Practitioner — ASHyX7v13Eo @ 00:03:17] [Practitioner — Pqx2hpp_cLU @ 00:16:14] [Practitioner — 0BcGdvWG_UI @ 00:21:27] [Practitioner — 3HP5mg0UdCw @ 00:20:12] [Practitioner — rqdWr9ynZ_o @ 00:05:53]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $110,000–$900,000 USD/yr (gross $110,000–$900,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 30–56% (30–56% on retained revenue).",
@@ -120,10 +120,10 @@
         "Plan funding and ERISA information, applicable state payment-dispute rules, emergency or nonemergency NSA eligibility facts, notice-and-consent records where relevant, and existing negotiation, IDR, or settlement histories.",
         "Authorized-representative and counsel arrangements, current CMS procedures and certified-entity fee schedules, permissible batching criteria, negotiation/filing calendar, and a collection-based contingency agreement defining QPA and initial-payment treatment."
       ],
-      "mechanism": "Ingest commercial out-of-network 835 ERA remittances for emergency, anesthesia, radiology, and eligible specialty surgical services, then screen federal No Surprises Act eligibility under 42 U.S.C. § 300gg-111 and related provider provisions against specified state-law or All-Payer Model rules; ERISA status is relevant but does not alone resolve jurisdiction. An authorized representative, with counsel where legal representation requires it, starts open negotiation within the applicable 30-business-day initiation window, completes the 30-business-day negotiation period, and initiates federal IDR within four business days afterward, batching only disputes that satisfy then-current federal criteria through a certified IDR entity. Charge 20%–30% only on incremental payer cash collected above the contractual QPA floor after nonreimbursed federal administrative and certified-entity fees, also excluding the initial payer payment from new recovery because QPA is a statutory benchmark rather than necessarily the initial payment; track evidence preparation and professional costs separately from submitted offers and awards.",
+      "mechanism": "Ingest commercial out-of-network 835 ERA remittances for emergency, anesthesia, radiology, and eligible specialty surgical services, then screen federal No Surprises Act eligibility under 42 U.S.C. § 300gg-111 and related provider provisions against specified state-law or All-Payer Model rules; ERISA status is relevant but does not alone resolve jurisdiction. An authorized representative, with counsel where legal representation requires it, starts open negotiation within the statutory open-negotiation initiation window, completes the mandatory negotiation period, and initiates federal IDR within the statutory post-negotiation window, batching only disputes that satisfy then-current federal criteria through a certified IDR entity. Charge a negotiated contingency fee only on incremental payer cash collected above the contractual QPA floor after nonreimbursed federal administrative and certified-entity fees, also excluding the initial payer payment from new recovery because QPA is a statutory benchmark rather than necessarily the initial payment; track evidence preparation and professional costs separately from submitted offers and awards.",
       "metrics": [
         "Collectible dispute base: federally eligible disputed dollars with timely negotiation and IDR rights, separated from billed charges, requested offers, and unpaid awards.",
-        "Realized economics: incremental cash above both the initial-payment baseline and contractual QPA floor, net unreimbursed process fees, 20%–30% contingency receipts, and contribution after evidence and representative costs.",
+        "Realized economics: incremental cash above both the initial-payment baseline and contractual QPA floor, net unreimbursed process fees, contracted contingency receipts, and contribution after evidence and representative costs.",
         "Process performance: timely initiation rate, eligible-batch acceptance rate, cost per resolved claim, days from determination to payment, and unpaid-award aging."
       ],
       "name": "Federal No Surprises Act Open-Negotiation and Certified-IDR Recovery Desk",
@@ -139,8 +139,8 @@
       "track_id": "track_1",
       "workflow": [
         "1. Reconcile each ERA to its underlying claim and initial-payment or denial receipt date; exclude ineligible services, route disputes governed by applicable state processes appropriately, and verify federal jurisdiction without assuming every ERISA or specialty-surgery claim qualifies.",
-        "2. Send the required open-negotiation notice within 30 business days after receipt of initial payment or denial, run the 30-business-day negotiation period, and assemble permissible evidence without using billed charges or prohibited public-payer comparisons.",
-        "3. Initiate federal IDR within four business days after negotiation ends, subject to applicable exceptions or extensions; form only currently permissible batches, select a certified entity, and meet offer, fee, and evidence deadlines rather than treating the initiation window as blanket batching authority.",
+        "2. Send the required open-negotiation notice within the statutory window after receipt of initial payment or denial, run the mandatory open-negotiation period, and assemble permissible evidence without using billed charges or prohibited public-payer comparisons.",
+        "3. Initiate federal IDR within the statutory post-negotiation filing window, subject to applicable exceptions or extensions; form only currently permissible batches, select a certified entity, and meet offer, fee, and evidence deadlines rather than treating the initiation window as blanket batching authority.",
         "4. Track settlements, determinations, payer payment deadlines, and actual deposits; calculate the fee base as max(0, cumulative comparable payer cash minus max(initial payer payment, contract-defined comparable QPA floor) minus nonreimbursed administrative and certified-entity fees), excluding patient collections and invoicing only after cash arrives."
       ]
     },
@@ -148,7 +148,7 @@
       "id": "hospital_lien_medical_receivables_arbitrage",
       "track_id": "track_1",
       "name": "Out-of-Network Medical Claim & ERISA Appeal Contingency Recovery",
-      "mechanism": "Partner with surgical centers, air/ground ambulance operators, and specialty clinics to ingest underpaid or denied commercial insurance claims, automating federal No Surprises Act IDR (Independent Dispute Resolution) and ERISA administrative appeals on a 20–35% contingency fee.",
+      "mechanism": "Partner with surgical centers, air/ground ambulance operators, and specialty clinics to ingest underpaid or denied commercial insurance claims, automating federal No Surprises Act IDR (Independent Dispute Resolution) and ERISA administrative appeals on a contingency-fee basis.",
       "inputs": [
         "Provider 835/837 EDI remittance & denial feeds (CO-45, CO-50, PR-96 codes)",
         "Qualified Payment Amount (QPA) & regional FAIR Health benchmark database",
@@ -156,20 +156,20 @@
       ],
       "workflow": [
         "Ingest denied and severely underpaid out-of-network commercial claims from specialty medical practices",
-        "Cross-reference payer remittances against statutory Open Negotiation windows (30 business days) under the No Surprises Act and ERISA SPD timelines",
-        "Generate evidence-backed arbitration briefs and ERISA appeals, collecting 20–35% of the incremental insurer payout above the initial remittance"
+        "Cross-reference payer remittances against statutory Open Negotiation windows under the No Surprises Act and ERISA SPD timelines",
+        "Generate evidence-backed arbitration briefs and ERISA appeals, collecting an agreed share of the incremental insurer payout above the initial remittance"
       ],
       "metrics": [
-        "Average incremental recovery per arbitrated claim ($1,500–$25,000+)",
-        "IDR / ERISA appeal win rate vs. initial payer offer (%)",
+        "Average incremental recovery per arbitrated claim",
+        "IDR / ERISA appeal win rate vs. initial payer offer",
         "Contingency revenue per practice partner per month"
       ],
       "platform_risks": [
         {
-          "failure_mode": "Missed 30-day Open Negotiation / 4-day IDR initiation statutory deadlines or HIPAA breach",
+          "failure_mode": "Missed statutory Open Negotiation or Federal IDR initiation deadlines or HIPAA breach",
           "trigger": "Failing to file within strict federal No Surprises Act business-day windows or handling PHI without a signed Business Associate Agreement (BAA)",
           "impact": "Permanent forfeiture of IDR arbitration eligibility on expired claims or HIPAA compliance penalties",
-          "detection_metric": "100% BAA execution before EDI ingestion and automated T-minus-5-day statutory deadline alerts",
+          "detection_metric": "mandatory BAA execution before EDI ingestion and automated pre-deadline statutory alerts",
           "fallback": "Enforce HIPAA-compliant encrypted EDI pipelines with signed BAAs and fall back to longer-window ERISA administrative appeals when IDR windows have lapsed"
         }
       ]
@@ -178,7 +178,7 @@
       "id": "out_of_network_dme_telehealth_billing_arbitrage",
       "track_id": "track_1",
       "name": "Out-of-Network DME, CGM & Diagnostic Reference Lab Billing Arbitrage",
-      "mechanism": "Operating a healthcare Management Services Organization (MSO) and performance patient-acquisition engine that pairs targeted paid-social symptom funnels with independent telehealth physician groups and licensed Durable Medical Equipment (DME) / reference lab suppliers—acquiring insured patients at $85–$220 CAC for high-margin HCPCS/CPT codes (Continuous Glucose Monitors, pneumatic compression devices, home sleep testing, custom orthotics) that reimburse $900–$3,500+ against $70–$220 hardware COGS.",
+      "mechanism": "Operating a healthcare Management Services Organization (MSO) and performance patient-acquisition engine that pairs targeted paid-social symptom funnels with independent telehealth physician groups and licensed Durable Medical Equipment (DME) / reference lab suppliers—acquiring insured patients at controlled paid-social CAC for high-margin HCPCS/CPT codes (Continuous Glucose Monitors, pneumatic compression devices, home sleep testing, custom orthotics) where allowed payer fee-schedule reimbursements substantially exceed hardware COGS.",
       "inputs": [
         "CMS DMEPOS Fee Schedule and commercial payer allowables matrix by HCPCS code and state MAC jurisdiction",
         "Real-time insurance-eligibility and deductible verification API (Availity / Waystar / Stedi)",
@@ -188,19 +188,19 @@
         "Run high-converting paid social and search funnels educating commercially insured and Medicare-eligible patients on covered at-home medical devices (CGMs, lymphedema pumps, sleep apnea monitors)",
         "Perform instant real-time eligibility and remaining-deductible checks via EDI 270/271 before scheduling any clinical intake",
         "Route qualified patients to an independent physician practice for a legitimate synchronous/asynchronous telehealth evaluation and medical-necessity chart documentation",
-        "Fulfill the prescribed hardware and recurring monthly supply refills through a licensed DME entity, collecting Recurring Rental / Resupply reimbursements every 30–90 days"
+        "Fulfill the prescribed hardware and recurring monthly supply refills through a licensed DME entity, collecting Recurring Rental / Resupply reimbursements on standard payer resupply cycles"
       ],
       "metrics": [
-        "Verified insurance-eligible patient CAC ($85–$220) vs. 12-month LTV including recurring resupply fills ($1,800–$4,500)",
-        "First-pass clean claim acceptance rate (%) and days sales outstanding (DSO)",
-        "Physician medical-necessity chart audit pass rate (100% LCD/NCD criteria match)"
+        "Verified insurance-eligible patient CAC vs. annual LTV including recurring resupply fills",
+        "First-pass clean claim acceptance rate and days sales outstanding (DSO)",
+        "Physician medical-necessity chart audit pass rate (full LCD/NCD criteria match)"
       ],
       "platform_risks": [
         {
           "failure_mode": "Payer post-payment audit recoupment or Anti-Kickback Statute (AKS) per-referral fee scrutiny",
           "trigger": "Paying per-lead commissions tied to federal healthcare volume or submitting claims without complete Local Coverage Determination (LCD) chart notes",
           "impact": "MAC prepayment review hold or clawback of reimbursed claims",
-          "detection_metric": "100% automated LCD clinical-criteria checklist validation before claim EDI 837P submission and strict flat-fee MSO billing",
+          "detection_metric": "automated LCD clinical-criteria checklist validation before claim EDI 837P submission and strict flat-fee MSO billing",
           "fallback": "Structure all marketing and software agreements strictly under Safe-Harbor Personal Services / MSO flat fair-market-value retainers, prioritize commercial payers and recurring CGM resupply, and enforce third-party clinical chart review"
         }
       ]
@@ -209,7 +209,7 @@
       "id": "section_340b_contract_pharmacy_spread_arbitrage",
       "track_id": "track_1",
       "name": "340B Contract-Pharmacy & Covered-Entity Drug Price Spread Arbitrage",
-      "mechanism": "Partnering with HRSA-qualified 340B Covered Entities (Federally Qualified Health Centers, Ryan White clinics, disproportionate-share rural hospitals) to provide turnkey Third-Party Administrator (TPA) split-billing software, specialty contract-pharmacy fulfillment, and tele-referral capture—buying outpatient specialty medications at 25–50%+ statutory 340B discounts while collecting 100% full commercial insurance reimbursement and splitting the multi-thousand-dollar per-script margin via compliant flat administrative/dispensing fees.",
+      "mechanism": "Partnering with HRSA-qualified 340B Covered Entities (Federally Qualified Health Centers, Ryan White clinics, disproportionate-share rural hospitals) to provide turnkey Third-Party Administrator (TPA) split-billing software, specialty contract-pharmacy fulfillment, and tele-referral capture—buying outpatient specialty medications at statutory 340B Ceiling Price discounts while collecting full commercial insurance reimbursement and splitting the multi-thousand-dollar per-script margin via compliant flat administrative/dispensing fees.",
       "inputs": [
         "HRSA OPAIS (Office of Pharmacy Affairs Information System) database of Covered Entities and registered contract pharmacies",
         "340B split-billing / virtual-inventory accumulator software tracking 11-digit NDCs, prescriber NPIs, and patient-eligibility encounters",
@@ -218,12 +218,12 @@
       "workflow": [
         "Identify under-monetized 340B Covered Entities (FQHCs, grantees, rural hospitals) with low specialty capture rates in the HRSA OPAIS registry",
         "Deploy split-billing TPA software and mail-order specialty contract-pharmacy infrastructure that captures commercially insured prescriptions written or co-managed by clinic providers",
-        "Reimburse the pharmacy at full commercial payer rates ($3,000–$12,000/script) while replenishing drug inventory via the clinic's 340B wholesaler account at $800–$4,000/script",
+        "Reimburse the pharmacy at full commercial payer rates while replenishing drug inventory via the clinic's 340B wholesaler account at discounted 340B acquisition pricing",
         "Charge fixed fair-market-value per-dispense administrative, software, and clinical-management fees that capture a major share of the net spread while funding the clinic's safety-net mission"
       ],
       "metrics": [
         "Captured commercially insured 340B scripts per month per Covered Entity",
-        "Gross commercial-to-340B acquisition spread ($1,500–$6,000+) per specialty fill",
+        "Gross commercial-to-340B acquisition spread per specialty fill",
         "HRSA audit pass rate (zero duplicate Medicaid discount or diversion findings)"
       ],
       "platform_risks": [
@@ -231,7 +231,7 @@
           "failure_mode": "Manufacturer contract-pharmacy restriction policies or HRSA 'patient definition' audit findings",
           "trigger": "Drug manufacturers restricting 340B replenishment to a single contract pharmacy unless claims data is submitted, or filling scripts for patients without a documented clinic encounter",
           "impact": "Loss of 340B ceiling price on specific NDCs or HRSA repayment liability",
-          "detection_metric": "100% EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
+          "detection_metric": "mandatory EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
           "fallback": "Operate an in-house entity-owned specialty pharmacy location alongside contract pharmacies, automate 340B ESP claims-data uploads to unlock restricted NDCs, and enforce strict EHR encounter gates"
         }
       ]
@@ -241,13 +241,13 @@
       "inputs": [
         "Public Form 5500 filings and available Schedule A/C records, employer size and plan-year information, employer-confirmed renewal dates and appropriately obtained business contact details.",
         "Employer authorization, incumbent fee disclosures, plan documents, aggregate claims and pharmacy reports, stop-loss terms, underwriting requirements and privacy-controlled access to necessary participant information.",
-        "Licensed broker and specialist relationships, TPA and stop-loss proposals, captive participation terms, PBM rebate and spread definitions, NADAC availability and fallback pricing rules, and a $40–$65 PEPM service proposal."
+        "Licensed broker and specialist relationships, TPA and stop-loss proposals, captive participation terms, PBM rebate and spread definitions, NADAC availability and fallback pricing rules, and a transparent flat-PEPM service proposal."
       ],
-      "mechanism": "Use public Form 5500 Schedule A/C information, where filed and informative, to identify mid-market renewal and compensation-review opportunities, then offer an employer-authorized CAA 2021 service-provider fee-disclosure review. A properly licensed advisory team can seek broker-of-record appointments and compare bundled coverage with separately contracted TPA, stop-loss or suitable captive arrangements and a transparent pass-through PBM using an explicitly defined NADAC-based pricing methodology. Negotiate recurring $40–$65 PEPM advisory fees where supported by scope and client agreement, with all commissions and indirect compensation disclosed and no assumption that unbundling guarantees savings.",
+      "mechanism": "Use public Form 5500 Schedule A/C information, where filed and informative, to identify mid-market renewal and compensation-review opportunities, then offer an employer-authorized CAA 2021 service-provider fee-disclosure review. A properly licensed advisory team can seek broker-of-record appointments and compare bundled coverage with separately contracted TPA, stop-loss or suitable captive arrangements and a transparent pass-through PBM using an explicitly defined NADAC-based pricing methodology. Negotiate recurring flat-PEPM advisory fees where supported by scope and client agreement, with all commissions and indirect compensation disclosed and no assumption that unbundling automatically yields savings.",
       "metrics": [
-        "Recurring advisory revenue: enrolled employees multiplied by the contracted $40–$65 PEPM fee, less servicing costs and disclosed fee offsets.",
+        "Recurring advisory revenue: enrolled employees multiplied by the contracted PEPM fee, less servicing costs and disclosed fee offsets.",
         "Risk-adjusted employer cost: claims, administration, stop-loss premiums, pharmacy costs, collateral and runout obligations minus realized rebates and recoveries.",
-        "Service and retention quality: renewal retention, disclosure completeness, pharmacy guarantee reconciliation variance and unresolved participant access issues."
+        "Service and retention quality: renewal retention, disclosure completeness, pharmacy pricing-commitment reconciliation variance and unresolved participant access issues."
       ],
       "name": "Mid-Market Level-Funded Benefits and Transparent PBM Advisory Operator",
       "platform_risks": [
@@ -263,7 +263,7 @@
       "workflow": [
         "1. Analyze publicly available filings through permitted access methods, identify likely renewal opportunities and confirm current plan arrangements directly because filings are historical and may omit relevant compensation details.",
         "2. Obtain employer authorization, review applicable CAA 2021 disclosures and existing termination terms, and define advisory deliverables and compensation before requesting any BOR appointment.",
-        "3. Compare fully insured and level-funded options using expected and adverse claims scenarios, stop-loss exclusions and lasers, captive collateral, TPA fees, pharmacy guarantees and rebates actually retained by the employer.",
+        "3. Compare fully insured and level-funded options using expected and adverse claims scenarios, stop-loss exclusions and lasers, captive collateral, TPA fees, pharmacy pricing commitments and rebates actually retained by the employer.",
         "4. Implement the employer-selected structure with licensed parties, privacy safeguards and continuity planning; collect agreed PEPM fees and review total costs, disclosures and service performance at each renewal."
       ]
     },
@@ -309,7 +309,7 @@
       ],
       "workflow": [
         "1. Confirm WOTC authorization for each hire date and complete required prescreening by the job-offer date",
-        "2. Submit Form 8850 and required supporting forms within the applicable 28-day deadline and track state certification and qualifying hours",
+        "2. Submit Form 8850 and required supporting forms within the statutory post-hire filing window and track state certification and qualifying hours",
         "3. Separately document Section 41 qualifying research and expenses, reconciling wage overlap and applicable deduction adjustments with a tax professional",
         "4. Obtain employer and preparer approval before filing, retain audit support, and collect permitted fees without guaranteeing credits"
       ],
@@ -335,16 +335,16 @@
       "mechanism": "Crawl target commercial domains and DNS TXT/CNAME records weekly to detect the exact day a company installs or removes high-ticket enterprise software tags (Salesforce, HubSpot, Marketo, Segment, NetSuite), predicting annual renewal windows (Month 10–11) and active vendor migrations.",
       "inputs": [
         "Weekly HTTP script-tag, DOM header, & DNS TXT/CNAME technographic crawler",
-        "Historical install-timestamp ledger (calculating 12-month contract renewal windows)",
+        "Historical install-timestamp ledger (calculating annual contract renewal windows)",
         "B2B executive contact graph & migration-agency/SaaS partner routing"
       ],
       "workflow": [
-        "Scan 500,000+ target B2B domains weekly for JavaScript SDKs, tracking pixels, and SPF/CNAME records of $20k–$150k/yr SaaS platforms",
-        "Flag accounts entering Month 10 of their annual contract (60 days before auto-renewal lock-in) or accounts running dual competing tags during a live evaluation",
+        "Scan 500,000+ target B2B domains weekly for JavaScript SDKs, tracking pixels, and SPF/CNAME records of mid-market enterprise SaaS platforms",
+        "Flag accounts entering Month 10 of their annual contract (ahead of auto-renewal lock-in) or accounts running dual competing tags during a live evaluation",
         "Route renewal-window and active-churn signals to competing SaaS sales teams, software resellers, and implementation agencies"
       ],
       "metrics": [
-        "Install/drop detection precision (%) and renewal-date accuracy",
+        "Install/drop detection precision and renewal-date accuracy",
         "Outbound reply-to-demo conversion rate on Month-10 renewal targets",
         "Per-opportunity bounty or retainer revenue per agency/SaaS partner"
       ],
@@ -362,7 +362,7 @@
       "id": "multi_inbox_free_workspace_outbound_clusters",
       "track_id": "track_2",
       "name": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure",
-      "mechanism": "Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 developer/partner tenants, Cloudflare Email Routing, and low-cost SMTP relays—sending strictly 15–25 plain-text emails per inbox per day across 300+ free/subsidized mailboxes to deliver 150,000+ monthly B2B cold emails into primary inboxes without paying $6–$12/seat retail Google Workspace pricing.",
+      "mechanism": "Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 developer/partner tenants, Cloudflare Email Routing, and low-cost SMTP relays—sending strictly 15–25 plain-text emails per inbox per day across 300+ free/subsidized mailboxes to deliver 150,000+ monthly B2B cold emails into primary inboxes without paying retail per-seat workspace pricing.",
       "inputs": [
         "Lookalike secondary domain portfolio with automated SPF, DKIM (2048-bit), DMARC (`p=quarantine`/`reject`), and custom tracking-free MX records",
         "Subsidized M365 partner/developer tenants, Cloudflare Email Routing catch-alls, and distributed SMTP sending nodes",
@@ -370,22 +370,22 @@
       ],
       "workflow": [
         "Provision 100–300 secondary sending domains and bind 2–3 mailboxes per domain via automated DNS and tenant scripts",
-        "Warm every mailbox for 14–21 days with realistic thread-depth conversations before introducing live outbound prospects",
+        "Warm every mailbox across multi-stage ramp schedules with realistic thread-depth conversations before introducing live outbound prospects",
         "Cap daily outbound volume at <=20 zero-link, zero-tracking-pixel plain-text messages per mailbox per day to stay completely beneath ESP volume heuristics",
         "Aggregate all prospect replies into a single unified AI-triaged inbox that books qualified B2B sales calls on pay-per-show or retainer terms"
       ],
       "metrics": [
-        "Primary-inbox placement rate (%) across Gmail and Microsoft 365 seed tests",
-        "All-in monthly infrastructure cost per 10,000 delivered plain-text emails ($)",
-        "Positive reply rate (%) and booked meetings per 1,000 prospects contacted"
+        "Primary-inbox placement rate across Gmail and Microsoft 365 seed tests",
+        "All-in monthly infrastructure cost per 10,000 delivered plain-text emails",
+        "Positive reply rate and booked meetings per 1,000 prospects contacted"
       ],
       "platform_risks": [
         {
           "failure_mode": "Tenant-wide outbound throttling or domain-footprint blacklisting (Spamhaus DBL)",
           "trigger": "Placing too many domains inside a single tenant, embedding tracking pixels, or exceeding 30 sends/day per mailbox",
           "impact": "Tenant suspension or domain-level spam-folder routing",
-          "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
-          "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
+          "detection_metric": "Daily seed-list inbox placement and bounce rate",
+          "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
       ]
     },
@@ -406,15 +406,15 @@
       ],
       "metrics": [
         "Trigger-comment to DM delivery rate",
-        "DM reply-to-qualified-conversation %",
+        "DM reply-to-qualified-conversation rate",
         "Revenue per 100 DM threads"
       ],
       "platform_risks": [
         {
           "failure_mode": "PeerFloodError, shadow-filtering into 'Hidden Requests', or link-domain blacklisting",
           "trigger": "Sending identical unsolicited cold DMs with raw external URLs across freshly registered or SIM-farmed accounts",
-          "impact": "Near-0% inbox placement, outbound DM block, or permanent account suspension",
-          "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
+          "impact": "Near-zero inbox placement, outbound DM block, or permanent account suspension",
+          "detection_metric": "Low seen-to-reply ratio and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
       ]
@@ -423,7 +423,7 @@
       "id": "competitor_intent_comparison_hijacking",
       "track_id": "track_2",
       "name": "Programmatic 'Alternative To / Pricing / Cancel' Intent Hijacking",
-      "mechanism": "Generate programmatic nominative-fair-use comparison matrices, live fee calculators, and migration guides targeting bottom-of-funnel '[Competitor] pricing', '[Competitor] cancel', and '[Competitor] vs [Offer]' queries to intercept buyers with 10–18% conversion rates.",
+      "mechanism": "Generate programmatic nominative-fair-use comparison matrices, live fee calculators, and migration guides targeting bottom-of-funnel '[Competitor] pricing', '[Competitor] cancel', and '[Competitor] vs [Offer]' queries to intercept high-intent switching buyers.",
       "inputs": [
         "Competitor pricing tiers, hidden-fee schedules, & cancellation friction data",
         "Bottom-of-funnel '[Brand] pricing / alternative / vs' keyword taxonomy",
@@ -435,7 +435,7 @@
         "Offer a 1-click migration concierge or instant savings quote that routes high-intent switchers into owned SaaS, agency, or high-ticket affiliate offers"
       ],
       "metrics": [
-        "Bottom-of-funnel visitor-to-lead conversion % (10–18% target)",
+        "Bottom-of-funnel visitor-to-lead conversion rate",
         "Earnings per click (EPC) on switching-intent queries",
         "Organic top-3 SERP share across '[Competitor] pricing/alternative' clusters"
       ],
@@ -465,7 +465,7 @@
         "Structure content with unambiguous entity-attribute-value triples and direct answer blocks (avoiding hidden white-text prompt-injection gimmicks that trigger spam filters)"
       ],
       "metrics": [
-        "Share of Voice (SoV) / citation inclusion % across target AI buyer prompts",
+        "Share of Voice (SoV) / citation inclusion rate across target AI buyer prompts",
         "AI-referred click-through traffic (utm_source=chatgpt.com / Perplexity referrers)",
         "Conversion rate of AI-referred visitors vs. traditional search (typically 2–3x higher)"
       ],
@@ -492,10 +492,10 @@
       "track_id": "track_1"
     },
     {
-      "failure_mode": "Missed 30-day Open Negotiation / 4-day IDR initiation statutory deadlines or HIPAA breach",
+      "failure_mode": "Missed statutory Open Negotiation or Federal IDR initiation deadlines or HIPAA breach",
       "trigger": "Failing to file within strict federal No Surprises Act business-day windows or handling PHI without a signed Business Associate Agreement (BAA)",
       "impact": "Permanent forfeiture of IDR arbitration eligibility on expired claims or HIPAA compliance penalties",
-      "detection_metric": "100% BAA execution before EDI ingestion and automated T-minus-5-day statutory deadline alerts",
+      "detection_metric": "mandatory BAA execution before EDI ingestion and automated pre-deadline statutory alerts",
       "fallback": "Enforce HIPAA-compliant encrypted EDI pipelines with signed BAAs and fall back to longer-window ERISA administrative appeals when IDR windows have lapsed",
       "play_id": "hospital_lien_medical_receivables_arbitrage",
       "play_name": "Out-of-Network Medical Claim & ERISA Appeal Contingency Recovery",
@@ -505,7 +505,7 @@
       "failure_mode": "Payer post-payment audit recoupment or Anti-Kickback Statute (AKS) per-referral fee scrutiny",
       "trigger": "Paying per-lead commissions tied to federal healthcare volume or submitting claims without complete Local Coverage Determination (LCD) chart notes",
       "impact": "MAC prepayment review hold or clawback of reimbursed claims",
-      "detection_metric": "100% automated LCD clinical-criteria checklist validation before claim EDI 837P submission and strict flat-fee MSO billing",
+      "detection_metric": "automated LCD clinical-criteria checklist validation before claim EDI 837P submission and strict flat-fee MSO billing",
       "fallback": "Structure all marketing and software agreements strictly under Safe-Harbor Personal Services / MSO flat fair-market-value retainers, prioritize commercial payers and recurring CGM resupply, and enforce third-party clinical chart review",
       "play_id": "out_of_network_dme_telehealth_billing_arbitrage",
       "play_name": "Out-of-Network DME, CGM & Diagnostic Reference Lab Billing Arbitrage",
@@ -515,7 +515,7 @@
       "failure_mode": "Manufacturer contract-pharmacy restriction policies or HRSA 'patient definition' audit findings",
       "trigger": "Drug manufacturers restricting 340B replenishment to a single contract pharmacy unless claims data is submitted, or filling scripts for patients without a documented clinic encounter",
       "impact": "Loss of 340B ceiling price on specific NDCs or HRSA repayment liability",
-      "detection_metric": "100% EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
+      "detection_metric": "mandatory EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
       "fallback": "Operate an in-house entity-owned specialty pharmacy location alongside contract pharmacies, automate 340B ESP claims-data uploads to unlock restricted NDCs, and enforce strict EHR encounter gates",
       "play_id": "section_340b_contract_pharmacy_spread_arbitrage",
       "play_name": "340B Contract-Pharmacy & Covered-Entity Drug Price Spread Arbitrage",
@@ -565,8 +565,8 @@
       "failure_mode": "Tenant-wide outbound throttling or domain-footprint blacklisting (Spamhaus DBL)",
       "trigger": "Placing too many domains inside a single tenant, embedding tracking pixels, or exceeding 30 sends/day per mailbox",
       "impact": "Tenant suspension or domain-level spam-folder routing",
-      "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
-      "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap",
+      "detection_metric": "Daily seed-list inbox placement and bounce rate",
+      "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap",
       "play_id": "multi_inbox_free_workspace_outbound_clusters",
       "play_name": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure",
       "track_id": "track_2"
@@ -574,8 +574,8 @@
     {
       "failure_mode": "PeerFloodError, shadow-filtering into 'Hidden Requests', or link-domain blacklisting",
       "trigger": "Sending identical unsolicited cold DMs with raw external URLs across freshly registered or SIM-farmed accounts",
-      "impact": "Near-0% inbox placement, outbound DM block, or permanent account suspension",
-      "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
+      "impact": "Near-zero inbox placement, outbound DM block, or permanent account suspension",
+      "detection_metric": "Low seen-to-reply ratio and outbound PeerFloodError / action-block frequency",
       "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies",
       "play_id": "high_velocity_dm_outbound_systems",
       "play_name": "High-Velocity DM Outbound & Trigger Funnels",

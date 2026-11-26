@@ -60,7 +60,7 @@
   "title": "INSURANCE RESTORATION",
   "subtitle": "Remove It Physically, Prove It on the Meter, Price It Line by Line, Collect It Clean: S500/S520 Field Mechanics, Mitigation Billing, Xactimate Repricing, Roof Supplements, Adjuster and TPA Negotiation, Plumber Referrals, LSA Launches, AOB Risk, Legal Deductibles and Storm Crew Margins from the Operators Who Run Them",
   "chapter_count": 12,
-  "total_word_count": 73053,
+  "total_word_count": 73465,
   "expert_youtube_link_count": 210,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,94 +76,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:49Z",
+  "updated_at": "2026-11-26T23:39:56Z",
   "provenance_verification": {
     "volume_id": "vol-029-insurance-restoration",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "22bd3fbabe4319df8a22b745c1c1e1a2ecf6d7cffd48b8f118e5750b33562b2f",
+    "content_sha256": "2253c455a1c099175ae416290fb868f9011d64358fb8ad0aa30b4d09d71b1c17",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 674,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 210,
+      "operator_plays": 5,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "2806d124258b3caafa3f86f80b9f60447384634bfcbe458879e7356d11b73278",
+    "claim_ledger_sha256": "9a9ce802062668c43eeec3a90380e0eefd1b7bf1eee5a9e99091a8f1ffc93130",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Working practitioners boil the IICRC standards down to a hard consensus: remove mold physically, never fog or bleach it,",
+        "claim_excerpt": "Proper remediation is about physical removal.",
+        "references": [
+          {
+            "channel": "Phill McGurk",
+            "video_id": "Dl8DpDk97_A",
+            "cited_sec": 191,
+            "ceil_bound": 384,
+            "lexical_overlap": 4
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Bleach is essentially a masking agent.",
         "references": [
           {
             "channel": "Balanced Building Biology",
             "video_id": "YdUmzaa5wO0",
             "cited_sec": 281,
             "ceil_bound": 538,
-            "lexical_overlap": 39
+            "lexical_overlap": 6
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Containment negative pressure target -5 Pa Balanced Building Biology calls -5 pascals, tracked with a manometer, the cru",
-        "references": [
-          {
-            "channel": "Balanced Building Biology",
-            "video_id": "YdUmzaa5wO0",
-            "cited_sec": 167,
-            "ceil_bound": 538,
-            "lexical_overlap": 20
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Air movers for a 750 sq ft loss 12-16 air movers Darren Floyd's worked example of the 2015 placement rule: one per room,",
-        "references": [
-          {
-            "channel": "APPALeadership",
-            "video_id": "cPAFOZbMKQE",
-            "cited_sec": 2542,
-            "ceil_bound": 3533,
-            "lexical_overlap": 22
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "HEPA filter replacement cost About $153 AFD filter stack pricing: pre-filter $8-12, secondary $15-20, HEPA about $153, w",
-        "references": [
-          {
-            "channel": "APPALeadership",
-            "video_id": "cPAFOZbMKQE",
-            "cited_sec": 1776,
-            "ceil_bound": 3533,
-            "lexical_overlap": 10
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "MRS certification fees $150 application + $300 exam ($200 re-exam) Mold Remediation Specialist candidates pay $150 on ap",
+        "claim_excerpt": "If it originates from beyond the trap it's category three.",
         "references": [
           {
             "channel": "TheIICRC",
-            "video_id": "tPPswF112gY",
-            "cited_sec": 49,
-            "ceil_bound": 254,
+            "video_id": "bcid0F9jRTI",
+            "cited_sec": 907,
+            "ceil_bound": 5035,
+            "lexical_overlap": 6
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "For us to be able to measure this correctly and have accurate readings the restorer should use the same meter throughout",
+        "references": [
+          {
+            "channel": "Coach8",
+            "video_id": "7gZTdFWoHgs",
+            "cited_sec": 2235,
+            "ceil_bound": 3217,
             "lexical_overlap": 14
           }
         ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "It has a lot of legal weight behind it by the time you get there.",
+        "references": [
+          {
+            "channel": "Learn To Restore",
+            "video_id": "i4RGAC2VwaY",
+            "cited_sec": 218,
+            "ceil_bound": 326,
+            "lexical_overlap": 7
+          }
+        ]
       }
-    ]
+    ],
+    "builder_source_sha256": "43676d87f995b1501491121f"
   }
 }

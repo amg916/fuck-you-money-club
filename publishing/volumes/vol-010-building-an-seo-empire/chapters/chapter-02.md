@@ -28,12 +28,12 @@ The com[parison videos also give different commercial details, and Site Verdict 
 
 | Research Decision | Practitioner Direction | Expert Source |
 | --- | --- | --- |
-| Define the commercial language before expanding into unrelated keyword ideas. | Write down product language and searches from people ready to buy. | Edward Sturm ([8DuIlUdfY_w @ 00:15:53]) explains the product-language starting point. |
-| Choose an attainable entrance when the site lacks established authority. | Look for relevant payroll phrases combining volume with lower difficulty. | David G. Quaid on James Dooley ([mE2Y-3fNorE @ 00:02:04]) describes payroll research. |
-| Use offered services to determine the initial research seed phrases. | Enter car-accident and truck-accident terms for the illustrative attorney. | Robbie Richards ([P5ET0IvFReQ @ 00:00:37]) demonstrates service-led seed selection. |
-| Compare the platforms against the work the team actually performs. | Choose according to workflow rather than an overall magic score. | Niche AI Tool ([r8amrelmKH0 @ 00:01:37]) explicitly prioritizes workflow fit. |
-| Distinguish focused competitor research from a broader content-planning workspace. | The speaker moves from Ahrefs research into Semrush content-strategy work. | Consumer Reviews ([Q0qBq0V4xC4 @ 00:04:29]) recounts the startup workflow. |
-| Check current commercial details instead of combining conflicting quoted offers. | Visit official websites because the stated prices and plans can change. | Site Verdict ([tEUh8E-4D7U @ 00:01:49]) gives the explicit pricing check. |
+| Define the commercial language before expanding into unrelated keyword ideas. | Write down product language and searches from people ready to buy. | [Edward Sturm — 8DuIlUdfY_w @ 00:15:53] explains the product-language starting point. |
+| Choose an attainable entrance when the site lacks established authority. | Look for relevant payroll phrases combining volume with lower difficulty. | [David G. Quaid on James Dooley — mE2Y-3fNorE @ 00:02:04] describes payroll research. |
+| Use offered services to determine the initial research seed phrases. | Enter car-accident and truck-accident terms for the illustrative attorney. | [Robbie Richards — P5ET0IvFReQ @ 00:00:37] demonstrates service-led seed selection. |
+| Compare the platforms against the work the team actually performs. | Choose according to workflow rather than an overall magic score. | [Niche AI Tool — r8amrelmKH0 @ 00:01:37] explicitly prioritizes workflow fit. |
+| Distinguish focused competitor research from a broader content-planning workspace. | The speaker moves from Ahrefs research into Semrush content-strategy work. | [Consumer Reviews — Q0qBq0V4xC4 @ 00:04:29] recounts the startup workflow. |
+| Check current commercial details instead of combining conflicting quoted offers. | Visit official websites because the stated prices and plans can change. | [Site Verdict — tEUh8E-4D7U @ 00:01:49] gives the explicit pricing check. |
 
 ## Turn keyword lists into groups, then decide which groups need pages
 
@@ -47,12 +47,12 @@ The com[parison videos also give different commercial details, and Site Verdict 
 
 | Demonstrated Operation | What the Practitioner Does Next | Expert Source |
 | --- | --- | --- |
-| Collect selected Keyword Magic Tool phrases inside a named list. | Move into the strategy builder and cluster that selected keyword list. | Travis Wilkie ([0qP8UUWuBSc @ 00:02:34]) demonstrates clustering the prepared list. |
-| Enter varied related seeds directly into Keyword Strategy Builder. | Use office-chair and back-pain language without repeatedly duplicating seeds. | Tutorial Stack ([fLGvfe6OTgc @ 00:01:15]) explains varied seed selection. |
-| Import a previously researched set rather than regenerate the entire collection. | Paste the existing keywords and run clustering against that list. | Robbie Richards ([P5ET0IvFReQ @ 00:07:01]) imports the existing keyword set. |
-| Organize broad Ahrefs results through parent-topic or term sidebar groups. | Inspect the topic and its subtopics before choosing the content coverage. | Ahrefs Product Updates ([JMyPIbu7vhw @ 00:02:24]) explains the grouping distinction. |
-| Narrow Ahrefs matching terms through search volume and buying intent. | Export the resulting candidate group for pages or further keyword exploration. | Travis Wilkie ([wSkIVyKv2rY @ 00:01:32]) describes exporting the filtered group. |
-| Inspect whether competing URLs target the specific phrase with dedicated pages. | Place a dedicated head-on collision page beneath the broader service page. | Robbie Richards ([P5ET0IvFReQ @ 00:03:19]) examines dedicated competitor page targeting. |
+| Collect selected Keyword Magic Tool phrases inside a named list. | Move into the strategy builder and cluster that selected keyword list. | [Travis Wilkie — 0qP8UUWuBSc @ 00:02:34] demonstrates clustering the prepared list. |
+| Enter varied related seeds directly into Keyword Strategy Builder. | Use office-chair and back-pain language without repeatedly duplicating seeds. | [Tutorial Stack — fLGvfe6OTgc @ 00:01:15] explains varied seed selection. |
+| Import a previously researched set rather than regenerate the entire collection. | Paste the existing keywords and run clustering against that list. | [Robbie Richards — P5ET0IvFReQ @ 00:07:01] imports the existing keyword set. |
+| Organize broad Ahrefs results through parent-topic or term sidebar groups. | Inspect the topic and its subtopics before choosing the content coverage. | [Ahrefs Product Updates — JMyPIbu7vhw @ 00:02:24] explains the grouping distinction. |
+| Narrow Ahrefs matching terms through search volume and buying intent. | Export the resulting candidate group for pages or further keyword exploration. | [Travis Wilkie — wSkIVyKv2rY @ 00:01:32] describes exporting the filtered group. |
+| Inspect whether competing URLs target the specific phrase with dedicated pages. | Place a dedicated head-on collision page beneath the broader service page. | [Robbie Richards — P5ET0IvFReQ @ 00:03:19] examines dedicated competitor page targeting. |
 
 **SOP — Standard Operating Procedure**
 
@@ -89,12 +89,12 @@ The com[parison videos also give different commercial details, and Site Verdict 
 
 | Candidate Signal | Follow-up Inspection or Action | Expert Source |
 | --- | --- | --- |
-| Lower difficulty paired with 100 to 500 searches for beginners. | Use questions and the easy filter to locate additional candidate phrases. | Tutorial Stack ([1Q38-qqOu3c @ 00:01:00]) describes the beginner volume range. |
-| Maximum difficulty of 35 paired with minimum volume of 100. | Apply both filters before inspecting longer phrases and their intent. | My First Website ([Z2ya7VWFvh4 @ 00:01:56]) demonstrates the paired filters. |
-| A difficulty score looks attractive despite extensive exact-query title targeting. | Inspect the competing titles instead of assuming fewer backlinks mean ease. | WeStudyFunnels ([PpHWPSjRYPI @ 00:04:06]) counts fifteen actively targeting results. |
-| Advertising candidates fall inside the demonstrated $1 to $15 range. | Further narrow the results to commercial and transactional search intent. | Travis Wilkie ([D7f-Pid5IhM @ 00:02:10]) demonstrates the CPC filtering example. |
-| The leading page attracts traffic beyond one keyword's reported volume. | Look at estimated page traffic and its additional related keyword rankings. | My First Website ([Z2ya7VWFvh4 @ 00:04:51]) illustrates broader page-level traffic. |
-| Marketplace visibility is absent but competing product titles may be weak. | Inspect marketplace result counts and whether titles exactly match the phrase. | Income stream surfers ([C6HdlbqGuF4 @ 00:12:34]) contrasts marketplace competition examples. |
+| Lower difficulty paired with 100 to 500 searches for beginners. | Use questions and the easy filter to locate additional candidate phrases. | [Tutorial Stack — 1Q38-qqOu3c @ 00:01:00] describes the beginner volume range. |
+| Maximum difficulty of 35 paired with minimum volume of 100. | Apply both filters before inspecting longer phrases and their intent. | [My First Website — Z2ya7VWFvh4 @ 00:01:56] demonstrates the paired filters. |
+| A difficulty score looks attractive despite extensive exact-query title targeting. | Inspect the competing titles instead of assuming fewer backlinks mean ease. | [WeStudyFunnels — PpHWPSjRYPI @ 00:04:06] counts fifteen actively targeting results. |
+| Advertising candidates fall inside the demonstrated $1 to $15 range. | Further narrow the results to commercial and transactional search intent. | [Travis Wilkie — D7f-Pid5IhM @ 00:02:10] demonstrates the CPC filtering example. |
+| The leading page attracts traffic beyond one keyword's reported volume. | Look at estimated page traffic and its additional related keyword rankings. | [My First Website — Z2ya7VWFvh4 @ 00:04:51] illustrates broader page-level traffic. |
+| Marketplace visibility is absent but competing product titles may be weak. | Inspect marketplace result counts and whether titles exactly match the phrase. | [Income stream surfers — C6HdlbqGuF4 @ 00:12:34] contrasts marketplace competition examples. |
 
 ## Close silo gaps and advance only with the traction the speakers describe
 
@@ -108,12 +108,12 @@ Topical Authority SEO | [Floyi — 0XswjN-Lops @ 00:03:50] makes each non-rankin
 
 | Observed State | Practitioner Next Move | Expert Source |
 | --- | --- | --- |
-| A contested silo is close enough to the leading competitor. | Prioritize contested silos first and work on the smallest gap. | Topical Authority SEO \| Floyi ([0XswjN-Lops @ 00:01:37]) explains investment ordering. |
-| The site already leads a silo but has unfinished topic coverage. | Finish leading silos after contested opportunities and retain the lead. | Topical Authority SEO \| Floyi ([0XswjN-Lops @ 00:01:37]) explains leading-silo priority. |
-| Competitors rank for relevant phrases that the researched site misses. | Compare the site with competitors and filter the missing keyword opportunities. | My First Website ([Z2ya7VWFvh4 @ 00:03:58]) demonstrates filtered keyword gaps. |
-| The next cornerstone page does not receive the expected clicks. | Stop advancing and revisit the topic or the required authority. | David G. Quaid on James Dooley ([mE2Y-3fNorE @ 00:06:07]) describes the response. |
-| A non-ranking topic already has a brief or partial draft. | Continue the existing work instead of starting every topic from nothing. | Topical Authority SEO \| Floyi ([0XswjN-Lops @ 00:03:50]) maps work states to actions. |
-| The business has identified phrases that bring customers or leads. | Use that language in link building and other off-site marketing. | Edward Sturm ([8DuIlUdfY_w @ 00:16:06]) connects keyword choices with external activity. |
+| A contested silo is close enough to the leading competitor. | Prioritize contested silos first and work on the smallest gap. | Topical Authority SEO \| [Floyi — 0XswjN-Lops @ 00:01:37] explains investment ordering. |
+| The site already leads a silo but has unfinished topic coverage. | Finish leading silos after contested opportunities and retain the lead. | Topical Authority SEO \| [Floyi — 0XswjN-Lops @ 00:01:37] explains leading-silo priority. |
+| Competitors rank for relevant phrases that the researched site misses. | Compare the site with competitors and filter the missing keyword opportunities. | [My First Website — Z2ya7VWFvh4 @ 00:03:58] demonstrates filtered keyword gaps. |
+| The next cornerstone page does not receive the expected clicks. | Stop advancing and revisit the topic or the required authority. | [David G. Quaid on James Dooley — mE2Y-3fNorE @ 00:06:07] describes the response. |
+| A non-ranking topic already has a brief or partial draft. | Continue the existing work instead of starting every topic from nothing. | Topical Authority SEO \| [Floyi — 0XswjN-Lops @ 00:03:50] maps work states to actions. |
+| The business has identified phrases that bring customers or leads. | Use that language in link building and other off-site marketing. | [Edward Sturm — 8DuIlUdfY_w @ 00:16:06] connects keyword choices with external activity. |
 
 > **OPERATOR GATE — Checks the practitioners explicitly place before the next move**
 > 

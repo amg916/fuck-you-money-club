@@ -8,7 +8,7 @@
       "worksheet_id": "ws-01",
       "number": 1,
       "title": "Merchant Economics, Pricing Models, and Statement Diagnosis",
-      "purpose": "Turn a single merchant statement into a verified picture of fees, card costs, processor markup, and agent residual. This worksheet anchors every later decision in the fee-splitting mechanics of card acceptance, the Durbin debit cap, and the effective rate that lets any pricing model be compared.",
+      "purpose": "Turn a single merchant statement into a verified picture of fees, card costs, processor markup, and agent residual. This worksheet anchors every later decision in the fee-splitting mechanics of card acceptance, the Durbin debit cap, and the effective rate that lets any pricing model be compared. [_wQk1Avcku8 @ 00:22:14] [CCSalesPro — KlaksrooZhw @ 00:30:08] [gROmfVmEsYs @ 00:01:32]",
       "chapter_ref": "Q1-Q2",
       "instructions": [
         "Gather at least the most recent full monthly statement and confirm total card volume, total fees, and the pricing model printed on it.",
@@ -85,7 +85,7 @@
       "worksheet_id": "ws-02",
       "number": 2,
       "title": "Interchange Optimization and Cash Discount Program Design",
-      "purpose": "Find the savings hidden inside interchange itself and decide whether a cash discount or dual pricing program fits the merchant. The fields walk through commercial card mix, downgrades, Visa CEDP status, honest line-item data, average-ticket modeling, point-of-sale capability, and the words used to present and close the program.",
+      "purpose": "Find the savings hidden inside interchange itself and decide whether a cash discount or dual pricing program fits the merchant. The fields walk through commercial card mix, downgrades, Visa CEDP status, honest line-item data, average-ticket modeling, point-of-sale capability, and the words used to present and close the program. [AKvayIEwefA @ 00:18:34] [Lines & Gains — -6VRYcYBnSA @ 00:07:45] [Practitioner — AKvayIEwefA @ 00:08:34]",
       "chapter_ref": "Q3-Q4",
       "instructions": [
         "Confirm the share of business, corporate, purchasing, and government cards before promising any Level 2 or Level 3 savings.",
@@ -316,7 +316,7 @@
       "worksheet_id": "ws-05",
       "number": 5,
       "title": "High-Risk Defense and ATM Unit Economics Ledger",
-      "purpose": "Keep high-risk merchants under card network thresholds with routed processing and pre-dispute alerts. Then apply the same discipline to ATM unit economics: realistic withdrawals, every fee in the waterfall, an all-in startup budget, and bank access for vault cash.",
+      "purpose": "Keep high-risk merchants under card network thresholds with routed processing and pre-dispute alerts. Then apply the same discipline to ATM unit economics: realistic withdrawals, every fee in the waterfall, an all-in startup budget, and bank access for vault cash. [D7Ea5oEHwpM @ 00:03:23] [hulU30cthAs @ 00:05:43] [Mr.Money2.0 — ipAviL3RhFM @ 00:06:33]",
       "chapter_ref": "Q9-Q10",
       "instructions": [
         "Gather last month's chargeback, fraud report, and dispute counts alongside card-not-present sales volume.",

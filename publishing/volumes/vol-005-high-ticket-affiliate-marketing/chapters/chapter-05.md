@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Buyer searches start with a decision, not a traffic target. Vasco Aires, Greg Jeffries, and Grow and Convert prioritize comparisons and alternatives because searchers already recognize products and need help choosing. Grow and Convert reports alternative-content conversion above 7.5% to product-related actions; ODi Productions reports 56 organic pages approaching 20,000 monthly organic visits. Execution ranges from free autocomplete research and tightly linked product clusters to Semrush competitor audits and Tony Hayes's mass-page reverse engineering. Jamie IF pushes decisive verdicts and differentiated recommendations; Taylor Scher emphasizes actual feature differences. The disagreements matter: handwritten content versus automation, separate pages versus merged intent, and budget replacements versus feature-driven switching. The operating checks are equally concrete: inspect search results, match the buyer, maintain prices, and distinguish rankings from sales. [The SEO Desk — DyyeBcHNuHU @ 00:09:29]
+Buyer searches start with a decision, not a traffic target. Vasco Aires, Greg Jeffries, and Grow and Convert prioritize comparisons and alternatives because searchers already recognize products and need help choosing. Grow and Convert reports alternative-content conversion above 7.5% to product-related actions; ODi Productions reports 56 organic pages approaching 20,000 monthly organic visits. Execution ranges from free autocomplete research and tightly linked product clusters to Semrush competitor audits and Tony Hayes's mass-page reverse engineering. Jamie IF pushes decisive verdicts and differentiated recommendations; Taylor Scher emphasizes actual feature differences. The disagreements matter: handwritten content versus automation, separate pages versus merged intent, and budget replacements versus feature-driven switching. The operating checks are equally concrete: inspect search results, match the buyer, maintain prices, and distinguish rankings from sales. [The SEO Desk — DyyeBcHNuHU @ 00:09:29] [ZciLGXWg1uA @ 00:04:08]
 
 ### Key Metrics
 
@@ -29,12 +29,12 @@ Reviews and comparisons work as a connected library, not just isolated money pag
 
 | Buyer-search principle | Practitioner execution | Expert Source |
 | --- | --- | --- |
-| Choose purchase-oriented questions rather than the largest available traffic estimate. | Vasco contrasts repair-provider searches with instructions for doing repairs yourself. | Vasco Aires ([C2ne_saHpSs @ 00:17:11]) |
-| Reach people who already recognize products and need help choosing. | Greg identifies Kajabi versus searches as late-stage buyer decision questions. | SEO Affiliate Domination ([yGAUu-eFDOM @ 00:02:11]) |
-| Measure the product-related action rather than a newsletter signup. | Grow and Convert counts trials, demo requests, and sales-contact submissions. | The Grow and Convert Marketing Show ([ZciLGXWg1uA @ 00:04:08]) |
-| Explain the actual differences instead of displaying universal green ticks. | Taylor recommends comparison tables supported by data and relevant social proof. | Taylor Scher ([7tT35Ww4GBg @ 00:06:03]) |
-| Use the comparison to attract suitable customers and redirect unsuitable ones. | Rock The Rankings connects feature fit with reducing avoidable customer churn. | Rock The Rankings: B2B SaaS GEO & SEO Agency ([DXrqf5Xqpd4 @ 00:02:28]) |
-| Connect individual product reviews with a broader relevant comparison page. | Sam links the roundup to reviews and reviews back to the roundup. | Ahrefs ([SLm9lJnBvyo @ 00:05:56]) |
+| Choose purchase-oriented questions rather than the largest available traffic estimate. | Vasco contrasts repair-provider searches with instructions for doing repairs yourself. | [Vasco Aires — C2ne_saHpSs @ 00:17:11] |
+| Reach people who already recognize products and need help choosing. | Greg identifies Kajabi versus searches as late-stage buyer decision questions. | [SEO Affiliate Domination — yGAUu-eFDOM @ 00:02:11] |
+| Measure the product-related action rather than a newsletter signup. | Grow and Convert counts trials, demo requests, and sales-contact submissions. | [The Grow and Convert Marketing Show — ZciLGXWg1uA @ 00:04:08] |
+| Explain the actual differences instead of displaying universal green ticks. | Taylor recommends comparison tables supported by data and relevant social proof. | [Taylor Scher — 7tT35Ww4GBg @ 00:06:03] |
+| Use the comparison to attract suitable customers and redirect unsuitable ones. | Rock The Rankings connects feature fit with reducing avoidable customer churn. | [Rock The Rankings: B2B SaaS GEO & SEO Agency — DXrqf5Xqpd4 @ 00:02:28] |
+| Connect individual product reviews with a broader relevant comparison page. | Sam links the roundup to reviews and reviews back to the roundup. | [Ahrefs — SLm9lJnBvyo @ 00:05:56] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ Make the recommendation visible, then give the reader the deeper comparison. Jam
 
 | Execution move | Tool or exact operating detail | Expert Source |
 | --- | --- | --- |
-| Collect competitor names from both search engines before choosing comparisons. | Type the product name followed by versus into Google and YouTube. | SEO Affiliate Domination ([Kol8N2k5VQw @ 00:03:39]) |
-| Expand the candidate set beyond the names appearing in autocomplete. | Inspect vendor footer comparisons such as the LearnWorlds list containing Absorb LMS. | SEO Affiliate Domination ([cjhrLqpWHc0 @ 00:01:47]) |
-| Filter alternative queries by the competing brands relevant to the business. | Alex combines alternative and alternatives with included competitor names in Ahrefs or Semrush. | Alex COLLINSEO ([MzA9HXeEoMA @ 00:01:00]) |
-| Record opportunities in a sheet that distinguishes new pages from updates. | Use competitor URL, keyword, estimated traffic, intent, format, and the proposed action. | ToolTester Pro ([boGwMjAxtuk @ 00:14:42]) |
-| Research the buying criteria before drafting the individual product recommendations. | Jamie writes the buying guide first but normally displays product reviews before it. | Seeking Profit ([fo-OxsDnUVQ @ 00:05:23]) |
-| Split mass-page campaigns according to what the visitor actually wants. | Tony finds fifty-two affiliate pages, seventeen pricing keywords, and twenty-two cost keywords. | Affiliate Marketing How To ([H6zM2ZJJCzk @ 00:12:35]); Affiliate Marketing How To ([H6zM2ZJJCzk @ 00:13:42]) |
+| Collect competitor names from both search engines before choosing comparisons. | Type the product name followed by versus into Google and YouTube. | [SEO Affiliate Domination — Kol8N2k5VQw @ 00:03:39] |
+| Expand the candidate set beyond the names appearing in autocomplete. | Inspect vendor footer comparisons such as the LearnWorlds list containing Absorb LMS. | [SEO Affiliate Domination — cjhrLqpWHc0 @ 00:01:47] |
+| Filter alternative queries by the competing brands relevant to the business. | Alex combines alternative and alternatives with included competitor names in Ahrefs or Semrush. | [Alex COLLINSEO — MzA9HXeEoMA @ 00:01:00] |
+| Record opportunities in a sheet that distinguishes new pages from updates. | Use competitor URL, keyword, estimated traffic, intent, format, and the proposed action. | [ToolTester Pro — boGwMjAxtuk @ 00:14:42] |
+| Research the buying criteria before drafting the individual product recommendations. | Jamie writes the buying guide first but normally displays product reviews before it. | [Seeking Profit — fo-OxsDnUVQ @ 00:05:23] |
+| Split mass-page campaigns according to what the visitor actually wants. | Tony finds fifty-two affiliate pages, seventeen pricing keywords, and twenty-two cost keywords. | [Affiliate Marketing How To — H6zM2ZJJCzk @ 00:12:35]; [Affiliate Marketing How To — H6zM2ZJJCzk @ 00:13:42] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ Positioning ranges from a light introduction of competitors to an extensive head
 
 | Decision fork | Contrasting practitioner approaches | Expert Source |
 | --- | --- | --- |
-| Choose how much production depends on handcrafted articles versus generated templates. | ODi reports handwritten content; Vasco demonstrates spreadsheet-fed Arvo comparison templates. | ODi Productions ([3VdHNnSitDw @ 00:14:56]); Vasco Aires ([C2ne_saHpSs @ 00:22:43]) |
-| Choose between a compact linked portfolio and repeated-content mass-page campaigns. | ODi emphasizes relevant interlinking; Tony proposes segmented campaigns across many generated pages. | ODi Productions ([3VdHNnSitDw @ 00:11:32]); Affiliate Marketing How To ([H6zM2ZJJCzk @ 00:12:35]) |
-| Decide whether the alternative buyer primarily wants savings or another capability. | Jamie emphasizes physical-product budgets; The SEO Desk organizes alternatives around switching reasons. | Seeking Profit ([fo-OxsDnUVQ @ 00:34:13]); The SEO Desk ([DyyeBcHNuHU @ 00:02:11]) |
-| Choose separate alternative pages or a comparison targeting both search patterns. | Vasco separates page types; Rock The Rankings describes one page capturing both queries. | Vasco's SEO Tips ([9emLMxmFCYA @ 00:07:12]); Rock The Rankings: B2B SaaS GEO & SEO Agency ([DXrqf5Xqpd4 @ 00:03:36]) |
-| Decide whether to mention competitors lightly or compare their differences extensively. | Grow and Convert demonstrates both styles without claiming a measured winner between them. | The Grow and Convert Marketing Show ([ZciLGXWg1uA @ 00:24:41]) |
-| Match the recommendation to a simple product sale or broader business ecosystem. | Greg favors Gumroad for simpler offers and Kajabi for a fuller business platform. | SEO Affiliate Domination ([Kol8N2k5VQw @ 00:10:48]) |
+| Choose how much production depends on handcrafted articles versus generated templates. | ODi reports handwritten content; Vasco demonstrates spreadsheet-fed Arvo comparison templates. | [ODi Productions — 3VdHNnSitDw @ 00:14:56]; [Vasco Aires — C2ne_saHpSs @ 00:22:43] |
+| Choose between a compact linked portfolio and repeated-content mass-page campaigns. | ODi emphasizes relevant interlinking; Tony proposes segmented campaigns across many generated pages. | [ODi Productions — 3VdHNnSitDw @ 00:11:32]; [Affiliate Marketing How To — H6zM2ZJJCzk @ 00:12:35] |
+| Decide whether the alternative buyer primarily wants savings or another capability. | Jamie emphasizes physical-product budgets; The SEO Desk organizes alternatives around switching reasons. | [Seeking Profit — fo-OxsDnUVQ @ 00:34:13]; [The SEO Desk — DyyeBcHNuHU @ 00:02:11] |
+| Choose separate alternative pages or a comparison targeting both search patterns. | Vasco separates page types; Rock The Rankings describes one page capturing both queries. | [Vasco's SEO Tips — 9emLMxmFCYA @ 00:07:12]; [Rock The Rankings: B2B SaaS GEO & SEO Agency — DXrqf5Xqpd4 @ 00:03:36] |
+| Decide whether to mention competitors lightly or compare their differences extensively. | Grow and Convert demonstrates both styles without claiming a measured winner between them. | [The Grow and Convert Marketing Show — ZciLGXWg1uA @ 00:24:41] |
+| Match the recommendation to a simple product sale or broader business ecosystem. | Greg favors Gumroad for simpler offers and Kajabi for a fuller business platform. | [SEO Affiliate Domination — Kol8N2k5VQw @ 00:10:48] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ The economics check also applies to the asset and the evidence behind the recomm
 
 | Observed trap or exposure | Practitioner check or response | Expert Source |
 | --- | --- | --- |
-| A ranking affiliate-program page sends readers toward a generic free-trial pitch. | Tony separates affiliate, pricing, and alternative content with matching calls to action. | Affiliate Marketing How To ([H6zM2ZJJCzk @ 00:12:16]) |
-| Hundreds of AI Overview placements return comparatively few visits to the site. | ToolTester reads the 613 positions alongside the 1,410 visits over six months. | ToolTester Pro ([boGwMjAxtuk @ 00:03:52]) |
-| A proposed wedding-light alternative stretches toward a substantially different screen product. | Alex questions whether the actual buyer would want that alternative at all. | Alex COLLINSEO ([MzA9HXeEoMA @ 00:04:44]) |
-| Remembered product pricing no longer matches the presentation encountered during research. | Greg reopens Gumroad pricing and describes the apparent transaction-based pricing shift. | SEO Affiliate Domination ([Kol8N2k5VQw @ 00:07:35]) |
-| An auctioned domain depends on too few valuable backlinks remaining available. | Derek checks backlink quality and dislikes reliance on only one or two authority links. | Derek Pierce ([mxJacfpHw9U @ 00:07:41]) |
-| Individual product-review advice exceeds the speaker's own direct ranking success. | Jamie acknowledges weak individual-review results while explaining their supporting cluster value. | Seeking Profit ([fo-OxsDnUVQ @ 00:31:41]) |
+| A ranking affiliate-program page sends readers toward a generic free-trial pitch. | Tony separates affiliate, pricing, and alternative content with matching calls to action. | [Affiliate Marketing How To — H6zM2ZJJCzk @ 00:12:16] |
+| Hundreds of AI Overview placements return comparatively few visits to the site. | ToolTester reads the 613 positions alongside the 1,410 visits over six months. | [ToolTester Pro — boGwMjAxtuk @ 00:03:52] |
+| A proposed wedding-light alternative stretches toward a substantially different screen product. | Alex questions whether the actual buyer would want that alternative at all. | [Alex COLLINSEO — MzA9HXeEoMA @ 00:04:44] |
+| Remembered product pricing no longer matches the presentation encountered during research. | Greg reopens Gumroad pricing and describes the apparent transaction-based pricing shift. | [SEO Affiliate Domination — Kol8N2k5VQw @ 00:07:35] |
+| An auctioned domain depends on too few valuable backlinks remaining available. | Derek checks backlink quality and dislikes reliance on only one or two authority links. | [Derek Pierce — mxJacfpHw9U @ 00:07:41] |
+| Individual product-review advice exceeds the speaker's own direct ranking success. | Jamie acknowledges weak individual-review results while explaining their supporting cluster value. | [Seeking Profit — fo-OxsDnUVQ @ 00:31:41] |
 
 > **OPERATOR GATE — Checks the practitioners actually put in the way**
 > 

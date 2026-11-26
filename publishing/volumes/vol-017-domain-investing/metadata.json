@@ -60,7 +60,7 @@
   "title": "DOMAIN INVESTING",
   "subtitle": "Buy Low on Comps, Vet Expired Names on Links and Archive History, List Wide on Afternic and Atom, Close Through Escrow or Lease-to-Own, Defend Against UDRP, and Survive the Renewal Bill",
   "chapter_count": 12,
-  "total_word_count": 71979,
+  "total_word_count": 72591,
   "expert_youtube_link_count": 210,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,94 +76,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:29Z",
+  "updated_at": "2026-11-26T23:39:55Z",
   "provenance_verification": {
     "volume_id": "vol-017-domain-investing",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "0378365ee491dcea37bb7054c4f6f9a20fd3f382c9487812357f595ee40c6c42",
+    "content_sha256": "971361e64a2d31611b911e184f020385623dfd9d4b1ea98fbf9492599213f4af",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 677,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 210,
+      "operator_plays": 8,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "408f078fa912e29e7b2ddaa3da8e38e320550a44f6a3e1b56921fae8f046886e",
+    "claim_ledger_sha256": "507787dcf84f6479dc8145d9f0054bee9d8af29d52b0979943fca74828dec22f",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Across sixteen operators, the buy-low, sell-high domain flip runs on one loop: register or snipe a cheap name, verify it",
-        "references": [
-          {
-            "channel": "Rare Capital",
-            "video_id": "MLCZYgIwlww",
-            "cited_sec": 278,
-            "ceil_bound": 396,
-            "lexical_overlap": 34
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": ".com Share of All Domain Sales About 75% Share of all domain sales that are .com, used to justify a .com-first buying ru",
-        "references": [
-          {
-            "channel": "Thinking Blueprint",
-            "video_id": "12ohlClK0g8",
-            "cited_sec": 147,
-            "ceil_bound": 368,
-            "lexical_overlap": 13
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Beginner Portfolio Hit Rate 2 to 3 winners out of 20 domains Expected winners when a beginner buys 10 to 20 names; two r",
+        "claim_excerpt": "Remember, you make money when you buy, not when you sell. Buy a domain that could be worth $4,000 for $80. The profit is",
         "references": [
           {
             "channel": "Thinking Blueprint",
             "video_id": "12ohlClK0g8",
             "cited_sec": 329,
             "ceil_bound": 368,
-            "lexical_overlap": 12
+            "lexical_overlap": 15
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Afternic Commission With Afternic Nameservers 25% reduced to 15% Pointing a Namecheap-registered domain's nameservers to",
+        "claim_excerpt": "This domain name, where the person was trying to sell for hundred dollars, is now sold for two thousand five hundred dol",
         "references": [
           {
-            "channel": "David Utke",
-            "video_id": "A6-lVEeaHEs",
-            "cited_sec": 627,
-            "ceil_bound": 917,
-            "lexical_overlap": 13
+            "channel": "Lanre Enlight",
+            "video_id": "dEguqGldBcI",
+            "cited_sec": 1206,
+            "ceil_bound": 2746,
+            "lexical_overlap": 16
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Fresh Hand-Registration Flip $10 cost to $1,500 sale Fresh domain bought for about 2,800 rupees, held almost a year, lis",
+        "claim_excerpt": "The future domain investor will not spend their time searching. They will spend their time teaching a system what opport",
         "references": [
           {
-            "channel": "KT Blogger",
-            "video_id": "yz0jUQvunAI",
-            "cited_sec": 162,
-            "ceil_bound": 2859,
+            "channel": "GoDaddy Domain Academy",
+            "video_id": "LcmoZJ33ZJ4",
+            "cited_sec": 131,
+            "ceil_bound": 183,
+            "lexical_overlap": 17
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "This website is called namebio.com; you enter in the keyword and you can see how much those domains have been sold for.",
+        "references": [
+          {
+            "channel": "Tutorials by Manizha & Ryan",
+            "video_id": "Ji9xSr9WZnA",
+            "cited_sec": 420,
+            "ceil_bound": 742,
+            "lexical_overlap": 15
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "I do trust AI recommendation, but when it says something like 5 to $10,000, I'm a bit skeptical. I would say I can easil",
+        "references": [
+          {
+            "channel": "Tim Verdouw",
+            "video_id": "ehERSgNWmRc",
+            "cited_sec": 781,
+            "ceil_bound": 1555,
             "lexical_overlap": 15
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "84a1e43f0bcd903bc7f882d7"
   }
 }

@@ -8,7 +8,7 @@
       "worksheet_id": "ws-01",
       "number": 1,
       "title": "Deal Economics and Brokerage Launch Scorecard",
-      "purpose": "Turn every incoming file into a priced, qualified, lender-matched opportunity before any heavy lifting begins. This worksheet forces the commission math, the point-pricing score, the packaging deposit, the lender appetite check, and the launch basics onto one page so weak files get cut early and fundable files move fast.",
+      "purpose": "Turn every incoming file into a priced, qualified, lender-matched opportunity before any heavy lifting begins. This worksheet forces the commission math, the point-pricing score, the packaging deposit, the lender appetite check, and the launch basics onto one page so weak files get cut early and fundable files move fast. [Real Estate Financing — OWlnOeMGBkg @ 00:05:18]",
       "chapter_ref": "Q1-Q2",
       "instructions": [
         "Complete one copy of this worksheet for every new borrower file before you quote points or promise a timeline.",
@@ -76,7 +76,7 @@
           "name": "package_scrub_and_launch",
           "type": "textarea",
           "prompt": "Scrub the package before submission for credit reports older than 60 days, inactive LLCs, missing pages, and asset gaps. Also confirm your launch basics: corporate identity, professional email domain, firm name, and E&O coverage for commercial and unsecured files.",
-          "example": "Credit report pulled 72 days ago: re-pulled. LLC status: reinstated before submission [AD Mortgage — -j6-Ev4L24c @ 00:49:12]. Firm name carries 'advisor' and all financial requests go from a company domain, never Gmail or Yahoo [Commercial Capital Training Group, LLC — nxxklr3VSSo @ 00:29:27]. E&O policy topped up because most policies do not cover unsecured or commercial property financing out of a residential shop."
+          "example": "Credit report pulled over 60 days ago: re-pulled. LLC status: reinstated before submission [AD Mortgage — -j6-Ev4L24c @ 00:49:12]. Firm name carries 'advisor' and all financial requests go from a company domain, never Gmail or Yahoo [Commercial Capital Training Group, LLC — nxxklr3VSSo @ 00:29:27]. E&O policy topped up because most policies do not cover unsecured or commercial property financing out of a residential shop."
         }
       ],
       "completion_gate": "Do not submit the file until one or two well-matched lenders are named, the commission math clears your per-deal target, the hair clause has been stated aloud, a packaging deposit is collected, lender appetite was confirmed this week, and the package scrub shows no stale credit, inactive entities, or missing pages."
@@ -85,7 +85,7 @@
       "worksheet_id": "ws-02",
       "number": 2,
       "title": "Compliance Positioning and Equipment Brokerage Build Sheet",
-      "purpose": "Protect the brokerage from licensing, securities, and paper-quality traps while building the lender trust and vendor channels that drive equipment deal flow. This worksheet pairs state-by-state compliance checks with lender network growth, the thirty-second deal summary, resale and lien tests, dealer outreach, lead economics, and a lender-ready day-one package.",
+      "purpose": "Protect the brokerage from licensing, securities, and paper-quality traps while building the lender trust and vendor channels that drive equipment deal flow. This worksheet pairs state-by-state compliance checks with lender network growth, the thirty-second deal summary, resale and lien tests, dealer outreach, lead economics, and a lender-ready day-one package. [Bill Rapp, CCIM - Director - Commloan — TlDScaCI3fE @ 00:05:28] [Commercial Loan Broker Institute — WUTiN5zYjnU @ 00:05:48] [tgEHrpyZE9U @ 00:06:32]",
       "chapter_ref": "Q3-Q4",
       "instructions": [
         "Start with the licensing and securities fields, because a compliance failure can erase the fee and create judgment exposure far larger than the deal.",
@@ -162,7 +162,7 @@
       "worksheet_id": "ws-03",
       "number": 3,
       "title": "Asset-Backed, Contractor, and Factoring Deal Structuring Sheet",
-      "purpose": "Structure equipment, purchase order, surety, and receivables deals so the asset or the account debtor carries the credit and the client can actually afford the payment. This worksheet stress-tests cash flow, screens credit, verifies vendors and invoices, audits the aging report, interrogates factor terms, recomputes net proceeds, and maps residual income.",
+      "purpose": "Structure equipment, purchase order, surety, and receivables deals so the asset or the account debtor carries the credit and the client can actually afford the payment. This worksheet stress-tests cash flow, screens credit, verifies vendors and invoices, audits the aging report, interrogates factor terms, recomputes net proceeds, and maps residual income. [ZgYmvPS5gJY @ 00:02:48] [QPWj0c48x1o @ 00:13:54] [qdVNgYCTgzU @ 00:04:42]",
       "chapter_ref": "Q5-Q6",
       "instructions": [
         "Run the weak-demand cash flow case before anything else, because borrowing capacity is not the same as investment opportunity.",
@@ -239,7 +239,7 @@
       "worksheet_id": "ws-04",
       "number": 4,
       "title": "Borrowing Base, Supply Chain, and SBA Fit Worksheet",
-      "purpose": "Convert trapped receivables and inventory into a defensible borrowing base, test cheaper supply chain and trade credit alternatives, then triage owner-user and acquisition requests into the right SBA 7(a) or 504 structure before any package reaches a lender.",
+      "purpose": "Convert trapped receivables and inventory into a defensible borrowing base, test cheaper supply chain and trade credit alternatives, then triage owner-user and acquisition requests into the right SBA 7(a) or 504 structure before any package reaches a lender. [Equipment Finance Academy — 3PLddU0NhiQ @ 00:04:26] [Lu16E6BvvDE @ 00:04:09] [LltieIq1Eq0 @ 00:09:38]",
       "chapter_ref": "Q7-Q8",
       "instructions": [
         "Work from the client's current aging report and inventory listing, not from summaries or verbal estimates.",
@@ -316,7 +316,7 @@
       "worksheet_id": "ws-05",
       "number": 5,
       "title": "MCA Restructuring and Working Capital Offer Worksheet",
-      "purpose": "Map every merchant cash advance position from the original contracts, stop the stacking spiral, climb the takeout ladder from refinance to attorney-led restructure, and screen new revenue-based or working capital offers against hard refusal thresholds before a client signs.",
+      "purpose": "Map every merchant cash advance position from the original contracts, stop the stacking spiral, climb the takeout ladder from refinance to attorney-led restructure, and screen new revenue-based or working capital offers against hard refusal thresholds before a client signs. [MNdDLiTLoNY @ 00:01:57] [kMiyyMuSUDU @ 00:05:56] [8p8VFFvdliQ @ 00:02:49] [PH6WLL7kMUM @ 00:08:38] [1_YV2DUgR-g @ 00:14:46] [Real Estate Investor — -W2ThDxeu-o @ 00:09:19]",
       "chapter_ref": "Q9-Q10",
       "instructions": [
         "Pull original MCA agreements, bank statements, and the owner's license from the client's own records without alerting any funder.",
@@ -393,7 +393,7 @@
       "worksheet_id": "ws-06",
       "number": 6,
       "title": "DSCR, Capital Stack, and Specialty Credit Worksheet",
-      "purpose": "Size investment property and commercial real estate loans with DSCR, debt yield, and back-solved maximum loan math, then structure the capital stack, bridge exit, transferable tax credit purchase, or litigation funding request so each layer is priced and documented.",
+      "purpose": "Size investment property and commercial real estate loans with DSCR, debt yield, and back-solved maximum loan math, then structure the capital stack, bridge exit, transferable tax credit purchase, or litigation funding request so each layer is priced and documented. [SExreBEJY5Q @ 00:03:48] [7OHPVFeEmD4 @ 00:05:11] [PH6WLL7kMUM @ 00:08:38] [2cFIwSgUOQM @ 00:04:47]",
       "chapter_ref": "Q11-Q12",
       "instructions": [
         "Use market rent from your own comps alongside the client's rent, because the lender relies on the appraiser's rent schedule.",

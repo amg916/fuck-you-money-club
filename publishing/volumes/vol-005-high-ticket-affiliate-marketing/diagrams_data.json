@@ -49,7 +49,7 @@
       "subtitle": "Keep prompt coverage, citations, observation time, engine coverage, and qualified demos distinct.",
       "caption": "E-commerce Berlin Expo reports a citation experiment; TOP Digital Products describes engine coverage; Rob Hoffman reports qualified demos from comparison pages.",
       "assumptions_note": "E-commerce Berlin Expo, TOP Digital Products, and Rob Hoffman describe different measurements and operations. These are independent checkpoints, not a decreasing cohort funnel; no stage-to-stage conversion rate is established.",
-      "note": "The E-commerce Berlin Expo presenters continued testing citation durability. Rob Hoffman's roughly ten weekly qualified demos must not be attributed to their citation test or to the tool covered by TOP Digital Products. [Digital Niche Agency — ClT7JBQFJGA @ 00:08:31]",
+      "note": "The E-commerce Berlin Expo presenters continued testing citation durability. Rob Hoffman's roughly ten weekly qualified demos must not be attributed to their citation test or to the tool covered by TOP Digital Products. [Digital Niche Agency — ClT7JBQFJGA @ 00:08:31] [E-commerce Berlin Expo — ELiV_0RMFr4 @ 00:19:12]",
       "chart_type": "funnel",
       "stages": [
         {
@@ -96,7 +96,7 @@
       "subtitle": "Separate Jay Neyer's annual paid-experience results from Jamie McAdam's daily low-ticket test.",
       "caption": "Jay Neyer reports birthday-booking and play-pass revenue; Jamie McAdam recalls daily entry-funnel sales and advertising spend from a separate test.",
       "assumptions_note": "Jay Neyer's annual figures and Jamie McAdam's daily figures are independent reported amounts. Every bar is a standalone total, not a cumulative waterfall adjustment. The combined paid-experience figure overlaps the component categories.",
-      "note": "Jay Neyer's 'over' amounts retain their reported thresholds. Jamie McAdam's daily sales range does not establish high-ticket purchases, complete operating costs, or net profit. [Jay Neyer — sDHZObLqdzI @ 00:05:31]",
+      "note": "Jay Neyer's 'over' amounts retain their reported thresholds. Jamie McAdam's daily sales range does not establish high-ticket purchases, complete operating costs, or net profit. [Jay Neyer — sDHZObLqdzI @ 00:05:31] [Jamie McAdam — Ck6CfmXv244 @ 00:07:31]",
       "chart_type": "waterfall",
       "bars": [
         {
@@ -144,7 +144,7 @@
       "subtitle": "Attribution windows, withdrawal timing, and recurring commission duration are different terms.",
       "caption": "Kris the Entrepreneur describes cookie windows; Khris Steven describes withdrawal timing; Adam Enfroy checks recurring commission cutoffs.",
       "assumptions_note": "Kris the Entrepreneur, Khris Steven, and Adam Enfroy provide examples rather than a market-wide timing distribution. Units remain explicit on each bar. The typical field uses a reported value or range endpoint, not an estimated average.",
-      "note": "Khris Steven's two-to-five-business-day withdrawal statement is not a cookie window. Adam Enfroy's twelve-month cutoff check is not a promise of lifetime commissions. [Adam Enfroy — N7nyWQc6E1c @ 00:01:07]",
+      "note": "Khris Steven's two-to-five-business-day withdrawal statement is not a cookie window. Adam Enfroy's twelve-month cutoff check is not a promise of lifetime commissions. [Adam Enfroy — N7nyWQc6E1c @ 00:01:07] [GCv_2yM5JtI @ 00:06:23]",
       "chart_type": "horizontal_bars",
       "unit": "Reported duration; days, business days, or months as labeled",
       "bars": [
@@ -228,7 +228,7 @@
       "subtitle": "Connect editorial quality, acquisition, onboarding, and monetization without mistaking subscriber totals for value.",
       "caption": "Josh Spector, Matt McGarry, Marketing Max, Louis Nicholls, and Ryan Sneddon describe complementary newsletter functions in SparkLoop interviews.",
       "assumptions_note": "The functions synthesize SparkLoop interviews with different operators, including Josh Spector and Matt McGarry. They do not describe one employer's organization or establish staffing requirements.",
-      "note": "Matt McGarry recommends approximately thirty days of paid-source engagement assessment. Wanda Zelaya reports rejection from paid recommendations, so access must not be treated as automatic. [SparkLoop — 7x3W0vKolWY @ 00:12:03]",
+      "note": "Matt McGarry recommends approximately thirty days of paid-source engagement assessment. Wanda Zelaya reports rejection from paid recommendations, so access must not be treated as automatic. [SparkLoop — 7x3W0vKolWY @ 00:12:03] [iVK1QrJwylk @ 00:02:47] [Smart Capital — GCv_2yM5JtI @ 00:08:54] [Local Media HQ — SFCvA5RqbgU @ 00:08:46]",
       "chart_type": "org_architecture",
       "center": {
         "role": "Newsletter publisher",
@@ -265,7 +265,7 @@
       "subtitle": "Keyword positions, citation counts, referral visitors, and guide reductions answer different questions.",
       "caption": "Edward Sturm reports keyword contraction; CrowdReply reports citations; Spencer on Niche Pursuits Podcast reports referral traffic; Ahrefs describes Brian Powell's guide reduction.",
       "assumptions_note": "Edward Sturm, CrowdReply, Niche Pursuits Podcast, and Ahrefs describe independent cases. Low and high retain reported endpoints, conflicting spoken counts, or subset-and-total counts as explained per bucket; they are not additive allocations or statistical confidence intervals.",
-      "note": "Rankso SEO separates discussion visibility, contribution visibility, destination visits, and useful customer actions. SERPSUPPORT warns that rented rankings can be taken away. [Rankso SEO — gGfsCEiyizs @ 00:23:17]",
+      "note": "Rankso SEO separates discussion visibility, contribution visibility, destination visits, and useful customer actions. SERPSUPPORT warns that rented rankings can be taken away. [Rankso SEO — gGfsCEiyizs @ 00:23:17] [Edward Sturm — NsptdY_L85A @ 00:03:21]",
       "chart_type": "stacked_comparison",
       "total_range": "No combined total — independent keyword, citation, visitor, and guide counts",
       "buckets": [

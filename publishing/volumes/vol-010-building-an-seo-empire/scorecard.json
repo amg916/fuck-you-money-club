@@ -26,7 +26,7 @@
     "low": 86,
     "high": 92
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Real Estate SEO & Web Design — xDMs5FogvQ8 @ 00:01:08].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Real Estate SEO & Web Design — xDMs5FogvQ8 @ 00:01:08]. [Practitioner — dL9VBY-Gj0Y @ 00:12:20] [Practitioner — dL9VBY-Gj0Y @ 00:22:55] [Practitioner — uSKcihbY0hs @ 00:20:50] [Practitioner — 7sg8dljI1yQ @ 00:05:50]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $80,000–$900,000 USD/yr (gross $80,000–$900,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 22/25. Net margin band 20–45% (20–45% on retained revenue).",
@@ -129,8 +129,8 @@
       ],
       "inputs_note": "Strictly excludes trademarked terms or deceptive brand impersonation.",
       "metrics": [
-        "Acquisition cost vs. 6-month traffic value",
-        "Indexation retention %",
+        "Acquisition cost vs. multi-quarter traffic value",
+        "Indexation retention rate",
         "RPM / revenue per visitor"
       ],
       "platform_risks": [
@@ -147,20 +147,20 @@
       "id": "newly_registered_domain_trigger_arbitrage",
       "track_id": "track_1",
       "name": "Newly Registered Domain (NRD) & DNS-Diagnostic Trigger Arbitrage",
-      "mechanism": "Ingest daily ICANN CZDS Newly Registered Domain (NRD) zone diffs and .us unredacted RDAP feeds, cross-match domain tokens against Secretary of State LLC filings to resolve physical mailing addresses despite WHOIS privacy, and run automated 72-hour DNS/HTTP probes (0 Google indexed pages, missing sitemap.xml, missing SPF/DMARC) to trigger personalized diagnostic mailers.",
+      "mechanism": "Ingest daily ICANN CZDS Newly Registered Domain (NRD) zone diffs and .us unredacted RDAP feeds, cross-match domain tokens against Secretary of State LLC filings to resolve physical mailing addresses despite WHOIS privacy, and run automated post-registration DNS/HTTP probes (0 Google indexed pages, missing sitemap.xml, missing SPF/DMARC) to trigger personalized diagnostic mailers.",
       "inputs": [
         "ICANN CZDS daily zone-file diffs & unredacted .us RDAP feeds",
-        "30-day Secretary of State LLC/Corp & USPTO entity cross-match index",
-        "Automated 72-hour DNS (SPF/DKIM/DMARC) & HTTP (sitemap.xml / Google index) scanner"
+        "Rolling Secretary of State LLC/Corp & USPTO entity cross-match index",
+        "Automated post-registration DNS (SPF/DKIM/DMARC) & HTTP (sitemap.xml / Google index) scanner"
       ],
       "workflow": [
         "Cross-match daily NRD registrations against new SOS LLC filings and .us RDAP records to resolve founder name and street address",
-        "Probe each resolved domain at 72 hours for unindexed status, missing sitemap.xml/robots.txt, and unconfigured SPF/DMARC email authentication",
-        "Dispatch a personalized diagnostic scorecard mailer with a QR code offering a $149 1-click Search Console + IndexNow + DNS/DMARC launch fix, recurring local SEO retainers, and high-CPA SaaS/hosting referrals"
+        "Probe each resolved domain post-registration for unindexed status, missing sitemap.xml/robots.txt, and unconfigured SPF/DMARC email authentication",
+        "Dispatch a personalized diagnostic scorecard mailer with a QR code offering a flat-fee 1-click Search Console + IndexNow + DNS/DMARC launch fix, recurring local SEO retainers, and high-CPA SaaS/hosting referrals"
       ],
       "metrics": [
-        "NRD-to-physical-address resolution rate (%)",
-        "QR diagnostic scan & $149 tripwire conversion %",
+        "NRD-to-physical-address resolution rate",
+        "QR diagnostic scan & flat-fee tripwire conversion rate",
         "Upsell rate to recurring SEO/AI agency retainers + affiliate EPC"
       ],
       "platform_risks": [
@@ -168,7 +168,7 @@
           "failure_mode": "39 U.S.C. § 3001(h)-(i) deceptive invoice enforcement, registrar abuse complaints, or WHOIS redaction blind spots",
           "trigger": "Sending fake 'Domain Registry / Google Activation' bills or scraping RDAP endpoints above rate limits",
           "impact": "USPS mail-stop orders, merchant processor termination, or RDAP IP rate-limiting",
-          "detection_metric": "Customer confusion inquiries, chargeback ratio >1%, and RDAP HTTP 429 response rate",
+          "detection_metric": "Customer confusion inquiries, elevated chargeback ratio, and RDAP HTTP 429 response rate",
           "fallback": "Use ICANN CZDS bulk zone files + SOS LLC cross-matching instead of high-frequency WHOIS scraping, and present mailers strictly as a private technical diagnostic audit with real DNS/sitemap fixes"
         }
       ]
@@ -207,19 +207,19 @@
       "id": "ego_bait_directory_badge_arbitrage",
       "track_id": "track_1",
       "name": "Industry Award & Verified Directory 'Ego-Bait' Badge Arbitrage",
-      "mechanism": "Publish data-scored state and city rankings ('Top 15 Verified Specialists in [City]') and issue free embeddable 'Top Rated' winner badges to ranked firms—earning hundreds of free high-DR backlinks when firms post the badge on their own sites, while upselling $299–$799/mo Featured #1 Lead-Capture placements.",
+      "mechanism": "Publish data-scored state and city rankings ('Top 15 Verified Specialists in [City]') and issue free embeddable 'Top Rated' winner badges to ranked firms—earning hundreds of free high-DR backlinks when firms post the badge on their own sites, while upselling recurring Featured #1 Lead-Capture placements.",
       "inputs": [
         "Public state licensing, inspection, & review dataset for 500+ firms per vertical",
-        "Transparent algorithmic scoring rubric + auto-generated SVG 'Verified Top 10%' embed badges",
-        "Self-serve $299–$799/mo Featured Placement & exclusive lead-routing checkout"
+        "Transparent algorithmic scoring rubric + auto-generated SVG 'Verified Top-Tier' embed badges",
+        "Self-serve recurring Featured Placement & exclusive lead-routing checkout"
       ],
       "workflow": [
         "Score all licensed operators in a high-ticket vertical using objective public records (years licensed, zero disciplinary actions, review velocity)",
         "Notify top-scoring firms with their free embeddable HTML/SVG '2026 Top-Scored Provider' badge (driving natural dofollow backlinks back to your directory)",
-        "Convert 5–10% of shortlisted firms into $299–$799/mo Featured Top-Spot subscribers who receive priority inbound quote requests"
+        "Convert shortlisted firms into recurring Featured Top-Spot subscribers who receive priority inbound quote requests"
       ],
       "metrics": [
-        "Badge embed rate (% of notified firms linking back to directory)",
+        "Badge embed rate (share of notified firms linking back to directory)",
         "Domain Rating (DR) growth and organic city-ranking velocity",
         "Monthly recurring revenue (MRR) from Featured Profile subscriptions"
       ],
@@ -229,7 +229,7 @@
           "trigger": "Manipulating objective scores solely for pay-to-play without 'Sponsored' labels or stuffing keyword-anchor links inside badge HTML",
           "impact": "Loss of editorial credibility or discounting of badge backlinks",
           "detection_metric": "Anchor-text naturalness ratio and clear visual separation of 'Sponsored Featured Partner' vs. algorithmic score",
-          "fallback": "Keep the underlying algorithmic score 100% objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds"
+          "fallback": "Keep the underlying algorithmic score strictly objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds"
         }
       ]
     },
@@ -237,7 +237,7 @@
       "id": "parasitic_seo",
       "track_id": "track_2",
       "name": "Parasitic SEO & High-DR Subfolder Leasing",
-      "mechanism": "Publish deeply researched commercial comparisons, calculators, and buyer guides on high-authority third-party trade publications, leased DR 80+ '/guides/' subfolders, and community domains to rank #1–#3 for competitive buyer keywords within 48 hours.",
+      "mechanism": "Publish deeply researched commercial comparisons, calculators, and buyer guides on high-authority third-party trade publications, leased DR 80+ '/guides/' subfolders, and community domains to rank #1–#3 for competitive buyer keywords on an accelerated schedule.",
       "inputs": [
         "High-DR niche trade publications & leased subfolders",
         "High-CPC buyer-intent keyword clusters",
@@ -267,7 +267,7 @@
       "id": "competitor_intent_comparison_hijacking",
       "track_id": "track_2",
       "name": "Programmatic 'Alternative To / Pricing / Cancel' Intent Hijacking",
-      "mechanism": "Generate programmatic nominative-fair-use comparison matrices, live fee calculators, and migration guides targeting bottom-of-funnel '[Competitor] pricing', '[Competitor] cancel', and '[Competitor] vs [Offer]' queries to intercept buyers with 10–18% conversion rates.",
+      "mechanism": "Generate programmatic nominative-fair-use comparison matrices, live fee calculators, and migration guides targeting bottom-of-funnel '[Competitor] pricing', '[Competitor] cancel', and '[Competitor] vs [Offer]' queries to intercept high-intent switching buyers.",
       "inputs": [
         "Competitor pricing tiers, hidden-fee schedules, & cancellation friction data",
         "Bottom-of-funnel '[Brand] pricing / alternative / vs' keyword taxonomy",
@@ -279,7 +279,7 @@
         "Offer a 1-click migration concierge or instant savings quote that routes high-intent switchers into owned SaaS, agency, or high-ticket affiliate offers"
       ],
       "metrics": [
-        "Bottom-of-funnel visitor-to-lead conversion % (10–18% target)",
+        "Bottom-of-funnel visitor-to-lead conversion rate",
         "Earnings per click (EPC) on switching-intent queries",
         "Organic top-3 SERP share across '[Competitor] pricing/alternative' clusters"
       ],
@@ -297,21 +297,21 @@
       "id": "rank_and_rent_pay_per_call_routing",
       "track_id": "track_2",
       "name": "Rank-and-Rent Digital Real Estate & Pay-Per-Call Routing",
-      "mechanism": "Build and rank local high-ticket service hubs (foundation repair, water restoration, probate liquidation, commercial roofing) wired to dynamic call-tracking switches (Ringba / Twilio) that auto-bill local operators $75–$300 per inbound call lasting over 90 seconds.",
+      "mechanism": "Build and rank local high-ticket service hubs (foundation repair, water restoration, probate liquidation, commercial roofing) wired to dynamic call-tracking switches (Ringba / Twilio) that auto-bill local operators per qualified inbound call exceeding the minimum duration threshold.",
       "inputs": [
         "City + high-ticket emergency/specialty service domain portfolio",
         "Ringba / Twilio dynamic number insertion (DNI) & IVR duration billing switch",
         "Co-verified local contractor partner agreements with card-on-file auto-recharge"
       ],
       "workflow": [
-        "Launch fast programmatic local service pages and cost calculators for high-ticket, high-urgency verticals ($5,000+ average job ticket)",
+        "Launch fast programmatic local service pages and cost calculators for high-ticket, high-urgency verticals",
         "Partner with a licensed brick-and-mortar operator in each city for legitimate Google Business Profile co-verification while retaining ownership of the domain and tracking numbers",
-        "Route inbound prospect calls through Ringba with a 90-second duration threshold, automatically charging the partner's card on file per qualified call"
+        "Route inbound prospect calls through Ringba with a minimum call-duration threshold, automatically charging the partner's card on file per qualified call"
       ],
       "metrics": [
-        "Inbound calls per site per month & % of calls >90 seconds",
-        "Revenue per qualified call ($75–$300) and contractor retention rate",
-        "Portfolio gross margin (80–90% once ranked)"
+        "Inbound calls per site per month & share of duration-qualified calls",
+        "Revenue per qualified call and contractor retention rate",
+        "Portfolio gross margin"
       ],
       "platform_risks": [
         {
@@ -336,7 +336,7 @@
       "workflow": [
         "Identify commercial queries ranking positions #3-#10 where beating the expected positional CTR curve triggers Navboost promotion",
         "Seed real human search demand via social videos, communities, and newsletters instructing users to Google '[Target Keyword] + [Brand]' instead of clicking a direct URL",
-        "Capture the click onto an interactive calculator or live database table so the user spends 3+ minutes on-page and terminates their search session without pogo-sticking (lastLongestClick)"
+        "Capture the click onto an interactive calculator or live database table so the user spends sustained dwell time on-page and terminates their search session without pogo-sticking (lastLongestClick)"
       ],
       "metrics": [
         "Positional CTR delta vs. SERP baseline",
@@ -349,7 +349,7 @@
           "trigger": "Using headless browsers, 4G/residential proxy rotators, or automated click farms lacking real signed-in Chrome profile entropy",
           "impact": "Zero ranking lift (phantom impressions purged from Search Console) or algorithmic ranking demotion",
           "detection_metric": "Divergence between Search Console reported clicks and verified human tool interactions",
-          "fallback": "Never use synthetic proxy click-bots; drive 100% real human Chrome searchers via Branded Search Seeding and optimize title/snippet hooks for organic CTR"
+          "fallback": "Never use synthetic proxy click-bots; drive verified real human Chrome searchers via Branded Search Seeding and optimize title/snippet hooks for organic CTR"
         }
       ]
     },
@@ -357,7 +357,7 @@
       "id": "identity_graph_pixel_arbitrage",
       "track_id": "track_2",
       "name": "Identity-Graph Pixel & Search-Intent Deanonymization",
-      "mechanism": "Deploy first-party CNAME identity-resolution pixels and pre-click search/bidstream intent feeds (syncing visitor IP/device hashes against publisher co-op SHA-256 rainbow tables and property/B2B graphs) to resolve 35–55% of anonymous bouncing search visitors into verified names, emails, LinkedIn profiles, and physical home addresses.",
+      "mechanism": "Deploy first-party CNAME identity-resolution pixels and pre-click search/bidstream intent feeds (syncing visitor IP/device hashes against publisher co-op SHA-256 rainbow tables and property/B2B graphs) to resolve a substantial share of anonymous bouncing search visitors into verified names, emails, LinkedIn profiles, and physical home addresses.",
       "inputs": [
         "First-party CNAME identity-resolution pixel & Google Ads ValueTrack ({keyword}) URL tags",
         "Publisher co-op SHA-256 HEM spine + County Assessor / B2B LinkedIn enrichment graph",
@@ -369,16 +369,16 @@
         "Route resolved B2B executives to instant Slack/LinkedIn warm outreach, trigger physical next-day postcards to resolved homeowner addresses, and sync SHA-256 hashes into Meta/Google Custom Audiences"
       ],
       "metrics": [
-        "Anonymous visitor-to-identity match rate (35–55% target)",
-        "Cost per resolved identity ($0.10–$0.25) vs. net recovered revenue per 1,000 bounces",
-        "Postcard & B2B LinkedIn intercept conversion rate (%)"
+        "Anonymous visitor-to-identity match rate",
+        "Cost per resolved identity vs. net recovered revenue per 1,000 bounces",
+        "Postcard & B2B LinkedIn intercept conversion rate"
       ],
       "platform_risks": [
         {
-          "failure_mode": "Primary email domain blacklisting (>0.3% spam complaint rate) or California CIPA / state privacy demand letters",
+          "failure_mode": "Primary email domain blacklisting or California CIPA / state privacy demand letters",
           "trigger": "Blasting cold consumer Gmail addresses from primary brand domains saying 'we saw you on our site' or firing third-party pixels without geo-fencing/consent notice",
           "impact": "Google Workspace / ESP domain suspension or statutory privacy settlement costs",
-          "detection_metric": "Postmaster Tools spam rate >0.1%, bounce rate >2%, and edge geo-fence block verification",
+          "detection_metric": "Postmaster Tools spam rate, bounce rate, and edge geo-fence block verification",
           "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating"
         }
       ]
@@ -394,7 +394,7 @@
         "Cohort ROAS & LTV attribution ledger"
       ],
       "workflow": [
-        "Buy targeted traffic where CPC is priced below the realized first-session + 30-day email value",
+        "Buy targeted traffic where CPC is priced below the realized first-session and downstream email value",
         "Segment incoming visitors via instant qualification prompts to route high-value leads to premium buyers",
         "Recycle organic search and newsletter return visits at zero marginal media cost"
       ],
@@ -417,10 +417,10 @@
       "id": "ad_library_spend_velocity_arbitrage",
       "track_id": "track_1",
       "name": "Ad-Library Spend-Velocity & Funnel-Clone Arbitrage",
-      "mechanism": "Continuously poll Meta Ad Library, Google Ads Transparency Center, and TikTok Creative Center to detect direct-response creatives kept active >30 days with expanding variant counts, then localize or adapt the proven funnel architecture into untapped verticals and geos.",
+      "mechanism": "Continuously poll Meta Ad Library, Google Ads Transparency Center, and TikTok Creative Center to detect direct-response creatives kept active across sustained scaling runs with expanding variant counts, then localize or adapt the proven funnel architecture into untapped verticals and geos.",
       "inputs": [
         "Meta Ad Library, Google Ads Transparency, & TikTok Creative Center APIs",
-        "Ad-longevity (>30 days active) & creative-variant velocity scoring model",
+        "Ad-longevity & creative-variant velocity scoring model",
         "Rapid landing-page localization & multi-geo media buying desk"
       ],
       "workflow": [
@@ -429,8 +429,8 @@
         "Deploy original, localized pre-sell funnels in lower-CPM geographies or adjacent B2B verticals—or sell the curated winning-ad intelligence feed to agencies"
       ],
       "metrics": [
-        "Winner identification accuracy (% of cloned architectures profitable in <7 days)",
-        "Cross-geo CPM/CPC discount vs. US baseline (%)",
+        "Winner identification accuracy",
+        "Cross-geo CPM/CPC discount vs. US baseline",
         "Return on ad spend (ROAS) and intelligence-subscription MRR"
       ],
       "platform_risks": [
@@ -438,8 +438,8 @@
           "failure_mode": "DMCA takedown, trademark infringement, or ad-account circumvention ban",
           "trigger": "Ripping competitor video files/logos verbatim rather than adapting the underlying funnel structure with original creative",
           "impact": "DMCA strike, ad-account suspension, or affiliate network removal",
-          "detection_metric": "100% original creative asset attestation and zero DMCA/trademark notices",
-          "fallback": "Extract only the structural hook, quiz flow, and offer positioning while producing 100% original copy, design, and video assets"
+          "detection_metric": "strict original creative asset attestation and zero DMCA/trademark notices",
+          "fallback": "Extract only the structural hook, quiz flow, and offer positioning while producing wholly original copy, design, and video assets"
         }
       ]
     },
@@ -447,7 +447,7 @@
       "id": "typo_squatting_brand_bid_hijacking",
       "track_id": "track_2",
       "name": "Search Brand-Bidding, High-Intent Query Interception & Affiliate Attribution",
-      "mechanism": "Replace illegal ACPA typo-squatting and unauthorized TM+ affiliate hijacking (which trigger UDRP seizures and 100% commission reversals) with authorized brand-bidding rights or high-intent '[Competitor] vs / alternative / pricing / review' search ad interception routed through compliant comparison bridges.",
+      "mechanism": "Replace illegal ACPA typo-squatting and unauthorized TM+ affiliate hijacking (which trigger UDRP seizures and full commission clawbacks) with authorized brand-bidding rights or high-intent '[Competitor] vs / alternative / pricing / review' search ad interception routed through compliant comparison bridges.",
       "inputs": [
         "High-CPC bottom-of-funnel '[Brand] alternative / review / vs' Google & Bing search campaigns",
         "Written merchant TM+ bidding authorization or competing multi-brand comparison bridge",
@@ -459,7 +459,7 @@
         "Monetize switchers via higher-paying challenger-brand bounties—or bid directly on brand terms only where explicitly authorized in writing by the merchant"
       ],
       "metrics": [
-        "Search ad CTR and conversion rate on '[Brand] alternative/review' queries (12–22%)",
+        "Search ad CTR and conversion rate on '[Brand] alternative/review' queries",
         "Net ROAS spread (realized affiliate EPC minus search CPC)",
         "Zero affiliate clawback / reversal rate"
       ],
@@ -468,7 +468,7 @@
           "failure_mode": "Affiliate network TM+ commission clawback, Google Ads trademark restriction, or UDRP domain seizure",
           "trigger": "Registering typo-squatted trademark domains (15 U.S.C. § 1125(d)) or cloaking brand-keyword search ads to drop affiliate cookies without merchant permission",
           "impact": "Immediate forfeiture of accrued affiliate commissions and UDRP domain transfer",
-          "detection_metric": "100% negative-keyword exclusion on prohibited TM+ terms and zero unauthorized brand-domain registrations",
+          "detection_metric": "strict negative-keyword exclusion on prohibited TM+ terms and zero unauthorized brand-domain registrations",
           "fallback": "Bid on '[Incumbent] alternative/pricing' to send traffic to challenger brands that welcome conquesting traffic, or secure written TM+ whitelisting from the merchant"
         }
       ]
@@ -490,15 +490,15 @@
       ],
       "metrics": [
         "Monthly organic SERP referral clicks per ranking thread placement",
-        "Thread-to-bridge-page CTR (%) and lead opt-in rate",
-        "Effective CPA vs. standard Google Search Ads (60–80% lower)"
+        "Thread-to-bridge-page CTR and lead opt-in rate",
+        "Effective CPA vs. standard Google Search Ads"
       ],
       "platform_risks": [
         {
           "failure_mode": "Subreddit moderator link purge, Automod domain shadowban, or Reddit account suspension",
           "trigger": "Buying hacked/farmed accounts, running upvote manipulation rings, or pasting undisclosed affiliate shortlinks across dozens of subreddits",
           "impact": "Instant comment deletion, root-domain blacklisting across Automod configs, and FTC endorsement violations",
-          "detection_metric": "Comment survival rate at 30 days (>85% target) and 100% affiliation disclosure compliance",
+          "detection_metric": "Sustained comment survival rate and strict affiliation disclosure compliance",
           "fallback": "Never use bot upvote rings or raw affiliate links; disclose brand/author affiliation transparently, link to ungated educational benchmarks, and use official Reddit Conversation Ads on locked threads"
         }
       ]
@@ -509,7 +509,7 @@
       "name": "Multi-Location Google Business Profile (GBP) Local-Pack Grid Arbitrage",
       "mechanism": "Capture high-margin Google Maps 3-Pack calls across tier-2/3 metros by partnering with real, licensed local tradespeople to co-verify legitimate physical office/shop locations, wiring call-tracking numbers and review-automation workflows to monetize excess lead capacity.",
       "inputs": [
-        "Geo-grid rank tracker identifying low-review-count Map Pack gaps in $3k+ home/commercial verticals",
+        "Geo-grid rank tracker identifying low-review-count Map Pack gaps in high-ticket home/commercial verticals",
         "Joint-venture co-verification agreements with real brick-and-mortar licensed contractors",
         "Dynamic call routing (Ringba) + automated SMS post-job review velocity loop"
       ],
@@ -519,16 +519,16 @@
         "Optimize GBP primary/secondary categories, service-area pages, and automated customer review requests to lock top-3 Map Pack placement and bill per qualified call"
       ],
       "metrics": [
-        "Local Geo-Grid Top-3 share of voice (%)",
+        "Local Geo-Grid Top-3 share of voice",
         "Qualified inbound Map Pack calls per location per month",
-        "Net revenue per location ($1,500–$6,000/mo) and partner retention"
+        "Net revenue per location and partner retention"
       ],
       "platform_risks": [
         {
           "failure_mode": "Google Business Profile video-verification failure or network-wide account suspension",
           "trigger": "Creating fake storefront listings at UPS stores, virtual offices, or residential addresses without signage/licensing",
           "impact": "Immediate GBP suspension and loss of all accumulated reviews and Map Pack calls",
-          "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
+          "detection_metric": "complete physical signage, utility bill, and state contractor license verification readiness per profile",
           "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages"
         }
       ]
@@ -549,7 +549,7 @@
         "Structure content with unambiguous entity-attribute-value triples and direct answer blocks (avoiding hidden white-text prompt-injection gimmicks that trigger spam filters)"
       ],
       "metrics": [
-        "Share of Voice (SoV) / citation inclusion % across target AI buyer prompts",
+        "Share of Voice (SoV) / citation inclusion rate across target AI buyer prompts",
         "AI-referred click-through traffic (utm_source=chatgpt.com / Perplexity referrers)",
         "Conversion rate of AI-referred visitors vs. traditional search (typically 2–3x higher)"
       ],
@@ -569,26 +569,26 @@
       "name": "Programmatic Faceless YouTube Search-Intent & Description-Link Arbitrage",
       "mechanism": "Target high-CPC B2B software error codes, migration tutorials, and side-by-side financial/SaaS comparisons on YouTube—where video carousels also rank on Google Page 1—using clean screen-recorded workflows to drive high-converting pinned-comment affiliate and lead-gen clicks.",
       "inputs": [
-        "High-CPC ($15–$80) B2B tutorial, error-code, & '[Tool A] vs [Tool B]' keyword list",
+        "High-CPC B2B tutorial, error-code, & '[Tool A] vs [Tool B]' keyword list",
         "Programmatic screen-capture & data-visualization video assembly pipeline",
         "Tracked pinned-comment & description bridge links with recurring SaaS affiliate payouts"
       ],
       "workflow": [
         "Isolate low-competition commercial search queries where Google displays a YouTube video carousel above the fold or where B2B buyers search YouTube for setup proof",
         "Produce crisp, high-retention screen-walkthrough and benchmark comparison videos (rather than repetitive mass-generated slideshow slop)",
-        "Place a tracked resource/calculator link in the first line of the description and pinned comment to capture 3–8% CTR into recurring 20–40% SaaS affiliate commissions"
+        "Place a tracked resource/calculator link in the first line of the description and pinned comment to capture high-intent clicks into recurring SaaS affiliate commissions"
       ],
       "metrics": [
         "Combined YouTube Search + Google Video Carousel impressions per video",
-        "Description / pinned-comment link CTR (3–8% target)",
-        "Recurring affiliate MRR + high-RPM ($25–$60) B2B AdSense revenue per 1,000 views"
+        "Description / pinned-comment link CTR",
+        "Recurring affiliate MRR + high-RPM B2B AdSense revenue per 1,000 views"
       ],
       "platform_risks": [
         {
           "failure_mode": "YouTube 'Inauthentic / Repetitive Content' demonetization or channel termination",
           "trigger": "Uploading hundreds of identical TTS template slideshows or scraping other creators' footage without original walkthrough value",
           "impact": "Loss of YouTube Partner Program monetization and algorithmic suppression in YouTube/Google search",
-          "detection_metric": "Average view duration (>45% retention) and 100% original screen-capture / benchmark commentary per upload",
+          "detection_metric": "Average view duration and wholly original screen-capture and benchmark commentary per upload",
           "fallback": "Treat affiliate/lead-link revenue (not AdSense) as the primary profit engine and record genuine live software demonstrations with unique data benchmarks"
         }
       ]
@@ -597,28 +597,28 @@
       "id": "newsletter_co_reg_sparkloop_arbitrage",
       "track_id": "track_2",
       "name": "Newsletter Co-Registration (Co-Reg) & Paid-Recommendation Loop Arbitrage",
-      "mechanism": "Acquire targeted niche newsletter opt-ins at $0.60–$1.50 CPA using high-utility lead magnets (calculators, docket alerts, deal digests), and immediately present a 1-click post-signup co-registration wall (SparkLoop / Beehiiv Boosts) paying $2.00–$5.00 per qualified subscriber referral—liquidating 80–130% of ad spend on Day 1.",
+      "mechanism": "Acquire targeted niche newsletter opt-ins at low subscriber acquisition cost using high-utility lead magnets (calculators, docket alerts, deal digests), and immediately present a 1-click post-signup co-registration wall (SparkLoop / Beehiiv Boosts) paying fixed CPA bounties per qualified subscriber referral to offset initial ad spend immediately.",
       "inputs": [
         "High-converting interactive lead magnet / niche daily briefing landing page",
-        "SparkLoop / Beehiiv Boosts / direct B2B co-registration partner offers ($2–$5 CPA)",
-        "Automated 14-day engagement sequence ensuring referred subscribers pass partner quality gates"
+        "SparkLoop / Beehiiv Boosts / direct B2B co-registration partner offers",
+        "Automated post-signup engagement sequence ensuring referred subscribers pass partner quality gates"
       ],
       "workflow": [
-        "Drive targeted Meta, TikTok, or search traffic to a free niche tool or newsletter opt-in at $0.60–$1.50 per subscriber",
-        "On the immediate confirmation step, display 3–5 curated, explicit opt-in partner newsletter recommendations paying $2.00–$5.00 per confirmed engaged subscriber",
+        "Drive targeted Meta, TikTok, or search traffic to a free niche tool or newsletter opt-in at low acquisition cost per subscriber",
+        "On the immediate confirmation step, display 3–5 curated, explicit opt-in partner newsletter recommendations paying CPA bounties per confirmed engaged subscriber",
         "Use the Day-1 co-reg payout to zero out customer acquisition cost while monetizing the retained owned email list via sponsorships, lead routing, and high-ticket offers"
       ],
       "metrics": [
-        "Gross subscriber CAC vs. Day-1 co-reg revenue per subscriber (target >=100% payback)",
-        "Partner quality-gate qualification rate (% of referrals opening >=2 emails in 14 days)",
-        "30-day and 90-day net LTV per owned subscriber"
+        "Gross subscriber CAC vs. Day-1 co-reg revenue per subscriber (targeting Day-1 payback)",
+        "Partner quality-gate qualification rate",
+        "Multi-month net LTV per owned subscriber"
       ],
       "platform_risks": [
         {
           "failure_mode": "Partner Boost/co-reg rejection for low subscriber engagement or bot signups",
-          "trigger": "Using deceptive sweepstakes bait, pre-checking co-reg boxes without explicit user action, or sending unengaged traffic that fails partner 14-day open-rate gates",
+          "trigger": "Using deceptive sweepstakes bait, pre-checking co-reg boxes without explicit user action, or sending unengaged traffic that fails partner post-signup open-rate gates",
           "impact": "Unpaid referral reversals and removal from SparkLoop/Beehiiv partner networks",
-          "detection_metric": "Partner referral approval rate (>75% target), Cloudflare Turnstile bot block, and unchecked opt-in UI verification",
+          "detection_metric": "Partner referral approval rate, Cloudflare Turnstile bot block, and unchecked opt-in UI verification",
           "fallback": "Acquire strictly high-intent topic-matched readers, leave all co-reg checkboxes unchecked by default, and diversify across 6+ direct sponsorship and affiliate offers"
         }
       ]
@@ -649,7 +649,7 @@
           "trigger": "Hijacking an active creator's trademarked show identity without permission or replacing an audio RSS feed with spam episodes",
           "impact": "Directory takedown and registrar domain dispute",
           "detection_metric": "Chain-of-title acquisition agreement for named shows and strict topical continuity on expired generic domains",
-          "fallback": "Execute clean asset-purchase agreements ($500–$5,000) with retired hosts for full RSS/brand transfer, or use only generic non-trademarked expired domains"
+          "fallback": "Execute clean asset-purchase agreements with retired hosts for full RSS/brand transfer, or use only generic non-trademarked expired domains"
         }
       ]
     },
@@ -665,21 +665,21 @@
       ],
       "workflow": [
         "Rank fast, freshness-verified deal and partner-credit pages for high-AOV SaaS, cloud, and commercial equipment brands where buyers search for a code right before paying",
-        "Test and timestamp every listed code or partner credit daily so users never encounter fake '40% OFF' clickbait",
-        "Provide a genuine exclusive partner discount (e.g., '15% off via our agency partner link') or a transparent cashback rebate so the buyer intentionally clicks your affiliate link to complete checkout"
+        "Test and timestamp every listed code or partner credit daily so users never encounter fake discount clickbait",
+        "Provide a genuine exclusive partner discount (such as a verified partner-link discount) or a transparent cashback rebate so the buyer intentionally clicks your affiliate link to complete checkout"
       ],
       "metrics": [
-        "Checkout-query visitor-to-verified-click CTR (%)",
-        "Order conversion rate on partner-discount clicks (15–30%)",
-        "Commission approval rate after merchant attribution review (>95%)"
+        "Checkout-query visitor-to-verified-click CTR",
+        "Order conversion rate on partner-discount clicks",
+        "Commission approval rate after merchant attribution review"
       ],
       "platform_risks": [
         {
           "failure_mode": "Affiliate network termination for cookie stuffing / tab-under forced clicks or Google site-reputation demotion",
           "trigger": "Opening hidden pop-unders/iframes to drop last-click cookies on fake coupon buttons or publishing thousands of empty fake-code pages",
-          "impact": "100% affiliate account clawback and organic search deindexing",
-          "detection_metric": "100% working-code verification rate and zero forced/background redirect scripts",
-          "fallback": "Never use tab-unders or fake coupon buttons; negotiate real exclusive partner discounts with merchants so last-click attribution is 100% earned and approved"
+          "impact": "Full affiliate account clawback and organic search deindexing",
+          "detection_metric": "Strict working-code verification rate and zero forced/background redirect scripts",
+          "fallback": "Never use tab-unders or fake coupon buttons; negotiate real exclusive partner discounts with merchants so last-click attribution is legitimately earned and approved"
         }
       ]
     },
@@ -687,7 +687,7 @@
       "id": "pinterest_flipboard_visual_serp_arbitrage",
       "track_id": "track_2",
       "name": "Programmatic Pinterest/Flipboard Visual-Feed Traffic Arbitrage",
-      "mechanism": "Deploy programmatic data-infographic pins, comparison charts, and visual checklists across Pinterest and Flipboard—whose evergreen visual search indexes compound for 6–18 months without Google core-update volatility—routing high-intent home, finance, and DIY traffic into AdX/Mediavine and lead quizzes.",
+      "mechanism": "Deploy programmatic data-infographic pins, comparison charts, and visual checklists across Pinterest and Flipboard—whose evergreen visual search indexes compound across multi-quarter horizons without Google core-update volatility—routing high-intent home, finance, and DIY traffic into AdX/Mediavine and lead quizzes.",
       "inputs": [
         "Programmatic SVG/PNG chart & checklist pin template renderer",
         "Pinterest Trends & visual-search long-tail keyword taxonomy",
@@ -696,11 +696,11 @@
       "workflow": [
         "Generate high-utility visual cost guides, remodeling checklists, and financial comparison charts tailored to high-save-rate Pinterest and Flipboard search queries",
         "Schedule drip-published pins with unique titles, descriptions, and destination URLs using the official Pinterest v5 API",
-        "Monetize visual search visitors via $35–$65 RPM programmatic display ads paired with embedded local contractor quote calculators"
+        "Monetize visual search visitors via high-RPM programmatic display ads paired with embedded local contractor quote calculators"
       ],
       "metrics": [
         "Outbound click-through rate per 1,000 pin impressions",
-        "6-month compounding traffic half-life per pin batch",
+        "Multi-quarter compounding traffic half-life per pin batch",
         "Combined display RPM + lead-gen EPC per 1,000 sessions"
       ],
       "platform_risks": [
@@ -708,8 +708,8 @@
           "failure_mode": "Pinterest domain spam block or Flipboard publisher feed suspension",
           "trigger": "Bulk-pinning hundreds of identical images to the same URL per day or using unapproved scraping automation instead of the official API",
           "impact": "Domain-wide pin distribution freeze and loss of outbound referral traffic",
-          "detection_metric": "Daily pin-to-unique-URL ratio (<=3 fresh pins per URL/week) and 100% official Pinterest API v5 compliance",
-          "fallback": "Respect official API rate limits, map pins across distinct data-rich guide URLs, and capture 3–5% of visitors into owned email digests"
+          "detection_metric": "Daily pin-to-unique-URL ratio (<=3 fresh pins per URL/week) and strict official Pinterest API v5 compliance",
+          "fallback": "Respect official API rate limits, map pins across distinct data-rich guide URLs, and capture high-intent visitors into owned email digests"
         }
       ]
     },
@@ -717,21 +717,21 @@
       "id": "job_board_xml_feed_programmatic_arbitrage",
       "track_id": "track_2",
       "name": "Programmatic Job-Aggregator XML Ping-Post & CPA Arbitrage",
-      "mechanism": "Ingest niche high-CPA job feeds (CDL trucking, travel nursing, skilled trades, cleared defense) via XML/JSON, enrich each listing with local pay-scale data and JobPosting JSON-LD schema to rank in Google for Jobs, and monetize every click and application via programmatic recruitment networks ($0.50–$4.00 CPC / $8–$35 CPA).",
+      "mechanism": "Ingest niche high-CPA job feeds (CDL trucking, travel nursing, skilled trades, cleared defense) via XML/JSON, enrich each listing with local pay-scale data and JobPosting JSON-LD schema to rank in Google for Jobs, and monetize every click and application via programmatic recruitment networks.",
       "inputs": [
         "Programmatic XML job feeds (Appcast, Recruitics, Talent.com, Joveo, ZipRecruiter Co-Reg)",
         "Google Indexing API + valid JobPosting JSON-LD structured data generator",
         "One-click job-alert SMS/email capture + instant CPA application router"
       ],
       "workflow": [
-        "Ingest verified active job feeds in high-shortage verticals where employers pay $15–$50 per qualified applicant",
+        "Ingest verified active job feeds in high-shortage verticals where employers pay meaningful bounties per qualified applicant",
         "Enrich listings with BLS local wage benchmarks, license requirements, and valid JobPosting schema (validThrough, baseSalary, directApply) and push to Google Indexing API",
         "Capture the candidate's email/SMS for recurring daily job-alert arbitrage before routing their application to the highest-bidding CPC/CPA XML feed"
       ],
       "metrics": [
-        "Google for Jobs impression-to-application CTR (%)",
+        "Google for Jobs impression-to-application CTR",
         "Average revenue per applicant (CPC + CPA + job-alert co-reg)",
-        "Active vs. expired listing hygiene score (100% removal of expired jobs)"
+        "Active vs. expired listing hygiene score (complete removal of expired jobs)"
       ],
       "platform_risks": [
         {
@@ -739,7 +739,7 @@
           "trigger": "Leaving expired jobs live with JobPosting schema, fabricating fake job listings, or failing to call the Indexing API URL_DELETED endpoint on close",
           "impact": "Complete removal of domain from the Google for Jobs widget",
           "detection_metric": "Search Console JobPosting structured-data error count (0 required) and sub-6-hour expired-job purge latency",
-          "fallback": "Auto-purge expired XML listings every 4 hours via Indexing API URL_DELETED notifications and retain candidates on owned SMS/email job-alert lists"
+          "fallback": "Auto-purge expired XML listings on a frequent automated schedule via Indexing API URL_DELETED notifications and retain candidates on owned SMS/email job-alert lists"
         }
       ]
     },
@@ -755,20 +755,20 @@
       ],
       "workflow": [
         "Screen expiring domains for passive referral traffic from aged blogs, resource directories, and direct type-in navigation—strictly excluding active trademarks",
-        "Measure 7-day baseline visitor geo, device, and referring-anchor intent upon acquisition",
+        "Measure initial baseline visitor geo, device, and referring-anchor intent upon acquisition",
         "Route generic commercial traffic to custom 1-step lead/calculator landers (or compliant contextual search feeds) where annualized yield exceeds renewal cost by 5–20x"
       ],
       "metrics": [
-        "Annualized net parking/lead revenue vs. $10/yr domain renewal cost",
-        "RPM ($15–$120+) by visitor vertical and geography",
-        "Portfolio profitable-domain hit rate (%)"
+        "Annualized net parking/lead revenue vs. annual registrar renewal cost",
+        "RPM by visitor vertical and geography",
+        "Portfolio profitable-domain hit rate"
       ],
       "platform_risks": [
         {
           "failure_mode": "Upstream parking-feed termination or UDRP cybersquatting complaint",
           "trigger": "Registering trademarked typo domains or sending bot/datacenter junk traffic into zero-click ad feeds",
-          "impact": "Parking account ban, revenue clawback, or $1,500+ UDRP dispute loss",
-          "detection_metric": "100% automated USPTO trademark screen before bidding and edge ASN/bot filtering before feed handoff",
+          "impact": "Parking account ban, revenue clawback, or UDRP dispute loss",
+          "detection_metric": "mandatory automated USPTO trademark screen before bidding and edge ASN/bot filtering before feed handoff",
           "fallback": "Acquire strictly generic dictionary/descriptive domains, block datacenter bot ASNs at Cloudflare before monetization, and route high-intent domains to owned lead landers"
         }
       ]
@@ -777,28 +777,28 @@
       "id": "serverless_edge_free_tier_empire_hosting",
       "track_id": "track_1",
       "name": "Zero-COGS 1,000-Site Programmatic Hosting on Free Edge Tiers",
-      "mechanism": "Deploying hundreds of static programmatic SEO directories, calculators, local-service lead sites, and comparison micro-tools across generous free edge-hosting tiers (Cloudflare Pages/Workers, GitHub Pages, Vercel/Netlify/Supabase free allocations) with pre-rendered static JSON/HTML bundles so hosting, bandwidth, and SSL cost $0.00/mo per property.",
+      "mechanism": "Deploying hundreds of static programmatic SEO directories, calculators, local-service lead sites, and comparison micro-tools across generous free edge-hosting tiers (Cloudflare Pages/Workers, GitHub Pages, Vercel/Netlify/Supabase free allocations) with pre-rendered static JSON/HTML bundles so hosting, bandwidth, and SSL incur zero marginal hosting cost per property.",
       "inputs": [
         "Static-site generator pipeline (Astro/Eleventy/Next static export) compiling SQLite/Parquet datasets into zero-runtime HTML/JSON",
         "Cloudflare Pages / Workers and GitHub Pages CI/CD deployment matrices",
-        "Portfolio of $8–$10/yr exact-match or niche utility domains"
+        "Portfolio of low-cost exact-match or niche utility domains"
       ],
       "workflow": [
         "Compile structured public datasets (licensing tables, fee calculators, local directory listings, compatibility matrices) into ultra-fast static HTML pages at build time",
         "Deploy each domain property to free edge-CDN tiers with zero origin servers, zero database idle compute costs, and 100/100 Core Web Vitals",
         "Route dynamic lead capture and webhook submissions through lightweight edge functions to a single centralized CRM/Postgres backend",
-        "Monetize across the portfolio via display ad networks, pay-per-call dynamic numbers, and B2B lead routing with ~99% infrastructure margin"
+        "Monetize across the portfolio via display ad networks, pay-per-call dynamic numbers, and B2B lead routing with near-zero infrastructure overhead"
       ],
       "metrics": [
-        "Total monthly hosting and bandwidth COGS ($) across 100–1,000 live domains",
-        "Portfolio-wide organic sessions and lead/ad RPM per $10/yr domain renewal",
-        "Build-to-edge deployment time (seconds) and Core Web Vitals pass rate (%)"
+        "Total monthly hosting and bandwidth COGS across 100–1,000 live domains",
+        "Portfolio-wide organic sessions and lead/ad RPM per annual domain renewal",
+        "Build-to-edge deployment time (seconds) and Core Web Vitals pass rate"
       ],
       "platform_risks": [
         {
           "failure_mode": "Edge platform build-minute exhaustion or commercial-use limit enforcement on free tiers",
           "trigger": "Triggering thousands of redundant cloud CI builds per day or exceeding free Worker invocation quotas",
-          "impact": "Paused deployments or forced upgrade to $20/mo paid plans",
+          "impact": "Paused deployments or forced upgrade to paid hosting tiers",
           "detection_metric": "Daily CI build minutes consumed and edge function invocation count vs. static asset cache-hit ratio",
           "fallback": "Pre-build static HTML bundles locally or on self-hosted runners and upload pre-compiled artifacts directly via API so cloud build-minute usage stays near zero"
         }
@@ -808,30 +808,30 @@
       "id": "free_trial_concierge_cpa_arbitrage",
       "track_id": "track_2",
       "name": "\"Done-For-You Free Setup\" Concierge Funded by Free-Trial CPA Bounties",
-      "mechanism": "Advertising a 100% free 'Done-For-You Store / Funnel / CRM / Website Setup' service where the sole prerequisite is that the client registers for 3–5 required software tools (Shopify, Webflow, GoHighLevel, Semrush, hosting, or email platforms) via the operator's affiliate links—collecting $300–$800+ in stacked CPA bounties triggered on free-trial or $1-first-month activations while an automated template script provisions the build in 90 seconds.",
+      "mechanism": "Advertising a complimentary 'Done-For-You Store / Funnel / CRM / Website Setup' service where the sole prerequisite is that the client registers for 3–5 required software tools (Shopify, Webflow, GoHighLevel, Semrush, hosting, or email platforms) via the operator's affiliate links—collecting stacked CPA bounties triggered on trial or introductory-tier activations while an automated template script provisions the build rapidly.",
       "inputs": [
         "1-click cloneable snapshots/templates (GoHighLevel snapshots, Shopify theme bundles, WordPress/Astro starter kits)",
-        "High-CPA SaaS affiliate programs paying $100–$300+ per trial activation or initial $1 promotional month",
+        "High-CPA SaaS affiliate programs paying CPA bounties per trial or introductory-tier activation",
         "Automated onboarding portal verifying affiliate sub-ID (`subid`) conversion tracking before triggering provisioning"
       ],
       "workflow": [
-        "Run high-converting social and search offers for a '100% Free Done-For-You Agency/Store/CRM Setup ($1,500 Value — $0 Today)'",
-        "Direct applicants through a 3-step self-serve onboarding wizard requiring free-trial or $1-tier registration across the core software stack via tracked partner links",
+        "Run high-converting social and search offers for a 'Complimentary Done-For-You Agency/Store/CRM Setup'",
+        "Direct applicants through a 3-step self-serve onboarding wizard requiring free-trial or introductory-tier registration across the core software stack via tracked partner links",
         "Verify the affiliate postback fire via webhook, then automatically import the pre-built industry snapshot, templates, and automations into the user's new account",
         "Upsell optional monthly management retainers or premium lead packages to the newly onboarded user base"
       ],
       "metrics": [
-        "Stacked CPA bounty revenue ($) per completed free setup",
-        "Automated provisioning time (minutes) and support cost ($) per onboarded user",
-        "Trial-to-paid Day-30 retention rate (%) across referred software accounts"
+        "Stacked CPA bounty revenue per completed free setup",
+        "Automated provisioning time (minutes) and support cost per onboarded user",
+        "Trial-to-paid Day-30 retention rate across referred software accounts"
       ],
       "platform_risks": [
         {
           "failure_mode": "Affiliate network suspension or CPA holdback due to low trial-to-paid retention",
           "trigger": "Referring freebie-seekers who cancel all software trials before Day 14/30 billing",
-          "impact": "Affiliate account termination or migration from trial-CPA to 60-day rev-share",
-          "detection_metric": "Day-30 and Day-60 paid retention rate (%) per traffic source and partner program",
-          "fallback": "Qualify applicants on active business status, embed sticky daily-use workflows (live phone numbers, domain DNS, CRM pipelines) into the free setup, and blend CPA offers with 30–40% recurring rev-share programs"
+          "impact": "Affiliate account termination or migration from trial-CPA to delayed revenue-share terms",
+          "detection_metric": "Day-30 and Day-60 paid retention rate per traffic source and partner program",
+          "fallback": "Qualify applicants on active business status, embed sticky daily-use workflows (live phone numbers, domain DNS, CRM pipelines) into the free setup, and blend CPA offers with recurring revenue-share programs"
         }
       ]
     },
@@ -852,9 +852,9 @@
         "Monitor post survival and SERP/LLM citation velocity in real time, rotating accounts into cooldown cycles after any commercial mention"
       ],
       "metrics": [
-        "30-day comment/post survival rate (%) on strict auto-moderated communities",
+        "Sustained comment/post survival rate on strict auto-moderated communities",
         "Account Contributor Quality Score (CQS) distribution across the fleet",
-        "Monthly revenue per aged seat leased ($150–$400/mo) or per surviving SERP citation ($50–$250)"
+        "Monthly revenue per aged seat leased or per surviving SERP citation"
       ],
       "platform_risks": [
         {
@@ -880,19 +880,19 @@
         "Build sustained, legitimate contribution histories across local maps, encyclopedia entries, and software ecosystems to unlock elevated platform trust tiers",
         "Use high-tier Local Guide accounts to submit rapid-approval GBP spam-name redressals, competitor duplicate merges, and category corrections for local-service clients",
         "Execute policy-compliant, source-backed knowledge-graph updates and high-visibility Product Hunt/directory launches for B2B SaaS brands",
-        "Package these high-trust authority interventions as premium reputation, entity-SEO, and launch-management retainers ($2,500–$10,000/mo)"
+        "Package these high-trust authority interventions as premium reputation, entity-SEO, and launch-management retainers"
       ],
       "metrics": [
-        "Platform edit/suggestion auto-approval rate (%) and time-to-live publication",
-        "Client local-pack rank lift or knowledge-panel entity resolution rate (%)",
-        "Retainer revenue per managed authority campaign ($)"
+        "Platform edit/suggestion auto-approval rate and time-to-live publication",
+        "Client local-pack rank lift or knowledge-panel entity resolution rate",
+        "Retainer revenue per managed authority campaign"
       ],
       "platform_risks": [
         {
           "failure_mode": "Privilege-tier badge revocation or undisclosed paid-editing enforcement",
           "trigger": "Submitting biased, unsourced promotional edits or executing bulk map edits outside the account's natural geographic radius",
           "impact": "Demotion of account trust score and rollback of historical edits",
-          "detection_metric": "Edit acceptance/revert ratio (%) and strict geographic/topical consistency per account",
+          "detection_metric": "Edit acceptance/revert ratio and strict geographic/topical consistency per account",
           "fallback": "Submit only factually verifiable, secondary-source-backed edits and keep Local Guide accounts strictly locked to their native metropolitan areas"
         }
       ]
@@ -901,7 +901,7 @@
       "id": "parasitic_free_publishing_account_serp_monopoly",
       "track_id": "track_2",
       "name": "Mass Free-Account Authority Host Seeding (Medium, Substack, LinkedIn, GitHub, Notion)",
-      "mechanism": "Creating dozens of free publication accounts across DR 90+ UGC platforms (Medium, Substack, LinkedIn Articles, GitHub Pages/Gists, Notion public sites, Hashnode, Dev.to, Google Sites) and cross-publishing interlinked buyer-intent comparison matrices so a single operator occupies 5 to 8 of the 10 Page-1 Google SERP slots for high-commission commercial keywords with $0 hosting or domain cost.",
+      "mechanism": "Creating dozens of free publication accounts across DR 90+ UGC platforms (Medium, Substack, LinkedIn Articles, GitHub Pages/Gists, Notion public sites, Hashnode, Dev.to, Google Sites) and cross-publishing interlinked buyer-intent comparison matrices so a single operator occupies 5 to 8 of the 10 Page-1 Google SERP slots for high-commission commercial keywords with zero hosting or domain cost.",
       "inputs": [
         "Aged free publisher accounts across 8–10 DR 90+ authority platforms",
         "Low-competition, high-CPA commercial keyword matrix ('[SaaS A] vs [SaaS B]', '[Vendor] pricing breakdown', 'best [niche] software for [vertical]')",
@@ -916,14 +916,14 @@
       "metrics": [
         "Number of Page-1 SERP slots simultaneously occupied per target keyword (target: 3–6 of top 10)",
         "Time-to-index and time-to-top-3 ranking (hours/days)",
-        "Aggregate affiliate/lead revenue ($) per multi-host keyword cluster"
+        "Aggregate affiliate/lead revenue per multi-host keyword cluster"
       ],
       "platform_risks": [
         {
           "failure_mode": "UGC host account suspension or Google site-reputation noindex tightening",
           "trigger": "Publishing identical spun copy across hosts or embedding raw affiliate network links disallowed by platform terms",
           "impact": "Account takedown or de-indexing of a single host spoke while remaining hosts stay live",
-          "detection_metric": "Per-host indexation ratio (%) and SERP pixel share across the 8-platform portfolio",
+          "detection_metric": "Per-host indexation ratio and SERP pixel share across the 8-platform portfolio",
           "fallback": "Generate genuinely distinct format angles per platform (code benchmarks on GitHub, executive breakdown on LinkedIn, newsletter deep-dive on Substack) and route all CTAs through clean owned bridge domains"
         }
       ]
@@ -932,28 +932,28 @@
       "id": "tier1_search_feed_afd_rsoc_arbitrage",
       "track_id": "track_2",
       "name": "Tier-1 Search Feed Arbitrage (Google AFD / RSOC & Yahoo/System1 Wholesale Feeds)",
-      "mechanism": "Acquiring wholesale sub-syndication seats on Google AdSense for Domains (AFD), Related Search on Content (RSOC), and Yahoo/Bing search feeds (via master syndicators such as System1, Sedo, Tonic, or Media.net) to buy $0.08–$0.35 native/social clicks on Meta, TikTok, Taboola, and Outbrain and route them through compliant 2-click 'Related Search' content landers into $8–$45 CPC commercial search auctions at $25M–$400M+/yr gross scale.",
+      "mechanism": "Acquiring wholesale sub-syndication seats on Google AdSense for Domains (AFD), Related Search on Content (RSOC), and Yahoo/Bing search feeds (via master syndicators such as System1, Sedo, Tonic, or Media.net) to buy low-cost native/social clicks on Meta, TikTok, Taboola, and Outbrain and route them through compliant 2-click 'Related Search' content landers into high-CPC commercial search auctions at enterprise scale.",
       "inputs": [
         "Authorized AFD / RSOC / Yahoo search-feed sub-syndication seat with real-time keyword RPC (Revenue Per Click) feedback API",
         "High-velocity creative production engine generating 500+ native/social ad variations per week across high-CPC verticals (dental implants, mass torts, solar, auto insurance, HVAC, senior grants)",
         "Server-side conversion-API (CAPI) bid optimizer matching upstream Meta/TikTok ad-set spend against downstream search-feed RPC at the sub-ID level"
       ],
       "workflow": [
-        "Identify commercial search clusters where Google/Bing search advertisers bid $10–$50+ CPC but social discovery CPMs remain cheap",
-        "Launch native and short-form social campaigns driving curiosity/informational clicks ($0.10–$0.30 CPC) to an editorial RSOC page featuring pre-vetted high-intent 'Related Search' keyword pills",
-        "Pass the user's click on a high-intent keyword pill into the wholesale search feed SERP, capturing 65–80% revenue share on the resulting commercial ad click",
-        "Feed real-time keyword payout telemetry back into Meta/TikTok CAPI every 15 minutes to auto-scale winning ad sets and kill negative-margin placements"
+        "Identify commercial search clusters where Google/Bing search advertisers bid high CPCs but social discovery CPMs remain cheap",
+        "Launch native and short-form social campaigns driving curiosity/informational clicks to an editorial RSOC page featuring pre-vetted high-intent 'Related Search' keyword pills",
+        "Pass the user's click on a high-intent keyword pill into the wholesale search feed SERP, capturing wholesale revenue share on the resulting commercial ad click",
+        "Feed real-time keyword payout telemetry back into Meta/TikTok CAPI at sub-hourly intervals to auto-scale winning ad sets and kill negative-margin placements"
       ],
       "metrics": [
-        "Two-click Search Click-Through Rate (CTR2 %) from editorial lander to monetized SERP ad",
-        "Net RPC (Revenue Per Click) vs. upstream social CPC spread (target: 15–35% net ROAS margin at $100k+/day spend)",
-        "Traffic-Quality Score (TQS) and invalid-traffic (IVT) clawback rate (<2%)"
+        "Two-click Search Click-Through Rate (CTR2) from editorial lander to monetized SERP ad",
+        "Net RPC (Revenue Per Click) vs. upstream social CPC spread",
+        "Traffic-Quality Score (TQS) and invalid-traffic (IVT) clawback rate"
       ],
       "platform_risks": [
         {
           "failure_mode": "Google RSOC/AFD feed seat suspension or upstream traffic-quality clawback",
           "trigger": "Forcing deceptive 1-click auto-redirects, incentivized clicks, or bot traffic into the wholesale search feed",
-          "impact": "30–60 day payout holdback or termination of the sub-account feed seat",
+          "impact": "Extended payout holdback or termination of the sub-account feed seat",
           "detection_metric": "Advertiser conversion-rate parity score from the master feed provider and pre-lander bot/ASN filtration rate",
           "fallback": "Maintain simultaneous accounts across 3+ master syndicators (System1, Tonic, Sedo, Media.net), enforce strict RSOC editorial content compliance, and scrub datacenter/VPN traffic via edge bot challenges before rendering search units"
         }
@@ -963,21 +963,21 @@
       "id": "ctv_mfa_programmatic_supply_arbitrage",
       "track_id": "track_2",
       "name": "Connected TV (CTV) & Mobile App \"Made-for-Advertising\" (MFA) Programmatic Supply Arbitrage",
-      "mechanism": "Building fleets of 50–200 free utility, ambient-screensaver, public-domain cinema, weather, and casual-gaming channels on Roku, FireTV, Samsung Tizen, and mobile app stores—acquiring eyeballs for $0–$2 CPM and monetizing their long-duration screen sessions into Fortune 500 programmatic CTV and video Private Marketplace (PMP) ad budgets paying $18–$35 CPM.",
+      "mechanism": "Building fleets of 50–200 free utility, ambient-screensaver, public-domain cinema, weather, and casual-gaming channels on Roku, FireTV, Samsung Tizen, and mobile app stores—acquiring audiences at minimal CPM and monetizing their long-duration screen sessions into Fortune 500 programmatic CTV and video Private Marketplace (PMP) ad budgets.",
       "inputs": [
         "Automated Roku Direct Publisher / BrightScript, FireTV, and Android TV channel scaffolding templates",
         "Direct Supply-Side Platform (SSP) seats and header-bidding wrappers (Magnite, PubMatic, Index Exchange, AppLovin MAX, Google Ad Manager)",
         "Licensed public-domain film libraries, procedural ambient 4K loops, or local weather/news data feeds"
       ],
       "workflow": [
-        "Deploy a portfolio of categorized CTV and mobile apps (e.g., 4K Fireplace/Aquarium ambients, Classic Westerns, Local Radar, Trivia channels) that generate 45–120 minute average session durations",
-        "Integrate VAST/VMAP video ad pods serving mid-roll CTV ad breaks every 7–10 minutes into programmatic SSPs and Private Marketplace (PMP) deal IDs",
-        "Acquire incremental installs at $0.15–$0.40 CPI via on-device home-screen promos or cross-promote across the owned channel matrix",
-        "Optimize ad-pod fill rates and floor prices dynamically by household Geo/DMA to capture $18–$35 CTV CPMs"
+        "Deploy a portfolio of categorized CTV and mobile apps (e.g., 4K Fireplace/Aquarium ambients, Classic Westerns, Local Radar, Trivia channels) that generate extended average session durations",
+        "Integrate VAST/VMAP video ad pods serving mid-roll CTV ad breaks at regular mid-roll intervals into programmatic SSPs and Private Marketplace (PMP) deal IDs",
+        "Acquire incremental installs at low CPI via on-device home-screen promos or cross-promote across the owned channel matrix",
+        "Optimize ad-pod fill rates and floor prices dynamically by household Geo/DMA to capture premium CTV CPMs"
       ],
       "metrics": [
-        "Net programmatic eCPM ($18–$35) vs. viewer acquisition cost ($0–$2 equivalent CPM)",
-        "Average daily viewing hours per active household device and VAST pod completion rate (>92%)",
+        "Net programmatic eCPM vs. viewer acquisition cost",
+        "Average daily viewing hours per active household device and VAST pod completion rate",
         "SSP viewability and human-traffic verification score (DoubleVerify / IAS / Pixalate pass rate)"
       ],
       "platform_risks": [
@@ -985,7 +985,7 @@
           "failure_mode": "SSP inventory demonetization for 'Made-for-Advertising' (MFA) or idle-screen continuous playback",
           "trigger": "Serving endless ad pods into turned-off TVs or unverified CTV app bundles flagged by Pixalate/IAS",
           "impact": "DSP bid-stream exclusion or app-store delisting",
-          "detection_metric": "Interactive remote-control heartbeat prompts every 90 minutes and Pixalate CTV seller-trust rating",
+          "detection_metric": "Interactive remote-control heartbeat prompts at regular intervals and Pixalate CTV seller-trust rating",
           "fallback": "Enforce 'Are you still watching?' remote check-ins, maintain clean app-ads.txt chains on every publisher domain, and diversify across 6+ independent SSPs and direct agency PMP deals"
         }
       ]
@@ -1037,7 +1037,7 @@
       "failure_mode": "39 U.S.C. § 3001(h)-(i) deceptive invoice enforcement, registrar abuse complaints, or WHOIS redaction blind spots",
       "trigger": "Sending fake 'Domain Registry / Google Activation' bills or scraping RDAP endpoints above rate limits",
       "impact": "USPS mail-stop orders, merchant processor termination, or RDAP IP rate-limiting",
-      "detection_metric": "Customer confusion inquiries, chargeback ratio >1%, and RDAP HTTP 429 response rate",
+      "detection_metric": "Customer confusion inquiries, elevated chargeback ratio, and RDAP HTTP 429 response rate",
       "fallback": "Use ICANN CZDS bulk zone files + SOS LLC cross-matching instead of high-frequency WHOIS scraping, and present mailers strictly as a private technical diagnostic audit with real DNS/sitemap fixes",
       "play_id": "newly_registered_domain_trigger_arbitrage",
       "play_name": "Newly Registered Domain (NRD) & DNS-Diagnostic Trigger Arbitrage",
@@ -1058,7 +1058,7 @@
       "trigger": "Manipulating objective scores solely for pay-to-play without 'Sponsored' labels or stuffing keyword-anchor links inside badge HTML",
       "impact": "Loss of editorial credibility or discounting of badge backlinks",
       "detection_metric": "Anchor-text naturalness ratio and clear visual separation of 'Sponsored Featured Partner' vs. algorithmic score",
-      "fallback": "Keep the underlying algorithmic score 100% objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds",
+      "fallback": "Keep the underlying algorithmic score strictly objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds",
       "play_id": "ego_bait_directory_badge_arbitrage",
       "play_name": "Industry Award & Verified Directory 'Ego-Bait' Badge Arbitrage",
       "track_id": "track_1"
@@ -1098,16 +1098,16 @@
       "trigger": "Using headless browsers, 4G/residential proxy rotators, or automated click farms lacking real signed-in Chrome profile entropy",
       "impact": "Zero ranking lift (phantom impressions purged from Search Console) or algorithmic ranking demotion",
       "detection_metric": "Divergence between Search Console reported clicks and verified human tool interactions",
-      "fallback": "Never use synthetic proxy click-bots; drive 100% real human Chrome searchers via Branded Search Seeding and optimize title/snippet hooks for organic CTR",
+      "fallback": "Never use synthetic proxy click-bots; drive verified real human Chrome searchers via Branded Search Seeding and optimize title/snippet hooks for organic CTR",
       "play_id": "serp_signal_navboost_engineering",
       "play_name": "SERP Signal & Navboost CTR Engineering",
       "track_id": "track_2"
     },
     {
-      "failure_mode": "Primary email domain blacklisting (>0.3% spam complaint rate) or California CIPA / state privacy demand letters",
+      "failure_mode": "Primary email domain blacklisting or California CIPA / state privacy demand letters",
       "trigger": "Blasting cold consumer Gmail addresses from primary brand domains saying 'we saw you on our site' or firing third-party pixels without geo-fencing/consent notice",
       "impact": "Google Workspace / ESP domain suspension or statutory privacy settlement costs",
-      "detection_metric": "Postmaster Tools spam rate >0.1%, bounce rate >2%, and edge geo-fence block verification",
+      "detection_metric": "Postmaster Tools spam rate, bounce rate, and edge geo-fence block verification",
       "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating",
       "play_id": "identity_graph_pixel_arbitrage",
       "play_name": "Identity-Graph Pixel & Search-Intent Deanonymization",
@@ -1127,8 +1127,8 @@
       "failure_mode": "DMCA takedown, trademark infringement, or ad-account circumvention ban",
       "trigger": "Ripping competitor video files/logos verbatim rather than adapting the underlying funnel structure with original creative",
       "impact": "DMCA strike, ad-account suspension, or affiliate network removal",
-      "detection_metric": "100% original creative asset attestation and zero DMCA/trademark notices",
-      "fallback": "Extract only the structural hook, quiz flow, and offer positioning while producing 100% original copy, design, and video assets",
+      "detection_metric": "strict original creative asset attestation and zero DMCA/trademark notices",
+      "fallback": "Extract only the structural hook, quiz flow, and offer positioning while producing wholly original copy, design, and video assets",
       "play_id": "ad_library_spend_velocity_arbitrage",
       "play_name": "Ad-Library Spend-Velocity & Funnel-Clone Arbitrage",
       "track_id": "track_1"
@@ -1137,7 +1137,7 @@
       "failure_mode": "Affiliate network TM+ commission clawback, Google Ads trademark restriction, or UDRP domain seizure",
       "trigger": "Registering typo-squatted trademark domains (15 U.S.C. § 1125(d)) or cloaking brand-keyword search ads to drop affiliate cookies without merchant permission",
       "impact": "Immediate forfeiture of accrued affiliate commissions and UDRP domain transfer",
-      "detection_metric": "100% negative-keyword exclusion on prohibited TM+ terms and zero unauthorized brand-domain registrations",
+      "detection_metric": "strict negative-keyword exclusion on prohibited TM+ terms and zero unauthorized brand-domain registrations",
       "fallback": "Bid on '[Incumbent] alternative/pricing' to send traffic to challenger brands that welcome conquesting traffic, or secure written TM+ whitelisting from the merchant",
       "play_id": "typo_squatting_brand_bid_hijacking",
       "play_name": "Search Brand-Bidding, High-Intent Query Interception & Affiliate Attribution",
@@ -1147,7 +1147,7 @@
       "failure_mode": "Subreddit moderator link purge, Automod domain shadowban, or Reddit account suspension",
       "trigger": "Buying hacked/farmed accounts, running upvote manipulation rings, or pasting undisclosed affiliate shortlinks across dozens of subreddits",
       "impact": "Instant comment deletion, root-domain blacklisting across Automod configs, and FTC endorsement violations",
-      "detection_metric": "Comment survival rate at 30 days (>85% target) and 100% affiliation disclosure compliance",
+      "detection_metric": "Sustained comment survival rate and strict affiliation disclosure compliance",
       "fallback": "Never use bot upvote rings or raw affiliate links; disclose brand/author affiliation transparently, link to ungated educational benchmarks, and use official Reddit Conversation Ads on locked threads",
       "play_id": "reddit_quora_aged_thread_injection",
       "play_name": "Aged Reddit/Quora SERP-Ranking Thread Placement & Community Seeding",
@@ -1157,7 +1157,7 @@
       "failure_mode": "Google Business Profile video-verification failure or network-wide account suspension",
       "trigger": "Creating fake storefront listings at UPS stores, virtual offices, or residential addresses without signage/licensing",
       "impact": "Immediate GBP suspension and loss of all accumulated reviews and Map Pack calls",
-      "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
+      "detection_metric": "complete physical signage, utility bill, and state contractor license verification readiness per profile",
       "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages",
       "play_id": "google_maps_gbp_lead_gen_network",
       "play_name": "Multi-Location Google Business Profile (GBP) Local-Pack Grid Arbitrage",
@@ -1177,7 +1177,7 @@
       "failure_mode": "YouTube 'Inauthentic / Repetitive Content' demonetization or channel termination",
       "trigger": "Uploading hundreds of identical TTS template slideshows or scraping other creators' footage without original walkthrough value",
       "impact": "Loss of YouTube Partner Program monetization and algorithmic suppression in YouTube/Google search",
-      "detection_metric": "Average view duration (>45% retention) and 100% original screen-capture / benchmark commentary per upload",
+      "detection_metric": "Average view duration and wholly original screen-capture and benchmark commentary per upload",
       "fallback": "Treat affiliate/lead-link revenue (not AdSense) as the primary profit engine and record genuine live software demonstrations with unique data benchmarks",
       "play_id": "youtube_faceless_high_cpc_compilation_arbitrage",
       "play_name": "Programmatic Faceless YouTube Search-Intent & Description-Link Arbitrage",
@@ -1185,9 +1185,9 @@
     },
     {
       "failure_mode": "Partner Boost/co-reg rejection for low subscriber engagement or bot signups",
-      "trigger": "Using deceptive sweepstakes bait, pre-checking co-reg boxes without explicit user action, or sending unengaged traffic that fails partner 14-day open-rate gates",
+      "trigger": "Using deceptive sweepstakes bait, pre-checking co-reg boxes without explicit user action, or sending unengaged traffic that fails partner post-signup open-rate gates",
       "impact": "Unpaid referral reversals and removal from SparkLoop/Beehiiv partner networks",
-      "detection_metric": "Partner referral approval rate (>75% target), Cloudflare Turnstile bot block, and unchecked opt-in UI verification",
+      "detection_metric": "Partner referral approval rate, Cloudflare Turnstile bot block, and unchecked opt-in UI verification",
       "fallback": "Acquire strictly high-intent topic-matched readers, leave all co-reg checkboxes unchecked by default, and diversify across 6+ direct sponsorship and affiliate offers",
       "play_id": "newsletter_co_reg_sparkloop_arbitrage",
       "play_name": "Newsletter Co-Registration (Co-Reg) & Paid-Recommendation Loop Arbitrage",
@@ -1198,7 +1198,7 @@
       "trigger": "Hijacking an active creator's trademarked show identity without permission or replacing an audio RSS feed with spam episodes",
       "impact": "Directory takedown and registrar domain dispute",
       "detection_metric": "Chain-of-title acquisition agreement for named shows and strict topical continuity on expired generic domains",
-      "fallback": "Execute clean asset-purchase agreements ($500–$5,000) with retired hosts for full RSS/brand transfer, or use only generic non-trademarked expired domains",
+      "fallback": "Execute clean asset-purchase agreements with retired hosts for full RSS/brand transfer, or use only generic non-trademarked expired domains",
       "play_id": "expired_podcast_rss_redirect_arbitrage",
       "play_name": "Dormant Podcast RSS Feed & Audio Backlink Hijacking",
       "track_id": "track_2"
@@ -1206,9 +1206,9 @@
     {
       "failure_mode": "Affiliate network termination for cookie stuffing / tab-under forced clicks or Google site-reputation demotion",
       "trigger": "Opening hidden pop-unders/iframes to drop last-click cookies on fake coupon buttons or publishing thousands of empty fake-code pages",
-      "impact": "100% affiliate account clawback and organic search deindexing",
-      "detection_metric": "100% working-code verification rate and zero forced/background redirect scripts",
-      "fallback": "Never use tab-unders or fake coupon buttons; negotiate real exclusive partner discounts with merchants so last-click attribution is 100% earned and approved",
+      "impact": "Full affiliate account clawback and organic search deindexing",
+      "detection_metric": "Strict working-code verification rate and zero forced/background redirect scripts",
+      "fallback": "Never use tab-unders or fake coupon buttons; negotiate real exclusive partner discounts with merchants so last-click attribution is legitimately earned and approved",
       "play_id": "coupon_checkout_tab_under_injection",
       "play_name": "Checkout 'Promo Code' Search Interception & Deal-Page Attribution",
       "track_id": "track_2"
@@ -1217,8 +1217,8 @@
       "failure_mode": "Pinterest domain spam block or Flipboard publisher feed suspension",
       "trigger": "Bulk-pinning hundreds of identical images to the same URL per day or using unapproved scraping automation instead of the official API",
       "impact": "Domain-wide pin distribution freeze and loss of outbound referral traffic",
-      "detection_metric": "Daily pin-to-unique-URL ratio (<=3 fresh pins per URL/week) and 100% official Pinterest API v5 compliance",
-      "fallback": "Respect official API rate limits, map pins across distinct data-rich guide URLs, and capture 3–5% of visitors into owned email digests",
+      "detection_metric": "Daily pin-to-unique-URL ratio (<=3 fresh pins per URL/week) and strict official Pinterest API v5 compliance",
+      "fallback": "Respect official API rate limits, map pins across distinct data-rich guide URLs, and capture high-intent visitors into owned email digests",
       "play_id": "pinterest_flipboard_visual_serp_arbitrage",
       "play_name": "Programmatic Pinterest/Flipboard Visual-Feed Traffic Arbitrage",
       "track_id": "track_2"
@@ -1228,7 +1228,7 @@
       "trigger": "Leaving expired jobs live with JobPosting schema, fabricating fake job listings, or failing to call the Indexing API URL_DELETED endpoint on close",
       "impact": "Complete removal of domain from the Google for Jobs widget",
       "detection_metric": "Search Console JobPosting structured-data error count (0 required) and sub-6-hour expired-job purge latency",
-      "fallback": "Auto-purge expired XML listings every 4 hours via Indexing API URL_DELETED notifications and retain candidates on owned SMS/email job-alert lists",
+      "fallback": "Auto-purge expired XML listings on a frequent automated schedule via Indexing API URL_DELETED notifications and retain candidates on owned SMS/email job-alert lists",
       "play_id": "job_board_xml_feed_programmatic_arbitrage",
       "play_name": "Programmatic Job-Aggregator XML Ping-Post & CPA Arbitrage",
       "track_id": "track_2"
@@ -1236,8 +1236,8 @@
     {
       "failure_mode": "Upstream parking-feed termination or UDRP cybersquatting complaint",
       "trigger": "Registering trademarked typo domains or sending bot/datacenter junk traffic into zero-click ad feeds",
-      "impact": "Parking account ban, revenue clawback, or $1,500+ UDRP dispute loss",
-      "detection_metric": "100% automated USPTO trademark screen before bidding and edge ASN/bot filtering before feed handoff",
+      "impact": "Parking account ban, revenue clawback, or UDRP dispute loss",
+      "detection_metric": "mandatory automated USPTO trademark screen before bidding and edge ASN/bot filtering before feed handoff",
       "fallback": "Acquire strictly generic dictionary/descriptive domains, block datacenter bot ASNs at Cloudflare before monetization, and route high-intent domains to owned lead landers",
       "play_id": "domain_drop_catch_backlink_parking_arbitrage",
       "play_name": "Drop-Catch Traffic Parking & Zero-Click Direct-Navigation Arbitrage",
@@ -1246,7 +1246,7 @@
     {
       "failure_mode": "Edge platform build-minute exhaustion or commercial-use limit enforcement on free tiers",
       "trigger": "Triggering thousands of redundant cloud CI builds per day or exceeding free Worker invocation quotas",
-      "impact": "Paused deployments or forced upgrade to $20/mo paid plans",
+      "impact": "Paused deployments or forced upgrade to paid hosting tiers",
       "detection_metric": "Daily CI build minutes consumed and edge function invocation count vs. static asset cache-hit ratio",
       "fallback": "Pre-build static HTML bundles locally or on self-hosted runners and upload pre-compiled artifacts directly via API so cloud build-minute usage stays near zero",
       "play_id": "serverless_edge_free_tier_empire_hosting",
@@ -1256,9 +1256,9 @@
     {
       "failure_mode": "Affiliate network suspension or CPA holdback due to low trial-to-paid retention",
       "trigger": "Referring freebie-seekers who cancel all software trials before Day 14/30 billing",
-      "impact": "Affiliate account termination or migration from trial-CPA to 60-day rev-share",
-      "detection_metric": "Day-30 and Day-60 paid retention rate (%) per traffic source and partner program",
-      "fallback": "Qualify applicants on active business status, embed sticky daily-use workflows (live phone numbers, domain DNS, CRM pipelines) into the free setup, and blend CPA offers with 30–40% recurring rev-share programs",
+      "impact": "Affiliate account termination or migration from trial-CPA to delayed revenue-share terms",
+      "detection_metric": "Day-30 and Day-60 paid retention rate per traffic source and partner program",
+      "fallback": "Qualify applicants on active business status, embed sticky daily-use workflows (live phone numbers, domain DNS, CRM pipelines) into the free setup, and blend CPA offers with recurring revenue-share programs",
       "play_id": "free_trial_concierge_cpa_arbitrage",
       "play_name": "\"Done-For-You Free Setup\" Concierge Funded by Free-Trial CPA Bounties",
       "track_id": "track_2"
@@ -1277,7 +1277,7 @@
       "failure_mode": "Privilege-tier badge revocation or undisclosed paid-editing enforcement",
       "trigger": "Submitting biased, unsourced promotional edits or executing bulk map edits outside the account's natural geographic radius",
       "impact": "Demotion of account trust score and rollback of historical edits",
-      "detection_metric": "Edit acceptance/revert ratio (%) and strict geographic/topical consistency per account",
+      "detection_metric": "Edit acceptance/revert ratio and strict geographic/topical consistency per account",
       "fallback": "Submit only factually verifiable, secondary-source-backed edits and keep Local Guide accounts strictly locked to their native metropolitan areas",
       "play_id": "platform_privilege_tier_account_arbitrage",
       "play_name": "High-Tier \"Local Guide / Autoconfirmed Editor / Top Hunter\" Authority Account Arbitrage",
@@ -1287,7 +1287,7 @@
       "failure_mode": "UGC host account suspension or Google site-reputation noindex tightening",
       "trigger": "Publishing identical spun copy across hosts or embedding raw affiliate network links disallowed by platform terms",
       "impact": "Account takedown or de-indexing of a single host spoke while remaining hosts stay live",
-      "detection_metric": "Per-host indexation ratio (%) and SERP pixel share across the 8-platform portfolio",
+      "detection_metric": "Per-host indexation ratio and SERP pixel share across the 8-platform portfolio",
       "fallback": "Generate genuinely distinct format angles per platform (code benchmarks on GitHub, executive breakdown on LinkedIn, newsletter deep-dive on Substack) and route all CTAs through clean owned bridge domains",
       "play_id": "parasitic_free_publishing_account_serp_monopoly",
       "play_name": "Mass Free-Account Authority Host Seeding (Medium, Substack, LinkedIn, GitHub, Notion)",
@@ -1296,7 +1296,7 @@
     {
       "failure_mode": "Google RSOC/AFD feed seat suspension or upstream traffic-quality clawback",
       "trigger": "Forcing deceptive 1-click auto-redirects, incentivized clicks, or bot traffic into the wholesale search feed",
-      "impact": "30–60 day payout holdback or termination of the sub-account feed seat",
+      "impact": "Extended payout holdback or termination of the sub-account feed seat",
       "detection_metric": "Advertiser conversion-rate parity score from the master feed provider and pre-lander bot/ASN filtration rate",
       "fallback": "Maintain simultaneous accounts across 3+ master syndicators (System1, Tonic, Sedo, Media.net), enforce strict RSOC editorial content compliance, and scrub datacenter/VPN traffic via edge bot challenges before rendering search units",
       "play_id": "tier1_search_feed_afd_rsoc_arbitrage",
@@ -1307,7 +1307,7 @@
       "failure_mode": "SSP inventory demonetization for 'Made-for-Advertising' (MFA) or idle-screen continuous playback",
       "trigger": "Serving endless ad pods into turned-off TVs or unverified CTV app bundles flagged by Pixalate/IAS",
       "impact": "DSP bid-stream exclusion or app-store delisting",
-      "detection_metric": "Interactive remote-control heartbeat prompts every 90 minutes and Pixalate CTV seller-trust rating",
+      "detection_metric": "Interactive remote-control heartbeat prompts at regular intervals and Pixalate CTV seller-trust rating",
       "fallback": "Enforce 'Are you still watching?' remote check-ins, maintain clean app-ads.txt chains on every publisher domain, and diversify across 6+ independent SSPs and direct agency PMP deals",
       "play_id": "ctv_mfa_programmatic_supply_arbitrage",
       "play_name": "Connected TV (CTV) & Mobile App \"Made-for-Advertising\" (MFA) Programmatic Supply Arbitrage",

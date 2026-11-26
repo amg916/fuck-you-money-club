@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Eric Richardson, Alfred Taren, and Nick Fullmer agree that a surplus list is only the beginning: check existing claims, identify ownership, and research competing debt. Richardson uses county dockets, tax-deed portals, and recorder searches; Taren adds the foreclosure file, Propwire, the money holder, and current lienholder payoffs. Florida county walkthroughs show why document names and PDF update direction matter. Fullmer reports title-search prices around $100–$150; Richardson describes a wider $60–$500 range. Their approaches diverge on when to spend money and pursue uncertain files. Taren sometimes submits close cases to obtain the actual breakdown. Sade describes a more aggressive Texas owner-claim route when notified junior creditors fail to act, while explicitly retaining the possibility of later debt collection. [AFX Research LLC — HPyO3dkjbCQ @ 00:02:44]
+Eric Richardson, Alfred Taren, and Nick Fullmer agree that a surplus list is only the beginning: check existing claims, identify ownership, and research competing debt. Richardson uses county dockets, tax-deed portals, and recorder searches; Taren adds the foreclosure file, Propwire, the money holder, and current lienholder payoffs. Florida county walkthroughs show why document names and PDF update direction matter. Fullmer reports title-search prices around $100–$150; Richardson describes a wider $60–$500 range. Their approaches diverge on when to spend money and pursue uncertain files. Taren sometimes submits close cases to obtain the actual breakdown. Sade describes a more aggressive Texas owner-claim route when notified junior creditors fail to act, while explicitly retaining the possibility of later debt collection. [AFX Research LLC — HPyO3dkjbCQ @ 00:02:44] [q95klfFm9mE @ 00:02:04] [Nick Fullmer- Overage Syndicate — KOYBZFn2k7w @ 00:03:25]
 
 ### Key Metrics
 
@@ -29,12 +29,12 @@ Ownership research is the other baseline prerequisite, and the speakers make it 
 
 | Research Question | Practitioner Method and Meaning | Expert Source |
 | --- | --- | --- |
-| Has somebody already submitted a claim against this surplus? | Search the mortgage case docket, tax-deed portal, or county list; request unclaimed funds information when necessary. | Money Making Juggernaut ([ZU8-PRxVeCg @ 00:01:35]) |
-| Does the displayed balance also establish that nobody has claimed? | Polk's $45,000 balance still leads to separate inspection of the documents tab and the disbursement tab. | Tax Deed Surplus & Lien-Research Records ([C9X-hGZ_2bI @ 00:00:46]) |
-| Which creditor interests stand ahead of the former owner? | Taren distinguishes the foreclosing lender, later liens, and earlier loans that usually remain with the house. | Alfred Taren ([LdemHPCk0dk @ 00:01:29]) |
-| Did the tax sale eliminate collateral without eliminating mortgage debt? | Sade explains that the mortgage lender can seek excess proceeds even though the property collateral is gone. | SadeLegal Law Firm ([rNxycxH3ATc @ 00:01:08]) |
-| Does the deed identify the relevant claimant in every state? | Fullmer says ownership at sale matters and identifies Minnesota's mortgagor distinction as an additional research detail. | Nick Fullmer- Overage Syndicate ([KOYBZFn2k7w @ 00:01:30]) |
-| Could somebody besides the person speaking also hold title? | The wholesale panel checks county ownership records before discovering an additional decision-maker later at the title company. | Dustin Hahn ([6IAi_pcEgFY @ 00:04:48]) |
+| Has somebody already submitted a claim against this surplus? | Search the mortgage case docket, tax-deed portal, or county list; request unclaimed funds information when necessary. | [Money Making Juggernaut — ZU8-PRxVeCg @ 00:01:35] |
+| Does the displayed balance also establish that nobody has claimed? | Polk's $45,000 balance still leads to separate inspection of the documents tab and the disbursement tab. | [Tax Deed Surplus & Lien-Research Records — C9X-hGZ_2bI @ 00:00:46] |
+| Which creditor interests stand ahead of the former owner? | Taren distinguishes the foreclosing lender, later liens, and earlier loans that usually remain with the house. | [Alfred Taren — LdemHPCk0dk @ 00:01:29] |
+| Did the tax sale eliminate collateral without eliminating mortgage debt? | Sade explains that the mortgage lender can seek excess proceeds even though the property collateral is gone. | [SadeLegal Law Firm — rNxycxH3ATc @ 00:01:08] |
+| Does the deed identify the relevant claimant in every state? | Fullmer says ownership at sale matters and identifies Minnesota's mortgagor distinction as an additional research detail. | [Nick Fullmer- Overage Syndicate — KOYBZFn2k7w @ 00:01:30] |
+| Could somebody besides the person speaking also hold title? | The wholesale panel checks county ownership records before discovering an additional decision-maker later at the title company. | [Dustin Hahn — 6IAi_pcEgFY @ 00:04:48] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ The remaining Florida examples require a different scrolling strategy, not a dif
 
 | County and Entry Route | Documents and Navigation Details | Expert Source |
 | --- | --- | --- |
-| Polk: enter the tax-deed number in the case-number search. | Use the property report for deed references; choose NOA party labels for the notification names and addresses. | Tax Deed Surplus & Lien-Research Records ([C9X-hGZ_2bI @ 00:03:10]) |
-| Miami-Dade: enter the tax-deed number and inspect the documents. | Find the title search, follow both deed references, use Comm parties for addresses, and locate the DR513. | Tax Deed Surplus & Lien-Research Records ([sschUpuRZoU @ 00:03:26]) |
-| Volusia: select the auction date and locate the relevant entry. | Open the combined PDF, inspect incoming claims at the top, and find notification addresses under certificate of mailing. | Tax Deed Surplus & Lien-Research Records ([0bYWIHqHiOI @ 00:01:41]) |
-| Citrus: search the tax-deed number using the case-number tab. | Find the report inside the application and scroll beyond blank surplus forms to later submitted claim documents. | Tax Deed Surplus & Lien-Research Records ([bmmWj7_LTrw @ 00:03:09]) |
-| Leon: search the tax-deed number and open the documents tab. | Scroll inside the combined document for title and deed; obtain notification names and addresses from the parties tab. | Tax Deed Surplus & Lien-Research Records ([nfSp1p7EQWw @ 00:01:57]) |
-| Escambia: use the auction date and tax-deed number together. | Open the magnifying-glass PDF, follow the report's deed reference, and look toward the bottom for the surplus notice. | Tax Deed Surplus & Lien-Research Records ([6GqKOOHC8D8 @ 00:02:40]) |
+| Polk: enter the tax-deed number in the case-number search. | Use the property report for deed references; choose NOA party labels for the notification names and addresses. | [Tax Deed Surplus & Lien-Research Records — C9X-hGZ_2bI @ 00:03:10] |
+| Miami-Dade: enter the tax-deed number and inspect the documents. | Find the title search, follow both deed references, use Comm parties for addresses, and locate the DR513. | [Tax Deed Surplus & Lien-Research Records — sschUpuRZoU @ 00:03:26] |
+| Volusia: select the auction date and locate the relevant entry. | Open the combined PDF, inspect incoming claims at the top, and find notification addresses under certificate of mailing. | [Tax Deed Surplus & Lien-Research Records — 0bYWIHqHiOI @ 00:01:41] |
+| Citrus: search the tax-deed number using the case-number tab. | Find the report inside the application and scroll beyond blank surplus forms to later submitted claim documents. | [Tax Deed Surplus & Lien-Research Records — bmmWj7_LTrw @ 00:03:09] |
+| Leon: search the tax-deed number and open the documents tab. | Scroll inside the combined document for title and deed; obtain notification names and addresses from the parties tab. | [Tax Deed Surplus & Lien-Research Records — nfSp1p7EQWw @ 00:01:57] |
+| Escambia: use the auction date and tax-deed number together. | Open the magnifying-glass PDF, follow the report's deed reference, and look toward the bottom for the surplus notice. | [Tax Deed Surplus & Lien-Research Records — 6GqKOOHC8D8 @ 00:02:40] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ The speakers also draw different lines around imperfect information. Richardson 
 
 | Decision or Contrast | Attributed Alternative Playbooks | Expert Source |
 | --- | --- | --- |
-| Use inexpensive county research or purchase a title search? | Richardson starts with county reports and recorder searches, then quotes paid title searches from $60 up to $300–$500. | Money Making Juggernaut ([q95klfFm9mE @ 00:03:00]) |
-| Buy a national search or seek help inside the county? | Fullmer quotes $100–$150 searches and suggests local researchers, recorder assistance, or referrals to local title companies. | Nick Fullmer- Overage Syndicate ([KOYBZFn2k7w @ 00:04:29]) |
-| Research recorded liens alone or examine the broader ownership chain? | AFX's professional-search discussion also covers ownership transfers, chain gaps, easements, and covenants affecting the property. | AFX Research LLC ([HPyO3dkjbCQ @ 00:02:24]) |
-| Walk away from a filed application or pursue uncertain balances? | Richardson leaves the already-filed $47,000 example alone; Taren sometimes submits close files to obtain actual payoff information. | Money Making Juggernaut ([ZU8-PRxVeCg @ 00:03:15]); Alfred Taren ([LdemHPCk0dk @ 00:06:24]) |
-| Treat creditor priority as automatic payment or examine creditor inaction? | Taren says missed deadlines can enlarge the owner's remainder; Sade describes pursuing all funds after required notices and creditor inaction. | Alfred Taren ([SzfjJzM76ls @ 00:03:05]); SadeLegal Law Firm ([rNxycxH3ATc @ 00:05:33]) |
-| Accept an owner's description or inspect an official title abstract? | Dave rejects owner and auction-company assurances as the final evidence; Taren uses owner questions to investigate payoff gaps. | Private Investigator Videos ([GWuQIN0aSwQ @ 00:02:29]); Alfred Taren ([LdemHPCk0dk @ 00:05:23]) |
+| Use inexpensive county research or purchase a title search? | Richardson starts with county reports and recorder searches, then quotes paid title searches from $60 up to $300–$500. | [Money Making Juggernaut — q95klfFm9mE @ 00:03:00] |
+| Buy a national search or seek help inside the county? | Fullmer quotes $100–$150 searches and suggests local researchers, recorder assistance, or referrals to local title companies. | [Nick Fullmer- Overage Syndicate — KOYBZFn2k7w @ 00:04:29] |
+| Research recorded liens alone or examine the broader ownership chain? | AFX's professional-search discussion also covers ownership transfers, chain gaps, easements, and covenants affecting the property. | [AFX Research LLC — HPyO3dkjbCQ @ 00:02:24] |
+| Walk away from a filed application or pursue uncertain balances? | Richardson leaves the already-filed $47,000 example alone; Taren sometimes submits close files to obtain actual payoff information. | [Money Making Juggernaut — ZU8-PRxVeCg @ 00:03:15]; [Alfred Taren — LdemHPCk0dk @ 00:06:24] |
+| Treat creditor priority as automatic payment or examine creditor inaction? | Taren says missed deadlines can enlarge the owner's remainder; Sade describes pursuing all funds after required notices and creditor inaction. | [Alfred Taren — SzfjJzM76ls @ 00:03:05]; [SadeLegal Law Firm — rNxycxH3ATc @ 00:05:33] |
+| Accept an owner's description or inspect an official title abstract? | Dave rejects owner and auction-company assurances as the final evidence; Taren uses owner questions to investigate payoff gaps. | [Private Investigator Videos — GWuQIN0aSwQ @ 00:02:29]; [Alfred Taren — LdemHPCk0dk @ 00:05:23] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ The document walkthroughs expose small navigation failures with direct consequen
 
 | Observed Problem or Illustration | What the Practitioner Actually Reports | Expert Source |
 | --- | --- | --- |
-| Firsthand wholesale reversal after a seller omitted competing debt. | A planned roughly $20,000 wholesale spread encountered an undisclosed $30,000 child-support lien during the title-company review. | Dustin Hahn ([6IAi_pcEgFY @ 00:01:14]) |
-| Firsthand surplus-file delay while waiting for current payoff information. | Taren says files have sat for months waiting for one lienholder; later findings can enlarge or shrink surplus. | Alfred Taren ([LdemHPCk0dk @ 00:06:24]) |
-| Demonstrated lien renewal establishes an interest without stating its amount. | Fullmer's Medicaid-related example requires contacting the recording entity to ask the amount and whether it remains outstanding. | Nick Fullmer- Overage Syndicate ([KOYBZFn2k7w @ 00:01:15]) |
-| Demonstrated county navigation error while locating notification names and addresses. | The Polk researcher first opens NOA parties, then corrects the selection to NOA party labels for the addresses. | Tax Deed Surplus & Lien-Research Records ([C9X-hGZ_2bI @ 00:03:10]) |
-| Demonstrated original surplus letter appears beside two already-submitted claims. | Miami-Dade's $233,356 letter accompanies claims identified as Royal Properties and Miami Florida Home Solutions. | Tax Deed Surplus & Lien-Research Records ([sschUpuRZoU @ 00:01:14]) |
-| Illustrated owner recovery disappears when mortgage debt exceeds available surplus. | Taren's tax-sale example has $60,000 surplus against a $70,000 mortgage claim, leaving the former owner zero. | Alfred Taren ([SzfjJzM76ls @ 00:02:25]) |
+| Firsthand wholesale reversal after a seller omitted competing debt. | A planned roughly $20,000 wholesale spread encountered an undisclosed $30,000 child-support lien during the title-company review. | [Dustin Hahn — 6IAi_pcEgFY @ 00:01:14] |
+| Firsthand surplus-file delay while waiting for current payoff information. | Taren says files have sat for months waiting for one lienholder; later findings can enlarge or shrink surplus. | [Alfred Taren — LdemHPCk0dk @ 00:06:24] |
+| Demonstrated lien renewal establishes an interest without stating its amount. | Fullmer's Medicaid-related example requires contacting the recording entity to ask the amount and whether it remains outstanding. | [Nick Fullmer- Overage Syndicate — KOYBZFn2k7w @ 00:01:15] |
+| Demonstrated county navigation error while locating notification names and addresses. | The Polk researcher first opens NOA parties, then corrects the selection to NOA party labels for the addresses. | [Tax Deed Surplus & Lien-Research Records — C9X-hGZ_2bI @ 00:03:10] |
+| Demonstrated original surplus letter appears beside two already-submitted claims. | Miami-Dade's $233,356 letter accompanies claims identified as Royal Properties and Miami Florida Home Solutions. | [Tax Deed Surplus & Lien-Research Records — sschUpuRZoU @ 00:01:14] |
+| Illustrated owner recovery disappears when mortgage debt exceeds available surplus. | Taren's tax-sale example has $60,000 surplus against a $70,000 mortgage claim, leaving the former owner zero. | [Alfred Taren — SzfjJzM76ls @ 00:02:25] |
 
 > **OPERATOR GATE — Practitioner checks before treating the file as a recovery**
 > 

@@ -8,7 +8,7 @@
       "worksheet_id": "ws-01",
       "number": 1,
       "title": "Opportunity Screen and Assignment Paperwork",
-      "purpose": "Turn the judgment recovery opportunity into a disciplined intake system. Set your contingency or purchase terms, size your runway, screen out dead and uncollectible files before signing anyone, and lock down the notarized assignment, legal-practice limits, and satisfaction filings that protect every deal.",
+      "purpose": "Turn the judgment recovery opportunity into a disciplined intake system. Set your contingency or purchase terms, size your runway, screen out dead and uncollectible files before signing anyone, and lock down the notarized assignment, legal-practice limits, and satisfaction filings that protect every deal. [7HVra7o-cZg @ 00:06:18] [aWnv0AR52jY @ 00:07:40]",
       "chapter_ref": "Q1-Q2",
       "instructions": [
         "Complete every field in order, because the screening fields decide whether the paperwork fields ever get used on a given file.",
@@ -85,7 +85,7 @@
       "worksheet_id": "ws-02",
       "number": 2,
       "title": "Enforcement Toolkit and Debtor Examination Plan",
-      "purpose": "Build the post-judgment machine that turns a court award into money. Confirm a reachable asset, record the lien fast, sequence discovery, garnishment, and levy with real cost figures, decide what to delegate, and run a debtor examination that is investigated, served, scripted, and followed by immediate action.",
+      "purpose": "Build the post-judgment machine that turns a court award into money. Confirm a reachable asset, record the lien fast, sequence discovery, garnishment, and levy with real cost figures, decide what to delegate, and run a debtor examination that is investigated, served, scripted, and followed by immediate action. [W9UHSaFUIn8 @ 00:03:28] [fjA8sRRh0ZI @ 00:15:11]",
       "chapter_ref": "Q3-Q4",
       "instructions": [
         "Write the enforcement stack for the specific jurisdiction where your debtor lives or banks, since deposits, freezes, and reach differ by state and county.",
@@ -162,7 +162,7 @@
       "worksheet_id": "ws-03",
       "number": 3,
       "title": "Garnishment, Bank Levy, and Real Property Lien Execution",
-      "purpose": "Convert located jobs, accounts, and land into collected dollars. Choose between ongoing wage garnishment and one-shot bank levies, run the interest math against state caps, widen the levy net, anticipate exemption and bankruptcy fights, and record abstracts that keep their priority and survive revival deadlines.",
+      "purpose": "Convert located jobs, accounts, and land into collected dollars. Choose between ongoing wage garnishment and one-shot bank levies, run the interest math against state caps, widen the levy net, anticipate exemption and bankruptcy fights, and record abstracts that keep their priority and survive revival deadlines. [7HVra7o-cZg @ 00:06:18]",
       "chapter_ref": "Q5-Q6",
       "instructions": [
         "Fill in the state-specific numbers for every jurisdiction on your active list, since garnishment caps, response windows, and exemptions vary widely.",
@@ -239,7 +239,7 @@
       "worksheet_id": "ws-04",
       "number": 4,
       "title": "Asset Map and Cross-Border Enforcement Planner",
-      "purpose": "Build a complete asset map from records before the debtor knows enforcement is coming, protect the file from pretexting exposure, rank skip data on measurable results, and confirm that a judgment from another state or country is still live and worth domesticating where the assets actually sit.",
+      "purpose": "Build a complete asset map from records before the debtor knows enforcement is coming, protect the file from pretexting exposure, rank skip data on measurable results, and confirm that a judgment from another state or country is still live and worth domesticating where the assets actually sit. [aWnv0AR52jY @ 00:14:00] [5mmy9Xz_Oko @ 00:06:29]",
       "chapter_ref": "Q7-Q8",
       "instructions": [
         "Complete the baseline asset and background investigation before any contact with the debtor, then work through each field in order so later decisions rest on records rather than guesses.",
@@ -316,7 +316,7 @@
       "worksheet_id": "ws-05",
       "number": 5,
       "title": "Bankruptcy Claims and Commercial Collection Control Sheet",
-      "purpose": "Protect recoveries when a debtor files bankruptcy by meeting every bar date and filing only claims worth filing, diligence any claim bought or sold, and run commercial collections on a disciplined escalation ladder with clear fees, secured-interest checks, and fresh contact data.",
+      "purpose": "Protect recoveries when a debtor files bankruptcy by meeting every bar date and filing only claims worth filing, diligence any claim bought or sold, and run commercial collections on a disciplined escalation ladder with clear fees, secured-interest checks, and fresh contact data. [lSw0SJbVp-A @ 00:29:07] [fjA8sRRh0ZI @ 00:53:09]",
       "chapter_ref": "Q9-Q10",
       "instructions": [
         "Calendar the proof of claim bar date and every objection response date the day a bankruptcy notice arrives, because late claims are rejected even when the debt is valid.",
@@ -348,7 +348,7 @@
           "name": "holder_conduct_diligence",
           "type": "textarea",
           "prompt": "Document diligence on the selling holder: any pre-petition payments that could be clawed back as a section 547 preference, any conduct supporting equitable subordination, and any anti-assignment clause in the contract. State the contractual remedy negotiated for each risk.",
-          "example": "Equitable subordination drops a claim to the bottom of the chain for bad conduct, and whoever holds the claim is subject to that infirmity [The National Law Review — aQwpKSW3PEA @ 00:03:10]. The Woodbridge ruling held an anti-assignment clause can void the claim [The National Law Review — dGbPfDmUGhk @ 00:33:07]. Sample entry: 85-day pre-petition payment found; refund remedy added."
+          "example": "Equitable subordination drops a claim to the bottom of the chain for bad conduct, and whoever holds the claim is subject to that infirmity [The National Law Review — aQwpKSW3PEA @ 00:03:10]. The Woodbridge ruling held an anti-assignment clause can void the claim [The National Law Review — dGbPfDmUGhk @ 00:33:07]. Sample entry: 90-day pre-petition payment found; refund remedy added."
         },
         {
           "name": "claim_pricing_spread",
@@ -393,7 +393,7 @@
       "worksheet_id": "ws-06",
       "number": 6,
       "title": "Compliance Shield and Judgment Lifespan Tracker",
-      "purpose": "Keep every consumer contact inside the call, text, validation, and dispute rules, build an evidence file strong enough to defeat a technical violation claim, and track each judgment's lifespan, renewal, and revival deadlines while planning for the debtor's likely resistance posture.",
+      "purpose": "Keep every consumer contact inside the call, text, validation, and dispute rules, build an evidence file strong enough to defeat a technical violation claim, and track each judgment's lifespan, renewal, and revival deadlines while planning for the debtor's likely resistance posture. [7HVra7o-cZg @ 00:06:18]",
       "chapter_ref": "Q11-Q12",
       "instructions": [
         "Classify the file before the first contact, and apply the full consumer collection rules whenever the debtor is a natural person and the operation acts as a third-party collector or debt buyer.",

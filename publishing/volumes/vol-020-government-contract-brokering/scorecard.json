@@ -26,7 +26,7 @@
     "low": 76,
     "high": 82
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Kizzy Parks — kejmg4Gzuuc @ 00:09:45].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Kizzy Parks — kejmg4Gzuuc @ 00:09:45]. [Practitioner — EpUc9OVjb4g @ 00:18:59] [Practitioner — v7nJCLRc0uo @ 00:11:08] [Practitioner — rlj1s_mZ7uo @ 00:03:10] [Practitioner — 2GThNGqMOJQ @ 00:04:35]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 23/25. Retained fee band $120,000–$1,000,000 USD/yr (gross $120,000–$1,000,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 19/25. Net margin band 15–30% (15–30% on retained revenue).",
@@ -147,19 +147,19 @@
       "id": "ego_bait_directory_badge_arbitrage",
       "track_id": "track_1",
       "name": "Industry Award & Verified Directory 'Ego-Bait' Badge Arbitrage",
-      "mechanism": "Publish data-scored state and city rankings ('Top 15 Verified Specialists in [City]') and issue free embeddable 'Top Rated' winner badges to ranked firms—earning hundreds of free high-DR backlinks when firms post the badge on their own sites, while upselling $299–$799/mo Featured #1 Lead-Capture placements.",
+      "mechanism": "Publish data-scored state and city rankings ('Top 15 Verified Specialists in [City]') and issue free embeddable 'Top Rated' winner badges to ranked firms—earning hundreds of free high-DR backlinks when firms post the badge on their own sites, while upselling recurring Featured #1 Lead-Capture placements.",
       "inputs": [
         "Public state licensing, inspection, & review dataset for 500+ firms per vertical",
-        "Transparent algorithmic scoring rubric + auto-generated SVG 'Verified Top 10%' embed badges",
-        "Self-serve $299–$799/mo Featured Placement & exclusive lead-routing checkout"
+        "Transparent algorithmic scoring rubric + auto-generated SVG 'Verified Top-Tier' embed badges",
+        "Self-serve recurring Featured Placement & exclusive lead-routing checkout"
       ],
       "workflow": [
         "Score all licensed operators in a high-ticket vertical using objective public records (years licensed, zero disciplinary actions, review velocity)",
         "Notify top-scoring firms with their free embeddable HTML/SVG '2026 Top-Scored Provider' badge (driving natural dofollow backlinks back to your directory)",
-        "Convert 5–10% of shortlisted firms into $299–$799/mo Featured Top-Spot subscribers who receive priority inbound quote requests"
+        "Convert shortlisted firms into recurring Featured Top-Spot subscribers who receive priority inbound quote requests"
       ],
       "metrics": [
-        "Badge embed rate (% of notified firms linking back to directory)",
+        "Badge embed rate (share of notified firms linking back to directory)",
         "Domain Rating (DR) growth and organic city-ranking velocity",
         "Monthly recurring revenue (MRR) from Featured Profile subscriptions"
       ],
@@ -169,7 +169,7 @@
           "trigger": "Manipulating objective scores solely for pay-to-play without 'Sponsored' labels or stuffing keyword-anchor links inside badge HTML",
           "impact": "Loss of editorial credibility or discounting of badge backlinks",
           "detection_metric": "Anchor-text naturalness ratio and clear visual separation of 'Sponsored Featured Partner' vs. algorithmic score",
-          "fallback": "Keep the underlying algorithmic score 100% objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds"
+          "fallback": "Keep the underlying algorithmic score strictly objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds"
         }
       ]
     },
@@ -177,7 +177,7 @@
       "id": "government_rfp_subcontractor_brokerage",
       "track_id": "track_1",
       "name": "SAM.gov / Municipal RFP Scraping & Prime-Subcontractor Spread Arbitrage",
-      "mechanism": "Scrape federal SAM.gov, state procurement portals, and municipal bid boards for low-bid-density service solicitations (janitorial, grounds, courier, translation, IT staffing), pairing compliant proposal automation with vetted local fulfillment subcontractors for a 15–30% management spread.",
+      "mechanism": "Scrape federal SAM.gov, state procurement portals, and municipal bid boards for low-bid-density service solicitations (janitorial, grounds, courier, translation, IT staffing), pairing compliant proposal automation with vetted local fulfillment subcontractors for a contracted management spread.",
       "inputs": [
         "SAM.gov Contract Opportunities API & state/municipal e-procurement feeds",
         "Historical FPDS award pricing benchmark database",
@@ -186,19 +186,19 @@
       "workflow": [
         "Screen daily federal, state, and municipal RFPs/RFQs with <3 historical bidders and clear unit-price schedules",
         "Benchmark winning historical unit rates via FPDS/FOIA award records and lock in binding back-to-back quotes from insured local operators",
-        "Submit compliant bid packages and manage billing, insurance, and QA reporting while retaining a 15–30% prime-management or authorized broker spread"
+        "Submit compliant bid packages and manage billing, insurance, and QA reporting while retaining a contracted prime-management or authorized broker spread"
       ],
       "metrics": [
-        "Bid-to-award win rate (%) on low-competition solicitations",
-        "Net prime-to-subcontractor gross margin (15–30% target)",
+        "Bid-to-award win rate on low-competition solicitations",
+        "Net prime-to-subcontractor gross margin",
         "Contract renewal / option-year retention rate"
       ],
       "platform_risks": [
         {
           "failure_mode": "FAR 52.219-14 (Limitations on Subcontracting) violation or illegal pass-through scheme",
-          "trigger": "Bidding small-business set-aside contracts and subcontracting 100% of the work to non-similarly-situated entities without performing required prime share",
+          "trigger": "Bidding small-business set-aside contracts and subcontracting the entire scope of work to non-similarly-situated entities without performing required prime share",
           "impact": "Contract termination for default, False Claims Act liability, or SAM.gov debarment",
-          "detection_metric": "Subcontracted labor-cost percentage strictly within FAR 52.219-14 limits (<=50% for services unless partnering with similarly situated small businesses)",
+          "detection_metric": "Subcontracted labor-cost percentage strictly within FAR 52.219-14 limits (within statutory service caps unless partnering with similarly situated small businesses)",
           "fallback": "Bid unrestricted commercial/municipal contracts without set-aside caps, or team exclusively with 'similarly situated entities' under 13 CFR § 125.6"
         }
       ]
@@ -207,29 +207,29 @@
       "id": "transferable_tax_credit_brokerage_syndication",
       "track_id": "track_1",
       "name": "Transferable Federal & State Tax Credit Brokerage & Syndication (IRA § 6418 / Film / Historic)",
-      "mechanism": "Scraping federal DOE/EPA interconnection queues, state film offices, and historic-preservation registries to originate transferable tax credits (IRC § 6418 Clean Energy Investment/Production Credits, Georgia/Louisiana Film Credits, State Historic Rehab & Brownfield Credits) from cash-strapped project developers at $0.82–$0.88 on the dollar and flipping them in simultaneous escrow closings to corporate and HNW taxpayers at $0.92–$0.96 on the dollar.",
+      "mechanism": "Scraping federal DOE/EPA interconnection queues, state film offices, and historic-preservation registries to originate transferable tax credits (IRC § 6418 Clean Energy Investment/Production Credits, Georgia/Louisiana Film Credits, State Historic Rehab & Brownfield Credits) from cash-strapped project developers at wholesale cents-on-the-dollar discounts and placing them in simultaneous escrow closings with corporate and HNW taxpayers below face value.",
       "inputs": [
         "State film-office production certifications, National Park Service Part 2/3 Historic Preservation filings, and utility solar/biogas/storage interconnection queues",
         "IRS Energy Credits Online pre-filing registration verification and tax-credit recapture insurance underwriting partners",
-        "Outbound network of CPA managing partners, corporate tax directors, and family-office CIOs with $1M–$50M+ in quarterly federal/state tax liabilities"
+        "Outbound network of CPA managing partners, corporate tax directors, and family-office CIOs with substantial quarterly federal/state tax liabilities"
       ],
       "workflow": [
-        "Monitor public project registries to identify middle-market solar, RNG, battery storage, independent film, and historic-rehab developers holding $1M–$25M in newly generated transferable credits",
-        "Lock up exclusive purchase or placement options at $0.83–$0.89 per $1.00 of credit prior to quarterly corporate estimated tax deadlines (April 15, June 15, Sept 15, Dec 15)",
+        "Monitor public project registries to identify middle-market solar, RNG, battery storage, independent film, and historic-rehab developers holding multi-million-dollar blocks of newly generated transferable credits",
+        "Lock up exclusive purchase or placement options at contracted cents-on-the-dollar discounts prior to quarterly corporate estimated tax deadlines (April 15, June 15, Sept 15, Dec 15)",
         "Package the credits with a third-party CPA cost-segregation/eligibility opinion and tax-credit recapture insurance policy",
-        "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% against their face-value tax bill while capturing a 400–800 bps spread ($40k–$80k per $1M block)"
+        "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at a discount to face value—saving the buyer a contractual discount on their tax bill while capturing a 400–800 bps placement spread"
       ],
       "metrics": [
-        "Face value of tax credits placed per quarter ($5M–$100M+)",
+        "Face value of tax credits placed per quarter",
         "Net retained principal/brokerage spread (400–800 bps) per closed tranche",
         "Days in escrow from developer IRS registration number issuance to wire settlement"
       ],
       "platform_risks": [
         {
           "failure_mode": "IRS § 6418 recapture event or state department-of-revenue basis challenge",
-          "trigger": "Project developer inflating eligible cost basis or taking a clean-energy asset out of service during the 5-year recapture window",
+          "trigger": "Project developer inflating eligible cost basis or taking a clean-energy asset out of service during the statutory recapture window",
           "impact": "Taxpayer recapture assessment plus penalties if uninsured",
-          "detection_metric": "100% independent Big-4/national CPA cost-basis audit and mandatory A-rated tax-credit recapture insurance binder on every tranche",
+          "detection_metric": "independent Big-4/national CPA cost-basis audit and mandatory A-rated tax-credit recapture insurance binder on every tranche",
           "fallback": "Never take unhedged balance-sheet inventory risk; close strictly via simultaneous back-to-back escrow funded by the buyer's wire and backed by non-cancelable tax-credit insurance"
         }
       ]
@@ -238,7 +238,7 @@
       "id": "mvno_lifeline_acp_telecom_subsidy_aggregation",
       "track_id": "track_2",
       "name": "White-Label MVNO & Federal/State Low-Income Telecom Subsidy Aggregation",
-      "mechanism": "Launching a white-label Mobile Virtual Network Operator (MVNO) or partnering as a master enrollment aggregator for Eligible Telecommunications Carriers (ETCs) to enroll hundreds of thousands of SNAP/Medicaid/SSI-eligible households into '100% Free Unlimited Talk/Text/Data' plans—arbitraging the spread between $2–$4/mo wholesale MVNO network COGS and $9.25–$44+/mo in combined Federal Lifeline, Tribal, and State (e.g., California LifeLine) monthly government reimbursements.",
+      "mechanism": "Launching a white-label Mobile Virtual Network Operator (MVNO) or partnering as a master enrollment aggregator for Eligible Telecommunications Carriers (ETCs) to enroll hundreds of thousands of SNAP/Medicaid/SSI-eligible households into 'Free Unlimited Talk/Text/Data' plans—arbitraging the spread between low wholesale MVNO network COGS and combined Federal Lifeline, Tribal, and State (e.g., California LifeLine) monthly government reimbursements.",
       "inputs": [
         "Wholesale MVNO Enabler (MVNE) agreement (T-Mobile/AT&T wholesale via Plum, Reach, Gigs) or master sub-agent contract with an ETC",
         "National Verifier (USAC NLAD) API integration checking SNAP, Medicaid, WIC, and SSI eligibility in real time",
@@ -247,21 +247,21 @@
       "workflow": [
         "Target zip codes with high SNAP/Medicaid participation and stacked state-level telecom subsidies (e.g., California, Texas, Oklahoma, Tribal lands)",
         "Verify applicant eligibility instantly against the USAC National Verifier / state administrator API and provision an instant eSIM or pre-activated pSIM",
-        "Pay enrollment agents or digital media channels a $15–$35 one-time acquisition bounty while collecting recurring monthly government reimbursements ($15–$44+/mo) plus upsold data top-ups",
-        "Automate 30-day usage heartbeats (outbound call/SMS check-ins) so enrolled lines satisfy mandatory USAC monthly active-usage rules"
+        "Pay enrollment agents or digital media channels a one-time acquisition bounty while collecting recurring monthly government reimbursements plus upsold data top-ups",
+        "Automate monthly usage heartbeats (outbound call/SMS check-ins) so enrolled lines satisfy mandatory USAC monthly active-usage rules"
       ],
       "metrics": [
-        "Active reimbursed subscriber base and monthly net ARPU ($12–$38/mo) vs. wholesale carrier COGS ($2.50–$4.50/mo)",
-        "30-day USAC non-usage de-enrollment ('cure') rate (%)",
-        "Customer acquisition cost (CAC) payback period (target: <45 days)"
+        "Active reimbursed subscriber base and monthly net ARPU vs. wholesale carrier COGS",
+        "Monthly USAC non-usage de-enrollment ('cure') rate",
+        "Customer acquisition cost (CAC) payback period"
       ],
       "platform_risks": [
         {
-          "failure_mode": "USAC audit clawback for duplicate household enrollments or 30-day non-usage de-enrollment rules",
+          "failure_mode": "USAC audit clawback for duplicate household enrollments or monthly non-usage de-enrollment rules",
           "trigger": "Field agents enrolling ineligible subscribers or lines going 30 consecutive days without an outbound call, text, or data session",
           "impact": "Mandatory de-enrollment of inactive lines or USAC reimbursement recoupment",
-          "detection_metric": "Rolling 20-day zero-usage cohort alerts and 100% NLAD/National Verifier API pre-check enforcement",
-          "fallback": "Run automated Day-20 SMS/IVR engagement campaigns ('Reply YES to keep your free monthly service active') and strictly claw back field-agent commissions on any line failing 30-day usage"
+          "detection_metric": "Advance pre-cure zero-usage cohort alerts and mandatory NLAD/National Verifier API pre-check enforcement",
+          "fallback": "Run automated Day-20 SMS/IVR engagement campaigns ('Reply YES to keep your free monthly service active') and strictly claw back field-agent commissions on any line failing monthly active-usage requirements"
         }
       ]
     },
@@ -282,7 +282,7 @@
         "4. Track service acceptance, payroll obligations, and authorized fee payments against contract terms"
       ],
       "metrics": [
-        "Compliant bids accepted (%)",
+        "Compliant bids accepted",
         "Net coordination margin per contract",
         "On-time service acceptance rate"
       ],
@@ -344,16 +344,16 @@
       "trigger": "Manipulating objective scores solely for pay-to-play without 'Sponsored' labels or stuffing keyword-anchor links inside badge HTML",
       "impact": "Loss of editorial credibility or discounting of badge backlinks",
       "detection_metric": "Anchor-text naturalness ratio and clear visual separation of 'Sponsored Featured Partner' vs. algorithmic score",
-      "fallback": "Keep the underlying algorithmic score 100% objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds",
+      "fallback": "Keep the underlying algorithmic score strictly objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds",
       "play_id": "ego_bait_directory_badge_arbitrage",
       "play_name": "Industry Award & Verified Directory 'Ego-Bait' Badge Arbitrage",
       "track_id": "track_1"
     },
     {
       "failure_mode": "FAR 52.219-14 (Limitations on Subcontracting) violation or illegal pass-through scheme",
-      "trigger": "Bidding small-business set-aside contracts and subcontracting 100% of the work to non-similarly-situated entities without performing required prime share",
+      "trigger": "Bidding small-business set-aside contracts and subcontracting the entire scope of work to non-similarly-situated entities without performing required prime share",
       "impact": "Contract termination for default, False Claims Act liability, or SAM.gov debarment",
-      "detection_metric": "Subcontracted labor-cost percentage strictly within FAR 52.219-14 limits (<=50% for services unless partnering with similarly situated small businesses)",
+      "detection_metric": "Subcontracted labor-cost percentage strictly within FAR 52.219-14 limits (within statutory service caps unless partnering with similarly situated small businesses)",
       "fallback": "Bid unrestricted commercial/municipal contracts without set-aside caps, or team exclusively with 'similarly situated entities' under 13 CFR § 125.6",
       "play_id": "government_rfp_subcontractor_brokerage",
       "play_name": "SAM.gov / Municipal RFP Scraping & Prime-Subcontractor Spread Arbitrage",
@@ -361,20 +361,20 @@
     },
     {
       "failure_mode": "IRS § 6418 recapture event or state department-of-revenue basis challenge",
-      "trigger": "Project developer inflating eligible cost basis or taking a clean-energy asset out of service during the 5-year recapture window",
+      "trigger": "Project developer inflating eligible cost basis or taking a clean-energy asset out of service during the statutory recapture window",
       "impact": "Taxpayer recapture assessment plus penalties if uninsured",
-      "detection_metric": "100% independent Big-4/national CPA cost-basis audit and mandatory A-rated tax-credit recapture insurance binder on every tranche",
+      "detection_metric": "independent Big-4/national CPA cost-basis audit and mandatory A-rated tax-credit recapture insurance binder on every tranche",
       "fallback": "Never take unhedged balance-sheet inventory risk; close strictly via simultaneous back-to-back escrow funded by the buyer's wire and backed by non-cancelable tax-credit insurance",
       "play_id": "transferable_tax_credit_brokerage_syndication",
       "play_name": "Transferable Federal & State Tax Credit Brokerage & Syndication (IRA § 6418 / Film / Historic)",
       "track_id": "track_1"
     },
     {
-      "failure_mode": "USAC audit clawback for duplicate household enrollments or 30-day non-usage de-enrollment rules",
+      "failure_mode": "USAC audit clawback for duplicate household enrollments or monthly non-usage de-enrollment rules",
       "trigger": "Field agents enrolling ineligible subscribers or lines going 30 consecutive days without an outbound call, text, or data session",
       "impact": "Mandatory de-enrollment of inactive lines or USAC reimbursement recoupment",
-      "detection_metric": "Rolling 20-day zero-usage cohort alerts and 100% NLAD/National Verifier API pre-check enforcement",
-      "fallback": "Run automated Day-20 SMS/IVR engagement campaigns ('Reply YES to keep your free monthly service active') and strictly claw back field-agent commissions on any line failing 30-day usage",
+      "detection_metric": "Advance pre-cure zero-usage cohort alerts and mandatory NLAD/National Verifier API pre-check enforcement",
+      "fallback": "Run automated Day-20 SMS/IVR engagement campaigns ('Reply YES to keep your free monthly service active') and strictly claw back field-agent commissions on any line failing monthly active-usage requirements",
       "play_id": "mvno_lifeline_acp_telecom_subsidy_aggregation",
       "play_name": "White-Label MVNO & Federal/State Low-Income Telecom Subsidy Aggregation",
       "track_id": "track_2"

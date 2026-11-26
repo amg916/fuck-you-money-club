@@ -60,7 +60,7 @@
   "title": "HIGH-TICKET BROKERAGE",
   "subtitle": "Commission-only closer seats, Main Street and double Lehman fee ladders, state-by-state M&A broker exemptions, license-state maps, genuine NCNDAs, 60/40 yacht splits and scrubbed jet specs, sub-60-word off-market outreach, SDE and EBITDA multiples, specialist-lane pricing, and seller notes with offset rights that protect closing certainty",
   "chapter_count": 12,
-  "total_word_count": 74094,
+  "total_word_count": 74456,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,94 +76,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:17Z",
+  "updated_at": "2026-11-26T23:39:54Z",
   "provenance_verification": {
     "volume_id": "vol-011-high-ticket-brokerage",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "45b90abf69d5c5b02e71eab555fd590438a9a2a5a850a2aad4590dc81ae9fd15",
+    "content_sha256": "78bf0881c8f39195592604caefe8e41a8665a631f26ad46e46b40854611c0634",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 689,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 209,
+      "operator_plays": 21,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "765860576c8625ff1f4ce9ca4a3178475bb2fd50618eb8a3291f512bce2d5a8b",
+    "claim_ledger_sha256": "8aa8ba31651474292e8e0aa30896898fe9bc2483f0fc94dbe7649176fb086c65",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "High-ticket sales means closing $3K-$25K coaching, course, and service offers over Zoom for commission, with no base pay",
+        "claim_excerpt": "They usually need to talk to someone first.",
+        "references": [
+          {
+            "channel": "Greyson's Daily",
+            "video_id": "t49Ab42PNxE",
+            "cited_sec": 43,
+            "ceil_bound": 442,
+            "lexical_overlap": 5
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Also, 66% of millionaires started in sales.",
+        "references": [
+          {
+            "channel": "Hudson Cosper",
+            "video_id": "Wb6IlK5noKw",
+            "cited_sec": 313,
+            "ceil_bound": 620,
+            "lexical_overlap": 8
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Affiliates earn 30 to 45 percent, and 45 percent of 20K is $9,000, so they do less work but they make more money.",
         "references": [
           {
             "channel": "Asher Shaw",
             "video_id": "aFs-x6HJabU",
             "cited_sec": 358,
             "ceil_bound": 674,
-            "lexical_overlap": 40
+            "lexical_overlap": 9
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Standard Commission Split 10% closer / 5% setter / 15% self-set Cosper's baseline pay structure for a good offer, with r",
+        "claim_excerpt": "You should get no objections in the sales process if you do everything correctly.",
+        "references": [
+          {
+            "channel": "Daniel Coutts",
+            "video_id": "RHobLxb_gLQ",
+            "cited_sec": 752,
+            "ceil_bound": 1455,
+            "lexical_overlap": 13
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "But setters typically make 5% of cash collected on deals they book.",
         "references": [
           {
             "channel": "Hudson Cosper",
             "video_id": "4HgyBCSnkLE",
-            "cited_sec": 445,
+            "cited_sec": 780,
             "ceil_bound": 1659,
-            "lexical_overlap": 11
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Weekly Funnel to One Buyer ~170 visitors -> 8-9 applications -> 5 bookings -> 3-4 calls -> 1 buyer ZK's reverse-engineer",
-        "references": [
-          {
-            "channel": "Scale Like ZK",
-            "video_id": "uBQvqV_-nz0",
-            "cited_sec": 69,
-            "ceil_bound": 972,
-            "lexical_overlap": 18
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Closer Close-Rate Bar 30-40% minimum, 70-80% target Cosper's acceptable floor versus the target close rate for closers t",
-        "references": [
-          {
-            "channel": "Hudson Cosper",
-            "video_id": "4HgyBCSnkLE",
-            "cited_sec": 912,
-            "ceil_bound": 1659,
-            "lexical_overlap": 10
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Loom-to-Interview Conversion 9 interviews from 30 Looms Isaac's student Lucas landed nine interviews from 30 Looms; anot",
-        "references": [
-          {
-            "channel": "Frankie Isaac",
-            "video_id": "_ZU2OAxnSMI",
-            "cited_sec": 1532,
-            "ceil_bound": 1574,
-            "lexical_overlap": 15
+            "lexical_overlap": 13
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "635b60098a4d25a8559e6e52"
   }
 }

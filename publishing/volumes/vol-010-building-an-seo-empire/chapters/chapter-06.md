@@ -28,12 +28,12 @@ These sixteen practitioner accounts examine inherited links, historical identity
 
 | Asset or observation | Reported check or treatment | Expert Source |
 | --- | --- | --- |
-| An auction candidate whose previous business has not been understood | Review historical snapshots and identify a consistent niche before deciding what to rebuild on the domain. | MostDomain ([hMnUuibx6ZU @ 00:02:08]) — historical consistency and genuine-content inspection. |
-| A high domain score supported by apparently impressive backlink totals | Open referring pages rather than accepting the displayed totals as evidence that useful links still exist. | Frey Chu ([mHkLfhpVYqc @ 00:03:15]) — Magpress metrics and live-page investigation. |
-| Repeated referring domains and strong-looking pages receiving no actual traffic | Inspect page-level traffic and duplication instead of relying exclusively on authority or root-domain visitor counts. | Frey Chu ([mHkLfhpVYqc @ 00:06:06]) — duplicate sources and referring-page traffic. |
-| A prospective placement surrounded by links into unrelated commercial subjects | Check the outbound-link neighborhood, then verify the link attribute and whether the placement page gets indexed. | Collaborator ([CXPwDszPK7g @ 00:02:21]) — neighborhood, dofollow, and indexed-page checks. |
-| An expired domain with no pages currently appearing in search | Distinguish inactivity from suspicious history and inspect additional warning signs rather than treating absence alone as decisive. | MostDomain ([hMnUuibx6ZU @ 00:04:21]) — index-status interpretation and additional screening. |
-| A successful health affiliate competitor built on an expired domain | Retain the reported traffic growth alongside the speaker's warning about neglected expertise, authority, and trust factors. | Affiliate Credo ([aQH5Bmsfr3A @ 00:07:46]) — traffic growth and affiliate-site weaknesses. |
+| An auction candidate whose previous business has not been understood | Review historical snapshots and identify a consistent niche before deciding what to rebuild on the domain. | [MostDomain — hMnUuibx6ZU @ 00:02:08] — historical consistency and genuine-content inspection. |
+| A high domain score supported by apparently impressive backlink totals | Open referring pages rather than accepting the displayed totals as evidence that useful links still exist. | [Frey Chu — mHkLfhpVYqc @ 00:03:15] — Magpress metrics and live-page investigation. |
+| Repeated referring domains and strong-looking pages receiving no actual traffic | Inspect page-level traffic and duplication instead of relying exclusively on authority or root-domain visitor counts. | [Frey Chu — mHkLfhpVYqc @ 00:06:06] — duplicate sources and referring-page traffic. |
+| A prospective placement surrounded by links into unrelated commercial subjects | Check the outbound-link neighborhood, then verify the link attribute and whether the placement page gets indexed. | [Collaborator — CXPwDszPK7g @ 00:02:21] — neighborhood, dofollow, and indexed-page checks. |
+| An expired domain with no pages currently appearing in search | Distinguish inactivity from suspicious history and inspect additional warning signs rather than treating absence alone as decisive. | [MostDomain — hMnUuibx6ZU @ 00:04:21] — index-status interpretation and additional screening. |
+| A successful health affiliate competitor built on an expired domain | Retain the reported traffic growth alongside the speaker's warning about neglected expertise, authority, and trust factors. | [Affiliate Credo — aQH5Bmsfr3A @ 00:07:46] — traffic growth and affiliate-site weaknesses. |
 
 ## Rebuild valuable URLs, restore context, and choose redirects deliberately
 
@@ -47,12 +47,12 @@ Koray Tuğberk GÜBÜ[R — l_Eiy1S5MeA @ 00:04:39] describes an expired domain 
 
 | Reconstruction situation | Reported treatment | Expert Source |
 | --- | --- | --- |
-| Historical snapshots preserve pages that a buyer wants to reconstruct | Inspect archive.org versions and use an archive rebuild where that approach fits the intended project. | SirLinksalot ([lfCYBd5qKMk @ 00:00:15]) — archive snapshots and rebuilding options. |
-| An affiliate project could use either restored pages or fresh writing | Prefer fresh content for the new affiliate site; the speaker distinguishes this from using archive rebuilds for PBNs. | SirLinksalot ([lfCYBd5qKMk @ 00:01:39]) — fresh-content preference and project distinction. |
-| An old URL retains valuable links from authoritative external documents | Revise the document while retaining topical entries, contextual terms, and answer terms that justify the historical links. | Koray Tuğberk GÜBÜR ([l_Eiy1S5MeA @ 00:06:07]) — historical URL resurrection. |
-| A linked historical permalink needs changing for the rebuilt website | Redirect the old permalink to the revised destination and use relevant internal links within the rebuilt support article. | SirLinksalot ([nSLIbiyP5vc @ 00:02:02]) — support hubs and changed-permalink redirects. |
-| Automatic matching sends an obsolete URL to the wrong replacement | Combine similar-post automation with a separate redirect tool so the incorrect destination can be manually corrected. | SirLinksalot ([nSLIbiyP5vc @ 00:05:25]) — similar-post matching and redirect correction. |
-| Search-engine requests keep returning to historical volumes and PDF locations | Refresh the old files and connect them to new content through relevant links informed by crawl-log observations. | Koray Tuğberk GÜBÜR ([l_Eiy1S5MeA @ 00:10:16]) — old-file crawling and new-content connections. |
+| Historical snapshots preserve pages that a buyer wants to reconstruct | Inspect archive.org versions and use an archive rebuild where that approach fits the intended project. | [SirLinksalot — lfCYBd5qKMk @ 00:00:15] — archive snapshots and rebuilding options. |
+| An affiliate project could use either restored pages or fresh writing | Prefer fresh content for the new affiliate site; the speaker distinguishes this from using archive rebuilds for PBNs. | [SirLinksalot — lfCYBd5qKMk @ 00:01:39] — fresh-content preference and project distinction. |
+| An old URL retains valuable links from authoritative external documents | Revise the document while retaining topical entries, contextual terms, and answer terms that justify the historical links. | Koray Tuğberk GÜBÜ[R — l_Eiy1S5MeA @ 00:06:07] — historical URL resurrection. |
+| A linked historical permalink needs changing for the rebuilt website | Redirect the old permalink to the revised destination and use relevant internal links within the rebuilt support article. | [SirLinksalot — nSLIbiyP5vc @ 00:02:02] — support hubs and changed-permalink redirects. |
+| Automatic matching sends an obsolete URL to the wrong replacement | Combine similar-post automation with a separate redirect tool so the incorrect destination can be manually corrected. | [SirLinksalot — nSLIbiyP5vc @ 00:05:25] — similar-post matching and redirect correction. |
+| Search-engine requests keep returning to historical volumes and PDF locations | Refresh the old files and connect them to new content through relevant links informed by crawl-log observations. | Koray Tuğberk GÜBÜ[R — l_Eiy1S5MeA @ 00:10:16] — old-file crawling and new-content connections. |
 
 **SOP — Standard Operating Procedure**
 
@@ -89,12 +89,12 @@ Koray Tuğberk GÜBÜ[R — l_Eiy1S5MeA @ 00:04:39] describes an expired domain 
 
 | Publication model or observation | Reported mechanism or check | Expert Source |
 | --- | --- | --- |
-| A LinkedIn article supported through an owned expired-domain redirect | Keep control of the redirect destination so supporting links can be repointed if a replacement article becomes necessary. | SEO Jesus ([AGcswUV4IEA @ 00:00:58]) — destination control for LinkedIn links. |
-| Revenue arriving while LinkedIn and Reddit experiments run together | Use separate tracking links for traffic sources and individual articles, which the speaker says the experiment lacked. | SEO Jesus ([AGcswUV4IEA @ 00:09:01]) — mixed experiments and insufficient attribution. |
-| A useful affiliate recommendation inside a discussion already attracting attention | Find a ranking or trending thread and contribute a relevant recommendation or comparison near the active discussion. | Magic Click Partners ([gK31bqBOj_k @ 00:03:14]) — established-thread comment placement. |
-| A purchased-upvote comment position challenged by another competing affiliate | The speaker reports overtaking a leading comment, then being displaced and facing continued spending to maintain position. | SEO Jesus ([AGcswUV4IEA @ 00:10:14]) — purchased upvotes and competitive displacement. |
-| A published sharing address differs from the page's canonical destination | Inspect canonical and redirect behavior before trying to index the address copied from the publishing interface. | Edward Sturm ([clcy9RbjrXQ @ 00:27:33]) — Floate's wrong-URL indexing warning. |
-| Multiple third-party pages repeat the same information in search results | Floate describes this repetition as influencing the consensus extracted into AI Overviews from ranking sources. | James Dooley ([XIZhTUQmcNI @ 00:05:43]) — Floate's third-party consensus account. |
+| A LinkedIn article supported through an owned expired-domain redirect | Keep control of the redirect destination so supporting links can be repointed if a replacement article becomes necessary. | [SEO Jesus — AGcswUV4IEA @ 00:00:58] — destination control for LinkedIn links. |
+| Revenue arriving while LinkedIn and Reddit experiments run together | Use separate tracking links for traffic sources and individual articles, which the speaker says the experiment lacked. | [SEO Jesus — AGcswUV4IEA @ 00:09:01] — mixed experiments and insufficient attribution. |
+| A useful affiliate recommendation inside a discussion already attracting attention | Find a ranking or trending thread and contribute a relevant recommendation or comparison near the active discussion. | [Magic Click Partners — gK31bqBOj_k @ 00:03:14] — established-thread comment placement. |
+| A purchased-upvote comment position challenged by another competing affiliate | The speaker reports overtaking a leading comment, then being displaced and facing continued spending to maintain position. | [SEO Jesus — AGcswUV4IEA @ 00:10:14] — purchased upvotes and competitive displacement. |
+| A published sharing address differs from the page's canonical destination | Inspect canonical and redirect behavior before trying to index the address copied from the publishing interface. | [Edward Sturm — clcy9RbjrXQ @ 00:27:33] — Floate's wrong-URL indexing warning. |
+| Multiple third-party pages repeat the same information in search results | Floate describes this repetition as influencing the consensus extracted into AI Overviews from ranking sources. | [James Dooley — XIZhTUQmcNI @ 00:05:43] — Floate's third-party consensus account. |
 
 ## Track enforcement, canonical behavior, and the limits speakers report
 
@@ -108,12 +108,12 @@ Koray Tuğberk GÜBÜ[R — l_Eiy1S5MeA @ 00:04:39] describes an expired domain 
 
 | Observed issue or disputed explanation | What the speaker reports | Expert Source |
 | --- | --- | --- |
-| Forbes Advisor loses visibility across a large group of queries | The hosts quote 1.7 million affected queries while retaining uncertainty about manual action versus algorithmic change. | Niche Pursuits Podcast ([0iNy5JybH4I @ 00:17:14]) — reported drop and uncertain cause. |
-| Sponsored publishing creates tension between search enforcement and media income | The channel describes European scrutiny as involving the effect of Google's crackdown on publishers relying on sponsored posts. | UltraSEOSolutions ([MLdjFE-yxMk @ 00:00:31]) — publisher-income and enforcement debate. |
-| Selected commercial queries still show sponsored or authority-hosted search results | Jacky checks casino and gold IRA results after the announcement and points to surviving placements. | Jacky Chou from Indexsy ([m1jRNdRvtb0 @ 00:05:33]) — surviving commercial-query examples. |
-| A newly ranking site appears to have few conventional backlinks | Berta describes network canonical relationships and recommends investigating beyond the backlink report and into source-code behavior. | SEO Boardroom ([CVctN2LgvDQ @ 00:06:34]) — Berta's canonical-network observations. |
-| A paid placement stops ranking after its host receives an action | Floate recounts placement investments becoming unproductive when the host's affected section no longer ranked. | Edward Sturm ([clcy9RbjrXQ @ 00:11:19]) — Floate's rented-page and host-action risks. |
-| Restored historical content attracts a complaint from an earlier rights holder | The speakers mention copyright letters and possible takedowns as an archive-rebuild issue they consider relatively rare. | SirLinksalot ([lfCYBd5qKMk @ 00:00:58]) — archive-content complaints and takedown discussion. |
+| Forbes Advisor loses visibility across a large group of queries | The hosts quote 1.7 million affected queries while retaining uncertainty about manual action versus algorithmic change. | [Niche Pursuits Podcast — 0iNy5JybH4I @ 00:17:14] — reported drop and uncertain cause. |
+| Sponsored publishing creates tension between search enforcement and media income | The channel describes European scrutiny as involving the effect of Google's crackdown on publishers relying on sponsored posts. | [UltraSEOSolutions — MLdjFE-yxMk @ 00:00:31] — publisher-income and enforcement debate. |
+| Selected commercial queries still show sponsored or authority-hosted search results | Jacky checks casino and gold IRA results after the announcement and points to surviving placements. | [Jacky Chou from Indexsy — m1jRNdRvtb0 @ 00:05:33] — surviving commercial-query examples. |
+| A newly ranking site appears to have few conventional backlinks | Berta describes network canonical relationships and recommends investigating beyond the backlink report and into source-code behavior. | [SEO Boardroom — CVctN2LgvDQ @ 00:06:34] — Berta's canonical-network observations. |
+| A paid placement stops ranking after its host receives an action | Floate recounts placement investments becoming unproductive when the host's affected section no longer ranked. | [Edward Sturm — clcy9RbjrXQ @ 00:11:19] — Floate's rented-page and host-action risks. |
+| Restored historical content attracts a complaint from an earlier rights holder | The speakers mention copyright letters and possible takedowns as an archive-rebuild issue they consider relatively rare. | [SirLinksalot — lfCYBd5qKMk @ 00:00:58] — archive-content complaints and takedown discussion. |
 
 > **OPERATOR GATE — Checks drawn from the speakers' stated failure modes**
 > 

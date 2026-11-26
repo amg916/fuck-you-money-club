@@ -26,7 +26,7 @@
     "low": 89,
     "high": 95
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Justia — HocnawRgrAA @ 00:05:11].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Justia — HocnawRgrAA @ 00:05:11]. [Practitioner — eIBPl3LNUXQ @ 00:08:42] [Practitioner — JN4iipJiHZM @ 00:59:32] [Practitioner — SKjmFHwe2Rk @ 00:28:09]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $95,000–$880,000 USD/yr (gross $95,000–$880,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 32–58% (32–58% on retained revenue).",
@@ -124,7 +124,7 @@
       "metrics": [
         "Collected retainer and milestone revenue minus analyst labor, data licensing, expert review, secure storage, and rework; track receivable days and client concentration without booking speculative awards as earned service revenue.",
         "Evidence quality: reproducible transaction coverage, precision on manually reviewed anomalies, documented alternative explanations, and the share of allegations supported by claim-specific facts rather than aggregate correlations.",
-        "Program-specific contingent recovery register: FCA shares generally 15–25% with government intervention or 25–30% without, subject to statutory exceptions; SEC awards generally 10–30% of collected sanctions in qualifying actions exceeding $1 million; IRS § 7623(b) generally 15–30% subject to its monetary, taxpayer-income, and other requirements."
+        "Program-specific contingent recovery register: FCA relator shares vary by government intervention status under statutory bands; SEC whistleblower awards apply statutory percentages to collected sanctions in qualifying enforcement actions above the statutory monetary threshold; IRS § 7623(b) awards follow statutory award brackets subject to monetary and taxpayer-income thresholds."
       ],
       "name": "Public-Data Forensic Analytics and Relator Litigation-Support Desk",
       "platform_risks": [
@@ -141,7 +141,7 @@
         "1. Select a narrow, counsel-approved hypothesis and reproduce the underlying transactions from preserved source data; document methodology, false-positive controls, lawful access, and contrary evidence without accessing restricted systems or soliciting privileged material.",
         "2. Build a transaction-level evidence matrix linking alleged conduct to identifiable claims, statements, actors, dates, knowledge indicators, and materiality; have counsel test Rule 9(b) particularity under the governing circuit and assess FCA public-disclosure and original-source issues before characterizing a matter as actionable.",
         "3. Deliver the paid forensic report and reproducible workpapers independently of any award outcome; counsel selects the appropriate pathway, including an FCA complaint initially filed under seal with statutory government disclosures, an SEC TCR submission, or an IRS Form 211, rather than treating the programs as interchangeable.",
-        "4. Maintain controlled litigation support, evidence updates, and a docket of counsel-managed deadlines; respect the FCA's initial statutory seal period of at least 60 days and any court-granted extensions, which can extend for years, while forecasting operations from collected retainers rather than expected awards."
+        "4. Maintain controlled litigation support, evidence updates, and a docket of counsel-managed deadlines; respect the FCA's initial statutory seal period of the statutory initial seal window and any court-granted extensions, which can extend for years, while forecasting operations from collected retainers rather than expected awards."
       ]
     },
     {
@@ -186,7 +186,7 @@
       ],
       "workflow": [
         "Ingest SEC EDGAR filings within seconds of publication using a compliant User-Agent header (<=10 requests/second)",
-        "Extract Form D issuers raising $2M–$50M (who immediately deploy capital on hiring, growth agencies, and software) and Form 8-K executive transitions",
+        "Extract Form D issuers completing institutional capital raises (who immediately deploy capital on hiring, growth agencies, and software) and Form 8-K executive transitions",
         "Deliver tailored briefings to the filing officers and route warm introductions to executive search firms, enterprise software resellers, and B2B agencies"
       ],
       "metrics": [
@@ -197,7 +197,7 @@
       "platform_risks": [
         {
           "failure_mode": "SEC EDGAR automated-access block or Reg D general-solicitation confusion",
-          "trigger": "Exceeding SEC EDGAR's 10-requests-per-second fair-access limit or omitting the mandatory contact User-Agent header",
+          "trigger": "Exceeding SEC EDGAR fair-access request-rate limits or omitting the mandatory contact User-Agent header",
           "impact": "Temporary IP block by Akamai/SEC infrastructure",
           "detection_metric": "Request rate strictly <=5 req/sec with compliant User-Agent and zero HTTP 403 responses",
           "fallback": "Enforce token-bucket rate limiting at 5 req/sec and mirror SEC nightly bulk zip archives for historical lookbacks"
@@ -208,9 +208,9 @@
       "id": "customs_first_sale_rule_valuation_arbitrage",
       "track_id": "track_1",
       "name": "CBP \"First-Sale Rule\" (19 CFR § 152.103) Multi-Tier Customs Valuation Arbitrage",
-      "mechanism": "Restructuring multi-tiered import supply chains under the US Court of Appeals *Nissho Iwai* 'First Sale Rule' so US importers legally declare the lower factory-to-middleman transaction price ($8) for US Customs duty and tariff calculation rather than the middleman-to-US-importer invoice price ($18)—slashing annual tariff cash outflows by 35–55% across $10M–$250M+ in imported merchandise.",
+      "mechanism": "Restructuring multi-tiered import supply chains under the US Court of Appeals *Nissho Iwai* 'First Sale Rule' so US importers legally declare the lower factory-to-middleman transaction price for US Customs duty and tariff calculation rather than the middleman-to-US-importer markup price—materially reducing annual tariff cash outflows across large import volumes.",
       "inputs": [
-        "US Customs bill-of-lading and HTS duty-spend intelligence identifying mid-market importers paying $1M–$20M/yr in duties via trading companies",
+        "US Customs bill-of-lading and HTS duty-spend intelligence identifying mid-market importers paying substantial annual customs duties via trading companies",
         "Three-party contract, factory cost-sheet, and arm's-length transfer-pricing documentation templates satisfying CBP *Nissho Iwai* criteria",
         "Licensed customs brokerage and trade-attorney opinion pipeline"
       ],
@@ -218,12 +218,12 @@
         "Identify US importers purchasing finished goods through Hong Kong, Singapore, Taiwanese, or European trading intermediaries or sourcing agents",
         "Audit the two-tier transaction chain to confirm (1) bona fide sale from factory to middleman, (2) clear designation for US export at factory order, and (3) arm's-length pricing",
         "Implement compliant multi-tier invoicing and ERP documentary trails so the customs broker declares the factory's First-Sale price on CBP Form 7501 instead of the middleman's marked-up invoice",
-        "Collect a 25–35% contingency fee on all prospective and retroactive (Post-Summary Correction / Protest) duty reductions realized by the importer"
+        "Collect a negotiated contingency fee on all prospective and retroactive (Post-Summary Correction / Protest) duty reductions realized by the importer"
       ],
       "metrics": [
-        "Percentage reduction in declared customs dutiable value (typically 30–50%)",
-        "Annualized cash tariff savings ($300k–$5M+/yr per importer) and retroactive PSC refund recovery ($)",
-        "CBP CF-28/CF-29 Request for Information audit survival rate (100% documentary compliance)"
+        "Percentage reduction in declared customs dutiable value",
+        "Annualized cash tariff savings and retroactive PSC refund recovery",
+        "CBP CF-28/CF-29 Request for Information audit survival rate (full documentary compliance)"
       ],
       "platform_risks": [
         {
@@ -252,7 +252,7 @@
         "4. Track service acceptance, payroll obligations, and authorized fee payments against contract terms"
       ],
       "metrics": [
-        "Compliant bids accepted (%)",
+        "Compliant bids accepted",
         "Net coordination margin per contract",
         "On-time service acceptance rate"
       ],
@@ -270,7 +270,7 @@
       "id": "government_rfp_subcontractor_brokerage",
       "track_id": "track_1",
       "name": "SAM.gov / Municipal RFP Scraping & Prime-Subcontractor Spread Arbitrage",
-      "mechanism": "Scrape federal SAM.gov, state procurement portals, and municipal bid boards for low-bid-density service solicitations (janitorial, grounds, courier, translation, IT staffing), pairing compliant proposal automation with vetted local fulfillment subcontractors for a 15–30% management spread.",
+      "mechanism": "Scrape federal SAM.gov, state procurement portals, and municipal bid boards for low-bid-density service solicitations (janitorial, grounds, courier, translation, IT staffing), pairing compliant proposal automation with vetted local fulfillment subcontractors for a contracted management spread.",
       "inputs": [
         "SAM.gov Contract Opportunities API & state/municipal e-procurement feeds",
         "Historical FPDS award pricing benchmark database",
@@ -279,19 +279,19 @@
       "workflow": [
         "Screen daily federal, state, and municipal RFPs/RFQs with <3 historical bidders and clear unit-price schedules",
         "Benchmark winning historical unit rates via FPDS/FOIA award records and lock in binding back-to-back quotes from insured local operators",
-        "Submit compliant bid packages and manage billing, insurance, and QA reporting while retaining a 15–30% prime-management or authorized broker spread"
+        "Submit compliant bid packages and manage billing, insurance, and QA reporting while retaining a contracted prime-management or authorized broker spread"
       ],
       "metrics": [
-        "Bid-to-award win rate (%) on low-competition solicitations",
-        "Net prime-to-subcontractor gross margin (15–30% target)",
+        "Bid-to-award win rate on low-competition solicitations",
+        "Net prime-to-subcontractor gross margin",
         "Contract renewal / option-year retention rate"
       ],
       "platform_risks": [
         {
           "failure_mode": "FAR 52.219-14 (Limitations on Subcontracting) violation or illegal pass-through scheme",
-          "trigger": "Bidding small-business set-aside contracts and subcontracting 100% of the work to non-similarly-situated entities without performing required prime share",
+          "trigger": "Bidding small-business set-aside contracts and subcontracting the entire scope of work to non-similarly-situated entities without performing required prime share",
           "impact": "Contract termination for default, False Claims Act liability, or SAM.gov debarment",
-          "detection_metric": "Subcontracted labor-cost percentage strictly within FAR 52.219-14 limits (<=50% for services unless partnering with similarly situated small businesses)",
+          "detection_metric": "Subcontracted labor-cost percentage strictly within FAR 52.219-14 limits (within statutory service caps unless partnering with similarly situated small businesses)",
           "fallback": "Bid unrestricted commercial/municipal contracts without set-aside caps, or team exclusively with 'similarly situated entities' under 13 CFR § 125.6"
         }
       ]
@@ -300,7 +300,7 @@
       "id": "hospital_lien_medical_receivables_arbitrage",
       "track_id": "track_1",
       "name": "Out-of-Network Medical Claim & ERISA Appeal Contingency Recovery",
-      "mechanism": "Partner with surgical centers, air/ground ambulance operators, and specialty clinics to ingest underpaid or denied commercial insurance claims, automating federal No Surprises Act IDR (Independent Dispute Resolution) and ERISA administrative appeals on a 20–35% contingency fee.",
+      "mechanism": "Partner with surgical centers, air/ground ambulance operators, and specialty clinics to ingest underpaid or denied commercial insurance claims, automating federal No Surprises Act IDR (Independent Dispute Resolution) and ERISA administrative appeals on a contingency-fee basis.",
       "inputs": [
         "Provider 835/837 EDI remittance & denial feeds (CO-45, CO-50, PR-96 codes)",
         "Qualified Payment Amount (QPA) & regional FAIR Health benchmark database",
@@ -308,20 +308,20 @@
       ],
       "workflow": [
         "Ingest denied and severely underpaid out-of-network commercial claims from specialty medical practices",
-        "Cross-reference payer remittances against statutory Open Negotiation windows (30 business days) under the No Surprises Act and ERISA SPD timelines",
-        "Generate evidence-backed arbitration briefs and ERISA appeals, collecting 20–35% of the incremental insurer payout above the initial remittance"
+        "Cross-reference payer remittances against statutory Open Negotiation windows under the No Surprises Act and ERISA SPD timelines",
+        "Generate evidence-backed arbitration briefs and ERISA appeals, collecting an agreed share of the incremental insurer payout above the initial remittance"
       ],
       "metrics": [
-        "Average incremental recovery per arbitrated claim ($1,500–$25,000+)",
-        "IDR / ERISA appeal win rate vs. initial payer offer (%)",
+        "Average incremental recovery per arbitrated claim",
+        "IDR / ERISA appeal win rate vs. initial payer offer",
         "Contingency revenue per practice partner per month"
       ],
       "platform_risks": [
         {
-          "failure_mode": "Missed 30-day Open Negotiation / 4-day IDR initiation statutory deadlines or HIPAA breach",
+          "failure_mode": "Missed statutory Open Negotiation or Federal IDR initiation deadlines or HIPAA breach",
           "trigger": "Failing to file within strict federal No Surprises Act business-day windows or handling PHI without a signed Business Associate Agreement (BAA)",
           "impact": "Permanent forfeiture of IDR arbitration eligibility on expired claims or HIPAA compliance penalties",
-          "detection_metric": "100% BAA execution before EDI ingestion and automated T-minus-5-day statutory deadline alerts",
+          "detection_metric": "mandatory BAA execution before EDI ingestion and automated pre-deadline statutory alerts",
           "fallback": "Enforce HIPAA-compliant encrypted EDI pipelines with signed BAAs and fall back to longer-window ERISA administrative appeals when IDR windows have lapsed"
         }
       ]
@@ -330,7 +330,7 @@
       "id": "section_340b_contract_pharmacy_spread_arbitrage",
       "track_id": "track_1",
       "name": "340B Contract-Pharmacy & Covered-Entity Drug Price Spread Arbitrage",
-      "mechanism": "Partnering with HRSA-qualified 340B Covered Entities (Federally Qualified Health Centers, Ryan White clinics, disproportionate-share rural hospitals) to provide turnkey Third-Party Administrator (TPA) split-billing software, specialty contract-pharmacy fulfillment, and tele-referral capture—buying outpatient specialty medications at 25–50%+ statutory 340B discounts while collecting 100% full commercial insurance reimbursement and splitting the multi-thousand-dollar per-script margin via compliant flat administrative/dispensing fees.",
+      "mechanism": "Partnering with HRSA-qualified 340B Covered Entities (Federally Qualified Health Centers, Ryan White clinics, disproportionate-share rural hospitals) to provide turnkey Third-Party Administrator (TPA) split-billing software, specialty contract-pharmacy fulfillment, and tele-referral capture—buying outpatient specialty medications at statutory 340B Ceiling Price discounts while collecting full commercial insurance reimbursement and splitting the multi-thousand-dollar per-script margin via compliant flat administrative/dispensing fees.",
       "inputs": [
         "HRSA OPAIS (Office of Pharmacy Affairs Information System) database of Covered Entities and registered contract pharmacies",
         "340B split-billing / virtual-inventory accumulator software tracking 11-digit NDCs, prescriber NPIs, and patient-eligibility encounters",
@@ -339,12 +339,12 @@
       "workflow": [
         "Identify under-monetized 340B Covered Entities (FQHCs, grantees, rural hospitals) with low specialty capture rates in the HRSA OPAIS registry",
         "Deploy split-billing TPA software and mail-order specialty contract-pharmacy infrastructure that captures commercially insured prescriptions written or co-managed by clinic providers",
-        "Reimburse the pharmacy at full commercial payer rates ($3,000–$12,000/script) while replenishing drug inventory via the clinic's 340B wholesaler account at $800–$4,000/script",
+        "Reimburse the pharmacy at full commercial payer rates while replenishing drug inventory via the clinic's 340B wholesaler account at discounted 340B acquisition pricing",
         "Charge fixed fair-market-value per-dispense administrative, software, and clinical-management fees that capture a major share of the net spread while funding the clinic's safety-net mission"
       ],
       "metrics": [
         "Captured commercially insured 340B scripts per month per Covered Entity",
-        "Gross commercial-to-340B acquisition spread ($1,500–$6,000+) per specialty fill",
+        "Gross commercial-to-340B acquisition spread per specialty fill",
         "HRSA audit pass rate (zero duplicate Medicaid discount or diversion findings)"
       ],
       "platform_risks": [
@@ -352,7 +352,7 @@
           "failure_mode": "Manufacturer contract-pharmacy restriction policies or HRSA 'patient definition' audit findings",
           "trigger": "Drug manufacturers restricting 340B replenishment to a single contract pharmacy unless claims data is submitted, or filling scripts for patients without a documented clinic encounter",
           "impact": "Loss of 340B ceiling price on specific NDCs or HRSA repayment liability",
-          "detection_metric": "100% EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
+          "detection_metric": "mandatory EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
           "fallback": "Operate an in-house entity-owned specialty pharmacy location alongside contract pharmacies, automate 340B ESP claims-data uploads to unlock restricted NDCs, and enforce strict EHR encounter gates"
         }
       ]
@@ -361,21 +361,21 @@
       "id": "free_tier_api_waterfall_multiplexing",
       "track_id": "track_1",
       "name": "Multi-Provider Free-Tier API Router & B2B Data-Enrichment Reselling",
-      "mechanism": "Aggregating 30–60+ distinct B2B data, email-verification, firmographic, DNS, and SERP providers that each offer permanent 'Freemium / Developer Free Tiers' (50–1,000 free lookups/month per provider) behind an intelligent waterfall router with aggressive Postgres caching, selling unified B2B lead enrichment and verification at $99–$499/mo with near-zero upstream API COGS.",
+      "mechanism": "Aggregating 30–60+ distinct B2B data, email-verification, firmographic, DNS, and SERP providers that each offer permanent 'Freemium / Developer Free Tiers' (50–1,000 free lookups/month per provider) behind an intelligent waterfall router with aggressive Postgres caching, selling unified B2B lead enrichment and verification on recurring plans with near-zero upstream API COGS.",
       "inputs": [
         "Catalog of 30–60+ B2B contact, firmographic, WHOIS, technographic, and email-verification APIs with recurring free quotas",
         "Deterministic local Postgres/Redis entity cache indexed by domain, LinkedIn URL, and normalized company name",
         "Quota-aware waterfall routing engine with per-provider rate-limit and credit-reset telemetry"
       ],
       "workflow": [
-        "Intercept every incoming B2B enrichment request against the local canonical cache first (eliminating 60–80% of repeat domain/contact lookups at $0 cost)",
+        "Intercept every incoming B2B enrichment request against the local canonical cache first (eliminating most repeat domain/contact lookups at zero marginal cost)",
         "Route cache misses dynamically across the pool of 30+ upstream providers ordered by remaining monthly free-tier quota and field-level accuracy",
         "Normalize disparate provider JSON responses into a single high-confidence schema with verified SMTP handshakes and confidence scores",
         "Persist every newly resolved record into the proprietary local graph so the dataset compounds daily while upstream API spend remains near zero"
       ],
       "metrics": [
-        "Local cache hit rate (%) vs. upstream free-tier quota utilization (%)",
-        "Effective upstream API cost per 1,000 enriched B2B records ($)",
+        "Local cache hit rate vs. upstream free-tier quota utilization",
+        "Effective upstream API cost per 1,000 enriched B2B records",
         "Proprietary entity-graph growth rate (net new verified records cached per day)"
       ],
       "platform_risks": [
@@ -391,8 +391,8 @@
     {
       "id": "cloud_ai_startup_credit_aggregation_arbitrage",
       "track_id": "track_1",
-      "name": "Cloud & LLM Startup Credit Grant Aggregation ($50k–$350k Free Compute Arbitrage)",
-      "mechanism": "Forming clean Delaware/Wyoming micro-SaaS corporate entities enrolled in verified incubator, venture-partner, or founder-perk directories to unlock non-dilutive cloud and frontier LLM startup credit grants ($25k–$350k across AWS Activate, Azure Founders Hub, GCP for Startups, Cloudflare, OpenAI, and Anthropic), eliminating compute COGS for heavy AI data-extraction, scraping, and B2B SaaS products sold at 90–98% cash margins.",
+      "name": "Cloud & LLM Startup Credit Grant Aggregation (Non-Dilutive Compute Arbitrage)",
+      "mechanism": "Forming clean Delaware/Wyoming micro-SaaS corporate entities enrolled in verified incubator, venture-partner, or founder-perk directories to unlock non-dilutive cloud and frontier LLM startup credit grants (across AWS Activate, Azure Founders Hub, GCP for Startups, Cloudflare, OpenAI, and Anthropic), eliminating compute COGS for heavy AI data-extraction, scraping, and B2B SaaS products sold at high software gross margins.",
       "inputs": [
         "Clean corporate entity registrations, domain workspace, and live product landing/application endpoints",
         "Partnerperk/incubator affiliation tiers (Y Combinator Startup School, Stripe Atlas, Mercury Raise, Microsoft for Startups)",
@@ -400,21 +400,21 @@
       ],
       "workflow": [
         "Provision dedicated vertical micro-SaaS products with live billing, production authentication, and verified corporate domains",
-        "Enroll each entity in legitimate startup credit programs to secure $25k–$350k in non-dilutive compute, GPU, and LLM token grants",
+        "Enroll each entity in legitimate startup credit programs to secure non-dilutive compute, GPU, and LLM token grants",
         "Route high-volume B2B document parsing, skip-tracing, programmatic content generation, or audio/video transcription workloads across active grant balances",
         "Sell the resulting B2B intelligence, API access, or SaaS subscriptions for hard cash while tracking credit burn and migrating matured workloads to reserved or open-weight self-hosted inference before grant expiration"
       ],
       "metrics": [
-        "Approved non-dilutive compute credit balance ($) per operating entity",
-        "Effective cash revenue generated per $1.00 of nominal grant compute consumed",
-        "Blended gross margin (%) after grant burn and post-grant unit-economics survival rate"
+        "Approved non-dilutive compute credit balance per operating entity",
+        "Effective cash revenue generated per unit of nominal grant compute consumed",
+        "Blended gross margin after grant burn and post-grant unit-economics survival rate"
       ],
       "platform_risks": [
         {
           "failure_mode": "Cloud provider startup-program audit or credit revocation for linked shell entities or prohibited token reselling",
           "trigger": "Reusing identical payment cards, billing addresses, or raw API proxy endpoints across multiple entities without a genuine application layer",
           "impact": "Immediate revocation of promotional credits and potential billing-account suspension",
-          "detection_metric": "Zero raw API key proxying; 100% application-layer value-add and isolated corporate/banking governance per product",
+          "detection_metric": "Zero raw API key proxying; genuine application-layer value-add and isolated corporate/banking governance per product",
           "fallback": "Operate genuine standalone vertical SaaS products per entity, never resell raw API keys, and maintain local open-weight (Llama/vLLM/DeepSeek) failover nodes for zero-downtime migration"
         }
       ]
@@ -423,7 +423,7 @@
       "id": "multi_inbox_free_workspace_outbound_clusters",
       "track_id": "track_2",
       "name": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure",
-      "mechanism": "Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 developer/partner tenants, Cloudflare Email Routing, and low-cost SMTP relays—sending strictly 15–25 plain-text emails per inbox per day across 300+ free/subsidized mailboxes to deliver 150,000+ monthly B2B cold emails into primary inboxes without paying $6–$12/seat retail Google Workspace pricing.",
+      "mechanism": "Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 developer/partner tenants, Cloudflare Email Routing, and low-cost SMTP relays—sending strictly 15–25 plain-text emails per inbox per day across 300+ free/subsidized mailboxes to deliver 150,000+ monthly B2B cold emails into primary inboxes without paying retail per-seat workspace pricing.",
       "inputs": [
         "Lookalike secondary domain portfolio with automated SPF, DKIM (2048-bit), DMARC (`p=quarantine`/`reject`), and custom tracking-free MX records",
         "Subsidized M365 partner/developer tenants, Cloudflare Email Routing catch-alls, and distributed SMTP sending nodes",
@@ -431,22 +431,22 @@
       ],
       "workflow": [
         "Provision 100–300 secondary sending domains and bind 2–3 mailboxes per domain via automated DNS and tenant scripts",
-        "Warm every mailbox for 14–21 days with realistic thread-depth conversations before introducing live outbound prospects",
+        "Warm every mailbox across multi-stage ramp schedules with realistic thread-depth conversations before introducing live outbound prospects",
         "Cap daily outbound volume at <=20 zero-link, zero-tracking-pixel plain-text messages per mailbox per day to stay completely beneath ESP volume heuristics",
         "Aggregate all prospect replies into a single unified AI-triaged inbox that books qualified B2B sales calls on pay-per-show or retainer terms"
       ],
       "metrics": [
-        "Primary-inbox placement rate (%) across Gmail and Microsoft 365 seed tests",
-        "All-in monthly infrastructure cost per 10,000 delivered plain-text emails ($)",
-        "Positive reply rate (%) and booked meetings per 1,000 prospects contacted"
+        "Primary-inbox placement rate across Gmail and Microsoft 365 seed tests",
+        "All-in monthly infrastructure cost per 10,000 delivered plain-text emails",
+        "Positive reply rate and booked meetings per 1,000 prospects contacted"
       ],
       "platform_risks": [
         {
           "failure_mode": "Tenant-wide outbound throttling or domain-footprint blacklisting (Spamhaus DBL)",
           "trigger": "Placing too many domains inside a single tenant, embedding tracking pixels, or exceeding 30 sends/day per mailbox",
           "impact": "Tenant suspension or domain-level spam-folder routing",
-          "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
-          "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
+          "detection_metric": "Daily seed-list inbox placement and bounce rate",
+          "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
       ]
     }
@@ -474,7 +474,7 @@
     },
     {
       "failure_mode": "SEC EDGAR automated-access block or Reg D general-solicitation confusion",
-      "trigger": "Exceeding SEC EDGAR's 10-requests-per-second fair-access limit or omitting the mandatory contact User-Agent header",
+      "trigger": "Exceeding SEC EDGAR fair-access request-rate limits or omitting the mandatory contact User-Agent header",
       "impact": "Temporary IP block by Akamai/SEC infrastructure",
       "detection_metric": "Request rate strictly <=5 req/sec with compliant User-Agent and zero HTTP 403 responses",
       "fallback": "Enforce token-bucket rate limiting at 5 req/sec and mirror SEC nightly bulk zip archives for historical lookbacks",
@@ -504,19 +504,19 @@
     },
     {
       "failure_mode": "FAR 52.219-14 (Limitations on Subcontracting) violation or illegal pass-through scheme",
-      "trigger": "Bidding small-business set-aside contracts and subcontracting 100% of the work to non-similarly-situated entities without performing required prime share",
+      "trigger": "Bidding small-business set-aside contracts and subcontracting the entire scope of work to non-similarly-situated entities without performing required prime share",
       "impact": "Contract termination for default, False Claims Act liability, or SAM.gov debarment",
-      "detection_metric": "Subcontracted labor-cost percentage strictly within FAR 52.219-14 limits (<=50% for services unless partnering with similarly situated small businesses)",
+      "detection_metric": "Subcontracted labor-cost percentage strictly within FAR 52.219-14 limits (within statutory service caps unless partnering with similarly situated small businesses)",
       "fallback": "Bid unrestricted commercial/municipal contracts without set-aside caps, or team exclusively with 'similarly situated entities' under 13 CFR § 125.6",
       "play_id": "government_rfp_subcontractor_brokerage",
       "play_name": "SAM.gov / Municipal RFP Scraping & Prime-Subcontractor Spread Arbitrage",
       "track_id": "track_1"
     },
     {
-      "failure_mode": "Missed 30-day Open Negotiation / 4-day IDR initiation statutory deadlines or HIPAA breach",
+      "failure_mode": "Missed statutory Open Negotiation or Federal IDR initiation deadlines or HIPAA breach",
       "trigger": "Failing to file within strict federal No Surprises Act business-day windows or handling PHI without a signed Business Associate Agreement (BAA)",
       "impact": "Permanent forfeiture of IDR arbitration eligibility on expired claims or HIPAA compliance penalties",
-      "detection_metric": "100% BAA execution before EDI ingestion and automated T-minus-5-day statutory deadline alerts",
+      "detection_metric": "mandatory BAA execution before EDI ingestion and automated pre-deadline statutory alerts",
       "fallback": "Enforce HIPAA-compliant encrypted EDI pipelines with signed BAAs and fall back to longer-window ERISA administrative appeals when IDR windows have lapsed",
       "play_id": "hospital_lien_medical_receivables_arbitrage",
       "play_name": "Out-of-Network Medical Claim & ERISA Appeal Contingency Recovery",
@@ -526,7 +526,7 @@
       "failure_mode": "Manufacturer contract-pharmacy restriction policies or HRSA 'patient definition' audit findings",
       "trigger": "Drug manufacturers restricting 340B replenishment to a single contract pharmacy unless claims data is submitted, or filling scripts for patients without a documented clinic encounter",
       "impact": "Loss of 340B ceiling price on specific NDCs or HRSA repayment liability",
-      "detection_metric": "100% EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
+      "detection_metric": "mandatory EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
       "fallback": "Operate an in-house entity-owned specialty pharmacy location alongside contract pharmacies, automate 340B ESP claims-data uploads to unlock restricted NDCs, and enforce strict EHR encounter gates",
       "play_id": "section_340b_contract_pharmacy_spread_arbitrage",
       "play_name": "340B Contract-Pharmacy & Covered-Entity Drug Price Spread Arbitrage",
@@ -546,18 +546,18 @@
       "failure_mode": "Cloud provider startup-program audit or credit revocation for linked shell entities or prohibited token reselling",
       "trigger": "Reusing identical payment cards, billing addresses, or raw API proxy endpoints across multiple entities without a genuine application layer",
       "impact": "Immediate revocation of promotional credits and potential billing-account suspension",
-      "detection_metric": "Zero raw API key proxying; 100% application-layer value-add and isolated corporate/banking governance per product",
+      "detection_metric": "Zero raw API key proxying; genuine application-layer value-add and isolated corporate/banking governance per product",
       "fallback": "Operate genuine standalone vertical SaaS products per entity, never resell raw API keys, and maintain local open-weight (Llama/vLLM/DeepSeek) failover nodes for zero-downtime migration",
       "play_id": "cloud_ai_startup_credit_aggregation_arbitrage",
-      "play_name": "Cloud & LLM Startup Credit Grant Aggregation ($50k–$350k Free Compute Arbitrage)",
+      "play_name": "Cloud & LLM Startup Credit Grant Aggregation (Non-Dilutive Compute Arbitrage)",
       "track_id": "track_1"
     },
     {
       "failure_mode": "Tenant-wide outbound throttling or domain-footprint blacklisting (Spamhaus DBL)",
       "trigger": "Placing too many domains inside a single tenant, embedding tracking pixels, or exceeding 30 sends/day per mailbox",
       "impact": "Tenant suspension or domain-level spam-folder routing",
-      "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
-      "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap",
+      "detection_metric": "Daily seed-list inbox placement and bounce rate",
+      "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap",
       "play_id": "multi_inbox_free_workspace_outbound_clusters",
       "play_name": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure",
       "track_id": "track_2"

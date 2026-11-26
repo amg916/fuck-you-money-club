@@ -60,7 +60,7 @@
   "title": "JUDGMENT RECOVERY",
   "subtitle": "Take the Assignment, Trace the Assets, Levy Every Bank, Record the Lien, and Keep the Judgment Alive Without Breaking Collection Rules",
   "chapter_count": 12,
-  "total_word_count": 74083,
+  "total_word_count": 74511,
   "expert_youtube_link_count": 212,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,94 +76,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:25Z",
+  "updated_at": "2026-11-26T23:39:55Z",
   "provenance_verification": {
     "volume_id": "vol-015-judgment-recovery",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "afe5b31414b04506e74b604421b10be424505b6650fba2995ea32863eb8ed538",
+    "content_sha256": "771f88a7fe9a99706501bc5691c91503a2b74fa1d44ed4664f275dc290432e3e",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 686,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 212,
+      "operator_plays": 15,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "377618d987306ace72d0bf8323474b90dc6f3dbbbe74c51ef1abb3fb301bc930",
+    "claim_ledger_sha256": "52add4cdf701354cef766bb666b7ae5491819a01618c9240eba80ed82d0366d9",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Judgment recovery operators agree on the opening: courts award money but never enforce it, and roughly 79 to 80 percent ",
+        "claim_excerpt": "I filled out all the paperwork, submitted it to the court, filed it with the sheriff's department, paid all this money f",
         "references": [
           {
-            "channel": "Hard Hat Economics",
-            "video_id": "-FdK6kbQiio",
-            "cited_sec": 136,
-            "ceil_bound": 480,
-            "lexical_overlap": 36
+            "channel": "Judgment Recovery Training Online",
+            "video_id": "U_rmTsuyYV8",
+            "cited_sec": 54,
+            "ceil_bound": 205,
+            "lexical_overlap": 20
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Operator Share Per 100-Letter Batch About $8,000 plus accrued interest and enforcement costs Seven to nine winning files",
+        "claim_excerpt": "How to really make $100,000 a year without ever collecting a court judgment yourself; every year many people attempt to ",
         "references": [
           {
-            "channel": "Cross the River, Find the Treasure",
-            "video_id": "TiGcICs90xE",
-            "cited_sec": 118,
-            "ceil_bound": 163,
-            "lexical_overlap": 21
+            "channel": "TheJRInstitute",
+            "video_id": "HCKxJmuEUR8",
+            "cited_sec": 133,
+            "ceil_bound": 173,
+            "lexical_overlap": 25
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Settlement Stream From Ten Files A Month About $3,000 per month by the third month Rich Meyer trades writ dismissal for ",
+        "claim_excerpt": "Most of the time they're just going to wait for the judgment to fall off. They're not concerned about the debt against t",
         "references": [
           {
-            "channel": "Default Investor Association",
-            "video_id": "fjA8sRRh0ZI",
-            "cited_sec": 1333,
-            "ceil_bound": 3710,
-            "lexical_overlap": 15
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Direct Hours Per Judgment One to two hours across an average eight-week collection Evan Ross describes the Judgment Busi",
-        "references": [
-          {
-            "channel": "Franchise Brokers Association",
-            "video_id": "YqjXCyNkUZ8",
-            "cited_sec": 338,
-            "ceil_bound": 538,
-            "lexical_overlap": 19
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Collectible Share Of Unpaid Judgments About 70 percent of 19 billion dollars in old unpaid judgments Cynthia Schmidt dec",
-        "references": [
-          {
-            "channel": "Collect Back Rent Training Course",
-            "video_id": "5T2nU_IZTXs",
-            "cited_sec": 43,
-            "ceil_bound": 242,
+            "channel": "SurplusFundsRiches",
+            "video_id": "cKgzsxKOOxs",
+            "cited_sec": 52,
+            "ceil_bound": 519,
             "lexical_overlap": 12
           }
         ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "The judgment recovery business can be a complicated adventure; this is not a get rich quick system, you are beginning a ",
+        "references": [
+          {
+            "channel": "Cross the River, Find the Treasure",
+            "video_id": "qHxMlQjoBsU",
+            "cited_sec": 171,
+            "ceil_bound": 345,
+            "lexical_overlap": 16
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "The states are passing laws that are making it darn near impossible to collect the judgments; it's becoming more difficu",
+        "references": [
+          {
+            "channel": "surplusfundswealth1",
+            "video_id": "ML9MBLDQFHY",
+            "cited_sec": 15,
+            "ceil_bound": 246,
+            "lexical_overlap": 25
+          }
+        ]
       }
-    ]
+    ],
+    "builder_source_sha256": "43c06a34b31f04ee1c29ce77"
   }
 }

@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Operators at Pax8, Stratos Cloud Alliance, Manage Protect, Leader and the m365 Show agree on the core CSP play: the partner owns billing, provisioning and first-line support, the license throws off thin margin, and the money sits in services stacked on top. The street split is direct versus indirect. Direct bill now demands $1 million in trailing CSP revenue, up from $300,000, plus a solutions partner designation, a paid support plan and a billing marketplace Stratos prices upwards of $100,000, so Pax8 expects upwards of two-thirds of direct partners to move indirect. Indirect resellers need only $1,000 USD a year to stay authorized and $25,000 to chase rebates, and Stratos insists they earn identical back-end incentives. Friction remains over whether the security score binds indirect resellers, and where enterprise agreements undercut CSP at scale. [Demystifying Microsoft SMB Office Mix Series — wzXR-g6_lxo @ 00:01:53]
+Operators at Pax8, Stratos Cloud Alliance, Manage Protect, Leader and the m365 Show agree on the core CSP play: the partner owns billing, provisioning and first-line support, the license throws off thin margin, and the money sits in services stacked on top. The street split is direct versus indirect. Direct bill now demands $1 million in trailing CSP revenue, up from $300,000, plus a solutions partner designation, a paid support plan and a billing marketplace Stratos prices upwards of $100,000, so Pax8 expects upwards of two-thirds of direct partners to move indirect. Indirect resellers need only $1,000 USD a year to stay authorized and $25,000 to chase rebates, and Stratos insists they earn identical back-end incentives. Friction remains over whether the security score binds indirect resellers, and where enterprise agreements undercut CSP at scale. [Demystifying Microsoft SMB Office Mix Series — wzXR-g6_lxo @ 00:01:53] [LGgw20GtaDQ @ 00:10:39] [rSX-pZstKp8 @ 00:02:41] [LGgw20GtaDQ @ 00:03:47]
 
 ### Key Metrics
 
@@ -29,13 +29,13 @@ Third, the money is in services, not the SKU. Eva Osborne of the Demystifying Mi
 
 | Consensus Point | What Practitioners Report | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
-| Partner owns the customer relationship end to end | Partner runs pre-sale, post-sale, billing, delivery, support, cross-sell and upsell | Treat the invoice and support line as the asset you control | AppXite ([rSX-pZstKp8 @ 00:00:17]) |
-| Direct bill revenue bar jumped sharply this October | Threshold rose from about $300,000 to $1 million in yearly CSP revenue | Sub-seven-figure shops should plan the move to an indirect provider | Pax8 APAC ([Xywyds1IfvM @ 00:04:31]) |
-| Indirect resellers keep the same back-end incentives | Indirect reseller earns exactly the same back-end incentives as a direct seller | Going indirect does not cut the rebate line in half | Stratos Cloud Alliance ([rV-Q2IVur6I @ 00:16:29]) |
-| License margin is thin while services carry the profit | License margin sits around 8 to 15% depending on incentives and volume | Price the managed service layer as the real product on the invoice | m365 Show ([LGgw20GtaDQ @ 00:03:47]) |
-| Indirect model reaches profitability much faster than direct | Indirect resellers break even four times faster than direct providers | Use the provider's billing, provisioning and credit instead of building your own | Microsoft Americas Partner Community ([ybzVv-GZvMc @ 00:03:41]) |
-| Security score gates transacting for every CSP partner | Direct or indirect, missing the Partner Center security score blocks CSP transactions | Enable MFA and clean up the security score before your anniversary date | Stratos Cloud Alliance ([rV-Q2IVur6I @ 00:15:12]) |
-| Services, not incentives, should drive business profitability | Incentives are an extra opportunity and rebates change fiscal year by fiscal year | Model the business so it survives a rebate cut next fiscal year | Demystifying Microsoft SMB Office Mix Series ([wzXR-g6_lxo @ 00:02:10]) |
+| Partner owns the customer relationship end to end | Partner runs pre-sale, post-sale, billing, delivery, support, cross-sell and upsell | Treat the invoice and support line as the asset you control | [AppXite — rSX-pZstKp8 @ 00:00:17] |
+| Direct bill revenue bar jumped sharply this October | Threshold rose from about $300,000 to $1 million in yearly CSP revenue | Sub-seven-figure shops should plan the move to an indirect provider | [Pax8 APAC — Xywyds1IfvM @ 00:04:31] |
+| Indirect resellers keep the same back-end incentives | Indirect reseller earns exactly the same back-end incentives as a direct seller | Going indirect does not cut the rebate line in half | [Stratos Cloud Alliance — rV-Q2IVur6I @ 00:16:29] |
+| License margin is thin while services carry the profit | License margin sits around 8 to 15% depending on incentives and volume | Price the managed service layer as the real product on the invoice | [m365 Show — LGgw20GtaDQ @ 00:03:47] |
+| Indirect model reaches profitability much faster than direct | Indirect resellers break even four times faster than direct providers | Use the provider's billing, provisioning and credit instead of building your own | [Microsoft Americas Partner Community — ybzVv-GZvMc @ 00:03:41] |
+| Security score gates transacting for every CSP partner | Direct or indirect, missing the Partner Center security score blocks CSP transactions | Enable MFA and clean up the security score before your anniversary date | [Stratos Cloud Alliance — rV-Q2IVur6I @ 00:15:12] |
+| Services, not incentives, should drive business profitability | Incentives are an extra opportunity and rebates change fiscal year by fiscal year | Model the business so it survives a rebate cut next fiscal year | [Demystifying Microsoft SMB Office Mix Series — wzXR-g6_lxo @ 00:02:10] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ Once inside, the pricing levers are concrete. For partners chasing rebates, Buja
 
 | Mechanic | Exact Number or Step | How Operators Use It | Expert Source |
 | --- | --- | --- | --- |
-| Indirect reseller authorization revenue floor | At least $1,000 USD (about $1,500 AUD) licensing revenue per rolling 12 months | Treat as a minimum engagement threshold, roughly four annual Business Premium seats | Manage Protect ([Je2jbg9tm0Q @ 00:09:56]) |
-| Indirect incentive and rebate qualification tier | $25,000 USD (about $38,600 AUD) over 12 months plus designation or 25 capability points | Close gaps by bundling services, upselling E3 or E5, or selling longer terms | Manage Protect ([Je2jbg9tm0Q @ 00:16:48]) |
-| Direct bill in-house billing marketplace build | Upwards of $100,000 initial investment plus ongoing people and maintenance costs | Indirect resellers skip it because the distributor runs and prices the marketplace | Stratos Cloud Alliance ([rV-Q2IVur6I @ 00:08:45]) |
-| Direct bill mandatory Microsoft support plan | Advanced plan at least 15k or premier at about $50,000 per year | Move indirect and the distributor carries support so neither plan is required | Stratos Cloud Alliance ([rV-Q2IVur6I @ 00:12:32]) |
-| NCE term pricing ladder for seat subscriptions | Monthly term 20% premium; annual paid monthly 5% premium; annual upfront at list | Sell monthly terms to seasonal workforces that must drop seats mid-year | m365 Show ([LGgw20GtaDQ @ 00:05:11]) |
-| Managed service wrap on top of the license | Business Premium at $22 plus $8 in services equals $30 per user per month | Earn margin on identity, device management and help desk, not on software | m365 Show ([LGgw20GtaDQ @ 00:04:01]) |
-| Fiscal 17 direct CSP margins versus MSRP | Office 365, Intune and EMS 20%; Dynamics 365 25%; Dynamics AX 30%; Azure 15% | Stacked with an 8% managed-partner rebate paid out twice a year | Demystifying Microsoft SMB Office Mix Series ([wzXR-g6_lxo @ 00:03:08]) |
+| Indirect reseller authorization revenue floor | At least $1,000 USD (about $1,500 AUD) licensing revenue per rolling 12 months | Treat as a minimum engagement threshold, roughly four annual Business Premium seats | [Manage Protect — Je2jbg9tm0Q @ 00:09:56] |
+| Indirect incentive and rebate qualification tier | $25,000 USD (about $38,600 AUD) over 12 months plus designation or 25 capability points | Close gaps by bundling services, upselling E3 or E5, or selling longer terms | [Manage Protect — Je2jbg9tm0Q @ 00:16:48] |
+| Direct bill in-house billing marketplace build | Upwards of $100,000 initial investment plus ongoing people and maintenance costs | Indirect resellers skip it because the distributor runs and prices the marketplace | [Stratos Cloud Alliance — rV-Q2IVur6I @ 00:08:45] |
+| Direct bill mandatory Microsoft support plan | Advanced plan at least 15k or premier at about $50,000 per year | Move indirect and the distributor carries support so neither plan is required | [Stratos Cloud Alliance — rV-Q2IVur6I @ 00:12:32] |
+| NCE term pricing ladder for seat subscriptions | Monthly term 20% premium; annual paid monthly 5% premium; annual upfront at list | Sell monthly terms to seasonal workforces that must drop seats mid-year | [m365 Show — LGgw20GtaDQ @ 00:05:11] |
+| Managed service wrap on top of the license | Business Premium at $22 plus $8 in services equals $30 per user per month | Earn margin on identity, device management and help desk, not on software | [m365 Show — LGgw20GtaDQ @ 00:04:01] |
+| Fiscal 17 direct CSP margins versus MSRP | Office 365, Intune and EMS 20%; Dynamics 365 25%; Dynamics AX 30%; Azure 15% | Stacked with an 8% managed-partner rebate paid out twice a year | [Demystifying Microsoft SMB Office Mix Series — wzXR-g6_lxo @ 00:03:08] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,12 +92,12 @@ The EA-versus-CSP line moves depending on who draws it. Carl O'Doherty at Versio
 
 | Fault Line | Camp A Playbook | Camp B Playbook | Expert Source |
 | --- | --- | --- | --- |
-| Direct versus indirect margin and incentive economics | Indirect margins typically lower than direct, but zero upfront investment required | Indirect resellers earn the exact same back-end incentives as direct sellers | Demystifying Microsoft SMB Office Mix Series ([wzXR-g6_lxo @ 00:03:29]); Stratos Cloud Alliance ([rV-Q2IVur6I @ 00:16:29]) |
-| Whether Microsoft incentives should drive partner profitability | Treat the 8 percent managed-partner rebate as extra; services drive profit | Lean into fiscal year 27 growth incentives by attaching assessments and services | Demystifying Microsoft SMB Office Mix Series ([wzXR-g6_lxo @ 00:01:53]); Softspend ([ziNVpGkDNI4 @ 00:02:07]) |
-| Realistic markup ceiling on the license itself | Partners control markups and can theoretically earn up to 25 percent | Real license margin sits at 8 to 15 percent; profit lives in services | AppXite ([rSX-pZstKp8 @ 00:02:41]); m365 Show \| M365, Azure Cloud, Power Platform & AI ([LGgw20GtaDQ @ 00:03:47]) |
-| Headcount break point where an EA beats CSP | EA typically cheaper above roughly 2,500 users, parity from 500 to 2,500 | EA runs 20 to 35 percent cheaper per seat from 500 users upward | Version 1 ([PLfTJs7m4ww @ 00:22:05]); m365 Show \| M365, Azure Cloud, Power Platform & AI ([LGgw20GtaDQ @ 00:07:59]) |
-| Who owns the new Microsoft compliance burden | All-in Microsoft: keep your own MPN and manage every requirement yourself | Hybrid keeps your MPN for compliance, or fully managed shifts licensing under the distributor MPN | Manage Protect ([Je2jbg9tm0Q @ 00:21:10]); Manage Protect ([Je2jbg9tm0Q @ 00:22:20]) |
-| What indirect status means for a former direct partner | Indirect as a permanent home with account teams, marketplace and in-house support | Indirect as a scaling runway to grow back into direct-bill status later | Pax8 APAC ([Xywyds1IfvM @ 00:09:25]); Stratos Cloud Alliance ([rV-Q2IVur6I @ 00:05:42]) |
+| Direct versus indirect margin and incentive economics | Indirect margins typically lower than direct, but zero upfront investment required | Indirect resellers earn the exact same back-end incentives as direct sellers | [Demystifying Microsoft SMB Office Mix Series — wzXR-g6_lxo @ 00:03:29]; [Stratos Cloud Alliance — rV-Q2IVur6I @ 00:16:29] |
+| Whether Microsoft incentives should drive partner profitability | Treat the 8 percent managed-partner rebate as extra; services drive profit | Lean into fiscal year 27 growth incentives by attaching assessments and services | [Demystifying Microsoft SMB Office Mix Series — wzXR-g6_lxo @ 00:01:53]; [Softspend — ziNVpGkDNI4 @ 00:02:07] |
+| Realistic markup ceiling on the license itself | Partners control markups and can theoretically earn up to 25 percent | Real license margin sits at 8 to 15 percent; profit lives in services | [AppXite — rSX-pZstKp8 @ 00:02:41]; m365 Show \| [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:03:47] |
+| Headcount break point where an EA beats CSP | EA typically cheaper above roughly 2,500 users, parity from 500 to 2,500 | EA runs 20 to 35 percent cheaper per seat from 500 users upward | [Version 1 — PLfTJs7m4ww @ 00:22:05]; m365 Show \| [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:07:59] |
+| Who owns the new Microsoft compliance burden | All-in Microsoft: keep your own MPN and manage every requirement yourself | Hybrid keeps your MPN for compliance, or fully managed shifts licensing under the distributor MPN | [Manage Protect — Je2jbg9tm0Q @ 00:21:10]; [Manage Protect — Je2jbg9tm0Q @ 00:22:20] |
+| What indirect status means for a former direct partner | Indirect as a permanent home with account teams, marketplace and in-house support | Indirect as a scaling runway to grow back into direct-bill status later | [Pax8 APAC — Xywyds1IfvM @ 00:09:25]; [Stratos Cloud Alliance — rV-Q2IVur6I @ 00:05:42] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -111,13 +111,13 @@ Even compliant partners bleed margin through commitment and consumption mechanic
 
 | Trap | What Practitioners Saw | Cost or Consequence | Expert Source |
 | --- | --- | --- | --- |
-| Direct-bill revenue threshold jump at renewal | Revenue bar raised from $300,000 to $1 million in annual CSP revenue | Upwards of two-thirds of direct partners pushed toward indirect providers | Pax8 APAC ([Xywyds1IfvM @ 00:04:31]); Stratos Cloud Alliance ([rV-Q2IVur6I @ 00:03:12]) |
-| Direct-bill door closed to new applicants | Partners mid-application at $300,000 told in May no new direct partners | Application effort wasted; indirect route becomes the only realistic entry | Stratos Cloud Alliance ([rV-Q2IVur6I @ 00:11:51]) |
-| Mandatory paid Microsoft support plan for direct-bill | Direct-bill requires advanced support or premier support for partners plan | At least $15,000 basic, premier about $50,000 every single year | Stratos Cloud Alliance ([rV-Q2IVur6I @ 00:12:14]); m365 Show \| M365, Azure Cloud, Power Platform & AI ([LGgw20GtaDQ @ 00:10:39]) |
-| Bad address or stale contact in business vetting | PO box, accountant address or departed employee listed in Partner Center | Business vetting stalls and CSP status sits incomplete before the anniversary | Manage Protect ([Je2jbg9tm0Q @ 00:08:21]) |
-| Conflicting reports on the minimum revenue floor | Manage Protect cites $1,000 USD over rolling 12 months; Stratos describes a one K monthly minimum | Missing the floor risks de-authorization as a partner for a full year | Manage Protect ([Je2jbg9tm0Q @ 00:09:37]); Stratos Cloud Alliance ([rV-Q2IVur6I @ 00:09:41]) |
-| New commerce seat lock after ordering | Seven-day cancellation window, then no mid-term seat reductions are allowed | Customer pays for unused seats until term ends; monthly term costs 20 percent more | m365 Show \| M365, Azure Cloud, Power Platform & AI ([LGgw20GtaDQ @ 00:05:42]) |
-| Unactioned Microsoft referral leads in Partner Center | Referral leads left unactioned or unassigned when they first arrive | Leads get reassigned to other partners competing in the same region | Leader Academy ([GAif9Dapd50 @ 00:10:35]) |
+| Direct-bill revenue threshold jump at renewal | Revenue bar raised from $300,000 to $1 million in annual CSP revenue | Upwards of two-thirds of direct partners pushed toward indirect providers | [Pax8 APAC — Xywyds1IfvM @ 00:04:31]; [Stratos Cloud Alliance — rV-Q2IVur6I @ 00:03:12] |
+| Direct-bill door closed to new applicants | Partners mid-application at $300,000 told in May no new direct partners | Application effort wasted; indirect route becomes the only realistic entry | [Stratos Cloud Alliance — rV-Q2IVur6I @ 00:11:51] |
+| Mandatory paid Microsoft support plan for direct-bill | Direct-bill requires advanced support or premier support for partners plan | At least $15,000 basic, premier about $50,000 every single year | [Stratos Cloud Alliance — rV-Q2IVur6I @ 00:12:14]; m365 Show \| [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:10:39] |
+| Bad address or stale contact in business vetting | PO box, accountant address or departed employee listed in Partner Center | Business vetting stalls and CSP status sits incomplete before the anniversary | [Manage Protect — Je2jbg9tm0Q @ 00:08:21] |
+| Conflicting reports on the minimum revenue floor | Manage Protect cites $1,000 USD over rolling 12 months; Stratos describes a one K monthly minimum | Missing the floor risks de-authorization as a partner for a full year | [Manage Protect — Je2jbg9tm0Q @ 00:09:37]; [Stratos Cloud Alliance — rV-Q2IVur6I @ 00:09:41] |
+| New commerce seat lock after ordering | Seven-day cancellation window, then no mid-term seat reductions are allowed | Customer pays for unused seats until term ends; monthly term costs 20 percent more | m365 Show \| [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:05:42] |
+| Unactioned Microsoft referral leads in Partner Center | Referral leads left unactioned or unassigned when they first arrive | Leads get reassigned to other partners competing in the same region | [Leader Academy — GAif9Dapd50 @ 00:10:35] |
 
 > **OPERATOR GATE — Pre-Renewal Survival Gate**
 > 

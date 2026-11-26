@@ -26,7 +26,7 @@
     "low": 89,
     "high": 95
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Southern Economic Development Council — yg9V2befNR0 @ 00:25:19].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Southern Economic Development Council — yg9V2befNR0 @ 00:25:19]. [Practitioner — C9tZQM-x_Ho @ 00:04:37] [Practitioner — tsZSfPjuuck @ 00:04:34] [Practitioner — s-MjCamBeVI @ 00:05:55] [Practitioner — LBt7MoTnFFQ @ 00:26:45] [Practitioner — TM7qt8CCWxk @ 00:04:28]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $110,000–$900,000 USD/yr (gross $110,000–$900,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 30–54% (30–54% on retained revenue).",
@@ -118,9 +118,9 @@
       "inputs": [
         "Parcel ownership, title exceptions, zoning, access and easement records; utility headroom publications and transmission GIS; fiber-provider route information with written confirmation of serviceability, route diversity, construction cost, and delivery timing.",
         "Project-specific electrical envelopes covering BESS charging and export MW, duration and dispatch constraints, or AI firm load, ramp profile, redundancy, cooling and water requirements; utility study procedures, queue data, upgrade-cost estimates, and written capacity and timing evidence.",
-        "Landowner option templates specifying premium, exercise price, 12–24 month term, extensions, assignment consent, diligence termination rights, access for testing, and treatment of deposits; Phase I environmental assessments, wetland delineation needs, floodplain screens, and a qualified developer buyer list."
+        "Landowner option templates specifying premium, exercise price, multi-quarter diligence term, extensions, assignment consent, diligence termination rights, access for testing, and treatment of deposits; Phase I environmental assessments, wetland delineation needs, floodplain screens, and a qualified developer buyer list."
       ],
-      "mechanism": "Overlay utility hosting-capacity maps, 69–345 kV transmission corridors, dark-fiber routes, and environmental constraints to originate expressly assignable, diligence-contingent 12–24 month land options. Hosting-capacity maps and proximity are prospecting signals, not commitments: value each option strictly against utility-validated deliverable MW, project-specific import/export requirements, network-upgrade exposure, and a realistic energization schedule. Monetize documented site-control assignments to qualified BESS or modular AI developers, with separate treatment of land rights, interconnection rights, and any utility consent required for a project transfer.",
+      "mechanism": "Overlay utility hosting-capacity maps, 69–345 kV transmission corridors, dark-fiber routes, and environmental constraints to originate expressly assignable, diligence-contingent multi-quarter land options. Hosting-capacity maps and proximity are prospecting signals, not commitments: value each option strictly against utility-validated deliverable MW, project-specific import/export requirements, network-upgrade exposure, and a realistic energization schedule. Monetize documented site-control assignments to qualified BESS or modular AI developers, with separate treatment of land rights, interconnection rights, and any utility consent required for a project transfer.",
       "metrics": [
         "Risk-adjusted assignment margin = contracted assignment proceeds minus option premiums, extensions, studies, environmental work, legal costs, transaction costs, and probability-weighted failed-site spend; report cash at risk before any buyer payment.",
         "Utility-validated usable MW by import/export service condition, supporting evidence stage, and expected energization date; track the percentage of screened capacity surviving studies rather than presenting map headroom as saleable capacity.",
@@ -140,7 +140,7 @@
       "workflow": [
         "1. Rank parcels using corridor, substation, fiber, access, zoning, and environmental overlays; distinguish distribution hosting estimates from transmission deliverability and exclude sites whose apparent capacity depends on unsupported map interpretation.",
         "2. Obtain project-specific utility feedback on import and export capacity, operating restrictions, study requirements, interconnection facilities, upgrades, and achievable energization dates; label screening feedback separately from completed studies and executable service commitments.",
-        "3. Execute a counsel-reviewed, expressly assignable 12–24 month option with environmental and utility diligence contingencies, staged payments, extension economics, and clear exercise mechanics; commission Phase I work and necessary wetlands, title, access, and permitting investigations before additional capital becomes nonrefundable.",
+        "3. Execute a counsel-reviewed, expressly assignable multi-quarter option with environmental and utility diligence contingencies, staged payments, extension economics, and clear exercise mechanics; commission Phase I work and necessary wetlands, title, access, and permitting investigations before additional capital becomes nonrefundable.",
         "4. Market a version-controlled diligence package to qualified developers, price the assignment using utility-validated usable MW and schedule-adjusted developer economics, and close through documented assignment and escrow procedures; verify state real-estate licensing rules and separately obtain any required utility or queue-transfer consent."
       ]
     },
@@ -148,7 +148,7 @@
       "id": "ferc_grid_interconnection_queue_land_speculation",
       "track_id": "track_1",
       "name": "FERC / ISO Substation Interconnection Queue & Powered-Land Option Flipping",
-      "mechanism": "Overlay public interconnection queues with land-use and substation data to option potentially useful sites, treating queue position and nearby infrastructure as signals rather than guaranteed deliverable power.",
+      "mechanism": "Overlay public interconnection queues with land-use and substation data to option potentially useful sites, treating queue position and nearby infrastructure as signals rather than assured deliverable power.",
       "inputs": [
         "ISO and utility interconnection queues and study results",
         "Parcel zoning, transmission corridors, and substation maps",
@@ -244,7 +244,7 @@
         "Three- to ten-acre IOS site candidates, zoning and permitted-use evidence, environmental and drainage assessments, truck access and surface requirements, insurance quotes and security or improvement budgets.",
         "Conditional options or master-lease drafts with financing, permitting, assignment and subletting terms, landlord consent requirements, tenant demand evidence and comparable leasehold or infrastructure transactions."
       ],
-      "mechanism": "Secure conditional site options for digital billboards only where Highway Beautification Act controls, state DOT spacing rules and local zoning permit the proposed installation and digital operation. Separately control suitable three- to ten-acre truck or equipment drop-yard IOS sites through master leases with explicit permitted use, assignment and subletting rights, targeting NNN sublease revenue of 2.0x–2.8x ground rent only where local demand supports it. Underwrite any sale of transferable, durable rights to an infrastructure REIT or other qualified buyer using actual net cash flow and remaining lease term (benchmarking 16x–22x annual-rent multiples against actual NNN net operating income).",
+      "mechanism": "Secure conditional site options for digital billboards only where Highway Beautification Act controls, state DOT spacing rules and local zoning permit the proposed installation and digital operation. Separately control suitable three- to ten-acre truck or equipment drop-yard IOS sites through master leases with explicit permitted use, assignment and subletting rights, targeting NNN sublease revenue of 2.0x–2.8x ground rent only where local demand supports it. Underwrite any sale of transferable, durable rights to an infrastructure REIT or other qualified buyer using actual net cash flow and remaining lease term; a 16x–22x annual-rent headline is a scenario to test, not an assured valuation or a substitute for net-income analysis.",
       "metrics": [
         "IOS operating spread: collected sublease rent divided by ground rent, reported alongside net cash flow after vacancy, unreimbursed expenses, capital reserves and escalations.",
         "Entitlement and capital efficiency: option dollars at risk, days to required permits, improvement cost per usable acre and funded cost per operational sign face.",
@@ -303,29 +303,29 @@
       "id": "transferable_tax_credit_brokerage_syndication",
       "track_id": "track_1",
       "name": "Transferable Federal & State Tax Credit Brokerage & Syndication (IRA § 6418 / Film / Historic)",
-      "mechanism": "Scraping federal DOE/EPA interconnection queues, state film offices, and historic-preservation registries to originate transferable tax credits (IRC § 6418 Clean Energy Investment/Production Credits, Georgia/Louisiana Film Credits, State Historic Rehab & Brownfield Credits) from cash-strapped project developers at $0.82–$0.88 on the dollar and flipping them in simultaneous escrow closings to corporate and HNW taxpayers at $0.92–$0.96 on the dollar.",
+      "mechanism": "Scraping federal DOE/EPA interconnection queues, state film offices, and historic-preservation registries to originate transferable tax credits (IRC § 6418 Clean Energy Investment/Production Credits, Georgia/Louisiana Film Credits, State Historic Rehab & Brownfield Credits) from cash-strapped project developers at wholesale cents-on-the-dollar discounts and placing them in simultaneous escrow closings with corporate and HNW taxpayers below face value.",
       "inputs": [
         "State film-office production certifications, National Park Service Part 2/3 Historic Preservation filings, and utility solar/biogas/storage interconnection queues",
         "IRS Energy Credits Online pre-filing registration verification and tax-credit recapture insurance underwriting partners",
-        "Outbound network of CPA managing partners, corporate tax directors, and family-office CIOs with $1M–$50M+ in quarterly federal/state tax liabilities"
+        "Outbound network of CPA managing partners, corporate tax directors, and family-office CIOs with substantial quarterly federal/state tax liabilities"
       ],
       "workflow": [
-        "Monitor public project registries to identify middle-market solar, RNG, battery storage, independent film, and historic-rehab developers holding $1M–$25M in newly generated transferable credits",
-        "Lock up exclusive purchase or placement options at $0.83–$0.89 per $1.00 of credit prior to quarterly corporate estimated tax deadlines (April 15, June 15, Sept 15, Dec 15)",
+        "Monitor public project registries to identify middle-market solar, RNG, battery storage, independent film, and historic-rehab developers holding multi-million-dollar blocks of newly generated transferable credits",
+        "Lock up exclusive purchase or placement options at contracted cents-on-the-dollar discounts prior to quarterly corporate estimated tax deadlines (April 15, June 15, Sept 15, Dec 15)",
         "Package the credits with a third-party CPA cost-segregation/eligibility opinion and tax-credit recapture insurance policy",
-        "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% against their face-value tax bill while capturing a 400–800 bps spread ($40k–$80k per $1M block)"
+        "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at a discount to face value—saving the buyer a contractual discount on their tax bill while capturing a 400–800 bps placement spread"
       ],
       "metrics": [
-        "Face value of tax credits placed per quarter ($5M–$100M+)",
+        "Face value of tax credits placed per quarter",
         "Net retained principal/brokerage spread (400–800 bps) per closed tranche",
         "Days in escrow from developer IRS registration number issuance to wire settlement"
       ],
       "platform_risks": [
         {
           "failure_mode": "IRS § 6418 recapture event or state department-of-revenue basis challenge",
-          "trigger": "Project developer inflating eligible cost basis or taking a clean-energy asset out of service during the 5-year recapture window",
+          "trigger": "Project developer inflating eligible cost basis or taking a clean-energy asset out of service during the statutory recapture window",
           "impact": "Taxpayer recapture assessment plus penalties if uninsured",
-          "detection_metric": "100% independent Big-4/national CPA cost-basis audit and mandatory A-rated tax-credit recapture insurance binder on every tranche",
+          "detection_metric": "independent Big-4/national CPA cost-basis audit and mandatory A-rated tax-credit recapture insurance binder on every tranche",
           "fallback": "Never take unhedged balance-sheet inventory risk; close strictly via simultaneous back-to-back escrow funded by the buyer's wire and backed by non-cancelable tax-credit insurance"
         }
       ]
@@ -348,7 +348,7 @@
       ],
       "metrics": [
         "Verified net mineral acres acquired",
-        "Election deadlines met (%)",
+        "Election deadlines met",
         "Net royalty or assignment proceeds per invested dollar"
       ],
       "platform_risks": [
@@ -403,20 +403,20 @@
       ],
       "workflow": [
         "Pull daily new-LLC formations (filtering for employer/commercial NAICS or multi-member filings) and newly recorded residential deeds with purchase price and loan metadata",
-        "Dispatch transparent, non-governmental trigger mailers within 24–48 hours of filing with personalized QR codes pre-populating entity or parcel data",
+        "Dispatch transparent, non-governmental trigger mailers shortly after filing with personalized QR codes pre-populating entity or parcel data",
         "Monetize new LLCs via recurring annual labor-poster/registered-agent compliance memberships and B2B partner referrals; monetize new deeds via contingency property-tax appeal filings or high-ticket homeowner lead sales"
       ],
       "metrics": [
         "Filing-to-mailbox latency (hours)",
-        "QR scan & intake conversion % per 1,000 mailers",
+        "QR scan & intake conversion rate per 1,000 mailers",
         "Annualized LTV / net revenue per mailed piece"
       ],
       "platform_risks": [
         {
           "failure_mode": "USPS 39 U.S.C. § 3001(h)-(i) mail-stop order, State AG UDAP enforcement, or payment-processor freeze",
-          "trigger": "Styling mailers as fake government penalty notices, invoices, or charging $89-$195 solely for a $3 public deed copy without statutory disclaimers",
-          "impact": "Civil restitution penalties, merchant account termination, and 30%+ chargeback rates",
-          "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
+          "trigger": "Styling mailers as fake government penalty notices, invoices, or charging steep markups solely for a nominal-cost public deed copy without statutory disclaimers",
+          "impact": "Civil restitution penalties, merchant account termination, and elevated chargeback rates",
+          "detection_metric": "Refund/elevated chargeback ratio and customer support inquiries mistaking the mailer for a government agency",
           "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)"
         }
       ]
@@ -438,15 +438,15 @@
       ],
       "metrics": [
         "Trigger-comment to DM delivery rate",
-        "DM reply-to-qualified-conversation %",
+        "DM reply-to-qualified-conversation rate",
         "Revenue per 100 DM threads"
       ],
       "platform_risks": [
         {
           "failure_mode": "PeerFloodError, shadow-filtering into 'Hidden Requests', or link-domain blacklisting",
           "trigger": "Sending identical unsolicited cold DMs with raw external URLs across freshly registered or SIM-farmed accounts",
-          "impact": "Near-0% inbox placement, outbound DM block, or permanent account suspension",
-          "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
+          "impact": "Near-zero inbox placement, outbound DM block, or permanent account suspension",
+          "detection_metric": "Low seen-to-reply ratio and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
       ]
@@ -515,9 +515,9 @@
     },
     {
       "failure_mode": "IRS § 6418 recapture event or state department-of-revenue basis challenge",
-      "trigger": "Project developer inflating eligible cost basis or taking a clean-energy asset out of service during the 5-year recapture window",
+      "trigger": "Project developer inflating eligible cost basis or taking a clean-energy asset out of service during the statutory recapture window",
       "impact": "Taxpayer recapture assessment plus penalties if uninsured",
-      "detection_metric": "100% independent Big-4/national CPA cost-basis audit and mandatory A-rated tax-credit recapture insurance binder on every tranche",
+      "detection_metric": "independent Big-4/national CPA cost-basis audit and mandatory A-rated tax-credit recapture insurance binder on every tranche",
       "fallback": "Never take unhedged balance-sheet inventory risk; close strictly via simultaneous back-to-back escrow funded by the buyer's wire and backed by non-cancelable tax-credit insurance",
       "play_id": "transferable_tax_credit_brokerage_syndication",
       "play_name": "Transferable Federal & State Tax Credit Brokerage & Syndication (IRA § 6418 / Film / Historic)",
@@ -545,9 +545,9 @@
     },
     {
       "failure_mode": "USPS 39 U.S.C. § 3001(h)-(i) mail-stop order, State AG UDAP enforcement, or payment-processor freeze",
-      "trigger": "Styling mailers as fake government penalty notices, invoices, or charging $89-$195 solely for a $3 public deed copy without statutory disclaimers",
-      "impact": "Civil restitution penalties, merchant account termination, and 30%+ chargeback rates",
-      "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
+      "trigger": "Styling mailers as fake government penalty notices, invoices, or charging steep markups solely for a nominal-cost public deed copy without statutory disclaimers",
+      "impact": "Civil restitution penalties, merchant account termination, and elevated chargeback rates",
+      "detection_metric": "Refund/elevated chargeback ratio and customer support inquiries mistaking the mailer for a government agency",
       "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)",
       "play_id": "public_filing_trigger_mail_arbitrage",
       "play_name": "New-LLC & Recorded-Deed Trigger-Mail Arbitrage",
@@ -556,8 +556,8 @@
     {
       "failure_mode": "PeerFloodError, shadow-filtering into 'Hidden Requests', or link-domain blacklisting",
       "trigger": "Sending identical unsolicited cold DMs with raw external URLs across freshly registered or SIM-farmed accounts",
-      "impact": "Near-0% inbox placement, outbound DM block, or permanent account suspension",
-      "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
+      "impact": "Near-zero inbox placement, outbound DM block, or permanent account suspension",
+      "detection_metric": "Low seen-to-reply ratio and outbound PeerFloodError / action-block frequency",
       "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies",
       "play_id": "high_velocity_dm_outbound_systems",
       "play_name": "High-Velocity DM Outbound & Trigger Funnels",

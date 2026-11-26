@@ -61,7 +61,7 @@
   "title": "GOVERNMENT SURPLUS AUCTIONS",
   "subtitle": "Fee-stacked bid ceilings, in-person inspections, SF-97 title paperwork, hammer-to-landed cost math, pallet freight traps, and resale-certificate discipline from the operators who buy at the government block",
   "chapter_count": 12,
-  "total_word_count": 74034,
+  "total_word_count": 74600,
   "expert_youtube_link_count": 212,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,42 +77,55 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:44Z",
+  "updated_at": "2026-11-26T23:39:56Z",
   "provenance_verification": {
     "volume_id": "vol-026-government-surplus-auctions",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "0f1cd82d0a4bd002c37d1d61a1be7a90b6f2b8994c8489b840cf5c1c8d893aa5",
+    "content_sha256": "38f203bfa5f664c49ebb00ce098432388a07cb96ac8bb83057ebf5aec04f9a9b",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 677,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 212,
+      "operator_plays": 6,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "f7ad8f1d7be354004c968bf5aff3fe7627406316b8bce83fed5e4549e45a5a98",
+    "claim_ledger_sha256": "ddb61630639c2da52d83f85c9612b8029362e0f6f0fecd5b13b6d32afd96ca24",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Practitioners agree the inventory is real, public, and fragmented: East Coast Classics found Delaware, New Castle County",
+        "claim_excerpt": "Even though US Gov Bid started charging a one-time $100 registration fee, they still seem to have the lowest auction fee",
         "references": [
           {
             "channel": "East Coast Classics",
             "video_id": "q09PUtJPIxs",
             "cited_sec": 159,
             "ceil_bound": 734,
-            "lexical_overlap": 43
+            "lexical_overlap": 27
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "GovDeals Buyer's Premium Range 5% to 12.5% added to the final bid Premium is set by each selling municipality; registrat",
+        "claim_excerpt": "That premium is different for each municipality and I've seen the premium as low as 5% and as high as twelve and a half ",
         "references": [
           {
             "channel": "East Coast Classics",
@@ -124,47 +137,48 @@
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Keyed vs Keyless Vehicle Middle Price $1,300 with a key vs $550 without Middle sold price for vehicles at Norfolk, Virgi",
+        "claim_excerpt": "Take your number, write it down and stick to it. If the bidding goes past it, let it go. There's another sale next week.",
         "references": [
           {
             "channel": "UX Auctions",
             "video_id": "Z87d62pWVEk",
-            "cited_sec": 513,
+            "cited_sec": 831,
             "ceil_bound": 1175,
-            "lexical_overlap": 13
+            "lexical_overlap": 16
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Public Surplus Card Rules Card hold once bidding passes $500; $4,000 credit card purchase cap Public Surplus places a ho",
+        "claim_excerpt": "Miss the deadline and you can lose the vehicle and some sites will block you from bidding again.",
         "references": [
           {
-            "channel": "East Coast Classics",
-            "video_id": "q09PUtJPIxs",
-            "cited_sec": 325,
-            "ceil_bound": 734,
-            "lexical_overlap": 20
+            "channel": "UX Auctions",
+            "video_id": "Z87d62pWVEk",
+            "cited_sec": 1044,
+            "ceil_bound": 1175,
+            "lexical_overlap": 12
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Timed Auction Clock 3-10 day auctions; 5-15 business days to pay; 1-4 week pickup Typical online government surplus auct",
+        "claim_excerpt": "Condition is often unknown, there are no returns, and shipping can eat into your margin fast.",
         "references": [
           {
             "channel": "GovAuctions",
-            "video_id": "Ie7zxVOXjeE",
-            "cited_sec": 81,
-            "ceil_bound": 129,
-            "lexical_overlap": 20
+            "video_id": "x8_btciMVuY",
+            "cited_sec": 83,
+            "ceil_bound": 111,
+            "lexical_overlap": 14
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "083fc6bccf38ef7ac9853622"
   }
 }

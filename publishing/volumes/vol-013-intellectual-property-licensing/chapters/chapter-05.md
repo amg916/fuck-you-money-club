@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Licensing operators converge on one playbook: lock the commercial skeleton in a short term sheet, then fight over scope, money, and exit triggers in the definitive license. Term sheets are treated as non-binding except for exclusivity/no-shop and confidentiality, with expenses and validity dates sometimes binding too. Grant of rights is negotiated as a matrix of exclusivity, field, territory, and manufacture/use/sell rights, never handing over unvalued rights. Street numbers: royalties typically land at 3 to 7 percent with 5 percent as the anchor, industry bands run 0.1 to 25 percent, university equity runs 2 to 5 percent, and one board game publisher asks for five-year terms. Disagreements surface on exclusive versus non-exclusive economics, distribution reach versus headline rate, and whether rights revert when a licensee company is sold. [Bao Tran, Esq. | Patent Attorney — SkIAUEkenak @ 00:09:28]
+Licensing operators converge on one playbook: lock the commercial skeleton in a short term sheet, then fight over scope, money, and exit triggers in the definitive license. Term sheets are treated as non-binding except for exclusivity/no-shop and confidentiality, with expenses and validity dates sometimes binding too. Grant of rights is negotiated as a matrix of exclusivity, field, territory, and manufacture/use/sell rights, never handing over unvalued rights. Street numbers: royalties typically land at 3 to 7 percent with 5 percent as the anchor, industry bands run 0.1 to 25 percent, university equity runs 2 to 5 percent, and one board game publisher asks for five-year terms. Disagreements surface on exclusive versus non-exclusive economics, distribution reach versus headline rate, and whether rights revert when a licensee company is sold. [Bao Tran, Esq. | Patent Attorney — SkIAUEkenak @ 00:09:28] [ContractsCounsel — U51x7R7u71M @ 00:03:45] [cURFfKlt_Ek @ 00:00:34]
 
 ### Key Metrics
 
@@ -29,13 +29,13 @@ The third point of agreement is that an exclusive grant without performance teet
 
 | Consensus Point | What Practitioners Lock In | Why It Matters To The Licensor | Expert Source |
 | --- | --- | --- | --- |
-| Term sheet summarizes principal terms but stays non-binding | Write every big economic and governance issue into the sheet before lawyers draft | The other side will always insert its own big issues into the sheet | Ask a VC ([f7jKIsIKO1c @ 00:00:35]) |
-| A handful of term sheet clauses bind at signing | Exclusivity or no-shop, confidentiality, expenses, and a validity expiry date | The sheet automatically lapses at the validity date unless definitive agreements are signed | Campus Fund ([rbNcenaCppU @ 00:01:37]) |
-| Expenses clause can quietly become a binding payment obligation | Read whether expenses bind now or only at definitive documentation | One party may owe the other side's costs if the deal dies | docstocTV ([HbM8XU4hPCc @ 00:02:20]) |
-| Grant of rights is negotiated as a parameter matrix | Exclusivity, manufacture/use/sell, territory, field, licensed IP, and sublicensing or have-made rights | Analyze cell by cell and never grant commercially unnecessary unvalued rights | BaxterIPAttorneys ([yl8L7tuwNuI @ 00:03:14]) |
-| Field of use is sliced separately from territory | Partition applications such as heart treatment versus diabetic treatment, plus country scope | Parceling out fields lets the patent owner extract more total value | Bao Tran, Esq. \| Patent Attorney ([SkIAUEkenak @ 00:10:49]) |
-| Exclusive deals need a performance exit clause | Contract out if the exclusive licensee shelves the product and stops making it | Exclusivity puts all eggs in one basket and demands more management | J.D. Houvener / Bold Patents Law Firm ([-VhDIVEwvzI @ 00:00:44]) |
-| Audit rights and no validity warranty are standard | Inspect financial accounts and sales records; never warrant your own patent's validity | Audit clause must handle both underpayment and overpayment of royalties cleanly | BaxterIPAttorneys ([NU_eh8zb6Uk @ 00:00:46]) |
+| Term sheet summarizes principal terms but stays non-binding | Write every big economic and governance issue into the sheet before lawyers draft | The other side will always insert its own big issues into the sheet | [Ask a VC — f7jKIsIKO1c @ 00:00:35] |
+| A handful of term sheet clauses bind at signing | Exclusivity or no-shop, confidentiality, expenses, and a validity expiry date | The sheet automatically lapses at the validity date unless definitive agreements are signed | [Campus Fund — rbNcenaCppU @ 00:01:37] |
+| Expenses clause can quietly become a binding payment obligation | Read whether expenses bind now or only at definitive documentation | One party may owe the other side's costs if the deal dies | [docstocTV — HbM8XU4hPCc @ 00:02:20] |
+| Grant of rights is negotiated as a parameter matrix | Exclusivity, manufacture/use/sell, territory, field, licensed IP, and sublicensing or have-made rights | Analyze cell by cell and never grant commercially unnecessary unvalued rights | [BaxterIPAttorneys — yl8L7tuwNuI @ 00:03:14] |
+| Field of use is sliced separately from territory | Partition applications such as heart treatment versus diabetic treatment, plus country scope | Parceling out fields lets the patent owner extract more total value | Bao Tran, Esq. \| [Patent Attorney — SkIAUEkenak @ 00:10:49] |
+| Exclusive deals need a performance exit clause | Contract out if the exclusive licensee shelves the product and stops making it | Exclusivity puts all eggs in one basket and demands more management | [J.D. Houvener / Bold Patents Law Firm — -VhDIVEwvzI @ 00:00:44] |
+| Audit rights and no validity warranty are standard | Inspect financial accounts and sales records; never warrant your own patent's validity | Audit clause must handle both underpayment and overpayment of royalties cleanly | [BaxterIPAttorneys — NU_eh8zb6Uk @ 00:00:46] |
 
 ## 2. Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ Clock terms are where the board game trade gives the hardest numbers. The Flatli
 
 | Deal Lever | Exact Number Or Mechanic | How Operators Use It | Expert Source |
 | --- | --- | --- | --- |
-| Typical product licensing royalty rate | About 5 percent, with 3 to 7 percent average band | Adjust upward for proven sales, downward for napkin-stage ideas | Licensing Basics ([uBnJLlSWMLk @ 00:02:31]) |
-| Distribution reach versus headline royalty rate | 12 percent in about 50 stores versus 3 percent in thousands | Choose the licensee with bigger distribution over the higher percentage | Licensing Basics ([uBnJLlSWMLk @ 00:01:00]) |
-| Industry royalty benchmark bands by sector | Software 8-12, pharma 6-10, electronics 4.8-5.5, aerospace 3.5-4.5, automotive 3-3.8 percent | Anchor the opening ask against the sector band before negotiating | UpCounsel ([cURFfKlt_Ek @ 00:00:34]) |
-| Rule of 25 percent valuation method | Inventor receives 25 percent of pre-tax operating profit from product | Cross-check against comparables pulled from KT Mine and Royalty Source | UpCounsel ([cURFfKlt_Ek @ 00:01:16]) |
-| University equity in cash-poor startup licensees | 2 to 5 percent equity, with roughly 90 percent failure odds | Use equity to replace upfront cash, never to replace royalties | Bao Tran, Esq. \| Patent Attorney ([SkIAUEkenak @ 00:09:28]) |
-| Publish-by window and license duration in board games | Two to three years to publish, five-year license, one-year auto-renewals | Renewal runs while reprinting continues; rights revert once it lapses | Boardgame Publisher ([SOV77fL52Dw @ 00:01:42]) |
-| Lawyer review of the final license agreement | $440 average flat fee across dozens of recent projects | Budget more if redlining and negotiation are added to review | ContractsCounsel ([U51x7R7u71M @ 00:03:45]) |
+| Typical product licensing royalty rate | About 5 percent, with 3 to 7 percent average band | Adjust upward for proven sales, downward for napkin-stage ideas | [Licensing Basics — uBnJLlSWMLk @ 00:02:31] |
+| Distribution reach versus headline royalty rate | 12 percent in about 50 stores versus 3 percent in thousands | Choose the licensee with bigger distribution over the higher percentage | [Licensing Basics — uBnJLlSWMLk @ 00:01:00] |
+| Industry royalty benchmark bands by sector | Software 8-12, pharma 6-10, electronics 4.8-5.5, aerospace 3.5-4.5, automotive 3-3.8 percent | Anchor the opening ask against the sector band before negotiating | [UpCounsel — cURFfKlt_Ek @ 00:00:34] |
+| Rule of 25 percent valuation method | Inventor receives 25 percent of pre-tax operating profit from product | Cross-check against comparables pulled from KT Mine and Royalty Source | [UpCounsel — cURFfKlt_Ek @ 00:01:16] |
+| University equity in cash-poor startup licensees | 2 to 5 percent equity, with roughly 90 percent failure odds | Use equity to replace upfront cash, never to replace royalties | Bao Tran, Esq. \| [Patent Attorney — SkIAUEkenak @ 00:09:28] |
+| Publish-by window and license duration in board games | Two to three years to publish, five-year license, one-year auto-renewals | Renewal runs while reprinting continues; rights revert once it lapses | [Boardgame Publisher — SOV77fL52Dw @ 00:01:42] |
+| Lawyer review of the final license agreement | $440 average flat fee across dozens of recent projects | Budget more if redlining and negotiation are added to review | [ContractsCounsel — U51x7R7u71M @ 00:03:45] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ On the term sheet itself, the practitioners disagree on how much actually binds.
 
 | Contested Term | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Royalty rate versus distribution priority | Distribution footprint wins: 3% across thousands of stores beats 12% in 50 stores | Anchor the rate on industry benchmarks from 0.1% to 25% and the rule of 25% | Licensing Basics ([uBnJLlSWMLk @ 00:01:40]); UpCounsel ([cURFfKlt_Ek @ 00:01:16]) |
-| Exclusive versus non-exclusive grant for revenue | Use the exclusive license when protection and the right to sue matter most | Non-exclusive license can make a lot more money because more people use it | Ayers Law TV ~ Andrew M. Ayers, Esq. ([lVFYoVaNnrs @ 00:03:40]) |
-| Risk profile of an exclusive licensee | Exclusive puts all eggs in one basket, so demand a performance exit clause | Upside is the exclusive licensee usually carries infringement enforcement obligations with you | J.D. Houvener / Bold Patents Law Firm ([-VhDIVEwvzI @ 00:00:58]) |
-| Sole license as a middle path | Sole license works like exclusive but the licensor keeps its own commercial rights | Decide first whether other licensees will be needed now or in the future | BaxterIPAttorneys ([yl8L7tuwNuI @ 00:01:27]) |
-| Which term sheet clauses actually bind | Only exclusivity and confidentiality bind; the rest is an understanding about terms | Four clauses bind: exclusivity or no-shop, confidentiality, expenses, and validity expiry date | Ask a VC ([f7jKIsIKO1c @ 00:01:22]); Campus Fund ([rbNcenaCppU @ 00:01:37]) |
-| Cash, fixed fee, or equity consideration | Licensee taking the long view pushes for a fixed fee or fully paid agreement | Cash-poor startups hand over 2 to 5% equity instead of upfront payment | Bao Tran, Esq. \| Patent Attorney ([SkIAUEkenak @ 00:08:26]) |
-| Rights reversion when the licensee company is sold | Give designers the option to recover their rights when the publisher is sold | Some publishers treat the game catalog as company assets that raise sale value | Boardgame Publisher ([SOV77fL52Dw @ 00:05:32]) |
+| Royalty rate versus distribution priority | Distribution footprint wins: 3% across thousands of stores beats 12% in 50 stores | Anchor the rate on industry benchmarks from 0.1% to 25% and the rule of 25% | [Licensing Basics — uBnJLlSWMLk @ 00:01:40]; [UpCounsel — cURFfKlt_Ek @ 00:01:16] |
+| Exclusive versus non-exclusive grant for revenue | Use the exclusive license when protection and the right to sue matter most | Non-exclusive license can make a lot more money because more people use it | Ayers Law TV ~ [Andrew M. Ayers, Esq. — lVFYoVaNnrs @ 00:03:40] |
+| Risk profile of an exclusive licensee | Exclusive puts all eggs in one basket, so demand a performance exit clause | Upside is the exclusive licensee usually carries infringement enforcement obligations with you | [J.D. Houvener / Bold Patents Law Firm — -VhDIVEwvzI @ 00:00:58] |
+| Sole license as a middle path | Sole license works like exclusive but the licensor keeps its own commercial rights | Decide first whether other licensees will be needed now or in the future | [BaxterIPAttorneys — yl8L7tuwNuI @ 00:01:27] |
+| Which term sheet clauses actually bind | Only exclusivity and confidentiality bind; the rest is an understanding about terms | Four clauses bind: exclusivity or no-shop, confidentiality, expenses, and validity expiry date | [Ask a VC — f7jKIsIKO1c @ 00:01:22]; [Campus Fund — rbNcenaCppU @ 00:01:37] |
+| Cash, fixed fee, or equity consideration | Licensee taking the long view pushes for a fixed fee or fully paid agreement | Cash-poor startups hand over 2 to 5% equity instead of upfront payment | Bao Tran, Esq. \| [Patent Attorney — SkIAUEkenak @ 00:08:26] |
+| Rights reversion when the licensee company is sold | Give designers the option to recover their rights when the publisher is sold | Some publishers treat the game catalog as company assets that raise sale value | [Boardgame Publisher — SOV77fL52Dw @ 00:05:32] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ The surprise Andrew Ayers warns clients about is believing they signed an exclus
 
 | Trap | What Went Wrong | Economics Check | Expert Source |
 | --- | --- | --- | --- |
-| Publication deadline written too tight | Missing a promised next-year release leaves the contract null and void | Budget two to three years from signing to a product on shelves | Boardgame Publisher ([SOV77fL52Dw @ 00:01:10]) |
-| Dead reprint economics on a slow title | A 3,000-copy reprint would need ten years to sell back | Let the contract lapse so the rights revert to the designer | Boardgame Publisher ([SOV77fL52Dw @ 00:04:07]) |
-| Fixed royalty set in a foreign currency | Licensor can lose and lose badly on exchange rate movements | Always provide proper indexation of any foreign currency royalty amount | BaxterIPAttorneys ([yl8L7tuwNuI @ 00:05:12]) |
-| Option pool hidden inside the headline valuation | An $8 million pre-money with a 10% post-money pool shrinks | Effective pre-money falls to $7 million on a $2 million raise | Ask a VC ([f7jKIsIKO1c @ 00:03:18]) |
-| Mistaken belief in exclusivity after signing | Competitor down the street licenses the same software with no recourse | Verify exclusive or non-exclusive status in the license agreement before signing | Ayers Law TV ~ Andrew M. Ayers, Esq. ([lVFYoVaNnrs @ 00:04:49]) |
-| Audit clause with a one-way blind spot | Audit reveals underpayment or overpayment with no agreed handling in place | Write audit provisions that cover both directions of royalty error | BaxterIPAttorneys ([NU_eh8zb6Uk @ 00:01:02]) |
-| Signing an unreviewed license agreement to save money | Key terms on termination, indemnification, and dispute resolution go unread | Average flat-fee review of an IP license agreement runs about $440 | ContractsCounsel ([U51x7R7u71M @ 00:03:45]) |
+| Publication deadline written too tight | Missing a promised next-year release leaves the contract null and void | Budget two to three years from signing to a product on shelves | [Boardgame Publisher — SOV77fL52Dw @ 00:01:10] |
+| Dead reprint economics on a slow title | A 3,000-copy reprint would need ten years to sell back | Let the contract lapse so the rights revert to the designer | [Boardgame Publisher — SOV77fL52Dw @ 00:04:07] |
+| Fixed royalty set in a foreign currency | Licensor can lose and lose badly on exchange rate movements | Always provide proper indexation of any foreign currency royalty amount | [BaxterIPAttorneys — yl8L7tuwNuI @ 00:05:12] |
+| Option pool hidden inside the headline valuation | An $8 million pre-money with a 10% post-money pool shrinks | Effective pre-money falls to $7 million on a $2 million raise | [Ask a VC — f7jKIsIKO1c @ 00:03:18] |
+| Mistaken belief in exclusivity after signing | Competitor down the street licenses the same software with no recourse | Verify exclusive or non-exclusive status in the license agreement before signing | Ayers Law TV ~ [Andrew M. Ayers, Esq. — lVFYoVaNnrs @ 00:04:49] |
+| Audit clause with a one-way blind spot | Audit reveals underpayment or overpayment with no agreed handling in place | Write audit provisions that cover both directions of royalty error | [BaxterIPAttorneys — NU_eh8zb6Uk @ 00:01:02] |
+| Signing an unreviewed license agreement to save money | Key terms on termination, indemnification, and dispute resolution go unread | Average flat-fee review of an IP license agreement runs about $440 | [ContractsCounsel — U51x7R7u71M @ 00:03:45] |
 
 > **OPERATOR GATE — Kill-Switch Clauses to Lock Before Signature**
 > 

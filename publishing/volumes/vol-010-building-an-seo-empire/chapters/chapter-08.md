@@ -28,12 +28,12 @@ The speakers do not give [one shared threshold for concern. Gary Illyes at Googl
 
 | Diagnostic distinction | Transcript-led interpretation | Expert Source |
 | --- | --- | --- |
-| Separate what Google can crawl from what Google wants to crawl. | Use capacity and demand together instead of inventing a universal request target. | Google Search Central ([x_GoMrl6_u0 @ 00:02:35]) |
-| Check stability before seeking additional crawling through other website signals. | Halliday identifies repeated 500 errors as a reason Google reduces crawling. | James Dooley ([cv7lfh1AjZc @ 00:01:12]) |
-| Distinguish a small local site from a substantial ecommerce product catalog. | Halliday makes medium-to-large scale the important context for sustained crawl tracking. | FatRank ([GVJrNHhAXME @ 00:07:18]) |
-| Preserve Manko's different view about when smaller sites deserve attention. | Their experience-based recommendation begins considering crawl budget above 100 pages. | Misha Manko ([nBrto2B9RyE @ 00:08:55]) |
-| Review JavaScript and CSS requests in relation to the actual implementation. | Pearl Lemon explains that rendering dependencies can account for substantial resource crawling. | Pearl Lemon SEO ([aRuxCdZQ1Yo @ 00:06:50]) |
-| Separate newly discovered URL requests from refresh visits to known pages. | Use the purpose breakdown and sample addresses to understand the observed activity. | Google Search Central ([x_GoMrl6_u0 @ 00:08:10]) |
+| Separate what Google can crawl from what Google wants to crawl. | Use capacity and demand together instead of inventing a universal request target. | [Google Search Central — x_GoMrl6_u0 @ 00:02:35] |
+| Check stability before seeking additional crawling through other website signals. | Halliday identifies repeated 500 errors as a reason Google reduces crawling. | [James Dooley — cv7lfh1AjZc @ 00:01:12] |
+| Distinguish a small local site from a substantial ecommerce product catalog. | Halliday makes medium-to-large scale the important context for sustained crawl tracking. | [FatRank — GVJrNHhAXME @ 00:07:18] |
+| Preserve Manko's different view about when smaller sites deserve attention. | Their experience-based recommendation begins considering crawl budget above 100 pages. | [Misha Manko — nBrto2B9RyE @ 00:08:55] |
+| Review JavaScript and CSS requests in relation to the actual implementation. | Pearl Lemon explains that rendering dependencies can account for substantial resource crawling. | [Pearl Lemon SEO — aRuxCdZQ1Yo @ 00:06:50] |
+| Separate newly discovered URL requests from refresh visits to known pages. | Use the purpose breakdown and sample addresses to understand the observed activity. | [Google Search Central — x_GoMrl6_u0 @ 00:08:10] |
 
 ## Preserve, validate, and segment the requests that actually reached the site
 
@@ -41,18 +41,18 @@ Log i[nvestigations begin with retaining the evidence. Carl Dalton on FatRank �
 
 [The brightonSEO presenter — Q9Nkmc8Cx6I @ 00:09:02] warns that apparent bot identities must be checked against provider IP information. Their workflow fetches published address data live during ingestion rather than assuming a downloaded list remains current, and keeps reject[ed spoofed traffic available for a separate investigation. Semrush Live — eelEuYoflG0 @ 00:06:11] likewise makes Googlebot validation a step before asking SEO questions of the logs, offering manual checks, scripts, or tools according to the amount of data. Once requests a[re validated, the point is to organize them around a question. TM Blast — 1v7Wiw-ptLU @ 00:02:33] exports crawled URLs into a pivot table and counts events by blog section, comparing that activity with priority service pages. The example finds 266 blog events over 30 days against 893 total events, leading Greg to examine legacy posts and plugin URLs. Those figures describe that site's investigation, not a target allocation for every business. The presenter examines actual destinations and the value of the content before describing removals and blocking tests. This combination of verified identity, URL grouping, and page-level inspection keeps a large volume of requests connected to the specific question of what the site's important pages are receiving.
 
-[The hospital investigation at brightonSEO — Q9Nkmc8Cx6I @ 00:11:32] compares recorded ChatGPT crawling with the XML sitemap and finds only 1.3% coverage, concentrated near the top of the site. The presenter then investigates 499 responses and JavaScript-rendered internal links that prevent the relevant bots from reaching deeper content. A temporary dynamic-rendering arrangement serves cached rendered HTML, with refreshes every six hours; the presenter reports improved crawling and uses the case to support a later server-side-rendering upgrade. They explicitly describe the workaroun[d as a difficult-to-maintain bandage, not the root repair. Semrush Live — eelEuYoflG0 @ 00:14:42] provides a different example: a broad response-code view looks mostly healthy, but segmenting 500 responses by subfolder [exposes a failing AJAX endpoint essential to rendering content. FatRank — 9YOo5zDOsP8 @ 00:10:17] adds an outcome check after link work: if crawler revisits rise without impressions or clicks improving, inspect the content and page weight rather than stopping at the crawl increase. These cases show why overall totals do not finish the diagnosis. Each speaker moves from a broad pattern to a particular destination, dependency, or content problem, then evaluates what changed after the intervention.
+[The hospital investigation at brightonSEO — Q9Nkmc8Cx6I @ 00:11:32] compares recorded ChatGPT crawling with the XML sitemap and finds only 1.3% coverage, concentrated near the top of the site. The presenter then investigates 499 responses and JavaScript-rendered internal links that prevent the relevant bots from reaching deeper content. A temporary dynamic-rendering arrangement serves cached rendered HTML, with refreshes every six hours; the presenter reports improved crawling and uses the case to support a later server-side-rendering upgrade. They explicitly describe the workaroun[d as a difficult-to-maintain bandage, not the root repair. Semrush Live — eelEuYoflG0 @ 00:14:42] provides a different example: a broad response-code view looks mostly healthy, but segmenting 500 responses by subfolder [exposes a failing AJAX endpoint essential to rendering content. FatRank — 9YOo5zDOsP8 @ 00:10:17] adds an outcome check after link work: if crawler revisits rise without impressions or clicks improving, inspect the content and page weight rather than stopping at the crawl increase. These cases show why overall totals do not finish the diagnosis. Each speaker moves from a broad pattern to a particular destination, dependency, or content problem, then evaluates what changed after the intervention. [brightonSEO — Q9Nkmc8Cx6I @ 00:18:23]
 
 **Log investigations connect preserved evidence to a specific operational question.**
 
 | Evidence to collect | Investigation taught in the transcript | Expert Source |
 | --- | --- | --- |
-| Retain dated access logs before the hosting service overwrites existing files. | Dalton describes moving the current log before the next day's generation begins. | FatRank ([9YOo5zDOsP8 @ 00:05:00]) |
-| Gather requests from relevant CDN, load-balancer, and web-server recording locations. | Aggregate the places serving traffic rather than assuming every layer shares records. | Semrush Live ([eelEuYoflG0 @ 00:03:04]) |
-| Validate claimed crawler identities against current published provider IP address information. | Fetch the address information during ingestion and retain spoofed traffic separately. | brightonSEO ([Q9Nkmc8Cx6I @ 00:09:02]) |
-| Export requested URLs and count events for sections receiving repeated attention. | Greg uses an Excel pivot table to examine blog activity against service priorities. | TM Blast ([1v7Wiw-ptLU @ 00:02:33]) |
-| Compare recorded bot visits with the URLs included in the sitemap. | The hospital investigation discovers coverage concentrated on homepage and top-level categories. | brightonSEO ([Q9Nkmc8Cx6I @ 00:11:32]) |
-| Break server-error responses down by the subfolders and resources being requested. | The presentation isolates an AJAX endpoint whose failure obstructed rendering page content. | Semrush Live ([eelEuYoflG0 @ 00:14:42]) |
+| Retain dated access logs before the hosting service overwrites existing files. | Dalton describes moving the current log before the next day's generation begins. | [FatRank — 9YOo5zDOsP8 @ 00:05:00] |
+| Gather requests from relevant CDN, load-balancer, and web-server recording locations. | Aggregate the places serving traffic rather than assuming every layer shares records. | [Semrush Live — eelEuYoflG0 @ 00:03:04] |
+| Validate claimed crawler identities against current published provider IP address information. | Fetch the address information during ingestion and retain spoofed traffic separately. | [brightonSEO — Q9Nkmc8Cx6I @ 00:09:02] |
+| Export requested URLs and count events for sections receiving repeated attention. | Greg uses an Excel pivot table to examine blog activity against service priorities. | [TM Blast — 1v7Wiw-ptLU @ 00:02:33] |
+| Compare recorded bot visits with the URLs included in the sitemap. | The hospital investigation discovers coverage concentrated on homepage and top-level categories. | [brightonSEO — Q9Nkmc8Cx6I @ 00:11:32] |
+| Break server-error responses down by the subfolders and resources being requested. | The presentation isolates an AJAX endpoint whose failure obstructed rendering page content. | [Semrush Live — eelEuYoflG0 @ 00:14:42] |
 
 **SOP — Standard Operating Procedure**
 
@@ -89,12 +89,12 @@ Log i[nvestigations begin with retaining the evidence. Carl Dalton on FatRank �
 
 | Observed opportunity | Speaker's operational approach | Expert Source |
 | --- | --- | --- |
-| Organize the main navigation around information the prospective customer actually needs. | Use the RV park example to distinguish rates, amenities, locations, and attractions. | BKA Content ([n68rh1s-ZdY @ 00:03:22]) |
-| Connect strong existing pages with service pages that currently lack attention. | Place contextual links from the homepage and popular posts into relevant destinations. | Abdul Latif ([pjmp4gM12iQ @ 00:02:28]) |
-| Inspect anchor wording across the entire website as well as individual targets. | Use Screaming Frog's inlink anchor-text visualization to examine repeated term variations. | Chris Palmer SEO ([qLr_HlF7dKw @ 00:08:09]) |
-| Record Palmer's use of follow-noindex pages and heading-based jump-link anchors. | Their competitive examples expose additional internal term variations without ordinary indexed pages. | Chris Palmer SEO ([qLr_HlF7dKw @ 00:11:10]) |
-| Build proposed internal links from keywords, source pages, and target destinations. | Heredia demonstrates Python-generated opportunities and describes connecting the output to WordPress. | BoostRoas ([kuSNDOAsr50 @ 00:31:47]) |
-| Compare page-speed measurements across multiple URLs before and after relevant deployments. | Use bulk API analysis and retained measurements instead of inspecting only the homepage. | BoostRoas ([kuSNDOAsr50 @ 00:33:56]) |
+| Organize the main navigation around information the prospective customer actually needs. | Use the RV park example to distinguish rates, amenities, locations, and attractions. | [BKA Content — n68rh1s-ZdY @ 00:03:22] |
+| Connect strong existing pages with service pages that currently lack attention. | Place contextual links from the homepage and popular posts into relevant destinations. | [Abdul Latif — pjmp4gM12iQ @ 00:02:28] |
+| Inspect anchor wording across the entire website as well as individual targets. | Use Screaming Frog's inlink anchor-text visualization to examine repeated term variations. | [Chris Palmer SEO — qLr_HlF7dKw @ 00:08:09] |
+| Record Palmer's use of follow-noindex pages and heading-based jump-link anchors. | Their competitive examples expose additional internal term variations without ordinary indexed pages. | [Chris Palmer SEO — qLr_HlF7dKw @ 00:11:10] |
+| Build proposed internal links from keywords, source pages, and target destinations. | Heredia demonstrates Python-generated opportunities and describes connecting the output to WordPress. | [BoostRoas — kuSNDOAsr50 @ 00:31:47] |
+| Compare page-speed measurements across multiple URLs before and after relevant deployments. | Use bulk API analysis and retained measurements instead of inspecting only the homepage. | [BoostRoas — kuSNDOAsr50 @ 00:33:56] |
 
 ## Diagnose excluded pages without confusing notifications, content, and rendering
 
@@ -108,12 +108,12 @@ The speakers also disagre[e about how particular cleanup actions affect crawl al
 
 | Symptom or distinction | Transcript-led response | Expert Source |
 | --- | --- | --- |
-| Distinguish a fetched but excluded page from a known uncrawled URL. | Manko explains that these report categories describe different points in the process. | Misha Manko ([vcLkBQxf9Hs @ 00:08:44]) |
-| Inspect accumulated indexed material alongside the newer pages that deserve attention. | Greenlane describes old content potentially obstructing indexing of newer and more valuable material. | Greenlane Search Marketing, LLC ([NyNv-u7KkFw @ 00:00:48]) |
-| Retain the distinction between genuine missing-page responses and soft missing-page responses. | Illyes says 404 and 410 do not waste budget, contrasting soft 404 behavior. | Google Search Central ([LIMqmzuzpVg @ 00:26:37]) |
-| Avoid assuming a noindex directive means that Google stops requesting the URL. | Manko says Google can still fetch known pages without putting them into indexing. | Misha Manko ([nBrto2B9RyE @ 00:19:19]) |
-| Inspect the tested HTML when important content appears absent to the crawler. | Use URL inspection, the live test, and the tested-page view to examine content. | Misha Manko ([vcLkBQxf9Hs @ 00:30:20]) |
-| Detect accidental directives, robots blocking, and important URLs returning missing-page responses. | Heredia proposes recurring scraping checks with email or Slack notifications for indexing issues. | BoostRoas ([kuSNDOAsr50 @ 00:37:36]) |
+| Distinguish a fetched but excluded page from a known uncrawled URL. | Manko explains that these report categories describe different points in the process. | [Misha Manko — vcLkBQxf9Hs @ 00:08:44] |
+| Inspect accumulated indexed material alongside the newer pages that deserve attention. | Greenlane describes old content potentially obstructing indexing of newer and more valuable material. | [Greenlane Search Marketing, LLC — NyNv-u7KkFw @ 00:00:48] |
+| Retain the distinction between genuine missing-page responses and soft missing-page responses. | Illyes says 404 and 410 do not waste budget, contrasting soft 404 behavior. | [Google Search Central — LIMqmzuzpVg @ 00:26:37] |
+| Avoid assuming a noindex directive means that Google stops requesting the URL. | Manko says Google can still fetch known pages without putting them into indexing. | [Misha Manko — nBrto2B9RyE @ 00:19:19] |
+| Inspect the tested HTML when important content appears absent to the crawler. | Use URL inspection, the live test, and the tested-page view to examine content. | [Misha Manko — vcLkBQxf9Hs @ 00:30:20] |
+| Detect accidental directives, robots blocking, and important URLs returning missing-page responses. | Heredia proposes recurring scraping checks with email or Slack notifications for indexing issues. | [BoostRoas — kuSNDOAsr50 @ 00:37:36] |
 
 > **OPERATOR GATE — Checks the speakers require before calling the diagnosis complete**
 > 

@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-High-risk is a bank underwriting call, not a gateway feature. Adaptiv Payments, PaymentCloud and Funnelish all say the acquiring bank decides, and the price is higher fees, reserves released in about 3 to 6 months, and a tighter chargeback leash. The thresholds cited are Visa's VAMP flag at 1.5% with 1,500 fraud reports and disputes, Mastercard at 100 chargebacks and 1.5%, and Visa tightening toward 0.5%. The street mechanics are a routed multi-processor stack (Stripe default, high-risk SKUs to Authorize.net, declines retried on NMI) plus pre-dispute alerts: Ethoca and CDRN go live in roughly 12 to 24 hours and RDR in days to weeks, priced anywhere from $5 to $40 per alert depending on vendor. Practitioners split on whether alerts are core defense or a temporary bandage that hides root causes. [PaymentCloud — XwCDjPAfKtY @ 00:03:04]
+High-risk is a bank underwriting call, not a gateway feature. Adaptiv Payments, PaymentCloud and Funnelish all say the acquiring bank decides, and the price is higher fees, reserves released in about 3 to 6 months, and a tighter chargeback leash. The thresholds cited are Visa's VAMP flag at 1.5% with 1,500 fraud reports and disputes, Mastercard at 100 chargebacks and 1.5%, and Visa tightening toward 0.5%. The street mechanics are a routed multi-processor stack (Stripe default, high-risk SKUs to Authorize.net, declines retried on NMI) plus pre-dispute alerts: Ethoca and CDRN go live in roughly 12 to 24 hours and RDR in days to weeks, priced anywhere from $5 to $40 per alert depending on vendor. Practitioners split on whether alerts are core defense or a temporary bandage that hides root causes. [PaymentCloud — XwCDjPAfKtY @ 00:03:04] [gH8-LQ4srZY @ 00:01:34] [fO958wEcK8A @ 00:12:23] [Chargeback — sH9CslJpDeA @ 00:01:33]
 
 ### Key Metrics
 
@@ -29,13 +29,13 @@ The third point of agreement: chargeback alerts are a pre-dispute layer, and nob
 
 | Consensus Point | What Practitioners Report | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
-| The bank, not the gateway, decides risk | Authorize.net and NMI are neither high-risk nor low-risk on their own; the underwriting bank decides | Shop for the acquiring bank that approves your industry before picking software | High-Risk Merchant Accounts \| Adaptiv Payments ([D7Ea5oEHwpM @ 00:00:50]) |
-| Industry and delivery model trigger the label | Adult, CBD, firearms, tickets, travel, subscriptions and weak credit get merchants tagged high-risk | Expect closer underwriting, background checks and longer approval times on these verticals | PaymentCloud ([XwCDjPAfKtY @ 00:00:36]) |
-| Reserves are standard on high-risk accounts | A percentage of sales sits in a separate account, released in roughly 3 to 6 months | Model cash flow around held funds before paying suppliers ahead of shipping | PaymentCloud ([XwCDjPAfKtY @ 00:03:17]) |
-| Network monitoring thresholds are tight | Visa VAMP flags at 1.5% with 1,500 events; Mastercard at 100 chargebacks and 1.5% | Stay far under the limits because banks step in well before networks do | High-Risk Merchant Accounts \| Adaptiv Payments ([NdTgGwtE_N4 @ 00:01:12]) |
-| Intercepted disputes stay off the ratio | Disputes caught by Ethoca or Verifi never post as chargebacks under ECM or VAMP | Run both networks because no single product covers Visa and Mastercard together | Georges Rayess ([gH8-LQ4srZY @ 00:01:34]) |
-| Alerts are a bandage, not the cure | Ethoca and Verifi buy a break while you fix descriptors, fulfillment and customer communication | Keep reading every dispute so the root cause actually gets fixed over time | The Reach Network ([fO958wEcK8A @ 00:10:31]) |
-| Never rely on a single processor | Bundled processors like Stripe and PayPal can shut down everything with one decision | Spread volume across two or more accounts and route risky products correctly | Funnelish ([-G2UpQAf8L0 @ 00:07:44]) |
+| The bank, not the gateway, decides risk | Authorize.net and NMI are neither high-risk nor low-risk on their own; the underwriting bank decides | Shop for the acquiring bank that approves your industry before picking software | High-Risk Merchant Accounts \| [Adaptiv Payments — D7Ea5oEHwpM @ 00:00:50] |
+| Industry and delivery model trigger the label | Adult, CBD, firearms, tickets, travel, subscriptions and weak credit get merchants tagged high-risk | Expect closer underwriting, background checks and longer approval times on these verticals | [PaymentCloud — XwCDjPAfKtY @ 00:00:36] |
+| Reserves are standard on high-risk accounts | A percentage of sales sits in a separate account, released in roughly 3 to 6 months | Model cash flow around held funds before paying suppliers ahead of shipping | [PaymentCloud — XwCDjPAfKtY @ 00:03:17] |
+| Network monitoring thresholds are tight | Visa VAMP flags at 1.5% with 1,500 events; Mastercard at 100 chargebacks and 1.5% | Stay far under the limits because banks step in well before networks do | High-Risk Merchant Accounts \| [Adaptiv Payments — NdTgGwtE_N4 @ 00:01:12] |
+| Intercepted disputes stay off the ratio | Disputes caught by Ethoca or Verifi never post as chargebacks under ECM or VAMP | Run both networks because no single product covers Visa and Mastercard together | [Georges Rayess — gH8-LQ4srZY @ 00:01:34] |
+| Alerts are a bandage, not the cure | Ethoca and Verifi buy a break while you fix descriptors, fulfillment and customer communication | Keep reading every dispute so the root cause actually gets fixed over time | [The Reach Network — fO958wEcK8A @ 00:10:31] |
+| Never rely on a single processor | Bundled processors like Stripe and PayPal can shut down everything with one decision | Spread volume across two or more accounts and route risky products correctly | [Funnelish — -G2UpQAf8L0 @ 00:07:44] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ Execution detail is where operators separate. RDR runs on rules you configure on
 
 | Mechanic | Exact Number or Tool | How Operators Execute It | Expert Source |
 | --- | --- | --- | --- |
-| Shopify outside-gateway surcharge | 2% Basic, 1% Grow, 0.6% Advanced, 0.2% Plus | Price the platform surcharge before wiring an external high-risk gateway | High-Risk Merchant Accounts \| Adaptiv Payments ([D7Ea5oEHwpM @ 00:01:29]) |
-| Alert network coverage | Ethoca 95% Mastercard; RDR 97% Visa; CDRN US-only at 95% Visa | Enroll in all three if high-risk; Ethoca plus RDR if medium-risk | Chargeback ([sH9CslJpDeA @ 00:00:18]) |
-| Alert go-live timing | CDRN and Ethoca under 24 hours; RDR days to weeks | Turn on CDRN and Ethoca first, then chase BIN and CAIDs for RDR | Scott E. Adams \| Chargeback Expert ([gROmfVmEsYs @ 00:02:13]) |
-| CDRN decision window | 72 hours to refund or let the chargeback flow | Match the case in your gateway by ARN, amount and date inside Verifi One | Verifi, A Visa Solution ([0mvbNuyEem8 @ 00:01:23]) |
-| Sample RDR rule set | Under $50, fraud-category reason code, chosen currency | Refunds fire at the acquiring level; merchant receives an informational notice only | The Reach Network ([fO958wEcK8A @ 00:02:49]) |
-| Third-party alert auto-refund threshold | Anything under $100 in a set currency refunded automatically | Let the alert provider clear small tickets so the inbox is not flooded | The Reach Network ([fO958wEcK8A @ 00:01:49]) |
-| Visa decline retry ceiling | Up to 20 retries in 30 days on approvable declines | Set gateway retry logic and never retry declines that will never approve | High-Risk Merchant Accounts \| Adaptiv Payments ([D7Ea5oEHwpM @ 00:03:23]) |
+| Shopify outside-gateway surcharge | 2% Basic, 1% Grow, 0.6% Advanced, 0.2% Plus | Price the platform surcharge before wiring an external high-risk gateway | High-Risk Merchant Accounts \| [Adaptiv Payments — D7Ea5oEHwpM @ 00:01:29] |
+| Alert network coverage | Ethoca 95% Mastercard; RDR 97% Visa; CDRN US-only at 95% Visa | Enroll in all three if high-risk; Ethoca plus RDR if medium-risk | [Chargeback — sH9CslJpDeA @ 00:00:18] |
+| Alert go-live timing | CDRN and Ethoca under 24 hours; RDR days to weeks | Turn on CDRN and Ethoca first, then chase BIN and CAIDs for RDR | Scott E. Adams \| [Chargeback Expert — gROmfVmEsYs @ 00:02:13] |
+| CDRN decision window | 72 hours to refund or let the chargeback flow | Match the case in your gateway by ARN, amount and date inside Verifi One | [Verifi, A Visa Solution — 0mvbNuyEem8 @ 00:01:23] |
+| Sample RDR rule set | Under $50, fraud-category reason code, chosen currency | Refunds fire at the acquiring level; merchant receives an informational notice only | [The Reach Network — fO958wEcK8A @ 00:02:49] |
+| Third-party alert auto-refund threshold | Anything under $100 in a set currency refunded automatically | Let the alert provider clear small tickets so the inbox is not flooded | [The Reach Network — fO958wEcK8A @ 00:01:49] |
+| Visa decline retry ceiling | Up to 20 retries in 30 days on approvable declines | Set gateway retry logic and never retry declines that will never approve | High-Risk Merchant Accounts \| [Adaptiv Payments — D7Ea5oEHwpM @ 00:03:23] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ The deepest philosophical fight is whether to refund on autopilot or keep eyes o
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Which alert networks to enroll in first | Rayess: start with Verifi RDR because it is configure once and autonomous | Adams: get CDRN and Ethoca live in about 24 hours, then add RDR | Georges Rayess ([gH8-LQ4srZY @ 00:02:28]); Scott E. Adams \| Chargeback Expert ([gROmfVmEsYs @ 00:03:09]) |
-| How many alert providers a high-risk merchant needs | Chargeback.io: high-risk merchants enroll in Ethoca, RDR and CDRN all together | Chargeflow: stacking Verifi and Ethoca risks double alerts and double fees | Chargeback ([sH9CslJpDeA @ 00:01:33]); Chargeflow ([sBnXe7LYFO8 @ 00:06:18]) |
-| Price actually paid per intercepted dispute alert notification | Chargeflow quotes $40 per alert on both networks regardless of success | Chargeback.io quotes $29 Ethoca and $15 RDR or CDRN; Rayess quotes $5 to $15 | Chargeflow ([sBnXe7LYFO8 @ 00:06:00]); Chargeback ([sH9CslJpDeA @ 00:01:33]); Georges Rayess ([gH8-LQ4srZY @ 00:01:34]) |
-| Response window after a pre-dispute alert lands | Verifi CDRN gives the merchant 72 hours to refund or let it flow | Adams: Ethoca rule of thumb is 24 hours, though slightly late often still works | Verifi, A Visa Solution ([0mvbNuyEem8 @ 00:00:48]); Scott E. Adams \| Chargeback Expert ([Ghanuu5dNMk @ 00:01:34]) |
-| Whether RDR disputes count against your ratio | Adaptiv: disputes resolved through RDR do not count toward Visa's ratio | Adams: not supposed to count, but downstream processors often miss the M flag | High-Risk Merchant Accounts \| Adaptiv Payments ([NdTgGwtE_N4 @ 00:03:15]); Scott E. Adams \| Chargeback Expert ([5mi35dvcRrA @ 00:03:50]) |
-| Refund fraud-flagged transactions or hold the line | Adams on Ethoca SAFE feed: lower-ticket and higher-risk merchants just refund them all | Adams on TC40 fraud flags via Inform: generally do not refund, stop the shipment instead | Scott E. Adams \| Chargeback Expert ([Ghanuu5dNMk @ 00:02:49]); Scott E. Adams \| Chargeback Expert ([gJ_2exzq6FA @ 00:03:02]) |
-| Whether supplement-style brands need a high-risk account immediately | Funnelish: most do not on day one, but route risky SKUs and keep a backup | PaymentCloud: a high-risk merchant account protects a high-risk business from financial risk | Funnelish ([-G2UpQAf8L0 @ 00:07:44]); PaymentCloud ([XwCDjPAfKtY @ 00:01:27]) |
+| Which alert networks to enroll in first | Rayess: start with Verifi RDR because it is configure once and autonomous | Adams: get CDRN and Ethoca live in about 24 hours, then add RDR | [Georges Rayess — gH8-LQ4srZY @ 00:02:28]; Scott E. Adams \| [Chargeback Expert — gROmfVmEsYs @ 00:03:09] |
+| How many alert providers a high-risk merchant needs | Chargeback.io: high-risk merchants enroll in Ethoca, RDR and CDRN all together | Chargeflow: stacking Verifi and Ethoca risks double alerts and double fees | [Chargeback — sH9CslJpDeA @ 00:01:33]; [Chargeflow — sBnXe7LYFO8 @ 00:06:18] |
+| Price actually paid per intercepted dispute alert notification | Chargeflow quotes $40 per alert on both networks regardless of success | Chargeback.io quotes $29 Ethoca and $15 RDR or CDRN; Rayess quotes $5 to $15 | [Chargeflow — sBnXe7LYFO8 @ 00:06:00]; [Chargeback — sH9CslJpDeA @ 00:01:33]; [Georges Rayess — gH8-LQ4srZY @ 00:01:34] |
+| Response window after a pre-dispute alert lands | Verifi CDRN gives the merchant 72 hours to refund or let it flow | Adams: Ethoca rule of thumb is 24 hours, though slightly late often still works | [Verifi, A Visa Solution — 0mvbNuyEem8 @ 00:00:48]; Scott E. Adams \| [Chargeback Expert — Ghanuu5dNMk @ 00:01:34] |
+| Whether RDR disputes count against your ratio | Adaptiv: disputes resolved through RDR do not count toward Visa's ratio | Adams: not supposed to count, but downstream processors often miss the M flag | High-Risk Merchant Accounts \| [Adaptiv Payments — NdTgGwtE_N4 @ 00:03:15]; Scott E. Adams \| [Chargeback Expert — 5mi35dvcRrA @ 00:03:50] |
+| Refund fraud-flagged transactions or hold the line | Adams on Ethoca SAFE feed: lower-ticket and higher-risk merchants just refund them all | Adams on TC40 fraud flags via Inform: generally do not refund, stop the shipment instead | Scott E. Adams \| [Chargeback Expert — Ghanuu5dNMk @ 00:02:49]; Scott E. Adams \| [Chargeback Expert — gJ_2exzq6FA @ 00:03:02] |
+| Whether supplement-style brands need a high-risk account immediately | Funnelish: most do not on day one, but route risky SKUs and keep a backup | PaymentCloud: a high-risk merchant account protects a high-risk business from financial risk | [Funnelish — -G2UpQAf8L0 @ 00:07:44]; [PaymentCloud — XwCDjPAfKtY @ 00:01:27] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ The last set of traps is operational and shows up directly in the margin. Charge
 
 | Failure Mode | What Practitioners Report | Economics Check | Expert Source |
 | --- | --- | --- | --- |
-| Single bundled processor freezes the entire revenue stream | Account frozen with 90 days of revenue locked inside after sales start | Route risky SKUs to a high-risk account and keep an NMI failover | Funnelish ([-G2UpQAf8L0 @ 00:00:00]); Funnelish ([-G2UpQAf8L0 @ 00:07:11]) |
-| Refunding fraud after the bank already logged it | A logged fraud report counts toward Visa's ratio even after a refund | Stop fraud at checkout with address and CVV checks, 3-D Secure and velocity limits | High-Risk Merchant Accounts \| Adaptiv Payments ([NdTgGwtE_N4 @ 00:02:37]) |
-| RDR refunds misread as chargebacks further down the chain | Gateways, ISOs or processors miss the M flag and see a chargeback | Track every RDR case carefully against what your processor reports as chargebacks | Scott E. Adams \| Chargeback Expert ([5mi35dvcRrA @ 00:04:08]) |
-| Duplicate alerts from enrolling in both Verifi and Ethoca | Same dispute fires twice when the cardholder's bank participates in both networks | Each alert carries a $40 fee regardless of whether it succeeds | Chargeflow ([sBnXe7LYFO8 @ 00:06:18]); Chargeflow ([sBnXe7LYFO8 @ 00:05:28]) |
-| Manual alert handling without a payment gateway integration | Ethoca and CDRN alerts cannot be auto-matched, forcing manual locate-and-refund work | Integrate the gateway, or lean on RDR, which refunds without any integration | Chargeback ([sH9CslJpDeA @ 00:00:50]); Georges Rayess ([gH8-LQ4srZY @ 00:01:53]) |
-| Reserve and settlement holds starving supplier cash flow | Reserves hold a percentage of sales, released in about three to six months | Ask how much is held, how long, and release conditions before signing | PaymentCloud ([XwCDjPAfKtY @ 00:03:17]); PaymentProcessorCom ([q9nKd4oVwnw @ 00:03:16]) |
-| Hiding a past account closure on the new application | Tweaking your business description to hide a past issue causes bigger problems later | Disclose the closure and bring statements plus a reason-code chargeback report | PaymentProcessorCom ([q9nKd4oVwnw @ 00:01:50]); High-Risk Merchant Accounts \| Adaptiv Payments ([NdTgGwtE_N4 @ 00:04:27]) |
+| Single bundled processor freezes the entire revenue stream | Account frozen with 90 days of revenue locked inside after sales start | Route risky SKUs to a high-risk account and keep an NMI failover | [Funnelish — -G2UpQAf8L0 @ 00:00:00]; [Funnelish — -G2UpQAf8L0 @ 00:07:11] |
+| Refunding fraud after the bank already logged it | A logged fraud report counts toward Visa's ratio even after a refund | Stop fraud at checkout with address and CVV checks, 3-D Secure and velocity limits | High-Risk Merchant Accounts \| [Adaptiv Payments — NdTgGwtE_N4 @ 00:02:37] |
+| RDR refunds misread as chargebacks further down the chain | Gateways, ISOs or processors miss the M flag and see a chargeback | Track every RDR case carefully against what your processor reports as chargebacks | Scott E. Adams \| [Chargeback Expert — 5mi35dvcRrA @ 00:04:08] |
+| Duplicate alerts from enrolling in both Verifi and Ethoca | Same dispute fires twice when the cardholder's bank participates in both networks | Each alert carries a $40 fee regardless of whether it succeeds | [Chargeflow — sBnXe7LYFO8 @ 00:06:18]; [Chargeflow — sBnXe7LYFO8 @ 00:05:28] |
+| Manual alert handling without a payment gateway integration | Ethoca and CDRN alerts cannot be auto-matched, forcing manual locate-and-refund work | Integrate the gateway, or lean on RDR, which refunds without any integration | [Chargeback — sH9CslJpDeA @ 00:00:50]; [Georges Rayess — gH8-LQ4srZY @ 00:01:53] |
+| Reserve and settlement holds starving supplier cash flow | Reserves hold a percentage of sales, released in about three to six months | Ask how much is held, how long, and release conditions before signing | [PaymentCloud — XwCDjPAfKtY @ 00:03:17]; [PaymentProcessorCom — q9nKd4oVwnw @ 00:03:16] |
+| Hiding a past account closure on the new application | Tweaking your business description to hide a past issue causes bigger problems later | Disclose the closure and bring statements plus a reason-code chargeback report | [PaymentProcessorCom — q9nKd4oVwnw @ 00:01:50]; High-Risk Merchant Accounts \| [Adaptiv Payments — NdTgGwtE_N4 @ 00:04:27] |
 
 > **OPERATOR GATE — Kill-Switch Checks Before You Scale Volume**
 > 

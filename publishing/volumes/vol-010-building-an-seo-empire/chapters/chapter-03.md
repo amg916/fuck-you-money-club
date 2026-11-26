@@ -28,12 +28,12 @@ Publ[ication order is part of the map in Koray's interview on Pavel Klimakov —
 
 | Map-building decision | Practitioner instruction and example | Expert Source |
 | --- | --- | --- |
-| Define the source before copying another site's topic coverage | Distinguish a casino affiliate, casino operator, and technology provider because the appropriate topical map changes with that source context. | Koray Tuğberk GÜBÜR ([bWjlnI4gXxo @ 00:02:20]) explains source-dependent map design. |
-| Choose attributes without automatically creating one page for each | Combine attributes such as customer support, security, and mobile application information when the document context supports their treatment together. | Koray Tuğberk GÜBÜR ([bWjlnI4gXxo @ 00:01:06]) describes shared attribute coverage. |
-| Expand an existing entity through relevant additional information | For team colors, enrich coverage by examining additional attributes rather than treating the existing color answer as the complete informational opportunity. | Koray Tuğberk GÜBÜR ([qrDPul4eAYw @ 00:10:41]) explains attribute-led expansion. |
-| Recognize when related queries belong inside one document | Queries that share a context and index can establish topical borders around a single page with a clear macrocontext. | Pavel Klimakov ([9RNJrGhH7ek @ 00:01:34]) hosts Koray's page-boundary explanation. |
-| Separate early quality nodes from the remaining publication work | Identify the nodes needing publication first, then plan the content-publishing program that the speaker calls momentum. | Behzad Hussain ([NQCo-V1utn8 @ 00:04:48]) outlines publication prioritization. |
-| Reconsider the center when the business changes its product | The finance project's chart-pattern center reflected its original course direction before the project became a program or software offering. | Koray Tuğberk GÜBÜR ([ww7yHUSX5Ak @ 00:09:10]) describes the finance project's transition. |
+| Define the source before copying another site's topic coverage | Distinguish a casino affiliate, casino operator, and technology provider because the appropriate topical map changes with that source context. | Koray Tuğberk GÜBÜ[R — bWjlnI4gXxo @ 00:02:20] explains source-dependent map design. |
+| Choose attributes without automatically creating one page for each | Combine attributes such as customer support, security, and mobile application information when the document context supports their treatment together. | Koray Tuğberk GÜBÜ[R — bWjlnI4gXxo @ 00:01:06] describes shared attribute coverage. |
+| Expand an existing entity through relevant additional information | For team colors, enrich coverage by examining additional attributes rather than treating the existing color answer as the complete informational opportunity. | Koray Tuğberk GÜBÜ[R — qrDPul4eAYw @ 00:10:41] explains attribute-led expansion. |
+| Recognize when related queries belong inside one document | Queries that share a context and index can establish topical borders around a single page with a clear macrocontext. | [Pavel Klimakov — 9RNJrGhH7ek @ 00:01:34] hosts Koray's page-boundary explanation. |
+| Separate early quality nodes from the remaining publication work | Identify the nodes needing publication first, then plan the content-publishing program that the speaker calls momentum. | [Behzad Hussain — NQCo-V1utn8 @ 00:04:48] outlines publication prioritization. |
+| Reconsider the center when the business changes its product | The finance project's chart-pattern center reflected its original course direction before the project became a program or software offering. | Koray Tuğberk GÜBÜ[R — ww7yHUSX5Ak @ 00:09:10] describes the finance project's transition. |
 
 ## Express the map through functional pages, categories, and shallow navigation
 
@@ -47,12 +47,12 @@ Koray Tuğberk GÜBÜ[R — WrU25krFCtk @ 00:05:31] makes the exact-match-domain
 
 | Architecture choice | Demonstrated implementation or design distinction | Expert Source |
 | --- | --- | --- |
-| Show the actual task through the central interface component | Use the upload component demonstrated in the tool case to communicate function, with nearby text receiving importance from the larger element. | Koray Tuğberk GÜBÜR ([WrU25krFCtk @ 00:05:31]) explains the upload layout. |
-| Match the required function rather than supplying only relevant prose | The application-query example requires an application form on the page; the speaker treats this as document functionality within accuracy. | Koray Tuğberk GÜBÜR ([X_ou1eO28gE @ 00:15:40]) distinguishes functionality from factuality. |
-| Let essential hubs organize the main navigation of the site | Build bakery hubs around the main product groups, then place narrower clusters and audience-specific subcategories beneath those hubs. | Semrush ([vnkjR9TE9Ok @ 00:00:59]) demonstrates bakery hub selection. |
-| Permit a category-crossing link when the articles are relevant | Energy-saving air-fryer products and an article about air-fryer energy efficiency can link despite belonging to different categories. | Rank Math SEO ([5EkSj0nrCpg @ 00:02:49]) illustrates relevant cross-category linking. |
-| Feature the pillar before presenting the full category collection | Create a category page with featured pillar content, subcategory boxes, and the category's articles instead of relying only on a blogroll. | Rank Math SEO ([5EkSj0nrCpg @ 00:17:05]) demonstrates category-page construction. |
-| Choose a journey structure that matches the intended visitor task | A hierarchical structure moves from general to specific, while sequential organization supports step-by-step tutorials, courses, and checkout journeys. | Slickplan ([SdKSpj4c2H4 @ 00:00:38]) distinguishes hierarchical and sequential journeys. |
+| Show the actual task through the central interface component | Use the upload component demonstrated in the tool case to communicate function, with nearby text receiving importance from the larger element. | Koray Tuğberk GÜBÜ[R — WrU25krFCtk @ 00:05:31] explains the upload layout. |
+| Match the required function rather than supplying only relevant prose | The application-query example requires an application form on the page; the speaker treats this as document functionality within accuracy. | Koray Tuğberk GÜBÜ[R — X_ou1eO28gE @ 00:15:40] distinguishes functionality from factuality. |
+| Let essential hubs organize the main navigation of the site | Build bakery hubs around the main product groups, then place narrower clusters and audience-specific subcategories beneath those hubs. | [Semrush — vnkjR9TE9Ok @ 00:00:59] demonstrates bakery hub selection. |
+| Permit a category-crossing link when the articles are relevant | Energy-saving air-fryer products and an article about air-fryer energy efficiency can link despite belonging to different categories. | [Rank Math SEO — 5EkSj0nrCpg @ 00:02:49] illustrates relevant cross-category linking. |
+| Feature the pillar before presenting the full category collection | Create a category page with featured pillar content, subcategory boxes, and the category's articles instead of relying only on a blogroll. | [Rank Math SEO — 5EkSj0nrCpg @ 00:17:05] demonstrates category-page construction. |
+| Choose a journey structure that matches the intended visitor task | A hierarchical structure moves from general to specific, while sequential organization supports step-by-step tutorials, courses, and checkout journeys. | [Slickplan — SdKSpj4c2H4 @ 00:00:38] distinguishes hierarchical and sequential journeys. |
 
 **SOP — Standard Operating Procedure**
 
@@ -89,12 +89,12 @@ Koray Tuğberk GÜBÜ[R — WrU25krFCtk @ 00:05:31] makes the exact-match-domain
 
 | Linking decision | Practitioner method and its stated purpose | Expert Source |
 | --- | --- | --- |
-| Connect the hub and supporting articles as related resources | Link a general guide to its subtopic pages and link those pages back so relevance and PageRank can flow through the hub. | Ahrefs ([3tbDkc3k48E @ 00:02:22]) demonstrates reciprocal hub linking. |
-| Direct outer-section attention toward the site's commercially central material | Use supplementary links from supporting poker material toward core casino pages, while usually avoiding the reverse core-to-outer direction. | Koray Tuğberk GÜBÜR ([bWjlnI4gXxo @ 00:02:04]) describes directional section linking. |
-| Check destination intent before trying to supply additional authority | A page that does not match the searcher's intent is not best repaired simply by receiving more internal or external PageRank. | Ahrefs ([kpz9-QZRYn8 @ 00:01:29]) states the destination-intent requirement. |
-| Find strong existing pages instead of selecting donors arbitrarily | Inspect Best by Links for other strong pages that could support the guide, while recognizing the homepage link already exists. | Brendan Hufford ([zSyoobG9KTY @ 00:05:46]) demonstrates donor-page investigation. |
-| Use anchors that distinguish the destinations from one another | Describe dog-food brands and dog-food recipes specifically rather than applying the same generic dog-food anchor to different pages. | Rank Math SEO ([2XsoKvArFjo @ 00:08:34]) explains destination-specific anchor wording. |
-| Require an understandable pattern behind the internal-link additions | Kang's audit story identifies random link placement as the problem that prompted the search for a more systematic linking framework. | Entity Elevation ([JMgl5UyTg7Q @ 00:00:56]) presents Steven Kang's framework motivation. |
+| Connect the hub and supporting articles as related resources | Link a general guide to its subtopic pages and link those pages back so relevance and PageRank can flow through the hub. | [Ahrefs — 3tbDkc3k48E @ 00:02:22] demonstrates reciprocal hub linking. |
+| Direct outer-section attention toward the site's commercially central material | Use supplementary links from supporting poker material toward core casino pages, while usually avoiding the reverse core-to-outer direction. | Koray Tuğberk GÜBÜ[R — bWjlnI4gXxo @ 00:02:04] describes directional section linking. |
+| Check destination intent before trying to supply additional authority | A page that does not match the searcher's intent is not best repaired simply by receiving more internal or external PageRank. | [Ahrefs — kpz9-QZRYn8 @ 00:01:29] states the destination-intent requirement. |
+| Find strong existing pages instead of selecting donors arbitrarily | Inspect Best by Links for other strong pages that could support the guide, while recognizing the homepage link already exists. | [Brendan Hufford — zSyoobG9KTY @ 00:05:46] demonstrates donor-page investigation. |
+| Use anchors that distinguish the destinations from one another | Describe dog-food brands and dog-food recipes specifically rather than applying the same generic dog-food anchor to different pages. | [Rank Math SEO — 2XsoKvArFjo @ 00:08:34] explains destination-specific anchor wording. |
+| Require an understandable pattern behind the internal-link additions | Kang's audit story identifies random link placement as the problem that prompted the search for a more systematic linking framework. | [Entity Elevation — JMgl5UyTg7Q @ 00:00:56] presents Steven Kang's framework motivation. |
 
 ## Revise the network without confusing activity, authority, and results
 
@@ -108,12 +108,12 @@ The speakers also identify different limits on expansion and linking. Koray Tuğ
 
 | Review or warning | What the speaker says to inspect or preserve | Expert Source |
 | --- | --- | --- |
-| Reconsider the allocation of internal links on a recurring basis | The conversation opens with the monthly-change rule, then asks whether ranking pages still need the same amount of incoming support. | Edward Sturm ([mKy9_UCPEVM @ 00:00:00]) introduces David Quaid's recurring-link rule. |
-| Avoid withdrawing support from pages facing strong competitive rotation | Quaid warns that removing authority can break the circuit when a page remains in a competitive and rotating search environment. | Edward Sturm ([mKy9_UCPEVM @ 00:08:55]) hosts David Quaid's support-removal warning. |
-| Record the intervention before interpreting subsequent movements in rankings | Tag the target keywords and add an annotation showing when the internal links were added from the selected source pages. | Ahrefs ([kpz9-QZRYn8 @ 00:06:51]) demonstrates tagged and annotated tracking. |
-| Update internal references when content moves to a replacement URL | Regularly audit the site and change links pointing to the old content so they reference the new destination instead. | Semrush ([vnkjR9TE9Ok @ 00:04:58]) explains replacement-content link maintenance. |
-| Do not equate a recorded crawl with complete document understanding | A crawl hit in the logs does not mean all relevance measurements and deeper content processing have already been performed. | Koray Tuğberk GÜBÜR ([ww7yHUSX5Ak @ 00:05:41]) distinguishes crawling from processing. |
-| Avoid expanding the map with arbitrary pages for minor queries | Koray says unnecessary page creation can dilute ranking signals and distort an otherwise functioning topical map. | Koray Tuğberk GÜBÜR ([qrDPul4eAYw @ 01:08:25]) warns against indiscriminate page expansion. |
+| Reconsider the allocation of internal links on a recurring basis | The conversation opens with the monthly-change rule, then asks whether ranking pages still need the same amount of incoming support. | [Edward Sturm — mKy9_UCPEVM @ 00:00:00] introduces David Quaid's recurring-link rule. |
+| Avoid withdrawing support from pages facing strong competitive rotation | Quaid warns that removing authority can break the circuit when a page remains in a competitive and rotating search environment. | [Edward Sturm — mKy9_UCPEVM @ 00:08:55] hosts David Quaid's support-removal warning. |
+| Record the intervention before interpreting subsequent movements in rankings | Tag the target keywords and add an annotation showing when the internal links were added from the selected source pages. | [Ahrefs — kpz9-QZRYn8 @ 00:06:51] demonstrates tagged and annotated tracking. |
+| Update internal references when content moves to a replacement URL | Regularly audit the site and change links pointing to the old content so they reference the new destination instead. | [Semrush — vnkjR9TE9Ok @ 00:04:58] explains replacement-content link maintenance. |
+| Do not equate a recorded crawl with complete document understanding | A crawl hit in the logs does not mean all relevance measurements and deeper content processing have already been performed. | Koray Tuğberk GÜBÜ[R — ww7yHUSX5Ak @ 00:05:41] distinguishes crawling from processing. |
+| Avoid expanding the map with arbitrary pages for minor queries | Koray says unnecessary page creation can dilute ranking signals and distort an otherwise functioning topical map. | Koray Tuğberk GÜBÜ[R — qrDPul4eAYw @ 01:08:25] warns against indiscriminate page expansion. |
 
 > **OPERATOR GATE — Expert checks before expanding or reallocating the network**
 > 

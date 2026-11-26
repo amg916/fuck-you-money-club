@@ -29,12 +29,12 @@ The profession also sells work that never resembles a televised race to sign an 
 
 | Service and starting point | Working output or research discipline | Expert Source |
 | --- | --- | --- |
-| HeirSearch begins with the decedent and the closest family relationships. | Work through the chart's search levels, establishing the absence of living heirs before moving upward. | HeirSearch ([aOXjjN53MT8 @ 00:02:35]) |
-| Lawson asks instructing attorneys for every relevant document already held. | Use wills and vital records to recreate family groups, including leads hidden in document wording. | The Genealogy Professional Podcast ([R5XtgGL0gkQ @ 00:21:37]) |
-| O'Duill identifies Irish next of kin for overseas estate matters. | Provide the documentation necessary to establish probate and demonstrate the claimed family relationship. | The Genealogy Professional Podcast ([7v_UB7hKgKg @ 00:01:19]) |
-| Hull & Hull begins missing-beneficiary inquiries with family and friends. | Build out the family tree, try internet searches, and bring in researchers when those efforts fail. | Hull & Hull LLP ([X-Q-bm1y9no @ 00:00:49]) |
-| PBI checks whether the client's participant information identifies the correct person. | Confirm identifying data first and return problematic records to the client rather than following the wrong participant. | PBI Research Services ([rR4YCKGVNmg @ 00:06:04]) |
-| Finders offers document retrieval and verification alongside finding missing beneficiaries. | Gregory includes missing-will searches, missing-asset searches, and international asset transfers in the service mix. | NALP - National Association of Licenced Paralegals ([zz_ksXmJqyI @ 00:04:20]) |
+| HeirSearch begins with the decedent and the closest family relationships. | Work through the chart's search levels, establishing the absence of living heirs before moving upward. | [HeirSearch — aOXjjN53MT8 @ 00:02:35] |
+| Lawson asks instructing attorneys for every relevant document already held. | Use wills and vital records to recreate family groups, including leads hidden in document wording. | [The Genealogy Professional Podcast — R5XtgGL0gkQ @ 00:21:37] |
+| O'Duill identifies Irish next of kin for overseas estate matters. | Provide the documentation necessary to establish probate and demonstrate the claimed family relationship. | [The Genealogy Professional Podcast — 7v_UB7hKgKg @ 00:01:19] |
+| Hull & Hull begins missing-beneficiary inquiries with family and friends. | Build out the family tree, try internet searches, and bring in researchers when those efforts fail. | [Hull & Hull LLP — X-Q-bm1y9no @ 00:00:49] |
+| PBI checks whether the client's participant information identifies the correct person. | Confirm identifying data first and return problematic records to the client rather than following the wrong participant. | [PBI Research Services — rR4YCKGVNmg @ 00:06:04] |
+| Finders offers document retrieval and verification alongside finding missing beneficiaries. | Gregory includes missing-will searches, missing-asset searches, and international asset transfers in the service mix. | [NALP - National Association of Licenced Paralegals — zz_ksXmJqyI @ 00:04:20] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ Outreach and recovery have their own sequence. David Wilkerson starts with publi
 
 | Practitioner move | Exact application described | Expert Source |
 | --- | --- | --- |
-| Search sibling births using the parents' surname combination. | The James investigation combines Robinson with the father's surname, then checks the discovered sister's death certificate. | Ancestry ([hXN_EAJy_X0 @ 00:00:39]) |
-| Replace an unproductive common-surname search with a repeated address. | Freeman's team follows people associated with one property and connects marriages through that shared address. | Ancestry ([4F57BlTAWTk @ 00:42:05]) |
-| Keep possible relationships distinct from relationships supported by two sources. | PBI marks one-source relationships possible and two-source relationships confirmed, with particular emphasis on the spouse. | PBI Research Services ([rR4YCKGVNmg @ 00:09:45]) |
-| Capture online records with their citations attached to the image. | Lawson describes configuring Snagit to ask for the citation when a document image is brought into the program. | The Genealogy Professional Podcast ([R5XtgGL0gkQ @ 00:35:39]) |
-| Match the potential claimant before assembling the recovery submission. | Wilkerson describes identity and entitlement documentation followed by preparing and submitting the required claim forms. | Surplus Funds 101 ([TTMtgtc31k4 @ 00:03:30]) |
-| Ask local people when the destination cannot be located by GPS. | John and Char obtain local help reaching Milton after their address search fails in Jonesville. | Heir Hunters International ([A8ywogOJn9I @ 00:21:00]) |
+| Search sibling births using the parents' surname combination. | The James investigation combines Robinson with the father's surname, then checks the discovered sister's death certificate. | [Ancestry — hXN_EAJy_X0 @ 00:00:39] |
+| Replace an unproductive common-surname search with a repeated address. | Freeman's team follows people associated with one property and connects marriages through that shared address. | [Ancestry — 4F57BlTAWTk @ 00:42:05] |
+| Keep possible relationships distinct from relationships supported by two sources. | PBI marks one-source relationships possible and two-source relationships confirmed, with particular emphasis on the spouse. | [PBI Research Services — rR4YCKGVNmg @ 00:09:45] |
+| Capture online records with their citations attached to the image. | Lawson describes configuring Snagit to ask for the citation when a document image is brought into the program. | [The Genealogy Professional Podcast — R5XtgGL0gkQ @ 00:35:39] |
+| Match the potential claimant before assembling the recovery submission. | Wilkerson describes identity and entitlement documentation followed by preparing and submitting the required claim forms. | [Surplus Funds 101 — TTMtgtc31k4 @ 00:03:30] |
+| Ask local people when the destination cannot be located by GPS. | John and Char obtain local help reaching Milton after their address search fails in Jonesville. | [Heir Hunters International — A8ywogOJn9I @ 00:21:00] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,14 +90,14 @@ Entry routes and search scopes differ just as sharply as fees. Ryan Gregory says
 
 | Commercial arrangement | Who pays and what triggers the charge | Expert Source |
 | --- | --- | --- |
-| HeirSearch uses an advance schedule rather than an inheritance percentage. | The quoted fee follows the type of search, and the firm explicitly rejects percentage-based charging. | HeirSearch ([aOXjjN53MT8 @ 00:02:55]) |
-| Lawson sells research time on a strictly hourly basis. | The stated purpose is to avoid charging clients for more work than the particular search requires. | The Genealogy Professional Podcast ([R5XtgGL0gkQ @ 00:22:49]) |
-| Fraser beneficiary contingency begins without known heirs or an administrator. | The firm seeks a percentage agreement with located beneficiaries and receives payment when estate funds are distributed. | Fraser and Fraser ([EPZo6YVIMi4 @ 00:00:35]) |
-| Fraser finder's fee contingency requires an executor, administrator, or trustee. | The representative agrees a share of each traced heir's entitlement, protecting known beneficiaries from that search charge. | Fraser and Fraser ([EPZo6YVIMi4 @ 00:01:27]) |
-| Fraser time-spent work can require a revised research budget. | Payment covers the work undertaken regardless of results, while proposed budget increases remain under the client's control. | Fraser and Fraser ([EPZo6YVIMi4 @ 00:03:12]) |
-| Fraser fixed fees cover agreed research and an agreed time frame. | Completed research is payable irrespective of results, but the firm says unfinished agreed research attracts no fee. | Fraser and Fraser ([EPZo6YVIMi4 @ 00:04:42]) |
-| John and Char carry expenses while pursuing a recovery commission. | John describes a normal one-third share and tells the beneficiary payment comes only when the beneficiary gets paid. | Heir Hunters International ([A8ywogOJn9I @ 00:14:32]) |
-| Wilkerson usually favors twenty or twenty-five percent for recovery work. | Their broader stated range is ten to forty percent, and they advise against exceeding forty percent. | Surplus Funds 101 ([TTMtgtc31k4 @ 00:04:26]) |
+| HeirSearch uses an advance schedule rather than an inheritance percentage. | The quoted fee follows the type of search, and the firm explicitly rejects percentage-based charging. | [HeirSearch — aOXjjN53MT8 @ 00:02:55] |
+| Lawson sells research time on a strictly hourly basis. | The stated purpose is to avoid charging clients for more work than the particular search requires. | [The Genealogy Professional Podcast — R5XtgGL0gkQ @ 00:22:49] |
+| Fraser beneficiary contingency begins without known heirs or an administrator. | The firm seeks a percentage agreement with located beneficiaries and receives payment when estate funds are distributed. | [Fraser and Fraser — EPZo6YVIMi4 @ 00:00:35] |
+| Fraser finder's fee contingency requires an executor, administrator, or trustee. | The representative agrees a share of each traced heir's entitlement, protecting known beneficiaries from that search charge. | [Fraser and Fraser — EPZo6YVIMi4 @ 00:01:27] |
+| Fraser time-spent work can require a revised research budget. | Payment covers the work undertaken regardless of results, while proposed budget increases remain under the client's control. | [Fraser and Fraser — EPZo6YVIMi4 @ 00:03:12] |
+| Fraser fixed fees cover agreed research and an agreed time frame. | Completed research is payable irrespective of results, but the firm says unfinished agreed research attracts no fee. | [Fraser and Fraser — EPZo6YVIMi4 @ 00:04:42] |
+| John and Char carry expenses while pursuing a recovery commission. | John describes a normal one-third share and tells the beneficiary payment comes only when the beneficiary gets paid. | [Heir Hunters International — A8ywogOJn9I @ 00:14:32] |
+| Wilkerson usually favors twenty or twenty-five percent for recovery work. | Their broader stated range is ten to forty percent, and they advise against exceeding forty percent. | [Surplus Funds 101 — TTMtgtc31k4 @ 00:04:26] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -111,14 +111,14 @@ Contact can fail even after the research finds the right family. John and Char e
 
 | Observed failure or bottleneck | What happened or what the practitioner checked | Expert Source |
 | --- | --- | --- |
-| A concealed will reversed an already researched international beneficiary case. | Curran's Battersea property search found a charity will after beneficiaries had been located, writing off the firm's work. | Boyes Turner ([SLqhAWEXEv4 @ 00:17:21]) |
-| An hourly research engagement can still end with insufficient estate money. | Lawson reports that researchers have sometimes not been paid because the estate exhausted its available funds. | The Genealogy Professional Podcast ([R5XtgGL0gkQ @ 00:23:27]) |
-| A supposed cousin-only estate can contain an overlooked closer relative. | Curran describes discovering previously unknown half siblings after instructions arrived asserting that cousins were the relevant heirs. | Daniel Curran ([AKvEFJHf5K0 @ 00:15:36]) |
-| A completed search report does not always end the court's questions. | Hull recounts judges requiring another search avenue, including Yahoo after Google, before accepting the investigation as sufficient. | Hull & Hull LLP ([X-Q-bm1y9no @ 00:02:40]) |
+| A concealed will reversed an already researched international beneficiary case. | Curran's Battersea property search found a charity will after beneficiaries had been located, writing off the firm's work. | [Boyes Turner — SLqhAWEXEv4 @ 00:17:21] |
+| An hourly research engagement can still end with insufficient estate money. | Lawson reports that researchers have sometimes not been paid because the estate exhausted its available funds. | [The Genealogy Professional Podcast — R5XtgGL0gkQ @ 00:23:27] |
+| A supposed cousin-only estate can contain an overlooked closer relative. | Curran describes discovering previously unknown half siblings after instructions arrived asserting that cousins were the relevant heirs. | [Daniel Curran — AKvEFJHf5K0 @ 00:15:36] |
+| A completed search report does not always end the court's questions. | Hull recounts judges requiring another search avenue, including Yahoo after Google, before accepting the investigation as sufficient. | [Hull & Hull LLP — X-Q-bm1y9no @ 00:02:40] |
 | A located beneficiary may refuse the proposed agreement or defer signing. | Joy asks for family review, and John later abandons the immediate attempt to secure Jamie's cooperation. | Heir Hunters International ([A8ywogOJn9I @ 00:37:38]; [A8ywogOJn9I @ 00:39:13]) |
 | An apparently official inheritance letter may contain deceptive contact details. | Probate TV warns that a printed telephone number can be fake and calls for independent verification before disclosure or payment. | Probate TV ([le9BUKYDl1A @ 00:00:45]; [le9BUKYDl1A @ 00:01:03]) |
-| Cross-border documents may not establish entitlement in the form requested. | Smith describes obtaining a UK lawyer's affidavit, then translation and an apostille, before a Spanish notary accepted it. | My Lawyer In Spain ([ywaYY4cPtAY @ 00:33:01]) |
-| Absorption in the research can turn useful effort into unrecorded time. | Lawson bought a time-clock program to remain focused and avoid giving away research time while chasing leads. | The Genealogy Professional Podcast ([R5XtgGL0gkQ @ 00:10:57]) |
+| Cross-border documents may not establish entitlement in the form requested. | Smith describes obtaining a UK lawyer's affidavit, then translation and an apostille, before a Spanish notary accepted it. | [My Lawyer In Spain — ywaYY4cPtAY @ 00:33:01] |
+| Absorption in the research can turn useful effort into unrecorded time. | Lawson bought a time-clock program to remain focused and avoid giving away research time while chasing leads. | [The Genealogy Professional Podcast — R5XtgGL0gkQ @ 00:10:57] |
 
 > **OPERATOR GATE — Checks tied to failures the practitioners actually encountered**
 > 

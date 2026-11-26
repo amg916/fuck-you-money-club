@@ -85,7 +85,7 @@
       "worksheet_id": "ws-02",
       "number": 2,
       "title": "IVR Qualification Gates and Routing Control Map",
-      "purpose": "Design IVR gates that sort callers on the attribute that decides payout, then control everything after qualification: number pools, tag filters fed by URL parameters, priority and weight tiers, dollar caps, duplicate remonetization, zip-level geo routing, and recording reviews that expose weak buyers.",
+      "purpose": "Design IVR gates that sort callers on the attribute that decides payout, then control everything after qualification: number pools, tag filters fed by URL parameters, priority and weight tiers, dollar caps, duplicate remonetization, zip-level geo routing, and recording reviews that expose weak buyers. [scPdPdSnQWY @ 00:07:33]",
       "chapter_ref": "Q3-Q4",
       "instructions": [
         "Start with the single attribute your buyer pays on, then build every menu and filter around protecting it.",
@@ -162,7 +162,7 @@
       "worksheet_id": "ws-03",
       "number": 3,
       "title": "Ping-Post Auction Rules and One-to-One Consent Audit",
-      "purpose": "Run ping-post lead and call auctions on defensible rules, then prove every contact rests on one-to-one consent: margin carves, timeout windows, refund caps, fallback scenarios, call campaign safeguards, earnings-per-call checks, consent wording, consent records, and source rejection criteria.",
+      "purpose": "Run ping-post lead and call auctions on defensible rules, then prove every contact rests on one-to-one consent: margin carves, timeout windows, refund caps, fallback scenarios, call campaign safeguards, earnings-per-call checks, consent wording, consent records, and source rejection criteria. [John Ventura — KeC4mKXnzs4 @ 00:09:37]",
       "chapter_ref": "Q5-Q6",
       "instructions": [
         "Write the auction rules before onboarding any buyer, including margin, timeouts, refund cap, and matching priority.",
@@ -316,7 +316,7 @@
       "worksheet_id": "ws-05",
       "number": 5,
       "title": "Buyer-Side Discipline: Insurance Inbounds, Live Transfers, and Litigation Exposure",
-      "purpose": "Protect revenue per call on the buyer side by mapping billable buffers, scripting agents to hold price until qualification clears, covering every hour with enough buyers, and quantifying the TCPA and mass tort exposure that a single bad lead source can create.",
+      "purpose": "Protect revenue per call on the buyer side by mapping billable buffers, scripting agents to hold price until qualification clears, covering every hour with enough buyers, and quantifying the TCPA and mass tort exposure that a single bad lead source can create. [lRuXMEO6hbI @ 00:15:28]",
       "chapter_ref": "Q9-Q10",
       "instructions": [
         "Start with the billable buffer for every campaign, because a price quoted inside the buffer makes the call billable and disputes past the buffer are usually denied.",
@@ -393,7 +393,7 @@
       "worksheet_id": "ws-06",
       "number": 6,
       "title": "Network Leverage and Unit Economics: Buyers, Publishers, Margin, and the Scale Gate",
-      "purpose": "Turn a single affiliate relationship into a load-balanced network that moves toward direct buyers, then lock the unit economics, payment terms, QA process, and scale thresholds that keep the spread intact as publishers and volume grow.",
+      "purpose": "Turn a single affiliate relationship into a load-balanced network that moves toward direct buyers, then lock the unit economics, payment terms, QA process, and scale thresholds that keep the spread intact as publishers and volume grow. [John Ventura — KAXRt_1Gm_4 @ 00:02:00]",
       "chapter_ref": "Q11-Q12",
       "instructions": [
         "Apply to several networks at once and let side-by-side routing tests, not stated payouts, decide which buyers earn your traffic.",

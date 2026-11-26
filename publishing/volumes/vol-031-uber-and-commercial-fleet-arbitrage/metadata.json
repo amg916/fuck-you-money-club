@@ -61,7 +61,7 @@
   "title": "UBER & COMMERCIAL FLEET ARBITRAGE",
   "subtitle": "Uber Fleet Partner SUVs at $600 a Week, Black-Car Private Clienteles at $100 an Hour, $350-$450 Weekly Gig Rentals, Co-Hosting Off the Gross, and the Plate, Insurance, Kill-Switch, and Booking-Software Gates That Guard the Margin",
   "chapter_count": 12,
-  "total_word_count": 72656,
+  "total_word_count": 73350,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,42 +77,41 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:53Z",
+  "updated_at": "2026-11-26T23:39:56Z",
   "provenance_verification": {
     "volume_id": "vol-031-uber-and-commercial-fleet-arbitrage",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "8ae43b5cfd970bb79e9ea2775ca945e06a1eafcfcfcea8a0117b1dfac8e74748",
+    "content_sha256": "965dc47722bf34622f74d126bd33703c38ec6c93d8bafaf01693f1a8e1f35285",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 677,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 208,
+      "operator_plays": 10,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "ec0886b9c587a48330b187acf4133c6f1364c0353e1e90c5d91493ad973bd8a2",
+    "claim_ledger_sha256": "34c36845b7f34896eeeb8686b61ac8c36f771733cdc3f13a24511f3e908a04dd",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Operators who run Uber Fleet agree the program is the cheapest back office in the game: a free web dashboard and app tha",
-        "references": [
-          {
-            "channel": "Owners Risk",
-            "video_id": "oDmpBy9CTek",
-            "cited_sec": 522,
-            "ceil_bound": 955,
-            "lexical_overlap": 45
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Weekly Suburban lease rate $600 per week (Cadillacs $100 more, Sienna $450) Rideshare Professor's own weekly pricing, se",
+        "claim_excerpt": "The Chevrolet Suburbans I lease them out at $600 and I still make an insane ROI, return on investment; Cadillacs I'll ta",
         "references": [
           {
             "channel": "Rideshare Professor",
@@ -124,47 +123,62 @@
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Vehicle payoff horizon Fully paid in 15 months; profit from month 16 onward Target for an auction-bought fleet vehicle p",
+        "claim_excerpt": "The drivers that try to come rent out your car might not have commercial auto insurance and they might not want to get i",
+        "references": [
+          {
+            "channel": "TJackk",
+            "video_id": "Bf1i8iZKK5M",
+            "cited_sec": 345,
+            "ceil_bound": 1607,
+            "lexical_overlap": 25
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Start with one vehicle. People make a mistake. They go out and buy five vehicles in one. No, you start with one.",
+        "references": [
+          {
+            "channel": "Rideshare Professor",
+            "video_id": "tKKCFcEvdl4",
+            "cited_sec": 329,
+            "ceil_bound": 390,
+            "lexical_overlap": 11
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "The goal is within 15 months is to have that vehicle fully paid for and from the 16th month onwards you actually startin",
         "references": [
           {
             "channel": "Rideshare Professor",
             "video_id": "4Y5_eWf85tM",
             "cited_sec": 351,
             "ceil_bound": 907,
-            "lexical_overlap": 14
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Houston permit stickers per SUV $794 per SUV City permit cost bought once for every SUV in a Houston Uber Black fleet, o",
-        "references": [
-          {
-            "channel": "TJackk",
-            "video_id": "9mwQox6xtqw",
-            "cited_sec": 176,
-            "ceil_bound": 748,
-            "lexical_overlap": 16
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Owner net per vehicle per week $225 per vehicle (about $4,500 per month across five cars) Small-fleet model: $1,500 gros",
-        "references": [
-          {
-            "channel": "Owners Risk",
-            "video_id": "oDmpBy9CTek",
-            "cited_sec": 447,
-            "ceil_bound": 955,
             "lexical_overlap": 19
           }
         ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "You will also need to submit your tax information. Be sure to enter this carefully and double-check it before continuing",
+        "references": [
+          {
+            "channel": "Norman Tutorials",
+            "video_id": "70EXcECzC70",
+            "cited_sec": 93,
+            "ceil_bound": 143,
+            "lexical_overlap": 13
+          }
+        ]
       }
-    ]
+    ],
+    "builder_source_sha256": "5238275fbaf082ccc6e1b449"
   }
 }

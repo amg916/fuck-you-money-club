@@ -26,7 +26,7 @@
     "low": 83,
     "high": 89
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Equipment Broker Academy — _c4_PRT-_rE @ 00:00:42].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Equipment Broker Academy — _c4_PRT-_rE @ 00:00:42]. [Practitioner — YMlvhwGhlyU @ 00:07:08] [Practitioner — 60uc8gnDCiY @ 00:03:22] [Practitioner — bdE6IB8ry4w @ 00:01:57]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 23/25. Retained fee band $100,000–$800,000 USD/yr (gross $100,000–$800,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 25–45% (25–45% on retained revenue).",
@@ -143,19 +143,19 @@
       "id": "ego_bait_directory_badge_arbitrage",
       "track_id": "track_1",
       "name": "Industry Award & Verified Directory 'Ego-Bait' Badge Arbitrage",
-      "mechanism": "Publish data-scored state and city rankings ('Top 15 Verified Specialists in [City]') and issue free embeddable 'Top Rated' winner badges to ranked firms—earning hundreds of free high-DR backlinks when firms post the badge on their own sites, while upselling $299–$799/mo Featured #1 Lead-Capture placements.",
+      "mechanism": "Publish data-scored state and city rankings ('Top 15 Verified Specialists in [City]') and issue free embeddable 'Top Rated' winner badges to ranked firms—earning hundreds of free high-DR backlinks when firms post the badge on their own sites, while upselling recurring Featured #1 Lead-Capture placements.",
       "inputs": [
         "Public state licensing, inspection, & review dataset for 500+ firms per vertical",
-        "Transparent algorithmic scoring rubric + auto-generated SVG 'Verified Top 10%' embed badges",
-        "Self-serve $299–$799/mo Featured Placement & exclusive lead-routing checkout"
+        "Transparent algorithmic scoring rubric + auto-generated SVG 'Verified Top-Tier' embed badges",
+        "Self-serve recurring Featured Placement & exclusive lead-routing checkout"
       ],
       "workflow": [
         "Score all licensed operators in a high-ticket vertical using objective public records (years licensed, zero disciplinary actions, review velocity)",
         "Notify top-scoring firms with their free embeddable HTML/SVG '2026 Top-Scored Provider' badge (driving natural dofollow backlinks back to your directory)",
-        "Convert 5–10% of shortlisted firms into $299–$799/mo Featured Top-Spot subscribers who receive priority inbound quote requests"
+        "Convert shortlisted firms into recurring Featured Top-Spot subscribers who receive priority inbound quote requests"
       ],
       "metrics": [
-        "Badge embed rate (% of notified firms linking back to directory)",
+        "Badge embed rate (share of notified firms linking back to directory)",
         "Domain Rating (DR) growth and organic city-ranking velocity",
         "Monthly recurring revenue (MRR) from Featured Profile subscriptions"
       ],
@@ -165,7 +165,7 @@
           "trigger": "Manipulating objective scores solely for pay-to-play without 'Sponsored' labels or stuffing keyword-anchor links inside badge HTML",
           "impact": "Loss of editorial credibility or discounting of badge backlinks",
           "detection_metric": "Anchor-text naturalness ratio and clear visual separation of 'Sponsored Featured Partner' vs. algorithmic score",
-          "fallback": "Keep the underlying algorithmic score 100% objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds"
+          "fallback": "Keep the underlying algorithmic score strictly objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds"
         }
       ]
     },
@@ -173,7 +173,7 @@
       "id": "fmcsa_dot_inspection_trigger_arbitrage",
       "track_id": "track_1",
       "name": "FMCSA/DOT New-Authority & Roadside Violation Trigger Funnels",
-      "mechanism": "Ingest daily federal FMCSA Census, Licensing & Insurance (L&I), and SMS roadside-inspection violation feeds to intercept newly granted MC/DOT authorities (during the mandatory 21-day insurance-filing window) and fleets with fresh HOS/maintenance citations.",
+      "mechanism": "Ingest daily federal FMCSA Census, Licensing & Insurance (L&I), and SMS roadside-inspection violation feeds to intercept newly granted MC/DOT authorities (during the mandatory pre-activation insurance-filing window) and fleets with fresh HOS/maintenance citations.",
       "inputs": [
         "FMCSA daily Licensing & Insurance (L&I) pending-authority feed",
         "FMCSA Safety Measurement System (SMS) roadside violation & BASIC score logs",
@@ -182,11 +182,11 @@
       "workflow": [
         "Poll daily FMCSA pending-application feeds to identify carriers that received a docket number but still need BOC-3 and BIPD insurance filings to go active",
         "Monitor SMS inspection logs for fleets cited for ELD, hours-of-service, or maintenance violations requiring corrective action plans",
-        "Route carriers in real time to commercial truck insurance brokers ($500–$1,500 CPA/split), freight factoring desks, and compliance consultants"
+        "Route carriers in real time to commercial truck insurance brokers, freight factoring desks, and compliance consultants"
       ],
       "metrics": [
         "FMCSA filing-to-contact latency (minutes)",
-        "Pending-authority to bound-policy conversion %",
+        "Pending-authority to bound-policy conversion rate",
         "Combined CPA from insurance, BOC-3, ELD, and factoring referrals"
       ],
       "platform_risks": [
@@ -194,7 +194,7 @@
           "failure_mode": "FMCSA government-impersonation enforcement or telemarketing DNC violations",
           "trigger": "Posing as the USDOT/FMCSA safety audit office or blasting automated SMS/robocalls to driver cell phones",
           "impact": "FTC/FMCSA enforcement warning and carrier spam blocking",
-          "detection_metric": "Zero USDOT impersonation complaints and 100% carrier opt-in before SMS dispatch",
+          "detection_metric": "Zero USDOT impersonation complaints and verified carrier opt-in before SMS dispatch",
           "fallback": "Use transparent private compliance-agency branding, free BOC-3/MCS-150 status check tools, and inbound hand-raiser funnels"
         }
       ]
@@ -203,22 +203,22 @@
       "id": "authorized_distributor_grey_market_diversion_arbitrage",
       "track_id": "track_1",
       "name": "Authorized-Distributor \"Diversion\" & Grey-Market Luxury / Medical Consumables Arbitrage",
-      "mechanism": "Exploiting multinational manufacturers' 35–60% regional price discrimination by using foreign corporate purchasing entities to buy container-loads of 100% authentic branded goods (luxury fragrances, prestige cosmetics, Swiss watches, OTC diabetic test strips, salon haircare, OEM imaging supplies) from over-quota authorized distributors in emerging/EMEA/LATAM markets and importing them into US off-price retail (TJX, Costco, Burlington) and Amazon wholesale channels under the Supreme Court's First-Sale Doctrine (*Kirtsaeng v. John Wiley & Sons*).",
+      "mechanism": "Exploiting multinational manufacturers' regional price discrimination by using foreign corporate purchasing entities to buy container-loads of authentic, manufacturer-sealed branded goods (luxury fragrances, prestige cosmetics, Swiss watches, OTC diabetic test strips, salon haircare, OEM imaging supplies) from over-quota authorized distributors in emerging/EMEA/LATAM markets and importing them into US off-price retail (TJX, Costco, Burlington) and Amazon wholesale channels under the Supreme Court's First-Sale Doctrine (*Kirtsaeng v. John Wiley & Sons*).",
       "inputs": [
         "Global wholesale price-book matrix comparing US net distributor pricing against EMEA, LATAM, Eastern European, and Asian-Pacific tier-1 distributor net pricing",
         "Foreign purchasing subsidiaries (UAE, Poland, Panama, Singapore, Cyprus) with clean trade references and escrow inspection facilities",
         "SGS/Bureau Veritas pre-shipment authenticity verification and batch-code sanitization SOPs"
       ],
       "workflow": [
-        "Identify authentic global SKUs with >40% wholesale price spreads between emerging-market distributor books and US off-price wholesale demand",
-        "Approach regional authorized distributors near end-of-quarter who need to move $500k–$5M in excess allocation to hit their manufacturer volume-tier rebate",
+        "Identify authentic global SKUs with wide wholesale price spreads between emerging-market distributor books and US off-price wholesale demand",
+        "Approach regional authorized distributors near end-of-quarter who need to move substantial excess allocation to hit their manufacturer volume-tier rebate",
         "Purchase the sealed master cases via a foreign trading entity, conduct third-party SGS lot authentication, and remove secondary distributor tracking labels that could identify the source distributor",
         "Import the goods legally under First-Sale exhaustion and flip on back-to-back POs to US off-price retail chains, pharmacy wholesalers, and verified marketplace aggregators"
       ],
       "metrics": [
-        "Gross landed price spread (22–45% net margin) between foreign distributor cost and US wholesale PO price",
+        "Gross landed price spread between foreign distributor cost and US wholesale PO price",
         "Inventory cash-conversion cycle (days from escrow release to US buyer wire settlement)",
-        "100% lot-level manufacturer authenticity verification and chain-of-custody pass rate"
+        "lot-level manufacturer authenticity verification and chain-of-custody pass rate"
       ],
       "platform_risks": [
         {
@@ -296,7 +296,7 @@
       "id": "ferc_grid_interconnection_queue_land_speculation",
       "track_id": "track_1",
       "name": "FERC / ISO Substation Interconnection Queue & Powered-Land Option Flipping",
-      "mechanism": "Overlay public interconnection queues with land-use and substation data to option potentially useful sites, treating queue position and nearby infrastructure as signals rather than guaranteed deliverable power.",
+      "mechanism": "Overlay public interconnection queues with land-use and substation data to option potentially useful sites, treating queue position and nearby infrastructure as signals rather than assured deliverable power.",
       "inputs": [
         "ISO and utility interconnection queues and study results",
         "Parcel zoning, transmission corridors, and substation maps",
@@ -340,7 +340,7 @@
       "trigger": "Manipulating objective scores solely for pay-to-play without 'Sponsored' labels or stuffing keyword-anchor links inside badge HTML",
       "impact": "Loss of editorial credibility or discounting of badge backlinks",
       "detection_metric": "Anchor-text naturalness ratio and clear visual separation of 'Sponsored Featured Partner' vs. algorithmic score",
-      "fallback": "Keep the underlying algorithmic score 100% objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds",
+      "fallback": "Keep the underlying algorithmic score strictly objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds",
       "play_id": "ego_bait_directory_badge_arbitrage",
       "play_name": "Industry Award & Verified Directory 'Ego-Bait' Badge Arbitrage",
       "track_id": "track_1"
@@ -349,7 +349,7 @@
       "failure_mode": "FMCSA government-impersonation enforcement or telemarketing DNC violations",
       "trigger": "Posing as the USDOT/FMCSA safety audit office or blasting automated SMS/robocalls to driver cell phones",
       "impact": "FTC/FMCSA enforcement warning and carrier spam blocking",
-      "detection_metric": "Zero USDOT impersonation complaints and 100% carrier opt-in before SMS dispatch",
+      "detection_metric": "Zero USDOT impersonation complaints and verified carrier opt-in before SMS dispatch",
       "fallback": "Use transparent private compliance-agency branding, free BOC-3/MCS-150 status check tools, and inbound hand-raiser funnels",
       "play_id": "fmcsa_dot_inspection_trigger_arbitrage",
       "play_name": "FMCSA/DOT New-Authority & Roadside Violation Trigger Funnels",

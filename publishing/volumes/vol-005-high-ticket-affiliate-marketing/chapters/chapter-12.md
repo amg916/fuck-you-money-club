@@ -28,12 +28,12 @@ Disclosure does not replace evidence for the recommendation. John Norling of Jen
 
 | Practitioner position | Operational meaning | Expert Source |
 | --- | --- | --- |
-| Cohen includes payment in kind alongside cash received through advertising relationships. | Explain the connection while keeping product claims truthful and supported by evidence. | AM Days ([0ELJUfzzK1M @ 00:00:34]) |
-| Moore includes free travel, hotel stays, and conditional event upgrades among benefits. | Identify the exchanged value instead of treating cash sponsorship as the only trigger. | Justin Moore ([oQhn2MkCyK4 @ 00:01:40]) |
-| Kullberg places the commission explanation immediately beside the relevant affiliate link. | Keep the link and explanation visible together rather than separating them with text. | Lawyer Explains - Erika Kullberg ([723U5nGxhTU @ 00:05:55]) |
-| Meyer rejects disclosures that depend on readers reaching the bottom of content. | Make the relationship unavoidable while viewers consume the review, image, or video. | Always Be Testing ([ny2He3BVEgM @ 00:08:22]) |
-| Norling requires support for claims and understandable disclosure of material buying facts. | Avoid fine print and rapid audio delivery that prevents people understanding the message. | Jennings Strouss ([zMHcPlc6Nvc @ 00:06:27]) |
-| Ostheimer describes advertiser guidance, monitoring, and corrective action as a continuing program. | Check endorsers' statements and disclosures instead of assuming instructions alone resolved everything. | Find Your Influence ([Hq1UDKzazVQ @ 00:13:09]) |
+| Cohen includes payment in kind alongside cash received through advertising relationships. | Explain the connection while keeping product claims truthful and supported by evidence. | [AM Days — 0ELJUfzzK1M @ 00:00:34] |
+| Moore includes free travel, hotel stays, and conditional event upgrades among benefits. | Identify the exchanged value instead of treating cash sponsorship as the only trigger. | [Justin Moore — oQhn2MkCyK4 @ 00:01:40] |
+| Kullberg places the commission explanation immediately beside the relevant affiliate link. | Keep the link and explanation visible together rather than separating them with text. | [Lawyer Explains - Erika Kullberg — 723U5nGxhTU @ 00:05:55] |
+| Meyer rejects disclosures that depend on readers reaching the bottom of content. | Make the relationship unavoidable while viewers consume the review, image, or video. | [Always Be Testing — ny2He3BVEgM @ 00:08:22] |
+| Norling requires support for claims and understandable disclosure of material buying facts. | Avoid fine print and rapid audio delivery that prevents people understanding the message. | [Jennings Strouss — zMHcPlc6Nvc @ 00:06:27] |
+| Ostheimer describes advertiser guidance, monitoring, and corrective action as a continuing program. | Check endorsers' statements and disclosures instead of assuming instructions alone resolved everything. | [Find Your Influence — Hq1UDKzazVQ @ 00:13:09] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -47,12 +47,12 @@ For competitor advertising, Analytics Playbook separates campaign targeting from
 
 | Execution task | Practitioner mechanic | Expert Source |
 | --- | --- | --- |
-| Explain the commission relationship beside a YouTube affiliate link rather than elsewhere. | Kullberg demonstrates plain wording saying they may receive a commission from the link. | Lawyer Explains - Erika Kullberg ([723U5nGxhTU @ 00:05:55]) |
-| Use a compact label when explaining the nature of an affiliate link. | Ostheimer identifies the two words 'paid link' directly beside the link as adequate. | Find Your Influence ([Hq1UDKzazVQ @ 00:28:18]) |
-| Distinguish Amazon account identification from disclosure on each individual affiliate promotion. | Carmen retains Amazon's associate statement while also using disclosures near affiliate links. | eternalsoulwriter ([5myKyThXemw @ 00:03:13]) |
-| Keep a recurring YouTube description notice without relying exclusively on that default. | LeahRae uses upload defaults and moves an additional disclosure higher for direct reviews. | Digital Trailblazer ([EJWC8jVfIko @ 00:02:41]) |
-| Keep competitor testing separate and make the comparison relevant to the searcher. | Build a dedicated campaign and comparison page, then emphasize differentiating product features. | Analytics Playbook: Learn Marketing Analytics ([HMW_yXXlRPs @ 00:01:48]) |
-| Ask a competitor to remove your name without beginning with threats or accusations. | Send the ad screenshot and search term while acknowledging possible agency or automation mistakes. | Grow My Ads ([PQ6b58aTlas @ 00:01:44]) |
+| Explain the commission relationship beside a YouTube affiliate link rather than elsewhere. | Kullberg demonstrates plain wording saying they may receive a commission from the link. | [Lawyer Explains - Erika Kullberg — 723U5nGxhTU @ 00:05:55] |
+| Use a compact label when explaining the nature of an affiliate link. | Ostheimer identifies the two words 'paid link' directly beside the link as adequate. | [Find Your Influence — Hq1UDKzazVQ @ 00:28:18] |
+| Distinguish Amazon account identification from disclosure on each individual affiliate promotion. | Carmen retains Amazon's associate statement while also using disclosures near affiliate links. | [eternalsoulwriter — 5myKyThXemw @ 00:03:13] |
+| Keep a recurring YouTube description notice without relying exclusively on that default. | LeahRae uses upload defaults and moves an additional disclosure higher for direct reviews. | [Digital Trailblazer — EJWC8jVfIko @ 00:02:41] |
+| Keep competitor testing separate and make the comparison relevant to the searcher. | Build a dedicated campaign and comparison page, then emphasize differentiating product features. | [Analytics Playbook: Learn Marketing Analytics — HMW_yXXlRPs @ 00:01:48] |
+| Ask a competitor to remove your name without beginning with threats or accusations. | Send the ad screenshot and search term while acknowledging possible agency or automation mistakes. | [Grow My Ads — PQ6b58aTlas @ 00:01:44] |
 
 **SOP — Standard Operating Procedure**
 
@@ -89,12 +89,12 @@ The legal presenters also distinguish proposals and interpretations from a self-
 
 | Approach or disputed point | Contrasting approach or limiting detail | Expert Source |
 | --- | --- | --- |
-| Phan describes bottom placement while also requiring visibility without any scrolling. | Kullberg rejects separating a top-positioned affiliate link from a bottom-positioned disclosure. | Cheryl Phan ([fnCkagoHXx0 @ 00:02:27]); Lawyer Explains - Erika Kullberg ([723U5nGxhTU @ 00:06:15]) |
-| Godbolt describes website footers, widget areas, and a bottom-positioned YouTube blurb. | Meyer says viewers must encounter the disclosure while consuming the actual endorsement. | Alston Godbolt ([TpYEmQ9njyk @ 00:03:31]); Always Be Testing ([ny2He3BVEgM @ 00:08:22]) |
-| Phan prescribes beginning the notice with the specific introductory word disclosure. | Kae says no special wording is required if the relationship is clearly explained. | Cheryl Phan ([fnCkagoHXx0 @ 00:02:10]); The Creator Cafe, with Lawyer Kae ([9bddsIKkfe0 @ 00:08:38]) |
-| Kae recommends continuing to disclose a gifted product during later continued use. | Ostheimer distinguishes lasting relationships from old gifts that may eventually become immaterial. | The Creator Cafe, with Lawyer Kae ([9bddsIKkfe0 @ 00:13:32]); Find Your Influence ([Hq1UDKzazVQ @ 00:34:15]) |
-| Heidelberger leaves room for some fuller partnership wording while questioning hashtag partner alone. | Moore prefers explicit sponsorship or free-product wording and rejects vague partnership expressions. | Brian Heidelberger ([1g3rmmIH9VM @ 00:03:02]); Justin Moore ([oQhn2MkCyK4 @ 00:02:57]) |
-| Analytics Playbook distinguishes competitor keyword targeting from brand names displayed in copy. | Grow My Ads teaches direct removal requests for names actually appearing in advertisements. | Analytics Playbook: Learn Marketing Analytics ([HMW_yXXlRPs @ 00:00:43]); Grow My Ads ([PQ6b58aTlas @ 00:01:21]) |
+| Phan describes bottom placement while also requiring visibility without any scrolling. | Kullberg rejects separating a top-positioned affiliate link from a bottom-positioned disclosure. | [Cheryl Phan — fnCkagoHXx0 @ 00:02:27]; [Lawyer Explains - Erika Kullberg — 723U5nGxhTU @ 00:06:15] |
+| Godbolt describes website footers, widget areas, and a bottom-positioned YouTube blurb. | Meyer says viewers must encounter the disclosure while consuming the actual endorsement. | [Alston Godbolt — TpYEmQ9njyk @ 00:03:31]; [Always Be Testing — ny2He3BVEgM @ 00:08:22] |
+| Phan prescribes beginning the notice with the specific introductory word disclosure. | Kae says no special wording is required if the relationship is clearly explained. | [Cheryl Phan — fnCkagoHXx0 @ 00:02:10]; [The Creator Cafe, with Lawyer Kae — 9bddsIKkfe0 @ 00:08:38] |
+| Kae recommends continuing to disclose a gifted product during later continued use. | Ostheimer distinguishes lasting relationships from old gifts that may eventually become immaterial. | [The Creator Cafe, with Lawyer Kae — 9bddsIKkfe0 @ 00:13:32]; [Find Your Influence — Hq1UDKzazVQ @ 00:34:15] |
+| Heidelberger leaves room for some fuller partnership wording while questioning hashtag partner alone. | Moore prefers explicit sponsorship or free-product wording and rejects vague partnership expressions. | [Brian Heidelberger — 1g3rmmIH9VM @ 00:03:02]; [Justin Moore — oQhn2MkCyK4 @ 00:02:57] |
+| Analytics Playbook distinguishes competitor keyword targeting from brand names displayed in copy. | Grow My Ads teaches direct removal requests for names actually appearing in advertisements. | [Analytics Playbook: Learn Marketing Analytics — HMW_yXXlRPs @ 00:00:43]; [Grow My Ads — PQ6b58aTlas @ 00:01:21] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -108,12 +108,12 @@ The harder economics check is whether the business can support the claim it want
 
 | Failure or bottleneck | Reported consequence or corrective check | Expert Source |
 | --- | --- | --- |
-| Phan admits forgetting a disclosure despite trying to make posting it habitual. | Their personal account includes no contact from authorities and supplies no wider outcome rate. | Cheryl Phan ([fnCkagoHXx0 @ 00:00:16]); Cheryl Phan ([fnCkagoHXx0 @ 00:03:31]) |
-| Carmen describes differing platform character limits as frustrating clear and complete disclosures. | Their workflow repeats information across posts and account locations rather than relying on one notice. | eternalsoulwriter ([5myKyThXemw @ 00:11:40]) |
-| Grow My Ads accidentally displayed competitor names through dynamic search advertisements for clients. | Competitor complaints reached clients, and the agency explained the situation and corrected the ads. | Grow My Ads ([PQ6b58aTlas @ 00:04:15]) |
-| Hustle Audit reports unsupported Teami claims and disclosures buried out of audience view. | Their account distinguishes the larger judgment from the smaller payment and subsequent influencer warnings. | Hustle Audit ([3FcVWGZ_SGY @ 00:04:12]) |
-| Venable describes ongoing earnings-claim disputes involving difficult purchaser-result tracking and varying diligence. | The presenters identify missing monitoring mechanisms as a practical obstacle to supporting typical-results claims. | Venable LLP ([BY7l2XbdWPc @ 00:46:10]) |
-| Analytics Playbook warns that competitor names in copy can attract confused visitors. | Searchers expecting another company may leave immediately, wasting budget and hurting conversion performance. | Analytics Playbook: Learn Marketing Analytics ([HMW_yXXlRPs @ 00:01:31]) |
+| Phan admits forgetting a disclosure despite trying to make posting it habitual. | Their personal account includes no contact from authorities and supplies no wider outcome rate. | [Cheryl Phan — fnCkagoHXx0 @ 00:00:16]; [Cheryl Phan — fnCkagoHXx0 @ 00:03:31] |
+| Carmen describes differing platform character limits as frustrating clear and complete disclosures. | Their workflow repeats information across posts and account locations rather than relying on one notice. | [eternalsoulwriter — 5myKyThXemw @ 00:11:40] |
+| Grow My Ads accidentally displayed competitor names through dynamic search advertisements for clients. | Competitor complaints reached clients, and the agency explained the situation and corrected the ads. | [Grow My Ads — PQ6b58aTlas @ 00:04:15] |
+| Hustle Audit reports unsupported Teami claims and disclosures buried out of audience view. | Their account distinguishes the larger judgment from the smaller payment and subsequent influencer warnings. | [Hustle Audit — 3FcVWGZ_SGY @ 00:04:12] |
+| Venable describes ongoing earnings-claim disputes involving difficult purchaser-result tracking and varying diligence. | The presenters identify missing monitoring mechanisms as a practical obstacle to supporting typical-results claims. | [Venable LLP — BY7l2XbdWPc @ 00:46:10] |
+| Analytics Playbook warns that competitor names in copy can attract confused visitors. | Searchers expecting another company may leave immediately, wasting budget and hurting conversion performance. | [Analytics Playbook: Learn Marketing Analytics — HMW_yXXlRPs @ 00:01:31] |
 
 > **OPERATOR GATE — Practitioner checks before the next promotion**
 > 

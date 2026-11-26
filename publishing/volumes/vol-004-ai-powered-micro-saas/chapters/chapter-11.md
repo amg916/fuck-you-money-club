@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Win the evaluation, not merely the impression. Josh Gallant, Rob Hoffman, Minuttia, and Rock The Rankings put comparison content in front of buyers already weighing software. Federico Jorge builds the message from customer interviews; Gonçalo Builds extends discovery through solutions, case studies, and integrations. Sabyr Nurgaliyev reports Reddit-driven ChatGPT citations without website changes. Paul Ogonowski pairs owned pages with buyer-reported attribution. The economics vary sharply: Micael Coutinho reached €300 MRR after nine months, while Hoffman reports roughly ten qualified weekly demos from comparison pages. Execution divides the field: Vasco advocates automated publishing, Coutinho favors weekly indexing work, and MicroConf challenges feature-table selling. Agency rankings also disagree on providers and pricing; both ask operators to judge pipeline rather than traffic. [Agency Review Insider — 7smrgVmHACQ @ 00:07:56]
+Win the evaluation, not merely the impression. Josh Gallant, Rob Hoffman, Minuttia, and Rock The Rankings put comparison content in front of buyers already weighing software. Federico Jorge builds the message from customer interviews; Gonçalo Builds extends discovery through solutions, case studies, and integrations. Sabyr Nurgaliyev reports Reddit-driven ChatGPT citations without website changes. Paul Ogonowski pairs owned pages with buyer-reported attribution. The economics vary sharply: Micael Coutinho reached €300 MRR after nine months, while Hoffman reports roughly ten qualified weekly demos from comparison pages. Execution divides the field: Vasco advocates automated publishing, Coutinho favors weekly indexing work, and MicroConf challenges feature-table selling. Agency rankings also disagree on providers and pricing; both ask operators to judge pipeline rather than traffic. [Agency Review Insider — 7smrgVmHACQ @ 00:07:56] [shXLenFsH2E @ 00:02:53]
 
 ### Key Metrics
 
@@ -29,12 +29,12 @@ Measure discovery through business outcomes, and build pages that describe the p
 
 | Practitioner Position | Operating Application | Expert Source |
 | --- | --- | --- |
-| Comparison searches reach prospects who are already evaluating a purchase. | Enter that evaluation with your own positioning instead of leaving competitors to define it. | Josh Gallant ([gDJkMfIyJJg @ 00:00:13]) |
-| The right feature fit matters more than collecting every possible signup. | Explain when another product fits better, alongside the specific capabilities your own product covers. | Rock The Rankings: B2B SaaS GEO & SEO Agency ([DXrqf5Xqpd4 @ 00:02:28]) |
-| Comparison pages also serve sales conversations beyond organic search acquisition. | Send a structured page that explains differences rather than repeating the same explanation on calls. | Minuttia ([SBSEbXntw7c @ 00:01:54]) |
-| Customer interviews expose the buying trigger and the eventual product impact. | Ask what started the search and what changed in the customer's work after adopting the tool. | UserActive - SaaS Design Agency ([JVpDfAIFgYk @ 00:05:46]) |
-| Commercially relevant use cases take priority over keywords that merely have volume. | Research and prioritize feature, solution, and use-case pages that also make sense for the business. | B2BSEOio ([P2hKSGQZLEw @ 00:02:34]) |
-| Successful organic formats are identified through website visits, signups, and payments. | Make further variations of content already bringing customers instead of chasing unrelated audience size. | Fomin Unscripted ([xWcG7R7Xm2Y @ 00:03:44]) |
+| Comparison searches reach prospects who are already evaluating a purchase. | Enter that evaluation with your own positioning instead of leaving competitors to define it. | [Josh Gallant — gDJkMfIyJJg @ 00:00:13] |
+| The right feature fit matters more than collecting every possible signup. | Explain when another product fits better, alongside the specific capabilities your own product covers. | [Rock The Rankings: B2B SaaS GEO & SEO Agency — DXrqf5Xqpd4 @ 00:02:28] |
+| Comparison pages also serve sales conversations beyond organic search acquisition. | Send a structured page that explains differences rather than repeating the same explanation on calls. | [Minuttia — SBSEbXntw7c @ 00:01:54] |
+| Customer interviews expose the buying trigger and the eventual product impact. | Ask what started the search and what changed in the customer's work after adopting the tool. | [UserActive - SaaS Design Agency — JVpDfAIFgYk @ 00:05:46] |
+| Commercially relevant use cases take priority over keywords that merely have volume. | Research and prioritize feature, solution, and use-case pages that also make sense for the business. | [B2BSEOio — P2hKSGQZLEw @ 00:02:34] |
+| Successful organic formats are identified through website visits, signups, and payments. | Make further variations of content already bringing customers instead of chasing unrelated audience size. | [Fomin Unscripted — xWcG7R7Xm2Y @ 00:03:44] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ For Reddit visibility, Sabyr Nurgaliyev starts with the questions prospects ask 
 
 | Mechanic or Number | Execution Detail | Expert Source |
 | --- | --- | --- |
-| Claude generates a competitor list that becomes an Ahrefs keyword input. | Append alternatives to competitor names, paste into Keywords Explorer, and inspect the matching terms. | Rob Hoffman ([mPeQxVCunPU @ 00:07:13]) |
-| Plain comparison titles and a compare subfolder organize the versus pages. | Use brand versus brand in the title and a matching individual comparison URL beneath the folder. | Josh Gallant ([gDJkMfIyJJg @ 00:16:54]) |
-| A decision guide follows the quick comparison table for alternatives buyers. | Describe which option suits budget needs and which suits comprehensive enterprise needs in the example. | Solopreneurs' nuBeginning: Prospering Solopreneurs ([FDzwKvUF_xw @ 00:06:14]) |
-| Vasco's automation example schedules thirty newly generated articles every week. | Connect the publishing destination and select the CMS integration before automated generation and publication. | Vasco's SEO Tips ([qAl321gTCg4 @ 00:20:06]) |
-| Paul's visibility routine repeats fifteen to twenty-five actual buyer prompts. | Run each prompt at least twice weekly and track brand appearances alongside the competitors named instead. | Paul Ogonowski ([smAcRrXdcgw @ 00:10:24]) |
-| Fomin's pricing example connects fifty dollars monthly to two hundred customers. | The speaker uses those figures to illustrate reaching ten thousand dollars in monthly recurring revenue. | Fomin Unscripted ([xWcG7R7Xm2Y @ 00:04:54]) |
+| Claude generates a competitor list that becomes an Ahrefs keyword input. | Append alternatives to competitor names, paste into Keywords Explorer, and inspect the matching terms. | [Rob Hoffman — mPeQxVCunPU @ 00:07:13] |
+| Plain comparison titles and a compare subfolder organize the versus pages. | Use brand versus brand in the title and a matching individual comparison URL beneath the folder. | [Josh Gallant — gDJkMfIyJJg @ 00:16:54] |
+| A decision guide follows the quick comparison table for alternatives buyers. | Describe which option suits budget needs and which suits comprehensive enterprise needs in the example. | [Solopreneurs' nuBeginning: Prospering Solopreneurs — FDzwKvUF_xw @ 00:06:14] |
+| Vasco's automation example schedules thirty newly generated articles every week. | Connect the publishing destination and select the CMS integration before automated generation and publication. | [Vasco's SEO Tips — qAl321gTCg4 @ 00:20:06] |
+| Paul's visibility routine repeats fifteen to twenty-five actual buyer prompts. | Run each prompt at least twice weekly and track brand appearances alongside the competitors named instead. | [Paul Ogonowski — smAcRrXdcgw @ 00:10:24] |
+| Fomin's pricing example connects fifty dollars monthly to two hundred customers. | The speaker uses those figures to illustrate reaching ten thousand dollars in monthly recurring revenue. | [Fomin Unscripted — xWcG7R7Xm2Y @ 00:04:54] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ The agency rankings offer competing buying maps rather than a shared winner. Loo
 
 | Position or Offer | Contrast That Changes the Work | Expert Source |
 | --- | --- | --- |
-| Minuttia recommends building comparisons after product-market fit and some brand awareness. | The concern is an immature product or a later pivot changing the basis of the comparison. | Minuttia ([SBSEbXntw7c @ 00:14:18]) |
-| Rock The Rankings supports comparison pages even with minimal existing brand awareness. | Its argument allows earlier entry despite limited authority and an initially small backlink profile. | Rock The Rankings: B2B SaaS GEO & SEO Agency ([DXrqf5Xqpd4 @ 00:04:30]) |
-| Paul says schema markup showed no significant difference in the tests cited. | Agency Review Insider instead includes schema on every page within its description of 95 Projects. | Paul Ogonowski ([smAcRrXdcgw @ 00:09:40]); Agency Review Insider ([7smrgVmHACQ @ 00:01:39]) |
-| Loopex ranks itself first and quotes pricing from $1,500 per month. | The ranking describes month-to-month terms and names missing Fortune 500 references as a trade-off. | Loopex  Digital ([shXLenFsH2E @ 00:00:18]) |
-| Agency Review Insider ranks 95 Projects first at $5,000 monthly to start. | Its described package combines SEO and GEO and begins by testing buyers' questions across AI platforms. | Agency Review Insider ([7smrgVmHACQ @ 00:03:11]) |
-| The two rankings quote different starting terms for Rock The Rankings. | Loopex gives $4,500 and 120 days; Agency Review Insider describes ninety days and $5,000 strategy. | Loopex  Digital ([shXLenFsH2E @ 00:02:53]); Agency Review Insider ([7smrgVmHACQ @ 00:04:23]) |
+| Minuttia recommends building comparisons after product-market fit and some brand awareness. | The concern is an immature product or a later pivot changing the basis of the comparison. | [Minuttia — SBSEbXntw7c @ 00:14:18] |
+| Rock The Rankings supports comparison pages even with minimal existing brand awareness. | Its argument allows earlier entry despite limited authority and an initially small backlink profile. | [Rock The Rankings: B2B SaaS GEO & SEO Agency — DXrqf5Xqpd4 @ 00:04:30] |
+| Paul says schema markup showed no significant difference in the tests cited. | Agency Review Insider instead includes schema on every page within its description of 95 Projects. | [Paul Ogonowski — smAcRrXdcgw @ 00:09:40]; [Agency Review Insider — 7smrgVmHACQ @ 00:01:39] |
+| Loopex ranks itself first and quotes pricing from $1,500 per month. | The ranking describes month-to-month terms and names missing Fortune 500 references as a trade-off. | [Loopex  Digital — shXLenFsH2E @ 00:00:18] |
+| Agency Review Insider ranks 95 Projects first at $5,000 monthly to start. | Its described package combines SEO and GEO and begins by testing buyers' questions across AI platforms. | [Agency Review Insider — 7smrgVmHACQ @ 00:03:11] |
+| The two rankings quote different starting terms for Rock The Rankings. | Loopex gives $4,500 and 120 days; Agency Review Insider describes ninety days and $5,000 strategy. | [Loopex  Digital — shXLenFsH2E @ 00:02:53]; [Agency Review Insider — 7smrgVmHACQ @ 00:04:23] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ Comparison content also creates maintenance and competitor-response work. Gallan
 
 | Reported Failure or Exposure | Practitioner Response or Economics Check | Expert Source |
 | --- | --- | --- |
-| Bing produced its first click only after almost ten months of operation. | Coutinho acknowledges insufficient attention and observes clicks arriving once the pages started getting indexed. | Micael Coutinho ([KYpd0fJp3Qw @ 00:06:52]) |
-| AI discovery appeared much smaller in analytics than in signup answers. | Ogonowski compares two percent of visits with twenty-three percent of signups reporting AI discovery. | Paul Ogonowski ([smAcRrXdcgw @ 00:00:41]) |
-| TrackDesk's third-party traffic estimate exceeded the Search Console traffic figure. | B2BSEOio reports five thousand from Search Console rather than repeating the eight-thousand Ahrefs estimate. | B2BSEOio ([P2hKSGQZLEw @ 00:00:45]) |
-| Positive client feedback did not become consistently documented conversion results. | Federico Jorge acknowledges being poor at following up after clients reported improvements in leads or conversions. | UserActive - SaaS Design Agency ([JVpDfAIFgYk @ 00:08:43]) |
-| One comparison campaign encountered a removal demand and a separate correction request. | Gallant says the team removed one page and corrected another while retaining the broader campaign. | Josh Gallant ([gDJkMfIyJJg @ 00:07:10]) |
-| A published comparison page still needs ongoing upkeep and optimization spending. | Gallant includes monthly maintenance alongside upfront research and production in the thirty-six-month forecasting example. | Josh Gallant ([gDJkMfIyJJg @ 00:11:28]) |
+| Bing produced its first click only after almost ten months of operation. | Coutinho acknowledges insufficient attention and observes clicks arriving once the pages started getting indexed. | [Micael Coutinho — KYpd0fJp3Qw @ 00:06:52] |
+| AI discovery appeared much smaller in analytics than in signup answers. | Ogonowski compares two percent of visits with twenty-three percent of signups reporting AI discovery. | [Paul Ogonowski — smAcRrXdcgw @ 00:00:41] |
+| TrackDesk's third-party traffic estimate exceeded the Search Console traffic figure. | B2BSEOio reports five thousand from Search Console rather than repeating the eight-thousand Ahrefs estimate. | [B2BSEOio — P2hKSGQZLEw @ 00:00:45] |
+| Positive client feedback did not become consistently documented conversion results. | Federico Jorge acknowledges being poor at following up after clients reported improvements in leads or conversions. | [UserActive - SaaS Design Agency — JVpDfAIFgYk @ 00:08:43] |
+| One comparison campaign encountered a removal demand and a separate correction request. | Gallant says the team removed one page and corrected another while retaining the broader campaign. | [Josh Gallant — gDJkMfIyJJg @ 00:07:10] |
+| A published comparison page still needs ongoing upkeep and optimization spending. | Gallant includes monthly maintenance alongside upfront research and production in the thirty-six-month forecasting example. | [Josh Gallant — gDJkMfIyJJg @ 00:11:28] |
 
 > **OPERATOR GATE — Checks before calling discovery a working revenue channel**
 > 

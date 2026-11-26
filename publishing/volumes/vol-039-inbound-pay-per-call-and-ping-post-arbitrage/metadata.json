@@ -61,7 +61,7 @@
   "title": "INBOUND PAY-PER-CALL & RTB PING-POST ARBITRAGE",
   "subtitle": "Own the Tracking Layer, Gate Every Caller with IVR, Bid in Milliseconds, Prove One-to-One Consent, and Broker the Spread from Network Offers to Direct Buyers Who Pay Up Front",
   "chapter_count": 12,
-  "total_word_count": 72376,
+  "total_word_count": 72845,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:41:09Z",
+  "updated_at": "2026-11-26T23:39:57Z",
   "provenance_verification": {
     "volume_id": "vol-039-inbound-pay-per-call-and-ping-post-arbitrage",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "421e29194eaff2ff0706eaffb0443940c26c3252e2ecdfb8fbd94b5fb3d89cd4",
+    "content_sha256": "8372475bcff299649193601c95cc7f3365951426bd7b93975ca2725b23a3147a",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 684,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 211,
+      "operator_plays": 14,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "555eaafb7005166801947f261d420405e8b340ac74ba101234f82a80b2011a69",
+    "claim_ledger_sha256": "b48b74a5f22f9b002c11348002d047b82fd798208d632266551fe88fc47a20e0",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Practitioners from Ringba, TrackDrive, Matt Wacek, John Ventura, ceohec, John Casto, Leadbase and WordsAtScale converge ",
+        "claim_excerpt": "I want you guys to be aware that it's really important that you use your own call tracking.",
         "references": [
           {
-            "channel": "WordsAtScale",
-            "video_id": "DJFaYJ3O7aU",
-            "cited_sec": 227,
-            "ceil_bound": 434,
-            "lexical_overlap": 36
+            "channel": "Ringba",
+            "video_id": "4kaOQgGnpJo",
+            "cited_sec": 441,
+            "ceil_bound": 914,
+            "lexical_overlap": 11
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Network Margin Per Qualified Call $15 per call ($50 revenue minus $35 publisher payout) Worked example of how revenue, p",
+        "claim_excerpt": "A lot of times the cost per click is more than what the commission would generate, however do not let that discourage yo",
         "references": [
           {
-            "channel": "TrackDrive",
-            "video_id": "V1FTIO7peWA",
-            "cited_sec": 147,
-            "ceil_bound": 309,
-            "lexical_overlap": 23
+            "channel": "Matt Wacek",
+            "video_id": "m-08JHhJeok",
+            "cited_sec": 358,
+            "ceil_bound": 2466,
+            "lexical_overlap": 25
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Broker Minimum Markup 40% minimum markup ($150 publisher call resold at $210) Roofing call bought on a 120-second buffer",
+        "claim_excerpt": "I tried this in debt more like seven years ago, and I think you might see the same thing with pay per call: you send the",
         "references": [
           {
-            "channel": "ceohec",
-            "video_id": "Rcc1hu6P28g",
-            "cited_sec": 274,
-            "ceil_bound": 686,
+            "channel": "Leadbase",
+            "video_id": "ewNftdwX784",
+            "cited_sec": 404,
+            "ceil_bound": 960,
+            "lexical_overlap": 21
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "The person doesn't have to buy anything, it just has to be a call, but they have to stay on the line for like a minute o",
+        "references": [
+          {
+            "channel": "Start & Grow Your Business",
+            "video_id": "8qGNYXEyrqI",
+            "cited_sec": 84,
+            "ceil_bound": 233,
             "lexical_overlap": 14
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Advertiser Predictable Cost Per Customer About $40 per customer ($10 per call at a 25% close rate) Illustrates why buyer",
+        "claim_excerpt": "Someone was printing signs and zip tying them to chain link fences in front of apartment complexes and tracking the resu",
         "references": [
           {
-            "channel": "Ringba",
-            "video_id": "4kaOQgGnpJo",
-            "cited_sec": 108,
-            "ceil_bound": 914,
-            "lexical_overlap": 17
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Legal Call Versus Web Lead Conversion 25% to 33% for calls versus 5% to 15% for web leads Consultation-to-signed-retaine",
-        "references": [
-          {
-            "channel": "John Ventura",
-            "video_id": "KAXRt_1Gm_4",
-            "cited_sec": 120,
-            "ceil_bound": 726,
-            "lexical_overlap": 18
+            "channel": "Adam Young",
+            "video_id": "J58YYa45MF4",
+            "cited_sec": 271,
+            "ceil_bound": 852,
+            "lexical_overlap": 25
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "de935d66552b909b8fa47053"
   }
 }

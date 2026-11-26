@@ -60,7 +60,7 @@
   "title": "FREIGHT BROKERAGE",
   "subtitle": "Niche into steel, lumber and machinery, post the $75,000 bond at a negotiated premium, win five great shippers with relentless touches, price from the truck up, lock accessorials into the rate con, and fence out double brokers before the cargo goes dark",
   "chapter_count": 12,
-  "total_word_count": 73001,
+  "total_word_count": 73499,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,94 +76,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:43Z",
+  "updated_at": "2026-11-26T23:39:56Z",
   "provenance_verification": {
     "volume_id": "vol-025-freight-brokerage",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "d40a270b54e93f2e597e3d3bb5fb2b9a1fd0efc23d3502794d7c714bd60d1aa3",
+    "content_sha256": "acc489ab376e368e01cd51afbde72a1b083fc98e8f65e6836626960dd2f1648c",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 678,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 211,
+      "operator_plays": 8,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "2acaad447e02617324c7ddaf1e5167265c109ad56b42fcfa78d728b0266ab783",
+    "claim_ledger_sha256": "4c65a67f776c29d4bf41b29ff04f02e3adc9c4c14b1f890f2bf95d05be47fe3d",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Freight brokerage operators describe the business as a spread trade financed like a bank. You contract the shipper's rat",
-        "references": [
-          {
-            "channel": "The Finance Pro",
-            "video_id": "29d2gRCN8Ng",
-            "cited_sec": 975,
-            "ceil_bound": 1201,
-            "lexical_overlap": 40
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "All-In Authority Startup Cost $2,500-$3,500 (up to $3,500-$4,500 with weaker credit) Sum of the $300 FMCSA fee, BMC-84 p",
-        "references": [
-          {
-            "channel": "Matt Krause",
-            "video_id": "afV63okbAMs",
-            "cited_sec": 470,
-            "ceil_bound": 2286,
-            "lexical_overlap": 17
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Monthly Tech Stack Burn ~$300/month Load board ~$150, vetting tool $50-$100, TMS ~$25 or free, and phone $30. About two ",
+        "claim_excerpt": "So, we are chasing the steel, lumber, and machinery because it is 1/4 of the work for the same amount of money.",
         "references": [
           {
             "channel": "Matt Krause",
             "video_id": "bP4Dnpd58PE",
-            "cited_sec": 704,
+            "cited_sec": 390,
             "ceil_bound": 2197,
-            "lexical_overlap": 15
+            "lexical_overlap": 10
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Blended Brokerage Margin 12-18% blended; 8-12% dry van; 20-25% specialized Net revenue, or the spread, by freight type. ",
-        "references": [
-          {
-            "channel": "MillionsExplained",
-            "video_id": "An8HIad4rIg",
-            "cited_sec": 46,
-            "ceil_bound": 1150,
-            "lexical_overlap": 16
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "One-Shipper Owner Income 5 loads/week x $200 = $50,000/year in margin Owner formula of loads times margin times weeks. F",
+        "claim_excerpt": "The number matters less than who's on the list.",
         "references": [
           {
             "channel": "Matt Krause",
-            "video_id": "VD-td9ERDAU",
-            "cited_sec": 123,
-            "ceil_bound": 722,
-            "lexical_overlap": 19
+            "video_id": "afV63okbAMs",
+            "cited_sec": 817,
+            "ceil_bound": 2286,
+            "lexical_overlap": 6
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Double brokering is the number one thing that kills new freight brokers.",
+        "references": [
+          {
+            "channel": "Matt Krause",
+            "video_id": "afV63okbAMs",
+            "cited_sec": 1698,
+            "ceil_bound": 2286,
+            "lexical_overlap": 12
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "A small broker carrying $100K in liability can be wiped out by a $500,000 to $700,000 mistake.",
+        "references": [
+          {
+            "channel": "TunedinTony",
+            "video_id": "M6mVy3VEVoY",
+            "cited_sec": 2233,
+            "ceil_bound": 3412,
+            "lexical_overlap": 11
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "You just need like five great clients.",
+        "references": [
+          {
+            "channel": "Drew Taylor",
+            "video_id": "xahcxGx0b30",
+            "cited_sec": 377,
+            "ceil_bound": 568,
+            "lexical_overlap": 7
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "87d536f4e11d05e6a1ebc7a8"
   }
 }

@@ -60,7 +60,7 @@
   "title": "TAX LIEN INVESTING",
   "subtitle": "Statutory-Rate Certificates, Bid-Down and Premium Auctions, Over-the-Counter Leftovers, Redeemable Deeds, Quiet Title Exits, and IRA-Funded Lien Portfolios as County Tax Sale Practitioners Actually Run Them",
   "chapter_count": 12,
-  "total_word_count": 75868,
+  "total_word_count": 76456,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,94 +76,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:41Z",
+  "updated_at": "2026-11-26T23:39:56Z",
   "provenance_verification": {
     "volume_id": "vol-024-tax-lien-investing",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "603db4297cfac44529ac4c10ef8fb3a1c5cfa1f3f9a059de646bcf9acf3460b5",
+    "content_sha256": "06dc56901dd37a1d1e3c6ca3c3a9647bf7fdb6937d8763f53e772558fb981348",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 672,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 209,
+      "operator_plays": 4,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "a7501f9a9c330de070736c24ecbe7683821bb894ac1c5c1dee683a119141f421",
+    "claim_ledger_sha256": "fa4650900455b42baee50797c72be141f7ace1bd25d4948664ef80391e9356af",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Sixteen practitioners agree on the core trade: a county sells unpaid property taxes as a certificate, the occupant stays",
+        "claim_excerpt": "95% of the times you won't gain ownership because 95% of the times that property will be redeemed, meaning the owner wil",
+        "references": [
+          {
+            "channel": "Red Lotus Chic",
+            "video_id": "ehSkuiHT060",
+            "cited_sec": 321,
+            "ceil_bound": 618,
+            "lexical_overlap": 18
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Start small in one county and learn how its auction works, and never bid on a lien you wouldn't be comfortable owning.",
+        "references": [
+          {
+            "channel": "Lien Ledger",
+            "video_id": "H9fPhqUYPfc",
+            "cited_sec": 480,
+            "ceil_bound": 523,
+            "lexical_overlap": 15
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "At a quarter percent a year your interest would be less than $1, but the 5% minimum kicks in and you get $50 instead, $5",
         "references": [
           {
             "channel": "Lien Ledger",
             "video_id": "H9fPhqUYPfc",
             "cited_sec": 306,
             "ceil_bound": 523,
-            "lexical_overlap": 32
+            "lexical_overlap": 14
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Florida Minimum Return on Redemption 5% of face value; a $1,000 lien bid at 0.25% and redeemed in 3 months pays $50 (rou",
-        "references": [
-          {
-            "channel": "Lien Ledger",
-            "video_id": "H9fPhqUYPfc",
-            "cited_sec": 280,
-            "ceil_bound": 523,
-            "lexical_overlap": 24
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Ten-Year Redemption Outcomes in Washington, D.C. 9,395 properties: 70% redeemed, 16% canceled, 13% in progress, 1% forec",
-        "references": [
-          {
-            "channel": "Lien Ledger",
-            "video_id": "H9fPhqUYPfc",
-            "cited_sec": 213,
-            "ceil_bound": 523,
-            "lexical_overlap": 22
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Statutory Interest Ceilings by State Florida 18%, Arizona 16%, Iowa 24%, Illinois 36% Ted Thomas lists the rates certifi",
-        "references": [
-          {
-            "channel": "Gerald Harris",
-            "video_id": "nMj50Itu21Q",
-            "cited_sec": 193,
-            "ceil_bound": 1163,
-            "lexical_overlap": 19
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Auction Competition Ratio Test Avoid 30 liens with 50 attendees; target 200 to 500 liens with 20 attendees Dustin Hahn a",
+        "claim_excerpt": "If the government didn't notify the lien holder, then they can come back and protest the sale of that property, which is",
         "references": [
           {
             "channel": "Dustin Hahn",
-            "video_id": "eNKIUQC6io0",
-            "cited_sec": 344,
-            "ceil_bound": 447,
-            "lexical_overlap": 12
+            "video_id": "jwFVT7nCrg8",
+            "cited_sec": 227,
+            "ceil_bound": 519,
+            "lexical_overlap": 11
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Successful investors in this space tend to understand local laws thoroughly, research properties before bidding, start s",
+        "references": [
+          {
+            "channel": "Real Estate Ninja",
+            "video_id": "w8WivuvhKRI",
+            "cited_sec": 279,
+            "ceil_bound": 344,
+            "lexical_overlap": 22
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "049e00bea915c1aebb1c784f"
   }
 }

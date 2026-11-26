@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Eric Richardson, Alfred Taren, David Church, and Bob Diamond put credible information, patient listening, and a concrete next step ahead of a hard opening pitch. Richardson targets an initial call under five minutes; Taren opens with auction results and pauses; Church leads with identifying data. Their follow-up expectations differ: Richardson describes three to ten follow-ups after documents, while Diamond describes two or three conversations plus other communications. The sharper disagreements concern detailed versus curiosity-driven voicemail, immediate closing versus sending proof first, and how much pressure to apply after rejection. Live examples also separate agreement to receive paperwork from completed recovery: Church calls a $16,000 day verbal commissions with contracts still unsigned, and Spencer Vann describes a first-call result as a potential deal. [Alfred Taren — CqlbwGPmv64 @ 00:02:01]
+Eric Richardson, Alfred Taren, David Church, and Bob Diamond put credible information, patient listening, and a concrete next step ahead of a hard opening pitch. Richardson targets an initial call under five minutes; Taren opens with auction results and pauses; Church leads with identifying data. Their follow-up expectations differ: Richardson describes three to ten follow-ups after documents, while Diamond describes two or three conversations plus other communications. The sharper disagreements concern detailed versus curiosity-driven voicemail, immediate closing versus sending proof first, and how much pressure to apply after rejection. Live examples also separate agreement to receive paperwork from completed recovery: Church calls a $16,000 day verbal commissions with contracts still unsigned, and Spencer Vann describes a first-call result as a potential deal. [Alfred Taren — CqlbwGPmv64 @ 00:02:01] [DMdtmrWAO6c @ 00:09:03] [ieI6zKICpKo @ 00:00:59]
 
 ### Key Metrics
 
@@ -29,12 +29,12 @@ Agreement also extends beyond the first conversation: paperwork and callbacks ne
 
 | Call component | Practitioner execution | Expert Source |
 | --- | --- | --- |
-| Open with a concrete reason for contacting this particular person. | Richardson introduces the company, verifies ownership, explains the funds, and requests delivery details. | Money Making Juggernaut ([JJObKyLY5YY @ 00:00:59]) |
-| Have the property figures ready before the conversation starts. | Taren names the sale date, sale price, and approximate amount owed as preparation. | Alfred Taren ([CqlbwGPmv64 @ 00:00:34]) |
-| Frame the subject as potential money owed to the recipient. | The opening identifies possible funds before asking whether this is a good time. | Surplus Funds Secrets ([HtbOqZK2He8 @ 00:00:56]) |
-| Recognizable data matters more than the caller's personal biography. | Church uses the recipient's name, account information, and address to explain the contact. | Surplus Institute / David Church / Unclaimed Funds ([alaKJIcbbLw @ 00:02:06]) |
-| The next conversation should already have a purpose and format. | Wilkerson requests an email for screenshots and proposes a Zoom or phone appointment. | Surplus Funds 101 ([smhFDkvMwkM @ 00:03:54]) |
-| Allow several communications rather than demanding immediate personal trust. | Diamond combines two or three conversations with letters, texts, emails, and appointment reminders. | Bob Diamond - America's Tax Sale Attorney ([NOkg0U0k9Zs @ 00:01:18]) |
+| Open with a concrete reason for contacting this particular person. | Richardson introduces the company, verifies ownership, explains the funds, and requests delivery details. | [Money Making Juggernaut — JJObKyLY5YY @ 00:00:59] |
+| Have the property figures ready before the conversation starts. | Taren names the sale date, sale price, and approximate amount owed as preparation. | [Alfred Taren — CqlbwGPmv64 @ 00:00:34] |
+| Frame the subject as potential money owed to the recipient. | The opening identifies possible funds before asking whether this is a good time. | [Surplus Funds Secrets — HtbOqZK2He8 @ 00:00:56] |
+| Recognizable data matters more than the caller's personal biography. | Church uses the recipient's name, account information, and address to explain the contact. | [Surplus Institute / David Church / Unclaimed Funds — alaKJIcbbLw @ 00:02:06] |
+| The next conversation should already have a purpose and format. | Wilkerson requests an email for screenshots and proposes a Zoom or phone appointment. | [Surplus Funds 101 — smhFDkvMwkM @ 00:03:54] |
+| Allow several communications rather than demanding immediate personal trust. | Diamond combines two or three conversations with letters, texts, emails, and appointment reminders. | [Bob Diamond - America's Tax Sale Attorney — NOkg0U0k9Zs @ 00:01:18] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ The live fee conversations attach the percentage to a service and a next step. D
 
 | Mechanic or number | Exact operating use | Expert Source |
 | --- | --- | --- |
-| Use a first-name question to begin identifying the person. | Richardson follows with company identification, the property address, and verification of previous ownership. | Money Making Juggernaut ([DMdtmrWAO6c @ 00:06:34]) |
-| Leave three to five seconds for the recipient's response. | Taren pauses after the auction-results opening rather than filling every silence with explanation. | Alfred Taren ([CqlbwGPmv64 @ 00:02:01]) |
-| Keep the actual callback number visible while making calls. | Church displays the Google Voice number to avoid accidentally giving the personal cell number. | Surplus Institute / David Church / Unclaimed Funds ([alaKJIcbbLw @ 00:03:03]) |
-| Ask for another conversation while sending the shared paperwork. | Brown proposes a three-way call and one DocuSign alongside a shared email thread. | Dexter Brown ([0FZrtOY2H5w @ 00:07:56]) |
-| Present the percentage alongside the absence of upfront charges. | Morgan quotes twenty-five to thirty percent after explaining payment comes on the back end. | Money Making Juggernaut ([MbdEoM3KDC0 @ 00:02:13]) |
-| Track interested people after permission to start paperwork arrives. | Church names Trello or ClickUp while explaining the importance of follow-up and a CRM. | Surplus Institute / David Church / Unclaimed Funds ([ieI6zKICpKo @ 00:02:47]) |
+| Use a first-name question to begin identifying the person. | Richardson follows with company identification, the property address, and verification of previous ownership. | [Money Making Juggernaut — DMdtmrWAO6c @ 00:06:34] |
+| Leave three to five seconds for the recipient's response. | Taren pauses after the auction-results opening rather than filling every silence with explanation. | [Alfred Taren — CqlbwGPmv64 @ 00:02:01] |
+| Keep the actual callback number visible while making calls. | Church displays the Google Voice number to avoid accidentally giving the personal cell number. | [Surplus Institute / David Church / Unclaimed Funds — alaKJIcbbLw @ 00:03:03] |
+| Ask for another conversation while sending the shared paperwork. | Brown proposes a three-way call and one DocuSign alongside a shared email thread. | [Dexter Brown — 0FZrtOY2H5w @ 00:07:56] |
+| Present the percentage alongside the absence of upfront charges. | Morgan quotes twenty-five to thirty percent after explaining payment comes on the back end. | [Money Making Juggernaut — MbdEoM3KDC0 @ 00:02:13] |
+| Track interested people after permission to start paperwork arrives. | Church names Trello or ClickUp while explaining the importance of follow-up and a CRM. | [Surplus Institute / David Church / Unclaimed Funds — ieI6zKICpKo @ 00:02:47] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ Family cases expose a sharper difference between conversational shortcuts and qu
 
 | Point of difference | Side-by-side practitioner positions | Expert Source |
 | --- | --- | --- |
-| Whether voicemail should explain the funds or preserve curiosity. | Richardson omits money talk; Church identifies the account and reason for contact in detail. | Money Making Juggernaut ([DMdtmrWAO6c @ 00:03:51]); Surplus Institute / David Church / Unclaimed Funds ([xqpLsq3JVlU @ 00:50:30]) |
-| Whether the first conversation should stay short or expand. | Richardson targets five minutes or less; Church describes a productive sixteen-minute family conversation. | Money Making Juggernaut ([JJObKyLY5YY @ 00:00:27]); Surplus Institute / David Church / Unclaimed Funds ([MsxVzoHQCNk @ 00:08:08]) |
-| Whether to insist on a later appointment before closing. | Richardson prioritizes sending proof; Wilkerson closes immediately when the person is ready for notarization. | Money Making Juggernaut ([DMdtmrWAO6c @ 00:07:39]); Surplus Funds 101 ([smhFDkvMwkM @ 00:04:31]) |
-| Whether a blocked or rejected approach gets another attempt. | Brown reports calling from another number after blocking; Taren says to stop when asked not to call. | Dexter Brown ([0FZrtOY2H5w @ 00:00:03]); Alfred Taren ([CqlbwGPmv64 @ 00:01:10]) |
-| How callers discuss multiple relatives and who can proceed. | Brown pitches a cheaper small succession; Taren asks about authority and avoids deciding family allocations. | Dexter Brown ([0FZrtOY2H5w @ 00:03:33]); Alfred Taren ([CqlbwGPmv64 @ 00:05:34]) |
-| Whether dialing speed beats individually working the contact list. | Wilkerson describes an autodialer; Church reports better personal results from slower manual calling. | Surplus Funds 101 ([smhFDkvMwkM @ 00:08:17]); Surplus Institute / David Church / Unclaimed Funds ([xqpLsq3JVlU @ 00:52:10]) |
+| Whether voicemail should explain the funds or preserve curiosity. | Richardson omits money talk; Church identifies the account and reason for contact in detail. | [Money Making Juggernaut — DMdtmrWAO6c @ 00:03:51]; [Surplus Institute / David Church / Unclaimed Funds — xqpLsq3JVlU @ 00:50:30] |
+| Whether the first conversation should stay short or expand. | Richardson targets five minutes or less; Church describes a productive sixteen-minute family conversation. | [Money Making Juggernaut — JJObKyLY5YY @ 00:00:27]; [Surplus Institute / David Church / Unclaimed Funds — MsxVzoHQCNk @ 00:08:08] |
+| Whether to insist on a later appointment before closing. | Richardson prioritizes sending proof; Wilkerson closes immediately when the person is ready for notarization. | [Money Making Juggernaut — DMdtmrWAO6c @ 00:07:39]; [Surplus Funds 101 — smhFDkvMwkM @ 00:04:31] |
+| Whether a blocked or rejected approach gets another attempt. | Brown reports calling from another number after blocking; Taren says to stop when asked not to call. | [Dexter Brown — 0FZrtOY2H5w @ 00:00:03]; [Alfred Taren — CqlbwGPmv64 @ 00:01:10] |
+| How callers discuss multiple relatives and who can proceed. | Brown pitches a cheaper small succession; Taren asks about authority and avoids deciding family allocations. | [Dexter Brown — 0FZrtOY2H5w @ 00:03:33]; [Alfred Taren — CqlbwGPmv64 @ 00:05:34] |
+| Whether dialing speed beats individually working the contact list. | Wilkerson describes an autodialer; Church reports better personal results from slower manual calling. | [Surplus Funds 101 — smhFDkvMwkM @ 00:08:17]; [Surplus Institute / David Church / Unclaimed Funds — xqpLsq3JVlU @ 00:52:10] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ A promising call and collected commission are different events in the practition
 
 | Failure or bottleneck | Reported event and operating distinction | Expert Source |
 | --- | --- | --- |
-| A skip-traced family relationship can point to the wrong person. | Church accepts that the supposed relative does not recognize the account holder and ends the exchange. | Surplus Institute / David Church / Unclaimed Funds ([xqpLsq3JVlU @ 00:57:28]) |
-| Ending the ring sequence early can lose a real conversation. | Richardson notes roughly eight rings before Morgan's recipient answers, not four rings. | Money Making Juggernaut ([MbdEoM3KDC0 @ 00:04:57]) |
-| Nervous explanation can interrupt a family member discussing death. | Church admits cutting the person off and says the response should have shown more empathy. | Surplus Institute / David Church / Unclaimed Funds ([87zmv7-0D7s @ 00:10:17]) |
-| Payment wording can obscure where the locator's fee comes from. | Church clarifies that the ten percent comes from recovered funds, not an additional payment. | Surplus Institute / David Church / Unclaimed Funds ([MsxVzoHQCNk @ 00:07:30]) |
-| A celebrated commission figure can still depend on unsigned contracts. | Church calls the announced $16,000 verbal commissions and explicitly says signatures remain necessary. | Surplus Institute / David Church / Unclaimed Funds ([ieI6zKICpKo @ 00:00:31]) |
-| An abusive response can stop the caller's work for the day. | Vann recalls stopping after an early probate call and later reframes rejection as progress. | Spencer Vann ([ZEobF_ck678 @ 00:06:27]) |
+| A skip-traced family relationship can point to the wrong person. | Church accepts that the supposed relative does not recognize the account holder and ends the exchange. | [Surplus Institute / David Church / Unclaimed Funds — xqpLsq3JVlU @ 00:57:28] |
+| Ending the ring sequence early can lose a real conversation. | Richardson notes roughly eight rings before Morgan's recipient answers, not four rings. | [Money Making Juggernaut — MbdEoM3KDC0 @ 00:04:57] |
+| Nervous explanation can interrupt a family member discussing death. | Church admits cutting the person off and says the response should have shown more empathy. | [Surplus Institute / David Church / Unclaimed Funds — 87zmv7-0D7s @ 00:10:17] |
+| Payment wording can obscure where the locator's fee comes from. | Church clarifies that the ten percent comes from recovered funds, not an additional payment. | [Surplus Institute / David Church / Unclaimed Funds — MsxVzoHQCNk @ 00:07:30] |
+| A celebrated commission figure can still depend on unsigned contracts. | Church calls the announced $16,000 verbal commissions and explicitly says signatures remain necessary. | [Surplus Institute / David Church / Unclaimed Funds — ieI6zKICpKo @ 00:00:31] |
+| An abusive response can stop the caller's work for the day. | Vann recalls stopping after an early probate call and later reframes rejection as progress. | [Spencer Vann — ZEobF_ck678 @ 00:06:27] |
 
 > **OPERATOR GATE — Check the person, the explanation, and the actual outcome**
 > 

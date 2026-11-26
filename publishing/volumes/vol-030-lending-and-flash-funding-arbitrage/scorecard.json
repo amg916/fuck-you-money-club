@@ -26,7 +26,7 @@
     "low": 90,
     "high": 96
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Game Changer Real Estate Insights — lLbfcHAX30o @ 00:01:46].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Game Changer Real Estate Insights — lLbfcHAX30o @ 00:01:46]. [Practitioner — -M4ZoYEoh3k @ 00:03:13] [Practitioner — aIHVhFGaNAw @ 00:25:23] [Practitioner — itXS_PDnxa8 @ 00:13:39] [Practitioner — ojWjbXNf-HI @ 00:17:42]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 25/25. Retained fee band $120,000–$950,000 USD/yr (gross $120,000–$950,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 30–55% (30–55% on retained revenue).",
@@ -117,7 +117,7 @@
       "id": "transactional_double_close_flash_funding",
       "track_id": "track_1",
       "name": "24-to-72-Hour Escrow-Locked Transactional (\"Flash\") Double-Close Funding",
-      "mechanism": "Fund the A->B acquisition only after the title agent independently verifies cleared, unconditional end-buyer B->C funds in escrow and an enforceable closing waterfall. Target a 1.0%–2.5% earned funding fee per 1–3 day turn; closing delays, fraud and legal restrictions can impair returns or principal.",
+      "mechanism": "Fund the A->B acquisition only after the title agent independently verifies cleared, unconditional end-buyer B->C funds in escrow and an enforceable closing waterfall. Target a contracted transactional funding fee per short-escrow turn; closing delays, fraud and legal restrictions can impair returns or principal.",
       "inputs": [
         "Executed A->B and B->C purchase contracts, title commitment and independently verified settlement-agent credentials",
         "Cleared end-buyer escrow funds, written disbursement conditions and a reconciled same-transaction payoff waterfall",
@@ -148,7 +148,7 @@
       "id": "earnest_money_gator_escrow_lending",
       "track_id": "track_1",
       "name": "Earnest-Money Deposit (\"Gator\") Escrow Lending & Joint-Venture Splits",
-      "mechanism": "Advance $2,500–$25,000 refundable-contingency earnest-money deposits directly to title escrow under documented JV or promissory protections, with security recorded or perfected where legally appropriate. Negotiate a 15%–30% share of an earned assignment fee or a lawful fixed return; refunds depend on contractual deadlines, valid contingency exercise and escrow release terms.",
+      "mechanism": "Advance refundable-contingency earnest-money deposits directly to title escrow under documented JV or promissory protections, with security recorded or perfected where legally appropriate. Negotiate a contracted share of an earned assignment fee or a lawful fixed return; refunds depend on contractual deadlines, valid contingency exercise and escrow release terms.",
       "inputs": [
         "Assignable purchase agreement with explicit refundable contingencies, notice procedures and deadline calendar",
         "Verified title escrow account and executed JV or promissory documents with legally appropriate recorded or perfected protections",
@@ -178,12 +178,12 @@
     {
       "id": "aged_shelf_corp_tradeline_credit_stacking",
       "track_id": "track_1",
-      "name": "Aged Shelf-Corp Reinstatement, Primary Tradeline & 0%-APR Corporate Credit Stacking",
+      "name": "Aged Shelf-Corp Reinstatement, Primary Tradeline & Introductory Corporate Credit Stacking",
       "mechanism": "Compare reinstated entities and genuine business credit facilities for working-capital financing; entity age is not operating history, and promotional APR economics require accurate underwriting and repayment capacity.",
       "inputs": [
         "Entity filings, beneficial ownership, and liability searches",
         "Verified operating financials and genuine supplier tradelines",
-        "Lender eligibility, promotional APR, fee, and guarantee terms"
+        "Lender eligibility, promotional APR, fee, and recourse terms"
       ],
       "workflow": [
         "1. Audit the entity's ownership, tax liabilities, and reinstatement requirements",
@@ -200,7 +200,7 @@
         {
           "failure_mode": "Credit withdrawal or unaffordable repricing",
           "trigger": "Misstated operating history, undisclosed debt, or expired promotional terms",
-          "impact": "Account closure, accelerated repayment, and guarantee exposure",
+          "impact": "Account closure, accelerated repayment, and personal-recourse exposure",
           "detection_metric": "Underwriting discrepancies and stressed repayment coverage",
           "fallback": "Halt applications, correct disclosures, and use a transparent term facility or reduce financed spending"
         }
@@ -210,22 +210,22 @@
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
       "track_id": "track_1",
       "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points (1.40%–1.95%) in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
       "inputs": [
         "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
         "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
         "Automated vendor-enablement call/email engine pitching 'Day-1 Instant Payment via Virtual Card vs. Net-45 Check/ACH'"
       ],
       "workflow": [
-        "Onboard mid-market companies with $20M–$250M/yr in fragmented vendor payables onto a $0-cost AP automation and working-capital portal",
+        "Onboard mid-market companies with large fragmented vendor payables onto a zero-fee AP automation and working-capital portal",
         "Cross-reference their vendor master list against Visa/Mastercard supplier-acceptance networks to flag vendors that already accept card payments",
         "Offer remaining vendors immediate Day-1 invoice settlement via single-use emailed/API virtual card in exchange for waiving Net-30/Net-60 wait times",
-        "Earn 1.50%–1.95% gross interchange rebate from the issuing bank on every settled dollar, sharing 0.25%–0.50% with the corporate client while retaining 1.10%–1.45% net platform margin"
+        "Earn commercial card interchange rebates from the issuing bank on settled volume, sharing a revenue-share rebate with the corporate client while retaining the net platform spread"
       ],
       "metrics": [
-        "Total annualized Gross Payment Volume (GPV $) converted from ACH/check to Virtual Card (target: 25–45% of total AP)",
+        "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
         "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
-        "Vendor card-acceptance retention rate (%) across repeat monthly invoices"
+        "Vendor card-acceptance retention rate across repeat monthly invoices"
       ],
       "platform_risks": [
         {
@@ -233,7 +233,7 @@
           "trigger": "Large vendors refusing card settlement or failing to pass Level-3 line-item tax/invoice metadata with the authorization",
           "impact": "Shift of specific vendors back to low-margin ACH or interchange rate step-down",
           "detection_metric": "Automated Level-2/Level-3 data-enrichment pass rate and per-vendor surcharge detection",
-          "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts (1.5%–2% 10-day net) for card-averse vendors, and focus on fragmented long-tail vendor bases"
+          "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts for card-averse vendors, and focus on fragmented long-tail vendor bases"
         }
       ]
     },
@@ -272,20 +272,20 @@
       "id": "ucc1_expiration_refi_trigger_arbitrage",
       "track_id": "track_1",
       "name": "UCC-1 Filing, MCA Stacking & Maturity-Date Trigger Arbitrage",
-      "mechanism": "Monitor state Secretary of State UCC-1 financing statements and continuation filings to identify operating businesses 4–9 months into high-cost Merchant Cash Advances (MCAs) or equipment notes, triggering refinance and debt-consolidation live transfers.",
+      "mechanism": "Monitor state Secretary of State UCC-1 financing statements and continuation filings to identify operating businesses mid-term in high-cost Merchant Cash Advances (MCAs) or equipment notes, triggering refinance and debt-consolidation live transfers.",
       "inputs": [
         "Daily state SOS UCC-1 initial, amendment, & termination bulk feeds",
         "Secured-party lender dictionary (identifying MCA vs. bank/SBA filings)",
         "Live-transfer commercial refinance & SBA consolidation desk"
       ],
       "workflow": [
-        "Classify daily UCC-1 filings by secured party to isolate businesses that took high-cost short-term working capital 120–240 days ago",
+        "Classify daily UCC-1 filings by secured party to isolate businesses that took high-cost short-term working capital several quarters prior",
         "Enrich business owner direct phone and email and score by industry revenue stability",
         "Contact merchants during peak renewal/payoff windows to offer lower-rate term consolidation or equipment refinancing, monetizing via broker points or live-transfer fees"
       ],
       "metrics": [
-        "UCC-to-verified-decision-maker match rate (%)",
-        "Live-transfer qualification rate (%)",
+        "UCC-to-verified-decision-maker match rate",
+        "Live-transfer qualification rate",
         "Origination commission / referral fee per funded refi"
       ],
       "platform_risks": [
@@ -293,7 +293,7 @@
           "failure_mode": "TCPA automated-calling liability or state commercial-financing disclosure violations",
           "trigger": "Robocalling cell phones without consent or quoting misleading APRs in states with commercial Truth-in-Lending laws (CA, NY, UT, VA)",
           "impact": "Statutory TCPA demand letters or state DFPI regulatory enforcement",
-          "detection_metric": "100% DNC/litigator-scrub pass rate and statutory APR disclosure audit in regulated states",
+          "detection_metric": "full DNC/litigator-scrub pass rate and statutory APR disclosure audit in regulated states",
           "fallback": "Use direct mail, B2B work-email sequences, and manual human-dialed outreach paired with compliant state commercial financing disclosures"
         }
       ]
@@ -371,20 +371,20 @@
       ],
       "workflow": [
         "Pull daily new-LLC formations (filtering for employer/commercial NAICS or multi-member filings) and newly recorded residential deeds with purchase price and loan metadata",
-        "Dispatch transparent, non-governmental trigger mailers within 24–48 hours of filing with personalized QR codes pre-populating entity or parcel data",
+        "Dispatch transparent, non-governmental trigger mailers shortly after filing with personalized QR codes pre-populating entity or parcel data",
         "Monetize new LLCs via recurring annual labor-poster/registered-agent compliance memberships and B2B partner referrals; monetize new deeds via contingency property-tax appeal filings or high-ticket homeowner lead sales"
       ],
       "metrics": [
         "Filing-to-mailbox latency (hours)",
-        "QR scan & intake conversion % per 1,000 mailers",
+        "QR scan & intake conversion rate per 1,000 mailers",
         "Annualized LTV / net revenue per mailed piece"
       ],
       "platform_risks": [
         {
           "failure_mode": "USPS 39 U.S.C. § 3001(h)-(i) mail-stop order, State AG UDAP enforcement, or payment-processor freeze",
-          "trigger": "Styling mailers as fake government penalty notices, invoices, or charging $89-$195 solely for a $3 public deed copy without statutory disclaimers",
-          "impact": "Civil restitution penalties, merchant account termination, and 30%+ chargeback rates",
-          "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
+          "trigger": "Styling mailers as fake government penalty notices, invoices, or charging steep markups solely for a nominal-cost public deed copy without statutory disclaimers",
+          "impact": "Civil restitution penalties, merchant account termination, and elevated chargeback rates",
+          "detection_metric": "Refund/elevated chargeback ratio and customer support inquiries mistaking the mailer for a government agency",
           "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)"
         }
       ]
@@ -406,15 +406,15 @@
       ],
       "metrics": [
         "Trigger-comment to DM delivery rate",
-        "DM reply-to-qualified-conversation %",
+        "DM reply-to-qualified-conversation rate",
         "Revenue per 100 DM threads"
       ],
       "platform_risks": [
         {
           "failure_mode": "PeerFloodError, shadow-filtering into 'Hidden Requests', or link-domain blacklisting",
           "trigger": "Sending identical unsolicited cold DMs with raw external URLs across freshly registered or SIM-farmed accounts",
-          "impact": "Near-0% inbox placement, outbound DM block, or permanent account suspension",
-          "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
+          "impact": "Near-zero inbox placement, outbound DM block, or permanent account suspension",
+          "detection_metric": "Low seen-to-reply ratio and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
       ]
@@ -423,7 +423,7 @@
       "id": "multi_inbox_free_workspace_outbound_clusters",
       "track_id": "track_2",
       "name": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure",
-      "mechanism": "Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 developer/partner tenants, Cloudflare Email Routing, and low-cost SMTP relays—sending strictly 15–25 plain-text emails per inbox per day across 300+ free/subsidized mailboxes to deliver 150,000+ monthly B2B cold emails into primary inboxes without paying $6–$12/seat retail Google Workspace pricing.",
+      "mechanism": "Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 developer/partner tenants, Cloudflare Email Routing, and low-cost SMTP relays—sending strictly 15–25 plain-text emails per inbox per day across 300+ free/subsidized mailboxes to deliver 150,000+ monthly B2B cold emails into primary inboxes without paying retail per-seat workspace pricing.",
       "inputs": [
         "Lookalike secondary domain portfolio with automated SPF, DKIM (2048-bit), DMARC (`p=quarantine`/`reject`), and custom tracking-free MX records",
         "Subsidized M365 partner/developer tenants, Cloudflare Email Routing catch-alls, and distributed SMTP sending nodes",
@@ -431,22 +431,22 @@
       ],
       "workflow": [
         "Provision 100–300 secondary sending domains and bind 2–3 mailboxes per domain via automated DNS and tenant scripts",
-        "Warm every mailbox for 14–21 days with realistic thread-depth conversations before introducing live outbound prospects",
+        "Warm every mailbox across multi-stage ramp schedules with realistic thread-depth conversations before introducing live outbound prospects",
         "Cap daily outbound volume at <=20 zero-link, zero-tracking-pixel plain-text messages per mailbox per day to stay completely beneath ESP volume heuristics",
         "Aggregate all prospect replies into a single unified AI-triaged inbox that books qualified B2B sales calls on pay-per-show or retainer terms"
       ],
       "metrics": [
-        "Primary-inbox placement rate (%) across Gmail and Microsoft 365 seed tests",
-        "All-in monthly infrastructure cost per 10,000 delivered plain-text emails ($)",
-        "Positive reply rate (%) and booked meetings per 1,000 prospects contacted"
+        "Primary-inbox placement rate across Gmail and Microsoft 365 seed tests",
+        "All-in monthly infrastructure cost per 10,000 delivered plain-text emails",
+        "Positive reply rate and booked meetings per 1,000 prospects contacted"
       ],
       "platform_risks": [
         {
           "failure_mode": "Tenant-wide outbound throttling or domain-footprint blacklisting (Spamhaus DBL)",
           "trigger": "Placing too many domains inside a single tenant, embedding tracking pixels, or exceeding 30 sends/day per mailbox",
           "impact": "Tenant suspension or domain-level spam-folder routing",
-          "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
-          "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
+          "detection_metric": "Daily seed-list inbox placement and bounce rate",
+          "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
       ]
     },
@@ -454,21 +454,21 @@
       "id": "free_llc_fintech_bounty_stacking",
       "track_id": "track_1",
       "name": "\"Free LLC / Free Setup\" Fintech Account Co-Registration Bounty Stacking",
-      "mechanism": "Offering a $0-service-fee LLC formation and business-launch concierge (borrower pays only mandatory state filing fees) that embeds a sequential post-formation 'Required Business Infrastructure Checklist' where every newly formed entity opens free business banking, corporate card, payroll, bookkeeping, and merchant accounts—yielding $600–$1,800+ in stacked B2B fintech CPA bounties per free formation.",
+      "mechanism": "Offering a zero-service-fee LLC formation and business-launch concierge (borrower pays only mandatory state filing fees) that embeds a sequential post-formation 'Required Business Infrastructure Checklist' where every newly formed entity opens free business banking, corporate card, payroll, bookkeeping, and merchant accounts—yielding stacked B2B fintech CPA bounties per free formation.",
       "inputs": [
         "High-intent 'free LLC formation' and 'start a business in [State]' search, social, and creator traffic",
         "Automated state SOS filing workflow, EIN retrieval assistant, and operating-agreement generator",
         "Direct B2B partner/CPA agreements with neobank, corporate card, payroll, and registered-agent providers"
       ],
       "workflow": [
-        "Acquire first-time founders via a genuine $0-markup LLC formation funnel where the user pays only state statutory fees",
+        "Acquire first-time founders via a genuine zero-markup LLC formation funnel where the user pays only state statutory fees",
         "Guide the founder through an automated EIN and corporate-resolution wizard immediately upon state filing submission",
-        "Present an integrated 1-click onboarding sequence for a free business checking account ($150–$400 CPA), corporate charge card ($200–$500 CPA), payroll/bookkeeping trial ($100–$300 CPA), and web/domain host ($100–$200 CPA)",
+        "Present an integrated 1-click onboarding sequence for a free business checking account, corporate charge card, payroll/bookkeeping trial, and web/domain host",
         "Provide automated compliance reminders and annual report tracking to capture recurring Year-2 registered-agent renewals"
       ],
       "metrics": [
-        "Stacked fintech CPA bounty revenue ($) realized per 100 free LLC formations",
-        "Post-EIN bank-account funding conversion rate (%) within 14 days of formation",
+        "Stacked fintech CPA bounty revenue realized per 100 free LLC formations",
+        "Post-EIN bank-account funding conversion rate shortly after formation",
         "Net customer acquisition margin after paid search/creator traffic spend"
       ],
       "platform_risks": [
@@ -476,8 +476,8 @@
           "failure_mode": "Fintech partner CPA clawback or payout tier downgrade due to unfunded/dormant business bank accounts",
           "trigger": "Sending low-intent formations that open free business bank accounts but never complete KYC or initial deposit funding",
           "impact": "Reversal of unvested CPA bounties or shift from account-open CPA to funded-account CPA tiers",
-          "detection_metric": "30-day funded-account activation rate (%) and average initial deposit balance across referred LLCs",
-          "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on 30-day operating revenue intent"
+          "detection_metric": "Initial funded-account activation rate and average initial deposit balance across referred LLCs",
+          "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on near-term operating revenue intent"
         }
       ]
     },
@@ -516,7 +516,7 @@
       "id": "litigation_finance_mass_tort_docket_securitization",
       "track_id": "track_1",
       "name": "Litigation-Finance Mass-Tort Lead-to-Docket Securitization & Co-Counsel Syndicates",
-      "mechanism": "Pairing an Arizona Alternative Business Structure (ABS) or co-counsel law firm with an institutional litigation-finance credit facility to acquire, medically verify (via $6.50 HITECH patient-directed record requests), and package 1,000–25,000 retained mass-tort plaintiffs (PFAS, AFFF, Paraquat, NEC, rideshare assault, defective medical devices) at $1,200–$2,500 CAC—either flipping vetted case tranches to litigation-finance hedge funds at 2.5x–4x cost or holding for 35–40% global MDL settlement fee splits.",
+      "mechanism": "Pairing an Arizona Alternative Business Structure (ABS) or co-counsel law firm with an institutional litigation-finance credit facility to acquire, medically verify (via flat-fee HITECH patient-directed record requests), and package 1,000–25,000 retained mass-tort plaintiffs (PFAS, AFFF, Paraquat, NEC, rideshare assault, defective medical devices) at disciplined paid-media CAC—either assigning vetted case tranches to litigation-finance facilities or holding for co-counsel MDL settlement fee splits.",
       "inputs": [
         "Judicial Panel on Multidistrict Litigation (JPML) docket analytics, FDA FAERS adverse-event spikes, and EPA contaminant zip-code maps",
         "Arizona ABS / co-counsel retainer infrastructure with e-sign intake and automated HITECH Act (45 CFR § 164.524) medical-record retrieval engine",
@@ -525,12 +525,12 @@
       "workflow": [
         "Identify emerging MDL mass torts with clear causation biomarkers (specific ICD-10 diagnosis codes + geographic/product exposure proof) and deep-pocket corporate defendants",
         "Run hyper-targeted CTV, paid social, and public-record outbound campaigns to sign injured claimants directly onto joint co-counsel retainer agreements",
-        "Execute automated HITECH patient-directed electronic medical record (EMR) pulls at the federal statutory cap (~$6.50/record) and use LLM clinical parsers to verify qualifying diagnosis and exposure dates within 72 hours",
-        "Securitize verified, deficiency-free case tranches into litigation-finance buyout facilities at $4,500–$9,000 per vetted retainer or hold on the balance sheet for $25,000–$80,000+ gross contingency fees at MDL settlement"
+        "Execute automated HITECH patient-directed electronic medical record (EMR) pulls at the federal statutory cap and use clinical parsers to verify qualifying diagnosis and exposure dates promptly",
+        "Securitize verified, deficiency-free case tranches into litigation-finance buyout facilities at contracted per-retainer valuations or hold on the balance sheet for co-counsel contingency fees at MDL settlement"
       ],
       "metrics": [
-        "All-in cost per medically verified, deficiency-free retained plaintiff ($1,200–$2,500)",
-        "HITECH medical-record retrieval turnaround time (hours) and clinical qualification pass rate (%)",
+        "All-in cost per medically verified, deficiency-free retained plaintiff",
+        "HITECH medical-record retrieval turnaround time (hours) and clinical qualification pass rate",
         "Secondary docket tranche sale multiple (2.5x–4.0x CAC) or net MDL settlement IRR"
       ],
       "platform_risks": [
@@ -538,8 +538,8 @@
           "failure_mode": "Daubert general-causation dismissal in the MDL or fraudulent duplicate claimant intake",
           "trigger": "Federal MDL judge excluding plaintiff expert witnesses under Rule 702 or lead vendors submitting synthetic/dual-represented claimants",
           "impact": "Write-down of single-tort docket value or MDL leadership rejecting duplicate retainers",
-          "detection_metric": "Real-time SSN/lexis duplicate-retainer cross-check, immediate HITECH EMR verification before media payout, and max 20% capital concentration in any single MDL",
-          "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload 50% of tranche cost basis early to institutional litigation funders"
+          "detection_metric": "Real-time SSN/lexis duplicate-retainer cross-check, immediate HITECH EMR verification before media payout, and strict capital-concentration caps in any single MDL",
+          "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload a portion of tranche cost basis early to institutional litigation funders"
         }
       ]
     }
@@ -568,11 +568,11 @@
     {
       "failure_mode": "Credit withdrawal or unaffordable repricing",
       "trigger": "Misstated operating history, undisclosed debt, or expired promotional terms",
-      "impact": "Account closure, accelerated repayment, and guarantee exposure",
+      "impact": "Account closure, accelerated repayment, and personal-recourse exposure",
       "detection_metric": "Underwriting discrepancies and stressed repayment coverage",
       "fallback": "Halt applications, correct disclosures, and use a transparent term facility or reduce financed spending",
       "play_id": "aged_shelf_corp_tradeline_credit_stacking",
-      "play_name": "Aged Shelf-Corp Reinstatement, Primary Tradeline & 0%-APR Corporate Credit Stacking",
+      "play_name": "Aged Shelf-Corp Reinstatement, Primary Tradeline & Introductory Corporate Credit Stacking",
       "track_id": "track_1"
     },
     {
@@ -580,7 +580,7 @@
       "trigger": "Large vendors refusing card settlement or failing to pass Level-3 line-item tax/invoice metadata with the authorization",
       "impact": "Shift of specific vendors back to low-margin ACH or interchange rate step-down",
       "detection_metric": "Automated Level-2/Level-3 data-enrichment pass rate and per-vendor surcharge detection",
-      "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts (1.5%–2% 10-day net) for card-averse vendors, and focus on fragmented long-tail vendor bases",
+      "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts for card-averse vendors, and focus on fragmented long-tail vendor bases",
       "play_id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
       "play_name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
       "track_id": "track_1"
@@ -599,7 +599,7 @@
       "failure_mode": "TCPA automated-calling liability or state commercial-financing disclosure violations",
       "trigger": "Robocalling cell phones without consent or quoting misleading APRs in states with commercial Truth-in-Lending laws (CA, NY, UT, VA)",
       "impact": "Statutory TCPA demand letters or state DFPI regulatory enforcement",
-      "detection_metric": "100% DNC/litigator-scrub pass rate and statutory APR disclosure audit in regulated states",
+      "detection_metric": "full DNC/litigator-scrub pass rate and statutory APR disclosure audit in regulated states",
       "fallback": "Use direct mail, B2B work-email sequences, and manual human-dialed outreach paired with compliant state commercial financing disclosures",
       "play_id": "ucc1_expiration_refi_trigger_arbitrage",
       "play_name": "UCC-1 Filing, MCA Stacking & Maturity-Date Trigger Arbitrage",
@@ -627,9 +627,9 @@
     },
     {
       "failure_mode": "USPS 39 U.S.C. § 3001(h)-(i) mail-stop order, State AG UDAP enforcement, or payment-processor freeze",
-      "trigger": "Styling mailers as fake government penalty notices, invoices, or charging $89-$195 solely for a $3 public deed copy without statutory disclaimers",
-      "impact": "Civil restitution penalties, merchant account termination, and 30%+ chargeback rates",
-      "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
+      "trigger": "Styling mailers as fake government penalty notices, invoices, or charging steep markups solely for a nominal-cost public deed copy without statutory disclaimers",
+      "impact": "Civil restitution penalties, merchant account termination, and elevated chargeback rates",
+      "detection_metric": "Refund/elevated chargeback ratio and customer support inquiries mistaking the mailer for a government agency",
       "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)",
       "play_id": "public_filing_trigger_mail_arbitrage",
       "play_name": "New-LLC & Recorded-Deed Trigger-Mail Arbitrage",
@@ -638,8 +638,8 @@
     {
       "failure_mode": "PeerFloodError, shadow-filtering into 'Hidden Requests', or link-domain blacklisting",
       "trigger": "Sending identical unsolicited cold DMs with raw external URLs across freshly registered or SIM-farmed accounts",
-      "impact": "Near-0% inbox placement, outbound DM block, or permanent account suspension",
-      "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
+      "impact": "Near-zero inbox placement, outbound DM block, or permanent account suspension",
+      "detection_metric": "Low seen-to-reply ratio and outbound PeerFloodError / action-block frequency",
       "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies",
       "play_id": "high_velocity_dm_outbound_systems",
       "play_name": "High-Velocity DM Outbound & Trigger Funnels",
@@ -649,8 +649,8 @@
       "failure_mode": "Tenant-wide outbound throttling or domain-footprint blacklisting (Spamhaus DBL)",
       "trigger": "Placing too many domains inside a single tenant, embedding tracking pixels, or exceeding 30 sends/day per mailbox",
       "impact": "Tenant suspension or domain-level spam-folder routing",
-      "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
-      "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap",
+      "detection_metric": "Daily seed-list inbox placement and bounce rate",
+      "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap",
       "play_id": "multi_inbox_free_workspace_outbound_clusters",
       "play_name": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure",
       "track_id": "track_2"
@@ -659,8 +659,8 @@
       "failure_mode": "Fintech partner CPA clawback or payout tier downgrade due to unfunded/dormant business bank accounts",
       "trigger": "Sending low-intent formations that open free business bank accounts but never complete KYC or initial deposit funding",
       "impact": "Reversal of unvested CPA bounties or shift from account-open CPA to funded-account CPA tiers",
-      "detection_metric": "30-day funded-account activation rate (%) and average initial deposit balance across referred LLCs",
-      "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on 30-day operating revenue intent",
+      "detection_metric": "Initial funded-account activation rate and average initial deposit balance across referred LLCs",
+      "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on near-term operating revenue intent",
       "play_id": "free_llc_fintech_bounty_stacking",
       "play_name": "\"Free LLC / Free Setup\" Fintech Account Co-Registration Bounty Stacking",
       "track_id": "track_1"
@@ -679,8 +679,8 @@
       "failure_mode": "Daubert general-causation dismissal in the MDL or fraudulent duplicate claimant intake",
       "trigger": "Federal MDL judge excluding plaintiff expert witnesses under Rule 702 or lead vendors submitting synthetic/dual-represented claimants",
       "impact": "Write-down of single-tort docket value or MDL leadership rejecting duplicate retainers",
-      "detection_metric": "Real-time SSN/lexis duplicate-retainer cross-check, immediate HITECH EMR verification before media payout, and max 20% capital concentration in any single MDL",
-      "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload 50% of tranche cost basis early to institutional litigation funders",
+      "detection_metric": "Real-time SSN/lexis duplicate-retainer cross-check, immediate HITECH EMR verification before media payout, and strict capital-concentration caps in any single MDL",
+      "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload a portion of tranche cost basis early to institutional litigation funders",
       "play_id": "litigation_finance_mass_tort_docket_securitization",
       "play_name": "Litigation-Finance Mass-Tort Lead-to-Docket Securitization & Co-Counsel Syndicates",
       "track_id": "track_1"

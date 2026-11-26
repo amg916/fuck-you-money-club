@@ -29,12 +29,12 @@ Diana Elder and Ann Tanner both move beyond an index when the image can reveal m
 
 | Research decision | Practitioner execution | Expert Source |
 | --- | --- | --- |
-| Create the citation while the source and its surrounding information remain open. | Elder writes it in the research log first, then copies it into other destinations. | FamilySearch ([DUAbGD8rVzA @ 00:06:50]) |
-| Treat source creation as an opportunity to inspect provenance and evidential weight. | Cowen asks who created the record, why it was created, and when it was created. | Ancestry ([7M3XZfN7814 @ 00:09:24]) |
-| Keep unsuccessful searches alongside successful findings rather than maintaining only a tree. | Coford records what was searched, where, how, why, and what was not found. | FamilySearch ([PfqiDmLnMIg @ 00:01:34]) |
-| Separate the reliability of a document from the reliability of individual statements. | The vital-record presenter distinguishes a death certificate's death evidence from its reported birth information. | Ancestry ([ih5iilWPvjI @ 00:15:40]) |
-| Investigate an authored or derivative source rather than accepting its appearance as proof. | Green drafts a citation, examines source creation, and evaluates the likely information provider. | FamilySearch ([R50W1KDrRPw @ 00:03:14]) |
-| Attach the unindexed image to the people actually named in the record. | Tanner checks the selected person's identifier, adds both parents, and verifies the resulting link. | BYU Library Family History Center ([zTQCnGBnAvc @ 00:07:57]) |
+| Create the citation while the source and its surrounding information remain open. | Elder writes it in the research log first, then copies it into other destinations. | [FamilySearch — DUAbGD8rVzA @ 00:06:50] |
+| Treat source creation as an opportunity to inspect provenance and evidential weight. | Cowen asks who created the record, why it was created, and when it was created. | [Ancestry — 7M3XZfN7814 @ 00:09:24] |
+| Keep unsuccessful searches alongside successful findings rather than maintaining only a tree. | Coford records what was searched, where, how, why, and what was not found. | [FamilySearch — PfqiDmLnMIg @ 00:01:34] |
+| Separate the reliability of a document from the reliability of individual statements. | The vital-record presenter distinguishes a death certificate's death evidence from its reported birth information. | [Ancestry — ih5iilWPvjI @ 00:15:40] |
+| Investigate an authored or derivative source rather than accepting its appearance as proof. | Green drafts a citation, examines source creation, and evaluates the likely information provider. | [FamilySearch — R50W1KDrRPw @ 00:03:14] |
+| Attach the unindexed image to the people actually named in the record. | Tanner checks the selected person's identifier, adds both parents, and verifies the resulting link. | [BYU Library Family History Center — zTQCnGBnAvc @ 00:07:57] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ Johannes's Neo4j demonstration first creates a graph projection, then computes n
 
 | Operation and setting | Exact demonstrated handling | Expert Source |
 | --- | --- | --- |
-| Distinguish collection-level description from the locating details of the individual entry. | Elder records the image as 351 of 725 and the physical reference as volume E, page 51. | FamilySearch ([FxQgurvv3_g @ 00:09:25]) |
-| Create an external Ancestry source before attaching its image to supported facts. | Cowen selects or creates the source, enters citation details, uploads media, and associates relevant facts. | Ancestry ([7M3XZfN7814 @ 00:17:36]) |
-| Upload page images in one of the formats identified by the introduction. | The tutorial accepts JPEGs, PNGs, and PDFs, recommending 300 DPI JPEGs for recognition. | Transkribus ([TE9fOzkibiE @ 00:02:07]) |
-| Prepare corrected ground truth before starting the demonstrated custom-model training job. | The displayed setup allocates 146 pages to training and 16 pages to validation. | Transkribus ([bLXMXvhuz6k @ 00:48:58]) |
-| Label the graph threshold as a setting for Johannes's specific demonstration. | The combined-score example creates same-as relationships above an unusually low threshold of 0.20. | Neo4j ([GMTY78xqGXQ @ 00:21:58]) |
-| Keep the tutorial's stated subscription currencies attached to their respective billing periods. | Fixity Pro is described as free for thirty days, then $4.99 monthly or £50 annually. | ScottishArchivesTV ([1pRY7lpZ7nA @ 00:00:27]) |
+| Distinguish collection-level description from the locating details of the individual entry. | Elder records the image as 351 of 725 and the physical reference as volume E, page 51. | [FamilySearch — FxQgurvv3_g @ 00:09:25] |
+| Create an external Ancestry source before attaching its image to supported facts. | Cowen selects or creates the source, enters citation details, uploads media, and associates relevant facts. | [Ancestry — 7M3XZfN7814 @ 00:17:36] |
+| Upload page images in one of the formats identified by the introduction. | The tutorial accepts JPEGs, PNGs, and PDFs, recommending 300 DPI JPEGs for recognition. | [Transkribus — TE9fOzkibiE @ 00:02:07] |
+| Prepare corrected ground truth before starting the demonstrated custom-model training job. | The displayed setup allocates 146 pages to training and 16 pages to validation. | [Transkribus — bLXMXvhuz6k @ 00:48:58] |
+| Label the graph threshold as a setting for Johannes's specific demonstration. | The combined-score example creates same-as relationships above an unusually low threshold of 0.20. | [Neo4j — GMTY78xqGXQ @ 00:21:58] |
+| Keep the tutorial's stated subscription currencies attached to their respective billing periods. | Fixity Pro is described as free for thirty days, then $4.99 monthly or £50 annually. | [ScottishArchivesTV — 1pRY7lpZ7nA @ 00:00:27] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ Jennifer distinguishes forensic investigative genetic genealogy from forensic ge
 
 | Choice being made | Side-by-side practitioner positions | Expert Source |
 | --- | --- | --- |
-| Choose whether the log follows search chronology, record categories, or research-plan questions. | Coford uses different styles for different complexity levels while keeping the same documentation habits. | FamilySearch ([PfqiDmLnMIg @ 00:00:23]); FamilySearch ([KpQQ3n37XXM @ 00:09:47]) |
-| Decide whether a transcription belongs inside an individual citation or in person notes. | Cowen prefers notes for a combined narrative but explicitly accepts the citation text field. | Ancestry ([7M3XZfN7814 @ 00:14:15]) |
-| Choose digital-first or physical-first order when assembling the layers of a citation. | Elder leads with the physical layer for the browsed delayed birth certificate to reflect discovery. | FamilySearch ([FxQgurvv3_g @ 00:16:03]) |
-| Decide whether a same-as relationship should actually lead to deleting and merging nodes. | Johannes demonstrates merging; Tomas proposes review or keeping same-as relationships without merging at all. | Neo4j ([GMTY78xqGXQ @ 00:22:42]); Neo4j ([GMTY78xqGXQ @ 00:33:50]) |
-| Represent a resolution result without assuming every application needs a consolidated record. | The NODES presenter offers attributes, empty linking nodes, and fused nodes with consolidated attributes. | Neo4j ([NtfeEhpvcuk @ 00:18:21]) |
-| Choose public recognition models or invest work in training for the specific material. | Hélène compares models and layout settings first; Sonja trains from accurately corrected ground truth. | Transkribus ([bLXMXvhuz6k @ 00:33:10]); Transkribus ([bLXMXvhuz6k @ 00:39:06]) |
+| Choose whether the log follows search chronology, record categories, or research-plan questions. | Coford uses different styles for different complexity levels while keeping the same documentation habits. | [FamilySearch — PfqiDmLnMIg @ 00:00:23]; [FamilySearch — KpQQ3n37XXM @ 00:09:47] |
+| Decide whether a transcription belongs inside an individual citation or in person notes. | Cowen prefers notes for a combined narrative but explicitly accepts the citation text field. | [Ancestry — 7M3XZfN7814 @ 00:14:15] |
+| Choose digital-first or physical-first order when assembling the layers of a citation. | Elder leads with the physical layer for the browsed delayed birth certificate to reflect discovery. | [FamilySearch — FxQgurvv3_g @ 00:16:03] |
+| Decide whether a same-as relationship should actually lead to deleting and merging nodes. | Johannes demonstrates merging; Tomas proposes review or keeping same-as relationships without merging at all. | [Neo4j — GMTY78xqGXQ @ 00:22:42]; [Neo4j — GMTY78xqGXQ @ 00:33:50] |
+| Represent a resolution result without assuming every application needs a consolidated record. | The NODES presenter offers attributes, empty linking nodes, and fused nodes with consolidated attributes. | [Neo4j — NtfeEhpvcuk @ 00:18:21] |
+| Choose public recognition models or invest work in training for the specific material. | Hélène compares models and layout settings first; Sonja trains from accurately corrected ground truth. | [Transkribus — bLXMXvhuz6k @ 00:33:10]; [Transkribus — bLXMXvhuz6k @ 00:39:06] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ Jennifer's hardest matching example had a highest match of roughly ten centimorg
 
 | Observed problem | Practitioner response or consequence | Expert Source |
 | --- | --- | --- |
-| More than a dozen trees repeated the same unsupported parents for Mary Taylor. | Green checked ages, marriage timing, and residence and rejected the proposed family connection. | FamilySearch ([R50W1KDrRPw @ 00:00:51]) |
-| The digitized microfilm omitted the precise page needed for Elder's research project. | A retained page reference let the county clerk retrieve and photograph the original entry. | FamilySearch ([FxQgurvv3_g @ 00:09:46]) |
-| Sparse node properties produced high semantic similarity between distinct Amazon-related businesses. | Johannes explains that better extraction supplies more attributes for differentiating entities during resolution. | Neo4j ([GMTY78xqGXQ @ 00:18:45]) |
-| Editing recognized text alone does not change the model that produced the errors. | Sonja adds corrected pages to ground truth and trains a new model version. | Transkribus ([bLXMXvhuz6k @ 00:51:56]) |
-| A changed file appears in the report even when the change was intentional. | ScottishArchivesTV distinguishes known edits from unexplained changes that require investigation for possible damage. | ScottishArchivesTV ([1pRY7lpZ7nA @ 00:09:03]) |
-| Very distant DNA matches can leave a case without a productive next move. | Jennifer describes watching unresolved cases for new matches and the labor costs of difficult cases. | Allen County Public Library ([KipqHycd59k @ 00:45:20]) |
+| More than a dozen trees repeated the same unsupported parents for Mary Taylor. | Green checked ages, marriage timing, and residence and rejected the proposed family connection. | [FamilySearch — R50W1KDrRPw @ 00:00:51] |
+| The digitized microfilm omitted the precise page needed for Elder's research project. | A retained page reference let the county clerk retrieve and photograph the original entry. | [FamilySearch — FxQgurvv3_g @ 00:09:46] |
+| Sparse node properties produced high semantic similarity between distinct Amazon-related businesses. | Johannes explains that better extraction supplies more attributes for differentiating entities during resolution. | [Neo4j — GMTY78xqGXQ @ 00:18:45] |
+| Editing recognized text alone does not change the model that produced the errors. | Sonja adds corrected pages to ground truth and trains a new model version. | [Transkribus — bLXMXvhuz6k @ 00:51:56] |
+| A changed file appears in the report even when the change was intentional. | ScottishArchivesTV distinguishes known edits from unexplained changes that require investigation for possible damage. | [ScottishArchivesTV — 1pRY7lpZ7nA @ 00:09:03] |
+| Very distant DNA matches can leave a case without a productive next move. | Jennifer describes watching unresolved cases for new matches and the labor costs of difficult cases. | [Allen County Public Library — KipqHycd59k @ 00:45:20] |
 
 > **OPERATOR GATE — Checks before accepting the result**
 > 

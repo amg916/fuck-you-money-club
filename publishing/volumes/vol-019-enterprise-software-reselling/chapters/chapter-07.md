@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners from Priceline, Danske Bank, Roku, Under Armour and Avala treat SaaS and licensing as a second cloud bill carrying the same waste rate. Gartner's up-to-30% figure is quoted repeatedly, and SaaS now sits inside 90% of FinOps scopes. The consensus mechanics are to build one central vendor list, rank it by spend, focus on the top 20 to 25 vendors, and use identity and SSO data to reclaim inactive seats on 30- or 90-day thresholds. Street numbers include Danske's 3,000 discovered apps against a 600-800 target, a concurrent-license cut from 50 seats to 20 after peak use of 15, Mason's $100K shortfall example on a $1M commit, and soft caps giving 20% free overage. Disagreements center on headline waste stats (Danske rejects the 50% figure), on central versus business-unit ownership, and on whether a tool or Excel comes first. [Eddy Says Hi #EddySaysHi — sIJo4dVD-jc @ 00:02:38]
+Practitioners from Priceline, Danske Bank, Roku, Under Armour and Avala treat SaaS and licensing as a second cloud bill carrying the same waste rate. Gartner's up-to-30% figure is quoted repeatedly, and SaaS now sits inside 90% of FinOps scopes. The consensus mechanics are to build one central vendor list, rank it by spend, focus on the top 20 to 25 vendors, and use identity and SSO data to reclaim inactive seats on 30- or 90-day thresholds. Street numbers include Danske's 3,000 discovered apps against a 600-800 target, a concurrent-license cut from 50 seats to 20 after peak use of 15, Mason's $100K shortfall example on a $1M commit, and soft caps giving 20% free overage. Disagreements center on headline waste stats (Danske rejects the 50% figure), on central versus business-unit ownership, and on whether a tool or Excel comes first. [Eddy Says Hi #EddySaysHi — sIJo4dVD-jc @ 00:02:38] [FinOps Foundation — iIwpcQbBkmM @ 00:14:16] [8mJc7j3DW28 @ 00:03:48]
 
 ### Key Metrics
 
@@ -29,13 +29,13 @@ Third, the practitioners agree on ownership and on where to aim limited hours. D
 
 | Consensus Point | What Practitioners Actually Do | Why It Pays | Expert Source |
 | --- | --- | --- | --- |
-| SaaS waste mirrors cloud waste levels | Treat software as the second-largest tech line after cloud spend | Gartner figure cited: up to 30% of SaaS spend is waste | FinOps Foundation ([hQDjTANIaTo @ 00:04:01]) |
-| A central vendor list comes first | Build one list, rank vendors by spend, deep-dive top contracts | Turns a once-a-year budget scramble into a year-round cycle | FinOps Weekly ([sqpO85TKjEI @ 00:05:26]) |
-| Discovery exposes far more apps than expected | Run near-real-time discovery and set a rationalization target estate | Danske found 3,000 apps and now targets 600 to 800 | FinOps Foundation ([F-5GIklN_Ps @ 00:04:28]) |
-| Roles must be split cleanly, not siloed | FinOps orchestrates, ITAM/SAM license, procurement negotiates, engineering tags resources | Gives FinOps the orchestration seat across licensing, buying and tagging work | Eddy Says Hi #EddySaysHi ([sIJo4dVD-jc @ 00:03:41]) |
-| Identity data is the cost control plane | Drive license right-sizing off SSO and identity usage signals directly | Entitlements get matched to real usage instead of contract assumptions | Eddy Says Hi #EddySaysHi ([byD2FJ-NF0M @ 00:12:17]) |
-| Concentrate effort on the biggest vendors | Focus optimization on roughly 25 vendors, the top 20% by spend | The same analyst hour returns more on a $1M vendor than on a $10K one | FinOps Foundation ([iIwpcQbBkmM @ 00:15:37]) |
-| One commercial point of contact wins | Central team fronts every vendor conversation as the single commercial contact | Mason's rule: 'make sure you're the single point of contact' with vendors | FinOps Foundation ([LF1AK1WypX0 @ 00:20:47]) |
+| SaaS waste mirrors cloud waste levels | Treat software as the second-largest tech line after cloud spend | Gartner figure cited: up to 30% of SaaS spend is waste | [FinOps Foundation — hQDjTANIaTo @ 00:04:01] |
+| A central vendor list comes first | Build one list, rank vendors by spend, deep-dive top contracts | Turns a once-a-year budget scramble into a year-round cycle | [FinOps Weekly — sqpO85TKjEI @ 00:05:26] |
+| Discovery exposes far more apps than expected | Run near-real-time discovery and set a rationalization target estate | Danske found 3,000 apps and now targets 600 to 800 | [FinOps Foundation — F-5GIklN_Ps @ 00:04:28] |
+| Roles must be split cleanly, not siloed | FinOps orchestrates, ITAM/SAM license, procurement negotiates, engineering tags resources | Gives FinOps the orchestration seat across licensing, buying and tagging work | Eddy Says Hi #[EddySaysHi — sIJo4dVD-jc @ 00:03:41] |
+| Identity data is the cost control plane | Drive license right-sizing off SSO and identity usage signals directly | Entitlements get matched to real usage instead of contract assumptions | Eddy Says Hi #[EddySaysHi — byD2FJ-NF0M @ 00:12:17] |
+| Concentrate effort on the biggest vendors | Focus optimization on roughly 25 vendors, the top 20% by spend | The same analyst hour returns more on a $1M vendor than on a $10K one | [FinOps Foundation — iIwpcQbBkmM @ 00:15:37] |
+| One commercial point of contact wins | Central team fronts every vendor conversation as the single commercial contact | Mason's rule: 'make sure you're the single point of contact' with vendors | [FinOps Foundation — LF1AK1WypX0 @ 00:20:47] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ Rate versus usage is the sharpest piece of street math on the board, and it is w
 
 | Lever | Exact Mechanic or Number | Tool or Channel Used | Expert Source |
 | --- | --- | --- | --- |
-| Inactive-seat reclaim rule | Default 30-day inactivity threshold; review it and consider moving to 90 days | ServiceNow SaaS License Management Salesforce playbook with automated reclaim | ServiceNow Community ([8mJc7j3DW28 @ 00:03:48]) |
-| M365 premium license strip | 25 Business Premium licenses; available count rose from 21 to 24 | Natural-language prompt in Cira CLI, verified in the admin portal | Scogo AI ([hkNjUpPIx6M @ 00:02:27]) |
-| Concurrent license right-size | Peak usage of 15 of 50 seats; contract cut down to 20 | Manually built usage heat map because the analysis has no native tooling | FinOps Weekly ([sqpO85TKjEI @ 00:11:09]) |
-| Commitment shortfall exposure | $1M commit, $900K spent, $100K owed unless a $1.2M case forgives it | Mini business case presented to the vendor during negotiation | FinOps Foundation ([LF1AK1WypX0 @ 00:14:06]) |
-| Soft-cap overage clause | 20% over the cap is free in year one; 50% of the delta in year two | Standard tech-contract framework with reporting clauses, first built at UBS | FinOps Foundation ([hQDjTANIaTo @ 00:29:33]) |
-| Discount benchmark at renewal | 10, 20 or 30% is typical; 5% means not working hard enough | Renewal negotiation measured against typical vendor discount bands | FinOps Foundation ([iIwpcQbBkmM @ 00:10:20]) |
-| Consumption SKU burn tracking | SKU E at 67% of its limit with 42% of the contract elapsed, trend dropping | Custom SKU-level report combining contract, usage and billing data | FinOps Foundation ([iIwpcQbBkmM @ 00:30:15]) |
+| Inactive-seat reclaim rule | Default 30-day inactivity threshold; review it and consider moving to 90 days | ServiceNow SaaS License Management Salesforce playbook with automated reclaim | [ServiceNow Community — 8mJc7j3DW28 @ 00:03:48] |
+| M365 premium license strip | 25 Business Premium licenses; available count rose from 21 to 24 | Natural-language prompt in Cira CLI, verified in the admin portal | [Scogo AI — hkNjUpPIx6M @ 00:02:27] |
+| Concurrent license right-size | Peak usage of 15 of 50 seats; contract cut down to 20 | Manually built usage heat map because the analysis has no native tooling | [FinOps Weekly — sqpO85TKjEI @ 00:11:09] |
+| Commitment shortfall exposure | $1M commit, $900K spent, $100K owed unless a $1.2M case forgives it | Mini business case presented to the vendor during negotiation | [FinOps Foundation — LF1AK1WypX0 @ 00:14:06] |
+| Soft-cap overage clause | 20% over the cap is free in year one; 50% of the delta in year two | Standard tech-contract framework with reporting clauses, first built at UBS | [FinOps Foundation — hQDjTANIaTo @ 00:29:33] |
+| Discount benchmark at renewal | 10, 20 or 30% is typical; 5% means not working hard enough | Renewal negotiation measured against typical vendor discount bands | [FinOps Foundation — iIwpcQbBkmM @ 00:10:20] |
+| Consumption SKU burn tracking | SKU E at 67% of its limit with 42% of the contract elapsed, trend dropping | Custom SKU-level report combining contract, usage and billing data | [FinOps Foundation — iIwpcQbBkmM @ 00:30:15] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ The third split is how big the problem really is and what it takes to see it. Ch
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Who owns SaaS spend across the business | Business units own SaaS with no central FinOps team, tool or process beyond purchasing | Centralize under one organization so roughly 60% of software spend sits in one cost-optimization program | FinOps Foundation ([iIwpcQbBkmM @ 00:04:23]); FinOps Foundation ([iIwpcQbBkmM @ 00:05:27]) |
-| Commercial control over vendor conversations and renewals | Be the single commercial point of contact for every vendor conversation and renewal | Act as a facilitator, not the owner, so the business owner still holds the contract | FinOps Foundation ([LF1AK1WypX0 @ 00:20:47]); FinOps Foundation ([LF1AK1WypX0 @ 00:37:12]) |
-| Rate versus usage as the primary savings lever | Push commitment hard for deep discounts, with some Roku discounts running over 90% | Optimize usage before rate, because the best negotiated rate can cost more through underutilization | FinOps Foundation ([LF1AK1WypX0 @ 00:15:42]); FinOps Foundation ([iIwpcQbBkmM @ 00:13:59]) |
-| Sizing the SaaS waste baseline for the business case | Accept the Gartner figure that up to 30% of SaaS spend is waste, same as cloud | Reject the popular 50% not-utilized figure when it does not match what your own estate shows | FinOps Foundation ([hQDjTANIaTo @ 00:04:01]); FinOps Foundation ([F-5GIklN_Ps @ 00:06:02]) |
-| Tooling for the first utilization report | Download the monthly user list into Excel and treat that as the utilization report | Let a platform surface reclaim candidates, 572 in one demo, and reclaim them in bulk or automatically | FinOps Foundation ([iIwpcQbBkmM @ 00:15:19]); ServiceNow Community ([8mJc7j3DW28 @ 00:05:14]) |
-| Whose paper the software contract is written on | Bring your own standard tech-contract framework with reporting clauses built in from day one | Sign on vendor paper instead; Reed's live poll split roughly 50/50 between the two approaches | FinOps Foundation ([hQDjTANIaTo @ 00:27:48]) |
-| The future role of ITAM next to FinOps | FinOps acts as the overlayer across ITAM, SAM and ITFM, since ITAM carries no cost component | ITAM evolves into a strategic partner to FinOps rather than being replaced by it | FinOps Foundation ([hQDjTANIaTo @ 00:36:14]); Eddy Says Hi #EddySaysHi ([byD2FJ-NF0M @ 00:05:38]) |
+| Who owns SaaS spend across the business | Business units own SaaS with no central FinOps team, tool or process beyond purchasing | Centralize under one organization so roughly 60% of software spend sits in one cost-optimization program | [FinOps Foundation — iIwpcQbBkmM @ 00:04:23]; [FinOps Foundation — iIwpcQbBkmM @ 00:05:27] |
+| Commercial control over vendor conversations and renewals | Be the single commercial point of contact for every vendor conversation and renewal | Act as a facilitator, not the owner, so the business owner still holds the contract | [FinOps Foundation — LF1AK1WypX0 @ 00:20:47]; [FinOps Foundation — LF1AK1WypX0 @ 00:37:12] |
+| Rate versus usage as the primary savings lever | Push commitment hard for deep discounts, with some Roku discounts running over 90% | Optimize usage before rate, because the best negotiated rate can cost more through underutilization | [FinOps Foundation — LF1AK1WypX0 @ 00:15:42]; [FinOps Foundation — iIwpcQbBkmM @ 00:13:59] |
+| Sizing the SaaS waste baseline for the business case | Accept the Gartner figure that up to 30% of SaaS spend is waste, same as cloud | Reject the popular 50% not-utilized figure when it does not match what your own estate shows | [FinOps Foundation — hQDjTANIaTo @ 00:04:01]; [FinOps Foundation — F-5GIklN_Ps @ 00:06:02] |
+| Tooling for the first utilization report | Download the monthly user list into Excel and treat that as the utilization report | Let a platform surface reclaim candidates, 572 in one demo, and reclaim them in bulk or automatically | [FinOps Foundation — iIwpcQbBkmM @ 00:15:19]; [ServiceNow Community — 8mJc7j3DW28 @ 00:05:14] |
+| Whose paper the software contract is written on | Bring your own standard tech-contract framework with reporting clauses built in from day one | Sign on vendor paper instead; Reed's live poll split roughly 50/50 between the two approaches | [FinOps Foundation — hQDjTANIaTo @ 00:27:48] |
+| The future role of ITAM next to FinOps | FinOps acts as the overlayer across ITAM, SAM and ITFM, since ITAM carries no cost component | ITAM evolves into a strategic partner to FinOps rather than being replaced by it | [FinOps Foundation — hQDjTANIaTo @ 00:36:14]; Eddy Says Hi #[EddySaysHi — byD2FJ-NF0M @ 00:05:38] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ The third trap is data you cannot get and paper you did not check. Peter Greensh
 
 | Trap | What Happened | Economics Check | Expert Source |
 | --- | --- | --- | --- |
-| CPU true-up with no true down | Licensed for 100 CPUs, a spike to 120 gets billed at 120 for the entire year | One spike sets the annual bill, and usage dropping back earns no refund at all | Eddy Says Hi #EddySaysHi ([sIJo4dVD-jc @ 00:02:38]) |
-| Commitment shortfall at term end | Committed $1M over 12 months, spent only $900K, and still owed the $100K gap | A mini business case committing $1.2M may get the shortfall forgiven by the vendor | FinOps Foundation ([LF1AK1WypX0 @ 00:14:06]) |
-| Running out of committed funds early | Committed funds exhausted at month nine end the discount and force an early renewal | Forecast drawdown monthly so the negotiated discount does not lapse before the term ends | FinOps Foundation ([LF1AK1WypX0 @ 00:15:42]) |
-| Zombie corporate-card subscriptions after offboarding | Recurring charges kept billing after employees left, at $5,000 a month per charge | $5,000 a month is 60k a year, and Reed saw that multiplied by 20 | FinOps Foundation ([hQDjTANIaTo @ 00:09:23]) |
-| Discount illusion on a slow license rollout | Bought 1,000 licenses that took a full year to deploy across actual users | Contract cost divided by actual usage can match or exceed the on-demand price | FinOps Foundation ([iIwpcQbBkmM @ 00:10:43]); FinOps Foundation ([iIwpcQbBkmM @ 00:11:03]) |
-| Uncontrolled usage spike from one small change | An intern's logging change ran up $30,000 a day in vendor charges | Near-real-time usage monitoring catches spikes that waiting on the monthly invoice misses | FinOps Foundation ([LF1AK1WypX0 @ 00:27:49]) |
-| Engineering around a price that can move | Made code availability-zone aware and cut cross-AZ charges by 66 | About a week later AWS dropped the price to zero, and the code was reverted | Datadog ([hmqskc5iaNc @ 00:24:03]); Datadog ([hmqskc5iaNc @ 00:24:25]) |
+| CPU true-up with no true down | Licensed for 100 CPUs, a spike to 120 gets billed at 120 for the entire year | One spike sets the annual bill, and usage dropping back earns no refund at all | Eddy Says Hi #[EddySaysHi — sIJo4dVD-jc @ 00:02:38] |
+| Commitment shortfall at term end | Committed $1M over 12 months, spent only $900K, and still owed the $100K gap | A mini business case committing $1.2M may get the shortfall forgiven by the vendor | [FinOps Foundation — LF1AK1WypX0 @ 00:14:06] |
+| Running out of committed funds early | Committed funds exhausted at month nine end the discount and force an early renewal | Forecast drawdown monthly so the negotiated discount does not lapse before the term ends | [FinOps Foundation — LF1AK1WypX0 @ 00:15:42] |
+| Zombie corporate-card subscriptions after offboarding | Recurring charges kept billing after employees left, at $5,000 a month per charge | $5,000 a month is 60k a year, and Reed saw that multiplied by 20 | [FinOps Foundation — hQDjTANIaTo @ 00:09:23] |
+| Discount illusion on a slow license rollout | Bought 1,000 licenses that took a full year to deploy across actual users | Contract cost divided by actual usage can match or exceed the on-demand price | [FinOps Foundation — iIwpcQbBkmM @ 00:10:43]; [FinOps Foundation — iIwpcQbBkmM @ 00:11:03] |
+| Uncontrolled usage spike from one small change | An intern's logging change ran up $30,000 a day in vendor charges | Near-real-time usage monitoring catches spikes that waiting on the monthly invoice misses | [FinOps Foundation — LF1AK1WypX0 @ 00:27:49] |
+| Engineering around a price that can move | Made code availability-zone aware and cut cross-AZ charges by 66 | About a week later AWS dropped the price to zero, and the code was reverted | [Datadog — hmqskc5iaNc @ 00:24:03]; [Datadog — hmqskc5iaNc @ 00:24:25] |
 
 > **OPERATOR GATE — Four checks before any renewal or commitment is signed**
 > 
@@ -137,7 +137,7 @@ The third trap is data you cannot get and paper you did not check. Peter Greensh
 - [ ] Build a central vendor list, rank vendors by spend, deep-dive their contracts, and repeat year-round while removing auto-uplifts or lowering tiers at renewal (FinOps Weekly, sqpO85TKjEI @ 00:05:26). [CodeLucky — 472D_UGqdxA @ 00:04:37]
 - [ ] Ask each vendor for a user list and the last time each user logged on, then map those users to cost centers (FinOps Foundation, iIwpcQbBkmM @ 00:42:52). [Scogo AI — hkNjUpPIx6M @ 00:00:41]
 - [ ] Review the auto-created reclaim rule's 30-day inactivity threshold and consider moving it to 90 days before reclaiming at scale (ServiceNow Community, 8mJc7j3DW28 @ 00:03:48). [ServiceNow Community — 8mJc7j3DW28 @ 00:03:48]
-- [ ] Run a weekly procurement, tech and finance triad that reviews renewals 3, 6 and 9 months out and requires a competitor review (FinOps Foundation, hQDjTANIaTo @ 00:34:46). [CodeLucky — 472D_UGqdxA @ 00:04:37]
+- [ ] Run a weekly procurement, tech and finance triad that reviews renewals 3, 6 and 9 months out and requires a competitor review (FinOps Foundation, hQDjTANIaTo @ 00:34:46). [CodeLucky — 472D_UGqdxA @ 00:04:37] [FinOps Foundation — LF1AK1WypX0 @ 00:14:06]
 - [ ] Ask for discounted overages, free training and support, and an at-will termination clause with 30, 60 or 90-day notice (FinOps Foundation, LF1AK1WypX0 @ 00:25:11). [CodeLucky — 472D_UGqdxA @ 00:04:37]
 - [ ] Strip premium Microsoft 365 licenses from disabled and never-signed-in users, then verify the reclaimed count in the admin portal (Scogo AI, hkNjUpPIx6M @ 00:01:34). [Scogo AI — hkNjUpPIx6M @ 00:00:41]
 

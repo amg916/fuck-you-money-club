@@ -29,13 +29,13 @@ The builders also agree on construction order and flow hygiene. Ringba's trainin
 
 | Consensus Point | What Practitioners Actually Do | Why It Matters for Call Buyers | Expert Source |
 | --- | --- | --- | --- |
-| The IVR acts as a caller qualification gate | Prompts collect caller responses and route each caller to a destination based on what they answered | Unqualified callers are filtered out before any buyer target ever rings | Ringba ([Vd_ZoE2BRqQ @ 00:00:01]) |
-| Ask one binary question on the payout attribute | The caller presses one if they have more than ten thousand dollars of unsecured debt and two if they do not | Only press-one calls are forwarded, and only those calls earn the affiliate commission | Ringba ([4dnXkZ7u6zw @ 00:00:51]) |
-| Gather the caller's context before the transfer | The automated menu captures what the caller needs before they reach a live agent | The answering agent already holds the context required to handle the caller | Calilio ([KT-Jaz-hayQ @ 00:00:21]) |
-| Pre-qualify on the landing page with a quiz | The quiz captures carrier and homeowner status and pushes both into the call software | Exclusive auto insurance buyers can then be filtered on those stated conditions | Landerlab ([DMS29IlU8pE @ 00:16:17]) |
-| Configure the routing plan before building the flow | Create the routing plan first so the dial node has a destination for callers | Without a routing plan, the call flow cannot send any qualified traffic onward | Ringba ([Ua5XxaPrhRs @ 00:01:05]) |
-| Never leave an unconfigured transfer node in the flow | Saving fails, with red outlines, until every transfer has a target number | Broken branches are caught before live paid traffic hits a dead end | WildJar Call Intelligence ([5z0mahGmR40 @ 00:01:53]) |
-| Keep each menu short with common options first | Limit each menu to five options, with concise phrasing and the most common items leading | Most callers pick the right DTMF option on their very first listen | GetVoIP - Simplify your search ([7vsOEhARsdU @ 00:02:23]) |
+| The IVR acts as a caller qualification gate | Prompts collect caller responses and route each caller to a destination based on what they answered | Unqualified callers are filtered out before any buyer target ever rings | [Ringba — Vd_ZoE2BRqQ @ 00:00:01] |
+| Ask one binary question on the payout attribute | The caller presses one if they have more than ten thousand dollars of unsecured debt and two if they do not | Only press-one calls are forwarded, and only those calls earn the affiliate commission | [Ringba — 4dnXkZ7u6zw @ 00:00:51] |
+| Gather the caller's context before the transfer | The automated menu captures what the caller needs before they reach a live agent | The answering agent already holds the context required to handle the caller | [Calilio — KT-Jaz-hayQ @ 00:00:21] |
+| Pre-qualify on the landing page with a quiz | The quiz captures carrier and homeowner status and pushes both into the call software | Exclusive auto insurance buyers can then be filtered on those stated conditions | [Landerlab — DMS29IlU8pE @ 00:16:17] |
+| Configure the routing plan before building the flow | Create the routing plan first so the dial node has a destination for callers | Without a routing plan, the call flow cannot send any qualified traffic onward | [Ringba — Ua5XxaPrhRs @ 00:01:05] |
+| Never leave an unconfigured transfer node in the flow | Saving fails, with red outlines, until every transfer has a target number | Broken branches are caught before live paid traffic hits a dead end | [WildJar Call Intelligence — 5z0mahGmR40 @ 00:01:53] |
+| Keep each menu short with common options first | Limit each menu to five options, with concise phrasing and the most common items leading | Most callers pick the right DTMF option on their very first listen | [GetVoIP - Simplify your search — 7vsOEhARsdU @ 00:02:23] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ Ringba's node set is the toolkit most of these pay-per-call builds run on. The d
 
 | Build Element | Exact Setting or Number | How Operators Use It | Expert Source |
 | --- | --- | --- | --- |
-| Second-chance re-ask menu for coverage | The prompt opens with please listen carefully as our menu has changed, then offers three numbered options | Callers who pressed the wrong key get a second chance, which recovers qualified calls | Carlos Corona ([tf4AieS7Mhc @ 00:01:55]) |
-| IVR SMS consent gather for no-value callers | The script states the brand name, opt-out by replying stop, that message rates apply, and the terms URL, then asks for one | No-value Medicare and Medicaid callers become textable opt-ins instead of hang-ups | Carlos Corona ([tf4AieS7Mhc @ 00:05:10]) |
-| Opt-in webhook payload fields sent onward | Inbound call UUID, phone number in E.164 format, campaign tag, and caller state | Supports dispute lookups, later text sends, campaign attribution, and time zone handling | Carlos Corona ([tf4AieS7Mhc @ 00:08:27]) |
-| Inbound call webhook reliability limits | Ten-second timeout, up to three retries, then fallback to the default agent | Keep the backend fast, or callers silently land on the default agent | Henryk Brzozowski ([p7WavoW_6to @ 00:04:24]) |
-| Gather error loop driven by an attempt variable | The attempt variable increments on each timeout or unknown input, and the call disconnects after two failures | Confused callers are looped back once while dead air is cut off cleanly | SignalWire ([VByuomL6T0s @ 00:04:54]) |
-| Dial IVR that bypasses the buyer's own IVR | A timed delay, then a DTMF digit or a dynamic tag such as a zip code | Callers reach the buyer's live agent faster without ever hearing the menu | Ringba ([VQKxVnPn5zE @ 00:01:15]) |
-| Quiz funnel pre-qualifier before the call | A three-second loading screen, then a you qualify for 40% off call-now button with a countdown | Builds urgency while carrier and homeowner answers flow into Ringba for routing | Landerlab ([DMS29IlU8pE @ 00:04:21]) |
+| Second-chance re-ask menu for coverage | The prompt opens with please listen carefully as our menu has changed, then offers three numbered options | Callers who pressed the wrong key get a second chance, which recovers qualified calls | [Carlos Corona — tf4AieS7Mhc @ 00:01:55] |
+| IVR SMS consent gather for no-value callers | The script states the brand name, opt-out by replying stop, that message rates apply, and the terms URL, then asks for one | No-value Medicare and Medicaid callers become textable opt-ins instead of hang-ups | [Carlos Corona — tf4AieS7Mhc @ 00:05:10] |
+| Opt-in webhook payload fields sent onward | Inbound call UUID, phone number in E.164 format, campaign tag, and caller state | Supports dispute lookups, later text sends, campaign attribution, and time zone handling | [Carlos Corona — tf4AieS7Mhc @ 00:08:27] |
+| Inbound call webhook reliability limits | Ten-second timeout, up to three retries, then fallback to the default agent | Keep the backend fast, or callers silently land on the default agent | [Henryk Brzozowski — p7WavoW_6to @ 00:04:24] |
+| Gather error loop driven by an attempt variable | The attempt variable increments on each timeout or unknown input, and the call disconnects after two failures | Confused callers are looped back once while dead air is cut off cleanly | [SignalWire — VByuomL6T0s @ 00:04:54] |
+| Dial IVR that bypasses the buyer's own IVR | A timed delay, then a DTMF digit or a dynamic tag such as a zip code | Callers reach the buyer's live agent faster without ever hearing the menu | [Ringba — VQKxVnPn5zE @ 00:01:15] |
+| Quiz funnel pre-qualifier before the call | A three-second loading screen, then a you qualify for 40% off call-now button with a countdown | Builds urgency while carrier and homeowner answers flow into Ringba for routing | [Landerlab — DMS29IlU8pE @ 00:04:21] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ Practitioners also split hard on what to do with callers who fail the screen. Ca
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Audible screen versus buyer IVR bypass | Play a coverage question and route only the no-insurance press to buyers | Use Dial IVR DTMF tones to skip buyer menus unheard by the caller | Carlos Corona ([tf4AieS7Mhc @ 00:00:30]); Ringba ([VQKxVnPn5zE @ 00:00:15]) |
-| Where to capture the qualifying data | Quiz funnel pushes carrier and homeowner answers into Ringba URL parameters | Warm transfer qualifying call center asks a question list before handoff | Landerlab ([DMS29IlU8pE @ 00:11:28]); Ringba ([4dnXkZ7u6zw @ 00:01:24]) |
-| Keypad input versus natural language input | DTMF keypad presses mapped to each menu option by tone frequency | NLP IVR asks how can I help you today and routes on sentences | CallCentreHelper ([8f7qA0z-AgQ @ 00:00:19]); Calilio ([KT-Jaz-hayQ @ 00:02:02]) |
-| Handling callers who fail the screen | Send Medicare callers to Medicare buyers, which Corona says draws complaints | Gather SMS consent and monetize the caller later with a text offer | Carlos Corona ([tf4AieS7Mhc @ 00:03:08]) |
-| Routing plan logic for buyer targets | Priority routing distributes calls by assigned priority and weight per target | RPC routing picks targets by revenue and historical performance data | Ringba ([Ua5XxaPrhRs @ 00:01:24]) |
-| Time-of-day handling for inbound calls | Make.com webhook checks the time and swaps day and night AI agents | Assign different IVR flows Monday to Saturday versus after office hours | Henryk Brzozowski ([p7WavoW_6to @ 00:01:31]); Autocia Technologies ([tdZ944Oycuo @ 00:03:53]) |
-| Ring strategy when transferring to a group | Sequential, parallel, round robin, or sticky agent policies inside one group | Forward to mixed PSTN numbers and SIP endpoints sequentially or simultaneously | Autocia Technologies ([tdZ944Oycuo @ 00:10:35]); SignalWire ([VByuomL6T0s @ 00:03:47]) |
+| Audible screen versus buyer IVR bypass | Play a coverage question and route only the no-insurance press to buyers | Use Dial IVR DTMF tones to skip buyer menus unheard by the caller | [Carlos Corona — tf4AieS7Mhc @ 00:00:30]; [Ringba — VQKxVnPn5zE @ 00:00:15] |
+| Where to capture the qualifying data | Quiz funnel pushes carrier and homeowner answers into Ringba URL parameters | Warm transfer qualifying call center asks a question list before handoff | [Landerlab — DMS29IlU8pE @ 00:11:28]; [Ringba — 4dnXkZ7u6zw @ 00:01:24] |
+| Keypad input versus natural language input | DTMF keypad presses mapped to each menu option by tone frequency | NLP IVR asks how can I help you today and routes on sentences | [CallCentreHelper — 8f7qA0z-AgQ @ 00:00:19]; [Calilio — KT-Jaz-hayQ @ 00:02:02] |
+| Handling callers who fail the screen | Send Medicare callers to Medicare buyers, which Corona says draws complaints | Gather SMS consent and monetize the caller later with a text offer | [Carlos Corona — tf4AieS7Mhc @ 00:03:08] |
+| Routing plan logic for buyer targets | Priority routing distributes calls by assigned priority and weight per target | RPC routing picks targets by revenue and historical performance data | [Ringba — Ua5XxaPrhRs @ 00:01:24] |
+| Time-of-day handling for inbound calls | Make.com webhook checks the time and swaps day and night AI agents | Assign different IVR flows Monday to Saturday versus after office hours | [Henryk Brzozowski — p7WavoW_6to @ 00:01:31]; [Autocia Technologies — tdZ944Oycuo @ 00:03:53] |
+| Ring strategy when transferring to a group | Sequential, parallel, round robin, or sticky agent policies inside one group | Forward to mixed PSTN numbers and SIP endpoints sequentially or simultaneously | [Autocia Technologies — tdZ944Oycuo @ 00:10:35]; [SignalWire — VByuomL6T0s @ 00:03:47] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ Economics leaks show up after the build, not during it. Autocia Technologies' Sa
 
 | Failure Mode | What Happened | Fix Practitioners Used | Expert Source |
 | --- | --- | --- | --- |
-| Wrong first keypress from real callers | Callers pressed an answer that was not correct for their coverage | Replay a longer please listen carefully menu with three distinct keys | Carlos Corona ([tf4AieS7Mhc @ 00:02:13]) |
-| Mismatched buyer routing for failed screens | Medicare callers sent to Medicare buyers referenced the ACA ad and complained | Capture SMS consent and monetize later with a matching text offer | Carlos Corona ([tf4AieS7Mhc @ 00:03:36]) |
-| Robocall spam reaching paying targets | Automated robocallers would otherwise route straight through to buyer targets | Robocall verification template terminates callers who cannot press one | Ringba ([Ua5XxaPrhRs @ 00:04:54]) |
-| Missing validation node in the tree | IVR tree could not save and the node was outlined in red | Add a hang-up node for calls that fail to connect | Ringba ([Vd_ZoE2BRqQ @ 00:02:22]) |
-| Unconfigured transfer destinations in the flow | Call flow save failed with red lines around both transfer nodes | Enter target numbers for sales and support, then save again | WildJar Call Intelligence ([5z0mahGmR40 @ 00:01:53]) |
-| Inbound webhook timeout on AI routing | Retell webhook times out after ten seconds and retries three times | Fallback agent on the number answers, so keep the scenario fast | Henryk Brzozowski ([p7WavoW_6to @ 00:04:24]) |
-| Endless invalid input inside the gather | Callers time out or press unknown keys inside the gather menu | Increment an attempt variable and disconnect after two failed attempts | SignalWire ([VByuomL6T0s @ 00:05:14]) |
+| Wrong first keypress from real callers | Callers pressed an answer that was not correct for their coverage | Replay a longer please listen carefully menu with three distinct keys | [Carlos Corona — tf4AieS7Mhc @ 00:02:13] |
+| Mismatched buyer routing for failed screens | Medicare callers sent to Medicare buyers referenced the ACA ad and complained | Capture SMS consent and monetize later with a matching text offer | [Carlos Corona — tf4AieS7Mhc @ 00:03:36] |
+| Robocall spam reaching paying targets | Automated robocallers would otherwise route straight through to buyer targets | Robocall verification template terminates callers who cannot press one | [Ringba — Ua5XxaPrhRs @ 00:04:54] |
+| Missing validation node in the tree | IVR tree could not save and the node was outlined in red | Add a hang-up node for calls that fail to connect | [Ringba — Vd_ZoE2BRqQ @ 00:02:22] |
+| Unconfigured transfer destinations in the flow | Call flow save failed with red lines around both transfer nodes | Enter target numbers for sales and support, then save again | [WildJar Call Intelligence — 5z0mahGmR40 @ 00:01:53] |
+| Inbound webhook timeout on AI routing | Retell webhook times out after ten seconds and retries three times | Fallback agent on the number answers, so keep the scenario fast | [Henryk Brzozowski — p7WavoW_6to @ 00:04:24] |
+| Endless invalid input inside the gather | Callers time out or press unknown keys inside the gather menu | Increment an attempt variable and disconnect after two failed attempts | [SignalWire — VByuomL6T0s @ 00:05:14] |
 
 > **OPERATOR GATE — Four checks before a single paid call hits the flow**
 > 

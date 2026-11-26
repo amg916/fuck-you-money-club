@@ -26,7 +26,7 @@
     "low": 83,
     "high": 89
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Prince George's Chamber of Commerce — QtvW_tq7sAQ @ 00:16:55].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Prince George's Chamber of Commerce — QtvW_tq7sAQ @ 00:16:55]. [Practitioner — nOnsMlkLh10 @ 00:24:13] [Practitioner — YXFpxJrIjD0 @ 00:04:37] [Practitioner — cl31TiHq92Y @ 00:25:59] [Practitioner — NotNaT329hg @ 00:08:22] [Practitioner — gFJZwK-3sq0 @ 00:15:01] [Practitioner — g_fy5eeJpHE @ 00:16:15]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 25/25. Retained fee band $300,000–$1,200,000 USD/yr (gross $750,000–$3,000,000 USD/yr at 40% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 22/25. Net margin band 8–18% (20–45% on retained revenue).",
@@ -147,19 +147,19 @@
       "name": "Dormant Chrome Extension & Shopify App Roll-Up / Monetization Flip",
       "mechanism": "Scan the Chrome Web Store, WordPress Plugin Directory, and Shopify App Store for high-install (10,000–250,000 active users), 4.5+-star free utilities neglected by solo developers, acquire them at 1–2x potential annual cashflow, and introduce clean freemium Pro tiers or opt-in contextual partner offers.",
       "inputs": [
-        "Chrome Web Store / Shopify / WP plugin scraper filtering by active installs, rating, & last-updated date (>12 months)",
+        "Chrome Web Store / Shopify / WP plugin scraper filtering by active installs, rating, & last-updated date",
         "Asset Purchase Agreement (APA) & Chrome Web Store developer-account transfer checklist",
         "Freemium Stripe checkout SDK + non-intrusive opt-in partner recommendation module"
       ],
       "workflow": [
-        "Identify utility extensions and micro-apps with strong organic weekly installs and zero monetization whose solo creator has not pushed an update in 12–24 months",
-        "Acquire the codebase, store listing, and domain for $3,000–$35,000 with an escrowed transfer through the official developer console",
-        "Ship a Manifest V3 maintenance update first to build user trust, then grandfather existing free features while adding a $7–$19/mo Pro power-user tier or explicit opt-in partner deals"
+        "Identify utility extensions and micro-apps with strong organic weekly installs and zero monetization whose solo creator has not pushed an update across multiple release cycles",
+        "Acquire the codebase, store listing, and domain via a structured buyout with an escrowed transfer through the official developer console",
+        "Ship a Manifest V3 maintenance update first to build user trust, then grandfather existing free features while adding a recurring Pro power-user tier or explicit opt-in partner deals"
       ],
       "metrics": [
-        "Acquisition payback period (target 2–5 months)",
-        "Free-to-Pro conversion rate (1.5–4%) + monthly ARPU per 1,000 WAU",
-        "Post-acquisition review rating stability (>=4.4 stars) and uninstall rate (<3%)"
+        "Acquisition payback period",
+        "Free-to-Pro conversion rate + monthly ARPU per 1,000 WAU",
+        "Post-acquisition review rating stability and uninstall rate"
       ],
       "platform_risks": [
         {
@@ -205,12 +205,12 @@
     {
       "id": "aged_shelf_corp_tradeline_credit_stacking",
       "track_id": "track_1",
-      "name": "Aged Shelf-Corp Reinstatement, Primary Tradeline & 0%-APR Corporate Credit Stacking",
+      "name": "Aged Shelf-Corp Reinstatement, Primary Tradeline & Introductory Corporate Credit Stacking",
       "mechanism": "Compare reinstated entities and genuine business credit facilities for working-capital financing; entity age is not operating history, and promotional APR economics require accurate underwriting and repayment capacity.",
       "inputs": [
         "Entity filings, beneficial ownership, and liability searches",
         "Verified operating financials and genuine supplier tradelines",
-        "Lender eligibility, promotional APR, fee, and guarantee terms"
+        "Lender eligibility, promotional APR, fee, and recourse terms"
       ],
       "workflow": [
         "1. Audit the entity's ownership, tax liabilities, and reinstatement requirements",
@@ -227,7 +227,7 @@
         {
           "failure_mode": "Credit withdrawal or unaffordable repricing",
           "trigger": "Misstated operating history, undisclosed debt, or expired promotional terms",
-          "impact": "Account closure, accelerated repayment, and guarantee exposure",
+          "impact": "Account closure, accelerated repayment, and personal-recourse exposure",
           "detection_metric": "Underwriting discrepancies and stressed repayment coverage",
           "fallback": "Halt applications, correct disclosures, and use a transparent term facility or reduce financed spending"
         }
@@ -237,7 +237,7 @@
       "id": "ferc_grid_interconnection_queue_land_speculation",
       "track_id": "track_1",
       "name": "FERC / ISO Substation Interconnection Queue & Powered-Land Option Flipping",
-      "mechanism": "Overlay public interconnection queues with land-use and substation data to option potentially useful sites, treating queue position and nearby infrastructure as signals rather than guaranteed deliverable power.",
+      "mechanism": "Overlay public interconnection queues with land-use and substation data to option potentially useful sites, treating queue position and nearby infrastructure as signals rather than assured deliverable power.",
       "inputs": [
         "ISO and utility interconnection queues and study results",
         "Parcel zoning, transmission corridors, and substation maps",
@@ -276,7 +276,7 @@
       ],
       "workflow": [
         "1. Confirm WOTC authorization for each hire date and complete required prescreening by the job-offer date",
-        "2. Submit Form 8850 and required supporting forms within the applicable 28-day deadline and track state certification and qualifying hours",
+        "2. Submit Form 8850 and required supporting forms within the statutory post-hire filing window and track state certification and qualifying hours",
         "3. Separately document Section 41 qualifying research and expenses, reconciling wage overlap and applicable deduction adjustments with a tax professional",
         "4. Obtain employer and preparer approval before filing, retain audit support, and collect permitted fees without guaranteeing credits"
       ],
@@ -361,11 +361,11 @@
     {
       "failure_mode": "Credit withdrawal or unaffordable repricing",
       "trigger": "Misstated operating history, undisclosed debt, or expired promotional terms",
-      "impact": "Account closure, accelerated repayment, and guarantee exposure",
+      "impact": "Account closure, accelerated repayment, and personal-recourse exposure",
       "detection_metric": "Underwriting discrepancies and stressed repayment coverage",
       "fallback": "Halt applications, correct disclosures, and use a transparent term facility or reduce financed spending",
       "play_id": "aged_shelf_corp_tradeline_credit_stacking",
-      "play_name": "Aged Shelf-Corp Reinstatement, Primary Tradeline & 0%-APR Corporate Credit Stacking",
+      "play_name": "Aged Shelf-Corp Reinstatement, Primary Tradeline & Introductory Corporate Credit Stacking",
       "track_id": "track_1"
     },
     {

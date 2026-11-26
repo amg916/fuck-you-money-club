@@ -61,7 +61,7 @@
   "title": "NEMT & MEDICAL COURIER DISPATCH ARBITRAGE",
   "subtitle": "Land the contract before the van, price every route on miles, hours and deadhead, stack STAT and direct facility work over gig apps, enroll before you bill, diversify off broker dependence, and prove every trip",
   "chapter_count": 12,
-  "total_word_count": 75049,
+  "total_word_count": 75550,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:59Z",
+  "updated_at": "2026-11-26T23:39:57Z",
   "provenance_verification": {
     "volume_id": "vol-034-nemt-and-medical-courier-arbitrage",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "025e4d102360c3951b3ac16baa676c21186da29eb94c1ddfae40e02fbdfe625b",
+    "content_sha256": "eaca80573cf054c88bb3175f4d812ae8ee77ed431dc742d6ffc9e0ba86b41d7b",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 679,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 211,
+      "operator_plays": 9,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "688c58028a646e4abb4a0b91d125015cd2222546f75e46ccac1cbae41433a9ff",
+    "claim_ledger_sha256": "8bba644313286c2d6a37b2b9e92739d43b8da2c0aea23105e06e49fee366154c",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Practitioners converge on one launch sequence for medical courier work: land the contract before buying the vehicle, car",
+        "claim_excerpt": "It's more money in this business than Uber Eats and Door Dash, but it's not as easy to get into.",
         "references": [
           {
-            "channel": "Giganomic Era",
-            "video_id": "2w9s8G4Gx9Q",
-            "cited_sec": 41,
-            "ceil_bound": 554,
-            "lexical_overlap": 36
+            "channel": "Miles & Money",
+            "video_id": "Z7JVP9RYCwc",
+            "cited_sec": 71,
+            "ceil_bound": 372,
+            "lexical_overlap": 8
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Average third-party medical courier day rate About $200 per day Typical range LearnCargo reports from third-party compan",
+        "claim_excerpt": "Use all of the services, because one is too close to none.",
         "references": [
           {
-            "channel": "LearnCargo",
-            "video_id": "TkA2pcOAGoQ",
-            "cited_sec": 118,
-            "ceil_bound": 166,
-            "lexical_overlap": 15
+            "channel": "Daeron Myers",
+            "video_id": "bOb6m3Jtaqs",
+            "cited_sec": 854,
+            "ceil_bound": 959,
+            "lexical_overlap": 6
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Non-CDL box truck weekly income $4,000 to $8,000 per week Top tier of JT Automations' vehicle ladder, versus $800-$1,500",
+        "claim_excerpt": "A bigger vehicle may expand the kind of opportunities you can take because you have more capacity, but it does not autom",
         "references": [
           {
-            "channel": "JT Automations",
-            "video_id": "gpeFpvbyWg4",
-            "cited_sec": 242,
-            "ceil_bound": 1946,
-            "lexical_overlap": 13
+            "channel": "Sarah Davis | The D&G Way",
+            "video_id": "bzwpVnDnULQ",
+            "cited_sec": 167,
+            "ceil_bound": 1049,
+            "lexical_overlap": 16
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Large-company per-stop spread $10 per stop to driver vs. $20 to $50 per stop billed to client Margin captured by big cou",
+        "claim_excerpt": "You need commercial auto insurance plus business liability insurance, even if you are a solo operator.",
         "references": [
           {
-            "channel": "Giganomic Era",
-            "video_id": "YewfRfz9eUI",
-            "cited_sec": 86,
-            "ceil_bound": 492,
-            "lexical_overlap": 17
+            "channel": "Diamond Hunter Enterprises",
+            "video_id": "zQaL3OdQ2D8",
+            "cited_sec": 269,
+            "ceil_bound": 568,
+            "lexical_overlap": 6
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Operating cash reserve 3 months of operating expenses Reserve Ken and Linda require to survive 20-30 day billing cycles ",
+        "claim_excerpt": "So that's why it's utterly important, extremely important to name your business something neutral.",
         "references": [
           {
-            "channel": "Medical Courier Connection",
-            "video_id": "o1VRiVMJTpY",
-            "cited_sec": 840,
-            "ceil_bound": 4312,
-            "lexical_overlap": 11
+            "channel": "Alton Arell",
+            "video_id": "eOHfnK5euaw",
+            "cited_sec": 272,
+            "ceil_bound": 545,
+            "lexical_overlap": 9
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "65a7cca5dea8bc81afa570b7"
   }
 }

@@ -26,7 +26,7 @@
     "low": 80,
     "high": 86
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Thinking Blueprint — 12ohlClK0g8 @ 00:05:29].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Thinking Blueprint — 12ohlClK0g8 @ 00:05:29]. [Practitioner — l5aojx7kWb8 @ 00:01:56] [Practitioner — UXycltw74Bw @ 00:05:52] [Practitioner — 72rBKTbIECI @ 00:01:53]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 19/25. Retained fee band $20,000–$300,000 USD/yr (gross $20,000–$300,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 15–40% (15–40% on retained revenue).",
@@ -129,8 +129,8 @@
       ],
       "inputs_note": "Strictly excludes trademarked terms or deceptive brand impersonation.",
       "metrics": [
-        "Acquisition cost vs. 6-month traffic value",
-        "Indexation retention %",
+        "Acquisition cost vs. multi-quarter traffic value",
+        "Indexation retention rate",
         "RPM / revenue per visitor"
       ],
       "platform_risks": [
@@ -147,20 +147,20 @@
       "id": "newly_registered_domain_trigger_arbitrage",
       "track_id": "track_1",
       "name": "Newly Registered Domain (NRD) & DNS-Diagnostic Trigger Arbitrage",
-      "mechanism": "Ingest daily ICANN CZDS Newly Registered Domain (NRD) zone diffs and .us unredacted RDAP feeds, cross-match domain tokens against Secretary of State LLC filings to resolve physical mailing addresses despite WHOIS privacy, and run automated 72-hour DNS/HTTP probes (0 Google indexed pages, missing sitemap.xml, missing SPF/DMARC) to trigger personalized diagnostic mailers.",
+      "mechanism": "Ingest daily ICANN CZDS Newly Registered Domain (NRD) zone diffs and .us unredacted RDAP feeds, cross-match domain tokens against Secretary of State LLC filings to resolve physical mailing addresses despite WHOIS privacy, and run automated post-registration DNS/HTTP probes (0 Google indexed pages, missing sitemap.xml, missing SPF/DMARC) to trigger personalized diagnostic mailers.",
       "inputs": [
         "ICANN CZDS daily zone-file diffs & unredacted .us RDAP feeds",
-        "30-day Secretary of State LLC/Corp & USPTO entity cross-match index",
-        "Automated 72-hour DNS (SPF/DKIM/DMARC) & HTTP (sitemap.xml / Google index) scanner"
+        "Rolling Secretary of State LLC/Corp & USPTO entity cross-match index",
+        "Automated post-registration DNS (SPF/DKIM/DMARC) & HTTP (sitemap.xml / Google index) scanner"
       ],
       "workflow": [
         "Cross-match daily NRD registrations against new SOS LLC filings and .us RDAP records to resolve founder name and street address",
-        "Probe each resolved domain at 72 hours for unindexed status, missing sitemap.xml/robots.txt, and unconfigured SPF/DMARC email authentication",
-        "Dispatch a personalized diagnostic scorecard mailer with a QR code offering a $149 1-click Search Console + IndexNow + DNS/DMARC launch fix, recurring local SEO retainers, and high-CPA SaaS/hosting referrals"
+        "Probe each resolved domain post-registration for unindexed status, missing sitemap.xml/robots.txt, and unconfigured SPF/DMARC email authentication",
+        "Dispatch a personalized diagnostic scorecard mailer with a QR code offering a flat-fee 1-click Search Console + IndexNow + DNS/DMARC launch fix, recurring local SEO retainers, and high-CPA SaaS/hosting referrals"
       ],
       "metrics": [
-        "NRD-to-physical-address resolution rate (%)",
-        "QR diagnostic scan & $149 tripwire conversion %",
+        "NRD-to-physical-address resolution rate",
+        "QR diagnostic scan & flat-fee tripwire conversion rate",
         "Upsell rate to recurring SEO/AI agency retainers + affiliate EPC"
       ],
       "platform_risks": [
@@ -168,7 +168,7 @@
           "failure_mode": "39 U.S.C. § 3001(h)-(i) deceptive invoice enforcement, registrar abuse complaints, or WHOIS redaction blind spots",
           "trigger": "Sending fake 'Domain Registry / Google Activation' bills or scraping RDAP endpoints above rate limits",
           "impact": "USPS mail-stop orders, merchant processor termination, or RDAP IP rate-limiting",
-          "detection_metric": "Customer confusion inquiries, chargeback ratio >1%, and RDAP HTTP 429 response rate",
+          "detection_metric": "Customer confusion inquiries, elevated chargeback ratio, and RDAP HTTP 429 response rate",
           "fallback": "Use ICANN CZDS bulk zone files + SOS LLC cross-matching instead of high-frequency WHOIS scraping, and present mailers strictly as a private technical diagnostic audit with real DNS/sitemap fixes"
         }
       ]
@@ -177,7 +177,7 @@
       "id": "typo_squatting_brand_bid_hijacking",
       "track_id": "track_2",
       "name": "Search Brand-Bidding, High-Intent Query Interception & Affiliate Attribution",
-      "mechanism": "Replace illegal ACPA typo-squatting and unauthorized TM+ affiliate hijacking (which trigger UDRP seizures and 100% commission reversals) with authorized brand-bidding rights or high-intent '[Competitor] vs / alternative / pricing / review' search ad interception routed through compliant comparison bridges.",
+      "mechanism": "Replace illegal ACPA typo-squatting and unauthorized TM+ affiliate hijacking (which trigger UDRP seizures and full commission clawbacks) with authorized brand-bidding rights or high-intent '[Competitor] vs / alternative / pricing / review' search ad interception routed through compliant comparison bridges.",
       "inputs": [
         "High-CPC bottom-of-funnel '[Brand] alternative / review / vs' Google & Bing search campaigns",
         "Written merchant TM+ bidding authorization or competing multi-brand comparison bridge",
@@ -189,7 +189,7 @@
         "Monetize switchers via higher-paying challenger-brand bounties—or bid directly on brand terms only where explicitly authorized in writing by the merchant"
       ],
       "metrics": [
-        "Search ad CTR and conversion rate on '[Brand] alternative/review' queries (12–22%)",
+        "Search ad CTR and conversion rate on '[Brand] alternative/review' queries",
         "Net ROAS spread (realized affiliate EPC minus search CPC)",
         "Zero affiliate clawback / reversal rate"
       ],
@@ -198,7 +198,7 @@
           "failure_mode": "Affiliate network TM+ commission clawback, Google Ads trademark restriction, or UDRP domain seizure",
           "trigger": "Registering typo-squatted trademark domains (15 U.S.C. § 1125(d)) or cloaking brand-keyword search ads to drop affiliate cookies without merchant permission",
           "impact": "Immediate forfeiture of accrued affiliate commissions and UDRP domain transfer",
-          "detection_metric": "100% negative-keyword exclusion on prohibited TM+ terms and zero unauthorized brand-domain registrations",
+          "detection_metric": "strict negative-keyword exclusion on prohibited TM+ terms and zero unauthorized brand-domain registrations",
           "fallback": "Bid on '[Incumbent] alternative/pricing' to send traffic to challenger brands that welcome conquesting traffic, or secure written TM+ whitelisting from the merchant"
         }
       ]
@@ -229,7 +229,7 @@
           "trigger": "Hijacking an active creator's trademarked show identity without permission or replacing an audio RSS feed with spam episodes",
           "impact": "Directory takedown and registrar domain dispute",
           "detection_metric": "Chain-of-title acquisition agreement for named shows and strict topical continuity on expired generic domains",
-          "fallback": "Execute clean asset-purchase agreements ($500–$5,000) with retired hosts for full RSS/brand transfer, or use only generic non-trademarked expired domains"
+          "fallback": "Execute clean asset-purchase agreements with retired hosts for full RSS/brand transfer, or use only generic non-trademarked expired domains"
         }
       ]
     },
@@ -245,20 +245,20 @@
       ],
       "workflow": [
         "Screen expiring domains for passive referral traffic from aged blogs, resource directories, and direct type-in navigation—strictly excluding active trademarks",
-        "Measure 7-day baseline visitor geo, device, and referring-anchor intent upon acquisition",
+        "Measure initial baseline visitor geo, device, and referring-anchor intent upon acquisition",
         "Route generic commercial traffic to custom 1-step lead/calculator landers (or compliant contextual search feeds) where annualized yield exceeds renewal cost by 5–20x"
       ],
       "metrics": [
-        "Annualized net parking/lead revenue vs. $10/yr domain renewal cost",
-        "RPM ($15–$120+) by visitor vertical and geography",
-        "Portfolio profitable-domain hit rate (%)"
+        "Annualized net parking/lead revenue vs. annual registrar renewal cost",
+        "RPM by visitor vertical and geography",
+        "Portfolio profitable-domain hit rate"
       ],
       "platform_risks": [
         {
           "failure_mode": "Upstream parking-feed termination or UDRP cybersquatting complaint",
           "trigger": "Registering trademarked typo domains or sending bot/datacenter junk traffic into zero-click ad feeds",
-          "impact": "Parking account ban, revenue clawback, or $1,500+ UDRP dispute loss",
-          "detection_metric": "100% automated USPTO trademark screen before bidding and edge ASN/bot filtering before feed handoff",
+          "impact": "Parking account ban, revenue clawback, or UDRP dispute loss",
+          "detection_metric": "mandatory automated USPTO trademark screen before bidding and edge ASN/bot filtering before feed handoff",
           "fallback": "Acquire strictly generic dictionary/descriptive domains, block datacenter bot ASNs at Cloudflare before monetization, and route high-intent domains to owned lead landers"
         }
       ]
@@ -267,28 +267,28 @@
       "id": "serverless_edge_free_tier_empire_hosting",
       "track_id": "track_1",
       "name": "Zero-COGS 1,000-Site Programmatic Hosting on Free Edge Tiers",
-      "mechanism": "Deploying hundreds of static programmatic SEO directories, calculators, local-service lead sites, and comparison micro-tools across generous free edge-hosting tiers (Cloudflare Pages/Workers, GitHub Pages, Vercel/Netlify/Supabase free allocations) with pre-rendered static JSON/HTML bundles so hosting, bandwidth, and SSL cost $0.00/mo per property.",
+      "mechanism": "Deploying hundreds of static programmatic SEO directories, calculators, local-service lead sites, and comparison micro-tools across generous free edge-hosting tiers (Cloudflare Pages/Workers, GitHub Pages, Vercel/Netlify/Supabase free allocations) with pre-rendered static JSON/HTML bundles so hosting, bandwidth, and SSL incur zero marginal hosting cost per property.",
       "inputs": [
         "Static-site generator pipeline (Astro/Eleventy/Next static export) compiling SQLite/Parquet datasets into zero-runtime HTML/JSON",
         "Cloudflare Pages / Workers and GitHub Pages CI/CD deployment matrices",
-        "Portfolio of $8–$10/yr exact-match or niche utility domains"
+        "Portfolio of low-cost exact-match or niche utility domains"
       ],
       "workflow": [
         "Compile structured public datasets (licensing tables, fee calculators, local directory listings, compatibility matrices) into ultra-fast static HTML pages at build time",
         "Deploy each domain property to free edge-CDN tiers with zero origin servers, zero database idle compute costs, and 100/100 Core Web Vitals",
         "Route dynamic lead capture and webhook submissions through lightweight edge functions to a single centralized CRM/Postgres backend",
-        "Monetize across the portfolio via display ad networks, pay-per-call dynamic numbers, and B2B lead routing with ~99% infrastructure margin"
+        "Monetize across the portfolio via display ad networks, pay-per-call dynamic numbers, and B2B lead routing with near-zero infrastructure overhead"
       ],
       "metrics": [
-        "Total monthly hosting and bandwidth COGS ($) across 100–1,000 live domains",
-        "Portfolio-wide organic sessions and lead/ad RPM per $10/yr domain renewal",
-        "Build-to-edge deployment time (seconds) and Core Web Vitals pass rate (%)"
+        "Total monthly hosting and bandwidth COGS across 100–1,000 live domains",
+        "Portfolio-wide organic sessions and lead/ad RPM per annual domain renewal",
+        "Build-to-edge deployment time (seconds) and Core Web Vitals pass rate"
       ],
       "platform_risks": [
         {
           "failure_mode": "Edge platform build-minute exhaustion or commercial-use limit enforcement on free tiers",
           "trigger": "Triggering thousands of redundant cloud CI builds per day or exceeding free Worker invocation quotas",
-          "impact": "Paused deployments or forced upgrade to $20/mo paid plans",
+          "impact": "Paused deployments or forced upgrade to paid hosting tiers",
           "detection_metric": "Daily CI build minutes consumed and edge function invocation count vs. static asset cache-hit ratio",
           "fallback": "Pre-build static HTML bundles locally or on self-hosted runners and upload pre-compiled artifacts directly via API so cloud build-minute usage stays near zero"
         }
@@ -298,28 +298,28 @@
       "id": "tier1_search_feed_afd_rsoc_arbitrage",
       "track_id": "track_2",
       "name": "Tier-1 Search Feed Arbitrage (Google AFD / RSOC & Yahoo/System1 Wholesale Feeds)",
-      "mechanism": "Acquiring wholesale sub-syndication seats on Google AdSense for Domains (AFD), Related Search on Content (RSOC), and Yahoo/Bing search feeds (via master syndicators such as System1, Sedo, Tonic, or Media.net) to buy $0.08–$0.35 native/social clicks on Meta, TikTok, Taboola, and Outbrain and route them through compliant 2-click 'Related Search' content landers into $8–$45 CPC commercial search auctions at $25M–$400M+/yr gross scale.",
+      "mechanism": "Acquiring wholesale sub-syndication seats on Google AdSense for Domains (AFD), Related Search on Content (RSOC), and Yahoo/Bing search feeds (via master syndicators such as System1, Sedo, Tonic, or Media.net) to buy low-cost native/social clicks on Meta, TikTok, Taboola, and Outbrain and route them through compliant 2-click 'Related Search' content landers into high-CPC commercial search auctions at enterprise scale.",
       "inputs": [
         "Authorized AFD / RSOC / Yahoo search-feed sub-syndication seat with real-time keyword RPC (Revenue Per Click) feedback API",
         "High-velocity creative production engine generating 500+ native/social ad variations per week across high-CPC verticals (dental implants, mass torts, solar, auto insurance, HVAC, senior grants)",
         "Server-side conversion-API (CAPI) bid optimizer matching upstream Meta/TikTok ad-set spend against downstream search-feed RPC at the sub-ID level"
       ],
       "workflow": [
-        "Identify commercial search clusters where Google/Bing search advertisers bid $10–$50+ CPC but social discovery CPMs remain cheap",
-        "Launch native and short-form social campaigns driving curiosity/informational clicks ($0.10–$0.30 CPC) to an editorial RSOC page featuring pre-vetted high-intent 'Related Search' keyword pills",
-        "Pass the user's click on a high-intent keyword pill into the wholesale search feed SERP, capturing 65–80% revenue share on the resulting commercial ad click",
-        "Feed real-time keyword payout telemetry back into Meta/TikTok CAPI every 15 minutes to auto-scale winning ad sets and kill negative-margin placements"
+        "Identify commercial search clusters where Google/Bing search advertisers bid high CPCs but social discovery CPMs remain cheap",
+        "Launch native and short-form social campaigns driving curiosity/informational clicks to an editorial RSOC page featuring pre-vetted high-intent 'Related Search' keyword pills",
+        "Pass the user's click on a high-intent keyword pill into the wholesale search feed SERP, capturing wholesale revenue share on the resulting commercial ad click",
+        "Feed real-time keyword payout telemetry back into Meta/TikTok CAPI at sub-hourly intervals to auto-scale winning ad sets and kill negative-margin placements"
       ],
       "metrics": [
-        "Two-click Search Click-Through Rate (CTR2 %) from editorial lander to monetized SERP ad",
-        "Net RPC (Revenue Per Click) vs. upstream social CPC spread (target: 15–35% net ROAS margin at $100k+/day spend)",
-        "Traffic-Quality Score (TQS) and invalid-traffic (IVT) clawback rate (<2%)"
+        "Two-click Search Click-Through Rate (CTR2) from editorial lander to monetized SERP ad",
+        "Net RPC (Revenue Per Click) vs. upstream social CPC spread",
+        "Traffic-Quality Score (TQS) and invalid-traffic (IVT) clawback rate"
       ],
       "platform_risks": [
         {
           "failure_mode": "Google RSOC/AFD feed seat suspension or upstream traffic-quality clawback",
           "trigger": "Forcing deceptive 1-click auto-redirects, incentivized clicks, or bot traffic into the wholesale search feed",
-          "impact": "30–60 day payout holdback or termination of the sub-account feed seat",
+          "impact": "Extended payout holdback or termination of the sub-account feed seat",
           "detection_metric": "Advertiser conversion-rate parity score from the master feed provider and pre-lander bot/ASN filtration rate",
           "fallback": "Maintain simultaneous accounts across 3+ master syndicators (System1, Tonic, Sedo, Media.net), enforce strict RSOC editorial content compliance, and scrub datacenter/VPN traffic via edge bot challenges before rendering search units"
         }
@@ -372,7 +372,7 @@
       "failure_mode": "39 U.S.C. § 3001(h)-(i) deceptive invoice enforcement, registrar abuse complaints, or WHOIS redaction blind spots",
       "trigger": "Sending fake 'Domain Registry / Google Activation' bills or scraping RDAP endpoints above rate limits",
       "impact": "USPS mail-stop orders, merchant processor termination, or RDAP IP rate-limiting",
-      "detection_metric": "Customer confusion inquiries, chargeback ratio >1%, and RDAP HTTP 429 response rate",
+      "detection_metric": "Customer confusion inquiries, elevated chargeback ratio, and RDAP HTTP 429 response rate",
       "fallback": "Use ICANN CZDS bulk zone files + SOS LLC cross-matching instead of high-frequency WHOIS scraping, and present mailers strictly as a private technical diagnostic audit with real DNS/sitemap fixes",
       "play_id": "newly_registered_domain_trigger_arbitrage",
       "play_name": "Newly Registered Domain (NRD) & DNS-Diagnostic Trigger Arbitrage",
@@ -382,7 +382,7 @@
       "failure_mode": "Affiliate network TM+ commission clawback, Google Ads trademark restriction, or UDRP domain seizure",
       "trigger": "Registering typo-squatted trademark domains (15 U.S.C. § 1125(d)) or cloaking brand-keyword search ads to drop affiliate cookies without merchant permission",
       "impact": "Immediate forfeiture of accrued affiliate commissions and UDRP domain transfer",
-      "detection_metric": "100% negative-keyword exclusion on prohibited TM+ terms and zero unauthorized brand-domain registrations",
+      "detection_metric": "strict negative-keyword exclusion on prohibited TM+ terms and zero unauthorized brand-domain registrations",
       "fallback": "Bid on '[Incumbent] alternative/pricing' to send traffic to challenger brands that welcome conquesting traffic, or secure written TM+ whitelisting from the merchant",
       "play_id": "typo_squatting_brand_bid_hijacking",
       "play_name": "Search Brand-Bidding, High-Intent Query Interception & Affiliate Attribution",
@@ -393,7 +393,7 @@
       "trigger": "Hijacking an active creator's trademarked show identity without permission or replacing an audio RSS feed with spam episodes",
       "impact": "Directory takedown and registrar domain dispute",
       "detection_metric": "Chain-of-title acquisition agreement for named shows and strict topical continuity on expired generic domains",
-      "fallback": "Execute clean asset-purchase agreements ($500–$5,000) with retired hosts for full RSS/brand transfer, or use only generic non-trademarked expired domains",
+      "fallback": "Execute clean asset-purchase agreements with retired hosts for full RSS/brand transfer, or use only generic non-trademarked expired domains",
       "play_id": "expired_podcast_rss_redirect_arbitrage",
       "play_name": "Dormant Podcast RSS Feed & Audio Backlink Hijacking",
       "track_id": "track_2"
@@ -401,8 +401,8 @@
     {
       "failure_mode": "Upstream parking-feed termination or UDRP cybersquatting complaint",
       "trigger": "Registering trademarked typo domains or sending bot/datacenter junk traffic into zero-click ad feeds",
-      "impact": "Parking account ban, revenue clawback, or $1,500+ UDRP dispute loss",
-      "detection_metric": "100% automated USPTO trademark screen before bidding and edge ASN/bot filtering before feed handoff",
+      "impact": "Parking account ban, revenue clawback, or UDRP dispute loss",
+      "detection_metric": "mandatory automated USPTO trademark screen before bidding and edge ASN/bot filtering before feed handoff",
       "fallback": "Acquire strictly generic dictionary/descriptive domains, block datacenter bot ASNs at Cloudflare before monetization, and route high-intent domains to owned lead landers",
       "play_id": "domain_drop_catch_backlink_parking_arbitrage",
       "play_name": "Drop-Catch Traffic Parking & Zero-Click Direct-Navigation Arbitrage",
@@ -411,7 +411,7 @@
     {
       "failure_mode": "Edge platform build-minute exhaustion or commercial-use limit enforcement on free tiers",
       "trigger": "Triggering thousands of redundant cloud CI builds per day or exceeding free Worker invocation quotas",
-      "impact": "Paused deployments or forced upgrade to $20/mo paid plans",
+      "impact": "Paused deployments or forced upgrade to paid hosting tiers",
       "detection_metric": "Daily CI build minutes consumed and edge function invocation count vs. static asset cache-hit ratio",
       "fallback": "Pre-build static HTML bundles locally or on self-hosted runners and upload pre-compiled artifacts directly via API so cloud build-minute usage stays near zero",
       "play_id": "serverless_edge_free_tier_empire_hosting",
@@ -421,7 +421,7 @@
     {
       "failure_mode": "Google RSOC/AFD feed seat suspension or upstream traffic-quality clawback",
       "trigger": "Forcing deceptive 1-click auto-redirects, incentivized clicks, or bot traffic into the wholesale search feed",
-      "impact": "30–60 day payout holdback or termination of the sub-account feed seat",
+      "impact": "Extended payout holdback or termination of the sub-account feed seat",
       "detection_metric": "Advertiser conversion-rate parity score from the master feed provider and pre-lander bot/ASN filtration rate",
       "fallback": "Maintain simultaneous accounts across 3+ master syndicators (System1, Tonic, Sedo, Media.net), enforce strict RSOC editorial content compliance, and scrub datacenter/VPN traffic via edge bot challenges before rendering search units",
       "play_id": "tier1_search_feed_afd_rsoc_arbitrage",

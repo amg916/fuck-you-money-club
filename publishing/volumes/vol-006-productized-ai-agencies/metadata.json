@@ -61,7 +61,7 @@
   "title": "PRODUCTIZED AI AGENCIES",
   "subtitle": "Sell the Outcome, Charge for Diagnosis, Build Reliable Agents, and Earn Retainers with Clear Scope and Human Handoffs",
   "chapter_count": 12,
-  "total_word_count": 68337,
+  "total_word_count": 68534,
   "expert_youtube_link_count": 194,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,101 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:01Z",
+  "updated_at": "2026-11-26T23:39:54Z",
   "provenance_verification": {
     "volume_id": "vol-006-productized-ai-agencies",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "affc6964db5d6846d5e2dff1b99396e6d157631c78e127bb089848b2ca341a75",
+    "content_sha256": "45974bfab4c419f695ce59c17c3dd103a367fbaea5ade2aa5f431dbaa03d959d",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 678,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 145,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 195,
+      "operator_plays": 23,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "d6b012b8f1097a09cb791ed0fa09b06c0043416a1f4ee1b90c6ce169a927fe38",
+    "claim_ledger_sha256": "665e821ad0e02046e923eb1917687955829e4d73ee82243c6109a904af57c6b9",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Sell the business result, not the workflow. Nate Herk and Tom Crawshaw center offers on time, money, and focus; Nick Sar",
+        "claim_excerpt": "It is very easy to expand and start upselling on a bunch of related systems that do related things.",
         "references": [
           {
-            "channel": "The AI Architects | Tom Crawshaw",
-            "video_id": "HMo8ixMd4ts",
-            "cited_sec": 495,
-            "ceil_bound": 641,
-            "lexical_overlap": 35
+            "channel": "Nick Saraev Unfiltered",
+            "video_id": "J6tKdJPDJiw",
+            "cited_sec": 13,
+            "ceil_bound": 112,
+            "lexical_overlap": 17
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Nate Herk's first LinkedIn agent sale $1,200 Nate describes selling freedom from researching and writing LinkedIn posts,",
+        "claim_excerpt": "The most I've made was $30,000 in one month, and that's the highest. The average now is around between $10,000 to $15,00",
         "references": [
           {
-            "channel": "AI Automation",
-            "video_id": "SAerRtQLD0I",
-            "cited_sec": 21,
-            "ceil_bound": 754,
-            "lexical_overlap": 16
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Real estate growth suite commercial terms $2,500 setup; $750 per month Mikey's example offer covers three agents, accoun",
-        "references": [
-          {
-            "channel": "Practitioner",
-            "video_id": "i4z0kCcByY8",
-            "cited_sec": 1771,
-            "ceil_bound": 3103,
-            "lexical_overlap": 39
-          },
-          {
-            "channel": "Practitioner",
-            "video_id": "i4z0kCcByY8",
-            "cited_sec": 1791,
-            "ceil_bound": 3103,
-            "lexical_overlap": 39
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Zubair's consultancy revenue $10,000–$15,000 average monthly; $30,000 highest month Zubair separates consultancy revenue",
-        "references": [
-          {
-            "channel": "AI Workshop",
+            "channel": "Zubair Trabzada | AI Workshop",
             "video_id": "XUYvDbAv1IA",
             "cited_sec": 74,
             "ceil_bound": 274,
-            "lexical_overlap": 10
+            "lexical_overlap": 8
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Kenzi's firsthand cold-calling workload 150 businesses called per day; two or three calls booked Kenzi recalls the volum",
+        "claim_excerpt": "It's starting with these small quick wins, proving that we are capable, and showing them what we can do, opening their e",
         "references": [
           {
-            "channel": "Kenzi Touadi",
-            "video_id": "y9NQp6gTMNk",
-            "cited_sec": 674,
-            "ceil_bound": 889,
-            "lexical_overlap": 21
+            "channel": "Danny Peregrine",
+            "video_id": "49rzug0GIOY",
+            "cited_sec": 1038,
+            "ceil_bound": 1871,
+            "lexical_overlap": 22
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "You build up packs of pre-built, pre-configured skills and agents that are industry agnostic.",
+        "references": [
+          {
+            "channel": "Bo Sar",
+            "video_id": "pba8FIkOilY",
+            "cited_sec": 1245,
+            "ceil_bound": 1549,
+            "lexical_overlap": 17
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "What they care about comes down to literally three things: time, money, focus.",
+        "references": [
+          {
+            "channel": "Nate Herk | AI Automation",
+            "video_id": "SAerRtQLD0I",
+            "cited_sec": 93,
+            "ceil_bound": 754,
+            "lexical_overlap": 13
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "7308cb5fe4ccf09817127653"
   }
 }

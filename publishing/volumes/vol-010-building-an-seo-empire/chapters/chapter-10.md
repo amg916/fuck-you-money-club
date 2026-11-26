@@ -28,12 +28,12 @@ The Answer Lab | [GEO & AEO — yeLHXIInymI @ 00:02:20] distinguishes a position
 
 | Practitioner emphasis | Implementation described in the testimony | Expert Source |
 | --- | --- | --- |
-| Answer inclusion differs from merely occupying a place in search results. | Ask whether the brand appears in the generated paragraph, while retaining the SEO foundation. | The Answer Lab \| GEO & AEO ([yeLHXIInymI @ 00:02:20]) |
-| A visible recommendation can name a brand without displaying its website link. | Inspect the answer itself as well as the sources available behind that answer. | CrowdReply \| Rank in AI Answers ([v2nAe-a8JrQ @ 00:00:48]) |
-| The entity includes the business, its products, and the people associated with it. | Build clear facts and consistent naming so the resulting summary describes the business accurately. | Fast Hippo Media ([JrHxc3BMz6g @ 00:00:35]) |
-| Provable experience and identifiable authors matter more than adding generic content volume. | Use clear answers, supporting proof, brand references, schema, and internal linking together. | Kevin C. Roy & GreenBananaSEO's AEO / GEO Mastery ([1mZtqiAXmXs @ 00:03:10]) |
-| Business identity must remain readable and consistent across the places machines inspect. | State name, services, and location in accessible text, then align the surrounding identity records. | Brandon Aday ([a6WT80_MCZs @ 00:01:00]) |
-| Personalized results can differ by the searcher's country, language, and previous behavior. | Interpret visibility within the relevant market rather than treating one answer as universal. | AI Innovations With Maria Johnsen ([8iciP8By_g4 @ 00:01:56]) |
+| Answer inclusion differs from merely occupying a place in search results. | Ask whether the brand appears in the generated paragraph, while retaining the SEO foundation. | The Answer Lab \| [GEO & AEO — yeLHXIInymI @ 00:02:20] |
+| A visible recommendation can name a brand without displaying its website link. | Inspect the answer itself as well as the sources available behind that answer. | CrowdReply \| [Rank in AI Answers — v2nAe-a8JrQ @ 00:00:48] |
+| The entity includes the business, its products, and the people associated with it. | Build clear facts and consistent naming so the resulting summary describes the business accurately. | [Fast Hippo Media — JrHxc3BMz6g @ 00:00:35] |
+| Provable experience and identifiable authors matter more than adding generic content volume. | Use clear answers, supporting proof, brand references, schema, and internal linking together. | [Kevin C. Roy & GreenBananaSEO's AEO / GEO Mastery — 1mZtqiAXmXs @ 00:03:10] |
+| Business identity must remain readable and consistent across the places machines inspect. | State name, services, and location in accessible text, then align the surrounding identity records. | [Brandon Aday — a6WT80_MCZs @ 00:01:00] |
+| Personalized results can differ by the searcher's country, language, and previous behavior. | Interpret visibility within the relevant market rather than treating one answer as universal. | [AI Innovations With Maria Johnsen — 8iciP8By_g4 @ 00:01:56] |
 
 ## Measure useful answers, then turn missing mentions into specific work
 
@@ -47,12 +47,12 @@ Alex Moreau | [AI for Ads & SEO-GEO — Oq7qV4_5W-A @ 00:02:44] demonstrates a c
 
 | Measurement or diagnosis | Practitioner-directed next action | Expert Source |
 | --- | --- | --- |
-| Choose topic areas that matter to the business before accepting generated prompt suggestions. | Write down the services and product categories where prospective customers should discover the brand. | The Grow and Convert Marketing Show ([hEPMrse9c_g @ 00:41:41]) |
-| A screenshot captures one answer rather than establishing the frequency of brand inclusion. | Repeat a fixed question set and count the responses that actually name the brand. | The Answer Lab \| GEO & AEO ([yeLHXIInymI @ 00:06:44]) |
-| API observations differed from browser-product observations during the team's earlier tracking implementation. | Inspect the logged-out browser results and screenshots used by the rebuilt tracking product. | The Grow and Convert Marketing Show ([hEPMrse9c_g @ 00:04:32]) |
-| One question can reveal different brand omissions across the assistants being monitored. | Review named competitors and cited websites separately for ChatGPT, Claude, Gemini, and Perplexity. | Alex Moreau \| AI for Ads & SEO-GEO ([Oq7qV4_5W-A @ 00:01:26]) |
-| Daily prompt captures expose the actual sources behind changing answers and recommendations. | Approach relevant cited blogs and discussions instead of manually guessing where assistants look. | CrowdReply \| Rank in AI Answers ([v2nAe-a8JrQ @ 00:09:44]) |
-| A commercially important topic with weak owned coverage calls for content before broader outreach. | Create relevant pages first, then use observed citations to direct narrowly targeted external campaigns. | The Grow and Convert Marketing Show ([hEPMrse9c_g @ 00:31:28]) |
+| Choose topic areas that matter to the business before accepting generated prompt suggestions. | Write down the services and product categories where prospective customers should discover the brand. | [The Grow and Convert Marketing Show — hEPMrse9c_g @ 00:41:41] |
+| A screenshot captures one answer rather than establishing the frequency of brand inclusion. | Repeat a fixed question set and count the responses that actually name the brand. | The Answer Lab \| [GEO & AEO — yeLHXIInymI @ 00:06:44] |
+| API observations differed from browser-product observations during the team's earlier tracking implementation. | Inspect the logged-out browser results and screenshots used by the rebuilt tracking product. | [The Grow and Convert Marketing Show — hEPMrse9c_g @ 00:04:32] |
+| One question can reveal different brand omissions across the assistants being monitored. | Review named competitors and cited websites separately for ChatGPT, Claude, Gemini, and Perplexity. | Alex Moreau \| [AI for Ads & SEO-GEO — Oq7qV4_5W-A @ 00:01:26] |
+| Daily prompt captures expose the actual sources behind changing answers and recommendations. | Approach relevant cited blogs and discussions instead of manually guessing where assistants look. | CrowdReply \| [Rank in AI Answers — v2nAe-a8JrQ @ 00:09:44] |
+| A commercially important topic with weak owned coverage calls for content before broader outreach. | Create relevant pages first, then use observed citations to direct narrowly targeted external campaigns. | [The Grow and Convert Marketing Show — hEPMrse9c_g @ 00:31:28] |
 
 **SOP — Standard Operating Procedure**
 
@@ -89,12 +89,12 @@ Koray Tuğberk GÜBÜ[R — mD51uM8v_bw @ 00:40:36] also describes creating exte
 
 | External approach described | Role of the surrounding content | Expert Source |
 | --- | --- | --- |
-| Pursue topically relevant brand mentions on pages suited to the target assistant. | Ahrefs differentiates highly linked pages for AI Overviews from high-traffic pages for other assistants. | Ahrefs ([gReszNnykpg @ 00:00:52]) |
-| Ask existing comparison publishers and list authors to include the relevant business. | CrowdReply connects original data, reviews, and comparison coverage with the sources assistants use. | CrowdReply \| Rank in AI Answers ([v2nAe-a8JrQ @ 00:06:56]) |
-| Publish customer comparisons on customer websites rather than relying only on self-comparison. | Describe the customer's previous provider, subsequent switch, and reported business returns in context. | James Dooley ([4Ln6U3hYfwQ @ 00:05:18]) |
-| Plan external articles around the entity attributes the business wants associated with its name. | Connect the chosen attributes to keywords, then develop briefs and publications around those topics. | Koray Tuğberk GÜBÜR ([D7P6-b1XtxE @ 00:01:54]) |
-| Separate owned extension domains from the external layer published on other people's websites. | The conversation identifies ownership and control rather than calling every external domain independent corroboration. | James Dooley ([4Ln6U3hYfwQ @ 00:11:28]) |
-| Use controlled domain networks to produce favorable answers around selected questions and entities. | GÜBÜR describes small exact-match sites as a way to affect the documents AI encounters. | Koray Tuğberk GÜBÜR ([mD51uM8v_bw @ 00:40:36]) |
+| Pursue topically relevant brand mentions on pages suited to the target assistant. | Ahrefs differentiates highly linked pages for AI Overviews from high-traffic pages for other assistants. | [Ahrefs — gReszNnykpg @ 00:00:52] |
+| Ask existing comparison publishers and list authors to include the relevant business. | CrowdReply connects original data, reviews, and comparison coverage with the sources assistants use. | CrowdReply \| [Rank in AI Answers — v2nAe-a8JrQ @ 00:06:56] |
+| Publish customer comparisons on customer websites rather than relying only on self-comparison. | Describe the customer's previous provider, subsequent switch, and reported business returns in context. | [James Dooley — 4Ln6U3hYfwQ @ 00:05:18] |
+| Plan external articles around the entity attributes the business wants associated with its name. | Connect the chosen attributes to keywords, then develop briefs and publications around those topics. | Koray Tuğberk GÜBÜ[R — D7P6-b1XtxE @ 00:01:54] |
+| Separate owned extension domains from the external layer published on other people's websites. | The conversation identifies ownership and control rather than calling every external domain independent corroboration. | [James Dooley — 4Ln6U3hYfwQ @ 00:11:28] |
+| Use controlled domain networks to produce favorable answers around selected questions and entities. | GÜBÜR describes small exact-match sites as a way to affect the documents AI encounters. | Koray Tuğberk GÜBÜ[R — mD51uM8v_bw @ 00:40:36] |
 
 ## Make the material reachable, connected, current, and correctly represented
 
@@ -108,11 +108,11 @@ The Answer Lab | [GEO & AEO — yeLHXIInymI @ 00:07:25] requires like-for-like m
 
 | Barrier or pitfall described | Check or correction taught by the speaker | Expert Source |
 | --- | --- | --- |
-| Slow or unstable pages can interrupt crawls and leave outdated information in the index. | Ask the web team about performance and structural feasibility before investing in major changes. | Brandon Aday ([CWvcb0rGN0g @ 00:00:14]) |
-| Important content may depend on JavaScript that assembles the page after initial loading. | Consider server-side rendering so headings, paragraphs, and metadata are present when the crawler arrives. | Matthew Zare ([HwZI5n7WwiI @ 00:06:49]) |
-| Crawler access settings can block the assistant whose visibility the business wants to improve. | Check the relevant search crawler and distinguish it from a separately controlled training crawler. | Alex Moreau \| AI for Ads & SEO-GEO ([Oq7qV4_5W-A @ 00:04:24]) |
-| Dynamic related-content boxes can become heavy when they include hundreds of blog links. | Use an appropriate inclusion rule and discuss the resulting page-speed effect with the developer. | Alex COLLINSEO ([Q263PTEZCQg @ 00:07:48]) |
-| Separate transactional needs should not be combined indiscriminately inside one dynamic linking box. | Keep delivery-related pages connected within delivery and transport-related pages connected within transport. | Alex COLLINSEO ([Q263PTEZCQg @ 00:09:44]) |
+| Slow or unstable pages can interrupt crawls and leave outdated information in the index. | Ask the web team about performance and structural feasibility before investing in major changes. | [Brandon Aday — CWvcb0rGN0g @ 00:00:14] |
+| Important content may depend on JavaScript that assembles the page after initial loading. | Consider server-side rendering so headings, paragraphs, and metadata are present when the crawler arrives. | [Matthew Zare — HwZI5n7WwiI @ 00:06:49] |
+| Crawler access settings can block the assistant whose visibility the business wants to improve. | Check the relevant search crawler and distinguish it from a separately controlled training crawler. | Alex Moreau \| [AI for Ads & SEO-GEO — Oq7qV4_5W-A @ 00:04:24] |
+| Dynamic related-content boxes can become heavy when they include hundreds of blog links. | Use an appropriate inclusion rule and discuss the resulting page-speed effect with the developer. | [Alex COLLINSEO — Q263PTEZCQg @ 00:07:48] |
+| Separate transactional needs should not be combined indiscriminately inside one dynamic linking box. | Keep delivery-related pages connected within delivery and transport-related pages connected within transport. | [Alex COLLINSEO — Q263PTEZCQg @ 00:09:44] |
 | Local topical maps can lose relevance through unrelated history pages and excessive tiny-query pages. | Maintain the source context and decide which localities or topics should be merged together. | Koray Tuğberk GÜBÜR ([mD51uM8v_bw @ 00:19:20]; [mD51uM8v_bw @ 00:21:53]) |
 
 > **OPERATOR GATE — Check the failure modes the speakers actually identify**

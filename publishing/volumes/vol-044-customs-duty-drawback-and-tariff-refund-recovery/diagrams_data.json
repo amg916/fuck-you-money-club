@@ -7,7 +7,7 @@
       "subtitle": "From the five-year lookback to a self-run mock audit",
       "caption": "Drawback specialists test the opportunity first, then run a shipment trace, clean the export records and stage a mock audit before Customs asks for anything.",
       "assumptions_note": "The order of steps follows the operator gates and pro-tips the practitioners cited. Customs refunds 99% of eligible duties, taxes and fees and keeps 1%, as International Tariff Management reports.",
-      "note": "Sources are Evana, Scarlett Jones, the Connecticut District Export Council (Jay Charco), the International Trade Council (Tony Nogueiras) and KPMG US. [International Trade Council — O5a8FOALaXk @ 00:59:22]",
+      "note": "Sources are Evana, Scarlett Jones, the Connecticut District Export Council (Jay Charco), the International Trade Council (Tony Nogueiras) and KPMG US. [International Trade Council — O5a8FOALaXk @ 00:59:22] [6bp1bi4-zH4 @ 00:02:32]",
       "chart_type": "process_flow",
       "stages": [
         {
@@ -49,7 +49,7 @@
       "subtitle": "CBP protest volumes narrowing to the filing window that governs every challenge",
       "caption": "Protest filings rose from about 28,000 a year to 93,000 in 2020. That surge is why CBP's protest team pushes for grouped, well-documented protests filed inside 180 days of liquidation.",
       "assumptions_note": "The first four stages are protest counts and the last stage is a deadline in days. The figures were reported separately and are not a conversion series. Counts for 2019 and the years before it are approximate, as the speakers gave them.",
-      "note": "Sources are the U.S. Customs and Border Protection protest team for the volumes and FDAImports.com, LLC for the 180-day protest window. [FDAImports.com, LLC — vv45EYjpwXM @ 00:07:22]",
+      "note": "Sources are the U.S. Customs and Border Protection protest team for the volumes and FDAImports.com, LLC for the 180-day protest window. [FDAImports.com, LLC — vv45EYjpwXM @ 00:07:22] [vv45EYjpwXM @ 00:03:59] [U.S. Customs and Border Protection — lGkujBtNI0A @ 00:01:41]",
       "chart_type": "funnel",
       "stages": [
         {
@@ -96,7 +96,7 @@
       "subtitle": "From the $166B collected to accepted, certified and paid refunds",
       "caption": "Refunds go only to the importer of record, through CAPE inside ACE, by ACH with interest. Billions remain outside the pipeline or stuck on missing bank details.",
       "assumptions_note": "Values are in USD billions. Each bar is a separately reported snapshot drawn from CBP court filings, so the bars do not add up exactly. Accepted and certified figures are as of October 2. The paid figure is an earlier snapshot from July 31.",
-      "note": "Sources are Tariffs Lawsuit (Michael Watson), the PolitiClash scoreboard, Finn's Fine Print and Trade Winds Report. [PolitiClash — uhEb06Zt2cw @ 00:09:01]",
+      "note": "Sources are Tariffs Lawsuit (Michael Watson), the PolitiClash scoreboard, Finn's Fine Print and Trade Winds Report. [PolitiClash — uhEb06Zt2cw @ 00:09:01] [Zq36LwbWWJc @ 00:04:30] [Pf2fDVQXfmk @ 00:04:51] [Trade Winds Report — xJrKO4dLXJ4 @ 00:02:34]",
       "chart_type": "waterfall",
       "unit": "USD billions",
       "bars": [
@@ -145,7 +145,7 @@
       "subtitle": "Refund rate, unclaimed share, matching uplift and partner incentive",
       "caption": "Drawback returns 99% of eligible duties, taxes and fees. Most of the pool goes unclaimed, and optimal substitution matching can lift recovery well beyond greedy logic.",
       "assumptions_note": "All values are percentages reported by the named speakers. Where a speaker gave a single figure, min, max and typical are equal. Section 232, AD/CVD and over-quota duties are excluded from recovery.",
-      "note": "Sources are Thompson Hine LLP (Aaron Mandelbaum), Flexport (Monica Pascarella and the drawback team), USA Customs Clearance and World Trade Center Denver. [Flexport — 1_L7fnmAAU0 @ 00:02:37]",
+      "note": "Sources are Thompson Hine LLP (Aaron Mandelbaum), Flexport (Monica Pascarella and the drawback team), USA Customs Clearance and World Trade Center Denver. [Flexport — 1_L7fnmAAU0 @ 00:02:37] [Flexport — A7RUPXhyx4M @ 00:20:38] [USA Customs Clearance — QX8vx-rrO4A @ 00:00:52]",
       "chart_type": "horizontal_bars",
       "unit": "percent",
       "bars": [
@@ -193,7 +193,7 @@
       "subtitle": "Four checks before a CAPE declaration can pay out by ACH",
       "caption": "Since February 6, 2026, CBP pays refunds only by ACH to bank details registered in the ACE portal. Each gate below closes a failure point practitioners have seen.",
       "assumptions_note": "The gate order follows the setup sequence the speakers walked through. CAPE refund speed estimates range from about 3 business days to 60-90 days.",
-      "note": "Sources are Scarbrough Global, Ask The Customs Manager, Shapiro, NextGen CPA, TEU Global and BGI Worldwide Logistics, Inc. [NextGen CPA — sMBX0ZlgJRY @ 00:01:10]",
+      "note": "Sources are Scarbrough Global, Ask The Customs Manager, Shapiro, NextGen CPA, TEU Global and BGI Worldwide Logistics, Inc. [NextGen CPA — sMBX0ZlgJRY @ 00:01:10] [vv45EYjpwXM @ 00:05:05]",
       "chart_type": "decision_tree",
       "nodes": [
         {
@@ -229,7 +229,7 @@
       "subtitle": "A licensed agent whose authority comes from a direct POA",
       "caption": "A broker's authority comes entirely from a properly executed direct power of attorney. The license survives only through demonstrable responsible supervision and control.",
       "assumptions_note": "CBP sets no staffing ratio and judges each operation case by case, so no headcount is assigned. Fee and exam figures are as the practitioners reported them.",
-      "note": "Sources are CH Powell Company, Braumiller Law Group, PLLC, CONECT Recorded Webinars, Ask The Customs Manager, Steve Fodor, Nadeem Virk and Factory Floor Economics. [VoraPrep — 8NkJbs7UVvY @ 00:07:18]",
+      "note": "Sources are CH Powell Company, Braumiller Law Group, PLLC, CONECT Recorded Webinars, Ask The Customs Manager, Steve Fodor, Nadeem Virk and Factory Floor Economics. [VoraPrep — 8NkJbs7UVvY @ 00:07:18] [YhiuYAa1Byw @ 00:06:31] [kmZ2NsZtdPA @ 00:07:19] [kmZ2NsZtdPA @ 00:12:26]",
       "chart_type": "org_architecture",
       "center": {
         "role": "Licensed Customs Broker",
@@ -266,7 +266,7 @@
       "subtitle": "From the $50K bond floor to $22M of stacked step-up exposure",
       "caption": "A bond is a revenue guarantee, not insurance. Size it from rolling 365-day duties, taxes and fees, and skip intermediate sizes rather than stepping up one size at a time.",
       "assumptions_note": "Values are in USD millions. Bond sufficiency is 10% of annual duties, taxes and fees with a $50K minimum. The AD/CVD bucket uses the single container example the speaker gave.",
-      "note": "Sources are Trade Risk Guaranty for bond sizing and step-up exposure and Ask The Customs Manager for the AD/CVD container example. [Trade Risk Guaranty — M68ZVWdgp9I @ 00:27:52]",
+      "note": "Sources are Trade Risk Guaranty for bond sizing and step-up exposure and Ask The Customs Manager for the AD/CVD container example. [Trade Risk Guaranty — M68ZVWdgp9I @ 00:27:52] [Ze1pOvT4KsI @ 00:02:43] [M68ZVWdgp9I @ 00:06:32]",
       "chart_type": "stacked_comparison",
       "unit": "USD millions",
       "total_range": "$0.05M bond floor to $22M stacked exposure",
@@ -304,7 +304,7 @@
       "subtitle": "Verify, recover credentials, document honestly, file and confirm",
       "caption": "Antitrust and class action money goes only to people who file, and only 4% of eligible consumers do. Each week clears one checkpoint the practitioners flagged.",
       "assumptions_note": "The weekly sequence organizes the steps practitioners described and is not a deadline any of them stated. Fees come off the top first; about 24% of the $2.8 billion Blue Cross pot goes to plaintiffs' lawyers.",
-      "note": "Sources are News4JAX The Local Station, Crazy Deals and Steals, Receipts, Horty Springer & Mattern, P.C., The Class Action Attorney and NBC4 Washington. [emily p — X6G27vQXOic @ 00:01:39]",
+      "note": "Sources are News4JAX The Local Station, Crazy Deals and Steals, Receipts, Horty Springer & Mattern, P.C., The Class Action Attorney and NBC4 Washington. [emily p — X6G27vQXOic @ 00:01:39] [Receipts — UvphNI0Wxog @ 00:04:53] [IP9zniHMMKM @ 00:02:37] [jgkO88qEcMs @ 00:04:31]",
       "chart_type": "timeline_roadmap",
       "weeks": [
         {

@@ -26,7 +26,7 @@
     "low": 88,
     "high": 94
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Tower Genius — kPzYR4RlrCM @ 00:03:22].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Tower Genius — kPzYR4RlrCM @ 00:03:22]. [Practitioner — 9d5MJAQGDk8 @ 00:13:45] [Practitioner — 6oamhwKj2wU @ 00:17:31] [Practitioner — ku_-0C-ZnV4 @ 00:12:22] [Practitioner — LftC_mcL69E @ 00:42:27]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $120,000–$950,000 USD/yr (gross $120,000–$950,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 28–52% (28–52% on retained revenue).",
@@ -120,7 +120,7 @@
         "Three- to ten-acre IOS site candidates, zoning and permitted-use evidence, environmental and drainage assessments, truck access and surface requirements, insurance quotes and security or improvement budgets.",
         "Conditional options or master-lease drafts with financing, permitting, assignment and subletting terms, landlord consent requirements, tenant demand evidence and comparable leasehold or infrastructure transactions."
       ],
-      "mechanism": "Secure conditional site options for digital billboards only where Highway Beautification Act controls, state DOT spacing rules and local zoning permit the proposed installation and digital operation. Separately control suitable three- to ten-acre truck or equipment drop-yard IOS sites through master leases with explicit permitted use, assignment and subletting rights, targeting NNN sublease revenue of 2.0x–2.8x ground rent only where local demand supports it. Underwrite any sale of transferable, durable rights to an infrastructure REIT or other qualified buyer using actual net cash flow and remaining lease term (benchmarking 16x–22x annual-rent multiples against actual NNN net operating income).",
+      "mechanism": "Secure conditional site options for digital billboards only where Highway Beautification Act controls, state DOT spacing rules and local zoning permit the proposed installation and digital operation. Separately control suitable three- to ten-acre truck or equipment drop-yard IOS sites through master leases with explicit permitted use, assignment and subletting rights, targeting NNN sublease revenue of 2.0x–2.8x ground rent only where local demand supports it. Underwrite any sale of transferable, durable rights to an infrastructure REIT or other qualified buyer using actual net cash flow and remaining lease term; a 16x–22x annual-rent headline is a scenario to test, not an assured valuation or a substitute for net-income analysis.",
       "metrics": [
         "IOS operating spread: collected sublease rent divided by ground rent, reported alongside net cash flow after vacancy, unreimbursed expenses, capital reserves and escalations.",
         "Entitlement and capital efficiency: option dollars at risk, days to required permits, improvement cost per usable acre and funded cost per operational sign face.",
@@ -179,7 +179,7 @@
       "id": "ferc_grid_interconnection_queue_land_speculation",
       "track_id": "track_1",
       "name": "FERC / ISO Substation Interconnection Queue & Powered-Land Option Flipping",
-      "mechanism": "Overlay public interconnection queues with land-use and substation data to option potentially useful sites, treating queue position and nearby infrastructure as signals rather than guaranteed deliverable power.",
+      "mechanism": "Overlay public interconnection queues with land-use and substation data to option potentially useful sites, treating queue position and nearby infrastructure as signals rather than assured deliverable power.",
       "inputs": [
         "ISO and utility interconnection queues and study results",
         "Parcel zoning, transmission corridors, and substation maps",
@@ -272,7 +272,7 @@
       "id": "fmcsa_dot_inspection_trigger_arbitrage",
       "track_id": "track_1",
       "name": "FMCSA/DOT New-Authority & Roadside Violation Trigger Funnels",
-      "mechanism": "Ingest daily federal FMCSA Census, Licensing & Insurance (L&I), and SMS roadside-inspection violation feeds to intercept newly granted MC/DOT authorities (during the mandatory 21-day insurance-filing window) and fleets with fresh HOS/maintenance citations.",
+      "mechanism": "Ingest daily federal FMCSA Census, Licensing & Insurance (L&I), and SMS roadside-inspection violation feeds to intercept newly granted MC/DOT authorities (during the mandatory pre-activation insurance-filing window) and fleets with fresh HOS/maintenance citations.",
       "inputs": [
         "FMCSA daily Licensing & Insurance (L&I) pending-authority feed",
         "FMCSA Safety Measurement System (SMS) roadside violation & BASIC score logs",
@@ -281,11 +281,11 @@
       "workflow": [
         "Poll daily FMCSA pending-application feeds to identify carriers that received a docket number but still need BOC-3 and BIPD insurance filings to go active",
         "Monitor SMS inspection logs for fleets cited for ELD, hours-of-service, or maintenance violations requiring corrective action plans",
-        "Route carriers in real time to commercial truck insurance brokers ($500–$1,500 CPA/split), freight factoring desks, and compliance consultants"
+        "Route carriers in real time to commercial truck insurance brokers, freight factoring desks, and compliance consultants"
       ],
       "metrics": [
         "FMCSA filing-to-contact latency (minutes)",
-        "Pending-authority to bound-policy conversion %",
+        "Pending-authority to bound-policy conversion rate",
         "Combined CPA from insurance, BOC-3, ELD, and factoring referrals"
       ],
       "platform_risks": [
@@ -293,7 +293,7 @@
           "failure_mode": "FMCSA government-impersonation enforcement or telemarketing DNC violations",
           "trigger": "Posing as the USDOT/FMCSA safety audit office or blasting automated SMS/robocalls to driver cell phones",
           "impact": "FTC/FMCSA enforcement warning and carrier spam blocking",
-          "detection_metric": "Zero USDOT impersonation complaints and 100% carrier opt-in before SMS dispatch",
+          "detection_metric": "Zero USDOT impersonation complaints and verified carrier opt-in before SMS dispatch",
           "fallback": "Use transparent private compliance-agency branding, free BOC-3/MCS-150 status check tools, and inbound hand-raiser funnels"
         }
       ]
@@ -302,7 +302,7 @@
       "id": "property_tax_assessment_appeal_contingency",
       "track_id": "track_1",
       "name": "Automated Commercial/Residential Property-Tax Appeal Arbitrage",
-      "mechanism": "Ingest county tax-assessor valuation rolls upon annual notice release, run an automated valuation model (AVM) flagging parcels assessed above comparable neighbor equity ratios, and file bulk administrative tax protests for 30–50% of the first year's verified tax reduction.",
+      "mechanism": "Ingest county tax-assessor valuation rolls upon annual notice release, run an automated valuation model (AVM) flagging parcels assessed above comparable neighbor equity ratios, and file bulk administrative tax protests for a contingency share of the initial verified tax reduction.",
       "inputs": [
         "Annual county tax-assessor preliminary valuation rolls & parcel GIS characteristics",
         "Equity-ratio & recent-sale comparable AVM engine",
@@ -311,19 +311,19 @@
       "workflow": [
         "Ingest county assessment rolls the day annual valuation notices drop and compute each parcel's assessed-per-sqft percentile against direct neighborhood peers",
         "Mail personalized pre-filled protest postcards showing the owner's exact estimated over-assessment and a QR code to sign a zero-upfront-cost contingency authorization",
-        "Auto-generate uniform comparable-equity evidence packets, file bulk administrative protests before the county bar date, and collect 30–50% of Year-1 tax savings"
+        "Auto-generate uniform comparable-equity evidence packets, file bulk administrative protests before the county bar date, and collect a contingency share of verified initial tax savings"
       ],
       "metrics": [
-        "Protest-window mail-to-signed-authorization conversion %",
-        "Percentage of appealed parcels receiving an assessment reduction (65–85% target)",
-        "Average net contingency fee per residential ($150–$450) and commercial ($2,000–$15,000) parcel"
+        "Protest-window mail-to-signed-authorization conversion rate",
+        "Percentage of appealed parcels receiving an assessment reduction",
+        "Average net contingency fee per residential and commercial parcel"
       ],
       "platform_risks": [
         {
           "failure_mode": "State property-tax consultant licensing requirements or missed county protest bar dates",
-          "trigger": "Representing property owners for a fee without required state registration (e.g., Texas TDLR Property Tax Consultant license) or missing the 30/45-day county filing deadline",
+          "trigger": "Representing property owners for a fee without required state registration (e.g., Texas TDLR Property Tax Consultant license) or missing the statutory county filing deadline",
           "impact": "Rejected bulk filings, administrative fines, or zero contingency revenue for the tax year",
-          "detection_metric": "100% licensed tax-agent sign-off in regulated states and T-minus-7-day bulk filing completion",
+          "detection_metric": "mandatory licensed tax-agent sign-off in regulated states and pre-deadline bulk filing completion",
           "fallback": "Partner with licensed local property-tax consultants/attorneys of record in regulated states and automate pre-deadline batch electronic filing"
         }
       ]
@@ -345,7 +345,7 @@
       ],
       "metrics": [
         "Citation-to-outreach latency (hours)",
-        "Qualified homeowner/commercial call conversion %",
+        "Qualified homeowner/commercial call conversion rate",
         "Revenue per exclusive routed remediation lead"
       ],
       "platform_risks": [
@@ -400,20 +400,20 @@
       ],
       "workflow": [
         "Pull daily new-LLC formations (filtering for employer/commercial NAICS or multi-member filings) and newly recorded residential deeds with purchase price and loan metadata",
-        "Dispatch transparent, non-governmental trigger mailers within 24–48 hours of filing with personalized QR codes pre-populating entity or parcel data",
+        "Dispatch transparent, non-governmental trigger mailers shortly after filing with personalized QR codes pre-populating entity or parcel data",
         "Monetize new LLCs via recurring annual labor-poster/registered-agent compliance memberships and B2B partner referrals; monetize new deeds via contingency property-tax appeal filings or high-ticket homeowner lead sales"
       ],
       "metrics": [
         "Filing-to-mailbox latency (hours)",
-        "QR scan & intake conversion % per 1,000 mailers",
+        "QR scan & intake conversion rate per 1,000 mailers",
         "Annualized LTV / net revenue per mailed piece"
       ],
       "platform_risks": [
         {
           "failure_mode": "USPS 39 U.S.C. § 3001(h)-(i) mail-stop order, State AG UDAP enforcement, or payment-processor freeze",
-          "trigger": "Styling mailers as fake government penalty notices, invoices, or charging $89-$195 solely for a $3 public deed copy without statutory disclaimers",
-          "impact": "Civil restitution penalties, merchant account termination, and 30%+ chargeback rates",
-          "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
+          "trigger": "Styling mailers as fake government penalty notices, invoices, or charging steep markups solely for a nominal-cost public deed copy without statutory disclaimers",
+          "impact": "Civil restitution penalties, merchant account termination, and elevated chargeback rates",
+          "detection_metric": "Refund/elevated chargeback ratio and customer support inquiries mistaking the mailer for a government agency",
           "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)"
         }
       ]
@@ -435,15 +435,15 @@
       ],
       "metrics": [
         "Trigger-comment to DM delivery rate",
-        "DM reply-to-qualified-conversation %",
+        "DM reply-to-qualified-conversation rate",
         "Revenue per 100 DM threads"
       ],
       "platform_risks": [
         {
           "failure_mode": "PeerFloodError, shadow-filtering into 'Hidden Requests', or link-domain blacklisting",
           "trigger": "Sending identical unsolicited cold DMs with raw external URLs across freshly registered or SIM-farmed accounts",
-          "impact": "Near-0% inbox placement, outbound DM block, or permanent account suspension",
-          "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
+          "impact": "Near-zero inbox placement, outbound DM block, or permanent account suspension",
+          "detection_metric": "Low seen-to-reply ratio and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
       ]
@@ -504,7 +504,7 @@
       "failure_mode": "FMCSA government-impersonation enforcement or telemarketing DNC violations",
       "trigger": "Posing as the USDOT/FMCSA safety audit office or blasting automated SMS/robocalls to driver cell phones",
       "impact": "FTC/FMCSA enforcement warning and carrier spam blocking",
-      "detection_metric": "Zero USDOT impersonation complaints and 100% carrier opt-in before SMS dispatch",
+      "detection_metric": "Zero USDOT impersonation complaints and verified carrier opt-in before SMS dispatch",
       "fallback": "Use transparent private compliance-agency branding, free BOC-3/MCS-150 status check tools, and inbound hand-raiser funnels",
       "play_id": "fmcsa_dot_inspection_trigger_arbitrage",
       "play_name": "FMCSA/DOT New-Authority & Roadside Violation Trigger Funnels",
@@ -512,9 +512,9 @@
     },
     {
       "failure_mode": "State property-tax consultant licensing requirements or missed county protest bar dates",
-      "trigger": "Representing property owners for a fee without required state registration (e.g., Texas TDLR Property Tax Consultant license) or missing the 30/45-day county filing deadline",
+      "trigger": "Representing property owners for a fee without required state registration (e.g., Texas TDLR Property Tax Consultant license) or missing the statutory county filing deadline",
       "impact": "Rejected bulk filings, administrative fines, or zero contingency revenue for the tax year",
-      "detection_metric": "100% licensed tax-agent sign-off in regulated states and T-minus-7-day bulk filing completion",
+      "detection_metric": "mandatory licensed tax-agent sign-off in regulated states and pre-deadline bulk filing completion",
       "fallback": "Partner with licensed local property-tax consultants/attorneys of record in regulated states and automate pre-deadline batch electronic filing",
       "play_id": "property_tax_assessment_appeal_contingency",
       "play_name": "Automated Commercial/Residential Property-Tax Appeal Arbitrage",
@@ -542,9 +542,9 @@
     },
     {
       "failure_mode": "USPS 39 U.S.C. § 3001(h)-(i) mail-stop order, State AG UDAP enforcement, or payment-processor freeze",
-      "trigger": "Styling mailers as fake government penalty notices, invoices, or charging $89-$195 solely for a $3 public deed copy without statutory disclaimers",
-      "impact": "Civil restitution penalties, merchant account termination, and 30%+ chargeback rates",
-      "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
+      "trigger": "Styling mailers as fake government penalty notices, invoices, or charging steep markups solely for a nominal-cost public deed copy without statutory disclaimers",
+      "impact": "Civil restitution penalties, merchant account termination, and elevated chargeback rates",
+      "detection_metric": "Refund/elevated chargeback ratio and customer support inquiries mistaking the mailer for a government agency",
       "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)",
       "play_id": "public_filing_trigger_mail_arbitrage",
       "play_name": "New-LLC & Recorded-Deed Trigger-Mail Arbitrage",
@@ -553,8 +553,8 @@
     {
       "failure_mode": "PeerFloodError, shadow-filtering into 'Hidden Requests', or link-domain blacklisting",
       "trigger": "Sending identical unsolicited cold DMs with raw external URLs across freshly registered or SIM-farmed accounts",
-      "impact": "Near-0% inbox placement, outbound DM block, or permanent account suspension",
-      "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
+      "impact": "Near-zero inbox placement, outbound DM block, or permanent account suspension",
+      "detection_metric": "Low seen-to-reply ratio and outbound PeerFloodError / action-block frequency",
       "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies",
       "play_id": "high_velocity_dm_outbound_systems",
       "play_name": "High-Velocity DM Outbound & Trigger Funnels",

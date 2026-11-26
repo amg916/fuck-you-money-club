@@ -13,7 +13,7 @@ The practitioners agree on the central trade: standard Stripe buys control, whil
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Paddle pay-as-you-go base fee | 5% plus $0.50 per checkout transaction | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SoloBuild — i05UCC3UvNY @ 00:05:19] |
-| Managed Payments domestic-card estimate | 6.4% plus $0.30 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [heyymilian — 0R3CB1EcgKA @ 00:05:11] |
+| Managed Payments domestic-card estimate | 6.4% plus $0.30 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [heyymilian — 0R3CB1EcgKA @ 00:05:11] [SoloBuild — i05UCC3UvNY @ 00:05:19] |
 | Paddle payout minimum | $100 minimum; monthly payout sent by the fifteenth | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SoloBuild — i05UCC3UvNY @ 00:05:36] |
 | Reported Lemon Squeezy processing cutoff | March 31, 2027, including subscription renewals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [heyymilian — 0R3CB1EcgKA @ 00:00:00] |
 
@@ -29,12 +29,12 @@ The bundled features explain why equal base fees do not make two platforms inter
 
 | Operating situation | Practitioner-described fit | Expert Source |
 | --- | --- | --- |
-| A developer already handles taxes and wants a customizable payment experience. | Hayes positions standard Stripe Checkout around lower starting fees and developer control. | Hayes Tutorials ([mEXMrWuZFRQ @ 00:00:14]) |
-| A solo creator wants products and subscriptions running without a complicated backend. | HelperMan describes Lemon Squeezy setup and administration as straightforward during their use. | HelperMan ([IA4eosnOzIE @ 00:00:17]) |
-| A software seller wants recurring billing changes handled within the payment platform. | HelperMan praises Paddle's management of recurring charges, upgrades, downgrades, and customer payments. | HelperMan ([o3KRrFnoAgM @ 00:00:48]) |
-| A B2B software business needs enterprise contracts and more complex billing arrangements. | Tutorly identifies Paddle's enterprise contracts, subscription adjustments, and wire transfers as useful. | Tutorly ([IfaCBBIoVK0 @ 00:02:28]) |
-| A creator wants licensing and basic marketing alongside the payment collection system. | Hayes identifies Lemon Squeezy's built-in license keys, affiliate networks, and email marketing. | Hayes Tutorials ([mEXMrWuZFRQ @ 00:00:52]) |
-| A founder must choose between tax administration and another platform's operational limits. | Calderon describes distinct frustrations from personal tax responsibility and restricted platform control. | Calderon Bridger ([k-wa2TZefr4 @ 00:02:30]) |
+| A developer already handles taxes and wants a customizable payment experience. | Hayes positions standard Stripe Checkout around lower starting fees and developer control. | [Hayes Tutorials — mEXMrWuZFRQ @ 00:00:14] |
+| A solo creator wants products and subscriptions running without a complicated backend. | HelperMan describes Lemon Squeezy setup and administration as straightforward during their use. | [HelperMan — IA4eosnOzIE @ 00:00:17] |
+| A software seller wants recurring billing changes handled within the payment platform. | HelperMan praises Paddle's management of recurring charges, upgrades, downgrades, and customer payments. | [HelperMan — o3KRrFnoAgM @ 00:00:48] |
+| A B2B software business needs enterprise contracts and more complex billing arrangements. | Tutorly identifies Paddle's enterprise contracts, subscription adjustments, and wire transfers as useful. | [Tutorly — IfaCBBIoVK0 @ 00:02:28] |
+| A creator wants licensing and basic marketing alongside the payment collection system. | Hayes identifies Lemon Squeezy's built-in license keys, affiliate networks, and email marketing. | [Hayes Tutorials — mEXMrWuZFRQ @ 00:00:52] |
+| A founder must choose between tax administration and another platform's operational limits. | Calderon describes distinct frustrations from personal tax responsibility and restricted platform control. | [Calderon Bridger — k-wa2TZefr4 @ 00:02:30] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ Stephen S. demonstrates Managed Payments from an existing Astro application rath
 
 | Layer or operation | Exact reported number or execution detail | Expert Source |
 | --- | --- | --- |
-| Standard Stripe processing for the domestic US card case SoloBuild describes. | The stated base is 2.9% plus 30 cents before the separately named additions. | SoloBuild ([i05UCC3UvNY @ 00:02:42]) |
-| Tax and recurring-billing additions in SoloBuild's standard Stripe subscription comparison. | No-code Tax adds 0.5%; Billing adds 0.7% of the stated billing volume. | SoloBuild ([i05UCC3UvNY @ 00:03:08]) |
-| Managed Payments surcharge rather than the complete underlying Stripe processing charge. | SoloBuild reports an additional 3.5% per successful transaction on top of standard fees. | SoloBuild ([i05UCC3UvNY @ 00:05:58]) |
-| Course-platform configuration after connecting and activating the seller's existing Stripe account. | Activate Stripe Tax in Stripe, then enable its integration inside the course platform. | OCH Platform ([H8_HQ-GZOwc @ 00:00:17]) |
-| Customer information and registration conditions for the demonstrated course checkout tax display. | Buyers provide addresses, and tax display depends on registration in that specific jurisdiction. | OCH Platform ([H8_HQ-GZOwc @ 00:01:26]) |
-| The first Managed Payments checkout attempt in Stephen's existing application demonstration. | Account setup required the correct tax classification before the checkout API would work. | Stephen S. ([F-WZgXuQIuQ @ 00:03:38]) |
+| Standard Stripe processing for the domestic US card case SoloBuild describes. | The stated base is 2.9% plus 30 cents before the separately named additions. | [SoloBuild — i05UCC3UvNY @ 00:02:42] |
+| Tax and recurring-billing additions in SoloBuild's standard Stripe subscription comparison. | No-code Tax adds 0.5%; Billing adds 0.7% of the stated billing volume. | [SoloBuild — i05UCC3UvNY @ 00:03:08] |
+| Managed Payments surcharge rather than the complete underlying Stripe processing charge. | SoloBuild reports an additional 3.5% per successful transaction on top of standard fees. | [SoloBuild — i05UCC3UvNY @ 00:05:58] |
+| Course-platform configuration after connecting and activating the seller's existing Stripe account. | Activate Stripe Tax in Stripe, then enable its integration inside the course platform. | [OCH Platform — H8_HQ-GZOwc @ 00:00:17] |
+| Customer information and registration conditions for the demonstrated course checkout tax display. | Buyers provide addresses, and tax display depends on registration in that specific jurisdiction. | [OCH Platform — H8_HQ-GZOwc @ 00:01:26] |
+| The first Managed Payments checkout attempt in Stephen's existing application demonstration. | Account setup required the correct tax classification before the checkout API would work. | [Stephen S. — F-WZgXuQIuQ @ 00:03:38] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ Alternative playbooks turn on the feature that cannot disappear during the move.
 
 | Position or alternative | Contrasting claim or attached limitation | Expert Source |
 | --- | --- | --- |
-| TechWealth Hub promotes selective Managed Payments with broad merchant-of-record support in public preview. | Captain Vova describes limited geographic tax coverage in the version they discuss. | TechWealth Hub ([KRdWGDk-GkY @ 00:04:13]); Captain Vova (Vova Feldman) ([5zGuxRrg_O0 @ 00:00:45]) |
-| Yumi adds Stripe processing and describes a Lemon Squeezy total near 7.9%. | SoloBuild instead quotes the base and explicitly named international, PayPal, and subscription additions. | Yumi Kato Reviews ([jwFYqAi_nQY @ 00:00:47]); SoloBuild ([i05UCC3UvNY @ 00:03:53]) |
-| How2Genius favors Paddle for quick setup and straightforward subscription and tax administration. | FastSpring receives their recommendation for greater checkout control, pricing flexibility, and international expansion. | How2Genius ([Y5VXhUB7aNM @ 00:03:07]) |
-| Gaurav prioritizes Dodo when customers already possess active Lemon Squeezy license keys. | They report imported keys lose activations and the migration tool remains in beta. | Gaurav Tiwari ([cNc29NtuCYU @ 00:02:14]); Gaurav Tiwari ([cNc29NtuCYU @ 00:02:30]) |
-| Gaurav quotes Creem at 3.9% plus 40 cents without an international-card extra. | Their comparison also says Creem lacks PayPal and cannot move active subscriptions. | Gaurav Tiwari ([cNc29NtuCYU @ 00:02:30]); Gaurav Tiwari ([cNc29NtuCYU @ 00:02:50]) |
-| Tutorly presents Paddle's enterprise contracts and wire transfers as useful B2B capabilities. | How2Genius emphasizes FastSpring's branded storefronts, bundles, upsells, and localized pricing capabilities instead. | Tutorly ([IfaCBBIoVK0 @ 00:02:28]); How2Genius ([Y5VXhUB7aNM @ 00:02:11]) |
+| TechWealth Hub promotes selective Managed Payments with broad merchant-of-record support in public preview. | Captain Vova describes limited geographic tax coverage in the version they discuss. | [TechWealth Hub — KRdWGDk-GkY @ 00:04:13]; Captain Vova (Vova Feldman) ([5zGuxRrg_O0 @ 00:00:45]) |
+| Yumi adds Stripe processing and describes a Lemon Squeezy total near 7.9%. | SoloBuild instead quotes the base and explicitly named international, PayPal, and subscription additions. | [Yumi Kato Reviews — jwFYqAi_nQY @ 00:00:47]; [SoloBuild — i05UCC3UvNY @ 00:03:53] |
+| How2Genius favors Paddle for quick setup and straightforward subscription and tax administration. | FastSpring receives their recommendation for greater checkout control, pricing flexibility, and international expansion. | [How2Genius — Y5VXhUB7aNM @ 00:03:07] |
+| Gaurav prioritizes Dodo when customers already possess active Lemon Squeezy license keys. | They report imported keys lose activations and the migration tool remains in beta. | [Gaurav Tiwari — cNc29NtuCYU @ 00:02:14]; [Gaurav Tiwari — cNc29NtuCYU @ 00:02:30] |
+| Gaurav quotes Creem at 3.9% plus 40 cents without an international-card extra. | Their comparison also says Creem lacks PayPal and cannot move active subscriptions. | [Gaurav Tiwari — cNc29NtuCYU @ 00:02:30]; [Gaurav Tiwari — cNc29NtuCYU @ 00:02:50] |
+| Tutorly presents Paddle's enterprise contracts and wire transfers as useful B2B capabilities. | How2Genius emphasizes FastSpring's branded storefronts, bundles, upsells, and localized pricing capabilities instead. | [Tutorly — IfaCBBIoVK0 @ 00:02:28]; [How2Genius — Y5VXhUB7aNM @ 00:02:11] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ The handoff fails as a like-for-like replacement wherever payment migration is m
 
 | Failure mode or economic trap | Practitioner experience or specific reported boundary | Expert Source |
 | --- | --- | --- |
-| A newer business expects Paddle account access without waiting for its reviews. | HelperMan says approvals and reviews can take time, especially for unusual business models. | HelperMan ([o3KRrFnoAgM @ 00:01:38]) |
-| A seller assumes the recommended Stripe replacement accepts their business registration location. | Gaurav says their India-based plugin business cannot use that Managed Payments migration path. | Gaurav Tiwari ([cNc29NtuCYU @ 00:01:33]) |
-| A favorable migration promotion is treated as the permanent cost of each sale. | Gaurav quotes $4.66 initially and $6.64 afterward on the same $99 sale. | Gaurav Tiwari ([cNc29NtuCYU @ 00:01:33]) |
-| A seller relies on one uncontested date for the opening of migration tooling. | Folioquest reports December 2, while heyymilian reports December 6 for eligible stores. | Folioquest ([M61DsgB51BI @ 00:01:36]); heyymilian ([0R3CB1EcgKA @ 00:01:28]) |
-| A business expects existing PayPal subscribers and checkout links to transfer automatically. | Gaurav says PayPal subscribers must buy again and links require manual replacement. | Gaurav Tiwari ([cNc29NtuCYU @ 00:00:55]) |
-| A successful checkout demonstration is mistaken for completed backend subscription record handling. | Stephen explicitly says webhooks are not connected and discusses later user-record association. | Stephen S. ([F-WZgXuQIuQ @ 00:03:53]); Stephen S. ([F-WZgXuQIuQ @ 00:04:38]) |
+| A newer business expects Paddle account access without waiting for its reviews. | HelperMan says approvals and reviews can take time, especially for unusual business models. | [HelperMan — o3KRrFnoAgM @ 00:01:38] |
+| A seller assumes the recommended Stripe replacement accepts their business registration location. | Gaurav says their India-based plugin business cannot use that Managed Payments migration path. | [Gaurav Tiwari — cNc29NtuCYU @ 00:01:33] |
+| A favorable migration promotion is treated as the permanent cost of each sale. | Gaurav quotes $4.66 initially and $6.64 afterward on the same $99 sale. | [Gaurav Tiwari — cNc29NtuCYU @ 00:01:33] |
+| A seller relies on one uncontested date for the opening of migration tooling. | Folioquest reports December 2, while heyymilian reports December 6 for eligible stores. | [Folioquest — M61DsgB51BI @ 00:01:36]; [heyymilian — 0R3CB1EcgKA @ 00:01:28] |
+| A business expects existing PayPal subscribers and checkout links to transfer automatically. | Gaurav says PayPal subscribers must buy again and links require manual replacement. | [Gaurav Tiwari — cNc29NtuCYU @ 00:00:55] |
+| A successful checkout demonstration is mistaken for completed backend subscription record handling. | Stephen explicitly says webhooks are not connected and discusses later user-record association. | [Stephen S. — F-WZgXuQIuQ @ 00:03:53]; [Stephen S. — F-WZgXuQIuQ @ 00:04:38] |
 
 > **OPERATOR GATE — Check the dependencies the practitioners say can break the move**
 > 

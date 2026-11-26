@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners agree that licensing means renting your rights to a company that already owns manufacturing and distribution, then collecting royalties without running a business. The rate band is tight. UpCounsel cites 3 to 6% of gross sales. Stephen Key and Andrew Krauss see about 5% most often, seven or eight when CAD, testing, or tooling is done, and over 10% only for Disney-level brands. The street mechanics are cheap: a $25 Kinko's prototype produced a contract in three days and $100,000 in first-year royalties, a three-hour toy built from shop parts generated about $10 million, and Key files provisional applications for $65. They split on tactics. Sef Chang lets the company crunch its numbers before naming a percentage. J.D. Houvener walks in with written walk-away terms. Jeff Schell trades royalty points for licensee-funded enforcement. [inventRightTV — 5pNsi_2H-J4 @ 00:04:38]
+Practitioners agree that licensing means renting your rights to a company that already owns manufacturing and distribution, then collecting royalties without running a business. The rate band is tight. UpCounsel cites 3 to 6% of gross sales. Stephen Key and Andrew Krauss see about 5% most often, seven or eight when CAD, testing, or tooling is done, and over 10% only for Disney-level brands. The street mechanics are cheap: a $25 Kinko's prototype produced a contract in three days and $100,000 in first-year royalties, a three-hour toy built from shop parts generated about $10 million, and Key files provisional applications for $65. They split on tactics. Sef Chang lets the company crunch its numbers before naming a percentage. J.D. Houvener walks in with written walk-away terms. Jeff Schell trades royalty points for licensee-funded enforcement. [inventRightTV — 5pNsi_2H-J4 @ 00:04:38] [WEVVJ111b8o @ 00:05:41] [hM7gpPqIDoQ @ 00:19:05]
 
 ### Key Metrics
 
@@ -29,13 +29,13 @@ The bigger consensus is that the rate alone is a vanity number. Krauss argues th
 
 | Consensus Point | What The Practitioners Report | Operator Takeaway | Expert Source |
 | --- | --- | --- | --- |
-| Licensing means renting rights to an existing manufacturer and distributor | Licensee manufactures, distributes through sales reps, and pays quarterly royalties with sell-through reports | Target licensees that already own factories, reps, and retail buyer relationships | Brian Fried - The Inventor Coach ([UnGdjQb467o @ 00:01:58]) |
-| Typical patent royalty band sits in low single digits | Patent royalty rates typically range between 3 and 6% of gross sales | Anchor expectations in the low single digits before the first pitch call | UpCounsel ([mtxmo_OkhSw @ 00:00:30]) |
-| Five percent is the most common consumer-product royalty rate | Key and Krauss report about 5% as the average seen across years of student deals | Treat 5% as the default and justify every point you ask above it | inventRightTV ([5pNsi_2H-J4 @ 00:04:38]) |
-| Finished product and packaging push the percentage higher | A bare concept forces heavy company investment, while shelf-ready work raises the percentage | Finish packaging and production details yourself to argue for extra royalty points | The Patent Professor ([bO09tLv7ysM @ 00:01:40]) |
-| Exclusivity level directly sets the size of the royalty | Exclusive pays highest, sole sits in the middle, non-exclusive pays less per licensee | Price exclusivity as a premium you sell, never hand it over for free | Jeff Schell ([cfPpWt8cw64 @ 00:01:08]) |
-| Royalty cash arrives slowly after the contract is signed | Company must make, ship, and shelve the product, so royalties build over one to two years | Keep your day job and budget for a long dead zone before checks | inventRightTV ([Se-TzTVqhfY @ 00:06:40]) |
-| Product complexity controls how fast royalty checks start rolling in | Walker saw royalties six or seven months after signing, but more commonly a year or more | Fewer parts, molds, and tooling demands mean faster production and faster checks | inventRightTV ([WEVVJ111b8o @ 00:12:56]) |
+| Licensing means renting rights to an existing manufacturer and distributor | Licensee manufactures, distributes through sales reps, and pays quarterly royalties with sell-through reports | Target licensees that already own factories, reps, and retail buyer relationships | [Brian Fried - The Inventor Coach — UnGdjQb467o @ 00:01:58] |
+| Typical patent royalty band sits in low single digits | Patent royalty rates typically range between 3 and 6% of gross sales | Anchor expectations in the low single digits before the first pitch call | [UpCounsel — mtxmo_OkhSw @ 00:00:30] |
+| Five percent is the most common consumer-product royalty rate | Key and Krauss report about 5% as the average seen across years of student deals | Treat 5% as the default and justify every point you ask above it | [inventRightTV — 5pNsi_2H-J4 @ 00:04:38] |
+| Finished product and packaging push the percentage higher | A bare concept forces heavy company investment, while shelf-ready work raises the percentage | Finish packaging and production details yourself to argue for extra royalty points | [The Patent Professor — bO09tLv7ysM @ 00:01:40] |
+| Exclusivity level directly sets the size of the royalty | Exclusive pays highest, sole sits in the middle, non-exclusive pays less per licensee | Price exclusivity as a premium you sell, never hand it over for free | [Jeff Schell — cfPpWt8cw64 @ 00:01:08] |
+| Royalty cash arrives slowly after the contract is signed | Company must make, ship, and shelve the product, so royalties build over one to two years | Keep your day job and budget for a long dead zone before checks | [inventRightTV — Se-TzTVqhfY @ 00:06:40] |
+| Product complexity controls how fast royalty checks start rolling in | Walker saw royalties six or seven months after signing, but more commonly a year or more | Fewer parts, molds, and tooling demands mean faster production and faster checks | [inventRightTV — WEVVJ111b8o @ 00:12:56] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ The unit math is simple and brutal. Key's chart starts with the number of stores
 
 | Mechanic Or Deal | Exact Figure Reported | How Operators Use It | Expert Source |
 | --- | --- | --- | --- |
-| Michael Jordan Wall Ball cheap prototype and fast contract | About $25 Kinko's prototype, contract in three days, $100,000 first-year royalties | Build ugly cheap prototypes that prove the concept and ship them fast | inventRightTV ([gxeuCPaGeHY @ 00:04:08]) |
-| Rotating spin label big-idea economics over two decades | About $250,000 per quarter, roughly $20,000 spent, six months of time, 100 rejections | Spend time rather than cash on big ideas and expect heavy rejection | inventRightTV ([gxeuCPaGeHY @ 00:06:14]) |
-| Minimum guarantees protect the downside on the spin label | Some years guarantees were $250,000, other years they reached $750,000 | Negotiate guaranteed floors so non-performance still pays you or returns rights | inventRightTV ([Se-TzTVqhfY @ 00:02:18]) |
-| Do-it-yourself provisional patent application filed with AI assistance | Key writes and files a provisional application at the USPTO for $65 | Stake a cheap claim before pitching instead of paying for full patents | inventRightTV ([hM7gpPqIDoQ @ 00:17:40]) |
-| Light Chaser three-hour build generating eight-figure royalties | Three hours, zero parts cost, $5,000 advance, about $10 million, one third to agent | Budget for agent cuts before celebrating gross royalty numbers on paper | inventRightTV ([WEVVJ111b8o @ 00:04:33]) |
-| Written walk-away terms brought into the negotiation meeting | Example deal breaker of at least four percent royalty or an exclusive grant | Write the perfect deal and the deal breakers before sitting down | J.D. Houvener / Bold Patents Law Firm ([ZbJhX8I0koA @ 00:02:45]) |
-| Seasonal novelty and plush licensing deals for small companies | Graduation plush and similar seasonal designs paid roughly $10,000 each | Avoid seasonal categories when you need steady multi-year royalty income | inventRightTV ([gxeuCPaGeHY @ 00:02:44]) |
+| Michael Jordan Wall Ball cheap prototype and fast contract | About $25 Kinko's prototype, contract in three days, $100,000 first-year royalties | Build ugly cheap prototypes that prove the concept and ship them fast | [inventRightTV — gxeuCPaGeHY @ 00:04:08] |
+| Rotating spin label big-idea economics over two decades | About $250,000 per quarter, roughly $20,000 spent, six months of time, 100 rejections | Spend time rather than cash on big ideas and expect heavy rejection | [inventRightTV — gxeuCPaGeHY @ 00:06:14] |
+| Minimum guarantees protect the downside on the spin label | Some years guarantees were $250,000, other years they reached $750,000 | Negotiate guaranteed floors so non-performance still pays you or returns rights | [inventRightTV — Se-TzTVqhfY @ 00:02:18] |
+| Do-it-yourself provisional patent application filed with AI assistance | Key writes and files a provisional application at the USPTO for $65 | Stake a cheap claim before pitching instead of paying for full patents | [inventRightTV — hM7gpPqIDoQ @ 00:17:40] |
+| Light Chaser three-hour build generating eight-figure royalties | Three hours, zero parts cost, $5,000 advance, about $10 million, one third to agent | Budget for agent cuts before celebrating gross royalty numbers on paper | [inventRightTV — WEVVJ111b8o @ 00:04:33] |
+| Written walk-away terms brought into the negotiation meeting | Example deal breaker of at least four percent royalty or an exclusive grant | Write the perfect deal and the deal breakers before sitting down | [J.D. Houvener / Bold Patents Law Firm — ZbJhX8I0koA @ 00:02:45] |
+| Seasonal novelty and plush licensing deals for small companies | Graduation plush and similar seasonal designs paid roughly $10,000 each | Avoid seasonal categories when you need steady multi-year royalty income | [inventRightTV — gxeuCPaGeHY @ 00:02:44] |
 
 **SOP — Standard Operating Procedure**
 
@@ -70,7 +70,7 @@ The unit math is simple and brutal. Key's chart starts with the number of stores
    - Get a calculator out and model the units at that price and rate. The numbers may reveal that the licensee lacks the volume to be worth an exclusive [inventRightTV — 5pNsi_2H-J4 @ 00:07:23]
 4. Negotiate from a written walk-away list
    - Enter the meeting with your perfect-deal terms and your deal breakers written down. Then trade on minimum guarantees, term, territory, and enforcement.
-   - Having goals and walk-away terms in hand gives you posture and keeps you professional and unemotional across the negotiation [J.D. Houvener / Bold Patents Law Firm — ZbJhX8I0koA @ 00:02:26]
+   - Having goals and walk-away terms in hand gives you posture and keeps you professional and unemotional across the negotiation [J.D. Houvener / Bold Patents Law Firm — ZbJhX8I0koA @ 00:02:26] [inventRightTV — INuH7fr5H40 @ 00:08:47]
 
 > **INSIDER PRO-TIPS — How the pros squeeze more out of every royalty deal**
 > 
@@ -92,13 +92,13 @@ Exclusivity and exit route are where the playbooks fork hardest. Jeff Schell ran
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Baseline royalty band to expect | UpCounsel: average rates run 3 to 6 percent of gross sales | Sef Chang: generic one to five percent, with outliers at 14, 15 and 20 | UpCounsel ([mtxmo_OkhSw @ 00:00:30]); The Patent Professor ([bO09tLv7ysM @ 00:00:20]) |
-| What the royalty is calculated on | Brian Fried: a percentage of the wholesale price the licensee charges the buyer, paid quarterly | Chartered Institute: a lump sum, a percentage cut of profits, or a combination of both | Brian Fried - The Inventor Coach ([UnGdjQb467o @ 00:01:58]); Chartered Institute of Patent Attorneys ([uTreJGUMqMs @ 00:00:00]) |
-| Who names the number first | Sef Chang: never demand a rate; let the company crunch manufacturer quotes and profit first | J.D. Houvener: set goals and walk-away terms, like at least four percent, before the meeting | The Patent Professor ([bO09tLv7ysM @ 00:00:38]); J.D. Houvener / Bold Patents Law Firm ([ZbJhX8I0koA @ 00:02:45]) |
-| Response when the offered rate is low | Key and Krauss: trade the missing point for higher minimum guarantees or paid patents | Jeff Schell: accept slightly lower royalties to push patent enforcement onto the exclusive licensee | inventRightTV ([5pNsi_2H-J4 @ 00:03:20]); Jeff Schell ([cfPpWt8cw64 @ 00:02:52]) |
-| Granting exclusive versus non-exclusive rights | Jeff Schell: an exclusive grant usually returns the highest royalties to the patent holder | Sef Chang walks away from exclusives; Key and Krauss go non-exclusive when volume is thin | Jeff Schell ([cfPpWt8cw64 @ 00:01:08]); The Patent Professor ([bO09tLv7ysM @ 00:02:51]); inventRightTV ([5pNsi_2H-J4 @ 00:08:07]) |
-| License it or manufacture it yourself | Krauss: half a million licensed units with no work beats 20 percent margin at 60 to 80 hour weeks | UpCounsel: competitive-minded inventors manufacture directly, harder but potentially more rewarding financially | inventRightTV ([5pNsi_2H-J4 @ 00:04:09]); UpCounsel ([mtxmo_OkhSw @ 00:01:55]) |
-| License it or sell the patent outright | Innovent Law: assign and sell it outright like a car or home, with no access afterward | Houvener: a sale ends monitoring, but the buyer may shelve it and block your future iterations | Innovent Law ([boXHxU-4qd8 @ 00:01:01]); J.D. Houvener / Bold Patents Law Firm ([2yLgmvphmBw @ 00:07:18]) |
+| Baseline royalty band to expect | UpCounsel: average rates run 3 to 6 percent of gross sales | Sef Chang: generic one to five percent, with outliers at 14, 15 and 20 | [UpCounsel — mtxmo_OkhSw @ 00:00:30]; [The Patent Professor — bO09tLv7ysM @ 00:00:20] |
+| What the royalty is calculated on | Brian Fried: a percentage of the wholesale price the licensee charges the buyer, paid quarterly | Chartered Institute: a lump sum, a percentage cut of profits, or a combination of both | [Brian Fried - The Inventor Coach — UnGdjQb467o @ 00:01:58]; [Chartered Institute of Patent Attorneys — uTreJGUMqMs @ 00:00:00] |
+| Who names the number first | Sef Chang: never demand a rate; let the company crunch manufacturer quotes and profit first | J.D. Houvener: set goals and walk-away terms, like at least four percent, before the meeting | [The Patent Professor — bO09tLv7ysM @ 00:00:38]; [J.D. Houvener / Bold Patents Law Firm — ZbJhX8I0koA @ 00:02:45] |
+| Response when the offered rate is low | Key and Krauss: trade the missing point for higher minimum guarantees or paid patents | Jeff Schell: accept slightly lower royalties to push patent enforcement onto the exclusive licensee | [inventRightTV — 5pNsi_2H-J4 @ 00:03:20]; [Jeff Schell — cfPpWt8cw64 @ 00:02:52] |
+| Granting exclusive versus non-exclusive rights | Jeff Schell: an exclusive grant usually returns the highest royalties to the patent holder | Sef Chang walks away from exclusives; Key and Krauss go non-exclusive when volume is thin | [Jeff Schell — cfPpWt8cw64 @ 00:01:08]; [The Patent Professor — bO09tLv7ysM @ 00:02:51]; [inventRightTV — 5pNsi_2H-J4 @ 00:08:07] |
+| License it or manufacture it yourself | Krauss: half a million licensed units with no work beats 20 percent margin at 60 to 80 hour weeks | UpCounsel: competitive-minded inventors manufacture directly, harder but potentially more rewarding financially | [inventRightTV — 5pNsi_2H-J4 @ 00:04:09]; [UpCounsel — mtxmo_OkhSw @ 00:01:55] |
+| License it or sell the patent outright | Innovent Law: assign and sell it outright like a car or home, with no access afterward | Houvener: a sale ends monitoring, but the buyer may shelve it and block your future iterations | [Innovent Law — boXHxU-4qd8 @ 00:01:01]; [J.D. Houvener / Bold Patents Law Firm — 2yLgmvphmBw @ 00:07:18] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ Most self-inflicted losses happen at the table or after the ink dries. Krauss sa
 
 | Failure Mode | What Happened | Economics Check | Expert Source |
 | --- | --- | --- | --- |
-| Seasonal novelty products that never repeat | Sweet Darts sold one Valentine's season and then never sold again | About $10,000 total, and Key says it felt too much like work | inventRightTV ([Se-TzTVqhfY @ 00:03:14]) |
-| Slow retail start nearly kills a hit | Light chaser sat in boxes on novelty shelves with nobody buying it | Started from a $5,000 advance; later about $10 million, a third to the agent | inventRightTV ([WEVVJ111b8o @ 00:05:25]) |
-| Royalty tail fades to almost nothing | Wall Ball sold for ten years after a strong opening year | First year over $100,000; the final check was for 53 cents | inventRightTV ([gxeuCPaGeHY @ 00:04:08]) |
-| Provisional patents allowed to lapse | Walker filed about six provisionals and let every one expire | One year to convert into a real patent or lose it forever | inventRightTV ([WEVVJ111b8o @ 00:11:37]) |
-| Toploading the first offer to a licensee | Newcomers demand $100,000 upfront plus a 20 percent royalty rate | Deals die and students show up after bad experiences needing re-education | inventRightTV ([5pNsi_2H-J4 @ 00:01:06]) |
-| Assuming someone else polices infringement | There are no patent police; the owner must find infringers proactively | Patent litigation gets very pricey, so tie the exclusive licensee into enforcement | J.D. Houvener / Bold Patents Law Firm ([ZbJhX8I0koA @ 00:06:10]); Innovent Law ([boXHxU-4qd8 @ 00:02:21]) |
-| Cold outreach that never reaches a decision maker | Email fatigue and automation make company responses almost impossible to get today | Prototypes and a $65 provisional are easy; getting to companies is hardest | inventRightTV ([hM7gpPqIDoQ @ 00:16:49]) |
+| Seasonal novelty products that never repeat | Sweet Darts sold one Valentine's season and then never sold again | About $10,000 total, and Key says it felt too much like work | [inventRightTV — Se-TzTVqhfY @ 00:03:14] |
+| Slow retail start nearly kills a hit | Light chaser sat in boxes on novelty shelves with nobody buying it | Started from a $5,000 advance; later about $10 million, a third to the agent | [inventRightTV — WEVVJ111b8o @ 00:05:25] |
+| Royalty tail fades to almost nothing | Wall Ball sold for ten years after a strong opening year | First year over $100,000; the final check was for 53 cents | [inventRightTV — gxeuCPaGeHY @ 00:04:08] |
+| Provisional patents allowed to lapse | Walker filed about six provisionals and let every one expire | One year to convert into a real patent or lose it forever | [inventRightTV — WEVVJ111b8o @ 00:11:37] |
+| Toploading the first offer to a licensee | Newcomers demand $100,000 upfront plus a 20 percent royalty rate | Deals die and students show up after bad experiences needing re-education | [inventRightTV — 5pNsi_2H-J4 @ 00:01:06] |
+| Assuming someone else polices infringement | There are no patent police; the owner must find infringers proactively | Patent litigation gets very pricey, so tie the exclusive licensee into enforcement | [J.D. Houvener / Bold Patents Law Firm — ZbJhX8I0koA @ 00:06:10]; [Innovent Law — boXHxU-4qd8 @ 00:02:21] |
+| Cold outreach that never reaches a decision maker | Email fatigue and automation make company responses almost impossible to get today | Prototypes and a $65 provisional are easy; getting to companies is hardest | [inventRightTV — hM7gpPqIDoQ @ 00:16:49] |
 
 > **OPERATOR GATE — Do Not Sign Until These Four Checks Clear**
 > 

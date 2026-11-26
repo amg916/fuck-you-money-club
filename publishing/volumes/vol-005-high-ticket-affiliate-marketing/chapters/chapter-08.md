@@ -29,12 +29,12 @@ Competitive delivery adds a buyer-selection layer to that audience-and-offer rel
 
 | Commercial component | Practitioner operating position | Expert Source |
 | --- | --- | --- |
-| An advertiser payout sits above the publisher's accepted lead price | Beer illustrates receiving five dollars and paying four dollars for each generated lead. | Eric Beer ([-V2ponSNAm8 @ 00:01:36]) |
+| An advertiser payout sits above the publisher's accepted lead price | Beer illustrates receiving five dollars and paying four dollars for each generated lead. | [Eric Beer — -V2ponSNAm8 @ 00:01:36] |
 | The publisher generates attention while the buyer closes the resulting business | Hernandez separates the lead-generating hunter from the buyer responsible for turning leads into sales. | Rafael Hernandez ⚡️ ([UGKIfB-aGpg @ 00:04:12]) |
-| A payable call requires the actual action specified by the offer | Marcus says house-cleaning callers must be interested in that service and meet the duration requirement. | affiliatemarketingmc ([iPXqbbPxjHQ @ 00:04:47]) |
-| Affiliate recruitment needs performance numbers that match the publisher's business | Beer presents earnings per click as the comparison publishers use when considering competing offers. | Eric Beer ([Sn8_PckoYoI @ 00:01:44]) |
+| A payable call requires the actual action specified by the offer | Marcus says house-cleaning callers must be interested in that service and meet the duration requirement. | [affiliatemarketingmc — iPXqbbPxjHQ @ 00:04:47] |
+| Affiliate recruitment needs performance numbers that match the publisher's business | Beer presents earnings per click as the comparison publishers use when considering competing offers. | [Eric Beer — Sn8_PckoYoI @ 00:01:44] |
 | Competitive bidding needs active buyers rather than an impressive integration diagram | Hernandez recommends four to six-plus buyers that are hungry, funded, and fast in each vertical. | Rafael Hernandez ⚡️ ([A_xXkLg_0xI @ 00:05:29]) |
-| Location-specific premium buyers belong in the same bidding consideration process | Listflex considers every order and client together so geographic premiums can influence buyer selection. | Listflex LLC ([wv4e9QY42p8 @ 00:01:07]) |
+| Location-specific premium buyers belong in the same bidding consideration process | Listflex considers every order and client together so geographic premiums can influence buyer selection. | [Listflex LLC — wv4e9QY42p8 @ 00:01:07] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,14 +48,14 @@ For outbound prospecting, Caffeinated Blogger demonstrates collecting publicly l
 
 | Setup task | Exact demonstrated handling | Expert Source |
 | --- | --- | --- |
-| Create the incoming seller as a vendor with its own source | Supply the lead-type ping-post instructions and the API key available in vendor settings. | boberdoo.com ([SZ3UyKpdEjg @ 00:01:44]) |
-| Configure the returned supplier offer after carving out the selected margin | Choose an absolute dollar amount or percentage; the example subtracts a ten-dollar margin. | boberdoo.com ([SZ3UyKpdEjg @ 00:05:34]) |
-| Switch a cloned buyer campaign between direct post and dynamic ping-post | Change price, ping URL, ping ID, ping checkboxes, and response types while retaining mappings. | PingTree Systems ([IljcLX1_Ifw @ 00:03:20]) |
-| Choose the client's API mode inside the Listflex integration setup | Standard API posts once; ping-post first checks the requested fields before posting the remaining lead. | Listflex LLC ([wv4e9QY42p8 @ 00:01:58]) |
-| Turn a problem-focused list into a batch of social images | Marcus copies rewritten ChatGPT tips into Manus AI to generate images for social distribution. | affiliatemarketingmc ([iPXqbbPxjHQ @ 00:27:11]) |
-| Prepare Pinterest-specific text and schedule the resulting content in advance | Nuvela combines a custom GPT with Tailwind, while also naming Pinterest's own scheduling feature. | Nuvela ([oumcg9JUhzE @ 00:10:41]) |
-| Watch incoming spreadsheet rows before mapping each contact into an email | Caffeinated Blogger selects Google Sheets Watch New Rows and sets one result per execution cycle. | Caffeinated Blogger ([o9x8kycf3Wo @ 00:05:20]) |
-| Price the B2B appointment service with setup and qualified-call payments | Pisacane describes setup fees around fifteen hundred to three thousand dollars before performance payments. | Luke Pisacane ([0mw4i-MSxoc @ 00:08:00]) |
+| Create the incoming seller as a vendor with its own source | Supply the lead-type ping-post instructions and the API key available in vendor settings. | [boberdoo.com — SZ3UyKpdEjg @ 00:01:44] |
+| Configure the returned supplier offer after carving out the selected margin | Choose an absolute dollar amount or percentage; the example subtracts a ten-dollar margin. | [boberdoo.com — SZ3UyKpdEjg @ 00:05:34] |
+| Switch a cloned buyer campaign between direct post and dynamic ping-post | Change price, ping URL, ping ID, ping checkboxes, and response types while retaining mappings. | [PingTree Systems — IljcLX1_Ifw @ 00:03:20] |
+| Choose the client's API mode inside the Listflex integration setup | Standard API posts once; ping-post first checks the requested fields before posting the remaining lead. | [Listflex LLC — wv4e9QY42p8 @ 00:01:58] |
+| Turn a problem-focused list into a batch of social images | Marcus copies rewritten ChatGPT tips into Manus AI to generate images for social distribution. | [affiliatemarketingmc — iPXqbbPxjHQ @ 00:27:11] |
+| Prepare Pinterest-specific text and schedule the resulting content in advance | Nuvela combines a custom GPT with Tailwind, while also naming Pinterest's own scheduling feature. | [Nuvela — oumcg9JUhzE @ 00:10:41] |
+| Watch incoming spreadsheet rows before mapping each contact into an email | Caffeinated Blogger selects Google Sheets Watch New Rows and sets one result per execution cycle. | [Caffeinated Blogger — o9x8kycf3Wo @ 00:05:20] |
+| Price the B2B appointment service with setup and qualified-call payments | Pisacane describes setup fees around fifteen hundred to three thousand dollars before performance payments. | [Luke Pisacane — 0mw4i-MSxoc @ 00:08:00] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,12 +92,12 @@ The sellable unit also changes across the alternative playbooks. Eric Beer prese
 
 | Decision or distinction | Side-by-side practitioner positions | Expert Source |
 | --- | --- | --- |
-| Centralized paid acquisition versus local websites rented for recurring monthly payments | Hernandez scales one advertising account; Kyle ranks small sites and rents the resulting call flow. | Rafael Hernandez ⚡️ ([UGKIfB-aGpg @ 00:05:28]); Kyle ([YI86pVR46-E @ 00:03:51]) |
-| Ping qualification fields differ from one demonstrated client configuration to another | Hernandez excludes personal contact fields; Listflex says a client may request email or phone initially. | Rafael Hernandez ⚡️ ([A_xXkLg_0xI @ 00:01:50]); Listflex LLC ([wv4e9QY42p8 @ 00:02:16]) |
-| Static buyer prices can coexist with responses carrying dynamically generated bids | PingTree retains direct-post prices; boberdoo also evaluates static filter-set prices through its fake-ping handling. | PingTree Systems ([IljcLX1_Ifw @ 00:01:56]); boberdoo.com ([SZ3UyKpdEjg @ 00:13:19]) |
-| Large payouts compete against smaller actions that attract higher completion volume | Marcus compares lengthy lead forms with shorter name-and-email submissions rather than choosing by payout alone. | affiliatemarketingmc ([-vgLc6H8Nac @ 00:24:00]) |
-| AI-generated video distribution differs from Nuvela's preferred Pinterest content balance | Powerhouse demonstrates an AI persona; Nuvela reports preferring roughly eighty percent human-created content. | Powerhouse Affiliate ([hI7Wb7R-89g @ 00:10:20]); Nuvela ([oumcg9JUhzE @ 00:03:06]) |
-| A collected business contact differs from a client-ready qualified sales appointment | Caffeinated Blogger builds contact tables; Pisacane handles interested replies and books calls for paying clients. | Caffeinated Blogger ([o9x8kycf3Wo @ 00:02:42]); Luke Pisacane ([0mw4i-MSxoc @ 00:06:35]) |
+| Centralized paid acquisition versus local websites rented for recurring monthly payments | Hernandez scales one advertising account; Kyle ranks small sites and rents the resulting call flow. | Rafael Hernandez ⚡️ ([UGKIfB-aGpg @ 00:05:28]); [Kyle — YI86pVR46-E @ 00:03:51] |
+| Ping qualification fields differ from one demonstrated client configuration to another | Hernandez excludes personal contact fields; Listflex says a client may request email or phone initially. | Rafael Hernandez ⚡️ ([A_xXkLg_0xI @ 00:01:50]); [Listflex LLC — wv4e9QY42p8 @ 00:02:16] |
+| Static buyer prices can coexist with responses carrying dynamically generated bids | PingTree retains direct-post prices; boberdoo also evaluates static filter-set prices through its fake-ping handling. | [PingTree Systems — IljcLX1_Ifw @ 00:01:56]; [boberdoo.com — SZ3UyKpdEjg @ 00:13:19] |
+| Large payouts compete against smaller actions that attract higher completion volume | Marcus compares lengthy lead forms with shorter name-and-email submissions rather than choosing by payout alone. | [affiliatemarketingmc — -vgLc6H8Nac @ 00:24:00] |
+| AI-generated video distribution differs from Nuvela's preferred Pinterest content balance | Powerhouse demonstrates an AI persona; Nuvela reports preferring roughly eighty percent human-created content. | [Powerhouse Affiliate — hI7Wb7R-89g @ 00:10:20]; [Nuvela — oumcg9JUhzE @ 00:03:06] |
+| A collected business contact differs from a client-ready qualified sales appointment | Caffeinated Blogger builds contact tables; Pisacane handles interested replies and books calls for paying clients. | [Caffeinated Blogger — o9x8kycf3Wo @ 00:02:42]; [Luke Pisacane — 0mw4i-MSxoc @ 00:06:35] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -111,14 +111,14 @@ The business checks continue after the lead arrives. Luke Pisacane reports rough
 
 | Failure or economics trap | Observed handling or stated correction | Expert Source |
 | --- | --- | --- |
-| A lead encounters delivery errors before a later attempt matches successfully | The boberdoo demonstration inspects the log showing two errors before the twenty-five-dollar dynamic match. | boberdoo.com ([SZ3UyKpdEjg @ 00:11:35]) |
-| Slow buyer responses leave the supplying seller waiting for a decision | The shown twenty-second setting ends the attempt with an unmatched response when responses do not arrive. | boberdoo.com ([SZ3UyKpdEjg @ 00:03:35]) |
-| The personal Gmail connection produces another sign-in error during setup | Caffeinated Blogger adds the accessing email address as a test user and retries the connection. | Caffeinated Blogger ([o9x8kycf3Wo @ 00:10:05]) |
-| An inspected Pinterest account posts without sufficient focus or consistent execution | Nuvela identifies unclear strategy and random content, then emphasizes purposeful pins and analytics reviews. | Nuvela ([oumcg9JUhzE @ 00:08:11]) |
-| A generated HVAC image batch does not meet the creator's expectations | Marcus says the images came out okay but would probably run that particular batch again. | affiliatemarketingmc ([iPXqbbPxjHQ @ 00:27:58]) |
-| Organic video traffic still carries production time and software subscription costs | Powerhouse estimates roughly one dollar thirty-three per click at ten thousand monthly video views. | Powerhouse Affiliate ([hI7Wb7R-89g @ 00:04:00]) |
-| Booked appointment totals include calls that do not qualify for the service | Pisacane notes that a portion of the reported eight-to-twenty monthly calls are not qualified. | Luke Pisacane ([0mw4i-MSxoc @ 00:10:01]) |
-| An impressive search-traffic valuation gets confused with actual money collected | Marcus explicitly distinguishes traffic replacement value from revenue and says unmonetized free traffic can earn nothing. | affiliatemarketingmc ([-vgLc6H8Nac @ 00:09:25]) |
+| A lead encounters delivery errors before a later attempt matches successfully | The boberdoo demonstration inspects the log showing two errors before the twenty-five-dollar dynamic match. | [boberdoo.com — SZ3UyKpdEjg @ 00:11:35] |
+| Slow buyer responses leave the supplying seller waiting for a decision | The shown twenty-second setting ends the attempt with an unmatched response when responses do not arrive. | [boberdoo.com — SZ3UyKpdEjg @ 00:03:35] |
+| The personal Gmail connection produces another sign-in error during setup | Caffeinated Blogger adds the accessing email address as a test user and retries the connection. | [Caffeinated Blogger — o9x8kycf3Wo @ 00:10:05] |
+| An inspected Pinterest account posts without sufficient focus or consistent execution | Nuvela identifies unclear strategy and random content, then emphasizes purposeful pins and analytics reviews. | [Nuvela — oumcg9JUhzE @ 00:08:11] |
+| A generated HVAC image batch does not meet the creator's expectations | Marcus says the images came out okay but would probably run that particular batch again. | [affiliatemarketingmc — iPXqbbPxjHQ @ 00:27:58] |
+| Organic video traffic still carries production time and software subscription costs | Powerhouse estimates roughly one dollar thirty-three per click at ten thousand monthly video views. | [Powerhouse Affiliate — hI7Wb7R-89g @ 00:04:00] |
+| Booked appointment totals include calls that do not qualify for the service | Pisacane notes that a portion of the reported eight-to-twenty monthly calls are not qualified. | [Luke Pisacane — 0mw4i-MSxoc @ 00:10:01] |
+| An impressive search-traffic valuation gets confused with actual money collected | Marcus explicitly distinguishes traffic replacement value from revenue and says unmonetized free traffic can earn nothing. | [affiliatemarketingmc — -vgLc6H8Nac @ 00:09:25] |
 
 > **OPERATOR GATE — Check the transaction, the traffic, and the work behind the result**
 > 

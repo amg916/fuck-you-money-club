@@ -8,7 +8,7 @@
       "worksheet_id": "ws-01",
       "number": 1,
       "title": "Small-Parcel Refund and Surcharge Recovery Ledger",
-      "purpose": "Build a recovery ledger that captures every guaranteed service refund, blocks automatic denials, exposes auditor fee overreach, and rerates surcharges package by package so that parcel spend is both recovered and repriced on a strict contingency basis.",
+      "purpose": "Build a recovery ledger that captures every guaranteed service refund, blocks automatic denials, exposes auditor fee overreach, and rerates surcharges package by package so that parcel spend is both recovered and repriced on a strict contingency basis. [George Ghazarian, CPA — Exr84oxoKzc @ 00:02:54] [sY8onoIne8Q @ 00:06:08]",
       "chapter_ref": "Q1-Q2",
       "instructions": [
         "Grant the auditor online billing credentials for every FedEx and UPS account before completing any other field, so every invoice downloads automatically and nothing depends on manual pulls.",
@@ -85,7 +85,7 @@
       "worksheet_id": "ws-02",
       "number": 2,
       "title": "Carrier Agreement Engineering and Utility Bill Rebuild",
-      "purpose": "Engineer UPS and FedEx agreements around your true shipping profile, expose discounts pinned to minimum floors, protect the money-back guarantee, and rebuild every utility invoice from the rate book to recover misclassified rates and misapplied demand charges.",
+      "purpose": "Engineer UPS and FedEx agreements around your true shipping profile, expose discounts pinned to minimum floors, protect the money-back guarantee, and rebuild every utility invoice from the rate book to recover misclassified rates and misapplied demand charges. [4-TMYIb48FA @ 00:04:38]",
       "chapter_ref": "Q3-Q4",
       "instructions": [
         "Assemble your own zone, weight, service and accessorial profile before the first carrier meeting, so you know your shipping better than the carrier representative across the table.",
@@ -162,7 +162,7 @@
       "worksheet_id": "ws-03",
       "number": 3,
       "title": "Indirect Expense Audit and Property Tax Appeal Tracker",
-      "purpose": "Audit telecom, waste hauling, shipping, and workers' comp spend on a no-savings, no-fee basis, then screen owned property for assessment appeals argued on value, cap rate, and evidence, while protecting every filing deadline and avoiding counter-appeal traps.",
+      "purpose": "Audit telecom, waste hauling, shipping, and workers' comp spend on a no-savings, no-fee basis, then screen owned property for assessment appeals argued on value, cap rate, and evidence, while protecting every filing deadline and avoiding counter-appeal traps. [Practitioner — 5sOj1M92UC4 @ 00:49:46]",
       "chapter_ref": "Q5-Q6",
       "instructions": [
         "Confirm monthly spend per indirect category and prioritize any category above $2,000 a month, keeping existing vendor relationships wherever the savings can be captured inside them.",
@@ -239,7 +239,7 @@
       "worksheet_id": "ws-04",
       "number": 4,
       "title": "Cost Segregation Payoff and Catch-Up Depreciation Screen",
-      "purpose": "Decide whether a cost segregation study, a Form 3115 catch-up, or a Section 179D claim produces usable tax savings that clearly exceed the study fee, recapture exposure, and audit risk before any engagement is signed.",
+      "purpose": "Decide whether a cost segregation study, a Form 3115 catch-up, or a Section 179D claim produces usable tax savings that clearly exceed the study fee, recapture exposure, and audit risk before any engagement is signed. [6eVkkFsis9g @ 00:02:01]",
       "chapter_ref": "Q7-Q8",
       "instructions": [
         "Pull the closing statement, county appraisal district land value, and placed-in-service records before entering any basis or depreciation figure.",
@@ -316,7 +316,7 @@
       "worksheet_id": "ws-05",
       "number": 5,
       "title": "Work Opportunity Tax Credit Screening and Claim Mechanics",
-      "purpose": "Build a hiring-to-filing pipeline that screens every new hire, lands Form 8850 and ETA 9061 inside the 28-day window, proves hours and wages, and documents every adjacent credit or refund claim so it survives verification.",
+      "purpose": "Build a hiring-to-filing pipeline that screens every new hire, lands Form 8850 and ETA 9061 inside the 28-day window, proves hours and wages, and documents every adjacent credit or refund claim so it survives verification. [Practitioner — IYUnmXCy8I0 @ 00:17:36]",
       "chapter_ref": "Q9-Q10",
       "instructions": [
         "Start from actual hiring volume and turnover, then decide whether to self-file or outsource screening and state reporting.",
@@ -372,7 +372,7 @@
           "name": "hours_and_wage_proof",
           "type": "textarea",
           "prompt": "For each certified hire, attach W-2 wages and a payroll register showing hours worked. Mark whether the hire cleared 120 hours for the 25 percent tier or 400 hours for the 40 percent tier on the $6,000 wage base.",
-          "example": "One certified hire worked 450 hours, clearing the 400-hour tier, so 40 percent of $6,000 yields $2,400. Another worked only 20 hours in the year, which yields zero credit [Jason D. Knott — RmnPUe0eO7s @ 00:11:55]. W-2 wages and the payroll register for both are pulled before Form 5884 is prepared [Buffalo Tax Strategies — AUiM2KAknsw @ 00:03:38]."
+          "example": "One certified hire worked 400 hours, clearing the 400-hour tier, so 40 percent of $6,000 yields $2,400. Another worked only 20 hours in the year, which yields zero credit [Jason D. Knott — RmnPUe0eO7s @ 00:11:55]. W-2 wages and the payroll register for both are pulled before Form 5884 is prepared [Buffalo Tax Strategies — AUiM2KAknsw @ 00:03:38]."
         },
         {
           "name": "vendor_fee_and_booking",
@@ -393,7 +393,7 @@
       "worksheet_id": "ws-06",
       "number": 6,
       "title": "Contingency Fee Vetting and Reverse-Audit Recovery Plan",
-      "purpose": "Vet every contingency or shared-savings arrangement against a defensible baseline, then run your own look-back across sales tax, workers' comp, customs, CAM, and contractor rates to find overpayments the other side's audit will never surface.",
+      "purpose": "Vet every contingency or shared-savings arrangement against a defensible baseline, then run your own look-back across sales tax, workers' comp, customs, CAM, and contractor rates to find overpayments the other side's audit will never surface. [USA Senior Laws Guide — LopTSxbolHY @ 00:11:48] [VMuMGmjYplc @ 00:22:59]",
       "chapter_ref": "Q11-Q12",
       "instructions": [
         "Get the fee percentage, billing trigger, and full scope in writing before any contingency firm touches your records.",

@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners agree interchange, not processor markup, is the margin pool: Sean Jones puts it at 75 to 90 percent of card fees, and VeraSave's Jeremy Layton says interchange drives 80 to 90 percent of delivered savings. Only business, corporate, purchasing and government cards benefit, via a Level 3-capable gateway. The street mechanics are statement-driven: flag standard and EIRF downgrades, fix batch timing, and pass real line items. Quoted Visa spreads run 75 to 120 basis points, and Jones reports one client saving $35,000 per month. Visa CEDP changed the rules: Level 2 programs retired in April 2026, a 0.05 percent fee now applies to enhanced-data transactions, and unverified merchants get no Level 3 rate. Practitioners split on whether Level 3 can be automatic, and the 8th Circuit's October 2026 debit ruling has not yet moved the 21 cent cap. [TouchSuite — mFDxx7C-_EA @ 00:00:02]
+Practitioners agree interchange, not processor markup, is the margin pool: Sean Jones puts it at 75 to 90 percent of card fees, and VeraSave's Jeremy Layton says interchange drives 80 to 90 percent of delivered savings. Only business, corporate, purchasing and government cards benefit, via a Level 3-capable gateway. The street mechanics are statement-driven: flag standard and EIRF downgrades, fix batch timing, and pass real line items. Quoted Visa spreads run 75 to 120 basis points, and Jones reports one client saving $35,000 per month. Visa CEDP changed the rules: Level 2 programs retired in April 2026, a 0.05 percent fee now applies to enhanced-data transactions, and unverified merchants get no Level 3 rate. Practitioners split on whether Level 3 can be automatic, and the 8th Circuit's October 2026 debit ruling has not yet moved the 21 cent cap. [TouchSuite — mFDxx7C-_EA @ 00:00:02] [AKvayIEwefA @ 00:48:15] [AKvayIEwefA @ 00:18:34]
 
 ### Key Metrics
 
@@ -29,13 +29,13 @@ On the debit side, the consensus is about pass-through, not optimization tricks.
 
 | Consensus Point | What the Practitioners Report | Operator Takeaway | Expert Source |
 | --- | --- | --- | --- |
-| Interchange dominates the merchant fee stack | Interchange runs 75 to 90 percent of card fees and goes to issuing banks | Audit interchange categories before arguing about processor markup percentages with merchants | Sean Jones Revolution Payments ([vVvGM8Rlor8 @ 00:00:15]) |
-| Delivered savings come mostly from interchange | VeraSave says 80 to 90 percent of the savings it delivers come from interchange | Target B2B merchants where interchange levers produce the bulk of savings | CCSalesPro ([KlaksrooZhw @ 00:05:11]) |
-| Only commercial cards benefit from enhanced data | Business, corporate, purchasing and government cards benefit; consumer cards generally do not | Size the opportunity against business-card volume, never against total processing volume | TouchSuite ([60QTYm0QFZU @ 00:00:22]) |
-| Not every B2B card actually qualifies | Roughly 30 percent of B2B transactions miss out because personal-liability cards are excluded | Discount projected savings for personal-liability cards hiding inside the commercial volume | CCSalesPro ([tG2nIK3Th4Q @ 00:10:18]) |
-| The gateway is the hard prerequisite | Credit card terminals do not support Level 3 line-item detail on their own | Move commercial volume onto a Level 3-capable gateway before projecting any savings | Sean Jones Revolution Payments ([QBl05xxHst0 @ 00:02:31]) |
-| Verification now decides Level 3 eligibility | Unverified merchants get no Level 3 rate regardless of the data they send in | Treat CEDP verification status as the first check on every commercial deal | PayTrace ([5z1bCzU6Luw @ 00:26:40]) |
-| Debit savings require true interchange-plus pricing | Some processors keep Durbin savings; merchants must demand true interchange-plus pricing instead | Convert tiered debit merchants to interchange-plus so rate cuts actually reach them | Merchant Doctor ([Hx-TboJVDyo @ 00:02:58]) |
+| Interchange dominates the merchant fee stack | Interchange runs 75 to 90 percent of card fees and goes to issuing banks | Audit interchange categories before arguing about processor markup percentages with merchants | [Sean Jones Revolution Payments — vVvGM8Rlor8 @ 00:00:15] |
+| Delivered savings come mostly from interchange | VeraSave says 80 to 90 percent of the savings it delivers come from interchange | Target B2B merchants where interchange levers produce the bulk of savings | [CCSalesPro — KlaksrooZhw @ 00:05:11] |
+| Only commercial cards benefit from enhanced data | Business, corporate, purchasing and government cards benefit; consumer cards generally do not | Size the opportunity against business-card volume, never against total processing volume | [TouchSuite — 60QTYm0QFZU @ 00:00:22] |
+| Not every B2B card actually qualifies | Roughly 30 percent of B2B transactions miss out because personal-liability cards are excluded | Discount projected savings for personal-liability cards hiding inside the commercial volume | [CCSalesPro — tG2nIK3Th4Q @ 00:10:18] |
+| The gateway is the hard prerequisite | Credit card terminals do not support Level 3 line-item detail on their own | Move commercial volume onto a Level 3-capable gateway before projecting any savings | [Sean Jones Revolution Payments — QBl05xxHst0 @ 00:02:31] |
+| Verification now decides Level 3 eligibility | Unverified merchants get no Level 3 rate regardless of the data they send in | Treat CEDP verification status as the first check on every commercial deal | [PayTrace — 5z1bCzU6Luw @ 00:26:40] |
+| Debit savings require true interchange-plus pricing | Some processors keep Durbin savings; merchants must demand true interchange-plus pricing instead | Convert tiered debit merchants to interchange-plus so rate cuts actually reach them | [Merchant Doctor — Hx-TboJVDyo @ 00:02:58] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ Visa's Commercial Enhanced Data Program rewired the mechanics. TouchSuite report
 
 | Mechanic | Number or Setting | How Operators Use It | Expert Source |
 | --- | --- | --- | --- |
-| Visa commercial rate with full enhanced data | 2.5 to 3 percent down to 1.75 percent, saving 75 to 120 bps | Multiply the spread against commercial card volume to size the proposal | PayTrace ([5z1bCzU6Luw @ 00:20:53]) |
-| Mastercard data rate 3 benchmark | About 1.9 percent for Mastercard data rate 3 transactions | Quote Mastercard commercial savings separately from the Visa spread | PayTrace ([5z1bCzU6Luw @ 00:22:35]) |
-| Visa commercial standard moved to Level 2 | 2.95 percent to 2.05 percent, a 90-point spread worth about $800 | Model the Level 2 move first and hold Level 3 as upside | CCSalesPro ([AKvayIEwefA @ 00:48:15]) |
-| Settlement timing before EIRF downgrade | Transactions not settled within 48 hours fall to EIRF | Set daily auto-batching so settlement matches the authorization date | CCSalesPro ([AKvayIEwefA @ 00:44:03]) |
-| CEDP participation fee on enhanced data | 0.05 percent on US commercial and small business Level 2 or Level 3 transactions | Stop sending Level 2 only where the fee buys no rate benefit | TouchSuite ([mFDxx7C-_EA @ 00:00:02]) |
-| Non-verified merchant credit-back window | Higher rate paid up front, difference credited back roughly 10 to 15 days later | Track credit-backs on statements to confirm data is passing Visa checks | TouchSuite ([mFDxx7C-_EA @ 00:00:56]) |
-| ISO Amp proposal tool subscription pricing | $195 a month for 3 users, $29 per additional user | Budget the tool against residual gained from interchange-optimized proposals | CCSalesPro ([AKvayIEwefA @ 01:01:45]) |
+| Visa commercial rate with full enhanced data | 2.5 to 3 percent down to 1.75 percent, saving 75 to 120 bps | Multiply the spread against commercial card volume to size the proposal | [PayTrace — 5z1bCzU6Luw @ 00:20:53] |
+| Mastercard data rate 3 benchmark | About 1.9 percent for Mastercard data rate 3 transactions | Quote Mastercard commercial savings separately from the Visa spread | [PayTrace — 5z1bCzU6Luw @ 00:22:35] |
+| Visa commercial standard moved to Level 2 | 2.95 percent to 2.05 percent, a 90-point spread worth about $800 | Model the Level 2 move first and hold Level 3 as upside | [CCSalesPro — AKvayIEwefA @ 00:48:15] |
+| Settlement timing before EIRF downgrade | Transactions not settled within 48 hours fall to EIRF | Set daily auto-batching so settlement matches the authorization date | [CCSalesPro — AKvayIEwefA @ 00:44:03] |
+| CEDP participation fee on enhanced data | 0.05 percent on US commercial and small business Level 2 or Level 3 transactions | Stop sending Level 2 only where the fee buys no rate benefit | [TouchSuite — mFDxx7C-_EA @ 00:00:02] |
+| Non-verified merchant credit-back window | Higher rate paid up front, difference credited back roughly 10 to 15 days later | Track credit-backs on statements to confirm data is passing Visa checks | [TouchSuite — mFDxx7C-_EA @ 00:00:56] |
+| ISO Amp proposal tool subscription pricing | $195 a month for 3 users, $29 per additional user | Budget the tool against residual gained from interchange-optimized proposals | [CCSalesPro — AKvayIEwefA @ 01:01:45] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ The third fault line is who gets paid for the savings and how hard to push the d
 
 | Fault Line | Aggressive or Alternative Playbook | Counter Playbook | Expert Source |
 | --- | --- | --- | --- |
-| Whether Level 3 qualification is automatic or verified | Revolution Payments promises to automatically update all of your transactions to Level 3 | Jenks models Visa commercial only to Level 2 because Level 3 is not guaranteed | Sean Jones Revolution Payments ([vVvGM8Rlor8 @ 00:01:23]); CCSalesPro ([AKvayIEwefA @ 00:48:15]) |
-| How large the Level 3 interchange spread really is | Headline claim that Level 3 cuts commercial interchange by 1% and more | Same video's worked Visa example is 1.9% versus 2.7%, an 80 basis point gap | Sean Jones Revolution Payments ([QBl05xxHst0 @ 00:01:27]) |
-| Which hardware or software path carries Level 3 data | Credit card terminals do not support Level 3, so move to a Level 3 capable gateway | Payment Alliance pitches PayTrace optimization through gateways, virtual terminals and recurring billing | Sean Jones Revolution Payments ([QBl05xxHst0 @ 00:02:31]); Payment Alliance ([DJ6yGG_L6uI @ 00:00:51]) |
-| Which merchant pricing model protects interchange savings | GoDaddy sells flat rate and calls interchange-plus less predictable because of processor markup | Merchant Doctor tells merchants to demand true interchange-plus to actually capture Durbin savings | GoDaddy ([bBK7nzs3_mQ @ 00:00:34]); Merchant Doctor ([Hx-TboJVDyo @ 00:02:58]) |
-| How the optimization provider itself gets paid | VeraSave takes a portion of savings for a set period and charges nothing otherwise | ISO Amp charges a flat $195 a month for 3 users plus $29 per additional user | CCSalesPro ([KlaksrooZhw @ 00:07:21]); CCSalesPro ([AKvayIEwefA @ 01:01:45]) |
-| Whether Visa CEDP data screening can be beaten | Sheppard says the screening could be gamed within a couple of months of launch | Layton expects Visa to double down and have this figured out by the end of 2026 | CCSalesPro ([KlaksrooZhw @ 00:20:31]); CCSalesPro ([KlaksrooZhw @ 00:24:54]) |
-| What the regulated debit interchange cap actually is | LawLens states 21 cents plus 0.05% plus 1 cent for fraud prevention on big banks | Merchant Doctor states 22 cents and .05%; Sheppard says 22 cents and five basis points or 21 cents | LawLens ([M4iOZn_3wng @ 00:00:19]); Merchant Doctor ([Hx-TboJVDyo @ 00:01:21]); CCSalesPro ([tG2nIK3Th4Q @ 00:46:16]) |
+| Whether Level 3 qualification is automatic or verified | Revolution Payments promises to automatically update all of your transactions to Level 3 | Jenks models Visa commercial only to Level 2 because Level 3 is not guaranteed | [Sean Jones Revolution Payments — vVvGM8Rlor8 @ 00:01:23]; [CCSalesPro — AKvayIEwefA @ 00:48:15] |
+| How large the Level 3 interchange spread really is | Headline claim that Level 3 cuts commercial interchange by 1% and more | Same video's worked Visa example is 1.9% versus 2.7%, an 80 basis point gap | [Sean Jones Revolution Payments — QBl05xxHst0 @ 00:01:27] |
+| Which hardware or software path carries Level 3 data | Credit card terminals do not support Level 3, so move to a Level 3 capable gateway | Payment Alliance pitches PayTrace optimization through gateways, virtual terminals and recurring billing | [Sean Jones Revolution Payments — QBl05xxHst0 @ 00:02:31]; [Payment Alliance — DJ6yGG_L6uI @ 00:00:51] |
+| Which merchant pricing model protects interchange savings | GoDaddy sells flat rate and calls interchange-plus less predictable because of processor markup | Merchant Doctor tells merchants to demand true interchange-plus to actually capture Durbin savings | [GoDaddy — bBK7nzs3_mQ @ 00:00:34]; [Merchant Doctor — Hx-TboJVDyo @ 00:02:58] |
+| How the optimization provider itself gets paid | VeraSave takes a portion of savings for a set period and charges nothing otherwise | ISO Amp charges a flat $195 a month for 3 users plus $29 per additional user | [CCSalesPro — KlaksrooZhw @ 00:07:21]; [CCSalesPro — AKvayIEwefA @ 01:01:45] |
+| Whether Visa CEDP data screening can be beaten | Sheppard says the screening could be gamed within a couple of months of launch | Layton expects Visa to double down and have this figured out by the end of 2026 | [CCSalesPro — KlaksrooZhw @ 00:20:31]; [CCSalesPro — KlaksrooZhw @ 00:24:54] |
+| What the regulated debit interchange cap actually is | LawLens states 21 cents plus 0.05% plus 1 cent for fraud prevention on big banks | Merchant Doctor states 22 cents and .05%; Sheppard says 22 cents and five basis points or 21 cents | [LawLens — M4iOZn_3wng @ 00:00:19]; [Merchant Doctor — Hx-TboJVDyo @ 00:01:21]; [CCSalesPro — tG2nIK3Th4Q @ 00:46:16] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ The economics check that trips up most merchants is whether savings ever reach t
 
 | Trap | Firsthand Cost or Trigger | Practitioner Warning | Expert Source |
 | --- | --- | --- | --- |
-| Weekly batching to avoid a 25-cent batch fee | 80% of transactions downgraded, roughly $1,000 a month lost to save about $2 | Settlement date must match authorization date, so switch the account to daily auto-batching | CCSalesPro ([mqEQN-xgAAk @ 00:04:03]) |
-| Missing sequential invoice number on B2B tickets | Downgrade moves the ticket from roughly 2.05 up to about 2.25 | Invoice and order number fields are part of the Level 2 data set and must be populated | CCSalesPro ([tG2nIK3Th4Q @ 00:12:28]) |
-| Sending Level 2 only on Visa commercial after April 2026 | About $2,790 a month versus $1,980 verified, roughly $600 a year worse than no data | Check what you send and what you pay, because the participation fee hits regardless | TouchSuite ([mFDxx7C-_EA @ 00:01:34]) |
-| Relying on CEDP Verified status staying put | Status flipped within one to two weeks and real data was flagged as fake | Merchants received six to eight different error codes during the chaotic rollout | CCSalesPro ([KlaksrooZhw @ 00:19:42]) |
-| Operating unverified while still sending enhanced data | Downgrades reach upwards of a full percent on affected commercial transactions | If you are not verified you do not get Level 3 regardless of the data sent | PayTrace ([5z1bCzU6Luw @ 00:28:04]) |
-| Tiered processors lumping debit into the qualified rate | Debit interchange of 1.6% plus 15 cents billed at about 2.25% plus 30 cents | Demand true interchange-plus or the processor pockets the Durbin savings | Practical Ecommerce ([LjfmC9EATic @ 00:06:24]) |
-| Statement fees that do not reconcile with the itemized lines | ISO Amp shows $536 itemized against a $721 statement total in the example | The proposal tool raises a red flag when itemized fees fail to match the total | CCSalesPro ([AKvayIEwefA @ 00:18:34]) |
+| Weekly batching to avoid a 25-cent batch fee | 80% of transactions downgraded, roughly $1,000 a month lost to save about $2 | Settlement date must match authorization date, so switch the account to daily auto-batching | [CCSalesPro — mqEQN-xgAAk @ 00:04:03] |
+| Missing sequential invoice number on B2B tickets | Downgrade moves the ticket from roughly 2.05 up to about 2.25 | Invoice and order number fields are part of the Level 2 data set and must be populated | [CCSalesPro — tG2nIK3Th4Q @ 00:12:28] |
+| Sending Level 2 only on Visa commercial after April 2026 | About $2,790 a month versus $1,980 verified, roughly $600 a year worse than no data | Check what you send and what you pay, because the participation fee hits regardless | [TouchSuite — mFDxx7C-_EA @ 00:01:34] |
+| Relying on CEDP Verified status staying put | Status flipped within one to two weeks and real data was flagged as fake | Merchants received six to eight different error codes during the chaotic rollout | [CCSalesPro — KlaksrooZhw @ 00:19:42] |
+| Operating unverified while still sending enhanced data | Downgrades reach upwards of a full percent on affected commercial transactions | If you are not verified you do not get Level 3 regardless of the data sent | [PayTrace — 5z1bCzU6Luw @ 00:28:04] |
+| Tiered processors lumping debit into the qualified rate | Debit interchange of 1.6% plus 15 cents billed at about 2.25% plus 30 cents | Demand true interchange-plus or the processor pockets the Durbin savings | [Practical Ecommerce — LjfmC9EATic @ 00:06:24] |
+| Statement fees that do not reconcile with the itemized lines | ISO Amp shows $536 itemized against a $721 statement total in the example | The proposal tool raises a red flag when itemized fees fail to match the total | [CCSalesPro — AKvayIEwefA @ 00:18:34] |
 
 > **OPERATOR GATE — Four checks before quoting any Level 2/3 or CEDP savings**
 > 

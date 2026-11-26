@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Wholesalers across these playbooks treat the assignment as the default cheap exit and the double close as the tool for three jobs: no-assignment contracts on bank, REO, HUD and auction inventory; hiding a fat spread from a squirmy seller or salty buyer; and showing up as buyer of record. Transactional funding bankrolls the A-to-B leg for minutes to a day, with no credit check, against a documented end buyer, typically costing 1-3% of the funded amount (quotes run from 0.5% to 4%, or $1,500-$5,000 flat). The switch point is the fight: Jamil Damji moved Key Glee's double-close trigger from $15,000 to $20,000, Brent Daniels and Lex Levinrad set it at $15,000 and $10,000, David Olds assigns up to $100,000, and Biz Matthew says assign no matter what. [Odardo LLC — aHsBrb_hBYw @ 00:02:08]
+Wholesalers across these playbooks treat the assignment as the default cheap exit and the double close as the tool for three jobs: no-assignment contracts on bank, REO, HUD and auction inventory; hiding a fat spread from a squirmy seller or salty buyer; and showing up as buyer of record. Transactional funding bankrolls the A-to-B leg for minutes to a day, with no credit check, against a documented end buyer, typically costing 1-3% of the funded amount (quotes run from 0.5% to 4%, or $1,500-$5,000 flat). The switch point is the fight: Jamil Damji moved Key Glee's double-close trigger from $15,000 to $20,000, Brent Daniels and Lex Levinrad set it at $15,000 and $10,000, David Olds assigns up to $100,000, and Biz Matthew says assign no matter what. [Odardo LLC — aHsBrb_hBYw @ 00:02:08] [1CnG4yCPR4M @ 00:07:23] [aHsBrb_hBYw @ 00:03:34]
 
 ### Key Metrics
 
@@ -29,13 +29,13 @@ Transactional funding is the glue, and its definition barely moves from speaker 
 
 | Consensus Mechanic | What the Practitioner Says | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
-| Assignment runs on three words in the contract | Put your name plus 'and or assigns' on the purchase contract to transfer your rights | No closing table, no cash posted, fee wired to you by title | Lex Levinrad Real Estate Training and Coaching ([ogZEBPqsJc4 @ 00:00:59]) |
-| Assignment means one closing and one deed | You sell rights in the contract, seller deeds straight to your buyer, you never go on title | Cheapest path, but your fee prints on the closing statement for all to see | Odardo LLC ([aHsBrb_hBYw @ 00:00:55]) |
-| Bank, agency, and auction deals block assignment entirely | No 'and or assigns' on bank-owned, short sales, Fannie Mae, Freddie Mac, HUD, Hubzu or auction.com | Plan a double close with transactional funding for all of this inventory | Lex Levinrad Real Estate Training and Coaching ([ogZEBPqsJc4 @ 00:02:57]) |
-| Double close puts you briefly on title | Lender wires funds, you own the property for all of 15 minutes, second recording follows | Second recordation pays the lender out and your profit is the difference | Jamil Damji ([bnkxqdwWmdQ @ 00:00:54]) |
-| Transactional funding covers the whole A-to-B leg | Typically 100% of purchase and closing fees with no personal qualification like credit | Zero out-of-pocket cash for the wholesaler on a back-to-back double close | Flipping Mastery TV ([qWrqNQvtTO8 @ 00:01:37]) |
-| An end buyer must be locked before funds release | Transactional lender typically requires the borrower to have already found the end buyer | No buyer or a month-out conventional buyer means private or hard money instead | The Virtual Investor ([kCbwtS3VKw4 @ 00:02:27]) |
-| Title company must be double close friendly | Not every title company handles double closes, so partner with one that actually does | Vet your closer before you contract, or the deal stalls at the table | Fuel My Deal ([y5I0Ma11ptA @ 00:02:20]) |
+| Assignment runs on three words in the contract | Put your name plus 'and or assigns' on the purchase contract to transfer your rights | No closing table, no cash posted, fee wired to you by title | [Lex Levinrad Real Estate Training and Coaching — ogZEBPqsJc4 @ 00:00:59] |
+| Assignment means one closing and one deed | You sell rights in the contract, seller deeds straight to your buyer, you never go on title | Cheapest path, but your fee prints on the closing statement for all to see | [Odardo LLC — aHsBrb_hBYw @ 00:00:55] |
+| Bank, agency, and auction deals block assignment entirely | No 'and or assigns' on bank-owned, short sales, Fannie Mae, Freddie Mac, HUD, Hubzu or auction.com | Plan a double close with transactional funding for all of this inventory | [Lex Levinrad Real Estate Training and Coaching — ogZEBPqsJc4 @ 00:02:57] |
+| Double close puts you briefly on title | Lender wires funds, you own the property for all of 15 minutes, second recording follows | Second recordation pays the lender out and your profit is the difference | [Jamil Damji — bnkxqdwWmdQ @ 00:00:54] |
+| Transactional funding covers the whole A-to-B leg | Typically 100% of purchase and closing fees with no personal qualification like credit | Zero out-of-pocket cash for the wholesaler on a back-to-back double close | [Flipping Mastery TV — qWrqNQvtTO8 @ 00:01:37] |
+| An end buyer must be locked before funds release | Transactional lender typically requires the borrower to have already found the end buyer | No buyer or a month-out conventional buyer means private or hard money instead | [The Virtual Investor — kCbwtS3VKw4 @ 00:02:27] |
+| Title company must be double close friendly | Not every title company handles double closes, so partner with one that actually does | Vet your closer before you contract, or the deal stalls at the table | [Fuel My Deal — y5I0Ma11ptA @ 00:02:20] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ The double close carries hard costs on top of the funding fee. David Olds walks 
 
 | Line Item | Figure Quoted | Deal Math / How It Hits | Expert Source |
 | --- | --- | --- | --- |
-| Standard same-day transactional funding fee | 1% to 3% of the loan amount | A $100,000 loan costs the wholesaler $1,000 to $3,000 | The Virtual Investor ([kCbwtS3VKw4 @ 00:06:31]) |
-| Wide-band transactional funding fee | 1% to 4% of loan, or $1,500 to $5,000 flat | $87,356 funded at 2% costs $1,747.12 even if repaid in five minutes | Flipping Mastery TV ([qWrqNQvtTO8 @ 00:02:09]) |
-| Low-end funding fee for agent-investors | Half a percent to 2% of the purchase price | $500 to $2,000 on $100,000, roughly $3,000 once transfer taxes land | Gerald Harris ([0Nli9p7r9jI @ 00:04:01]) |
-| Negotiated repeat-borrower origination fee | About $1,000 after building a reputation with the lender | Down from a point or two; use a local funder, not a national company | Brent Daniels - Wholesaling Inc ([1CnG4yCPR4M @ 00:05:53]) |
-| Late-closing interest on a slipped deal | 12% annualized after the one-to-three-day window closes | A $150,000 loan costs $3,000 plus about $50 per day | The Virtual Investor ([kCbwtS3VKw4 @ 00:07:16]) |
-| Time-based funding for whole-tail resales | 18% interest with no prepayment penalty from a Phoenix lender | About $6,000 in fees over 60 days on a $250,000 retail sale | Flipping Mastery TV ([qWrqNQvtTO8 @ 00:05:27]) |
-| Purchase-side closing costs on a double close | $2,500 to $4,000 eaten by the wholesaler per deal | You pay them because the seller was promised all closing costs covered | Brent Daniels - Wholesaling Inc ([1CnG4yCPR4M @ 00:09:48]) |
+| Standard same-day transactional funding fee | 1% to 3% of the loan amount | A $100,000 loan costs the wholesaler $1,000 to $3,000 | [The Virtual Investor — kCbwtS3VKw4 @ 00:06:31] |
+| Wide-band transactional funding fee | 1% to 4% of loan, or $1,500 to $5,000 flat | $87,356 funded at 2% costs $1,747.12 even if repaid in five minutes | [Flipping Mastery TV — qWrqNQvtTO8 @ 00:02:09] |
+| Low-end funding fee for agent-investors | Half a percent to 2% of the purchase price | $500 to $2,000 on $100,000, roughly $3,000 once transfer taxes land | [Gerald Harris — 0Nli9p7r9jI @ 00:04:01] |
+| Negotiated repeat-borrower origination fee | About $1,000 after building a reputation with the lender | Down from a point or two; use a local funder, not a national company | [Brent Daniels - Wholesaling Inc — 1CnG4yCPR4M @ 00:05:53] |
+| Late-closing interest on a slipped deal | 12% annualized after the one-to-three-day window closes | A $150,000 loan costs $3,000 plus about $50 per day | [The Virtual Investor — kCbwtS3VKw4 @ 00:07:16] |
+| Time-based funding for whole-tail resales | 18% interest with no prepayment penalty from a Phoenix lender | About $6,000 in fees over 60 days on a $250,000 retail sale | [Flipping Mastery TV — qWrqNQvtTO8 @ 00:05:27] |
+| Purchase-side closing costs on a double close | $2,500 to $4,000 eaten by the wholesaler per deal | You pay them because the seller was promised all closing costs covered | [Brent Daniels - Wholesaling Inc — 1CnG4yCPR4M @ 00:09:48] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ The funding leg itself splits into competing playbooks. Brent Daniels separates 
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Fee level that triggers a double close instead of assigning | Levinrad considers a double close once the assignment fee rises above roughly $10,000 | Olds assigns anything up to $100,000 and relies on a big buyer deposit | Lex Levinrad Real Estate Training and Coaching ([ogZEBPqsJc4 @ 00:02:14]); David Olds REI ([oXZTulq2Qx0 @ 00:03:22]) |
-| How the Key Glee threshold evolved after real closings | The Key Glee team originally double closed whenever the profit exceeded $15,000 on a deal | The team now assigns at $20,000 or less after seeing that sellers rarely object | Jamil Damji ([KMD0dZIIYwc @ 00:02:12]) |
-| Default posture for the whole wholesale business | Biz Matthew treats assignments as the way to go, even on very large fees | Levinrad double closes almost all deals because bank-owned inventory cannot be assigned | Biz Matthew ([ntGitnGf_xo @ 00:05:13]); Lex Levinrad Real Estate Training and Coaching ([ogZEBPqsJc4 @ 00:02:29]) |
-| Which party the double close is meant to calm | Daniels warns that salty cash buyers chip at fees, so new operators double close above $15,000 | Biz Matthew double closes mainly to keep a paranoid seller at ease at the table | Brent Daniels - Wholesaling Inc ([1CnG4yCPR4M @ 00:07:52]); Biz Matthew ([ntGitnGf_xo @ 00:01:40]) |
-| Exit route for a licensed agent who wants to wholesale | Harris tells agents to close and resell with transactional funding as the cleaner path | Daniels notes that assignments keep more money and carry less paperwork once trust exists | Gerald Harris ([0Nli9p7r9jI @ 00:06:37]); Brent Daniels - Wholesaling Inc ([1CnG4yCPR4M @ 00:12:25]) |
-| Where the money for the A to B leg comes from | In a double escrow the cash buyer funds flow through the wholesaler to the seller | In a double close the wholesaler wires their own cash or brings in a transactional lender | Brent Daniels - Wholesaling Inc ([1CnG4yCPR4M @ 00:04:21]) |
-| Funding a longer hold or a deal without a buyer | The Virtual Investor switches to private or hard money when no buyer is ready | Norton uses an 18% Phoenix transactional lender for a 30 to 90 day wholetail | The Virtual Investor ([kCbwtS3VKw4 @ 00:02:45]); Flipping Mastery TV ([qWrqNQvtTO8 @ 00:05:27]) |
+| Fee level that triggers a double close instead of assigning | Levinrad considers a double close once the assignment fee rises above roughly $10,000 | Olds assigns anything up to $100,000 and relies on a big buyer deposit | [Lex Levinrad Real Estate Training and Coaching — ogZEBPqsJc4 @ 00:02:14]; [David Olds REI — oXZTulq2Qx0 @ 00:03:22] |
+| How the Key Glee threshold evolved after real closings | The Key Glee team originally double closed whenever the profit exceeded $15,000 on a deal | The team now assigns at $20,000 or less after seeing that sellers rarely object | [Jamil Damji — KMD0dZIIYwc @ 00:02:12] |
+| Default posture for the whole wholesale business | Biz Matthew treats assignments as the way to go, even on very large fees | Levinrad double closes almost all deals because bank-owned inventory cannot be assigned | [Biz Matthew — ntGitnGf_xo @ 00:05:13]; [Lex Levinrad Real Estate Training and Coaching — ogZEBPqsJc4 @ 00:02:29] |
+| Which party the double close is meant to calm | Daniels warns that salty cash buyers chip at fees, so new operators double close above $15,000 | Biz Matthew double closes mainly to keep a paranoid seller at ease at the table | [Brent Daniels - Wholesaling Inc — 1CnG4yCPR4M @ 00:07:52]; [Biz Matthew — ntGitnGf_xo @ 00:01:40] |
+| Exit route for a licensed agent who wants to wholesale | Harris tells agents to close and resell with transactional funding as the cleaner path | Daniels notes that assignments keep more money and carry less paperwork once trust exists | [Gerald Harris — 0Nli9p7r9jI @ 00:06:37]; [Brent Daniels - Wholesaling Inc — 1CnG4yCPR4M @ 00:12:25] |
+| Where the money for the A to B leg comes from | In a double escrow the cash buyer funds flow through the wholesaler to the seller | In a double close the wholesaler wires their own cash or brings in a transactional lender | [Brent Daniels - Wholesaling Inc — 1CnG4yCPR4M @ 00:04:21] |
+| Funding a longer hold or a deal without a buyer | The Virtual Investor switches to private or hard money when no buyer is ready | Norton uses an 18% Phoenix transactional lender for a 30 to 90 day wholetail | [The Virtual Investor — kCbwtS3VKw4 @ 00:02:45]; [Flipping Mastery TV — qWrqNQvtTO8 @ 00:05:27] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ The remaining traps are operational, and they hit after the deal looks locked. F
 
 | Failure Mode | What Happened Or Was Measured | Operator Countermove | Expert Source |
 | --- | --- | --- | --- |
-| Fee shock blows up the closing table | A buyer and a seller both walked from a Norton closing over a fee judged too high | Double close to hide the spread once the fee reaches $25,000 to $30,000 | Flipping Mastery TV ([qWrqNQvtTO8 @ 00:04:15]) |
-| Title company refuses to use buyer money for leg one | Some title companies will not let the wholesaler use buyer funds for their own purchase | Ask early how each leg must be funded and read the second-closing delay terms | Odardo LLC ([aHsBrb_hBYw @ 00:02:08]) |
-| Bank-owned and agency contracts that cannot be assigned | No and-or-assigns on bank, Hubzu, auction.com, Fannie Mae, Freddie Mac or HUD deals | Double close with a transactional funding company, minding the Fannie Mae 20% resale limit | Lex Levinrad Real Estate Training and Coaching ([ogZEBPqsJc4 @ 00:02:44]); Lex Levinrad Real Estate Training and Coaching ([ogZEBPqsJc4 @ 00:04:13]) |
-| An FHA end buyer cannot take the deal | The FHA rule requires the owner of record, bars assignment, and generally excludes 90-day resales | Route wholesale deals to cash buyers or private money instead of FHA buyers | Odardo LLC ([aHsBrb_hBYw @ 00:03:34]) |
-| An assigned deal records low and kills the buyer's appraisal | A deal records at $150,000 even though the buyer paid $200,000, so lenders under-appraise | Double close large spreads so the recording shows the buyer's actual purchase price | Jamil Damji ([KMD0dZIIYwc @ 00:03:47]); Brent Daniels - Wholesaling Inc ([1CnG4yCPR4M @ 00:11:23]) |
-| Requesting funds without a confirmed end buyer | Lenders require a confirmed, well documented end buyer, and fees add up on long holds | Sign and document the B to C contract before submitting the deal for funding | Brett Flory ([QQEovor5ZiA @ 00:01:59]); Kemedia ([VXAZ4iN4Ha0 @ 00:00:36]) |
-| A double close shifts the tax treatment of the profit | Biz Matthew says assignment fees count as earned income while double closes risk capital gains | Biz Matthew assigns when possible to avoid that extra tax burden on profit | Biz Matthew ([ntGitnGf_xo @ 00:08:03]) |
+| Fee shock blows up the closing table | A buyer and a seller both walked from a Norton closing over a fee judged too high | Double close to hide the spread once the fee reaches $25,000 to $30,000 | [Flipping Mastery TV — qWrqNQvtTO8 @ 00:04:15] |
+| Title company refuses to use buyer money for leg one | Some title companies will not let the wholesaler use buyer funds for their own purchase | Ask early how each leg must be funded and read the second-closing delay terms | [Odardo LLC — aHsBrb_hBYw @ 00:02:08] |
+| Bank-owned and agency contracts that cannot be assigned | No and-or-assigns on bank, Hubzu, auction.com, Fannie Mae, Freddie Mac or HUD deals | Double close with a transactional funding company, minding the Fannie Mae 20% resale limit | [Lex Levinrad Real Estate Training and Coaching — ogZEBPqsJc4 @ 00:02:44]; [Lex Levinrad Real Estate Training and Coaching — ogZEBPqsJc4 @ 00:04:13] |
+| An FHA end buyer cannot take the deal | The FHA rule requires the owner of record, bars assignment, and generally excludes 90-day resales | Route wholesale deals to cash buyers or private money instead of FHA buyers | [Odardo LLC — aHsBrb_hBYw @ 00:03:34] |
+| An assigned deal records low and kills the buyer's appraisal | A deal records at $150,000 even though the buyer paid $200,000, so lenders under-appraise | Double close large spreads so the recording shows the buyer's actual purchase price | [Jamil Damji — KMD0dZIIYwc @ 00:03:47]; [Brent Daniels - Wholesaling Inc — 1CnG4yCPR4M @ 00:11:23] |
+| Requesting funds without a confirmed end buyer | Lenders require a confirmed, well documented end buyer, and fees add up on long holds | Sign and document the B to C contract before submitting the deal for funding | [Brett Flory — QQEovor5ZiA @ 00:01:59]; [Kemedia — VXAZ4iN4Ha0 @ 00:00:36] |
+| A double close shifts the tax treatment of the profit | Biz Matthew says assignment fees count as earned income while double closes risk capital gains | Biz Matthew assigns when possible to avoid that extra tax burden on profit | [Biz Matthew — ntGitnGf_xo @ 00:08:03] |
 
 > **OPERATOR GATE — Pre-Close Kill Switch Checks**
 > 

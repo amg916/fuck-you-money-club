@@ -8,7 +8,7 @@
       "subtitle": "Account setup, VIN-first insurance, one vehicle, renter vetting, weekly pricing",
       "caption": "Fleet operators sequence the launch so the costly mistakes happen on paper, not after the truck is bought: quote insurance on the VIN, start with one vehicle, and refuse renters who arrive without a limousine license and full payment.",
       "assumptions_note": "Step order follows the practitioner gates as reported. The $600 Suburban rate and $794 Houston permit stickers are single-operator figures, not market-wide rates.",
-      "note": "Sources are Norman Tutorials (70EXcECzC70 @ 00:01:33), TJackk (GBM9d0WqM-0 @ 00:20:42, 9mwQox6xtqw @ 00:02:56, 4NPuQA-V4ZA @ 00:04:57, UTnHLaPqh1s @ 00:04:02), and Rideshare Professor (tKKCFcEvdl4 @ 00:05:29, 7e3yD_HEDec @ 00:01:28, 4Y5_eWf85tM @ 00:13:13). [TJackk — GBM9d0WqM-0 @ 00:20:42]",
+      "note": "Sources are Norman Tutorials (70EXcECzC70 @ 00:01:33), TJackk (GBM9d0WqM-0 @ 00:20:42, 9mwQox6xtqw @ 00:02:56, 4NPuQA-V4ZA @ 00:04:57, UTnHLaPqh1s @ 00:04:02), and Rideshare Professor (tKKCFcEvdl4 @ 00:05:29, 7e3yD_HEDec @ 00:01:28, 4Y5_eWf85tM @ 00:13:13). [TJackk — GBM9d0WqM-0 @ 00:20:42] [706e4cdleYQ @ 00:06:24] [TJackk — 9mwQox6xtqw @ 00:02:56]",
       "stages": [
         {
           "step": "01",
@@ -50,7 +50,7 @@
       "subtitle": "Monthly economics of a cheap economy car rented weekly to gig drivers",
       "caption": "Etienne Elsaesser strips the influencer math on a $3,000-$6,000 Corolla-class rental down to about $700 net per car per month once insurance, maintenance, a total-loss reserve, processing, and cleaning are paid.",
       "assumptions_note": "Gross and net endpoints are as stated by Etienne Elsaesser; intermediate stages are simple subtraction of the stated deductions, and insurance is reported as $300 or more, so the post-insurance stage is an upper bound.",
-      "note": "Etienne Elsaesser (amfsF8yd5hg @ 00:06:15, l8b3Oi2g48I @ 00:00:00); $400+ per week yielding a $1,600 monthly minimum per Alex Auto (Sukdr8-ecMM @ 00:05:14). [Etienne Elsaesser — APhEXHTB4uU @ 00:05:22]",
+      "note": "Etienne Elsaesser (amfsF8yd5hg @ 00:06:15, l8b3Oi2g48I @ 00:00:00); $400+ per week yielding a $1,600 monthly minimum per Alex Auto (Sukdr8-ecMM @ 00:05:14). [Etienne Elsaesser — APhEXHTB4uU @ 00:05:22] [fPh6slkW9Tk @ 00:06:43] [AutoMarketplace — DiLCf_drK0E @ 00:12:28]",
       "stages": [
         {
           "label": "Monthly gross at $400+ per week",
@@ -193,7 +193,7 @@
       "subtitle": "Four gates before taking direct bookings",
       "caption": "Operators who left the app agree Uber Black is a launchpad, not a business. Black Truck Mick grossed $15,070 in month one on a rented SUV, but only after pricing for the day and moving direct work to $100 an hour.",
       "assumptions_note": "Gate order is an editorial sequence of practitioner gates; rates and the $300 daily break-even reflect one rented SUV costing $1,250 a week.",
-      "note": "Fares and Frustrations (_UpXw8QDal8 @ 00:06:26), Business with Mide (4TzKcRuyrHY @ 00:00:44), Black Truck Mick (uODRGjORQF4 @ 00:10:28, uODRGjORQF4 @ 00:14:11), My Chauffeur Life (Y-1AudoR8JA @ 00:04:09), and Luxury Transportation Academy / Podcast (yg-RtCxYcG8 @ 00:09:02). [Fares and Frustrations — _UpXw8QDal8 @ 00:03:43]",
+      "note": "Fares and Frustrations (_UpXw8QDal8 @ 00:06:26), Business with Mide (4TzKcRuyrHY @ 00:00:44), Black Truck Mick (uODRGjORQF4 @ 00:10:28, uODRGjORQF4 @ 00:14:11), My Chauffeur Life (Y-1AudoR8JA @ 00:04:09), and Luxury Transportation Academy / Podcast (yg-RtCxYcG8 @ 00:09:02). [Fares and Frustrations — _UpXw8QDal8 @ 00:03:43] [d5fglf-rFOc @ 00:14:25] [oDmpBy9CTek @ 00:09:13] [Black Truck Mick — uODRGjORQF4 @ 00:16:19] [Black Truck Mick — uODRGjORQF4 @ 00:00:00]",
       "nodes": [
         {
           "gate": "G1",
@@ -229,7 +229,7 @@
       "subtitle": "The software spokes around an off-Turo rental operator",
       "caption": "After Turo revoked the unofficial API access Fleetwire and CarSync relied on, operators converged on a direct website plus automated contracts, payment links, e-signatures, and double-booking blocks.",
       "assumptions_note": "Pricing is as quoted by each speaker at the time; Brandon Duff reported a $34 Fleetwire entry plan versus the roughly $20 tier cited by Alex Auto.",
-      "note": "Alex Auto (0Q8BZGkkigM @ 00:01:39, 0Q8BZGkkigM @ 00:05:17), Mike_Thebusinessman (1Va2FwAMf2A @ 00:05:18, 1Va2FwAMf2A @ 00:06:27, 1Va2FwAMf2A @ 00:17:13), and Fleet Brothers (VCL-xD3r5VU @ 00:01:08). [How To Mr — reD8ApAoQBQ @ 00:01:24]",
+      "note": "Alex Auto (0Q8BZGkkigM @ 00:01:39, 0Q8BZGkkigM @ 00:05:17), Mike_Thebusinessman (1Va2FwAMf2A @ 00:05:18, 1Va2FwAMf2A @ 00:06:27, 1Va2FwAMf2A @ 00:17:13), and Fleet Brothers (VCL-xD3r5VU @ 00:01:08). [How To Mr — reD8ApAoQBQ @ 00:01:24] [Alex Auto — 0Q8BZGkkigM @ 00:03:50] [c8x4Whu0UNg @ 00:08:27]",
       "center": {
         "role": "Off-Turo rental operator",
         "headcount": "Owner plus two staff accounts on the Fleetwire entry tier",
@@ -266,7 +266,7 @@
       "subtitle": "Khushnud Numonov's EPN, TCP filing, commercial premium, and card fee",
       "caption": "The TCP belongs inside an LLC or corporation and dies on sequencing errors; the bigger bill is the commercial premium, which Khushnud Numonov paid upfront on a 0 percent APR card instead of a 23.8 percent APR loan.",
       "assumptions_note": "Bucket figures are as reported by Khushnud Numonov; the total range is the arithmetic sum of the buckets, with the low end on Class B and the high end on Class A. Airport permits are excluded because no cost was given.",
-      "note": "Khushnud Numonov (67saVKNzHxc @ 00:07:16, 67saVKNzHxc @ 00:10:24, IqvMzwtwzrI @ 00:05:26, IqvMzwtwzrI @ 00:10:07). [Rideshare Professor — sYJ0eQpgXks @ 00:05:27]",
+      "note": "Khushnud Numonov (67saVKNzHxc @ 00:07:16, 67saVKNzHxc @ 00:10:24, IqvMzwtwzrI @ 00:05:26, IqvMzwtwzrI @ 00:10:07). [Rideshare Professor — sYJ0eQpgXks @ 00:05:27] [IqvMzwtwzrI @ 00:08:41] [Money Prism — tNUrWA8I5bI @ 00:19:23] [IqvMzwtwzrI @ 00:06:54]",
       "total_range": "About $9,516 to $10,016",
       "buckets": [
         {

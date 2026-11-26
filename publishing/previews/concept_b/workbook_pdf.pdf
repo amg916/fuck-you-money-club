@@ -597,7 +597,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
 endobj
 33 0 obj
-<< /Length 3602 >>
+<< /Length 3627 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -610,7 +610,7 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 605.83 Tm (ws-04) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (Build a claim file that connects the deceased owner, claimant, property, required evidence, and applicable) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 536.73 Tm (filing process. Separate county surplus work from state unclaimed-property procedures, then establish) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (practical document collection, communication, and follow-up controls.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (practical document collection, communication, and follow-up controls. [DMdtmrWAO6c @ 00:11:16]) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 499.27 Tm (Chapter Ref) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (Q7-Q8) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Instructions) Tj ET
@@ -773,7 +773,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
 endobj
 41 0 obj
-<< /Length 3826 >>
+<< /Length 3762 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -785,33 +785,33 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-05) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Turn probate records and property leads into researched opportunities without confusing contact data, family) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (identity, or apparent equity with a closable transaction. Establish a bounded sourcing test, respectful) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (outreach, verified ownership, and a cure budget before committing further.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q9-Q10) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Start with a defined research sample and record why each retained property deserves more investigation.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Preserve source settings, contact requirements, ownership notes, and exclusions so the qualification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (process can be reviewed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Keep wrong numbers, unanswered calls, located owners, and willing sellers as distinct outcomes in the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (contact record.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Build the ownership and death timeline before treating an apparent heir or fractional interest as verified.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Compare the complete cure burden with the available spread and record an explicit proceed, hold, or reject) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (decision.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 309.60 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Name: lead_source_and_initial_sample) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Prompt: Choose the initial probate or ownership-problem lead source and define a manageable research) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (sample. Explain what direct collection or purchased data contributes, how candidates will be ranked, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (what evidence must emerge before expanding beyond the first sample.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Example: I will use Fricke's starting structure: assemble 50-100 visibly distressed properties, research an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (initial subset, and rank the best 10-20. The ranking will identify candidates for deeper ownership) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (investigation rather than imply completed transactions. I will keep address-specific findings with the sample) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (instead of scaling immediately into a larger purchased database. [Courtney Fricke - W-FX20iI9Jk @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (00:20:03]) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Name: historical_search_and_contact_filters) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Prompt: Record the historical filing window, property availability selection, geographic filters, and required) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (contact fields. Explain how you will preserve contact quality when volume declines and verify the selected) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (outreach, verified ownership, and a cure budget before committing further. [Courtney Fricke - -QzABvCmtVc) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 530.92 Tm (@ 00:05:48]) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 508.70 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 477.05 Tm (Q9-Q10) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 454.82 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Start with a defined research sample and record why each retained property deserves more investigation.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Preserve source settings, contact requirements, ownership notes, and exclusions so the qualification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (process can be reviewed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Keep wrong numbers, unanswered calls, located owners, and willing sellers as distinct outcomes in the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (contact record.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Build the ownership and death timeline before treating an apparent heir or fractional interest as verified.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (Compare the complete cure burden with the available spread and record an explicit proceed, hold, or reject) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (decision.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 294.37 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Name: lead_source_and_initial_sample) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Prompt: Choose the initial probate or ownership-problem lead source and define a manageable research) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (sample. Explain what direct collection or purchased data contributes, how candidates will be ranked, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (what evidence must emerge before expanding beyond the first sample.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Example: I will use Fricke's starting structure: assemble 50-100 visibly distressed properties, research an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (initial subset, and rank the best 10-20. The ranking will identify candidates for deeper ownership) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (investigation rather than imply completed transactions. I will keep address-specific findings with the sample) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (instead of scaling immediately into a larger purchased database. [Courtney Fricke - W-FX20iI9Jk @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (00:20:03]) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Name: historical_search_and_contact_filters) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Prompt: Record the historical filing window, property availability selection, geographic filters, and required) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 18 of 79) Tj ET
 endstream
 endobj
@@ -819,53 +819,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
 endobj
 43 0 obj
-<< /Length 5531 >>
+<< /Length 5598 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (year and complete qualifying record set before exporting the search results.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: I will treat Jonathan's reduction from 228 historical Los Angeles cases to 71 Available properties) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (with petitioner phone and email as a qualification example, not a conversion rate. My export notes will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (preserve those contact requirements and the selected filing window so a later review can explain the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (retained records. [probatedata - nRRFhMEip8c @ 00:04:43]) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: owner_variants_and_address_notes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: List owner-name variants, middle initials, suffixes, and property addresses requiring investigation.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Record findings beside the specific address rather than in an undifferentiated lead list, and identify the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (unresolved ownership condition that makes each candidate worth further research.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: My screening spreadsheet will retain the property address and the owner-name versions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (searched, including middle initials and suffixes. Following Fricke's approach, I will keep address-specific) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (research notes alongside that screening work. An unsuccessful search under one spelling will not become a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (blanket conclusion that the ownership problem cannot be investigated. [Courtney Fricke - W-FX20iI9Jk @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (00:14:16]) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: outreach_offer_and_removal_handling) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Describe the service offered in outreach and how the next contact will be chosen from the person's) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (response. Record any request for removal and explain how you will prevent a rejected lead from being) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (pursued indirectly through relatives.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: If the executor requests removal, I will delete the rejected lead rather than contact relatives to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (bypass that response. Gross gives that direction in Richard's situation. My outreach record will show that the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (lead was removed, not quietly reclassified as a family-tracing opportunity for another person to pursue.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm ([Probate Mastery - PDnxvvPI7jU @ 00:28:53]) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: telephone_quality_and_provider_tracking) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Record the provider associated with each telephone number and separate verified wrong numbers) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (from unanswered calls. Explain how those outcomes affect the next tracing action, the evaluation of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (purchased data, and any decision to repeat or change outreach.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: I will tag each telephone number with its provider in the CRM and reserve the wrong-number label) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (for a verified mismatch. A correct number that does not answer stays in a separate category. This prevents) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (the contact review from treating nonresponse as proof that the data provider identified the wrong person.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm ([Logan Fullmer - dJ-LTFmMsTg @ 00:02:18]) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: alternate_address_and_obituary_route) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Compare the subject property's address with its separate mailing address and identify the next) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (tracing route. List historical occupants, associates, or obituary questions worth pursuing, and explain how a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (stalled name search will change into a different research approach.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: When the property address differs from the mailing address, I will trace the mailing address rather) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (than keep repeating the same owner-name search. Shepard's method uses address research to uncover) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (historical occupants and associates. I will record those connections as tracing leads, not automatically) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (promote an associated person into a verified heir. [Logan Fullmer - zMW-iFWYX9w @ 00:04:13]) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: identity_and_vesting_confirmation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (contact fields. Explain how you will preserve contact quality when volume declines and verify the selected) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (year and complete qualifying record set before exporting the search results.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: I will treat Jonathan's reduction from 228 historical Los Angeles cases to 71 Available properties) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (with petitioner phone and email as a qualification example, not a conversion rate. My export notes will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (preserve those contact requirements and the selected filing window so a later review can explain the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (retained records. [probatedata - nRRFhMEip8c @ 00:04:43]) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: owner_variants_and_address_notes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: List owner-name variants, middle initials, suffixes, and property addresses requiring investigation.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Record findings beside the specific address rather than in an undifferentiated lead list, and identify the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (unresolved ownership condition that makes each candidate worth further research.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: My screening spreadsheet will retain the property address and the owner-name versions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (searched, including middle initials and suffixes. Following Fricke's approach, I will keep address-specific) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (research notes alongside that screening work. An unsuccessful search under one spelling will not become a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (blanket conclusion that the ownership problem cannot be investigated. [Courtney Fricke - W-FX20iI9Jk @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (00:14:16]) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: outreach_offer_and_removal_handling) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Describe the service offered in outreach and how the next contact will be chosen from the person's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (response. Record any request for removal and explain how you will prevent a rejected lead from being) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (pursued indirectly through relatives.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: If the executor requests removal, I will delete the rejected lead rather than contact relatives to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (bypass that response. Gross gives that direction in Richard's situation. My outreach record will show that the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (lead was removed, not quietly reclassified as a family-tracing opportunity for another person to pursue.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm ([Probate Mastery - PDnxvvPI7jU @ 00:28:53]) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: telephone_quality_and_provider_tracking) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Record the provider associated with each telephone number and separate verified wrong numbers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (from unanswered calls. Explain how those outcomes affect the next tracing action, the evaluation of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (purchased data, and any decision to repeat or change outreach.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: I will tag each telephone number with its provider in the CRM and reserve the wrong-number label) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (for a verified mismatch. A correct number that does not answer stays in a separate category. This prevents) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (the contact review from treating nonresponse as proof that the data provider identified the wrong person.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm ([Logan Fullmer - dJ-LTFmMsTg @ 00:02:18]) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: alternate_address_and_obituary_route) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Compare the subject property's address with its separate mailing address and identify the next) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (tracing route. List historical occupants, associates, or obituary questions worth pursuing, and explain how a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (stalled name search will change into a different research approach.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: When the property address differs from the mailing address, I will trace the mailing address rather) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (than keep repeating the same owner-name search. Shepard's method uses address research to uncover) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (historical occupants and associates. I will record those connections as tracing leads, not automatically) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (promote an associated person into a verified heir. [Logan Fullmer - zMW-iFWYX9w @ 00:04:13]) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 19 of 79) Tj ET
 endstream
 endobj
@@ -873,51 +873,51 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
 endobj
 45 0 obj
-<< /Length 5311 >>
+<< /Length 5247 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Explain how the located person has been matched to the ownership record beyond sharing a name.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Identify the vesting evidence and heirship questions still unresolved, and state what must be confirmed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (before contracting for a deed or racing toward closing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: My decision note will separate a successful locate from confirmation that the person holds the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (relevant interest. Fullmer's wrong-heir reversal makes exact identity and vesting a checkpoint before closing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (pressure takes over. Until those questions are resolved, I will describe the person as a candidate connection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (rather than the verified seller. [Logan Fullmer - zMW-iFWYX9w @ 00:15:42]) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: spouse_death_and_interest_timeline) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Build the spouse-and-death timeline for the ownership chain and list every acquired or asserted) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (interest separately. Explain which title findings could reveal missing interests after heir purchases, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (identify the evidence needed before claiming that ownership has been assembled.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: I will rebuild the spouse-and-death sequence even after apparent heir interests have been) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (purchased. Matt's title opening exposed four asserted life estates after the purchases in the ten-heir) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (transaction. My interest schedule will therefore distinguish purchased interests from unresolved assertions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (instead of assuming a collection of heir deeds settles the entire chain. [Courtney Fricke - nYQaov_liDw @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (00:09:16]) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: cure_budget_and_walk_away_test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Calculate the apparent spread separately from succession costs, co-owner negotiation, occupancy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (resolution, liabilities, and delay. Explain which amounts remain uncertain and whether compensation still) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (justifies the work, documenting a clear reason to proceed, investigate further, or reject the proposed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (purchase.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: I will not label Fricke's $15,500 apparent spread as profit: the assumed 25% interest was valued at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm ($22,500 against a $7,000 purchase price before cure costs. My worksheet will leave succession,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (negotiation, occupancy, liabilities, and delay visible so the arithmetic cannot conceal why the fractional) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (purchase was rejected. [Courtney Fricke - -QzABvCmtVc @ 00:03:25]) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: locate_scope_deadline_and_outcome) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Define whether the engagement purchases a locate, deeper research, or progress toward a closing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Record any auction deadline and explain how a successfully contacted owner's refusal changes the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (outcome without erasing the research work or implying a completed transaction.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: I will budget the locate as a separate deliverable rather than promise a closing from a successful) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (contact. The Bakers describe an owner who was located and contacted but refused. My result entry will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (preserve both facts: the tracing objective was achieved, while the proposed transaction did not follow from) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (that success. [Logan Fullmer - GK-4kFznJlA @ 00:17:58]) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 145.67 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (Proceed only when search settings and contact quality are recorded, removal requests are honored, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 98.80 Tm (person and ownership interest are verified, and the cure burden has been evaluated separately from the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 83.57 Tm (apparent spread. Hold unresolved interest chains or undisclosed deadlines; reject economics that cannot) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: identity_and_vesting_confirmation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Explain how the located person has been matched to the ownership record beyond sharing a name.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Identify the vesting evidence and heirship questions still unresolved, and state what must be confirmed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (before contracting for a deed or racing toward closing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: My decision note will separate a successful locate from confirmation that the person holds the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (relevant interest. Fullmer's wrong-heir reversal makes exact identity and vesting a checkpoint before closing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (pressure takes over. Until those questions are resolved, I will describe the person as a candidate connection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (rather than the verified seller. [Logan Fullmer - zMW-iFWYX9w @ 00:15:42]) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: spouse_death_and_interest_timeline) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Build the spouse-and-death timeline for the ownership chain and list every acquired or asserted) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (interest separately. Explain which title findings could reveal missing interests after heir purchases, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (identify the evidence needed before claiming that ownership has been assembled.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: I will rebuild the spouse-and-death sequence even after apparent heir interests have been) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (purchased. Matt's title opening exposed four asserted life estates after the purchases in the ten-heir) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (transaction. My interest schedule will therefore distinguish purchased interests from unresolved assertions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (instead of assuming a collection of heir deeds settles the entire chain. [Courtney Fricke - nYQaov_liDw @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (00:09:16]) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: cure_budget_and_walk_away_test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Calculate the apparent spread separately from succession costs, co-owner negotiation, occupancy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (resolution, liabilities, and delay. Explain which amounts remain uncertain and whether compensation still) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (justifies the work, documenting a clear reason to proceed, investigate further, or reject the proposed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (purchase.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: I will not label Fricke's $15,500 apparent spread as profit: the assumed 25% interest was valued at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm ($22,500 against a $7,000 purchase price before cure costs. My worksheet will leave succession,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (negotiation, occupancy, liabilities, and delay visible so the arithmetic cannot conceal why the fractional) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (purchase was rejected. [Courtney Fricke - -QzABvCmtVc @ 00:03:25]) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: locate_scope_deadline_and_outcome) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Define whether the engagement purchases a locate, deeper research, or progress toward a closing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Record any auction deadline and explain how a successfully contacted owner's refusal changes the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (outcome without erasing the research work or implying a completed transaction.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: I will budget the locate as a separate deliverable rather than promise a closing from a successful) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (contact. The Bakers describe an owner who was located and contacted but refused. My result entry will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (preserve both facts: the tracing objective was achieved, while the proposed transaction did not follow from) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (that success. [Logan Fullmer - GK-4kFznJlA @ 00:17:58]) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 130.45 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 98.80 Tm (Proceed only when search settings and contact quality are recorded, removal requests are honored, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 83.57 Tm (person and ownership interest are verified, and the cure burden has been evaluated separately from the) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 20 of 79) Tj ET
 endstream
 endobj
@@ -925,23 +925,24 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 47 0 R >>
 endobj
 47 0 obj
-<< /Length 892 >>
+<< /Length 1043 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (absorb the remaining work.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 693.77 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 662.12 Tm ([ ] Action checklist not supplied.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 639.90 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 468.25 504.00 140.00 re S Q
-0.6 w 62.00 588.25 m 550.00 588.25 l S
-0.6 w 62.00 568.25 m 550.00 568.25 l S
-0.6 w 62.00 548.25 m 550.00 548.25 l S
-0.6 w 62.00 528.25 m 550.00 528.25 l S
-0.6 w 62.00 508.25 m 550.00 508.25 l S
-0.6 w 62.00 488.25 m 550.00 488.25 l S
-BT /F0 10 Tf 1 0 0 1 54.00 453.25 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 431.75 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (apparent spread. Hold unresolved interest chains or undisclosed deadlines; reject economics that cannot) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (absorb the remaining work.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 678.55 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 646.90 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 624.67 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 453.02 504.00 140.00 re S Q
+0.6 w 62.00 573.02 m 550.00 573.02 l S
+0.6 w 62.00 553.02 m 550.00 553.02 l S
+0.6 w 62.00 533.02 m 550.00 533.02 l S
+0.6 w 62.00 513.02 m 550.00 513.02 l S
+0.6 w 62.00 493.02 m 550.00 493.02 l S
+0.6 w 62.00 473.02 m 550.00 473.02 l S
+BT /F0 10 Tf 1 0 0 1 54.00 438.02 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 416.52 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 21 of 79) Tj ET
 endstream
 endobj
@@ -5707,522 +5708,522 @@ xref
 0000052157 00000 n 
 0000054313 00000 n 
 0000054461 00000 n 
-0000058116 00000 n 
-0000058264 00000 n 
-0000063836 00000 n 
-0000063984 00000 n 
-0000069409 00000 n 
-0000069557 00000 n 
-0000070522 00000 n 
-0000070670 00000 n 
-0000074549 00000 n 
-0000074697 00000 n 
-0000080281 00000 n 
-0000080429 00000 n 
-0000085793 00000 n 
-0000085941 00000 n 
-0000086885 00000 n 
-0000087033 00000 n 
-0000091066 00000 n 
-0000091214 00000 n 
-0000096962 00000 n 
-0000097110 00000 n 
-0000102366 00000 n 
-0000102514 00000 n 
-0000103238 00000 n 
-0000103414 00000 n 
-0000103591 00000 n 
-0000103768 00000 n 
-0000103946 00000 n 
-0000104122 00000 n 
-0000104299 00000 n 
-0000104499 00000 n 
-0000109690 00000 n 
-0000109865 00000 n 
-0000110041 00000 n 
-0000110217 00000 n 
-0000110394 00000 n 
-0000110570 00000 n 
-0000110747 00000 n 
-0000110921 00000 n 
-0000111096 00000 n 
-0000111310 00000 n 
-0000116517 00000 n 
-0000116693 00000 n 
-0000116870 00000 n 
-0000117047 00000 n 
-0000117225 00000 n 
-0000117402 00000 n 
-0000117580 00000 n 
-0000117780 00000 n 
-0000123211 00000 n 
-0000123386 00000 n 
-0000123562 00000 n 
-0000123739 00000 n 
-0000123917 00000 n 
-0000124093 00000 n 
-0000124270 00000 n 
-0000124444 00000 n 
-0000124618 00000 n 
-0000124832 00000 n 
-0000130171 00000 n 
-0000130348 00000 n 
-0000130526 00000 n 
-0000130702 00000 n 
-0000130879 00000 n 
-0000131055 00000 n 
-0000131232 00000 n 
-0000131432 00000 n 
-0000136717 00000 n 
-0000136894 00000 n 
-0000137072 00000 n 
-0000137250 00000 n 
-0000137429 00000 n 
-0000137607 00000 n 
-0000137786 00000 n 
-0000137964 00000 n 
-0000138143 00000 n 
-0000138367 00000 n 
-0000143663 00000 n 
-0000143840 00000 n 
-0000144018 00000 n 
-0000144194 00000 n 
-0000144371 00000 n 
-0000144548 00000 n 
-0000144726 00000 n 
-0000144903 00000 n 
-0000145080 00000 n 
-0000145304 00000 n 
-0000150797 00000 n 
-0000150974 00000 n 
-0000151152 00000 n 
-0000151328 00000 n 
-0000151505 00000 n 
-0000151682 00000 n 
-0000151860 00000 n 
-0000152035 00000 n 
-0000152251 00000 n 
-0000157430 00000 n 
-0000157608 00000 n 
-0000157786 00000 n 
-0000157965 00000 n 
-0000158141 00000 n 
-0000158318 00000 n 
-0000158495 00000 n 
-0000158673 00000 n 
-0000158889 00000 n 
-0000164357 00000 n 
-0000164534 00000 n 
-0000164712 00000 n 
-0000164889 00000 n 
-0000165067 00000 n 
-0000165244 00000 n 
-0000165422 00000 n 
-0000165599 00000 n 
-0000165777 00000 n 
-0000166001 00000 n 
-0000171085 00000 n 
-0000171262 00000 n 
-0000171440 00000 n 
-0000171617 00000 n 
-0000171795 00000 n 
-0000171971 00000 n 
-0000172148 00000 n 
-0000172356 00000 n 
-0000177791 00000 n 
-0000177968 00000 n 
-0000178146 00000 n 
-0000178324 00000 n 
-0000178503 00000 n 
-0000178680 00000 n 
-0000178858 00000 n 
-0000179035 00000 n 
-0000179213 00000 n 
-0000179437 00000 n 
-0000184589 00000 n 
-0000184767 00000 n 
-0000184946 00000 n 
-0000185123 00000 n 
-0000185301 00000 n 
-0000185478 00000 n 
-0000185656 00000 n 
-0000185864 00000 n 
-0000191240 00000 n 
-0000191417 00000 n 
-0000191595 00000 n 
-0000191772 00000 n 
-0000191950 00000 n 
-0000192127 00000 n 
-0000192305 00000 n 
-0000192482 00000 n 
-0000192660 00000 n 
-0000192884 00000 n 
-0000198059 00000 n 
-0000198236 00000 n 
-0000198414 00000 n 
-0000198591 00000 n 
-0000198769 00000 n 
-0000198947 00000 n 
-0000199126 00000 n 
-0000199301 00000 n 
-0000199477 00000 n 
-0000199701 00000 n 
-0000204852 00000 n 
-0000205029 00000 n 
-0000205207 00000 n 
-0000205383 00000 n 
-0000205560 00000 n 
-0000205737 00000 n 
-0000205915 00000 n 
-0000206123 00000 n 
-0000211247 00000 n 
-0000211424 00000 n 
-0000211602 00000 n 
-0000211779 00000 n 
-0000211957 00000 n 
-0000212134 00000 n 
-0000212312 00000 n 
-0000212490 00000 n 
-0000212669 00000 n 
-0000212893 00000 n 
-0000218165 00000 n 
-0000218343 00000 n 
-0000218522 00000 n 
-0000218699 00000 n 
-0000218877 00000 n 
-0000219055 00000 n 
-0000219234 00000 n 
-0000219411 00000 n 
-0000219588 00000 n 
-0000219812 00000 n 
-0000224900 00000 n 
-0000225078 00000 n 
-0000225257 00000 n 
-0000225434 00000 n 
-0000225612 00000 n 
-0000225789 00000 n 
-0000225967 00000 n 
-0000226175 00000 n 
-0000231667 00000 n 
-0000231845 00000 n 
-0000232024 00000 n 
-0000232201 00000 n 
-0000232379 00000 n 
-0000232557 00000 n 
-0000232736 00000 n 
-0000232913 00000 n 
-0000233091 00000 n 
-0000233315 00000 n 
-0000238615 00000 n 
-0000238792 00000 n 
-0000238970 00000 n 
-0000239148 00000 n 
-0000239327 00000 n 
-0000239504 00000 n 
-0000239682 00000 n 
-0000239890 00000 n 
-0000245156 00000 n 
-0000245334 00000 n 
-0000245513 00000 n 
-0000245690 00000 n 
-0000245868 00000 n 
-0000246046 00000 n 
-0000246225 00000 n 
-0000246403 00000 n 
-0000246582 00000 n 
-0000246806 00000 n 
-0000252234 00000 n 
-0000252411 00000 n 
-0000252589 00000 n 
-0000252766 00000 n 
-0000252944 00000 n 
-0000253121 00000 n 
-0000253299 00000 n 
-0000253507 00000 n 
-0000258770 00000 n 
-0000258948 00000 n 
-0000259127 00000 n 
-0000259304 00000 n 
-0000259482 00000 n 
-0000259658 00000 n 
-0000259835 00000 n 
-0000260012 00000 n 
-0000260190 00000 n 
-0000260414 00000 n 
-0000265723 00000 n 
-0000265900 00000 n 
-0000266078 00000 n 
-0000266255 00000 n 
-0000266433 00000 n 
-0000266610 00000 n 
-0000266788 00000 n 
-0000266965 00000 n 
-0000267142 00000 n 
-0000267366 00000 n 
-0000272777 00000 n 
-0000272955 00000 n 
-0000273134 00000 n 
-0000273311 00000 n 
-0000273489 00000 n 
-0000273666 00000 n 
-0000273844 00000 n 
-0000274052 00000 n 
-0000279442 00000 n 
-0000279618 00000 n 
-0000279795 00000 n 
-0000279972 00000 n 
-0000280150 00000 n 
-0000280328 00000 n 
-0000280507 00000 n 
-0000280684 00000 n 
-0000280861 00000 n 
-0000281085 00000 n 
-0000286368 00000 n 
-0000286545 00000 n 
-0000286723 00000 n 
-0000286899 00000 n 
-0000287076 00000 n 
-0000287252 00000 n 
-0000287429 00000 n 
-0000287637 00000 n 
-0000292805 00000 n 
-0000292982 00000 n 
-0000293160 00000 n 
-0000293335 00000 n 
-0000293511 00000 n 
-0000293688 00000 n 
-0000293866 00000 n 
-0000294043 00000 n 
-0000294221 00000 n 
-0000294445 00000 n 
-0000299805 00000 n 
-0000299982 00000 n 
-0000300160 00000 n 
-0000300337 00000 n 
-0000300515 00000 n 
-0000300691 00000 n 
-0000300868 00000 n 
-0000301045 00000 n 
-0000301222 00000 n 
-0000301446 00000 n 
-0000306839 00000 n 
-0000307016 00000 n 
-0000307194 00000 n 
-0000307371 00000 n 
-0000307549 00000 n 
-0000307726 00000 n 
-0000307904 00000 n 
-0000308112 00000 n 
-0000313482 00000 n 
-0000313659 00000 n 
-0000313837 00000 n 
-0000314013 00000 n 
-0000314190 00000 n 
-0000314368 00000 n 
-0000314547 00000 n 
-0000314755 00000 n 
-0000320090 00000 n 
-0000320267 00000 n 
-0000320445 00000 n 
-0000320622 00000 n 
-0000320800 00000 n 
-0000320977 00000 n 
-0000321155 00000 n 
-0000321332 00000 n 
-0000321510 00000 n 
-0000321734 00000 n 
-0000327161 00000 n 
-0000327338 00000 n 
-0000327516 00000 n 
-0000327693 00000 n 
-0000327871 00000 n 
-0000328048 00000 n 
-0000328226 00000 n 
-0000328434 00000 n 
-0000333795 00000 n 
-0000333972 00000 n 
-0000334150 00000 n 
-0000334327 00000 n 
-0000334505 00000 n 
-0000334682 00000 n 
-0000334860 00000 n 
-0000335037 00000 n 
-0000335215 00000 n 
-0000335439 00000 n 
-0000340905 00000 n 
-0000341082 00000 n 
-0000341260 00000 n 
-0000341437 00000 n 
-0000341615 00000 n 
-0000341792 00000 n 
-0000341970 00000 n 
-0000342147 00000 n 
-0000342324 00000 n 
-0000342548 00000 n 
-0000347745 00000 n 
-0000347921 00000 n 
-0000348098 00000 n 
-0000348275 00000 n 
-0000348453 00000 n 
-0000348631 00000 n 
-0000348810 00000 n 
-0000348984 00000 n 
-0000349200 00000 n 
-0000354188 00000 n 
-0000354365 00000 n 
-0000354542 00000 n 
-0000354720 00000 n 
-0000354898 00000 n 
-0000355077 00000 n 
-0000355255 00000 n 
-0000355434 00000 n 
-0000355650 00000 n 
-0000360750 00000 n 
-0000360927 00000 n 
-0000361105 00000 n 
-0000361282 00000 n 
-0000361460 00000 n 
-0000361638 00000 n 
-0000361817 00000 n 
-0000361994 00000 n 
-0000362172 00000 n 
-0000362396 00000 n 
-0000367460 00000 n 
-0000367637 00000 n 
-0000367815 00000 n 
-0000367992 00000 n 
-0000368170 00000 n 
-0000368347 00000 n 
-0000368525 00000 n 
-0000368702 00000 n 
-0000368880 00000 n 
-0000369104 00000 n 
-0000373879 00000 n 
-0000374056 00000 n 
-0000374234 00000 n 
-0000374411 00000 n 
-0000374589 00000 n 
-0000374766 00000 n 
-0000374944 00000 n 
-0000375119 00000 n 
-0000375335 00000 n 
-0000380363 00000 n 
-0000380541 00000 n 
-0000380716 00000 n 
-0000380892 00000 n 
-0000381070 00000 n 
-0000381249 00000 n 
-0000381426 00000 n 
-0000381604 00000 n 
-0000381820 00000 n 
-0000387193 00000 n 
-0000387370 00000 n 
-0000387548 00000 n 
-0000387726 00000 n 
-0000387905 00000 n 
-0000388082 00000 n 
-0000388260 00000 n 
-0000388437 00000 n 
-0000388615 00000 n 
-0000388839 00000 n 
-0000393963 00000 n 
-0000394140 00000 n 
-0000394318 00000 n 
-0000394496 00000 n 
-0000394675 00000 n 
-0000394852 00000 n 
-0000395030 00000 n 
-0000395206 00000 n 
-0000395383 00000 n 
-0000395607 00000 n 
-0000400677 00000 n 
-0000400854 00000 n 
-0000401032 00000 n 
-0000401209 00000 n 
-0000401387 00000 n 
-0000401563 00000 n 
-0000401740 00000 n 
-0000401948 00000 n 
-0000407001 00000 n 
-0000407179 00000 n 
-0000407358 00000 n 
-0000407535 00000 n 
-0000407713 00000 n 
-0000407890 00000 n 
-0000408068 00000 n 
-0000408246 00000 n 
-0000408425 00000 n 
-0000408649 00000 n 
-0000413801 00000 n 
-0000413978 00000 n 
-0000414156 00000 n 
-0000414334 00000 n 
-0000414513 00000 n 
-0000414691 00000 n 
-0000414870 00000 n 
-0000415045 00000 n 
-0000415261 00000 n 
-0000420517 00000 n 
-0000420695 00000 n 
-0000420873 00000 n 
-0000421052 00000 n 
-0000421230 00000 n 
-0000421409 00000 n 
-0000421587 00000 n 
-0000421766 00000 n 
-0000421982 00000 n 
-0000427049 00000 n 
-0000427226 00000 n 
-0000427404 00000 n 
-0000427581 00000 n 
-0000427759 00000 n 
-0000427936 00000 n 
-0000428114 00000 n 
-0000428290 00000 n 
-0000428466 00000 n 
-0000428690 00000 n 
-0000433705 00000 n 
-0000433882 00000 n 
-0000434060 00000 n 
-0000434237 00000 n 
-0000434415 00000 n 
-0000434591 00000 n 
-0000434768 00000 n 
-0000434976 00000 n 
-0000440363 00000 n 
-0000440539 00000 n 
-0000440716 00000 n 
-0000440893 00000 n 
-0000441071 00000 n 
-0000441248 00000 n 
-0000441426 00000 n 
-0000441604 00000 n 
-0000441783 00000 n 
-0000442007 00000 n 
-0000447385 00000 n 
-0000447563 00000 n 
-0000447742 00000 n 
-0000447917 00000 n 
-0000448093 00000 n 
-0000448269 00000 n 
-0000448446 00000 n 
-0000448654 00000 n 
-0000453842 00000 n 
-0000454019 00000 n 
-0000454197 00000 n 
-0000454374 00000 n 
-0000454552 00000 n 
-0000454729 00000 n 
-0000454907 00000 n 
-0000455083 00000 n 
-0000455260 00000 n 
-0000455484 00000 n 
-0000460891 00000 n 
-0000461068 00000 n 
-0000461246 00000 n 
-0000461422 00000 n 
+0000058141 00000 n 
+0000058289 00000 n 
+0000063861 00000 n 
+0000064009 00000 n 
+0000069434 00000 n 
+0000069582 00000 n 
+0000070547 00000 n 
+0000070695 00000 n 
+0000074510 00000 n 
+0000074658 00000 n 
+0000080309 00000 n 
+0000080457 00000 n 
+0000085757 00000 n 
+0000085905 00000 n 
+0000087001 00000 n 
+0000087149 00000 n 
+0000091182 00000 n 
+0000091330 00000 n 
+0000097078 00000 n 
+0000097226 00000 n 
+0000102482 00000 n 
+0000102630 00000 n 
+0000103354 00000 n 
+0000103530 00000 n 
+0000103707 00000 n 
+0000103884 00000 n 
+0000104062 00000 n 
+0000104238 00000 n 
+0000104415 00000 n 
+0000104615 00000 n 
+0000109806 00000 n 
+0000109981 00000 n 
+0000110157 00000 n 
+0000110333 00000 n 
+0000110510 00000 n 
+0000110686 00000 n 
+0000110863 00000 n 
+0000111037 00000 n 
+0000111212 00000 n 
+0000111426 00000 n 
+0000116633 00000 n 
+0000116809 00000 n 
+0000116986 00000 n 
+0000117163 00000 n 
+0000117341 00000 n 
+0000117518 00000 n 
+0000117696 00000 n 
+0000117896 00000 n 
+0000123327 00000 n 
+0000123502 00000 n 
+0000123678 00000 n 
+0000123855 00000 n 
+0000124033 00000 n 
+0000124209 00000 n 
+0000124386 00000 n 
+0000124560 00000 n 
+0000124734 00000 n 
+0000124948 00000 n 
+0000130287 00000 n 
+0000130464 00000 n 
+0000130642 00000 n 
+0000130818 00000 n 
+0000130995 00000 n 
+0000131171 00000 n 
+0000131348 00000 n 
+0000131548 00000 n 
+0000136833 00000 n 
+0000137010 00000 n 
+0000137188 00000 n 
+0000137366 00000 n 
+0000137545 00000 n 
+0000137723 00000 n 
+0000137902 00000 n 
+0000138080 00000 n 
+0000138259 00000 n 
+0000138483 00000 n 
+0000143779 00000 n 
+0000143956 00000 n 
+0000144134 00000 n 
+0000144310 00000 n 
+0000144487 00000 n 
+0000144664 00000 n 
+0000144842 00000 n 
+0000145019 00000 n 
+0000145196 00000 n 
+0000145420 00000 n 
+0000150913 00000 n 
+0000151090 00000 n 
+0000151268 00000 n 
+0000151444 00000 n 
+0000151621 00000 n 
+0000151798 00000 n 
+0000151976 00000 n 
+0000152151 00000 n 
+0000152367 00000 n 
+0000157546 00000 n 
+0000157724 00000 n 
+0000157902 00000 n 
+0000158081 00000 n 
+0000158257 00000 n 
+0000158434 00000 n 
+0000158611 00000 n 
+0000158789 00000 n 
+0000159005 00000 n 
+0000164473 00000 n 
+0000164650 00000 n 
+0000164828 00000 n 
+0000165005 00000 n 
+0000165183 00000 n 
+0000165360 00000 n 
+0000165538 00000 n 
+0000165715 00000 n 
+0000165893 00000 n 
+0000166117 00000 n 
+0000171201 00000 n 
+0000171378 00000 n 
+0000171556 00000 n 
+0000171733 00000 n 
+0000171911 00000 n 
+0000172087 00000 n 
+0000172264 00000 n 
+0000172472 00000 n 
+0000177907 00000 n 
+0000178084 00000 n 
+0000178262 00000 n 
+0000178440 00000 n 
+0000178619 00000 n 
+0000178796 00000 n 
+0000178974 00000 n 
+0000179151 00000 n 
+0000179329 00000 n 
+0000179553 00000 n 
+0000184705 00000 n 
+0000184883 00000 n 
+0000185062 00000 n 
+0000185239 00000 n 
+0000185417 00000 n 
+0000185594 00000 n 
+0000185772 00000 n 
+0000185980 00000 n 
+0000191356 00000 n 
+0000191533 00000 n 
+0000191711 00000 n 
+0000191888 00000 n 
+0000192066 00000 n 
+0000192243 00000 n 
+0000192421 00000 n 
+0000192598 00000 n 
+0000192776 00000 n 
+0000193000 00000 n 
+0000198175 00000 n 
+0000198352 00000 n 
+0000198530 00000 n 
+0000198707 00000 n 
+0000198885 00000 n 
+0000199063 00000 n 
+0000199242 00000 n 
+0000199417 00000 n 
+0000199593 00000 n 
+0000199817 00000 n 
+0000204968 00000 n 
+0000205145 00000 n 
+0000205323 00000 n 
+0000205499 00000 n 
+0000205676 00000 n 
+0000205853 00000 n 
+0000206031 00000 n 
+0000206239 00000 n 
+0000211363 00000 n 
+0000211540 00000 n 
+0000211718 00000 n 
+0000211895 00000 n 
+0000212073 00000 n 
+0000212250 00000 n 
+0000212428 00000 n 
+0000212606 00000 n 
+0000212785 00000 n 
+0000213009 00000 n 
+0000218281 00000 n 
+0000218459 00000 n 
+0000218638 00000 n 
+0000218815 00000 n 
+0000218993 00000 n 
+0000219171 00000 n 
+0000219350 00000 n 
+0000219527 00000 n 
+0000219704 00000 n 
+0000219928 00000 n 
+0000225016 00000 n 
+0000225194 00000 n 
+0000225373 00000 n 
+0000225550 00000 n 
+0000225728 00000 n 
+0000225905 00000 n 
+0000226083 00000 n 
+0000226291 00000 n 
+0000231783 00000 n 
+0000231961 00000 n 
+0000232140 00000 n 
+0000232317 00000 n 
+0000232495 00000 n 
+0000232673 00000 n 
+0000232852 00000 n 
+0000233029 00000 n 
+0000233207 00000 n 
+0000233431 00000 n 
+0000238731 00000 n 
+0000238908 00000 n 
+0000239086 00000 n 
+0000239264 00000 n 
+0000239443 00000 n 
+0000239620 00000 n 
+0000239798 00000 n 
+0000240006 00000 n 
+0000245272 00000 n 
+0000245450 00000 n 
+0000245629 00000 n 
+0000245806 00000 n 
+0000245984 00000 n 
+0000246162 00000 n 
+0000246341 00000 n 
+0000246519 00000 n 
+0000246698 00000 n 
+0000246922 00000 n 
+0000252350 00000 n 
+0000252527 00000 n 
+0000252705 00000 n 
+0000252882 00000 n 
+0000253060 00000 n 
+0000253237 00000 n 
+0000253415 00000 n 
+0000253623 00000 n 
+0000258886 00000 n 
+0000259064 00000 n 
+0000259243 00000 n 
+0000259420 00000 n 
+0000259598 00000 n 
+0000259774 00000 n 
+0000259951 00000 n 
+0000260128 00000 n 
+0000260306 00000 n 
+0000260530 00000 n 
+0000265839 00000 n 
+0000266016 00000 n 
+0000266194 00000 n 
+0000266371 00000 n 
+0000266549 00000 n 
+0000266726 00000 n 
+0000266904 00000 n 
+0000267081 00000 n 
+0000267258 00000 n 
+0000267482 00000 n 
+0000272893 00000 n 
+0000273071 00000 n 
+0000273250 00000 n 
+0000273427 00000 n 
+0000273605 00000 n 
+0000273782 00000 n 
+0000273960 00000 n 
+0000274168 00000 n 
+0000279558 00000 n 
+0000279734 00000 n 
+0000279911 00000 n 
+0000280088 00000 n 
+0000280266 00000 n 
+0000280444 00000 n 
+0000280623 00000 n 
+0000280800 00000 n 
+0000280977 00000 n 
+0000281201 00000 n 
+0000286484 00000 n 
+0000286661 00000 n 
+0000286839 00000 n 
+0000287015 00000 n 
+0000287192 00000 n 
+0000287368 00000 n 
+0000287545 00000 n 
+0000287753 00000 n 
+0000292921 00000 n 
+0000293098 00000 n 
+0000293276 00000 n 
+0000293451 00000 n 
+0000293627 00000 n 
+0000293804 00000 n 
+0000293982 00000 n 
+0000294159 00000 n 
+0000294337 00000 n 
+0000294561 00000 n 
+0000299921 00000 n 
+0000300098 00000 n 
+0000300276 00000 n 
+0000300453 00000 n 
+0000300631 00000 n 
+0000300807 00000 n 
+0000300984 00000 n 
+0000301161 00000 n 
+0000301338 00000 n 
+0000301562 00000 n 
+0000306955 00000 n 
+0000307132 00000 n 
+0000307310 00000 n 
+0000307487 00000 n 
+0000307665 00000 n 
+0000307842 00000 n 
+0000308020 00000 n 
+0000308228 00000 n 
+0000313598 00000 n 
+0000313775 00000 n 
+0000313953 00000 n 
+0000314129 00000 n 
+0000314306 00000 n 
+0000314484 00000 n 
+0000314663 00000 n 
+0000314871 00000 n 
+0000320206 00000 n 
+0000320383 00000 n 
+0000320561 00000 n 
+0000320738 00000 n 
+0000320916 00000 n 
+0000321093 00000 n 
+0000321271 00000 n 
+0000321448 00000 n 
+0000321626 00000 n 
+0000321850 00000 n 
+0000327277 00000 n 
+0000327454 00000 n 
+0000327632 00000 n 
+0000327809 00000 n 
+0000327987 00000 n 
+0000328164 00000 n 
+0000328342 00000 n 
+0000328550 00000 n 
+0000333911 00000 n 
+0000334088 00000 n 
+0000334266 00000 n 
+0000334443 00000 n 
+0000334621 00000 n 
+0000334798 00000 n 
+0000334976 00000 n 
+0000335153 00000 n 
+0000335331 00000 n 
+0000335555 00000 n 
+0000341021 00000 n 
+0000341198 00000 n 
+0000341376 00000 n 
+0000341553 00000 n 
+0000341731 00000 n 
+0000341908 00000 n 
+0000342086 00000 n 
+0000342263 00000 n 
+0000342440 00000 n 
+0000342664 00000 n 
+0000347861 00000 n 
+0000348037 00000 n 
+0000348214 00000 n 
+0000348391 00000 n 
+0000348569 00000 n 
+0000348747 00000 n 
+0000348926 00000 n 
+0000349100 00000 n 
+0000349316 00000 n 
+0000354304 00000 n 
+0000354481 00000 n 
+0000354658 00000 n 
+0000354836 00000 n 
+0000355014 00000 n 
+0000355193 00000 n 
+0000355371 00000 n 
+0000355550 00000 n 
+0000355766 00000 n 
+0000360866 00000 n 
+0000361043 00000 n 
+0000361221 00000 n 
+0000361398 00000 n 
+0000361576 00000 n 
+0000361754 00000 n 
+0000361933 00000 n 
+0000362110 00000 n 
+0000362288 00000 n 
+0000362512 00000 n 
+0000367576 00000 n 
+0000367753 00000 n 
+0000367931 00000 n 
+0000368108 00000 n 
+0000368286 00000 n 
+0000368463 00000 n 
+0000368641 00000 n 
+0000368818 00000 n 
+0000368996 00000 n 
+0000369220 00000 n 
+0000373995 00000 n 
+0000374172 00000 n 
+0000374350 00000 n 
+0000374527 00000 n 
+0000374705 00000 n 
+0000374882 00000 n 
+0000375060 00000 n 
+0000375235 00000 n 
+0000375451 00000 n 
+0000380479 00000 n 
+0000380657 00000 n 
+0000380832 00000 n 
+0000381008 00000 n 
+0000381186 00000 n 
+0000381365 00000 n 
+0000381542 00000 n 
+0000381720 00000 n 
+0000381936 00000 n 
+0000387309 00000 n 
+0000387486 00000 n 
+0000387664 00000 n 
+0000387842 00000 n 
+0000388021 00000 n 
+0000388198 00000 n 
+0000388376 00000 n 
+0000388553 00000 n 
+0000388731 00000 n 
+0000388955 00000 n 
+0000394079 00000 n 
+0000394256 00000 n 
+0000394434 00000 n 
+0000394612 00000 n 
+0000394791 00000 n 
+0000394968 00000 n 
+0000395146 00000 n 
+0000395322 00000 n 
+0000395499 00000 n 
+0000395723 00000 n 
+0000400793 00000 n 
+0000400970 00000 n 
+0000401148 00000 n 
+0000401325 00000 n 
+0000401503 00000 n 
+0000401679 00000 n 
+0000401856 00000 n 
+0000402064 00000 n 
+0000407117 00000 n 
+0000407295 00000 n 
+0000407474 00000 n 
+0000407651 00000 n 
+0000407829 00000 n 
+0000408006 00000 n 
+0000408184 00000 n 
+0000408362 00000 n 
+0000408541 00000 n 
+0000408765 00000 n 
+0000413917 00000 n 
+0000414094 00000 n 
+0000414272 00000 n 
+0000414450 00000 n 
+0000414629 00000 n 
+0000414807 00000 n 
+0000414986 00000 n 
+0000415161 00000 n 
+0000415377 00000 n 
+0000420633 00000 n 
+0000420811 00000 n 
+0000420989 00000 n 
+0000421168 00000 n 
+0000421346 00000 n 
+0000421525 00000 n 
+0000421703 00000 n 
+0000421882 00000 n 
+0000422098 00000 n 
+0000427165 00000 n 
+0000427342 00000 n 
+0000427520 00000 n 
+0000427697 00000 n 
+0000427875 00000 n 
+0000428052 00000 n 
+0000428230 00000 n 
+0000428406 00000 n 
+0000428582 00000 n 
+0000428806 00000 n 
+0000433821 00000 n 
+0000433998 00000 n 
+0000434176 00000 n 
+0000434353 00000 n 
+0000434531 00000 n 
+0000434707 00000 n 
+0000434884 00000 n 
+0000435092 00000 n 
+0000440479 00000 n 
+0000440655 00000 n 
+0000440832 00000 n 
+0000441009 00000 n 
+0000441187 00000 n 
+0000441364 00000 n 
+0000441542 00000 n 
+0000441720 00000 n 
+0000441899 00000 n 
+0000442123 00000 n 
+0000447501 00000 n 
+0000447679 00000 n 
+0000447858 00000 n 
+0000448033 00000 n 
+0000448209 00000 n 
+0000448385 00000 n 
+0000448562 00000 n 
+0000448770 00000 n 
+0000453958 00000 n 
+0000454135 00000 n 
+0000454313 00000 n 
+0000454490 00000 n 
+0000454668 00000 n 
+0000454845 00000 n 
+0000455023 00000 n 
+0000455199 00000 n 
+0000455376 00000 n 
+0000455600 00000 n 
+0000461007 00000 n 
+0000461184 00000 n 
+0000461362 00000 n 
+0000461538 00000 n 
 trailer
 << /Size 548 /Root 1 0 R >>
 startxref
-462876
+462992
 %%EOF

@@ -61,7 +61,7 @@
   "title": "LIVE-EVENT, SUPER BOWL & VIP TICKET BROKERING",
   "subtitle": "Allotment Sourcing, 48-to-72-Hour Resale Timing, PSL Fee Math, Paddock Club and Suite Hospitality, Ticketmaster and AXS Transfer Custody, BOTS Act Limits and the 25% Margin Flipping Playbook",
   "chapter_count": 12,
-  "total_word_count": 75063,
+  "total_word_count": 75400,
   "expert_youtube_link_count": 212,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:41:16Z",
+  "updated_at": "2026-11-26T23:39:57Z",
   "provenance_verification": {
     "volume_id": "vol-043-live-event-super-bowl-and-vip-ticket-brokering",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "1553f44254fbd7ee7dd7fc4cf1ecf89cd0d5d81e33f72c433258a9826093d008",
+    "content_sha256": "091c8c5654cc5c0165af6aad1c89df40a1d78a4c10658bf8c1d2ef286d40ef9d",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 683,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 212,
+      "operator_plays": 12,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "88b8cc3bebdb1f1dc8d1bfaf57000de95af13a00ab2c60e65d2b3be73e92bd44",
+    "claim_ledger_sha256": "63eb34e6d7ff0ec3d2338c35bbd6ebc27a7c2ab903fabf9021d4951314fbdbdc",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Practitioners from StubHub's front office to street-level brokers agree the Super Bowl resale market runs on supply and ",
-        "references": [
-          {
-            "channel": "NBC10 Boston",
-            "video_id": "-GwKaOFdk_M",
-            "cited_sec": 84,
-            "ceil_bound": 140,
-            "lexical_overlap": 43
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "StubHub Average Commission 25% average commission StubHub's average take on secondary-market trades, with interim presid",
+        "claim_excerpt": "On StubHub buyers can usually pick their seats and shop for prices they're willing to pay while the company gets an aver",
         "references": [
           {
             "channel": "CBS Mornings",
             "video_id": "RGn3Hcnvklg",
-            "cited_sec": 146,
+            "cited_sec": 131,
             "ceil_bound": 289,
-            "lexical_overlap": 16
+            "lexical_overlap": 21
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Face Value vs Cheapest Resale $950 cheapest face value vs about $4,950 cheapest resale listing Face-value seats go throu",
+        "claim_excerpt": "What we do here is investigations, we do forensic investigations, and the folks here in this room have the ability to go",
         "references": [
           {
-            "channel": "Overtime Economics",
-            "video_id": "C_QtPWHCo_U",
-            "cited_sec": 118,
-            "ceil_bound": 560,
-            "lexical_overlap": 24
+            "channel": "CBS Mornings",
+            "video_id": "RGn3Hcnvklg",
+            "cited_sec": 183,
+            "ceil_bound": 289,
+            "lexical_overlap": 19
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Resale Buying Sweet Spot 48 to 72 hours before the event Prices dip leading up to the game, then pop on game day as a su",
+        "claim_excerpt": "Expect prices to stay high regardless of who ends up playing and given the limited number of capacity.",
+        "references": [
+          {
+            "channel": "WKMG News 6 ClickOrlando",
+            "video_id": "9L6opSvFpSA",
+            "cited_sec": 54,
+            "ceil_bound": 135,
+            "lexical_overlap": 17
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "The sweet spot to buy tickets is 48 to 72 hours before the event.",
         "references": [
           {
             "channel": "NBC10 Boston",
             "video_id": "-GwKaOFdk_M",
             "cited_sec": 84,
             "ceil_bound": 140,
-            "lexical_overlap": 24
+            "lexical_overlap": 11
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "One-Week Price Collapse 58% drop in one week 50-yard-line seats fell from $56,000 to $23,000 and the cheapest tickets fe",
+        "claim_excerpt": "The sweet spot is usually located in the lower bowl corners or end zone areas or even a solid 200 level seats, and you s",
         "references": [
           {
-            "channel": "Valuetainment Short Clips",
-            "video_id": "jQCA_9sgdpM",
-            "cited_sec": 52,
-            "ceil_bound": 880,
-            "lexical_overlap": 13
+            "channel": "Nerd Nook Hub",
+            "video_id": "8OkQ2Oq5Lbc",
+            "cited_sec": 48,
+            "ceil_bound": 259,
+            "lexical_overlap": 33
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "e108d447b15dca274c6d5dca"
   }
 }

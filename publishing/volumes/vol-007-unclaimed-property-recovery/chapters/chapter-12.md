@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-State examiners in Utah, Tennessee, South Carolina and Texas agree with advisors at SimekScott, Friedman, Kodiak and Clarus on what triggers audits: non-filing, missing industry property types, and M&A. They also agree that receivable credit balances are where the real exposure hides. The mechanics run on hard numbers. Tennessee penalizes willful failure at $1,000 a day up to $25,000 plus 25 percent of the property value. South Carolina requires letters on items of $50 or more, sent no more than 120 days before filing. Texas sets a $250 notice floor and a July 1 deadline. Delaware gives VDA invitees 90 days before referring them to audit. Voluntary disclosure cuts the look-back to about ten years and waives penalties. The split is about posture: examiners say most holders just need training, while attorney Jennifer Borden urges holders to fight auditor overreach, even into litigation. [Friedman LLP — duwB7Y82flc @ 00:41:49]
+State examiners in Utah, Tennessee, South Carolina and Texas agree with advisors at SimekScott, Friedman, Kodiak and Clarus on what triggers audits: non-filing, missing industry property types, and M&A. They also agree that receivable credit balances are where the real exposure hides. The mechanics run on hard numbers. Tennessee penalizes willful failure at $1,000 a day up to $25,000 plus 25 percent of the property value. South Carolina requires letters on items of $50 or more, sent no more than 120 days before filing. Texas sets a $250 notice floor and a July 1 deadline. Delaware gives VDA invitees 90 days before referring them to audit. Voluntary disclosure cuts the look-back to about ten years and waives penalties. The split is about posture: examiners say most holders just need training, while attorney Jennifer Borden urges holders to fight auditor overreach, even into litigation. [Friedman LLP — duwB7Y82flc @ 00:41:49] [D-PMjgNe-7s @ 00:10:30] [2BplqmdsUpU @ 00:12:50] [KiR-ZUeCE5g @ 00:01:55]
 
 ### Key Metrics
 
@@ -29,13 +29,13 @@ Third, every source that addresses past-due liability points the same way: discl
 
 | Consensus Point | What Practitioners Report | Operator Takeaway | Expert Source |
 | --- | --- | --- | --- |
-| No filing history invites an audit | A company that has never filed unclaimed property reports is the first risk factor states screen for | Start a filing history now and keep it unbroken every single year | Clarus Partners ([po0e86TAQwA @ 00:00:20]) |
-| Missing industry property types are red flags | Remitting payables and payroll while skipping receivables, royalties, or gift cards signals an incomplete report | Benchmark your filed property types against what your industry normally generates | Clarus Partners ([po0e86TAQwA @ 00:00:36]) |
-| Receivable credits are the hidden exposure | A former state auditor says receivable credits caught controllers and CFOs off guard because teams chase debits | Age every customer credit balance and test it against dormancy before year end | SimekScott LLC ([p0UoXSbya5E @ 00:01:52]) |
-| Acquirers inherit historical liability | Unclaimed property is not covered by the catch-all tax provision and must be carved out specifically | Name unclaimed property and responsible periods explicitly in every purchase agreement | SimekScott LLC ([p0UoXSbya5E @ 00:04:14]) |
-| Reporting gaps generate state inquiries | States flag holders who filed once and then went silent, asking whether they dissolved or were acquired | File every year so you can pull a consecutive history the moment a notice lands | Kodiak Solutions ([2BplqmdsUpU @ 00:19:39]) |
-| Upfront disclosure avoids penalties | Penalties are avoided when a holder discloses through the Compliance Disclosure Agreement before any audit starts | Enter voluntary disclosure before an audit notice arrives, because eligibility ends once you are under audit | TNTreasury ([KiR-ZUeCE5g @ 00:02:45]) |
-| Find non-compliance before the auditors do | You do not know what you do not know, so an internal review should precede the audit | Run a self-review starting with corporate structure, incorporation states, and acquisitions | COMPUTERSHARE ([79d39hagJ6U @ 00:01:12]) |
+| No filing history invites an audit | A company that has never filed unclaimed property reports is the first risk factor states screen for | Start a filing history now and keep it unbroken every single year | [Clarus Partners — po0e86TAQwA @ 00:00:20] |
+| Missing industry property types are red flags | Remitting payables and payroll while skipping receivables, royalties, or gift cards signals an incomplete report | Benchmark your filed property types against what your industry normally generates | [Clarus Partners — po0e86TAQwA @ 00:00:36] |
+| Receivable credits are the hidden exposure | A former state auditor says receivable credits caught controllers and CFOs off guard because teams chase debits | Age every customer credit balance and test it against dormancy before year end | [SimekScott LLC — p0UoXSbya5E @ 00:01:52] |
+| Acquirers inherit historical liability | Unclaimed property is not covered by the catch-all tax provision and must be carved out specifically | Name unclaimed property and responsible periods explicitly in every purchase agreement | [SimekScott LLC — p0UoXSbya5E @ 00:04:14] |
+| Reporting gaps generate state inquiries | States flag holders who filed once and then went silent, asking whether they dissolved or were acquired | File every year so you can pull a consecutive history the moment a notice lands | [Kodiak Solutions — 2BplqmdsUpU @ 00:19:39] |
+| Upfront disclosure avoids penalties | Penalties are avoided when a holder discloses through the Compliance Disclosure Agreement before any audit starts | Enter voluntary disclosure before an audit notice arrives, because eligibility ends once you are under audit | [TNTreasury — KiR-ZUeCE5g @ 00:02:45] |
+| Find non-compliance before the auditors do | You do not know what you do not know, so an internal review should precede the audit | Run a self-review starting with corporate structure, incorporation states, and acquisitions | [COMPUTERSHARE — 79d39hagJ6U @ 00:01:12] |
 
 ## 2. Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ The penalty schedule is the number that gets executives' attention. Tennessee ch
 
 | Mechanic | Exact Number or Rule | How Operators Use It | Expert Source |
 | --- | --- | --- | --- |
-| Utah annual reporting calendar | Three-year dormancy, one-year payroll, letters May 1 to September 1, report and pay by November 1 | Schedule the letter run backward so the report and payment both clear November 1 | Utah Office of State Treasurer ([hUiiEXcFE0k @ 00:03:20]) |
-| Texas due diligence threshold | Mail or email notice 60 days before the July 1 due date for property valued above $250 | Skip notices on items of $250 or less and calendar the 60-day mark from July 1 | txcomptroller ([WZH47JEDcEI @ 00:02:37]) |
-| South Carolina letter window | Written notice on property of $50 or more, sent no more than 120 days before filing | Send at least 30 days before filing so owners have the full response window | SC REALTORS ([D-PMjgNe-7s @ 00:10:30]) |
-| Incidental out-of-state property | Fewer than 10 accounts totaling less than $1,000 accepted for owners in other states | Fold tiny out-of-state balances into the home report after checking the reciprocity matrix | SC REALTORS ([D-PMjgNe-7s @ 00:14:04]) |
-| Enterprise processing capacity | 3.5 million records and 350,000 due diligence letters per hour with 14-point validation | Outsource high-volume filings to platforms with USPS address verification built in | Keane Unclaimed Property ([UP88bQoP2JU @ 00:01:30]) |
-| Tennessee penalty ladder | Negligent $200 per day to $5,000; willful $1,000 per day to $25,000 plus 25 percent | Price the cost of staying silent against the cost of a Compliance Disclosure Agreement | TNTreasury ([KiR-ZUeCE5g @ 00:02:45]) |
-| Delaware VDA invitation clock | Decide within 90 days of the invitation or be referred to the Department of Finance for audit | Review the Secretary of State sample work plan immediately to judge whether staff can handle the project | SimekScott LLC ([TGu6R9Pc0-4 @ 00:00:19]) |
+| Utah annual reporting calendar | Three-year dormancy, one-year payroll, letters May 1 to September 1, report and pay by November 1 | Schedule the letter run backward so the report and payment both clear November 1 | [Utah Office of State Treasurer — hUiiEXcFE0k @ 00:03:20] |
+| Texas due diligence threshold | Mail or email notice 60 days before the July 1 due date for property valued above $250 | Skip notices on items of $250 or less and calendar the 60-day mark from July 1 | [txcomptroller — WZH47JEDcEI @ 00:02:37] |
+| South Carolina letter window | Written notice on property of $50 or more, sent no more than 120 days before filing | Send at least 30 days before filing so owners have the full response window | [SC REALTORS — D-PMjgNe-7s @ 00:10:30] |
+| Incidental out-of-state property | Fewer than 10 accounts totaling less than $1,000 accepted for owners in other states | Fold tiny out-of-state balances into the home report after checking the reciprocity matrix | [SC REALTORS — D-PMjgNe-7s @ 00:14:04] |
+| Enterprise processing capacity | 3.5 million records and 350,000 due diligence letters per hour with 14-point validation | Outsource high-volume filings to platforms with USPS address verification built in | [Keane Unclaimed Property — UP88bQoP2JU @ 00:01:30] |
+| Tennessee penalty ladder | Negligent $200 per day to $5,000; willful $1,000 per day to $25,000 plus 25 percent | Price the cost of staying silent against the cost of a Compliance Disclosure Agreement | [TNTreasury — KiR-ZUeCE5g @ 00:02:45] |
+| Delaware VDA invitation clock | Decide within 90 days of the invitation or be referred to the Department of Finance for audit | Review the Secretary of State sample work plan immediately to judge whether staff can handle the project | [SimekScott LLC — TGu6R9Pc0-4 @ 00:00:19] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ The deepest philosophical split is over how much to report at all. Kodiak Soluti
 
 | Decision Point For The Holder | Playbook A As Taught | Playbook B As Taught | Expert Source |
 | --- | --- | --- | --- |
-| Audit posture when auditor positions look wrong | Refuse positions that do not match statutes, even if that leads to litigation | Enter a voluntary disclosure for a roughly ten-year look-back and waived penalties | COMPUTERSHARE ([03CoUEgqdzg @ 00:01:47]); Friedman LLP ([duwB7Y82flc @ 00:41:49]) |
-| How to handle property owed to other states | Rely on Utah reciprocity, which forwards property to all 50 states plus Puerto Rico | File each priority state separately because most states reject one lumped report | ucproput ([3B5mPVcKPDE @ 00:04:20]); Friedman LLP ([duwB7Y82flc @ 00:35:52]) |
-| How aggressively to shrink the reportable balance | Harvest statutory exemptions to stay compliant but not overly compliant | Report all property regardless of amount with no unauthorized fee reductions | Kodiak Solutions ([2BplqmdsUpU @ 00:28:08]); SC REALTORS ([D-PMjgNe-7s @ 00:16:31]) |
-| When and above what value to send due diligence | South Carolina: written notice for $50 or more, no more than 120 days before filing | Texas: mail or email notice 60 days before the due date for property over $250 | SC REALTORS ([D-PMjgNe-7s @ 00:10:30]); txcomptroller ([WZH47JEDcEI @ 00:02:37]) |
-| Who builds and maintains the annual holder report | Outsource to a consultant tracking 54 sets of regulations or a platform processing 3.5 million records per hour | Small filers key reports manually online; Texas allows manual entry for 30 properties or less | COMPUTERSHARE ([K64AFLANH3A @ 00:00:49]); Keane Unclaimed Property ([UP88bQoP2JU @ 00:01:30]); txcomptroller ([WZH47JEDcEI @ 00:02:57]) |
-| How much money states actually keep each year | Friedman measures a breakage rate close to sixty percent of fiscal 2015 collections | Kodiak puts state claim rates at only around 5 to 10 percent on average | Friedman LLP ([duwB7Y82flc @ 00:03:24]); Kodiak Solutions ([2BplqmdsUpU @ 00:11:04]) |
-| Where to send property with an ambiguous owner address | Apply sourcing priority rules strictly because each state statute has the final say | Call the state with scenario context and ask where the owner most likely looks | PwC US ([yjxm_QOITBY @ 00:00:57]); ucproput ([3B5mPVcKPDE @ 00:10:40]) |
+| Audit posture when auditor positions look wrong | Refuse positions that do not match statutes, even if that leads to litigation | Enter a voluntary disclosure for a roughly ten-year look-back and waived penalties | [COMPUTERSHARE — 03CoUEgqdzg @ 00:01:47]; [Friedman LLP — duwB7Y82flc @ 00:41:49] |
+| How to handle property owed to other states | Rely on Utah reciprocity, which forwards property to all 50 states plus Puerto Rico | File each priority state separately because most states reject one lumped report | [ucproput — 3B5mPVcKPDE @ 00:04:20]; [Friedman LLP — duwB7Y82flc @ 00:35:52] |
+| How aggressively to shrink the reportable balance | Harvest statutory exemptions to stay compliant but not overly compliant | Report all property regardless of amount with no unauthorized fee reductions | [Kodiak Solutions — 2BplqmdsUpU @ 00:28:08]; [SC REALTORS — D-PMjgNe-7s @ 00:16:31] |
+| When and above what value to send due diligence | South Carolina: written notice for $50 or more, no more than 120 days before filing | Texas: mail or email notice 60 days before the due date for property over $250 | [SC REALTORS — D-PMjgNe-7s @ 00:10:30]; [txcomptroller — WZH47JEDcEI @ 00:02:37] |
+| Who builds and maintains the annual holder report | Outsource to a consultant tracking 54 sets of regulations or a platform processing 3.5 million records per hour | Small filers key reports manually online; Texas allows manual entry for 30 properties or less | [COMPUTERSHARE — K64AFLANH3A @ 00:00:49]; [Keane Unclaimed Property — UP88bQoP2JU @ 00:01:30]; [txcomptroller — WZH47JEDcEI @ 00:02:57] |
+| How much money states actually keep each year | Friedman measures a breakage rate close to sixty percent of fiscal 2015 collections | Kodiak puts state claim rates at only around 5 to 10 percent on average | [Friedman LLP — duwB7Y82flc @ 00:03:24]; [Kodiak Solutions — 2BplqmdsUpU @ 00:11:04] |
+| Where to send property with an ambiguous owner address | Apply sourcing priority rules strictly because each state statute has the final say | Call the state with scenario context and ask where the owner most likely looks | [PwC US — yjxm_QOITBY @ 00:00:57]; [ucproput — 3B5mPVcKPDE @ 00:10:40] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ The penalty math punishes delay. Tennessee sets negligent failure to report, del
 
 | Failure Mode Observed In The Field | What Went Wrong Firsthand | Economic Hit Or Operational Bottleneck | Expert Source |
 | --- | --- | --- | --- |
-| Accounts receivable credit balances never reviewed | Receivables teams chase debits and ignore customers sitting in credit balances | Drove a lot of audit exposure and blindsided controllers and CFOs | SimekScott LLC ([p0UoXSbya5E @ 00:01:52]) |
-| ERP tolerance write-off policy left unchecked | System auto-writes off transactions within a $10 differential either direction | Credits written off beyond debits accumulate into unreported unclaimed property | SimekScott LLC ([p0UoXSbya5E @ 00:02:40]) |
-| Stale checks and credits taken into income | Major companies claimed zero property because stale items went to income | Tax already paid, funds still remitted on audit, no amended return refund | Friedman LLP ([duwB7Y82flc @ 00:16:15]) |
-| Every property reported to one home state | Three-hospital system sent every vendor check and patient refund to Indiana | Reports were likely due to dozens of states across 54 jurisdictions | Kodiak Solutions ([2BplqmdsUpU @ 00:16:36]) |
-| Filing history with gaps between annual reports | Holder filed once, then went silent for three years running | State database flags possible dissolution or acquisition and generates audit notices | Kodiak Solutions ([2BplqmdsUpU @ 00:19:39]) |
-| Payroll outsourced to a third-party administrator | Holder assumes the administrator files and remits uncashed payroll checks | Holder stays responsible unless it confirms the third party actually remits | Friedman LLP ([duwB7Y82flc @ 00:31:01]) |
-| Reissued checks treated as brand new items | Holder ages a reissued check from the reissue date instead of original | Dormancy runs from the original issue date, so reports land late | SC REALTORS ([D-PMjgNe-7s @ 00:08:06]) |
+| Accounts receivable credit balances never reviewed | Receivables teams chase debits and ignore customers sitting in credit balances | Drove a lot of audit exposure and blindsided controllers and CFOs | [SimekScott LLC — p0UoXSbya5E @ 00:01:52] |
+| ERP tolerance write-off policy left unchecked | System auto-writes off transactions within a $10 differential either direction | Credits written off beyond debits accumulate into unreported unclaimed property | [SimekScott LLC — p0UoXSbya5E @ 00:02:40] |
+| Stale checks and credits taken into income | Major companies claimed zero property because stale items went to income | Tax already paid, funds still remitted on audit, no amended return refund | [Friedman LLP — duwB7Y82flc @ 00:16:15] |
+| Every property reported to one home state | Three-hospital system sent every vendor check and patient refund to Indiana | Reports were likely due to dozens of states across 54 jurisdictions | [Kodiak Solutions — 2BplqmdsUpU @ 00:16:36] |
+| Filing history with gaps between annual reports | Holder filed once, then went silent for three years running | State database flags possible dissolution or acquisition and generates audit notices | [Kodiak Solutions — 2BplqmdsUpU @ 00:19:39] |
+| Payroll outsourced to a third-party administrator | Holder assumes the administrator files and remits uncashed payroll checks | Holder stays responsible unless it confirms the third party actually remits | [Friedman LLP — duwB7Y82flc @ 00:31:01] |
+| Reissued checks treated as brand new items | Holder ages a reissued check from the reissue date instead of original | Dormancy runs from the original issue date, so reports land late | [SC REALTORS — D-PMjgNe-7s @ 00:08:06] |
 
 > **OPERATOR GATE — Stop Points Before Exposure Compounds**
 > 

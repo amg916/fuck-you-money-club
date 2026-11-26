@@ -53,7 +53,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3637 >>
+<< /Length 3710 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -66,32 +66,32 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 605.83 Tm (ws-01) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (Turn a single merchant statement into a verified picture of fees, card costs, processor markup, and agent) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 536.73 Tm (residual. This worksheet anchors every later decision in the fee-splitting mechanics of card acceptance, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (Durbin debit cap, and the effective rate that lets any pricing model be compared.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 499.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (Q1-Q2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 413.75 Tm (Gather at least the most recent full monthly statement and confirm total card volume, total fees, and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 398.52 Tm (pricing model printed on it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 383.30 Tm (Work the fields in order, because the gross profit and split math in the early fields feed the markup and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 368.07 Tm (conversion decisions later.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 352.85 Tm (Calculate the effective rate before forming any opinion about the pricing model; it is the only undisputed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 337.62 Tm (yardstick for comparing providers.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 322.40 Tm (Pull the average ticket and card-present versus card-not-present mix before quoting, since small tickets and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 307.17 Tm (keyed volume change the economics.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 291.95 Tm (Record every past-due gateway balance and coding issue as an action item with a date, not a note to revisit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 276.72 Tm (later.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 254.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 222.85 Tm (Name: merchant_profile_volume) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 207.62 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 192.40 Tm (Prompt: Record the merchant's business type, monthly card volume, and current all-in fee percentage, then) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 177.17 Tm (calculate total monthly fees the way Mario frames the cafe example so every later field in this worksheet) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 161.95 Tm (starts from one verified dollar figure.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 146.72 Tm (Example: Cafe processing $20,000 per month at 2.80% all-in pays $560 in monthly fees. Card costs at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 131.50 Tm (1.40% take $280, leaving $280 gross profit to split between agent and partner. Mario uses exactly this) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 116.27 Tm (baseline to show how one ordinary storefront becomes recurring income [Residual Builders - lubvPaxm55o) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 101.05 Tm (@ 00:04:25]. Volume confirmed from the last three statements before any split math.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 85.82 Tm (Name: residual_split_projection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 70.60 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (Durbin debit cap, and the effective rate that lets any pricing model be compared. [_wQk1Avcku8 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 506.27 Tm (00:22:14] [CCSalesPro - KlaksrooZhw @ 00:30:08] [gROmfVmEsYs @ 00:01:32]) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 484.05 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 452.40 Tm (Q1-Q2) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 430.17 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 398.52 Tm (Gather at least the most recent full monthly statement and confirm total card volume, total fees, and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 383.30 Tm (pricing model printed on it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 368.07 Tm (Work the fields in order, because the gross profit and split math in the early fields feed the markup and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 352.85 Tm (conversion decisions later.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 337.62 Tm (Calculate the effective rate before forming any opinion about the pricing model; it is the only undisputed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 322.40 Tm (yardstick for comparing providers.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 307.17 Tm (Pull the average ticket and card-present versus card-not-present mix before quoting, since small tickets and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 291.95 Tm (keyed volume change the economics.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 276.72 Tm (Record every past-due gateway balance and coding issue as an action item with a date, not a note to revisit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 261.50 Tm (later.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 239.27 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 207.62 Tm (Name: merchant_profile_volume) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 192.40 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 177.17 Tm (Prompt: Record the merchant's business type, monthly card volume, and current all-in fee percentage, then) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 161.95 Tm (calculate total monthly fees the way Mario frames the cafe example so every later field in this worksheet) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 146.72 Tm (starts from one verified dollar figure.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 131.50 Tm (Example: Cafe processing $20,000 per month at 2.80% all-in pays $560 in monthly fees. Card costs at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 116.27 Tm (1.40% take $280, leaving $280 gross profit to split between agent and partner. Mario uses exactly this) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 101.05 Tm (baseline to show how one ordinary storefront becomes recurring income [Residual Builders - lubvPaxm55o) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 85.82 Tm (@ 00:04:25]. Volume confirmed from the last three statements before any split math.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 70.60 Tm (Name: residual_split_projection) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 2 of 86) Tj ET
 endstream
 endobj
@@ -99,53 +99,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 5360 >>
+<< /Length 5329 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Apply your agreed split to the gross profit from the previous field and project the monthly, annual,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (and ten-year residual. Note who receives the remaining share and whether the split percentage is written) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (into your signed agreement.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: At an 80/20 split, 80% of the $280 gross profit pays $224 per month, $2,688 per year, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm ($26,880 across ten years, while the ISO or processor partner keeps the 20% balance [Residual Builders -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (lubvPaxm55o @ 00:04:25]. One cafe at this size equals a steady monthly payment that compounds as more) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (accounts board.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: iso_vs_direct_role) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Describe which role you will play in the payment chain: agent selling through an ISO, or a party) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (moving funds directly. List which functions the ISO supplies, such as terminals, onboarding, and support, so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (your sales focus stays clear.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Role chosen: agent under an ISO. Joe Wagner says that unless you want responsibility for moving) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (the money and following strict regulations, selling through an ISO is how to succeed [Joe Wagner | Merchant) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Services & Passive Income - 6dCPtuCCcvw @ 00:01:01]. The ISO handles terminals, onboarding, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (merchant support, so my week goes to selling, not settlement.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: pricing_model_audit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Identify the merchant's current pricing model as flat-rate, tiered, interchange-plus, or subscription,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (and state the processor markup over interchange. If tiered or flat on a debit-heavy account, note the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (conversion target and the markup you will quote.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Current model: tiered, with no fee review in years, which Joe Wagner says almost always means) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (overpaying and a prime switch target [Joe Wagner | Merchant Services & Passive Income - XXH81AbZQcg) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (@ 00:01:11]. Conversion target: interchange plus 0.25%, the rate Shepherd boards every new client on so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Durbin cost drops pass through automatically [durbinamendment - _5A2a4Vu7A8 @ 00:09:27].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: average_ticket_durbin_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Pull the merchant's average ticket before discussing debit costs. State whether it sits under $10,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (where the 22-cent regulated per-item fee raises costs, or around $30 and above, where the Durbin cap) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (actually saves the merchant money.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Average ticket: $8.40 at a coffee counter, below the $10 line where the 22-cent per-item fee raises) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (costs [Transaction Expert - cL-wn0WX_PA @ 00:02:41]. The regulated cap is 0.05% plus 21 cents plus one) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (cent for fraud protection, applying only to issuers with $10 billion or more in assets [All Things Money -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (F87ku5Df-mA @ 00:01:01].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: debit_cap_exposure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Assess how the proposed Fed cut to the debit cap changes your pitch to debit-heavy merchants.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Note the current and proposed cap figures, and record whether the processor contract would pass any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (savings through without your intervention.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: Kevin Von Holten flags a proposed cut from 21 cents to 14.4 cents, a 31% revenue hit for banks) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (already over $10 billion [Cornerstone Advisors - FwB1KshUr5A @ 00:01:15]. Merchant sits on a flat-rate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (contract, and a processor holding flat rate will not hand over the windfall on its own [durbinamendment -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (_5A2a4Vu7A8 @ 00:10:36]. Conversion required.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Apply your agreed split to the gross profit from the previous field and project the monthly, annual,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (and ten-year residual. Note who receives the remaining share and whether the split percentage is written) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (into your signed agreement.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: At an 80/20 split, 80% of the $280 gross profit pays $224 per month, $2,688 per year, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm ($26,880 across ten years, while the ISO or processor partner keeps the 20% balance [Residual Builders -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (lubvPaxm55o @ 00:04:25]. One cafe at this size equals a steady monthly payment that compounds as more) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (accounts board.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: iso_vs_direct_role) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Describe which role you will play in the payment chain: agent selling through an ISO, or a party) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (moving funds directly. List which functions the ISO supplies, such as terminals, onboarding, and support, so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (your sales focus stays clear.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Role chosen: agent under an ISO. Joe Wagner says that unless you want responsibility for moving) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (the money and following strict regulations, selling through an ISO is how to succeed [Joe Wagner | Merchant) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Services & Passive Income - 6dCPtuCCcvw @ 00:01:01]. The ISO handles terminals, onboarding, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (merchant support, so my week goes to selling, not settlement.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: pricing_model_audit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Identify the merchant's current pricing model as flat-rate, tiered, interchange-plus, or subscription,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (and state the processor markup over interchange. If tiered or flat on a debit-heavy account, note the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (conversion target and the markup you will quote.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Current model: tiered, with no fee review in years, which Joe Wagner says almost always means) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (overpaying and a prime switch target [Joe Wagner | Merchant Services & Passive Income - XXH81AbZQcg) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (@ 00:01:11]. Conversion target: interchange plus 0.25%, the rate Shepherd boards every new client on so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Durbin cost drops pass through automatically [durbinamendment - _5A2a4Vu7A8 @ 00:09:27].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: average_ticket_durbin_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Pull the merchant's average ticket before discussing debit costs. State whether it sits under $10,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (where the 22-cent regulated per-item fee raises costs, or around $30 and above, where the Durbin cap) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (actually saves the merchant money.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Average ticket: $8.40 at a coffee counter, below the $10 line where the 22-cent per-item fee raises) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (costs [Transaction Expert - cL-wn0WX_PA @ 00:02:41]. The regulated cap is 0.05% plus 21 cents plus one) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (cent for fraud protection, applying only to issuers with $10 billion or more in assets [All Things Money -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (F87ku5Df-mA @ 00:01:01].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: debit_cap_exposure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: Assess how the proposed Fed cut to the debit cap changes your pitch to debit-heavy merchants.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Note the current and proposed cap figures, and record whether the processor contract would pass any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (savings through without your intervention.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: Kevin Von Holten flags a proposed cut from 21 cents to 14.4 cents, a 31% revenue hit for banks) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (already over $10 billion [Cornerstone Advisors - FwB1KshUr5A @ 00:01:15]. Merchant sits on a flat-rate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (contract, and a processor holding flat rate will not hand over the windfall on its own [durbinamendment -) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 3 of 86) Tj ET
 endstream
 endobj
@@ -153,51 +153,51 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 5057 >>
+<< /Length 5001 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: effective_rate_calc) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Calculate the interchange effective rate by dividing total interchange by total volume, then the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (markup effective rate by subtracting interchange from total fees and dividing by volume. Flag any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (interchange-plus statement that omits a total interchange figure.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Interchange divided by volume lands at 1.7%, inside the 1.6% to 1.8% band CCSalesPro calls) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (about right [CCSalesPro - 2Sn4XMqpW4I @ 00:01:46]. Total fees minus interchange leaves a 0.9% markup) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (on $30,000 monthly volume, above the roughly 0.7% threshold that signals a savings opportunity at this size) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm ([CCSalesPro - 2Sn4XMqpW4I @ 00:06:40].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: tier_card_mix) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: For tiered statements, record the share of transactions landing in qualified, mid-qualified, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (non-qualified buckets before comparing any rates. Note whether the merchant is a physical location and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (whether the qualified share meets the expected storefront benchmark.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Physical retail store showing only 41% qualified, with the rest piled into mid- and non-qualified) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (buckets. CCSalesPro expects 60 to 70% qualified for a storefront, with the remainder split fairly evenly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm ([CCSalesPro - RxgrRsVThx4 @ 00:02:54]. The buckets are stacked against this merchant, matching) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Merchant Maverick's view that tiered is the least transparent model [Merchant Maverick - h72ua8pD9cU @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (00:16:08].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: coding_and_entry_mode) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Verify the merchant's SIC or MCC code and confirm how much volume is card-present versus) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (card-not-present. Record the rate band each channel should fall into and any keyed or virtual-terminal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (volume pricing higher than it should.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: MCC verified against the business type; miscoding would mean paying higher rates than the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (merchant qualifies for [BancardSales - nLfsn6tUZh4 @ 00:06:37]. Split: 85% card-present, expected near) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (1.25% to 2%; 15% keyed through a virtual terminal, expected near 2% to 3.5% because of bank risk) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm ([BancardSales - nLfsn6tUZh4 @ 00:04:44].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: gateway_and_opening_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Record any past-due gateway balances tied to the account and your plan to clear them, then write) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (the opening line you will use, including a free cost analysis offer that gives you a reason to request the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (statement.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: One merchant is past due on gateway billing; resolving it this week, since NMI moves past-due) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (accounts to delinquent and debits uncollected fees from the affiliate account after 6 months [NMI -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (WxBDVPgeUYI @ 00:01:43]. Opening: free cost analysis, because anyone without one in 12 months may) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (be funding a Durbin windfall [Transaction Expert - cL-wn0WX_PA @ 00:04:53].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 145.67 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (Worksheet 1 is complete when the merchant's effective rate, markup effective rate, average ticket, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 98.80 Tm (pricing model are recorded; the projected agent residual is written out monthly and annually; any flat-rate or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 83.57 Tm (tiered debit-heavy account has an interchange-plus conversion target; and no past-due gateway balance) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (_5A2a4Vu7A8 @ 00:10:36]. Conversion required.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: effective_rate_calc) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Calculate the interchange effective rate by dividing total interchange by total volume, then the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (markup effective rate by subtracting interchange from total fees and dividing by volume. Flag any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (interchange-plus statement that omits a total interchange figure.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Interchange divided by volume lands at 1.7%, inside the 1.6% to 1.8% band CCSalesPro calls) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (about right [CCSalesPro - 2Sn4XMqpW4I @ 00:01:46]. Total fees minus interchange leaves a 0.9% markup) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (on $30,000 monthly volume, above the roughly 0.7% threshold that signals a savings opportunity at this size) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm ([CCSalesPro - 2Sn4XMqpW4I @ 00:06:40].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: tier_card_mix) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: For tiered statements, record the share of transactions landing in qualified, mid-qualified, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (non-qualified buckets before comparing any rates. Note whether the merchant is a physical location and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (whether the qualified share meets the expected storefront benchmark.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Physical retail store showing only 41% qualified, with the rest piled into mid- and non-qualified) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (buckets. CCSalesPro expects 60 to 70% qualified for a storefront, with the remainder split fairly evenly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm ([CCSalesPro - RxgrRsVThx4 @ 00:02:54]. The buckets are stacked against this merchant, matching) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Merchant Maverick's view that tiered is the least transparent model [Merchant Maverick - h72ua8pD9cU @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (00:16:08].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: coding_and_entry_mode) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Verify the merchant's SIC or MCC code and confirm how much volume is card-present versus) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (card-not-present. Record the rate band each channel should fall into and any keyed or virtual-terminal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (volume pricing higher than it should.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: MCC verified against the business type; miscoding would mean paying higher rates than the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (merchant qualifies for [BancardSales - nLfsn6tUZh4 @ 00:06:37]. Split: 85% card-present, expected near) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (1.25% to 2%; 15% keyed through a virtual terminal, expected near 2% to 3.5% because of bank risk) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm ([BancardSales - nLfsn6tUZh4 @ 00:04:44].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: gateway_and_opening_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Record any past-due gateway balances tied to the account and your plan to clear them, then write) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (the opening line you will use, including a free cost analysis offer that gives you a reason to request the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (statement.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: One merchant is past due on gateway billing; resolving it this week, since NMI moves past-due) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (accounts to delinquent and debits uncollected fees from the affiliate account after 6 months [NMI -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (WxBDVPgeUYI @ 00:01:43]. Opening: free cost analysis, because anyone without one in 12 months may) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (be funding a Durbin windfall [Transaction Expert - cL-wn0WX_PA @ 00:04:53].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 130.45 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 98.80 Tm (Worksheet 1 is complete when the merchant's effective rate, markup effective rate, average ticket, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 83.57 Tm (pricing model are recorded; the projected agent residual is written out monthly and annually; any flat-rate or) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 4 of 86) Tj ET
 endstream
 endobj
@@ -205,23 +205,24 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 15 0 R >>
 endobj
 15 0 obj
-<< /Length 884 >>
+<< /Length 1033 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (remains unresolved.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 693.77 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 662.12 Tm ([ ] Action checklist not supplied.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 639.90 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 468.25 504.00 140.00 re S Q
-0.6 w 62.00 588.25 m 550.00 588.25 l S
-0.6 w 62.00 568.25 m 550.00 568.25 l S
-0.6 w 62.00 548.25 m 550.00 548.25 l S
-0.6 w 62.00 528.25 m 550.00 528.25 l S
-0.6 w 62.00 508.25 m 550.00 508.25 l S
-0.6 w 62.00 488.25 m 550.00 488.25 l S
-BT /F0 10 Tf 1 0 0 1 54.00 453.25 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 431.75 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (tiered debit-heavy account has an interchange-plus conversion target; and no past-due gateway balance) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (remains unresolved.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 678.55 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 646.90 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 624.67 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 453.02 504.00 140.00 re S Q
+0.6 w 62.00 573.02 m 550.00 573.02 l S
+0.6 w 62.00 553.02 m 550.00 553.02 l S
+0.6 w 62.00 533.02 m 550.00 533.02 l S
+0.6 w 62.00 513.02 m 550.00 513.02 l S
+0.6 w 62.00 493.02 m 550.00 493.02 l S
+0.6 w 62.00 473.02 m 550.00 473.02 l S
+BT /F0 10 Tf 1 0 0 1 54.00 438.02 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 416.52 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 5 of 86) Tj ET
 endstream
 endobj
@@ -229,7 +230,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
 endobj
 17 0 obj
-<< /Length 3607 >>
+<< /Length 3611 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -243,31 +244,31 @@ BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (Find the savings hidden inside interchange itself and decide whether a cash discount or dual pricing) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 536.73 Tm (program fits the merchant. The fields walk through commercial card mix, downgrades, Visa CEDP status,) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (honest line-item data, average-ticket modeling, point-of-sale capability, and the words used to present and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 506.27 Tm (close the program.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 484.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 452.40 Tm (Q3-Q4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 430.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 398.52 Tm (Confirm the share of business, corporate, purchasing, and government cards before promising any Level 2) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 383.30 Tm (or Level 3 savings.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 368.07 Tm (Force daily auto-batching and confirm CEDP verified status before modeling optimization savings on paper.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 352.85 Tm (Reject any setup that relies on auto-filled or randomized line-item data, regardless of the savings it appears) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 337.62 Tm (to produce.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 322.40 Tm (Model the average ticket and card mix before choosing between a percentage service fee and a per-item) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 307.17 Tm (fee.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 291.95 Tm (Rehearse the presentation script aloud and stop explaining once the application is being filled out.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 269.72 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 238.07 Tm (Name: interchange_share_baseline) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 222.85 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 207.62 Tm (Prompt: Estimate how much of the merchant's total card fees is interchange rather than processor markup,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 192.40 Tm (and state where the realistic savings pool sits. Use this split to decide whether to lead with markup reduction) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 177.17 Tm (or interchange optimization.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 161.95 Tm (Example: Sean Jones puts interchange at 75 to 90 percent of card fees, spread across more than 400 rates) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 146.72 Tm ([Sean Jones Revolution Payments - vVvGM8Rlor8 @ 00:00:15]. On this B2B distributor, interchange is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 131.50 Tm (about 84% of fees, so the lead is optimization, matching Jeremy Layton's view that interchange drives 80 to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 116.27 Tm (90 percent of delivered savings.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 101.05 Tm (Name: commercial_card_mix) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 85.82 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 70.60 Tm (Prompt: List the share of volume on business, corporate, purchasing, and government cards, since only) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 506.27 Tm (close the program. [AKvayIEwefA @ 00:18:34] [Lines & Gains - -6VRYcYBnSA @ 00:07:45] [Practitioner -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 491.05 Tm (AKvayIEwefA @ 00:08:34]) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 468.82 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 437.17 Tm (Q3-Q4) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 414.95 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 383.30 Tm (Confirm the share of business, corporate, purchasing, and government cards before promising any Level 2) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 368.07 Tm (or Level 3 savings.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 352.85 Tm (Force daily auto-batching and confirm CEDP verified status before modeling optimization savings on paper.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 337.62 Tm (Reject any setup that relies on auto-filled or randomized line-item data, regardless of the savings it appears) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 322.40 Tm (to produce.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 307.17 Tm (Model the average ticket and card mix before choosing between a percentage service fee and a per-item) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 291.95 Tm (fee.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 276.72 Tm (Rehearse the presentation script aloud and stop explaining once the application is being filled out.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 254.50 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 222.85 Tm (Name: interchange_share_baseline) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 207.62 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 192.40 Tm (Prompt: Estimate how much of the merchant's total card fees is interchange rather than processor markup,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 177.17 Tm (and state where the realistic savings pool sits. Use this split to decide whether to lead with markup reduction) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 161.95 Tm (or interchange optimization.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 146.72 Tm (Example: Sean Jones puts interchange at 75 to 90 percent of card fees, spread across more than 400 rates) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 131.50 Tm ([Sean Jones Revolution Payments - vVvGM8Rlor8 @ 00:00:15]. On this B2B distributor, interchange is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 116.27 Tm (about 84% of fees, so the lead is optimization, matching Jeremy Layton's view that interchange drives 80 to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 101.05 Tm (90 percent of delivered savings.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 85.82 Tm (Name: commercial_card_mix) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 70.60 Tm (Type: textarea) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 6 of 86) Tj ET
 endstream
 endobj
@@ -275,53 +276,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
 endobj
 19 0 obj
-<< /Length 5247 >>
+<< /Length 5338 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (those benefit from enhanced data. Note any cards carrying personal liability and the portion of B2B) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (transactions expected not to qualify at all.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Commercial card volume is 62% of sales, mostly purchasing and corporate cards from) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (contractors. CCSalesPro warns thirty percent of B2B transactions do not qualify and cards carrying personal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (liability are excluded [CCSalesPro - tG2nIK3Th4Q @ 00:10:18], so the model assumes only about 43% of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (total volume earns the lower rate after those exclusions.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: downgrade_and_batch_review) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Scan the statement for standard and EIRF downgrades and record the account's batching) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (schedule. If batching is not daily, document the downgrade cost and the change you will force before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (modeling any optimization savings for the merchant.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Auto shop batching weekly to dodge a 25-cent batch fee. CCSalesPro documented that this habit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (downgraded 80% of a similar shop's tickets and cost about $1,000 a month [CCSalesPro - mqEQN-xgAAk) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (@ 00:04:03]. Daily auto-batching gets switched on first, and savings get modeled only after a clean month of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (statements without EIRF hits.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: cedp_status) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Confirm the merchant's Visa CEDP verification status and whether the gateway still sends Level) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (2-only data on Visa commercial cards. Record the participation fee exposure and whether Product 3 rates) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (can be quoted on this account.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Status: not yet verified, so no Level 3 rate regardless of what gets sent [PayTrace - 5z1bCzU6Luw) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (@ 00:26:40]. The gateway still pushes Level 2-only data on Visa commercial cards, which can trigger the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (0.05% participation fee with no rate benefit [TouchSuite - mFDxx7C-_EA @ 00:00:40]. Level 2-only) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (submissions shut off pending verification.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: line_item_integrity) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Describe how real line-item data will reach the gateway for each enhanced-data transaction. State) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (whether any auto-filled or randomized data is currently being inserted, and record the fix you will require) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (before quoting Level 3 savings.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Current gateway inserts generic placeholder line items on every invoice. Jeremy Layton reports) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (gateways inserting fake data and warns of big problems when they get caught [CCSalesPro - KlaksrooZhw) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (@ 00:22:09]. Fix required: invoices pass real product descriptions, quantities, and amounts from the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (merchant's billing system before any Level 3 savings appear in the proposal.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: savings_case_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Build the savings case in the merchant's own terms. Show the spread between current Visa) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (commercial rates and enhanced-data rates, then translate the integration effort into payroll cost against) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (annual savings so the decision reads as simple arithmetic.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: Visa commercial cards drop from 2.5 to 3 percent down to 1.75 percent with full data, a 75 to 120) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (basis point spread [PayTrace - 5z1bCzU6Luw @ 00:20:53]. Integration pitch: three weeks of developer time,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (about $8,000 in payroll, against $70,000 a year in savings [CCSalesPro - tG2nIK3Th4Q @ 00:18:33].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: cash_discount_fit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: List the share of volume on business, corporate, purchasing, and government cards, since only) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (those benefit from enhanced data. Note any cards carrying personal liability and the portion of B2B) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (transactions expected not to qualify at all.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Commercial card volume is 62% of sales, mostly purchasing and corporate cards from) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (contractors. CCSalesPro warns thirty percent of B2B transactions do not qualify and cards carrying personal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (liability are excluded [CCSalesPro - tG2nIK3Th4Q @ 00:10:18], so the model assumes only about 43% of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (total volume earns the lower rate after those exclusions.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: downgrade_and_batch_review) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Scan the statement for standard and EIRF downgrades and record the account's batching) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (schedule. If batching is not daily, document the downgrade cost and the change you will force before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (modeling any optimization savings for the merchant.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Auto shop batching weekly to dodge a 25-cent batch fee. CCSalesPro documented that this habit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (downgraded 80% of a similar shop's tickets and cost about $1,000 a month [CCSalesPro - mqEQN-xgAAk) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (@ 00:04:03]. Daily auto-batching gets switched on first, and savings get modeled only after a clean month of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (statements without EIRF hits.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: cedp_status) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Confirm the merchant's Visa CEDP verification status and whether the gateway still sends Level) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (2-only data on Visa commercial cards. Record the participation fee exposure and whether Product 3 rates) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (can be quoted on this account.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Status: not yet verified, so no Level 3 rate regardless of what gets sent [PayTrace - 5z1bCzU6Luw) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (@ 00:26:40]. The gateway still pushes Level 2-only data on Visa commercial cards, which can trigger the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (0.05% participation fee with no rate benefit [TouchSuite - mFDxx7C-_EA @ 00:00:40]. Level 2-only) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (submissions shut off pending verification.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: line_item_integrity) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Describe how real line-item data will reach the gateway for each enhanced-data transaction. State) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (whether any auto-filled or randomized data is currently being inserted, and record the fix you will require) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (before quoting Level 3 savings.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Current gateway inserts generic placeholder line items on every invoice. Jeremy Layton reports) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (gateways inserting fake data and warns of big problems when they get caught [CCSalesPro - KlaksrooZhw) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (@ 00:22:09]. Fix required: invoices pass real product descriptions, quantities, and amounts from the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (merchant's billing system before any Level 3 savings appear in the proposal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: savings_case_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Build the savings case in the merchant's own terms. Show the spread between current Visa) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (commercial rates and enhanced-data rates, then translate the integration effort into payroll cost against) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (annual savings so the decision reads as simple arithmetic.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: Visa commercial cards drop from 2.5 to 3 percent down to 1.75 percent with full data, a 75 to 120) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (basis point spread [PayTrace - 5z1bCzU6Luw @ 00:20:53]. Integration pitch: three weeks of developer time,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (about $8,000 in payroll, against $70,000 a year in savings [CCSalesPro - tG2nIK3Th4Q @ 00:18:33].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: cash_discount_fit) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 7 of 86) Tj ET
 endstream
 endobj
@@ -329,49 +330,50 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
 endobj
 21 0 obj
-<< /Length 4924 >>
+<< /Length 4981 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Record the merchant's average ticket and decide whether a percentage service fee or a per-item) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (fee fits the program. Note whether the ticket falls inside the residual sweet spot or low enough that fixed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (debit costs push the fee underwater.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Average ticket $6 at a bagel shop, far below the $25 to $70 sweet spot [CCSalesPro -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (AnhJYbY3ptw @ 00:01:30]. Signature debit runs about 30 to 32 cents all-in, roughly 6.4% on a $5 sale) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm ([CCSalesPro - AnhJYbY3ptw @ 00:02:07], so the program uses a 59-cent per-item fee instead of a 3.99%) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (service fee.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: pos_capability_and_display) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Confirm the merchant's point of sale can actually pass the fee to customers and display the card) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (price correctly. Record the POS brand, how cash and card prices appear at checkout, and any setup that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (would amount to a disguised surcharge.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Merchant runs Square, which cannot pass the fee, leaving about $900 a month in fees on $30,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (in sales [Chad The POS Guy - pNxf7ZuEt5w @ 00:00:48]. Migration required. On the new system the credit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (price is displayed, because posting only the cash price and charging more at checkout is just another) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (surcharge [FTx POS - YyYXmSsR5as @ 00:01:56].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: price_presentation_script) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Write the exact words you will use to present the program, including the everyday comparison you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (will open with, one worked register example, and the annualized savings figure. Keep the script short) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (enough to deliver without inviting extra rebuttals.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Open with the gas pump: cash price, card price, customer chooses. Register example: a $17.66) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (cash cheeseburger rings $18.37 on card [PaymentCloud - xRGCXR9kPug @ 00:01:13]. Close on annual) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (figures: saving $500 a month becomes six thousand dollars a year [Joe Wagner | Merchant Services &) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Passive Income - KRZuPsngOLw @ 00:01:14], then ask business or vacation.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: trial_and_close_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Record the trial period you will offer, the residual you expect after any per-item adjustments, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (how you will behave once the application is being filled out. Note any card-mix adjustments needed for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (high-ticket corporate card merchants.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Trial: 60 days with a switch back to traditional processing if the program fails [Scott Shaw -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (hdPpKRl1Bhk @ 00:03:03]. On a compliant surcharge program, adding a signature-debit per-item fee lifts) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (the residual from about $40 to $82 [CCSalesPro - AKvayIEwefA @ 00:22:59]. Once the application starts,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (explaining stops, since one extra detail triggers ten more rebuttals.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 191.35 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (Worksheet 2 is complete when commercial card share and qualification exclusions are documented, daily) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (batching and CEDP verified status are confirmed, line-item data is real, the cash discount fee structure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (matches the average ticket, the point of sale is confirmed able to pass the fee with the credit price displayed,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (and a written script with annualized savings is ready.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Record the merchant's average ticket and decide whether a percentage service fee or a per-item) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (fee fits the program. Note whether the ticket falls inside the residual sweet spot or low enough that fixed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (debit costs push the fee underwater.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Average ticket $6 at a bagel shop, far below the $25 to $70 sweet spot [CCSalesPro -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (AnhJYbY3ptw @ 00:01:30]. Signature debit runs about 30 to 32 cents all-in, roughly 6.4% on a $5 sale) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm ([CCSalesPro - AnhJYbY3ptw @ 00:02:07], so the program uses a 59-cent per-item fee instead of a 3.99%) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (service fee.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: pos_capability_and_display) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Confirm the merchant's point of sale can actually pass the fee to customers and display the card) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (price correctly. Record the POS brand, how cash and card prices appear at checkout, and any setup that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (would amount to a disguised surcharge.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Merchant runs Square, which cannot pass the fee, leaving about $900 a month in fees on $30,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (in sales [Chad The POS Guy - pNxf7ZuEt5w @ 00:00:48]. Migration required. On the new system the credit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (price is displayed, because posting only the cash price and charging more at checkout is just another) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (surcharge [FTx POS - YyYXmSsR5as @ 00:01:56].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: price_presentation_script) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Write the exact words you will use to present the program, including the everyday comparison you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (will open with, one worked register example, and the annualized savings figure. Keep the script short) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (enough to deliver without inviting extra rebuttals.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Open with the gas pump: cash price, card price, customer chooses. Register example: a $17.66) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (cash cheeseburger rings $18.37 on card [PaymentCloud - xRGCXR9kPug @ 00:01:13]. Close on annual) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (figures: saving $500 a month becomes six thousand dollars a year [Joe Wagner | Merchant Services &) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Passive Income - KRZuPsngOLw @ 00:01:14], then ask business or vacation.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: trial_and_close_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Record the trial period you will offer, the residual you expect after any per-item adjustments, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (how you will behave once the application is being filled out. Note any card-mix adjustments needed for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (high-ticket corporate card merchants.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Trial: 60 days with a switch back to traditional processing if the program fails [Scott Shaw -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (hdPpKRl1Bhk @ 00:03:03]. On a compliant surcharge program, adding a signature-debit per-item fee lifts) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (the residual from about $40 to $82 [CCSalesPro - AKvayIEwefA @ 00:22:59]. Once the application starts,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (explaining stops, since one extra detail triggers ten more rebuttals.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 176.12 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (Worksheet 2 is complete when commercial card share and qualification exclusions are documented, daily) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (batching and CEDP verified status are confirmed, line-item data is real, the cash discount fee structure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (matches the average ticket, the point of sale is confirmed able to pass the fee with the credit price displayed,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 98.80 Tm (and a written script with annualized savings is ready.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 8 of 86) Tj ET
 endstream
 endobj
@@ -745,7 +747,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
 endobj
 41 0 obj
-<< /Length 4051 >>
+<< /Length 4042 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -757,33 +759,33 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-05) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Keep high-risk merchants under card network thresholds with routed processing and pre-dispute alerts.) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (Then apply the same discipline to ATM unit economics: realistic withdrawals, every fee in the waterfall, an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (all-in startup budget, and bank access for vault cash.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q9-Q10) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Gather last month's chargeback, fraud report, and dispute counts alongside card-not-present sales volume.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Never split one business across accounts to mask a ratio; Visa can fine $25,000 per merchant, per month.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Model ATM revenue from counted foot traffic and realistic withdrawals, never from the sales pitch.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Order no hardware until a signed location contract is in hand and vault cash has an ATM-friendly bank.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Recalculate the threshold position and the per-machine waterfall every month and log what changed.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 355.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Name: risk_classification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Prompt: Describe the merchant's vertical, any prior account closures, and whether its products appear on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (the processor's restricted businesses list. Record the reserve percentage and release window the acquiring) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (bank proposes, and how you disclosed past issues honestly.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Example: Supplement brand, closed once by a prior provider; we disclosed it plainly rather than tweaking) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (the business description [PaymentProcessorCom - q9nKd4oVwnw @ 00:01:50]. I spent five minutes on the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (restricted list first [Funnelish - -G2UpQAf8L0 @ 00:03:22]. The bank wants a reserve released in about 3 to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (6 months if all goes well [PaymentCloud - XwCDjPAfKtY @ 00:03:17].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Name: network_threshold_monitor) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Prompt: Record last month's card-not-present sales, fraud reports, disputes, and chargebacks. Calculate the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (merchant's position against Visa and Mastercard monitoring thresholds, and note how many reports or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (chargebacks remain before either program would flag the account in the coming month.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Example: Visa's VAMP flag hits at 1.5% with at least 1,500 fraud reports and disputes; Mastercard starts at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (100 chargebacks and 1.5% of prior-month transactions [High-Risk Merchant Accounts | Adaptiv Payments -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (NdTgGwtE_N4 @ 00:00:51]. We logged 62 chargebacks on 9,000 transactions, 0.69%, leaving 38 before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (all-in startup budget, and bank access for vault cash. [D7Ea5oEHwpM @ 00:03:23] [hulU30cthAs @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 530.92 Tm (00:05:43] [Mr.Money2.0 - ipAviL3RhFM @ 00:06:33]) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 508.70 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 477.05 Tm (Q9-Q10) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 454.82 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Gather last month's chargeback, fraud report, and dispute counts alongside card-not-present sales volume.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Never split one business across accounts to mask a ratio; Visa can fine $25,000 per merchant, per month.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Model ATM revenue from counted foot traffic and realistic withdrawals, never from the sales pitch.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Order no hardware until a signed location contract is in hand and vault cash has an ATM-friendly bank.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Recalculate the threshold position and the per-machine waterfall every month and log what changed.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 340.05 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Name: risk_classification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Prompt: Describe the merchant's vertical, any prior account closures, and whether its products appear on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (the processor's restricted businesses list. Record the reserve percentage and release window the acquiring) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (bank proposes, and how you disclosed past issues honestly.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Example: Supplement brand, closed once by a prior provider; we disclosed it plainly rather than tweaking) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (the business description [PaymentProcessorCom - q9nKd4oVwnw @ 00:01:50]. I spent five minutes on the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (restricted list first [Funnelish - -G2UpQAf8L0 @ 00:03:22]. The bank wants a reserve released in about 3 to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (6 months if all goes well [PaymentCloud - XwCDjPAfKtY @ 00:03:17].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Name: network_threshold_monitor) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Prompt: Record last month's card-not-present sales, fraud reports, disputes, and chargebacks. Calculate the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (merchant's position against Visa and Mastercard monitoring thresholds, and note how many reports or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (chargebacks remain before either program would flag the account in the coming month.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Example: Visa's VAMP flag hits at 1.5% with at least 1,500 fraud reports and disputes; Mastercard starts at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (100 chargebacks and 1.5% of prior-month transactions [High-Risk Merchant Accounts | Adaptiv Payments -) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 18 of 86) Tj ET
 endstream
 endobj
@@ -791,53 +793,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
 endobj
 43 0 obj
-<< /Length 5290 >>
+<< /Length 5289 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Mastercard's count trips. Visa tightening toward 0.5% stays on watch.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: pre_shipment_fraud_rule) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Write the rule that stops suspect orders before shipment rather than refunding them afterward.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Specify the signals that hold an order, who reviews it, and how fast, so that issuer fraud reports never reach) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (the network ratio.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Any order our review queue flags as suspect is held unshipped, and a manager clears it within) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (four hours. Once a bank logs a fraud report it counts toward Visa's ratio even if we refund later [High-Risk) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Merchant Accounts | Adaptiv Payments - NdTgGwtE_N4 @ 00:02:37], so a refund is never treated as the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (fix.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: routing_stack) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Map the multi-processor routing stack: the default processor, where high-risk SKUs route, where) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (declines retry, and the backup merchant account. Confirm the gateway and merchant account are not) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (bundled with one provider that could shut everything down.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Stripe is the default, high-risk SKUs route to Authorize.net, and declines retry on NMI. Because) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Stripe and PayPal bundle gateway and merchant account, one decision can shut everything at once) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm ([Funnelish - -G2UpQAf8L0 @ 00:01:18]. The backup rule is live before we scale, since a 10X volume jump) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (overnight gets noticed [Funnelish - -G2UpQAf8L0 @ 00:06:03].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: alert_enrollment) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: List each pre-dispute alert service you will enroll in, its expected go-live time, and its per-alert price.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Note any overlap that could produce double alerts and double fees on the same dispute, and how you will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (handle duplicates.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Ethoca at $29 per alert, RDR and CDRN at $15 each, paying only for alerts received [Chargeback) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (- sH9CslJpDeA @ 00:01:33]. CDRN and Ethoca can be live in under 24 hours [Scott E. Adams |) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Chargeback Expert - gROmfVmEsYs @ 00:02:13]. Banks tied to both vendors can trigger double fees) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm ([Chargeflow - sBnXe7LYFO8 @ 00:06:18], so overlapping alerts get reviewed weekly.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: rdr_reconciliation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Describe how you reconcile every RDR case against processor chargeback reports each month.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Name who checks for the missing M flag downstream, and how Verifi Inform descriptor data feeds your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Compelling Evidence 3.0 and Order Insight responses.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Every Friday the ops lead matches RDR resolutions to the processor report, because downstream) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (ISOs and gateways often miss the M flag and log a chargeback [Scott E. Adams | Chargeback Expert -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (5mi35dvcRrA @ 00:04:08]. Verifi Inform pulls exact descriptors per transaction and serves as our) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Compelling Evidence 3.0 feedback loop [Scott E. Adams | Chargeback Expert - gJ_2exzq6FA @ 00:03:19].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: atm_revenue_waterfall) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Build the per-machine monthly waterfall: expected withdrawals, surcharge, gross, network or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (processing fees, location share, and back-end or connectivity costs. Show the operating surplus and what) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (share of gross disappears before it reaches you. Use realistic transaction counts, not pitch numbers.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: 200 withdrawals at $3.50 gross $700; minus $100 network fees, $140 location share and $90) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (NdTgGwtE_N4 @ 00:00:51]. We logged 62 chargebacks on 9,000 transactions, 0.69%, leaving 38 before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Mastercard's count trips. Visa tightening toward 0.5% stays on watch.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: pre_shipment_fraud_rule) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Write the rule that stops suspect orders before shipment rather than refunding them afterward.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Specify the signals that hold an order, who reviews it, and how fast, so that issuer fraud reports never reach) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (the network ratio.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Any order our review queue flags as suspect is held unshipped, and a manager clears it within) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (four hours. Once a bank logs a fraud report it counts toward Visa's ratio even if we refund later [High-Risk) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Merchant Accounts | Adaptiv Payments - NdTgGwtE_N4 @ 00:02:37], so a refund is never treated as the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (fix.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: routing_stack) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Map the multi-processor routing stack: the default processor, where high-risk SKUs route, where) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (declines retry, and the backup merchant account. Confirm the gateway and merchant account are not) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (bundled with one provider that could shut everything down.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Stripe is the default, high-risk SKUs route to Authorize.net, and declines retry on NMI. Because) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Stripe and PayPal bundle gateway and merchant account, one decision can shut everything at once) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm ([Funnelish - -G2UpQAf8L0 @ 00:01:18]. The backup rule is live before we scale, since a 10X volume jump) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (overnight gets noticed [Funnelish - -G2UpQAf8L0 @ 00:06:03].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: alert_enrollment) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: List each pre-dispute alert service you will enroll in, its expected go-live time, and its per-alert price.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Note any overlap that could produce double alerts and double fees on the same dispute, and how you will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (handle duplicates.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Ethoca at $29 per alert, RDR and CDRN at $15 each, paying only for alerts received [Chargeback) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (- sH9CslJpDeA @ 00:01:33]. CDRN and Ethoca can be live in under 24 hours [Scott E. Adams |) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Chargeback Expert - gROmfVmEsYs @ 00:02:13]. Banks tied to both vendors can trigger double fees) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm ([Chargeflow - sBnXe7LYFO8 @ 00:06:18], so overlapping alerts get reviewed weekly.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: rdr_reconciliation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Describe how you reconcile every RDR case against processor chargeback reports each month.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name who checks for the missing M flag downstream, and how Verifi Inform descriptor data feeds your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Compelling Evidence 3.0 and Order Insight responses.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Every Friday the ops lead matches RDR resolutions to the processor report, because downstream) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (ISOs and gateways often miss the M flag and log a chargeback [Scott E. Adams | Chargeback Expert -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (5mi35dvcRrA @ 00:04:08]. Verifi Inform pulls exact descriptors per transaction and serves as our) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Compelling Evidence 3.0 feedback loop [Scott E. Adams | Chargeback Expert - gJ_2exzq6FA @ 00:03:19].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: atm_revenue_waterfall) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: Build the per-machine monthly waterfall: expected withdrawals, surcharge, gross, network or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (processing fees, location share, and back-end or connectivity costs. Show the operating surplus and what) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (share of gross disappears before it reaches you. Use realistic transaction counts, not pitch numbers.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 19 of 86) Tj ET
 endstream
 endobj
@@ -845,47 +847,47 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
 endobj
 45 0 obj
-<< /Length 4408 >>
+<< /Length 4490 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (back-end leaves a $370 surplus [MASTER FINANCE TV - pxfdlwdIz2E @ 00:01:28]. Nearly half of gross) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (vanishes, and 100 transactions at $5 is $500 gross, not $500 of profit [Future Investor - l2IVnP9Bnwk @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (00:04:15].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: startup_budget) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Itemize the all-in startup cost for one machine: hardware, vault cash, installation, entity formation,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (bank and strap fees, scouting gas, and a cash reserve. Compare your total against the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (three-thousand-dollar sales pitch and explain the gap.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: My itemized total lands at $6,900, inside Juan Jeronimo's $5,500 to $8,500 all-in range [Juan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Jeronimo - 2iQEC3gV3oo @ 00:00:42]. Philip Webb warns that students budgeting on the $3,000 pitch) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (underestimate working capital by up to 300% once formation, strap fees, scouting gas and extra vault cash) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (hit [Philip Webb - nAL1HBqHAl8 @ 00:01:31].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: site_traffic_count) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Record two weeks of foot-traffic counts at the candidate site, then project monthly ATM users at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (four to eight percent of traffic. State whether the venue clears the volume band where machines net money) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (or falls into the bleeding zone.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Counted 3,600 visitors over two weeks, about 7,200 a month [CAPITAL COACH - R1wscXZLkbw) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (@ 00:12:27]. At 4% to 8% usage that projects 288 to 576 withdrawals [The Business Guy | Asset Protection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Planners - gaNeKJoK-74 @ 00:11:20], comfortably above the sub-100 venues that bleed and within reach of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (the $280 to $570 net band.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: vault_cash_banking) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Name the ATM-friendly bank holding your vault cash, confirm the entity name avoids the word ATM,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (and describe how you separate surcharge funds from bulk cash. Note any machine running empty between) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (refills before adding locations.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Vault cash sits at an ATM-friendly bank, never a retail checking account [Lines & Gains -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (-6VRYcYBnSA @ 00:07:45]. The LLC name leaves out 'ATM' because major banks treat ATMs as high-risk) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm ([Juan Jeronimo - eSIQwH_sArI @ 00:02:16]. Two accounts: one for surcharge, one for bulk cash [Juan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Jeronimo - eSIQwH_sArI @ 00:08:32]. No machine ran empty last month.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Complete when the merchant sits below every Visa and Mastercard monitoring threshold with alerts live and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (reconciled, a backup account and routing rule are active, and each ATM site shows two weeks of traffic) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (counts, a positive operating surplus, an itemized all-in budget, and vault cash held at an ATM-friendly bank.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Action checklist not supplied.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 114.05 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: 200 withdrawals at $3.50 gross $700; minus $100 network fees, $140 location share and $90) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (back-end leaves a $370 surplus [MASTER FINANCE TV - pxfdlwdIz2E @ 00:01:28]. Nearly half of gross) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (vanishes, and 100 transactions at $5 is $500 gross, not $500 of profit [Future Investor - l2IVnP9Bnwk @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (00:04:15].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: startup_budget) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Itemize the all-in startup cost for one machine: hardware, vault cash, installation, entity formation,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (bank and strap fees, scouting gas, and a cash reserve. Compare your total against the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (three-thousand-dollar sales pitch and explain the gap.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: My itemized total lands at $6,900, inside Juan Jeronimo's $5,500 to $8,500 all-in range [Juan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Jeronimo - 2iQEC3gV3oo @ 00:00:42]. Philip Webb warns that students budgeting on the $3,000 pitch) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (underestimate working capital by up to 300% once formation, strap fees, scouting gas and extra vault cash) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (hit [Philip Webb - nAL1HBqHAl8 @ 00:01:31].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: site_traffic_count) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Record two weeks of foot-traffic counts at the candidate site, then project monthly ATM users at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (four to eight percent of traffic. State whether the venue clears the volume band where machines net money) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (or falls into the bleeding zone.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Counted 3,600 visitors over two weeks, about 7,200 a month [CAPITAL COACH - R1wscXZLkbw) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (@ 00:12:27]. At 4% to 8% usage that projects 288 to 576 withdrawals [The Business Guy | Asset Protection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Planners - gaNeKJoK-74 @ 00:11:20], comfortably above the sub-100 venues that bleed and within reach of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (the $280 to $570 net band.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: vault_cash_banking) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Name the ATM-friendly bank holding your vault cash, confirm the entity name avoids the word ATM,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (and describe how you separate surcharge funds from bulk cash. Note any machine running empty between) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (refills before adding locations.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Vault cash sits at an ATM-friendly bank, never a retail checking account [Lines & Gains -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (-6VRYcYBnSA @ 00:07:45]. The LLC name leaves out 'ATM' because major banks treat ATMs as high-risk) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm ([Juan Jeronimo - eSIQwH_sArI @ 00:02:16]. Two accounts: one for surcharge, one for bulk cash [Juan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Jeronimo - eSIQwH_sArI @ 00:08:32]. No machine ran empty last month.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 237.02 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (Complete when the merchant sits below every Visa and Mastercard monitoring threshold with alerts live and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (reconciled, a backup account and routing rule are active, and each ATM site shows two weeks of traffic) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (counts, a positive operating surplus, an itemized all-in budget, and vault cash held at an ATM-friendly bank.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 152.70 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 121.05 Tm ([ ] Action checklist not supplied.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 20 of 86) Tj ET
 endstream
 endobj
@@ -893,19 +895,20 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 47 0 R >>
 endobj
 47 0 obj
-<< /Length 608 >>
+<< /Length 672 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
-0.6 w 62.00 696.00 m 550.00 696.00 l S
-0.6 w 62.00 676.00 m 550.00 676.00 l S
-0.6 w 62.00 656.00 m 550.00 656.00 l S
-0.6 w 62.00 636.00 m 550.00 636.00 l S
-0.6 w 62.00 616.00 m 550.00 616.00 l S
-0.6 w 62.00 596.00 m 550.00 596.00 l S
-BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
+0.6 w 62.00 664.35 m 550.00 664.35 l S
+0.6 w 62.00 644.35 m 550.00 644.35 l S
+0.6 w 62.00 624.35 m 550.00 624.35 l S
+0.6 w 62.00 604.35 m 550.00 604.35 l S
+0.6 w 62.00 584.35 m 550.00 584.35 l S
+0.6 w 62.00 564.35 m 550.00 564.35 l S
+BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 21 of 86) Tj ET
 endstream
 endobj
@@ -6208,592 +6211,592 @@ xref
 0000001217 00000 n 
 0000002064 00000 n 
 0000002210 00000 n 
-0000005899 00000 n 
-0000006047 00000 n 
-0000011460 00000 n 
-0000011608 00000 n 
-0000016718 00000 n 
-0000016866 00000 n 
-0000017802 00000 n 
-0000017950 00000 n 
-0000021610 00000 n 
-0000021758 00000 n 
-0000027058 00000 n 
-0000027206 00000 n 
-0000032183 00000 n 
-0000032331 00000 n 
-0000033200 00000 n 
-0000033348 00000 n 
-0000037192 00000 n 
-0000037340 00000 n 
-0000042475 00000 n 
-0000042623 00000 n 
-0000047583 00000 n 
-0000047731 00000 n 
-0000048601 00000 n 
-0000048749 00000 n 
-0000052703 00000 n 
-0000052851 00000 n 
-0000058074 00000 n 
-0000058222 00000 n 
-0000062825 00000 n 
-0000062973 00000 n 
-0000063697 00000 n 
-0000063845 00000 n 
-0000067949 00000 n 
-0000068097 00000 n 
-0000073440 00000 n 
-0000073588 00000 n 
-0000078049 00000 n 
-0000078197 00000 n 
-0000078857 00000 n 
-0000079005 00000 n 
-0000082872 00000 n 
-0000083020 00000 n 
-0000088264 00000 n 
-0000088412 00000 n 
-0000093317 00000 n 
-0000093465 00000 n 
-0000094189 00000 n 
-0000094364 00000 n 
-0000094540 00000 n 
-0000094715 00000 n 
-0000094891 00000 n 
-0000095067 00000 n 
-0000095244 00000 n 
-0000095444 00000 n 
-0000100805 00000 n 
-0000100981 00000 n 
-0000101158 00000 n 
-0000101334 00000 n 
-0000101511 00000 n 
-0000101687 00000 n 
-0000101864 00000 n 
-0000102064 00000 n 
-0000107424 00000 n 
-0000107600 00000 n 
-0000107777 00000 n 
-0000107952 00000 n 
-0000108128 00000 n 
-0000108303 00000 n 
-0000108479 00000 n 
-0000108655 00000 n 
-0000108832 00000 n 
-0000109046 00000 n 
-0000114404 00000 n 
-0000114580 00000 n 
-0000114757 00000 n 
-0000114932 00000 n 
-0000115108 00000 n 
-0000115284 00000 n 
-0000115461 00000 n 
-0000115661 00000 n 
-0000121097 00000 n 
-0000121273 00000 n 
-0000121450 00000 n 
-0000121625 00000 n 
-0000121801 00000 n 
-0000121977 00000 n 
-0000122154 00000 n 
-0000122329 00000 n 
-0000122504 00000 n 
-0000122718 00000 n 
-0000128194 00000 n 
-0000128371 00000 n 
-0000128549 00000 n 
-0000128726 00000 n 
-0000128904 00000 n 
-0000129081 00000 n 
-0000129259 00000 n 
-0000129467 00000 n 
-0000134841 00000 n 
-0000135018 00000 n 
-0000135196 00000 n 
-0000135373 00000 n 
-0000135551 00000 n 
-0000135728 00000 n 
-0000135906 00000 n 
-0000136114 00000 n 
-0000141500 00000 n 
-0000141677 00000 n 
-0000141855 00000 n 
-0000142032 00000 n 
-0000142210 00000 n 
-0000142386 00000 n 
-0000142563 00000 n 
-0000142738 00000 n 
-0000142914 00000 n 
-0000143138 00000 n 
-0000148478 00000 n 
-0000148655 00000 n 
-0000148833 00000 n 
-0000149010 00000 n 
-0000149188 00000 n 
-0000149365 00000 n 
-0000149543 00000 n 
-0000149751 00000 n 
-0000155207 00000 n 
-0000155384 00000 n 
-0000155562 00000 n 
-0000155739 00000 n 
-0000155917 00000 n 
-0000156093 00000 n 
-0000156270 00000 n 
-0000156478 00000 n 
-0000161766 00000 n 
-0000161942 00000 n 
-0000162119 00000 n 
-0000162296 00000 n 
-0000162474 00000 n 
-0000162651 00000 n 
-0000162829 00000 n 
-0000163006 00000 n 
-0000163184 00000 n 
-0000163408 00000 n 
-0000168465 00000 n 
-0000168642 00000 n 
-0000168820 00000 n 
-0000168996 00000 n 
-0000169173 00000 n 
-0000169350 00000 n 
-0000169528 00000 n 
-0000169704 00000 n 
-0000169881 00000 n 
-0000170105 00000 n 
-0000175435 00000 n 
-0000175613 00000 n 
-0000175792 00000 n 
-0000175968 00000 n 
-0000176145 00000 n 
-0000176323 00000 n 
-0000176502 00000 n 
-0000176710 00000 n 
-0000181996 00000 n 
-0000182174 00000 n 
-0000182353 00000 n 
-0000182529 00000 n 
-0000182706 00000 n 
-0000182882 00000 n 
-0000183059 00000 n 
-0000183234 00000 n 
-0000183410 00000 n 
-0000183634 00000 n 
-0000188768 00000 n 
-0000188946 00000 n 
-0000189125 00000 n 
-0000189302 00000 n 
-0000189480 00000 n 
-0000189655 00000 n 
-0000189831 00000 n 
-0000190039 00000 n 
-0000195129 00000 n 
-0000195306 00000 n 
-0000195484 00000 n 
-0000195660 00000 n 
-0000195837 00000 n 
-0000196012 00000 n 
-0000196188 00000 n 
-0000196396 00000 n 
-0000201843 00000 n 
-0000202019 00000 n 
-0000202196 00000 n 
-0000202372 00000 n 
-0000202549 00000 n 
-0000202726 00000 n 
-0000202904 00000 n 
-0000203080 00000 n 
-0000203257 00000 n 
-0000203481 00000 n 
-0000208941 00000 n 
-0000209117 00000 n 
-0000209294 00000 n 
-0000209470 00000 n 
-0000209647 00000 n 
-0000209824 00000 n 
-0000210002 00000 n 
-0000210210 00000 n 
-0000215725 00000 n 
-0000215902 00000 n 
-0000216080 00000 n 
-0000216257 00000 n 
-0000216435 00000 n 
-0000216611 00000 n 
-0000216788 00000 n 
-0000216964 00000 n 
-0000217180 00000 n 
-0000222578 00000 n 
-0000222757 00000 n 
-0000222935 00000 n 
-0000223114 00000 n 
-0000223290 00000 n 
-0000223467 00000 n 
-0000223644 00000 n 
-0000223822 00000 n 
-0000224038 00000 n 
-0000229577 00000 n 
-0000229754 00000 n 
-0000229932 00000 n 
-0000230108 00000 n 
-0000230285 00000 n 
-0000230462 00000 n 
-0000230640 00000 n 
-0000230848 00000 n 
-0000236422 00000 n 
-0000236599 00000 n 
-0000236777 00000 n 
-0000236954 00000 n 
-0000237132 00000 n 
-0000237309 00000 n 
-0000237487 00000 n 
-0000237665 00000 n 
-0000237843 00000 n 
-0000238067 00000 n 
-0000243210 00000 n 
-0000243388 00000 n 
-0000243567 00000 n 
-0000243743 00000 n 
-0000243920 00000 n 
-0000244097 00000 n 
-0000244275 00000 n 
-0000244483 00000 n 
-0000249808 00000 n 
-0000249985 00000 n 
-0000250163 00000 n 
-0000250340 00000 n 
-0000250518 00000 n 
-0000250694 00000 n 
-0000250871 00000 n 
-0000251047 00000 n 
-0000251224 00000 n 
-0000251448 00000 n 
-0000256870 00000 n 
-0000257047 00000 n 
-0000257225 00000 n 
-0000257401 00000 n 
-0000257578 00000 n 
-0000257754 00000 n 
-0000257931 00000 n 
-0000258139 00000 n 
-0000263575 00000 n 
-0000263751 00000 n 
-0000263928 00000 n 
-0000264104 00000 n 
-0000264281 00000 n 
-0000264457 00000 n 
-0000264634 00000 n 
-0000264811 00000 n 
-0000264989 00000 n 
-0000265213 00000 n 
-0000270539 00000 n 
-0000270716 00000 n 
-0000270894 00000 n 
-0000271071 00000 n 
-0000271249 00000 n 
-0000271426 00000 n 
-0000271604 00000 n 
-0000271812 00000 n 
-0000277412 00000 n 
-0000277589 00000 n 
-0000277767 00000 n 
-0000277944 00000 n 
-0000278122 00000 n 
-0000278298 00000 n 
-0000278475 00000 n 
-0000278683 00000 n 
-0000284245 00000 n 
-0000284421 00000 n 
-0000284598 00000 n 
-0000284775 00000 n 
-0000284953 00000 n 
-0000285129 00000 n 
-0000285306 00000 n 
-0000285482 00000 n 
-0000285659 00000 n 
-0000285883 00000 n 
-0000291210 00000 n 
-0000291387 00000 n 
-0000291565 00000 n 
-0000291742 00000 n 
-0000291920 00000 n 
-0000292097 00000 n 
-0000292275 00000 n 
-0000292483 00000 n 
-0000297932 00000 n 
-0000298109 00000 n 
-0000298287 00000 n 
-0000298464 00000 n 
-0000298642 00000 n 
-0000298819 00000 n 
-0000298997 00000 n 
-0000299174 00000 n 
-0000299351 00000 n 
-0000299575 00000 n 
-0000304707 00000 n 
-0000304882 00000 n 
-0000305058 00000 n 
-0000305233 00000 n 
-0000305409 00000 n 
-0000305585 00000 n 
-0000305762 00000 n 
-0000305937 00000 n 
-0000306153 00000 n 
-0000311218 00000 n 
-0000311396 00000 n 
-0000311572 00000 n 
-0000311749 00000 n 
-0000311926 00000 n 
-0000312104 00000 n 
-0000312282 00000 n 
-0000312461 00000 n 
-0000312677 00000 n 
-0000317812 00000 n 
-0000317989 00000 n 
-0000318167 00000 n 
-0000318344 00000 n 
-0000318522 00000 n 
-0000318699 00000 n 
-0000318877 00000 n 
-0000319053 00000 n 
-0000319230 00000 n 
-0000319454 00000 n 
-0000324629 00000 n 
-0000324806 00000 n 
-0000324984 00000 n 
-0000325162 00000 n 
-0000325341 00000 n 
-0000325519 00000 n 
-0000325698 00000 n 
-0000325873 00000 n 
-0000326049 00000 n 
-0000326273 00000 n 
-0000331476 00000 n 
-0000331652 00000 n 
-0000331829 00000 n 
-0000332006 00000 n 
-0000332184 00000 n 
-0000332361 00000 n 
-0000332539 00000 n 
-0000332747 00000 n 
-0000338010 00000 n 
-0000338186 00000 n 
-0000338363 00000 n 
-0000338540 00000 n 
-0000338718 00000 n 
-0000338894 00000 n 
-0000339071 00000 n 
-0000339279 00000 n 
-0000344785 00000 n 
-0000344961 00000 n 
-0000345138 00000 n 
-0000345315 00000 n 
-0000345493 00000 n 
-0000345670 00000 n 
-0000345848 00000 n 
-0000346023 00000 n 
-0000346239 00000 n 
-0000351552 00000 n 
-0000351730 00000 n 
-0000351906 00000 n 
-0000352083 00000 n 
-0000352260 00000 n 
-0000352438 00000 n 
-0000352616 00000 n 
-0000352795 00000 n 
-0000353011 00000 n 
-0000358339 00000 n 
-0000358514 00000 n 
-0000358690 00000 n 
-0000358866 00000 n 
-0000359043 00000 n 
-0000359219 00000 n 
-0000359396 00000 n 
-0000359604 00000 n 
-0000365081 00000 n 
-0000365258 00000 n 
-0000365436 00000 n 
-0000365613 00000 n 
-0000365791 00000 n 
-0000365968 00000 n 
-0000366146 00000 n 
-0000366354 00000 n 
-0000371602 00000 n 
-0000371779 00000 n 
-0000371957 00000 n 
-0000372134 00000 n 
-0000372312 00000 n 
-0000372489 00000 n 
-0000372667 00000 n 
-0000372843 00000 n 
-0000373020 00000 n 
-0000373244 00000 n 
-0000378648 00000 n 
-0000378825 00000 n 
-0000379003 00000 n 
-0000379180 00000 n 
-0000379358 00000 n 
-0000379534 00000 n 
-0000379711 00000 n 
-0000379919 00000 n 
-0000385344 00000 n 
-0000385521 00000 n 
-0000385699 00000 n 
-0000385875 00000 n 
-0000386052 00000 n 
-0000386229 00000 n 
-0000386407 00000 n 
-0000386583 00000 n 
-0000386759 00000 n 
-0000386983 00000 n 
-0000392402 00000 n 
-0000392578 00000 n 
-0000392755 00000 n 
-0000392931 00000 n 
-0000393108 00000 n 
-0000393285 00000 n 
-0000393463 00000 n 
-0000393671 00000 n 
-0000399169 00000 n 
-0000399346 00000 n 
-0000399524 00000 n 
-0000399700 00000 n 
-0000399877 00000 n 
-0000400054 00000 n 
-0000400232 00000 n 
-0000400440 00000 n 
-0000405746 00000 n 
-0000405923 00000 n 
-0000406101 00000 n 
-0000406277 00000 n 
-0000406454 00000 n 
-0000406631 00000 n 
-0000406809 00000 n 
-0000406986 00000 n 
-0000407164 00000 n 
-0000407388 00000 n 
-0000412202 00000 n 
-0000412379 00000 n 
-0000412557 00000 n 
-0000412734 00000 n 
-0000412912 00000 n 
-0000413089 00000 n 
-0000413267 00000 n 
-0000413444 00000 n 
-0000413622 00000 n 
-0000413846 00000 n 
-0000418742 00000 n 
-0000418919 00000 n 
-0000419097 00000 n 
-0000419274 00000 n 
-0000419452 00000 n 
-0000419629 00000 n 
-0000419807 00000 n 
-0000419984 00000 n 
-0000420162 00000 n 
-0000420386 00000 n 
-0000425596 00000 n 
-0000425772 00000 n 
-0000425949 00000 n 
-0000426126 00000 n 
-0000426304 00000 n 
-0000426480 00000 n 
-0000426657 00000 n 
-0000426832 00000 n 
-0000427008 00000 n 
-0000427232 00000 n 
-0000432031 00000 n 
-0000432207 00000 n 
-0000432384 00000 n 
-0000432561 00000 n 
-0000432739 00000 n 
-0000432916 00000 n 
-0000433094 00000 n 
-0000433302 00000 n 
-0000438820 00000 n 
-0000438997 00000 n 
-0000439175 00000 n 
-0000439352 00000 n 
-0000439530 00000 n 
-0000439707 00000 n 
-0000439885 00000 n 
-0000440093 00000 n 
-0000445452 00000 n 
-0000445629 00000 n 
-0000445807 00000 n 
-0000445983 00000 n 
-0000446160 00000 n 
-0000446337 00000 n 
-0000446515 00000 n 
-0000446723 00000 n 
-0000452100 00000 n 
-0000452278 00000 n 
-0000452457 00000 n 
-0000452634 00000 n 
-0000452812 00000 n 
-0000452989 00000 n 
-0000453167 00000 n 
-0000453344 00000 n 
-0000453522 00000 n 
-0000453746 00000 n 
-0000459200 00000 n 
-0000459376 00000 n 
-0000459553 00000 n 
-0000459730 00000 n 
-0000459908 00000 n 
-0000460084 00000 n 
-0000460261 00000 n 
-0000460469 00000 n 
-0000465967 00000 n 
-0000466143 00000 n 
-0000466320 00000 n 
-0000466497 00000 n 
-0000466675 00000 n 
-0000466852 00000 n 
-0000467030 00000 n 
-0000467238 00000 n 
-0000472669 00000 n 
-0000472845 00000 n 
-0000473022 00000 n 
-0000473198 00000 n 
-0000473375 00000 n 
-0000473552 00000 n 
-0000473730 00000 n 
-0000473907 00000 n 
-0000474084 00000 n 
-0000474308 00000 n 
-0000479807 00000 n 
-0000479984 00000 n 
-0000480162 00000 n 
-0000480339 00000 n 
-0000480517 00000 n 
-0000480694 00000 n 
-0000480872 00000 n 
-0000481080 00000 n 
-0000486630 00000 n 
-0000486807 00000 n 
-0000486985 00000 n 
-0000487162 00000 n 
-0000487340 00000 n 
-0000487517 00000 n 
-0000487695 00000 n 
-0000487903 00000 n 
-0000493586 00000 n 
-0000493763 00000 n 
-0000493941 00000 n 
-0000494117 00000 n 
-0000494294 00000 n 
-0000494471 00000 n 
-0000494649 00000 n 
-0000494824 00000 n 
-0000494999 00000 n 
-0000495223 00000 n 
-0000500460 00000 n 
-0000500637 00000 n 
-0000500815 00000 n 
-0000500992 00000 n 
-0000501170 00000 n 
-0000501362 00000 n 
+0000005972 00000 n 
+0000006120 00000 n 
+0000011502 00000 n 
+0000011650 00000 n 
+0000016704 00000 n 
+0000016852 00000 n 
+0000017938 00000 n 
+0000018086 00000 n 
+0000021750 00000 n 
+0000021898 00000 n 
+0000027289 00000 n 
+0000027437 00000 n 
+0000032471 00000 n 
+0000032619 00000 n 
+0000033488 00000 n 
+0000033636 00000 n 
+0000037480 00000 n 
+0000037628 00000 n 
+0000042763 00000 n 
+0000042911 00000 n 
+0000047871 00000 n 
+0000048019 00000 n 
+0000048889 00000 n 
+0000049037 00000 n 
+0000052991 00000 n 
+0000053139 00000 n 
+0000058362 00000 n 
+0000058510 00000 n 
+0000063113 00000 n 
+0000063261 00000 n 
+0000063985 00000 n 
+0000064133 00000 n 
+0000068228 00000 n 
+0000068376 00000 n 
+0000073718 00000 n 
+0000073866 00000 n 
+0000078409 00000 n 
+0000078557 00000 n 
+0000079281 00000 n 
+0000079429 00000 n 
+0000083296 00000 n 
+0000083444 00000 n 
+0000088688 00000 n 
+0000088836 00000 n 
+0000093741 00000 n 
+0000093889 00000 n 
+0000094613 00000 n 
+0000094788 00000 n 
+0000094964 00000 n 
+0000095139 00000 n 
+0000095315 00000 n 
+0000095491 00000 n 
+0000095668 00000 n 
+0000095868 00000 n 
+0000101229 00000 n 
+0000101405 00000 n 
+0000101582 00000 n 
+0000101758 00000 n 
+0000101935 00000 n 
+0000102111 00000 n 
+0000102288 00000 n 
+0000102488 00000 n 
+0000107848 00000 n 
+0000108024 00000 n 
+0000108201 00000 n 
+0000108376 00000 n 
+0000108552 00000 n 
+0000108727 00000 n 
+0000108903 00000 n 
+0000109079 00000 n 
+0000109256 00000 n 
+0000109470 00000 n 
+0000114828 00000 n 
+0000115004 00000 n 
+0000115181 00000 n 
+0000115356 00000 n 
+0000115532 00000 n 
+0000115708 00000 n 
+0000115885 00000 n 
+0000116085 00000 n 
+0000121521 00000 n 
+0000121697 00000 n 
+0000121874 00000 n 
+0000122049 00000 n 
+0000122225 00000 n 
+0000122401 00000 n 
+0000122578 00000 n 
+0000122753 00000 n 
+0000122928 00000 n 
+0000123142 00000 n 
+0000128618 00000 n 
+0000128795 00000 n 
+0000128973 00000 n 
+0000129150 00000 n 
+0000129328 00000 n 
+0000129505 00000 n 
+0000129683 00000 n 
+0000129891 00000 n 
+0000135265 00000 n 
+0000135442 00000 n 
+0000135620 00000 n 
+0000135797 00000 n 
+0000135975 00000 n 
+0000136152 00000 n 
+0000136330 00000 n 
+0000136538 00000 n 
+0000141924 00000 n 
+0000142101 00000 n 
+0000142279 00000 n 
+0000142456 00000 n 
+0000142634 00000 n 
+0000142810 00000 n 
+0000142987 00000 n 
+0000143162 00000 n 
+0000143338 00000 n 
+0000143562 00000 n 
+0000148902 00000 n 
+0000149079 00000 n 
+0000149257 00000 n 
+0000149434 00000 n 
+0000149612 00000 n 
+0000149789 00000 n 
+0000149967 00000 n 
+0000150175 00000 n 
+0000155631 00000 n 
+0000155808 00000 n 
+0000155986 00000 n 
+0000156163 00000 n 
+0000156341 00000 n 
+0000156517 00000 n 
+0000156694 00000 n 
+0000156902 00000 n 
+0000162190 00000 n 
+0000162366 00000 n 
+0000162543 00000 n 
+0000162720 00000 n 
+0000162898 00000 n 
+0000163075 00000 n 
+0000163253 00000 n 
+0000163430 00000 n 
+0000163608 00000 n 
+0000163832 00000 n 
+0000168889 00000 n 
+0000169066 00000 n 
+0000169244 00000 n 
+0000169420 00000 n 
+0000169597 00000 n 
+0000169774 00000 n 
+0000169952 00000 n 
+0000170128 00000 n 
+0000170305 00000 n 
+0000170529 00000 n 
+0000175859 00000 n 
+0000176037 00000 n 
+0000176216 00000 n 
+0000176392 00000 n 
+0000176569 00000 n 
+0000176747 00000 n 
+0000176926 00000 n 
+0000177134 00000 n 
+0000182420 00000 n 
+0000182598 00000 n 
+0000182777 00000 n 
+0000182953 00000 n 
+0000183130 00000 n 
+0000183306 00000 n 
+0000183483 00000 n 
+0000183658 00000 n 
+0000183834 00000 n 
+0000184058 00000 n 
+0000189192 00000 n 
+0000189370 00000 n 
+0000189549 00000 n 
+0000189726 00000 n 
+0000189904 00000 n 
+0000190079 00000 n 
+0000190255 00000 n 
+0000190463 00000 n 
+0000195553 00000 n 
+0000195730 00000 n 
+0000195908 00000 n 
+0000196084 00000 n 
+0000196261 00000 n 
+0000196436 00000 n 
+0000196612 00000 n 
+0000196820 00000 n 
+0000202267 00000 n 
+0000202443 00000 n 
+0000202620 00000 n 
+0000202796 00000 n 
+0000202973 00000 n 
+0000203150 00000 n 
+0000203328 00000 n 
+0000203504 00000 n 
+0000203681 00000 n 
+0000203905 00000 n 
+0000209365 00000 n 
+0000209541 00000 n 
+0000209718 00000 n 
+0000209894 00000 n 
+0000210071 00000 n 
+0000210248 00000 n 
+0000210426 00000 n 
+0000210634 00000 n 
+0000216149 00000 n 
+0000216326 00000 n 
+0000216504 00000 n 
+0000216681 00000 n 
+0000216859 00000 n 
+0000217035 00000 n 
+0000217212 00000 n 
+0000217388 00000 n 
+0000217604 00000 n 
+0000223002 00000 n 
+0000223181 00000 n 
+0000223359 00000 n 
+0000223538 00000 n 
+0000223714 00000 n 
+0000223891 00000 n 
+0000224068 00000 n 
+0000224246 00000 n 
+0000224462 00000 n 
+0000230001 00000 n 
+0000230178 00000 n 
+0000230356 00000 n 
+0000230532 00000 n 
+0000230709 00000 n 
+0000230886 00000 n 
+0000231064 00000 n 
+0000231272 00000 n 
+0000236846 00000 n 
+0000237023 00000 n 
+0000237201 00000 n 
+0000237378 00000 n 
+0000237556 00000 n 
+0000237733 00000 n 
+0000237911 00000 n 
+0000238089 00000 n 
+0000238267 00000 n 
+0000238491 00000 n 
+0000243634 00000 n 
+0000243812 00000 n 
+0000243991 00000 n 
+0000244167 00000 n 
+0000244344 00000 n 
+0000244521 00000 n 
+0000244699 00000 n 
+0000244907 00000 n 
+0000250232 00000 n 
+0000250409 00000 n 
+0000250587 00000 n 
+0000250764 00000 n 
+0000250942 00000 n 
+0000251118 00000 n 
+0000251295 00000 n 
+0000251471 00000 n 
+0000251648 00000 n 
+0000251872 00000 n 
+0000257294 00000 n 
+0000257471 00000 n 
+0000257649 00000 n 
+0000257825 00000 n 
+0000258002 00000 n 
+0000258178 00000 n 
+0000258355 00000 n 
+0000258563 00000 n 
+0000263999 00000 n 
+0000264175 00000 n 
+0000264352 00000 n 
+0000264528 00000 n 
+0000264705 00000 n 
+0000264881 00000 n 
+0000265058 00000 n 
+0000265235 00000 n 
+0000265413 00000 n 
+0000265637 00000 n 
+0000270963 00000 n 
+0000271140 00000 n 
+0000271318 00000 n 
+0000271495 00000 n 
+0000271673 00000 n 
+0000271850 00000 n 
+0000272028 00000 n 
+0000272236 00000 n 
+0000277836 00000 n 
+0000278013 00000 n 
+0000278191 00000 n 
+0000278368 00000 n 
+0000278546 00000 n 
+0000278722 00000 n 
+0000278899 00000 n 
+0000279107 00000 n 
+0000284669 00000 n 
+0000284845 00000 n 
+0000285022 00000 n 
+0000285199 00000 n 
+0000285377 00000 n 
+0000285553 00000 n 
+0000285730 00000 n 
+0000285906 00000 n 
+0000286083 00000 n 
+0000286307 00000 n 
+0000291634 00000 n 
+0000291811 00000 n 
+0000291989 00000 n 
+0000292166 00000 n 
+0000292344 00000 n 
+0000292521 00000 n 
+0000292699 00000 n 
+0000292907 00000 n 
+0000298356 00000 n 
+0000298533 00000 n 
+0000298711 00000 n 
+0000298888 00000 n 
+0000299066 00000 n 
+0000299243 00000 n 
+0000299421 00000 n 
+0000299598 00000 n 
+0000299775 00000 n 
+0000299999 00000 n 
+0000305131 00000 n 
+0000305306 00000 n 
+0000305482 00000 n 
+0000305657 00000 n 
+0000305833 00000 n 
+0000306009 00000 n 
+0000306186 00000 n 
+0000306361 00000 n 
+0000306577 00000 n 
+0000311642 00000 n 
+0000311820 00000 n 
+0000311996 00000 n 
+0000312173 00000 n 
+0000312350 00000 n 
+0000312528 00000 n 
+0000312706 00000 n 
+0000312885 00000 n 
+0000313101 00000 n 
+0000318236 00000 n 
+0000318413 00000 n 
+0000318591 00000 n 
+0000318768 00000 n 
+0000318946 00000 n 
+0000319123 00000 n 
+0000319301 00000 n 
+0000319477 00000 n 
+0000319654 00000 n 
+0000319878 00000 n 
+0000325053 00000 n 
+0000325230 00000 n 
+0000325408 00000 n 
+0000325586 00000 n 
+0000325765 00000 n 
+0000325943 00000 n 
+0000326122 00000 n 
+0000326297 00000 n 
+0000326473 00000 n 
+0000326697 00000 n 
+0000331900 00000 n 
+0000332076 00000 n 
+0000332253 00000 n 
+0000332430 00000 n 
+0000332608 00000 n 
+0000332785 00000 n 
+0000332963 00000 n 
+0000333171 00000 n 
+0000338434 00000 n 
+0000338610 00000 n 
+0000338787 00000 n 
+0000338964 00000 n 
+0000339142 00000 n 
+0000339318 00000 n 
+0000339495 00000 n 
+0000339703 00000 n 
+0000345209 00000 n 
+0000345385 00000 n 
+0000345562 00000 n 
+0000345739 00000 n 
+0000345917 00000 n 
+0000346094 00000 n 
+0000346272 00000 n 
+0000346447 00000 n 
+0000346663 00000 n 
+0000351976 00000 n 
+0000352154 00000 n 
+0000352330 00000 n 
+0000352507 00000 n 
+0000352684 00000 n 
+0000352862 00000 n 
+0000353040 00000 n 
+0000353219 00000 n 
+0000353435 00000 n 
+0000358763 00000 n 
+0000358938 00000 n 
+0000359114 00000 n 
+0000359290 00000 n 
+0000359467 00000 n 
+0000359643 00000 n 
+0000359820 00000 n 
+0000360028 00000 n 
+0000365505 00000 n 
+0000365682 00000 n 
+0000365860 00000 n 
+0000366037 00000 n 
+0000366215 00000 n 
+0000366392 00000 n 
+0000366570 00000 n 
+0000366778 00000 n 
+0000372026 00000 n 
+0000372203 00000 n 
+0000372381 00000 n 
+0000372558 00000 n 
+0000372736 00000 n 
+0000372913 00000 n 
+0000373091 00000 n 
+0000373267 00000 n 
+0000373444 00000 n 
+0000373668 00000 n 
+0000379072 00000 n 
+0000379249 00000 n 
+0000379427 00000 n 
+0000379604 00000 n 
+0000379782 00000 n 
+0000379958 00000 n 
+0000380135 00000 n 
+0000380343 00000 n 
+0000385768 00000 n 
+0000385945 00000 n 
+0000386123 00000 n 
+0000386299 00000 n 
+0000386476 00000 n 
+0000386653 00000 n 
+0000386831 00000 n 
+0000387007 00000 n 
+0000387183 00000 n 
+0000387407 00000 n 
+0000392826 00000 n 
+0000393002 00000 n 
+0000393179 00000 n 
+0000393355 00000 n 
+0000393532 00000 n 
+0000393709 00000 n 
+0000393887 00000 n 
+0000394095 00000 n 
+0000399593 00000 n 
+0000399770 00000 n 
+0000399948 00000 n 
+0000400124 00000 n 
+0000400301 00000 n 
+0000400478 00000 n 
+0000400656 00000 n 
+0000400864 00000 n 
+0000406170 00000 n 
+0000406347 00000 n 
+0000406525 00000 n 
+0000406701 00000 n 
+0000406878 00000 n 
+0000407055 00000 n 
+0000407233 00000 n 
+0000407410 00000 n 
+0000407588 00000 n 
+0000407812 00000 n 
+0000412626 00000 n 
+0000412803 00000 n 
+0000412981 00000 n 
+0000413158 00000 n 
+0000413336 00000 n 
+0000413513 00000 n 
+0000413691 00000 n 
+0000413868 00000 n 
+0000414046 00000 n 
+0000414270 00000 n 
+0000419166 00000 n 
+0000419343 00000 n 
+0000419521 00000 n 
+0000419698 00000 n 
+0000419876 00000 n 
+0000420053 00000 n 
+0000420231 00000 n 
+0000420408 00000 n 
+0000420586 00000 n 
+0000420810 00000 n 
+0000426020 00000 n 
+0000426196 00000 n 
+0000426373 00000 n 
+0000426550 00000 n 
+0000426728 00000 n 
+0000426904 00000 n 
+0000427081 00000 n 
+0000427256 00000 n 
+0000427432 00000 n 
+0000427656 00000 n 
+0000432455 00000 n 
+0000432631 00000 n 
+0000432808 00000 n 
+0000432985 00000 n 
+0000433163 00000 n 
+0000433340 00000 n 
+0000433518 00000 n 
+0000433726 00000 n 
+0000439244 00000 n 
+0000439421 00000 n 
+0000439599 00000 n 
+0000439776 00000 n 
+0000439954 00000 n 
+0000440131 00000 n 
+0000440309 00000 n 
+0000440517 00000 n 
+0000445876 00000 n 
+0000446053 00000 n 
+0000446231 00000 n 
+0000446407 00000 n 
+0000446584 00000 n 
+0000446761 00000 n 
+0000446939 00000 n 
+0000447147 00000 n 
+0000452524 00000 n 
+0000452702 00000 n 
+0000452881 00000 n 
+0000453058 00000 n 
+0000453236 00000 n 
+0000453413 00000 n 
+0000453591 00000 n 
+0000453768 00000 n 
+0000453946 00000 n 
+0000454170 00000 n 
+0000459624 00000 n 
+0000459800 00000 n 
+0000459977 00000 n 
+0000460154 00000 n 
+0000460332 00000 n 
+0000460508 00000 n 
+0000460685 00000 n 
+0000460893 00000 n 
+0000466391 00000 n 
+0000466567 00000 n 
+0000466744 00000 n 
+0000466921 00000 n 
+0000467099 00000 n 
+0000467276 00000 n 
+0000467454 00000 n 
+0000467662 00000 n 
+0000473093 00000 n 
+0000473269 00000 n 
+0000473446 00000 n 
+0000473622 00000 n 
+0000473799 00000 n 
+0000473976 00000 n 
+0000474154 00000 n 
+0000474331 00000 n 
+0000474508 00000 n 
+0000474732 00000 n 
+0000480231 00000 n 
+0000480408 00000 n 
+0000480586 00000 n 
+0000480763 00000 n 
+0000480941 00000 n 
+0000481118 00000 n 
+0000481296 00000 n 
+0000481504 00000 n 
+0000487054 00000 n 
+0000487231 00000 n 
+0000487409 00000 n 
+0000487586 00000 n 
+0000487764 00000 n 
+0000487941 00000 n 
+0000488119 00000 n 
+0000488327 00000 n 
+0000494010 00000 n 
+0000494187 00000 n 
+0000494365 00000 n 
+0000494541 00000 n 
+0000494718 00000 n 
+0000494895 00000 n 
+0000495073 00000 n 
+0000495248 00000 n 
+0000495423 00000 n 
+0000495647 00000 n 
+0000500884 00000 n 
+0000501061 00000 n 
+0000501239 00000 n 
+0000501416 00000 n 
+0000501594 00000 n 
+0000501786 00000 n 
 trailer
 << /Size 594 /Root 1 0 R >>
 startxref
-504488
+504912
 %%EOF

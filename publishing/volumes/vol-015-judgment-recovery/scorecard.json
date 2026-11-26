@@ -26,7 +26,7 @@
     "low": 76,
     "high": 82
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Judgment Recovery Training Online — U_rmTsuyYV8 @ 00:00:54].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Judgment Recovery Training Online — U_rmTsuyYV8 @ 00:00:54]. [Practitioner — -FdK6kbQiio @ 00:03:12] [Practitioner — 3AJVt6F_pYQ @ 00:12:22] [Practitioner — NL1hJNjxmU4 @ 00:05:52] [Practitioner — RwXTJhX-rxo @ 00:08:42]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 21/25. Retained fee band $60,000–$500,000 USD/yr (gross $60,000–$500,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 20–40% (20–40% on retained revenue).",
@@ -175,20 +175,20 @@
       "id": "b2b_class_action_contingency_recovery",
       "track_id": "track_1",
       "name": "B2B Class-Action & Antitrust Settlement Contingency Recovery",
-      "mechanism": "Monitor multibillion-dollar corporate antitrust and commercial class-action settlement funds (payment-card interchange, freight, auto parts, commercial insurance, SaaS) where 85–90% of eligible small businesses never file, and recover verified payouts on a 25–33% contingency fee.",
+      "mechanism": "Monitor multibillion-dollar corporate antitrust and commercial class-action settlement funds (payment-card interchange, freight, auto parts, commercial insurance, SaaS) where most eligible small businesses never file, and recover verified payouts on a contingency-fee basis.",
       "inputs": [
         "Active federal B2B class-action settlement docket calendar & claims-administrator portals",
         "B2B merchant-processing, fleet, & vendor spend intake pipeline",
         "Contingency claim-preparation & court-authorized third-party filing agreements"
       ],
       "workflow": [
-        "Track open and upcoming commercial class-action settlements with verified court-appointed claims administrators and $50M–$5B+ settlement pools",
-        "Sign zero-upfront-cost (25–33% contingency) authorization agreements with operating restaurants, medical practices, retailers, and fleets",
+        "Track open and upcoming commercial class-action settlements with verified court-appointed claims administrators and large institutional settlement pools",
+        "Sign zero-upfront-cost contingency authorization agreements with operating restaurants, medical practices, retailers, and fleets",
         "Extract historical merchant statements or vendor invoices, submit audited claim packages to the settlement administrator, and reconcile fee splits upon disbursement"
       ],
       "metrics": [
-        "Average gross settlement recovery per enrolled business ($5,000–$150,000+)",
-        "Claim acceptance rate by court-appointed administrator (%)",
+        "Average gross settlement recovery per enrolled business",
+        "Claim acceptance rate by court-appointed administrator",
         "Net contingency fee per operator hour invested"
       ],
       "platform_risks": [
@@ -196,7 +196,7 @@
           "failure_mode": "Claim rejection, administrator audit hold, or court cap on third-party filer fees",
           "trigger": "Submitting unsubstantiated spend estimates, missing court bar dates, or failing to include required third-party filer disclosures",
           "impact": "Delayed payout disbursement or court-mandated fee reduction",
-          "detection_metric": "Deficiency-notice rate (<2% target) and 100% court-approved disclosure compliance",
+          "detection_metric": "Deficiency-notice rate and strict court-approved disclosure compliance",
           "fallback": "File strictly for verified operating businesses with primary processor/vendor statements and use court-approved third-party claim-filing riders"
         }
       ]
@@ -205,7 +205,7 @@
       "id": "arizona_abs_mass_tort_cocounsel",
       "track_id": "track_1",
       "name": "Arizona ABS Law-Firm Ownership & Survivor/Mass-Tort Co-Counsel Arbitrage",
-      "mechanism": "Leverage Arizona Supreme Court Rule 31.1(c) and ACJA § 7-209 (which abolished ABA Rule 5.4 in Arizona via Alternative Business Structure [ABS] licensing) so non-lawyer acquisition operators can legally own an Arizona law firm, acquire inbound institutional sexual assault survivor claims (juvenile detention facilities, rideshare MDLs, clergy/boarding-school/medical lookback windows) and catastrophic mass torts, and participate in lawful co-counsel contingency fee splits ($50k–$400k+ per settled case) instead of capped flat marketing fees.",
+      "mechanism": "Leverage Arizona Supreme Court Rule 31.1(c) and ACJA § 7-209 (which abolished ABA Rule 5.4 in Arizona via Alternative Business Structure [ABS] licensing) so non-lawyer acquisition operators can legally own an Arizona law firm, acquire inbound institutional sexual assault survivor claims (juvenile detention facilities, rideshare MDLs, clergy/boarding-school/medical lookback windows) and catastrophic mass torts, and participate in lawful co-counsel contingency fee splits instead of capped flat marketing fees.",
       "inputs": [
         "Arizona Supreme Court ABS license + designated Compliance Lawyer (ACJA § 7-209)",
         "Trauma-informed inbound acquisition funnels for state sexual-assault lookback windows & federal MDLs",
@@ -213,20 +213,20 @@
       ],
       "workflow": [
         "Form or partner with a licensed Arizona ABS law firm with an appointed Arizona-bar Compliance Lawyer to legally bridge digital acquisition and legal representation",
-        "Run empathetic, 100% inbound survivor-advocacy campaigns across open statutory lookback windows (juvenile detention centers, Uber/Lyft rideshare MDL 3084, institutional/youth-facility abuse)",
+        "Run empathetic, strictly inbound survivor-advocacy campaigns across open statutory lookback windows (juvenile detention centers, Uber/Lyft rideshare MDL 3084, institutional/youth-facility abuse)",
         "Execute trauma-informed intake, verify facility/detention/rideshare records, and co-counsel with specialized trial litigators under Rule 1.5(e) joint-responsibility agreements to share in back-end settlement fees"
       ],
       "metrics": [
-        "Cost per signed & record-verified survivor retainer ($1,200–$3,500 media cost)",
-        "Facility/rideshare corroboration pass rate (%) & zero-fraud docket quality",
-        "Realized co-counsel contingency fee per settled case ($50,000–$400,000+ vs. $3k lead sale)"
+        "Cost per signed & record-verified survivor retainer",
+        "Facility/rideshare corroboration pass rate & zero-fraud docket quality",
+        "Realized co-counsel contingency fee per settled case"
       ],
       "platform_risks": [
         {
-          "failure_mode": "Cross-jurisdictional Rule 5.4 fee-splitting challenges, MDL claimant-fraud rejections, or 24–48 month settlement lockup",
+          "failure_mode": "Cross-jurisdictional Rule 5.4 fee-splitting challenges, MDL claimant-fraud rejections, or multi-year settlement lockup",
           "trigger": "Splitting fees in non-ABS jurisdictions without genuine legal services/joint responsibility by ABS attorneys, accepting unverified lead-brokered retainers, or undercapitalizing multi-year MDL hold times",
           "impact": "Disallowance of co-counsel fee division in restrictive states, court dismissal of uncorroborated claims, or working-capital exhaustion before settlement payout",
-          "detection_metric": "100% primary-record corroboration rate (detention/medical/ride logs) and state-by-state Rule 1.5(e)/5.4 ethics opinion sign-off",
+          "detection_metric": "full primary-record corroboration rate (detention/medical/ride logs) and state-by-state Rule 1.5(e)/5.4 ethics opinion sign-off",
           "fallback": "Ensure licensed ABS attorneys perform substantive legal intake/case-work or pair with an MSO (Management Services Organization) structure in restrictive states, enforce strict primary-document verification before filing, and blend fast-settling single-event injury cases with multi-year institutional dockets"
         }
       ]
@@ -235,28 +235,28 @@
       "id": "unclaimed_property_escheatment_arbitrage",
       "track_id": "track_1",
       "name": "State Treasury Escheatment & Unclaimed Corporate Warrant Recovery",
-      "mechanism": "Ingest state controller/treasury escheatment ledgers and uncashed municipal/corporate warrant registries above $25,000, cross-match corporate officers via Secretary of State filings, and execute statutory recovery agreements for a 10–25% contingent finder fee.",
+      "mechanism": "Ingest state controller/treasury escheatment ledgers and uncashed municipal/corporate warrant registries above minimum claim thresholds, cross-match corporate officers via Secretary of State filings, and execute statutory recovery agreements for a statutory contingent finder fee.",
       "inputs": [
         "State controller/treasury escheatment bulk ledgers",
         "Uncashed municipal warrant & vendor-credit registries",
         "Secretary of State officer & FEIN cross-match index"
       ],
       "workflow": [
-        "Filter state unclaimed-property and uncashed-warrant ledgers for high-value corporate and estate accounts exceeding $25,000",
+        "Filter state unclaimed-property and uncashed-warrant ledgers for high-value corporate and estate accounts exceeding minimum claim thresholds",
         "Resolve active corporate officers, successor entities, or authorized fiduciaries via SOS and skip-trace databases",
         "Execute state-compliant finder agreements with statutory fee caps and submit notarized claim packages to the treasury administrator"
       ],
       "metrics": [
-        "Average gross warrant/escheatment claim size ($25k+)",
-        "Treasury claim approval rate (%)",
+        "Average gross warrant/escheatment claim size",
+        "Treasury claim approval rate",
         "Days from notarized filing to state disbursement"
       ],
       "platform_risks": [
         {
           "failure_mode": "Statutory finder-fee cap violation or waiting-period rejection",
-          "trigger": "Charging above state statutory fee limits (e.g., 10% in CA/FL/NY) or soliciting claims during restricted post-escheatment windows",
+          "trigger": "Charging above state statutory fee limits or soliciting claims during restricted post-escheatment windows",
           "impact": "Voided recovery contract, state controller rejection, or administrative penalty",
-          "detection_metric": "State-by-state fee-cap compliance check (100% pass) and claim rejection notice rate",
+          "detection_metric": "State-by-state fee-cap compliance check (full pass) and claim rejection notice rate",
           "fallback": "Enforce per-state statutory fee caps and waiting-period rules in intake templates and disclose the owner's right to claim directly for free"
         }
       ]
@@ -265,20 +265,20 @@
       "id": "ucc1_expiration_refi_trigger_arbitrage",
       "track_id": "track_1",
       "name": "UCC-1 Filing, MCA Stacking & Maturity-Date Trigger Arbitrage",
-      "mechanism": "Monitor state Secretary of State UCC-1 financing statements and continuation filings to identify operating businesses 4–9 months into high-cost Merchant Cash Advances (MCAs) or equipment notes, triggering refinance and debt-consolidation live transfers.",
+      "mechanism": "Monitor state Secretary of State UCC-1 financing statements and continuation filings to identify operating businesses mid-term in high-cost Merchant Cash Advances (MCAs) or equipment notes, triggering refinance and debt-consolidation live transfers.",
       "inputs": [
         "Daily state SOS UCC-1 initial, amendment, & termination bulk feeds",
         "Secured-party lender dictionary (identifying MCA vs. bank/SBA filings)",
         "Live-transfer commercial refinance & SBA consolidation desk"
       ],
       "workflow": [
-        "Classify daily UCC-1 filings by secured party to isolate businesses that took high-cost short-term working capital 120–240 days ago",
+        "Classify daily UCC-1 filings by secured party to isolate businesses that took high-cost short-term working capital several quarters prior",
         "Enrich business owner direct phone and email and score by industry revenue stability",
         "Contact merchants during peak renewal/payoff windows to offer lower-rate term consolidation or equipment refinancing, monetizing via broker points or live-transfer fees"
       ],
       "metrics": [
-        "UCC-to-verified-decision-maker match rate (%)",
-        "Live-transfer qualification rate (%)",
+        "UCC-to-verified-decision-maker match rate",
+        "Live-transfer qualification rate",
         "Origination commission / referral fee per funded refi"
       ],
       "platform_risks": [
@@ -286,7 +286,7 @@
           "failure_mode": "TCPA automated-calling liability or state commercial-financing disclosure violations",
           "trigger": "Robocalling cell phones without consent or quoting misleading APRs in states with commercial Truth-in-Lending laws (CA, NY, UT, VA)",
           "impact": "Statutory TCPA demand letters or state DFPI regulatory enforcement",
-          "detection_metric": "100% DNC/litigator-scrub pass rate and statutory APR disclosure audit in regulated states",
+          "detection_metric": "full DNC/litigator-scrub pass rate and statutory APR disclosure audit in regulated states",
           "fallback": "Use direct mail, B2B work-email sequences, and manual human-dialed outreach paired with compliant state commercial financing disclosures"
         }
       ]
@@ -295,7 +295,7 @@
       "id": "hospital_lien_medical_receivables_arbitrage",
       "track_id": "track_1",
       "name": "Out-of-Network Medical Claim & ERISA Appeal Contingency Recovery",
-      "mechanism": "Partner with surgical centers, air/ground ambulance operators, and specialty clinics to ingest underpaid or denied commercial insurance claims, automating federal No Surprises Act IDR (Independent Dispute Resolution) and ERISA administrative appeals on a 20–35% contingency fee.",
+      "mechanism": "Partner with surgical centers, air/ground ambulance operators, and specialty clinics to ingest underpaid or denied commercial insurance claims, automating federal No Surprises Act IDR (Independent Dispute Resolution) and ERISA administrative appeals on a contingency-fee basis.",
       "inputs": [
         "Provider 835/837 EDI remittance & denial feeds (CO-45, CO-50, PR-96 codes)",
         "Qualified Payment Amount (QPA) & regional FAIR Health benchmark database",
@@ -303,20 +303,20 @@
       ],
       "workflow": [
         "Ingest denied and severely underpaid out-of-network commercial claims from specialty medical practices",
-        "Cross-reference payer remittances against statutory Open Negotiation windows (30 business days) under the No Surprises Act and ERISA SPD timelines",
-        "Generate evidence-backed arbitration briefs and ERISA appeals, collecting 20–35% of the incremental insurer payout above the initial remittance"
+        "Cross-reference payer remittances against statutory Open Negotiation windows under the No Surprises Act and ERISA SPD timelines",
+        "Generate evidence-backed arbitration briefs and ERISA appeals, collecting an agreed share of the incremental insurer payout above the initial remittance"
       ],
       "metrics": [
-        "Average incremental recovery per arbitrated claim ($1,500–$25,000+)",
-        "IDR / ERISA appeal win rate vs. initial payer offer (%)",
+        "Average incremental recovery per arbitrated claim",
+        "IDR / ERISA appeal win rate vs. initial payer offer",
         "Contingency revenue per practice partner per month"
       ],
       "platform_risks": [
         {
-          "failure_mode": "Missed 30-day Open Negotiation / 4-day IDR initiation statutory deadlines or HIPAA breach",
+          "failure_mode": "Missed statutory Open Negotiation or Federal IDR initiation deadlines or HIPAA breach",
           "trigger": "Failing to file within strict federal No Surprises Act business-day windows or handling PHI without a signed Business Associate Agreement (BAA)",
           "impact": "Permanent forfeiture of IDR arbitration eligibility on expired claims or HIPAA compliance penalties",
-          "detection_metric": "100% BAA execution before EDI ingestion and automated T-minus-5-day statutory deadline alerts",
+          "detection_metric": "mandatory BAA execution before EDI ingestion and automated pre-deadline statutory alerts",
           "fallback": "Enforce HIPAA-compliant encrypted EDI pipelines with signed BAAs and fall back to longer-window ERISA administrative appeals when IDR windows have lapsed"
         }
       ]
@@ -325,29 +325,29 @@
       "id": "transferable_tax_credit_brokerage_syndication",
       "track_id": "track_1",
       "name": "Transferable Federal & State Tax Credit Brokerage & Syndication (IRA § 6418 / Film / Historic)",
-      "mechanism": "Scraping federal DOE/EPA interconnection queues, state film offices, and historic-preservation registries to originate transferable tax credits (IRC § 6418 Clean Energy Investment/Production Credits, Georgia/Louisiana Film Credits, State Historic Rehab & Brownfield Credits) from cash-strapped project developers at $0.82–$0.88 on the dollar and flipping them in simultaneous escrow closings to corporate and HNW taxpayers at $0.92–$0.96 on the dollar.",
+      "mechanism": "Scraping federal DOE/EPA interconnection queues, state film offices, and historic-preservation registries to originate transferable tax credits (IRC § 6418 Clean Energy Investment/Production Credits, Georgia/Louisiana Film Credits, State Historic Rehab & Brownfield Credits) from cash-strapped project developers at wholesale cents-on-the-dollar discounts and placing them in simultaneous escrow closings with corporate and HNW taxpayers below face value.",
       "inputs": [
         "State film-office production certifications, National Park Service Part 2/3 Historic Preservation filings, and utility solar/biogas/storage interconnection queues",
         "IRS Energy Credits Online pre-filing registration verification and tax-credit recapture insurance underwriting partners",
-        "Outbound network of CPA managing partners, corporate tax directors, and family-office CIOs with $1M–$50M+ in quarterly federal/state tax liabilities"
+        "Outbound network of CPA managing partners, corporate tax directors, and family-office CIOs with substantial quarterly federal/state tax liabilities"
       ],
       "workflow": [
-        "Monitor public project registries to identify middle-market solar, RNG, battery storage, independent film, and historic-rehab developers holding $1M–$25M in newly generated transferable credits",
-        "Lock up exclusive purchase or placement options at $0.83–$0.89 per $1.00 of credit prior to quarterly corporate estimated tax deadlines (April 15, June 15, Sept 15, Dec 15)",
+        "Monitor public project registries to identify middle-market solar, RNG, battery storage, independent film, and historic-rehab developers holding multi-million-dollar blocks of newly generated transferable credits",
+        "Lock up exclusive purchase or placement options at contracted cents-on-the-dollar discounts prior to quarterly corporate estimated tax deadlines (April 15, June 15, Sept 15, Dec 15)",
         "Package the credits with a third-party CPA cost-segregation/eligibility opinion and tax-credit recapture insurance policy",
-        "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% against their face-value tax bill while capturing a 400–800 bps spread ($40k–$80k per $1M block)"
+        "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at a discount to face value—saving the buyer a contractual discount on their tax bill while capturing a 400–800 bps placement spread"
       ],
       "metrics": [
-        "Face value of tax credits placed per quarter ($5M–$100M+)",
+        "Face value of tax credits placed per quarter",
         "Net retained principal/brokerage spread (400–800 bps) per closed tranche",
         "Days in escrow from developer IRS registration number issuance to wire settlement"
       ],
       "platform_risks": [
         {
           "failure_mode": "IRS § 6418 recapture event or state department-of-revenue basis challenge",
-          "trigger": "Project developer inflating eligible cost basis or taking a clean-energy asset out of service during the 5-year recapture window",
+          "trigger": "Project developer inflating eligible cost basis or taking a clean-energy asset out of service during the statutory recapture window",
           "impact": "Taxpayer recapture assessment plus penalties if uninsured",
-          "detection_metric": "100% independent Big-4/national CPA cost-basis audit and mandatory A-rated tax-credit recapture insurance binder on every tranche",
+          "detection_metric": "independent Big-4/national CPA cost-basis audit and mandatory A-rated tax-credit recapture insurance binder on every tranche",
           "fallback": "Never take unhedged balance-sheet inventory risk; close strictly via simultaneous back-to-back escrow funded by the buyer's wire and backed by non-cancelable tax-credit insurance"
         }
       ]
@@ -356,7 +356,7 @@
       "id": "litigation_finance_mass_tort_docket_securitization",
       "track_id": "track_1",
       "name": "Litigation-Finance Mass-Tort Lead-to-Docket Securitization & Co-Counsel Syndicates",
-      "mechanism": "Pairing an Arizona Alternative Business Structure (ABS) or co-counsel law firm with an institutional litigation-finance credit facility to acquire, medically verify (via $6.50 HITECH patient-directed record requests), and package 1,000–25,000 retained mass-tort plaintiffs (PFAS, AFFF, Paraquat, NEC, rideshare assault, defective medical devices) at $1,200–$2,500 CAC—either flipping vetted case tranches to litigation-finance hedge funds at 2.5x–4x cost or holding for 35–40% global MDL settlement fee splits.",
+      "mechanism": "Pairing an Arizona Alternative Business Structure (ABS) or co-counsel law firm with an institutional litigation-finance credit facility to acquire, medically verify (via flat-fee HITECH patient-directed record requests), and package 1,000–25,000 retained mass-tort plaintiffs (PFAS, AFFF, Paraquat, NEC, rideshare assault, defective medical devices) at disciplined paid-media CAC—either assigning vetted case tranches to litigation-finance facilities or holding for co-counsel MDL settlement fee splits.",
       "inputs": [
         "Judicial Panel on Multidistrict Litigation (JPML) docket analytics, FDA FAERS adverse-event spikes, and EPA contaminant zip-code maps",
         "Arizona ABS / co-counsel retainer infrastructure with e-sign intake and automated HITECH Act (45 CFR § 164.524) medical-record retrieval engine",
@@ -365,12 +365,12 @@
       "workflow": [
         "Identify emerging MDL mass torts with clear causation biomarkers (specific ICD-10 diagnosis codes + geographic/product exposure proof) and deep-pocket corporate defendants",
         "Run hyper-targeted CTV, paid social, and public-record outbound campaigns to sign injured claimants directly onto joint co-counsel retainer agreements",
-        "Execute automated HITECH patient-directed electronic medical record (EMR) pulls at the federal statutory cap (~$6.50/record) and use LLM clinical parsers to verify qualifying diagnosis and exposure dates within 72 hours",
-        "Securitize verified, deficiency-free case tranches into litigation-finance buyout facilities at $4,500–$9,000 per vetted retainer or hold on the balance sheet for $25,000–$80,000+ gross contingency fees at MDL settlement"
+        "Execute automated HITECH patient-directed electronic medical record (EMR) pulls at the federal statutory cap and use clinical parsers to verify qualifying diagnosis and exposure dates promptly",
+        "Securitize verified, deficiency-free case tranches into litigation-finance buyout facilities at contracted per-retainer valuations or hold on the balance sheet for co-counsel contingency fees at MDL settlement"
       ],
       "metrics": [
-        "All-in cost per medically verified, deficiency-free retained plaintiff ($1,200–$2,500)",
-        "HITECH medical-record retrieval turnaround time (hours) and clinical qualification pass rate (%)",
+        "All-in cost per medically verified, deficiency-free retained plaintiff",
+        "HITECH medical-record retrieval turnaround time (hours) and clinical qualification pass rate",
         "Secondary docket tranche sale multiple (2.5x–4.0x CAC) or net MDL settlement IRR"
       ],
       "platform_risks": [
@@ -378,8 +378,8 @@
           "failure_mode": "Daubert general-causation dismissal in the MDL or fraudulent duplicate claimant intake",
           "trigger": "Federal MDL judge excluding plaintiff expert witnesses under Rule 702 or lead vendors submitting synthetic/dual-represented claimants",
           "impact": "Write-down of single-tort docket value or MDL leadership rejecting duplicate retainers",
-          "detection_metric": "Real-time SSN/lexis duplicate-retainer cross-check, immediate HITECH EMR verification before media payout, and max 20% capital concentration in any single MDL",
-          "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload 50% of tranche cost basis early to institutional litigation funders"
+          "detection_metric": "Real-time SSN/lexis duplicate-retainer cross-check, immediate HITECH EMR verification before media payout, and strict capital-concentration caps in any single MDL",
+          "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload a portion of tranche cost basis early to institutional litigation funders"
         }
       ]
     },
@@ -595,17 +595,17 @@
       "failure_mode": "Claim rejection, administrator audit hold, or court cap on third-party filer fees",
       "trigger": "Submitting unsubstantiated spend estimates, missing court bar dates, or failing to include required third-party filer disclosures",
       "impact": "Delayed payout disbursement or court-mandated fee reduction",
-      "detection_metric": "Deficiency-notice rate (<2% target) and 100% court-approved disclosure compliance",
+      "detection_metric": "Deficiency-notice rate and strict court-approved disclosure compliance",
       "fallback": "File strictly for verified operating businesses with primary processor/vendor statements and use court-approved third-party claim-filing riders",
       "play_id": "b2b_class_action_contingency_recovery",
       "play_name": "B2B Class-Action & Antitrust Settlement Contingency Recovery",
       "track_id": "track_1"
     },
     {
-      "failure_mode": "Cross-jurisdictional Rule 5.4 fee-splitting challenges, MDL claimant-fraud rejections, or 24–48 month settlement lockup",
+      "failure_mode": "Cross-jurisdictional Rule 5.4 fee-splitting challenges, MDL claimant-fraud rejections, or multi-year settlement lockup",
       "trigger": "Splitting fees in non-ABS jurisdictions without genuine legal services/joint responsibility by ABS attorneys, accepting unverified lead-brokered retainers, or undercapitalizing multi-year MDL hold times",
       "impact": "Disallowance of co-counsel fee division in restrictive states, court dismissal of uncorroborated claims, or working-capital exhaustion before settlement payout",
-      "detection_metric": "100% primary-record corroboration rate (detention/medical/ride logs) and state-by-state Rule 1.5(e)/5.4 ethics opinion sign-off",
+      "detection_metric": "full primary-record corroboration rate (detention/medical/ride logs) and state-by-state Rule 1.5(e)/5.4 ethics opinion sign-off",
       "fallback": "Ensure licensed ABS attorneys perform substantive legal intake/case-work or pair with an MSO (Management Services Organization) structure in restrictive states, enforce strict primary-document verification before filing, and blend fast-settling single-event injury cases with multi-year institutional dockets",
       "play_id": "arizona_abs_mass_tort_cocounsel",
       "play_name": "Arizona ABS Law-Firm Ownership & Survivor/Mass-Tort Co-Counsel Arbitrage",
@@ -613,9 +613,9 @@
     },
     {
       "failure_mode": "Statutory finder-fee cap violation or waiting-period rejection",
-      "trigger": "Charging above state statutory fee limits (e.g., 10% in CA/FL/NY) or soliciting claims during restricted post-escheatment windows",
+      "trigger": "Charging above state statutory fee limits or soliciting claims during restricted post-escheatment windows",
       "impact": "Voided recovery contract, state controller rejection, or administrative penalty",
-      "detection_metric": "State-by-state fee-cap compliance check (100% pass) and claim rejection notice rate",
+      "detection_metric": "State-by-state fee-cap compliance check (full pass) and claim rejection notice rate",
       "fallback": "Enforce per-state statutory fee caps and waiting-period rules in intake templates and disclose the owner's right to claim directly for free",
       "play_id": "unclaimed_property_escheatment_arbitrage",
       "play_name": "State Treasury Escheatment & Unclaimed Corporate Warrant Recovery",
@@ -625,17 +625,17 @@
       "failure_mode": "TCPA automated-calling liability or state commercial-financing disclosure violations",
       "trigger": "Robocalling cell phones without consent or quoting misleading APRs in states with commercial Truth-in-Lending laws (CA, NY, UT, VA)",
       "impact": "Statutory TCPA demand letters or state DFPI regulatory enforcement",
-      "detection_metric": "100% DNC/litigator-scrub pass rate and statutory APR disclosure audit in regulated states",
+      "detection_metric": "full DNC/litigator-scrub pass rate and statutory APR disclosure audit in regulated states",
       "fallback": "Use direct mail, B2B work-email sequences, and manual human-dialed outreach paired with compliant state commercial financing disclosures",
       "play_id": "ucc1_expiration_refi_trigger_arbitrage",
       "play_name": "UCC-1 Filing, MCA Stacking & Maturity-Date Trigger Arbitrage",
       "track_id": "track_1"
     },
     {
-      "failure_mode": "Missed 30-day Open Negotiation / 4-day IDR initiation statutory deadlines or HIPAA breach",
+      "failure_mode": "Missed statutory Open Negotiation or Federal IDR initiation deadlines or HIPAA breach",
       "trigger": "Failing to file within strict federal No Surprises Act business-day windows or handling PHI without a signed Business Associate Agreement (BAA)",
       "impact": "Permanent forfeiture of IDR arbitration eligibility on expired claims or HIPAA compliance penalties",
-      "detection_metric": "100% BAA execution before EDI ingestion and automated T-minus-5-day statutory deadline alerts",
+      "detection_metric": "mandatory BAA execution before EDI ingestion and automated pre-deadline statutory alerts",
       "fallback": "Enforce HIPAA-compliant encrypted EDI pipelines with signed BAAs and fall back to longer-window ERISA administrative appeals when IDR windows have lapsed",
       "play_id": "hospital_lien_medical_receivables_arbitrage",
       "play_name": "Out-of-Network Medical Claim & ERISA Appeal Contingency Recovery",
@@ -643,9 +643,9 @@
     },
     {
       "failure_mode": "IRS § 6418 recapture event or state department-of-revenue basis challenge",
-      "trigger": "Project developer inflating eligible cost basis or taking a clean-energy asset out of service during the 5-year recapture window",
+      "trigger": "Project developer inflating eligible cost basis or taking a clean-energy asset out of service during the statutory recapture window",
       "impact": "Taxpayer recapture assessment plus penalties if uninsured",
-      "detection_metric": "100% independent Big-4/national CPA cost-basis audit and mandatory A-rated tax-credit recapture insurance binder on every tranche",
+      "detection_metric": "independent Big-4/national CPA cost-basis audit and mandatory A-rated tax-credit recapture insurance binder on every tranche",
       "fallback": "Never take unhedged balance-sheet inventory risk; close strictly via simultaneous back-to-back escrow funded by the buyer's wire and backed by non-cancelable tax-credit insurance",
       "play_id": "transferable_tax_credit_brokerage_syndication",
       "play_name": "Transferable Federal & State Tax Credit Brokerage & Syndication (IRA § 6418 / Film / Historic)",
@@ -655,8 +655,8 @@
       "failure_mode": "Daubert general-causation dismissal in the MDL or fraudulent duplicate claimant intake",
       "trigger": "Federal MDL judge excluding plaintiff expert witnesses under Rule 702 or lead vendors submitting synthetic/dual-represented claimants",
       "impact": "Write-down of single-tort docket value or MDL leadership rejecting duplicate retainers",
-      "detection_metric": "Real-time SSN/lexis duplicate-retainer cross-check, immediate HITECH EMR verification before media payout, and max 20% capital concentration in any single MDL",
-      "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload 50% of tranche cost basis early to institutional litigation funders",
+      "detection_metric": "Real-time SSN/lexis duplicate-retainer cross-check, immediate HITECH EMR verification before media payout, and strict capital-concentration caps in any single MDL",
+      "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload a portion of tranche cost basis early to institutional litigation funders",
       "play_id": "litigation_finance_mass_tort_docket_securitization",
       "play_name": "Litigation-Finance Mass-Tort Lead-to-Docket Securitization & Co-Counsel Syndicates",
       "track_id": "track_1"

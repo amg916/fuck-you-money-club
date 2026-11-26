@@ -29,12 +29,12 @@ The baseline setup is an identified offer, an identified partner, and a link who
 
 | Operating component | Practitioner mechanism | Expert Source |
 | --- | --- | --- |
-| A stored identifier connects the original click with the eventual conversion | Everflow generates the transaction ID and the advertiser returns it when the action occurs. | Everflow - Partner Marketing Platform ([2Q-xY6ABqXE @ 00:00:36]) |
-| Backend communication connects merchant activity with advertising channel reporting | Paulina describes servers communicating through a generated unique identifier that connects clicks and conversions. | RedTrack.io ([oZcc_4NfA3g @ 00:02:43]) |
-| Advertiser and partner postbacks carry information in different directions | The advertiser reports into Everflow, which uses the partner's postback to report onward. | Everflow - Partner Marketing Platform ([NSernIgs5XQ @ 00:03:03]) |
-| Subscription commissions remain connected to the customer's actual billing activity | Daniel describes FirstPromoter recalculating commissions automatically when subscription events happen in the billing system. | Daniel \| Tech & Data ([SWQet1wMMyA @ 00:01:40]) |
-| The sold lead becomes the event sent back with revenue | LeadByte records buyer acceptance and sends the sold event with revenue as the Everflow amount. | LeadByte ([NYSR6kFlcI8 @ 00:00:39]) |
-| Lead quality feedback changes which referrals reach the payout stage | Isaac's client rejects disconnected numbers immediately and blocks duplicate leads before a payout is triggered. | Everflow - Partner Marketing Platform ([kLc_7B0eexA @ 00:00:33]) |
+| A stored identifier connects the original click with the eventual conversion | Everflow generates the transaction ID and the advertiser returns it when the action occurs. | [Everflow - Partner Marketing Platform — 2Q-xY6ABqXE @ 00:00:36] |
+| Backend communication connects merchant activity with advertising channel reporting | Paulina describes servers communicating through a generated unique identifier that connects clicks and conversions. | [RedTrack.io — oZcc_4NfA3g @ 00:02:43] |
+| Advertiser and partner postbacks carry information in different directions | The advertiser reports into Everflow, which uses the partner's postback to report onward. | [Everflow - Partner Marketing Platform — NSernIgs5XQ @ 00:03:03] |
+| Subscription commissions remain connected to the customer's actual billing activity | Daniel describes FirstPromoter recalculating commissions automatically when subscription events happen in the billing system. | Daniel \| [Tech & Data — SWQet1wMMyA @ 00:01:40] |
+| The sold lead becomes the event sent back with revenue | LeadByte records buyer acceptance and sends the sold event with revenue as the Everflow amount. | [LeadByte — NYSR6kFlcI8 @ 00:00:39] |
+| Lead quality feedback changes which referrals reach the payout stage | Isaac's client rejects disconnected numbers immediately and blocks duplicate leads before a payout is triggered. | [Everflow - Partner Marketing Platform — kLc_7B0eexA @ 00:00:33] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ LeadByte's implementation puts the Everflow transaction ID into the landing form
 
 | Execution point | Demonstrated setting or operation | Expert Source |
 | --- | --- | --- |
-| Mark a generated test click with a static additional parameter | Use the demonstrated sub five value everflow test when generating a link for testing. | Everflow - Partner Marketing Platform ([_VC3Wol9b0c @ 00:01:52]) |
-| Verify that the advertiser received and returned the transaction identifier | Inspect the advertiser postback report for attempted signals, acceptance, rejection, and the recorded reason. | Everflow - Partner Marketing Platform ([qXMBHCgI3Wk @ 00:01:12]) |
-| Attach both Meta integrations to the Facebook traffic source | Donald selects the pixel and cost integrations, warning that costs will not be pulled otherwise. | ClickFlare ([cSLdoNWYxfE @ 00:05:44]) |
-| Carry the tracker identifier into the Everflow affiliate offer | Append the ClickFlare click ID to the offer URL so Everflow can return it upon conversion. | ClickFlare ([cSLdoNWYxfE @ 00:07:39]) |
-| Return an accepted lead's commercial result rather than only its form submission | Send the sold-lead event back from LeadByte with the respective revenue represented by Everflow's amount. | LeadByte ([NYSR6kFlcI8 @ 00:00:39]) |
-| Keep the demonstrated recurring reward connected to an active subscription | Daniel selects a 20% monthly commission with duration set to until customer cancels. | Daniel \| Tech & Data ([SWQet1wMMyA @ 00:03:03]) |
+| Mark a generated test click with a static additional parameter | Use the demonstrated sub five value everflow test when generating a link for testing. | [Everflow - Partner Marketing Platform — _VC3Wol9b0c @ 00:01:52] |
+| Verify that the advertiser received and returned the transaction identifier | Inspect the advertiser postback report for attempted signals, acceptance, rejection, and the recorded reason. | [Everflow - Partner Marketing Platform — qXMBHCgI3Wk @ 00:01:12] |
+| Attach both Meta integrations to the Facebook traffic source | Donald selects the pixel and cost integrations, warning that costs will not be pulled otherwise. | [ClickFlare — cSLdoNWYxfE @ 00:05:44] |
+| Carry the tracker identifier into the Everflow affiliate offer | Append the ClickFlare click ID to the offer URL so Everflow can return it upon conversion. | [ClickFlare — cSLdoNWYxfE @ 00:07:39] |
+| Return an accepted lead's commercial result rather than only its form submission | Send the sold-lead event back from LeadByte with the respective revenue represented by Everflow's amount. | [LeadByte — NYSR6kFlcI8 @ 00:00:39] |
+| Keep the demonstrated recurring reward connected to an active subscription | Daniel selects a 20% monthly commission with duration set to until customer cancels. | Daniel \| [Tech & Data — SWQet1wMMyA @ 00:03:03] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ The Meta playbooks also take different routes through the stack. Donald puts Cli
 
 | Playbook or contrast | What the practitioner actually emphasizes | Expert Source |
 | --- | --- | --- |
-| Subscription-specific infrastructure instead of a heavier enterprise partner ecosystem | Daniel favors FirstPromoter's lighter launch and billing-linked workflow while describing PartnerStack's greater implementation overhead. | Daniel \| Tech & Data ([SWQet1wMMyA @ 00:05:53]) |
-| Supported onboarding and broad partner management instead of immediate simplicity | AffiliateStrat describes mandatory four-week onboarding and presents tutorials and support as important strengths. | AffiliateStrat ([Z_YllaXsWGA @ 00:03:23]) |
-| Delayed commercial confirmation instead of firing immediately on a purchase page | Paulina says the conversion timeline can wait until shipment or until the refund period expires. | RedTrack.io ([oZcc_4NfA3g @ 00:04:39]) |
-| Coupon attribution instead of requiring the customer to click a tracking link | Bonnie associates the coupon with an offer and partner, then attributes the returning coupon conversion. | Everflow - Partner Marketing Platform ([BzxID19IQnM @ 00:12:12]) |
-| Tracker-mediated Meta delivery with advertising cost and revenue in one dashboard | Donald connects conversion API delivery and cost tracking as separate integrations within ClickFlare. | ClickFlare ([cSLdoNWYxfE @ 00:01:28]) |
-| Direct Facebook delivery from the partner's existing Everflow integration | The demonstration Carlos shares selects Facebook delivery, the saved integration, and the receiving pixel ID. | Carlos Corona ([zOQZw8jApe0 @ 00:20:22]) |
+| Subscription-specific infrastructure instead of a heavier enterprise partner ecosystem | Daniel favors FirstPromoter's lighter launch and billing-linked workflow while describing PartnerStack's greater implementation overhead. | Daniel \| [Tech & Data — SWQet1wMMyA @ 00:05:53] |
+| Supported onboarding and broad partner management instead of immediate simplicity | AffiliateStrat describes mandatory four-week onboarding and presents tutorials and support as important strengths. | [AffiliateStrat — Z_YllaXsWGA @ 00:03:23] |
+| Delayed commercial confirmation instead of firing immediately on a purchase page | Paulina says the conversion timeline can wait until shipment or until the refund period expires. | [RedTrack.io — oZcc_4NfA3g @ 00:04:39] |
+| Coupon attribution instead of requiring the customer to click a tracking link | Bonnie associates the coupon with an offer and partner, then attributes the returning coupon conversion. | [Everflow - Partner Marketing Platform — BzxID19IQnM @ 00:12:12] |
+| Tracker-mediated Meta delivery with advertising cost and revenue in one dashboard | Donald connects conversion API delivery and cost tracking as separate integrations within ClickFlare. | [ClickFlare — cSLdoNWYxfE @ 00:01:28] |
+| Direct Facebook delivery from the partner's existing Everflow integration | The demonstration Carlos shares selects Facebook delivery, the saved integration, and the receiving pixel ID. | [Carlos Corona — zOQZw8jApe0 @ 00:20:22] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,14 +109,14 @@ The demonstrations expose reporting and implementation limits as well as success
 
 | Failure or economics check | Reported symptom and inspection route | Expert Source |
 | --- | --- | --- |
-| Invisible spaces or missing punctuation break the partner's postback URL | Isaac reports missing question marks and demonstrates an extra space that prevents the postback working. | Everflow - Partner Marketing Platform ([NSernIgs5XQ @ 00:11:25]) |
-| A receiving platform expects its own parameter and macro vocabulary | Isaac identifies wrong postback formats as a recurring customer-success issue and checks the platform-specific guide. | Everflow - Partner Marketing Platform ([q6vkJhEncx0 @ 00:12:27]) |
-| An advertiser's event can arrive but fail the offer association check | The trainer opens conversion details and shows rejection because the event ID does not belong to the offer. | Everflow - Partner Marketing Platform ([FMpj69YFsHA @ 00:23:47]) |
-| Lead commissions were paid before sales feedback exposed disconnected numbers | Isaac's precious-metals client had been manually clawing back commissions weeks later before connecting the CRM. | Everflow - Partner Marketing Platform ([kLc_7B0eexA @ 00:00:03]) |
-| Facebook cannot recognize the demonstrated conversion without the returned click identifier | The presenter Carlos shares inspects the payload and warns that the actual Facebook click ID must replace the macro. | Carlos Corona ([zOQZw8jApe0 @ 00:28:16]) |
-| A configured Meta dashboard does not imply other destinations were connected | Pixel Setup GTM Expert explicitly attributes missing TikTok and GA4 events to not configuring those destinations. | Pixel Setup GTM Expert ([HBs0vkiWarc @ 00:02:03]) |
-| Tracking-domain selection changes generated links rather than blocking other active domains | Isaac says selecting a specific domain does not block traffic arriving through links using other active domains. | Everflow - Partner Marketing Platform ([Ni95PXMEMzE @ 00:06:13]) |
-| Detailed click reporting has a displayed-row limit in the walkthrough | AffiliateStrat shows the first thousand rows and explains that remaining data requires an asynchronous report request. | AffiliateStrat ([Z_YllaXsWGA @ 00:12:33]) |
+| Invisible spaces or missing punctuation break the partner's postback URL | Isaac reports missing question marks and demonstrates an extra space that prevents the postback working. | [Everflow - Partner Marketing Platform — NSernIgs5XQ @ 00:11:25] |
+| A receiving platform expects its own parameter and macro vocabulary | Isaac identifies wrong postback formats as a recurring customer-success issue and checks the platform-specific guide. | [Everflow - Partner Marketing Platform — q6vkJhEncx0 @ 00:12:27] |
+| An advertiser's event can arrive but fail the offer association check | The trainer opens conversion details and shows rejection because the event ID does not belong to the offer. | [Everflow - Partner Marketing Platform — FMpj69YFsHA @ 00:23:47] |
+| Lead commissions were paid before sales feedback exposed disconnected numbers | Isaac's precious-metals client had been manually clawing back commissions weeks later before connecting the CRM. | [Everflow - Partner Marketing Platform — kLc_7B0eexA @ 00:00:03] |
+| Facebook cannot recognize the demonstrated conversion without the returned click identifier | The presenter Carlos shares inspects the payload and warns that the actual Facebook click ID must replace the macro. | [Carlos Corona — zOQZw8jApe0 @ 00:28:16] |
+| A configured Meta dashboard does not imply other destinations were connected | Pixel Setup GTM Expert explicitly attributes missing TikTok and GA4 events to not configuring those destinations. | [Pixel Setup GTM Expert — HBs0vkiWarc @ 00:02:03] |
+| Tracking-domain selection changes generated links rather than blocking other active domains | Isaac says selecting a specific domain does not block traffic arriving through links using other active domains. | [Everflow - Partner Marketing Platform — Ni95PXMEMzE @ 00:06:13] |
+| Detailed click reporting has a displayed-row limit in the walkthrough | AffiliateStrat shows the first thousand rows and explains that remaining data requires an asynchronous report request. | [AffiliateStrat — Z_YllaXsWGA @ 00:12:33] |
 
 > **OPERATOR GATE — The practitioners' final tracking checks**
 > 

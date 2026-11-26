@@ -7,7 +7,7 @@
       "subtitle": "Check the opportunity before extending the family search.",
       "caption": "Leslie Lawson recommends preliminary case screening; John and Char check funds and competing claims; HeirSearch and PBI Research Services describe kinship verification.",
       "assumptions_note": "Leslie Lawson, John and Char, HeirSearch, Daniel Curran, and PBI Research Services describe separate practices. This sequence combines those practices without implying a shared firm, fee model, or guaranteed recovery.",
-      "note": "PBI Research Services reports finding at least one relative over 95% of the time, not proving every beneficiary's entitlement. Daniel Curran's charity-will example demonstrates that research can still be written off. [Boyes Turner — SLqhAWEXEv4 @ 00:17:21]",
+      "note": "PBI Research Services reports finding at least one relative over 95% of the time, not proving every beneficiary's entitlement. Daniel Curran's charity-will example demonstrates that research can still be written off. [Boyes Turner — SLqhAWEXEv4 @ 00:17:21] [PBI Research Services — rR4YCKGVNmg @ 00:11:55]",
       "chart_type": "process_flow",
       "stages": [
         {
@@ -49,7 +49,7 @@
       "subtitle": "Image quality, preservation access, planning size, and candidate similarity measure different things.",
       "caption": "Transkribus supplies the image recommendation; ScottishArchivesTV states the Fixity Pro trial period; Rebecca Coford supplies the planning examples; Johannes demonstrates the Neo4j similarity threshold.",
       "assumptions_note": "Transkribus, ScottishArchivesTV, Rebecca Coford, and Johannes report independent measures with different units. These are not successive populations, and their widths do not establish attrition or conversion. Coford's five and ten are alternative plan sizes, not a measured reduction.",
-      "note": "Johannes calls 0.20 unusually low for the Neo4j demonstration. ScottishArchivesTV's trial duration is a tutorial-era product statement, not a research deadline. [Neo4j — NtfeEhpvcuk @ 00:07:01]",
+      "note": "Johannes calls 0.20 unusually low for the Neo4j demonstration. ScottishArchivesTV's trial duration is a tutorial-era product statement, not a research deadline. [Neo4j — NtfeEhpvcuk @ 00:07:01] [Practitioner — Gwcf300h1sA @ 00:04:47]",
       "chart_type": "funnel",
       "stages": [
         {
@@ -96,7 +96,7 @@
       "subtitle": "Keep a record lookup, a preliminary title search, and a probate proceeding financially distinct.",
       "caption": "GenealogyMagazine quotes ordinary courthouse copies; Matt Hecker on Logan Fullmer quotes Smart Skip; Seth on REtipster quotes portfolio-result viewing; Jamel Gibbs quotes preliminary title searches; Al Nicoletti on Courtney Fricke quotes a single probate.",
       "assumptions_note": "These GenealogyMagazine, Matt Hecker, Seth, Jamel Gibbs, and Al Nicoletti figures are independent US-dollar price references. Every bar is a standalone total, not a cumulative balance, deduction, or profit calculation. The title-search endpoints are alternatives within one quoted range.",
-      "note": "GenealogyMagazine excludes vital records from its usual copy price and notes higher certification charges. Seth's surcharge applies upon viewing results. Nicoletti's approximately $4,000–$4,500 example is not a document-retrieval fee. [Rachel Ezzell Berry — hpvnOFjxwaM @ 00:06:29]",
+      "note": "GenealogyMagazine excludes vital records from its usual copy price and notes higher certification charges. Seth's surcharge applies upon viewing results. Nicoletti's approximately $4,000–$4,500 example is not a document-retrieval fee. [Rachel Ezzell Berry — hpvnOFjxwaM @ 00:06:29] [REtipster — 9RvXCiHUzlo @ 00:03:16] [DMdtmrWAO6c @ 00:06:34] [Logan Fullmer — dJ-LTFmMsTg @ 00:10:52] [Courtney Fricke — Dutmzc9gb30 @ 00:57:30]",
       "chart_type": "waterfall",
       "bars": [
         {
@@ -302,7 +302,7 @@
       "subtitle": "Check coverage, inspect matches, retrieve evidence, and price the work.",
       "caption": "Regrid demonstrators explain coverage and import checks; Seth on REtipster demonstrates ownership and document research; Amy Moyes tests heirship; Vanessa Bland explains the consequences of omitting business expenses.",
       "assumptions_note": "The week headings are planning slots, not elapsed times reported by Regrid, Seth, Amy Moyes, or Vanessa Bland. Certificates, retrieval, and case resolution may remain outstanding beyond these slots; no four-week completion promise is implied.",
-      "note": "Regrid states a maximum 30-day sandbox token lifespan and limited trial coverage. Seth reports about 24–48 hours for abstractor document retrieval. Neither establishes an end-to-end heir-recovery timetable. [REtipster — aUiod-Jy68U @ 00:02:09]",
+      "note": "Regrid states a maximum 30-day sandbox token lifespan and limited trial coverage. Seth reports about 24–48 hours for abstractor document retrieval. Neither establishes an end-to-end heir-recovery timetable. [REtipster — aUiod-Jy68U @ 00:02:09] [4-lZwuXtY6Y @ 00:03:15] [GfyX48eCbRY @ 00:04:22] [probatedata — AZazHyPY6xU @ 00:04:12]",
       "chart_type": "timeline_roadmap",
       "weeks": [
         {

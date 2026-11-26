@@ -26,7 +26,7 @@
     "low": 79,
     "high": 85
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [DJ The Boss — ZVDOV6jG8Dw @ 00:08:47].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [DJ The Boss — ZVDOV6jG8Dw @ 00:08:47]. [Practitioner — ua_m84N0cwA @ 00:20:25] [Practitioner — kbRmM3sctgA @ 00:01:58] [Practitioner — PUIZGbefocg @ 00:03:15] [Practitioner — 598Td1ks52Y @ 00:04:32] [Practitioner — UNUQT2N9Brc @ 00:04:34]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 21/25. Retained fee band $100,000–$480,000 USD/yr (gross $250,000–$1,200,000 USD/yr at 40% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 8–16% (20–40% on retained revenue).",
@@ -129,7 +129,7 @@
         "4. Track service acceptance, payroll obligations, and authorized fee payments against contract terms"
       ],
       "metrics": [
-        "Compliant bids accepted (%)",
+        "Compliant bids accepted",
         "Net coordination margin per contract",
         "On-time service acceptance rate"
       ],

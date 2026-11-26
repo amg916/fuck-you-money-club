@@ -6,15 +6,15 @@
 
 ## Executive Summary
 
-Recovery agents in this niche sell into a trust deficit: state treasuries, the BBB, and consumer-safety channels all tell prospects that claiming is free and that any fee, urgency, or out-of-the-blue contact signals a scam. Practitioners answer with contingency-only terms (David Church pitches 10% with no upfront cost), data-loaded openings that name the payer, address, and dormant date, and legitimacy assets such as websites, QR-coded mailers, and premium business cards. Street mechanics range from Church's phone script and David Wilkerson's slow-intro, KPI-tracked dialing to Eric Richardson's 85-cent Stamp letters and Joe Green's greeting cards, dollar-stuffed mailers, and doorstep envelopes. The sharpest split is cold calling: Wilkerson and Church treat follow-up dials as the job, Green refuses to cold call at all, and Richardson warns that unscrubbed DNC calls drew a federal class action. [Unclaimed CEO — WlbnzGtdoSY @ 00:04:39]
+Recovery agents in this niche sell into a trust deficit: state treasuries, the BBB, and consumer-safety channels all tell prospects that claiming is free and that any fee, urgency, or out-of-the-blue contact signals a scam. Practitioners answer with contingency-only terms (David Church pitches 10% with no upfront cost), data-loaded openings that name the payer, address, and dormant date, and legitimacy assets such as websites, QR-coded mailers, and premium business cards. Street mechanics range from Church's phone script and David Wilkerson's slow-intro, KPI-tracked dialing to Eric Richardson's 85-cent Stamp letters and Joe Green's greeting cards, dollar-stuffed mailers, and doorstep envelopes. The sharpest split is cold calling: Wilkerson and Church treat follow-up dials as the job, Green refuses to cold call at all, and Richardson warns that unscrubbed DNC calls drew a federal class action. [Unclaimed CEO — WlbnzGtdoSY @ 00:04:39] [wp5vC44yQQg @ 00:01:58]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Mentor-Taught Cold-Call Volume | 10 calls per lead on a 100-lead list, over 1,000 calls a week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Unclaimed CEO — ie1xaLhl85o @ 00:01:12] |
-| Stamp Mailer Cost Per Piece | $0.85 per standard letter, $0.73 per postcard; 600 letters for about $510 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — 8hCl2lLNDrk @ 00:01:00] |
-| Contingency Fee Quoted On Calls | 10% of the claim, no upfront cost, nothing owed if not paid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Institute / David Church / Unclaimed Funds — wp5vC44yQQg @ 00:04:16] |
+| Stamp Mailer Cost Per Piece | $0.85 per standard letter, $0.73 per postcard; 600 letters for about $510 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — 8hCl2lLNDrk @ 00:01:00] [8hCl2lLNDrk @ 00:03:04] |
+| Contingency Fee Quoted On Calls | 10% of the claim, no upfront cost, nothing owed if not paid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Institute / David Church / Unclaimed Funds — wp5vC44yQQg @ 00:04:16] [XHOqG0CY1KA @ 00:11:44] |
 | DNC Lawsuit Defense Cost Estimate | $40,000 in attorney costs to fight; $3,000 paid to a TCPA attorney for training | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — Zh5fus4SGzc @ 00:02:06] |
 
 ## Section 1: The Practitioner Consensus
@@ -29,13 +29,13 @@ There is equally broad agreement that no single channel carries the load and tha
 
 | Consensus Point | What the Practitioners Report | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
-| Self-service claiming is free and simple for owners | Pennsylvania Treasury says anyone can check the website or call, and calls a $30 lookup letter scammy | Never charge for information a prospect can pull from the state site in minutes | FOX43 News ([gEVKR-AmaU0 @ 00:00:37]) |
-| Any fee to receive money is the top red flag | BBB of Eastern Oklahoma logged over 800 reports in one month tied to a $50 processing-fee scam | Lead with zero out-of-pocket cost so the pitch never resembles the fee scam | FOX23 News Tulsa ([kTrQ-7TzYL4 @ 00:00:33]) |
-| Contingency only, collected after the client is paid | Church pitches no upfront cost, 10% when successful, and nothing owed if the client is not paid | State the percentage and no-recovery-no-fee terms after the data, not before it | Surplus Institute / David Church / Unclaimed Funds ([wp5vC44yQQg @ 00:02:30]) |
-| Percentage caps vary by state and get scrutinized | Larry K found a mailed contract asking 15% when Larry K's state maximum was 10% last checked | Match the fee figure in every agreement to the cap in the state being worked | ShadowAnyone ([VxHOdlFXKdQ @ 00:03:32]) |
-| A website is mandatory credibility infrastructure for every operator | Green says even a basic one-page Wix, GoDaddy, or Go High Level site is required | Prospects handing over personal documents look the operator up before they ever sign | Unclaimed CEO ([zjCP9bHX3oc @ 00:06:12]) |
-| Negotiate live by phone or face to face, not by text | FundSleuth says most negotiations are lost over text because prospects simply say no or ghost | Use SMS only to prove the claim is real and steer the prospect onto a call | FundSleuth - Unclaimed Funds Info and Training ([rQqA2wnJ9xw @ 00:01:18]) |
-| Follow-up, not the first contact, drives most conversions | Wilkerson sees most leads convert around the third call, with some taking six months of chasing | Build multi-touch cadences instead of dropping a lead after one failed attempt | Surplus Funds 101 ([XHOqG0CY1KA @ 00:14:14]) |
+| Self-service claiming is free and simple for owners | Pennsylvania Treasury says anyone can check the website or call, and calls a $30 lookup letter scammy | Never charge for information a prospect can pull from the state site in minutes | [FOX43 News — gEVKR-AmaU0 @ 00:00:37] |
+| Any fee to receive money is the top red flag | BBB of Eastern Oklahoma logged over 800 reports in one month tied to a $50 processing-fee scam | Lead with zero out-of-pocket cost so the pitch never resembles the fee scam | [FOX23 News Tulsa — kTrQ-7TzYL4 @ 00:00:33] |
+| Contingency only, collected after the client is paid | Church pitches no upfront cost, 10% when successful, and nothing owed if the client is not paid | State the percentage and no-recovery-no-fee terms after the data, not before it | [Surplus Institute / David Church / Unclaimed Funds — wp5vC44yQQg @ 00:02:30] |
+| Percentage caps vary by state and get scrutinized | Larry K found a mailed contract asking 15% when Larry K's state maximum was 10% last checked | Match the fee figure in every agreement to the cap in the state being worked | [ShadowAnyone — VxHOdlFXKdQ @ 00:03:32] |
+| A website is mandatory credibility infrastructure for every operator | Green says even a basic one-page Wix, GoDaddy, or Go High Level site is required | Prospects handing over personal documents look the operator up before they ever sign | [Unclaimed CEO — zjCP9bHX3oc @ 00:06:12] |
+| Negotiate live by phone or face to face, not by text | FundSleuth says most negotiations are lost over text because prospects simply say no or ghost | Use SMS only to prove the claim is real and steer the prospect onto a call | [FundSleuth - Unclaimed Funds Info and Training — rQqA2wnJ9xw @ 00:01:18] |
+| Follow-up, not the first contact, drives most conversions | Wilkerson sees most leads convert around the third call, with some taking six months of chasing | Build multi-touch cadences instead of dropping a lead after one failed attempt | [Surplus Funds 101 — XHOqG0CY1KA @ 00:14:14] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ Off the phone, the mechanics get cheap and physical. Eric Richardson sends mail 
 
 | Tool or Tactic | Exact Numbers or Script | How It Is Run | Expert Source |
 | --- | --- | --- | --- |
-| Data-loaded opening phone script for state funds | 'This is David Church trying to reach John Smith' plus address, payer, and dormant date | Educate during the first half, then company name, state-license line, and 10% terms | Surplus Institute / David Church / Unclaimed Funds ([wp5vC44yQQg @ 00:01:58]) |
-| Stamp letters and postcards for surplus leads | 73 cents per postcard, 85 cents per letter, about $510 for 600 letters | Upload a CSV, merge name and property fields, add a QR code to the company website | Money Making Juggernaut ([8hCl2lLNDrk @ 00:01:00]) |
-| Handwritten-style greeting cards with a call to action | About $97 a month for 50 to 100 cards, sometimes stuffed with one real dollar | Service prints and mails cards that look handwritten after skip tracing the lead | Unclaimed CEO ([zjCP9bHX3oc @ 00:04:33]) |
-| Doorstep black envelope drop for local state-funds leads | Sizable accounts within about a 20-mile radius, black envelopes bought on Amazon | Verify the name at the door, hand over the envelope, keep it short like a delivery | Unclaimed CEO ([WlbnzGtdoSY @ 00:04:39]) |
-| Premium business card backed by a tap-to-share DOT card | Textured gold card branded Unclaimed CEO, plus a DOT card carrying a QR code | Hand to everyone met, tap phones when cards run out, and collect their contact details | Unclaimed CEO ([97wh_A16P2s @ 00:02:30]) |
-| KPI tracking for outbound calling in Google Sheets | Illustrative 300 dials per contract; dials, talk time, appointments, incubation, contracts | VAs gather their own numbers and send a KPI report every single day for review | Surplus Funds 101 ([XHOqG0CY1KA @ 00:11:44]) |
-| Missed-call SMS follow-up that steers back to the phone | Leave the voicemail, then text who is calling and what the call concerns | Use the text to pique interest and prove legitimacy, then book the live call | FundSleuth - Unclaimed Funds Info and Training ([rQqA2wnJ9xw @ 00:03:21]) |
+| Data-loaded opening phone script for state funds | 'This is David Church trying to reach John Smith' plus address, payer, and dormant date | Educate during the first half, then company name, state-license line, and 10% terms | [Surplus Institute / David Church / Unclaimed Funds — wp5vC44yQQg @ 00:01:58] |
+| Stamp letters and postcards for surplus leads | 73 cents per postcard, 85 cents per letter, about $510 for 600 letters | Upload a CSV, merge name and property fields, add a QR code to the company website | [Money Making Juggernaut — 8hCl2lLNDrk @ 00:01:00] |
+| Handwritten-style greeting cards with a call to action | About $97 a month for 50 to 100 cards, sometimes stuffed with one real dollar | Service prints and mails cards that look handwritten after skip tracing the lead | [Unclaimed CEO — zjCP9bHX3oc @ 00:04:33] |
+| Doorstep black envelope drop for local state-funds leads | Sizable accounts within about a 20-mile radius, black envelopes bought on Amazon | Verify the name at the door, hand over the envelope, keep it short like a delivery | [Unclaimed CEO — WlbnzGtdoSY @ 00:04:39] |
+| Premium business card backed by a tap-to-share DOT card | Textured gold card branded Unclaimed CEO, plus a DOT card carrying a QR code | Hand to everyone met, tap phones when cards run out, and collect their contact details | [Unclaimed CEO — 97wh_A16P2s @ 00:02:30] |
+| KPI tracking for outbound calling in Google Sheets | Illustrative 300 dials per contract; dials, talk time, appointments, incubation, contracts | VAs gather their own numbers and send a KPI report every single day for review | [Surplus Funds 101 — XHOqG0CY1KA @ 00:11:44] |
+| Missed-call SMS follow-up that steers back to the phone | Leave the voicemail, then text who is calling and what the call concerns | Use the text to pique interest and prove legitimacy, then book the live call | [FundSleuth - Unclaimed Funds Info and Training — rQqA2wnJ9xw @ 00:03:21] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ Fee framing and urgency split the field just as sharply. David Church of Surplus
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| First-touch outreach channel for brand-new prospects | Skip trace 100 prospects and dial every single lead at least 10 times | Attraction model built on premium business cards, a website, and in-person networking | Unclaimed CEO ([ie1xaLhl85o @ 00:01:12]); Unclaimed CEO ([97wh_A16P2s @ 00:12:41]) |
-| Role of SMS inside the contact sequence | Text proves the claim is legitimate, then steer every prospect onto the phone | Consumer warnings teach that a state-branded text is a quick scam tell | FundSleuth - Unclaimed Funds Info and Training ([rQqA2wnJ9xw @ 00:01:18]); Dark Web Deacon ([JvMO0OK8kTU @ 00:02:32]) |
-| Direct mail format and per-piece cost | Send Out Card at $97 a month for 50 to 100 handwritten-look cards, sometimes with a dollar inside | Stannp letters at 85 cents each with a QR code pointing to the company website | Unclaimed CEO ([zjCP9bHX3oc @ 00:04:33]); Money Making Juggernaut ([8hCl2lLNDrk @ 00:01:00]) |
-| Target deal size for the working pipeline | Chase the low $50 to $100 payouts nobody wants and stack a $500 day | Mail 300 surplus leads a month to land one five-figure claim | Unclaimed CEO ([97wh_A16P2s @ 00:11:20]); Money Making Juggernaut ([8hCl2lLNDrk @ 00:01:35]) |
-| Contingency fee pitched to the claimant | 10% only on success, no upfront cost, nothing owed if the claim fails | A 15% recovery letter flagged as above a 10% state maximum | Surplus Institute / David Church / Unclaimed Funds ([wp5vC44yQQg @ 00:04:16]); ShadowAnyone ([VxHOdlFXKdQ @ 00:03:32]) |
-| Whether the claimant needs a recovery service at all | Pennsylvania Treasury says file directly because there is no reason to hire anyone | Hire help only when the claimant lacks documentation or cannot obtain it alone | FOX43 News ([gEVKR-AmaU0 @ 00:03:38]); AskJimmySmith ([JT_EgidLdF8 @ 00:12:52]) |
-| Urgency language inside outreach copy | Mailer says the claim is time sensitive and to call before funds go to the state | Act-now pressure is listed among the four biggest scam warning signs | Money Making Juggernaut ([8hCl2lLNDrk @ 00:03:04]); Trust Armor ([8977FkLTYjo @ 00:02:31]) |
+| First-touch outreach channel for brand-new prospects | Skip trace 100 prospects and dial every single lead at least 10 times | Attraction model built on premium business cards, a website, and in-person networking | [Unclaimed CEO — ie1xaLhl85o @ 00:01:12]; [Unclaimed CEO — 97wh_A16P2s @ 00:12:41] |
+| Role of SMS inside the contact sequence | Text proves the claim is legitimate, then steer every prospect onto the phone | Consumer warnings teach that a state-branded text is a quick scam tell | [FundSleuth - Unclaimed Funds Info and Training — rQqA2wnJ9xw @ 00:01:18]; [Dark Web Deacon — JvMO0OK8kTU @ 00:02:32] |
+| Direct mail format and per-piece cost | Send Out Card at $97 a month for 50 to 100 handwritten-look cards, sometimes with a dollar inside | Stannp letters at 85 cents each with a QR code pointing to the company website | [Unclaimed CEO — zjCP9bHX3oc @ 00:04:33]; [Money Making Juggernaut — 8hCl2lLNDrk @ 00:01:00] |
+| Target deal size for the working pipeline | Chase the low $50 to $100 payouts nobody wants and stack a $500 day | Mail 300 surplus leads a month to land one five-figure claim | [Unclaimed CEO — 97wh_A16P2s @ 00:11:20]; [Money Making Juggernaut — 8hCl2lLNDrk @ 00:01:35] |
+| Contingency fee pitched to the claimant | 10% only on success, no upfront cost, nothing owed if the claim fails | A 15% recovery letter flagged as above a 10% state maximum | [Surplus Institute / David Church / Unclaimed Funds — wp5vC44yQQg @ 00:04:16]; [ShadowAnyone — VxHOdlFXKdQ @ 00:03:32] |
+| Whether the claimant needs a recovery service at all | Pennsylvania Treasury says file directly because there is no reason to hire anyone | Hire help only when the claimant lacks documentation or cannot obtain it alone | [FOX43 News — gEVKR-AmaU0 @ 00:03:38]; [AskJimmySmith — JT_EgidLdF8 @ 00:12:52] |
+| Urgency language inside outreach copy | Mailer says the claim is time sensitive and to call before funds go to the state | Act-now pressure is listed among the four biggest scam warning signs | [Money Making Juggernaut — 8hCl2lLNDrk @ 00:03:04]; [Trust Armor — 8977FkLTYjo @ 00:02:31] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ Credibility can also die on contract terms and letter design. Larry K of ShadowA
 
 | Failure Mode | What Happened Firsthand | Economics Check | Expert Source |
 | --- | --- | --- | --- |
-| Dialing skip-traced numbers without a DNC scrub | One public realtor number triggered a federal class action from a serial litigator | Defense would cost 40,000 in attorney fees versus $3,000 paid to a TCPA attorney upfront | Money Making Juggernaut ([Zh5fus4SGzc @ 00:02:06]) |
-| Brute-force dialing a 100-lead list ten times each | Over a thousand calls a week, mostly unanswered, with signed deals falling apart or ghosting | Burnout compounded by waiting months for government checks after any close | Unclaimed CEO ([ie1xaLhl85o @ 00:01:29]) |
-| Calling from a different area code than the prospect | Prospects simply refuse to answer because scammers buy fresh numbers for a dollar | Every out-of-area dial burns time with near-zero pickup | Unclaimed CEO ([97wh_A16P2s @ 00:04:33]) |
-| Chasing only large claims through cold calling | A student banked a $30,000 payout, then closed nothing for three straight months | One big check with no repeatable pipeline behind it produces a dry quarter | Unclaimed CEO ([97wh_A16P2s @ 00:12:30]) |
-| Charging above the state contingency cap | A recovery letter demanded 15% in a state where the investigator saw a 10% maximum | Overreaching on the percentage hands prospects a reason to call it a scam | ShadowAnyone ([VxHOdlFXKdQ @ 00:03:32]) |
-| Fast, loud, rushed phone and door intros | Shadowing door knockers showed top closers ran intros about three times longer | Fast talk triggers distrust and kills deals quicker than anything else | Surplus Funds 101 ([XHOqG0CY1KA @ 00:08:50]) |
-| State moving to return small claims proactively | Pennsylvania Senate Bill 24 would let Treasury return up to $5,000 automatically | Treasury estimates an additional 15,000 Pennsylvanians a year paid without any finder | FOX43 News ([gEVKR-AmaU0 @ 00:03:54]) |
+| Dialing skip-traced numbers without a DNC scrub | One public realtor number triggered a federal class action from a serial litigator | Defense would cost 40,000 in attorney fees versus $3,000 paid to a TCPA attorney upfront | [Money Making Juggernaut — Zh5fus4SGzc @ 00:02:06] |
+| Brute-force dialing a 100-lead list ten times each | Over a thousand calls a week, mostly unanswered, with signed deals falling apart or ghosting | Burnout compounded by waiting months for government checks after any close | [Unclaimed CEO — ie1xaLhl85o @ 00:01:29] |
+| Calling from a different area code than the prospect | Prospects simply refuse to answer because scammers buy fresh numbers for a dollar | Every out-of-area dial burns time with near-zero pickup | [Unclaimed CEO — 97wh_A16P2s @ 00:04:33] |
+| Chasing only large claims through cold calling | A student banked a $30,000 payout, then closed nothing for three straight months | One big check with no repeatable pipeline behind it produces a dry quarter | [Unclaimed CEO — 97wh_A16P2s @ 00:12:30] |
+| Charging above the state contingency cap | A recovery letter demanded 15% in a state where the investigator saw a 10% maximum | Overreaching on the percentage hands prospects a reason to call it a scam | [ShadowAnyone — VxHOdlFXKdQ @ 00:03:32] |
+| Fast, loud, rushed phone and door intros | Shadowing door knockers showed top closers ran intros about three times longer | Fast talk triggers distrust and kills deals quicker than anything else | [Surplus Funds 101 — XHOqG0CY1KA @ 00:08:50] |
+| State moving to return small claims proactively | Pennsylvania Senate Bill 24 would let Treasury return up to $5,000 automatically | Treasury estimates an additional 15,000 Pennsylvanians a year paid without any finder | [FOX43 News — gEVKR-AmaU0 @ 00:03:54] |
 
 > **OPERATOR GATE — Kill-Switch Checks Before Any Outreach Run Goes Live**
 > 

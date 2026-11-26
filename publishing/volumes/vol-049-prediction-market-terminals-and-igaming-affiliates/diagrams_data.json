@@ -40,7 +40,7 @@
       ],
       "caption": "Practitioners wire a split stack: Kalshi for the regulated, KYC'd fiat account and Polymarket for crypto-native volume, joined by a normalization layer and gated before any live order.",
       "assumptions_note": "Step order is a synthesis of separate practitioner workflows; every figure is as reported by the named speaker, and settlement lag of about an hour to more than 12 hours after close should be budgeted.",
-      "note": "Attributed to Part Time Larry (Ib0BEFKAvn0), OngPredicts (HtGMBJ7ynjs, OEhjqCpa1Uw, kDOrvOpgzjE), Robot Traders (yYjo1lzNoGI) and Defined (LefzH8sYzRI). [Defined — LefzH8sYzRI @ 00:07:57]"
+      "note": "Attributed to Part Time Larry (Ib0BEFKAvn0), OngPredicts (HtGMBJ7ynjs, OEhjqCpa1Uw, kDOrvOpgzjE), Robot Traders (yYjo1lzNoGI) and Defined (LefzH8sYzRI). [Defined — LefzH8sYzRI @ 00:07:57] [OngPredicts — OEhjqCpa1Uw @ 00:03:52] [Part Time Larry — Ib0BEFKAvn0 @ 00:14:47] [T6thRudYjsg @ 00:01:48]"
     },
     {
       "diagram_id": "diag-02-odds-data-pipe-freshness-funnel",
@@ -87,7 +87,7 @@
       ],
       "caption": "Odds operators agree latency and coverage decide value: reject delayed feeds, cache deliberately, and only act on gaps priced from fresh lines.",
       "assumptions_note": "Stage values carry their reported units (seconds, uptime, percent spread) and are ordered as a pipeline, not as a measured conversion ratio between stages.",
-      "note": "Attributed to OddsJam (Sports Betting Strategy & Education, ZTKIge6SyQI and Gjuo-nBvRiM) and SportsGameOdds API (JXdlRbDVFNY, auctQZC3iOE). [OddsJam: Sports Betting Strategy & Education — ZTKIge6SyQI @ 00:00:15]"
+      "note": "Attributed to OddsJam (Sports Betting Strategy & Education, ZTKIge6SyQI and Gjuo-nBvRiM) and SportsGameOdds API (JXdlRbDVFNY, auctQZC3iOE). [OddsJam: Sports Betting Strategy & Education — ZTKIge6SyQI @ 00:00:15] [SportsGameOdds API — JXdlRbDVFNY @ 00:01:21] [Gjuo-nBvRiM @ 00:07:23]"
     },
     {
       "diagram_id": "diag-03-pro-desk-leakage-waterfall",
@@ -135,7 +135,7 @@
       ],
       "caption": "Pro desks find the edge is structural, with makers earning about +2.5% per trade against takers, but the gains leak through cross-book exposure, software fees and resolution wording.",
       "assumptions_note": "Composite stress test stacking separately reported figures from different traders; the $80K and $35K results are arithmetic on those figures, and the $10K is the fee load at about $0.02 per contract on roughly $5M of monthly volume.",
-      "note": "Attributed to SharpMoney (O3v0_n4fZLQ) for the FanDuel and DraftKings hedge, and Inside Prediction Markets (tM5MKtoBoZ0, ieRL4BXtMGA) for Clay's fee load and Steven's $35K NASCAR loss. [NBC News — APN3zwcwPdQ @ 00:01:35]"
+      "note": "Attributed to SharpMoney (O3v0_n4fZLQ) for the FanDuel and DraftKings hedge, and Inside Prediction Markets (tM5MKtoBoZ0, ieRL4BXtMGA) for Clay's fee load and Steven's $35K NASCAR loss. [NBC News — APN3zwcwPdQ @ 00:01:35] [SharpMoney — O3v0_n4fZLQ @ 00:42:05] [OngPredicts — OEhjqCpa1Uw @ 00:03:52] [LefzH8sYzRI @ 00:02:28]"
     },
     {
       "diagram_id": "diag-04-live-trading-latency-ladder",
@@ -183,7 +183,7 @@
       ],
       "caption": "Latency is the hard ceiling on live cross-venue trading: an ESPN-fed Kalshi bot lost money as Kalshi moved before the free signal, while pro feeds run near $5,000 a month.",
       "assumptions_note": "Typical values are the midpoint of the stated range where no point estimate was given (Gamecast, free feed); the consumer stream typical uses the 10-second figure named by the speaker. Refresh and cache bars come from odds-API practitioners for comparison.",
-      "note": "Attributed to Part Time Larry (bA_NUrMJuw4), Whale Slots (QpjzafRRmjQ), OddsJam (ZTKIge6SyQI) and SportsGameOdds API (JXdlRbDVFNY). [Part Time Larry — bA_NUrMJuw4 @ 00:17:23]"
+      "note": "Attributed to Part Time Larry (bA_NUrMJuw4), Whale Slots (QpjzafRRmjQ), OddsJam (ZTKIge6SyQI) and SportsGameOdds API (JXdlRbDVFNY). [Part Time Larry — bA_NUrMJuw4 @ 00:17:23] [T6thRudYjsg @ 00:05:55]"
     },
     {
       "diagram_id": "diag-05-event-contract-trading-and-listing-gates",
@@ -219,7 +219,7 @@
       ],
       "caption": "Insider trading and manipulation rules apply to prediction markets; a teleprompter operator's roughly 50 mention-market trades drew a $65,000 penalty after the up-to-25% cooperation discount.",
       "assumptions_note": "Gate order is a synthesis of separate practitioner guidance; jurisdiction remains contested as Nevada and Massachusetts sue directly in state court.",
-      "note": "Attributed to NEXTPredict (uh3GgMs9ha8, Miller), Profeissor.com Digital Assets, AI & FinTech (YIkTrxNRVlc, 4Vqws7tSo8E, G-sfCPFFZ5o) and A Lawyer In Finance Explains (MHeX-gRNpCE). [🎓Profeissor.com🚀Digital Assets, AI & FinTech — YIkTrxNRVlc @ 00:03:18]"
+      "note": "Attributed to NEXTPredict (uh3GgMs9ha8, Miller), Profeissor.com Digital Assets, AI & FinTech (YIkTrxNRVlc, 4Vqws7tSo8E, G-sfCPFFZ5o) and A Lawyer In Finance Explains (MHeX-gRNpCE). [🎓Profeissor.com🚀Digital Assets, AI & FinTech — YIkTrxNRVlc @ 00:03:18] [uh3GgMs9ha8 @ 00:22:00]"
     },
     {
       "diagram_id": "diag-06-product-first-affiliate-traffic-team",
@@ -256,7 +256,7 @@
       ],
       "caption": "Content-only SEO is over; winners pair search with owned audiences and FTD-optimized paid traffic, with revshare players worth $500 to $2,000 each on 25 to 50% deals.",
       "assumptions_note": "Role split is a synthesis of separate practitioner workflows; no team headcount was reported, and black-hat tactics remain disputed between practitioners.",
-      "note": "Attributed to Big Pond Digital (0_KHkuMmtVQ, jWqa6ck6G3Y), Revpanda Group (OlzqNLFabLI, Xyf6JUN9RFg), Odys Podcast (ESj1bVRdO2s) and Powerhouse Affiliate (pihR_hy7xRU). [Big Pond Digital — 0_KHkuMmtVQ @ 00:47:46]"
+      "note": "Attributed to Big Pond Digital (0_KHkuMmtVQ, jWqa6ck6G3Y), Revpanda Group (OlzqNLFabLI, Xyf6JUN9RFg), Odys Podcast (ESj1bVRdO2s) and Powerhouse Affiliate (pihR_hy7xRU). [Big Pond Digital — 0_KHkuMmtVQ @ 00:47:46] [JUjTzv8yGw4 @ 00:03:25] [Trackdesk — zjkFJJ0rAJ0 @ 00:04:28] [WaWQNIAchz0 @ 00:01:35]"
     },
     {
       "diagram_id": "diag-07-event-contract-fee-load-by-route",
@@ -293,7 +293,7 @@
       ],
       "caption": "Binary contracts priced between roughly 1 and 99 cents read as probability; limit orders only, because thin books make market orders pay the wide spread on top of the fee.",
       "assumptions_note": "Round-trip fee for an early exit is the doubled figure reported by TC Trading; spread costs in thin books were described but not quantified, so they are excluded.",
-      "note": "Attributed to Interactive Brokers (ceR-weGZSXc), TC Trading (MREcV1sLqwc) and closeuptrading (4_swDdRFYJc). [closeuptrading — 4_swDdRFYJc @ 00:01:56]"
+      "note": "Attributed to Interactive Brokers (ceR-weGZSXc), TC Trading (MREcV1sLqwc) and closeuptrading (4_swDdRFYJc). [closeuptrading — 4_swDdRFYJc @ 00:01:56] [MREcV1sLqwc @ 00:10:26]"
     },
     {
       "diagram_id": "diag-08-cftc-counterparty-and-agent-readiness",
@@ -329,7 +329,7 @@
       ],
       "caption": "The CFTC stack runs on registration and segregation, and with more than 70% of futures trading automated, the deploying firm is expected to answer for its agents.",
       "assumptions_note": "Weekly cadence is an organizing assumption; the practitioners reported the checks and figures, not a four-week schedule.",
-      "note": "Attributed to Brokerchampion (CIinXD9tbVo), CFTC roundtables (yUqRhv7w9Vs, ZEPjpgVSavY, Ckw1w5mSMIQ, ec9Mk3slriY) and A Lawyer In Finance Explains (BO0iMB23sU4). [Brokerchampion — CIinXD9tbVo @ 00:02:46]"
+      "note": "Attributed to Brokerchampion (CIinXD9tbVo), CFTC roundtables (yUqRhv7w9Vs, ZEPjpgVSavY, Ckw1w5mSMIQ, ec9Mk3slriY) and A Lawyer In Finance Explains (BO0iMB23sU4). [Brokerchampion — CIinXD9tbVo @ 00:02:46] [ZEPjpgVSavY @ 00:08:40] [CFTC — yUqRhv7w9Vs @ 00:52:22] [BP1ZGlo9HqM @ 00:03:28]"
     }
   ]
 }

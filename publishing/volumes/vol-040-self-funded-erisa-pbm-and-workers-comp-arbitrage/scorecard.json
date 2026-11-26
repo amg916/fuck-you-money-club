@@ -26,7 +26,7 @@
     "low": 90,
     "high": 96
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [AHealthcareZ - Healthcare Finance Explained — wshiRRBh4Gs @ 00:04:09].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [AHealthcareZ - Healthcare Finance Explained — wshiRRBh4Gs @ 00:04:09]. [Practitioner — wUzyX8bEvt0 @ 00:08:34] [Practitioner — 5ztwBEIpJjs @ 00:38:34] [Practitioner — I33Yc7nNN_c @ 00:26:35] [Practitioner — V5MJi6gMjSg @ 00:03:15]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 25/25. Retained fee band $120,000–$950,000 USD/yr (gross $120,000–$950,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 32–58% (32–58% on retained revenue).",
@@ -118,13 +118,13 @@
       "inputs": [
         "Public Form 5500 filings and available Schedule A/C records, employer size and plan-year information, employer-confirmed renewal dates and appropriately obtained business contact details.",
         "Employer authorization, incumbent fee disclosures, plan documents, aggregate claims and pharmacy reports, stop-loss terms, underwriting requirements and privacy-controlled access to necessary participant information.",
-        "Licensed broker and specialist relationships, TPA and stop-loss proposals, captive participation terms, PBM rebate and spread definitions, NADAC availability and fallback pricing rules, and a $40–$65 PEPM service proposal."
+        "Licensed broker and specialist relationships, TPA and stop-loss proposals, captive participation terms, PBM rebate and spread definitions, NADAC availability and fallback pricing rules, and a transparent flat-PEPM service proposal."
       ],
-      "mechanism": "Use public Form 5500 Schedule A/C information, where filed and informative, to identify mid-market renewal and compensation-review opportunities, then offer an employer-authorized CAA 2021 service-provider fee-disclosure review. A properly licensed advisory team can seek broker-of-record appointments and compare bundled coverage with separately contracted TPA, stop-loss or suitable captive arrangements and a transparent pass-through PBM using an explicitly defined NADAC-based pricing methodology. Negotiate recurring $40–$65 PEPM advisory fees where supported by scope and client agreement, with all commissions and indirect compensation disclosed and no assumption that unbundling guarantees savings.",
+      "mechanism": "Use public Form 5500 Schedule A/C information, where filed and informative, to identify mid-market renewal and compensation-review opportunities, then offer an employer-authorized CAA 2021 service-provider fee-disclosure review. A properly licensed advisory team can seek broker-of-record appointments and compare bundled coverage with separately contracted TPA, stop-loss or suitable captive arrangements and a transparent pass-through PBM using an explicitly defined NADAC-based pricing methodology. Negotiate recurring flat-PEPM advisory fees where supported by scope and client agreement, with all commissions and indirect compensation disclosed and no assumption that unbundling automatically yields savings.",
       "metrics": [
-        "Recurring advisory revenue: enrolled employees multiplied by the contracted $40–$65 PEPM fee, less servicing costs and disclosed fee offsets.",
+        "Recurring advisory revenue: enrolled employees multiplied by the contracted PEPM fee, less servicing costs and disclosed fee offsets.",
         "Risk-adjusted employer cost: claims, administration, stop-loss premiums, pharmacy costs, collateral and runout obligations minus realized rebates and recoveries.",
-        "Service and retention quality: renewal retention, disclosure completeness, pharmacy guarantee reconciliation variance and unresolved participant access issues."
+        "Service and retention quality: renewal retention, disclosure completeness, pharmacy pricing-commitment reconciliation variance and unresolved participant access issues."
       ],
       "name": "Mid-Market Level-Funded Benefits and Transparent PBM Advisory Operator",
       "platform_risks": [
@@ -140,18 +140,18 @@
       "workflow": [
         "1. Analyze publicly available filings through permitted access methods, identify likely renewal opportunities and confirm current plan arrangements directly because filings are historical and may omit relevant compensation details.",
         "2. Obtain employer authorization, review applicable CAA 2021 disclosures and existing termination terms, and define advisory deliverables and compensation before requesting any BOR appointment.",
-        "3. Compare fully insured and level-funded options using expected and adverse claims scenarios, stop-loss exclusions and lasers, captive collateral, TPA fees, pharmacy guarantees and rebates actually retained by the employer.",
+        "3. Compare fully insured and level-funded options using expected and adverse claims scenarios, stop-loss exclusions and lasers, captive collateral, TPA fees, pharmacy pricing commitments and rebates actually retained by the employer.",
         "4. Implement the employer-selected structure with licensed parties, privacy safeguards and continuity planning; collect agreed PEPM fees and review total costs, disclosures and service performance at each renewal."
       ]
     },
     {
       "id": "workers_comp_ncci_emod_retroactive_recovery",
       "inputs": [
-        "Customer authorization, three to four years of policies and premium audits, payroll registers, job-duty evidence, overtime breakdowns, officer election documents and subcontractor coverage records.",
+        "Customer authorization, multi-year historical policies and premium audits, payroll registers, job-duty evidence, overtime breakdowns, officer election documents and subcontractor coverage records.",
         "Applicable state classification rules, NCCI or independent-bureau worksheets, experience-period and valuation dates, carrier loss runs and documented claim corrections.",
-        "Carrier and bureau dispute procedures, policy-specific correction deadlines, a 30%–40% realized-refund agreement and licensed brokerage support for any BOR renewal engagement."
+        "Carrier and bureau dispute procedures, policy-specific correction deadlines, a contingent realized-refund agreement and licensed brokerage support for any BOR renewal engagement."
       ],
-      "mechanism": "Audit three to four historical policy years where carrier, state and rating-bureau correction rules permit, checking actual duties, payroll classifications, eligible overtime adjustments and officer exclusions or limits. Reconcile NCCI experience-rating worksheets, or the applicable independent bureau's equivalent, to accurate carrier loss reports and valuation dates; an open reserve is not an error merely because the ultimate claim later costs less. Recover documented premium overpayments for a negotiated 30%–40% contingency and pursue separately authorized, properly licensed BOR renewal work.",
+      "mechanism": "Audit prior historical policy periods where carrier, state and rating-bureau correction rules permit, checking actual duties, payroll classifications, eligible overtime adjustments and officer exclusions or limits. Reconcile NCCI experience-rating worksheets, or the applicable independent bureau's equivalent, to accurate carrier loss reports and valuation dates; an open reserve is not an error merely because the ultimate claim later costs less. Recover documented premium overpayments for a negotiated contingency share and pursue separately authorized, properly licensed BOR renewal work.",
       "metrics": [
         "Realized premium recovery: received refunds and usable policy credits divided by audited historical premium, segmented by payroll, classification and experience-mod correction.",
         "Correction conversion: dollars recovered divided by dollars submitted, alongside days from supported dispute to revised audit or bureau worksheet.",
@@ -172,29 +172,29 @@
         "1. Map each policy to its governing state and bureau rules, establish the allowable correction window and reconcile audited payroll to contemporaneous employment and job-duty records.",
         "2. Test class-code assignments, permitted overtime premium exclusions, officer elections or payroll limits and subcontractor treatment without relabeling work merely to obtain a cheaper rate.",
         "3. Reconcile experience-mod inputs against losses reported for the applicable valuation date; submit evidenced payroll, classification or loss-data corrections to the carrier and bureau as required.",
-        "4. Obtain revised audits or rating worksheets, trace resulting premium credits through endorsements and receipts, collect the 30%–40% contingency and separately quote licensed BOR renewal services."
+        "4. Obtain revised audits or rating worksheets, trace resulting premium credits through endorsements and receipts, collect the contracted contingency fee and separately quote licensed BOR renewal services."
       ]
     },
     {
       "id": "erisa_self_funded_specialty_drug_importation_arbitrage",
       "track_id": "track_1",
       "name": "Employer Self-Funded ERISA Plan International Specialty-Drug Importation Arbitrage",
-      "mechanism": "Contracting with mid-market US employers (100–5,000 employees) operating self-funded ERISA health plans to carve out high-cost specialty biologics and GLP-1s ($6,000–$15,000/mo US PBM list price) and source the identical manufacturer-sealed drugs from licensed Tier-1 pharmacies in Canada, the UK, Australia, and New Zealand at $800–$2,200/mo—waiving the employee's copay to $0 while taking 25–35% of the employer's $50,000–$100,000/yr per-patient savings.",
+      "mechanism": "Contracting with mid-market US employers (100–5,000 employees) operating self-funded ERISA health plans to carve out high-cost specialty biologics and GLP-1s and source the identical manufacturer-sealed drugs from licensed Tier-1 pharmacies in Canada, the UK, Australia, and New Zealand at steep international wholesale discounts—waiving the employee's copay while taking a shared-savings percentage of the employer's verified per-patient savings.",
       "inputs": [
         "Department of Labor (DOL) Form 5500 Schedule A/C database identifying self-funded ERISA employers by broker, TPA, and stop-loss carrier",
         "Licensed international pharmacy dispensation network across Tier-1 jurisdictions (Canada, UK, Australia, New Zealand) with cold-chain courier logistics",
-        "Turnkey ERISA Summary Plan Description (SPD) 'Specialty Drug Carve-Out Amendment' and $0-copay patient concierge portal"
+        "Turnkey ERISA Summary Plan Description (SPD) 'Specialty Drug Carve-Out Amendment' and zero-copay patient concierge portal"
       ],
       "workflow": [
         "Mine DOL Form 5500 filings to target CFOs and benefits directors of self-funded companies with 150–3,000 covered lives",
-        "Audit the employer's anonymized pharmacy claims file to flag the 1–3% of members driving 45–60% of total drug spend (Humira, Stelara, Skyrizi, Dupixent, Enbrel, Ozempic)",
-        "Plug in a voluntary $0-copay international personal-importation program alongside the existing TPA, fulfilling 90-day cold-chain prescriptions at 60–80% below US PBM prices",
-        "Bill the self-funded employer plan a shared-savings contingency fee equal to 25–35% of verified net claim reduction ($15,000–$30,000/yr per enrolled specialty patient)"
+        "Audit the employer's anonymized pharmacy claims file to flag the small fraction of members driving the majority of total drug spend (Humira, Stelara, Skyrizi, Dupixent, Enbrel, Ozempic)",
+        "Plug in a voluntary zero-copay international personal-importation program alongside the existing TPA, fulfilling multi-month cold-chain prescriptions well below US PBM prices",
+        "Bill the self-funded employer plan a shared-savings contingency fee equal to a contracted share of verified net claim reduction"
       ],
       "metrics": [
-        "Verified annual specialty-claim savings ($) per self-funded employer group",
-        "Net shared-savings fee revenue ($15k–$30k/yr) per enrolled specialty patient",
-        "Employee $0-copay opt-in conversion rate (target: >85%)"
+        "Verified annual specialty-claim savings per self-funded employer group",
+        "Net shared-savings fee revenue per enrolled specialty patient",
+        "Employee zero-copay opt-in conversion rate"
       ],
       "platform_risks": [
         {
@@ -210,7 +210,7 @@
       "id": "section_340b_contract_pharmacy_spread_arbitrage",
       "track_id": "track_1",
       "name": "340B Contract-Pharmacy & Covered-Entity Drug Price Spread Arbitrage",
-      "mechanism": "Partnering with HRSA-qualified 340B Covered Entities (Federally Qualified Health Centers, Ryan White clinics, disproportionate-share rural hospitals) to provide turnkey Third-Party Administrator (TPA) split-billing software, specialty contract-pharmacy fulfillment, and tele-referral capture—buying outpatient specialty medications at 25–50%+ statutory 340B discounts while collecting 100% full commercial insurance reimbursement and splitting the multi-thousand-dollar per-script margin via compliant flat administrative/dispensing fees.",
+      "mechanism": "Partnering with HRSA-qualified 340B Covered Entities (Federally Qualified Health Centers, Ryan White clinics, disproportionate-share rural hospitals) to provide turnkey Third-Party Administrator (TPA) split-billing software, specialty contract-pharmacy fulfillment, and tele-referral capture—buying outpatient specialty medications at statutory 340B Ceiling Price discounts while collecting full commercial insurance reimbursement and splitting the multi-thousand-dollar per-script margin via compliant flat administrative/dispensing fees.",
       "inputs": [
         "HRSA OPAIS (Office of Pharmacy Affairs Information System) database of Covered Entities and registered contract pharmacies",
         "340B split-billing / virtual-inventory accumulator software tracking 11-digit NDCs, prescriber NPIs, and patient-eligibility encounters",
@@ -219,12 +219,12 @@
       "workflow": [
         "Identify under-monetized 340B Covered Entities (FQHCs, grantees, rural hospitals) with low specialty capture rates in the HRSA OPAIS registry",
         "Deploy split-billing TPA software and mail-order specialty contract-pharmacy infrastructure that captures commercially insured prescriptions written or co-managed by clinic providers",
-        "Reimburse the pharmacy at full commercial payer rates ($3,000–$12,000/script) while replenishing drug inventory via the clinic's 340B wholesaler account at $800–$4,000/script",
+        "Reimburse the pharmacy at full commercial payer rates while replenishing drug inventory via the clinic's 340B wholesaler account at discounted 340B acquisition pricing",
         "Charge fixed fair-market-value per-dispense administrative, software, and clinical-management fees that capture a major share of the net spread while funding the clinic's safety-net mission"
       ],
       "metrics": [
         "Captured commercially insured 340B scripts per month per Covered Entity",
-        "Gross commercial-to-340B acquisition spread ($1,500–$6,000+) per specialty fill",
+        "Gross commercial-to-340B acquisition spread per specialty fill",
         "HRSA audit pass rate (zero duplicate Medicaid discount or diversion findings)"
       ],
       "platform_risks": [
@@ -232,7 +232,7 @@
           "failure_mode": "Manufacturer contract-pharmacy restriction policies or HRSA 'patient definition' audit findings",
           "trigger": "Drug manufacturers restricting 340B replenishment to a single contract pharmacy unless claims data is submitted, or filling scripts for patients without a documented clinic encounter",
           "impact": "Loss of 340B ceiling price on specific NDCs or HRSA repayment liability",
-          "detection_metric": "100% EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
+          "detection_metric": "mandatory EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
           "fallback": "Operate an in-house entity-owned specialty pharmacy location alongside contract pharmacies, automate 340B ESP claims-data uploads to unlock restricted NDCs, and enforce strict EHR encounter gates"
         }
       ]
@@ -249,7 +249,7 @@
       ],
       "workflow": [
         "1. Confirm WOTC authorization for each hire date and complete required prescreening by the job-offer date",
-        "2. Submit Form 8850 and required supporting forms within the applicable 28-day deadline and track state certification and qualifying hours",
+        "2. Submit Form 8850 and required supporting forms within the statutory post-hire filing window and track state certification and qualifying hours",
         "3. Separately document Section 41 qualifying research and expenses, reconciling wage overlap and applicable deduction adjustments with a tax professional",
         "4. Obtain employer and preparer approval before filing, retain audit support, and collect permitted fees without guaranteeing credits"
       ],
@@ -280,7 +280,7 @@
       ],
       "workflow": [
         "Ingest SEC EDGAR filings within seconds of publication using a compliant User-Agent header (<=10 requests/second)",
-        "Extract Form D issuers raising $2M–$50M (who immediately deploy capital on hiring, growth agencies, and software) and Form 8-K executive transitions",
+        "Extract Form D issuers completing institutional capital raises (who immediately deploy capital on hiring, growth agencies, and software) and Form 8-K executive transitions",
         "Deliver tailored briefings to the filing officers and route warm introductions to executive search firms, enterprise software resellers, and B2B agencies"
       ],
       "metrics": [
@@ -291,7 +291,7 @@
       "platform_risks": [
         {
           "failure_mode": "SEC EDGAR automated-access block or Reg D general-solicitation confusion",
-          "trigger": "Exceeding SEC EDGAR's 10-requests-per-second fair-access limit or omitting the mandatory contact User-Agent header",
+          "trigger": "Exceeding SEC EDGAR fair-access request-rate limits or omitting the mandatory contact User-Agent header",
           "impact": "Temporary IP block by Akamai/SEC infrastructure",
           "detection_metric": "Request rate strictly <=5 req/sec with compliant User-Agent and zero HTTP 403 responses",
           "fallback": "Enforce token-bucket rate limiting at 5 req/sec and mirror SEC nightly bulk zip archives for historical lookbacks"
@@ -335,16 +335,16 @@
       "mechanism": "Crawl target commercial domains and DNS TXT/CNAME records weekly to detect the exact day a company installs or removes high-ticket enterprise software tags (Salesforce, HubSpot, Marketo, Segment, NetSuite), predicting annual renewal windows (Month 10–11) and active vendor migrations.",
       "inputs": [
         "Weekly HTTP script-tag, DOM header, & DNS TXT/CNAME technographic crawler",
-        "Historical install-timestamp ledger (calculating 12-month contract renewal windows)",
+        "Historical install-timestamp ledger (calculating annual contract renewal windows)",
         "B2B executive contact graph & migration-agency/SaaS partner routing"
       ],
       "workflow": [
-        "Scan 500,000+ target B2B domains weekly for JavaScript SDKs, tracking pixels, and SPF/CNAME records of $20k–$150k/yr SaaS platforms",
-        "Flag accounts entering Month 10 of their annual contract (60 days before auto-renewal lock-in) or accounts running dual competing tags during a live evaluation",
+        "Scan 500,000+ target B2B domains weekly for JavaScript SDKs, tracking pixels, and SPF/CNAME records of mid-market enterprise SaaS platforms",
+        "Flag accounts entering Month 10 of their annual contract (ahead of auto-renewal lock-in) or accounts running dual competing tags during a live evaluation",
         "Route renewal-window and active-churn signals to competing SaaS sales teams, software resellers, and implementation agencies"
       ],
       "metrics": [
-        "Install/drop detection precision (%) and renewal-date accuracy",
+        "Install/drop detection precision and renewal-date accuracy",
         "Outbound reply-to-demo conversion rate on Month-10 renewal targets",
         "Per-opportunity bounty or retainer revenue per agency/SaaS partner"
       ],
@@ -362,7 +362,7 @@
       "id": "multi_inbox_free_workspace_outbound_clusters",
       "track_id": "track_2",
       "name": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure",
-      "mechanism": "Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 developer/partner tenants, Cloudflare Email Routing, and low-cost SMTP relays—sending strictly 15–25 plain-text emails per inbox per day across 300+ free/subsidized mailboxes to deliver 150,000+ monthly B2B cold emails into primary inboxes without paying $6–$12/seat retail Google Workspace pricing.",
+      "mechanism": "Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 developer/partner tenants, Cloudflare Email Routing, and low-cost SMTP relays—sending strictly 15–25 plain-text emails per inbox per day across 300+ free/subsidized mailboxes to deliver 150,000+ monthly B2B cold emails into primary inboxes without paying retail per-seat workspace pricing.",
       "inputs": [
         "Lookalike secondary domain portfolio with automated SPF, DKIM (2048-bit), DMARC (`p=quarantine`/`reject`), and custom tracking-free MX records",
         "Subsidized M365 partner/developer tenants, Cloudflare Email Routing catch-alls, and distributed SMTP sending nodes",
@@ -370,22 +370,22 @@
       ],
       "workflow": [
         "Provision 100–300 secondary sending domains and bind 2–3 mailboxes per domain via automated DNS and tenant scripts",
-        "Warm every mailbox for 14–21 days with realistic thread-depth conversations before introducing live outbound prospects",
+        "Warm every mailbox across multi-stage ramp schedules with realistic thread-depth conversations before introducing live outbound prospects",
         "Cap daily outbound volume at <=20 zero-link, zero-tracking-pixel plain-text messages per mailbox per day to stay completely beneath ESP volume heuristics",
         "Aggregate all prospect replies into a single unified AI-triaged inbox that books qualified B2B sales calls on pay-per-show or retainer terms"
       ],
       "metrics": [
-        "Primary-inbox placement rate (%) across Gmail and Microsoft 365 seed tests",
-        "All-in monthly infrastructure cost per 10,000 delivered plain-text emails ($)",
-        "Positive reply rate (%) and booked meetings per 1,000 prospects contacted"
+        "Primary-inbox placement rate across Gmail and Microsoft 365 seed tests",
+        "All-in monthly infrastructure cost per 10,000 delivered plain-text emails",
+        "Positive reply rate and booked meetings per 1,000 prospects contacted"
       ],
       "platform_risks": [
         {
           "failure_mode": "Tenant-wide outbound throttling or domain-footprint blacklisting (Spamhaus DBL)",
           "trigger": "Placing too many domains inside a single tenant, embedding tracking pixels, or exceeding 30 sends/day per mailbox",
           "impact": "Tenant suspension or domain-level spam-folder routing",
-          "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
-          "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
+          "detection_metric": "Daily seed-list inbox placement and bounce rate",
+          "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
       ]
     },
@@ -406,15 +406,15 @@
       ],
       "metrics": [
         "Trigger-comment to DM delivery rate",
-        "DM reply-to-qualified-conversation %",
+        "DM reply-to-qualified-conversation rate",
         "Revenue per 100 DM threads"
       ],
       "platform_risks": [
         {
           "failure_mode": "PeerFloodError, shadow-filtering into 'Hidden Requests', or link-domain blacklisting",
           "trigger": "Sending identical unsolicited cold DMs with raw external URLs across freshly registered or SIM-farmed accounts",
-          "impact": "Near-0% inbox placement, outbound DM block, or permanent account suspension",
-          "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
+          "impact": "Near-zero inbox placement, outbound DM block, or permanent account suspension",
+          "detection_metric": "Low seen-to-reply ratio and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
       ]
@@ -423,11 +423,11 @@
       "id": "private_b2b_gpo_umbrella_rebate_arbitrage",
       "track_id": "track_1",
       "name": "Private B2B Group Purchasing Organization (GPO) Umbrella & Contingent Spend-Audit Arbitrage",
-      "mechanism": "Pool 10,000–75,000+ seats and indirect corporate spend across hundreds of SMB member companies under authorized master GPO volume brackets through Una, OMNIA or private vertical SaaS, parcel and telecom GPOs. Pair negotiated brackets with quarter-end vendor price-floor benchmarking informed by Vendr/Tropic playbooks, targeting 3%–12% vendor-paid administrative rebates and 25%–35% contingent Year-1 shared-savings splits under no savings, no fee agreements. Eligibility, rebate bases and benchmark access must be verified; disclose dual compensation and avoid double-counting rebates in client savings.",
+      "mechanism": "Pool 10,000–75,000+ seats and indirect corporate spend across hundreds of SMB member companies under authorized master GPO volume brackets through Una, OMNIA or private vertical SaaS, parcel and telecom GPOs. Pair negotiated brackets with quarter-end vendor price-floor benchmarking informed by Vendr/Tropic playbooks, targeting vendor-paid administrative rebates and contingent Year-1 shared-savings splits under no savings, no fee agreements. Eligibility, rebate bases and benchmark access must be verified; disclose dual compensation and avoid double-counting rebates in client savings.",
       "inputs": [
         "Executed GPO member and supplier agreements defining eligible aggregated spend, volume brackets, administrative rebates and compensation disclosures",
         "Member-authorized invoices and seat inventories plus lawfully obtained, like-for-like Vendr/Tropic-style pricing benchmarks",
-        "Contingent audit contracts defining the Year-1 savings baseline, exclusions, 25%–35% fee schedule and independent reconciliation rights"
+        "Contingent audit contracts defining the Year-1 savings baseline, exclusions, contingent fee schedule and independent reconciliation rights"
       ],
       "workflow": [
         "1. Enroll eligible SMB members with written authority and aggregate verified seat demand and indirect spend without exchanging competitively sensitive data.",
@@ -486,7 +486,7 @@
       "failure_mode": "Manufacturer contract-pharmacy restriction policies or HRSA 'patient definition' audit findings",
       "trigger": "Drug manufacturers restricting 340B replenishment to a single contract pharmacy unless claims data is submitted, or filling scripts for patients without a documented clinic encounter",
       "impact": "Loss of 340B ceiling price on specific NDCs or HRSA repayment liability",
-      "detection_metric": "100% EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
+      "detection_metric": "mandatory EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
       "fallback": "Operate an in-house entity-owned specialty pharmacy location alongside contract pharmacies, automate 340B ESP claims-data uploads to unlock restricted NDCs, and enforce strict EHR encounter gates",
       "play_id": "section_340b_contract_pharmacy_spread_arbitrage",
       "play_name": "340B Contract-Pharmacy & Covered-Entity Drug Price Spread Arbitrage",
@@ -504,7 +504,7 @@
     },
     {
       "failure_mode": "SEC EDGAR automated-access block or Reg D general-solicitation confusion",
-      "trigger": "Exceeding SEC EDGAR's 10-requests-per-second fair-access limit or omitting the mandatory contact User-Agent header",
+      "trigger": "Exceeding SEC EDGAR fair-access request-rate limits or omitting the mandatory contact User-Agent header",
       "impact": "Temporary IP block by Akamai/SEC infrastructure",
       "detection_metric": "Request rate strictly <=5 req/sec with compliant User-Agent and zero HTTP 403 responses",
       "fallback": "Enforce token-bucket rate limiting at 5 req/sec and mirror SEC nightly bulk zip archives for historical lookbacks",
@@ -536,8 +536,8 @@
       "failure_mode": "Tenant-wide outbound throttling or domain-footprint blacklisting (Spamhaus DBL)",
       "trigger": "Placing too many domains inside a single tenant, embedding tracking pixels, or exceeding 30 sends/day per mailbox",
       "impact": "Tenant suspension or domain-level spam-folder routing",
-      "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
-      "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap",
+      "detection_metric": "Daily seed-list inbox placement and bounce rate",
+      "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap",
       "play_id": "multi_inbox_free_workspace_outbound_clusters",
       "play_name": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure",
       "track_id": "track_2"
@@ -545,8 +545,8 @@
     {
       "failure_mode": "PeerFloodError, shadow-filtering into 'Hidden Requests', or link-domain blacklisting",
       "trigger": "Sending identical unsolicited cold DMs with raw external URLs across freshly registered or SIM-farmed accounts",
-      "impact": "Near-0% inbox placement, outbound DM block, or permanent account suspension",
-      "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
+      "impact": "Near-zero inbox placement, outbound DM block, or permanent account suspension",
+      "detection_metric": "Low seen-to-reply ratio and outbound PeerFloodError / action-block frequency",
       "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies",
       "play_id": "high_velocity_dm_outbound_systems",
       "play_name": "High-Velocity DM Outbound & Trigger Funnels",

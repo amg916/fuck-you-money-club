@@ -8,7 +8,7 @@
       "worksheet_id": "ws-01",
       "number": 1,
       "title": "Rental Rig Economics and Data-Center Silicon Valuation",
-      "purpose": "Turn existing or planned GPUs into a rental fleet with honest fee, power, and payback math, then value data-center cards and servers by memory capacity, bandwidth, and irreversible risk rather than by headline teraflops or vendor spec sheets.",
+      "purpose": "Turn existing or planned GPUs into a rental fleet with honest fee, power, and payback math, then value data-center cards and servers by memory capacity, bandwidth, and irreversible risk rather than by headline teraflops or vendor spec sheets. [Practitioner — yYBoW-BKDl8 @ 00:08:22]",
       "chapter_ref": "Q1-Q2",
       "instructions": [
         "Write down your actual electricity rate and every card you hold before filling any field, because every later number depends on revenue minus power.",
@@ -85,7 +85,7 @@
       "worksheet_id": "ws-02",
       "number": 2,
       "title": "Marketplace GPU Rental and Colocation Power Planning",
-      "purpose": "Price rented GPU work by the job instead of the hour, vet marketplace hosts in the first minutes, control dud, interruption, and storage leakage, and decide where owned hardware lives by comparing provisioned colocation power against metered warehouse power and every hidden quote line.",
+      "purpose": "Price rented GPU work by the job instead of the hour, vet marketplace hosts in the first minutes, control dud, interruption, and storage leakage, and decide where owned hardware lives by comparing provisioned colocation power against metered warehouse power and every hidden quote line. [Ez2jsa33jFY @ 00:05:51]",
       "chapter_ref": "Q3-Q4",
       "instructions": [
         "Define one real job, with its deadline and data size, before comparing any rental prices, so totals replace hourly sticker rates.",
@@ -162,7 +162,7 @@
       "worksheet_id": "ws-03",
       "number": 3,
       "title": "FinOps Discipline, Repatriation, and Neocloud Underwriting",
-      "purpose": "Establish visibility and ownership of compute and AI token spend, benchmark commitments without overbuying, decide when owning hardware beats paying cloud or subscription fees, and underwrite neocloud and multi-cloud GPU capacity on utilization, checkpointing, and portability before signing any contract.",
+      "purpose": "Establish visibility and ownership of compute and AI token spend, benchmark commitments without overbuying, decide when owning hardware beats paying cloud or subscription fees, and underwrite neocloud and multi-cloud GPU capacity on utilization, checkpointing, and portability before signing any contract. [XZPNjgJ4E0c @ 00:03:14]",
       "chapter_ref": "Q5-Q6",
       "instructions": [
         "Pull hourly, resource-level cost data and assign an owner to every line before evaluating any commitment or repatriation option.",
@@ -316,7 +316,7 @@
       "worksheet_id": "ws-05",
       "number": 5,
       "title": "Token Routing, Cheap Self-Hosting, and Voice-AI Telephony",
-      "purpose": "Decide when to rent tokens through a gateway and when to own the serving stack, then wire the telephony layer that voice agents ride on. You set spend bands, gateway budgets and routing modes, test cheap hardware honestly, and choose SIP trunks and CPaaS carriers without leaving an exposed trunk open to toll fraud.",
+      "purpose": "Decide when to rent tokens through a gateway and when to own the serving stack, then wire the telephony layer that voice agents ride on. You set spend bands, gateway budgets and routing modes, test cheap hardware honestly, and choose SIP trunks and CPaaS carriers without leaving an exposed trunk open to toll fraud. [o6WzuMA5VL8 @ 00:10:33]",
       "chapter_ref": "Q9-Q10",
       "instructions": [
         "Place your monthly inference spend in a rent-versus-own band first, and price any managed gateway commission per month and per year against the staff time a self-hosted proxy would demand.",
@@ -393,7 +393,7 @@
       "worksheet_id": "ws-06",
       "number": 6,
       "title": "A2P 10DLC Registration and Carrier Compliance",
-      "purpose": "Get business SMS registered, vetted and delivered, then keep a voice resale operation legal and profitable. You match brand identity to tax records, write a call to action reviewers accept, budget vetting attempts, plan throughput tiers, confirm attestation and Robocall Mitigation Database status yourself, and model whether thin resale margins survive compliance costs.",
+      "purpose": "Get business SMS registered, vetted and delivered, then keep a voice resale operation legal and profitable. You match brand identity to tax records, write a call to action reviewers accept, budget vetting attempts, plan throughput tiers, confirm attestation and Robocall Mitigation Database status yourself, and model whether thin resale margins survive compliance costs. [vahdFdoK6y4 @ 00:05:45]",
       "chapter_ref": "Q11-Q12",
       "instructions": [
         "Match the brand's legal name and EIN exactly to the tax filing and confirm a DUNS number is on file before paying any registration fee.",

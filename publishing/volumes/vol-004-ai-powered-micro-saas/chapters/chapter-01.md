@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Start where people already spend money or repeatedly do work by hand. Rob Walling reports that 48% of surveyed founders found their problem at work; Thomas turned application packaging into Packager, while Abhishek found dissatisfied Typeform users. Greg Isenberg maps workflows before automating mechanical tasks. Fomin and Brett Malinowski put distribution beside demand, not after development. Gil collected $20,000 before building Subscribr; My Ask AI reportedly collected around $5,000 before launch. But the playbooks diverge: Screenshot One's founder wants outside customers actually using the product, Nexus Research's builder favors one-time purchases, and freemium survives in some businesses while draining others. Screenshot One's near-zero early margins and Blackmagic's API-driven sale make pricing, infrastructure costs, and platform dependence part of choosing the problem. [Starter Story — LRX8TWC2hTM @ 00:02:18]
+Start where people already spend money or repeatedly do work by hand. Rob Walling reports that 48% of surveyed founders found their problem at work; Thomas turned application packaging into Packager, while Abhishek found dissatisfied Typeform users. Greg Isenberg maps workflows before automating mechanical tasks. Fomin and Brett Malinowski put distribution beside demand, not after development. Gil collected $20,000 before building Subscribr; My Ask AI reportedly collected around $5,000 before launch. But the playbooks diverge: Screenshot One's founder wants outside customers actually using the product, Nexus Research's builder favors one-time purchases, and freemium survives in some businesses while draining others. Screenshot One's near-zero early margins and Blackmagic's API-driven sale make pricing, infrastructure costs, and platform dependence part of choosing the problem. [Starter Story — LRX8TWC2hTM @ 00:02:18] [Nnpz1wsTjBI @ 00:08:10] [6sgCo6fMSGY @ 00:01:14]
 
 ### Key Metrics
 
@@ -14,7 +14,7 @@ Start where people already spend money or repeatedly do work by hand. Rob Wallin
 | --- | --- | --- | --- |
 | Day-job problem discovery | 48% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rob Walling — 6sgCo6fMSGY @ 00:00:58] |
 | Subscribr pre-build sales | $20,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Starter Story — 7KqlwjBM_tM @ 00:05:34] |
-| Screenshot One operating margins | 40% to 60% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Starter Story — TCGXT7ySco8 @ 00:10:42] |
+| Screenshot One operating margins | 40% to 60% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Starter Story — TCGXT7ySco8 @ 00:10:42] [AFXt0sgCf70 @ 00:02:34] |
 | Google Sheets builder milestone | $300 MRR after roughly one year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AI Tomorrow Desk — TzwPPvJaXCI @ 00:00:16] |
 
 ## The Practitioner Consensus
@@ -29,12 +29,12 @@ Distribution belongs inside the opportunity decision. Fomin looks for problems p
 
 | Opportunity signal | Practitioner execution | Expert Source |
 | --- | --- | --- |
-| Repeated work inside an industry the founder already understood | Thomas found Intune packaging complaints and built affordable browser-based application deployment. | Starter Story ([LRX8TWC2hTM @ 00:02:18]) |
-| Existing customers repurposed an earlier product for conversational forms | Abhishek investigated Typeform dissatisfaction instead of inventing an entirely unfamiliar category. | Starter Story ([_KaFS4Dxs5k @ 00:01:22]) |
-| Agency operations required manually connecting information across several tools | Zues described client management scattered across Calendly, Gmail, Typeform, calendars, and spreadsheets. | Zues Ordaz ([I-4eEpO2G0Q @ 00:01:59]) |
-| People actively searched for a simple job to finish immediately | Fomin favored document generation, information checks, and conversions with visible search demand. | Fomin Unscripted ([8lmA9UgwNQs @ 00:00:56]) |
-| A narrowly scoped integration joined two tools customers already used | Shawn described Sync to Sheets connecting Notion databases directly with Google Sheets. | Bootstrapper's Paradise ([AFXt0sgCf70 @ 00:02:34]) |
-| Developer expertise narrowed the founder's search to API products | Screenshot One's founder chose screenshot automation after seeing numerous competitors in Google. | Starter Story ([TCGXT7ySco8 @ 00:02:31]) |
+| Repeated work inside an industry the founder already understood | Thomas found Intune packaging complaints and built affordable browser-based application deployment. | [Starter Story — LRX8TWC2hTM @ 00:02:18] |
+| Existing customers repurposed an earlier product for conversational forms | Abhishek investigated Typeform dissatisfaction instead of inventing an entirely unfamiliar category. | [Starter Story — _KaFS4Dxs5k @ 00:01:22] |
+| Agency operations required manually connecting information across several tools | Zues described client management scattered across Calendly, Gmail, Typeform, calendars, and spreadsheets. | [Zues Ordaz — I-4eEpO2G0Q @ 00:01:59] |
+| People actively searched for a simple job to finish immediately | Fomin favored document generation, information checks, and conversions with visible search demand. | [Fomin Unscripted — 8lmA9UgwNQs @ 00:00:56] |
+| A narrowly scoped integration joined two tools customers already used | Shawn described Sync to Sheets connecting Notion databases directly with Google Sheets. | [Bootstrapper's Paradise — AFXt0sgCf70 @ 00:02:34] |
+| Developer expertise narrowed the founder's search to API products | Screenshot One's founder chose screenshot automation after seeing numerous competitors in Google. | [Starter Story — TCGXT7ySco8 @ 00:02:31] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ Gil's Subscribr sequence begins before checkout: open an X account, follow peopl
 
 | Execution move | Exact implementation or figure | Expert Source |
 | --- | --- | --- |
-| Search for dissatisfied users before presenting a replacement offer | Use Twitter and Reddit searches for the incumbent's name followed by alternative. | Starter Story ([_KaFS4Dxs5k @ 00:03:09]) |
-| Remove migration friction while showing what the replacement produces | Abhishek lets visitors paste a Typeform URL and generate a replacement form. | Starter Story ([_KaFS4Dxs5k @ 00:03:36]) |
-| Map the whole workflow before choosing the mechanical task | Greg highlights money-changing steps and repetitive work before designing the software wedge. | Greg Isenberg ([9T1yWEq5kP0 @ 00:03:57]) |
-| Connect the client tracker to the customer's existing operational tools | Zues connects Calendly, Google Meet, Typeform, Google Calendar, and Gmail after building. | Zues Ordaz ([I-4eEpO2G0Q @ 00:03:38]) |
-| Create scarcity through a limited pre-sale with increasing prices | Gil offered fifty lifetime licenses, increasing the price after each ten buyers. | Starter Story ([7KqlwjBM_tM @ 00:05:00]) |
-| Test willingness to pay with a short description before launch | My Ask AI reportedly collected around five thousand dollars before launching the product. | AI Tomorrow Desk ([faUYuDkHBmc @ 00:01:06]) |
+| Search for dissatisfied users before presenting a replacement offer | Use Twitter and Reddit searches for the incumbent's name followed by alternative. | [Starter Story — _KaFS4Dxs5k @ 00:03:09] |
+| Remove migration friction while showing what the replacement produces | Abhishek lets visitors paste a Typeform URL and generate a replacement form. | [Starter Story — _KaFS4Dxs5k @ 00:03:36] |
+| Map the whole workflow before choosing the mechanical task | Greg highlights money-changing steps and repetitive work before designing the software wedge. | [Greg Isenberg — 9T1yWEq5kP0 @ 00:03:57] |
+| Connect the client tracker to the customer's existing operational tools | Zues connects Calendly, Google Meet, Typeform, Google Calendar, and Gmail after building. | [Zues Ordaz — I-4eEpO2G0Q @ 00:03:38] |
+| Create scarcity through a limited pre-sale with increasing prices | Gil offered fifty lifetime licenses, increasing the price after each ten buyers. | [Starter Story — 7KqlwjBM_tM @ 00:05:00] |
+| Test willingness to pay with a short description before launch | My Ask AI reportedly collected around five thousand dollars before launching the product. | [AI Tomorrow Desk — faUYuDkHBmc @ 00:01:06] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ Even the headline economics differ across the commentators. BigIdeasDB reports 3
 
 | Decision | Contrasting practitioner positions | Expert Source |
 | --- | --- | --- |
-| Decide whether money before delivery establishes sufficient buying interest | Gil rejects hypothetical willingness to pay and collects money before building the product. | Starter Story ([7KqlwjBM_tM @ 00:08:08]) |
-| Decide whether payment must be accompanied by actual outside usage | Screenshot One's founder wants ten paying outsiders using the software, not supportive acquaintances. | Starter Story ([TCGXT7ySco8 @ 00:03:49]) |
-| Choose whether a generous free tier belongs in the offer | Abhishek reports over ninety percent of features free and roughly five hundred paying customers. | Starter Story ([_KaFS4Dxs5k @ 00:07:14]) |
-| Choose whether limited resources justify removing forever-free product access | Your Average Tech Bro favors short trials after experiencing weak conversion from free access. | Your Average Tech Bro ([QBajJCMxByw @ 00:05:36]) |
-| Choose between a recurring subscription and a one-time purchase offer | Perfect Interview reportedly converted about 0.5% on subscriptions versus 1.2% to 1.3% one-time. | Your Average Tech Bro ([QBajJCMxByw @ 00:07:07]) |
-| Choose between a fast-growing category and a slower competitive environment | BigIdeasDB presents AI or developer-tool tailwinds alongside sharper products in slower analytics markets. | BigIdeasDB ([BBgfgbj170o @ 00:09:17]) |
+| Decide whether money before delivery establishes sufficient buying interest | Gil rejects hypothetical willingness to pay and collects money before building the product. | [Starter Story — 7KqlwjBM_tM @ 00:08:08] |
+| Decide whether payment must be accompanied by actual outside usage | Screenshot One's founder wants ten paying outsiders using the software, not supportive acquaintances. | [Starter Story — TCGXT7ySco8 @ 00:03:49] |
+| Choose whether a generous free tier belongs in the offer | Abhishek reports over ninety percent of features free and roughly five hundred paying customers. | [Starter Story — _KaFS4Dxs5k @ 00:07:14] |
+| Choose whether limited resources justify removing forever-free product access | Your Average Tech Bro favors short trials after experiencing weak conversion from free access. | [Your Average Tech Bro — QBajJCMxByw @ 00:05:36] |
+| Choose between a recurring subscription and a one-time purchase offer | Perfect Interview reportedly converted about 0.5% on subscriptions versus 1.2% to 1.3% one-time. | [Your Average Tech Bro — QBajJCMxByw @ 00:07:07] |
+| Choose between a fast-growing category and a slower competitive environment | BigIdeasDB presents AI or developer-tool tailwinds alongside sharper products in slower analytics markets. | [BigIdeasDB — BBgfgbj170o @ 00:09:17] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ Customer fit and platform dependence can reverse an apparently working opportuni
 
 | Observed trap | Reported consequence or response | Expert Source |
 | --- | --- | --- |
-| Repeatedly building applications without a working market and distribution approach | Your Average Tech Bro recalls six or seven failed apps before changing strategy. | Your Average Tech Bro ([QBajJCMxByw @ 00:00:22]) |
-| Delaying the first launch while attempting to make everything perfect | Screenshot One took five months initially; the founder now aims substantially shorter. | Starter Story ([TCGXT7ySco8 @ 00:04:19]) |
-| Choosing an entry price without enough room for delivery costs | Screenshot One's early seven-dollar plan had almost zero margins, prompting pricing changes. | Starter Story ([TCGXT7ySco8 @ 00:09:04]) |
-| Attracting customers who expected a different kind of product | Screenshot One emphasized developer integration after discovering customers had expected no-code functionality. | Starter Story ([TCGXT7ySco8 @ 00:07:59]) |
-| Depending on platform access whose pricing later changed materially | AI Tomorrow Desk reports Blackmagic sold for $128,000 after Twitter API costs increased. | AI Tomorrow Desk ([VqUDhVcVrA4 @ 00:02:05]) |
-| Collecting pre-sale money while still owing delivery and refund options | Gil committed to sixty-day delivery and another two weeks for customers to request refunds. | Starter Story ([7KqlwjBM_tM @ 00:05:34]) |
+| Repeatedly building applications without a working market and distribution approach | Your Average Tech Bro recalls six or seven failed apps before changing strategy. | [Your Average Tech Bro — QBajJCMxByw @ 00:00:22] |
+| Delaying the first launch while attempting to make everything perfect | Screenshot One took five months initially; the founder now aims substantially shorter. | [Starter Story — TCGXT7ySco8 @ 00:04:19] |
+| Choosing an entry price without enough room for delivery costs | Screenshot One's early seven-dollar plan had almost zero margins, prompting pricing changes. | [Starter Story — TCGXT7ySco8 @ 00:09:04] |
+| Attracting customers who expected a different kind of product | Screenshot One emphasized developer integration after discovering customers had expected no-code functionality. | [Starter Story — TCGXT7ySco8 @ 00:07:59] |
+| Depending on platform access whose pricing later changed materially | AI Tomorrow Desk reports Blackmagic sold for $128,000 after Twitter API costs increased. | [AI Tomorrow Desk — VqUDhVcVrA4 @ 00:02:05] |
+| Collecting pre-sale money while still owing delivery and refund options | Gil committed to sixty-day delivery and another two weeks for customers to request refunds. | [Starter Story — 7KqlwjBM_tM @ 00:05:34] |
 
 > **OPERATOR GATE — Checks drawn from the founders' actual pressure points**
 > 

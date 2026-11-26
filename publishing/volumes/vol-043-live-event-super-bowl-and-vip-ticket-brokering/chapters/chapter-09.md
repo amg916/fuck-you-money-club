@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-AXS and back-office ticketing operators converge on hard rules: the phone app holds the entry credential, the purchase email controls whether inventory appears, and any trustworthy transfer voids the old QR code. AXS cannot push tickets straight into Ticketmaster, so practitioners list on StubHub or SeatGeek or sell and rebuy, and delivery-method changes go only through live chat. PromoTix runs shared inventory caps, daisy-chained price tiers, will-call comps, and a 5% or 10% organizer fee hidden inside the service fee line. Logitix One pushes inventory to marketplaces through mass edit, mass apply, and one-click activation, while s-ticket and Zippykind cover door scans, refunds, and 1,000-row imports. The split: Guide Gurus describes an AXS-to-SeatGeek claim-code transfer, while AidensGotGuides treats cross-platform moves as resale workarounds. [AidensGotGuides — xEM0K5YLBZk @ 00:02:09]
+AXS and back-office ticketing operators converge on hard rules: the phone app holds the entry credential, the purchase email controls whether inventory appears, and any trustworthy transfer voids the old QR code. AXS cannot push tickets straight into Ticketmaster, so practitioners list on StubHub or SeatGeek or sell and rebuy, and delivery-method changes go only through live chat. PromoTix runs shared inventory caps, daisy-chained price tiers, will-call comps, and a 5% or 10% organizer fee hidden inside the service fee line. Logitix One pushes inventory to marketplaces through mass edit, mass apply, and one-click activation, while s-ticket and Zippykind cover door scans, refunds, and 1,000-row imports. The split: Guide Gurus describes an AXS-to-SeatGeek claim-code transfer, while AidensGotGuides treats cross-platform moves as resale workarounds. [AidensGotGuides — xEM0K5YLBZk @ 00:02:09] [PromoTix — IdHpcPxQTfU @ 00:10:46]
 
 ### Key Metrics
 
@@ -29,13 +29,13 @@ Back-office operators agree on one support doctrine: categorize hard, because th
 
 | Consensus Point | What Practitioners Do | Why It Matters To Operators | Expert Source |
 | --- | --- | --- | --- |
-| The AXS mobile app is the actual entry credential | Buy on the website if needed, but attend through the AXS Tickets app QR code | The gate scan happens off the phone, not off the desktop purchase confirmation | Quick and Easy ([oQOmX8EOyW4 @ 00:00:16]) |
-| Missing AXS tickets usually trace back to the login email | Sign in with the exact purchase email, verify it, then check My Events | A mismatched account hides inventory even after a confirmed and paid purchase | Simply Finance ([SnJa0jDKiKE @ 00:00:15]) |
-| Legitimate transfers must void the original barcode every time | Use the platform transfer so the old QR cancels and a new one issues | Stops one PDF copy being sold twice or used early by the seller | PromoTix ([IdHpcPxQTfU @ 00:22:09]) |
-| AXS to Ticketmaster has no direct transfer pipe available | List on StubHub or SeatGeek, or sell and rebuy a replacement on Ticketmaster | Separate security systems and transfer rules block a straight platform-to-platform move | AidensGotGuides ([xEM0K5YLBZk @ 00:00:16]) |
-| AXS delivery method changes require a live chat agent | Go Profile, Help and Support Center, Buying Tickets, then the question button | The venue predetermines mail, will call, e-ticket, or AXS Mobile ID delivery | Simply Finance ([s7E1Yc3RoQc @ 00:00:19]) |
-| Support ticket category drives routing to the right department | Choose category and priority carefully, then load specifics into the detail fields | A wrong category sends the issue to the wrong department and stalls it | DigitalThinker Inc. ([Y0_GSVWwMIw @ 00:01:57]) |
-| Every request gets logged, assigned, and fully documented upfront | Record the device, user, system, and the fix applied on each request | Documented fixes shorten future troubleshooting and expose repeat interruption patterns | NDSE ([N4lHcJFrT1E @ 00:00:37]) |
+| The AXS mobile app is the actual entry credential | Buy on the website if needed, but attend through the AXS Tickets app QR code | The gate scan happens off the phone, not off the desktop purchase confirmation | [Quick and Easy — oQOmX8EOyW4 @ 00:00:16] |
+| Missing AXS tickets usually trace back to the login email | Sign in with the exact purchase email, verify it, then check My Events | A mismatched account hides inventory even after a confirmed and paid purchase | [Simply Finance — SnJa0jDKiKE @ 00:00:15] |
+| Legitimate transfers must void the original barcode every time | Use the platform transfer so the old QR cancels and a new one issues | Stops one PDF copy being sold twice or used early by the seller | [PromoTix — IdHpcPxQTfU @ 00:22:09] |
+| AXS to Ticketmaster has no direct transfer pipe available | List on StubHub or SeatGeek, or sell and rebuy a replacement on Ticketmaster | Separate security systems and transfer rules block a straight platform-to-platform move | [AidensGotGuides — xEM0K5YLBZk @ 00:00:16] |
+| AXS delivery method changes require a live chat agent | Go Profile, Help and Support Center, Buying Tickets, then the question button | The venue predetermines mail, will call, e-ticket, or AXS Mobile ID delivery | [Simply Finance — s7E1Yc3RoQc @ 00:00:19] |
+| Support ticket category drives routing to the right department | Choose category and priority carefully, then load specifics into the detail fields | A wrong category sends the issue to the wrong department and stalls it | [DigitalThinker Inc. — Y0_GSVWwMIw @ 00:01:57] |
+| Every request gets logged, assigned, and fully documented upfront | Record the device, user, system, and the fix applied on each request | Documented fixes shorten future troubleshooting and expose repeat interruption patterns | [NDSE — N4lHcJFrT1E @ 00:00:37] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ For brokers running inventory across marketplaces, Logitix product manager Marty
 
 | Tool | Workflow Lever | Exact Setting Or Number | Expert Source |
 | --- | --- | --- | --- |
-| PromoTix shared inventory pool feature | Cap combined adult, child, and senior ticket types at venue capacity | Combined cap of 500 in the example, all types auto sold out | PromoTix ([IdHpcPxQTfU @ 00:09:21]) |
-| PromoTix organizer percentage fee setting | Fold an organizer cut into the platform service fee line item | 5% or 10% added on top, buyers see one service fees line | PromoTix ([IdHpcPxQTfU @ 00:10:46]) |
-| PromoTix confirmation email automation | Re-send every ticket confirmation automatically before the doors open | All confirmations re-sent 24 hours before the event start time | PromoTix ([IdHpcPxQTfU @ 00:17:15]) |
-| PromoTix discount code usage limits | Throttle promo code abuse per buyer and across all buyers | One use per buyer email address, 50 total orders in the example | PromoTix ([IdHpcPxQTfU @ 00:41:51]) |
-| Logitix One mass apply in the zone grid | Copy one zone's settings to the same zone in other productions | Eligible events dictated by primary performer and venue matching | Logitix ([YaZpToURgBk @ 00:03:16]) |
-| s-ticket box office complimentary ticket entry | Issue a comp at the box office with an audit reason attached | Other price set to £0 with a reason such as press ticket | Brian Jones ([4Ddm_7kF3nc @ 00:01:03]) |
-| Zippykind Data Importer bulk ticket upload | Load spreadsheet tickets with auto column mapping and saved templates | Up to 1,000 rows per file, coordinates take a minute or two | Zippykind ([OaCa2-zmCe8 @ 00:00:51]) |
+| PromoTix shared inventory pool feature | Cap combined adult, child, and senior ticket types at venue capacity | Combined cap of 500 in the example, all types auto sold out | [PromoTix — IdHpcPxQTfU @ 00:09:21] |
+| PromoTix organizer percentage fee setting | Fold an organizer cut into the platform service fee line item | 5% or 10% added on top, buyers see one service fees line | [PromoTix — IdHpcPxQTfU @ 00:10:46] |
+| PromoTix confirmation email automation | Re-send every ticket confirmation automatically before the doors open | All confirmations re-sent 24 hours before the event start time | [PromoTix — IdHpcPxQTfU @ 00:17:15] |
+| PromoTix discount code usage limits | Throttle promo code abuse per buyer and across all buyers | One use per buyer email address, 50 total orders in the example | [PromoTix — IdHpcPxQTfU @ 00:41:51] |
+| Logitix One mass apply in the zone grid | Copy one zone's settings to the same zone in other productions | Eligible events dictated by primary performer and venue matching | [Logitix — YaZpToURgBk @ 00:03:16] |
+| s-ticket box office complimentary ticket entry | Issue a comp at the box office with an audit reason attached | Other price set to £0 with a reason such as press ticket | [Brian Jones — 4Ddm_7kF3nc @ 00:01:03] |
+| Zippykind Data Importer bulk ticket upload | Load spreadsheet tickets with auto column mapping and saved templates | Up to 1,000 rows per file, coordinates take a minute or two | [Zippykind — OaCa2-zmCe8 @ 00:00:51] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ On pricing, the tools teach three different operating philosophies. PromoTix pus
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Moving AXS seats onto another ticketing platform | Transfer from AXS My Account to SeatGeek using buyer name and email; recipient claims with emailed code | Treat direct AXS to Ticketmaster transfer as unsupported; sell on an open marketplace and buy a replacement | Guide Gurus ([6Og6Y7NbLsk @ 00:00:39]); AidensGotGuides ([xEM0K5YLBZk @ 00:01:21]) |
-| Protecting a resold or transferred ticket from duplication | Platform transfer cancels the original QR code and issues a new one to the new owner | Emailing a PDF copy lets the seller show up early or sell the same file repeatedly | PromoTix ([IdHpcPxQTfU @ 00:22:09]); PromoTix ([IdHpcPxQTfU @ 00:22:35]) |
-| Issuing complimentary and guest list tickets to friends and winners | Generate QR codes immediately and deliver them inside the guest confirmation email for instant access | Use will call so guests show ID at the door and cannot resell free tickets | PromoTix ([IdHpcPxQTfU @ 00:33:28]); PromoTix ([IdHpcPxQTfU @ 00:34:06]) |
-| First move when the AXS app stops working | Offload the app through iPhone Storage first, then update, then delete and reinstall it | Confirm a stable Wi-Fi connection first, then update, offload, and reinstall as the last step | TechTutorXpress ([edUbHihe2lI @ 00:00:19]); iKnow iOS ([zghU1cQya5k @ 00:00:19]) |
-| Running ticket price changes across the sales cycle | Daisy chained tiers flip on sale automatically when the prior tier sells out or goes off sale | Manual list price edits and mass edit inside the Logitix ticket group grid, then publish | PromoTix ([IdHpcPxQTfU @ 00:07:47]); Logitix ([YaZpToURgBk @ 00:04:17]) |
-| Getting tickets into the back-office system at volume | Single entry through an Add New Ticket form or a support portal submission form | Data Importer wizard with saved column mapping templates, or a direct API integration | Zippykind ([OaCa2-zmCe8 @ 00:00:00]); DigitalThinker Inc. ([Y0_GSVWwMIw @ 00:01:29]) |
-| Handling a support question before escalating it to a team | Review the self-serve document details and return to dashboard without creating any ticket at all | Log, assign, and document every request, then route by categories that mirror real work | Supplier Digital Portal ([Db5sc_kyZFE @ 00:01:08]); NDSE ([N4lHcJFrT1E @ 00:00:37]) |
+| Moving AXS seats onto another ticketing platform | Transfer from AXS My Account to SeatGeek using buyer name and email; recipient claims with emailed code | Treat direct AXS to Ticketmaster transfer as unsupported; sell on an open marketplace and buy a replacement | [Guide Gurus — 6Og6Y7NbLsk @ 00:00:39]; [AidensGotGuides — xEM0K5YLBZk @ 00:01:21] |
+| Protecting a resold or transferred ticket from duplication | Platform transfer cancels the original QR code and issues a new one to the new owner | Emailing a PDF copy lets the seller show up early or sell the same file repeatedly | [PromoTix — IdHpcPxQTfU @ 00:22:09]; [PromoTix — IdHpcPxQTfU @ 00:22:35] |
+| Issuing complimentary and guest list tickets to friends and winners | Generate QR codes immediately and deliver them inside the guest confirmation email for instant access | Use will call so guests show ID at the door and cannot resell free tickets | [PromoTix — IdHpcPxQTfU @ 00:33:28]; [PromoTix — IdHpcPxQTfU @ 00:34:06] |
+| First move when the AXS app stops working | Offload the app through iPhone Storage first, then update, then delete and reinstall it | Confirm a stable Wi-Fi connection first, then update, offload, and reinstall as the last step | [TechTutorXpress — edUbHihe2lI @ 00:00:19]; [iKnow iOS — zghU1cQya5k @ 00:00:19] |
+| Running ticket price changes across the sales cycle | Daisy chained tiers flip on sale automatically when the prior tier sells out or goes off sale | Manual list price edits and mass edit inside the Logitix ticket group grid, then publish | [PromoTix — IdHpcPxQTfU @ 00:07:47]; [Logitix — YaZpToURgBk @ 00:04:17] |
+| Getting tickets into the back-office system at volume | Single entry through an Add New Ticket form or a support portal submission form | Data Importer wizard with saved column mapping templates, or a direct API integration | [Zippykind — OaCa2-zmCe8 @ 00:00:00]; [DigitalThinker Inc. — Y0_GSVWwMIw @ 00:01:29] |
+| Handling a support question before escalating it to a team | Review the self-serve document details and return to dashboard without creating any ticket at all | Log, assign, and document every request, then route by categories that mirror real work | [Supplier Digital Portal — Db5sc_kyZFE @ 00:01:08]; [NDSE — N4lHcJFrT1E @ 00:00:37] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ Inside the back office, the traps are small interface states that cost money if 
 
 | Failure Mode | What Breaks Or Was Warned | Operator Fix Taught | Expert Source |
 | --- | --- | --- | --- |
-| AXS app crashes or refuses to load tickets | Ticket screen and QR code become unavailable right when the holder needs entry | Offload through iPhone Storage, update in the App Store, then delete and reinstall | TechTutorXpress ([edUbHihe2lI @ 00:00:37]) |
-| Unstable connection makes the AXS app misbehave | Connectivity problems are named as a likely root cause of the app not working | Confirm a stable Wi-Fi connection first, then update the app to the latest version | iKnow iOS ([zghU1cQya5k @ 00:00:00]) |
-| Recently purchased tickets missing from the account | Tickets do not appear in the purchase list or the My Event section | Sign in with the purchase email, verify it, wait, then contact the seller with screenshots | Simply Finance ([SnJa0jDKiKE @ 00:00:15]) |
-| Wrong delivery method locked onto the order | Delivery options are predetermined by the venue and cannot be self-edited in the app | Open Help and Support Center, choose buying tickets, and request the change through live chat | Simply Finance ([s7E1Yc3RoQc @ 00:00:19]) |
-| Duplicate PDF ticket sold to multiple buyers | Seller shows up early with the same copy and enters before the real buyer arrives | Use the platform transfer feature so the old QR code is invalidated and reissued | PromoTix ([IdHpcPxQTfU @ 00:22:35]) |
-| Used ticket or shared screenshot presented at the door | Scan shows red with the time it was used and which staff member admitted it | Search the synced door list by name, seat, or receipt, and tap Undo on mistakes | Brian Jones ([4Ddm_7kF3nc @ 00:04:44]) |
-| Price edits never reach the marketplaces at all | Unsaved changes sit flagged red and grayed marketplace icons mean no mapping exists yet | Activate inventory with the blue check mark and publish before navigating away from the page | Logitix ([YaZpToURgBk @ 00:04:40]) |
+| AXS app crashes or refuses to load tickets | Ticket screen and QR code become unavailable right when the holder needs entry | Offload through iPhone Storage, update in the App Store, then delete and reinstall | [TechTutorXpress — edUbHihe2lI @ 00:00:37] |
+| Unstable connection makes the AXS app misbehave | Connectivity problems are named as a likely root cause of the app not working | Confirm a stable Wi-Fi connection first, then update the app to the latest version | [iKnow iOS — zghU1cQya5k @ 00:00:00] |
+| Recently purchased tickets missing from the account | Tickets do not appear in the purchase list or the My Event section | Sign in with the purchase email, verify it, wait, then contact the seller with screenshots | [Simply Finance — SnJa0jDKiKE @ 00:00:15] |
+| Wrong delivery method locked onto the order | Delivery options are predetermined by the venue and cannot be self-edited in the app | Open Help and Support Center, choose buying tickets, and request the change through live chat | [Simply Finance — s7E1Yc3RoQc @ 00:00:19] |
+| Duplicate PDF ticket sold to multiple buyers | Seller shows up early with the same copy and enters before the real buyer arrives | Use the platform transfer feature so the old QR code is invalidated and reissued | [PromoTix — IdHpcPxQTfU @ 00:22:35] |
+| Used ticket or shared screenshot presented at the door | Scan shows red with the time it was used and which staff member admitted it | Search the synced door list by name, seat, or receipt, and tap Undo on mistakes | [Brian Jones — 4Ddm_7kF3nc @ 00:04:44] |
+| Price edits never reach the marketplaces at all | Unsaved changes sit flagged red and grayed marketplace icons mean no mapping exists yet | Activate inventory with the blue check mark and publish before navigating away from the page | [Logitix — YaZpToURgBk @ 00:04:40] |
 
 > **OPERATOR GATE — Pre-Sale and Pre-Event Fulfillment Gate**
 > 

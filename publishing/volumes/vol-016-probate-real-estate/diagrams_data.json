@@ -8,7 +8,7 @@
       "subtitle": "The court sequence that must finish before any estate property is listed",
       "caption": "Nothing moves on an estate property until the court issues letters; the letters date is the date the property can be listed.",
       "assumptions_note": "Timing figures are attributed practitioner claims. SwiftProbate cites 2 to 6 weeks for letters in straightforward cases and several months for busy courts or contested cases; California timelines run longer.",
-      "note": "Sequence per SwiftProbate, RLS Law Corporation, California Probate Real Estate Made Simple, and NOVA Real Estate Solutions. [The Executor's Guide — HPpVk5fp1No @ 00:04:14]",
+      "note": "Sequence per SwiftProbate, RLS Law Corporation, California Probate Real Estate Made Simple, and NOVA Real Estate Solutions. [The Executor's Guide — HPpVk5fp1No @ 00:04:14] [SwiftProbate — lAC-1ovhHAo @ 00:02:45]",
       "stages": [
         {
           "step": "01",
@@ -50,7 +50,7 @@
       "subtitle": "Per-100-lead figures reported by probate listing specialists",
       "caption": "Probate inventory does not care about rates, but it rewards volume and follow-up; three touches do not do it.",
       "assumptions_note": "Stages combine per-100-lead figures from different speakers and are not a single tracked cohort. Carolynn Castillo reports 20 to 40 leads a week per county.",
-      "note": "Figures from Probate Mastery (Bruce Hill) and Carolynn Castillo; the must-sell share is the Probate Mastery 10 to 15 percent estimate. [Probate Mastery — QU_nb_NyIhU @ 00:04:10]",
+      "note": "Figures from Probate Mastery (Bruce Hill) and Carolynn Castillo; the must-sell share is the Probate Mastery 10 to 15 percent estimate. [Probate Mastery — QU_nb_NyIhU @ 00:04:10] [RR9l10XmnC4 @ 00:15:14] [Probate Mastery — y1TInRM-Flc @ 00:01:59]",
       "stages": [
         {
           "label": "Raw probate leads",
@@ -97,7 +97,7 @@
       "subtitle": "Two reported calculations an heir runs before setting the asking price",
       "caption": "A professional date-of-death appraisal erased a projected capital gains bill, and the referee value sets the lowest price a court will confirm.",
       "assumptions_note": "The first three bars follow a Ventura County sale where the CPA had estimated roughly $180,000 in tax; the last three apply the 90% referee-value floor to the same figure.",
-      "note": "Step-up math per Tricia Garcia Real Estate; 90% court-confirmation floor per Matt McGilvray. [Alix — McUc7Xu_MHo @ 00:02:09]",
+      "note": "Step-up math per Tricia Garcia Real Estate; 90% court-confirmation floor per Matt McGilvray. [Alix — McUc7Xu_MHo @ 00:02:09] [Matt McGilvray — fi8ZbbtnVgM @ 00:02:54] [osCrPBaE5OY @ 00:05:32]",
       "bars": [
         {
           "label": "Sale price",
@@ -146,7 +146,7 @@
       "unit": "USD",
       "caption": "Limited authority sales must survive a confirmation hearing that doubles as a live auction; 1 in 6 Los Angeles confirmations drew an overbid.",
       "assumptions_note": "Where a single figure was reported, min, max and typical are equal. For Las Vegas the typical value is set to the lower reported overbid because no midpoint was reported.",
-      "note": "Los Angeles figures per Bill Gross, the LA Probate Expert; opening bid formula per Win-Win Realtors TV; Las Vegas calendar per Mario Joyner. [Aronsohn & So, Probate Real Estate — Ivp-A8gsOnI @ 00:00:19]",
+      "note": "Los Angeles figures per Bill Gross, the LA Probate Expert; opening bid formula per Win-Win Realtors TV; Las Vegas calendar per Mario Joyner. [Aronsohn & So, Probate Real Estate — Ivp-A8gsOnI @ 00:00:19] [Bill Gross, the LA Probate Expert — ih5FQvZZVck @ 00:03:52] [Mario Joyner- Las Vegas RE - Probate & Commercial — Eysvzbieyro @ 00:01:24] [GS1quJmfAA4 @ 00:08:46]",
       "bars": [
         {
           "label": "LA expected value per estate",
@@ -193,7 +193,7 @@
       "subtitle": "Secure, authorize, document and search before disposal",
       "caption": "Throw nothing away until a professional has looked; the market decides the value of the items, not the memories.",
       "assumptions_note": "Gate order follows the shared sequence of probate realtors, haulers, liquidators and preservation contractors. Fee and return figures are attributed practitioner claims.",
-      "note": "Gates per JunkRemovalWeb, Gyd Path, Local Probate Help, Cesar Espinoza, Illinois Probate Solutions, BizMove, At Home with Jody, Smile Abroad, and JM Junk Removers. [Selling Inherited Property - The Prepared Heir — rnWBVJVgbTw @ 00:01:00]",
+      "note": "Gates per JunkRemovalWeb, Gyd Path, Local Probate Help, Cesar Espinoza, Illinois Probate Solutions, BizMove, At Home with Jody, Smile Abroad, and JM Junk Removers. [Selling Inherited Property - The Prepared Heir — rnWBVJVgbTw @ 00:01:00] [q0NbvHAFXsA @ 00:01:37] [Smile Abroad with Sam & Spencer — q0NbvHAFXsA @ 00:15:03]",
       "nodes": [
         {
           "gate": "G1",
@@ -229,7 +229,7 @@
       "subtitle": "One operator, fresh filings, and the parties that make the contract close",
       "caption": "Reach the personal representative within 30 days of filing and contract before probate completes; Flip With Rick reports an average near $47,000 per probate deal.",
       "assumptions_note": "Team size was not reported. Practitioners split on attorneys: Flip With Rick bypasses them as billable-hour blockers, while Al Nicoletti treats them as closing partners.",
-      "note": "Structure per Flip With Rick, Rick Ginn, and Michael Franke; Rick Ginn pegs probate spreads at 3 to 3.5 times a normal assignment. [Flip With Rick — 4-UlN2iP-_c @ 00:19:48]",
+      "note": "Structure per Flip With Rick, Rick Ginn, and Michael Franke; Rick Ginn pegs probate spreads at 3 to 3.5 times a normal assignment. [Flip With Rick — 4-UlN2iP-_c @ 00:19:48] [98dpuziGiYY @ 00:13:49] [lrpGu0nZK1E @ 00:06:48]",
       "center": {
         "role": "Probate wholesaler",
         "headcount": "Not reported",
@@ -303,7 +303,7 @@
       "subtitle": "Authority first, then the house, then the capital",
       "caption": "Sheri Coleman reports as short as 6 weeks from family meeting to closing once a power of attorney and a single family contact are in place.",
       "assumptions_note": "The four weeks are a sequencing frame, not a reported duration; actual timing depends on asking price and finding the right buyer.",
-      "note": "Sequence per Florida Realtors YouTube, Dale Corpus, The Cobb Home Team, Ariana Jay, Brett Chotkevys, Serg Lupescu, and Unit Math. [Florida Realtors YouTube — yyvDp4R_T84 @ 00:01:18]",
+      "note": "Sequence per Florida Realtors YouTube, Dale Corpus, The Cobb Home Team, Ariana Jay, Brett Chotkevys, Serg Lupescu, and Unit Math. [Florida Realtors YouTube — yyvDp4R_T84 @ 00:01:18] [44RbpWBPcbI @ 00:01:41] [uJxayMyF-i4 @ 00:38:21]",
       "weeks": [
         {
           "week": "Week 1",

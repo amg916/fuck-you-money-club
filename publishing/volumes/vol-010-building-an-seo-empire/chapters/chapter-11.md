@@ -28,12 +28,12 @@ These accounts compare eligibility, earnings, controls, and traffic dependence r
 
 | Decision Area | Reported Comparison | Expert Source |
 | --- | --- | --- |
-| Distinguish the measurement used for each first-site threshold. | Casey's comparison uses 50,000 sessions for Mediavine and 100,000 page views for Raptive. | Casey Botticello ([uSKcihbY0hs @ 00:00:59]) describes the first-site requirements. |
-| Keep the changed entry ladder attached to its recording. | David lists Journey at 1,000 sessions and Mediavine at $5,000 annual ad revenue. | David Kowalski ([OzPRqoG7brI @ 00:02:10]) compares the different measurement units. |
-| Examine secondary-site access separately from the first accepted website. | Raptive's 30,000-page-view secondary-site route motivated the speaker's portfolio comparison. | She Knows SEO ([dL9VBY-Gj0Y @ 00:07:54]) explains the multiple-site attraction. |
-| Compare payment delay alongside the percentage of revenue retained. | Max reports a 75% publisher share and net 45 payment terms. | Max Kuch ([kkVGjM2Fpok @ 00:01:23]) describes share and payment timing. |
-| Consider what happens to accumulated benefits after leaving. | Casey says Mediavine's loyalty bonus restarts after departure and return. | Casey Botticello ([uSKcihbY0hs @ 00:24:53]) distinguishes loyalty from performance benefits. |
-| Choose between managed operation and frequent manual adjustment. | The review describes site-audit onboarding and less manual control with managed Raptive operations. | How To Mr ([nIeVxkyipjw @ 00:01:48]) identifies the management tradeoff. |
+| Distinguish the measurement used for each first-site threshold. | Casey's comparison uses 50,000 sessions for Mediavine and 100,000 page views for Raptive. | [Casey Botticello — uSKcihbY0hs @ 00:00:59] describes the first-site requirements. |
+| Keep the changed entry ladder attached to its recording. | David lists Journey at 1,000 sessions and Mediavine at $5,000 annual ad revenue. | [David Kowalski — OzPRqoG7brI @ 00:02:10] compares the different measurement units. |
+| Examine secondary-site access separately from the first accepted website. | Raptive's 30,000-page-view secondary-site route motivated the speaker's portfolio comparison. | [She Knows SEO — dL9VBY-Gj0Y @ 00:07:54] explains the multiple-site attraction. |
+| Compare payment delay alongside the percentage of revenue retained. | Max reports a 75% publisher share and net 45 payment terms. | [Max Kuch — kkVGjM2Fpok @ 00:01:23] describes share and payment timing. |
+| Consider what happens to accumulated benefits after leaving. | Casey says Mediavine's loyalty bonus restarts after departure and return. | [Casey Botticello — uSKcihbY0hs @ 00:24:53] distinguishes loyalty from performance benefits. |
+| Choose between managed operation and frequent manual adjustment. | The review describes site-audit onboarding and less manual control with managed Raptive operations. | [How To Mr — nIeVxkyipjw @ 00:01:48] identifies the management tradeoff. |
 
 ## RPM Operations: Read the Measure, Improve Engagement, Inspect Placements
 
@@ -47,12 +47,12 @@ These accounts compare eligibility, earnings, controls, and traffic dependence r
 
 | Operational Focus | Speaker's Method or Observation | Expert Source |
 | --- | --- | --- |
-| Separate a higher rate from an increase in visitors. | The example keeps 1,000 visitors constant while earnings rise from $30 to $40. | Vitaliy Gershfeld ([NwV-eO-VZe8 @ 00:02:15]) illustrates the unchanged-traffic example. |
-| Confirm whether the dashboard displays sessions or page views. | Switching the Raptive display changes the averages shown for the same site. | She Knows SEO ([xRuzXK8HIFo @ 00:05:51]) demonstrates the reporting selector. |
-| Give readers a sequence of relevant items to explore. | Vitaliy uses numbered listicles and explains that continued scrolling loads more ads. | Vitaliy Gershfeld ([Gb-4YRsXxSk @ 00:01:52]) describes their listicle approach. |
-| Make text presentation easier to follow through the article. | HeyRahat recommends larger text, with 18 to 20 pixels as their preferred range. | HeyRahat ([2oU82BZ6KOU @ 00:00:43]) explains the font-size recommendation. |
-| Break long blocks into shorter paragraphs while adjusting spacing. | The demonstration combines line-height adjustments with shorter paragraphs for improved readability. | HeyRahat ([2oU82BZ6KOU @ 00:02:08]) demonstrates the content-formatting changes. |
-| Inspect placement earnings before deciding which ads to disable. | Meghan uses the dashboard's dollar breakdown to identify important revenue-producing placements. | Meghan's Media ([NRcTFL8qghY @ 00:04:05]) explains the placement-income check. |
+| Separate a higher rate from an increase in visitors. | The example keeps 1,000 visitors constant while earnings rise from $30 to $40. | [Vitaliy Gershfeld — NwV-eO-VZe8 @ 00:02:15] illustrates the unchanged-traffic example. |
+| Confirm whether the dashboard displays sessions or page views. | Switching the Raptive display changes the averages shown for the same site. | [She Knows SEO — xRuzXK8HIFo @ 00:05:51] demonstrates the reporting selector. |
+| Give readers a sequence of relevant items to explore. | Vitaliy uses numbered listicles and explains that continued scrolling loads more ads. | [Vitaliy Gershfeld — Gb-4YRsXxSk @ 00:01:52] describes their listicle approach. |
+| Make text presentation easier to follow through the article. | HeyRahat recommends larger text, with 18 to 20 pixels as their preferred range. | [HeyRahat — 2oU82BZ6KOU @ 00:00:43] explains the font-size recommendation. |
+| Break long blocks into shorter paragraphs while adjusting spacing. | The demonstration combines line-height adjustments with shorter paragraphs for improved readability. | [HeyRahat — 2oU82BZ6KOU @ 00:02:08] demonstrates the content-formatting changes. |
+| Inspect placement earnings before deciding which ads to disable. | Meghan uses the dashboard's dollar breakdown to identify important revenue-producing placements. | [Meghan's Media — NRcTFL8qghY @ 00:04:05] explains the placement-income check. |
 
 **SOP — Standard Operating Procedure**
 
@@ -89,13 +89,13 @@ These accounts compare eligibility, earnings, controls, and traffic dependence r
 
 | Reported Case | Earnings or Operating Observation | Expert Source |
 | --- | --- | --- |
-| January Raptive income with fewer sessions than the previous year. | The speaker reports 56,000 sessions, $2,388 earnings, and a $42.74 average RPM. | Meghan's Media ([XXTUzO1Y_1U @ 00:03:29]) presents the January comparison. |
-| February Raptive income after another decline in monthly sessions. | The speaker reports 46,000 sessions, $2,568 earnings, and a $55.22 average RPM. | Meghan's Media ([XXTUzO1Y_1U @ 00:03:53]) presents the February results. |
-| First full month of Journey advertising on a small blog. | CanEye reports a $16.15 RPM during the first 30 days of monetization. | CanEye ([FyVNDOxiU6o @ 00:04:15]) presents the first-month Journey report. |
-| A short Monetag test evaluated against small Mediavine earnings. | The speaker considers earnings nearly comparable but rejects the advertisements for their site. | CanEye ([kZ7NX7BR1X8 @ 00:09:22]) explains their alternative-network conclusion. |
-| Moving an existing website from Monumetric into Raptive. | Max describes approximately tripling RPM after the switch away from Monumetric. | Max Kuch ([qQrj8xEf1Vk @ 00:06:15]) summarizes their switching experience. |
-| Video contribution inside one displayed Mediavine account breakdown. | Video represents 8.3% of the website's ad income in the example. | Carl Broadbent ([feVaD3YiPFE @ 00:08:53]) identifies the video share. |
-| Video earnings shown during a Raptive dashboard walkthrough. | Max reports $372, described as approximately 25% of the last 30 days' total earnings. | Max Kuch ([kkVGjM2Fpok @ 00:04:23]) describes the video contribution. |
+| January Raptive income with fewer sessions than the previous year. | The speaker reports 56,000 sessions, $2,388 earnings, and a $42.74 average RPM. | [Meghan's Media — XXTUzO1Y_1U @ 00:03:29] presents the January comparison. |
+| February Raptive income after another decline in monthly sessions. | The speaker reports 46,000 sessions, $2,568 earnings, and a $55.22 average RPM. | [Meghan's Media — XXTUzO1Y_1U @ 00:03:53] presents the February results. |
+| First full month of Journey advertising on a small blog. | CanEye reports a $16.15 RPM during the first 30 days of monetization. | [CanEye — FyVNDOxiU6o @ 00:04:15] presents the first-month Journey report. |
+| A short Monetag test evaluated against small Mediavine earnings. | The speaker considers earnings nearly comparable but rejects the advertisements for their site. | [CanEye — kZ7NX7BR1X8 @ 00:09:22] explains their alternative-network conclusion. |
+| Moving an existing website from Monumetric into Raptive. | Max describes approximately tripling RPM after the switch away from Monumetric. | [Max Kuch — qQrj8xEf1Vk @ 00:06:15] summarizes their switching experience. |
+| Video contribution inside one displayed Mediavine account breakdown. | Video represents 8.3% of the website's ad income in the example. | [Carl Broadbent — feVaD3YiPFE @ 00:08:53] identifies the video share. |
+| Video earnings shown during a Raptive dashboard walkthrough. | Max reports $372, described as approximately 25% of the last 30 days' total earnings. | [Max Kuch — kkVGjM2Fpok @ 00:04:23] describes the video contribution. |
 
 ## Affiliate Alternatives and the Traffic-Dependence Challenge
 
@@ -109,13 +109,13 @@ These accounts compare eligibility, earnings, controls, and traffic dependence r
 
 | Business Question | Speaker's Position or Check | Expert Source |
 | --- | --- | --- |
-| Can an existing reader produce revenue beyond an ad impression? | David recommends affiliate comparisons and buying-oriented content alongside existing display monetization. | David Kowalski ([OzPRqoG7brI @ 00:09:41]) contrasts decisions with views. |
-| Does monetization diversity remove dependence on a traffic platform? | The tennis business already combined ads, affiliates, coaching, consultancy, and racket fitting. | Revenue Tactics ([7pZQrsYVmt4 @ 00:02:50]) describes the pre-collapse revenue mix. |
-| What financial commitment accompanies the proposed paid-traffic alternative? | The speaker requires a testing budget and allows for initially unprofitable campaigns. | Revenue Tactics ([7pZQrsYVmt4 @ 00:10:06]) identifies the testing-budget tradeoff. |
-| How many traffic sources should a blogger initially develop? | Meghan recommends starting with a couple, learning them, and then expanding. | Meghan's Media ([XXTUzO1Y_1U @ 00:06:57]) describes their diversification approach. |
-| Can another display network run alongside Mediavine or Journey? | David describes programmatic exclusivity while distinguishing affiliates, sponsorships, and owned products. | David Kowalski ([OzPRqoG7brI @ 00:07:20]) explains the display-specific restriction. |
-| What happened when one publisher removed ads from content? | Carl reports no traffic or reading-duration change and no buyer-intent sales improvement. | Carl Broadbent ([feVaD3YiPFE @ 00:15:12]) describes their ad-removal tests. |
-| What historical reporting access may disappear after a network switch? | The speaker lost Mediavine dashboard access and requested earnings data by spreadsheet. | She Knows SEO ([dL9VBY-Gj0Y @ 00:15:10]) describes the reporting-access problem. |
+| Can an existing reader produce revenue beyond an ad impression? | David recommends affiliate comparisons and buying-oriented content alongside existing display monetization. | [David Kowalski — OzPRqoG7brI @ 00:09:41] contrasts decisions with views. |
+| Does monetization diversity remove dependence on a traffic platform? | The tennis business already combined ads, affiliates, coaching, consultancy, and racket fitting. | [Revenue Tactics — 7pZQrsYVmt4 @ 00:02:50] describes the pre-collapse revenue mix. |
+| What financial commitment accompanies the proposed paid-traffic alternative? | The speaker requires a testing budget and allows for initially unprofitable campaigns. | [Revenue Tactics — 7pZQrsYVmt4 @ 00:10:06] identifies the testing-budget tradeoff. |
+| How many traffic sources should a blogger initially develop? | Meghan recommends starting with a couple, learning them, and then expanding. | [Meghan's Media — XXTUzO1Y_1U @ 00:06:57] describes their diversification approach. |
+| Can another display network run alongside Mediavine or Journey? | David describes programmatic exclusivity while distinguishing affiliates, sponsorships, and owned products. | [David Kowalski — OzPRqoG7brI @ 00:07:20] explains the display-specific restriction. |
+| What happened when one publisher removed ads from content? | Carl reports no traffic or reading-duration change and no buyer-intent sales improvement. | [Carl Broadbent — feVaD3YiPFE @ 00:15:12] describes their ad-removal tests. |
+| What historical reporting access may disappear after a network switch? | The speaker lost Mediavine dashboard access and requested earnings data by spreadsheet. | [She Knows SEO — dL9VBY-Gj0Y @ 00:15:10] describes the reporting-access problem. |
 
 > **OPERATOR GATE — Speaker-Reported Checks Before Switching or Expanding**
 > 

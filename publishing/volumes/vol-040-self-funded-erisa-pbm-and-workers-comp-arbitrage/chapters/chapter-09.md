@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Benefits lawyers, brokers and compliance shops converge on one message: the CAA makes every ERISA health plan sponsor, fully insured groups included, a fiduciary who can delegate tasks but never liability. The street playbook is to strip gag clauses from carrier, ASO and PBM contracts, attest every year, force brokers and consultants expecting more than $1,000 to disclose direct and indirect compensation in dollars and cents, and terminate holdouts within 90 days after a missed 30-day disclosure window. The numbers set the stakes: $100 per day per employee in penalties, a Florida school system that expected about $195,000 in provider pay and found roughly $4 million, and DFVCP cutting late Form 5500 penalties from $2,739 to $10 a day. Practitioners split on the attestation date (December 27 versus December 31), on the bill's length (1,100 versus 6,000 pages), and on whether vendor payments can ever lower a sponsor's fees. [Clear Value Benefit Compliance — wEKxSVkV2NA @ 00:01:51]
+Benefits lawyers, brokers and compliance shops converge on one message: the CAA makes every ERISA health plan sponsor, fully insured groups included, a fiduciary who can delegate tasks but never liability. The street playbook is to strip gag clauses from carrier, ASO and PBM contracts, attest every year, force brokers and consultants expecting more than $1,000 to disclose direct and indirect compensation in dollars and cents, and terminate holdouts within 90 days after a missed 30-day disclosure window. The numbers set the stakes: $100 per day per employee in penalties, a Florida school system that expected about $195,000 in provider pay and found roughly $4 million, and DFVCP cutting late Form 5500 penalties from $2,739 to $10 a day. Practitioners split on the attestation date (December 27 versus December 31), on the bill's length (1,100 versus 6,000 pages), and on whether vendor payments can ever lower a sponsor's fees. [Clear Value Benefit Compliance — wEKxSVkV2NA @ 00:01:51] [The Leapfrog Group — QU7rxyEAEjQ @ 00:10:51] [OneVision — ks-F1VjDtk4 @ 00:17:25] [HR Service, Inc. — K_Kmaqdjrns @ 00:09:00]
 
 ### Key Metrics
 
@@ -29,13 +29,13 @@ Third, the practitioners agree the CAA ports the retirement-plan fee playbook st
 
 | Consensus Point | What Practitioners Report | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
-| Liability cannot be handed off to vendors | Sponsors can delegate responsibility for tasks but can never delegate the liability itself | Treat every vendor contract as a monitored delegation with the sponsor still on the hook | Self-Funded ([I7g6idLkgrc @ 00:29:13]) |
-| Fully insured employers are now fiduciaries | Carrier-insured groups carry fiduciary duties under the CAA just like self-funded plans do | Bring small fully insured clients into the same governance and documentation routine | Ameriflex ([l5tGs_zQ8xA @ 00:04:02]) |
-| Fiduciary status is functional, not just named | People can be fiduciaries without knowing it, and personal liability can attach to them | Map everyone touching plan decisions and educate them before a claim surfaces | Walsh Insurance ([9hPiS9wv_F4 @ 00:07:55]) |
+| Liability cannot be handed off to vendors | Sponsors can delegate responsibility for tasks but can never delegate the liability itself | Treat every vendor contract as a monitored delegation with the sponsor still on the hook | [Self-Funded — I7g6idLkgrc @ 00:29:13] |
+| Fully insured employers are now fiduciaries | Carrier-insured groups carry fiduciary duties under the CAA just like self-funded plans do | Bring small fully insured clients into the same governance and documentation routine | [Ameriflex — l5tGs_zQ8xA @ 00:04:02] |
+| Fiduciary status is functional, not just named | People can be fiduciaries without knowing it, and personal liability can attach to them | Map everyone touching plan decisions and educate them before a claim surfaces | [Walsh Insurance — 9hPiS9wv_F4 @ 00:07:55] |
 | Gag clauses must be removed and attested annually | Insurer and PBM contracts get reviewed and the sponsor attests compliance every single year | Put the attestation on the compliance calendar and pull contracts well ahead of the deadline | HUB Midwest East (fka Henriott) ([JY_hbh9Kxrc @ 00:01:42]) |
-| Claims data access is the real prize | Without the data sponsors cannot monitor double payments, offsetting, or improper claim reductions | Use gag-clause removal as the lever to obtain full claims files for auditing | Berger Montague ([WBl8smrz_3E @ 00:03:15]) |
-| The $1,000 compensation disclosure trigger | Disclosure rules reach all ERISA plans paying any party more than a thousand dollars yearly | Assume every broker and consultant on the plan crosses the line and request disclosures | Alliant Idaho ([twKQWqVJ4zc @ 00:00:32]) |
-| Class actions outrank regulators as the threat | The per-person daily penalty gets headlines, but class actions are the bigger fear for sponsors | Build a litigation-ready paper trail rather than only preparing for a DOL audit | OneVision ([ks-F1VjDtk4 @ 00:24:35]) |
+| Claims data access is the real prize | Without the data sponsors cannot monitor double payments, offsetting, or improper claim reductions | Use gag-clause removal as the lever to obtain full claims files for auditing | [Berger Montague — WBl8smrz_3E @ 00:03:15] |
+| The $1,000 compensation disclosure trigger | Disclosure rules reach all ERISA plans paying any party more than a thousand dollars yearly | Assume every broker and consultant on the plan crosses the line and request disclosures | [Alliant Idaho — twKQWqVJ4zc @ 00:00:32] |
+| Class actions outrank regulators as the threat | The per-person daily penalty gets headlines, but class actions are the bigger fear for sponsors | Build a litigation-ready paper trail rather than only preparing for a DOL audit | [OneVision — ks-F1VjDtk4 @ 00:24:35] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ The filing side runs on two engines: RxDC reporting and Form 5500. Mel DeWeese w
 
 | Mechanic | Exact Number or Step | How Operators Execute It | Expert Source |
 | --- | --- | --- | --- |
-| Covered service provider disclosure clock | Provider gets 30 days, then sponsor notifies DOL and terminates within 90 days | Send written disclosure requests early and calendar both deadlines on receipt | The Leapfrog Group ([QU7rxyEAEjQ @ 00:11:35]) |
-| Indirect compensation floor and firm exposure | $250 minimum indirect threshold; ill-gotten gains plus roughly a 20 percent penalty | Ask brokers to itemize every indirect payment above the floor in writing | The Leapfrog Group ([QU7rxyEAEjQ @ 00:32:38]) |
-| Dollars-and-cents disclosure demand | Dollar figures not legally required, but sponsors should demand them across fourteen compensation sources | Reject percentage-only or formula-only disclosures and request actual dollar amounts | The Leapfrog Group ([QU7rxyEAEjQ @ 00:14:18]) |
-| Form 5500 participant count for insured plans | 100 or more participants at start of plan year; dependents not counted | Count at plan-year start only, since crossing 100 mid-year keeps the plan exempt | HR Service, Inc. ([K_Kmaqdjrns @ 00:02:25]) |
-| Form 5500 deadline and extension | Due 7 months after plan year end; SAR at 9 months; Form 5558 adds 2.5 months | E-file the 5558 through EFAST, available since January 2025, before the original due date | HR Service, Inc. ([K_Kmaqdjrns @ 00:03:47]) |
-| Gag-clause attestation for small plans | Plans under 100 participants file no 5500, leaving the attestation route unclear | Get TPA or carrier attestations in writing regardless of plan size to cover the gap | Miller Johnson ([WVU2CeENchc @ 00:27:34]) |
-| Daily penalty math for sales conversations | $100 per day per employee, so 1,000 employees equals $100,000 per day | Brokers use the per-day figure to open compliance conversations with larger employers | Self-Funded ([I7g6idLkgrc @ 00:37:43]) |
+| Covered service provider disclosure clock | Provider gets 30 days, then sponsor notifies DOL and terminates within 90 days | Send written disclosure requests early and calendar both deadlines on receipt | [The Leapfrog Group — QU7rxyEAEjQ @ 00:11:35] |
+| Indirect compensation floor and firm exposure | $250 minimum indirect threshold; ill-gotten gains plus roughly a 20 percent penalty | Ask brokers to itemize every indirect payment above the floor in writing | [The Leapfrog Group — QU7rxyEAEjQ @ 00:32:38] |
+| Dollars-and-cents disclosure demand | Dollar figures not legally required, but sponsors should demand them across fourteen compensation sources | Reject percentage-only or formula-only disclosures and request actual dollar amounts | [The Leapfrog Group — QU7rxyEAEjQ @ 00:14:18] |
+| Form 5500 participant count for insured plans | 100 or more participants at start of plan year; dependents not counted | Count at plan-year start only, since crossing 100 mid-year keeps the plan exempt | [HR Service, Inc. — K_Kmaqdjrns @ 00:02:25] |
+| Form 5500 deadline and extension | Due 7 months after plan year end; SAR at 9 months; Form 5558 adds 2.5 months | E-file the 5558 through EFAST, available since January 2025, before the original due date | [HR Service, Inc. — K_Kmaqdjrns @ 00:03:47] |
+| Gag-clause attestation for small plans | Plans under 100 participants file no 5500, leaving the attestation route unclear | Get TPA or carrier attestations in writing regardless of plan size to cover the gap | [Miller Johnson — WVU2CeENchc @ 00:27:34] |
+| Daily penalty math for sales conversations | $100 per day per employee, so 1,000 employees equals $100,000 per day | Brokers use the per-day figure to open compliance conversations with larger employers | [Self-Funded — I7g6idLkgrc @ 00:37:43] |
 
 **SOP — Standard Operating Procedure**
 
@@ -78,7 +78,7 @@ The filing side runs on two engines: RxDC reporting and Form 5500. Mel DeWeese w
 > - Wrap multiple welfare benefits into one plan with an SPD wrap so a single $4,000 DFVCP cap applies instead of one cap per plan [HR Service, Inc. — K_Kmaqdjrns @ 00:09:47]
 > - Penalties start accumulating the day after the original due date, not after the extension due date, so a late 5558 buys nothing [HR Service, Inc. — K_Kmaqdjrns @ 00:10:11]
 > - If a broker says the compensation information is already on the 5500, the sponsor is being gaslit; demand the CAA disclosure itself [The Leapfrog Group — QU7rxyEAEjQ @ 00:56:32]
-> - For brokers selling compliance services, one won 50-life group pays for the compliance cost, which is why it is framed as 10 percent compliance and 90 percent opportunity [Self-Funded — I7g6idLkgrc @ 00:41:08]
+> - For brokers selling compliance services, one won 50-life group pays for the compliance cost, which is why it is framed as 10 percent compliance and 90 percent opportunity [Self-Funded — I7g6idLkgrc @ 00:41:08] [I7g6idLkgrc @ 00:39:12]
 
 ## 3. Where Practitioners Disagree & Alternative Playbooks
 
@@ -92,13 +92,13 @@ When a vendor stonewalls, the playbooks fork. The Leapfrog Group's session lays 
 
 | Point of Disagreement | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Which date the annual gag-clause attestation actually runs on | Sorrentino: due December 27, 2022 for every ERISA plan down to two lives, looking back over 2020-2021 data | Burdo and Clear Value: attest every year by December 31, with the first filing due December 31, 2023 | Self-Funded ([I7g6idLkgrc @ 00:28:09]); HUB Midwest East (fka Henriott) ([JY_hbh9Kxrc @ 00:01:42]); Clear Value Benefit Compliance ([wEKxSVkV2NA @ 00:01:03]) |
-| How the $100 daily penalty base gets counted | Sorrentino: $100 per day per employee, so 1,000 employees means $100,000 a day | Greenleaf: $100 per day per belly button on covered lives, such as 450 covered on a 300-employee plan | Self-Funded ([I7g6idLkgrc @ 00:37:43]); OneVision ([ks-F1VjDtk4 @ 00:23:52]) |
-| Whether regulators or plaintiffs are the real enforcement threat | DOL may make an example of Fortune 50 or 100 companies; Washington regulators certainly could act | Participant and plaintiffs' class actions ranked as the bigger and more likely fear by both speakers | Self-Funded ([I7g6idLkgrc @ 00:39:12]); The Mahoney Group Insurance and Employee Benefits ([sIp9x3Y9ePw @ 00:00:33]) |
-| Whether employers can win suits against their own carriers | Andrade is skeptical of employer-versus-carrier suits because carriers lack any fiduciary duty to the plan | Ameriflex counsel reports suits surviving the 30- and 60-day marks and emerging within six months | Ameriflex ([l5tGs_zQ8xA @ 00:16:01]) |
-| What to do when a broker withholds the compensation disclosure | Leapfrog: wait 30 days, notify the Department of Labor, then terminate the contract within 90 days | Berger Montague: request the disclosure in writing first, and report to DOL only if still ignored | The Leapfrog Group ([QU7rxyEAEjQ @ 00:11:35]); Berger Montague ([3ZIAPoIvjvc @ 00:04:14]) |
-| How hard to push a vendor that keeps a gag clause | Berger Montague: never extend, document the refusal, tell DOL, then sue or terminate for breach | Miller Johnson: review carrier and ASA agreements and seek a written attestation from the TPA or carrier | Berger Montague ([WBl8smrz_3E @ 00:02:12]); Miller Johnson ([WVU2CeENchc @ 00:24:42]) |
-| Whether vendor-paid compensation can actually lower total plan fees | Galpin argued vendor payments to brokers might lower the fees the sponsor pays directly | Thompson: there are no free lunches, though paying more is not wrong if value is delivered | The Leapfrog Group ([QU7rxyEAEjQ @ 00:37:46]) |
+| Which date the annual gag-clause attestation actually runs on | Sorrentino: due December 27, 2022 for every ERISA plan down to two lives, looking back over 2020-2021 data | Burdo and Clear Value: attest every year by December 31, with the first filing due December 31, 2023 | [Self-Funded — I7g6idLkgrc @ 00:28:09]; HUB Midwest East (fka Henriott) ([JY_hbh9Kxrc @ 00:01:42]); [Clear Value Benefit Compliance — wEKxSVkV2NA @ 00:01:03] |
+| How the $100 daily penalty base gets counted | Sorrentino: $100 per day per employee, so 1,000 employees means $100,000 a day | Greenleaf: $100 per day per belly button on covered lives, such as 450 covered on a 300-employee plan | [Self-Funded — I7g6idLkgrc @ 00:37:43]; [OneVision — ks-F1VjDtk4 @ 00:23:52] |
+| Whether regulators or plaintiffs are the real enforcement threat | DOL may make an example of Fortune 50 or 100 companies; Washington regulators certainly could act | Participant and plaintiffs' class actions ranked as the bigger and more likely fear by both speakers | [Self-Funded — I7g6idLkgrc @ 00:39:12]; [The Mahoney Group Insurance and Employee Benefits — sIp9x3Y9ePw @ 00:00:33] |
+| Whether employers can win suits against their own carriers | Andrade is skeptical of employer-versus-carrier suits because carriers lack any fiduciary duty to the plan | Ameriflex counsel reports suits surviving the 30- and 60-day marks and emerging within six months | [Ameriflex — l5tGs_zQ8xA @ 00:16:01] |
+| What to do when a broker withholds the compensation disclosure | Leapfrog: wait 30 days, notify the Department of Labor, then terminate the contract within 90 days | Berger Montague: request the disclosure in writing first, and report to DOL only if still ignored | [The Leapfrog Group — QU7rxyEAEjQ @ 00:11:35]; [Berger Montague — 3ZIAPoIvjvc @ 00:04:14] |
+| How hard to push a vendor that keeps a gag clause | Berger Montague: never extend, document the refusal, tell DOL, then sue or terminate for breach | Miller Johnson: review carrier and ASA agreements and seek a written attestation from the TPA or carrier | [Berger Montague — WBl8smrz_3E @ 00:02:12]; [Miller Johnson — WVU2CeENchc @ 00:24:42] |
+| Whether vendor-paid compensation can actually lower total plan fees | Galpin argued vendor payments to brokers might lower the fees the sponsor pays directly | Thompson: there are no free lunches, though paying more is not wrong if value is delivered | [The Leapfrog Group — QU7rxyEAEjQ @ 00:37:46] |
 
 ## 4. Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ The quietest trap is assuming someone else holds the liability. Michael Flanagan
 
 | Failure Mode | What Actually Happened | Economics Check | Expert Source |
 | --- | --- | --- | --- |
-| Ancillary benefits silently trigger the Form 5500 filing | A 125-150 employee group with 75-80 on medical had 110 enrolled in employer-paid LTD or basic life | Penalties are assessed across each line separately, so count every policy, not just medical | Foundation Benefits ([R-MOuJrCG9Q @ 00:01:00]) |
-| Late 5500 filed outside the DFVCP relief program | Unmitigated late-filing exposure runs $2,739 per day for every single plan on the books | DFVCP drops it to $10 a day, capped at $1,500 small and $4,000 large | HR Service, Inc. ([K_Kmaqdjrns @ 00:09:00]) |
-| Treating the Form 5558 extension as the penalty start date | Penalties start accumulating the day after the original due date, not the extension date | Calendar the original seven-month deadline as the real exposure trigger for every plan | HR Service, Inc. ([K_Kmaqdjrns @ 00:10:11]) |
-| Combined retirement plans crossing the $250,000 asset line unnoticed | A $150,000 cash balance plan plus $110,000 solo 401k equals $260,000 and slips through | Each plan needs its own 5500-EZ, and cash balance plans need actuary sign-off | Emparion ([yGr9BaJ2hJ4 @ 00:00:56]) |
-| Never measuring total service-provider pay against expectations | A Florida school system expected about $195,000 in provider pay versus roughly $4 million actual | Demand total direct and indirect compensation over the full multi-year contract term | OneVision ([ks-F1VjDtk4 @ 00:17:25]) |
-| Broker advice steered by carrier incentives the sponsor never sees | An insurer advertised bonuses up to $150,000 per employer group, and brokers were offered Hawaii trips | Ask for dollars and cents, not percentages, and test advisors on transparency and competency | The Leapfrog Group ([QU7rxyEAEjQ @ 00:29:17]) |
-| Relying on disclosures instead of auditing raw claims data | Claims showed a person paid twice for an operation on the same day, plus cross-plan offsetting | Without claims data the sponsor cannot monitor reasonableness of costs at all | Berger Montague ([WBl8smrz_3E @ 00:03:01]) |
+| Ancillary benefits silently trigger the Form 5500 filing | A 125-150 employee group with 75-80 on medical had 110 enrolled in employer-paid LTD or basic life | Penalties are assessed across each line separately, so count every policy, not just medical | [Foundation Benefits — R-MOuJrCG9Q @ 00:01:00] |
+| Late 5500 filed outside the DFVCP relief program | Unmitigated late-filing exposure runs $2,739 per day for every single plan on the books | DFVCP drops it to $10 a day, capped at $1,500 small and $4,000 large | [HR Service, Inc. — K_Kmaqdjrns @ 00:09:00] |
+| Treating the Form 5558 extension as the penalty start date | Penalties start accumulating the day after the original due date, not the extension date | Calendar the original seven-month deadline as the real exposure trigger for every plan | [HR Service, Inc. — K_Kmaqdjrns @ 00:10:11] |
+| Combined retirement plans crossing the $250,000 asset line unnoticed | A $150,000 cash balance plan plus $110,000 solo 401k equals $260,000 and slips through | Each plan needs its own 5500-EZ, and cash balance plans need actuary sign-off | [Emparion — yGr9BaJ2hJ4 @ 00:00:56] |
+| Never measuring total service-provider pay against expectations | A Florida school system expected about $195,000 in provider pay versus roughly $4 million actual | Demand total direct and indirect compensation over the full multi-year contract term | [OneVision — ks-F1VjDtk4 @ 00:17:25] |
+| Broker advice steered by carrier incentives the sponsor never sees | An insurer advertised bonuses up to $150,000 per employer group, and brokers were offered Hawaii trips | Ask for dollars and cents, not percentages, and test advisors on transparency and competency | [The Leapfrog Group — QU7rxyEAEjQ @ 00:29:17] |
+| Relying on disclosures instead of auditing raw claims data | Claims showed a person paid twice for an operation on the same day, plus cross-plan offsetting | Without claims data the sponsor cannot monitor reasonableness of costs at all | [Berger Montague — WBl8smrz_3E @ 00:03:01] |
 
 > **OPERATOR GATE — Stop-Points Before You Sign, File, or Attest**
 > 
@@ -139,7 +139,7 @@ The quietest trap is assuming someone else holds the liability. Michael Flanagan
 - [ ] Review insurer and PBM contracts for gag clauses and attest every year by December 31st that those contracts are compliant [HUB Midwest East (fka Henriott) — JY_hbh9Kxrc @ 00:01:20].
 - [ ] Pull raw claims data and audit it for double payments, cross-plan offsetting, and improper claim reductions that disclosures will not show [Berger Montague — WBl8smrz_3E @ 00:03:01].
 - [ ] Form a conflict-free fiduciary committee of the CFO, CEO, COO, and HR, get fiduciary training, adopt a charter, and gather plan data [OneVision — ks-F1VjDtk4 @ 00:19:07].
-- [ ] If a 5500 is late, file through DFVCP electronically before any DOL notice and consolidate plans under an SPD wrap so one $4,000 cap applies [HR Service, Inc. — K_Kmaqdjrns @ 00:07:10].
+- [ ] If a 5500 is late, file through DFVCP electronically before any DOL notice and consolidate plans under an SPD wrap so one $4,000 cap applies [HR Service, Inc. — K_Kmaqdjrns @ 00:07:10]. [HR Service, Inc. — K_Kmaqdjrns @ 00:09:00]
 
 ## Statutory & Primary Authorities
 

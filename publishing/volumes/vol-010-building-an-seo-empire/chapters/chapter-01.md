@@ -28,12 +28,12 @@ Real Estate SEO & Web Design prioritizes buyer and seller intent over traffic vo
 
 | Decision | Practitioner instruction or example | Expert Source |
 | --- | --- | --- |
-| Begin with searches describing a prospective client's intended move. | Use sell-my-house, new-homes, living-in, and moving-to phrases around core areas. | Real Estate SEO & Web Design ([xDMs5FogvQ8 @ 00:01:30]) |
-| Inspect the actual search results before choosing a target. | Look for one or two agents already appearing as evidence of opportunity. | Jacob Shireman ([Iktexen_-cc @ 00:18:56]) |
-| Separate market destinations instead of relying on one search page. | Give lifestyles, property types, locations, and price ranges their own pages. | AeroIDX ([6etBe1gPZqE @ 00:01:18]) |
-| Group related researched terms into a dedicated landing-page subject. | Build a landing page for each cluster and use relevant heading terms. | Manan Gupta ([_DewVbSSXe0 @ 00:06:14]) |
-| Convert related searches into questions that structure the article. | Create a Google document outline whose questions become article subheadings. | Emmanuel Lao ([yTNs1XDHQIk @ 00:08:00]) |
-| Connect the different articles serving each selected core area. | Link related local articles before investing in external backlink acquisition. | Real Estate SEO & Web Design ([xDMs5FogvQ8 @ 00:17:21]) |
+| Begin with searches describing a prospective client's intended move. | Use sell-my-house, new-homes, living-in, and moving-to phrases around core areas. | [Real Estate SEO & Web Design — xDMs5FogvQ8 @ 00:01:30] |
+| Inspect the actual search results before choosing a target. | Look for one or two agents already appearing as evidence of opportunity. | [Jacob Shireman — Iktexen_-cc @ 00:18:56] |
+| Separate market destinations instead of relying on one search page. | Give lifestyles, property types, locations, and price ranges their own pages. | [AeroIDX — 6etBe1gPZqE @ 00:01:18] |
+| Group related researched terms into a dedicated landing-page subject. | Build a landing page for each cluster and use relevant heading terms. | [Manan Gupta — _DewVbSSXe0 @ 00:06:14] |
+| Convert related searches into questions that structure the article. | Create a Google document outline whose questions become article subheadings. | [Emmanuel Lao — yTNs1XDHQIk @ 00:08:00] |
+| Connect the different articles serving each selected core area. | Link related local articles before investing in external backlink acquisition. | [Real Estate SEO & Web Design — xDMs5FogvQ8 @ 00:17:21] |
 
 ## Build owned local assets and distinguish their income models
 
@@ -47,12 +47,12 @@ Real Estate SEO & Web Design prioritizes buyer and seller intent over traffic vo
 
 | Operating choice | Transcript-specific implementation | Expert Source |
 | --- | --- | --- |
-| Give an established agent an independently controlled online presence. | Build their own website and verified profile rather than relying entirely on brokerage assets. | The Blueprint Training ([wdldIiHzAcs @ 00:02:59]) |
-| Track closed service work through the client's existing CRM. | Ippei describes an API connection and commissions instead of only flat rental payments. | Ippei - Rank and Rent SEO ([uJ0bhk9MeDE @ 00:01:06]) |
-| Continue website-led lead generation when map listings are difficult. | Ippei describes ranking websites and expanding across additional keywords and cities. | Ippei - Rank and Rent SEO ([uJ0bhk9MeDE @ 00:14:32]) |
-| Combine a smaller fixed payment with closed-job commission income. | Ippei proposes roughly three hundred dollars monthly plus five percent commission. | Ippei - Rank and Rent SEO ([uJ0bhk9MeDE @ 00:20:29]) |
-| Connect homepage category descriptions to their detailed local pages. | Use secondary categories as headings and link their descriptions to matching pages. | Caleb Ulku ([nW4AstHjEtc @ 00:09:56]) |
-| Extend category coverage into individual pages for relevant services. | Create service pages beneath the category structure to form approximately thirty pages. | Caleb Ulku ([nW4AstHjEtc @ 00:11:01]) |
+| Give an established agent an independently controlled online presence. | Build their own website and verified profile rather than relying entirely on brokerage assets. | [The Blueprint Training — wdldIiHzAcs @ 00:02:59] |
+| Track closed service work through the client's existing CRM. | Ippei describes an API connection and commissions instead of only flat rental payments. | [Ippei - Rank and Rent SEO — uJ0bhk9MeDE @ 00:01:06] |
+| Continue website-led lead generation when map listings are difficult. | Ippei describes ranking websites and expanding across additional keywords and cities. | [Ippei - Rank and Rent SEO — uJ0bhk9MeDE @ 00:14:32] |
+| Combine a smaller fixed payment with closed-job commission income. | Ippei proposes roughly three hundred dollars monthly plus five percent commission. | [Ippei - Rank and Rent SEO — uJ0bhk9MeDE @ 00:20:29] |
+| Connect homepage category descriptions to their detailed local pages. | Use secondary categories as headings and link their descriptions to matching pages. | [Caleb Ulku — nW4AstHjEtc @ 00:09:56] |
+| Extend category coverage into individual pages for relevant services. | Create service pages beneath the category structure to form approximately thirty pages. | [Caleb Ulku — nW4AstHjEtc @ 00:11:01] |
 
 **SOP — Standard Operating Procedure**
 
@@ -89,12 +89,12 @@ Real Estate SEO & Web Design prioritizes buyer and seller intent over traffic vo
 
 | Demonstrated component | What the speaker describes | Expert Source |
 | --- | --- | --- |
-| Target the local areas where map visibility is weaker. | Send location-specific service searches and profile interactions toward the selected business. | Map Ranking ([5WWPM9wLNlY @ 00:00:55]) |
-| Include profile exploration rather than only clicking a website. | Explore reviews and click photographs as artificial actions within the business profile. | SEO Mentor ([Sz4DmVhOpxo @ 00:07:26]) |
-| Choose prominent and lower-volume terms from existing profile searches. | Collect twenty prominent keywords and twenty lower-volume keywords for the described campaign. | Chris Palmer SEO ([fSK1KM3C6uQ @ 00:03:24]) |
-| Separate purchase-intent searches from brand and geographic search terms. | Organize researched terms into money, city, branded, and long-tail keyword groups. | Map Ranking ([a_7c98JU32w @ 00:09:07]) |
-| Disable simulated directions when the business has no physical address. | The speaker says direction requests otherwise confuse the software for that business. | Map Ranking ([a_7c98JU32w @ 00:14:18]) |
-| Distinguish near-pack experiments from businesses ranking on later pages. | Ganesh reports less help on pages three or four than near the map pack. | Saravanan Ganesh ([xK_ECvcYJ9M @ 00:06:00]) |
+| Target the local areas where map visibility is weaker. | Send location-specific service searches and profile interactions toward the selected business. | [Map Ranking — 5WWPM9wLNlY @ 00:00:55] |
+| Include profile exploration rather than only clicking a website. | Explore reviews and click photographs as artificial actions within the business profile. | [SEO Mentor — Sz4DmVhOpxo @ 00:07:26] |
+| Choose prominent and lower-volume terms from existing profile searches. | Collect twenty prominent keywords and twenty lower-volume keywords for the described campaign. | [Chris Palmer SEO — fSK1KM3C6uQ @ 00:03:24] |
+| Separate purchase-intent searches from brand and geographic search terms. | Organize researched terms into money, city, branded, and long-tail keyword groups. | [Map Ranking — a_7c98JU32w @ 00:09:07] |
+| Disable simulated directions when the business has no physical address. | The speaker says direction requests otherwise confuse the software for that business. | [Map Ranking — a_7c98JU32w @ 00:14:18] |
+| Distinguish near-pack experiments from businesses ranking on later pages. | Ganesh reports less help on pages three or four than near the map pack. | [Saravanan Ganesh — xK_ECvcYJ9M @ 00:06:00] |
 
 ## Keep the practitioners' disagreements, limits, and checks visible
 
@@ -108,12 +108,12 @@ Real Estate SEO & Web Design prioritizes buyer and seller intent over traffic vo
 
 | Issue to distinguish | Speaker's check or reported observation | Expert Source |
 | --- | --- | --- |
-| Separate a short-term ranking increase from an enduring change. | A tracked client returned to its earlier position about a month after stopping. | The Blueprint Training ([CqByHRKo8mo @ 00:09:46]) |
-| Do not equate improved engagement numbers with additional customers. | The discussion warns that clicks and impressions can rise without more clients. | The Blueprint Training ([CqByHRKo8mo @ 00:09:04]) |
-| Check whether the business was open during ranking scans. | Map Ranking says scans conducted while closed produce altered ranking results. | Map Ranking ([a_7c98JU32w @ 00:04:26]) |
-| Distinguish established optimized profiles from newly created business listings. | Map Ranking advises against its tactic for brand-new listings or listings with zero SEO. | Map Ranking ([uH-42eKssR4 @ 00:04:34]) |
-| Keep the keyword appearance increase separate from automatic extra clicks. | Palmer says the average click rate should remain within its normal range. | Chris Palmer SEO ([fSK1KM3C6uQ @ 00:04:01]) |
-| Avoid choosing irrelevant additional categories merely to fill available slots. | Ulku prefers fewer relevant categories over adding categories unrelated to the primary category. | Caleb Ulku ([nW4AstHjEtc @ 00:03:26]) |
+| Separate a short-term ranking increase from an enduring change. | A tracked client returned to its earlier position about a month after stopping. | [The Blueprint Training — CqByHRKo8mo @ 00:09:46] |
+| Do not equate improved engagement numbers with additional customers. | The discussion warns that clicks and impressions can rise without more clients. | [The Blueprint Training — CqByHRKo8mo @ 00:09:04] |
+| Check whether the business was open during ranking scans. | Map Ranking says scans conducted while closed produce altered ranking results. | [Map Ranking — a_7c98JU32w @ 00:04:26] |
+| Distinguish established optimized profiles from newly created business listings. | Map Ranking advises against its tactic for brand-new listings or listings with zero SEO. | [Map Ranking — uH-42eKssR4 @ 00:04:34] |
+| Keep the keyword appearance increase separate from automatic extra clicks. | Palmer says the average click rate should remain within its normal range. | [Chris Palmer SEO — fSK1KM3C6uQ @ 00:04:01] |
+| Avoid choosing irrelevant additional categories merely to fill available slots. | Ulku prefers fewer relevant categories over adding categories unrelated to the primary category. | [Caleb Ulku — nW4AstHjEtc @ 00:03:26] |
 
 > **OPERATOR GATE — Practitioner-stated checks before interpreting or extending the work**
 > 

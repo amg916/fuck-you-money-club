@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-The operators converge on a practical product: answer repetitive questions from business-specific knowledge, connect the workflows that finish the job, and hand difficult conversations to people with context intact. Travis Wardrop sells missed-call recovery at $300 monthly; Sohaib demonstrates branded messaging agents, appointment booking, recurring plans, and credit markups. AIWealthPath starts with ten recurring questions and a weekly twenty-minute review. Platform preferences split by workload: Zendesk for structured operations, Intercom for conversational support, and Tidio for small stores. AI Tool Lab favors Tidio on small-store economics, while Daniel Davidson favors SparrowDesk and Gorgias for different operating needs. The sharpest disagreements concern billing: seats, outcomes, conversations, tickets, and credits do not describe the same thing, and several speakers identify charges that survive an unsuccessful answer. [Daniel Davidson — GYTt2lhl7Ms @ 00:09:11]
+The operators converge on a practical product: answer repetitive questions from business-specific knowledge, connect the workflows that finish the job, and hand difficult conversations to people with context intact. Travis Wardrop sells missed-call recovery at $300 monthly; Sohaib demonstrates branded messaging agents, appointment booking, recurring plans, and credit markups. AIWealthPath starts with ten recurring questions and a weekly twenty-minute review. Platform preferences split by workload: Zendesk for structured operations, Intercom for conversational support, and Tidio for small stores. AI Tool Lab favors Tidio on small-store economics, while Daniel Davidson favors SparrowDesk and Gorgias for different operating needs. The sharpest disagreements concern billing: seats, outcomes, conversations, tickets, and credits do not describe the same thing, and several speakers identify charges that survive an unsuccessful answer. [Daniel Davidson — GYTt2lhl7Ms @ 00:09:11] [Travis Wardrop — CDVbVmBQVyc @ 00:02:04]
 
 ### Key Metrics
 
@@ -29,12 +29,12 @@ The agency offer is an operating outcome that the owner recognizes. Travis Wardr
 
 | Foundation | Practitioner operating instruction | Expert Source |
 | --- | --- | --- |
-| Begin with repeated customer questions rather than an empty agent. | Audit existing messages and identify repetitive work before configuring the support setup. | Ventra Technologies ([b5pi4BcdrKk @ 00:03:29]) |
-| Write business answers once with the actual operating details. | Include delivery times, delivery costs, refund rules, prices, hours, and contact details. | AIWealthPath ([JKmSoDIpfdI @ 00:01:04]) |
-| Create the knowledge resources before building the customer-facing agent. | Add product and business articles to Zendesk Knowledge and activate the help center. | Stewart Gauld ([nMMWXxBsH2o @ 00:02:18]) |
-| Connect operational systems when answering alone does not finish work. | Zendesk's gift-return example locates an order and processes an exchange with backend updates. | Zendesk ([mnFYeyoS2r8 @ 00:01:14]) |
-| Make human escalation carry the conversation rather than restart it. | After two unsuccessful answers, transfer immediately with the whole conversation attached. | AIWealthPath ([JKmSoDIpfdI @ 00:03:16]) |
-| Sell the owner's desired result instead of the underlying model. | Sohaib pitches messages answered and calls booked so leads do not wait until morning. | Sohaib ([lvzJJWDX0ec @ 00:08:20]) |
+| Begin with repeated customer questions rather than an empty agent. | Audit existing messages and identify repetitive work before configuring the support setup. | [Ventra Technologies — b5pi4BcdrKk @ 00:03:29] |
+| Write business answers once with the actual operating details. | Include delivery times, delivery costs, refund rules, prices, hours, and contact details. | [AIWealthPath — JKmSoDIpfdI @ 00:01:04] |
+| Create the knowledge resources before building the customer-facing agent. | Add product and business articles to Zendesk Knowledge and activate the help center. | [Stewart Gauld — nMMWXxBsH2o @ 00:02:18] |
+| Connect operational systems when answering alone does not finish work. | Zendesk's gift-return example locates an order and processes an exchange with backend updates. | [Zendesk — mnFYeyoS2r8 @ 00:01:14] |
+| Make human escalation carry the conversation rather than restart it. | After two unsuccessful answers, transfer immediately with the whole conversation attached. | [AIWealthPath — JKmSoDIpfdI @ 00:03:16] |
+| Sell the owner's desired result instead of the underlying model. | Sohaib pitches messages answered and calls booked so leads do not wait until morning. | [Sohaib — lvzJJWDX0ec @ 00:08:20] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ Sohaib's DM Champ agency build places each client in a separate account under th
 
 | Offer or platform | Exact quoted commercial mechanic | Expert Source |
 | --- | --- | --- |
-| Wardrop's branded local-business automation offer uses a recurring client fee. | The stated selling range is $300–$500 monthly per client for software-fulfilled AI solutions. | Travis Wardrop ([CDVbVmBQVyc @ 00:02:04]) |
-| DM Champ's entry agency plan includes accounts and shared credits. | Sohaib quotes $297 monthly with 1,000 credits and ten client accounts included. | Sohaib ([lvzJJWDX0ec @ 00:06:50]) |
-| DM Champ's larger agency option changes account expansion economics. | Agency Unlimited is $497 monthly with 2,500 credits; extra entry-plan clients cost $27 monthly. | Sohaib ([lvzJJWDX0ec @ 00:07:10]) |
-| Intercom Essential seats and Fin outcomes are separate billed components. | AI Tools for Business quotes $29 yearly-billed seats plus $0.99 per successful Fin outcome. | AI Tools for Business ([T6Ij8zqR4Bo @ 00:01:13]) |
-| Tidio Starter and ongoing Lyro usage are separate purchased components. | AI Tools for Business quotes approximately $68 combined: $29 Starter plus $39 Lyro. | AI Tools for Business ([T6Ij8zqR4Bo @ 00:04:33]) |
-| Corby's quoted flat-rate alternative removes the per-resolution charging structure. | Rocket Research quotes $99 monthly with unlimited AI conversations, unlimited teammates, and no resolution fees. | Rocket Research ([swIGkbLXEdM @ 00:00:19]) |
+| Wardrop's branded local-business automation offer uses a recurring client fee. | The stated selling range is $300–$500 monthly per client for software-fulfilled AI solutions. | [Travis Wardrop — CDVbVmBQVyc @ 00:02:04] |
+| DM Champ's entry agency plan includes accounts and shared credits. | Sohaib quotes $297 monthly with 1,000 credits and ten client accounts included. | [Sohaib — lvzJJWDX0ec @ 00:06:50] |
+| DM Champ's larger agency option changes account expansion economics. | Agency Unlimited is $497 monthly with 2,500 credits; extra entry-plan clients cost $27 monthly. | [Sohaib — lvzJJWDX0ec @ 00:07:10] |
+| Intercom Essential seats and Fin outcomes are separate billed components. | AI Tools for Business quotes $29 yearly-billed seats plus $0.99 per successful Fin outcome. | [AI Tools for Business — T6Ij8zqR4Bo @ 00:01:13] |
+| Tidio Starter and ongoing Lyro usage are separate purchased components. | AI Tools for Business quotes approximately $68 combined: $29 Starter plus $39 Lyro. | [AI Tools for Business — T6Ij8zqR4Bo @ 00:04:33] |
+| Corby's quoted flat-rate alternative removes the per-resolution charging structure. | Rocket Research quotes $99 monthly with unlimited AI conversations, unlimited teammates, and no resolution fees. | [Rocket Research — swIGkbLXEdM @ 00:00:19] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ The pricing accounts contain disagreements that should remain attached to their 
 
 | Decision or contrast | Side-by-side practitioner positions | Expert Source |
 | --- | --- | --- |
-| Choose structured case handling or conversational engagement as the primary workflow. | Jake favors Zendesk's ticketing depth; SparrowDesk contrasts its case structure with Intercom's messaging-first experience. | Jake's Tech Lab ([vSmuuzicQUU @ 00:00:49]); SparrowDesk ([db2s9r04icM @ 00:00:14]) |
-| Separate an initial knowledge agent from a complex support implementation. | Zendesk describes quick help-center setup; Davidson describes weeks or months for heavier Zendesk operations. | Zendesk ([mnFYeyoS2r8 @ 00:01:50]); Daniel Davidson ([GYTt2lhl7Ms @ 00:06:52]) |
-| Distinguish the strongest tested answers from the preferred small-store bill. | AI Tool Lab calls Fin the best answering bot but ranks Tidio first for small-store economics. | AI Tool Lab ([9wewuc4s038 @ 00:03:18]); AI Tool Lab ([9wewuc4s038 @ 00:06:30]) |
-| Gorgias gains storefront control while retaining its ticket-volume cost exposure. | Davidson recommends direct storefront control; AI Tool Lab penalizes the simultaneous AI and ticket meters. | Daniel Davidson ([GYTt2lhl7Ms @ 00:09:11]); AI Tool Lab ([9wewuc4s038 @ 00:02:40]) |
-| Zendesk's predictable-seat description conflicts with the more detailed usage-billing account. | SparrowDesk emphasizes predictable per-agent pricing; AI Tools for Business adds allowances and automated-resolution overages. | SparrowDesk ([db2s9r04icM @ 00:01:02]); AI Tools for Business ([T6Ij8zqR4Bo @ 00:02:53]) |
-| Existing CRM integration supplies an alternative to switching for a standalone bot. | Toolstack favors Breeze for existing HubSpot users; Simply Contact offers human-plus-AI outsourcing instead of software alone. | Toolstack ([aNlthYD5fPY @ 00:03:03]); Simply Contact ([DcDfJRzuZNI @ 00:00:19]) |
+| Choose structured case handling or conversational engagement as the primary workflow. | Jake favors Zendesk's ticketing depth; SparrowDesk contrasts its case structure with Intercom's messaging-first experience. | [Jake's Tech Lab — vSmuuzicQUU @ 00:00:49]; [SparrowDesk — db2s9r04icM @ 00:00:14] |
+| Separate an initial knowledge agent from a complex support implementation. | Zendesk describes quick help-center setup; Davidson describes weeks or months for heavier Zendesk operations. | [Zendesk — mnFYeyoS2r8 @ 00:01:50]; [Daniel Davidson — GYTt2lhl7Ms @ 00:06:52] |
+| Distinguish the strongest tested answers from the preferred small-store bill. | AI Tool Lab calls Fin the best answering bot but ranks Tidio first for small-store economics. | [AI Tool Lab — 9wewuc4s038 @ 00:03:18]; [AI Tool Lab — 9wewuc4s038 @ 00:06:30] |
+| Gorgias gains storefront control while retaining its ticket-volume cost exposure. | Davidson recommends direct storefront control; AI Tool Lab penalizes the simultaneous AI and ticket meters. | [Daniel Davidson — GYTt2lhl7Ms @ 00:09:11]; [AI Tool Lab — 9wewuc4s038 @ 00:02:40] |
+| Zendesk's predictable-seat description conflicts with the more detailed usage-billing account. | SparrowDesk emphasizes predictable per-agent pricing; AI Tools for Business adds allowances and automated-resolution overages. | [SparrowDesk — db2s9r04icM @ 00:01:02]; [AI Tools for Business — T6Ij8zqR4Bo @ 00:02:53] |
+| Existing CRM integration supplies an alternative to switching for a standalone bot. | Toolstack favors Breeze for existing HubSpot users; Simply Contact offers human-plus-AI outsourcing instead of software alone. | [Toolstack — aNlthYD5fPY @ 00:03:03]; [Simply Contact — DcDfJRzuZNI @ 00:00:19] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ Sohaib identifies four agency-specific money leaks. Trial credits leave the agen
 
 | Failure mode or test boundary | Practitioner finding and concrete check | Expert Source |
 | --- | --- | --- |
-| The landscaping agent did not know when someone could visit. | During Wardrop's test, it acknowledged missing availability and promised team follow-up instead of giving a time. | Travis Wardrop ([CDVbVmBQVyc @ 00:09:47]) |
-| Fin's bill can treat customer silence as an assumed resolution. | AI Tool Lab says twenty-four hours without a customer response can trigger the $0.99 outcome charge. | AI Tool Lab ([9wewuc4s038 @ 00:03:57]) |
-| A Lyro conversation can cost money without resolving the customer's problem. | AI Tool Lab says paid Lyro usage bills conversations joined rather than only successful resolutions. | AI Tool Lab ([9wewuc4s038 @ 00:06:49]) |
-| The free Lyro allocation does not replenish like the general plan allowance. | AI Tools for Business distinguishes fifty monthly free-plan conversations from the one-time fifty-conversation Lyro grant. | AI Tools for Business ([T6Ij8zqR4Bo @ 00:04:13]) |
-| Agency trials and depleted shared credits can consume money or stop sales. | Sohaib says trial credits debit immediately and an insufficient agency pool blocks new buyer signups. | Sohaib ([lvzJJWDX0ec @ 00:07:48]) |
-| Manual client settings can create continued usage or disappear at renewal. | Set reselling allowance to zero and place needed features in the plan rather than manual overrides. | Sohaib ([lvzJJWDX0ec @ 00:08:03]) |
+| The landscaping agent did not know when someone could visit. | During Wardrop's test, it acknowledged missing availability and promised team follow-up instead of giving a time. | [Travis Wardrop — CDVbVmBQVyc @ 00:09:47] |
+| Fin's bill can treat customer silence as an assumed resolution. | AI Tool Lab says twenty-four hours without a customer response can trigger the $0.99 outcome charge. | [AI Tool Lab — 9wewuc4s038 @ 00:03:57] |
+| A Lyro conversation can cost money without resolving the customer's problem. | AI Tool Lab says paid Lyro usage bills conversations joined rather than only successful resolutions. | [AI Tool Lab — 9wewuc4s038 @ 00:06:49] |
+| The free Lyro allocation does not replenish like the general plan allowance. | AI Tools for Business distinguishes fifty monthly free-plan conversations from the one-time fifty-conversation Lyro grant. | [AI Tools for Business — T6Ij8zqR4Bo @ 00:04:13] |
+| Agency trials and depleted shared credits can consume money or stop sales. | Sohaib says trial credits debit immediately and an insufficient agency pool blocks new buyer signups. | [Sohaib — lvzJJWDX0ec @ 00:07:48] |
+| Manual client settings can create continued usage or disappear at renewal. | Set reselling allowance to zero and place needed features in the plan rather than manual overrides. | [Sohaib — lvzJJWDX0ec @ 00:08:03] |
 
 > **OPERATOR GATE — Check the escape route, the meter, and the agency pool**
 > 

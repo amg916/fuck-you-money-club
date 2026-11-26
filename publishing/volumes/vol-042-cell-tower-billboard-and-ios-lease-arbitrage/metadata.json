@@ -61,7 +61,7 @@
   "title": "CELL-TOWER, DIGITAL-BILLBOARD & IOS LEASE ARBITRAGE",
   "subtitle": "Sell the rent stream at 16 to 19 times or strike the ROFR and make buyers bid, buy the billboard permit instead of the steel and underwrite at 85% fill, and lease gravel yards, truck stalls and substation-adjacent acres on day-one yield",
   "chapter_count": 12,
-  "total_word_count": 73685,
+  "total_word_count": 74150,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:41:15Z",
+  "updated_at": "2026-11-26T23:39:57Z",
   "provenance_verification": {
     "volume_id": "vol-042-cell-tower-billboard-and-ios-lease-arbitrage",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "12a2bd74106fd075d737a4e9a832d46d97d6e07439c9ffe346ee5d33c27d5968",
+    "content_sha256": "a3b99db146b2f674ccc80efca0f4decedd25ba77bc9186edf4d7723beb0c20d8",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 690,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 220,
+      "operator_plays": 11,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "0f5c777ba2eb7c4ff83b3118fa1cd2a954d1581ac541cae5fd6a2619c251616c",
+    "claim_ledger_sha256": "8410be8b78e23a7452403906bd215f6df248b77fe1738b3b43bdd4f786caf07b",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Practitioners agree a cell tower lease buyout sells the landlord's rent stream through a lease assignment and easement, ",
+        "claim_excerpt": "The sharks are circling, don't become their next meal, and this holds especially true to lease buyout because these tran",
         "references": [
           {
-            "channel": "Acquisition Insider",
-            "video_id": "MtWLazzJb9Y",
-            "cited_sec": 129,
-            "ceil_bound": 453,
-            "lexical_overlap": 46
+            "channel": "Tower Genius",
+            "video_id": "kPzYR4RlrCM",
+            "cited_sec": 202,
+            "ceil_bound": 252,
+            "lexical_overlap": 22
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Average Buyout Multiple of Annual Rent Roughly 16 to 17.5 times annual cell site rent Steve Casella's rule of thumb for ",
+        "claim_excerpt": "You're not selling your building unless it's like a fee simple sale; property ownership does not change hands, you are a",
+        "references": [
+          {
+            "channel": "Tower Genius",
+            "video_id": "pE5ehBu0C4s",
+            "cited_sec": 111,
+            "ceil_bound": 312,
+            "lexical_overlap": 22
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Take the annual cell phone tower rent, 18,000, multiply it by 17 and a half and you'll get a number of 315,000, and that",
         "references": [
           {
             "channel": "Tower Genius",
             "video_id": "pSGbaA0AbTo",
-            "cited_sec": 32,
-            "ceil_bound": 480,
-            "lexical_overlap": 14
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Aggregator Offer Range vs Shopped Multiple 8 to 15 times (aggregator offers); about 18 times (competitively shopped mult",
-        "references": [
-          {
-            "channel": "Acquisition Insider",
-            "video_id": "MtWLazzJb9Y",
-            "cited_sec": 129,
-            "ceil_bound": 453,
-            "lexical_overlap": 28
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Buyer vs Owner Discount Rates 8 to 12% (aggregators) vs 4 to 6% (owner-side valuations) At 8%, an $18,000-a-year lease w",
-        "references": [
-          {
-            "channel": "Acquisition Insider",
-            "video_id": "MtWLazzJb9Y",
-            "cited_sec": 146,
-            "ceil_bound": 453,
-            "lexical_overlap": 24
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Right of First Refusal Price Penalty About $200,000 less on a $2,223,000 rooftop buyout Casella's three-carrier urban ro",
-        "references": [
-          {
-            "channel": "Tower Genius",
-            "video_id": "pSGbaA0AbTo",
-            "cited_sec": 434,
+            "cited_sec": 127,
             "ceil_bound": 480,
             "lexical_overlap": 19
           }
         ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Buyouts are priced as a multiple of annual rent, and aggregator offers commonly cluster between 8 and 15 times.",
+        "references": [
+          {
+            "channel": "Acquisition Insider",
+            "video_id": "MtWLazzJb9Y",
+            "cited_sec": 129,
+            "ceil_bound": 453,
+            "lexical_overlap": 17
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "I always thought that I have what we call real dollars and I'm getting pennies in exchange.",
+        "references": [
+          {
+            "channel": "Nexus Towers",
+            "video_id": "vM7__l_6wgE",
+            "cited_sec": 46,
+            "ceil_bound": 130,
+            "lexical_overlap": 16
+          }
+        ]
       }
-    ]
+    ],
+    "builder_source_sha256": "09a5948f99ed7b033f2e8191"
   }
 }

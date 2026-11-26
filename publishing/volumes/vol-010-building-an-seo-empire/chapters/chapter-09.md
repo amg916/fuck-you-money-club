@@ -28,12 +28,12 @@ These sixteen transcript accounts separate update reporting, observed site movem
 
 | Reported evidence | How the speaker frames its use | Expert Source |
 | --- | --- | --- |
-| The November release is described as a regular global core update. | Treat the two-week rollout as an estimate rather than a completed event. | RustyBrick Barry Schwartz Search Engine Roundtable ([7eYiiLVxrOE @ 00:01:00]) |
-| The comparison period may coincide with unusual Black Friday buying behavior. | Keep seasonal purchasing changes in view when interpreting e-commerce performance. | Kate Smoothy \| SEO Specialist ([zS5xebRUE5Y @ 00:02:29]) |
-| The historical recap separates the core release from Helpful Content. | Do not combine nearby announcements into one account of every movement. | RustyBrick Barry Schwartz Search Engine Roundtable ([GBh1xJ3iSws @ 00:02:23]) |
-| A reported site rebuild and new publishing preceded a sharp decline. | Preserve the site owner's uncertainty about which change caused the loss. | Edward Sturm ([kroDk8LuKtY @ 00:03:01]) |
-| A review project using automation continued receiving traffic during the update. | Record the demonstrated review elements alongside the speaker's survival explanation. | WordsAtScale ([mpV06kMELhI @ 00:02:55]) |
-| The podcast challenges conclusions drawn from clusters of affected affiliate sites. | Inspect replacement results rather than assuming affiliate status explains the decline. | Authority Hacker Podcast ([ePxZx_vQNFo @ 00:16:43]) |
+| The November release is described as a regular global core update. | Treat the two-week rollout as an estimate rather than a completed event. | [RustyBrick Barry Schwartz Search Engine Roundtable — 7eYiiLVxrOE @ 00:01:00] |
+| The comparison period may coincide with unusual Black Friday buying behavior. | Keep seasonal purchasing changes in view when interpreting e-commerce performance. | Kate Smoothy \| [SEO Specialist — zS5xebRUE5Y @ 00:02:29] |
+| The historical recap separates the core release from Helpful Content. | Do not combine nearby announcements into one account of every movement. | [RustyBrick Barry Schwartz Search Engine Roundtable — GBh1xJ3iSws @ 00:02:23] |
+| A reported site rebuild and new publishing preceded a sharp decline. | Preserve the site owner's uncertainty about which change caused the loss. | [Edward Sturm — kroDk8LuKtY @ 00:03:01] |
+| A review project using automation continued receiving traffic during the update. | Record the demonstrated review elements alongside the speaker's survival explanation. | [WordsAtScale — mpV06kMELhI @ 00:02:55] |
+| The podcast challenges conclusions drawn from clusters of affected affiliate sites. | Inspect replacement results rather than assuming affiliate status explains the decline. | [Authority Hacker Podcast — ePxZx_vQNFo @ 00:16:43] |
 
 ## Build the hit-versus-helped comparison at page level
 
@@ -47,12 +47,12 @@ Kate Smoothy | [SEO Specialist — zS5xebRUE5Y @ 00:09:49] moves the investigati
 
 | Diagnostic check | Transcript-grounded action | Expert Source |
 | --- | --- | --- |
-| Establish whether visibility changed before expecting a matching click increase. | Open Search Console search results and begin with total impressions. | BSM - A Denver SEO Company ([2jejTy2fWTg @ 00:02:13]) |
-| Keep the same pages visible in the before-and-after comparison. | Save page clicks and average position for the pre-update baseline week. | Julian Goldie SEO ([HWSpTVX7qMI @ 00:03:46]) |
-| Inspect whether a broader comparison changes the reading of performance. | Compare March 27 through April 2 with the same dates last year. | BSM - A Denver SEO Company ([2jejTy2fWTg @ 00:05:24]) |
-| Read the specific competitor advantages selected by the AI overview. | Compare product-page delivery information and reviews with the competing page. | Kate Smoothy \| SEO Specialist ([zS5xebRUE5Y @ 00:09:49]) |
-| Avoid interpreting every large percentage movement as a major hit. | Consider how few clicks make each individual click a larger percentage. | Edward Sturm ([kroDk8LuKtY @ 00:11:07]) |
-| Require a page assessment to identify its textual support. | Ask for yes, partly, or no, a quoted line, and one fix. | Julian Goldie SEO ([HWSpTVX7qMI @ 00:04:37]) |
+| Establish whether visibility changed before expecting a matching click increase. | Open Search Console search results and begin with total impressions. | [BSM - A Denver SEO Company — 2jejTy2fWTg @ 00:02:13] |
+| Keep the same pages visible in the before-and-after comparison. | Save page clicks and average position for the pre-update baseline week. | [Julian Goldie SEO — HWSpTVX7qMI @ 00:03:46] |
+| Inspect whether a broader comparison changes the reading of performance. | Compare March 27 through April 2 with the same dates last year. | [BSM - A Denver SEO Company — 2jejTy2fWTg @ 00:05:24] |
+| Read the specific competitor advantages selected by the AI overview. | Compare product-page delivery information and reviews with the competing page. | Kate Smoothy \| [SEO Specialist — zS5xebRUE5Y @ 00:09:49] |
+| Avoid interpreting every large percentage movement as a major hit. | Consider how few clicks make each individual click a larger percentage. | [Edward Sturm — kroDk8LuKtY @ 00:11:07] |
+| Require a page assessment to identify its textual support. | Ask for yes, partly, or no, a quoted line, and one fix. | [Julian Goldie SEO — HWSpTVX7qMI @ 00:04:37] |
 
 **SOP — Standard Operating Procedure**
 
@@ -89,12 +89,12 @@ Kate Smoothy | [SEO Specialist — zS5xebRUE5Y @ 00:09:49] moves the investigati
 
 | Practitioner account | Specific proposal or distinction | Expert Source |
 | --- | --- | --- |
-| Campbell's relayed AI-site experiment failed to recover after replacement content. | Report the unsuccessful attempt as the outcome of that particular project. | Edward Sturm ([kroDk8LuKtY @ 00:08:54]) |
-| Automated review pages include screenshots, comparisons, pricing, and review-specific elements. | Examine the actual review workflow described alongside the continuing traffic. | WordsAtScale ([mpV06kMELhI @ 00:03:13]) |
-| A business can publish supporting articles while neglecting its main services. | Prioritize services by business value and the searches customers actually make. | Kasra Dash ([I26NAT6T6Gs @ 00:02:50]) |
-| Concept coverage is examined across connected pages rather than one paragraph. | Compare missing concepts and their contextual connections with competing sources. | Koray Tuğberk GÜBÜR ([DoFTx8z5X2g @ 00:05:16]) |
-| Persistent affiliate-site losses lead the speaker to consider a different model. | Consider the proposed new e-commerce site in the context of Surfside's experience. | Surfside PPC ([0_SAQbGnl3Y @ 00:19:11]) |
-| AI drafting cannot supply the business's actual completed jobs and experiences. | Add genuine photographs, numbers, mistakes, fact checks, and a real name. | True SEO ([y6yAJ9Ocl3U @ 00:03:00]) |
+| Campbell's relayed AI-site experiment failed to recover after replacement content. | Report the unsuccessful attempt as the outcome of that particular project. | [Edward Sturm — kroDk8LuKtY @ 00:08:54] |
+| Automated review pages include screenshots, comparisons, pricing, and review-specific elements. | Examine the actual review workflow described alongside the continuing traffic. | [WordsAtScale — mpV06kMELhI @ 00:03:13] |
+| A business can publish supporting articles while neglecting its main services. | Prioritize services by business value and the searches customers actually make. | [Kasra Dash — I26NAT6T6Gs @ 00:02:50] |
+| Concept coverage is examined across connected pages rather than one paragraph. | Compare missing concepts and their contextual connections with competing sources. | Koray Tuğberk GÜBÜ[R — DoFTx8z5X2g @ 00:05:16] |
+| Persistent affiliate-site losses lead the speaker to consider a different model. | Consider the proposed new e-commerce site in the context of Surfside's experience. | [Surfside PPC — 0_SAQbGnl3Y @ 00:19:11] |
+| AI drafting cannot supply the business's actual completed jobs and experiences. | Add genuine photographs, numbers, mistakes, fact checks, and a real name. | [True SEO — y6yAJ9Ocl3U @ 00:03:00] |
 
 ## Repair demonstrated barriers and keep recovery claims specific
 
@@ -108,12 +108,12 @@ Kate Smoothy | [SEO Specialist — zS5xebRUE5Y @ 00:09:49] moves the investigati
 
 | Check or observed result | Action shown or distinction stated | Expert Source |
 | --- | --- | --- |
-| A page's canonical and indexability can be inspected directly. | Use Detailed SEO to check whether the intended page is self-referencing. | Kasra Dash ([yzNo7jJ8WBE @ 00:05:37]) |
-| Some published pages have few incoming links or none. | Inspect internal-link counts and add relevant connections from existing pages. | Kasra Dash ([yzNo7jJ8WBE @ 00:14:11]) |
-| The demonstrated speed audit improves from 57 to 64. | Record the measured score improvement rather than calling it traffic recovery. | Kasra Dash ([yzNo7jJ8WBE @ 00:22:54]) |
-| Caching changes can accompany mobile design or rendering problems. | Check that JavaScript and CSS remain accessible during mobile rendering. | Kasra Dash ([yzNo7jJ8WBE @ 00:25:38]) |
-| Broken internal links lead to pages returning a 404. | Change the destination, build the intended article, or remove the link. | Kasra Dash ([yzNo7jJ8WBE @ 00:30:07]) |
-| An empty manual-actions report does not explain every ranking decline. | Interpret it as no listed human-issued penalty and continue diagnosis. | Bill Mcintosh ([UGKO4HDAk8w @ 00:09:40]) |
+| A page's canonical and indexability can be inspected directly. | Use Detailed SEO to check whether the intended page is self-referencing. | [Kasra Dash — yzNo7jJ8WBE @ 00:05:37] |
+| Some published pages have few incoming links or none. | Inspect internal-link counts and add relevant connections from existing pages. | [Kasra Dash — yzNo7jJ8WBE @ 00:14:11] |
+| The demonstrated speed audit improves from 57 to 64. | Record the measured score improvement rather than calling it traffic recovery. | [Kasra Dash — yzNo7jJ8WBE @ 00:22:54] |
+| Caching changes can accompany mobile design or rendering problems. | Check that JavaScript and CSS remain accessible during mobile rendering. | [Kasra Dash — yzNo7jJ8WBE @ 00:25:38] |
+| Broken internal links lead to pages returning a 404. | Change the destination, build the intended article, or remove the link. | [Kasra Dash — yzNo7jJ8WBE @ 00:30:07] |
+| An empty manual-actions report does not explain every ranking decline. | Interpret it as no listed human-issued penalty and continue diagnosis. | [Bill Mcintosh — UGKO4HDAk8w @ 00:09:40] |
 
 > **OPERATOR GATE — Checks before a recovery claim or a destructive response**
 > 

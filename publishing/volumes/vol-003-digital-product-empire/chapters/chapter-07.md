@@ -29,16 +29,16 @@ The front end opens the relationship; the next purchase gives the system its lar
 
 | Operating Principle | Practitioner Execution | Expert Source |
 | --- | --- | --- |
-| Recover acquisition spending through a deliberately connected paid offer stack. | Pete sends paid reach toward an offer rather than only a freebie. | Pete McPherson DYEB ([wYKYVjEiqLY @ 00:00:18]) |
-| Compare acquisition cost against spending across the entire customer checkout journey. | Montoya includes the opening purchase, bumps, upsells, and downsells in cart value. | Jonathan Montoya ([lJzDn-Qma9o @ 00:11:00]) |
-| Make the first product solve one specific problem for the intended client. | Mateo requires quick consumption, a quick result, and high-ticket customer relevance. | Mateo \| M31 ([Q4J9fiMh3C0 @ 00:00:35]) |
-| Present a paid opportunity immediately after capturing the new subscriber's interest. | Nick replaces a passive thank-you destination with an offer that can recover advertising. | Nick Tsai ([Mw5p6Dsd_y8 @ 00:00:36]) |
-| Continue beyond checkout when the business ultimately sells higher-ticket personal help. | Pam adds an upsell and a private invitation with video and calendar. | Pam Obasa ([Kgj8rFDeRIs @ 00:06:15]) |
-| Let the next purchase belong to an established affiliate partner when appropriate. | Montoya sends customers toward a partner's challenge, webinar, or sales team. | Jonathan Montoya ([QdGtcnjJSno @ 00:06:21]) |
+| Recover acquisition spending through a deliberately connected paid offer stack. | Pete sends paid reach toward an offer rather than only a freebie. | [Pete McPherson DYEB — wYKYVjEiqLY @ 00:00:18] |
+| Compare acquisition cost against spending across the entire customer checkout journey. | Montoya includes the opening purchase, bumps, upsells, and downsells in cart value. | [Jonathan Montoya — lJzDn-Qma9o @ 00:11:00] |
+| Make the first product solve one specific problem for the intended client. | Mateo requires quick consumption, a quick result, and high-ticket customer relevance. | Mateo \| [M31 — Q4J9fiMh3C0 @ 00:00:35] |
+| Present a paid opportunity immediately after capturing the new subscriber's interest. | Nick replaces a passive thank-you destination with an offer that can recover advertising. | [Nick Tsai — Mw5p6Dsd_y8 @ 00:00:36] |
+| Continue beyond checkout when the business ultimately sells higher-ticket personal help. | Pam adds an upsell and a private invitation with video and calendar. | [Pam Obasa — Kgj8rFDeRIs @ 00:06:15] |
+| Let the next purchase belong to an established affiliate partner when appropriate. | Montoya sends customers toward a partner's challenge, webinar, or sales team. | [Jonathan Montoya — QdGtcnjJSno @ 00:06:21] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
-Start by assembling the actual paid result, then connect the adjacent purchases. Pete's working example is a $27 One Hour Blog Post offer, a $37 Lightning Writing bump, and a $97 Content Everywhere upsell. The opening bundle contains templates and supporting resources, while the bump supplies the writing system and the later course addresses content distribution. Pete first sold a discounted $17 version to ten beta customers, seeking feedback and testimonials before refining the stack [wYKYVjEiqLY @ 00:20:22]. PDAC's offer uses a different ladder: a $27 bundle, a $17 eleven-step conversion checklist, and a $47 seven-day funnel design challenge. The next offer answers what the buyer wants after acquiring the templates, rather than introducing an unrelated subject [oA-5XBJJ1VE @ 00:02:10]. Profitable Talents sketches a $9 sales-page framework with a complementary Kajabi template: the guide helps write the copy, and the template supplies somewhere to place it. People who already build pages can use the guide without the extra purchase [_I5YFl6Ym_k @ 00:21:36]. Max Auren creates their $7 product by preparing a deeper YouTube lesson, publishing a stripped-down free version, and packaging the paid version with extra downloads and existing bonus products [kmRwEjvxk-w @ 00:05:14].
+Start by assembling the actual paid result, then connect the adjacent purchases. Pete's working example is a $27 One Hour Blog Post offer, a $37 Lightning Writing bump, and a $97 Content Everywhere upsell. The opening bundle contains templates and supporting resources, while the bump supplies the writing system and the later course addresses content distribution. Pete first sold a discounted $17 version to ten beta customers, seeking feedback and testimonials before refining the stack [wYKYVjEiqLY @ 00:20:22]. PDAC's offer uses a different ladder: a $27 bundle, a $17 eleven-step conversion checklist, and a $47 seven-day funnel design challenge. The next offer answers what the buyer wants after acquiring the templates, rather than introducing an unrelated subject [oA-5XBJJ1VE @ 00:02:10]. Profitable Talents sketches a $9 sales-page framework with a complementary Kajabi template: the guide helps write the copy, and the template supplies somewhere to place it. People who already build pages can use the guide without the extra purchase [_I5YFl6Ym_k @ 00:21:36]. Max Auren creates their $7 product by preparing a deeper YouTube lesson, publishing a stripped-down free version, and packaging the paid version with extra downloads and existing bonus products [kmRwEjvxk-w @ 00:05:14]. [wYKYVjEiqLY @ 00:19:08]
 
 Jonathan Montoya's Funnel Freedom build separates the learning content from the payment products. Import the SLO funnel and form, create the membership content, then create chargeable products under Payments. A membership lesson can contain only a link to a Google Document; the payment product supplies the name and price used in checkout. Their demonstration gives an upsell a $97 price, a $77 downsell, and a recurring option of three monthly payments of $27 [g9_sJ3XLyHs @ 00:20:23]. At checkout, attach the main product and designate the additional product as a bump. Then open the order-form editor, enable the order bump under Advanced, and select the attached bump product [g9_sJ3XLyHs @ 00:31:04]. Mike at Sell Your Service shows a HighLevel template beginning with an opt-in and a $27 video sales-letter offer; after purchase, their distinctive next page invites the customer to become an affiliate earning the entire front-end sale [_csKVgudVVY @ 00:07:21]. Solo Marketer Funnels demonstrates another implementation in system.io: the opt-in leads to a related offer, checkout can include a bump, and a short yes-or-no upsell page offers a $20 monthly community. Their demonstration also places product hosting and email campaigns inside the same platform [gba265EaF2g @ 00:12:34].
 
@@ -48,12 +48,12 @@ Connect the sale to access and connect the nonbuyer to follow-up. Montoya uses a
 
 | Build Component | Exact Execution or Price | Expert Source |
 | --- | --- | --- |
-| Pete's checkout bump adds a writing system to the initial content tool. | The $27 opening product plus the $37 bump produces a $64 checkout. | Pete McPherson DYEB ([wYKYVjEiqLY @ 00:13:23]) |
-| PDAC follows the template bundle with a checklist and implementation challenge. | The sequence uses a $27 bundle, $17 checklist, and $47 challenge. | PDAC Media & Marketing ([oA-5XBJJ1VE @ 00:02:45]) |
-| Funnel Freedom assigns alternate payment options to the same upsell product. | Montoya demonstrates $97 upfront, $77 discounted, or three monthly $27 payments. | Jonathan Montoya ([g9_sJ3XLyHs @ 00:20:23]) |
-| Funnel Freedom checkout requires both a product designation and editor configuration. | Attach the bump product, then enable the order bump inside Advanced settings. | Jonathan Montoya ([g9_sJ3XLyHs @ 00:31:04]) |
-| The HighLevel purchase path becomes an invitation to promote the same offer. | Mike collects affiliate details and generates a special link for attributable referrals. | Sell Your Service ([_csKVgudVVY @ 00:08:08]) |
-| The system.io demonstration uses a recurring community as its next offer. | A short post-purchase page offers the relevant community for $20 per month. | Solo Marketer Funnels ([gba265EaF2g @ 00:12:34]) |
+| Pete's checkout bump adds a writing system to the initial content tool. | The $27 opening product plus the $37 bump produces a $64 checkout. | [Pete McPherson DYEB — wYKYVjEiqLY @ 00:13:23] |
+| PDAC follows the template bundle with a checklist and implementation challenge. | The sequence uses a $27 bundle, $17 checklist, and $47 challenge. | [PDAC Media & Marketing — oA-5XBJJ1VE @ 00:02:45] |
+| Funnel Freedom assigns alternate payment options to the same upsell product. | Montoya demonstrates $97 upfront, $77 discounted, or three monthly $27 payments. | [Jonathan Montoya — g9_sJ3XLyHs @ 00:20:23] |
+| Funnel Freedom checkout requires both a product designation and editor configuration. | Attach the bump product, then enable the order bump inside Advanced settings. | [Jonathan Montoya — g9_sJ3XLyHs @ 00:31:04] |
+| The HighLevel purchase path becomes an invitation to promote the same offer. | Mike collects affiliate details and generates a special link for attributable referrals. | [Sell Your Service — _csKVgudVVY @ 00:08:08] |
+| The system.io demonstration uses a recurring community as its next offer. | A short post-purchase page offers the relevant community for $20 per month. | [Solo Marketer Funnels — gba265EaF2g @ 00:12:34] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ Budget, payback timing, and sales-page length also divide the playbooks. Fazio c
 
 | Decision | Side-by-Side Practitioner Positions | Expert Source |
 | --- | --- | --- |
-| Choose whether the post-purchase destination sells more or recruits a promoter. | Mike offers full front-end commissions; Pete presents a larger training upsell instead. | Sell Your Service ([_csKVgudVVY @ 00:04:37]); Pete McPherson DYEB ([wYKYVjEiqLY @ 00:14:36]) |
-| Choose whether cold traffic encounters a free resource before the paid offer. | Fazio rejects cold lead magnets; Matt also teaches a lead-magnet-first paid invitation. | Daniel Fazio ([By4MPc6yyFA @ 00:16:23]); Matt from Growbo ([ZWpExzy5MUg @ 00:07:06]) |
-| Distinguish immediate acquisition recovery from recovery through several days of follow-up. | Fazio wants immediate cash recovery; Solo Marketer allows an automated multi-day payback. | Daniel Fazio ([By4MPc6yyFA @ 00:03:12]); Solo Marketer Funnels ([gba265EaF2g @ 00:00:46]) |
-| Set refund treatment according to the practitioner's actual product and selling approach. | Pete refuses immediate-tool refunds; Solo Marketer favors reassurance even for digital products. | Pete McPherson DYEB ([wYKYVjEiqLY @ 00:12:26]); Solo Marketer Funnels ([gba265EaF2g @ 00:12:03]) |
-| Keep small digital-product advertising tests separate from Fazio's agency acquisition budgets. | Max suggests $20 or $30 daily; Fazio calls $200 daily the minimum. | Max Auren ([kmRwEjvxk-w @ 00:07:59]); Daniel Fazio ([By4MPc6yyFA @ 00:16:34]) |
-| Match the amount of sales persuasion to the speaker's traffic and offer. | Mateo skips long creator stories; Online Business Made Easy teaches Star, Story, Solution. | Mateo \| M31 ([Q4J9fiMh3C0 @ 00:03:45]); Online Business Made Easy ([swjcIFF0Ehs @ 00:06:32]) |
+| Choose whether the post-purchase destination sells more or recruits a promoter. | Mike offers full front-end commissions; Pete presents a larger training upsell instead. | [Sell Your Service — _csKVgudVVY @ 00:04:37]; [Pete McPherson DYEB — wYKYVjEiqLY @ 00:14:36] |
+| Choose whether cold traffic encounters a free resource before the paid offer. | Fazio rejects cold lead magnets; Matt also teaches a lead-magnet-first paid invitation. | [Daniel Fazio — By4MPc6yyFA @ 00:16:23]; [Matt from Growbo — ZWpExzy5MUg @ 00:07:06] |
+| Distinguish immediate acquisition recovery from recovery through several days of follow-up. | Fazio wants immediate cash recovery; Solo Marketer allows an automated multi-day payback. | [Daniel Fazio — By4MPc6yyFA @ 00:03:12]; [Solo Marketer Funnels — gba265EaF2g @ 00:00:46] |
+| Set refund treatment according to the practitioner's actual product and selling approach. | Pete refuses immediate-tool refunds; Solo Marketer favors reassurance even for digital products. | [Pete McPherson DYEB — wYKYVjEiqLY @ 00:12:26]; [Solo Marketer Funnels — gba265EaF2g @ 00:12:03] |
+| Keep small digital-product advertising tests separate from Fazio's agency acquisition budgets. | Max suggests $20 or $30 daily; Fazio calls $200 daily the minimum. | [Max Auren — kmRwEjvxk-w @ 00:07:59]; [Daniel Fazio — By4MPc6yyFA @ 00:16:34] |
+| Match the amount of sales persuasion to the speaker's traffic and offer. | Mateo skips long creator stories; Online Business Made Easy teaches Star, Story, Solution. | Mateo \| [M31 — Q4J9fiMh3C0 @ 00:03:45]; [Online Business Made Easy — swjcIFF0Ehs @ 00:06:32] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ Scaling exposes numbers that a cheap opt-in or successful checkout can hide. In 
 
 | Observed Problem | Reported Response or Consequence | Expert Source |
 | --- | --- | --- |
-| A client's thirty-day challenge made moving buyers into high-ticket unusually difficult. | Mateo emphasizes quick consumption and an easy result before the next purchase. | Mateo \| M31 ([Q4J9fiMh3C0 @ 00:01:52]) |
-| Some buyers requested refunds after recognizing content already watched on YouTube. | Max reports approximately five such refunds across thousands of paid product sales. | Max Auren ([kmRwEjvxk-w @ 00:06:04]) |
-| A done-for-you service trial failed to perform like earlier introductory products. | Matt attributes the problem to subscription hesitation and prospects preferring a demo. | Matt from Growbo ([ZWpExzy5MUg @ 00:12:31]) |
-| An order bump failed to respond during a live dummy-account demonstration. | The presenter identified an unconnected payment processor as the missing setup. | Solo Marketer Funnels ([gba265EaF2g @ 00:11:02]) |
-| An ad-account shutdown interrupted a template bundle already generating daily sales. | PDAC returned to organic content and concentrated on building a personal brand. | PDAC Media & Marketing ([oA-5XBJJ1VE @ 00:00:19]) |
-| Raising a working campaign's budget repeatedly reduced the client's advertising performance. | Bjerk preserved the working campaign and tested expansion through additional campaigns. | Mariana Henninger ([Ii70ybaGJ68 @ 00:31:00]) |
+| A client's thirty-day challenge made moving buyers into high-ticket unusually difficult. | Mateo emphasizes quick consumption and an easy result before the next purchase. | Mateo \| [M31 — Q4J9fiMh3C0 @ 00:01:52] |
+| Some buyers requested refunds after recognizing content already watched on YouTube. | Max reports approximately five such refunds across thousands of paid product sales. | [Max Auren — kmRwEjvxk-w @ 00:06:04] |
+| A done-for-you service trial failed to perform like earlier introductory products. | Matt attributes the problem to subscription hesitation and prospects preferring a demo. | [Matt from Growbo — ZWpExzy5MUg @ 00:12:31] |
+| An order bump failed to respond during a live dummy-account demonstration. | The presenter identified an unconnected payment processor as the missing setup. | [Solo Marketer Funnels — gba265EaF2g @ 00:11:02] |
+| An ad-account shutdown interrupted a template bundle already generating daily sales. | PDAC returned to organic content and concentrated on building a personal brand. | [PDAC Media & Marketing — oA-5XBJJ1VE @ 00:00:19] |
+| Raising a working campaign's budget repeatedly reduced the client's advertising performance. | Bjerk preserved the working campaign and tested expansion through additional campaigns. | [Mariana Henninger — Ii70ybaGJ68 @ 00:31:00] |
 
 > **OPERATOR GATE — Checks before calling the machine self-liquidating**
 > 

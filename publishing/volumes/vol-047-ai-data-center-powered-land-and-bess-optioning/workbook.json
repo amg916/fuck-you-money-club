@@ -8,7 +8,7 @@
       "worksheet_id": "ws-01",
       "number": 1,
       "title": "Powered Land Qualification and Hyperscale Load Economics",
-      "purpose": "Screen a candidate parcel against the rule that power is the site and acreage follows. This worksheet tests acreage, utility capacity, run-out costs, redundancy, site control, build economics and long-lead gear before any study fee or option payment leaves the account.",
+      "purpose": "Screen a candidate parcel against the rule that power is the site and acreage follows. This worksheet tests acreage, utility capacity, run-out costs, redundancy, site control, build economics and long-lead gear before any study fee or option payment leaves the account. [dTHn2ejpXvM @ 00:08:17] [National Grid Distributed Generation — KxAPuQUu_II @ 00:10:39]",
       "chapter_ref": "Q1-Q2",
       "instructions": [
         "Start from available megawatts and work backward to land, fiber, water and gas; never begin with the parcel.",
@@ -85,7 +85,7 @@
       "worksheet_id": "ws-02",
       "number": 2,
       "title": "Large-Load Interconnection and Cluster Cost Exposure",
-      "purpose": "Map the interconnection path in PJM, ERCOT or a cluster-study region, and size the cash, evidence and equipment commitments each path demands. The worksheet forces a priced view of security, forecast discounting, ride-through, registration and withdrawal exposure.",
+      "purpose": "Map the interconnection path in PJM, ERCOT or a cluster-study region, and size the cash, evidence and equipment commitments each path demands. The worksheet forces a priced view of security, forecast discounting, ride-through, registration and withdrawal exposure. [THE PHYSICAL LAYER — v5uOMJOzPbk @ 00:04:55] [s-MjCamBeVI @ 00:05:26]",
       "chapter_ref": "Q3-Q4",
       "instructions": [
         "Size every filing in the unit the operator counts, such as UCAP for PJM expedited requests, never nameplate.",
@@ -162,7 +162,7 @@
       "worksheet_id": "ws-03",
       "number": 3,
       "title": "Wholesale Market Read, Queue Wait Cost and Headroom Discovery",
-      "purpose": "Translate grid-operator rules, nodal prices and queue attrition into a dated cost of waiting, then locate real headroom on hosting capacity and POI heat maps. The worksheet pairs market revenue logic with substation and ground diligence for both load and BESS sites.",
+      "purpose": "Translate grid-operator rules, nodal prices and queue attrition into a dated cost of waiting, then locate real headroom on hosting capacity and POI heat maps. The worksheet pairs market revenue logic with substation and ground diligence for both load and BESS sites. [BXuRdYxfF2k @ 00:04:17] [u_aIABsRd0A @ 00:04:13]",
       "chapter_ref": "Q5-Q6",
       "instructions": [
         "Quote every queue number and map value with its snapshot or refresh date.",

@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Grid-side operators converge on one brutal fact: the plug, not the panel or the chip, sets the clock. Berkeley Lab figures cited by THE PHYSICAL LAYER, The Pharos Project and Wattlore put the median 2025 build at 61 months from request to commercial operation, with only 13% of 2000-2020 requested capacity ever switching on. US Energy Weekly walks ERCOT's GIS Report, GINR tracking and a roughly 19-month on-paper study path, while Keentel, Modo Energy and US Energy Weekly break down nodal LMP, System Lambda, ORDC adders and the $5,000/MWh cap that set revenue in an energy-only market. PJM and CME Group frame the capacity-market alternative. Speakers split on queue counts, node counts, cost allocation and whether Order 2023 has sped anything up, and Wattlore's $598 million upgrade bill shows what waiting can cost. [THE PHYSICAL LAYER — v5uOMJOzPbk @ 00:04:55]
+Grid-side operators converge on one brutal fact: the plug, not the panel or the chip, sets the clock. Berkeley Lab figures cited by THE PHYSICAL LAYER, The Pharos Project and Wattlore put the median 2025 build at 61 months from request to commercial operation, with only 13% of 2000-2020 requested capacity ever switching on. US Energy Weekly walks ERCOT's GIS Report, GINR tracking and a roughly 19-month on-paper study path, while Keentel, Modo Energy and US Energy Weekly break down nodal LMP, System Lambda, ORDC adders and the $5,000/MWh cap that set revenue in an energy-only market. PJM and CME Group frame the capacity-market alternative. Speakers split on queue counts, node counts, cost allocation and whether Order 2023 has sped anything up, and Wattlore's $598 million upgrade bill shows what waiting can cost. [THE PHYSICAL LAYER — v5uOMJOzPbk @ 00:04:55] [sxulqIJRZrM @ 00:01:51] [CDd-hsI3tKQ @ 00:02:51]
 
 ### Key Metrics
 
@@ -15,7 +15,7 @@ Grid-side operators converge on one brutal fact: the plug, not the panel or the 
 | Median request-to-operation wait for projects built in 2025 | 61 months (vs 36 months in 2015 and 22 months in 2008) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [THE PHYSICAL LAYER — v5uOMJOzPbk @ 00:04:02] |
 | Share of 2000-2020 requested capacity online by end-2025 | About 13% online; 75% withdrawn | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Pharos Project — Br7K7fGD4uk @ 00:01:29] |
 | ERCOT generation interconnection queue size | Nearly 2,000 projects totaling 432 GW | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [US Energy Weekly — DzkVggOvJGs @ 00:00:01] |
-| Network upgrade bill assigned to one 51 MW solar farm | $598 million total, more than $11,000 per kW | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Wattlore — CDd-hsI3tKQ @ 00:04:14] |
+| Network upgrade bill assigned to one 51 MW solar farm | $598 million total, more than $11,000 per kW | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Wattlore — CDd-hsI3tKQ @ 00:04:14] [CDd-hsI3tKQ @ 00:01:28] |
 
 ## The Practitioner Consensus
 
@@ -25,17 +25,17 @@ The queue verdict is unanimous and ugly. THE PHYSICAL LAYER, quoting Berkeley La
 
 On market plumbing, the speakers agree on the menu even where they disagree on the recipe. CME Group says each ISO/RTO typically runs four markets, energy, capacity, financial transmission rights and ancillary services, with the energy market split into a day-ahead auction and a real-time market cleared in five-minute to half-hour increments and priced by LMP at each node [dYvEG3uQzsQ @ 00:01:31]. PJM's own channel describes its version: a daily least-cost pick of resources using weather forecasts, generator availability and transmission outages, a capacity market that secures power three years forward, and regulation plus synchronized and non-synchronized reserves for short-notice shocks [ulpPgF6UT1E @ 00:00:23]. Keentel Engineering confirms ERCOT runs the same day-ahead and real-time pair, with four ancillary services holding frequency at 60 hertz, but no capacity market, so generators are paid only for power produced [AgfRaZtdbh8 @ 00:00:31]. The demand pressure behind all of it is not disputed. THE PHYSICAL LAYER cites a Department of Energy report by Berkeley Lab showing US data centers used 176 TWh in 2023, about 4.4% of national electricity and up from 58 TWh in 2014, with 325 to 580 TWh modeled for 2028, and warns that when demand outruns new supply, existing capacity becomes more valuable [v5uOMJOzPbk @ 00:06:17].
 
-**Where the grid-operator and market practitioners line up**
+**Where the grid-operator and market practitioners line up [CDd-hsI3tKQ @ 00:02:51]**
 
 | Consensus Point | What The Practitioners State | Figures On Record | Expert Source |
 | --- | --- | --- | --- |
-| The US runs three separate interconnections, not one grid | Power flows freely within each AC interconnection but only limited connections exist between them | Eastern Interconnection covers roughly two-thirds of the country and about 250 million people | Infrastructure explained ([Cym8njcfsfQ @ 00:00:38]) |
-| ERCOT answers to Texas regulators, not to FERC | No synchronous AC ties to the Eastern or Western interconnections, so the PUCT holds final say | One of nine ISOs and RTOs as of early 2024, the only US operator outside FERC | Modo Energy ([ijPF1Cwm0wA @ 00:01:29]) |
-| Interconnection waits have nearly tripled since 2008 | The median project built in 2025 spent 61 months between request and commercial operation | 36 months for projects built in 2015 and 22 months for projects built in 2008 | THE PHYSICAL LAYER ([v5uOMJOzPbk @ 00:04:02]) |
-| Most queued capacity never becomes a running plant | Of capacity requested from 2000 to 2020, only a small fraction had switched on by end-2025 | 13% online, 75% withdrawn, and withdrawal above 40% even after signing an agreement | The Pharos Project ([Br7K7fGD4uk @ 00:01:51]) |
-| Grid upgrades, not the plant itself, drive the connection bill | A 51 MW New Jersey solar farm's own wire cost $6.4 million against about $592 million in upgrades | $598 million total from a PJM study, more than $11,000 per kilowatt of capacity | Wattlore ([CDd-hsI3tKQ @ 00:00:19]) |
-| ISOs and RTOs run layered wholesale markets in parallel | Energy, capacity, financial transmission rights and ancillary services, with day-ahead and real-time energy | Real-time increments range from five minutes up to half an hour across operators | CME Group ([dYvEG3uQzsQ @ 00:01:31]) |
-| Capacity markets pay generators for standing ready, outside ERCOT | PJM secures enough power three years ahead to stimulate investment in existing and new generation | Delivery horizon set three years into the future for consumer reliability needs | pjminterconnection ([ulpPgF6UT1E @ 00:00:23]) |
+| The US runs three separate interconnections, not one grid | Power flows freely within each AC interconnection but only limited connections exist between them | Eastern Interconnection covers roughly two-thirds of the country and about 250 million people | [Infrastructure explained — Cym8njcfsfQ @ 00:00:38] |
+| ERCOT answers to Texas regulators, not to FERC | No synchronous AC ties to the Eastern or Western interconnections, so the PUCT holds final say | One of nine ISOs and RTOs as of early 2024, the only US operator outside FERC | [Modo Energy — ijPF1Cwm0wA @ 00:01:29] |
+| Interconnection waits have nearly tripled since 2008 | The median project built in 2025 spent 61 months between request and commercial operation | 36 months for projects built in 2015 and 22 months for projects built in 2008 | [THE PHYSICAL LAYER — v5uOMJOzPbk @ 00:04:02] |
+| Most queued capacity never becomes a running plant | Of capacity requested from 2000 to 2020, only a small fraction had switched on by end-2025 | 13% online, 75% withdrawn, and withdrawal above 40% even after signing an agreement | [The Pharos Project — Br7K7fGD4uk @ 00:01:51] |
+| Grid upgrades, not the plant itself, drive the connection bill | A 51 MW New Jersey solar farm's own wire cost $6.4 million against about $592 million in upgrades | $598 million total from a PJM study, more than $11,000 per kilowatt of capacity | [Wattlore — CDd-hsI3tKQ @ 00:00:19] |
+| ISOs and RTOs run layered wholesale markets in parallel | Energy, capacity, financial transmission rights and ancillary services, with day-ahead and real-time energy | Real-time increments range from five minutes up to half an hour across operators | [CME Group — dYvEG3uQzsQ @ 00:01:31] |
+| Capacity markets pay generators for standing ready, outside ERCOT | PJM secures enough power three years ahead to stimulate investment in existing and new generation | Delivery horizon set three years into the future for consumer reliability needs | [pjminterconnection — ulpPgF6UT1E @ 00:00:23] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ The cost-of-waiting mechanics are now written into federal rules. Under the old 
 
 | Mechanic | Exact Number Or Step | How Operators Use It | Expert Source |
 | --- | --- | --- | --- |
-| ERCOT GIS Report monthly queue spreadsheet | One row per project with point of interconnection, fuel, capacity, in-service date and status | Track who sits at the front of the line and who dropped out each month | US Energy Weekly ([DzkVggOvJGs @ 00:01:03]) |
-| ERCOT interconnection study and agreement clock | Screening about 3 months, FIS about 10, IA about 6, compliance review about 3 months | Roughly 19 months on paper before construction, and usually longer in practice | US Energy Weekly ([DzkVggOvJGs @ 00:02:31]) |
-| ORDC automatic scarcity price adder in ERCOT | $10 below 7,000 MW of reserves, $20 below 6,500 MW, VOLL near 3,000 MW | Turns tightening reserves into a real-time price signal before anyone has to intervene | US Energy Weekly ([sxulqIJRZrM @ 00:02:58]) |
-| ERCOT real-time dispatch and settlement cadence | SCED dispatch every 5 minutes; settlement every 15 minutes on a three-price average | Real-time is where the action truly happens for every ERCOT resource | Keentel Engineering ([AgfRaZtdbh8 @ 00:01:54]) |
-| Order 2023 developer entry and exit costs | 90% site control, deposits rising toward 20% of upgrades, 20% penalty after signing | Replaces the cheap speculative ticket FERC tied to interconnection study backlogs | The Pharos Project ([Br7K7fGD4uk @ 00:05:48]) |
-| Order 2023 grid operator study deadlines and fines | 150-day cluster deadline, $1,000 per late working day, up to $2,500 on the final study | Puts deadline money at risk on the operator side as well as the developer side | Wattlore ([CDd-hsI3tKQ @ 00:07:17]) |
-| Battery rated power versus stored energy units | 10 MW rated power with 20 MWh stored energy equals a two-hour duration battery | Size the import and export rate separately from the energy the site can hold | Modo Energy ([OIAK1RATT9M @ 00:02:06]) |
+| ERCOT GIS Report monthly queue spreadsheet | One row per project with point of interconnection, fuel, capacity, in-service date and status | Track who sits at the front of the line and who dropped out each month | [US Energy Weekly — DzkVggOvJGs @ 00:01:03] |
+| ERCOT interconnection study and agreement clock | Screening about 3 months, FIS about 10, IA about 6, compliance review about 3 months | Roughly 19 months on paper before construction, and usually longer in practice | [US Energy Weekly — DzkVggOvJGs @ 00:02:31] |
+| ORDC automatic scarcity price adder in ERCOT | $10 below 7,000 MW of reserves, $20 below 6,500 MW, VOLL near 3,000 MW | Turns tightening reserves into a real-time price signal before anyone has to intervene | [US Energy Weekly — sxulqIJRZrM @ 00:02:58] |
+| ERCOT real-time dispatch and settlement cadence | SCED dispatch every 5 minutes; settlement every 15 minutes on a three-price average | Real-time is where the action truly happens for every ERCOT resource | [Keentel Engineering — AgfRaZtdbh8 @ 00:01:54] |
+| Order 2023 developer entry and exit costs | 90% site control, deposits rising toward 20% of upgrades, 20% penalty after signing | Replaces the cheap speculative ticket FERC tied to interconnection study backlogs | [The Pharos Project — Br7K7fGD4uk @ 00:05:48] |
+| Order 2023 grid operator study deadlines and fines | 150-day cluster deadline, $1,000 per late working day, up to $2,500 on the final study | Puts deadline money at risk on the operator side as well as the developer side | [Wattlore — CDd-hsI3tKQ @ 00:07:17] |
+| Battery rated power versus stored energy units | 10 MW rated power with 20 MWh stored energy equals a two-hour duration battery | Size the import and export rate separately from the energy the site can hold | [Modo Energy — OIAK1RATT9M @ 00:02:06] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ Practitioners also split on whether queue reform is working. Wattlore describes 
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Revenue model for standing capacity versus production-only pay | PJM capacity market secures power three years ahead with investment incentives | ERCOT energy-only: gas peakers earned about 90 percent of value in 1 percent of hours | pjminterconnection ([ulpPgF6UT1E @ 00:00:23]); US Energy Weekly ([sxulqIJRZrM @ 00:01:01]) |
-| Who pays for network upgrades triggered by a new connection | Generator pays network upgrades in MISO, PJM, ISO New England, NYISO and SPP | Texas connect and manage: generators skip network upgrade charges; CAISO uses crediting | The Pharos Project ([Br7K7fGD4uk @ 00:03:25]) |
-| How the grid operator sequences interconnection studies for projects | ERCOT studies one at a time in application order, relatively fast | Order 2023 clusters studied together on a first-ready, first-served basis | US Energy Weekly ([DzkVggOvJGs @ 00:02:52]); Wattlore ([CDd-hsI3tKQ @ 00:06:43]) |
-| Connection speed traded against curtailment and congestion revenue exposure | Fast ERCOT connection, but output curtailed when the wires are full | Texas and regions without a big grid operator connect plants sooner | US Energy Weekly ([DzkVggOvJGs @ 00:04:55]); Wattlore ([CDd-hsI3tKQ @ 00:08:48]) |
-| Verdict on whether recent queue reforms are actually delivering speed | Grid Strategies found all seven regions made meaningful progress in 18 months | Berkeley Lab says too early to measure; agreement wait rose to 45 months | The Pharos Project ([Br7K7fGD4uk @ 00:07:02]); THE PHYSICAL LAYER ([v5uOMJOzPbk @ 00:05:26]) |
-| Fast lane versus standard cluster entry for shovel-ready resources | PJM one-time fast track picked 51 of 94 applications, about 11.8 GW | PJM first new round admitted 715 projects over 200 GW, one to two years of study | The Pharos Project ([Br7K7fGD4uk @ 00:07:20]); Wattlore ([CDd-hsI3tKQ @ 00:07:51]) |
-| Organized competitive markets versus vertically integrated utility territories | ISO and RTO markets with competitive offers, generally more attractive to renewable developers | Southeast utilities offer stability and long-term planning but less price competition | Avangrid Renewables ([T_Y5rMNtBVs @ 00:02:03]); Infrastructure explained ([Cym8njcfsfQ @ 00:07:49]) |
+| Revenue model for standing capacity versus production-only pay | PJM capacity market secures power three years ahead with investment incentives | ERCOT energy-only: gas peakers earned about 90 percent of value in 1 percent of hours | [pjminterconnection — ulpPgF6UT1E @ 00:00:23]; [US Energy Weekly — sxulqIJRZrM @ 00:01:01] |
+| Who pays for network upgrades triggered by a new connection | Generator pays network upgrades in MISO, PJM, ISO New England, NYISO and SPP | Texas connect and manage: generators skip network upgrade charges; CAISO uses crediting | [The Pharos Project — Br7K7fGD4uk @ 00:03:25] |
+| How the grid operator sequences interconnection studies for projects | ERCOT studies one at a time in application order, relatively fast | Order 2023 clusters studied together on a first-ready, first-served basis | [US Energy Weekly — DzkVggOvJGs @ 00:02:52]; [Wattlore — CDd-hsI3tKQ @ 00:06:43] |
+| Connection speed traded against curtailment and congestion revenue exposure | Fast ERCOT connection, but output curtailed when the wires are full | Texas and regions without a big grid operator connect plants sooner | [US Energy Weekly — DzkVggOvJGs @ 00:04:55]; [Wattlore — CDd-hsI3tKQ @ 00:08:48] |
+| Verdict on whether recent queue reforms are actually delivering speed | Grid Strategies found all seven regions made meaningful progress in 18 months | Berkeley Lab says too early to measure; agreement wait rose to 45 months | [The Pharos Project — Br7K7fGD4uk @ 00:07:02]; [THE PHYSICAL LAYER — v5uOMJOzPbk @ 00:05:26] |
+| Fast lane versus standard cluster entry for shovel-ready resources | PJM one-time fast track picked 51 of 94 applications, about 11.8 GW | PJM first new round admitted 715 projects over 200 GW, one to two years of study | [The Pharos Project — Br7K7fGD4uk @ 00:07:20]; [Wattlore — CDd-hsI3tKQ @ 00:07:51] |
+| Organized competitive markets versus vertically integrated utility territories | ISO and RTO markets with competitive offers, generally more attractive to renewable developers | Southeast utilities offer stability and long-term planning but less price competition | [Avangrid Renewables — T_Y5rMNtBVs @ 00:02:03]; [Infrastructure explained — Cym8njcfsfQ @ 00:07:49] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ Price and hardware traps finish the list. US Energy Weekly reports that during W
 
 | Trap | What Happened | Economics Check | Expert Source |
 | --- | --- | --- | --- |
-| Network upgrade bill dwarfing the project's own connection cost | PJM study billed a 51 MW farm $598 million, only $6.4 million its own wire | More than $11,000 per kilowatt versus about $84 for completed projects | Wattlore ([CDd-hsI3tKQ @ 00:04:14]) |
-| Restudy cascade after a project ahead of you withdraws | The departing project's upgrade share can land on the next project in line | Check how solid the projects ahead are and price in the attrition | Wattlore ([CDd-hsI3tKQ @ 00:05:47]); US Energy Weekly ([DzkVggOvJGs @ 00:04:41]) |
-| Failing to post financial security once the study lands | ERCOT studies first, then sets the deposit; no security means you are out | Hold capital ready to post before the study result arrives | US Energy Weekly ([DzkVggOvJGs @ 00:03:12]) |
-| Studies running late and stretching the total time to power | In 2022, 68 percent of interconnection studies came out late | Typical project built in 2025 took 61 months from request to operation | Wattlore ([CDd-hsI3tKQ @ 00:02:51]) |
-| Scarcity price squeeze on retail buyers during an emergency event | Uri retailers bought at $9,000 per MWh and sold at about $90; several went bankrupt | Offer cap now $5,000 per MWh, with ORDC adder reaching it near 3,000 MW reserves | US Energy Weekly ([sxulqIJRZrM @ 00:01:51]); US Energy Weekly ([sxulqIJRZrM @ 00:02:35]) |
-| Treating signed agreements as guaranteed future supply on the grid | About 549 GW held draft or signed agreements without reaching commercial operation | Ask how much is signed, how much is built, and how long it took | THE PHYSICAL LAYER ([v5uOMJOzPbk @ 00:07:44]) |
-| Project slipping to inactive status in the ERCOT generation queue | Projects pause when required information is not submitted in time | Track your GINR monthly in the GIS Report and quote its date | US Energy Weekly ([DzkVggOvJGs @ 00:01:29]) |
+| Network upgrade bill dwarfing the project's own connection cost | PJM study billed a 51 MW farm $598 million, only $6.4 million its own wire | More than $11,000 per kilowatt versus about $84 for completed projects | [Wattlore — CDd-hsI3tKQ @ 00:04:14] |
+| Restudy cascade after a project ahead of you withdraws | The departing project's upgrade share can land on the next project in line | Check how solid the projects ahead are and price in the attrition | [Wattlore — CDd-hsI3tKQ @ 00:05:47]; [US Energy Weekly — DzkVggOvJGs @ 00:04:41] |
+| Failing to post financial security once the study lands | ERCOT studies first, then sets the deposit; no security means you are out | Hold capital ready to post before the study result arrives | [US Energy Weekly — DzkVggOvJGs @ 00:03:12] |
+| Studies running late and stretching the total time to power | In 2022, 68 percent of interconnection studies came out late | Typical project built in 2025 took 61 months from request to operation | [Wattlore — CDd-hsI3tKQ @ 00:02:51] |
+| Scarcity price squeeze on retail buyers during an emergency event | Uri retailers bought at $9,000 per MWh and sold at about $90; several went bankrupt | Offer cap now $5,000 per MWh, with ORDC adder reaching it near 3,000 MW reserves | [US Energy Weekly — sxulqIJRZrM @ 00:01:51]; [US Energy Weekly — sxulqIJRZrM @ 00:02:35] |
+| Treating signed agreements as guaranteed future supply on the grid | About 549 GW held draft or signed agreements without reaching commercial operation | Ask how much is signed, how much is built, and how long it took | [THE PHYSICAL LAYER — v5uOMJOzPbk @ 00:07:44] |
+| Project slipping to inactive status in the ERCOT generation queue | Projects pause when required information is not submitted in time | Track your GINR monthly in the GIS Report and quote its date | [US Energy Weekly — DzkVggOvJGs @ 00:01:29] |
 
 > **OPERATOR GATE — Pre-Security Interconnection Gate**
 > 

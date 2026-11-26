@@ -61,7 +61,7 @@
   "title": "SUBJECT-TO & WRAPAROUND NOTE ARBITRAGE",
   "subtitle": "Buy on a Mirror Wrap, Sell on an Equity Wrap: Subject-To Takeovers, Hybrid Seller Notes, Due-on-Sale Defense, Servicer-Run Back Offices, and Note Partials That Recycle Capital",
   "chapter_count": 12,
-  "total_word_count": 76193,
+  "total_word_count": 76831,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:41:01Z",
+  "updated_at": "2026-11-26T23:39:57Z",
   "provenance_verification": {
     "volume_id": "vol-035-subject-to-and-wraparound-note-arbitrage",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "ca244c6008477316065dc57ffcfe97e431bdaeb3cb1ab8e3a74527974c4fd911",
+    "content_sha256": "6dffedc71a6018bbc56ba191ec0375e97789b7fda73466f88d26c2c4ec7a4562",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 698,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 228,
+      "operator_plays": 11,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "e54731a4fec06958641c24427099d633fd8171a33eb58125b9ec2c293133e40a",
+    "claim_ledger_sha256": "1671b44efeeb01804acb8da6d0b082c7c1011aa8ecd60a7efb0d63f8b8315e82",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Practitioners describe one machine: a new, larger wrap note laid over a live underlying loan, the buyer paying the wrap ",
+        "claim_excerpt": "If the underlying is four percent and you took a second at six percent you're only making six percent on the second; if ",
         "references": [
           {
             "channel": "kris haskins",
             "video_id": "kM__5b36grI",
             "cited_sec": 656,
             "ceil_bound": 1293,
-            "lexical_overlap": 28
+            "lexical_overlap": 23
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Wrap Closings by Bill Brunchick's Escrow Company Roughly 1,200 wraps closed over about 25 years Attorney Bill Brunchick,",
+        "claim_excerpt": "Don't be trying to record a note; we've seen people notarize notes and record them, and those don't mean anything, you n",
         "references": [
           {
             "channel": "kris haskins",
             "video_id": "kM__5b36grI",
-            "cited_sec": 515,
+            "cited_sec": 1012,
             "ceil_bound": 1293,
-            "lexical_overlap": 19
+            "lexical_overlap": 21
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Equity Wrap Monthly Spread on High-End Homes $400 to $600 per month with no landlording Brunchick's example: a $2,400 al",
-        "references": [
-          {
-            "channel": "kris haskins",
-            "video_id": "kM__5b36grI",
-            "cited_sec": 883,
-            "ceil_bound": 1293,
-            "lexical_overlap": 29
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Full-Cycle Wrap Profit Model About $126,000 ($10,000 down + $63,810 cash flow + $52,415.31 balance gap) Chris Goff's exa",
-        "references": [
-          {
-            "channel": "Chris Goff",
-            "video_id": "X_UODDIMvFs",
-            "cited_sec": 332,
-            "ceil_bound": 552,
-            "lexical_overlap": 20
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Share of Wrap Business That Is Disclosure 90% Scott Horne says 90% of the wraparound business is proper disclosure in th",
+        "claim_excerpt": "The servicer pays your mortgage company first and pays you whatever is left over in the end; we kind of call that our fr",
         "references": [
           {
             "channel": "Scott Horne's Owner Finance Network",
             "video_id": "VDXOvtqzbZk",
-            "cited_sec": 421,
+            "cited_sec": 467,
             "ceil_bound": 534,
-            "lexical_overlap": 18
+            "lexical_overlap": 14
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "So we never want to buy on a wrap, we want to sell on a wrap.",
+        "references": [
+          {
+            "channel": "Pace Morby",
+            "video_id": "hTxjhDN2Cyo",
+            "cited_sec": 325,
+            "ceil_bound": 453,
+            "lexical_overlap": 5
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "I'm going to buy the house from the seller for the same down payment that the buyer is paying, and at the same time I'm ",
+        "references": [
+          {
+            "channel": "Scott Horne's Owner Finance Network",
+            "video_id": "ZLt_A_LBSu0",
+            "cited_sec": 349,
+            "ceil_bound": 575,
+            "lexical_overlap": 16
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "dbc230f9a71502e4f7a06cee"
   }
 }

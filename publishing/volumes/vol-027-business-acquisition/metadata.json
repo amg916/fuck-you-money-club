@@ -60,7 +60,7 @@
   "title": "BUSINESS ACQUISITION",
   "subtitle": "Buy Cash Flow, Not Hope: Source Belly to Belly, Pay 2.5-4.5x Earnings, Clear SBA 7(a) at 1.25x DSCR, Prove Every Add-Back With a QoE, Lock the Working Capital Peg, and Stabilize Before You Accelerate",
   "chapter_count": 12,
-  "total_word_count": 74455,
+  "total_word_count": 75078,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,94 +76,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:46Z",
+  "updated_at": "2026-11-26T23:39:56Z",
   "provenance_verification": {
     "volume_id": "vol-027-business-acquisition",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "6f224eca4f29e0c1dc22bc6a0e23823412afc7590a3b388ead410dd5219c8d92",
+    "content_sha256": "fa93beeec6445af30db4409319ddd40772efc815f34166dec2893b99dfe60011",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 674,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 208,
+      "operator_plays": 7,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "7ea2f4aba7af23362aacf5b67773d3accc068fb4189488d1679fae1e107152ec",
+    "claim_ledger_sha256": "c844f7ea4b05a248778ae6de0fdde882e08bcd3c3e9e17f5ec8a81da78782e5c",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Practitioners from HBS, Booth, INSEAD, the brokerage desk and the M&A bar converge on one thesis: buy a cash-flowing sma",
+        "claim_excerpt": "Everything that you do in this business is building rapport and trust and building relationships.",
+        "references": [
+          {
+            "channel": "Prince George's Chamber of Commerce",
+            "video_id": "QtvW_tq7sAQ",
+            "cited_sec": 1015,
+            "ceil_bound": 3127,
+            "lexical_overlap": 12
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "If the deal is good at 3, it's still good.",
+        "references": [
+          {
+            "channel": "HBS Rock Center for Entrepreneurship",
+            "video_id": "oJcm3Bn-lXE",
+            "cited_sec": 3474,
+            "ceil_bound": 3601,
+            "lexical_overlap": 3
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "We have a catchphrase which is the magic is in the multiples.",
         "references": [
           {
             "channel": "Acquiring Minds",
             "video_id": "c1OtHjDpymM",
             "cited_sec": 360,
             "ceil_bound": 5009,
-            "lexical_overlap": 21
+            "lexical_overlap": 5
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Average ETA Return on Investment 34% average ROI versus about 9-10% for the stock market Stanford data cited at the Will",
+        "claim_excerpt": "Keep in mind price is the only thing that you really can control because you can always walk from a deal.",
         "references": [
           {
-            "channel": "Joel Ankney",
-            "video_id": "cl31TiHq92Y",
-            "cited_sec": 383,
-            "ceil_bound": 2682,
-            "lexical_overlap": 9
+            "channel": "Technically News",
+            "video_id": "nOnsMlkLh10",
+            "cited_sec": 1845,
+            "ceil_bound": 4342,
+            "lexical_overlap": 12
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Small-Firm Multiple Discount $1M EBITDA sells for about $4M; $10M EBITDA sells for $100M at 10x Ruback and Yudkoff on sm",
+        "claim_excerpt": "Growth is a suck of cash and you don't have that when you have debt.",
         "references": [
           {
-            "channel": "Acquiring Minds",
-            "video_id": "c1OtHjDpymM",
-            "cited_sec": 457,
-            "ceil_bound": 5009,
-            "lexical_overlap": 14
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "SBA Default Rate vs Startup Failure 2% SBA default rate versus 20% startup failure in year one Dallas M&A attorney Kevin",
-        "references": [
-          {
-            "channel": "Kevin Henderson",
-            "video_id": "YXFpxJrIjD0",
-            "cited_sec": 513,
-            "ceil_bound": 565,
-            "lexical_overlap": 9
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Search Fund Loss Distribution About 20% partial loss and 10% total loss; search fund IRR 25-35% versus VC 13-15% INSEAD ",
-        "references": [
-          {
-            "channel": "INSEAD",
-            "video_id": "i7FBr84AUfY",
-            "cited_sec": 475,
-            "ceil_bound": 562,
-            "lexical_overlap": 14
+            "channel": "Technically News",
+            "video_id": "nOnsMlkLh10",
+            "cited_sec": 2591,
+            "ceil_bound": 4342,
+            "lexical_overlap": 5
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "a0e194e948b4f931ea755c39"
   }
 }

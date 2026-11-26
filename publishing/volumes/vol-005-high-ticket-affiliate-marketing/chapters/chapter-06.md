@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners converge on buyer-specific answers, visible product evidence, sound SEO foundations, and mentions beyond the operator's website. Ecom Chief pitches recurring SaaS referrals at 20–50% commissions; Rob Hoffman reports roughly ten qualified weekly demos from comparison pages. The execution runs through competitor research, attribute-specific comparisons, current prices, screenshots, testimonials, crawl access, and repeated checks across AI engines. Berlin presenters report approximately 800 citations five days after placing external content. The disagreements matter: CXL advocates hundreds or thousands of comparison combinations, while Kasra Dash rejects generic content scale. Craig Campbell has left Amazon affiliate sites for other cash-flow models. Chipp discusses manufactured third-party mentions; Da Hoang favors journalist-led digital PR. Their scoreboards also differ, from answer inclusion to qualified leads and sales. [Ecom Chief — iVK1QrJwylk @ 00:02:04]
+Practitioners converge on buyer-specific answers, visible product evidence, sound SEO foundations, and mentions beyond the operator's website. Ecom Chief pitches recurring SaaS referrals at 20–50% commissions; Rob Hoffman reports roughly ten qualified weekly demos from comparison pages. The execution runs through competitor research, attribute-specific comparisons, current prices, screenshots, testimonials, crawl access, and repeated checks across AI engines. Berlin presenters report approximately 800 citations five days after placing external content. The disagreements matter: CXL advocates hundreds or thousands of comparison combinations, while Kasra Dash rejects generic content scale. Craig Campbell has left Amazon affiliate sites for other cash-flow models. Chipp discusses manufactured third-party mentions; Da Hoang favors journalist-led digital PR. Their scoreboards also differ, from answer inclusion to qualified leads and sales. [Ecom Chief — iVK1QrJwylk @ 00:02:04] [WBhqyUPJOro @ 00:02:31]
 
 ### Key Metrics
 
@@ -29,12 +29,12 @@ Trust is built across the places buyers and answer engines already inspect. Ahre
 
 | Operator move | Execution and commercial purpose | Expert Source |
 | --- | --- | --- |
-| Build tool comparisons around professional uses and purchase decisions. | Ecom Chief describes reviews, comparisons, and professional use cases as the affiliate property's core work. | Ecom Chief ([iVK1QrJwylk @ 00:01:09]) |
-| Reach customers already rejecting or reconsidering a known competitor. | Alternatives queries introduce the offer while the buyer is actively deciding which product to use. | Rob Hoffman ([mPeQxVCunPU @ 00:03:01]) |
-| Attach the brand to an identifiable buyer and situation. | Write down actual buyers, their distinguishing problems, budgets, and circumstances before choosing attribute pages. | Kasra Dash ([qP0qmnleojY @ 00:06:12]) |
-| Keep the website foundations while answering complete customer questions. | Fast mobile pages, headings, structure, authority, and clear human answers remain part of Vendasta's GEO approach. | Vendasta ([VGI3TKBcH6A @ 00:02:14]) |
-| Prioritize the pages directly involved in revenue and sales. | For SaaS, inspect pricing, product features, case studies, industry pages, and competitor alternatives first. | Rank Math SEO ([wO28FZWmVwE @ 00:01:13]) |
-| Make customer proof visible throughout the actual purchase journey. | Place case studies on sales pages, reuse them in emails, and share them across social platforms. | Affiliate Funnel Maps ([odLdYx_tsk8 @ 00:01:54]) |
+| Build tool comparisons around professional uses and purchase decisions. | Ecom Chief describes reviews, comparisons, and professional use cases as the affiliate property's core work. | [Ecom Chief — iVK1QrJwylk @ 00:01:09] |
+| Reach customers already rejecting or reconsidering a known competitor. | Alternatives queries introduce the offer while the buyer is actively deciding which product to use. | [Rob Hoffman — mPeQxVCunPU @ 00:03:01] |
+| Attach the brand to an identifiable buyer and situation. | Write down actual buyers, their distinguishing problems, budgets, and circumstances before choosing attribute pages. | [Kasra Dash — qP0qmnleojY @ 00:06:12] |
+| Keep the website foundations while answering complete customer questions. | Fast mobile pages, headings, structure, authority, and clear human answers remain part of Vendasta's GEO approach. | [Vendasta — VGI3TKBcH6A @ 00:02:14] |
+| Prioritize the pages directly involved in revenue and sales. | For SaaS, inspect pricing, product features, case studies, industry pages, and competitor alternatives first. | [Rank Math SEO — wO28FZWmVwE @ 00:01:13] |
+| Make customer proof visible throughout the actual purchase journey. | Place case studies on sales pages, reuse them in emails, and share them across social platforms. | [Affiliate Funnel Maps — odLdYx_tsk8 @ 00:01:54] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ Run visibility research against actual questions and sources. Digital Niche Agen
 
 | Operator move | Execution and reported numbers | Expert Source |
 | --- | --- | --- |
-| Generate competitor alternatives terms before opening the keyword explorer. | Use Claude for the list, paste into Ahrefs Keywords Explorer, then inspect Matching Terms and competing domains. | Rob Hoffman ([mPeQxVCunPU @ 00:07:13]) |
-| Expand comparisons by customer profile and the specific feature. | CXL proposes Asana versus ClickUp time tracking for SEO agencies and a spreadsheet-generated comparison matrix. | CXL ([ioLcYsLyaII @ 00:02:42]) |
-| Score commercially meaningful prompts before deciding what to publish. | DNA uses value, evidence, gap, and win ratings from one to five to prioritize content work. | Digital Niche Agency ([ClT7JBQFJGA @ 00:22:44]) |
+| Generate competitor alternatives terms before opening the keyword explorer. | Use Claude for the list, paste into Ahrefs Keywords Explorer, then inspect Matching Terms and competing domains. | [Rob Hoffman — mPeQxVCunPU @ 00:07:13] |
+| Expand comparisons by customer profile and the specific feature. | CXL proposes Asana versus ClickUp time tracking for SEO agencies and a spreadsheet-generated comparison matrix. | [CXL — ioLcYsLyaII @ 00:02:42] |
+| Score commercially meaningful prompts before deciding what to publish. | DNA uses value, evidence, gap, and win ratings from one to five to prioritize content work. | [Digital Niche Agency — ClT7JBQFJGA @ 00:22:44] |
 | Use prompt research to uncover questions and tracking opportunities. | The ZeroRank demonstration returns forty-one Pokémon-card ideas for United States English and displays associated trends. | 🔥 TOP Digital Products 🔥 ([J_fDLt9cLEg @ 00:01:48]) |
-| Put a short numerical answer above the supporting evidence. | Da Hoang's plan uses an opening under fifty words, then tables, human proof, costs, and FAQs. | Da Hoang ([44ifmL6JCs8 @ 00:01:00]) |
-| Grow an acquired property through video and email assets. | Ecom Chief's example reports monthly profit rising from $2,400 to $4,800 after twelve months of expansion. | Ecom Chief ([iVK1QrJwylk @ 00:03:03]) |
+| Put a short numerical answer above the supporting evidence. | Da Hoang's plan uses an opening under fifty words, then tables, human proof, costs, and FAQs. | [Da Hoang — 44ifmL6JCs8 @ 00:01:00] |
+| Grow an acquired property through video and email assets. | Ecom Chief's example reports monthly profit rising from $2,400 to $4,800 after twelve months of expansion. | [Ecom Chief — iVK1QrJwylk @ 00:03:03] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ External authority has competing playbooks, and the speakers do not describe the
 
 | Decision being contested | Contrasting practitioner approaches | Expert Source |
 | --- | --- | --- |
-| Choose how widely and quickly to expand comparison coverage. | CXL proposes hundreds or thousands of combinations; Hoffman starts with the searches most relevant to customers. | CXL ([ioLcYsLyaII @ 00:03:04]); Rob Hoffman ([mPeQxVCunPU @ 00:19:00]) |
-| Decide whether authority requires volume or fewer specific pages. | Dash rejects generic publishing scale; CXL expands around specific customer profiles and individual product features. | Kasra Dash ([qP0qmnleojY @ 00:08:09]); CXL ([ioLcYsLyaII @ 00:02:21]) |
-| Select an asset acquisition route or a service business. | Ecom Chief pitches buying existing affiliate revenue; Campbell recommends productized services for faster initial income. | Ecom Chief ([iVK1QrJwylk @ 00:03:56]); SEO Jesus ([fFkytpd4J_Q @ 00:10:08]) |
-| Choose between manufactured mentions and a journalist-led authority campaign. | Chipp describes multiple self-promoting sites; Da Hoang's plan rejects bought guest posts and forum links. | Chipp ([Pw5w2kXNRyw @ 00:32:56]); Da Hoang ([44ifmL6JCs8 @ 00:02:21]) |
-| Decide whether answer inclusion needs an explicit citation link. | Vendasta values influence without visible credit; Chipp describes the desired outcome as citation with a link. | Vendasta ([VGI3TKBcH6A @ 00:03:49]); Chipp ([Pw5w2kXNRyw @ 00:06:57]) |
-| Pick the audience and platform before allocating distribution effort. | Chipp suggests platform focus by audience; trendos shifts outreach as the category's cited sources change. | Chipp ([Pw5w2kXNRyw @ 00:18:42]); trendos ([WBhqyUPJOro @ 00:05:04]) |
+| Choose how widely and quickly to expand comparison coverage. | CXL proposes hundreds or thousands of combinations; Hoffman starts with the searches most relevant to customers. | [CXL — ioLcYsLyaII @ 00:03:04]; [Rob Hoffman — mPeQxVCunPU @ 00:19:00] |
+| Decide whether authority requires volume or fewer specific pages. | Dash rejects generic publishing scale; CXL expands around specific customer profiles and individual product features. | [Kasra Dash — qP0qmnleojY @ 00:08:09]; [CXL — ioLcYsLyaII @ 00:02:21] |
+| Select an asset acquisition route or a service business. | Ecom Chief pitches buying existing affiliate revenue; Campbell recommends productized services for faster initial income. | [Ecom Chief — iVK1QrJwylk @ 00:03:56]; [SEO Jesus — fFkytpd4J_Q @ 00:10:08] |
+| Choose between manufactured mentions and a journalist-led authority campaign. | Chipp describes multiple self-promoting sites; Da Hoang's plan rejects bought guest posts and forum links. | [Chipp — Pw5w2kXNRyw @ 00:32:56]; [Da Hoang — 44ifmL6JCs8 @ 00:02:21] |
+| Decide whether answer inclusion needs an explicit citation link. | Vendasta values influence without visible credit; Chipp describes the desired outcome as citation with a link. | [Vendasta — VGI3TKBcH6A @ 00:03:49]; [Chipp — Pw5w2kXNRyw @ 00:06:57] |
+| Pick the audience and platform before allocating distribution effort. | Chipp suggests platform focus by audience; trendos shifts outreach as the category's cited sources change. | [Chipp — Pw5w2kXNRyw @ 00:18:42]; [trendos — WBhqyUPJOro @ 00:05:04] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ Do not mistake a visibility snapshot for a stable position. The Berlin presenter
 
 | Failure or operational trap | Practitioner experience and corresponding check | Expert Source |
 | --- | --- | --- |
-| Search rankings worked but the underlying order value disappointed. | Campbell's golf affiliate purchase had twenty-dollar average orders while content and link costs still applied. | SEO Jesus ([fFkytpd4J_Q @ 00:07:28]) |
-| Product handling and returns undermined an attractive ecommerce idea. | Campbell reports approximately fifty-percent women's-clothing returns and later favors models shaped by those painful experiences. | SEO Jesus ([fFkytpd4J_Q @ 00:06:32]) |
-| The operator's own platform had an AI access problem. | Chipp's audit returned a D, and Scott assigned work to unblock the site using Cloudflare. | Chipp ([Pw5w2kXNRyw @ 00:36:30]) |
-| Published content could remain inaccessible despite further editorial work. | DNA checks live status, canonical, indexability, rendered answers, and access obstructions before rewriting the page. | Digital Niche Agency ([ClT7JBQFJGA @ 00:38:45]) |
-| A rapid citation gain left its longer-term durability unresolved. | Berlin's team reports five-day gains while continuing to test whether placements sustain citations over subsequent months. | E-commerce Berlin Expo ([ELiV_0RMFr4 @ 00:19:31]) |
-| Traffic and apparent rankings concealed the absence of customers. | Hoffman tracks the next commercial action and reports Team Town's qualified demos using GA4. | Rob Hoffman ([mPeQxVCunPU @ 00:32:55]) |
+| Search rankings worked but the underlying order value disappointed. | Campbell's golf affiliate purchase had twenty-dollar average orders while content and link costs still applied. | [SEO Jesus — fFkytpd4J_Q @ 00:07:28] |
+| Product handling and returns undermined an attractive ecommerce idea. | Campbell reports approximately fifty-percent women's-clothing returns and later favors models shaped by those painful experiences. | [SEO Jesus — fFkytpd4J_Q @ 00:06:32] |
+| The operator's own platform had an AI access problem. | Chipp's audit returned a D, and Scott assigned work to unblock the site using Cloudflare. | [Chipp — Pw5w2kXNRyw @ 00:36:30] |
+| Published content could remain inaccessible despite further editorial work. | DNA checks live status, canonical, indexability, rendered answers, and access obstructions before rewriting the page. | [Digital Niche Agency — ClT7JBQFJGA @ 00:38:45] |
+| A rapid citation gain left its longer-term durability unresolved. | Berlin's team reports five-day gains while continuing to test whether placements sustain citations over subsequent months. | [E-commerce Berlin Expo — ELiV_0RMFr4 @ 00:19:31] |
+| Traffic and apparent rankings concealed the absence of customers. | Hoffman tracks the next commercial action and reports Team Town's qualified demos using GA4. | [Rob Hoffman — mPeQxVCunPU @ 00:32:55] |
 
 > **OPERATOR GATE — Four checks before calling the growth engine healthy**
 > 

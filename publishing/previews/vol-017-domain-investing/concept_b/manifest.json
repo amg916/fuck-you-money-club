@@ -4,54 +4,56 @@
   "approved": true,
   "edition_status": "approved_master",
   "preview_only": true,
+  "renderer_revision": "f298b47d91555855",
+  "source_inputs_sha256": "f58c6c0520f02fa2bde25df9fa49252a9b213f191948a94c7cda439fd11d28e1",
   "files": {
     "digital_pdf.pdf": {
-      "bytes": 1594162,
-      "sha256": "d30f2c820272418636cae4221d4d1b6bb67a224e6c81807ead83b4c12c0016b4"
+      "bytes": 1588490,
+      "sha256": "25d15b6e503bcf28a3dbe37034afc9c176ceef6c0dcc9868444f52b77ea62acc"
     },
     "print_6x9_pdf.pdf": {
-      "bytes": 1993535,
-      "sha256": "9153a565cfb0118a1c8c5e008b2f2e18a4b96ae42cf35a64567ae0ca239231cb"
+      "bytes": 2000813,
+      "sha256": "3de816bbf3cea7d03d8d4a8bcda377527741497f23cf4a1302933e19ae192366"
     },
     "workbook_pdf.pdf": {
-      "bytes": 488320,
-      "sha256": "a0580aac15161f9cb61370bb8861946c96a1940137b699f912286a2b35aee4bf"
+      "bytes": 488811,
+      "sha256": "11c499969246cc6f745fb5ab44c43f2724fa5e4feaefcfa79a71fc3ae59bfe41"
     },
     "book.epub": {
-      "bytes": 211213,
-      "sha256": "f3f356be1e9b5b659cbbd50ea5ebc92f7952bb3f464d212680acb61c58012433"
+      "bytes": 212980,
+      "sha256": "db9d6613ba97aaf964cc335f7cd8b6059bee346aa869e413c420205a6a7329b8"
     },
     "art/cover.svg": {
       "bytes": 4229,
       "sha256": "b44bcbe55a42de55d81e923e06dd50c398c5a9a73658d858c3b5f564b1cd6005"
     },
     "art/scorecard.svg": {
-      "bytes": 65712,
-      "sha256": "477f0e68b081a67313d933f8a89c2eba97eba64f0993c05c8ff44edec3c6ed14"
+      "bytes": 65862,
+      "sha256": "48edb40dc2eeb1334f76174e75dbcd8e715e6f2c1800604365b8d050e4e5127a"
     },
     "art/diag_01.svg": {
-      "bytes": 9925,
-      "sha256": "12d15aa354fd6f2ef3a98f22c06ef324fb3101577ad3b0609a47e189993ae3fb"
+      "bytes": 9950,
+      "sha256": "7872ec642adc81f7e4202df6f259f904c046da9f41eb747d7918c568ae58edb0"
     },
     "art/diag_02.svg": {
-      "bytes": 6626,
-      "sha256": "89421c51b9e44a7475ba21c293a0a8cf011d19411c2811a0a6864758b2cd28bb"
+      "bytes": 6676,
+      "sha256": "f1213c9647a56bb4f4713bf22c7429ab7065248d325dbd126ef44442d4f3dd58"
     },
     "art/diag_03.svg": {
-      "bytes": 8290,
-      "sha256": "e9ce6918ee417feac9e0ded47f4a796969e751e564e8152488f5876f37c190d9"
+      "bytes": 8315,
+      "sha256": "d136e1e5ed4eabfc05fff360c62aac52c1ae9cc9f713ce034483b461b56c33a2"
     },
     "art/diag_04.svg": {
       "bytes": 5755,
       "sha256": "c8dbe5c18dc83b82e73620f7881d04e0950623881eb47b99870b7c0e67ce30fb"
     },
     "art/diag_05.svg": {
-      "bytes": 7320,
-      "sha256": "4dcda2c751417ff796f0981dc0d30e01d2c03eed1ee4e12dca2b8eaa1cc5b8fd"
+      "bytes": 7345,
+      "sha256": "19999203bc5b6e21add42429afa83e343f096bf77a332837b6b3bfcc5fe6031f"
     },
     "art/diag_06.svg": {
-      "bytes": 4101,
-      "sha256": "74885d07f9a2a77b1747aa2deca743dc72cdadd21904d5b0a2edaf874d50a8dd"
+      "bytes": 4143,
+      "sha256": "b81c538486110383b9b62b3383954f66d5e585c499391695ced06d9e839c9bdd"
     },
     "art/diag_07.svg": {
       "bytes": 3376,

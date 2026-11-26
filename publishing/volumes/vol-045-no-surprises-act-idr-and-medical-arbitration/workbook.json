@@ -8,7 +8,7 @@
       "worksheet_id": "ws-01",
       "number": 1,
       "title": "Protected-Claim Screen and Balance-Billing Exposure Map",
-      "purpose": "Sort every surprise bill into the protected lanes of emergency care, air ambulance, and non-emergency care at in-network facilities, separate the excluded ground ambulance and non-hospital claims, and hold the patient to in-network cost sharing while every disputed dollar moves into the right escalation path.",
+      "purpose": "Sort every surprise bill into the protected lanes of emergency care, air ambulance, and non-emergency care at in-network facilities, separate the excluded ground ambulance and non-hospital claims, and hold the patient to in-network cost sharing while every disputed dollar moves into the right escalation path. [Practitioner — RRI2VT8QiiI @ 01:10:49]",
       "chapter_ref": "Q1-Q2",
       "instructions": [
         "Freeze every payment, payment plan, and card charge on the account before working any field, because a payment plan can be read as acceptance of the full amount.",
@@ -239,7 +239,7 @@
       "worksheet_id": "ws-04",
       "number": 4,
       "title": "Winning vs. Getting Paid: Award Collection and Out-of-Network Facility Recovery",
-      "purpose": "Turn won IDR awards into deposited cash and protect out-of-network facility revenue. Price each dispute before filing, screen eligibility up front, and escalate unpaid awards in bulk. Defend negotiated allowances, single case agreements, and EOB adjustments against recoupment, voided agreements, and silent PPO layering.",
+      "purpose": "Turn won IDR awards into deposited cash and protect out-of-network facility revenue. Price each dispute before filing, screen eligibility up front, and escalate unpaid awards in bulk. Defend negotiated allowances, single case agreements, and EOB adjustments against recoupment, voided agreements, and silent PPO layering. [0BcGdvWG_UI @ 00:18:15] [f9Q5ImwNeS0 @ 00:19:50]",
       "chapter_ref": "Q7-Q8",
       "instructions": [
         "Pull every IDR award and out-of-network facility claim from the last twelve months before writing a single answer.",
@@ -316,7 +316,7 @@
       "worksheet_id": "ws-05",
       "number": 5,
       "title": "Superbills, Out-of-Network Benefits, and the Revenue Cycle Engine",
-      "purpose": "Build a clean two-track cash practice model in which superbills or courtesy billing reimburse patients without rejections. Then harden the front-, mid-, and back-end revenue cycle so that registration errors, stalled AR, and silent charge-offs stop draining collections before anyone notices.",
+      "purpose": "Build a clean two-track cash practice model in which superbills or courtesy billing reimburse patients without rejections. Then harden the front-, mid-, and back-end revenue cycle so that registration errors, stalled AR, and silent charge-offs stop draining collections before anyone notices. [YlcvgGZT9eQ @ 00:15:31] [eDCqqjk5fqk @ 00:04:55]",
       "chapter_ref": "Q9-Q10",
       "instructions": [
         "Collect one recent superbill, one courtesy-billed claim, and last month's AR aging report before starting.",
@@ -393,7 +393,7 @@
       "worksheet_id": "ws-06",
       "number": 6,
       "title": "Decoding Remittances and Scaling Back-End Recovery",
-      "purpose": "Read every remittance down to group codes, CARCs, and RARCs, and reconcile each batch to the bank deposit. Expose contract underpayments and recurring denial causes. Build a financial case for automation and vendor controls in which humans still sign exceptions and control the release of held claims.",
+      "purpose": "Read every remittance down to group codes, CARCs, and RARCs, and reconcile each batch to the bank deposit. Expose contract underpayments and recurring denial causes. Build a financial case for automation and vendor controls in which humans still sign exceptions and control the release of held claims. [w_lpas-cNkc @ 00:11:32] [2fda29sEg6M @ 00:14:36]",
       "chapter_ref": "Q11-Q12",
       "instructions": [
         "Export the last ten 835 files and the matching bank deposits before answering any field.",

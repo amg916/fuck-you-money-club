@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners agree on the basic design of a medical stop-loss captive. A self-funded employer keeps claims below a specific deductible, a member-owned pool absorbs the next layer, and an A-rated excess carrier sits on top. The goal is to stop year-two lasers, 50 percent renewal spikes, and opaque carrier pricing. The street mechanics are concrete. Captive Resources shows a $100,000 specific deductible with a $600,000 aggregate attachment. CRI reports that 60 to 65% of premium is ceded to the loss fund and $35M has been returned over 10 years. Self-Funded prices a $5 to $6 retail vendor at about $1 inside the captive. BeneSmart reports $215,000 in year-one Rx savings for one 150-life manufacturer. Operators split on three points: size floors and ceilings (16 lives to 1,000+), block versus individual underwriting, and whether retention runs at 98% or 95%. [BeneSmart - A Modern Approach to Benefits — WXjUaMhMjcQ @ 00:04:08]
+Practitioners agree on the basic design of a medical stop-loss captive. A self-funded employer keeps claims below a specific deductible, a member-owned pool absorbs the next layer, and an A-rated excess carrier sits on top. The goal is to stop year-two lasers, 50 percent renewal spikes, and opaque carrier pricing. The street mechanics are concrete. Captive Resources shows a $100,000 specific deductible with a $600,000 aggregate attachment. CRI reports that 60 to 65% of premium is ceded to the loss fund and $35M has been returned over 10 years. Self-Funded prices a $5 to $6 retail vendor at about $1 inside the captive. BeneSmart reports $215,000 in year-one Rx savings for one 150-life manufacturer. Operators split on three points: size floors and ceilings (16 lives to 1,000+), block versus individual underwriting, and whether retention runs at 98% or 95%. [BeneSmart - A Modern Approach to Benefits — WXjUaMhMjcQ @ 00:04:08] [Christopher Martens — M8zhsS8szwY @ 00:55:23] [Christopher Martens — M8zhsS8szwY @ 01:06:08] [c_F-WNrCoqk @ 00:04:13]
 
 ### Key Metrics
 
@@ -15,7 +15,7 @@ Practitioners agree on the basic design of a medical stop-loss captive. A self-f
 | Stop-Loss Share of Total Health Spend | 15-20% of total spend; below-deductible claims 75-80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Captive Resources — BQVeLgnIx8A @ 00:09:40] |
 | Premium Returned to Captive Members | $35M returned over 10 years at a 93-101% captive loss ratio | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Christopher Martens — M8zhsS8szwY @ 00:55:23] |
 | Year-One Rx Savings After Captive Move | $215,000 saved in year one | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [BeneSmart - A Modern Approach to Benefits — WXjUaMhMjcQ @ 00:04:53] |
-| Health Captive Member Retention | 98%+ retention year in and year out | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Captive Resources — BQVeLgnIx8A @ 00:18:27] |
+| Health Captive Member Retention | 98%+ retention year in and year out | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Captive Resources — BQVeLgnIx8A @ 00:18:27] [Christopher Martens — M8zhsS8szwY @ 01:06:08] |
 
 ## Section 1: The Practitioner Consensus - Ownership, Pooling and Control
 
@@ -29,13 +29,13 @@ The baseline prerequisites also line up across the field, even where headcount f
 
 | Consensus Point | What Practitioners Report | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
-| Ownership equals control over the risk layer | Group captive is an insurer owned and controlled by its insureds | Members gain a real seat over pricing, vendors and dividends | Captive Resources ([c_F-WNrCoqk @ 00:01:28]) |
-| Carrier paper quality stays the same | Policies still come from A or A+ rated stop-loss carriers | Ownership, not paper quality, is what changes for each member | Captive Resources ([BQVeLgnIx8A @ 00:03:35]) |
-| Pools mix industries on purpose | Like-minded means seeking change, not sharing the same industry | Screen prospective members on mindset rather than on business sector | Christopher Martens ([M8zhsS8szwY @ 00:10:54]) |
-| Protection from lasers and renewal shocks | No new lasers in perpetuity plus caps on renewal rates | Removes the year-two laser and 50 percent renewal spike risk | Ross & Yerger ([zzL4UNZNaFo @ 00:03:22]) |
-| Claims concentrate in very few members | About 5% of employees drive 80% of total plan costs | One catastrophic claimant can swing an entire small-group renewal | Leavitt Group ([9yOM92q1AWQ @ 00:00:51]) |
-| Multi-year commitment is required | Commodity buyers shopping stop loss every 12 months are not a fit | Enter only if leadership commits beyond a single renewal cycle | Self-Funded ([8nD9sJwgMdE @ 00:05:41]) |
-| Supply chain must stay unbundled | Captive must not sit inside a vertically integrated supply chain | Keep TPA, PBM, network and stop loss independently swappable | BeneSmart - A Modern Approach to Benefits ([g86Qfe_ZwQc @ 00:15:47]) |
+| Ownership equals control over the risk layer | Group captive is an insurer owned and controlled by its insureds | Members gain a real seat over pricing, vendors and dividends | [Captive Resources — c_F-WNrCoqk @ 00:01:28] |
+| Carrier paper quality stays the same | Policies still come from A or A+ rated stop-loss carriers | Ownership, not paper quality, is what changes for each member | [Captive Resources — BQVeLgnIx8A @ 00:03:35] |
+| Pools mix industries on purpose | Like-minded means seeking change, not sharing the same industry | Screen prospective members on mindset rather than on business sector | [Christopher Martens — M8zhsS8szwY @ 00:10:54] |
+| Protection from lasers and renewal shocks | No new lasers in perpetuity plus caps on renewal rates | Removes the year-two laser and 50 percent renewal spike risk | [Ross & Yerger — zzL4UNZNaFo @ 00:03:22] |
+| Claims concentrate in very few members | About 5% of employees drive 80% of total plan costs | One catastrophic claimant can swing an entire small-group renewal | [Leavitt Group — 9yOM92q1AWQ @ 00:00:51] |
+| Multi-year commitment is required | Commodity buyers shopping stop loss every 12 months are not a fit | Enter only if leadership commits beyond a single renewal cycle | [Self-Funded — 8nD9sJwgMdE @ 00:05:41] |
+| Supply chain must stay unbundled | Captive must not sit inside a vertically integrated supply chain | Keep TPA, PBM, network and stop loss independently swappable | [BeneSmart - A Modern Approach to Benefits — g86Qfe_ZwQc @ 00:15:47] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ Pricing mechanics decide who subsidizes whom inside the pool, and by how much. P
 
 | Mechanic | Practitioner Number | Execution Note | Expert Source |
 | --- | --- | --- | --- |
-| Specific deductible per claimant | $100,000 retained per claimant before the captive layer engages | Captive covers the next $200,000, taking claims to $300,000 | Captive Resources ([c_F-WNrCoqk @ 00:03:16]) |
-| Aggregate attachment point | 120% of $500,000 expected losses equals a $600,000 attachment | Captive carries the aggregate band between $600K and $800K | Captive Resources ([c_F-WNrCoqk @ 00:03:37]) |
-| Premium ceded to the member loss fund | 60 to 65% of stop-loss premium ceded to the loss fund | Track equity build against the 93-101% captive loss ratio | Christopher Martens ([M8zhsS8szwY @ 00:54:42]) |
-| Block versus individual underwriting | Blended rate of $102 PEPM; good group overpays roughly $13 PEPM | Push for individual underwriting so your performance stays your own | Complete Captive ([PERxwpJ2Rnk @ 00:07:30]) |
-| Vendor pricing at pool scale | A $5 to $6 retail vendor drops to about $1 inside the captive | Lean on the ICM platform's 8 to 12 vendors plus pharmacy flexibility | Self-Funded ([8nD9sJwgMdE @ 00:01:29]) |
-| Claims budget versus captive layer split | 70 to 80% goes to the claims budget, 10 to 15% to the captive layer | A $50k specific is typical, near $25k for 30 lives | American Ambulance Association ([I33Yc7nNN_c @ 00:12:19]) |
-| Specialty pharmacy savings after the captive move | $35,000 monthly on three drugs; $215,000 saved in year one | Savings came on Rx after a 150-life manufacturer moved to a captive | BeneSmart - A Modern Approach to Benefits ([WXjUaMhMjcQ @ 00:04:53]) |
+| Specific deductible per claimant | $100,000 retained per claimant before the captive layer engages | Captive covers the next $200,000, taking claims to $300,000 | [Captive Resources — c_F-WNrCoqk @ 00:03:16] |
+| Aggregate attachment point | 120% of $500,000 expected losses equals a $600,000 attachment | Captive carries the aggregate band between $600K and $800K | [Captive Resources — c_F-WNrCoqk @ 00:03:37] |
+| Premium ceded to the member loss fund | 60 to 65% of stop-loss premium ceded to the loss fund | Track equity build against the 93-101% captive loss ratio | [Christopher Martens — M8zhsS8szwY @ 00:54:42] |
+| Block versus individual underwriting | Blended rate of $102 PEPM; good group overpays roughly $13 PEPM | Push for individual underwriting so your performance stays your own | [Complete Captive — PERxwpJ2Rnk @ 00:07:30] |
+| Vendor pricing at pool scale | A $5 to $6 retail vendor drops to about $1 inside the captive | Lean on the ICM platform's 8 to 12 vendors plus pharmacy flexibility | [Self-Funded — 8nD9sJwgMdE @ 00:01:29] |
+| Claims budget versus captive layer split | 70 to 80% goes to the claims budget, 10 to 15% to the captive layer | A $50k specific is typical, near $25k for 30 lives | [American Ambulance Association — I33Yc7nNN_c @ 00:12:19] |
+| Specialty pharmacy savings after the captive move | $35,000 monthly on three drugs; $215,000 saved in year one | Savings came on Rx after a 150-life manufacturer moved to a captive | [BeneSmart - A Modern Approach to Benefits — WXjUaMhMjcQ @ 00:04:53] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ Even the retention number is contested between partners on one stage. CRI's Joe 
 
 | Decision Point | Practitioner Position | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
-| Minimum group size at the CRI program level | CRI floor is 50 employees with a 50 to 5,000 range, and TPAs rarely go below 40 lives | Groups under 50 lives need a program that explicitly accepts smaller members before any pricing talk | Christopher Martens ([M8zhsS8szwY @ 00:23:05]) |
-| Minimum group size at the aggressive low end | Market is moving down to 25 lives, with a live 16-life member already inside the program | Small groups can get in, but low-end claims volatility has to be priced into the decision | Christopher Martens ([M8zhsS8szwY @ 00:24:40]) |
-| Upper size ceiling where the captive stops paying | Groups past 250, maybe 300 lives, historically tend to outgrow the need for the captive | Larger groups should test whether the captive still adds anything over straight self-funding | Heads Up Adviser ([7cqcZyKB5aw @ 00:00:21]) |
-| Broad strong-fit band for captive membership | Anywhere from 25 to a thousand lives, a captive is a really strong option | This view directly contradicts the 250 to 300 life ceiling from Heads Up Adviser | Self-Funded ([6st-3ujjXM4 @ 00:02:36]) |
-| Data threshold for building a captive solution | 100 plus lives is the line because carrier claims data becomes accessible at that size | Below 100 lives, expect underwriting to lean on thinner historical claims data | TheSpringGroup ([L4bWq8jE_JE @ 00:02:07]) |
-| Block blending versus individual underwriting | Blending four groups into a $102 rate charges the good group about $13 PEPM over its own risk | Ask every program whether rates are individually underwritten or blended across a whole block | Complete Captive ([PERxwpJ2Rnk @ 00:07:30]) |
-| Carrier level funded versus non-carrier level funded | Non-carrier level funded is unbundled, so PBM and network can be carved out and vendors swapped | An unbundled level-funded plan is the stepping stone practitioners describe before a captive move | BeneSmart - A Modern Approach to Benefits ([g86Qfe_ZwQc @ 00:10:04]) |
+| Minimum group size at the CRI program level | CRI floor is 50 employees with a 50 to 5,000 range, and TPAs rarely go below 40 lives | Groups under 50 lives need a program that explicitly accepts smaller members before any pricing talk | [Christopher Martens — M8zhsS8szwY @ 00:23:05] |
+| Minimum group size at the aggressive low end | Market is moving down to 25 lives, with a live 16-life member already inside the program | Small groups can get in, but low-end claims volatility has to be priced into the decision | [Christopher Martens — M8zhsS8szwY @ 00:24:40] |
+| Upper size ceiling where the captive stops paying | Groups past 250, maybe 300 lives, historically tend to outgrow the need for the captive | Larger groups should test whether the captive still adds anything over straight self-funding | [Heads Up Adviser — 7cqcZyKB5aw @ 00:00:21] |
+| Broad strong-fit band for captive membership | Anywhere from 25 to a thousand lives, a captive is a really strong option | This view directly contradicts the 250 to 300 life ceiling from Heads Up Adviser | [Self-Funded — 6st-3ujjXM4 @ 00:02:36] |
+| Data threshold for building a captive solution | 100 plus lives is the line because carrier claims data becomes accessible at that size | Below 100 lives, expect underwriting to lean on thinner historical claims data | [TheSpringGroup — L4bWq8jE_JE @ 00:02:07] |
+| Block blending versus individual underwriting | Blending four groups into a $102 rate charges the good group about $13 PEPM over its own risk | Ask every program whether rates are individually underwritten or blended across a whole block | [Complete Captive — PERxwpJ2Rnk @ 00:07:30] |
+| Carrier level funded versus non-carrier level funded | Non-carrier level funded is unbundled, so PBM and network can be carved out and vendors swapped | An unbundled level-funded plan is the stepping stone practitioners describe before a captive move | [BeneSmart - A Modern Approach to Benefits — g86Qfe_ZwQc @ 00:10:04] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ The rest of the failure list is operational. On the Martens panel, the joining w
 
 | Trap | What Practitioners Reported | Economics Check | Expert Source |
 | --- | --- | --- | --- |
-| Year-two lasers in the traditional stop-loss market | Traditional stop-loss lasers claimants in year two with increases upwards of 50 percent | The captive counter-pitch is no new lasers in perpetuity plus renewal rate caps | Conner Strong & Buckelew ([f50x6TivjJ4 @ 00:01:50]) |
-| Assessment year after large claims exceed the bucket | Members whose historical large claims exceed their bucket in look-back analysis face an assessment year | Surplus years instead build an equity position that returns as dividends and distributions | Captive Resources ([BQVeLgnIx8A @ 00:15:20]) |
-| Joining the captive mid-year with claims running | Do not move mid-year if claims are already accruing to the current deductible | Captives use a common anniversary with short or long first contracts to align entry | Christopher Martens ([M8zhsS8szwY @ 01:06:08]) |
-| Blended block rate cross-subsidizing weaker groups | A good group stuck as a perpetual winner inside a blended block becomes unhappy over time | Ultimately individual underwriting is the structure this practitioner says you want | Complete Captive ([PERxwpJ2Rnk @ 00:09:48]) |
-| Deductible set too high for the captive to matter | A 1,000-life group at a $500k deductible leaves too little risk premium to pool | Dropping the same group to a $150k deductible may make the captive fit | Self-Funded ([8nD9sJwgMdE @ 00:08:07]) |
-| Gene therapy severity hitting the pool | Gene therapy claims cited at $3.5M for hemophilia, $3M, and $2.8M per case | These severities are why the excess reinsurance layer above the captive layer matters | Christopher Martens ([M8zhsS8szwY @ 00:38:09]) |
-| Renewal increase math on fully insured spend | On $1M of spend, a 20% increase costs $200K under a fully insured plan | The same 20% increase costs only $40K when it lands on stop loss alone | Christopher Martens ([M8zhsS8szwY @ 00:57:40]) |
+| Year-two lasers in the traditional stop-loss market | Traditional stop-loss lasers claimants in year two with increases upwards of 50 percent | The captive counter-pitch is no new lasers in perpetuity plus renewal rate caps | [Conner Strong & Buckelew — f50x6TivjJ4 @ 00:01:50] |
+| Assessment year after large claims exceed the bucket | Members whose historical large claims exceed their bucket in look-back analysis face an assessment year | Surplus years instead build an equity position that returns as dividends and distributions | [Captive Resources — BQVeLgnIx8A @ 00:15:20] |
+| Joining the captive mid-year with claims running | Do not move mid-year if claims are already accruing to the current deductible | Captives use a common anniversary with short or long first contracts to align entry | [Christopher Martens — M8zhsS8szwY @ 01:06:08] |
+| Blended block rate cross-subsidizing weaker groups | A good group stuck as a perpetual winner inside a blended block becomes unhappy over time | Ultimately individual underwriting is the structure this practitioner says you want | [Complete Captive — PERxwpJ2Rnk @ 00:09:48] |
+| Deductible set too high for the captive to matter | A 1,000-life group at a $500k deductible leaves too little risk premium to pool | Dropping the same group to a $150k deductible may make the captive fit | [Self-Funded — 8nD9sJwgMdE @ 00:08:07] |
+| Gene therapy severity hitting the pool | Gene therapy claims cited at $3.5M for hemophilia, $3M, and $2.8M per case | These severities are why the excess reinsurance layer above the captive layer matters | [Christopher Martens — M8zhsS8szwY @ 00:38:09] |
+| Renewal increase math on fully insured spend | On $1M of spend, a 20% increase costs $200K under a fully insured plan | The same 20% increase costs only $40K when it lands on stop loss alone | [Christopher Martens — M8zhsS8szwY @ 00:57:40] |
 
 > **OPERATOR GATE — Four Kill Switches Before Joining a Medical Stop-Loss Captive**
 > 

@@ -26,7 +26,7 @@
     "low": 84,
     "high": 90
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Phill McGurk — Dl8DpDk97_A @ 00:03:11].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Phill McGurk — Dl8DpDk97_A @ 00:03:11]. [Practitioner — kSobDHWEZJE @ 00:08:27] [Practitioner — mq8qI2hag0I @ 00:12:20] [Practitioner — q63afBPc6eY @ 00:09:52]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $200,000–$1,000,000 USD/yr (gross $500,000–$2,500,000 USD/yr at 40% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 22/25. Net margin band 8–18% (20–45% on retained revenue).",
@@ -117,21 +117,21 @@
       "id": "rank_and_rent_pay_per_call_routing",
       "track_id": "track_2",
       "name": "Rank-and-Rent Digital Real Estate & Pay-Per-Call Routing",
-      "mechanism": "Build and rank local high-ticket service hubs (foundation repair, water restoration, probate liquidation, commercial roofing) wired to dynamic call-tracking switches (Ringba / Twilio) that auto-bill local operators $75–$300 per inbound call lasting over 90 seconds.",
+      "mechanism": "Build and rank local high-ticket service hubs (foundation repair, water restoration, probate liquidation, commercial roofing) wired to dynamic call-tracking switches (Ringba / Twilio) that auto-bill local operators per qualified inbound call exceeding the minimum duration threshold.",
       "inputs": [
         "City + high-ticket emergency/specialty service domain portfolio",
         "Ringba / Twilio dynamic number insertion (DNI) & IVR duration billing switch",
         "Co-verified local contractor partner agreements with card-on-file auto-recharge"
       ],
       "workflow": [
-        "Launch fast programmatic local service pages and cost calculators for high-ticket, high-urgency verticals ($5,000+ average job ticket)",
+        "Launch fast programmatic local service pages and cost calculators for high-ticket, high-urgency verticals",
         "Partner with a licensed brick-and-mortar operator in each city for legitimate Google Business Profile co-verification while retaining ownership of the domain and tracking numbers",
-        "Route inbound prospect calls through Ringba with a 90-second duration threshold, automatically charging the partner's card on file per qualified call"
+        "Route inbound prospect calls through Ringba with a minimum call-duration threshold, automatically charging the partner's card on file per qualified call"
       ],
       "metrics": [
-        "Inbound calls per site per month & % of calls >90 seconds",
-        "Revenue per qualified call ($75–$300) and contractor retention rate",
-        "Portfolio gross margin (80–90% once ranked)"
+        "Inbound calls per site per month & share of duration-qualified calls",
+        "Revenue per qualified call and contractor retention rate",
+        "Portfolio gross margin"
       ],
       "platform_risks": [
         {
@@ -160,7 +160,7 @@
       ],
       "metrics": [
         "Citation-to-outreach latency (hours)",
-        "Qualified homeowner/commercial call conversion %",
+        "Qualified homeowner/commercial call conversion rate",
         "Revenue per exclusive routed remediation lead"
       ],
       "platform_risks": [
@@ -179,7 +179,7 @@
       "name": "Multi-Location Google Business Profile (GBP) Local-Pack Grid Arbitrage",
       "mechanism": "Capture high-margin Google Maps 3-Pack calls across tier-2/3 metros by partnering with real, licensed local tradespeople to co-verify legitimate physical office/shop locations, wiring call-tracking numbers and review-automation workflows to monetize excess lead capacity.",
       "inputs": [
-        "Geo-grid rank tracker identifying low-review-count Map Pack gaps in $3k+ home/commercial verticals",
+        "Geo-grid rank tracker identifying low-review-count Map Pack gaps in high-ticket home/commercial verticals",
         "Joint-venture co-verification agreements with real brick-and-mortar licensed contractors",
         "Dynamic call routing (Ringba) + automated SMS post-job review velocity loop"
       ],
@@ -189,16 +189,16 @@
         "Optimize GBP primary/secondary categories, service-area pages, and automated customer review requests to lock top-3 Map Pack placement and bill per qualified call"
       ],
       "metrics": [
-        "Local Geo-Grid Top-3 share of voice (%)",
+        "Local Geo-Grid Top-3 share of voice",
         "Qualified inbound Map Pack calls per location per month",
-        "Net revenue per location ($1,500–$6,000/mo) and partner retention"
+        "Net revenue per location and partner retention"
       ],
       "platform_risks": [
         {
           "failure_mode": "Google Business Profile video-verification failure or network-wide account suspension",
           "trigger": "Creating fake storefront listings at UPS stores, virtual offices, or residential addresses without signage/licensing",
           "impact": "Immediate GBP suspension and loss of all accumulated reviews and Map Pack calls",
-          "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
+          "detection_metric": "complete physical signage, utility bill, and state contractor license verification readiness per profile",
           "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages"
         }
       ]
@@ -220,7 +220,7 @@
         "4. Track service acceptance, payroll obligations, and authorized fee payments against contract terms"
       ],
       "metrics": [
-        "Compliant bids accepted (%)",
+        "Compliant bids accepted",
         "Net coordination margin per contract",
         "On-time service acceptance rate"
       ],
@@ -291,7 +291,7 @@
       "failure_mode": "Google Business Profile video-verification failure or network-wide account suspension",
       "trigger": "Creating fake storefront listings at UPS stores, virtual offices, or residential addresses without signage/licensing",
       "impact": "Immediate GBP suspension and loss of all accumulated reviews and Map Pack calls",
-      "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
+      "detection_metric": "complete physical signage, utility bill, and state contractor license verification readiness per profile",
       "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages",
       "play_id": "google_maps_gbp_lead_gen_network",
       "play_name": "Multi-Location Google Business Profile (GBP) Local-Pack Grid Arbitrage",

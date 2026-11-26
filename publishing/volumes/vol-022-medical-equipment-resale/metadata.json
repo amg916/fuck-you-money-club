@@ -61,7 +61,7 @@
   "title": "MEDICAL EQUIPMENT RESALE",
   "subtitle": "Buy Hospital Surplus, Biomed-Check Every Unit, Resell or Rerent It: Medicare Rentals, Cross-Border Refurbishing, Third-Party Service, Bench Safety Testing, QMSR and 510(k) Readiness, Helium-Safe Imaging Resale, Sterile-Processing Buyers, and Referral-Driven Device Sales",
   "chapter_count": 12,
-  "total_word_count": 73010,
+  "total_word_count": 73457,
   "expert_youtube_link_count": 210,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:38Z",
+  "updated_at": "2026-11-26T23:39:55Z",
   "provenance_verification": {
     "volume_id": "vol-022-medical-equipment-resale",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "8a68485ea75b1e7475b1c62e4fd374249eeb23aa181f50e2397d19d498f52624",
+    "content_sha256": "4e676b7d91084f81518b2ec56db2e6c5f0c651f2336dccf8852580501cc9e902",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 672,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 210,
+      "operator_plays": 3,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "2fa528f65ac3c99c329c6311efcddfc745c62cdf44178b1d3fbdd4ed99959476",
+    "claim_ledger_sha256": "1e8b4c1b0572e00e47c7170f592c6fb2db924a7e83ab59bd881b60d11346e87c",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Operators converge on one engine: buy surplus hospital gear cheap, document and biomed-check it, then resell or rerent i",
-        "references": [
-          {
-            "channel": "All States MED",
-            "video_id": "60julptDir4",
-            "cited_sec": 107,
-            "ceil_bound": 301,
-            "lexical_overlap": 26
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Liquid Capital To Launch A Medicare-Billing Equipment Company $700,000 liquid Amount the founder says was required in li",
+        "claim_excerpt": "It's a 13-month rental for most equipment, and if a patient passes away or goes in the hospital or no longer needs it yo",
         "references": [
           {
             "channel": "Earn Your Leisure",
             "video_id": "hQY0qIkQ-xY",
-            "cited_sec": 164,
+            "cited_sec": 506,
             "ceil_bound": 856,
-            "lexical_overlap": 15
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Medical Equipment Auction Throughput About 6,000 pieces per month; entire inventory turned every 5 weeks Centurion's mon",
-        "references": [
-          {
-            "channel": "Centurion Service Group: A TRIMEDX Company",
-            "video_id": "dUZz08G_Dzc",
-            "cited_sec": 21,
-            "ceil_bound": 135,
-            "lexical_overlap": 29
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Lifetime Refurbished Equipment Sales Over $100 million across 32 years Cumulative refurbished medical equipment sold by ",
-        "references": [
-          {
-            "channel": "Bill Whittemore",
-            "video_id": "zLW0PtGvqQE",
-            "cited_sec": 20,
-            "ceil_bound": 823,
-            "lexical_overlap": 33
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "SEO Keyword Filter For High-Ticket Medical Products Keyword difficulty 15 or below with at least 1,000 monthly searches ",
-        "references": [
-          {
-            "channel": "Joe Verschoor",
-            "video_id": "-23KPzW6CW8",
-            "cited_sec": 767,
-            "ceil_bound": 1199,
             "lexical_overlap": 19
           }
         ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "If you're looking for medical equipment, truckloads of stuff coming in, this is just one warehouse out of three.",
+        "references": [
+          {
+            "channel": "Used Medical Equipment",
+            "video_id": "0jN0a_8CpgI",
+            "cited_sec": 184,
+            "ceil_bound": 213,
+            "lexical_overlap": 11
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "If you're not buying medical stuff, you need to start buying it because out of all the items that I've picked up through",
+        "references": [
+          {
+            "channel": "Jon Sheppard Sells",
+            "video_id": "8meyld3BWGg",
+            "cited_sec": 19,
+            "ceil_bound": 762,
+            "lexical_overlap": 32
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "When you're talking about medical equipment you're talking about a life and death situation sometimes, or something that",
+        "references": [
+          {
+            "channel": "Robert Remitz",
+            "video_id": "_ue3Y22oMAA",
+            "cited_sec": 132,
+            "ceil_bound": 312,
+            "lexical_overlap": 23
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "One thing that we've done is try to put equipment that's on display that's biomed certified patient ready, and it allows",
+        "references": [
+          {
+            "channel": "Used Medical Equipment",
+            "video_id": "ezF-botYEqQ",
+            "cited_sec": 93,
+            "ceil_bound": 507,
+            "lexical_overlap": 22
+          }
+        ]
       }
-    ]
+    ],
+    "builder_source_sha256": "67849f60707a9d575624ad70"
   }
 }

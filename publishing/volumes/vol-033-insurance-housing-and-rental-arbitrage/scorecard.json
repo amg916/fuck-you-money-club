@@ -26,7 +26,7 @@
     "low": 87,
     "high": 93
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Jesse Vasquez — O1Wmu9p-zdc @ 00:02:33].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Jesse Vasquez — O1Wmu9p-zdc @ 00:02:33]. [Practitioner — iwB0c3u7Gpo @ 00:01:56] [Practitioner — D63ppvOFpvk @ 00:33:02] [Practitioner — z5rgPmF_Dm4 @ 00:17:49] [Practitioner — g075AOuQIwk @ 00:29:18] [Practitioner — -wmwnisQl4w @ 00:08:27] [Practitioner — 5tg19JIMU0o @ 00:03:14]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 23/25. Retained fee band $81,000–$630,000 USD/yr (gross $180,000–$1,400,000 USD/yr at 45% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 12–26% (26.67–57.78% on retained revenue).",
@@ -117,7 +117,7 @@
       "id": "insurance_ale_displaced_housing_master_lease",
       "track_id": "track_1",
       "name": "Insurance Additional Living Expense (ALE) Displaced-Policyholder Master-Lease Arbitrage",
-      "mechanism": "Secure explicit landlord-authorized corporate master-leases on suitable 3–5 BR single-family homes, using approximately $2,500 monthly base rent as a market screening assumption. Seek approved displaced-family placements through ALE Solutions, CRS Temporary Housing or Sedgwick at $6,500–$9,500 monthly for 4–9 month stays. Rates, availability and carrier payment depend on local demand, policy limits and written placement authorization.",
+      "mechanism": "Secure explicit landlord-authorized corporate master-leases on suitable 3–5 BR single-family homes, using local long-term market base rent as a screening assumption. Seek approved displaced-family placements through ALE Solutions, CRS Temporary Housing or Sedgwick at insurance-approved monthly housing rates across multi-month stays. Rates, availability and carrier payment depend on local demand, policy limits and written placement authorization.",
       "inputs": [
         "Habitable furnished 3–5 BR homes with written landlord corporate-housing and sublease authorization",
         "Approved relocation-vendor onboarding and written placement orders defining payer, authorized rates, stay limits and cancellation terms",
@@ -192,7 +192,7 @@
       ],
       "metrics": [
         "Citation-to-outreach latency (hours)",
-        "Qualified homeowner/commercial call conversion %",
+        "Qualified homeowner/commercial call conversion rate",
         "Revenue per exclusive routed remediation lead"
       ],
       "platform_risks": [
@@ -241,7 +241,7 @@
       "name": "Multi-Location Google Business Profile (GBP) Local-Pack Grid Arbitrage",
       "mechanism": "Capture high-margin Google Maps 3-Pack calls across tier-2/3 metros by partnering with real, licensed local tradespeople to co-verify legitimate physical office/shop locations, wiring call-tracking numbers and review-automation workflows to monetize excess lead capacity.",
       "inputs": [
-        "Geo-grid rank tracker identifying low-review-count Map Pack gaps in $3k+ home/commercial verticals",
+        "Geo-grid rank tracker identifying low-review-count Map Pack gaps in high-ticket home/commercial verticals",
         "Joint-venture co-verification agreements with real brick-and-mortar licensed contractors",
         "Dynamic call routing (Ringba) + automated SMS post-job review velocity loop"
       ],
@@ -251,16 +251,16 @@
         "Optimize GBP primary/secondary categories, service-area pages, and automated customer review requests to lock top-3 Map Pack placement and bill per qualified call"
       ],
       "metrics": [
-        "Local Geo-Grid Top-3 share of voice (%)",
+        "Local Geo-Grid Top-3 share of voice",
         "Qualified inbound Map Pack calls per location per month",
-        "Net revenue per location ($1,500–$6,000/mo) and partner retention"
+        "Net revenue per location and partner retention"
       ],
       "platform_risks": [
         {
           "failure_mode": "Google Business Profile video-verification failure or network-wide account suspension",
           "trigger": "Creating fake storefront listings at UPS stores, virtual offices, or residential addresses without signage/licensing",
           "impact": "Immediate GBP suspension and loss of all accumulated reviews and Map Pack calls",
-          "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
+          "detection_metric": "complete physical signage, utility bill, and state contractor license verification readiness per profile",
           "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages"
         }
       ]
@@ -269,21 +269,21 @@
       "id": "rank_and_rent_pay_per_call_routing",
       "track_id": "track_2",
       "name": "Rank-and-Rent Digital Real Estate & Pay-Per-Call Routing",
-      "mechanism": "Build and rank local high-ticket service hubs (foundation repair, water restoration, probate liquidation, commercial roofing) wired to dynamic call-tracking switches (Ringba / Twilio) that auto-bill local operators $75–$300 per inbound call lasting over 90 seconds.",
+      "mechanism": "Build and rank local high-ticket service hubs (foundation repair, water restoration, probate liquidation, commercial roofing) wired to dynamic call-tracking switches (Ringba / Twilio) that auto-bill local operators per qualified inbound call exceeding the minimum duration threshold.",
       "inputs": [
         "City + high-ticket emergency/specialty service domain portfolio",
         "Ringba / Twilio dynamic number insertion (DNI) & IVR duration billing switch",
         "Co-verified local contractor partner agreements with card-on-file auto-recharge"
       ],
       "workflow": [
-        "Launch fast programmatic local service pages and cost calculators for high-ticket, high-urgency verticals ($5,000+ average job ticket)",
+        "Launch fast programmatic local service pages and cost calculators for high-ticket, high-urgency verticals",
         "Partner with a licensed brick-and-mortar operator in each city for legitimate Google Business Profile co-verification while retaining ownership of the domain and tracking numbers",
-        "Route inbound prospect calls through Ringba with a 90-second duration threshold, automatically charging the partner's card on file per qualified call"
+        "Route inbound prospect calls through Ringba with a minimum call-duration threshold, automatically charging the partner's card on file per qualified call"
       ],
       "metrics": [
-        "Inbound calls per site per month & % of calls >90 seconds",
-        "Revenue per qualified call ($75–$300) and contractor retention rate",
-        "Portfolio gross margin (80–90% once ranked)"
+        "Inbound calls per site per month & share of duration-qualified calls",
+        "Revenue per qualified call and contractor retention rate",
+        "Portfolio gross margin"
       ],
       "platform_risks": [
         {
@@ -312,15 +312,15 @@
       ],
       "metrics": [
         "Trigger-comment to DM delivery rate",
-        "DM reply-to-qualified-conversation %",
+        "DM reply-to-qualified-conversation rate",
         "Revenue per 100 DM threads"
       ],
       "platform_risks": [
         {
           "failure_mode": "PeerFloodError, shadow-filtering into 'Hidden Requests', or link-domain blacklisting",
           "trigger": "Sending identical unsolicited cold DMs with raw external URLs across freshly registered or SIM-farmed accounts",
-          "impact": "Near-0% inbox placement, outbound DM block, or permanent account suspension",
-          "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
+          "impact": "Near-zero inbox placement, outbound DM block, or permanent account suspension",
+          "detection_metric": "Low seen-to-reply ratio and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
       ]
@@ -329,7 +329,7 @@
       "id": "multi_inbox_free_workspace_outbound_clusters",
       "track_id": "track_2",
       "name": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure",
-      "mechanism": "Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 developer/partner tenants, Cloudflare Email Routing, and low-cost SMTP relays—sending strictly 15–25 plain-text emails per inbox per day across 300+ free/subsidized mailboxes to deliver 150,000+ monthly B2B cold emails into primary inboxes without paying $6–$12/seat retail Google Workspace pricing.",
+      "mechanism": "Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 developer/partner tenants, Cloudflare Email Routing, and low-cost SMTP relays—sending strictly 15–25 plain-text emails per inbox per day across 300+ free/subsidized mailboxes to deliver 150,000+ monthly B2B cold emails into primary inboxes without paying retail per-seat workspace pricing.",
       "inputs": [
         "Lookalike secondary domain portfolio with automated SPF, DKIM (2048-bit), DMARC (`p=quarantine`/`reject`), and custom tracking-free MX records",
         "Subsidized M365 partner/developer tenants, Cloudflare Email Routing catch-alls, and distributed SMTP sending nodes",
@@ -337,22 +337,22 @@
       ],
       "workflow": [
         "Provision 100–300 secondary sending domains and bind 2–3 mailboxes per domain via automated DNS and tenant scripts",
-        "Warm every mailbox for 14–21 days with realistic thread-depth conversations before introducing live outbound prospects",
+        "Warm every mailbox across multi-stage ramp schedules with realistic thread-depth conversations before introducing live outbound prospects",
         "Cap daily outbound volume at <=20 zero-link, zero-tracking-pixel plain-text messages per mailbox per day to stay completely beneath ESP volume heuristics",
         "Aggregate all prospect replies into a single unified AI-triaged inbox that books qualified B2B sales calls on pay-per-show or retainer terms"
       ],
       "metrics": [
-        "Primary-inbox placement rate (%) across Gmail and Microsoft 365 seed tests",
-        "All-in monthly infrastructure cost per 10,000 delivered plain-text emails ($)",
-        "Positive reply rate (%) and booked meetings per 1,000 prospects contacted"
+        "Primary-inbox placement rate across Gmail and Microsoft 365 seed tests",
+        "All-in monthly infrastructure cost per 10,000 delivered plain-text emails",
+        "Positive reply rate and booked meetings per 1,000 prospects contacted"
       ],
       "platform_risks": [
         {
           "failure_mode": "Tenant-wide outbound throttling or domain-footprint blacklisting (Spamhaus DBL)",
           "trigger": "Placing too many domains inside a single tenant, embedding tracking pixels, or exceeding 30 sends/day per mailbox",
           "impact": "Tenant suspension or domain-level spam-folder routing",
-          "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
-          "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
+          "detection_metric": "Daily seed-list inbox placement and bounce rate",
+          "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
       ]
     },
@@ -360,19 +360,19 @@
       "id": "ego_bait_directory_badge_arbitrage",
       "track_id": "track_1",
       "name": "Industry Award & Verified Directory 'Ego-Bait' Badge Arbitrage",
-      "mechanism": "Publish data-scored state and city rankings ('Top 15 Verified Specialists in [City]') and issue free embeddable 'Top Rated' winner badges to ranked firms—earning hundreds of free high-DR backlinks when firms post the badge on their own sites, while upselling $299–$799/mo Featured #1 Lead-Capture placements.",
+      "mechanism": "Publish data-scored state and city rankings ('Top 15 Verified Specialists in [City]') and issue free embeddable 'Top Rated' winner badges to ranked firms—earning hundreds of free high-DR backlinks when firms post the badge on their own sites, while upselling recurring Featured #1 Lead-Capture placements.",
       "inputs": [
         "Public state licensing, inspection, & review dataset for 500+ firms per vertical",
-        "Transparent algorithmic scoring rubric + auto-generated SVG 'Verified Top 10%' embed badges",
-        "Self-serve $299–$799/mo Featured Placement & exclusive lead-routing checkout"
+        "Transparent algorithmic scoring rubric + auto-generated SVG 'Verified Top-Tier' embed badges",
+        "Self-serve recurring Featured Placement & exclusive lead-routing checkout"
       ],
       "workflow": [
         "Score all licensed operators in a high-ticket vertical using objective public records (years licensed, zero disciplinary actions, review velocity)",
         "Notify top-scoring firms with their free embeddable HTML/SVG '2026 Top-Scored Provider' badge (driving natural dofollow backlinks back to your directory)",
-        "Convert 5–10% of shortlisted firms into $299–$799/mo Featured Top-Spot subscribers who receive priority inbound quote requests"
+        "Convert shortlisted firms into recurring Featured Top-Spot subscribers who receive priority inbound quote requests"
       ],
       "metrics": [
-        "Badge embed rate (% of notified firms linking back to directory)",
+        "Badge embed rate (share of notified firms linking back to directory)",
         "Domain Rating (DR) growth and organic city-ranking velocity",
         "Monthly recurring revenue (MRR) from Featured Profile subscriptions"
       ],
@@ -382,7 +382,7 @@
           "trigger": "Manipulating objective scores solely for pay-to-play without 'Sponsored' labels or stuffing keyword-anchor links inside badge HTML",
           "impact": "Loss of editorial credibility or discounting of badge backlinks",
           "detection_metric": "Anchor-text naturalness ratio and clear visual separation of 'Sponsored Featured Partner' vs. algorithmic score",
-          "fallback": "Keep the underlying algorithmic score 100% objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds"
+          "fallback": "Keep the underlying algorithmic score strictly objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds"
         }
       ]
     },
@@ -421,21 +421,21 @@
       "id": "free_llc_fintech_bounty_stacking",
       "track_id": "track_1",
       "name": "\"Free LLC / Free Setup\" Fintech Account Co-Registration Bounty Stacking",
-      "mechanism": "Offering a $0-service-fee LLC formation and business-launch concierge (borrower pays only mandatory state filing fees) that embeds a sequential post-formation 'Required Business Infrastructure Checklist' where every newly formed entity opens free business banking, corporate card, payroll, bookkeeping, and merchant accounts—yielding $600–$1,800+ in stacked B2B fintech CPA bounties per free formation.",
+      "mechanism": "Offering a zero-service-fee LLC formation and business-launch concierge (borrower pays only mandatory state filing fees) that embeds a sequential post-formation 'Required Business Infrastructure Checklist' where every newly formed entity opens free business banking, corporate card, payroll, bookkeeping, and merchant accounts—yielding stacked B2B fintech CPA bounties per free formation.",
       "inputs": [
         "High-intent 'free LLC formation' and 'start a business in [State]' search, social, and creator traffic",
         "Automated state SOS filing workflow, EIN retrieval assistant, and operating-agreement generator",
         "Direct B2B partner/CPA agreements with neobank, corporate card, payroll, and registered-agent providers"
       ],
       "workflow": [
-        "Acquire first-time founders via a genuine $0-markup LLC formation funnel where the user pays only state statutory fees",
+        "Acquire first-time founders via a genuine zero-markup LLC formation funnel where the user pays only state statutory fees",
         "Guide the founder through an automated EIN and corporate-resolution wizard immediately upon state filing submission",
-        "Present an integrated 1-click onboarding sequence for a free business checking account ($150–$400 CPA), corporate charge card ($200–$500 CPA), payroll/bookkeeping trial ($100–$300 CPA), and web/domain host ($100–$200 CPA)",
+        "Present an integrated 1-click onboarding sequence for a free business checking account, corporate charge card, payroll/bookkeeping trial, and web/domain host",
         "Provide automated compliance reminders and annual report tracking to capture recurring Year-2 registered-agent renewals"
       ],
       "metrics": [
-        "Stacked fintech CPA bounty revenue ($) realized per 100 free LLC formations",
-        "Post-EIN bank-account funding conversion rate (%) within 14 days of formation",
+        "Stacked fintech CPA bounty revenue realized per 100 free LLC formations",
+        "Post-EIN bank-account funding conversion rate shortly after formation",
         "Net customer acquisition margin after paid search/creator traffic spend"
       ],
       "platform_risks": [
@@ -443,8 +443,8 @@
           "failure_mode": "Fintech partner CPA clawback or payout tier downgrade due to unfunded/dormant business bank accounts",
           "trigger": "Sending low-intent formations that open free business bank accounts but never complete KYC or initial deposit funding",
           "impact": "Reversal of unvested CPA bounties or shift from account-open CPA to funded-account CPA tiers",
-          "detection_metric": "30-day funded-account activation rate (%) and average initial deposit balance across referred LLCs",
-          "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on 30-day operating revenue intent"
+          "detection_metric": "Initial funded-account activation rate and average initial deposit balance across referred LLCs",
+          "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on near-term operating revenue intent"
         }
       ]
     },
@@ -462,19 +462,19 @@
         "Build sustained, legitimate contribution histories across local maps, encyclopedia entries, and software ecosystems to unlock elevated platform trust tiers",
         "Use high-tier Local Guide accounts to submit rapid-approval GBP spam-name redressals, competitor duplicate merges, and category corrections for local-service clients",
         "Execute policy-compliant, source-backed knowledge-graph updates and high-visibility Product Hunt/directory launches for B2B SaaS brands",
-        "Package these high-trust authority interventions as premium reputation, entity-SEO, and launch-management retainers ($2,500–$10,000/mo)"
+        "Package these high-trust authority interventions as premium reputation, entity-SEO, and launch-management retainers"
       ],
       "metrics": [
-        "Platform edit/suggestion auto-approval rate (%) and time-to-live publication",
-        "Client local-pack rank lift or knowledge-panel entity resolution rate (%)",
-        "Retainer revenue per managed authority campaign ($)"
+        "Platform edit/suggestion auto-approval rate and time-to-live publication",
+        "Client local-pack rank lift or knowledge-panel entity resolution rate",
+        "Retainer revenue per managed authority campaign"
       ],
       "platform_risks": [
         {
           "failure_mode": "Privilege-tier badge revocation or undisclosed paid-editing enforcement",
           "trigger": "Submitting biased, unsourced promotional edits or executing bulk map edits outside the account's natural geographic radius",
           "impact": "Demotion of account trust score and rollback of historical edits",
-          "detection_metric": "Edit acceptance/revert ratio (%) and strict geographic/topical consistency per account",
+          "detection_metric": "Edit acceptance/revert ratio and strict geographic/topical consistency per account",
           "fallback": "Submit only factually verifiable, secondary-source-backed edits and keep Local Guide accounts strictly locked to their native metropolitan areas"
         }
       ]
@@ -525,7 +525,7 @@
       "failure_mode": "Google Business Profile video-verification failure or network-wide account suspension",
       "trigger": "Creating fake storefront listings at UPS stores, virtual offices, or residential addresses without signage/licensing",
       "impact": "Immediate GBP suspension and loss of all accumulated reviews and Map Pack calls",
-      "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
+      "detection_metric": "complete physical signage, utility bill, and state contractor license verification readiness per profile",
       "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages",
       "play_id": "google_maps_gbp_lead_gen_network",
       "play_name": "Multi-Location Google Business Profile (GBP) Local-Pack Grid Arbitrage",
@@ -544,8 +544,8 @@
     {
       "failure_mode": "PeerFloodError, shadow-filtering into 'Hidden Requests', or link-domain blacklisting",
       "trigger": "Sending identical unsolicited cold DMs with raw external URLs across freshly registered or SIM-farmed accounts",
-      "impact": "Near-0% inbox placement, outbound DM block, or permanent account suspension",
-      "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
+      "impact": "Near-zero inbox placement, outbound DM block, or permanent account suspension",
+      "detection_metric": "Low seen-to-reply ratio and outbound PeerFloodError / action-block frequency",
       "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies",
       "play_id": "high_velocity_dm_outbound_systems",
       "play_name": "High-Velocity DM Outbound & Trigger Funnels",
@@ -555,8 +555,8 @@
       "failure_mode": "Tenant-wide outbound throttling or domain-footprint blacklisting (Spamhaus DBL)",
       "trigger": "Placing too many domains inside a single tenant, embedding tracking pixels, or exceeding 30 sends/day per mailbox",
       "impact": "Tenant suspension or domain-level spam-folder routing",
-      "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
-      "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap",
+      "detection_metric": "Daily seed-list inbox placement and bounce rate",
+      "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap",
       "play_id": "multi_inbox_free_workspace_outbound_clusters",
       "play_name": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure",
       "track_id": "track_2"
@@ -566,7 +566,7 @@
       "trigger": "Manipulating objective scores solely for pay-to-play without 'Sponsored' labels or stuffing keyword-anchor links inside badge HTML",
       "impact": "Loss of editorial credibility or discounting of badge backlinks",
       "detection_metric": "Anchor-text naturalness ratio and clear visual separation of 'Sponsored Featured Partner' vs. algorithmic score",
-      "fallback": "Keep the underlying algorithmic score 100% objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds",
+      "fallback": "Keep the underlying algorithmic score strictly objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds",
       "play_id": "ego_bait_directory_badge_arbitrage",
       "play_name": "Industry Award & Verified Directory 'Ego-Bait' Badge Arbitrage",
       "track_id": "track_1"
@@ -585,8 +585,8 @@
       "failure_mode": "Fintech partner CPA clawback or payout tier downgrade due to unfunded/dormant business bank accounts",
       "trigger": "Sending low-intent formations that open free business bank accounts but never complete KYC or initial deposit funding",
       "impact": "Reversal of unvested CPA bounties or shift from account-open CPA to funded-account CPA tiers",
-      "detection_metric": "30-day funded-account activation rate (%) and average initial deposit balance across referred LLCs",
-      "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on 30-day operating revenue intent",
+      "detection_metric": "Initial funded-account activation rate and average initial deposit balance across referred LLCs",
+      "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on near-term operating revenue intent",
       "play_id": "free_llc_fintech_bounty_stacking",
       "play_name": "\"Free LLC / Free Setup\" Fintech Account Co-Registration Bounty Stacking",
       "track_id": "track_1"
@@ -595,7 +595,7 @@
       "failure_mode": "Privilege-tier badge revocation or undisclosed paid-editing enforcement",
       "trigger": "Submitting biased, unsourced promotional edits or executing bulk map edits outside the account's natural geographic radius",
       "impact": "Demotion of account trust score and rollback of historical edits",
-      "detection_metric": "Edit acceptance/revert ratio (%) and strict geographic/topical consistency per account",
+      "detection_metric": "Edit acceptance/revert ratio and strict geographic/topical consistency per account",
       "fallback": "Submit only factually verifiable, secondary-source-backed edits and keep Local Guide accounts strictly locked to their native metropolitan areas",
       "play_id": "platform_privilege_tier_account_arbitrage",
       "play_name": "High-Tier \"Local Guide / Autoconfirmed Editor / Top Hunter\" Authority Account Arbitrage",

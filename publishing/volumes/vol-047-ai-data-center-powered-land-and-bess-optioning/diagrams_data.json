@@ -8,7 +8,7 @@
       "subtitle": "Start from available power, then work backward to acreage, line, redundancy and site control",
       "caption": "Power is the site and acreage follows. Powered land trades at about 4x to 5x unpowered land in current data center deals (datacenterHawk).",
       "assumptions_note": "Step order follows the practitioner operator gates. Acreage, study-cost, run-out and upfront-security figures are attributed practitioner claims from Franklin Andrew Cruz, Advanta IRA (Mike Embry), datacenterHawk and Systems Leverage, not independent estimates.",
-      "note": "Attributed to Franklin Andrew Cruz (YrpzmGX0-YM), Advanta IRA (3rM3iGzRRUA), datacenterHawk (dTHn2ejpXvM) and Systems Leverage (nx4eX4emlwE). [datacenterHawk — dTHn2ejpXvM @ 00:18:51]",
+      "note": "Attributed to Franklin Andrew Cruz (YrpzmGX0-YM), Advanta IRA (3rM3iGzRRUA), datacenterHawk (dTHn2ejpXvM) and Systems Leverage (nx4eX4emlwE). [datacenterHawk — dTHn2ejpXvM @ 00:18:51] [CDd-hsI3tKQ @ 00:06:43] [3rM3iGzRRUA @ 00:15:17]",
       "stages": [
         {
           "step": "01",
@@ -50,7 +50,7 @@
       "subtitle": "Published hosting values are screening ceilings, not connection rights",
       "caption": "A 60 MW facility load against a live distribution feeder demo shows how fast mapped headroom narrows; one month of delay on a 60 MW facility can cost up to $14 million (KorrAI).",
       "assumptions_note": "Values are the cited MW figures at each screen. Stages 2, 3 and 5 come from Dan Rogers' Foxboro 2 feeder demo; stage 4 is a separate National Grid portal ceiling example. Conversion text describes the screen applied, not a computed rate.",
-      "note": "Attributed to KorrAI (MvUw50RZNRQ) and National Grid Distributed Generation, Dan Rogers (KxAPuQUu_II). [Atlas Public Policy — eIAGiv0LD8Y @ 00:08:25]",
+      "note": "Attributed to KorrAI (MvUw50RZNRQ) and National Grid Distributed Generation, Dan Rogers (KxAPuQUu_II). [Atlas Public Policy — eIAGiv0LD8Y @ 00:08:25] [KxAPuQUu_II @ 00:07:30] [TM7qt8CCWxk @ 00:09:17]",
       "stages": [
         {
           "label": "60 MW data center target load",
@@ -97,7 +97,7 @@
       "subtitle": "Headline load requests haircut to what forecasters actually count",
       "caption": "The large-load queue is mostly paper; Dominion's zone shows 70 GW of requests against a 24 GW peak, and ERCOT Batch Zero demands $50,000/MW security to separate capitalized projects.",
       "assumptions_note": "438 GW, 218 GW and 148 GW are attributed practitioner figures. The 220 GW and 290 GW bars are simple arithmetic differences between those figures, not separately reported counts. The 218 GW and 148 GW figures are as of July 2025.",
-      "note": "Adjusted forecast attributed to Data Centers Technical Info (S8vmSHwFrvE); Batch Zero security attributed to WhyPKD (EvpNriZrrME); workshop mechanics from James Dickey (9zpO8wwsfXc). [Profound Studies — dMPUECoTe2M @ 00:01:40]",
+      "note": "Adjusted forecast attributed to Data Centers Technical Info (S8vmSHwFrvE); Batch Zero security attributed to WhyPKD (EvpNriZrrME); workshop mechanics from James Dickey (9zpO8wwsfXc). [Profound Studies — dMPUECoTe2M @ 00:01:40] [Data Centers Technical Info — S8vmSHwFrvE @ 00:04:08]",
       "bars": [
         {
           "label": "ERCOT large-load requests through 2032",
@@ -146,7 +146,7 @@
       "unit": "years",
       "caption": "Power, not chips or buildings, is the scarce input; order long-lead electrical gear immediately because you cannot download another transformer.",
       "assumptions_note": "Min and max are the cited ranges. Typical is the midpoint of each cited range, shown only for bar placement. Grid gear is cited as two-plus years and plotted at 2. Turbine waits span the practitioner disagreement from 2-3 years to more than 5.",
-      "note": "Transformer and grid gear lead times attributed to BUILT BENEATH (7L7MfK9coTY); early ordering guidance from MEP Engineer AJ (lTK_pU1_uFc); bottleneck framing from The Power Engineer (BWtk0CSPH6g). [BUILT BENEATH — 7L7MfK9coTY @ 00:06:39]",
+      "note": "Transformer and grid gear lead times attributed to BUILT BENEATH (7L7MfK9coTY); early ordering guidance from MEP Engineer AJ (lTK_pU1_uFc); bottleneck framing from The Power Engineer (BWtk0CSPH6g). [BUILT BENEATH — 7L7MfK9coTY @ 00:06:39] [Your Finance Uncle — BXuRdYxfF2k @ 00:03:08]",
       "bars": [
         {
           "label": "Building construction",
@@ -193,7 +193,7 @@
       "subtitle": "The plug, not the panel or the chip, sets the clock",
       "caption": "Median 2025 builds waited 61 months from request to commercial operation, versus 36 months in 2015 and 22 months in 2008 (THE PHYSICAL LAYER).",
       "assumptions_note": "Gate order is a screening sequence assembled from practitioner operator gates. Per-kW benchmarks, attrition shares and the $598M upgrade bill are attributed practitioner claims drawn from Berkeley Lab and PJM study figures they cited.",
-      "note": "Attributed to Wattlore (CDd-hsI3tKQ), The Pharos Project (Br7K7fGD4uk), US Energy Weekly (DzkVggOvJGs) and learnBESS (m0yVO4ZOmdc). [THE PHYSICAL LAYER — v5uOMJOzPbk @ 00:04:55]",
+      "note": "Attributed to Wattlore (CDd-hsI3tKQ), The Pharos Project (Br7K7fGD4uk), US Energy Weekly (DzkVggOvJGs) and learnBESS (m0yVO4ZOmdc). [THE PHYSICAL LAYER — v5uOMJOzPbk @ 00:04:55] [Wattlore — CDd-hsI3tKQ @ 00:04:14]",
       "nodes": [
         {
           "gate": "G1",
@@ -229,7 +229,7 @@
       "subtitle": "Grid-forming storage as the price of interconnection, not an add-on",
       "caption": "AI training loads jump 30-60% in milliseconds and mass-trip on voltage dips; Lyten reports flattening up to 99.5% of load-step volatility in controlled tests (Volta Foundation).",
       "assumptions_note": "Spoke roles map practitioner specialties to integration functions; no speaker prescribed this org chart or a headcount. KPI figures are attributed claims from the named firms.",
-      "note": "Attributed to Keentel Engineering (BTkszCEW7nY), Digital Infrastructure Network for ABB (U2apRbTTZuE), UL Solutions (TtbHyJ6xzNg), ALL4 Environmental Consultants (-B0ACVnCSu0) and Rand Simulation (LBt7MoTnFFQ). [FlexGen — LhqvSN3OdlI @ 00:01:32]",
+      "note": "Attributed to Keentel Engineering (BTkszCEW7nY), Digital Infrastructure Network for ABB (U2apRbTTZuE), UL Solutions (TtbHyJ6xzNg), ALL4 Environmental Consultants (-B0ACVnCSu0) and Rand Simulation (LBt7MoTnFFQ). [FlexGen — LhqvSN3OdlI @ 00:01:32] [GAM0L1fXtiA @ 00:02:50] [Volta Foundation — 7h6DABJ_xgs @ 00:18:08]",
       "center": {
         "role": "Data center BESS integration lead",
         "headcount": "Not reported by practitioners",
@@ -267,7 +267,7 @@
       "total_range": "$0 to $2,700/kW across cited interconnection cost studies",
       "caption": "Price the withdrawal ladder before posting; on 200 MW with $178M allocated, exits run $8.9M at 5%, $17.88M at 10% and $35.6M at 20% (Keentel Engineering).",
       "assumptions_note": "Buckets compare cited per-kW figures from different regions and datasets; they are not additive. Single-value buckets carry equal low and high values.",
-      "note": "Attributed to Environmental Defense Fund, Sarah Johnson (M62wgLYBKBw), and Keentel Engineering (TM7qt8CCWxk). [Keentel Engineering — gGBYCEdn18o @ 00:04:44]",
+      "note": "Attributed to Environmental Defense Fund, Sarah Johnson (M62wgLYBKBw), and Keentel Engineering (TM7qt8CCWxk). [Keentel Engineering — gGBYCEdn18o @ 00:04:44] [TM7qt8CCWxk @ 00:03:31] [TM7qt8CCWxk @ 00:09:17] [US Energy Weekly — JwCWz91cMQc @ 00:02:41] [CDd-hsI3tKQ @ 00:05:28]",
       "buckets": [
         {
           "label": "PJM cost, median to 90th percentile",
@@ -303,7 +303,7 @@
       "subtitle": "Opposition is organized and winning votes, so diligence starts before the hearing",
       "caption": "65% of residents oppose local sites, Palm Beach County denied Project Tango's expansion 5-1, and 40 of 41 Ohio county ballot initiatives ban sites above 25 MW.",
       "assumptions_note": "Week buckets are a sequencing frame for practitioner operator gates; no speaker prescribed a four-week schedule. Permit checks continue monthly after Week 2.",
-      "note": "Attributed to Democracy Now! (Ac0-fBK0LVQ), Careers Over Beers Podcast (S_6FoEr75bs), PBS NewsHour (fkB8mt1DEVw) and Jeff Pierson (CmmE71lfGdw). [WPLG Local 10 — iYCYPKhdqcY @ 00:05:09]",
+      "note": "Attributed to Democracy Now! (Ac0-fBK0LVQ), Careers Over Beers Podcast (S_6FoEr75bs), PBS NewsHour (fkB8mt1DEVw) and Jeff Pierson (CmmE71lfGdw). [WPLG Local 10 — iYCYPKhdqcY @ 00:05:09] [n3d_tHGh1Qk @ 00:08:14] [s-MjCamBeVI @ 00:02:09]",
       "weeks": [
         {
           "week": "Week 1",

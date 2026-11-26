@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Licensed recovery operators agree on two gates before any state claim pays: a fee ceiling and a license or registration. Texas investigators Sharalyn Criswell and Michelle, along with David Church working California's investigator agreement, all operate under a 10% cap. ShadowAnyone's Larry Kay warns that charging above a state's cap can count as unlicensed investigative work and bar a PI license for life. California registration is an emailed packet that is usually approved within days. Texas requires a DPS background check, fingerprinting, and PI sponsorship at $295 per year, or three years of experience plus an in-person exam to run an agency. The street mechanics are clean agreements, ID, SSN and address proof, self-built checklists, and tracked shipping. Church reports checks of $1,400 to $1,600 on mid-size claims. Operators split on workarounds: some push direct family deals and pre-escheat agreements, while Michelle relies on volume instead. [GardenShop.Pro — dhZB_jSn2Qg @ 00:05:46]
+Licensed recovery operators agree on two gates before any state claim pays: a fee ceiling and a license or registration. Texas investigators Sharalyn Criswell and Michelle, along with David Church working California's investigator agreement, all operate under a 10% cap. ShadowAnyone's Larry Kay warns that charging above a state's cap can count as unlicensed investigative work and bar a PI license for life. California registration is an emailed packet that is usually approved within days. Texas requires a DPS background check, fingerprinting, and PI sponsorship at $295 per year, or three years of experience plus an in-person exam to run an agency. The street mechanics are clean agreements, ID, SSN and address proof, self-built checklists, and tracked shipping. Church reports checks of $1,400 to $1,600 on mid-size claims. Operators split on workarounds: some push direct family deals and pre-escheat agreements, while Michelle relies on volume instead. [GardenShop.Pro — dhZB_jSn2Qg @ 00:05:46] [D3Fcqm3xaco @ 00:05:55] [vp2uuB23fww @ 00:14:08]
 
 ### Key Metrics
 
@@ -29,13 +29,13 @@ Across every state operators demonstrate, the filing packet rests on the same th
 
 | Consensus Point | What Practitioners Report | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
-| Texas investigator fee is capped at ten percent | Comptroller law restricts licensed PIs to 10% for assisting any claimant | Build every Texas offer around ten percent and never quote higher | Texas Licensed Private Investigator ([yiH-ZfQj-oc @ 00:04:31]) |
-| California agreement hardcodes the same ten percent ceiling | Standard agreement assigns a percentage not to exceed 10% of net recovered assets | Write 10 as the agreed percentage and initial it with the claimant | Surplus Institute / David Church / Unclaimed Funds ([D3Fcqm3xaco @ 00:03:46]) |
-| Texas state funds work requires DPS licensing | State FAQ says heir finders and asset locators must be licensed by Texas DPS | Get registered or sponsored before requesting any list or calling claimants | Money Making Juggernaut ([vp2uuB23fww @ 00:05:22]) |
-| Overcharging can permanently block a future PI license | Infractions for unlicensed investigative services can bar licensing with no time limit | Research each state's percentage rule before charging anything above it | ShadowAnyone ([5gSBjAC1g0s @ 00:06:47]) |
-| State pays the claimant directly, not the investigator | Under the assisted claim process the investigator never touches the claimant's money | Invoice the claimant for your fee after their state check arrives | Texas Licensed Private Investigator ([yiH-ZfQj-oc @ 00:04:49]) |
-| California investigator handbook is the working rulebook | Handbook and forms page holds the standard agreement, estate, and abandoned property forms | Bookmark unclaimed.org, click California, then open the investigator resources link | Unclaimed CEO ([2SYC3A6apHk @ 00:02:05]) |
-| License number doubles as a closing tool with claimants | Showing a registered license number builds rapport and credibility much faster | Put the license number on websites, business cards, and family outreach scripts | Money Making Juggernaut ([vp2uuB23fww @ 00:06:31]) |
+| Texas investigator fee is capped at ten percent | Comptroller law restricts licensed PIs to 10% for assisting any claimant | Build every Texas offer around ten percent and never quote higher | [Texas Licensed Private Investigator — yiH-ZfQj-oc @ 00:04:31] |
+| California agreement hardcodes the same ten percent ceiling | Standard agreement assigns a percentage not to exceed 10% of net recovered assets | Write 10 as the agreed percentage and initial it with the claimant | [Surplus Institute / David Church / Unclaimed Funds — D3Fcqm3xaco @ 00:03:46] |
+| Texas state funds work requires DPS licensing | State FAQ says heir finders and asset locators must be licensed by Texas DPS | Get registered or sponsored before requesting any list or calling claimants | [Money Making Juggernaut — vp2uuB23fww @ 00:05:22] |
+| Overcharging can permanently block a future PI license | Infractions for unlicensed investigative services can bar licensing with no time limit | Research each state's percentage rule before charging anything above it | [ShadowAnyone — 5gSBjAC1g0s @ 00:06:47] |
+| State pays the claimant directly, not the investigator | Under the assisted claim process the investigator never touches the claimant's money | Invoice the claimant for your fee after their state check arrives | [Texas Licensed Private Investigator — yiH-ZfQj-oc @ 00:04:49] |
+| California investigator handbook is the working rulebook | Handbook and forms page holds the standard agreement, estate, and abandoned property forms | Bookmark unclaimed.org, click California, then open the investigator resources link | [Unclaimed CEO — 2SYC3A6apHk @ 00:02:05] |
+| License number doubles as a closing tool with claimants | Showing a registered license number builds rapport and credibility much faster | Put the license number on websites, business cards, and family outreach scripts | [Money Making Juggernaut — vp2uuB23fww @ 00:06:31] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ Under the cap, the economics are a volume game. Church says 10% of claims in the
 
 | Mechanic | Exact Detail or Number | Execution Note | Expert Source |
 | --- | --- | --- | --- |
-| California investigator registration packet and approval | Emailed packet with IDs and socials, approved by email in a few days | List every VA, spouse, or child who will follow up on claims | Unclaimed CEO ([3_qKwnM5EUw @ 00:03:32]) |
-| Texas PI sponsorship under an existing agency | $295 per year, renewed annually, plus background check and fingerprinting | Use your own individual license number on your website and cards | Money Making Juggernaut ([vp2uuB23fww @ 00:12:09]) |
-| Texas agency license exam for operators | Three to four hour in-person exam, open book and harder for it | Requires three years of experience and a Texas business entity first | Money Making Juggernaut ([vp2uuB23fww @ 00:16:21]) |
-| Texas monthly unclaimed property lead list | Free to licensed operators who email the request by the 7th monthly | File is huge, so build software or buy counties from Shannon Price | Money Making Juggernaut ([vp2uuB23fww @ 00:28:58]) |
-| California notarization threshold on claim affirmations | Claim affirmation form must be notarized when value exceeds $1,000 | Check the instructions for when a power of attorney is also needed | Unclaimed CEO ([2SYC3A6apHk @ 00:04:34]) |
-| California yellow paper requirement for notarized forms | Notarized forms on plain paper have still been paid by the state | Church no longer sees the yellow paper requirement on current forms | Surplus Institute / David Church / Unclaimed Funds ([D3Fcqm3xaco @ 00:09:47]) |
-| Time from filing to payout on Texas claims | Fastest 45 days, typically 30 days up to six months | Check claim status online instead of waiting blind for the check | Money Making Juggernaut ([vp2uuB23fww @ 00:29:52]) |
+| California investigator registration packet and approval | Emailed packet with IDs and socials, approved by email in a few days | List every VA, spouse, or child who will follow up on claims | [Unclaimed CEO — 3_qKwnM5EUw @ 00:03:32] |
+| Texas PI sponsorship under an existing agency | $295 per year, renewed annually, plus background check and fingerprinting | Use your own individual license number on your website and cards | [Money Making Juggernaut — vp2uuB23fww @ 00:12:09] |
+| Texas agency license exam for operators | Three to four hour in-person exam, open book and harder for it | Requires three years of experience and a Texas business entity first | [Money Making Juggernaut — vp2uuB23fww @ 00:16:21] |
+| Texas monthly unclaimed property lead list | Free to licensed operators who email the request by the 7th monthly | File is huge, so build software or buy counties from Shannon Price | [Money Making Juggernaut — vp2uuB23fww @ 00:28:58] |
+| California notarization threshold on claim affirmations | Claim affirmation form must be notarized when value exceeds $1,000 | Check the instructions for when a power of attorney is also needed | [Unclaimed CEO — 2SYC3A6apHk @ 00:04:34] |
+| California yellow paper requirement for notarized forms | Notarized forms on plain paper have still been paid by the state | Church no longer sees the yellow paper requirement on current forms | [Surplus Institute / David Church / Unclaimed Funds — D3Fcqm3xaco @ 00:09:47] |
+| Time from filing to payout on Texas claims | Fastest 45 days, typically 30 days up to six months | Check claim status online instead of waiting blind for the check | [Money Making Juggernaut — vp2uuB23fww @ 00:29:52] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ Filing tactics split along security, speed, and paperwork style. Joe Green build
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| How heavy the entry license should be | Texas route: background check, fingerprints, agency sponsorship at $295 per year until three years of experience | California route: email a one-page template with ID, approval arrives by email within days | Money Making Juggernaut ([vp2uuB23fww @ 00:12:09]); Unclaimed CEO ([3_qKwnM5EUw @ 00:03:32]) |
-| What percentage to write on the agreement | Hold the 10% statutory cap, start at ten, go lower only on very large claims | Sign before escheat or work a family deal and collect the percentage you negotiate directly | Surplus Institute / David Church / Unclaimed Funds ([D3Fcqm3xaco @ 00:04:18]); Money Making Juggernaut ([vp2uuB23fww @ 00:27:00]) |
-| Getting the claimant's Social Security number | Build enough rapport that clients hand over the SSN without hesitating at all | Self-addressed stamped envelope so the claimant mails the SSN straight to the state | Unclaimed CEO ([2SYC3A6apHk @ 00:03:36]); Surplus Institute / David Church / Unclaimed Funds ([D3Fcqm3xaco @ 00:07:55]) |
-| Onboarding the signed client onto the state claim | Live Zoom screen-share walking through the search and the form together | Build your own intake app, send a PDF, and input the data yourself | Money Making Juggernaut ([vp2uuB23fww @ 00:30:33]) |
-| Yellow cover sheet on California notarized forms | Follow the investigator handbook guidance on when the yellow cover sheet applies | Notarized forms sent straight to the state got paid without any yellow paper | Unclaimed CEO ([2SYC3A6apHk @ 00:04:51]); Surplus Institute / David Church / Unclaimed Funds ([D3Fcqm3xaco @ 00:09:47]) |
-| Shipping the completed claim package to the state | Overnight every package and track it because the goal is getting paid fast | Regular snail mail when cash is tight, accepting it arrives when it arrives | Unclaimed CEO ([2SYC3A6apHk @ 00:07:16]) |
-| Who recovers a business claimant's comptroller money | Licensed PI pitches the business directly with the fee capped at 10% | Company attorney skips the comptroller cap, bills hours, and has the client self-claim | Texas Licensed Private Investigator ([yiH-ZfQj-oc @ 00:05:45]) |
+| How heavy the entry license should be | Texas route: background check, fingerprints, agency sponsorship at $295 per year until three years of experience | California route: email a one-page template with ID, approval arrives by email within days | [Money Making Juggernaut — vp2uuB23fww @ 00:12:09]; [Unclaimed CEO — 3_qKwnM5EUw @ 00:03:32] |
+| What percentage to write on the agreement | Hold the 10% statutory cap, start at ten, go lower only on very large claims | Sign before escheat or work a family deal and collect the percentage you negotiate directly | [Surplus Institute / David Church / Unclaimed Funds — D3Fcqm3xaco @ 00:04:18]; [Money Making Juggernaut — vp2uuB23fww @ 00:27:00] |
+| Getting the claimant's Social Security number | Build enough rapport that clients hand over the SSN without hesitating at all | Self-addressed stamped envelope so the claimant mails the SSN straight to the state | [Unclaimed CEO — 2SYC3A6apHk @ 00:03:36]; [Surplus Institute / David Church / Unclaimed Funds — D3Fcqm3xaco @ 00:07:55] |
+| Onboarding the signed client onto the state claim | Live Zoom screen-share walking through the search and the form together | Build your own intake app, send a PDF, and input the data yourself | [Money Making Juggernaut — vp2uuB23fww @ 00:30:33] |
+| Yellow cover sheet on California notarized forms | Follow the investigator handbook guidance on when the yellow cover sheet applies | Notarized forms sent straight to the state got paid without any yellow paper | [Unclaimed CEO — 2SYC3A6apHk @ 00:04:51]; [Surplus Institute / David Church / Unclaimed Funds — D3Fcqm3xaco @ 00:09:47] |
+| Shipping the completed claim package to the state | Overnight every package and track it because the goal is getting paid fast | Regular snail mail when cash is tight, accepting it arrives when it arrives | [Unclaimed CEO — 2SYC3A6apHk @ 00:07:16] |
+| Who recovers a business claimant's comptroller money | Licensed PI pitches the business directly with the fee capped at 10% | Company attorney skips the comptroller cap, bills hours, and has the client self-claim | [Texas Licensed Private Investigator — yiH-ZfQj-oc @ 00:05:45] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ Time and death are the slowest killers. David Church describes a $1,500 Californ
 
 | Failure Mode | What Happened | Countermeasure Taught | Expert Source |
 | --- | --- | --- | --- |
-| Cut out by the business's own company attorney | Company learned of roughly $30,000 at the comptroller, then its attorney took over | Lead with comptroller legitimacy and hold back the full dollar amount early | Texas Licensed Private Investigator ([yiH-ZfQj-oc @ 00:04:10]) |
-| Charging a fee above the state cap | Over-cap finder fees become a crime and an unlicensed investigative infraction | Research your state's percentage cap before quoting any fee to claimants | ShadowAnyone ([5gSBjAC1g0s @ 00:05:32]) |
-| Hiding the claim value before the client signs | Clause three voids claimant obligation when nature and value were not disclosed | Disclose amounts honestly and accept a lower percentage over getting nothing | Surplus Institute / David Church / Unclaimed Funds ([D3Fcqm3xaco @ 00:04:51]) |
-| Micro-claim economics that never cover costs | A $280 claim at 10% yields $28 against database and parking costs | Chase larger claims or volume and simply notify owners of penny accounts | ShadowAnyone ([5gSBjAC1g0s @ 00:04:16]) |
-| Probate drag on deceased-owner claims | A $1,500 probate claim took about eight months with last-minute state demands | Use the twelve-month agreement window and the Texas under-$10,000 document | Surplus Institute / David Church / Unclaimed Funds ([D3Fcqm3xaco @ 00:07:24]); Money Making Juggernaut ([vp2uuB23fww @ 00:14:08]) |
-| Filing on a voided power of attorney | POA dies with the principal, bringing rejection and potential civil liability | Route deceased-owner claims through a court-appointed personal representative instead | GardenShop.Pro ([dhZB_jSn2Qg @ 00:06:01]) |
-| Waiting too long on escheated estates | $12,582 lapsed to the Wisconsin common school fund after the 10-year hold | Search deceased relatives' names now and keep re-checking every single year | FOX6 News Milwaukee ([Cb8M7-NxR50 @ 00:01:17]) |
+| Cut out by the business's own company attorney | Company learned of roughly $30,000 at the comptroller, then its attorney took over | Lead with comptroller legitimacy and hold back the full dollar amount early | [Texas Licensed Private Investigator — yiH-ZfQj-oc @ 00:04:10] |
+| Charging a fee above the state cap | Over-cap finder fees become a crime and an unlicensed investigative infraction | Research your state's percentage cap before quoting any fee to claimants | [ShadowAnyone — 5gSBjAC1g0s @ 00:05:32] |
+| Hiding the claim value before the client signs | Clause three voids claimant obligation when nature and value were not disclosed | Disclose amounts honestly and accept a lower percentage over getting nothing | [Surplus Institute / David Church / Unclaimed Funds — D3Fcqm3xaco @ 00:04:51] |
+| Micro-claim economics that never cover costs | A $280 claim at 10% yields $28 against database and parking costs | Chase larger claims or volume and simply notify owners of penny accounts | [ShadowAnyone — 5gSBjAC1g0s @ 00:04:16] |
+| Probate drag on deceased-owner claims | A $1,500 probate claim took about eight months with last-minute state demands | Use the twelve-month agreement window and the Texas under-$10,000 document | [Surplus Institute / David Church / Unclaimed Funds — D3Fcqm3xaco @ 00:07:24]; [Money Making Juggernaut — vp2uuB23fww @ 00:14:08] |
+| Filing on a voided power of attorney | POA dies with the principal, bringing rejection and potential civil liability | Route deceased-owner claims through a court-appointed personal representative instead | [GardenShop.Pro — dhZB_jSn2Qg @ 00:06:01] |
+| Waiting too long on escheated estates | $12,582 lapsed to the Wisconsin common school fund after the 10-year hold | Search deceased relatives' names now and keep re-checking every single year | [FOX6 News Milwaukee — Cb8M7-NxR50 @ 00:01:17] |
 
 > **OPERATOR GATE — Kill Switches Before You Sign a Claimant**
 > 

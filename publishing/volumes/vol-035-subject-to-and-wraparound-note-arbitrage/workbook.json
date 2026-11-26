@@ -8,7 +8,7 @@
       "worksheet_id": "ws-01",
       "number": 1,
       "title": "Wrap Mechanics and the Subject-To Acquisition File",
-      "purpose": "Document the underlying loan, the wrap structure that rides on it, and the seller pitch that puts the deal under contract, so the spread is earned on the full balance and every payment, recording, and called-loan decision is written down before closing.",
+      "purpose": "Document the underlying loan, the wrap structure that rides on it, and the seller pitch that puts the deal under contract, so the spread is earned on the full balance and every payment, recording, and called-loan decision is written down before closing. [Flipping Mastery TV — rYMNGajRMfo @ 00:05:58] [fNubolIgxnE @ 00:03:56] [Practitioner — DhOoZcypJCM @ 00:07:06]",
       "chapter_ref": "Q1-Q2",
       "instructions": [
         "Pull every underlying loan figure from the lender itself, using an authorization to release, before entering any number in this worksheet.",
@@ -85,7 +85,7 @@
       "worksheet_id": "ws-02",
       "number": 2,
       "title": "Wrap Arbitrage and Seller-Finance Terms Sheet",
-      "purpose": "Price the resale wrap for spread, down payment, and cash flow, then negotiate seller-finance terms on price, down payment, rate, and length, so both sides of the deal are underwritten against rent, buyer affordability, and the payment path to the underlying lender.",
+      "purpose": "Price the resale wrap for spread, down payment, and cash flow, then negotiate seller-finance terms on price, down payment, rate, and length, so both sides of the deal are underwritten against rent, buyer affordability, and the payment path to the underlying lender. [Propelio TV — pCK7ihJF_-Q @ 00:21:46] [XRyBErGyKgQ @ 00:11:22] [dzuLMB2Szxc @ 00:01:46] [Ke0nzzYXEfk @ 00:01:58] [MeNrueZIYeE @ 00:04:27]",
       "chapter_ref": "Q3-Q4",
       "instructions": [
         "Structure the monthly payment first and rent-test it against local market rent before setting the wrap price or note rate.",
@@ -162,7 +162,7 @@
       "worksheet_id": "ws-03",
       "number": 3,
       "title": "Hybrid Structuring and Due-on-Sale Defense Plan",
-      "purpose": "Layer the subject-to loan, the seller equity note, and any private money into one hybrid, then document the timing, insurance, entity, and cure steps that keep the due-on-sale clause from turning a rare call into a lost property.",
+      "purpose": "Layer the subject-to loan, the seller equity note, and any private money into one hybrid, then document the timing, insurance, entity, and cure steps that keep the due-on-sale clause from turning a rare call into a lost property. [epnA26NInuc @ 00:01:59]",
       "chapter_ref": "Q5-Q6",
       "instructions": [
         "Map each layer of the hybrid separately, with balance, rate, payment, and balloon, before combining them into one entry fee.",
@@ -239,7 +239,7 @@
       "worksheet_id": "ws-04",
       "number": 4,
       "title": "Failure-Mode Defense and Creative Closing Control",
-      "purpose": "Stress-test a subject-to or wrap file against the ways these deals go sideways: seller bankruptcy clawbacks, insurance trip switches, misdirected closing packets, and called notes. Then lock down the closing table, Texas disclosure timing, and year-one installment-sale tax so the deal survives title, the lender, and Form 6252.",
+      "purpose": "Stress-test a subject-to or wrap file against the ways these deals go sideways: seller bankruptcy clawbacks, insurance trip switches, misdirected closing packets, and called notes. Then lock down the closing table, Texas disclosure timing, and year-one installment-sale tax so the deal survives title, the lender, and Form 6252. [YY7F8y8K0cU @ 00:08:36]",
       "chapter_ref": "Q7-Q8",
       "instructions": [
         "Complete every field before scheduling closing, because the failure modes captured here are cheapest to prevent at the table and most expensive to repair after the deed records.",
@@ -316,7 +316,7 @@
       "worksheet_id": "ws-05",
       "number": 5,
       "title": "Dodd-Frank Coverage, Ability-to-Repay, and Servicing Back Office",
-      "purpose": "Decide whether an owner-carry sale falls under Dodd-Frank, document the eight ability-to-repay factors with a licensed originator, and board the note with a licensed servicer whose fee schedule, payment waterfall, document audit, and payoff verification make the paper compliant, collectible, and sellable.",
+      "purpose": "Decide whether an owner-carry sale falls under Dodd-Frank, document the eight ability-to-repay factors with a licensed originator, and board the note with a licensed servicer whose fee schedule, payment waterfall, document audit, and payoff verification make the paper compliant, collectible, and sellable. [dzuLMB2Szxc @ 00:08:31] [Paperstac — XRyBErGyKgQ @ 00:13:25]",
       "chapter_ref": "Q9-Q10",
       "instructions": [
         "Start with occupancy: identify who will actually live in the property before choosing an exemption lane, because the name on the deed never decides coverage.",
@@ -393,7 +393,7 @@
       "worksheet_id": "ws-06",
       "number": 6,
       "title": "Note Acquisition, Resolution, and Liquidity Exits",
-      "purpose": "Source and price discounted or non-performing mortgage notes with disciplined diligence, resolve defaults through the borrower rather than foreclosure, and plan liquidity exits through full sales, partials, and marketplace listings so capital is recovered while the tail of the note stays in your hands.",
+      "purpose": "Source and price discounted or non-performing mortgage notes with disciplined diligence, resolve defaults through the borrower rather than foreclosure, and plan liquidity exits through full sales, partials, and marketplace listings so capital is recovered while the tail of the note stays in your hands. [Sierra Davis — UimgP_cJydU @ 00:37:13] [DEk2gIFHJiM @ 00:20:18] [XRyBErGyKgQ @ 00:11:22] [Cal Ewing — LCY-eZOK6gw @ 00:09:51] [XsNZ5SQXdCI @ 00:41:16]",
       "chapter_ref": "Q11-Q12",
       "instructions": [
         "Log the sourcing channel and contact for every note, including servicers, foreclosure attorneys, and marketplace auctions, so repeat off-market supply can be tracked and worked again.",
@@ -443,7 +443,7 @@
           "name": "partial_sizing",
           "type": "textarea",
           "prompt": "Size any partial sale to your cash and yield target. Record the monthly payment, number of payments sold, total payments in the block, the price paid, the resulting partial-buyer yield, and the tail you keep after reassignment.",
-          "example": "From an $86,900 note at 9.5%, the next 96 of 176 payments were sold for $47,615, giving the partial buyer a 13.3% yield. When the block is paid, the note reassigns and the seller is still owed $47,249, preserving the tail while raising cash today for the next acquisition [Paperstac — UwiEQOh84Y4 @ 00:17:14]."
+          "example": "From an $86,900 note at 9.5%, the next 96 of 176 payments were sold for $47,615 while keeping the reassignment tail. When the block is paid, the note reassigns and the seller is still owed $47,249, preserving the tail while raising cash today for the next acquisition [Paperstac — UwiEQOh84Y4 @ 00:17:14]."
         },
         {
           "name": "default_split_model",

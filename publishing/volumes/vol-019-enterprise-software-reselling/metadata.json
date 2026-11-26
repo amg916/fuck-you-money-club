@@ -61,7 +61,7 @@
   "title": "ENTERPRISE SOFTWARE RESELLING",
   "subtitle": "Thin License Margins, Fat Services Stacks: Tiered Partner Margins, Marketplace Private Offers, CSP Thresholds, Renewal Deadlines and Audit Defense from Working Resellers",
   "chapter_count": 12,
-  "total_word_count": 74635,
+  "total_word_count": 74975,
   "expert_youtube_link_count": 212,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:33Z",
+  "updated_at": "2026-11-26T23:39:55Z",
   "provenance_verification": {
     "volume_id": "vol-019-enterprise-software-reselling",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "35ce8c0f9b3ca6861cbf7f6496134175486de9adc5e1c21c2f0ba24ef4cd0e6a",
+    "content_sha256": "86ccc2b42010653ba78c8ed6f771a3e5454a22ddbf6b127738f7d376be76b0a8",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 680,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 212,
+      "operator_plays": 9,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "07d1364abd17b138268a8884ea726dc67f571d3d9bc104eb3066bc3a65ee029c",
+    "claim_ledger_sha256": "640747a1fa97ab1b0c891f89b8947a95de97cdf60b85dc9ad6ab0f93ecdc04e7",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "VAR operators agree the license is a thin-margin entry ticket and the money sits in implementation, training, customizat",
-        "references": [
-          {
-            "channel": "Steve Preda",
-            "video_id": "5n6g3xVFV88",
-            "cited_sec": 258,
-            "ceil_bound": 540,
-            "lexical_overlap": 26
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Share of software sales routed through VARs Over 80 percent Positive Results states most software providers do over 80 p",
+        "claim_excerpt": "Value-added resellers never charge you more for monthly user fees of the services you buy; we're compensated by the soft",
         "references": [
           {
             "channel": "Positive Results",
             "video_id": "z6rVTIy-FOg",
             "cited_sec": 179,
             "ceil_bound": 251,
-            "lexical_overlap": 20
+            "lexical_overlap": 27
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "XAPT pre-tax margin as a niche Microsoft ERP VAR $14 million pre-tax profit on $24 million revenue (almost 60 percent), ",
+        "claim_excerpt": "As an ERP VAR, in addition to taking care of your clients, one of your goals is profitability, so partner with a vendor ",
+        "references": [
+          {
+            "channel": "GoldFinch Cloud Solutions",
+            "video_id": "tn0y9__lnqY",
+            "cited_sec": 144,
+            "ceil_bound": 227,
+            "lexical_overlap": 30
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "VARs are finding it more difficult to continue in the market due to changes in their margins, revenue and competitive po",
+        "references": [
+          {
+            "channel": "Eye on Tech",
+            "video_id": "WEqXH4PuF8c",
+            "cited_sec": 133,
+            "ceil_bound": 176,
+            "lexical_overlap": 25
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Their net profit before tax was 14 million dollars, almost 60 percent net profit margin, and they are a value-added rese",
         "references": [
           {
             "channel": "Steve Preda",
             "video_id": "5n6g3xVFV88",
             "cited_sec": 258,
             "ceil_bound": 540,
-            "lexical_overlap": 26
+            "lexical_overlap": 14
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Price lift from verticalized Salesforce customization 25 per seat generic versus 250 per month customized (10x) Preda, s",
+        "claim_excerpt": "It doesn't matter how much they are your MSP and represent you; they are also your VAR and are paid to not represent you",
         "references": [
           {
-            "channel": "Steve Preda",
-            "video_id": "5n6g3xVFV88",
-            "cited_sec": 329,
-            "ceil_bound": 540,
-            "lexical_overlap": 30
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "OEM discount shaved as the VAR markup 60 percent OEM discount passed through as 58 percent Ben Fox of TC2 explains that ",
-        "references": [
-          {
-            "channel": "Staying Connected",
-            "video_id": "BJPNVL1CIiM",
-            "cited_sec": 250,
-            "ceil_bound": 600,
-            "lexical_overlap": 18
+            "channel": "samit",
+            "video_id": "bek-1YEtW80",
+            "cited_sec": 195,
+            "ceil_bound": 332,
+            "lexical_overlap": 9
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "3f5a73ab262772a906d396b8"
   }
 }

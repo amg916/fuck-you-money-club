@@ -60,7 +60,7 @@
   "title": "LAND FLIPPING",
   "subtitle": "Buy Deep, Scrub Hard, Sell on Terms: Practitioner Playbooks for Priced Mail and Texting, Per-Acre Comping, Perc and Access Checks, Subdivides and Double Closes, Seller Financing, and RV and Energy Land Plays",
   "chapter_count": 12,
-  "total_word_count": 72419,
+  "total_word_count": 72969,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,94 +76,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:40:31Z",
+  "updated_at": "2026-11-26T23:39:55Z",
   "provenance_verification": {
     "volume_id": "vol-018-land-flipping",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "9fc6388d388e4e1f356ec323f96618eda09e51d3d6bec62ccfe3e75265cc4af0",
+    "content_sha256": "e72593a6f55df253b084718b3783f6a50795a3acf16878eaba9d5a880ee30dc6",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 675,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 210,
+      "operator_plays": 6,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "45358bc3b615d786b89fe1c09c1bfffb94ebfc8189cc777d8574c000bd7ef264",
+    "claim_ledger_sha256": "8d562bd33a3889d5c75fad93e7aa4bdfee12fbb6aa34430db7c73b5c5db241f2",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Land flippers agree on the core trade: buy vacant parcels from apathetic, free-and-clear owners, often inherited or abse",
+        "claim_excerpt": "It's not common, maybe 5% of properties fall out of that phase, but it's definitely something that can kill the value of",
+        "references": [
+          {
+            "channel": "Real Estate Pros Show",
+            "video_id": "Z_ZynszdCFo",
+            "cited_sec": 302,
+            "ceil_bound": 917,
+            "lexical_overlap": 20
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "So I'm always tracking conversations had and cash collected from different mailer templates.",
+        "references": [
+          {
+            "channel": "Olufemi Ajose",
+            "video_id": "tF_EbilAGj4",
+            "cited_sec": 904,
+            "ceil_bound": 1088,
+            "lexical_overlap": 18
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Cuz sometimes it looks like you have access, but you don't.",
+        "references": [
+          {
+            "channel": "DealMachine Podcast",
+            "video_id": "HE45qWS8txg",
+            "cited_sec": 750,
+            "ceil_bound": 889,
+            "lexical_overlap": 10
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Ignoring taxes is the fastest way to lose your profits.",
         "references": [
           {
             "channel": "Hidden Money",
             "video_id": "hWcjM0400as",
             "cited_sec": 343,
             "ceil_bound": 509,
-            "lexical_overlap": 47
+            "lexical_overlap": 11
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "First-Year Land Flipping Profit About $700K profit in year one Ron Apke and their brother started the land company in 20",
+        "claim_excerpt": "The deal picks the exit.",
         "references": [
           {
-            "channel": "Real Estate Pros Show",
-            "video_id": "Z_ZynszdCFo",
-            "cited_sec": 122,
-            "ceil_bound": 917,
-            "lexical_overlap": 23
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Texting vs Mail Return on Ad Spend About 9x for texting, about 3x for mail Landon Bleau runs about 50K texts a week plus",
-        "references": [
-          {
-            "channel": "REtipster",
-            "video_id": "Uaqe67xWZN0",
-            "cited_sec": 2335,
-            "ceil_bound": 4431,
-            "lexical_overlap": 12
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Marketing Volume Per Deal 6,000 to 8,000 mailers or 30,000 to 40,000 texts per deal, about $25K average profit Clayton H",
-        "references": [
-          {
-            "channel": "DealMachine Podcast",
-            "video_id": "HE45qWS8txg",
-            "cited_sec": 578,
-            "ceil_bound": 889,
-            "lexical_overlap": 19
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Minimum County Land Sales At least 200 land sales per year Thomas only pulls lists in counties with at least 200 land sa",
-        "references": [
-          {
-            "channel": "Land Flipping",
+            "channel": "Thomas | Land Flipping",
             "video_id": "ZfyoS572Kbk",
-            "cited_sec": 3176,
+            "cited_sec": 17780,
             "ceil_bound": 18369,
-            "lexical_overlap": 13
+            "lexical_overlap": 5
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "21c70ebd2da15872f841a839"
   }
 }

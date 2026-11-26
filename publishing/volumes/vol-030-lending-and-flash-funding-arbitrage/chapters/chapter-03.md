@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Funders and wholesalers agree that transactional funding is same-day capital that sits inside escrow. It funds the A-to-B purchase and is repaid from the B-to-C sale. Funders skip the credit check, income verification and underwriting as long as a contracted end buyer exists. The street price clusters around 1% of the A-to-B amount. Velocity Advantage Capital charges 1% or less, and Dave Dinkel calls anything above 1% overpaying. The Full Deal REI shows a 1.5% fee on $150,000 costing $2,250, which grows to $3,750 when two title companies or a rushed close add roughly another point. The traps are junk fees for entry, processing and cancellation, plus minimums as high as $1,795. Practitioners split on whether 30-to-90-day extended funding counts as transactional funding at all, and on whether price or execution should drive lender selection. [LearnREInvesting — 0u7L7Q7CE5o @ 00:01:11]
+Funders and wholesalers agree that transactional funding is same-day capital that sits inside escrow. It funds the A-to-B purchase and is repaid from the B-to-C sale. Funders skip the credit check, income verification and underwriting as long as a contracted end buyer exists. The street price clusters around 1% of the A-to-B amount. Velocity Advantage Capital charges 1% or less, and Dave Dinkel calls anything above 1% overpaying. The Full Deal REI shows a 1.5% fee on $150,000 costing $2,250, which grows to $3,750 when two title companies or a rushed close add roughly another point. The traps are junk fees for entry, processing and cancellation, plus minimums as high as $1,795. Practitioners split on whether 30-to-90-day extended funding counts as transactional funding at all, and on whether price or execution should drive lender selection. [LearnREInvesting — 0u7L7Q7CE5o @ 00:01:11] [H-3pmQVYvCI @ 00:02:08] [AvFYUxl4Gx8 @ 00:00:33]
 
 ### Key Metrics
 
@@ -29,13 +29,13 @@ The practitioners also agree on when a double close is worth paying for. The Ful
 
 | Consensus Point | What The Practitioners Report | Operator Takeaway | Expert Source |
 | --- | --- | --- | --- |
-| Capital lives inside escrow, not in your bank account | Short-term money placed inside one specific transaction that often never leaves escrow | Treat it as deal plumbing rather than debt that follows you for years | Sure Flow Capital Partners ([2OXgeuq7LZU @ 00:00:20]) |
-| The first leg must fund before the second leg pays | Real money funds the A-to-B purchase before the B-to-C sale pays the operator | Line up the funder before closing day so the seller gets paid first | Sure Flow Capital Partners ([2OXgeuq7LZU @ 00:01:20]) |
-| No credit check, income verification, or underwriting review | Funders typically skip credit, income, and underwriting when the signed contracts are in place | Your deal quality and signed contracts are the real qualification file | Fund My Real Estate Deal ([a--96aHg5xs @ 00:01:59]) |
-| A contracted end buyer is the one non-negotiable requirement | The absolute requirement lenders will not budge on is an end buyer under contract | Never submit a deal until the B-to-C contract is fully signed by your buyer | LearnREInvesting ([a0yQnepWIA4 @ 00:01:54]) |
-| Assign when you can, double close when you are forced | Assigning is usually cheaper; double close for no-assignment clauses, REO, short sales, or large fees | Run the cheaper assignment path first unless one of the four triggers applies | The Full Deal REI ([H-3pmQVYvCI @ 00:03:54]) |
-| Keep any assigned profit under a fifteen thousand dollar ceiling | Assigned profit is generally held below fifteen thousand dollars so the seller or buyer does not walk | Switch to a double close once your spread clears roughly fifteen thousand dollars | LearnREInvesting ([VGIfE33jspg @ 00:01:03]) |
-| Funder consistency matters as much as the headline rate | Changing requirements, missing capital, and fees swinging between 3% and 4% bottlenecked a wholesaling business | Pick one dependable funder with a repeatable process and a fixed rate | Velocity Advantage Capital ([HGfRd2Z2i24 @ 00:00:36]) |
+| Capital lives inside escrow, not in your bank account | Short-term money placed inside one specific transaction that often never leaves escrow | Treat it as deal plumbing rather than debt that follows you for years | [Sure Flow Capital Partners — 2OXgeuq7LZU @ 00:00:20] |
+| The first leg must fund before the second leg pays | Real money funds the A-to-B purchase before the B-to-C sale pays the operator | Line up the funder before closing day so the seller gets paid first | [Sure Flow Capital Partners — 2OXgeuq7LZU @ 00:01:20] |
+| No credit check, income verification, or underwriting review | Funders typically skip credit, income, and underwriting when the signed contracts are in place | Your deal quality and signed contracts are the real qualification file | [Fund My Real Estate Deal — a--96aHg5xs @ 00:01:59] |
+| A contracted end buyer is the one non-negotiable requirement | The absolute requirement lenders will not budge on is an end buyer under contract | Never submit a deal until the B-to-C contract is fully signed by your buyer | [LearnREInvesting — a0yQnepWIA4 @ 00:01:54] |
+| Assign when you can, double close when you are forced | Assigning is usually cheaper; double close for no-assignment clauses, REO, short sales, or large fees | Run the cheaper assignment path first unless one of the four triggers applies | [The Full Deal REI — H-3pmQVYvCI @ 00:03:54] |
+| Keep any assigned profit under a fifteen thousand dollar ceiling | Assigned profit is generally held below fifteen thousand dollars so the seller or buyer does not walk | Switch to a double close once your spread clears roughly fifteen thousand dollars | [LearnREInvesting — VGIfE33jspg @ 00:01:03] |
+| Funder consistency matters as much as the headline rate | Changing requirements, missing capital, and fees swinging between 3% and 4% bottlenecked a wholesaling business | Pick one dependable funder with a repeatable process and a fixed rate | [Velocity Advantage Capital — HGfRd2Z2i24 @ 00:00:36] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ The intake process is deliberately routine. Velocity Advantage Capital sends a l
 
 | Cost Line Or Mechanic | Stated Figure | How It Hits The Operator | Expert Source |
 | --- | --- | --- | --- |
-| Funding fee charged on the A-to-B funds | 1% example where $100,000 funded costs $1,000 | Comes straight off your spread at the B-to-C closing | LearnREInvesting ([AvFYUxl4Gx8 @ 00:00:16]) |
-| Minimum fee on small A-to-B fundings | $350 to $1,795 on amounts under $30,000 | Can dominate the total cost of a small A-to-B purchase | LearnREInvesting ([AvFYUxl4Gx8 @ 00:00:33]) |
-| Cancellation fee when the deal dies | $399 to $750 charged when the deal does not close | Hits you even when no lender money was ever wired | LearnREInvesting ([6muHPduCEtc @ 00:00:32]) |
-| Worked double close funding fee example | 1.5% on $150,000 equals $2,250 out of a $35,000 spread | Paid on top of two full sets of closing costs on both sides | The Full Deal REI ([H-3pmQVYvCI @ 00:02:08]) |
-| Two title companies or a rushed close | Roughly another 1%, for a 2.5% total or $3,750 | Costs about $1,500 purely from poor closing setup | The Full Deal REI ([H-3pmQVYvCI @ 00:03:00]) |
-| Tennessee no-money wholesale double close | 1% plus $50 wire on a $38,000 buy resold at $72,900 | Net profit of $30,070.71 with no investor earnest money in the deal | LearnREInvesting ([BbugvWp8qsA @ 00:00:42]) |
-| Velocity flat rate and same process every time | 1% or less on each deal with an identical process | Predictable cost versus the 3% to 4% the founder paid elsewhere | Velocity Advantage Capital ([HGfRd2Z2i24 @ 00:01:44]) |
+| Funding fee charged on the A-to-B funds | 1% example where $100,000 funded costs $1,000 | Comes straight off your spread at the B-to-C closing | [LearnREInvesting — AvFYUxl4Gx8 @ 00:00:16] |
+| Minimum fee on small A-to-B fundings | $350 to $1,795 on amounts under $30,000 | Can dominate the total cost of a small A-to-B purchase | [LearnREInvesting — AvFYUxl4Gx8 @ 00:00:33] |
+| Cancellation fee when the deal dies | $399 to $750 charged when the deal does not close | Hits you even when no lender money was ever wired | [LearnREInvesting — 6muHPduCEtc @ 00:00:32] |
+| Worked double close funding fee example | 1.5% on $150,000 equals $2,250 out of a $35,000 spread | Paid on top of two full sets of closing costs on both sides | [The Full Deal REI — H-3pmQVYvCI @ 00:02:08] |
+| Two title companies or a rushed close | Roughly another 1%, for a 2.5% total or $3,750 | Costs about $1,500 purely from poor closing setup | [The Full Deal REI — H-3pmQVYvCI @ 00:03:00] |
+| Tennessee no-money wholesale double close | 1% plus $50 wire on a $38,000 buy resold at $72,900 | Net profit of $30,070.71 with no investor earnest money in the deal | [LearnREInvesting — BbugvWp8qsA @ 00:00:42] |
+| Velocity flat rate and same process every time | 1% or less on each deal with an identical process | Predictable cost versus the 3% to 4% the founder paid elsewhere | [Velocity Advantage Capital — HGfRd2Z2i24 @ 00:01:44] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ Whether to double close at all is the third fault line. The Full Deal REI says t
 
 | Contested Question | Position One | Position Two or Counterweight | Expert Source |
 | --- | --- | --- | --- |
-| Fair ceiling for the funding fee on A-to-B money | Velocity Advantage Capital quotes 1% or less, identical on every single deal | Dinkel says never exceed 1% unless the funding tops one million dollars | Velocity Advantage Capital ([HGfRd2Z2i24 @ 00:01:44]); LearnREInvesting ([AvFYUxl4Gx8 @ 00:01:22]) |
-| Typical market fee range quoted by working practitioners | Dinkel lists the double closing funding fee as one to two percent plus | The Full Deal REI models 1.5% as illustration, $2,250 on $150,000 funded | LearnREInvesting ([6muHPduCEtc @ 00:00:15]); The Full Deal REI ([H-3pmQVYvCI @ 00:02:08]) |
-| Is transactional funding a loan or a transaction partnership | Sure Flow says it is not a loan; you are the operator running the deal | Dinkel calls it a very short-term loan lasting under one or two hours | Sure Flow Capital Partners ([2OXgeuq7LZU @ 00:02:00]); LearnREInvesting ([VGIfE33jspg @ 00:00:15]) |
-| Do 30, 60 or 90 day products count as transactional funding | Dinkel says no, because extended periods carry points plus interest charges | Dinkel's extended product runs up to 90 days for REO, short sale and auction holds | LearnREInvesting ([sZe_QRsB_NE @ 00:01:15]); LearnREInvesting ([a0yQnepWIA4 @ 00:00:00]) |
-| Assign the contract or pay for a full double close | The Full Deal REI says assign whenever possible because assigning is usually cheaper | Dinkel double closes once assigned profit would exceed roughly $15,000 to protect the deal | The Full Deal REI ([H-3pmQVYvCI @ 00:03:32]); LearnREInvesting ([VGIfE33jspg @ 00:01:03]) |
-| How far transactional money should stretch beyond the double close | Fund My Real Estate Deal funds EMD up to 1% of the purchase price | Sure Flow funds the DSCR down payment on seller carryback stack method deals | Fund My Real Estate Deal ([a--96aHg5xs @ 00:00:42]); Sure Flow Capital Partners ([9HWpfZS4eQM @ 00:01:18]) |
-| Response speed promised after a deal is submitted for funding | Velocity promises an intro email within 10 to 15 minutes of submitting the request | The same channel elsewhere says an hour or two, definitely within 24 hours | Velocity Advantage Capital ([HGfRd2Z2i24 @ 00:02:15]); Velocity Advantage Capital ([Fb1_zsDd4XE @ 00:00:40]) |
+| Fair ceiling for the funding fee on A-to-B money | Velocity Advantage Capital quotes 1% or less, identical on every single deal | Dinkel says never exceed 1% unless the funding tops one million dollars | [Velocity Advantage Capital — HGfRd2Z2i24 @ 00:01:44]; [LearnREInvesting — AvFYUxl4Gx8 @ 00:01:22] |
+| Typical market fee range quoted by working practitioners | Dinkel lists the double closing funding fee as one to two percent plus | The Full Deal REI models 1.5% as illustration, $2,250 on $150,000 funded | [LearnREInvesting — 6muHPduCEtc @ 00:00:15]; [The Full Deal REI — H-3pmQVYvCI @ 00:02:08] |
+| Is transactional funding a loan or a transaction partnership | Sure Flow says it is not a loan; you are the operator running the deal | Dinkel calls it a very short-term loan lasting under one or two hours | [Sure Flow Capital Partners — 2OXgeuq7LZU @ 00:02:00]; [LearnREInvesting — VGIfE33jspg @ 00:00:15] |
+| Do 30, 60 or 90 day products count as transactional funding | Dinkel says no, because extended periods carry points plus interest charges | Dinkel's extended product runs up to 90 days for REO, short sale and auction holds | [LearnREInvesting — sZe_QRsB_NE @ 00:01:15]; [LearnREInvesting — a0yQnepWIA4 @ 00:00:00] |
+| Assign the contract or pay for a full double close | The Full Deal REI says assign whenever possible because assigning is usually cheaper | Dinkel double closes once assigned profit would exceed roughly $15,000 to protect the deal | [The Full Deal REI — H-3pmQVYvCI @ 00:03:32]; [LearnREInvesting — VGIfE33jspg @ 00:01:03] |
+| How far transactional money should stretch beyond the double close | Fund My Real Estate Deal funds EMD up to 1% of the purchase price | Sure Flow funds the DSCR down payment on seller carryback stack method deals | [Fund My Real Estate Deal — a--96aHg5xs @ 00:00:42]; [Sure Flow Capital Partners — 9HWpfZS4eQM @ 00:01:18] |
+| Response speed promised after a deal is submitted for funding | Velocity promises an intro email within 10 to 15 minutes of submitting the request | The same channel elsewhere says an hour or two, definitely within 24 hours | [Velocity Advantage Capital — HGfRd2Z2i24 @ 00:02:15]; [Velocity Advantage Capital — Fb1_zsDd4XE @ 00:00:40] |
 
 ## 4. Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ The third trap is math done too late. The Full Deal REI shows how two title comp
 
 | Failure Mode | Damage Reported | Countermeasure Taught | Expert Source |
 | --- | --- | --- | --- |
-| Non-refundable system entry or application fee charged upfront | Money lost when a high percentage of deals never close | Ask about every fee first; there should never be upfront costs | LearnREInvesting ([AvFYUxl4Gx8 @ 00:00:49]); LearnREInvesting ([l-l8leRQ_KE @ 00:00:00]) |
-| Cancellation and administrative junk fees on a dead deal | Cancellation fees of $399 to $750 even when no money moved | Expect only funding, wire and minimum fees; challenge everything else | LearnREInvesting ([6muHPduCEtc @ 00:00:32]) |
-| Minimum fee swallowing a small A-to-B purchase amount | Minimums of $350 to $1,795 on amounts under $30,000 | Check the minimum fee before comparing headline percentage rates | LearnREInvesting ([AvFYUxl4Gx8 @ 00:00:33]); LearnREInvesting ([0u7L7Q7CE5o @ 00:02:10]) |
-| Two title companies or a rushed, messy closing setup | Roughly another 1%, turning $2,250 into $3,750 on $150,000 | Use one title company for both sides of the double close | The Full Deal REI ([H-3pmQVYvCI @ 00:03:00]) |
-| End buyer walks away on the scheduled closing day | Wholesaler's earnest money sitting with the seller side is exposed | Require a meaningful non-refundable buyer deposit plus escrow release clause | The Full Deal REI ([H-3pmQVYvCI @ 00:06:18]) |
-| Financed end buyer hits FHA resale and recording rules | Ninety-day resale rule blocks flips; underwriting takes four to eight weeks | Favor cash, private and hard money buyers, or use extended funding | The Full Deal REI ([H-3pmQVYvCI @ 00:06:34]); LearnREInvesting ([a0yQnepWIA4 @ 00:02:10]) |
-| Hostile or inflexible closing agent or end buyer attorney | Deals stall; one attorney demanded to see escrowed funds first | Use referred investor-friendly closing agents and experienced, flexible funders | LearnREInvesting ([PlXZzAIYwfI @ 00:02:07]); LearnREInvesting ([6muHPduCEtc @ 00:01:21]) |
+| Non-refundable system entry or application fee charged upfront | Money lost when a high percentage of deals never close | Ask about every fee first; there should never be upfront costs | [LearnREInvesting — AvFYUxl4Gx8 @ 00:00:49]; [LearnREInvesting — l-l8leRQ_KE @ 00:00:00] |
+| Cancellation and administrative junk fees on a dead deal | Cancellation fees of $399 to $750 even when no money moved | Expect only funding, wire and minimum fees; challenge everything else | [LearnREInvesting — 6muHPduCEtc @ 00:00:32] |
+| Minimum fee swallowing a small A-to-B purchase amount | Minimums of $350 to $1,795 on amounts under $30,000 | Check the minimum fee before comparing headline percentage rates | [LearnREInvesting — AvFYUxl4Gx8 @ 00:00:33]; [LearnREInvesting — 0u7L7Q7CE5o @ 00:02:10] |
+| Two title companies or a rushed, messy closing setup | Roughly another 1%, turning $2,250 into $3,750 on $150,000 | Use one title company for both sides of the double close | [The Full Deal REI — H-3pmQVYvCI @ 00:03:00] |
+| End buyer walks away on the scheduled closing day | Wholesaler's earnest money sitting with the seller side is exposed | Require a meaningful non-refundable buyer deposit plus escrow release clause | [The Full Deal REI — H-3pmQVYvCI @ 00:06:18] |
+| Financed end buyer hits FHA resale and recording rules | Ninety-day resale rule blocks flips; underwriting takes four to eight weeks | Favor cash, private and hard money buyers, or use extended funding | [The Full Deal REI — H-3pmQVYvCI @ 00:06:34]; [LearnREInvesting — a0yQnepWIA4 @ 00:02:10] |
+| Hostile or inflexible closing agent or end buyer attorney | Deals stall; one attorney demanded to see escrowed funds first | Use referred investor-friendly closing agents and experienced, flexible funders | [LearnREInvesting — PlXZzAIYwfI @ 00:02:07]; [LearnREInvesting — 6muHPduCEtc @ 00:01:21] |
 
 > **OPERATOR GATE — Kill the Funder or the Deal Before Closing Day**
 > 

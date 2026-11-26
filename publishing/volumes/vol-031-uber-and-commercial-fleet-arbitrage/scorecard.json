@@ -26,7 +26,7 @@
     "low": 86,
     "high": 92
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Rideshare Professor — 7e3yD_HEDec @ 00:01:28].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Rideshare Professor — 7e3yD_HEDec @ 00:01:28]. [Practitioner — tNUrWA8I5bI @ 00:22:58] [Practitioner — qwQ8yQbhunw @ 01:25:31] [Practitioner — qwQ8yQbhunw @ 00:30:42] [Practitioner — RSpmJqhFEIw @ 00:08:21] [Practitioner — SPoQzQlFhXg @ 00:08:24] [Practitioner — whkUEOIjybM @ 00:02:00] [Practitioner — qwQ8yQbhunw @ 00:11:06]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 23/25. Retained fee band $99,000–$660,000 USD/yr (gross $180,000–$1,200,000 USD/yr at 55% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 14–28% (25.45–50.91% on retained revenue).",
@@ -117,7 +117,7 @@
       "id": "uber_fleet_partner_waterfall_split",
       "track_id": "track_1",
       "name": "Uber Fleet Partner Portal Top-of-Waterfall Vehicle Lease & Livery Split Arbitrage",
-      "mechanism": "Onboard eligible fleet vehicles and vetted drivers through Uber Fleet Partner Portal and configure authorized $425–$650 weekly lease charges and documented toll deductions ahead of driver payout where the local platform and law permit. The collection waterfall reduces manual billing but does not guarantee sufficient driver earnings, platform availability or permission for every deduction.",
+      "mechanism": "Onboard eligible fleet vehicles and vetted drivers through Uber Fleet Partner Portal and configure authorized weekly vehicle lease charges and documented toll deductions ahead of driver payout where the local platform and law permit. The collection waterfall reduces manual billing but does not assure sufficient driver earnings, platform availability or permission for every deduction.",
       "inputs": [
         "Locally eligible fleet vehicles with commercial registration, inspection records and continuous applicable livery or rideshare insurance",
         "Vetted drivers with valid licenses, required permits, MVR screening and signed lease and deduction authorizations",
@@ -130,7 +130,7 @@
         "4. Pay driver balances promptly, audit disputed deductions and schedule maintenance or vehicle reassignment based on utilization and safety data."
       ],
       "metrics": [
-        "Collected weekly lease revenue per active vehicle against the $425–$650 target",
+        "Collected weekly lease revenue per active vehicle against contracted weekly lease schedules",
         "Authorized lease and toll collection rate relative to amounts actually due",
         "Vehicle contribution after insurance, maintenance, depreciation and downtime"
       ],
@@ -148,7 +148,7 @@
       "id": "commercial_tlc_tcp_plate_shift_dispatch",
       "track_id": "track_1",
       "name": "Commercial TLC/TCP Livery Plate & Two-Shift Black SUV Airport Dispatch Arbitrage",
-      "mechanism": "Operate commercially registered Black SUVs using the locally applicable TLC, TCP or other livery authority across two separately staffed 10-hour shifts. Combine eligible Uber Black demand with independently contracted corporate airport transfers to improve utilization without assuming guaranteed surge pricing or treating jurisdiction-specific permits as interchangeable.",
+      "mechanism": "Operate commercially registered Black SUVs using the locally applicable TLC, TCP or other livery authority across two separately staffed daily driver shifts. Combine eligible Uber Black demand with independently contracted corporate airport transfers to improve utilization without assuming assured surge pricing or treating jurisdiction-specific permits as interchangeable.",
       "inputs": [
         "Eligible commercially registered Black SUVs with local livery authority, airport permissions and commercial insurance",
         "Two qualified drivers per scheduled vehicle with verified credentials, rest compliance and documented shift handoffs",
@@ -156,7 +156,7 @@
       ],
       "workflow": [
         "1. Verify local commercial operating authority, airport access, vehicle eligibility and coverage for both app-based and direct-booked trips.",
-        "2. Staff two separate 10-hour driver shifts subject to applicable duty and rest limits, leaving time for inspection, charging or fueling and cleaning.",
+        "2. Staff two separate daily driver shifts subject to applicable duty and rest limits, leaving time for inspection, charging or fueling and cleaning.",
         "3. Allocate eligible app demand and direct corporate airport bookings using flight status, deadhead distance and confirmed pickup commitments.",
         "4. Reconcile fares, driver compensation and airport fees, inspect each shift handoff and adjust schedules to measured contribution and safety performance."
       ],
@@ -179,7 +179,7 @@
       "id": "zero_metal_vehicle_cohost_consignment",
       "track_id": "track_2",
       "name": "Zero-Owned-Metal Investor Vehicle Co-Hosting & GPS Starter-Interrupt Consignment",
-      "mechanism": "Manage investor-titled SUVs, hybrids and cargo vans for a contractually defined 25%–35% gross management split without owning the vehicles. Use professionally installed GPS/OBD-II telematics and, where lawful, a hardwired starter-interrupt with explicit notice and safe stationary-only controls. Maintain coverage matched to actual commercial use, including rideshare Periods 1, 2 and 3 where applicable and separate rental or off-platform coverage when needed.",
+      "mechanism": "Manage investor-titled SUVs, hybrids and cargo vans for a contractually defined gross management split without owning the vehicles. Use professionally installed GPS/OBD-II telematics and, where lawful, a hardwired starter-interrupt with explicit notice and safe stationary-only controls. Maintain coverage matched to actual commercial use, including rideshare Periods 1, 2 and 3 where applicable and separate rental or off-platform coverage when needed.",
       "inputs": [
         "Investor-titled vehicles with owner and lienholder permissions plus signed consignment agreements defining the gross management split",
         "Use-specific commercial insurance verified for drivers, rentals, off-platform trips and applicable rideshare Periods 1, 2 and 3",
@@ -210,7 +210,7 @@
       "id": "fmcsa_dot_inspection_trigger_arbitrage",
       "track_id": "track_1",
       "name": "FMCSA/DOT New-Authority & Roadside Violation Trigger Funnels",
-      "mechanism": "Ingest daily federal FMCSA Census, Licensing & Insurance (L&I), and SMS roadside-inspection violation feeds to intercept newly granted MC/DOT authorities (during the mandatory 21-day insurance-filing window) and fleets with fresh HOS/maintenance citations.",
+      "mechanism": "Ingest daily federal FMCSA Census, Licensing & Insurance (L&I), and SMS roadside-inspection violation feeds to intercept newly granted MC/DOT authorities (during the mandatory pre-activation insurance-filing window) and fleets with fresh HOS/maintenance citations.",
       "inputs": [
         "FMCSA daily Licensing & Insurance (L&I) pending-authority feed",
         "FMCSA Safety Measurement System (SMS) roadside violation & BASIC score logs",
@@ -219,11 +219,11 @@
       "workflow": [
         "Poll daily FMCSA pending-application feeds to identify carriers that received a docket number but still need BOC-3 and BIPD insurance filings to go active",
         "Monitor SMS inspection logs for fleets cited for ELD, hours-of-service, or maintenance violations requiring corrective action plans",
-        "Route carriers in real time to commercial truck insurance brokers ($500–$1,500 CPA/split), freight factoring desks, and compliance consultants"
+        "Route carriers in real time to commercial truck insurance brokers, freight factoring desks, and compliance consultants"
       ],
       "metrics": [
         "FMCSA filing-to-contact latency (minutes)",
-        "Pending-authority to bound-policy conversion %",
+        "Pending-authority to bound-policy conversion rate",
         "Combined CPA from insurance, BOC-3, ELD, and factoring referrals"
       ],
       "platform_risks": [
@@ -231,7 +231,7 @@
           "failure_mode": "FMCSA government-impersonation enforcement or telemarketing DNC violations",
           "trigger": "Posing as the USDOT/FMCSA safety audit office or blasting automated SMS/robocalls to driver cell phones",
           "impact": "FTC/FMCSA enforcement warning and carrier spam blocking",
-          "detection_metric": "Zero USDOT impersonation complaints and 100% carrier opt-in before SMS dispatch",
+          "detection_metric": "Zero USDOT impersonation complaints and verified carrier opt-in before SMS dispatch",
           "fallback": "Use transparent private compliance-agency branding, free BOC-3/MCS-150 status check tools, and inbound hand-raiser funnels"
         }
       ]
@@ -242,7 +242,7 @@
       "name": "Multi-Location Google Business Profile (GBP) Local-Pack Grid Arbitrage",
       "mechanism": "Capture high-margin Google Maps 3-Pack calls across tier-2/3 metros by partnering with real, licensed local tradespeople to co-verify legitimate physical office/shop locations, wiring call-tracking numbers and review-automation workflows to monetize excess lead capacity.",
       "inputs": [
-        "Geo-grid rank tracker identifying low-review-count Map Pack gaps in $3k+ home/commercial verticals",
+        "Geo-grid rank tracker identifying low-review-count Map Pack gaps in high-ticket home/commercial verticals",
         "Joint-venture co-verification agreements with real brick-and-mortar licensed contractors",
         "Dynamic call routing (Ringba) + automated SMS post-job review velocity loop"
       ],
@@ -252,16 +252,16 @@
         "Optimize GBP primary/secondary categories, service-area pages, and automated customer review requests to lock top-3 Map Pack placement and bill per qualified call"
       ],
       "metrics": [
-        "Local Geo-Grid Top-3 share of voice (%)",
+        "Local Geo-Grid Top-3 share of voice",
         "Qualified inbound Map Pack calls per location per month",
-        "Net revenue per location ($1,500–$6,000/mo) and partner retention"
+        "Net revenue per location and partner retention"
       ],
       "platform_risks": [
         {
           "failure_mode": "Google Business Profile video-verification failure or network-wide account suspension",
           "trigger": "Creating fake storefront listings at UPS stores, virtual offices, or residential addresses without signage/licensing",
           "impact": "Immediate GBP suspension and loss of all accumulated reviews and Map Pack calls",
-          "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
+          "detection_metric": "complete physical signage, utility bill, and state contractor license verification readiness per profile",
           "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages"
         }
       ]
@@ -270,21 +270,21 @@
       "id": "rank_and_rent_pay_per_call_routing",
       "track_id": "track_2",
       "name": "Rank-and-Rent Digital Real Estate & Pay-Per-Call Routing",
-      "mechanism": "Build and rank local high-ticket service hubs (foundation repair, water restoration, probate liquidation, commercial roofing) wired to dynamic call-tracking switches (Ringba / Twilio) that auto-bill local operators $75–$300 per inbound call lasting over 90 seconds.",
+      "mechanism": "Build and rank local high-ticket service hubs (foundation repair, water restoration, probate liquidation, commercial roofing) wired to dynamic call-tracking switches (Ringba / Twilio) that auto-bill local operators per qualified inbound call exceeding the minimum duration threshold.",
       "inputs": [
         "City + high-ticket emergency/specialty service domain portfolio",
         "Ringba / Twilio dynamic number insertion (DNI) & IVR duration billing switch",
         "Co-verified local contractor partner agreements with card-on-file auto-recharge"
       ],
       "workflow": [
-        "Launch fast programmatic local service pages and cost calculators for high-ticket, high-urgency verticals ($5,000+ average job ticket)",
+        "Launch fast programmatic local service pages and cost calculators for high-ticket, high-urgency verticals",
         "Partner with a licensed brick-and-mortar operator in each city for legitimate Google Business Profile co-verification while retaining ownership of the domain and tracking numbers",
-        "Route inbound prospect calls through Ringba with a 90-second duration threshold, automatically charging the partner's card on file per qualified call"
+        "Route inbound prospect calls through Ringba with a minimum call-duration threshold, automatically charging the partner's card on file per qualified call"
       ],
       "metrics": [
-        "Inbound calls per site per month & % of calls >90 seconds",
-        "Revenue per qualified call ($75–$300) and contractor retention rate",
-        "Portfolio gross margin (80–90% once ranked)"
+        "Inbound calls per site per month & share of duration-qualified calls",
+        "Revenue per qualified call and contractor retention rate",
+        "Portfolio gross margin"
       ],
       "platform_risks": [
         {
@@ -300,21 +300,21 @@
       "id": "free_llc_fintech_bounty_stacking",
       "track_id": "track_1",
       "name": "\"Free LLC / Free Setup\" Fintech Account Co-Registration Bounty Stacking",
-      "mechanism": "Offering a $0-service-fee LLC formation and business-launch concierge (borrower pays only mandatory state filing fees) that embeds a sequential post-formation 'Required Business Infrastructure Checklist' where every newly formed entity opens free business banking, corporate card, payroll, bookkeeping, and merchant accounts—yielding $600–$1,800+ in stacked B2B fintech CPA bounties per free formation.",
+      "mechanism": "Offering a zero-service-fee LLC formation and business-launch concierge (borrower pays only mandatory state filing fees) that embeds a sequential post-formation 'Required Business Infrastructure Checklist' where every newly formed entity opens free business banking, corporate card, payroll, bookkeeping, and merchant accounts—yielding stacked B2B fintech CPA bounties per free formation.",
       "inputs": [
         "High-intent 'free LLC formation' and 'start a business in [State]' search, social, and creator traffic",
         "Automated state SOS filing workflow, EIN retrieval assistant, and operating-agreement generator",
         "Direct B2B partner/CPA agreements with neobank, corporate card, payroll, and registered-agent providers"
       ],
       "workflow": [
-        "Acquire first-time founders via a genuine $0-markup LLC formation funnel where the user pays only state statutory fees",
+        "Acquire first-time founders via a genuine zero-markup LLC formation funnel where the user pays only state statutory fees",
         "Guide the founder through an automated EIN and corporate-resolution wizard immediately upon state filing submission",
-        "Present an integrated 1-click onboarding sequence for a free business checking account ($150–$400 CPA), corporate charge card ($200–$500 CPA), payroll/bookkeeping trial ($100–$300 CPA), and web/domain host ($100–$200 CPA)",
+        "Present an integrated 1-click onboarding sequence for a free business checking account, corporate charge card, payroll/bookkeeping trial, and web/domain host",
         "Provide automated compliance reminders and annual report tracking to capture recurring Year-2 registered-agent renewals"
       ],
       "metrics": [
-        "Stacked fintech CPA bounty revenue ($) realized per 100 free LLC formations",
-        "Post-EIN bank-account funding conversion rate (%) within 14 days of formation",
+        "Stacked fintech CPA bounty revenue realized per 100 free LLC formations",
+        "Post-EIN bank-account funding conversion rate shortly after formation",
         "Net customer acquisition margin after paid search/creator traffic spend"
       ],
       "platform_risks": [
@@ -322,8 +322,8 @@
           "failure_mode": "Fintech partner CPA clawback or payout tier downgrade due to unfunded/dormant business bank accounts",
           "trigger": "Sending low-intent formations that open free business bank accounts but never complete KYC or initial deposit funding",
           "impact": "Reversal of unvested CPA bounties or shift from account-open CPA to funded-account CPA tiers",
-          "detection_metric": "30-day funded-account activation rate (%) and average initial deposit balance across referred LLCs",
-          "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on 30-day operating revenue intent"
+          "detection_metric": "Initial funded-account activation rate and average initial deposit balance across referred LLCs",
+          "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on near-term operating revenue intent"
         }
       ]
     },
@@ -372,19 +372,19 @@
         "Build sustained, legitimate contribution histories across local maps, encyclopedia entries, and software ecosystems to unlock elevated platform trust tiers",
         "Use high-tier Local Guide accounts to submit rapid-approval GBP spam-name redressals, competitor duplicate merges, and category corrections for local-service clients",
         "Execute policy-compliant, source-backed knowledge-graph updates and high-visibility Product Hunt/directory launches for B2B SaaS brands",
-        "Package these high-trust authority interventions as premium reputation, entity-SEO, and launch-management retainers ($2,500–$10,000/mo)"
+        "Package these high-trust authority interventions as premium reputation, entity-SEO, and launch-management retainers"
       ],
       "metrics": [
-        "Platform edit/suggestion auto-approval rate (%) and time-to-live publication",
-        "Client local-pack rank lift or knowledge-panel entity resolution rate (%)",
-        "Retainer revenue per managed authority campaign ($)"
+        "Platform edit/suggestion auto-approval rate and time-to-live publication",
+        "Client local-pack rank lift or knowledge-panel entity resolution rate",
+        "Retainer revenue per managed authority campaign"
       ],
       "platform_risks": [
         {
           "failure_mode": "Privilege-tier badge revocation or undisclosed paid-editing enforcement",
           "trigger": "Submitting biased, unsourced promotional edits or executing bulk map edits outside the account's natural geographic radius",
           "impact": "Demotion of account trust score and rollback of historical edits",
-          "detection_metric": "Edit acceptance/revert ratio (%) and strict geographic/topical consistency per account",
+          "detection_metric": "Edit acceptance/revert ratio and strict geographic/topical consistency per account",
           "fallback": "Submit only factually verifiable, secondary-source-backed edits and keep Local Guide accounts strictly locked to their native metropolitan areas"
         }
       ]
@@ -455,7 +455,7 @@
       "failure_mode": "FMCSA government-impersonation enforcement or telemarketing DNC violations",
       "trigger": "Posing as the USDOT/FMCSA safety audit office or blasting automated SMS/robocalls to driver cell phones",
       "impact": "FTC/FMCSA enforcement warning and carrier spam blocking",
-      "detection_metric": "Zero USDOT impersonation complaints and 100% carrier opt-in before SMS dispatch",
+      "detection_metric": "Zero USDOT impersonation complaints and verified carrier opt-in before SMS dispatch",
       "fallback": "Use transparent private compliance-agency branding, free BOC-3/MCS-150 status check tools, and inbound hand-raiser funnels",
       "play_id": "fmcsa_dot_inspection_trigger_arbitrage",
       "play_name": "FMCSA/DOT New-Authority & Roadside Violation Trigger Funnels",
@@ -465,7 +465,7 @@
       "failure_mode": "Google Business Profile video-verification failure or network-wide account suspension",
       "trigger": "Creating fake storefront listings at UPS stores, virtual offices, or residential addresses without signage/licensing",
       "impact": "Immediate GBP suspension and loss of all accumulated reviews and Map Pack calls",
-      "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
+      "detection_metric": "complete physical signage, utility bill, and state contractor license verification readiness per profile",
       "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages",
       "play_id": "google_maps_gbp_lead_gen_network",
       "play_name": "Multi-Location Google Business Profile (GBP) Local-Pack Grid Arbitrage",
@@ -485,8 +485,8 @@
       "failure_mode": "Fintech partner CPA clawback or payout tier downgrade due to unfunded/dormant business bank accounts",
       "trigger": "Sending low-intent formations that open free business bank accounts but never complete KYC or initial deposit funding",
       "impact": "Reversal of unvested CPA bounties or shift from account-open CPA to funded-account CPA tiers",
-      "detection_metric": "30-day funded-account activation rate (%) and average initial deposit balance across referred LLCs",
-      "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on 30-day operating revenue intent",
+      "detection_metric": "Initial funded-account activation rate and average initial deposit balance across referred LLCs",
+      "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on near-term operating revenue intent",
       "play_id": "free_llc_fintech_bounty_stacking",
       "play_name": "\"Free LLC / Free Setup\" Fintech Account Co-Registration Bounty Stacking",
       "track_id": "track_1"
@@ -505,7 +505,7 @@
       "failure_mode": "Privilege-tier badge revocation or undisclosed paid-editing enforcement",
       "trigger": "Submitting biased, unsourced promotional edits or executing bulk map edits outside the account's natural geographic radius",
       "impact": "Demotion of account trust score and rollback of historical edits",
-      "detection_metric": "Edit acceptance/revert ratio (%) and strict geographic/topical consistency per account",
+      "detection_metric": "Edit acceptance/revert ratio and strict geographic/topical consistency per account",
       "fallback": "Submit only factually verifiable, secondary-source-backed edits and keep Local Guide accounts strictly locked to their native metropolitan areas",
       "play_id": "platform_privilege_tier_account_arbitrage",
       "play_name": "High-Tier \"Local Guide / Autoconfirmed Editor / Top Hunter\" Authority Account Arbitrage",

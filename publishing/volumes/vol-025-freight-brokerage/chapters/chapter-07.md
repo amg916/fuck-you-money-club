@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Brokers price from the truck up. They collect every load detail, pull DAT and FreightWaves lane data from several sources, fix an expected buy rate, and only then add margin. ShipLeague quotes about $1,850 on a lane where the truck should take about $1,700 and calls 15% standard. FreightBrokers works four numbers ($1,300 buy, $250 target, $1,550 sell, $1,350 ceiling) and books the truck at $1,325. Every money-side speaker separates gross from net and profit from cash: a $300 gross becomes $225 net, and 30-to-90-day terms force a choice. Quick pay costs 1-5% and covers one broker's loads. Factoring costs roughly 3-5% and advances 80-90% inside 24 hours. Practitioners split on quick pay versus factoring, on which AscendTMS perks are free, and on whether factoring rescues a thin operation or just helps it lose money faster. [FreightBrokers — Lpq9AHrz7nQ @ 00:03:47]
+Brokers price from the truck up. They collect every load detail, pull DAT and FreightWaves lane data from several sources, fix an expected buy rate, and only then add margin. ShipLeague quotes about $1,850 on a lane where the truck should take about $1,700 and calls 15% standard. FreightBrokers works four numbers ($1,300 buy, $250 target, $1,550 sell, $1,350 ceiling) and books the truck at $1,325. Every money-side speaker separates gross from net and profit from cash: a $300 gross becomes $225 net, and 30-to-90-day terms force a choice. Quick pay costs 1-5% and covers one broker's loads. Factoring costs roughly 3-5% and advances 80-90% inside 24 hours. Practitioners split on quick pay versus factoring, on which AscendTMS perks are free, and on whether factoring rescues a thin operation or just helps it lose money faster. [FreightBrokers — Lpq9AHrz7nQ @ 00:03:47] [HTQaqqy_CPs @ 00:05:55] [rMpa5pbBWtI @ 00:04:55] [Porter Capital — R4i90VgyHqk @ 00:00:00]
 
 ### Key Metrics
 
@@ -29,13 +29,13 @@ Paperwork is the trigger that turns a delivered load into money. FreightBrokers 
 
 | Consensus Point | What Practitioners Actually Do | Number or Rule Stated | Expert Source |
 | --- | --- | --- | --- |
-| Build every quote upward from the truck buy rate | Collect all load details first, then estimate carrier pay from several sources | Research range $1,250-$1,350 with a $1,300 working carrier figure | FreightBrokers ([HTQaqqy_CPs @ 00:01:26]) |
-| Check every offer against live market lane data | Pull DAT Quick Rate Lookup by equipment type before quoting or accepting | Los Angeles to Chicago van at $1.90 per mile over 2,025 miles | Tony's Topics ([wOpAqd5AALo @ 00:01:50]) |
-| Gross margin on a load is not what you keep | Subtract load board, TMS, insurance, bond, phones, accounting and factoring costs | $300 gross margin nets $225 after about $75 of expenses | FreightBrokers ([Lpq9AHrz7nQ @ 00:05:20]) |
-| Standard payment terms open a real cash gap | Plan for brokers and shippers paying long after the truck delivers | Standard terms run 30-60 days while quick pay lands in 2-7 | Porter Capital ([iJE2rZFL57E @ 00:00:00]) |
-| Factoring is a cash-flow tool and never a rate fix | Sell invoices for speed but never use factoring to cover bad rates | Factoring may only help you lose money more efficiently, per the speaker | BLACK BEAR FREIGHT & LOGISTICS ([ZYkg1UepLL4 @ 00:01:47]) |
-| Proof of delivery triggers billing on both sides of the load | Upload the POD to release carrier and shipper invoices the same day | Same-day invoicing synced to accounting the moment the POD is uploaded | FreightWaves ([MobEZyaIjV4 @ 00:04:37]) |
-| Vet every carrier by MC number before booking any freight | Search every caller's MC or DOT number for FMCSA data by habit | Presenter avoids carriers showing thin FMCSA data on authority and inspections | AscendTMS - The Free (and Best) TMS Software ([ICIyOtMiEqY @ 00:15:42]) |
+| Build every quote upward from the truck buy rate | Collect all load details first, then estimate carrier pay from several sources | Research range $1,250-$1,350 with a $1,300 working carrier figure | [FreightBrokers — HTQaqqy_CPs @ 00:01:26] |
+| Check every offer against live market lane data | Pull DAT Quick Rate Lookup by equipment type before quoting or accepting | Los Angeles to Chicago van at $1.90 per mile over 2,025 miles | [Tony's Topics — wOpAqd5AALo @ 00:01:50] |
+| Gross margin on a load is not what you keep | Subtract load board, TMS, insurance, bond, phones, accounting and factoring costs | $300 gross margin nets $225 after about $75 of expenses | [FreightBrokers — Lpq9AHrz7nQ @ 00:05:20] |
+| Standard payment terms open a real cash gap | Plan for brokers and shippers paying long after the truck delivers | Standard terms run 30-60 days while quick pay lands in 2-7 | [Porter Capital — iJE2rZFL57E @ 00:00:00] |
+| Factoring is a cash-flow tool and never a rate fix | Sell invoices for speed but never use factoring to cover bad rates | Factoring may only help you lose money more efficiently, per the speaker | [BLACK BEAR FREIGHT & LOGISTICS — ZYkg1UepLL4 @ 00:01:47] |
+| Proof of delivery triggers billing on both sides of the load | Upload the POD to release carrier and shipper invoices the same day | Same-day invoicing synced to accounting the moment the POD is uploaded | [FreightWaves — MobEZyaIjV4 @ 00:04:37] |
+| Vet every carrier by MC number before booking any freight | Search every caller's MC or DOT number for FMCSA data by habit | Presenter avoids carriers showing thin FMCSA data on authority and inspections | AscendTMS - The Free (and Best) [TMS Software — ICIyOtMiEqY @ 00:15:42] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ Inside the TMS, the numbers become documents and deductions. Steve's AscendTMS b
 
 | Mechanic | Exact Execution Step | Stated Numbers | Expert Source |
 | --- | --- | --- | --- |
-| Reading a lane before quoting the shipper | Trust the 30-day and 7-day data, ignore forecasts and short dips | About $1,700 expected truck pay, about $1,850 quoted at 15% | ShipLeague ([rMpa5pbBWtI @ 00:04:10]) |
-| Setting a hard ceiling on carrier pay | Subtract the minimum acceptable profit from the customer rate before calling trucks | $1,550 customer rate minus $200 floor equals $1,350 maximum | FreightBrokers ([HTQaqqy_CPs @ 00:04:26]) |
-| Unlocking DAT lane rates for spot quoting | Upgrade past DAT One Standard and use Tools, then Quick Rate Lookup | DAT One Pro at $135 a month shows 15-day lane rates | Tony's Topics ([wOpAqd5AALo @ 00:00:49]) |
-| Protecting a brand-new lane from a loss | Price 150 miles of deadhead into the quote so worst case breaks even | 150 deadhead miles built in until the lane is fully learned | ShipLeague ([rMpa5pbBWtI @ 00:04:55]) |
-| Holding back a carrier quick-pay fee in the TMS | Apply the quick-pay percentage to the flat carrier rate inside financials | 4% of an $1,800 carrier rate equals $72 held back | AscendTMS - The Free (and Best) TMS Software ([idL8PXMlKjQ @ 00:48:51]) |
-| Counting the full cost of broker quick pay | Add the transfer fee on top of the quick-pay percentage before accepting | 5% plus a $25-29 Comchek fee on the example load | Bumble Bee Dispatch ([dTOcCujNdaw @ 00:04:20]) |
-| Getting a factoring advance on a delivered load | Sell the invoice, factor collects from the customer and remits remainder | About 80-90% advanced, usually funded within 24 hours of submission | Porter Capital ([R4i90VgyHqk @ 00:00:00]) |
+| Reading a lane before quoting the shipper | Trust the 30-day and 7-day data, ignore forecasts and short dips | About $1,700 expected truck pay, about $1,850 quoted at 15% | [ShipLeague — rMpa5pbBWtI @ 00:04:10] |
+| Setting a hard ceiling on carrier pay | Subtract the minimum acceptable profit from the customer rate before calling trucks | $1,550 customer rate minus $200 floor equals $1,350 maximum | [FreightBrokers — HTQaqqy_CPs @ 00:04:26] |
+| Unlocking DAT lane rates for spot quoting | Upgrade past DAT One Standard and use Tools, then Quick Rate Lookup | DAT One Pro at $135 a month shows 15-day lane rates | [Tony's Topics — wOpAqd5AALo @ 00:00:49] |
+| Protecting a brand-new lane from a loss | Price 150 miles of deadhead into the quote so worst case breaks even | 150 deadhead miles built in until the lane is fully learned | [ShipLeague — rMpa5pbBWtI @ 00:04:55] |
+| Holding back a carrier quick-pay fee in the TMS | Apply the quick-pay percentage to the flat carrier rate inside financials | 4% of an $1,800 carrier rate equals $72 held back | AscendTMS - The Free (and Best) [TMS Software — idL8PXMlKjQ @ 00:48:51] |
+| Counting the full cost of broker quick pay | Add the transfer fee on top of the quick-pay percentage before accepting | 5% plus a $25-29 Comchek fee on the example load | [Bumble Bee Dispatch — dTOcCujNdaw @ 00:04:20] |
+| Getting a factoring advance on a delivered load | Sell the invoice, factor collects from the customer and remits remainder | About 80-90% advanced, usually funded within 24 hours of submission | [Porter Capital — R4i90VgyHqk @ 00:00:00] |
 
 **SOP — Standard Operating Procedure**
 
@@ -70,7 +70,7 @@ Inside the TMS, the numbers become documents and deductions. Steve's AscendTMS b
    - An MC search triggers FMCSA verification plus a fraud alert, and broker-authority MCs also get a Triumph Business Capital credit check [AscendTMS - The Free (and Best) TMS Software — idL8PXMlKjQ @ 00:11:15]
 4. Bill on POD and price the payment rail
    - Release carrier and shipper invoices off the POD, then choose quick pay or factoring with total cost in writing.
-   - Get a written total-cost example for payment at 15, 30, 45 and 60 days, since tiered fees can rise every 10, 15 or 30 days [BLACK BEAR FREIGHT & LOGISTICS — ZYkg1UepLL4 @ 00:04:11]
+   - Get a written total-cost example for payment at 15, 30, 45 and 60 days, since tiered fees can rise every 10, 15 or 30 days [BLACK BEAR FREIGHT & LOGISTICS — ZYkg1UepLL4 @ 00:04:11] [FreightBrokers — HTQaqqy_CPs @ 00:05:22]
 
 > **INSIDER PRO-TIPS — Small habits that protect the margin and the money**
 > 
@@ -92,13 +92,13 @@ The playbooks also diverge on who owns the customer and the carrier relationship
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Getting paid with one broker versus many brokers | Single-broker carrier with solid quick pay can skip factoring entirely | Multi-broker scaling needs factoring; one portal replaces 20 to 50 invoicing processes | Porter Capital ([iJE2rZFL57E @ 00:01:14]); Trucking From Scratch ([K9UPJJr_uzQ @ 00:02:43]) |
-| Price of speed when cashing a delivered load | Broker quick pay runs about 2 to 3 percent inside roughly seven days | Factoring runs 3 to 5 percent but funds the invoice inside 24 hours | Brandon Manney The Mentor ([i6KVZJUOBqs @ 00:02:21]) |
-| Margin rule applied on top of the truck rate | Target about 15 percent over expected truck pay, called pretty standard | No magic profit amount; set a $250 dollar target with a $200 floor | ShipLeague ([rMpa5pbBWtI @ 00:04:10]); FreightBrokers ([HTQaqqy_CPs @ 00:04:11]) |
-| Where the lane rate number actually comes from | DAT One Pro at $135 a month for 15-day lane rate averages | AI engine returning instant quotes in about ten seconds, $0 with an active shipper | Tony's Topics ([wOpAqd5AALo @ 00:03:16]); Freight Broker 911 ([edDHTJiH5HM @ 00:00:34]) |
-| Which integrated load boards come free inside AscendTMS | Tour says 123LoadBoard, Trucker Path, NextLoad and C4 are free for being a customer | Ops training scopes Trucker Path and the 123LoadBoard courtesy subscription to premium subscribers | AscendTMS - The Free (and Best) TMS Software ([ICIyOtMiEqY @ 00:06:29]); AscendTMS - The Free (and Best) TMS Software ([idL8PXMlKjQ @ 00:57:37]) |
-| Giving the shipper self-serve visibility into the load | Rose Rocket ships anonymous tracking links and a self-serve customer portal | AscendTMS customer portal not yet available; roadmap item with managed services as workaround | FreightWaves ([MobEZyaIjV4 @ 00:03:40]); AscendTMS - The Free (and Best) TMS Software ([idL8PXMlKjQ @ 01:06:39]) |
-| Whether a carrier should book through a dispatcher | Dispatchers have negative sales skills; a confident carrier gets two or three hundred more | Lacking sales skills, hire one, but the dispatcher then owns the broker relationship | Entre Mike ([oytUZVvyF80 @ 00:10:19]); Entre Mike ([oytUZVvyF80 @ 00:31:06]) |
+| Getting paid with one broker versus many brokers | Single-broker carrier with solid quick pay can skip factoring entirely | Multi-broker scaling needs factoring; one portal replaces 20 to 50 invoicing processes | [Porter Capital — iJE2rZFL57E @ 00:01:14]; [Trucking From Scratch — K9UPJJr_uzQ @ 00:02:43] |
+| Price of speed when cashing a delivered load | Broker quick pay runs about 2 to 3 percent inside roughly seven days | Factoring runs 3 to 5 percent but funds the invoice inside 24 hours | [Brandon Manney The Mentor — i6KVZJUOBqs @ 00:02:21] |
+| Margin rule applied on top of the truck rate | Target about 15 percent over expected truck pay, called pretty standard | No magic profit amount; set a $250 dollar target with a $200 floor | [ShipLeague — rMpa5pbBWtI @ 00:04:10]; [FreightBrokers — HTQaqqy_CPs @ 00:04:11] |
+| Where the lane rate number actually comes from | DAT One Pro at $135 a month for 15-day lane rate averages | AI engine returning instant quotes in about ten seconds, $0 with an active shipper | [Tony's Topics — wOpAqd5AALo @ 00:03:16]; [Freight Broker 911 — edDHTJiH5HM @ 00:00:34] |
+| Which integrated load boards come free inside AscendTMS | Tour says 123LoadBoard, Trucker Path, NextLoad and C4 are free for being a customer | Ops training scopes Trucker Path and the 123LoadBoard courtesy subscription to premium subscribers | AscendTMS - The Free (and Best) [TMS Software — ICIyOtMiEqY @ 00:06:29]; AscendTMS - The Free (and Best) [TMS Software — idL8PXMlKjQ @ 00:57:37] |
+| Giving the shipper self-serve visibility into the load | Rose Rocket ships anonymous tracking links and a self-serve customer portal | AscendTMS customer portal not yet available; roadmap item with managed services as workaround | [FreightWaves — MobEZyaIjV4 @ 00:03:40]; AscendTMS - The Free (and Best) [TMS Software — idL8PXMlKjQ @ 01:06:39] |
+| Whether a carrier should book through a dispatcher | Dispatchers have negative sales skills; a confident carrier gets two or three hundred more | Lacking sales skills, hire one, but the dispatcher then owns the broker relationship | [Entre Mike — oytUZVvyF80 @ 00:10:19]; [Entre Mike — oytUZVvyF80 @ 00:31:06] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ The ugliest firsthand failure is fraud. Gray recounts a hotshot that deadheaded 
 
 | Failure Mode | What Happened or Was Measured | Economics Check | Expert Source |
 | --- | --- | --- | --- |
-| Cash gap between carrier payables and shipper receivables | Owing ten carriers $1,800 each means $18,000 out before collecting | Line up working capital, a credit line or factoring before adding volume | FreightBrokers ([Lpq9AHrz7nQ @ 00:03:21]) |
-| Accessorial charges billed without supporting paperwork | Detention, lumper and extra stops all need documentation to bill | Collect documentation for every detention, lumper and extra stop event | FreightBrokers ([Lpq9AHrz7nQ @ 00:06:08]) |
-| Chasing carriers upward until the margin is gone | Buffalo to Newark load priced at $1,550 with a $200 minimum profit | Cap carrier pay at $1,350 and re-check or return to the shipper | FreightBrokers ([HTQaqqy_CPs @ 00:04:26]) |
-| Starting a new broker book on losing loads | Losing $300 to $500 per load versus $500 to $600 at peaks | Quote very high or pass until the lane is actually learned | ShipLeague ([rMpa5pbBWtI @ 00:11:45]) |
-| Trip-lease fraud hiding behind a seasoned MC number | Paper sign taped over the decal; new MC hauling under 14-month-old MC | Search every caller's MC in the TMS and avoid carriers with thin FMCSA data | Entre Mike ([oytUZVvyF80 @ 00:16:34]); AscendTMS - The Free (and Best) TMS Software ([ICIyOtMiEqY @ 00:15:42]) |
-| Factoring contract fees eating the cash advance | ACH, same-day, reserve, termination and aging fees plus tiered step-ups | Demand a written total-cost example at 15, 30, 45 and 60 days | BLACK BEAR FREIGHT & LOGISTICS ([ZYkg1UepLL4 @ 00:04:11]) |
-| Unprocessed documents and stale load board postings | Documents not uploaded, typed and attached stay unprocessed; postings go stale | Attach every supporting document and refresh load board postings periodically | AscendTMS - The Free (and Best) TMS Software ([ICIyOtMiEqY @ 00:24:58]); AscendTMS - The Free (and Best) TMS Software ([idL8PXMlKjQ @ 01:01:31]) |
+| Cash gap between carrier payables and shipper receivables | Owing ten carriers $1,800 each means $18,000 out before collecting | Line up working capital, a credit line or factoring before adding volume | [FreightBrokers — Lpq9AHrz7nQ @ 00:03:21] |
+| Accessorial charges billed without supporting paperwork | Detention, lumper and extra stops all need documentation to bill | Collect documentation for every detention, lumper and extra stop event | [FreightBrokers — Lpq9AHrz7nQ @ 00:06:08] |
+| Chasing carriers upward until the margin is gone | Buffalo to Newark load priced at $1,550 with a $200 minimum profit | Cap carrier pay at $1,350 and re-check or return to the shipper | [FreightBrokers — HTQaqqy_CPs @ 00:04:26] |
+| Starting a new broker book on losing loads | Losing $300 to $500 per load versus $500 to $600 at peaks | Quote very high or pass until the lane is actually learned | [ShipLeague — rMpa5pbBWtI @ 00:11:45] |
+| Trip-lease fraud hiding behind a seasoned MC number | Paper sign taped over the decal; new MC hauling under 14-month-old MC | Search every caller's MC in the TMS and avoid carriers with thin FMCSA data | [Entre Mike — oytUZVvyF80 @ 00:16:34]; AscendTMS - The Free (and Best) [TMS Software — ICIyOtMiEqY @ 00:15:42] |
+| Factoring contract fees eating the cash advance | ACH, same-day, reserve, termination and aging fees plus tiered step-ups | Demand a written total-cost example at 15, 30, 45 and 60 days | [BLACK BEAR FREIGHT & LOGISTICS — ZYkg1UepLL4 @ 00:04:11] |
+| Unprocessed documents and stale load board postings | Documents not uploaded, typed and attached stay unprocessed; postings go stale | Attach every supporting document and refresh load board postings periodically | AscendTMS - The Free (and Best) [TMS Software — ICIyOtMiEqY @ 00:24:58]; AscendTMS - The Free (and Best) [TMS Software — idL8PXMlKjQ @ 01:01:31] |
 
 > **OPERATOR GATE — Stop Before Booking, Signing or Scaling**
 > 

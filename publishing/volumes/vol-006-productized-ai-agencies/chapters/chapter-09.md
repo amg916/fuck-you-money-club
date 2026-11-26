@@ -29,12 +29,12 @@ Retrieval and agency solve different parts of the job. Jeff Su's make.com exampl
 
 | Operating Principle | Practitioner Mechanic | Expert Source |
 | --- | --- | --- |
-| Company knowledge must reach the model before the answer | Fetch relevant internal information rather than expecting general training to contain the company's private policies or customer configuration. | Jeff Su ([FwOTs4UxQS4 @ 00:01:56]); AI Engineering with Kaushal ([cxGMp3DBkMk @ 00:04:59]) |
-| Questions and document chunks both receive numerical meaning representations | Embed the question, compare it with stored document embeddings, and retrieve pieces using semantic similarity instead of exact wording alone. | KodeKloud ([_HQ2H_0Ayy0 @ 00:01:50]) |
-| The final prompt combines instructions with evidence and question | Tell the model to retrieve relevant content first, then generate an answer from that content together with the user's request. | IBM Technology ([T-D1OfcDW1M @ 00:04:00]) |
-| A retrieval database does not decide the customer's next action | Keep the database's mathematical retrieval job distinct from the model's interpretation and the agent's choice of tools and workflow steps. | Mirketa Inc ([8N3k2qP_0SY @ 00:12:28]) |
-| An agent changes who selects the next operational step | Su distinguishes human-programmed paths from an LLM that reasons, acts through tools, observes interim results, and decides whether to iterate. | Jeff Su ([FwOTs4UxQS4 @ 00:09:29]) |
-| The business starting point is valuable information-search friction | Scoffield targets important information that expensive employees struggle to locate, then measures outcomes already meaningful to their business leaders. | Unstructured ([ruilmyfVgrI @ 00:10:01]); Unstructured ([ruilmyfVgrI @ 00:11:34]) |
+| Company knowledge must reach the model before the answer | Fetch relevant internal information rather than expecting general training to contain the company's private policies or customer configuration. | [Jeff Su — FwOTs4UxQS4 @ 00:01:56]; [AI Engineering with Kaushal — cxGMp3DBkMk @ 00:04:59] |
+| Questions and document chunks both receive numerical meaning representations | Embed the question, compare it with stored document embeddings, and retrieve pieces using semantic similarity instead of exact wording alone. | [KodeKloud — _HQ2H_0Ayy0 @ 00:01:50] |
+| The final prompt combines instructions with evidence and question | Tell the model to retrieve relevant content first, then generate an answer from that content together with the user's request. | [IBM Technology — T-D1OfcDW1M @ 00:04:00] |
+| A retrieval database does not decide the customer's next action | Keep the database's mathematical retrieval job distinct from the model's interpretation and the agent's choice of tools and workflow steps. | [Mirketa Inc — 8N3k2qP_0SY @ 00:12:28] |
+| An agent changes who selects the next operational step | Su distinguishes human-programmed paths from an LLM that reasons, acts through tools, observes interim results, and decides whether to iterate. | [Jeff Su — FwOTs4UxQS4 @ 00:09:29] |
+| The business starting point is valuable information-search friction | Scoffield targets important information that expensive employees struggle to locate, then measures outcomes already meaningful to their business leaders. | [Unstructured — ruilmyfVgrI @ 00:10:01]; [Unstructured — ruilmyfVgrI @ 00:11:34] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ Adam Lucek's GraphRAG build starts with a fine-tuning guide converted from PDF t
 
 | Build Move | Exact Execution Detail | Expert Source |
 | --- | --- | --- |
-| Create a named knowledge collection and attach it in chat | In Open WebUI, use Workspace, Knowledge, the plus icon, and a directory upload; select that collection alongside the job-description prompt. | Professor Patterns ([LmXaPUky_u4 @ 00:00:28]) |
-| Prepare the Python environment and inspect the document collection | KodeKloud installs UV, Chroma DB, Sentence Transformers, OpenAI, and Flask, then reviews simulated Markdown documents before building persistent storage. | KodeKloud ([_HQ2H_0Ayy0 @ 00:05:28]) |
-| Record chunk boundaries and inspect the produced ingestion artifacts | The initial script specifies size 500 and overlap 100; ingestion later specifies size 500 and stride 400, with vectors and metadata stored together. | KodeKloud ([_HQ2H_0Ayy0 @ 00:06:16]); KodeKloud ([_HQ2H_0Ayy0 @ 00:07:23]) |
-| Retrieve broadly before narrowing the context with another model | Medin uses a specialized reranker, often a cross encoder, to reduce a larger candidate set to the few chunks sent into generation. | Cole Medin ([tLMViADvSNE @ 00:02:48]) |
-| Build graph entities and communities from a prepared text document | Lucek describes 1,200-token chunks with 100-token overlaps, followed by entity extraction, merged relationships, community detection, and community-report generation. | Adam Lucek ([6vG_amAshTk @ 00:11:21]); Adam Lucek ([6vG_amAshTk @ 00:12:17]) |
-| Preserve both chunk-level retrieval and complete-document access for agents | Medin's Neon setup uses Postgres with PG Vector, a chunks table, and document-level storage so the agent can choose different search approaches. | Cole Medin ([tLMViADvSNE @ 00:03:56]) |
+| Create a named knowledge collection and attach it in chat | In Open WebUI, use Workspace, Knowledge, the plus icon, and a directory upload; select that collection alongside the job-description prompt. | [Professor Patterns — LmXaPUky_u4 @ 00:00:28] |
+| Prepare the Python environment and inspect the document collection | KodeKloud installs UV, Chroma DB, Sentence Transformers, OpenAI, and Flask, then reviews simulated Markdown documents before building persistent storage. | [KodeKloud — _HQ2H_0Ayy0 @ 00:05:28] |
+| Record chunk boundaries and inspect the produced ingestion artifacts | The initial script specifies size 500 and overlap 100; ingestion later specifies size 500 and stride 400, with vectors and metadata stored together. | [KodeKloud — _HQ2H_0Ayy0 @ 00:06:16]; [KodeKloud — _HQ2H_0Ayy0 @ 00:07:23] |
+| Retrieve broadly before narrowing the context with another model | Medin uses a specialized reranker, often a cross encoder, to reduce a larger candidate set to the few chunks sent into generation. | [Cole Medin — tLMViADvSNE @ 00:02:48] |
+| Build graph entities and communities from a prepared text document | Lucek describes 1,200-token chunks with 100-token overlaps, followed by entity extraction, merged relationships, community detection, and community-report generation. | [Adam Lucek — 6vG_amAshTk @ 00:11:21]; [Adam Lucek — 6vG_amAshTk @ 00:12:17] |
+| Preserve both chunk-level retrieval and complete-document access for agents | Medin's Neon setup uses Postgres with PG Vector, a chunks table, and document-level storage so the agent can choose different search approaches. | [Cole Medin — tLMViADvSNE @ 00:03:56] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ The sharpest agentic disagreement concerns how much machinery the problem deserv
 
 | Architecture Choice | Side-by-Side Practitioner Position | Expert Source |
 | --- | --- | --- |
-| Long context versus retrieval for bounded whole-document reasoning tasks | IBM favors full context for bounded global comparisons, while preserving retrieval for enterprise collections that cannot fit inside the context window. | IBM Technology ([UabBYexBD4k @ 00:10:13]) |
-| Ordinary structured queries versus semantic lookup across messy documents | Mirketa uses database queries for predictable fields and vector retrieval for nuanced unstructured information, rather than applying vector search to everything. | Mirketa Inc ([8N3k2qP_0SY @ 00:26:41]) |
-| Graph database traversal versus graph relationships stored in search infrastructure | Neo4j follows relationships after index lookup; Writer describes retaining graph structure as JSON inside a Lucene-based search engine after historical implementation difficulties. | AI Engineer ([XNneh6-eyPg @ 00:12:44]); AI Engineer ([XlAIgmi_Vow @ 00:09:42]) |
-| Local specifics versus global themes versus combined exploratory retrieval | Lucek distinguishes local entity-linked evidence, global community reports, and DRIFT's combination of community information with follow-up local searches. | Adam Lucek ([6vG_amAshTk @ 00:22:49]) |
-| Simple retrieval versus automatic escalation into an agentic architecture | Kaushal keeps classic RAG when it solves the problem; Hey sidG emphasizes iterative agentic retrieval while acknowledging additional latency and compute. | AI Engineering with Kaushal ([cxGMp3DBkMk @ 00:18:36]); Hey sidG ([r4hp_y9_V3w @ 00:05:33]) |
-| Confident grounding claims versus explicit limits on hallucination reduction | Hey sidG claims a 70–90% hallucination drop; Mirketa says wrong, stale, incomplete, or misunderstood retrieval can still produce incorrect confident answers. | Hey sidG ([r4hp_y9_V3w @ 00:02:18]); Mirketa Inc ([8N3k2qP_0SY @ 00:17:28]) |
+| Long context versus retrieval for bounded whole-document reasoning tasks | IBM favors full context for bounded global comparisons, while preserving retrieval for enterprise collections that cannot fit inside the context window. | [IBM Technology — UabBYexBD4k @ 00:10:13] |
+| Ordinary structured queries versus semantic lookup across messy documents | Mirketa uses database queries for predictable fields and vector retrieval for nuanced unstructured information, rather than applying vector search to everything. | [Mirketa Inc — 8N3k2qP_0SY @ 00:26:41] |
+| Graph database traversal versus graph relationships stored in search infrastructure | Neo4j follows relationships after index lookup; Writer describes retaining graph structure as JSON inside a Lucene-based search engine after historical implementation difficulties. | [AI Engineer — XNneh6-eyPg @ 00:12:44]; [AI Engineer — XlAIgmi_Vow @ 00:09:42] |
+| Local specifics versus global themes versus combined exploratory retrieval | Lucek distinguishes local entity-linked evidence, global community reports, and DRIFT's combination of community information with follow-up local searches. | [Adam Lucek — 6vG_amAshTk @ 00:22:49] |
+| Simple retrieval versus automatic escalation into an agentic architecture | Kaushal keeps classic RAG when it solves the problem; Hey sidG emphasizes iterative agentic retrieval while acknowledging additional latency and compute. | [AI Engineering with Kaushal — cxGMp3DBkMk @ 00:18:36]; [Hey sidG — r4hp_y9_V3w @ 00:05:33] |
+| Confident grounding claims versus explicit limits on hallucination reduction | Hey sidG claims a 70–90% hallucination drop; Mirketa says wrong, stale, incomplete, or misunderstood retrieval can still produce incorrect confident answers. | [Hey sidG — r4hp_y9_V3w @ 00:02:18]; [Mirketa Inc — 8N3k2qP_0SY @ 00:17:28] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ Enterprise rollout introduces failures beyond the answer itself. Unstructured's 
 
 | Failure or Economic Pressure | Reported Experience and Practical Check | Expert Source |
 | --- | --- | --- |
-| Dense overlapping vocabulary undermined Writer's earlier vector retrieval approach | Julien reports difficulty comparing similar products across concentrated enterprise documents; preserving relationships and additional context improved the team's retrieval approach. | AI Engineer ([XlAIgmi_Vow @ 00:06:22]) |
-| Graph construction and scaling exceeded the team's comfortable implementation path | Writer encountered conversion costs, expertise limits, and matching difficulties, then used specialized extraction and graph-structured JSON in search infrastructure. | AI Engineer ([XlAIgmi_Vow @ 00:07:47]); AI Engineer ([XlAIgmi_Vow @ 00:09:42]) |
-| A closest vector match can still be irrelevant evidence | Case Resolver adds thresholds and reranking, with its cutoff tuned by measuring relevant and unrelated matches separately on known test cases. | Mirketa Inc ([8N3k2qP_0SY @ 00:11:39]); Mirketa Inc ([8N3k2qP_0SY @ 00:30:10]) |
-| More detailed graph answers carried additional retrieval and maintenance overhead | Lucek observed slower graph retrieval and lists construction, updates, computational overhead, domain expertise, storage, and scaling among the practical drawbacks. | Adam Lucek ([6vG_amAshTk @ 00:38:31]) |
-| Visible documents remained after an embedding model change required reimporting | Professor Patterns shows Open WebUI's model-change warning and uploads the directory again rather than treating visible collection entries as completed re-embedding. | Professor Patterns ([LmXaPUky_u4 @ 00:08:04]) |
-| Independent departmental pilots multiplied inconsistent code and ongoing maintenance | Scoffield reports repeated cleanup work across divergent enterprise pipelines and recommends a shared ingestion layer plus continuing retrieval and generation evaluation. | Unstructured ([ruilmyfVgrI @ 00:19:29]); Unstructured ([ruilmyfVgrI @ 00:20:47]) |
+| Dense overlapping vocabulary undermined Writer's earlier vector retrieval approach | Julien reports difficulty comparing similar products across concentrated enterprise documents; preserving relationships and additional context improved the team's retrieval approach. | [AI Engineer — XlAIgmi_Vow @ 00:06:22] |
+| Graph construction and scaling exceeded the team's comfortable implementation path | Writer encountered conversion costs, expertise limits, and matching difficulties, then used specialized extraction and graph-structured JSON in search infrastructure. | [AI Engineer — XlAIgmi_Vow @ 00:07:47]; [AI Engineer — XlAIgmi_Vow @ 00:09:42] |
+| A closest vector match can still be irrelevant evidence | Case Resolver adds thresholds and reranking, with its cutoff tuned by measuring relevant and unrelated matches separately on known test cases. | [Mirketa Inc — 8N3k2qP_0SY @ 00:11:39]; [Mirketa Inc — 8N3k2qP_0SY @ 00:30:10] |
+| More detailed graph answers carried additional retrieval and maintenance overhead | Lucek observed slower graph retrieval and lists construction, updates, computational overhead, domain expertise, storage, and scaling among the practical drawbacks. | [Adam Lucek — 6vG_amAshTk @ 00:38:31] |
+| Visible documents remained after an embedding model change required reimporting | Professor Patterns shows Open WebUI's model-change warning and uploads the directory again rather than treating visible collection entries as completed re-embedding. | [Professor Patterns — LmXaPUky_u4 @ 00:08:04] |
+| Independent departmental pilots multiplied inconsistent code and ongoing maintenance | Scoffield reports repeated cleanup work across divergent enterprise pipelines and recommends a shared ingestion layer plus continuing retrieval and generation evaluation. | [Unstructured — ruilmyfVgrI @ 00:19:29]; [Unstructured — ruilmyfVgrI @ 00:20:47] |
 
 > **OPERATOR GATE — Checks before calling the knowledge system operational**
 > 

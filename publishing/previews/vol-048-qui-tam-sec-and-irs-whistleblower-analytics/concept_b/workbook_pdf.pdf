@@ -53,7 +53,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3772 >>
+<< /Length 3797 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -65,7 +65,7 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-01) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Test whether a suspected fraud satisfies the False Claims Act engine of falsity, materiality, knowledge, and) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (federal money. Then size the damages, measure relator exposure, and lock down silence and disclosure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (sequencing before counsel files a sealed complaint under the first-to-file rule.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (sequencing before counsel files a sealed complaint under the first-to-file rule. [3ugChIElhkM @ 00:06:49]) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q1-Q2) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
@@ -228,7 +228,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
 endobj
 17 0 obj
-<< /Length 3719 >>
+<< /Length 3638 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -241,32 +241,32 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 605.83 Tm (ws-02) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (Manage the qui tam lifecycle from sealed filing through intervention, declination, or dismissal, while) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 536.73 Tm (stress-testing data-mined theories against Rule 9\(b\), the FOCUS initiative's demand for correlations tied to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (falsity and scienter, and the alternative explanations that have killed algorithmic complaints.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 499.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (Q3-Q4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 413.75 Tm (Run the privilege screen and targeted-evidence check before any document leaves your hands for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 398.52 Tm (government investigators.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 383.30 Tm (Track seal dates on a calendar with six-month extension reminders, and log every request to disclose while) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 368.07 Tm (the seal holds.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 352.85 Tm (Score intervention odds against the 21 to 24 percent baseline, and prepare a declination budget regardless) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 337.62 Tm (of the score.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 322.40 Tm (For any claims-data theory, pair each statistical outlier with a document that shows falsity and knowledge.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 307.17 Tm (Keep all case facts out of AI tools, and require human review on any analysis before it is shared.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 284.95 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 253.30 Tm (Name: privilege_screen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 238.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 222.85 Tm (Prompt: Identify every document or recording that involved an attorney in any way. Describe how each item) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 207.62 Tm (will be segregated, who serves as outside ethics counsel, and the date the screen was completed before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 192.40 Tm (anything reaches the government.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 177.17 Tm (Example: Segregate attorney-involved materials and route them to outside ethics counsel before DOJ sees) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 161.95 Tm (them [ABA Criminal Justice Section - JN4iipJiHZM @ 00:06:51]. A lawyer's name on a document does not) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 146.72 Tm (by itself make it privileged [ABA Criminal Justice Section - JN4iipJiHZM @ 00:05:11], so log each item, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 131.50 Tm (attorney involved, and the screening decision.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 116.27 Tm (Name: targeted_evidence_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 101.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 85.82 Tm (Prompt: For each document you hold, confirm it is something you normally access and that it targets the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 70.60 Tm (fraud directly. Describe anything you deliberately left behind and where the government could subpoena it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (falsity and scienter, and the alternative explanations that have killed algorithmic complaints. [4mXSodsYqr4) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 506.27 Tm (@ 00:03:00]) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 484.05 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 452.40 Tm (Q3-Q4) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 430.17 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 398.52 Tm (Run the privilege screen and targeted-evidence check before any document leaves your hands for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 383.30 Tm (government investigators.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 368.07 Tm (Track seal dates on a calendar with six-month extension reminders, and log every request to disclose while) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 352.85 Tm (the seal holds.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 337.62 Tm (Score intervention odds against the 21 to 24 percent baseline, and prepare a declination budget regardless) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 322.40 Tm (of the score.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 307.17 Tm (For any claims-data theory, pair each statistical outlier with a document that shows falsity and knowledge.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 291.95 Tm (Keep all case facts out of AI tools, and require human review on any analysis before it is shared.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 269.72 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 238.07 Tm (Name: privilege_screen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 222.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 207.62 Tm (Prompt: Identify every document or recording that involved an attorney in any way. Describe how each item) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 192.40 Tm (will be segregated, who serves as outside ethics counsel, and the date the screen was completed before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 177.17 Tm (anything reaches the government.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 161.95 Tm (Example: Segregate attorney-involved materials and route them to outside ethics counsel before DOJ sees) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 146.72 Tm (them [ABA Criminal Justice Section - JN4iipJiHZM @ 00:06:51]. A lawyer's name on a document does not) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 131.50 Tm (by itself make it privileged [ABA Criminal Justice Section - JN4iipJiHZM @ 00:05:11], so log each item, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 116.27 Tm (attorney involved, and the screening decision.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 101.05 Tm (Name: targeted_evidence_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 85.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 70.60 Tm (Prompt: For each document you hold, confirm it is something you normally access and that it targets the) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 6 of 86) Tj ET
 endstream
 endobj
@@ -274,53 +274,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
 endobj
 19 0 obj
-<< /Length 5163 >>
+<< /Length 5254 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (instead of you taking it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: The Cafasso relator grabbed an 11 GB folder and the case ended in a $300,000 fee award [ABA) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Criminal Justice Section - JN4iipJiHZM @ 00:11:12]. Do not rummage; the CFAA criminalizes unauthorized) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (access, so tell the government where documents sit and let it subpoena them [ABA Criminal Justice Section) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (- JN4iipJiHZM @ 00:09:12].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: severance_and_release_review) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: List every severance agreement, exit form, or release you have been offered. Quote any clause that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (waives whistleblower rights or releases False Claims Act claims, and record the advice counsel gave before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (you signed or declined anything.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Percival was offered $42,000 in severance with a fine-print waiver of whistleblower rights, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (their lawyer's advice was 'don't sign anything' [Whistleblower Heroes - FopC1sCa2y8 @ 00:33:04].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (McGuireWoods notes an employer cannot require an employee to release False Claims Act claims) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm ([McGuireWoods LLP - J3hHvouRce8 @ 00:54:51], so flag any such clause immediately.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: seal_calendar) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Build a calendar for the seal period. Record the filing date, the statutory deadline, each six-month) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (extension request, and the people who must not learn of the case, including co-workers, insurers, buyers,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (and members of the press.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Hamilton has never seen a seal shorter than 120 days, and one ran about five years [Against The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Fraud - H0ay64A0XXA @ 00:09:43]. The 60-day statutory window is not much time to evaluate a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (multi-billion dollar fraud [ABA Criminal Justice Section - kcNFrNC2BIg @ 00:46:46]. A seal breach is not an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (automatic dismissal, but avoid one.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: intervention_odds) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Estimate the likelihood the government will intervene and explain why. Describe the evidence) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (package you will deliver, including draft subpoenas and organizational charts, and note how intervention or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (declination would change the expected settlement value and your share.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: DOJ intervenes in only 21 to 24 percent of qui tam cases [McGuireWoods LLP - J3hHvouRce8 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (00:09:07], yet it recovers about 90 percent of its money from that slice [McGuireWoods LLP - JXEl43HAAuo) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (@ 00:16:24]. Hand investigators boxed fruit: organized evidence, draft subpoenas, and org charts that make) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (joining the case easy.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: declination_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: Describe how you will proceed if the government declines. Note whether counsel will litigate the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (case alone, the litigation budget you can support, and the evidence suggesting the declination reflects) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (resource cost rather than a judgment on the merits.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: A declination is not a pass: $2.3 billion of FY2025 qui tam settlements came out of declined cases) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm ([Foley & Lardner LLP - J1-aE0W1Eu8 @ 00:07:51]. Aerojet Rocketdyne settled for $9M after DOJ declined) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (and summary judgment was denied [Thompson Coburn LLP - CNlX3Qfdluw @ 00:31:43]. Budget for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (expense, because these cases can be very expensive.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: dismissal_risk) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (fraud directly. Describe anything you deliberately left behind and where the government could subpoena it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (instead of you taking it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: The Cafasso relator grabbed an 11 GB folder and the case ended in a $300,000 fee award [ABA) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Criminal Justice Section - JN4iipJiHZM @ 00:11:12]. Do not rummage; the CFAA criminalizes unauthorized) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (access, so tell the government where documents sit and let it subpoena them [ABA Criminal Justice Section) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (- JN4iipJiHZM @ 00:09:12].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: severance_and_release_review) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: List every severance agreement, exit form, or release you have been offered. Quote any clause that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (waives whistleblower rights or releases False Claims Act claims, and record the advice counsel gave before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (you signed or declined anything.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Percival was offered $42,000 in severance with a fine-print waiver of whistleblower rights, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (their lawyer's advice was 'don't sign anything' [Whistleblower Heroes - FopC1sCa2y8 @ 00:33:04].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (McGuireWoods notes an employer cannot require an employee to release False Claims Act claims) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm ([McGuireWoods LLP - J3hHvouRce8 @ 00:54:51], so flag any such clause immediately.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: seal_calendar) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Build a calendar for the seal period. Record the filing date, the statutory deadline, each six-month) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (extension request, and the people who must not learn of the case, including co-workers, insurers, buyers,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (and members of the press.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Hamilton has never seen a seal shorter than 120 days, and one ran about five years [Against The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Fraud - H0ay64A0XXA @ 00:09:43]. The 60-day statutory window is not much time to evaluate a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (multi-billion dollar fraud [ABA Criminal Justice Section - kcNFrNC2BIg @ 00:46:46]. A seal breach is not an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (automatic dismissal, but avoid one.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: intervention_odds) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Estimate the likelihood the government will intervene and explain why. Describe the evidence) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (package you will deliver, including draft subpoenas and organizational charts, and note how intervention or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (declination would change the expected settlement value and your share.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: DOJ intervenes in only 21 to 24 percent of qui tam cases [McGuireWoods LLP - J3hHvouRce8 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (00:09:07], yet it recovers about 90 percent of its money from that slice [McGuireWoods LLP - JXEl43HAAuo) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (@ 00:16:24]. Hand investigators boxed fruit: organized evidence, draft subpoenas, and org charts that make) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (joining the case easy.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: declination_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Describe how you will proceed if the government declines. Note whether counsel will litigate the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (case alone, the litigation budget you can support, and the evidence suggesting the declination reflects) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (resource cost rather than a judgment on the merits.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: A declination is not a pass: $2.3 billion of FY2025 qui tam settlements came out of declined cases) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm ([Foley & Lardner LLP - J1-aE0W1Eu8 @ 00:07:51]. Aerojet Rocketdyne settled for $9M after DOJ declined) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (and summary judgment was denied [Thompson Coburn LLP - CNlX3Qfdluw @ 00:31:43]. Budget for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (expense, because these cases can be very expensive.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: dismissal_risk) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 7 of 86) Tj ET
 endstream
 endobj
@@ -328,50 +328,49 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
 endobj
 21 0 obj
-<< /Length 4981 >>
+<< /Length 4898 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Assess the risk that the government moves to dismiss the case outright. Identify which Granston) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (memo category a defendant might invoke, the counterarguments available, and any facts showing the case) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (serves program interests rather than burdening the government.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: DOJ qui tam dismissals climbed from about 6 per year to about 25 last year [Husch Blackwell -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (XAVzMsuvKNE @ 00:00:18]. Defendants who ask DOJ to dismiss fit the request into a Granston memo) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (category, because simply arguing 'we're right' fails [Husch Blackwell - XAVzMsuvKNE @ 00:05:18]. Prepare) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (a response for each category.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: data_correlation_pleading) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: If the case rests on claims-data analysis, describe the statistical pattern and tie it to a specific false) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (statement and to scienter. Explain how the complaint pleads particular claims with enough detail to survive) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (an early Rule 9\(b\) challenge.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Data miners have driven more than 45 percent of qui tams since FY2024 [Epstein Becker Green -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (rxUll524o5w @ 00:16:24], and the FOCUS initiative demands correlations tethered to falsity and scienter.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Correlation does not equate to causation [HB Litigation News - mNX2NY20ks0 @ 00:16:16], so pair each) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (outlier with a document showing someone knew.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: alternative_explanation_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: List every innocent explanation a defendant could offer for the pattern you found. For each one,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (record the evidence that rules it out, and note any corrective action the defendant took that could undercut) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (the knowledge element.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Integra's DRG suits died in the Fifth and Ninth Circuits because an obvious alternative explanation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (existed [Analysis Group - y9nEr_YUXBY @ 00:29:43]. Providers who self-mine their claims data and take) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (corrective action undercut the scienter a data-mining relator needs [HB Litigation News - mNX2NY20ks0 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (00:29:13], so check for remediation before filing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: ai_and_channel_discipline) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Document how case facts are kept out of AI tools and unprivileged channels. Record which) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (searches you ran, who reviews any analytical output before it reaches investigators, and how drafts are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (stored to avoid later subpoena or discovery problems.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Hamilton warns that AI is not privileged, can be subpoenaed, and gives wrong legal answers,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (while an ordinary Google search is fine [Against The Fraud - H0ay64A0XXA @ 00:26:51]. On the defense) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (side, relying on an AI tool alone is not a defense, so put human review on every output headed to the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (government [Seyfarth Shaw LLP - QLVKZRh_ArE @ 00:46:37].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 191.35 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (Gate passes only when privileged materials are segregated with ethics counsel, every document is targeted) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (and normally accessed, no waiver has been signed, the seal calendar is current, a declination plan exists,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (Granston categories are answered, and each data correlation is tied to falsity and scienter.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 107.02 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 75.37 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Assess the risk that the government moves to dismiss the case outright. Identify which Granston) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (memo category a defendant might invoke, the counterarguments available, and any facts showing the case) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (serves program interests rather than burdening the government.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: DOJ qui tam dismissals climbed from about 6 per year to about 25 last year [Husch Blackwell -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (XAVzMsuvKNE @ 00:00:18]. Defendants who ask DOJ to dismiss fit the request into a Granston memo) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (category, because simply arguing 'we're right' fails [Husch Blackwell - XAVzMsuvKNE @ 00:05:18]. Prepare) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (a response for each category.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: data_correlation_pleading) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: If the case rests on claims-data analysis, describe the statistical pattern and tie it to a specific false) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (statement and to scienter. Explain how the complaint pleads particular claims with enough detail to survive) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (an early Rule 9\(b\) challenge.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Data miners have driven more than 45 percent of qui tams since FY2024 [Epstein Becker Green -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (rxUll524o5w @ 00:16:24], and the FOCUS initiative demands correlations tethered to falsity and scienter.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Correlation does not equate to causation [HB Litigation News - mNX2NY20ks0 @ 00:16:16], so pair each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (outlier with a document showing someone knew.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: alternative_explanation_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: List every innocent explanation a defendant could offer for the pattern you found. For each one,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (record the evidence that rules it out, and note any corrective action the defendant took that could undercut) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (the knowledge element.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Integra's DRG suits died in the Fifth and Ninth Circuits because an obvious alternative explanation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (existed [Analysis Group - y9nEr_YUXBY @ 00:29:43]. Providers who self-mine their claims data and take) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (corrective action undercut the scienter a data-mining relator needs [HB Litigation News - mNX2NY20ks0 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (00:29:13], so check for remediation before filing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: ai_and_channel_discipline) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Document how case facts are kept out of AI tools and unprivileged channels. Record which) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (searches you ran, who reviews any analytical output before it reaches investigators, and how drafts are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (stored to avoid later subpoena or discovery problems.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Hamilton warns that AI is not privileged, can be subpoenaed, and gives wrong legal answers,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (while an ordinary Google search is fine [Against The Fraud - H0ay64A0XXA @ 00:26:51]. On the defense) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (side, relying on an AI tool alone is not a defense, so put human review on every output headed to the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (government [Seyfarth Shaw LLP - QLVKZRh_ArE @ 00:46:37].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 176.12 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (Gate passes only when privileged materials are segregated with ethics counsel, every document is targeted) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (and normally accessed, no waiver has been signed, the seal calendar is current, a declination plan exists,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (Granston categories are answered, and each data correlation is tied to falsity and scienter.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 8 of 86) Tj ET
 endstream
 endobj
@@ -379,20 +378,22 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 23 0 R >>
 endobj
 23 0 obj
-<< /Length 671 >>
+<< /Length 817 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 684.35 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 490.48 504.00 140.00 re S Q
+0.6 w 62.00 610.48 m 550.00 610.48 l S
+0.6 w 62.00 590.48 m 550.00 590.48 l S
+0.6 w 62.00 570.48 m 550.00 570.48 l S
+0.6 w 62.00 550.48 m 550.00 550.48 l S
+0.6 w 62.00 530.48 m 550.00 530.48 l S
+0.6 w 62.00 510.48 m 550.00 510.48 l S
+BT /F0 10 Tf 1 0 0 1 54.00 475.48 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 453.98 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 9 of 86) Tj ET
 endstream
 endobj
@@ -400,7 +401,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 3577 >>
+<< /Length 3602 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -413,7 +414,7 @@ BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Separate systemic Medicare and Medicaid billing fraud from individual benefit misuse, document scienter) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (through emails and scrub language, and map the Stark and Anti-Kickback remuneration flows, fair market) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (value, referral-data firewalls, and lease and value-based monitoring that turn referral arrangements into) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 530.92 Tm (False Claims Act triggers.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 530.92 Tm (False Claims Act triggers. [QrUTZJlJrbQ @ 00:12:26]) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 508.70 Tm (Chapter Ref) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 477.05 Tm (Q5-Q6) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 454.82 Tm (Instructions) Tj ET
@@ -574,7 +575,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
 endobj
 33 0 obj
-<< /Length 3799 >>
+<< /Length 3849 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -587,7 +588,7 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 605.83 Tm (ws-04) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (Convert a contractor cyber-compliance gap, a customs evasion pattern, or a relief-loan concealment into a) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 536.73 Tm (documented False Claims Act theory with defensible exposure math, a defendant chain, and a realistic view) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (of seal length, relator share, and collectability.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (of seal length, relator share, and collectability. [j2GyHTrfNTE @ 00:42:34] [ZyG_Zu7OvIg @ 00:46:22]) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 499.27 Tm (Chapter Ref) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (Q7-Q8) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Instructions) Tj ET
@@ -928,7 +929,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
 endobj
 49 0 obj
-<< /Length 3590 >>
+<< /Length 3615 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -941,7 +942,7 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 605.83 Tm (ws-06) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (Build an IRS award claim that clears the liability floor, survives eligibility screening, and stands out in a) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 536.73 Tm (crowded review queue, while separating genuine detection and reporting practice from acronym collisions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (and tax-protester narratives that lead nowhere.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (and tax-protester narratives that lead nowhere. [5LsJY2Ss1SI @ 00:21:08]) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 499.27 Tm (Chapter Ref) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (Q11-Q12) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Instructions) Tj ET
@@ -6229,602 +6230,602 @@ xref
 0000001217 00000 n 
 0000002079 00000 n 
 0000002225 00000 n 
-0000006049 00000 n 
-0000006197 00000 n 
-0000011719 00000 n 
-0000011867 00000 n 
-0000016967 00000 n 
-0000017115 00000 n 
-0000017984 00000 n 
-0000018132 00000 n 
-0000021904 00000 n 
-0000022052 00000 n 
-0000027268 00000 n 
-0000027416 00000 n 
-0000032450 00000 n 
-0000032598 00000 n 
-0000033321 00000 n 
-0000033469 00000 n 
-0000037099 00000 n 
-0000037247 00000 n 
-0000042876 00000 n 
-0000043024 00000 n 
-0000048221 00000 n 
-0000048369 00000 n 
-0000049239 00000 n 
-0000049387 00000 n 
-0000053239 00000 n 
-0000053387 00000 n 
-0000058809 00000 n 
-0000058957 00000 n 
-0000064160 00000 n 
-0000064308 00000 n 
-0000065637 00000 n 
-0000065785 00000 n 
-0000069493 00000 n 
-0000069641 00000 n 
-0000075032 00000 n 
-0000075180 00000 n 
-0000080373 00000 n 
-0000080521 00000 n 
-0000081391 00000 n 
-0000081539 00000 n 
-0000085182 00000 n 
-0000085330 00000 n 
-0000090842 00000 n 
-0000090990 00000 n 
-0000096163 00000 n 
-0000096311 00000 n 
-0000097286 00000 n 
-0000097462 00000 n 
-0000097639 00000 n 
-0000097816 00000 n 
-0000097994 00000 n 
-0000098169 00000 n 
-0000098345 00000 n 
-0000098545 00000 n 
-0000103794 00000 n 
-0000103970 00000 n 
-0000104147 00000 n 
-0000104323 00000 n 
-0000104500 00000 n 
-0000104677 00000 n 
-0000104855 00000 n 
-0000105055 00000 n 
-0000110542 00000 n 
-0000110719 00000 n 
-0000110897 00000 n 
-0000111074 00000 n 
-0000111252 00000 n 
-0000111429 00000 n 
-0000111607 00000 n 
-0000111782 00000 n 
-0000111958 00000 n 
-0000112172 00000 n 
-0000117320 00000 n 
-0000117495 00000 n 
-0000117671 00000 n 
-0000117846 00000 n 
-0000118022 00000 n 
-0000118198 00000 n 
-0000118375 00000 n 
-0000118550 00000 n 
-0000118725 00000 n 
-0000118939 00000 n 
-0000124041 00000 n 
-0000124217 00000 n 
-0000124394 00000 n 
-0000124570 00000 n 
-0000124747 00000 n 
-0000124922 00000 n 
-0000125098 00000 n 
-0000125272 00000 n 
-0000125480 00000 n 
-0000130433 00000 n 
-0000130611 00000 n 
-0000130787 00000 n 
-0000130964 00000 n 
-0000131140 00000 n 
-0000131317 00000 n 
-0000131494 00000 n 
-0000131672 00000 n 
-0000131888 00000 n 
-0000137057 00000 n 
-0000137234 00000 n 
-0000137412 00000 n 
-0000137588 00000 n 
-0000137765 00000 n 
-0000137942 00000 n 
-0000138120 00000 n 
-0000138328 00000 n 
-0000143678 00000 n 
-0000143855 00000 n 
-0000144033 00000 n 
-0000144210 00000 n 
-0000144388 00000 n 
-0000144565 00000 n 
-0000144743 00000 n 
-0000144920 00000 n 
-0000145098 00000 n 
-0000145322 00000 n 
-0000150718 00000 n 
-0000150895 00000 n 
-0000151073 00000 n 
-0000151250 00000 n 
-0000151428 00000 n 
-0000151605 00000 n 
-0000151783 00000 n 
-0000151957 00000 n 
-0000152173 00000 n 
-0000157630 00000 n 
-0000157807 00000 n 
-0000157984 00000 n 
-0000158162 00000 n 
-0000158338 00000 n 
-0000158515 00000 n 
-0000158691 00000 n 
-0000158868 00000 n 
-0000159084 00000 n 
-0000164583 00000 n 
-0000164759 00000 n 
-0000164936 00000 n 
-0000165113 00000 n 
-0000165291 00000 n 
-0000165469 00000 n 
-0000165648 00000 n 
-0000165826 00000 n 
-0000166005 00000 n 
-0000166229 00000 n 
-0000171288 00000 n 
-0000171466 00000 n 
-0000171645 00000 n 
-0000171823 00000 n 
-0000172002 00000 n 
-0000172179 00000 n 
-0000172357 00000 n 
-0000172532 00000 n 
-0000172708 00000 n 
-0000172932 00000 n 
-0000178055 00000 n 
-0000178232 00000 n 
-0000178410 00000 n 
-0000178588 00000 n 
-0000178767 00000 n 
-0000178944 00000 n 
-0000179122 00000 n 
-0000179330 00000 n 
-0000184514 00000 n 
-0000184692 00000 n 
-0000184871 00000 n 
-0000185047 00000 n 
-0000185224 00000 n 
-0000185400 00000 n 
-0000185577 00000 n 
-0000185753 00000 n 
-0000185930 00000 n 
-0000186154 00000 n 
-0000191666 00000 n 
-0000191843 00000 n 
-0000192021 00000 n 
-0000192198 00000 n 
-0000192376 00000 n 
-0000192553 00000 n 
-0000192731 00000 n 
-0000192939 00000 n 
-0000198538 00000 n 
-0000198716 00000 n 
-0000198895 00000 n 
-0000199072 00000 n 
-0000199250 00000 n 
-0000199428 00000 n 
-0000199607 00000 n 
-0000199784 00000 n 
-0000199962 00000 n 
-0000200186 00000 n 
-0000205070 00000 n 
-0000205247 00000 n 
-0000205425 00000 n 
-0000205603 00000 n 
-0000205782 00000 n 
-0000205959 00000 n 
-0000206137 00000 n 
-0000206313 00000 n 
-0000206529 00000 n 
-0000211698 00000 n 
-0000211877 00000 n 
-0000212054 00000 n 
-0000212232 00000 n 
-0000212409 00000 n 
-0000212587 00000 n 
-0000212765 00000 n 
-0000212944 00000 n 
-0000213160 00000 n 
-0000218565 00000 n 
-0000218743 00000 n 
-0000218922 00000 n 
-0000219098 00000 n 
-0000219275 00000 n 
-0000219452 00000 n 
-0000219630 00000 n 
-0000219808 00000 n 
-0000219987 00000 n 
-0000220211 00000 n 
-0000225338 00000 n 
-0000225516 00000 n 
-0000225695 00000 n 
-0000225872 00000 n 
-0000226050 00000 n 
-0000226228 00000 n 
-0000226407 00000 n 
-0000226615 00000 n 
-0000231768 00000 n 
-0000231945 00000 n 
-0000232123 00000 n 
-0000232300 00000 n 
-0000232478 00000 n 
-0000232655 00000 n 
-0000232833 00000 n 
-0000233009 00000 n 
-0000233185 00000 n 
-0000233409 00000 n 
-0000239075 00000 n 
-0000239251 00000 n 
-0000239428 00000 n 
-0000239605 00000 n 
-0000239783 00000 n 
-0000239959 00000 n 
-0000240136 00000 n 
-0000240344 00000 n 
-0000246068 00000 n 
-0000246245 00000 n 
-0000246423 00000 n 
-0000246600 00000 n 
-0000246778 00000 n 
-0000246954 00000 n 
-0000247131 00000 n 
-0000247339 00000 n 
-0000252751 00000 n 
-0000252928 00000 n 
-0000253106 00000 n 
-0000253284 00000 n 
-0000253463 00000 n 
-0000253641 00000 n 
-0000253820 00000 n 
-0000253994 00000 n 
-0000254169 00000 n 
-0000254393 00000 n 
-0000259936 00000 n 
-0000260114 00000 n 
-0000260293 00000 n 
-0000260470 00000 n 
-0000260648 00000 n 
-0000260825 00000 n 
-0000261003 00000 n 
-0000261211 00000 n 
-0000266587 00000 n 
-0000266764 00000 n 
-0000266942 00000 n 
-0000267119 00000 n 
-0000267297 00000 n 
-0000267473 00000 n 
-0000267650 00000 n 
-0000267825 00000 n 
-0000268001 00000 n 
-0000268225 00000 n 
-0000273618 00000 n 
-0000273795 00000 n 
-0000273973 00000 n 
-0000274151 00000 n 
-0000274330 00000 n 
-0000274507 00000 n 
-0000274685 00000 n 
-0000274893 00000 n 
-0000279979 00000 n 
-0000280157 00000 n 
-0000280336 00000 n 
-0000280513 00000 n 
-0000280691 00000 n 
-0000280868 00000 n 
-0000281046 00000 n 
-0000281223 00000 n 
-0000281401 00000 n 
-0000281625 00000 n 
-0000286707 00000 n 
-0000286884 00000 n 
-0000287062 00000 n 
-0000287240 00000 n 
-0000287419 00000 n 
-0000287594 00000 n 
-0000287770 00000 n 
-0000287946 00000 n 
-0000288122 00000 n 
-0000288346 00000 n 
-0000293535 00000 n 
-0000293712 00000 n 
-0000293890 00000 n 
-0000294067 00000 n 
-0000294245 00000 n 
-0000294423 00000 n 
-0000294602 00000 n 
-0000294810 00000 n 
-0000300054 00000 n 
-0000300232 00000 n 
-0000300411 00000 n 
-0000300588 00000 n 
-0000300766 00000 n 
-0000300944 00000 n 
-0000301123 00000 n 
-0000301301 00000 n 
-0000301480 00000 n 
-0000301704 00000 n 
-0000306883 00000 n 
-0000307061 00000 n 
-0000307240 00000 n 
-0000307417 00000 n 
-0000307595 00000 n 
-0000307773 00000 n 
-0000307952 00000 n 
-0000308127 00000 n 
-0000308343 00000 n 
-0000313514 00000 n 
-0000313692 00000 n 
-0000313869 00000 n 
-0000314047 00000 n 
-0000314225 00000 n 
-0000314404 00000 n 
-0000314580 00000 n 
-0000314757 00000 n 
-0000314973 00000 n 
-0000320249 00000 n 
-0000320427 00000 n 
-0000320606 00000 n 
-0000320783 00000 n 
-0000320961 00000 n 
-0000321137 00000 n 
-0000321314 00000 n 
-0000321490 00000 n 
-0000321666 00000 n 
-0000321890 00000 n 
-0000327165 00000 n 
-0000327342 00000 n 
-0000327520 00000 n 
-0000327697 00000 n 
-0000327875 00000 n 
-0000328052 00000 n 
-0000328230 00000 n 
-0000328438 00000 n 
-0000333637 00000 n 
-0000333815 00000 n 
-0000333994 00000 n 
-0000334170 00000 n 
-0000334347 00000 n 
-0000334522 00000 n 
-0000334698 00000 n 
-0000334875 00000 n 
-0000335053 00000 n 
-0000335277 00000 n 
-0000340474 00000 n 
-0000340650 00000 n 
-0000340827 00000 n 
-0000341004 00000 n 
-0000341182 00000 n 
-0000341360 00000 n 
-0000341539 00000 n 
-0000341717 00000 n 
-0000341895 00000 n 
-0000342119 00000 n 
-0000347057 00000 n 
-0000347234 00000 n 
-0000347412 00000 n 
-0000347589 00000 n 
-0000347767 00000 n 
-0000347945 00000 n 
-0000348124 00000 n 
-0000348299 00000 n 
-0000348515 00000 n 
-0000353633 00000 n 
-0000353811 00000 n 
-0000353987 00000 n 
-0000354164 00000 n 
-0000354342 00000 n 
-0000354521 00000 n 
-0000354699 00000 n 
-0000354878 00000 n 
-0000355094 00000 n 
-0000360219 00000 n 
-0000360397 00000 n 
-0000360576 00000 n 
-0000360753 00000 n 
-0000360931 00000 n 
-0000361108 00000 n 
-0000361286 00000 n 
-0000361464 00000 n 
-0000361643 00000 n 
-0000361867 00000 n 
-0000366997 00000 n 
-0000367174 00000 n 
-0000367352 00000 n 
-0000367528 00000 n 
-0000367705 00000 n 
-0000367881 00000 n 
-0000368058 00000 n 
-0000368266 00000 n 
-0000373806 00000 n 
-0000373984 00000 n 
-0000374163 00000 n 
-0000374341 00000 n 
-0000374520 00000 n 
-0000374697 00000 n 
-0000374875 00000 n 
-0000375083 00000 n 
-0000380627 00000 n 
-0000380804 00000 n 
-0000380982 00000 n 
-0000381158 00000 n 
-0000381335 00000 n 
-0000381513 00000 n 
-0000381692 00000 n 
-0000381868 00000 n 
-0000382084 00000 n 
-0000387522 00000 n 
-0000387701 00000 n 
-0000387877 00000 n 
-0000388054 00000 n 
-0000388230 00000 n 
-0000388407 00000 n 
-0000388583 00000 n 
-0000388760 00000 n 
-0000388976 00000 n 
-0000394379 00000 n 
-0000394555 00000 n 
-0000394732 00000 n 
-0000394909 00000 n 
-0000395087 00000 n 
-0000395264 00000 n 
-0000395442 00000 n 
-0000395650 00000 n 
-0000401188 00000 n 
-0000401364 00000 n 
-0000401541 00000 n 
-0000401718 00000 n 
-0000401896 00000 n 
-0000402073 00000 n 
-0000402251 00000 n 
-0000402459 00000 n 
-0000407863 00000 n 
-0000408039 00000 n 
-0000408216 00000 n 
-0000408392 00000 n 
-0000408569 00000 n 
-0000408745 00000 n 
-0000408922 00000 n 
-0000409099 00000 n 
-0000409277 00000 n 
-0000409501 00000 n 
-0000414916 00000 n 
-0000415093 00000 n 
-0000415271 00000 n 
-0000415448 00000 n 
-0000415626 00000 n 
-0000415803 00000 n 
-0000415981 00000 n 
-0000416156 00000 n 
-0000416332 00000 n 
-0000416556 00000 n 
-0000421909 00000 n 
-0000422087 00000 n 
-0000422266 00000 n 
-0000422443 00000 n 
-0000422621 00000 n 
-0000422798 00000 n 
-0000422976 00000 n 
-0000423184 00000 n 
-0000428414 00000 n 
-0000428592 00000 n 
-0000428771 00000 n 
-0000428949 00000 n 
-0000429128 00000 n 
-0000429304 00000 n 
-0000429481 00000 n 
-0000429656 00000 n 
-0000429832 00000 n 
-0000430056 00000 n 
-0000435373 00000 n 
-0000435549 00000 n 
-0000435726 00000 n 
-0000435903 00000 n 
-0000436081 00000 n 
-0000436258 00000 n 
-0000436436 00000 n 
-0000436644 00000 n 
-0000441915 00000 n 
-0000442092 00000 n 
-0000442270 00000 n 
-0000442447 00000 n 
-0000442625 00000 n 
-0000442802 00000 n 
-0000442980 00000 n 
-0000443188 00000 n 
-0000448605 00000 n 
-0000448782 00000 n 
-0000448960 00000 n 
-0000449136 00000 n 
-0000449313 00000 n 
-0000449489 00000 n 
-0000449666 00000 n 
-0000449843 00000 n 
-0000450021 00000 n 
-0000450245 00000 n 
-0000455529 00000 n 
-0000455706 00000 n 
-0000455884 00000 n 
-0000456061 00000 n 
-0000456239 00000 n 
-0000456416 00000 n 
-0000456594 00000 n 
-0000456802 00000 n 
-0000462297 00000 n 
-0000462474 00000 n 
-0000462652 00000 n 
-0000462829 00000 n 
-0000463007 00000 n 
-0000463184 00000 n 
-0000463362 00000 n 
-0000463539 00000 n 
-0000463717 00000 n 
-0000463941 00000 n 
-0000469310 00000 n 
-0000469488 00000 n 
-0000469667 00000 n 
-0000469843 00000 n 
-0000470020 00000 n 
-0000470197 00000 n 
-0000470375 00000 n 
-0000470549 00000 n 
-0000470765 00000 n 
-0000476059 00000 n 
-0000476236 00000 n 
-0000476413 00000 n 
-0000476591 00000 n 
-0000476768 00000 n 
-0000476946 00000 n 
-0000477123 00000 n 
-0000477301 00000 n 
-0000477517 00000 n 
-0000482400 00000 n 
-0000482576 00000 n 
-0000482753 00000 n 
-0000482931 00000 n 
-0000483110 00000 n 
-0000483288 00000 n 
-0000483467 00000 n 
-0000483643 00000 n 
-0000483820 00000 n 
-0000484044 00000 n 
-0000489164 00000 n 
-0000489341 00000 n 
-0000489519 00000 n 
-0000489696 00000 n 
-0000489874 00000 n 
-0000490051 00000 n 
-0000490229 00000 n 
-0000490406 00000 n 
-0000490584 00000 n 
-0000490808 00000 n 
-0000495902 00000 n 
-0000496080 00000 n 
-0000496259 00000 n 
-0000496437 00000 n 
-0000496616 00000 n 
-0000496794 00000 n 
-0000496973 00000 n 
-0000497148 00000 n 
-0000497324 00000 n 
-0000497548 00000 n 
-0000502813 00000 n 
-0000502963 00000 n 
+0000006074 00000 n 
+0000006222 00000 n 
+0000011744 00000 n 
+0000011892 00000 n 
+0000016992 00000 n 
+0000017140 00000 n 
+0000018009 00000 n 
+0000018157 00000 n 
+0000021848 00000 n 
+0000021996 00000 n 
+0000027303 00000 n 
+0000027451 00000 n 
+0000032402 00000 n 
+0000032550 00000 n 
+0000033419 00000 n 
+0000033567 00000 n 
+0000037222 00000 n 
+0000037370 00000 n 
+0000042999 00000 n 
+0000043147 00000 n 
+0000048344 00000 n 
+0000048492 00000 n 
+0000049362 00000 n 
+0000049510 00000 n 
+0000053412 00000 n 
+0000053560 00000 n 
+0000058982 00000 n 
+0000059130 00000 n 
+0000064333 00000 n 
+0000064481 00000 n 
+0000065810 00000 n 
+0000065958 00000 n 
+0000069666 00000 n 
+0000069814 00000 n 
+0000075205 00000 n 
+0000075353 00000 n 
+0000080546 00000 n 
+0000080694 00000 n 
+0000081564 00000 n 
+0000081712 00000 n 
+0000085380 00000 n 
+0000085528 00000 n 
+0000091040 00000 n 
+0000091188 00000 n 
+0000096361 00000 n 
+0000096509 00000 n 
+0000097484 00000 n 
+0000097660 00000 n 
+0000097837 00000 n 
+0000098014 00000 n 
+0000098192 00000 n 
+0000098367 00000 n 
+0000098543 00000 n 
+0000098743 00000 n 
+0000103992 00000 n 
+0000104168 00000 n 
+0000104345 00000 n 
+0000104521 00000 n 
+0000104698 00000 n 
+0000104875 00000 n 
+0000105053 00000 n 
+0000105253 00000 n 
+0000110740 00000 n 
+0000110917 00000 n 
+0000111095 00000 n 
+0000111272 00000 n 
+0000111450 00000 n 
+0000111627 00000 n 
+0000111805 00000 n 
+0000111980 00000 n 
+0000112156 00000 n 
+0000112370 00000 n 
+0000117518 00000 n 
+0000117693 00000 n 
+0000117869 00000 n 
+0000118044 00000 n 
+0000118220 00000 n 
+0000118396 00000 n 
+0000118573 00000 n 
+0000118748 00000 n 
+0000118923 00000 n 
+0000119137 00000 n 
+0000124239 00000 n 
+0000124415 00000 n 
+0000124592 00000 n 
+0000124768 00000 n 
+0000124945 00000 n 
+0000125120 00000 n 
+0000125296 00000 n 
+0000125470 00000 n 
+0000125678 00000 n 
+0000130631 00000 n 
+0000130809 00000 n 
+0000130985 00000 n 
+0000131162 00000 n 
+0000131338 00000 n 
+0000131515 00000 n 
+0000131692 00000 n 
+0000131870 00000 n 
+0000132086 00000 n 
+0000137255 00000 n 
+0000137432 00000 n 
+0000137610 00000 n 
+0000137786 00000 n 
+0000137963 00000 n 
+0000138140 00000 n 
+0000138318 00000 n 
+0000138526 00000 n 
+0000143876 00000 n 
+0000144053 00000 n 
+0000144231 00000 n 
+0000144408 00000 n 
+0000144586 00000 n 
+0000144763 00000 n 
+0000144941 00000 n 
+0000145118 00000 n 
+0000145296 00000 n 
+0000145520 00000 n 
+0000150916 00000 n 
+0000151093 00000 n 
+0000151271 00000 n 
+0000151448 00000 n 
+0000151626 00000 n 
+0000151803 00000 n 
+0000151981 00000 n 
+0000152155 00000 n 
+0000152371 00000 n 
+0000157828 00000 n 
+0000158005 00000 n 
+0000158182 00000 n 
+0000158360 00000 n 
+0000158536 00000 n 
+0000158713 00000 n 
+0000158889 00000 n 
+0000159066 00000 n 
+0000159282 00000 n 
+0000164781 00000 n 
+0000164957 00000 n 
+0000165134 00000 n 
+0000165311 00000 n 
+0000165489 00000 n 
+0000165667 00000 n 
+0000165846 00000 n 
+0000166024 00000 n 
+0000166203 00000 n 
+0000166427 00000 n 
+0000171486 00000 n 
+0000171664 00000 n 
+0000171843 00000 n 
+0000172021 00000 n 
+0000172200 00000 n 
+0000172377 00000 n 
+0000172555 00000 n 
+0000172730 00000 n 
+0000172906 00000 n 
+0000173130 00000 n 
+0000178253 00000 n 
+0000178430 00000 n 
+0000178608 00000 n 
+0000178786 00000 n 
+0000178965 00000 n 
+0000179142 00000 n 
+0000179320 00000 n 
+0000179528 00000 n 
+0000184712 00000 n 
+0000184890 00000 n 
+0000185069 00000 n 
+0000185245 00000 n 
+0000185422 00000 n 
+0000185598 00000 n 
+0000185775 00000 n 
+0000185951 00000 n 
+0000186128 00000 n 
+0000186352 00000 n 
+0000191864 00000 n 
+0000192041 00000 n 
+0000192219 00000 n 
+0000192396 00000 n 
+0000192574 00000 n 
+0000192751 00000 n 
+0000192929 00000 n 
+0000193137 00000 n 
+0000198736 00000 n 
+0000198914 00000 n 
+0000199093 00000 n 
+0000199270 00000 n 
+0000199448 00000 n 
+0000199626 00000 n 
+0000199805 00000 n 
+0000199982 00000 n 
+0000200160 00000 n 
+0000200384 00000 n 
+0000205268 00000 n 
+0000205445 00000 n 
+0000205623 00000 n 
+0000205801 00000 n 
+0000205980 00000 n 
+0000206157 00000 n 
+0000206335 00000 n 
+0000206511 00000 n 
+0000206727 00000 n 
+0000211896 00000 n 
+0000212075 00000 n 
+0000212252 00000 n 
+0000212430 00000 n 
+0000212607 00000 n 
+0000212785 00000 n 
+0000212963 00000 n 
+0000213142 00000 n 
+0000213358 00000 n 
+0000218763 00000 n 
+0000218941 00000 n 
+0000219120 00000 n 
+0000219296 00000 n 
+0000219473 00000 n 
+0000219650 00000 n 
+0000219828 00000 n 
+0000220006 00000 n 
+0000220185 00000 n 
+0000220409 00000 n 
+0000225536 00000 n 
+0000225714 00000 n 
+0000225893 00000 n 
+0000226070 00000 n 
+0000226248 00000 n 
+0000226426 00000 n 
+0000226605 00000 n 
+0000226813 00000 n 
+0000231966 00000 n 
+0000232143 00000 n 
+0000232321 00000 n 
+0000232498 00000 n 
+0000232676 00000 n 
+0000232853 00000 n 
+0000233031 00000 n 
+0000233207 00000 n 
+0000233383 00000 n 
+0000233607 00000 n 
+0000239273 00000 n 
+0000239449 00000 n 
+0000239626 00000 n 
+0000239803 00000 n 
+0000239981 00000 n 
+0000240157 00000 n 
+0000240334 00000 n 
+0000240542 00000 n 
+0000246266 00000 n 
+0000246443 00000 n 
+0000246621 00000 n 
+0000246798 00000 n 
+0000246976 00000 n 
+0000247152 00000 n 
+0000247329 00000 n 
+0000247537 00000 n 
+0000252949 00000 n 
+0000253126 00000 n 
+0000253304 00000 n 
+0000253482 00000 n 
+0000253661 00000 n 
+0000253839 00000 n 
+0000254018 00000 n 
+0000254192 00000 n 
+0000254367 00000 n 
+0000254591 00000 n 
+0000260134 00000 n 
+0000260312 00000 n 
+0000260491 00000 n 
+0000260668 00000 n 
+0000260846 00000 n 
+0000261023 00000 n 
+0000261201 00000 n 
+0000261409 00000 n 
+0000266785 00000 n 
+0000266962 00000 n 
+0000267140 00000 n 
+0000267317 00000 n 
+0000267495 00000 n 
+0000267671 00000 n 
+0000267848 00000 n 
+0000268023 00000 n 
+0000268199 00000 n 
+0000268423 00000 n 
+0000273816 00000 n 
+0000273993 00000 n 
+0000274171 00000 n 
+0000274349 00000 n 
+0000274528 00000 n 
+0000274705 00000 n 
+0000274883 00000 n 
+0000275091 00000 n 
+0000280177 00000 n 
+0000280355 00000 n 
+0000280534 00000 n 
+0000280711 00000 n 
+0000280889 00000 n 
+0000281066 00000 n 
+0000281244 00000 n 
+0000281421 00000 n 
+0000281599 00000 n 
+0000281823 00000 n 
+0000286905 00000 n 
+0000287082 00000 n 
+0000287260 00000 n 
+0000287438 00000 n 
+0000287617 00000 n 
+0000287792 00000 n 
+0000287968 00000 n 
+0000288144 00000 n 
+0000288320 00000 n 
+0000288544 00000 n 
+0000293733 00000 n 
+0000293910 00000 n 
+0000294088 00000 n 
+0000294265 00000 n 
+0000294443 00000 n 
+0000294621 00000 n 
+0000294800 00000 n 
+0000295008 00000 n 
+0000300252 00000 n 
+0000300430 00000 n 
+0000300609 00000 n 
+0000300786 00000 n 
+0000300964 00000 n 
+0000301142 00000 n 
+0000301321 00000 n 
+0000301499 00000 n 
+0000301678 00000 n 
+0000301902 00000 n 
+0000307081 00000 n 
+0000307259 00000 n 
+0000307438 00000 n 
+0000307615 00000 n 
+0000307793 00000 n 
+0000307971 00000 n 
+0000308150 00000 n 
+0000308325 00000 n 
+0000308541 00000 n 
+0000313712 00000 n 
+0000313890 00000 n 
+0000314067 00000 n 
+0000314245 00000 n 
+0000314423 00000 n 
+0000314602 00000 n 
+0000314778 00000 n 
+0000314955 00000 n 
+0000315171 00000 n 
+0000320447 00000 n 
+0000320625 00000 n 
+0000320804 00000 n 
+0000320981 00000 n 
+0000321159 00000 n 
+0000321335 00000 n 
+0000321512 00000 n 
+0000321688 00000 n 
+0000321864 00000 n 
+0000322088 00000 n 
+0000327363 00000 n 
+0000327540 00000 n 
+0000327718 00000 n 
+0000327895 00000 n 
+0000328073 00000 n 
+0000328250 00000 n 
+0000328428 00000 n 
+0000328636 00000 n 
+0000333835 00000 n 
+0000334013 00000 n 
+0000334192 00000 n 
+0000334368 00000 n 
+0000334545 00000 n 
+0000334720 00000 n 
+0000334896 00000 n 
+0000335073 00000 n 
+0000335251 00000 n 
+0000335475 00000 n 
+0000340672 00000 n 
+0000340848 00000 n 
+0000341025 00000 n 
+0000341202 00000 n 
+0000341380 00000 n 
+0000341558 00000 n 
+0000341737 00000 n 
+0000341915 00000 n 
+0000342093 00000 n 
+0000342317 00000 n 
+0000347255 00000 n 
+0000347432 00000 n 
+0000347610 00000 n 
+0000347787 00000 n 
+0000347965 00000 n 
+0000348143 00000 n 
+0000348322 00000 n 
+0000348497 00000 n 
+0000348713 00000 n 
+0000353831 00000 n 
+0000354009 00000 n 
+0000354185 00000 n 
+0000354362 00000 n 
+0000354540 00000 n 
+0000354719 00000 n 
+0000354897 00000 n 
+0000355076 00000 n 
+0000355292 00000 n 
+0000360417 00000 n 
+0000360595 00000 n 
+0000360774 00000 n 
+0000360951 00000 n 
+0000361129 00000 n 
+0000361306 00000 n 
+0000361484 00000 n 
+0000361662 00000 n 
+0000361841 00000 n 
+0000362065 00000 n 
+0000367195 00000 n 
+0000367372 00000 n 
+0000367550 00000 n 
+0000367726 00000 n 
+0000367903 00000 n 
+0000368079 00000 n 
+0000368256 00000 n 
+0000368464 00000 n 
+0000374004 00000 n 
+0000374182 00000 n 
+0000374361 00000 n 
+0000374539 00000 n 
+0000374718 00000 n 
+0000374895 00000 n 
+0000375073 00000 n 
+0000375281 00000 n 
+0000380825 00000 n 
+0000381002 00000 n 
+0000381180 00000 n 
+0000381356 00000 n 
+0000381533 00000 n 
+0000381711 00000 n 
+0000381890 00000 n 
+0000382066 00000 n 
+0000382282 00000 n 
+0000387720 00000 n 
+0000387899 00000 n 
+0000388075 00000 n 
+0000388252 00000 n 
+0000388428 00000 n 
+0000388605 00000 n 
+0000388781 00000 n 
+0000388958 00000 n 
+0000389174 00000 n 
+0000394577 00000 n 
+0000394753 00000 n 
+0000394930 00000 n 
+0000395107 00000 n 
+0000395285 00000 n 
+0000395462 00000 n 
+0000395640 00000 n 
+0000395848 00000 n 
+0000401386 00000 n 
+0000401562 00000 n 
+0000401739 00000 n 
+0000401916 00000 n 
+0000402094 00000 n 
+0000402271 00000 n 
+0000402449 00000 n 
+0000402657 00000 n 
+0000408061 00000 n 
+0000408237 00000 n 
+0000408414 00000 n 
+0000408590 00000 n 
+0000408767 00000 n 
+0000408943 00000 n 
+0000409120 00000 n 
+0000409297 00000 n 
+0000409475 00000 n 
+0000409699 00000 n 
+0000415114 00000 n 
+0000415291 00000 n 
+0000415469 00000 n 
+0000415646 00000 n 
+0000415824 00000 n 
+0000416001 00000 n 
+0000416179 00000 n 
+0000416354 00000 n 
+0000416530 00000 n 
+0000416754 00000 n 
+0000422107 00000 n 
+0000422285 00000 n 
+0000422464 00000 n 
+0000422641 00000 n 
+0000422819 00000 n 
+0000422996 00000 n 
+0000423174 00000 n 
+0000423382 00000 n 
+0000428612 00000 n 
+0000428790 00000 n 
+0000428969 00000 n 
+0000429147 00000 n 
+0000429326 00000 n 
+0000429502 00000 n 
+0000429679 00000 n 
+0000429854 00000 n 
+0000430030 00000 n 
+0000430254 00000 n 
+0000435571 00000 n 
+0000435747 00000 n 
+0000435924 00000 n 
+0000436101 00000 n 
+0000436279 00000 n 
+0000436456 00000 n 
+0000436634 00000 n 
+0000436842 00000 n 
+0000442113 00000 n 
+0000442290 00000 n 
+0000442468 00000 n 
+0000442645 00000 n 
+0000442823 00000 n 
+0000443000 00000 n 
+0000443178 00000 n 
+0000443386 00000 n 
+0000448803 00000 n 
+0000448980 00000 n 
+0000449158 00000 n 
+0000449334 00000 n 
+0000449511 00000 n 
+0000449687 00000 n 
+0000449864 00000 n 
+0000450041 00000 n 
+0000450219 00000 n 
+0000450443 00000 n 
+0000455727 00000 n 
+0000455904 00000 n 
+0000456082 00000 n 
+0000456259 00000 n 
+0000456437 00000 n 
+0000456614 00000 n 
+0000456792 00000 n 
+0000457000 00000 n 
+0000462495 00000 n 
+0000462672 00000 n 
+0000462850 00000 n 
+0000463027 00000 n 
+0000463205 00000 n 
+0000463382 00000 n 
+0000463560 00000 n 
+0000463737 00000 n 
+0000463915 00000 n 
+0000464139 00000 n 
+0000469508 00000 n 
+0000469686 00000 n 
+0000469865 00000 n 
+0000470041 00000 n 
+0000470218 00000 n 
+0000470395 00000 n 
+0000470573 00000 n 
+0000470747 00000 n 
+0000470963 00000 n 
+0000476257 00000 n 
+0000476434 00000 n 
+0000476611 00000 n 
+0000476789 00000 n 
+0000476966 00000 n 
+0000477144 00000 n 
+0000477321 00000 n 
+0000477499 00000 n 
+0000477715 00000 n 
+0000482598 00000 n 
+0000482774 00000 n 
+0000482951 00000 n 
+0000483129 00000 n 
+0000483308 00000 n 
+0000483486 00000 n 
+0000483665 00000 n 
+0000483841 00000 n 
+0000484018 00000 n 
+0000484242 00000 n 
+0000489362 00000 n 
+0000489539 00000 n 
+0000489717 00000 n 
+0000489894 00000 n 
+0000490072 00000 n 
+0000490249 00000 n 
+0000490427 00000 n 
+0000490604 00000 n 
+0000490782 00000 n 
+0000491006 00000 n 
+0000496100 00000 n 
+0000496278 00000 n 
+0000496457 00000 n 
+0000496635 00000 n 
+0000496814 00000 n 
+0000496992 00000 n 
+0000497171 00000 n 
+0000497346 00000 n 
+0000497522 00000 n 
+0000497746 00000 n 
+0000503011 00000 n 
+0000503161 00000 n 
 trailer
 << /Size 604 /Root 1 0 R >>
 startxref
-503370
+503568
 %%EOF

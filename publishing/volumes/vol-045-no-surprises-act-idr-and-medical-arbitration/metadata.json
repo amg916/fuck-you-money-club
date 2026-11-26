@@ -61,7 +61,7 @@
   "title": "NO SURPRISES ACT (IDR) MEDICAL ARBITRATION & OUT-OF-NETWORK RECOVERY",
   "subtitle": "Screen eligibility before filing, hard-calendar the 30-business-day negotiation and 4-business-day IDR windows, price every final offer against the QPA and the fee load, collect the award before booking it, and reconcile every remittance to the deposit",
   "chapter_count": 12,
-  "total_word_count": 74127,
+  "total_word_count": 74606,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:41:20Z",
+  "updated_at": "2026-11-26T23:39:58Z",
   "provenance_verification": {
     "volume_id": "vol-045-no-surprises-act-idr-and-medical-arbitration",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "3b3919c9c98db65c921f2043e3b9c4b1cf025b42a8138d12396e7af169675558",
+    "content_sha256": "c5a8e565a64a286a2971d16691112716e0131afe6aefe9c54a2accb3802e4f4d",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 680,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 209,
+      "operator_plays": 12,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "873e1730f8152ccfc9352b535c88e63af267141c716ec1280ec7973fa5eb4969",
+    "claim_ledger_sha256": "62b9f8e1b3e03605b6d327cb2c637cf68f6d1e1460829ce0328ff6277639739f",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Across sixteen practitioner sessions, the consensus is tight. The No Surprises Act bans balance billing in three lanes: ",
-        "references": [
-          {
-            "channel": "Welcome to The Patient Blueprint.",
-            "video_id": "tNSTH4Y29D8",
-            "cited_sec": 60,
-            "ceil_bound": 159,
-            "lexical_overlap": 41
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Self-Funded Anesthesia IDR Outcome $42,000 billed; QPA about $18,000; final allowed just over $21,000; about $20,000 sav",
+        "claim_excerpt": "The plan's QPA was roughly $18,000.",
         "references": [
           {
             "channel": "Jentry Harris",
             "video_id": "LNSPlo2_U3c",
             "cited_sec": 133,
             "ceil_bound": 204,
-            "lexical_overlap": 24
+            "lexical_overlap": 4
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Out-of-Network MRI Billed vs QPA $4,800 billed vs. QPA of about $1,200 (CPT 72148) Dr. Eric Bricker's DFW example of an ",
+        "claim_excerpt": "The QPA is presumed correct and equals the median in-network rate, which is not good for out of network providers.",
         "references": [
           {
-            "channel": "AHealthcareZ - Healthcare Finance Explained",
-            "video_id": "NFJaCM_6M_Y",
-            "cited_sec": 448,
-            "ceil_bound": 641,
-            "lexical_overlap": 15
+            "channel": "Audio Webinars",
+            "video_id": "T6j0qhLPruk",
+            "cited_sec": 186,
+            "ceil_bound": 342,
+            "lexical_overlap": 14
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Federal IDR Dispute Volume 46,000 disputes filed; 3 of 11 IDR entities near closure The PYA provider-side panel reported",
+        "claim_excerpt": "IDR is a very high risk strategy.",
         "references": [
           {
             "channel": "PYA, PC",
             "video_id": "j1DGgPw1__E",
-            "cited_sec": 2594,
+            "cited_sec": 2010,
             "ceil_bound": 3500,
-            "lexical_overlap": 12
+            "lexical_overlap": 5
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Surprise Bill Frequency Before the Ban 39% of in-network ER visits and 37% of inpatient admissions produced an out-of-ne",
+        "claim_excerpt": "Missing a deadline by a day or two can invalidate the IDR, so use trackers.",
         "references": [
           {
-            "channel": "First Healthcare Compliance",
-            "video_id": "uQSw1Ucy6L4",
-            "cited_sec": 3190,
-            "ceil_bound": 4353,
-            "lexical_overlap": 21
+            "channel": "PYA, PC",
+            "video_id": "j1DGgPw1__E",
+            "cited_sec": 1597,
+            "ceil_bound": 3500,
+            "lexical_overlap": 8
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "The arbiter now must select the party's offer that best represents the value of the service after considering the QPA an",
+        "references": [
+          {
+            "channel": "American Medical Association (AMA)",
+            "video_id": "YJ1Bgt_KIyw",
+            "cited_sec": 444,
+            "ceil_bound": 1249,
+            "lexical_overlap": 24
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "0410e9811e3fe94636ab7214"
   }
 }

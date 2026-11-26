@@ -7,7 +7,7 @@
       "subtitle": "Mirror wrap in, equity wrap out, spread earned on the full balance",
       "caption": "Five steps practitioners describe for laying a larger wrap note over a live underlying loan, with the buyer paying the wrap holder and a servicer paying the original lender first.",
       "assumptions_note": "Targeting filters come from Chris Goff's nationwide query; buy-side and sell-side structures come from Bill Brunchick; servicing order comes from Scott Horne. No figures beyond those reported are implied.",
-      "note": "Sources: Chris Goff (X_UODDIMvFs), Bill Brunchick with Kris Haskins (kM__5b36grI), Scott Horne's Owner Finance Network (VDXOvtqzbZk). [kris haskins — kM__5b36grI @ 00:10:56]",
+      "note": "Sources: Chris Goff (X_UODDIMvFs), Bill Brunchick with Kris Haskins (kM__5b36grI), Scott Horne's Owner Finance Network (VDXOvtqzbZk). [kris haskins — kM__5b36grI @ 00:10:56] [X_UODDIMvFs @ 00:01:36]",
       "chart_type": "process_flow",
       "stages": [
         {
@@ -49,7 +49,7 @@
       "subtitle": "Reported call counts narrow to the operator's time-boxed controls",
       "caption": "Practitioner-reported sample sizes and call counts show the clause is a lender right rarely exercised, followed by the two clocks operators manage when it matters.",
       "assumptions_note": "Each stage is a separate practitioner sample or rule, not one cohort; conversions restate each speaker's own reported outcome and are not chained probabilities.",
-      "note": "Sources: Investor Army Podcast guest (WFGzQCgPP54), Horne Real Estate Law (00RujvVfDRc), Pace Morby (cOTyo3LTDPk), In Rem Podcast (d9fjKwIC-VE). [Investor Army Podcast — WFGzQCgPP54 @ 00:02:26]",
+      "note": "Sources: Investor Army Podcast guest (WFGzQCgPP54), Horne Real Estate Law (00RujvVfDRc), Pace Morby (cOTyo3LTDPk), In Rem Podcast (d9fjKwIC-VE). [Investor Army Podcast — WFGzQCgPP54 @ 00:02:26] [epnA26NInuc @ 00:01:59]",
       "chart_type": "funnel",
       "stages": [
         {
@@ -144,7 +144,7 @@
       "subtitle": "Seller costs, entry scores and the friction points practitioners report",
       "caption": "Percentages subject-to buyers cite when pitching sellers and screening entry, from retail-sale cost to title and insurance friction.",
       "assumptions_note": "Single-point claims show identical min, max and typical values; the entry fee bar spans the 16% scored deal to the 25% ceiling.",
-      "note": "Sources: Pace Morby (1GjR0GDWoyo, bKMcgnoYXfQ, X94W660WDh8), Flipping Mastery TV (rYMNGajRMfo), Lex Levinrad (YY7F8y8K0cU). [Flipping Mastery TV — rYMNGajRMfo @ 00:02:27]",
+      "note": "Sources: Pace Morby (1GjR0GDWoyo, bKMcgnoYXfQ, X94W660WDh8), Flipping Mastery TV (rYMNGajRMfo), Lex Levinrad (YY7F8y8K0cU). [Flipping Mastery TV — rYMNGajRMfo @ 00:05:58] [_xN91ltYUa0 @ 00:01:43] [X94W660WDh8 @ 00:27:19] [Texas Capital Finance — w4PRGbUrreA @ 00:08:46]",
       "chart_type": "horizontal_bars",
       "unit": "Percent",
       "bars": [
@@ -192,7 +192,7 @@
       "subtitle": "Lien coverage, real arrears, active income, borrower pre-screen",
       "caption": "Kill-or-proceed gates practitioners apply when structuring subject-to plus seller-note hybrids and carrying wrap paper.",
       "assumptions_note": "Gate order is an organizing sequence; each rule is stated by the attributed practitioner, and the $5,000 buffer is Pace Morby's reported legal-fee gap.",
-      "note": "Sources: Scott Horne's Owner Finance Network (it6vSh38OhY), Pace Morby (t7aFESM6V_k, rQCg4GFRLAI), Fusion Notes (JAyoDBTIEIE). [Scott Horne's Owner Finance Network — it6vSh38OhY @ 00:04:30]",
+      "note": "Sources: Scott Horne's Owner Finance Network (it6vSh38OhY), Pace Morby (t7aFESM6V_k, rQCg4GFRLAI), Fusion Notes (JAyoDBTIEIE). [Scott Horne's Owner Finance Network — it6vSh38OhY @ 00:04:30] [Fusion Notes — JAyoDBTIEIE @ 00:19:41] [Key & Capital — dzuLMB2Szxc @ 00:04:24]",
       "chart_type": "decision_tree",
       "nodes": [
         {
@@ -228,7 +228,7 @@
       "subtitle": "First-position paper, licensed servicing, borrower-first resolution",
       "caption": "The note buyer sits at the center of servicers, sourcing channels, diligence and borrower resolution, exiting through the borrower before foreclosure.",
       "assumptions_note": "Headcount was not reported by practitioners; spoke KPIs restate reported rules and results only.",
-      "note": "Sources: Colin Whitenack (gxiK62dzE34), PPR Capital Management (DEk2gIFHJiM), Fusion Notes (PXDW2SqUfMA), Sierra Davis (UimgP_cJydU), FIXnotes (lxjMbDIOEGw), Lauren Wells via Preferred Trust (nauUgmh1YZg). [PPR Capital Management — DEk2gIFHJiM @ 00:14:14]",
+      "note": "Sources: Colin Whitenack (gxiK62dzE34), PPR Capital Management (DEk2gIFHJiM), Fusion Notes (PXDW2SqUfMA), Sierra Davis (UimgP_cJydU), FIXnotes (lxjMbDIOEGw), Lauren Wells via Preferred Trust (nauUgmh1YZg). [PPR Capital Management — DEk2gIFHJiM @ 00:14:14] [dzuLMB2Szxc @ 00:01:46] [DEk2gIFHJiM @ 00:02:11] [nauUgmh1YZg @ 00:09:18]",
       "chart_type": "org_architecture",
       "center": {
         "role": "Note Buyer",
@@ -265,7 +265,7 @@
       "subtitle": "Creative entry cost against bank down payments and seller-note rates",
       "caption": "Pace Morby's average 8% entry compares with the 30-35% down a bank requires, while Key & Capital models seller notes at 6-9%.",
       "assumptions_note": "Buckets are percentages reported by different practitioners and are shown side by side, not summed.",
-      "note": "Sources: Pace Morby (_M0q3Da-vxU), Key & Capital (dzuLMB2Szxc), Flipping Mastery TV (-E2cCPmM_Q0). [Pace Morby — _M0q3Da-vxU @ 00:43:32]",
+      "note": "Sources: Pace Morby (_M0q3Da-vxU), Key & Capital (dzuLMB2Szxc), Flipping Mastery TV (-E2cCPmM_Q0). [Pace Morby — _M0q3Da-vxU @ 00:43:32] [dzuLMB2Szxc @ 00:07:34] [jeHouEguhhE @ 01:03:20]",
       "chart_type": "stacked_comparison",
       "total_range": "8% creative entry vs 30-35% bank down payment (percent of price)",
       "buckets": [
@@ -302,7 +302,7 @@
       "subtitle": "Price it, audit it, size the partial, clean up the wrap",
       "caption": "A four-stage path for buying a note, selling a front partial and keeping the tail, built from Paperstac and Cal Ewing operating rules.",
       "assumptions_note": "Week labels are an organizing frame; practitioners did not state a four-week timeline. Dollar and yield figures are their reported examples.",
-      "note": "Sources: Paperstac (MkofIE1Xq0o, XRyBErGyKgQ, 5bOm5hdSRXc), Cal Ewing (LCY-eZOK6gw). [Paperstac — XRyBErGyKgQ @ 00:13:25]",
+      "note": "Sources: Paperstac (MkofIE1Xq0o, XRyBErGyKgQ, 5bOm5hdSRXc), Cal Ewing (LCY-eZOK6gw). [Paperstac — XRyBErGyKgQ @ 00:13:25] [XRyBErGyKgQ @ 00:11:22] [MkofIE1Xq0o @ 00:12:07]",
       "chart_type": "timeline_roadmap",
       "weeks": [
         {

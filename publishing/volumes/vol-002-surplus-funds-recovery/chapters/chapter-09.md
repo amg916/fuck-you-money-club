@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-The practitioners agree on the foundation: a signed fee agreement starts the case, but the money holder's requirements determine the filing packet. Eric Richardson, Alfred Taren, and Nick Fullmer reject universal paperwork; Greg at Overage Acquisition shows the deed purchase and tracked mailing that follow a returned contract. David Church walks clients through agreements rather than leaving signatures to chance. Reported costs include roughly $4 for Greg's deed copy, $25 for Fullmer's remote notarization, and Bob Diamond's $1,800–$2,000 judicial-claim budget. Their approaches diverge on attorney involvement, certified deeds, mobile versus remote notarization, and whether to submit early or assemble every required original first. Missing death certificates, incorrect ink, competing interests, and silent follow-up turn signed business into stalled business. [Surplus Systems — TA1G1Ejrb0M @ 00:03:08]
+The practitioners agree on the foundation: a signed fee agreement starts the case, but the money holder's requirements determine the filing packet. Eric Richardson, Alfred Taren, and Nick Fullmer reject universal paperwork; Greg at Overage Acquisition shows the deed purchase and tracked mailing that follow a returned contract. David Church walks clients through agreements rather than leaving signatures to chance. Reported costs include roughly $4 for Greg's deed copy, $25 for Fullmer's remote notarization, and Bob Diamond's $1,800–$2,000 judicial-claim budget. Their approaches diverge on attorney involvement, certified deeds, mobile versus remote notarization, and whether to submit early or assemble every required original first. Missing death certificates, incorrect ink, competing interests, and silent follow-up turn signed business into stalled business. [Surplus Systems — TA1G1Ejrb0M @ 00:03:08] [Nick Fullmer- Overage Syndicate — GjL_3X5KneE @ 00:02:50] [Bob Diamond - America's Tax Sale Attorney — 6ElvJMKfF9g @ 00:03:19]
 
 ### Key Metrics
 
@@ -29,12 +29,12 @@ The shared document logic is identity, interest, authority, and a correctly comp
 
 | Foundation | Practitioner instruction and operational meaning | Expert Source |
 | --- | --- | --- |
-| Treat the returned agreement as the starting milestone | Check required fields, signatures, dates, claimant details, and case information before treating the agreement as usable. | Surplus Systems ([TA1G1Ejrb0M @ 00:01:15]) |
-| Put compensation and the client's share in writing | Fullmer identifies a fee agreement as the minimum document, while the additional paperwork depends on the specific case. | Nick Fullmer- Overage Syndicate ([-KBy24CSPOw @ 00:01:54]) |
-| Walk through the agreement while the client watches | Church sends the agreement when the client is at the computer, reads through it, and guides the next steps. | Surplus Institute / David Church / Unclaimed Funds ([A47AbsTHlkY @ 00:02:46]) |
-| Separate the money holder from the release procedure | Taren distinguishes the office receiving the claim from the form or petition required to obtain the funds. | Alfred Taren ([ouYE5P3UJdQ @ 00:03:35]) |
-| Establish claimant identity and the recorded property interest | Noble's supporting packet includes identification, recorded ownership or lien evidence, a W-9, and authorization when filing for someone else. | Noble Notary & Legal Document Preparers ([DM0kjEZlbSk @ 00:05:00]) |
-| Know the filing window before the opportunity expires | The guide identifies a specific reclaiming deadline and says missing it may forfeit the right to recover the funds. | claimtaxsaleoverages ([e309errLsBw @ 00:02:25]) |
+| Treat the returned agreement as the starting milestone | Check required fields, signatures, dates, claimant details, and case information before treating the agreement as usable. | [Surplus Systems — TA1G1Ejrb0M @ 00:01:15] |
+| Put compensation and the client's share in writing | Fullmer identifies a fee agreement as the minimum document, while the additional paperwork depends on the specific case. | [Nick Fullmer- Overage Syndicate — -KBy24CSPOw @ 00:01:54] |
+| Walk through the agreement while the client watches | Church sends the agreement when the client is at the computer, reads through it, and guides the next steps. | [Surplus Institute / David Church / Unclaimed Funds — A47AbsTHlkY @ 00:02:46] |
+| Separate the money holder from the release procedure | Taren distinguishes the office receiving the claim from the form or petition required to obtain the funds. | [Alfred Taren — ouYE5P3UJdQ @ 00:03:35] |
+| Establish claimant identity and the recorded property interest | Noble's supporting packet includes identification, recorded ownership or lien evidence, a W-9, and authorization when filing for someone else. | [Noble Notary & Legal Document Preparers — DM0kjEZlbSk @ 00:05:00] |
+| Know the filing window before the opportunity expires | The guide identifies a specific reclaiming deadline and says missing it may forfeit the right to recover the funds. | [claimtaxsaleoverages — e309errLsBw @ 00:02:25] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ Execution continues through the notary appointment, return shipment, and submiss
 
 | Execution task | Exact mechanism or stated number | Expert Source |
 | --- | --- | --- |
-| Explain duties and success compensation inside the agreement | Richardson's examples specify no upfront fees and illustrate success percentages of 15% or 30% written into the agreement. | Money Making Juggernaut ([F4T35UFWesQ @ 00:02:06]) |
-| Choose assignment or limited authority for the filing | Greg distinguishes transferring collection rights through an assignment from acting for the claimant through a limited power of attorney. | Overage Acquisition ([XWtB0RDJ1wE @ 00:02:05]) |
-| Order the former owner's grant deed after signing | Greg uses Property Radar for an approximately $4 copy and requests a certified copy from the clerk recorder when needed. | Overage Acquisition ([X_Oq8vv4j_c @ 00:01:22]) |
-| Complete ownership and lien fields with recorded evidence | Noble calls for recording dates, instrument numbers, and book and page numbers rather than unsupported statements of ownership. | Noble Notary & Legal Document Preparers ([DM0kjEZlbSk @ 00:04:17]) |
-| Research county requirements and then confirm the results | Richardson demonstrates Gemini research for Alachua County, then says to double-check requirements with the county or clerk. | Money Making Juggernaut ([MVCNlj7HQBQ @ 00:04:02]) |
-| Preserve submission evidence and update the case tracker | Brown saves receipts, tracking, action dates, and copies, using a CRM or Google Sheet or Excel for tracking. | Surplus Systems ([TA1G1Ejrb0M @ 00:03:08]) |
+| Explain duties and success compensation inside the agreement | Richardson's examples specify no upfront fees and illustrate success percentages of 15% or 30% written into the agreement. | [Money Making Juggernaut — F4T35UFWesQ @ 00:02:06] |
+| Choose assignment or limited authority for the filing | Greg distinguishes transferring collection rights through an assignment from acting for the claimant through a limited power of attorney. | [Overage Acquisition — XWtB0RDJ1wE @ 00:02:05] |
+| Order the former owner's grant deed after signing | Greg uses Property Radar for an approximately $4 copy and requests a certified copy from the clerk recorder when needed. | [Overage Acquisition — X_Oq8vv4j_c @ 00:01:22] |
+| Complete ownership and lien fields with recorded evidence | Noble calls for recording dates, instrument numbers, and book and page numbers rather than unsupported statements of ownership. | [Noble Notary & Legal Document Preparers — DM0kjEZlbSk @ 00:04:17] |
+| Research county requirements and then confirm the results | Richardson demonstrates Gemini research for Alachua County, then says to double-check requirements with the county or clerk. | [Money Making Juggernaut — MVCNlj7HQBQ @ 00:04:02] |
+| Preserve submission evidence and update the case tracker | Brown saves receipts, tracking, action dates, and copies, using a CRM or Google Sheet or Excel for tracking. | [Surplus Systems — TA1G1Ejrb0M @ 00:03:08] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ Document completeness and submission timing create another sharp contrast. Greg 
 
 | Decision being made | Competing practitioner approaches | Expert Source |
 | --- | --- | --- |
-| Handle the administrative filing yourself or use attorneys | Richardson names three tax-sale states for attorney-free filing; Taren describes county restrictions and prefers attorneys on almost all claims. | Money Making Juggernaut ([F4T35UFWesQ @ 00:03:41]); Alfred Taren ([ouYE5P3UJdQ @ 00:10:42]) |
-| Fund judicial legal expenses or use contingency arrangements | Diamond budgets upfront legal costs around $2,000; Richardson describes an attorney network handling heir matters without an upfront retainer. | Bob Diamond - America's Tax Sale Attorney ([6ElvJMKfF9g @ 00:11:26]); Money Making Juggernaut ([MVCNlj7HQBQ @ 00:10:35]) |
-| Have clients obtain notarization or send a mobile notary | Church reports success directing clients to obtain notarization; SurplusFundsRiches sends mobile notaries to remove effort and accelerate signatures. | Surplus Institute / David Church / Unclaimed Funds ([A47AbsTHlkY @ 00:03:00]); SurplusFundsRiches ([8d9ubOXmCPA @ 00:01:14]) |
-| Use physical notarization or try a remote session | SurplusFundsRiches avoids online-acceptance uncertainty; Fullmer reports successfully notarizing their affidavit remotely for $25 in less than 20 minutes. | SurplusFundsRiches ([8d9ubOXmCPA @ 00:01:48]); Nick Fullmer- Overage Syndicate ([GjL_3X5KneE @ 00:02:50]) |
-| Start with an online deed copy or obtain certification | Greg requests certification when needed; Richardson's updated ownership checklist calls for a certified recorded deed directly from the recorder. | Overage Acquisition ([X_Oq8vv4j_c @ 00:01:39]); Money Making Juggernaut ([MVCNlj7HQBQ @ 00:08:19]) |
-| Submit early for follow-up or prioritize complete originals | Greg wants time for additional requests; Taren describes a timely claim lost because required originals arrived after the deadline. | Overage Acquisition ([X_Oq8vv4j_c @ 00:01:56]); Alfred Taren ([ouYE5P3UJdQ @ 00:06:52]) |
+| Handle the administrative filing yourself or use attorneys | Richardson names three tax-sale states for attorney-free filing; Taren describes county restrictions and prefers attorneys on almost all claims. | [Money Making Juggernaut — F4T35UFWesQ @ 00:03:41]; [Alfred Taren — ouYE5P3UJdQ @ 00:10:42] |
+| Fund judicial legal expenses or use contingency arrangements | Diamond budgets upfront legal costs around $2,000; Richardson describes an attorney network handling heir matters without an upfront retainer. | [Bob Diamond - America's Tax Sale Attorney — 6ElvJMKfF9g @ 00:11:26]; [Money Making Juggernaut — MVCNlj7HQBQ @ 00:10:35] |
+| Have clients obtain notarization or send a mobile notary | Church reports success directing clients to obtain notarization; SurplusFundsRiches sends mobile notaries to remove effort and accelerate signatures. | [Surplus Institute / David Church / Unclaimed Funds — A47AbsTHlkY @ 00:03:00]; [SurplusFundsRiches — 8d9ubOXmCPA @ 00:01:14] |
+| Use physical notarization or try a remote session | SurplusFundsRiches avoids online-acceptance uncertainty; Fullmer reports successfully notarizing their affidavit remotely for $25 in less than 20 minutes. | [SurplusFundsRiches — 8d9ubOXmCPA @ 00:01:48]; [Nick Fullmer- Overage Syndicate — GjL_3X5KneE @ 00:02:50] |
+| Start with an online deed copy or obtain certification | Greg requests certification when needed; Richardson's updated ownership checklist calls for a certified recorded deed directly from the recorder. | [Overage Acquisition — X_Oq8vv4j_c @ 00:01:39]; [Money Making Juggernaut — MVCNlj7HQBQ @ 00:08:19] |
+| Submit early for follow-up or prioritize complete originals | Greg wants time for additional requests; Taren describes a timely claim lost because required originals arrived after the deadline. | [Overage Acquisition — X_Oq8vv4j_c @ 00:01:56]; [Alfred Taren — ouYE5P3UJdQ @ 00:06:52] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ The filing clock and the client relationship can fail independently. Fullmer des
 
 | Failure or exposure | Reported consequence and specific response | Expert Source |
 | --- | --- | --- |
-| Signing instructions overlooked because the documents looked familiar | TSYon reports using the wrong ink and driving back up a mountain late at night to sign again. | TSYon Notary Services -    Winners YOUniversity ([EoPxW-Qz9Ck @ 00:09:23]) |
-| Attorney email missed until the usual notary was unavailable | Fullmer opened a deadline-sensitive email Sunday with the document due Monday and used remote notarization instead of the closed bank. | Nick Fullmer- Overage Syndicate ([GjL_3X5KneE @ 00:00:21]) |
-| One missing death certificate stalls an already valuable case | Richardson says student Christian's $138,000 deal remained in stalemate for over a year because the certificate was missing. | Money Making Juggernaut ([MVCNlj7HQBQ @ 00:12:31]) |
-| The advertised surplus includes money owed to other interests | Taren uses a $50,000 surplus with a $22,000 second mortgage to show why the gross number overstates the owner's deal. | Alfred Taren ([ouYE5P3UJdQ @ 00:01:15]) |
-| Competing claimants create litigation that consumes recovery proceeds | Sterling describes similar-name claimants, non-heir relatives, and title discrepancies that can require lawyers and reduce the available surplus. | Sterling Funds Discovery ([KO0CEgjhd4Q @ 00:00:33]) |
-| The claimant hears nothing between signing and eventual payment | Brown reports seeing deals lost through silence and uses weekly contact, pending-document tracking, and scheduled follow-up instead. | Surplus Systems ([TA1G1Ejrb0M @ 00:03:45]) |
+| Signing instructions overlooked because the documents looked familiar | TSYon reports using the wrong ink and driving back up a mountain late at night to sign again. | [TSYon Notary Services -    Winners YOUniversity — EoPxW-Qz9Ck @ 00:09:23] |
+| Attorney email missed until the usual notary was unavailable | Fullmer opened a deadline-sensitive email Sunday with the document due Monday and used remote notarization instead of the closed bank. | [Nick Fullmer- Overage Syndicate — GjL_3X5KneE @ 00:00:21] |
+| One missing death certificate stalls an already valuable case | Richardson says student Christian's $138,000 deal remained in stalemate for over a year because the certificate was missing. | [Money Making Juggernaut — MVCNlj7HQBQ @ 00:12:31] |
+| The advertised surplus includes money owed to other interests | Taren uses a $50,000 surplus with a $22,000 second mortgage to show why the gross number overstates the owner's deal. | [Alfred Taren — ouYE5P3UJdQ @ 00:01:15] |
+| Competing claimants create litigation that consumes recovery proceeds | Sterling describes similar-name claimants, non-heir relatives, and title discrepancies that can require lawyers and reduce the available surplus. | [Sterling Funds Discovery — KO0CEgjhd4Q @ 00:00:33] |
+| The claimant hears nothing between signing and eventual payment | Brown reports seeing deals lost through silence and uses weekly contact, pending-document tracking, and scheduled follow-up instead. | [Surplus Systems — TA1G1Ejrb0M @ 00:03:45] |
 
 > **OPERATOR GATE — Four practitioner checks before calling the packet ready**
 > 

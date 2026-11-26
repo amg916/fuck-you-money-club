@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Build around the next buyer action, not a collection of pages. Smart Capital, Kenneth Fong, and Joshua Gill put capture, personal credibility, and product education between traffic and an affiliate offer. Ryan Mathews, Roland Bernath, and Jamie McAdam use video, qualification, booking, and confirmation to move prospects into calls. Alex Cattoni reports 79% opt-ins; Mathews reports 10–20% more applications after adding a scroll-to-survey button. Ecommerce Paradise builds quote requests with Claude and GemPages, while Jay Neyer turns paid showroom experiences into leads. The disagreements matter: Jon McNeil moves branding into email to preserve immediate offer exposure; Atomic Funnels deliberately varies friction; Sell Your Service pushes immediate offers. McAdam's low-ticket experience adds another constraint: profitable entry purchases can still take months to become high-ticket demand. [Kenneth Fong — AOmfHMEGAsc @ 00:02:44]
+Build around the next buyer action, not a collection of pages. Smart Capital, Kenneth Fong, and Joshua Gill put capture, personal credibility, and product education between traffic and an affiliate offer. Ryan Mathews, Roland Bernath, and Jamie McAdam use video, qualification, booking, and confirmation to move prospects into calls. Alex Cattoni reports 79% opt-ins; Mathews reports 10–20% more applications after adding a scroll-to-survey button. Ecommerce Paradise builds quote requests with Claude and GemPages, while Jay Neyer turns paid showroom experiences into leads. The disagreements matter: Jon McNeil moves branding into email to preserve immediate offer exposure; Atomic Funnels deliberately varies friction; Sell Your Service pushes immediate offers. McAdam's low-ticket experience adds another constraint: profitable entry purchases can still take months to become high-ticket demand. [Kenneth Fong — AOmfHMEGAsc @ 00:02:44] [rO96TZ7xl6A @ 00:13:12] [vC_LEc8pGp8 @ 00:06:13]
 
 ### Key Metrics
 
@@ -29,12 +29,12 @@ For booked-call funnels, the shared work continues after the video. Ryan Mathews
 
 | Buyer situation and page job | Practitioner execution | Expert Source |
 | --- | --- | --- |
-| A business buyer needs a smaller first step before considering the software subscription. | Offer a useful checklist, capture the email, then explain the product through a bridge video. | Smart Capital ([rO96TZ7xl6A @ 00:13:12]) |
-| An affiliate needs a contact asset separate from the merchant's website and decisions. | Collect first name and email before sending the subscriber toward the affiliate product. | Kenneth Fong ([AOmfHMEGAsc @ 00:02:22]) |
-| A social visitor is consuming content rather than actively shopping for a product. | Use an intermediate article, quiz, or capture page to warm interest before the sales page. | ClickBank ([-KA5MBuD72E @ 00:02:14]) |
-| A free report still needs a clear offer, benefit, and immediate access instruction. | Explain the deliverable above the fold and repeat the access button after the supporting copy. | Alex Cattoni ([vC_LEc8pGp8 @ 00:06:46]) |
-| A booked-call prospect must understand why answering questions is worth the effort. | Place testimonials on the survey page and continue building confidence around the calendar. | Roland Bernath ([RbYaW3a3yCY @ 00:02:38]) |
-| A custom equipment buyer wants stock, delivery, and setup questions answered before purchasing. | Highlight the quote-request funnel on the homepage and menus so larger buyers can make contact. | Ecommerce Paradise \| High Ticket Dropshipping ([oCSQ3s1mmGQ @ 00:03:30]) |
+| A business buyer needs a smaller first step before considering the software subscription. | Offer a useful checklist, capture the email, then explain the product through a bridge video. | [Smart Capital — rO96TZ7xl6A @ 00:13:12] |
+| An affiliate needs a contact asset separate from the merchant's website and decisions. | Collect first name and email before sending the subscriber toward the affiliate product. | [Kenneth Fong — AOmfHMEGAsc @ 00:02:22] |
+| A social visitor is consuming content rather than actively shopping for a product. | Use an intermediate article, quiz, or capture page to warm interest before the sales page. | [ClickBank — -KA5MBuD72E @ 00:02:14] |
+| A free report still needs a clear offer, benefit, and immediate access instruction. | Explain the deliverable above the fold and repeat the access button after the supporting copy. | [Alex Cattoni — vC_LEc8pGp8 @ 00:06:46] |
+| A booked-call prospect must understand why answering questions is worth the effort. | Place testimonials on the survey page and continue building confidence around the calendar. | [Roland Bernath — RbYaW3a3yCY @ 00:02:38] |
+| A custom equipment buyer wants stock, delivery, and setup questions answered before purchasing. | Highlight the quote-request funnel on the homepage and menus so larger buyers can make contact. | Ecommerce Paradise \| [High Ticket Dropshipping — oCSQ3s1mmGQ @ 00:03:30] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ On the call-booking route, Mathews adds an explicit button beneath the video tha
 
 | Build component and intended function | Exact implementation or stated number | Expert Source |
 | --- | --- | --- |
-| The opt-in form should keep its fields visually consistent and readable on mobile. | Clone the existing input, change its field type, and increase cramped top margin to about 20 pixels. | Kenneth Fong ([AOmfHMEGAsc @ 00:05:15]) |
-| The quote funnel uses existing brand assets instead of rebuilding every section manually. | Ask Claude for the custom landing page and paste the output into a GemPages custom-code section. | Ecommerce Paradise \| High Ticket Dropshipping ([oCSQ3s1mmGQ @ 00:02:36]) |
-| The email-course funnel needs copy that describes the actual course and its delivery. | Prompt GPT-4 with the free 30-day course, email delivery, first-person voice, and Problem Agitation Solution. | Jayant Padhi ([wj29osNl-zE @ 00:00:34]) |
-| Qualified prospects sometimes reach the booking page without selecting an available appointment. | Send the recovery email after about 30 minutes and arrange alternative times through replies. | Ryan Mathews ([mhUqtWNsZ8A @ 00:01:54]) |
-| An affiliate bridge can separate new platform users from customers who already need support. | Offer onboarding to new users and the $27 monthly support membership to existing users. | Eran Bucai ([zOMjnVrk_pQ @ 00:07:50]) |
-| A small paid product can introduce the ideas taught inside the larger program. | McAdam used a $27 checklist, an approximately $5 ebook bump, and a $97 mini-course upsell. | Jamie McAdam ([Ck6CfmXv244 @ 00:03:25]) |
+| The opt-in form should keep its fields visually consistent and readable on mobile. | Clone the existing input, change its field type, and increase cramped top margin to about 20 pixels. | [Kenneth Fong — AOmfHMEGAsc @ 00:05:15] |
+| The quote funnel uses existing brand assets instead of rebuilding every section manually. | Ask Claude for the custom landing page and paste the output into a GemPages custom-code section. | Ecommerce Paradise \| [High Ticket Dropshipping — oCSQ3s1mmGQ @ 00:02:36] |
+| The email-course funnel needs copy that describes the actual course and its delivery. | Prompt GPT-4 with the free 30-day course, email delivery, first-person voice, and Problem Agitation Solution. | [Jayant Padhi — wj29osNl-zE @ 00:00:34] |
+| Qualified prospects sometimes reach the booking page without selecting an available appointment. | Send the recovery email after about 30 minutes and arrange alternative times through replies. | [Ryan Mathews — mhUqtWNsZ8A @ 00:01:54] |
+| An affiliate bridge can separate new platform users from customers who already need support. | Offer onboarding to new users and the $27 monthly support membership to existing users. | [Eran Bucai — zOMjnVrk_pQ @ 00:07:50] |
+| A small paid product can introduce the ideas taught inside the larger program. | McAdam used a $27 checklist, an approximately $5 ebook bump, and a $97 mini-course upsell. | [Jamie McAdam — Ck6CfmXv244 @ 00:03:25] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ Timing the sale creates another real split. Smart Capital lays out seven emails 
 
 | Decision where the approaches diverge | Side-by-side practitioner positions | Expert Source |
 | --- | --- | --- |
-| Whether a new subscriber must pass through another page before reaching the merchant. | McNeil sends opt-ins directly to sales and brands through email; ClickBank accepts fewer, more engaged clicks. | Jon McNeil ([U4rN7FuTQGc @ 00:07:43]); ClickBank ([-KA5MBuD72E @ 00:05:08]) |
-| Whether visitors should control the video and reach the offer whenever they choose. | Atomic Funnels keeps controls and CTA visible in one variation, but removes both until a timestamp in another. | Atomic Funnels ([g1L7iVYbiGs @ 00:03:10]); Atomic Funnels ([g1L7iVYbiGs @ 00:05:35]) |
-| Whether the first opt-in should request a phone number alongside basic contact information. | Smart Capital rejects the phone field; Sell Your Service asks for it and argues that offer strength matters. | Smart Capital ([rO96TZ7xl6A @ 00:16:32]); Sell Your Service ([nNr0jVmba9w @ 00:05:59]) |
-| Whether contact capture belongs at the beginning or end of the qualification survey. | Mathews saves invasive questions for later; Bernath captures name and email early to recover survey abandonment. | Ryan Mathews ([mhUqtWNsZ8A @ 00:11:54]); Roland Bernath ([RbYaW3a3yCY @ 00:04:59]) |
-| Whether a longer teaching sequence should precede the strongest request to take action. | Smart Capital schedules teaching and product emails across two weeks; Sell Your Service emphasizes the immediate offer. | Smart Capital ([rO96TZ7xl6A @ 00:20:53]); Sell Your Service ([nNr0jVmba9w @ 00:10:17]) |
-| Whether collecting more money on the entry product improves the complete ascension path. | McAdam's $47 test collected more upfront cash, but the $27 version attracted more buyers who continued into upsells. | Jamie McAdam ([Ck6CfmXv244 @ 00:03:46]) |
+| Whether a new subscriber must pass through another page before reaching the merchant. | McNeil sends opt-ins directly to sales and brands through email; ClickBank accepts fewer, more engaged clicks. | [Jon McNeil — U4rN7FuTQGc @ 00:07:43]; [ClickBank — -KA5MBuD72E @ 00:05:08] |
+| Whether visitors should control the video and reach the offer whenever they choose. | Atomic Funnels keeps controls and CTA visible in one variation, but removes both until a timestamp in another. | [Atomic Funnels — g1L7iVYbiGs @ 00:03:10]; [Atomic Funnels — g1L7iVYbiGs @ 00:05:35] |
+| Whether the first opt-in should request a phone number alongside basic contact information. | Smart Capital rejects the phone field; Sell Your Service asks for it and argues that offer strength matters. | [Smart Capital — rO96TZ7xl6A @ 00:16:32]; [Sell Your Service — nNr0jVmba9w @ 00:05:59] |
+| Whether contact capture belongs at the beginning or end of the qualification survey. | Mathews saves invasive questions for later; Bernath captures name and email early to recover survey abandonment. | [Ryan Mathews — mhUqtWNsZ8A @ 00:11:54]; [Roland Bernath — RbYaW3a3yCY @ 00:04:59] |
+| Whether a longer teaching sequence should precede the strongest request to take action. | Smart Capital schedules teaching and product emails across two weeks; Sell Your Service emphasizes the immediate offer. | [Smart Capital — rO96TZ7xl6A @ 00:20:53]; [Sell Your Service — nNr0jVmba9w @ 00:10:17] |
+| Whether collecting more money on the entry product improves the complete ascension path. | McAdam's $47 test collected more upfront cash, but the $27 version attracted more buyers who continued into upsells. | [Jamie McAdam — Ck6CfmXv244 @ 00:03:46] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ A working entry funnel can still expose an offer problem. McAdam's earlier $1,50
 
 | Observed failure or operating constraint | Reported response or economic distinction | Expert Source |
 | --- | --- | --- |
-| Prospects clicked away while the calendar embed appeared not to be loading. | Add short red subtext telling visitors to wait because the calendar will load beneath it. | Jamie McAdam ([khf473ZL71w @ 00:05:33]) |
-| The mobile preview exposed a tiny video and awkward spacing around the application button. | Adjust mobile-specific margins, padding, and font sizes instead of accepting the desktop layout unchanged. | Ryan Mathews ([mhUqtWNsZ8A @ 00:08:37]) |
-| An add-to-calendar implementation did not automatically carry over the meeting link as needed. | Mathews preferred directing prospects to accept the original email invitation rather than using that button. | Ryan Mathews ([mhUqtWNsZ8A @ 00:15:27]) |
-| Phone calls carried a fixed conversion value while showroom and website data remained disconnected. | Rebuild tracking, secure client-owned accounts, separate branded activity, and bridge the systems before changing budget. | Jay Neyer ([sDHZObLqdzI @ 00:02:05]) |
-| Strong attendance did not translate into purchases because customers faced high business operating costs. | McAdam moved to a lower-priced entry experience after discovering prospects could not afford the main offer. | Jamie McAdam ([Ck6CfmXv244 @ 00:02:18]) |
-| Promoting the merchant without building a personal identity left the affiliate exposed when that company closed. | Gill describes starting again and makes personal branding, endorsement, and an owned presence central afterward. | Joshua Gill - Bossnation Academy ([lnRu8Ty8cuk @ 00:19:47]) |
+| Prospects clicked away while the calendar embed appeared not to be loading. | Add short red subtext telling visitors to wait because the calendar will load beneath it. | [Jamie McAdam — khf473ZL71w @ 00:05:33] |
+| The mobile preview exposed a tiny video and awkward spacing around the application button. | Adjust mobile-specific margins, padding, and font sizes instead of accepting the desktop layout unchanged. | [Ryan Mathews — mhUqtWNsZ8A @ 00:08:37] |
+| An add-to-calendar implementation did not automatically carry over the meeting link as needed. | Mathews preferred directing prospects to accept the original email invitation rather than using that button. | [Ryan Mathews — mhUqtWNsZ8A @ 00:15:27] |
+| Phone calls carried a fixed conversion value while showroom and website data remained disconnected. | Rebuild tracking, secure client-owned accounts, separate branded activity, and bridge the systems before changing budget. | [Jay Neyer — sDHZObLqdzI @ 00:02:05] |
+| Strong attendance did not translate into purchases because customers faced high business operating costs. | McAdam moved to a lower-priced entry experience after discovering prospects could not afford the main offer. | [Jamie McAdam — Ck6CfmXv244 @ 00:02:18] |
+| Promoting the merchant without building a personal identity left the affiliate exposed when that company closed. | Gill describes starting again and makes personal branding, endorsement, and an owned presence central afterward. | [Joshua Gill - Bossnation Academy — lnRu8Ty8cuk @ 00:19:47] |
 
 > **OPERATOR GATE — Check the failure that actually blocks the next sale**
 > 

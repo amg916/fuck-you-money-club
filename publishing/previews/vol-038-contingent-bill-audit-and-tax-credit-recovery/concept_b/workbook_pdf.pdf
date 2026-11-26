@@ -53,7 +53,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3943 >>
+<< /Length 3916 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -65,33 +65,33 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-01) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Build a recovery ledger that captures every guaranteed service refund, blocks automatic denials, exposes) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (auditor fee overreach, and rerates surcharges package by package so that parcel spend is both recovered) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (and repriced on a strict contingency basis.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q1-Q2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Grant the auditor online billing credentials for every FedEx and UPS account before completing any other) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (field, so every invoice downloads automatically and nothing depends on manual pulls.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Freeze same-day invoice payment until every guaranteed service refund dispute is filed inside the 15-day) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (late-package window, because an existing payment on file triggers automatic denials.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Scan the original reason column for systematic SVC fail credits before approving any auditor fee statement,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (and strike fees billed on refunds the carrier issued automatically.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Measure every oversize-adjacent SKU sealed, at its widest points including handles and bulges, and store) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (the results in your own SKU dimension file before modeling any surcharge rule.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Rerate package by package with no sampling, average weights, or average zones, and send no dispute) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (whose figures did not come from the audit itself or lack analyst sign-off.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: carrier_billing_access) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: List every FedEx and UPS online billing account the client holds, who controls the credentials, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (whether invoices can be auto-downloaded for continuous monitoring. Note any account where invoices are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (paid manually the moment they post, because timing matters.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: FedEx account ending 4471 and UPS account ending 2208, both held by the controller, both) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (granted to the auditor for daily pulls. Refund Retriever describes the model as similar to mint.com, constantly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (using credentials to monitor invoices and shipping activity [Refund Retriever - P3sA9eO0D-k @ 00:00:52].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (FedEx invoices currently auto-pay on posting, flagged for immediate change.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Name: payment_hold_policy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Prompt: Describe the current invoice payment timing and write the revised hold rule that keeps FedEx) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (and repriced on a strict contingency basis. [George Ghazarian, CPA - Exr84oxoKzc @ 00:02:54]) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 530.92 Tm ([sY8onoIne8Q @ 00:06:08]) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 508.70 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 477.05 Tm (Q1-Q2) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 454.82 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Grant the auditor online billing credentials for every FedEx and UPS account before completing any other) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (field, so every invoice downloads automatically and nothing depends on manual pulls.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Freeze same-day invoice payment until every guaranteed service refund dispute is filed inside the 15-day) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (late-package window, because an existing payment on file triggers automatic denials.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Scan the original reason column for systematic SVC fail credits before approving any auditor fee statement,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (and strike fees billed on refunds the carrier issued automatically.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (Measure every oversize-adjacent SKU sealed, at its widest points including handles and bulges, and store) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (the results in your own SKU dimension file before modeling any surcharge rule.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (Rerate package by package with no sampling, average weights, or average zones, and send no dispute) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 286.15 Tm (whose figures did not come from the audit itself or lack analyst sign-off.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 263.92 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Name: carrier_billing_access) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Prompt: List every FedEx and UPS online billing account the client holds, who controls the credentials, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (whether invoices can be auto-downloaded for continuous monitoring. Note any account where invoices are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (paid manually the moment they post, because timing matters.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Example: FedEx account ending 4471 and UPS account ending 2208, both held by the controller, both) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (granted to the auditor for daily pulls. Refund Retriever describes the model as similar to mint.com, constantly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (using credentials to monitor invoices and shipping activity [Refund Retriever - P3sA9eO0D-k @ 00:00:52].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (FedEx invoices currently auto-pay on posting, flagged for immediate change.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Name: payment_hold_policy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Type: textarea) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 2 of 85) Tj ET
 endstream
 endobj
@@ -99,53 +99,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 5491 >>
+<< /Length 5561 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (invoices unpaid until every guaranteed service refund dispute is filed inside the 15-day late-package) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (window. Name who approves release of payment.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Old rule: pay on posting. New rule: AP holds every FedEx invoice until the auditor confirms GSR) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (filings are complete, then releases within the 15-day window. Refund Retriever saw a client pay as soon as) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (the invoice was available, which caused FedEx to automatically deny any GSR service failure requests) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm ([Refund Retriever - JeLyjRF9HEk @ 00:01:25]. Controller signs each release.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: systematic_svc_fail_scan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Open the FedEx online billing invoice history and record how many credits show systematic SVC) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (fail in the original reason column. Compare that count against any refunds an auditor has billed you for, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (flag every overlap for challenge.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Last quarter showed 31 credits marked systematic SVC fail, meaning FedEx refunded those) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (automatically. The incumbent auditor's fee statement included 12 of them. Refund Retriever warns that an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (auditor billing for these credits may be dishonest [Refund Retriever - 8Bw_30ivpb4 @ 00:00:48]. All 12 fee) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (lines are disputed in writing, and the auditor must strip automatic credits from future statements.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: denied_claim_escalation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Map the escalation path for every rejected service-failure dispute, including repeated resubmission,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (live phone follow-up, and the choice between an invalid address correction dispute, a fresh service-failure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (resubmission, or no further action. Assign an owner to each branch.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Rejected disputes route first to the Share a Refund decision tree: invalid address correction) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (dispute, resubmit the service failure, or take no further action [Share a Refund - eTB0fyueR5A @ 00:04:36].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Anything still denied goes to live phone agents. On one $4,253.53 invoice, phone calls reversed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (auto-denials on all 5 late packages and recovered $98.42 [Refund Retriever - JeLyjRF9HEk @ 00:01:42].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: refund_method_speed_meter) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Tally recovered refunds by method over the last audit period: credits on unpaid invoices, credit-card) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (refunds, and mailed checks. Use the mix to grade whether your auditor files quickly or late, and record the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (percentage in each bucket.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Invoice credits 54 percent, card refunds 30 percent, checks 16 percent. Share a Refund reads) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (mostly invoice credits as fast filing and card credits or checks as late filing [Share a Refund - PheSsrwvW9c) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (@ 00:04:02], and says filing claims quickly increases the success rate of the refund delivered [Share a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Refund - PheSsrwvW9c @ 00:02:03]. Grade: mixed, push for faster filing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: contingency_fee_terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Record the auditor's contingency fee percentage, the base it applies to, any volume step-downs,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (and whether fees attach only to refunds the auditor actually acted on. Calculate the net refund you keep on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (a sample recovery amount.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: Offer one starts at 50 percent of savings, so a $50 recovery carries a $25 fee, with rate negotiated) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (down at volume [Refund Retriever - vOX4irOA_Tk @ 00:05:11]. Offer two at 30 percent leaves $700 net on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm ($1,000 of savings [Cerasis , now part of GlobalTranz - GnXmnbxCZ-A @ 00:05:14]. Require fees only on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (shipments where the auditor took action.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: oversize_sku_measurement) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Describe the current invoice payment timing and write the revised hold rule that keeps FedEx) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (invoices unpaid until every guaranteed service refund dispute is filed inside the 15-day late-package) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (window. Name who approves release of payment.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Old rule: pay on posting. New rule: AP holds every FedEx invoice until the auditor confirms GSR) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (filings are complete, then releases within the 15-day window. Refund Retriever saw a client pay as soon as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (the invoice was available, which caused FedEx to automatically deny any GSR service failure requests) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm ([Refund Retriever - JeLyjRF9HEk @ 00:01:25]. Controller signs each release.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: systematic_svc_fail_scan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Open the FedEx online billing invoice history and record how many credits show systematic SVC) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (fail in the original reason column. Compare that count against any refunds an auditor has billed you for, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (flag every overlap for challenge.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Last quarter showed 31 credits marked systematic SVC fail, meaning FedEx refunded those) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (automatically. The incumbent auditor's fee statement included 12 of them. Refund Retriever warns that an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (auditor billing for these credits may be dishonest [Refund Retriever - 8Bw_30ivpb4 @ 00:00:48]. All 12 fee) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (lines are disputed in writing, and the auditor must strip automatic credits from future statements.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: denied_claim_escalation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Map the escalation path for every rejected service-failure dispute, including repeated resubmission,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (live phone follow-up, and the choice between an invalid address correction dispute, a fresh service-failure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (resubmission, or no further action. Assign an owner to each branch.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Rejected disputes route first to the Share a Refund decision tree: invalid address correction) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (dispute, resubmit the service failure, or take no further action [Share a Refund - eTB0fyueR5A @ 00:04:36].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Anything still denied goes to live phone agents. On one $4,253.53 invoice, phone calls reversed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (auto-denials on all 5 late packages and recovered $98.42 [Refund Retriever - JeLyjRF9HEk @ 00:01:42].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: refund_method_speed_meter) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Tally recovered refunds by method over the last audit period: credits on unpaid invoices, credit-card) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (refunds, and mailed checks. Use the mix to grade whether your auditor files quickly or late, and record the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (percentage in each bucket.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Invoice credits 54 percent, card refunds 30 percent, checks 16 percent. Share a Refund reads) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (mostly invoice credits as fast filing and card credits or checks as late filing [Share a Refund - PheSsrwvW9c) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (@ 00:04:02], and says filing claims quickly increases the success rate of the refund delivered [Share a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Refund - PheSsrwvW9c @ 00:02:03]. Grade: mixed, push for faster filing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: contingency_fee_terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Record the auditor's contingency fee percentage, the base it applies to, any volume step-downs,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (and whether fees attach only to refunds the auditor actually acted on. Calculate the net refund you keep on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (a sample recovery amount.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: Offer one starts at 50 percent of savings, so a $50 recovery carries a $25 fee, with rate negotiated) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (down at volume [Refund Retriever - vOX4irOA_Tk @ 00:05:11]. Offer two at 30 percent leaves $700 net on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm ($1,000 of savings [Cerasis , now part of GlobalTranz - GnXmnbxCZ-A @ 00:05:14]. Require fees only on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (shipments where the auditor took action.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 3 of 85) Tj ET
 endstream
 endobj
@@ -153,50 +153,51 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 5050 >>
+<< /Length 5127 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: List every SKU that sits near an additional handling or oversize threshold, with sealed dimensions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (measured at the widest points including handles and bulges. Note the 48-inch, 30-inch, 50-pound, 96-inch,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (and 130-inch triggers each carton approaches.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: SKU T-220 measures 47.5 inches empty but 48.25 sealed with the bulge, crossing the additional) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (handling line. FedEx advises measuring everything at the widest point, including handles, bulges and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (irregular shapes [FedEx - OpAC2Ev8SH0 @ 00:02:26]. Refund Retriever warns FedEx can remeasure in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (transit and hit a compliant-looking carton with a $300 oversize charge [Refund Retriever - iizNycveRfc @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (00:01:08].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: cubic_rule_exposure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Using your own SKU dimension file, model exposure to the UPS 5-cubic-foot additional handling) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (rule. Record box dimensions, actual weight, the minimum billable weight applied, the added handling) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (charge, and the percentage change in cost per package.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: A 20x20x22 inch, 20 lb box to zone 5 rose from $19.69 to $57.18, a 190 percent increase, after) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (the custom DIM 250 was voided, a 40 lb minimum applied, and a $36 charge added [iDrive Logistics -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (H64bWcLI0O8 @ 00:08:56]. Dimensions come from our own file, because most UPS billing detail carries) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (none [iDrive Logistics - H64bWcLI0O8 @ 00:10:19].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: line_by_line_rerate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Describe the scope of a package-by-package rerate: carrier, date range, invoice count, line count,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (and whether any sampling or average weights were used. Record the number of findings, their dollar value,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (and the yield as a share of audited spend.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Benchmark: Experidium rerated 90 days of one carrier's invoices, 402 invoices and 1,870 lines,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (with no sampling, and surfaced 42 findings worth $11,414, or 2.38 percent of audited spend [Experidium -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (8-Sguow2LDM @ 00:02:37]. Amware Fulfillment warns that discounts, minimums, DIM factors, thresholds) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (and fuel can each swing numbers five million dollars [Amware Fulfillment - d3jQIelSHJM @ 00:19:26].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: surcharge_variance_requests) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: List the surcharges where you will request a definition or size variance rather than a simple) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (discount. For each, record the current trigger, the product dimension or weight that crosses it, and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (revised trigger you will ask the carrier for.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: A 97-inch product against the FedEx 96-inch limit: ask to raise the limit to 98 inches, which can) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (eliminate the fee entirely [Refund Retriever - iizNycveRfc @ 00:02:04]. A 51-pound product just over 50:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (push the additional handling weight trigger to 53 or 55 pounds instead of settling for a 25 to 75 percent fee) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (reduction [Refund Retriever - TzPaNZCC4js @ 00:02:57].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 160.90 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (Do not advance until FedEx payment holds are in force, systematic SVC fail credits are reconciled against) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (every auditor fee line, a written denied-claim escalation path with named owners exists, and at least one full) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 98.80 Tm (package-by-package rerate with analyst sign-off is complete.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: oversize_sku_measurement) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: List every SKU that sits near an additional handling or oversize threshold, with sealed dimensions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (measured at the widest points including handles and bulges. Note the 48-inch, 30-inch, 50-pound, 96-inch,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (and 130-inch triggers each carton approaches.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: SKU T-220 measures 47.5 inches empty but 48.25 sealed with the bulge, crossing the additional) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (handling line. FedEx advises measuring everything at the widest point, including handles, bulges and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (irregular shapes [FedEx - OpAC2Ev8SH0 @ 00:02:26]. Refund Retriever warns FedEx can remeasure in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (transit and hit a compliant-looking carton with a $300 oversize charge [Refund Retriever - iizNycveRfc @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (00:01:08].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: cubic_rule_exposure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Using your own SKU dimension file, model exposure to the UPS 5-cubic-foot additional handling) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (rule. Record box dimensions, actual weight, the minimum billable weight applied, the added handling) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (charge, and the percentage change in cost per package.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: A 20x20x22 inch, 20 lb box to zone 5 rose from $19.69 to $57.18, a 190 percent increase, after) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (the custom DIM 250 was voided, a 40 lb minimum applied, and a $36 charge added [iDrive Logistics -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (H64bWcLI0O8 @ 00:08:56]. Dimensions come from our own file, because most UPS billing detail carries) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (none [iDrive Logistics - H64bWcLI0O8 @ 00:10:19].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: line_by_line_rerate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Describe the scope of a package-by-package rerate: carrier, date range, invoice count, line count,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (and whether any sampling or average weights were used. Record the number of findings, their dollar value,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (and the yield as a share of audited spend.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Benchmark: Experidium rerated 90 days of one carrier's invoices, 402 invoices and 1,870 lines,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (with no sampling, and surfaced 42 findings worth $11,414, or 2.38 percent of audited spend [Experidium -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (8-Sguow2LDM @ 00:02:37]. Amware Fulfillment warns that discounts, minimums, DIM factors, thresholds) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (and fuel can each swing numbers five million dollars [Amware Fulfillment - d3jQIelSHJM @ 00:19:26].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: surcharge_variance_requests) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: List the surcharges where you will request a definition or size variance rather than a simple) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (discount. For each, record the current trigger, the product dimension or weight that crosses it, and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (revised trigger you will ask the carrier for.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: A 97-inch product against the FedEx 96-inch limit: ask to raise the limit to 98 inches, which can) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (eliminate the fee entirely [Refund Retriever - iizNycveRfc @ 00:02:04]. A 51-pound product just over 50:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (push the additional handling weight trigger to 53 or 55 pounds instead of settling for a 25 to 75 percent fee) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (reduction [Refund Retriever - TzPaNZCC4js @ 00:02:57].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 145.67 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (Do not advance until FedEx payment holds are in force, systematic SVC fail credits are reconciled against) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 98.80 Tm (every auditor fee line, a written denied-claim escalation path with named owners exists, and at least one full) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 83.57 Tm (package-by-package rerate with analyst sign-off is complete.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 4 of 85) Tj ET
 endstream
 endobj
@@ -227,7 +228,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
 endobj
 17 0 obj
-<< /Length 3784 >>
+<< /Length 3809 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -239,7 +240,7 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-02) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Engineer UPS and FedEx agreements around your true shipping profile, expose discounts pinned to) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (minimum floors, protect the money-back guarantee, and rebuild every utility invoice from the rate book to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (recover misclassified rates and misapplied demand charges.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (recover misclassified rates and misapplied demand charges. [4-TMYIb48FA @ 00:04:38]) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q3-Q4) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
@@ -399,7 +400,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 3860 >>
+<< /Length 3900 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -411,7 +412,7 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-03) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Audit telecom, waste hauling, shipping, and workers' comp spend on a no-savings, no-fee basis, then) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (screen owned property for assessment appeals argued on value, cap rate, and evidence, while protecting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (every filing deadline and avoiding counter-appeal traps.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (every filing deadline and avoiding counter-appeal traps. [Practitioner - 5sOj1M92UC4 @ 00:49:46]) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q5-Q6) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
@@ -574,7 +575,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
 endobj
 33 0 obj
-<< /Length 3600 >>
+<< /Length 3625 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -587,7 +588,7 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 605.83 Tm (ws-04) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (Decide whether a cost segregation study, a Form 3115 catch-up, or a Section 179D claim produces usable) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 536.73 Tm (tax savings that clearly exceed the study fee, recapture exposure, and audit risk before any engagement is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (signed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (signed. [6eVkkFsis9g @ 00:02:01]) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 499.27 Tm (Chapter Ref) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (Q7-Q8) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Instructions) Tj ET
@@ -748,7 +749,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
 endobj
 41 0 obj
-<< /Length 3622 >>
+<< /Length 3662 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -761,7 +762,7 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 605.83 Tm (ws-05) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (Build a hiring-to-filing pipeline that screens every new hire, lands Form 8850 and ETA 9061 inside the) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 536.73 Tm (28-day window, proves hours and wages, and documents every adjacent credit or refund claim so it survives) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (verification.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (verification. [Practitioner - IYUnmXCy8I0 @ 00:17:36]) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 499.27 Tm (Chapter Ref) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (Q9-Q10) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Instructions) Tj ET
@@ -865,7 +866,7 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: For each certified hire, attach W-2 wages and a payroll register showing hours worked. Mark) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (whether the hire cleared 120 hours for the 25 percent tier or 400 hours for the 40 percent tier on the $6,000) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (wage base.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: One certified hire worked 450 hours, clearing the 400-hour tier, so 40 percent of $6,000 yields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: One certified hire worked 400 hours, clearing the 400-hour tier, so 40 percent of $6,000 yields) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm ($2,400. Another worked only 20 hours in the year, which yields zero credit [Jason D. Knott - RmnPUe0eO7s) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (@ 00:11:55]. W-2 wages and the payroll register for both are pulled before Form 5884 is prepared [Buffalo) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Tax Strategies - AUiM2KAknsw @ 00:03:38].) Tj ET
@@ -921,7 +922,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
 endobj
 49 0 obj
-<< /Length 3606 >>
+<< /Length 3576 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -934,32 +935,32 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 605.83 Tm (ws-06) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (Vet every contingency or shared-savings arrangement against a defensible baseline, then run your own) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 536.73 Tm (look-back across sales tax, workers' comp, customs, CAM, and contractor rates to find overpayments the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (other side's audit will never surface.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 499.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (Q11-Q12) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 413.75 Tm (Get the fee percentage, billing trigger, and full scope in writing before any contingency firm touches your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 398.52 Tm (records.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 383.30 Tm (Lock the baseline from your own ledger and validate any third-party or payer data before accepting it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 368.07 Tm (Model every threshold, corridor, or tier before counting shared-savings cash, and reject metrics the paid) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 352.85 Tm (party cannot control.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 337.62 Tm (Set look-back windows by statute, extend them where an open audit allows, and demand source documents) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 322.40 Tm (before paying any true-up.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 307.17 Tm (Install a prevention control the day the refund lands so the same overpayment never recurs and a follow-on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 291.95 Tm (audit runs smoothly.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 269.72 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 238.07 Tm (Name: contingency_engagement_terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 222.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 207.62 Tm (Prompt: Record the proposed engagement's fee percentage, what triggers billing, and the scope of work the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 192.40 Tm (firm performs. Confirm whether the firm handles everything from identification to check in hand, and whether) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 177.17 Tm (any cost is owed when nothing is recovered.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 161.95 Tm (Example: The sales tax reverse-audit firm confirms in writing that it does 100 percent of the work from) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 146.72 Tm (identification to check in hand on a 100 percent contingent basis [PM Business Advisors - ePf76grjr8U @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 131.50 Tm (00:01:32]. Aaron Hall's warning that contingency lawyers look out for themselves first is the reason the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 116.27 Tm (scope and fee trigger are written out line by line.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 101.05 Tm (Name: baseline_definition) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 85.82 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 70.60 Tm (Prompt: Define the baseline against which savings or recoveries will be measured. Name the data source,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (other side's audit will never surface. [USA Senior Laws Guide - LopTSxbolHY @ 00:11:48] [VMuMGmjYplc) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 506.27 Tm (@ 00:22:59]) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 484.05 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 452.40 Tm (Q11-Q12) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 430.17 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 398.52 Tm (Get the fee percentage, billing trigger, and full scope in writing before any contingency firm touches your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 383.30 Tm (records.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 368.07 Tm (Lock the baseline from your own ledger and validate any third-party or payer data before accepting it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 352.85 Tm (Model every threshold, corridor, or tier before counting shared-savings cash, and reject metrics the paid) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 337.62 Tm (party cannot control.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 322.40 Tm (Set look-back windows by statute, extend them where an open audit allows, and demand source documents) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 307.17 Tm (before paying any true-up.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 291.95 Tm (Install a prevention control the day the refund lands so the same overpayment never recurs and a follow-on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 276.72 Tm (audit runs smoothly.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 254.50 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 222.85 Tm (Name: contingency_engagement_terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 207.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 192.40 Tm (Prompt: Record the proposed engagement's fee percentage, what triggers billing, and the scope of work the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 177.17 Tm (firm performs. Confirm whether the firm handles everything from identification to check in hand, and whether) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 161.95 Tm (any cost is owed when nothing is recovered.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 146.72 Tm (Example: The sales tax reverse-audit firm confirms in writing that it does 100 percent of the work from) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 131.50 Tm (identification to check in hand on a 100 percent contingent basis [PM Business Advisors - ePf76grjr8U @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 116.27 Tm (00:01:32]. Aaron Hall's warning that contingency lawyers look out for themselves first is the reason the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 101.05 Tm (scope and fee trigger are written out line by line.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 85.82 Tm (Name: baseline_definition) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 70.60 Tm (Type: textarea) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 22 of 85) Tj ET
 endstream
 endobj
@@ -967,53 +968,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R >>
 endobj
 51 0 obj
-<< /Length 5461 >>
+<< /Length 5523 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (the period it covers, who validated it, and whether any third-party or payer-supplied figures were checked) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (independently before being accepted as the starting point.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: The baseline is twelve months of invoiced spend pulled from the general ledger, then) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (cross-checked with operational staff before the contingency firm starts. Payer and vendor data are never) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (taken at face value, echoing Forster's rule: do not just trust the data because the payer said so [Garrett) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Schmitt - UEDbkKJ-9Xk @ 00:18:12]. Benchmarks can be gamed [Health Affairs - Zzb5OKFwcbg @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (00:22:28].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: gainsharing_metric_design) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: If the arrangement shares savings with physicians or operating partners, describe each metric, who) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (controls it, and the payout structure. Record the share paid out, and show whether payouts use tiers or a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (single all-or-nothing threshold that could zero out.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: The physician share is capped at 50 percent, the ceiling Fredrikson's speakers would defend,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (versus a 75 percent deal they would not do [Fredrikson - VMuMGmjYplc @ 00:28:18]. On-time starts pay at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (85/90/95 percent tiers, because a single 90 percent trigger zeroed a $100,000 bonus at about 87 percent) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (after anesthesia and nursing delays [Fredrikson - VMuMGmjYplc @ 00:20:34].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: minimum_savings_threshold) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Identify any minimum savings rate, corridor, or floor that must be cleared before shared savings pay) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (out. Model expected savings against that threshold and state what portion, if any, flows back to your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (organization at the projected savings level.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Projected savings of 2.5 percent sit under the roughly 3 percent corridor, where the ACO gets 20) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (percent and CMS keeps 80 percent [Reyann Davis - EotsrYaUjUs @ 00:07:45]. No cash is counted yet,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (because about 160 participants in 2018 generated savings and received no check due to the minimum) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (savings rate [COPE Health Solutions - PDcTn9Sq3mg @ 00:21:31].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: contingency_plan_and_release_controls) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Document any operational contingency plan or contract contingency tied to this recovery effort.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Record where the plan lives, the date it was last reviewed and tested, and the conditions that must clear) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (before any contingency release is signed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: The supplier contingency plan moves out of email into the controlled document system and is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (reviewed within twelve months, since a 15-month-old, email-only plan drew a major nonconformance [IATF) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (16949 Auditing - 4-TMYIb48FA @ 00:04:38]. On the facility purchase, no full release is signed until) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (inspection, appraisal and loan conditions clear [Jeb Smith - HDpLh9uRXMo @ 00:21:54].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: reverse_audit_lookback) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Set the look-back window for your sales and use tax reverse audit. State the statute of limitations in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (each relevant state, note any open audit that extends the window, and list purchase categories most likely to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (contain overpaid tax.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: Most states in scope allow three years, one allows four, and an old audit still open in the third state) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (lets the review reach seven to ten years back [PM Business Advisors - ePf76grjr8U @ 00:00:30]. The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (look-back exists because state audits are pro state and agents do not weigh pro-taxpayer provisions [Carr,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Riggs & Ingram - HpOuVeLrWBs @ 00:00:42].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Define the baseline against which savings or recoveries will be measured. Name the data source,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (the period it covers, who validated it, and whether any third-party or payer-supplied figures were checked) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (independently before being accepted as the starting point.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: The baseline is twelve months of invoiced spend pulled from the general ledger, then) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (cross-checked with operational staff before the contingency firm starts. Payer and vendor data are never) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (taken at face value, echoing Forster's rule: do not just trust the data because the payer said so [Garrett) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Schmitt - UEDbkKJ-9Xk @ 00:18:12]. Benchmarks can be gamed [Health Affairs - Zzb5OKFwcbg @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (00:22:28].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: gainsharing_metric_design) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: If the arrangement shares savings with physicians or operating partners, describe each metric, who) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (controls it, and the payout structure. Record the share paid out, and show whether payouts use tiers or a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (single all-or-nothing threshold that could zero out.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: The physician share is capped at 50 percent, the ceiling Fredrikson's speakers would defend,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (versus a 75 percent deal they would not do [Fredrikson - VMuMGmjYplc @ 00:28:18]. On-time starts pay at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (85/90/95 percent tiers, because a single 90 percent trigger zeroed a $100,000 bonus at about 87 percent) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (after anesthesia and nursing delays [Fredrikson - VMuMGmjYplc @ 00:20:34].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: minimum_savings_threshold) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Identify any minimum savings rate, corridor, or floor that must be cleared before shared savings pay) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (out. Model expected savings against that threshold and state what portion, if any, flows back to your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (organization at the projected savings level.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Projected savings of 2.5 percent sit under the roughly 3 percent corridor, where the ACO gets 20) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (percent and CMS keeps 80 percent [Reyann Davis - EotsrYaUjUs @ 00:07:45]. No cash is counted yet,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (because about 160 participants in 2018 generated savings and received no check due to the minimum) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (savings rate [COPE Health Solutions - PDcTn9Sq3mg @ 00:21:31].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: contingency_plan_and_release_controls) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Document any operational contingency plan or contract contingency tied to this recovery effort.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Record where the plan lives, the date it was last reviewed and tested, and the conditions that must clear) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (before any contingency release is signed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: The supplier contingency plan moves out of email into the controlled document system and is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (reviewed within twelve months, since a 15-month-old, email-only plan drew a major nonconformance [IATF) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (16949 Auditing - 4-TMYIb48FA @ 00:04:38]. On the facility purchase, no full release is signed until) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (inspection, appraisal and loan conditions clear [Jeb Smith - HDpLh9uRXMo @ 00:21:54].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: reverse_audit_lookback) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: Set the look-back window for your sales and use tax reverse audit. State the statute of limitations in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (each relevant state, note any open audit that extends the window, and list purchase categories most likely to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (contain overpaid tax.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: Most states in scope allow three years, one allows four, and an old audit still open in the third state) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (lets the review reach seven to ten years back [PM Business Advisors - ePf76grjr8U @ 00:00:30]. The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (look-back exists because state audits are pro state and agents do not weigh pro-taxpayer provisions [Carr,) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 23 of 85) Tj ET
 endstream
 endobj
@@ -1021,51 +1022,51 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 53 0 R >>
 endobj
 53 0 obj
-<< /Length 5236 >>
+<< /Length 5180 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: workers_comp_and_customs_review) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: List the workers' compensation and customs items you will reexamine for overpayment. Note) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (classification codes, credits, and loss reporting for workers' comp, and for imports confirm that entry values,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (invoices, payments, weights, quantities, and dates line up before filing any refund.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Workers' comp review covers classification codes, credits and loss reporting over three years, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (scope behind a $190,000 Kentucky manufacturer recovery [Greg Walker - sM254iPKhSo @ 00:02:41].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Before any CAPE upload, the team adds 80 days to each liquidation date, confirms a US ACH account in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (ACE, and confirms no drawback on any entry line [Flexport - xtorVFI9g4c @ 00:47:05].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: cam_reconciliation_review) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Before paying any CAM reconciliation invoice, list the documents you will demand from the landlord) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (and the lease terms you will test. Note caps, exclusions, gross-up, and controllable-expense definitions, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (describe how you would handle an unusually large true-up.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: The tenant requests the general ledger, big-ticket invoices and controllable-expense definitions,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (then checks caps, exclusions and gross-up [Commercial Real Estate Escalations Made Simple -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (CWHu33HRBVY @ 00:01:42]. An extra $30,000 water main break in the true-up is negotiated into) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (repayment over several months rather than one bill [Coastline Equity - u1Y-WxOKXpc @ 00:09:18].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: rate_renegotiation_ask) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: For any contractor rate renegotiation, such as a FedEx CSA, record the exact dollar figure you will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (request and how it was built. Note the submission lead time, the tracking method for your unique) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (characteristics file, and any early-acceptance bonus at stake.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: The ask is an exact figure, like the $121,417.12 Route Consultant cites as proof of homework) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm ([Route Consultant - 39UxCZgtvHU @ 00:23:22]. Unique characteristics go out four to six months early) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (through a Google link that shows opens [Route Consultant - 39UxCZgtvHU @ 00:24:34]. Negotiating forfeits) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (nothing, since the 1 percent early-accept bonus rolls into rates [Route Consultant - -AnzYDP3LQw @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (00:04:13].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: post_recovery_controls) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Describe the controls you will install once the refund or savings lands so the same overpayment) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (does not recur. Name who owns each control, how purchases or invoices get checked going forward, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (how you would prepare for a follow-on audit.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Purchasing now asks the tax team whether a machine or new-vendor item is taxable before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (buying it [Cherry Bekaert - S7Qlojol4pE @ 00:09:00]. The refund file stays audit-ready, since that same) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (client was hit with an audit after the refund and it went smoothly [Cherry Bekaert - S7Qlojol4pE @ 00:05:53].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (The controller owns the check and reviews exceptions monthly.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 145.67 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (Do not sign any contingency engagement or pay any true-up until fee terms and scope are written, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 98.80 Tm (baseline is validated against your own ledger, every threshold and tier is modeled, look-back windows are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 83.57 Tm (set by statute, source documents are in hand, and a named owner holds each post-recovery control.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Riggs & Ingram - HpOuVeLrWBs @ 00:00:42].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: workers_comp_and_customs_review) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: List the workers' compensation and customs items you will reexamine for overpayment. Note) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (classification codes, credits, and loss reporting for workers' comp, and for imports confirm that entry values,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (invoices, payments, weights, quantities, and dates line up before filing any refund.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Workers' comp review covers classification codes, credits and loss reporting over three years, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (scope behind a $190,000 Kentucky manufacturer recovery [Greg Walker - sM254iPKhSo @ 00:02:41].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Before any CAPE upload, the team adds 80 days to each liquidation date, confirms a US ACH account in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (ACE, and confirms no drawback on any entry line [Flexport - xtorVFI9g4c @ 00:47:05].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: cam_reconciliation_review) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Before paying any CAM reconciliation invoice, list the documents you will demand from the landlord) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (and the lease terms you will test. Note caps, exclusions, gross-up, and controllable-expense definitions, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (describe how you would handle an unusually large true-up.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: The tenant requests the general ledger, big-ticket invoices and controllable-expense definitions,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (then checks caps, exclusions and gross-up [Commercial Real Estate Escalations Made Simple -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (CWHu33HRBVY @ 00:01:42]. An extra $30,000 water main break in the true-up is negotiated into) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (repayment over several months rather than one bill [Coastline Equity - u1Y-WxOKXpc @ 00:09:18].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: rate_renegotiation_ask) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: For any contractor rate renegotiation, such as a FedEx CSA, record the exact dollar figure you will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (request and how it was built. Note the submission lead time, the tracking method for your unique) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (characteristics file, and any early-acceptance bonus at stake.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: The ask is an exact figure, like the $121,417.12 Route Consultant cites as proof of homework) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm ([Route Consultant - 39UxCZgtvHU @ 00:23:22]. Unique characteristics go out four to six months early) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (through a Google link that shows opens [Route Consultant - 39UxCZgtvHU @ 00:24:34]. Negotiating forfeits) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (nothing, since the 1 percent early-accept bonus rolls into rates [Route Consultant - -AnzYDP3LQw @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (00:04:13].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: post_recovery_controls) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Describe the controls you will install once the refund or savings lands so the same overpayment) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (does not recur. Name who owns each control, how purchases or invoices get checked going forward, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (how you would prepare for a follow-on audit.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Purchasing now asks the tax team whether a machine or new-vendor item is taxable before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (buying it [Cherry Bekaert - S7Qlojol4pE @ 00:09:00]. The refund file stays audit-ready, since that same) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (client was hit with an audit after the refund and it went smoothly [Cherry Bekaert - S7Qlojol4pE @ 00:05:53].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (The controller owns the check and reviews exceptions monthly.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 130.45 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 98.80 Tm (Do not sign any contingency engagement or pay any true-up until fee terms and scope are written, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 83.57 Tm (baseline is validated against your own ledger, every threshold and tier is modeled, look-back windows are) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 24 of 85) Tj ET
 endstream
 endobj
@@ -1073,22 +1074,23 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 55 0 R >>
 endobj
 55 0 obj
-<< /Length 818 >>
+<< /Length 963 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 684.35 Tm ([ ] Action checklist not supplied.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 490.48 504.00 140.00 re S Q
-0.6 w 62.00 610.48 m 550.00 610.48 l S
-0.6 w 62.00 590.48 m 550.00 590.48 l S
-0.6 w 62.00 570.48 m 550.00 570.48 l S
-0.6 w 62.00 550.48 m 550.00 550.48 l S
-0.6 w 62.00 530.48 m 550.00 530.48 l S
-0.6 w 62.00 510.48 m 550.00 510.48 l S
-BT /F0 10 Tf 1 0 0 1 54.00 475.48 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 453.98 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (set by statute, source documents are in hand, and a named owner holds each post-recovery control.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 693.77 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 662.12 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 639.90 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 468.25 504.00 140.00 re S Q
+0.6 w 62.00 588.25 m 550.00 588.25 l S
+0.6 w 62.00 568.25 m 550.00 568.25 l S
+0.6 w 62.00 548.25 m 550.00 548.25 l S
+0.6 w 62.00 528.25 m 550.00 528.25 l S
+0.6 w 62.00 508.25 m 550.00 508.25 l S
+0.6 w 62.00 488.25 m 550.00 488.25 l S
+BT /F0 10 Tf 1 0 0 1 54.00 453.25 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 431.75 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 25 of 85) Tj ET
 endstream
 endobj
@@ -6139,592 +6141,592 @@ xref
 0000001209 00000 n 
 0000002071 00000 n 
 0000002217 00000 n 
-0000006212 00000 n 
-0000006360 00000 n 
-0000011904 00000 n 
-0000012052 00000 n 
-0000017155 00000 n 
-0000017303 00000 n 
-0000018172 00000 n 
-0000018320 00000 n 
-0000022157 00000 n 
-0000022305 00000 n 
-0000027800 00000 n 
-0000027948 00000 n 
-0000033006 00000 n 
-0000033154 00000 n 
-0000033877 00000 n 
-0000034025 00000 n 
-0000037938 00000 n 
-0000038086 00000 n 
-0000043598 00000 n 
-0000043746 00000 n 
-0000048989 00000 n 
-0000049137 00000 n 
-0000050007 00000 n 
-0000050155 00000 n 
-0000053808 00000 n 
-0000053956 00000 n 
-0000059495 00000 n 
-0000059643 00000 n 
-0000064764 00000 n 
-0000064912 00000 n 
-0000065782 00000 n 
-0000065930 00000 n 
-0000069605 00000 n 
-0000069753 00000 n 
-0000075288 00000 n 
-0000075436 00000 n 
-0000080411 00000 n 
-0000080559 00000 n 
-0000081429 00000 n 
-0000081577 00000 n 
-0000085236 00000 n 
-0000085384 00000 n 
-0000090898 00000 n 
-0000091046 00000 n 
-0000096335 00000 n 
-0000096483 00000 n 
-0000097353 00000 n 
-0000097528 00000 n 
-0000097704 00000 n 
-0000097879 00000 n 
-0000098055 00000 n 
-0000098230 00000 n 
-0000098406 00000 n 
-0000098606 00000 n 
-0000103573 00000 n 
-0000103749 00000 n 
-0000103926 00000 n 
-0000104102 00000 n 
-0000104279 00000 n 
-0000104455 00000 n 
-0000104632 00000 n 
-0000104806 00000 n 
-0000104981 00000 n 
-0000105195 00000 n 
-0000110560 00000 n 
-0000110735 00000 n 
-0000110911 00000 n 
-0000111086 00000 n 
-0000111262 00000 n 
-0000111438 00000 n 
-0000111615 00000 n 
-0000111815 00000 n 
-0000116938 00000 n 
-0000117114 00000 n 
-0000117291 00000 n 
-0000117467 00000 n 
-0000117644 00000 n 
-0000117819 00000 n 
-0000117995 00000 n 
-0000118167 00000 n 
-0000118340 00000 n 
-0000118554 00000 n 
-0000123879 00000 n 
-0000124054 00000 n 
-0000124230 00000 n 
-0000124405 00000 n 
-0000124581 00000 n 
-0000124758 00000 n 
-0000124936 00000 n 
-0000125136 00000 n 
-0000130198 00000 n 
-0000130374 00000 n 
-0000130551 00000 n 
-0000130728 00000 n 
-0000130906 00000 n 
-0000131083 00000 n 
-0000131261 00000 n 
-0000131435 00000 n 
-0000131651 00000 n 
-0000136878 00000 n 
-0000137055 00000 n 
-0000137232 00000 n 
-0000137410 00000 n 
-0000137586 00000 n 
-0000137763 00000 n 
-0000137940 00000 n 
-0000138118 00000 n 
-0000138334 00000 n 
-0000143679 00000 n 
-0000143855 00000 n 
-0000144032 00000 n 
-0000144209 00000 n 
-0000144387 00000 n 
-0000144563 00000 n 
-0000144740 00000 n 
-0000144916 00000 n 
-0000145092 00000 n 
-0000145316 00000 n 
-0000150438 00000 n 
-0000150614 00000 n 
-0000150791 00000 n 
-0000150968 00000 n 
-0000151146 00000 n 
-0000151323 00000 n 
-0000151501 00000 n 
-0000151709 00000 n 
-0000157065 00000 n 
-0000157242 00000 n 
-0000157420 00000 n 
-0000157598 00000 n 
-0000157777 00000 n 
-0000157953 00000 n 
-0000158130 00000 n 
-0000158338 00000 n 
-0000163698 00000 n 
-0000163874 00000 n 
-0000164051 00000 n 
-0000164227 00000 n 
-0000164404 00000 n 
-0000164581 00000 n 
-0000164759 00000 n 
-0000164936 00000 n 
-0000165114 00000 n 
-0000165338 00000 n 
-0000170523 00000 n 
-0000170700 00000 n 
-0000170878 00000 n 
-0000171056 00000 n 
-0000171235 00000 n 
-0000171413 00000 n 
-0000171592 00000 n 
-0000171769 00000 n 
-0000171947 00000 n 
-0000172171 00000 n 
-0000177138 00000 n 
-0000177315 00000 n 
-0000177493 00000 n 
-0000177671 00000 n 
-0000177850 00000 n 
-0000178027 00000 n 
-0000178205 00000 n 
-0000178382 00000 n 
-0000178559 00000 n 
-0000178783 00000 n 
-0000184042 00000 n 
-0000184218 00000 n 
-0000184395 00000 n 
-0000184571 00000 n 
-0000184748 00000 n 
-0000184925 00000 n 
-0000185103 00000 n 
-0000185311 00000 n 
-0000190348 00000 n 
-0000190525 00000 n 
-0000190703 00000 n 
-0000190880 00000 n 
-0000191058 00000 n 
-0000191234 00000 n 
-0000191411 00000 n 
-0000191588 00000 n 
-0000191766 00000 n 
-0000191990 00000 n 
-0000197133 00000 n 
-0000197309 00000 n 
-0000197486 00000 n 
-0000197661 00000 n 
-0000197837 00000 n 
-0000198014 00000 n 
-0000198192 00000 n 
-0000198400 00000 n 
-0000203710 00000 n 
-0000203886 00000 n 
-0000204063 00000 n 
-0000204240 00000 n 
-0000204418 00000 n 
-0000204595 00000 n 
-0000204773 00000 n 
-0000204981 00000 n 
-0000210384 00000 n 
-0000210561 00000 n 
-0000210739 00000 n 
-0000210915 00000 n 
-0000211092 00000 n 
-0000211269 00000 n 
-0000211447 00000 n 
-0000211624 00000 n 
-0000211802 00000 n 
-0000212026 00000 n 
-0000217231 00000 n 
-0000217407 00000 n 
-0000217584 00000 n 
-0000217760 00000 n 
-0000217937 00000 n 
-0000218114 00000 n 
-0000218292 00000 n 
-0000218500 00000 n 
-0000223622 00000 n 
-0000223798 00000 n 
-0000223975 00000 n 
-0000224151 00000 n 
-0000224328 00000 n 
-0000224504 00000 n 
-0000224681 00000 n 
-0000224857 00000 n 
-0000225034 00000 n 
-0000225258 00000 n 
-0000230259 00000 n 
-0000230436 00000 n 
-0000230614 00000 n 
-0000230791 00000 n 
-0000230969 00000 n 
-0000231146 00000 n 
-0000231324 00000 n 
-0000231501 00000 n 
-0000231679 00000 n 
-0000231903 00000 n 
-0000236849 00000 n 
-0000237026 00000 n 
-0000237204 00000 n 
-0000237381 00000 n 
-0000237559 00000 n 
-0000237736 00000 n 
-0000237914 00000 n 
-0000238090 00000 n 
-0000238266 00000 n 
-0000238490 00000 n 
-0000243887 00000 n 
-0000244064 00000 n 
-0000244242 00000 n 
-0000244419 00000 n 
-0000244597 00000 n 
-0000244774 00000 n 
-0000244952 00000 n 
-0000245160 00000 n 
-0000250137 00000 n 
-0000250313 00000 n 
-0000250490 00000 n 
-0000250665 00000 n 
-0000250841 00000 n 
-0000251018 00000 n 
-0000251196 00000 n 
-0000251374 00000 n 
-0000251553 00000 n 
-0000251777 00000 n 
-0000256883 00000 n 
-0000257061 00000 n 
-0000257240 00000 n 
-0000257417 00000 n 
-0000257595 00000 n 
-0000257772 00000 n 
-0000257950 00000 n 
-0000258158 00000 n 
-0000263505 00000 n 
-0000263681 00000 n 
-0000263858 00000 n 
-0000264034 00000 n 
-0000264211 00000 n 
-0000264388 00000 n 
-0000264566 00000 n 
-0000264743 00000 n 
-0000264921 00000 n 
-0000265145 00000 n 
-0000270763 00000 n 
-0000270940 00000 n 
-0000271118 00000 n 
-0000271296 00000 n 
-0000271475 00000 n 
-0000271653 00000 n 
-0000271832 00000 n 
-0000272040 00000 n 
-0000277360 00000 n 
-0000277536 00000 n 
-0000277713 00000 n 
-0000277890 00000 n 
-0000278068 00000 n 
-0000278245 00000 n 
-0000278423 00000 n 
-0000278601 00000 n 
-0000278780 00000 n 
-0000279004 00000 n 
-0000284411 00000 n 
-0000284589 00000 n 
-0000284768 00000 n 
-0000284945 00000 n 
-0000285123 00000 n 
-0000285299 00000 n 
-0000285476 00000 n 
-0000285684 00000 n 
-0000291167 00000 n 
-0000291343 00000 n 
-0000291520 00000 n 
-0000291697 00000 n 
-0000291875 00000 n 
-0000292052 00000 n 
-0000292230 00000 n 
-0000292408 00000 n 
-0000292586 00000 n 
-0000292810 00000 n 
-0000297782 00000 n 
-0000297960 00000 n 
-0000298139 00000 n 
-0000298316 00000 n 
-0000298494 00000 n 
-0000298670 00000 n 
-0000298847 00000 n 
-0000299055 00000 n 
-0000304386 00000 n 
-0000304563 00000 n 
-0000304741 00000 n 
-0000304918 00000 n 
-0000305096 00000 n 
-0000305273 00000 n 
-0000305451 00000 n 
-0000305629 00000 n 
-0000305808 00000 n 
-0000306032 00000 n 
-0000311293 00000 n 
-0000311471 00000 n 
-0000311650 00000 n 
-0000311828 00000 n 
-0000312007 00000 n 
-0000312184 00000 n 
-0000312362 00000 n 
-0000312538 00000 n 
-0000312714 00000 n 
-0000312938 00000 n 
-0000318198 00000 n 
-0000318375 00000 n 
-0000318553 00000 n 
-0000318729 00000 n 
-0000318906 00000 n 
-0000319083 00000 n 
-0000319261 00000 n 
-0000319469 00000 n 
-0000324452 00000 n 
-0000324629 00000 n 
-0000324807 00000 n 
-0000324984 00000 n 
-0000325162 00000 n 
-0000325339 00000 n 
-0000325517 00000 n 
-0000325693 00000 n 
-0000325869 00000 n 
-0000326093 00000 n 
-0000331289 00000 n 
-0000331466 00000 n 
-0000331644 00000 n 
-0000331821 00000 n 
-0000331999 00000 n 
-0000332176 00000 n 
-0000332354 00000 n 
-0000332562 00000 n 
-0000337981 00000 n 
-0000338157 00000 n 
-0000338334 00000 n 
-0000338511 00000 n 
-0000338689 00000 n 
-0000338866 00000 n 
-0000339044 00000 n 
-0000339220 00000 n 
-0000339396 00000 n 
-0000339620 00000 n 
-0000345084 00000 n 
-0000345261 00000 n 
-0000345439 00000 n 
-0000345616 00000 n 
-0000345794 00000 n 
-0000345971 00000 n 
-0000346149 00000 n 
-0000346357 00000 n 
-0000351827 00000 n 
-0000352004 00000 n 
-0000352182 00000 n 
-0000352358 00000 n 
-0000352535 00000 n 
-0000352712 00000 n 
-0000352890 00000 n 
-0000353065 00000 n 
-0000353281 00000 n 
-0000358431 00000 n 
-0000358609 00000 n 
-0000358786 00000 n 
-0000358964 00000 n 
-0000359140 00000 n 
-0000359317 00000 n 
-0000359494 00000 n 
-0000359671 00000 n 
-0000359887 00000 n 
-0000365163 00000 n 
-0000365339 00000 n 
-0000365516 00000 n 
-0000365692 00000 n 
-0000365869 00000 n 
-0000366046 00000 n 
-0000366224 00000 n 
-0000366432 00000 n 
-0000371694 00000 n 
-0000371871 00000 n 
-0000372049 00000 n 
-0000372225 00000 n 
-0000372402 00000 n 
-0000372578 00000 n 
-0000372755 00000 n 
-0000372931 00000 n 
-0000373107 00000 n 
-0000373331 00000 n 
-0000378546 00000 n 
-0000378723 00000 n 
-0000378901 00000 n 
-0000379078 00000 n 
-0000379256 00000 n 
-0000379433 00000 n 
-0000379611 00000 n 
-0000379819 00000 n 
-0000385308 00000 n 
-0000385485 00000 n 
-0000385663 00000 n 
-0000385840 00000 n 
-0000386018 00000 n 
-0000386195 00000 n 
-0000386373 00000 n 
-0000386551 00000 n 
-0000386730 00000 n 
-0000386954 00000 n 
-0000392310 00000 n 
-0000392487 00000 n 
-0000392665 00000 n 
-0000392841 00000 n 
-0000393018 00000 n 
-0000393195 00000 n 
-0000393373 00000 n 
-0000393581 00000 n 
-0000398875 00000 n 
-0000399052 00000 n 
-0000399230 00000 n 
-0000399408 00000 n 
-0000399587 00000 n 
-0000399765 00000 n 
-0000399944 00000 n 
-0000400121 00000 n 
-0000400298 00000 n 
-0000400522 00000 n 
-0000405666 00000 n 
-0000405843 00000 n 
-0000406021 00000 n 
-0000406198 00000 n 
-0000406376 00000 n 
-0000406553 00000 n 
-0000406731 00000 n 
-0000406939 00000 n 
-0000411856 00000 n 
-0000412033 00000 n 
-0000412211 00000 n 
-0000412387 00000 n 
-0000412564 00000 n 
-0000412741 00000 n 
-0000412919 00000 n 
-0000413096 00000 n 
-0000413274 00000 n 
-0000413498 00000 n 
-0000418771 00000 n 
-0000418948 00000 n 
-0000419126 00000 n 
-0000419303 00000 n 
-0000419481 00000 n 
-0000419659 00000 n 
-0000419838 00000 n 
-0000420016 00000 n 
-0000420195 00000 n 
-0000420419 00000 n 
-0000425673 00000 n 
-0000425849 00000 n 
-0000426026 00000 n 
-0000426203 00000 n 
-0000426381 00000 n 
-0000426559 00000 n 
-0000426738 00000 n 
-0000426913 00000 n 
-0000427089 00000 n 
-0000427313 00000 n 
-0000432534 00000 n 
-0000432712 00000 n 
-0000432891 00000 n 
-0000433068 00000 n 
-0000433246 00000 n 
-0000433424 00000 n 
-0000433603 00000 n 
-0000433811 00000 n 
-0000438879 00000 n 
-0000439057 00000 n 
-0000439236 00000 n 
-0000439413 00000 n 
-0000439591 00000 n 
-0000439769 00000 n 
-0000439948 00000 n 
-0000440125 00000 n 
-0000440303 00000 n 
-0000440527 00000 n 
-0000445777 00000 n 
-0000445955 00000 n 
-0000446134 00000 n 
-0000446311 00000 n 
-0000446489 00000 n 
-0000446666 00000 n 
-0000446844 00000 n 
-0000447052 00000 n 
-0000452253 00000 n 
-0000452429 00000 n 
-0000452606 00000 n 
-0000452783 00000 n 
-0000452961 00000 n 
-0000453137 00000 n 
-0000453314 00000 n 
-0000453490 00000 n 
-0000453667 00000 n 
-0000453891 00000 n 
-0000458840 00000 n 
-0000459016 00000 n 
-0000459193 00000 n 
-0000459369 00000 n 
-0000459546 00000 n 
-0000459723 00000 n 
-0000459901 00000 n 
-0000460109 00000 n 
-0000465433 00000 n 
-0000465609 00000 n 
-0000465786 00000 n 
-0000465962 00000 n 
-0000466139 00000 n 
-0000466317 00000 n 
-0000466496 00000 n 
-0000466674 00000 n 
-0000466853 00000 n 
-0000467077 00000 n 
-0000472560 00000 n 
-0000472737 00000 n 
-0000472915 00000 n 
-0000473092 00000 n 
-0000473270 00000 n 
-0000473447 00000 n 
-0000473625 00000 n 
-0000473833 00000 n 
-0000479207 00000 n 
-0000479384 00000 n 
-0000479562 00000 n 
-0000479739 00000 n 
-0000479917 00000 n 
-0000480094 00000 n 
-0000480272 00000 n 
-0000480449 00000 n 
-0000480627 00000 n 
-0000480851 00000 n 
-0000486165 00000 n 
-0000486341 00000 n 
-0000486518 00000 n 
-0000486696 00000 n 
-0000486875 00000 n 
-0000487052 00000 n 
-0000487230 00000 n 
-0000487438 00000 n 
-0000492735 00000 n 
-0000492912 00000 n 
-0000493090 00000 n 
-0000493266 00000 n 
+0000006185 00000 n 
+0000006333 00000 n 
+0000011947 00000 n 
+0000012095 00000 n 
+0000017275 00000 n 
+0000017423 00000 n 
+0000018292 00000 n 
+0000018440 00000 n 
+0000022302 00000 n 
+0000022450 00000 n 
+0000027945 00000 n 
+0000028093 00000 n 
+0000033151 00000 n 
+0000033299 00000 n 
+0000034022 00000 n 
+0000034170 00000 n 
+0000038123 00000 n 
+0000038271 00000 n 
+0000043783 00000 n 
+0000043931 00000 n 
+0000049174 00000 n 
+0000049322 00000 n 
+0000050192 00000 n 
+0000050340 00000 n 
+0000054018 00000 n 
+0000054166 00000 n 
+0000059705 00000 n 
+0000059853 00000 n 
+0000064974 00000 n 
+0000065122 00000 n 
+0000065992 00000 n 
+0000066140 00000 n 
+0000069855 00000 n 
+0000070003 00000 n 
+0000075538 00000 n 
+0000075686 00000 n 
+0000080661 00000 n 
+0000080809 00000 n 
+0000081679 00000 n 
+0000081827 00000 n 
+0000085456 00000 n 
+0000085604 00000 n 
+0000091180 00000 n 
+0000091328 00000 n 
+0000096561 00000 n 
+0000096709 00000 n 
+0000097724 00000 n 
+0000097899 00000 n 
+0000098075 00000 n 
+0000098250 00000 n 
+0000098426 00000 n 
+0000098601 00000 n 
+0000098777 00000 n 
+0000098977 00000 n 
+0000103944 00000 n 
+0000104120 00000 n 
+0000104297 00000 n 
+0000104473 00000 n 
+0000104650 00000 n 
+0000104826 00000 n 
+0000105003 00000 n 
+0000105177 00000 n 
+0000105352 00000 n 
+0000105566 00000 n 
+0000110931 00000 n 
+0000111106 00000 n 
+0000111282 00000 n 
+0000111457 00000 n 
+0000111633 00000 n 
+0000111809 00000 n 
+0000111986 00000 n 
+0000112186 00000 n 
+0000117309 00000 n 
+0000117485 00000 n 
+0000117662 00000 n 
+0000117838 00000 n 
+0000118015 00000 n 
+0000118190 00000 n 
+0000118366 00000 n 
+0000118538 00000 n 
+0000118711 00000 n 
+0000118925 00000 n 
+0000124250 00000 n 
+0000124425 00000 n 
+0000124601 00000 n 
+0000124776 00000 n 
+0000124952 00000 n 
+0000125129 00000 n 
+0000125307 00000 n 
+0000125507 00000 n 
+0000130569 00000 n 
+0000130745 00000 n 
+0000130922 00000 n 
+0000131099 00000 n 
+0000131277 00000 n 
+0000131454 00000 n 
+0000131632 00000 n 
+0000131806 00000 n 
+0000132022 00000 n 
+0000137249 00000 n 
+0000137426 00000 n 
+0000137603 00000 n 
+0000137781 00000 n 
+0000137957 00000 n 
+0000138134 00000 n 
+0000138311 00000 n 
+0000138489 00000 n 
+0000138705 00000 n 
+0000144050 00000 n 
+0000144226 00000 n 
+0000144403 00000 n 
+0000144580 00000 n 
+0000144758 00000 n 
+0000144934 00000 n 
+0000145111 00000 n 
+0000145287 00000 n 
+0000145463 00000 n 
+0000145687 00000 n 
+0000150809 00000 n 
+0000150985 00000 n 
+0000151162 00000 n 
+0000151339 00000 n 
+0000151517 00000 n 
+0000151694 00000 n 
+0000151872 00000 n 
+0000152080 00000 n 
+0000157436 00000 n 
+0000157613 00000 n 
+0000157791 00000 n 
+0000157969 00000 n 
+0000158148 00000 n 
+0000158324 00000 n 
+0000158501 00000 n 
+0000158709 00000 n 
+0000164069 00000 n 
+0000164245 00000 n 
+0000164422 00000 n 
+0000164598 00000 n 
+0000164775 00000 n 
+0000164952 00000 n 
+0000165130 00000 n 
+0000165307 00000 n 
+0000165485 00000 n 
+0000165709 00000 n 
+0000170894 00000 n 
+0000171071 00000 n 
+0000171249 00000 n 
+0000171427 00000 n 
+0000171606 00000 n 
+0000171784 00000 n 
+0000171963 00000 n 
+0000172140 00000 n 
+0000172318 00000 n 
+0000172542 00000 n 
+0000177509 00000 n 
+0000177686 00000 n 
+0000177864 00000 n 
+0000178042 00000 n 
+0000178221 00000 n 
+0000178398 00000 n 
+0000178576 00000 n 
+0000178753 00000 n 
+0000178930 00000 n 
+0000179154 00000 n 
+0000184413 00000 n 
+0000184589 00000 n 
+0000184766 00000 n 
+0000184942 00000 n 
+0000185119 00000 n 
+0000185296 00000 n 
+0000185474 00000 n 
+0000185682 00000 n 
+0000190719 00000 n 
+0000190896 00000 n 
+0000191074 00000 n 
+0000191251 00000 n 
+0000191429 00000 n 
+0000191605 00000 n 
+0000191782 00000 n 
+0000191959 00000 n 
+0000192137 00000 n 
+0000192361 00000 n 
+0000197504 00000 n 
+0000197680 00000 n 
+0000197857 00000 n 
+0000198032 00000 n 
+0000198208 00000 n 
+0000198385 00000 n 
+0000198563 00000 n 
+0000198771 00000 n 
+0000204081 00000 n 
+0000204257 00000 n 
+0000204434 00000 n 
+0000204611 00000 n 
+0000204789 00000 n 
+0000204966 00000 n 
+0000205144 00000 n 
+0000205352 00000 n 
+0000210755 00000 n 
+0000210932 00000 n 
+0000211110 00000 n 
+0000211286 00000 n 
+0000211463 00000 n 
+0000211640 00000 n 
+0000211818 00000 n 
+0000211995 00000 n 
+0000212173 00000 n 
+0000212397 00000 n 
+0000217602 00000 n 
+0000217778 00000 n 
+0000217955 00000 n 
+0000218131 00000 n 
+0000218308 00000 n 
+0000218485 00000 n 
+0000218663 00000 n 
+0000218871 00000 n 
+0000223993 00000 n 
+0000224169 00000 n 
+0000224346 00000 n 
+0000224522 00000 n 
+0000224699 00000 n 
+0000224875 00000 n 
+0000225052 00000 n 
+0000225228 00000 n 
+0000225405 00000 n 
+0000225629 00000 n 
+0000230630 00000 n 
+0000230807 00000 n 
+0000230985 00000 n 
+0000231162 00000 n 
+0000231340 00000 n 
+0000231517 00000 n 
+0000231695 00000 n 
+0000231872 00000 n 
+0000232050 00000 n 
+0000232274 00000 n 
+0000237220 00000 n 
+0000237397 00000 n 
+0000237575 00000 n 
+0000237752 00000 n 
+0000237930 00000 n 
+0000238107 00000 n 
+0000238285 00000 n 
+0000238461 00000 n 
+0000238637 00000 n 
+0000238861 00000 n 
+0000244258 00000 n 
+0000244435 00000 n 
+0000244613 00000 n 
+0000244790 00000 n 
+0000244968 00000 n 
+0000245145 00000 n 
+0000245323 00000 n 
+0000245531 00000 n 
+0000250508 00000 n 
+0000250684 00000 n 
+0000250861 00000 n 
+0000251036 00000 n 
+0000251212 00000 n 
+0000251389 00000 n 
+0000251567 00000 n 
+0000251745 00000 n 
+0000251924 00000 n 
+0000252148 00000 n 
+0000257254 00000 n 
+0000257432 00000 n 
+0000257611 00000 n 
+0000257788 00000 n 
+0000257966 00000 n 
+0000258143 00000 n 
+0000258321 00000 n 
+0000258529 00000 n 
+0000263876 00000 n 
+0000264052 00000 n 
+0000264229 00000 n 
+0000264405 00000 n 
+0000264582 00000 n 
+0000264759 00000 n 
+0000264937 00000 n 
+0000265114 00000 n 
+0000265292 00000 n 
+0000265516 00000 n 
+0000271134 00000 n 
+0000271311 00000 n 
+0000271489 00000 n 
+0000271667 00000 n 
+0000271846 00000 n 
+0000272024 00000 n 
+0000272203 00000 n 
+0000272411 00000 n 
+0000277731 00000 n 
+0000277907 00000 n 
+0000278084 00000 n 
+0000278261 00000 n 
+0000278439 00000 n 
+0000278616 00000 n 
+0000278794 00000 n 
+0000278972 00000 n 
+0000279151 00000 n 
+0000279375 00000 n 
+0000284782 00000 n 
+0000284960 00000 n 
+0000285139 00000 n 
+0000285316 00000 n 
+0000285494 00000 n 
+0000285670 00000 n 
+0000285847 00000 n 
+0000286055 00000 n 
+0000291538 00000 n 
+0000291714 00000 n 
+0000291891 00000 n 
+0000292068 00000 n 
+0000292246 00000 n 
+0000292423 00000 n 
+0000292601 00000 n 
+0000292779 00000 n 
+0000292957 00000 n 
+0000293181 00000 n 
+0000298153 00000 n 
+0000298331 00000 n 
+0000298510 00000 n 
+0000298687 00000 n 
+0000298865 00000 n 
+0000299041 00000 n 
+0000299218 00000 n 
+0000299426 00000 n 
+0000304757 00000 n 
+0000304934 00000 n 
+0000305112 00000 n 
+0000305289 00000 n 
+0000305467 00000 n 
+0000305644 00000 n 
+0000305822 00000 n 
+0000306000 00000 n 
+0000306179 00000 n 
+0000306403 00000 n 
+0000311664 00000 n 
+0000311842 00000 n 
+0000312021 00000 n 
+0000312199 00000 n 
+0000312378 00000 n 
+0000312555 00000 n 
+0000312733 00000 n 
+0000312909 00000 n 
+0000313085 00000 n 
+0000313309 00000 n 
+0000318569 00000 n 
+0000318746 00000 n 
+0000318924 00000 n 
+0000319100 00000 n 
+0000319277 00000 n 
+0000319454 00000 n 
+0000319632 00000 n 
+0000319840 00000 n 
+0000324823 00000 n 
+0000325000 00000 n 
+0000325178 00000 n 
+0000325355 00000 n 
+0000325533 00000 n 
+0000325710 00000 n 
+0000325888 00000 n 
+0000326064 00000 n 
+0000326240 00000 n 
+0000326464 00000 n 
+0000331660 00000 n 
+0000331837 00000 n 
+0000332015 00000 n 
+0000332192 00000 n 
+0000332370 00000 n 
+0000332547 00000 n 
+0000332725 00000 n 
+0000332933 00000 n 
+0000338352 00000 n 
+0000338528 00000 n 
+0000338705 00000 n 
+0000338882 00000 n 
+0000339060 00000 n 
+0000339237 00000 n 
+0000339415 00000 n 
+0000339591 00000 n 
+0000339767 00000 n 
+0000339991 00000 n 
+0000345455 00000 n 
+0000345632 00000 n 
+0000345810 00000 n 
+0000345987 00000 n 
+0000346165 00000 n 
+0000346342 00000 n 
+0000346520 00000 n 
+0000346728 00000 n 
+0000352198 00000 n 
+0000352375 00000 n 
+0000352553 00000 n 
+0000352729 00000 n 
+0000352906 00000 n 
+0000353083 00000 n 
+0000353261 00000 n 
+0000353436 00000 n 
+0000353652 00000 n 
+0000358802 00000 n 
+0000358980 00000 n 
+0000359157 00000 n 
+0000359335 00000 n 
+0000359511 00000 n 
+0000359688 00000 n 
+0000359865 00000 n 
+0000360042 00000 n 
+0000360258 00000 n 
+0000365534 00000 n 
+0000365710 00000 n 
+0000365887 00000 n 
+0000366063 00000 n 
+0000366240 00000 n 
+0000366417 00000 n 
+0000366595 00000 n 
+0000366803 00000 n 
+0000372065 00000 n 
+0000372242 00000 n 
+0000372420 00000 n 
+0000372596 00000 n 
+0000372773 00000 n 
+0000372949 00000 n 
+0000373126 00000 n 
+0000373302 00000 n 
+0000373478 00000 n 
+0000373702 00000 n 
+0000378917 00000 n 
+0000379094 00000 n 
+0000379272 00000 n 
+0000379449 00000 n 
+0000379627 00000 n 
+0000379804 00000 n 
+0000379982 00000 n 
+0000380190 00000 n 
+0000385679 00000 n 
+0000385856 00000 n 
+0000386034 00000 n 
+0000386211 00000 n 
+0000386389 00000 n 
+0000386566 00000 n 
+0000386744 00000 n 
+0000386922 00000 n 
+0000387101 00000 n 
+0000387325 00000 n 
+0000392681 00000 n 
+0000392858 00000 n 
+0000393036 00000 n 
+0000393212 00000 n 
+0000393389 00000 n 
+0000393566 00000 n 
+0000393744 00000 n 
+0000393952 00000 n 
+0000399246 00000 n 
+0000399423 00000 n 
+0000399601 00000 n 
+0000399779 00000 n 
+0000399958 00000 n 
+0000400136 00000 n 
+0000400315 00000 n 
+0000400492 00000 n 
+0000400669 00000 n 
+0000400893 00000 n 
+0000406037 00000 n 
+0000406214 00000 n 
+0000406392 00000 n 
+0000406569 00000 n 
+0000406747 00000 n 
+0000406924 00000 n 
+0000407102 00000 n 
+0000407310 00000 n 
+0000412227 00000 n 
+0000412404 00000 n 
+0000412582 00000 n 
+0000412758 00000 n 
+0000412935 00000 n 
+0000413112 00000 n 
+0000413290 00000 n 
+0000413467 00000 n 
+0000413645 00000 n 
+0000413869 00000 n 
+0000419142 00000 n 
+0000419319 00000 n 
+0000419497 00000 n 
+0000419674 00000 n 
+0000419852 00000 n 
+0000420030 00000 n 
+0000420209 00000 n 
+0000420387 00000 n 
+0000420566 00000 n 
+0000420790 00000 n 
+0000426044 00000 n 
+0000426220 00000 n 
+0000426397 00000 n 
+0000426574 00000 n 
+0000426752 00000 n 
+0000426930 00000 n 
+0000427109 00000 n 
+0000427284 00000 n 
+0000427460 00000 n 
+0000427684 00000 n 
+0000432905 00000 n 
+0000433083 00000 n 
+0000433262 00000 n 
+0000433439 00000 n 
+0000433617 00000 n 
+0000433795 00000 n 
+0000433974 00000 n 
+0000434182 00000 n 
+0000439250 00000 n 
+0000439428 00000 n 
+0000439607 00000 n 
+0000439784 00000 n 
+0000439962 00000 n 
+0000440140 00000 n 
+0000440319 00000 n 
+0000440496 00000 n 
+0000440674 00000 n 
+0000440898 00000 n 
+0000446148 00000 n 
+0000446326 00000 n 
+0000446505 00000 n 
+0000446682 00000 n 
+0000446860 00000 n 
+0000447037 00000 n 
+0000447215 00000 n 
+0000447423 00000 n 
+0000452624 00000 n 
+0000452800 00000 n 
+0000452977 00000 n 
+0000453154 00000 n 
+0000453332 00000 n 
+0000453508 00000 n 
+0000453685 00000 n 
+0000453861 00000 n 
+0000454038 00000 n 
+0000454262 00000 n 
+0000459211 00000 n 
+0000459387 00000 n 
+0000459564 00000 n 
+0000459740 00000 n 
+0000459917 00000 n 
+0000460094 00000 n 
+0000460272 00000 n 
+0000460480 00000 n 
+0000465804 00000 n 
+0000465980 00000 n 
+0000466157 00000 n 
+0000466333 00000 n 
+0000466510 00000 n 
+0000466688 00000 n 
+0000466867 00000 n 
+0000467045 00000 n 
+0000467224 00000 n 
+0000467448 00000 n 
+0000472931 00000 n 
+0000473108 00000 n 
+0000473286 00000 n 
+0000473463 00000 n 
+0000473641 00000 n 
+0000473818 00000 n 
+0000473996 00000 n 
+0000474204 00000 n 
+0000479578 00000 n 
+0000479755 00000 n 
+0000479933 00000 n 
+0000480110 00000 n 
+0000480288 00000 n 
+0000480465 00000 n 
+0000480643 00000 n 
+0000480820 00000 n 
+0000480998 00000 n 
+0000481222 00000 n 
+0000486536 00000 n 
+0000486712 00000 n 
+0000486889 00000 n 
+0000487067 00000 n 
+0000487246 00000 n 
+0000487423 00000 n 
+0000487601 00000 n 
+0000487809 00000 n 
+0000493106 00000 n 
+0000493283 00000 n 
+0000493461 00000 n 
+0000493637 00000 n 
 trailer
 << /Size 594 /Root 1 0 R >>
 startxref
-494100
+494471
 %%EOF

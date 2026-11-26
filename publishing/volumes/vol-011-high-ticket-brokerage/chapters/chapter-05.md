@@ -29,13 +29,13 @@ Two more consensus points separate pros from victims. First, an NCNDA is a shiel
 
 | Consensus Point | What Practitioners Require | Why It Matters | Expert Source |
 | --- | --- | --- | --- |
-| A plain NDA leaves a circumvention loophole open | Pair confidentiality with an explicit don't-do-my-stuff-without-me non-circumvention clause | The counterparty can cut you out without telling anyone anything | Attorney Nancy Greene ([FOUV15TeRLY @ 00:00:42]) |
-| Every party must be clearly identified and verified | Client information sheet or KYC plus valid government-issued photo identification | Courts do not enforce agreements where parties cannot be identified | Trade Base Hub ([yrJW_zsMUXM @ 00:00:33]) |
-| Signatory authority is confirmed before anyone signs anything | Power of attorney or right of signature for the named company | Verify who is signing and whether they are actually authorized | IXH TRADING Academy ([5VMFuBur4kI @ 00:02:03]) |
-| Scope names a specific opportunity, never generic language | Defined deal or formal annexure updated and executed by all parties | Vague, non-descriptive opportunities are rarely enforceable by any court | Trade Base Hub ([yrJW_zsMUXM @ 00:00:50]) |
-| The NCNDA never replaces a commission or fee agreement | Separate fee protection agreement securing the intermediary's commission in writing | NCNDAs protect relationships but do not define payment or services | IXH TRADING Academy ([5VMFuBur4kI @ 00:02:39]) |
-| ICC 400, 500, or 600 references mark a fake document | Use only ICC publication 769 bought from the ICC bookstore | Fake versions will not be enforced or arbitrated by the ICC | Brufokes African Foods Export Ltd ([suL1t0XynNw @ 00:00:42]) |
-| The term must stay reasonable rather than as long as possible | Two years treated as reasonable; five or more years draws scrutiny | Courts may strike or revise clauses as unreasonable business restraints | iTopixs Videos ([l9rVUJ2duT8 @ 00:15:59]) |
+| A plain NDA leaves a circumvention loophole open | Pair confidentiality with an explicit don't-do-my-stuff-without-me non-circumvention clause | The counterparty can cut you out without telling anyone anything | [Attorney Nancy Greene — FOUV15TeRLY @ 00:00:42] |
+| Every party must be clearly identified and verified | Client information sheet or KYC plus valid government-issued photo identification | Courts do not enforce agreements where parties cannot be identified | [Trade Base Hub — yrJW_zsMUXM @ 00:00:33] |
+| Signatory authority is confirmed before anyone signs anything | Power of attorney or right of signature for the named company | Verify who is signing and whether they are actually authorized | [IXH TRADING Academy — 5VMFuBur4kI @ 00:02:03] |
+| Scope names a specific opportunity, never generic language | Defined deal or formal annexure updated and executed by all parties | Vague, non-descriptive opportunities are rarely enforceable by any court | [Trade Base Hub — yrJW_zsMUXM @ 00:00:50] |
+| The NCNDA never replaces a commission or fee agreement | Separate fee protection agreement securing the intermediary's commission in writing | NCNDAs protect relationships but do not define payment or services | [IXH TRADING Academy — 5VMFuBur4kI @ 00:02:39] |
+| ICC 400, 500, or 600 references mark a fake document | Use only ICC publication 769 bought from the ICC bookstore | Fake versions will not be enforced or arbitrated by the ICC | [Brufokes African Foods Export Ltd — suL1t0XynNw @ 00:00:42] |
+| The term must stay reasonable rather than as long as possible | Two years treated as reasonable; five or more years draws scrutiny | Courts may strike or revise clauses as unreasonable business restraints | [iTopixs Videos — l9rVUJ2duT8 @ 00:15:59] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ The clause stack that holds up is consistent and numeric. Santiago Cueto lists f
 
 | Mechanic | Exact Setting or Number | Execution Detail | Expert Source |
 | --- | --- | --- | --- |
-| Sourcing the genuine ICC NCNDA document | ICC publication 769E, a 27-page e-copy PDF | Buy from the ICC website; reuse unlimited, never redistribute it | Cangem Global Corporation ([HldBP9R47Bg @ 00:04:58]) |
-| Choosing who pays the intermediary commission | One intermediary and one counterpart per ICC form | Take commission from seller or buyer, never from both sides | Cangem Global Corporation ([HldBP9R47Bg @ 00:07:09]) |
-| Setting the agreement term on commodity deals | Commonly 2 to 5 years, longer in some sectors | Duration must be reasonable and clearly stated in the agreement | IXH TRADING Academy ([5VMFuBur4kI @ 00:08:30]) |
-| Running CRE confidentiality agreements at listing scale | Roughly 99% electronic signature with automatic data-room access | Auto-populate the prospective purchaser's name from CRM intake fields | Adventures in CRE ([EL2eIKZ_OV8 @ 00:01:01]) |
-| Proving buyer funds without exposing full net worth | Show $100,000 available out of $500,000 actually held | Separate bank account, redacted statement shown over a Zoom screen | David C Barnett Small Business and Deal Making SMB ([wHxYmcrcq4M @ 00:04:22]) |
-| Capturing signature evidence without a notary stamp | DocuSign or Adobe Sign; notarization optional, not required | E-sign services log IP addresses, emails, and timestamps per signer | County Portal Law ([FKep5tuU15Q @ 00:01:38]) |
-| Building a quick NDA from an online form tool | LawDepot free one-week trial, about $9 per month annually | Six-month non-solicit period flagged as pretty standard in the wizard | StartupWise ([aH0Oee-tkEo @ 00:01:29]) |
+| Sourcing the genuine ICC NCNDA document | ICC publication 769E, a 27-page e-copy PDF | Buy from the ICC website; reuse unlimited, never redistribute it | [Cangem Global Corporation — HldBP9R47Bg @ 00:04:58] |
+| Choosing who pays the intermediary commission | One intermediary and one counterpart per ICC form | Take commission from seller or buyer, never from both sides | [Cangem Global Corporation — HldBP9R47Bg @ 00:07:09] |
+| Setting the agreement term on commodity deals | Commonly 2 to 5 years, longer in some sectors | Duration must be reasonable and clearly stated in the agreement | [IXH TRADING Academy — 5VMFuBur4kI @ 00:08:30] |
+| Running CRE confidentiality agreements at listing scale | Roughly 99% electronic signature with automatic data-room access | Auto-populate the prospective purchaser's name from CRM intake fields | [Adventures in CRE — EL2eIKZ_OV8 @ 00:01:01] |
+| Proving buyer funds without exposing full net worth | Show $100,000 available out of $500,000 actually held | Separate bank account, redacted statement shown over a Zoom screen | [David C Barnett Small Business and Deal Making SMB — wHxYmcrcq4M @ 00:04:22] |
+| Capturing signature evidence without a notary stamp | DocuSign or Adobe Sign; notarization optional, not required | E-sign services log IP addresses, emails, and timestamps per signer | [County Portal Law — FKep5tuU15Q @ 00:01:38] |
+| Building a quick NDA from an online form tool | LawDepot free one-week trial, about $9 per month annually | Six-month non-solicit period flagged as pretty standard in the wizard | [StartupWise — aH0Oee-tkEo @ 00:01:29] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ Whether money belongs inside the NCNDA splits the room. IXH TRADING Academy buil
 
 | Contested Question | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Which NCNDA paper should an intermediary actually sign | Only ICC publication 769E is genuine; buy the ecopy PDF directly from the ICC website | Any properly structured NCNDA with identified parties, defined scope, and real substance holds up across jurisdictions | Cangem Global Corporation ([HldBP9R47Bg @ 00:11:22]); Trade Base Hub ([yrJW_zsMUXM @ 00:02:09]) |
-| How long the protection term should run | One to three years; three is a hard bet and anything beyond is daydreaming | Commonly two to five years, longer in some sectors, if reasonable and clearly stated | Cangem Global Corporation ([HldBP9R47Bg @ 00:09:43]); IXH TRADING Academy ([5VMFuBur4kI @ 00:02:58]) |
-| How to handle the governing law field | Leave applicable law blank so the law where the document is signed governs | Choose governing law and arbitration seat deliberately, naming the seat precisely, never by default | Cangem Global Corporation ([HldBP9R47Bg @ 00:10:06]); IXH TRADING Academy ([5VMFuBur4kI @ 00:06:48]) |
-| Whether to put arbitration in the confidentiality agreement | Want arbitration when your client is the likely plaintiff for faster, lower-cost resolution | On the defending side avoid arbitration, since a single arbitrator makes losing very high risk | Adventures in CRE ([EL2eIKZ_OV8 @ 00:03:33]); Adventures in CRE ([EL2eIKZ_OV8 @ 00:04:04]) |
-| Whether commission terms belong inside the NCNDA itself | Non-circumvention requires written consent and fee sharing, often backed by a separate fee protection agreement | NCNDA is purely protective and never defines payment, commissions, or services for anyone | IXH TRADING Academy ([5VMFuBur4kI @ 00:02:39]); Trade Base Hub ([yrJW_zsMUXM @ 00:01:36]) |
-| Whether a plain NDA is enough protection for a deal | Generate a standard NDA through Law Depot on a free one-week trial or roughly $9 per month | Add a non-circumvention provision, possibly the most powerful contract term operators are not using | StartupWise ([aH0Oee-tkEo @ 00:01:16]); Attorney Nancy Greene ([FOUV15TeRLY @ 00:01:39]) |
-| Whether to restrict competition during early exploratory talks | Leave non-compete out because it is too preliminary when companies first explore working together | Choose explicitly between no-compete and free-to-compete; default bars acting for competitors unless exclusive | Clausehound Inc. ([HN8Y7XiYRGE @ 00:00:21]); UpCounsel ([B7w7HuoPnsA @ 00:03:29]) |
+| Which NCNDA paper should an intermediary actually sign | Only ICC publication 769E is genuine; buy the ecopy PDF directly from the ICC website | Any properly structured NCNDA with identified parties, defined scope, and real substance holds up across jurisdictions | [Cangem Global Corporation — HldBP9R47Bg @ 00:11:22]; [Trade Base Hub — yrJW_zsMUXM @ 00:02:09] |
+| How long the protection term should run | One to three years; three is a hard bet and anything beyond is daydreaming | Commonly two to five years, longer in some sectors, if reasonable and clearly stated | [Cangem Global Corporation — HldBP9R47Bg @ 00:09:43]; [IXH TRADING Academy — 5VMFuBur4kI @ 00:02:58] |
+| How to handle the governing law field | Leave applicable law blank so the law where the document is signed governs | Choose governing law and arbitration seat deliberately, naming the seat precisely, never by default | [Cangem Global Corporation — HldBP9R47Bg @ 00:10:06]; [IXH TRADING Academy — 5VMFuBur4kI @ 00:06:48] |
+| Whether to put arbitration in the confidentiality agreement | Want arbitration when your client is the likely plaintiff for faster, lower-cost resolution | On the defending side avoid arbitration, since a single arbitrator makes losing very high risk | [Adventures in CRE — EL2eIKZ_OV8 @ 00:03:33]; [Adventures in CRE — EL2eIKZ_OV8 @ 00:04:04] |
+| Whether commission terms belong inside the NCNDA itself | Non-circumvention requires written consent and fee sharing, often backed by a separate fee protection agreement | NCNDA is purely protective and never defines payment, commissions, or services for anyone | [IXH TRADING Academy — 5VMFuBur4kI @ 00:02:39]; [Trade Base Hub — yrJW_zsMUXM @ 00:01:36] |
+| Whether a plain NDA is enough protection for a deal | Generate a standard NDA through Law Depot on a free one-week trial or roughly $9 per month | Add a non-circumvention provision, possibly the most powerful contract term operators are not using | [StartupWise — aH0Oee-tkEo @ 00:01:16]; [Attorney Nancy Greene — FOUV15TeRLY @ 00:01:39] |
+| Whether to restrict competition during early exploratory talks | Leave non-compete out because it is too preliminary when companies first explore working together | Choose explicitly between no-compete and free-to-compete; default bars acting for competitors unless exclusive | [Clausehound Inc. — HN8Y7XiYRGE @ 00:00:21]; [UpCounsel — B7w7HuoPnsA @ 00:03:29] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ Signers get burned too. Rafael Ludwig received NDAs with non-compete language bu
 
 | Trap | What Went Wrong | Economics Check | Expert Source |
 | --- | --- | --- | --- |
-| Introduction made before anything was signed | Alexandria broker introduced a grain supplier to a West African importer with nothing on paper | Supplier and importer traded directly; broker had no proof of role, fee, or confidentiality | IXH TRADING Academy ([5VMFuBur4kI @ 00:07:09]) |
-| Relying on a plain NDA alone | Mover ran with the relocation package without the originator and likely never breached the NDA | Only a good non-circumvention provision keeps the originator benefiting when cut out | Attorney Nancy Greene ([FOUV15TeRLY @ 00:01:21]) |
-| Signing fake ICC 400, 500, 600 paper | Elaborate NCNDA and IMFPA with ICC logo citing regulations that do not exist | Not enforced by the ICC; Cangem calls 100% of IMFPAs and 99% of NCNDAs fake | Cangem Global Corporation ([HldBP9R47Bg @ 00:01:10]); Brufokes African Foods Export Ltd ([suL1t0XynNw @ 00:01:03]) |
-| Vague scope and generic opportunity language | Non-descriptive opportunities and boilerplate wording left the protected deal unspecified for enforcement | Rarely enforceable; fix with a formal annexure updated and executed by all parties | Trade Base Hub ([yrJW_zsMUXM @ 00:00:50]) |
-| Non-compete buried inside a creative NDA | Document barred two years of any similar work, defined as broadly as video production | Ludwig sent it back unsigned; signed NDAs left a three-and-a-half-year portfolio gap | Rafael Ludwig ([WjchmVIKv5M @ 00:02:08]) |
-| Commission liability shifted onto the buyer | California broker NDA made a breaching buyer liable for the broker's commission payment | Buyer inherits a seller-broker obligation it never signed; Barnett crosses it out | David C Barnett Small Business and Deal Making SMB ([wHxYmcrcq4M @ 00:06:19]) |
-| Confidential copies surviving after talks collapse | Return-or-destroy clause is hard to police across emails, flash drives, laptops, and cloud | Demand a statement, preferably under oath, of good-faith destruction including electronic versions | iTopixs Videos ([l9rVUJ2duT8 @ 00:14:53]) |
+| Introduction made before anything was signed | Alexandria broker introduced a grain supplier to a West African importer with nothing on paper | Supplier and importer traded directly; broker had no proof of role, fee, or confidentiality | [IXH TRADING Academy — 5VMFuBur4kI @ 00:07:09] |
+| Relying on a plain NDA alone | Mover ran with the relocation package without the originator and likely never breached the NDA | Only a good non-circumvention provision keeps the originator benefiting when cut out | [Attorney Nancy Greene — FOUV15TeRLY @ 00:01:21] |
+| Signing fake ICC 400, 500, 600 paper | Elaborate NCNDA and IMFPA with ICC logo citing regulations that do not exist | Not enforced by the ICC; Cangem calls 100% of IMFPAs and 99% of NCNDAs fake | [Cangem Global Corporation — HldBP9R47Bg @ 00:01:10]; [Brufokes African Foods Export Ltd — suL1t0XynNw @ 00:01:03] |
+| Vague scope and generic opportunity language | Non-descriptive opportunities and boilerplate wording left the protected deal unspecified for enforcement | Rarely enforceable; fix with a formal annexure updated and executed by all parties | [Trade Base Hub — yrJW_zsMUXM @ 00:00:50] |
+| Non-compete buried inside a creative NDA | Document barred two years of any similar work, defined as broadly as video production | Ludwig sent it back unsigned; signed NDAs left a three-and-a-half-year portfolio gap | [Rafael Ludwig — WjchmVIKv5M @ 00:02:08] |
+| Commission liability shifted onto the buyer | California broker NDA made a breaching buyer liable for the broker's commission payment | Buyer inherits a seller-broker obligation it never signed; Barnett crosses it out | [David C Barnett Small Business and Deal Making SMB — wHxYmcrcq4M @ 00:06:19] |
+| Confidential copies surviving after talks collapse | Return-or-destroy clause is hard to police across emails, flash drives, laptops, and cloud | Demand a statement, preferably under oath, of good-faith destruction including electronic versions | [iTopixs Videos — l9rVUJ2duT8 @ 00:14:53] |
 
 > **OPERATOR GATE — Four Kill Switches Before Any Introduction Leaves Your Hands**
 > 

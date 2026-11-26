@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners selling UCaaS and CCaaS through the partner channel converge on one play: the broker or advisor owns the deal, the vendor pays the fee, and the customer pays nothing for representation. AeroCom's Mike Smith prices Zoom Phone Unlimited below $10 against a $15 list and Metered near $5 against $10, while Telarus partners chase a 15x SPIFF on RingCX and RingCentral's Channel Harmony limits conflict. Zoom executives size the channel TAM above $200B and push dedicated practices, AI voicebots, and bundled security. Contact center features are sliding into the base UCaaS license, opening $20-$25 add-on upsells. Disagreements are sharp: Brian Nichols attacks RingCentral's Trustpilot and BBB record, analysts call Zoom Contact Center a 1.0 product, and full contact center pricing is quoted anywhere from $69 to $149 per agent. [AeroCom Inc — H1SvYMYWK1o @ 00:01:52]
+Practitioners selling UCaaS and CCaaS through the partner channel converge on one play: the broker or advisor owns the deal, the vendor pays the fee, and the customer pays nothing for representation. AeroCom's Mike Smith prices Zoom Phone Unlimited below $10 against a $15 list and Metered near $5 against $10, while Telarus partners chase a 15x SPIFF on RingCX and RingCentral's Channel Harmony limits conflict. Zoom executives size the channel TAM above $200B and push dedicated practices, AI voicebots, and bundled security. Contact center features are sliding into the base UCaaS license, opening $20-$25 add-on upsells. Disagreements are sharp: Brian Nichols attacks RingCentral's Trustpilot and BBB record, analysts call Zoom Contact Center a 1.0 product, and full contact center pricing is quoted anywhere from $69 to $149 per agent. [AeroCom Inc — H1SvYMYWK1o @ 00:01:52] [viRtp8k9GAo @ 00:06:12] [DKzL7oMyWis @ 00:06:07] [UC Today News — dqTXnYdAKdQ @ 00:10:09]
 
 ### Key Metrics
 
@@ -29,13 +29,13 @@ The baseline prerequisites are just as consistent. VoxFlo opens with a blunt obs
 
 | Consensus Point | What Practitioners Report | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
-| Vendor-paid broker fee model for Zoom Phone buyers | Mike Smith says vendors pay the fee and buyers should never call Zoom directly | Lead every pitch with zero-cost representation and better-than-direct pricing for buyers | AeroCom Inc ([viRtp8k9GAo @ 00:00:38]) |
-| Partner-attached RingCentral customers stay longer than unattached ones | Brandon Thomas says RingCentral customers with a partner attached stay longer | Sell retention value to the vendor and lean on Channel Harmony protection | Telarus ([8ge4I4KL5kQ @ 00:04:58]) |
-| Dedicated vendor practice beats treating Zoom as a side line | Mark Jenkins sizes the Zoom channel TAM above $200B by end of decade | Build a focused Zoom practice with technical, sales, support, and project skills | UC Today News ([dqTXnYdAKdQ @ 00:10:23]) |
-| UCaaS and CCaaS increasingly bought together in smaller accounts | David Dungay sees combined buying spreading into mid-market and SMB accounts | Quote phone and contact center together instead of as separate projects | UC Today News ([dqTXnYdAKdQ @ 00:04:27]) |
-| Contact center features are entering the base UCaaS license | Queue login, logout reason codes, and queue callback now ship in base Zoom Phone | Use base-license queue features to win light contact center buyers cheaply | AeroCom Inc ([H1SvYMYWK1o @ 00:03:33]) |
-| CRM integration decides UCaaS and CCaaS deals very early | VoxFlo says missing CRM integration stalls deals or forces builds costing thousands | Confirm CRM sync before quoting and revisit deals previously lost on integration | WeAreVoxFlo ([Zbk_QOoXQ_M @ 00:00:01]) |
-| Compliance capture unlocks regulated accounts that disable Zoom features | Regulated customers disable chat and recordings, wasting licenses they already pay for | Pair Zoom with Theta Lake capture so regulated buyers can switch features back on | Tattooed Nerd ([CHFSW3MiXcU @ 00:03:53]) |
+| Vendor-paid broker fee model for Zoom Phone buyers | Mike Smith says vendors pay the fee and buyers should never call Zoom directly | Lead every pitch with zero-cost representation and better-than-direct pricing for buyers | [AeroCom Inc — viRtp8k9GAo @ 00:00:38] |
+| Partner-attached RingCentral customers stay longer than unattached ones | Brandon Thomas says RingCentral customers with a partner attached stay longer | Sell retention value to the vendor and lean on Channel Harmony protection | [Telarus — 8ge4I4KL5kQ @ 00:04:58] |
+| Dedicated vendor practice beats treating Zoom as a side line | Mark Jenkins sizes the Zoom channel TAM above $200B by end of decade | Build a focused Zoom practice with technical, sales, support, and project skills | [UC Today News — dqTXnYdAKdQ @ 00:10:23] |
+| UCaaS and CCaaS increasingly bought together in smaller accounts | David Dungay sees combined buying spreading into mid-market and SMB accounts | Quote phone and contact center together instead of as separate projects | [UC Today News — dqTXnYdAKdQ @ 00:04:27] |
+| Contact center features are entering the base UCaaS license | Queue login, logout reason codes, and queue callback now ship in base Zoom Phone | Use base-license queue features to win light contact center buyers cheaply | [AeroCom Inc — H1SvYMYWK1o @ 00:03:33] |
+| CRM integration decides UCaaS and CCaaS deals very early | VoxFlo says missing CRM integration stalls deals or forces builds costing thousands | Confirm CRM sync before quoting and revisit deals previously lost on integration | [WeAreVoxFlo — Zbk_QOoXQ_M @ 00:00:01] |
+| Compliance capture unlocks regulated accounts that disable Zoom features | Regulated customers disable chat and recordings, wasting licenses they already pay for | Pair Zoom with Theta Lake capture so regulated buyers can switch features back on | [Tattooed Nerd — CHFSW3MiXcU @ 00:03:53] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ Execution comes down to a few repeatable plays. The AeroCom demo describes contr
 
 | Line Item | List or Base Price | Street or Negotiated Price | Expert Source |
 | --- | --- | --- | --- |
-| Zoom Phone Unlimited, the most popular single-license tier | $15 per user per month at Zoom list price | Below $10 per user, sometimes $8 to $9 negotiated | AeroCom Inc ([viRtp8k9GAo @ 00:03:12]) |
-| Zoom Pro Plus bundle quoted for mid-to-large companies | $18.32 per user per month list price quoted | Around $14 per user depending on total user count | AeroCom Inc ([viRtp8k9GAo @ 00:02:19]) |
-| Zoom Metered license with zero included usage minutes | $10 per user or device per month list | Around $5, with every outbound minute billed separately | AeroCom Inc ([viRtp8k9GAo @ 00:04:29]) |
-| Zoom Contact Center agent licenses across three tiers | $69, $99, or $149 per agent per month | Discounts of about 25% off list are common | AeroCom Inc ([viRtp8k9GAo @ 00:06:12]) |
-| Customer Engagement Pack supervisor analytics add-on for queues | $20 per supervisor per month as an add-on | Versus $100 or more per agent for full contact center | AeroCom Inc ([auYElw4sYi8 @ 00:13:34]) |
-| Idle DIDs and toll-free numbers on Zoom Phone accounts | $5 per idle DID; toll-free $5 plus 3.7 cents per minute | Idle DIDs near $1; high-volume toll-free at 1.5 to 2 cents | AeroCom Inc ([viRtp8k9GAo @ 00:08:22]) |
-| RingCX contact center deals sold through the RingCentral partner channel | 15x SPIFF plus increased residuals through year-end | Called a crazy amount of money by RingCentral's Brandon Thomas | Telarus ([8ge4I4KL5kQ @ 00:10:59]) |
+| Zoom Phone Unlimited, the most popular single-license tier | $15 per user per month at Zoom list price | Below $10 per user, sometimes $8 to $9 negotiated | [AeroCom Inc — viRtp8k9GAo @ 00:03:12] |
+| Zoom Pro Plus bundle quoted for mid-to-large companies | $18.32 per user per month list price quoted | Around $14 per user depending on total user count | [AeroCom Inc — viRtp8k9GAo @ 00:02:19] |
+| Zoom Metered license with zero included usage minutes | $10 per user or device per month list | Around $5, with every outbound minute billed separately | [AeroCom Inc — viRtp8k9GAo @ 00:04:29] |
+| Zoom Contact Center agent licenses across three tiers | $69, $99, or $149 per agent per month | Discounts of about 25% off list are common | [AeroCom Inc — viRtp8k9GAo @ 00:06:12] |
+| Customer Engagement Pack supervisor analytics add-on for queues | $20 per supervisor per month as an add-on | Versus $100 or more per agent for full contact center | [AeroCom Inc — auYElw4sYi8 @ 00:13:34] |
+| Idle DIDs and toll-free numbers on Zoom Phone accounts | $5 per idle DID; toll-free $5 plus 3.7 cents per minute | Idle DIDs near $1; high-volume toll-free at 1.5 to 2 cents | [AeroCom Inc — viRtp8k9GAo @ 00:08:22] |
+| RingCX contact center deals sold through the RingCentral partner channel | 15x SPIFF plus increased residuals through year-end | Called a crazy amount of money by RingCentral's Brandon Thomas | [Telarus — 8ge4I4KL5kQ @ 00:10:59] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ Microsoft Teams forces another fork. RingCentral's Brandon Thomas, speaking on T
 
 | Contested Question | Playbook A (Who Argues It) | Playbook B (Who Argues It) | Expert Source |
 | --- | --- | --- | --- |
-| Full contact center seat versus add-on analytics pack | Sell the $20 per supervisor Customer Engagement Pack instead of $100-plus agent seats | Price full Zoom Contact Center at $69, $99, or $149 per agent with roughly 25% discounts | AeroCom Inc ([auYElw4sYi8 @ 00:13:34]); AeroCom Inc ([viRtp8k9GAo @ 00:06:12]) |
-| Is Zoom Contact Center mature enough for enterprise buyers? | Zoom lacks some deep contact center features, and RingCentral suits larger enterprises better | Zoom bundles the Video Engagement Center and Solvvy AI on one single dashboard | Tutorials By David ([iZPzQgYhbHA @ 00:00:14]); Tattooed Nerd ([pW6NJcmH21E @ 00:08:35]) |
-| Replace Microsoft Teams or sell alongside it as an overlay | RingCentral now sells additively through embedded dialer or direct routing without double licensing | Light phone users on Teams E5 or E7 should take Teams Phone through Operator Connect | Telarus ([8ge4I4KL5kQ @ 00:15:08]); AeroCom Inc ([auYElw4sYi8 @ 00:30:05]) |
-| Is Zoom AI a selling point or a renewal risk? | Gartner flags inconsistent Zoom AI and bundling that raises customer renewal costs over time | Revenue Accelerator is "the biggest thing" with talk ratios, Ask AI, and manager dashboards | CX without the BS ([DKzL7oMyWis @ 00:03:44]); AeroCom Inc ([H1SvYMYWK1o @ 00:04:47]) |
-| Fully autonomous voicebots versus keeping human agents in the loop | Klarna fired agents for a 75% expense cut, then partly backtracked on the move | Zoom rejects "agents don't have a place" and pushes Agent Assist over 16 knowledge bases | Telarus ([-0tioUlVICE @ 00:05:35]); Telarus ([-0tioUlVICE @ 00:06:08]) |
-| Is Zoom pricing simple or a complicated fee ecosystem? | No admin fee and no 911 fee saves about $5 per user every month | Complex pricing and steep multi-site setups make Zoom hard for first-time admins to run | AeroCom Inc ([viRtp8k9GAo @ 00:05:04]); LONDON FILM ([ZHjObNVm5_Y @ 00:03:42]) |
-| Who owns the customer relationship in the channel model? | RingCentral IGNITE lets partners own the sale with SE support and stronger quoting tools | ALE partners now own and invoice customers directly, an approach Avaya also took earlier | Telarus ([8ge4I4KL5kQ @ 00:07:03]); UC Today News ([Wcqc4eUu_5o @ 00:04:09]) |
+| Full contact center seat versus add-on analytics pack | Sell the $20 per supervisor Customer Engagement Pack instead of $100-plus agent seats | Price full Zoom Contact Center at $69, $99, or $149 per agent with roughly 25% discounts | [AeroCom Inc — auYElw4sYi8 @ 00:13:34]; [AeroCom Inc — viRtp8k9GAo @ 00:06:12] |
+| Is Zoom Contact Center mature enough for enterprise buyers? | Zoom lacks some deep contact center features, and RingCentral suits larger enterprises better | Zoom bundles the Video Engagement Center and Solvvy AI on one single dashboard | [Tutorials By David — iZPzQgYhbHA @ 00:00:14]; [Tattooed Nerd — pW6NJcmH21E @ 00:08:35] |
+| Replace Microsoft Teams or sell alongside it as an overlay | RingCentral now sells additively through embedded dialer or direct routing without double licensing | Light phone users on Teams E5 or E7 should take Teams Phone through Operator Connect | [Telarus — 8ge4I4KL5kQ @ 00:15:08]; [AeroCom Inc — auYElw4sYi8 @ 00:30:05] |
+| Is Zoom AI a selling point or a renewal risk? | Gartner flags inconsistent Zoom AI and bundling that raises customer renewal costs over time | Revenue Accelerator is "the biggest thing" with talk ratios, Ask AI, and manager dashboards | [CX without the BS — DKzL7oMyWis @ 00:03:44]; [AeroCom Inc — H1SvYMYWK1o @ 00:04:47] |
+| Fully autonomous voicebots versus keeping human agents in the loop | Klarna fired agents for a 75% expense cut, then partly backtracked on the move | Zoom rejects "agents don't have a place" and pushes Agent Assist over 16 knowledge bases | [Telarus — -0tioUlVICE @ 00:05:35]; [Telarus — -0tioUlVICE @ 00:06:08] |
+| Is Zoom pricing simple or a complicated fee ecosystem? | No admin fee and no 911 fee saves about $5 per user every month | Complex pricing and steep multi-site setups make Zoom hard for first-time admins to run | [AeroCom Inc — viRtp8k9GAo @ 00:05:04]; [LONDON FILM — ZHjObNVm5_Y @ 00:03:42] |
+| Who owns the customer relationship in the channel model? | RingCentral IGNITE lets partners own the sale with SE support and stronger quoting tools | ALE partners now own and invoice customers directly, an approach Avaya also took earlier | [Telarus — 8ge4I4KL5kQ @ 00:07:03]; [UC Today News — Wcqc4eUu_5o @ 00:04:09] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ Integration gaps kill UCaaS and CCaaS deals before pricing even matters. WeAreVo
 
 | Failure Mode | What Practitioners Report | Economics Check | Expert Source |
 | --- | --- | --- | --- |
-| RingCentral cancellation maze | 16 calls, 2.5-hour calls to cancel, and four months to close an account | Overbilling took 90 days plus an FCC complaint to recover | CX without the BS ([DKzL7oMyWis @ 00:02:16]) |
-| Cisco Webex outage remedy cap | Webex calling outage remedies are capped at 5% of the monthly fee | "5% is not a remedy" for enterprises that live and die by uptime | CX without the BS ([DKzL7oMyWis @ 00:03:24]) |
-| NICE plus RingCentral ticket ownership gap | Unresolved question of whose queue owns a 9 PM Friday ticket | The partner is left holding the ticket when ownership is unclear | CX without the BS ([DKzL7oMyWis @ 00:06:07]) |
-| Zoom contract lock-in | Publicly traded Zoom rarely releases customers early and is not month-to-month | Seasonal headcount swings do not fit a fixed-seat Zoom contract | AeroCom Inc ([auYElw4sYi8 @ 00:24:32]) |
-| Idle DIDs and metered minutes | Idle DIDs list at $5 per month each, and Metered includes no usage | Negotiate idle DIDs toward about $1 and price outbound minutes into Metered quotes | AeroCom Inc ([viRtp8k9GAo @ 00:08:22]) |
-| Live support paywall | Live chat requires over $10 per month and live phone over $200 per month | Small accounts on low tiers fall back to text-heavy documentation | LONDON FILM ([GA4lZkmVP-w @ 00:14:48]) |
-| Compliance-driven feature shutdown | Regulated customers disable team chat, meeting chat, and recordings entirely | Users drift to other tools while paid licenses sit wasted | Tattooed Nerd ([CHFSW3MiXcU @ 00:03:53]) |
+| RingCentral cancellation maze | 16 calls, 2.5-hour calls to cancel, and four months to close an account | Overbilling took 90 days plus an FCC complaint to recover | [CX without the BS — DKzL7oMyWis @ 00:02:16] |
+| Cisco Webex outage remedy cap | Webex calling outage remedies are capped at 5% of the monthly fee | "5% is not a remedy" for enterprises that live and die by uptime | [CX without the BS — DKzL7oMyWis @ 00:03:24] |
+| NICE plus RingCentral ticket ownership gap | Unresolved question of whose queue owns a 9 PM Friday ticket | The partner is left holding the ticket when ownership is unclear | [CX without the BS — DKzL7oMyWis @ 00:06:07] |
+| Zoom contract lock-in | Publicly traded Zoom rarely releases customers early and is not month-to-month | Seasonal headcount swings do not fit a fixed-seat Zoom contract | [AeroCom Inc — auYElw4sYi8 @ 00:24:32] |
+| Idle DIDs and metered minutes | Idle DIDs list at $5 per month each, and Metered includes no usage | Negotiate idle DIDs toward about $1 and price outbound minutes into Metered quotes | [AeroCom Inc — viRtp8k9GAo @ 00:08:22] |
+| Live support paywall | Live chat requires over $10 per month and live phone over $200 per month | Small accounts on low tiers fall back to text-heavy documentation | [LONDON FILM — GA4lZkmVP-w @ 00:14:48] |
+| Compliance-driven feature shutdown | Regulated customers disable team chat, meeting chat, and recordings entirely | Users drift to other tools while paid licenses sit wasted | [Tattooed Nerd — CHFSW3MiXcU @ 00:03:53] |
 
 > **OPERATOR GATE — Four checks before a UCaaS or CCaaS quote goes out**
 > 

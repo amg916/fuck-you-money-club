@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Pay-per-call pays for a qualified conversation, not simply a ringing phone. WordsAtScale, John Casto, and ExclusiveLiveCall put buyer demand, qualification, and answer capacity at the center; Ringba and Melissa Lai emphasize tracking and tested routing. Execution ranges from expired-domain funnels and local SEO to Facebook groups, Marketplace, and paid creative testing. Vanel Sylvestre reports a $22 flight-call offer; Bens Review Videos describes JayKay's $165 gross walk-in-tub funnel with about $34 in costs. The disagreements are operational: network numbers versus independent tracking, marketplace coverage versus direct relationships, and waiting for organic trigger events versus funding continuous paid tests. Andy's elevated ROI claim includes unpaid advertising invoices, while Matthew Zivkovic's former $1,000-a-day operation lost its attraction as labor and account problems mounted. [WordsAtScale — DJFaYJ3O7aU @ 00:00:47]
+Pay-per-call pays for a qualified conversation, not simply a ringing phone. WordsAtScale, John Casto, and ExclusiveLiveCall put buyer demand, qualification, and answer capacity at the center; Ringba and Melissa Lai emphasize tracking and tested routing. Execution ranges from expired-domain funnels and local SEO to Facebook groups, Marketplace, and paid creative testing. Vanel Sylvestre reports a $22 flight-call offer; Bens Review Videos describes JayKay's $165 gross walk-in-tub funnel with about $34 in costs. The disagreements are operational: network numbers versus independent tracking, marketplace coverage versus direct relationships, and waiting for organic trigger events versus funding continuous paid tests. Andy's elevated ROI claim includes unpaid advertising invoices, while Matthew Zivkovic's former $1,000-a-day operation lost its attraction as labor and account problems mounted. [WordsAtScale — DJFaYJ3O7aU @ 00:00:47] [eqw-Rqw7PNY @ 00:03:49] [a32vgNX3Qkw @ 00:02:44]
 
 ### Key Metrics
 
@@ -29,12 +29,12 @@ Tracking makes the buyer's behavior visible, and that visibility is central to t
 
 | Operating component | Practitioner mechanics | Expert Source |
 | --- | --- | --- |
-| The publisher generates the opportunity without answering the customer's service call. | Reece describes affiliate marketing without a buy button, with businesses purchasing qualified incoming phone conversations. | Rob Reece ([5QOU-NXPWw4 @ 00:00:58]) |
-| The advertiser buys calls while the intermediary retains its own share. | Asghar distinguishes the publisher, advertiser, and middle company across locksmith, plumbing, HVAC, and cleaning campaigns. | Asghar Speaks ([r74nmdjWZ88 @ 00:02:03]) |
-| A connected call must also satisfy the buyer's predetermined payout criteria. | Soto names duration, geography, hours of operation, and specific demographic information as possible campaign requirements. | Ringba ([a4Aa0kexuh8 @ 00:01:31]) |
-| A rank-and-rent site can sell through a marketplace without business outreach. | The site's tracking number sends calls to a business bidding through the marketplace, with payment dependent on qualification. | WordsAtScale ([DJFaYJ3O7aU @ 00:00:16]) |
-| Buyer conversations establish the service area, capacity, and value of opportunities. | ExclusiveLiveCall asks what customers the business wants and what a qualified roofing customer is worth to it. | ExclusiveLiveCall ([XKj8PVuNBOs @ 00:03:09]) |
-| Campaign reporting supports local research as well as attributed earnings review. | Sood reviews ZIP codes, caller identifiers, campaign details, and recordings to identify neighborhoods and additional micro-services. | Automate & Chill By Abhishek Sood ([g7SAWXINXDo @ 00:02:28]) |
+| The publisher generates the opportunity without answering the customer's service call. | Reece describes affiliate marketing without a buy button, with businesses purchasing qualified incoming phone conversations. | [Rob Reece — 5QOU-NXPWw4 @ 00:00:58] |
+| The advertiser buys calls while the intermediary retains its own share. | Asghar distinguishes the publisher, advertiser, and middle company across locksmith, plumbing, HVAC, and cleaning campaigns. | [Asghar Speaks — r74nmdjWZ88 @ 00:02:03] |
+| A connected call must also satisfy the buyer's predetermined payout criteria. | Soto names duration, geography, hours of operation, and specific demographic information as possible campaign requirements. | [Ringba — a4Aa0kexuh8 @ 00:01:31] |
+| A rank-and-rent site can sell through a marketplace without business outreach. | The site's tracking number sends calls to a business bidding through the marketplace, with payment dependent on qualification. | [WordsAtScale — DJFaYJ3O7aU @ 00:00:16] |
+| Buyer conversations establish the service area, capacity, and value of opportunities. | ExclusiveLiveCall asks what customers the business wants and what a qualified roofing customer is worth to it. | [ExclusiveLiveCall — XKj8PVuNBOs @ 00:03:09] |
+| Campaign reporting supports local research as well as attributed earnings review. | Sood reviews ZIP codes, caller identifiers, campaign details, and recordings to identify neighborhoods and additional micro-services. | [Automate & Chill By Abhishek Sood — g7SAWXINXDo @ 00:02:28] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ Traffic execution ranges from a single offer page to a stream of tested creative
 
 | Execution task | Exact practitioner detail | Expert Source |
 | --- | --- | --- |
-| Research expired domains associated with genuine former local service businesses. | Filter for available English .com names, check archived history, and confirm a matching service offer on OfferVault. | Bens Review Videos ([eqw-Rqw7PNY @ 00:02:32]) |
-| Validate the call funnel before forwarding directly into the network offer. | Use NumberBarn's approximately $10 number and $6.99 monthly plan; collect five press-one callers as application evidence. | Bens Review Videos ([eqw-Rqw7PNY @ 00:03:49]) |
-| Supply the website and traffic method in the LeadSmart application. | Sood enters identifying information, Microsoft Teams ID, website, verticals, and SEO before receiving dashboard access. | Automate & Chill By Abhishek Sood ([g7SAWXINXDo @ 00:00:15]) |
-| Create a local campaign number for the single-city plumbing website. | Sood selects Add Number, chooses Local, enters Covina's 626 area code, and places the generated number on the site. | Automate & Chill By Abhishek Sood ([g7SAWXINXDo @ 00:01:15]) |
-| Turn Marketplace conversations into incoming calls rather than handling technical estimates. | Zivkovic asks prospects to call and explains that they post advertisements for contractors who handle the service details. | Matthew Zivkovic ([7lpBAuhtQBY @ 00:22:07]) |
-| Build paid creative concepts and then test variations within each concept. | Casto starts with five to ten concepts and varies elements such as background color before monitoring campaign performance. | John Casto ([lXG5t2aVZE8 @ 00:06:21]) |
+| Research expired domains associated with genuine former local service businesses. | Filter for available English .com names, check archived history, and confirm a matching service offer on OfferVault. | [Bens Review Videos — eqw-Rqw7PNY @ 00:02:32] |
+| Validate the call funnel before forwarding directly into the network offer. | Use NumberBarn's approximately $10 number and $6.99 monthly plan; collect five press-one callers as application evidence. | [Bens Review Videos — eqw-Rqw7PNY @ 00:03:49] |
+| Supply the website and traffic method in the LeadSmart application. | Sood enters identifying information, Microsoft Teams ID, website, verticals, and SEO before receiving dashboard access. | [Automate & Chill By Abhishek Sood — g7SAWXINXDo @ 00:00:15] |
+| Create a local campaign number for the single-city plumbing website. | Sood selects Add Number, chooses Local, enters Covina's 626 area code, and places the generated number on the site. | [Automate & Chill By Abhishek Sood — g7SAWXINXDo @ 00:01:15] |
+| Turn Marketplace conversations into incoming calls rather than handling technical estimates. | Zivkovic asks prospects to call and explains that they post advertisements for contractors who handle the service details. | [Matthew Zivkovic — 7lpBAuhtQBY @ 00:22:07] |
+| Build paid creative concepts and then test variations within each concept. | Casto starts with five to ten concepts and varies elements such as background color before monitoring campaign performance. | [John Casto — lXG5t2aVZE8 @ 00:06:21] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ Revenue stories also describe different products and workloads. Vanel Sylvestre 
 
 | Choice or contrast | Practitioner position and operating consequence | Expert Source |
 | --- | --- | --- |
-| Network-provided numbers offer a direct starting route for the website publisher. | Sood obtains a campaign number inside LeadSmart's dashboard and places that local number directly on the city website. | Automate & Chill By Abhishek Sood ([g7SAWXINXDo @ 00:01:15]) |
-| Independent numbers are the preferred architecture in Decoding Ads' programmatic SEO operation. | Decoding Ads advises against network numbers and describes controlling routing through Ringba, including a full RTB system. | Decoding Ads ([OFst3KoUCj0 @ 00:00:38]) |
-| Marketplaces remove outreach while direct deals retain the actual buyer relationship. | WordsAtScale reports $200 direct leads, but says direct arrangements also require outreach and chasing payment from businesses. | WordsAtScale ([DJFaYJ3O7aU @ 00:04:04]) |
-| An expired-domain portfolio waits for need-driven callers rather than buying immediate traffic. | Ben reports JayKay's modest walk-in-tub result and the instruction to give funnels weeks while building additional funnels. | Bens Review Videos ([eqw-Rqw7PNY @ 00:05:05]) |
-| Paid campaign consistency requires continuous attention to buyers, traffic, and creative performance. | Casto describes hourly or minute-by-minute monitoring, depending on spend, while testing buyers and improving creatives and landing pages. | John Casto ([lXG5t2aVZE8 @ 00:08:37]) |
-| A high-ticket software commission campaign has a different payment event from calls. | Mark's promotion reduced individual commissions from $1,000 to $300, with visitors moving through an existing blog and sales funnel. | NTAS Affiliate Marketing ([u9io9T1yRU8 @ 00:03:37]) |
+| Network-provided numbers offer a direct starting route for the website publisher. | Sood obtains a campaign number inside LeadSmart's dashboard and places that local number directly on the city website. | [Automate & Chill By Abhishek Sood — g7SAWXINXDo @ 00:01:15] |
+| Independent numbers are the preferred architecture in Decoding Ads' programmatic SEO operation. | Decoding Ads advises against network numbers and describes controlling routing through Ringba, including a full RTB system. | [Decoding Ads — OFst3KoUCj0 @ 00:00:38] |
+| Marketplaces remove outreach while direct deals retain the actual buyer relationship. | WordsAtScale reports $200 direct leads, but says direct arrangements also require outreach and chasing payment from businesses. | [WordsAtScale — DJFaYJ3O7aU @ 00:04:04] |
+| An expired-domain portfolio waits for need-driven callers rather than buying immediate traffic. | Ben reports JayKay's modest walk-in-tub result and the instruction to give funnels weeks while building additional funnels. | [Bens Review Videos — eqw-Rqw7PNY @ 00:05:05] |
+| Paid campaign consistency requires continuous attention to buyers, traffic, and creative performance. | Casto describes hourly or minute-by-minute monitoring, depending on spend, while testing buyers and improving creatives and landing pages. | [John Casto — lXG5t2aVZE8 @ 00:08:37] |
+| A high-ticket software commission campaign has a different payment event from calls. | Mark's promotion reduced individual commissions from $1,000 to $300, with visitors moving through an existing blog and sales funnel. | [NTAS Affiliate Marketing — u9io9T1yRU8 @ 00:03:37] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ The recurring breakdowns sit between traffic arrival and a paid conversation. Me
 
 | Failure or bottleneck | Reported experience and operational response | Expert Source |
 | --- | --- | --- |
-| Marketplace labor and account acquisition consumed the attraction of an earlier revenue peak. | Zivkovic shut down the in-house effort when revenue had fallen and worker costs made other projects more worthwhile. | Matthew Zivkovic ([7lpBAuhtQBY @ 00:24:46]) |
-| Marketplace interest in a product did not always become a service-installation call. | Zivkovic describes generator listings producing heavy response volume but weaker conversion than roof-repair listings with fewer responses. | Matthew Zivkovic ([7lpBAuhtQBY @ 00:21:01]) |
-| Duplicate listings and misleading prices created problems during actual Marketplace execution. | Zivkovic receives a duplicate-listing warning live and separately describes consumers expecting to buy gutters at the displayed placeholder price. | Matthew Zivkovic ([7lpBAuhtQBY @ 00:18:57]); Matthew Zivkovic ([7lpBAuhtQBY @ 00:22:53]) |
-| Andy's elevated return claim includes advertising invoices that were not paid. | Andy associates nonpayment with account suspension and distinguishes the higher claimed return from the outcome when advertising bills are paid. | Beginner to 1K a Day Journey ([lHKdHRzs75g @ 00:03:55]) |
-| Untested phone numbers and incomplete campaign settings fail before optimization can help. | Melissa Lai has seen number typos and unfinished IOs; their checks include tracking, caps, filters, and campaign restrictions. | OfferVault ([rsmZ9FBIPks @ 00:18:33]) |
-| Buyer capacity and callback behavior can prevent otherwise valuable calls from becoming payable. | Soto identifies shared concurrency caps and callback fraud, emphasizing independent recordings and statistics for detecting losses. | Ringba ([a4Aa0kexuh8 @ 00:02:29]) |
+| Marketplace labor and account acquisition consumed the attraction of an earlier revenue peak. | Zivkovic shut down the in-house effort when revenue had fallen and worker costs made other projects more worthwhile. | [Matthew Zivkovic — 7lpBAuhtQBY @ 00:24:46] |
+| Marketplace interest in a product did not always become a service-installation call. | Zivkovic describes generator listings producing heavy response volume but weaker conversion than roof-repair listings with fewer responses. | [Matthew Zivkovic — 7lpBAuhtQBY @ 00:21:01] |
+| Duplicate listings and misleading prices created problems during actual Marketplace execution. | Zivkovic receives a duplicate-listing warning live and separately describes consumers expecting to buy gutters at the displayed placeholder price. | [Matthew Zivkovic — 7lpBAuhtQBY @ 00:18:57]; [Matthew Zivkovic — 7lpBAuhtQBY @ 00:22:53] |
+| Andy's elevated return claim includes advertising invoices that were not paid. | Andy associates nonpayment with account suspension and distinguishes the higher claimed return from the outcome when advertising bills are paid. | [Beginner to 1K a Day Journey — lHKdHRzs75g @ 00:03:55] |
+| Untested phone numbers and incomplete campaign settings fail before optimization can help. | Melissa Lai has seen number typos and unfinished IOs; their checks include tracking, caps, filters, and campaign restrictions. | [OfferVault — rsmZ9FBIPks @ 00:18:33] |
+| Buyer capacity and callback behavior can prevent otherwise valuable calls from becoming payable. | Soto identifies shared concurrency caps and callback fraud, emphasizing independent recordings and statistics for detecting losses. | [Ringba — a4Aa0kexuh8 @ 00:02:29] |
 
 > **OPERATOR GATE — Checks before turning up volume**
 > 

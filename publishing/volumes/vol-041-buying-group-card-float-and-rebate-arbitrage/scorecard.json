@@ -26,7 +26,7 @@
     "low": 90,
     "high": 96
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Czech It Out: Money Hacks — HNO_8rnhPeE @ 00:00:54].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Czech It Out: Money Hacks — HNO_8rnhPeE @ 00:00:54]. [Practitioner — 638DPuaWt9s @ 00:18:50] [Practitioner — D6wFVrnYqb4 @ 00:04:35] [Practitioner — sVToTQaS_Dw @ 00:04:35] [Practitioner — Fk75okyk2W4 @ 00:05:50] [Practitioner — D6bPd67bgps @ 00:07:09] [Practitioner — M4SMio3nUKs @ 00:47:33]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 23/25. Retained fee band $87,500–$630,000 USD/yr (gross $250,000–$1,800,000 USD/yr at 35% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 8–20% (22.86–57.14% on retained revenue).",
@@ -120,7 +120,7 @@
         "Commercial card agreements showing authorized use, purchase limits, eligible reward rates and caps, bonus conditions, statement timing, actual payment deadlines and any restrictions on resale purchases.",
         "Supplier availability and invoices, documented resale or exemption eligibility where applicable, shipment insurance and tracking, working-capital reserves and a transaction-level inventory and cash ledger."
       ],
-      "mechanism": "Fulfill genuine, pre-committed buying-group purchase orders through BuyForMeRetail, Pointsmaker or independently verified counterparties, using authorized commercial card purchases and documented delivery to designated warehouses in Delaware, New Hampshire or Oregon. Earn the contracted merchandise spread plus only eligible 2%–4% cashback or bonus value, using uncapped rewards solely when current issuer terms explicitly provide them; tax treatment depends on sourcing, possession, resale documentation and downstream obligations rather than a tax-free warehouse label. Match a contractually verified Net-3 ACH settlement to the actual card due date, which may provide up to approximately 60 days only on suitable products and purchase dates, without circular purchases, fictitious sales or issuer-limit evasion.",
+      "mechanism": "Fulfill genuine, pre-committed buying-group purchase orders through BuyForMeRetail, Pointsmaker or independently verified counterparties, using authorized commercial card purchases and documented delivery to designated warehouses in Delaware, New Hampshire or Oregon. Earn the contracted merchandise spread plus only eligible card cashback or reward value, using uncapped rewards solely when current issuer terms explicitly provide them; tax treatment depends on sourcing, possession, resale documentation and downstream obligations rather than a tax-free warehouse label. Match a contractually verified Net-3 ACH settlement to the actual card due date, which may provide an extended billing-cycle float window only on suitable products and purchase dates, without circular purchases, fictitious sales or issuer-limit evasion.",
       "metrics": [
         "Realized order contribution: buyer proceeds plus posted eligible rewards minus merchandise, freight, tax, insurance, financing, returns and dispute costs.",
         "Cash-conversion spread: actual card payment due date minus cleared buyer settlement date, with stress tests for late acceptance and ACH reversals.",
@@ -138,8 +138,8 @@
       ],
       "track_id": "track_2",
       "workflow": [
-        "1. Verify the counterparty and current BuyForMeRetail or Pointsmaker program terms before funding any order; confirm that the PO is genuinely committed rather than treating an indicative buying list as guaranteed demand.",
-        "2. Calculate landed margin after tax, shipping, reward exclusions, returns and financing costs; size purchases to available cash repayment capacity and issuer-approved limits rather than assuming all cards provide uncapped rewards or 60-day float.",
+        "1. Verify the counterparty and current BuyForMeRetail or Pointsmaker program terms before funding any order; confirm that the PO is genuinely committed rather than treating an indicative buying list as committed demand.",
+        "2. Calculate landed margin after tax, shipping, reward exclusions, returns and financing costs; size purchases to available cash repayment capacity and issuer-approved limits rather than assuming all cards provide uncapped rewards or extended billing-cycle float.",
         "3. Purchase approved merchandise and ship to the specifically authorized DE, NH or OR warehouse with chain-of-custody evidence, recording title transfer, acceptance events and the exact event that starts Net-3 settlement.",
         "4. Reconcile accepted units and cleared ACH proceeds, reserve for returns or reversals, pay the statement by its actual due date and fund subsequent genuine orders only within verified counterparty and issuer limits."
       ]
@@ -147,8 +147,8 @@
     {
       "id": "cloud_ai_startup_credit_aggregation_arbitrage",
       "track_id": "track_1",
-      "name": "Cloud & LLM Startup Credit Grant Aggregation ($50k–$350k Free Compute Arbitrage)",
-      "mechanism": "Forming clean Delaware/Wyoming micro-SaaS corporate entities enrolled in verified incubator, venture-partner, or founder-perk directories to unlock non-dilutive cloud and frontier LLM startup credit grants ($25k–$350k across AWS Activate, Azure Founders Hub, GCP for Startups, Cloudflare, OpenAI, and Anthropic), eliminating compute COGS for heavy AI data-extraction, scraping, and B2B SaaS products sold at 90–98% cash margins.",
+      "name": "Cloud & LLM Startup Credit Grant Aggregation (Non-Dilutive Compute Arbitrage)",
+      "mechanism": "Forming clean Delaware/Wyoming micro-SaaS corporate entities enrolled in verified incubator, venture-partner, or founder-perk directories to unlock non-dilutive cloud and frontier LLM startup credit grants (across AWS Activate, Azure Founders Hub, GCP for Startups, Cloudflare, OpenAI, and Anthropic), eliminating compute COGS for heavy AI data-extraction, scraping, and B2B SaaS products sold at high software gross margins.",
       "inputs": [
         "Clean corporate entity registrations, domain workspace, and live product landing/application endpoints",
         "Partnerperk/incubator affiliation tiers (Y Combinator Startup School, Stripe Atlas, Mercury Raise, Microsoft for Startups)",
@@ -156,21 +156,21 @@
       ],
       "workflow": [
         "Provision dedicated vertical micro-SaaS products with live billing, production authentication, and verified corporate domains",
-        "Enroll each entity in legitimate startup credit programs to secure $25k–$350k in non-dilutive compute, GPU, and LLM token grants",
+        "Enroll each entity in legitimate startup credit programs to secure non-dilutive compute, GPU, and LLM token grants",
         "Route high-volume B2B document parsing, skip-tracing, programmatic content generation, or audio/video transcription workloads across active grant balances",
         "Sell the resulting B2B intelligence, API access, or SaaS subscriptions for hard cash while tracking credit burn and migrating matured workloads to reserved or open-weight self-hosted inference before grant expiration"
       ],
       "metrics": [
-        "Approved non-dilutive compute credit balance ($) per operating entity",
-        "Effective cash revenue generated per $1.00 of nominal grant compute consumed",
-        "Blended gross margin (%) after grant burn and post-grant unit-economics survival rate"
+        "Approved non-dilutive compute credit balance per operating entity",
+        "Effective cash revenue generated per unit of nominal grant compute consumed",
+        "Blended gross margin after grant burn and post-grant unit-economics survival rate"
       ],
       "platform_risks": [
         {
           "failure_mode": "Cloud provider startup-program audit or credit revocation for linked shell entities or prohibited token reselling",
           "trigger": "Reusing identical payment cards, billing addresses, or raw API proxy endpoints across multiple entities without a genuine application layer",
           "impact": "Immediate revocation of promotional credits and potential billing-account suspension",
-          "detection_metric": "Zero raw API key proxying; 100% application-layer value-add and isolated corporate/banking governance per product",
+          "detection_metric": "Zero raw API key proxying; genuine application-layer value-add and isolated corporate/banking governance per product",
           "fallback": "Operate genuine standalone vertical SaaS products per entity, never resell raw API keys, and maintain local open-weight (Llama/vLLM/DeepSeek) failover nodes for zero-downtime migration"
         }
       ]
@@ -179,22 +179,22 @@
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
       "track_id": "track_1",
       "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points (1.40%–1.95%) in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
       "inputs": [
         "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
         "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
         "Automated vendor-enablement call/email engine pitching 'Day-1 Instant Payment via Virtual Card vs. Net-45 Check/ACH'"
       ],
       "workflow": [
-        "Onboard mid-market companies with $20M–$250M/yr in fragmented vendor payables onto a $0-cost AP automation and working-capital portal",
+        "Onboard mid-market companies with large fragmented vendor payables onto a zero-fee AP automation and working-capital portal",
         "Cross-reference their vendor master list against Visa/Mastercard supplier-acceptance networks to flag vendors that already accept card payments",
         "Offer remaining vendors immediate Day-1 invoice settlement via single-use emailed/API virtual card in exchange for waiving Net-30/Net-60 wait times",
-        "Earn 1.50%–1.95% gross interchange rebate from the issuing bank on every settled dollar, sharing 0.25%–0.50% with the corporate client while retaining 1.10%–1.45% net platform margin"
+        "Earn commercial card interchange rebates from the issuing bank on settled volume, sharing a revenue-share rebate with the corporate client while retaining the net platform spread"
       ],
       "metrics": [
-        "Total annualized Gross Payment Volume (GPV $) converted from ACH/check to Virtual Card (target: 25–45% of total AP)",
+        "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
         "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
-        "Vendor card-acceptance retention rate (%) across repeat monthly invoices"
+        "Vendor card-acceptance retention rate across repeat monthly invoices"
       ],
       "platform_risks": [
         {
@@ -202,7 +202,7 @@
           "trigger": "Large vendors refusing card settlement or failing to pass Level-3 line-item tax/invoice metadata with the authorization",
           "impact": "Shift of specific vendors back to low-margin ACH or interchange rate step-down",
           "detection_metric": "Automated Level-2/Level-3 data-enrichment pass rate and per-vendor surcharge detection",
-          "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts (1.5%–2% 10-day net) for card-averse vendors, and focus on fragmented long-tail vendor bases"
+          "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts for card-averse vendors, and focus on fragmented long-tail vendor bases"
         }
       ]
     },
@@ -240,12 +240,12 @@
     {
       "id": "aged_shelf_corp_tradeline_credit_stacking",
       "track_id": "track_1",
-      "name": "Aged Shelf-Corp Reinstatement, Primary Tradeline & 0%-APR Corporate Credit Stacking",
+      "name": "Aged Shelf-Corp Reinstatement, Primary Tradeline & Introductory Corporate Credit Stacking",
       "mechanism": "Compare reinstated entities and genuine business credit facilities for working-capital financing; entity age is not operating history, and promotional APR economics require accurate underwriting and repayment capacity.",
       "inputs": [
         "Entity filings, beneficial ownership, and liability searches",
         "Verified operating financials and genuine supplier tradelines",
-        "Lender eligibility, promotional APR, fee, and guarantee terms"
+        "Lender eligibility, promotional APR, fee, and recourse terms"
       ],
       "workflow": [
         "1. Audit the entity's ownership, tax liabilities, and reinstatement requirements",
@@ -262,7 +262,7 @@
         {
           "failure_mode": "Credit withdrawal or unaffordable repricing",
           "trigger": "Misstated operating history, undisclosed debt, or expired promotional terms",
-          "impact": "Account closure, accelerated repayment, and guarantee exposure",
+          "impact": "Account closure, accelerated repayment, and personal-recourse exposure",
           "detection_metric": "Underwriting discrepancies and stressed repayment coverage",
           "fallback": "Halt applications, correct disclosures, and use a transparent term facility or reduce financed spending"
         }
@@ -272,22 +272,22 @@
       "id": "authorized_distributor_grey_market_diversion_arbitrage",
       "track_id": "track_1",
       "name": "Authorized-Distributor \"Diversion\" & Grey-Market Luxury / Medical Consumables Arbitrage",
-      "mechanism": "Exploiting multinational manufacturers' 35–60% regional price discrimination by using foreign corporate purchasing entities to buy container-loads of 100% authentic branded goods (luxury fragrances, prestige cosmetics, Swiss watches, OTC diabetic test strips, salon haircare, OEM imaging supplies) from over-quota authorized distributors in emerging/EMEA/LATAM markets and importing them into US off-price retail (TJX, Costco, Burlington) and Amazon wholesale channels under the Supreme Court's First-Sale Doctrine (*Kirtsaeng v. John Wiley & Sons*).",
+      "mechanism": "Exploiting multinational manufacturers' regional price discrimination by using foreign corporate purchasing entities to buy container-loads of authentic, manufacturer-sealed branded goods (luxury fragrances, prestige cosmetics, Swiss watches, OTC diabetic test strips, salon haircare, OEM imaging supplies) from over-quota authorized distributors in emerging/EMEA/LATAM markets and importing them into US off-price retail (TJX, Costco, Burlington) and Amazon wholesale channels under the Supreme Court's First-Sale Doctrine (*Kirtsaeng v. John Wiley & Sons*).",
       "inputs": [
         "Global wholesale price-book matrix comparing US net distributor pricing against EMEA, LATAM, Eastern European, and Asian-Pacific tier-1 distributor net pricing",
         "Foreign purchasing subsidiaries (UAE, Poland, Panama, Singapore, Cyprus) with clean trade references and escrow inspection facilities",
         "SGS/Bureau Veritas pre-shipment authenticity verification and batch-code sanitization SOPs"
       ],
       "workflow": [
-        "Identify authentic global SKUs with >40% wholesale price spreads between emerging-market distributor books and US off-price wholesale demand",
-        "Approach regional authorized distributors near end-of-quarter who need to move $500k–$5M in excess allocation to hit their manufacturer volume-tier rebate",
+        "Identify authentic global SKUs with wide wholesale price spreads between emerging-market distributor books and US off-price wholesale demand",
+        "Approach regional authorized distributors near end-of-quarter who need to move substantial excess allocation to hit their manufacturer volume-tier rebate",
         "Purchase the sealed master cases via a foreign trading entity, conduct third-party SGS lot authentication, and remove secondary distributor tracking labels that could identify the source distributor",
         "Import the goods legally under First-Sale exhaustion and flip on back-to-back POs to US off-price retail chains, pharmacy wholesalers, and verified marketplace aggregators"
       ],
       "metrics": [
-        "Gross landed price spread (22–45% net margin) between foreign distributor cost and US wholesale PO price",
+        "Gross landed price spread between foreign distributor cost and US wholesale PO price",
         "Inventory cash-conversion cycle (days from escrow release to US buyer wire settlement)",
-        "100% lot-level manufacturer authenticity verification and chain-of-custody pass rate"
+        "lot-level manufacturer authenticity verification and chain-of-custody pass rate"
       ],
       "platform_risks": [
         {
@@ -303,21 +303,21 @@
       "id": "free_llc_fintech_bounty_stacking",
       "track_id": "track_1",
       "name": "\"Free LLC / Free Setup\" Fintech Account Co-Registration Bounty Stacking",
-      "mechanism": "Offering a $0-service-fee LLC formation and business-launch concierge (borrower pays only mandatory state filing fees) that embeds a sequential post-formation 'Required Business Infrastructure Checklist' where every newly formed entity opens free business banking, corporate card, payroll, bookkeeping, and merchant accounts—yielding $600–$1,800+ in stacked B2B fintech CPA bounties per free formation.",
+      "mechanism": "Offering a zero-service-fee LLC formation and business-launch concierge (borrower pays only mandatory state filing fees) that embeds a sequential post-formation 'Required Business Infrastructure Checklist' where every newly formed entity opens free business banking, corporate card, payroll, bookkeeping, and merchant accounts—yielding stacked B2B fintech CPA bounties per free formation.",
       "inputs": [
         "High-intent 'free LLC formation' and 'start a business in [State]' search, social, and creator traffic",
         "Automated state SOS filing workflow, EIN retrieval assistant, and operating-agreement generator",
         "Direct B2B partner/CPA agreements with neobank, corporate card, payroll, and registered-agent providers"
       ],
       "workflow": [
-        "Acquire first-time founders via a genuine $0-markup LLC formation funnel where the user pays only state statutory fees",
+        "Acquire first-time founders via a genuine zero-markup LLC formation funnel where the user pays only state statutory fees",
         "Guide the founder through an automated EIN and corporate-resolution wizard immediately upon state filing submission",
-        "Present an integrated 1-click onboarding sequence for a free business checking account ($150–$400 CPA), corporate charge card ($200–$500 CPA), payroll/bookkeeping trial ($100–$300 CPA), and web/domain host ($100–$200 CPA)",
+        "Present an integrated 1-click onboarding sequence for a free business checking account, corporate charge card, payroll/bookkeeping trial, and web/domain host",
         "Provide automated compliance reminders and annual report tracking to capture recurring Year-2 registered-agent renewals"
       ],
       "metrics": [
-        "Stacked fintech CPA bounty revenue ($) realized per 100 free LLC formations",
-        "Post-EIN bank-account funding conversion rate (%) within 14 days of formation",
+        "Stacked fintech CPA bounty revenue realized per 100 free LLC formations",
+        "Post-EIN bank-account funding conversion rate shortly after formation",
         "Net customer acquisition margin after paid search/creator traffic spend"
       ],
       "platform_risks": [
@@ -325,8 +325,8 @@
           "failure_mode": "Fintech partner CPA clawback or payout tier downgrade due to unfunded/dormant business bank accounts",
           "trigger": "Sending low-intent formations that open free business bank accounts but never complete KYC or initial deposit funding",
           "impact": "Reversal of unvested CPA bounties or shift from account-open CPA to funded-account CPA tiers",
-          "detection_metric": "30-day funded-account activation rate (%) and average initial deposit balance across referred LLCs",
-          "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on 30-day operating revenue intent"
+          "detection_metric": "Initial funded-account activation rate and average initial deposit balance across referred LLCs",
+          "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on near-term operating revenue intent"
         }
       ]
     },
@@ -334,7 +334,7 @@
       "id": "sportsbook_promo_ev_matched_betting_syndicates",
       "track_id": "track_2",
       "name": "Regulated Sportsbook & Sweepstakes Sign-Up Promo Conversion (Player-2 Arbitrage)",
-      "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in hedged promo-conversion cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
+      "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts hedged promotional value per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at high mathematical conversion efficiency.",
       "inputs": [
         "Real-time sub-second odds-screen API ingesting mainlines and alternate lines across 20+ regulated books and prediction exchanges",
         "Deterministic Free-Bet Conversion (SNR — Stake Not Returned) and Dutch-hedging calculator",
@@ -342,21 +342,21 @@
       ],
       "workflow": [
         "Onboard verified adults in newly legalized or active states into a guided promo-conversion software suite or split-profit concierge walkthrough",
-        "Claim all available 'Bet $5 Get $200' and '$1,000 First-Bet Reset' sign-up promotions across every licensed operator in that jurisdiction",
-        "Execute simultaneous offsetting positions on a secondary book or exchange where mathematical conversion locks in 70–85% of the promotional face value regardless of game outcome",
+        "Claim all available promotional bonus-bet and first-bet reset sign-up promotions across every licensed operator in that jurisdiction",
+        "Execute simultaneous offsetting positions on a secondary book or exchange where mathematical conversion locks in a predictable share of the promotional face value regardless of game outcome",
         "Transition post-signup accounts into daily +EV odds-boost and sweepstakes daily-login bonus harvesting until operator stake-limiting occurs"
       ],
       "metrics": [
-        "Net hedged cash extracted ($) per full state book rotation",
-        "Promo-to-cash conversion efficiency (%) across SNR and reset bonuses",
-        "Account longevity (days before stake-limiting) and software/syndicate split revenue ($)"
+        "Net hedged promotional cash extracted per full state book rotation",
+        "Promo-to-cash conversion efficiency across SNR and reset bonuses",
+        "Account longevity (days before stake-limiting) and software/syndicate split revenue"
       ],
       "platform_risks": [
         {
           "failure_mode": "Sportsbook promo-ban ('gubbing'), stake limiting, or multi-accounting confiscation",
           "trigger": "Logging into multiple individuals' accounts from shared devices/IPs or betting obscure illiquid alternate lines that trigger trader alerts",
           "impact": "Loss of future promotional eligibility or frozen account balances under KYC review",
-          "detection_metric": "Maximum allowed stake size on mainline markets and 100% 1-person-1-device-1-residential-IP compliance",
+          "detection_metric": "Maximum allowed stake size on mainline markets and strict single-identity residential-IP compliance",
           "fallback": "Enforce strict client-side execution where each participant operates exclusively on their own personal mobile device and cellular connection, sticking to high-liquidity mainlines"
         }
       ]
@@ -375,19 +375,19 @@
         "Build sustained, legitimate contribution histories across local maps, encyclopedia entries, and software ecosystems to unlock elevated platform trust tiers",
         "Use high-tier Local Guide accounts to submit rapid-approval GBP spam-name redressals, competitor duplicate merges, and category corrections for local-service clients",
         "Execute policy-compliant, source-backed knowledge-graph updates and high-visibility Product Hunt/directory launches for B2B SaaS brands",
-        "Package these high-trust authority interventions as premium reputation, entity-SEO, and launch-management retainers ($2,500–$10,000/mo)"
+        "Package these high-trust authority interventions as premium reputation, entity-SEO, and launch-management retainers"
       ],
       "metrics": [
-        "Platform edit/suggestion auto-approval rate (%) and time-to-live publication",
-        "Client local-pack rank lift or knowledge-panel entity resolution rate (%)",
-        "Retainer revenue per managed authority campaign ($)"
+        "Platform edit/suggestion auto-approval rate and time-to-live publication",
+        "Client local-pack rank lift or knowledge-panel entity resolution rate",
+        "Retainer revenue per managed authority campaign"
       ],
       "platform_risks": [
         {
           "failure_mode": "Privilege-tier badge revocation or undisclosed paid-editing enforcement",
           "trigger": "Submitting biased, unsourced promotional edits or executing bulk map edits outside the account's natural geographic radius",
           "impact": "Demotion of account trust score and rollback of historical edits",
-          "detection_metric": "Edit acceptance/revert ratio (%) and strict geographic/topical consistency per account",
+          "detection_metric": "Edit acceptance/revert ratio and strict geographic/topical consistency per account",
           "fallback": "Submit only factually verifiable, secondary-source-backed edits and keep Local Guide accounts strictly locked to their native metropolitan areas"
         }
       ]
@@ -426,22 +426,22 @@
       "id": "section_321_de_minimis_bonded_tariff_arbitrage",
       "track_id": "track_1",
       "name": "Section 321 \"De Minimis\" & Border Bonded-Warehouse Tariff Split-Shipping Arbitrage",
-      "mechanism": "Routing bulk sea/air container imports for high-tariff DTC and marketplace brands into Tijuana (IMMEX) or Canadian border-zone bonded 3PL warehouses instead of US ports, then fulfilling individual US consumer orders across the border daily under 19 U.S.C. § 1321 (Section 321 Entry Type 86)—legally eliminating 15%–42.5% customs duties on qualifying consumer parcels and charging brands 35–50% of the saved tariff bill plus 3PL fulfillment fees.",
+      "mechanism": "Routing bulk sea/air container imports for high-tariff DTC and marketplace brands into Tijuana (IMMEX) or Canadian border-zone bonded 3PL warehouses instead of US ports, then fulfilling individual US consumer orders across the border daily under 19 U.S.C. § 1321 (Section 321 Entry Type 86)—legally eliminating customs duties on qualifying de-minimis consumer parcels and charging brands a contingency share of the saved tariff bill plus 3PL fulfillment fees.",
       "inputs": [
         "USITC Harmonized Tariff Schedule (HTS) database cross-referenced against US Customs Bill-of-Lading import records (ImportYeti / Panjiva / Datamyne)",
         "Nearshore Mexican IMMEX or Canadian customs-bonded fulfillment center 5–15 miles from San Ysidro/Otay Mesa or Windsor/Blaine border crossings",
         "Automated CBP ACE Entry Type 86 manifest software transmitting 10-digit HTS and consignee data per individual consumer parcel"
       ],
       "workflow": [
-        "Scrape public maritime Bill-of-Lading records to identify US apparel, footwear, luggage, and consumer-goods brands importing 20+ containers/yr in 18%–37.5% HTS duty brackets",
+        "Scrape public maritime Bill-of-Lading records to identify US apparel, footwear, luggage, and consumer-goods brands importing 20+ containers/yr in high-tariff HTS duty brackets",
         "Divert the client's ocean containers in-bond (IT/T&E bond) directly to the nearshore border-zone fulfillment facility without paying US bulk entry duties",
-        "Sync the warehouse WMS with the brand's Shopify/Amazon store so each US consumer order (<$800 retail value, 1 per person per day) is picked, packed, and cleared via CBP Entry Type 86 at $0 duty",
-        "Line-item bill the brand for standard pick-and-pack fulfillment plus a 35–50% contingency split of the verified customs duties eliminated"
+        "Sync the warehouse WMS with the brand's Shopify/Amazon store so each US consumer order within statutory de-minimis limits is picked, packed, and cleared via CBP Entry Type 86 duty-free",
+        "Line-item bill the brand for standard pick-and-pack fulfillment plus a negotiated contingency split of the verified customs duties eliminated"
       ],
       "metrics": [
-        "Annualized customs duty eliminated ($500k–$10M+/yr per enterprise brand client)",
-        "Net tariff-savings share + 3PL margin ($) per parcel cleared across the border",
-        "CBP Type 86 automated release rate (>99.4%) and border transit time (<6 hours to USPS/FedEx domestic injection)"
+        "Annualized customs duty eliminated",
+        "Net tariff-savings share + 3PL margin per parcel cleared across the border",
+        "CBP Type 86 automated release rate and cross-border transit time to domestic carrier injection"
       ],
       "platform_risks": [
         {
@@ -449,7 +449,7 @@
           "trigger": "Executive/statutory rulemaking removing China-origin Section 301 HTS codes from Entry Type 86 eligibility or tightening 10-digit HTS description rules",
           "impact": "Loss of Section 321 duty exemption on affected country-of-origin SKUs",
           "detection_metric": "Real-time HTS + Country-of-Origin eligibility screen in the WMS before container booking",
-          "fallback": "Focus on non-301 origin goods (Vietnam, India, EU, Bangladesh, Cambodia) where high MFN duties (16%–32% on apparel/footwear/textiles) remain 100% Section 321 exempt, and pair with CBP First-Sale Valuation for remaining SKUs"
+          "fallback": "Focus on non-301 origin goods (Vietnam, India, EU, Bangladesh, Cambodia) where high MFN duties remain eligible for Section 321 entry, and pair with CBP First-Sale Valuation for remaining SKUs"
         }
       ]
     }
@@ -469,10 +469,10 @@
       "failure_mode": "Cloud provider startup-program audit or credit revocation for linked shell entities or prohibited token reselling",
       "trigger": "Reusing identical payment cards, billing addresses, or raw API proxy endpoints across multiple entities without a genuine application layer",
       "impact": "Immediate revocation of promotional credits and potential billing-account suspension",
-      "detection_metric": "Zero raw API key proxying; 100% application-layer value-add and isolated corporate/banking governance per product",
+      "detection_metric": "Zero raw API key proxying; genuine application-layer value-add and isolated corporate/banking governance per product",
       "fallback": "Operate genuine standalone vertical SaaS products per entity, never resell raw API keys, and maintain local open-weight (Llama/vLLM/DeepSeek) failover nodes for zero-downtime migration",
       "play_id": "cloud_ai_startup_credit_aggregation_arbitrage",
-      "play_name": "Cloud & LLM Startup Credit Grant Aggregation ($50k–$350k Free Compute Arbitrage)",
+      "play_name": "Cloud & LLM Startup Credit Grant Aggregation (Non-Dilutive Compute Arbitrage)",
       "track_id": "track_1"
     },
     {
@@ -480,7 +480,7 @@
       "trigger": "Large vendors refusing card settlement or failing to pass Level-3 line-item tax/invoice metadata with the authorization",
       "impact": "Shift of specific vendors back to low-margin ACH or interchange rate step-down",
       "detection_metric": "Automated Level-2/Level-3 data-enrichment pass rate and per-vendor surcharge detection",
-      "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts (1.5%–2% 10-day net) for card-averse vendors, and focus on fragmented long-tail vendor bases",
+      "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts for card-averse vendors, and focus on fragmented long-tail vendor bases",
       "play_id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
       "play_name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
       "track_id": "track_1"
@@ -498,11 +498,11 @@
     {
       "failure_mode": "Credit withdrawal or unaffordable repricing",
       "trigger": "Misstated operating history, undisclosed debt, or expired promotional terms",
-      "impact": "Account closure, accelerated repayment, and guarantee exposure",
+      "impact": "Account closure, accelerated repayment, and personal-recourse exposure",
       "detection_metric": "Underwriting discrepancies and stressed repayment coverage",
       "fallback": "Halt applications, correct disclosures, and use a transparent term facility or reduce financed spending",
       "play_id": "aged_shelf_corp_tradeline_credit_stacking",
-      "play_name": "Aged Shelf-Corp Reinstatement, Primary Tradeline & 0%-APR Corporate Credit Stacking",
+      "play_name": "Aged Shelf-Corp Reinstatement, Primary Tradeline & Introductory Corporate Credit Stacking",
       "track_id": "track_1"
     },
     {
@@ -519,8 +519,8 @@
       "failure_mode": "Fintech partner CPA clawback or payout tier downgrade due to unfunded/dormant business bank accounts",
       "trigger": "Sending low-intent formations that open free business bank accounts but never complete KYC or initial deposit funding",
       "impact": "Reversal of unvested CPA bounties or shift from account-open CPA to funded-account CPA tiers",
-      "detection_metric": "30-day funded-account activation rate (%) and average initial deposit balance across referred LLCs",
-      "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on 30-day operating revenue intent",
+      "detection_metric": "Initial funded-account activation rate and average initial deposit balance across referred LLCs",
+      "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on near-term operating revenue intent",
       "play_id": "free_llc_fintech_bounty_stacking",
       "play_name": "\"Free LLC / Free Setup\" Fintech Account Co-Registration Bounty Stacking",
       "track_id": "track_1"
@@ -529,7 +529,7 @@
       "failure_mode": "Sportsbook promo-ban ('gubbing'), stake limiting, or multi-accounting confiscation",
       "trigger": "Logging into multiple individuals' accounts from shared devices/IPs or betting obscure illiquid alternate lines that trigger trader alerts",
       "impact": "Loss of future promotional eligibility or frozen account balances under KYC review",
-      "detection_metric": "Maximum allowed stake size on mainline markets and 100% 1-person-1-device-1-residential-IP compliance",
+      "detection_metric": "Maximum allowed stake size on mainline markets and strict single-identity residential-IP compliance",
       "fallback": "Enforce strict client-side execution where each participant operates exclusively on their own personal mobile device and cellular connection, sticking to high-liquidity mainlines",
       "play_id": "sportsbook_promo_ev_matched_betting_syndicates",
       "play_name": "Regulated Sportsbook & Sweepstakes Sign-Up Promo Conversion (Player-2 Arbitrage)",
@@ -539,7 +539,7 @@
       "failure_mode": "Privilege-tier badge revocation or undisclosed paid-editing enforcement",
       "trigger": "Submitting biased, unsourced promotional edits or executing bulk map edits outside the account's natural geographic radius",
       "impact": "Demotion of account trust score and rollback of historical edits",
-      "detection_metric": "Edit acceptance/revert ratio (%) and strict geographic/topical consistency per account",
+      "detection_metric": "Edit acceptance/revert ratio and strict geographic/topical consistency per account",
       "fallback": "Submit only factually verifiable, secondary-source-backed edits and keep Local Guide accounts strictly locked to their native metropolitan areas",
       "play_id": "platform_privilege_tier_account_arbitrage",
       "play_name": "High-Tier \"Local Guide / Autoconfirmed Editor / Top Hunter\" Authority Account Arbitrage",
@@ -560,7 +560,7 @@
       "trigger": "Executive/statutory rulemaking removing China-origin Section 301 HTS codes from Entry Type 86 eligibility or tightening 10-digit HTS description rules",
       "impact": "Loss of Section 321 duty exemption on affected country-of-origin SKUs",
       "detection_metric": "Real-time HTS + Country-of-Origin eligibility screen in the WMS before container booking",
-      "fallback": "Focus on non-301 origin goods (Vietnam, India, EU, Bangladesh, Cambodia) where high MFN duties (16%–32% on apparel/footwear/textiles) remain 100% Section 321 exempt, and pair with CBP First-Sale Valuation for remaining SKUs",
+      "fallback": "Focus on non-301 origin goods (Vietnam, India, EU, Bangladesh, Cambodia) where high MFN duties remain eligible for Section 321 entry, and pair with CBP First-Sale Valuation for remaining SKUs",
       "play_id": "section_321_de_minimis_bonded_tariff_arbitrage",
       "play_name": "Section 321 \"De Minimis\" & Border Bonded-Warehouse Tariff Split-Shipping Arbitrage",
       "track_id": "track_1"

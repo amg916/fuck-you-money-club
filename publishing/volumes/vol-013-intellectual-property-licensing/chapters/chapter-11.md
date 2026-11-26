@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners across sync, art, publishing and knowledge licensing converge on one rule: rent permission, keep the asset, and stack time-limited licenses into a compounding catalog. Michael Elsner reports 3,000-plus placements and a modeled climb from roughly $2,000 in year one to $75,000-$100,000 by year five as 20 songs a year multiply into stems, instrumentals and edits. Dr. Lauryn B turns a $2,000 course into a $20,000 term license by letting a business deploy it to every client. The street spec is exact: 48 kHz/24-bit WAVs, clean 8- or 16-bar edit points, sting outros, no samples, deep metadata. The money depends on the route: agencies take 25-50% of the fee, most libraries keep the fee and publishing, and major sub-publishers skim about 25% off the top. Operators split on exclusivity and direct-to-supervisor pitching. [Majeston — 7t871xx-ysc @ 00:03:23]
+Practitioners across sync, art, publishing and knowledge licensing converge on one rule: rent permission, keep the asset, and stack time-limited licenses into a compounding catalog. Michael Elsner reports 3,000-plus placements and a modeled climb from roughly $2,000 in year one to $75,000-$100,000 by year five as 20 songs a year multiply into stems, instrumentals and edits. Dr. Lauryn B turns a $2,000 course into a $20,000 term license by letting a business deploy it to every client. The street spec is exact: 48 kHz/24-bit WAVs, clean 8- or 16-bar edit points, sting outros, no samples, deep metadata. The money depends on the route: agencies take 25-50% of the fee, most libraries keep the fee and publishing, and major sub-publishers skim about 25% off the top. Operators split on exclusivity and direct-to-supervisor pitching. [Majeston — 7t871xx-ysc @ 00:03:23] [Elite Music Coaching — D6XhETdysBM @ 00:08:03] [Randy McGravey Music — iF_Z6ikfzMo @ 00:11:11]
 
 ### Key Metrics
 
@@ -29,13 +29,13 @@ Clean, provable ownership is the price of entry. Majeston says libraries and sup
 
 | Consensus Principle | What the Practitioner Reports | Operator Move | Expert Source |
 | --- | --- | --- | --- |
-| License for a term, never sell outright | Licensing always carries a term limit; the buyer uses the asset for a set period | Structure every training, program or SOP deal as time-boxed access, not a transfer | Dr. Lauryn B ([QRv3A_DETg4 @ 00:07:52]) |
-| Retain ownership and fence the grant | Artist keeps the original; license limited by time, geography, medium or exclusivity | Write term, territory and medium into the deal before negotiating price | EarthTab Business School ([_AP6Fd6Lwwg @ 00:01:02]) |
-| Catalogs compound while single songs stall | A well-built catalog of just 50 songs creates hundreds of potential placement opportunities | Build albums and collections, then run them through deliverables and metadata | Elite Music Coaching ([D6XhETdysBM @ 00:01:57]) |
-| Every placement pays on two streams | Upfront sync fee plus back-end writer and publishing royalties paid through the PRO | Register every track with ASCAP or BMI before it goes out | Majeston ([7t871xx-ysc @ 00:05:12]) |
-| One-stop ownership wins the clearance race | Supervisors prefer 100% master, publishing and writer ownership or fully settled splits | Iron out collaborator splits completely before submitting any track anywhere | Majeston ([7t871xx-ysc @ 00:01:06]) |
-| Only finished, current-sounding tracks get placed | Supervisors want high-quality finished tracks matching trending media, not rough drafts | Never treat sync as a dumping ground for unused demos or outdated music | ClintMusic ([2DYtoU6JVRA @ 00:05:41]) |
-| Gatekeepers buy from trusted sources only | Busy supervisors skip cold emails and lean on publishers and production libraries | Route material through libraries or agents already holding supervisor relationships | Sync Warehouse ([M7AeOQ9cxtQ @ 00:04:31]) |
+| License for a term, never sell outright | Licensing always carries a term limit; the buyer uses the asset for a set period | Structure every training, program or SOP deal as time-boxed access, not a transfer | [Dr. Lauryn B — QRv3A_DETg4 @ 00:07:52] |
+| Retain ownership and fence the grant | Artist keeps the original; license limited by time, geography, medium or exclusivity | Write term, territory and medium into the deal before negotiating price | [EarthTab Business School — _AP6Fd6Lwwg @ 00:01:02] |
+| Catalogs compound while single songs stall | A well-built catalog of just 50 songs creates hundreds of potential placement opportunities | Build albums and collections, then run them through deliverables and metadata | [Elite Music Coaching — D6XhETdysBM @ 00:01:57] |
+| Every placement pays on two streams | Upfront sync fee plus back-end writer and publishing royalties paid through the PRO | Register every track with ASCAP or BMI before it goes out | [Majeston — 7t871xx-ysc @ 00:05:12] |
+| One-stop ownership wins the clearance race | Supervisors prefer 100% master, publishing and writer ownership or fully settled splits | Iron out collaborator splits completely before submitting any track anywhere | [Majeston — 7t871xx-ysc @ 00:01:06] |
+| Only finished, current-sounding tracks get placed | Supervisors want high-quality finished tracks matching trending media, not rough drafts | Never treat sync as a dumping ground for unused demos or outdated music | [ClintMusic — 2DYtoU6JVRA @ 00:05:41] |
+| Gatekeepers buy from trusted sources only | Busy supervisors skip cold emails and lean on publishers and production libraries | Route material through libraries or agents already holding supervisor relationships | [Sync Warehouse — M7AeOQ9cxtQ @ 00:04:31] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
 
@@ -49,13 +49,13 @@ The same rent-not-sell math scales outside music. Dr. Lauryn B prices the contra
 
 | Mechanic or Lever | Exact Number or Spec | How Operators Use It | Expert Source |
 | --- | --- | --- | --- |
-| Audio delivery format for sync submissions | 48 kHz, 24-bit WAV files; no MP3s and no 44.1 kHz exports | Standard export for video so editors drop files straight against picture | Majeston ([7t871xx-ysc @ 00:03:23]) |
-| Alternate mix and edit multiplication per song | 10 songs become 60 to 80 licensable assets | Instrumentals, stripped versions, stems and 15, 30 and 60-second edits for every track | Elite Music Coaching ([D6XhETdysBM @ 00:04:05]) |
-| Five-year catalog compounding income curve | Year five: 400 licensable assets earning $75,000 to $100,000 annually | Add 20 songs a year while older placements keep rerunning and earning royalties | Elite Music Coaching ([D6XhETdysBM @ 00:09:44]) |
-| Sync agency commission on the upfront fee | 25% to 50% of the sync fee, with most agencies at 25% to 35% | Agency cut comes off the upfront fee only; back-end royalties stay untouched | It's Julisa ([hoMi3ZhgFlc @ 00:02:30]) |
-| Major sub-publisher cut of sync fees | About 25% off the top before library and composer split | A $1,000 placement leaves $250 to sub-publisher and $375 each to library and composer | Randy McGravey Music ([iF_Z6ikfzMo @ 00:10:54]) |
-| Art licensing agent commission per managed deal | Typically 30% to 50% of each deal the agent manages | Agents pitch and manage deals so artists skip manual pitching to licensees | EarthTab Business School ([_AP6Fd6Lwwg @ 00:05:42]) |
-| Co-publishing buyout right on an unrecouped advance | Repay 110% to 125% of the unrecouped balance to exit | Escape a three-years-or-recoupment term when the advance has not recouped | Producer Royalty ([gN8CTjqp8lA @ 00:14:32]) |
+| Audio delivery format for sync submissions | 48 kHz, 24-bit WAV files; no MP3s and no 44.1 kHz exports | Standard export for video so editors drop files straight against picture | [Majeston — 7t871xx-ysc @ 00:03:23] |
+| Alternate mix and edit multiplication per song | 10 songs become 60 to 80 licensable assets | Instrumentals, stripped versions, stems and 15, 30 and 60-second edits for every track | [Elite Music Coaching — D6XhETdysBM @ 00:04:05] |
+| Five-year catalog compounding income curve | Year five: 400 licensable assets earning $75,000 to $100,000 annually | Add 20 songs a year while older placements keep rerunning and earning royalties | [Elite Music Coaching — D6XhETdysBM @ 00:09:44] |
+| Sync agency commission on the upfront fee | 25% to 50% of the sync fee, with most agencies at 25% to 35% | Agency cut comes off the upfront fee only; back-end royalties stay untouched | [It's Julisa — hoMi3ZhgFlc @ 00:02:30] |
+| Major sub-publisher cut of sync fees | About 25% off the top before library and composer split | A $1,000 placement leaves $250 to sub-publisher and $375 each to library and composer | [Randy McGravey Music — iF_Z6ikfzMo @ 00:10:54] |
+| Art licensing agent commission per managed deal | Typically 30% to 50% of each deal the agent manages | Agents pitch and manage deals so artists skip manual pitching to licensees | [EarthTab Business School — _AP6Fd6Lwwg @ 00:05:42] |
+| Co-publishing buyout right on an unrecouped advance | Repay 110% to 125% of the unrecouped balance to exit | Escape a three-years-or-recoupment term when the advance has not recouped | [Producer Royalty — gN8CTjqp8lA @ 00:14:32] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ Practitioners also split on what the music should sound like and who should own 
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Exclusive versus non-exclusive library placement for sync tracks | Sign exclusive in-perpetuity deals with libraries tied to major sub-publishers | Submit non-exclusive everywhere for wider reach at a lower payout | Randy McGravey Music ([iF_Z6ikfzMo @ 00:00:32]); Majeston ([7t871xx-ysc @ 00:06:21]) |
-| Which route actually reaches the music supervisor | Feed full albums into sync libraries for scale and steady PRO back end | Build direct supervisor relationships through conference networking and onstage panels | Make Music Income ([hQRVouviU-w @ 00:13:42]) |
-| Who keeps the upfront sync fee on a placement | Direct supervisor deal keeps the whole fee plus writer and publisher shares | Agencies keep 25 to 50 percent; most libraries keep the entire fee | It's Julisa ([hoMi3ZhgFlc @ 00:02:10]) |
-| Evergreen versus trending sound for catalog longevity | Write universal emotions without dated references for decades of reuse | Match current trending production unless the brief requests a period sound | Elite Music Coaching ([D6XhETdysBM @ 00:05:22]); ClintMusic ([2DYtoU6JVRA @ 00:02:37]) |
-| Major sub-publisher versus independent library representation | Accept roughly 25 percent off the top in exchange for real sync fees | Independent libraries split fees 50/50 but often sell low blanket licenses | Randy McGravey Music ([iF_Z6ikfzMo @ 00:12:02]) |
-| Co-publishing versus publishing administration deal for producers | Sell half the copyright for a bigger advance and active creative services | Keep ownership, take a smaller advance, and get rights back to move elsewhere | Producer Royalty ([gN8CTjqp8lA @ 00:05:33]) |
-| Royalty versus flat fee when licensing artwork to companies | Royalties of 5 to 12 percent of wholesale paid quarterly or biannually | Fixed upfront fee for a defined term with no royalties from future sales | EarthTab Business School ([_AP6Fd6Lwwg @ 00:02:28]) |
+| Exclusive versus non-exclusive library placement for sync tracks | Sign exclusive in-perpetuity deals with libraries tied to major sub-publishers | Submit non-exclusive everywhere for wider reach at a lower payout | [Randy McGravey Music — iF_Z6ikfzMo @ 00:00:32]; [Majeston — 7t871xx-ysc @ 00:06:21] |
+| Which route actually reaches the music supervisor | Feed full albums into sync libraries for scale and steady PRO back end | Build direct supervisor relationships through conference networking and onstage panels | [Make Music Income — hQRVouviU-w @ 00:13:42] |
+| Who keeps the upfront sync fee on a placement | Direct supervisor deal keeps the whole fee plus writer and publisher shares | Agencies keep 25 to 50 percent; most libraries keep the entire fee | [It's Julisa — hoMi3ZhgFlc @ 00:02:10] |
+| Evergreen versus trending sound for catalog longevity | Write universal emotions without dated references for decades of reuse | Match current trending production unless the brief requests a period sound | [Elite Music Coaching — D6XhETdysBM @ 00:05:22]; [ClintMusic — 2DYtoU6JVRA @ 00:02:37] |
+| Major sub-publisher versus independent library representation | Accept roughly 25 percent off the top in exchange for real sync fees | Independent libraries split fees 50/50 but often sell low blanket licenses | [Randy McGravey Music — iF_Z6ikfzMo @ 00:12:02] |
+| Co-publishing versus publishing administration deal for producers | Sell half the copyright for a bigger advance and active creative services | Keep ownership, take a smaller advance, and get rights back to move elsewhere | [Producer Royalty — gN8CTjqp8lA @ 00:05:33] |
+| Royalty versus flat fee when licensing artwork to companies | Royalties of 5 to 12 percent of wholesale paid quarterly or biannually | Fixed upfront fee for a defined term with no royalties from future sales | [EarthTab Business School — _AP6Fd6Lwwg @ 00:02:28] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,13 +112,13 @@ The third trap is giving away or polluting the asset itself. Dr. Lauryn B says e
 
 | Failure Mode | Firsthand Number Or Incident | Operator Countermove | Expert Source |
 | --- | --- | --- | --- |
-| Agency and co-writer splits gutting the sync fee | A $5,000 placement shrinks to $1,250 after a 50 percent agency and producer split | Price agency cuts against the 25 to 35 percent norm before signing | It's Julisa ([hoMi3ZhgFlc @ 00:03:15]) |
-| Library deal refusing to split sync fees with composers | A KPM library wanted music without sharing sync fees with the composer | Walk away from any deal that withholds the composer share of sync fees | Randy McGravey Music ([iF_Z6ikfzMo @ 00:09:06]) |
-| Advance trapping non-performance income for years | A $10,000 advance at $5,000 yearly earnings only clears after four years | Model the recoupment ledger year by year before taking the cash | macProVideoDotCom ([tk2j8egQtvo @ 00:02:47]) |
-| Uncleared sample killing a finished, promoted record | A video game company refused clearance outright and the song was taken down | Avoid real-song samples and use royalty-free sounds or flat-fee clearance companies | Producer Royalty ([gN8CTjqp8lA @ 00:34:52]) |
-| Treating sync as a dumping ground for leftovers | Rough drafts and tracks that sound a decade old never get placed | Deliver finished, mixed, mastered tracks matched to current media tone | ClintMusic ([2DYtoU6JVRA @ 00:01:59]) |
-| Dead tracks cluttering the active pitching catalog | Tracks with no interest after two or three years rarely start working | Audit regularly and retire non-performers so supervisors find the best work | Elite Music Coaching ([D6XhETdysBM @ 00:10:35]) |
-| Assuming PRO blanket licenses cover podcast music use | The NMPA sent more than 2,500 takedown notices to Spotify in February 2025 | Clear master and composition separately and log every license expiry date | MillionPodcasts ([s8iH8wFk-Hc @ 00:01:10]) |
+| Agency and co-writer splits gutting the sync fee | A $5,000 placement shrinks to $1,250 after a 50 percent agency and producer split | Price agency cuts against the 25 to 35 percent norm before signing | [It's Julisa — hoMi3ZhgFlc @ 00:03:15] |
+| Library deal refusing to split sync fees with composers | A KPM library wanted music without sharing sync fees with the composer | Walk away from any deal that withholds the composer share of sync fees | [Randy McGravey Music — iF_Z6ikfzMo @ 00:09:06] |
+| Advance trapping non-performance income for years | A $10,000 advance at $5,000 yearly earnings only clears after four years | Model the recoupment ledger year by year before taking the cash | [macProVideoDotCom — tk2j8egQtvo @ 00:02:47] |
+| Uncleared sample killing a finished, promoted record | A video game company refused clearance outright and the song was taken down | Avoid real-song samples and use royalty-free sounds or flat-fee clearance companies | [Producer Royalty — gN8CTjqp8lA @ 00:34:52] |
+| Treating sync as a dumping ground for leftovers | Rough drafts and tracks that sound a decade old never get placed | Deliver finished, mixed, mastered tracks matched to current media tone | [ClintMusic — 2DYtoU6JVRA @ 00:01:59] |
+| Dead tracks cluttering the active pitching catalog | Tracks with no interest after two or three years rarely start working | Audit regularly and retire non-performers so supervisors find the best work | [Elite Music Coaching — D6XhETdysBM @ 00:10:35] |
+| Assuming PRO blanket licenses cover podcast music use | The NMPA sent more than 2,500 takedown notices to Spotify in February 2025 | Clear master and composition separately and log every license expiry date | [MillionPodcasts — s8iH8wFk-Hc @ 00:01:10] |
 
 > **OPERATOR GATE — Kill-Switch Checks Before Any License Goes Out**
 > 

@@ -61,7 +61,7 @@
   "title": "CONTINGENT CORPORATE BILL-AUDIT & TAX-CREDIT RECOVERY",
   "subtitle": "No Savings, No Fee: GSR Late-Package Refunds, Surcharge Rerating, Carrier Contract Engineering, Utility and Expense Audits, Property Tax Appeals, Cost Segregation and 179D, WOTC Capture, Shared-Savings Deals, and Reverse Audits",
   "chapter_count": 12,
-  "total_word_count": 75131,
+  "total_word_count": 75599,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:41:07Z",
+  "updated_at": "2026-11-26T23:39:57Z",
   "provenance_verification": {
     "volume_id": "vol-038-contingent-bill-audit-and-tax-credit-recovery",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "73f4f3dfcaea91af5fb5a766a4703d7f9630f4dd3f0ba4e0367ccb52c6390e4e",
+    "content_sha256": "20797e3e40da1bb513bb0491a7e3c792e1e9bbd8d154b6ba1461eb764e0908b4",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 680,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 209,
+      "operator_plays": 12,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "6ed361c833b49aa902e8a0613c9fce4021a8e74c958813caac318e00445f9a82",
+    "claim_ledger_sha256": "0e262b5d563d2494577a1fb033c01d2ed7ed5184ec0571a8b57cbe36e65c9af8",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "FedEx and UPS guarantee time-definite delivery, and practitioners from Refund Retriever, Empact Parcel, and Compete Cons",
+        "claim_excerpt": "Our functionality is similar to mint.com, we constantly use these credentials to monitor your invoices and shipping acti",
         "references": [
           {
-            "channel": "Share a Refund",
-            "video_id": "PheSsrwvW9c",
-            "cited_sec": 123,
-            "ceil_bound": 463,
-            "lexical_overlap": 40
+            "channel": "Refund Retriever",
+            "video_id": "P3sA9eO0D-k",
+            "cited_sec": 52,
+            "ceil_bound": 141,
+            "lexical_overlap": 19
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "GSR Late-Delivery Trigger 60 seconds late Refund Retriever states guaranteed service refunds are available when FedEx or",
+        "claim_excerpt": "Our client had paid for the invoice as soon as it was available. This caused FedEx to automatically deny any GSR service",
         "references": [
           {
             "channel": "Refund Retriever",
             "video_id": "JeLyjRF9HEk",
-            "cited_sec": 0,
-            "ceil_bound": 146,
-            "lexical_overlap": 20
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Late-Package Claim Window 15 days Refund Retriever reports a 15-day time limit to get refunds for late packages, confirm",
-        "references": [
-          {
-            "channel": "Refund Retriever",
-            "video_id": "JeLyjRF9HEk",
-            "cited_sec": 66,
+            "cited_sec": 85,
             "ceil_bound": 146,
             "lexical_overlap": 18
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Contingency Starting Fee 50% of savings ($25 fee on $50 recovered) Brian Gibbs says Refund Retriever starts at 50 percen",
+        "claim_excerpt": "Go ahead and take advantage of our free 30-day invoice audit, there's no cost, no commitment or obligation.",
         "references": [
           {
-            "channel": "Refund Retriever",
-            "video_id": "vOX4irOA_Tk",
-            "cited_sec": 311,
-            "ceil_bound": 399,
-            "lexical_overlap": 14
+            "channel": "MTC Recovery Consultants",
+            "video_id": "bNqu0vah45U",
+            "cited_sec": 61,
+            "ceil_bound": 108,
+            "lexical_overlap": 13
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Phone-Escalation Recovery on One Invoice $98.42 on a $4,253.53 invoice (2.3%) Phone dispute agents reversed FedEx auto-d",
+        "claim_excerpt": "Our fee is simply a portion of your savings and contingent on results, if there is no savings then there's no fee.",
         "references": [
           {
-            "channel": "Refund Retriever",
-            "video_id": "JeLyjRF9HEk",
-            "cited_sec": 102,
-            "ceil_bound": 146,
+            "channel": "Watchdog Advisory",
+            "video_id": "5eTaFaKQdHY",
+            "cited_sec": 107,
+            "ceil_bound": 158,
+            "lexical_overlap": 13
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Share a Refund only splits the refunds on shipments where actions were taken by our system to secure refunds, and this r",
+        "references": [
+          {
+            "channel": "Share a Refund",
+            "video_id": "eTB0fyueR5A",
+            "cited_sec": 438,
+            "ceil_bound": 543,
             "lexical_overlap": 22
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "d3b9a3642b58b0db755e7123"
   }
 }

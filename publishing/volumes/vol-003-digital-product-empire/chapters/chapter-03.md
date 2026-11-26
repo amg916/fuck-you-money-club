@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Sell a solution people can understand, then make access and duplication straightforward. Leticia Americo built an Etsy bestseller around their own organizational problem; Mike and Matty replaced feature overload with focused frameworks and beginner guidance. Gumroad tutorials converge on digital-product listings, clear descriptions, visuals, pricing, and delivery, but demonstrate both links and uploaded files. Extreme How To's recommends $5–$25, while Stellar Media demonstrates $50. Bree and Steve favor Etsy discovery; Typedream builds a separate marketing page; Money With Mak demonstrates Claude-assisted construction and manual customization. Job4all reports Marketplace fees and payout delays. The sharpest reversal comes from Mike and Matty: an early refund exposed overwhelming complexity, while their later playbook emphasizes onboarding, educational content, free samples, and trust. [Extreme Guides — 2zWJQPegtuk @ 00:02:10]
+Sell a solution people can understand, then make access and duplication straightforward. Leticia Americo built an Etsy bestseller around their own organizational problem; Mike and Matty replaced feature overload with focused frameworks and beginner guidance. Gumroad tutorials converge on digital-product listings, clear descriptions, visuals, pricing, and delivery, but demonstrate both links and uploaded files. Extreme How To's recommends $5–$25, while Stellar Media demonstrates $50. Bree and Steve favor Etsy discovery; Typedream builds a separate marketing page; Money With Mak demonstrates Claude-assisted construction and manual customization. Job4all reports Marketplace fees and payout delays. The sharpest reversal comes from Mike and Matty: an early refund exposed overwhelming complexity, while their later playbook emphasizes onboarding, educational content, free samples, and trust. [Extreme Guides — 2zWJQPegtuk @ 00:02:10] [SK_-uXSKE88 @ 00:01:46] [YiY_qBBHvvc @ 00:01:23]
 
 ### Key Metrics
 
@@ -29,12 +29,12 @@ Useful structure and clear presentation recur together; the sellers do not treat
 
 | Practitioner starting point | Concrete business mechanic | Expert Source |
 | --- | --- | --- |
-| Build around the organizational problem already interrupting your day | Leticia combined personal life, studies, and business into a hub they needed themselves, then listed it on Etsy and describes it becoming a bestseller. | Leticia Americo ([5BA65Ev2zDg @ 00:03:25]) |
-| Choose work you understand and could teach someone else | Kyle recommends starting with things you are skilled at or could be paid to explain, then demonstrates their own company operations dashboard. | Side Hustle Mastery ([2j9bt8ET3Ec @ 00:00:42]) |
-| Connect the digital product listing to the actual template | GuideHatch places the copied Notion link in Gumroad's content field and stresses that buyers cannot access the template without that link. | GuideHatch Tutorials ([DNdWpxzzTQM @ 00:02:08]) |
-| Make the public page duplicatable into the buyer's workspace | Tutorials At Desk publishes the Notion page, enables duplicate as template, and explains that viewing access alone does not provide the intended use. | Tutorials At Desk ([VEFf-FR0dxw @ 00:00:29]) |
-| Explain the benefits before asking someone to purchase access | Aeris Vale adds a detailed description, engaging cover image, thumbnail, call to action, and summary so the product's value is visible. | Aeris Vale Tutorials ([ciKrPZ_nIpQ @ 00:01:32]) |
-| Use actual template screenshots inside an appealing product preview | Typedream places Notion screenshots into an iPad mockup's Smart Objects and crops the finished image square for the demonstrated Gumroad thumbnail. | Typedream ([HXQD-vJDPyU @ 00:01:47]) |
+| Build around the organizational problem already interrupting your day | Leticia combined personal life, studies, and business into a hub they needed themselves, then listed it on Etsy and describes it becoming a bestseller. | [Leticia Americo — 5BA65Ev2zDg @ 00:03:25] |
+| Choose work you understand and could teach someone else | Kyle recommends starting with things you are skilled at or could be paid to explain, then demonstrates their own company operations dashboard. | [Side Hustle Mastery — 2j9bt8ET3Ec @ 00:00:42] |
+| Connect the digital product listing to the actual template | GuideHatch places the copied Notion link in Gumroad's content field and stresses that buyers cannot access the template without that link. | [GuideHatch Tutorials — DNdWpxzzTQM @ 00:02:08] |
+| Make the public page duplicatable into the buyer's workspace | Tutorials At Desk publishes the Notion page, enables duplicate as template, and explains that viewing access alone does not provide the intended use. | [Tutorials At Desk — VEFf-FR0dxw @ 00:00:29] |
+| Explain the benefits before asking someone to purchase access | Aeris Vale adds a detailed description, engaging cover image, thumbnail, call to action, and summary so the product's value is visible. | [Aeris Vale Tutorials — ciKrPZ_nIpQ @ 00:01:32] |
+| Use actual template screenshots inside an appealing product preview | Typedream places Notion screenshots into an iPad mockup's Smart Objects and crops the finished image square for the demonstrated Gumroad thumbnail. | [Typedream — HXQD-vJDPyU @ 00:01:47] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -48,12 +48,12 @@ Build the selling surface around what the template does, who uses it, and what i
 
 | Execution move | Exact demonstrated operation or number | Expert Source |
 | --- | --- | --- |
-| Build the weekly habit tracker with ordinary database controls | Create a table-view database, enter habits, add Monday-through-Sunday checkbox properties, resize the columns, and optionally hide the table name. | Bree and Steve ([zmw7OXf39rQ @ 00:05:16]) |
-| Ask Claude to question the brief before building pages | Request an ADHD life planner for people working from home and ask questions to get the best result built out in Notion. | Money With Mak ([V6xU-P9FHJA @ 00:05:28]) |
-| Open the published site before copying the delivery link | How To Tutor selects Share, Publish, the publish button, and View Site, then copies the template link for the Gumroad setup. | How To Tutor ([Sxl5Fxp0qVQ @ 00:00:47]) |
-| Turn the delivery instruction into an obvious clickable link | Type an access-and-duplicate instruction, highlight the clickable text, choose the chain-link icon, paste the Notion URL, and add the link. | Tutorials At Desk ([VEFf-FR0dxw @ 00:02:35]) |
-| Use the demonstrated flexible price setting with a floor | Extreme How To's offers pay-what-you-want as an option and sets a $5 minimum after recommending a $5–$25 template price range. | Extreme How To's ([SK_-uXSKE88 @ 00:01:46]) |
-| Send visitors from a separate page to Gumroad checkout | Duplicate Typedream's Personal Site template, display the Notion product in featured works, then add a /button linked to the Gumroad product page. | Typedream ([HXQD-vJDPyU @ 00:03:43]) |
+| Build the weekly habit tracker with ordinary database controls | Create a table-view database, enter habits, add Monday-through-Sunday checkbox properties, resize the columns, and optionally hide the table name. | [Bree and Steve — zmw7OXf39rQ @ 00:05:16] |
+| Ask Claude to question the brief before building pages | Request an ADHD life planner for people working from home and ask questions to get the best result built out in Notion. | [Money With Mak — V6xU-P9FHJA @ 00:05:28] |
+| Open the published site before copying the delivery link | How To Tutor selects Share, Publish, the publish button, and View Site, then copies the template link for the Gumroad setup. | [How To Tutor — Sxl5Fxp0qVQ @ 00:00:47] |
+| Turn the delivery instruction into an obvious clickable link | Type an access-and-duplicate instruction, highlight the clickable text, choose the chain-link icon, paste the Notion URL, and add the link. | [Tutorials At Desk — VEFf-FR0dxw @ 00:02:35] |
+| Use the demonstrated flexible price setting with a floor | Extreme How To's offers pay-what-you-want as an option and sets a $5 minimum after recommending a $5–$25 template price range. | [Extreme How To's — SK_-uXSKE88 @ 00:01:46] |
+| Send visitors from a separate page to Gumroad checkout | Duplicate Typedream's Personal Site template, display the Notion product in featured works, then add a /button linked to the Gumroad product page. | [Typedream — HXQD-vJDPyU @ 00:03:43] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,12 +90,12 @@ Product breadth and price have competing playbooks. Mike and Matty teaches getti
 
 | Choice being made | Practitioner contrast | Expert Source |
 | --- | --- | --- |
-| Deliver a Notion link rather than an exported file | GuideHatch pastes the template URL into Gumroad content; BrightGuide selects a saved file and waits for its upload before publishing. | GuideHatch Tutorials ([DNdWpxzzTQM @ 00:02:08]); BrightGuide ([oMxSmqY3mzM @ 00:01:47]) |
-| Package instructions and the access link inside a PDF | Bree and Steve uploads a PDF containing instructions and a linked button; Kyle exports the Notion page and uploads that computer file. | Bree and Steve ([zmw7OXf39rQ @ 00:12:02]); Side Hustle Mastery ([2j9bt8ET3Ec @ 00:07:32]) |
-| Compare a recommended price range with a demonstrated asking price | Extreme How To's recommends $5–$25 and optional flexible pricing; Stellar Media explicitly enters $50 as an example price for their listing. | Extreme How To's ([SK_-uXSKE88 @ 00:00:31]); Stellar Media ([YiY_qBBHvvc @ 00:01:23]) |
-| Choose marketplace discovery or an audience you already control | Bree and Steve favors Etsy search and suggests Squarespace or Shopify for existing audiences; Mike and Matty reports leaving Etsy and Gumroad over fees. | Bree and Steve ([zmw7OXf39rQ @ 00:10:10]); Mike and Matty ([jHo-FO_OLv4 @ 00:07:46]) |
-| Distinguish external checkout discovery from direct Marketplace payment arrangements | Mike and Matty demonstrates Notion gallery purchases leading to an external checkout; Job4all reports direct sales through Stripe and creator application review. | Mike and Matty ([jHo-FO_OLv4 @ 00:09:33]); Job4all ([e7mf0dzA2oU @ 00:00:35]) |
-| Concentrate the flagship or assemble a focused niche bundle | Mike and Matty emphasizes one problem and one type of customer; Leticia describes bundling related course-creator resources with a higher perceived value. | Mike and Matty ([keOebOEv-Oc @ 00:03:18]); Leticia Americo ([5BA65Ev2zDg @ 00:06:52]) |
+| Deliver a Notion link rather than an exported file | GuideHatch pastes the template URL into Gumroad content; BrightGuide selects a saved file and waits for its upload before publishing. | [GuideHatch Tutorials — DNdWpxzzTQM @ 00:02:08]; [BrightGuide — oMxSmqY3mzM @ 00:01:47] |
+| Package instructions and the access link inside a PDF | Bree and Steve uploads a PDF containing instructions and a linked button; Kyle exports the Notion page and uploads that computer file. | [Bree and Steve — zmw7OXf39rQ @ 00:12:02]; [Side Hustle Mastery — 2j9bt8ET3Ec @ 00:07:32] |
+| Compare a recommended price range with a demonstrated asking price | Extreme How To's recommends $5–$25 and optional flexible pricing; Stellar Media explicitly enters $50 as an example price for their listing. | [Extreme How To's — SK_-uXSKE88 @ 00:00:31]; [Stellar Media — YiY_qBBHvvc @ 00:01:23] |
+| Choose marketplace discovery or an audience you already control | Bree and Steve favors Etsy search and suggests Squarespace or Shopify for existing audiences; Mike and Matty reports leaving Etsy and Gumroad over fees. | [Bree and Steve — zmw7OXf39rQ @ 00:10:10]; [Mike and Matty — jHo-FO_OLv4 @ 00:07:46] |
+| Distinguish external checkout discovery from direct Marketplace payment arrangements | Mike and Matty demonstrates Notion gallery purchases leading to an external checkout; Job4all reports direct sales through Stripe and creator application review. | [Mike and Matty — jHo-FO_OLv4 @ 00:09:33]; [Job4all — e7mf0dzA2oU @ 00:00:35] |
+| Concentrate the flagship or assemble a focused niche bundle | Mike and Matty emphasizes one problem and one type of customer; Leticia describes bundling related course-creator resources with a higher perceived value. | [Mike and Matty — keOebOEv-Oc @ 00:03:18]; [Leticia Americo — 5BA65Ev2zDg @ 00:06:52] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,12 +109,12 @@ Keep the economics attached to the operator and the kind of number they actually
 
 | Failure or economics check | Reported experience or operational response | Expert Source |
 | --- | --- | --- |
-| The first customer found the flagship too overwhelming to use | Mike and Matty received a refund request within 30 minutes of the first sale and learned on a call that the beginner buyer was overwhelmed. | Mike and Matty ([keOebOEv-Oc @ 00:04:09]) |
-| The creator delayed documenting the work and regretted it | Leticia would record the creation process much earlier, including faceless work, and says they regret not documenting their journey sooner. | Leticia Americo ([5BA65Ev2zDg @ 00:06:00]) |
-| A published page can still fail the duplication test | Tutorials At Desk tests the delivered Notion link and rechecks duplicate as template if the page opens without the duplication option. | Tutorials At Desk ([VEFf-FR0dxw @ 00:05:09]) |
-| Payout setup can interrupt the final Gumroad publishing action | Tutorials At Desk describes a missing-payout-method notice and completes country, account type, identity, and supported payment setup before trying publication again. | Tutorials At Desk ([VEFf-FR0dxw @ 00:03:20]) |
-| Marketplace proceeds have charges and delayed availability in Job4all's account | Job4all reports extra foreign-exchange and possible refund or chargeback costs, a 14-day hold, fortnightly payouts, and a $20 payout minimum. | Job4all ([e7mf0dzA2oU @ 00:00:35]) |
-| Separate another listing's displayed earnings from personal seller results | Money With Mak attributes the $1,400 monthly figure to Everbee data for an examined Etsy template, rather than reporting their own earnings. | Money With Mak ([V6xU-P9FHJA @ 00:02:17]) |
+| The first customer found the flagship too overwhelming to use | Mike and Matty received a refund request within 30 minutes of the first sale and learned on a call that the beginner buyer was overwhelmed. | [Mike and Matty — keOebOEv-Oc @ 00:04:09] |
+| The creator delayed documenting the work and regretted it | Leticia would record the creation process much earlier, including faceless work, and says they regret not documenting their journey sooner. | [Leticia Americo — 5BA65Ev2zDg @ 00:06:00] |
+| A published page can still fail the duplication test | Tutorials At Desk tests the delivered Notion link and rechecks duplicate as template if the page opens without the duplication option. | [Tutorials At Desk — VEFf-FR0dxw @ 00:05:09] |
+| Payout setup can interrupt the final Gumroad publishing action | Tutorials At Desk describes a missing-payout-method notice and completes country, account type, identity, and supported payment setup before trying publication again. | [Tutorials At Desk — VEFf-FR0dxw @ 00:03:20] |
+| Marketplace proceeds have charges and delayed availability in Job4all's account | Job4all reports extra foreign-exchange and possible refund or chargeback costs, a 14-day hold, fortnightly payouts, and a $20 payout minimum. | [Job4all — e7mf0dzA2oU @ 00:00:35] |
+| Separate another listing's displayed earnings from personal seller results | Money With Mak attributes the $1,400 monthly figure to Everbee data for an examined Etsy template, rather than reporting their own earnings. | [Money With Mak — V6xU-P9FHJA @ 00:02:17] |
 
 > **OPERATOR GATE — Checks tied to actual reversals and demonstrated delivery problems**
 > 

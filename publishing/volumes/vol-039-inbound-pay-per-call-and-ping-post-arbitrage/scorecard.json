@@ -26,7 +26,7 @@
     "low": 92,
     "high": 98
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Ringba — 4kaOQgGnpJo @ 00:07:21].",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Ringba — 4kaOQgGnpJo @ 00:07:21]. [Practitioner — -GEw-hz8tiY @ 00:01:51] [Practitioner — UCv624BvpV4 @ 00:05:50] [Practitioner — -GEw-hz8tiY @ 00:14:52] [Practitioner — 6NKrG957hww @ 00:06:06] [Practitioner — NlU2OB8OEBI @ 00:29:15]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $110,000–$825,000 USD/yr (gross $200,000–$1,500,000 USD/yr at 55% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 15–32% (27.27–58.18% on retained revenue).",
@@ -117,10 +117,10 @@
       "id": "inbound_rtb_pay_per_call_ping_post_exchange",
       "inputs": [
         "Authorized inbound traffic sources, accurate ads and landing pages, versioned recipient-specific disclosures, TrustedForm or Jornaya evidence where applicable, suppression records and permitted recording notices.",
-        "Ringba or Retreaver configuration, documented buyer ping-post endpoints, buyer authorization or licensing checks, vertical-specific eligibility rules, capacities and payout terms including any 90–120-second duration threshold.",
+        "Ringba or Retreaver configuration, documented buyer ping-post endpoints, buyer authorization or licensing checks, vertical-specific eligibility rules, capacities and payout terms including any minimum call-duration billing threshold.",
         "Traffic cost data, call-detail records, transfer and consent events, buyer acceptance receipts, duplicate identifiers, dispute reason codes and restricted-access retention settings."
       ],
-      "mechanism": "Use Ringba or Retreaver-supported routing and buyer integrations to auction qualified inbound calls through sub-second ping-post trees, earning the spread between accepted buyer payouts and traffic acquisition costs. Operate separate programs for ACA/Medicare, auto/home insurance, mass-tort legal intake and emergency home services, with recipient-specific consent where required, sector-specific transfer restrictions and privacy-minimized bid payloads. TrustedForm or Jornaya records can support evidence of the actual named-recipient disclosure but do not independently establish valid consent; negotiated 90–120-second duration triggers qualify payment only alongside genuine caller intent, buyer acceptance and applicable contract terms.",
+      "mechanism": "Use Ringba or Retreaver-supported routing and buyer integrations to auction qualified inbound calls through sub-second ping-post trees, earning the spread between accepted buyer payouts and traffic acquisition costs. Operate separate programs for ACA/Medicare, auto/home insurance, mass-tort legal intake and emergency home services, with recipient-specific consent where required, sector-specific transfer restrictions and privacy-minimized bid payloads. TrustedForm or Jornaya records can support evidence of the actual named-recipient disclosure but do not independently establish valid consent; negotiated call-duration triggers qualify payment only alongside genuine caller intent, buyer acceptance and applicable contract terms.",
       "metrics": [
         "Net contribution per qualified call: collected buyer revenue minus acquisition, telephony, routing, verification and refund costs.",
         "Routing quality: p95 auction latency, accepted-connection rate, abandonment rate and buyer capacity rejection rate by vertical.",
@@ -141,28 +141,28 @@
         "1. Approve legitimate traffic sources and buyer contracts, segregate verticals, and establish how each caller receives accurate recipient disclosures without misleading benefit claims or prohibited steering.",
         "2. Screen intent, geography, duplicates and applicable transfer restrictions; obtain required permission before transmitting personal information and send only permitted minimal qualification metadata in bid requests.",
         "3. Run the supported sub-second auction with timeouts and capacity checks, identify the selected recipient and obtain any required recipient-specific permission before transfer, then connect the caller without artificially extending duration.",
-        "4. Reconcile buyer acceptance and any 90–120-second billing condition against call records, resolve disputes, suppress invalid sources and settle only genuine, contract-qualified calls."
+        "4. Reconcile buyer acceptance and any minimum call-duration billing condition against call records, resolve disputes, suppress invalid sources and settle only genuine, contract-qualified calls."
       ]
     },
     {
       "id": "rank_and_rent_pay_per_call_routing",
       "track_id": "track_2",
       "name": "Rank-and-Rent Digital Real Estate & Pay-Per-Call Routing",
-      "mechanism": "Build and rank local high-ticket service hubs (foundation repair, water restoration, probate liquidation, commercial roofing) wired to dynamic call-tracking switches (Ringba / Twilio) that auto-bill local operators $75–$300 per inbound call lasting over 90 seconds.",
+      "mechanism": "Build and rank local high-ticket service hubs (foundation repair, water restoration, probate liquidation, commercial roofing) wired to dynamic call-tracking switches (Ringba / Twilio) that auto-bill local operators per qualified inbound call exceeding the minimum duration threshold.",
       "inputs": [
         "City + high-ticket emergency/specialty service domain portfolio",
         "Ringba / Twilio dynamic number insertion (DNI) & IVR duration billing switch",
         "Co-verified local contractor partner agreements with card-on-file auto-recharge"
       ],
       "workflow": [
-        "Launch fast programmatic local service pages and cost calculators for high-ticket, high-urgency verticals ($5,000+ average job ticket)",
+        "Launch fast programmatic local service pages and cost calculators for high-ticket, high-urgency verticals",
         "Partner with a licensed brick-and-mortar operator in each city for legitimate Google Business Profile co-verification while retaining ownership of the domain and tracking numbers",
-        "Route inbound prospect calls through Ringba with a 90-second duration threshold, automatically charging the partner's card on file per qualified call"
+        "Route inbound prospect calls through Ringba with a minimum call-duration threshold, automatically charging the partner's card on file per qualified call"
       ],
       "metrics": [
-        "Inbound calls per site per month & % of calls >90 seconds",
-        "Revenue per qualified call ($75–$300) and contractor retention rate",
-        "Portfolio gross margin (80–90% once ranked)"
+        "Inbound calls per site per month & share of duration-qualified calls",
+        "Revenue per qualified call and contractor retention rate",
+        "Portfolio gross margin"
       ],
       "platform_risks": [
         {
@@ -178,20 +178,20 @@
       "id": "social_to_search_ping_post_arbitrage",
       "track_id": "track_2",
       "name": "Social-to-Search Ad Feed & Ping-Post Lead Arbitrage",
-      "mechanism": "Buy $0.05–$0.12 curiosity clicks on Meta, TikTok, NewsBreak, and native ad networks and route them through a 4-question qualification bridge—replacing fragile $1.50 RSOC/AFD search-feed clicks with direct $45–$180 Ping-Post lead auctions.",
+      "mechanism": "Buy low-cost curiosity clicks on Meta, TikTok, NewsBreak, and native ad networks and route them through a 4-question qualification bridge—replacing fragile RSOC/AFD search-feed clicks with direct exclusive Ping-Post lead auctions.",
       "inputs": [
-        "Low-CPC social/native ad hooks ($0.05–$0.12 CPC)",
+        "Low-CPC social/native ad hooks",
         "Fast 4-question conditional qualification quiz + TCPA consent capture",
         "Real-time Ping-Post lead distribution engine (Boberdoo / Leadspedia / Phonexa) + RSOC downsell feed"
       ],
       "workflow": [
         "Acquire low-cost social and native clicks using compliant consumer-benefit hooks (tax appeals, solar rebates, insurance audits, surplus claims)",
         "Pre-qualify zip code, homeowner/business status, and urgency inside a zero-friction 4-step quiz bridge",
-        "Auction verified exclusive leads in real time via Ping-Post for $45–$180/lead and monetize non-qualifying traffic via compliant secondary search/affiliate offers"
+        "Auction verified exclusive leads in real time via Ping-Post to direct buyers and monetize non-qualifying traffic via compliant secondary search/affiliate offers"
       ],
       "metrics": [
         "Effective media cost per qualified lead (CPL) vs. Ping-Post auction payout",
-        "Ping-to-Post acceptance rate (%) and sub-500ms auction response time",
+        "Ping-to-Post acceptance rate and sub-500ms auction response time",
         "Net arbitrage margin after ad spend and buyer returns"
       ],
       "platform_risks": [
@@ -199,8 +199,8 @@
           "failure_mode": "Ad-account ban, RSOC/AFD feed termination, or TCPA consent challenge",
           "trigger": "Using fake 'government stimulus' ad bait, forcing accidental ad clicks, or selling leads without one-to-one TCPA consent logs",
           "impact": "Ad account suspension, feed clawbacks, or buyer lead rejections",
-          "detection_metric": "Ad disapproval rate, buyer return rate >5%, and TrustedForm/Jornaya certificate match rate (100% required)",
-          "fallback": "Enforce 100% factual ad hooks, log cryptographic TrustedForm/Jornaya session certificates on every form submit, and diversify across 5+ direct lead buyers"
+          "detection_metric": "Ad disapproval rate, buyer return rate, and TrustedForm/Jornaya certificate match rate (strictly required)",
+          "fallback": "Enforce strictly factual ad hooks, log cryptographic TrustedForm/Jornaya session certificates on every form submit, and diversify across 5+ direct lead buyers"
         }
       ]
     },
@@ -241,7 +241,7 @@
       "name": "Multi-Location Google Business Profile (GBP) Local-Pack Grid Arbitrage",
       "mechanism": "Capture high-margin Google Maps 3-Pack calls across tier-2/3 metros by partnering with real, licensed local tradespeople to co-verify legitimate physical office/shop locations, wiring call-tracking numbers and review-automation workflows to monetize excess lead capacity.",
       "inputs": [
-        "Geo-grid rank tracker identifying low-review-count Map Pack gaps in $3k+ home/commercial verticals",
+        "Geo-grid rank tracker identifying low-review-count Map Pack gaps in high-ticket home/commercial verticals",
         "Joint-venture co-verification agreements with real brick-and-mortar licensed contractors",
         "Dynamic call routing (Ringba) + automated SMS post-job review velocity loop"
       ],
@@ -251,16 +251,16 @@
         "Optimize GBP primary/secondary categories, service-area pages, and automated customer review requests to lock top-3 Map Pack placement and bill per qualified call"
       ],
       "metrics": [
-        "Local Geo-Grid Top-3 share of voice (%)",
+        "Local Geo-Grid Top-3 share of voice",
         "Qualified inbound Map Pack calls per location per month",
-        "Net revenue per location ($1,500–$6,000/mo) and partner retention"
+        "Net revenue per location and partner retention"
       ],
       "platform_risks": [
         {
           "failure_mode": "Google Business Profile video-verification failure or network-wide account suspension",
           "trigger": "Creating fake storefront listings at UPS stores, virtual offices, or residential addresses without signage/licensing",
           "impact": "Immediate GBP suspension and loss of all accumulated reviews and Map Pack calls",
-          "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
+          "detection_metric": "complete physical signage, utility bill, and state contractor license verification readiness per profile",
           "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages"
         }
       ]
@@ -276,7 +276,7 @@
         "Cohort ROAS & LTV attribution ledger"
       ],
       "workflow": [
-        "Buy targeted traffic where CPC is priced below the realized first-session + 30-day email value",
+        "Buy targeted traffic where CPC is priced below the realized first-session and downstream email value",
         "Segment incoming visitors via instant qualification prompts to route high-value leads to premium buyers",
         "Recycle organic search and newsletter return visits at zero marginal media cost"
       ],
@@ -299,10 +299,10 @@
       "id": "ad_library_spend_velocity_arbitrage",
       "track_id": "track_1",
       "name": "Ad-Library Spend-Velocity & Funnel-Clone Arbitrage",
-      "mechanism": "Continuously poll Meta Ad Library, Google Ads Transparency Center, and TikTok Creative Center to detect direct-response creatives kept active >30 days with expanding variant counts, then localize or adapt the proven funnel architecture into untapped verticals and geos.",
+      "mechanism": "Continuously poll Meta Ad Library, Google Ads Transparency Center, and TikTok Creative Center to detect direct-response creatives kept active across sustained scaling runs with expanding variant counts, then localize or adapt the proven funnel architecture into untapped verticals and geos.",
       "inputs": [
         "Meta Ad Library, Google Ads Transparency, & TikTok Creative Center APIs",
-        "Ad-longevity (>30 days active) & creative-variant velocity scoring model",
+        "Ad-longevity & creative-variant velocity scoring model",
         "Rapid landing-page localization & multi-geo media buying desk"
       ],
       "workflow": [
@@ -311,8 +311,8 @@
         "Deploy original, localized pre-sell funnels in lower-CPM geographies or adjacent B2B verticals—or sell the curated winning-ad intelligence feed to agencies"
       ],
       "metrics": [
-        "Winner identification accuracy (% of cloned architectures profitable in <7 days)",
-        "Cross-geo CPM/CPC discount vs. US baseline (%)",
+        "Winner identification accuracy",
+        "Cross-geo CPM/CPC discount vs. US baseline",
         "Return on ad spend (ROAS) and intelligence-subscription MRR"
       ],
       "platform_risks": [
@@ -320,8 +320,8 @@
           "failure_mode": "DMCA takedown, trademark infringement, or ad-account circumvention ban",
           "trigger": "Ripping competitor video files/logos verbatim rather than adapting the underlying funnel structure with original creative",
           "impact": "DMCA strike, ad-account suspension, or affiliate network removal",
-          "detection_metric": "100% original creative asset attestation and zero DMCA/trademark notices",
-          "fallback": "Extract only the structural hook, quiz flow, and offer positioning while producing 100% original copy, design, and video assets"
+          "detection_metric": "strict original creative asset attestation and zero DMCA/trademark notices",
+          "fallback": "Extract only the structural hook, quiz flow, and offer positioning while producing wholly original copy, design, and video assets"
         }
       ]
     },
@@ -329,7 +329,7 @@
       "id": "competitor_intent_comparison_hijacking",
       "track_id": "track_2",
       "name": "Programmatic 'Alternative To / Pricing / Cancel' Intent Hijacking",
-      "mechanism": "Generate programmatic nominative-fair-use comparison matrices, live fee calculators, and migration guides targeting bottom-of-funnel '[Competitor] pricing', '[Competitor] cancel', and '[Competitor] vs [Offer]' queries to intercept buyers with 10–18% conversion rates.",
+      "mechanism": "Generate programmatic nominative-fair-use comparison matrices, live fee calculators, and migration guides targeting bottom-of-funnel '[Competitor] pricing', '[Competitor] cancel', and '[Competitor] vs [Offer]' queries to intercept high-intent switching buyers.",
       "inputs": [
         "Competitor pricing tiers, hidden-fee schedules, & cancellation friction data",
         "Bottom-of-funnel '[Brand] pricing / alternative / vs' keyword taxonomy",
@@ -341,7 +341,7 @@
         "Offer a 1-click migration concierge or instant savings quote that routes high-intent switchers into owned SaaS, agency, or high-ticket affiliate offers"
       ],
       "metrics": [
-        "Bottom-of-funnel visitor-to-lead conversion % (10–18% target)",
+        "Bottom-of-funnel visitor-to-lead conversion rate",
         "Earnings per click (EPC) on switching-intent queries",
         "Organic top-3 SERP share across '[Competitor] pricing/alternative' clusters"
       ],
@@ -359,7 +359,7 @@
       "id": "arizona_abs_mass_tort_cocounsel",
       "track_id": "track_1",
       "name": "Arizona ABS Law-Firm Ownership & Survivor/Mass-Tort Co-Counsel Arbitrage",
-      "mechanism": "Leverage Arizona Supreme Court Rule 31.1(c) and ACJA § 7-209 (which abolished ABA Rule 5.4 in Arizona via Alternative Business Structure [ABS] licensing) so non-lawyer acquisition operators can legally own an Arizona law firm, acquire inbound institutional sexual assault survivor claims (juvenile detention facilities, rideshare MDLs, clergy/boarding-school/medical lookback windows) and catastrophic mass torts, and participate in lawful co-counsel contingency fee splits ($50k–$400k+ per settled case) instead of capped flat marketing fees.",
+      "mechanism": "Leverage Arizona Supreme Court Rule 31.1(c) and ACJA § 7-209 (which abolished ABA Rule 5.4 in Arizona via Alternative Business Structure [ABS] licensing) so non-lawyer acquisition operators can legally own an Arizona law firm, acquire inbound institutional sexual assault survivor claims (juvenile detention facilities, rideshare MDLs, clergy/boarding-school/medical lookback windows) and catastrophic mass torts, and participate in lawful co-counsel contingency fee splits instead of capped flat marketing fees.",
       "inputs": [
         "Arizona Supreme Court ABS license + designated Compliance Lawyer (ACJA § 7-209)",
         "Trauma-informed inbound acquisition funnels for state sexual-assault lookback windows & federal MDLs",
@@ -367,20 +367,20 @@
       ],
       "workflow": [
         "Form or partner with a licensed Arizona ABS law firm with an appointed Arizona-bar Compliance Lawyer to legally bridge digital acquisition and legal representation",
-        "Run empathetic, 100% inbound survivor-advocacy campaigns across open statutory lookback windows (juvenile detention centers, Uber/Lyft rideshare MDL 3084, institutional/youth-facility abuse)",
+        "Run empathetic, strictly inbound survivor-advocacy campaigns across open statutory lookback windows (juvenile detention centers, Uber/Lyft rideshare MDL 3084, institutional/youth-facility abuse)",
         "Execute trauma-informed intake, verify facility/detention/rideshare records, and co-counsel with specialized trial litigators under Rule 1.5(e) joint-responsibility agreements to share in back-end settlement fees"
       ],
       "metrics": [
-        "Cost per signed & record-verified survivor retainer ($1,200–$3,500 media cost)",
-        "Facility/rideshare corroboration pass rate (%) & zero-fraud docket quality",
-        "Realized co-counsel contingency fee per settled case ($50,000–$400,000+ vs. $3k lead sale)"
+        "Cost per signed & record-verified survivor retainer",
+        "Facility/rideshare corroboration pass rate & zero-fraud docket quality",
+        "Realized co-counsel contingency fee per settled case"
       ],
       "platform_risks": [
         {
-          "failure_mode": "Cross-jurisdictional Rule 5.4 fee-splitting challenges, MDL claimant-fraud rejections, or 24–48 month settlement lockup",
+          "failure_mode": "Cross-jurisdictional Rule 5.4 fee-splitting challenges, MDL claimant-fraud rejections, or multi-year settlement lockup",
           "trigger": "Splitting fees in non-ABS jurisdictions without genuine legal services/joint responsibility by ABS attorneys, accepting unverified lead-brokered retainers, or undercapitalizing multi-year MDL hold times",
           "impact": "Disallowance of co-counsel fee division in restrictive states, court dismissal of uncorroborated claims, or working-capital exhaustion before settlement payout",
-          "detection_metric": "100% primary-record corroboration rate (detention/medical/ride logs) and state-by-state Rule 1.5(e)/5.4 ethics opinion sign-off",
+          "detection_metric": "full primary-record corroboration rate (detention/medical/ride logs) and state-by-state Rule 1.5(e)/5.4 ethics opinion sign-off",
           "fallback": "Ensure licensed ABS attorneys perform substantive legal intake/case-work or pair with an MSO (Management Services Organization) structure in restrictive states, enforce strict primary-document verification before filing, and blend fast-settling single-event injury cases with multi-year institutional dockets"
         }
       ]
@@ -389,7 +389,7 @@
       "id": "litigation_finance_mass_tort_docket_securitization",
       "track_id": "track_1",
       "name": "Litigation-Finance Mass-Tort Lead-to-Docket Securitization & Co-Counsel Syndicates",
-      "mechanism": "Pairing an Arizona Alternative Business Structure (ABS) or co-counsel law firm with an institutional litigation-finance credit facility to acquire, medically verify (via $6.50 HITECH patient-directed record requests), and package 1,000–25,000 retained mass-tort plaintiffs (PFAS, AFFF, Paraquat, NEC, rideshare assault, defective medical devices) at $1,200–$2,500 CAC—either flipping vetted case tranches to litigation-finance hedge funds at 2.5x–4x cost or holding for 35–40% global MDL settlement fee splits.",
+      "mechanism": "Pairing an Arizona Alternative Business Structure (ABS) or co-counsel law firm with an institutional litigation-finance credit facility to acquire, medically verify (via flat-fee HITECH patient-directed record requests), and package 1,000–25,000 retained mass-tort plaintiffs (PFAS, AFFF, Paraquat, NEC, rideshare assault, defective medical devices) at disciplined paid-media CAC—either assigning vetted case tranches to litigation-finance facilities or holding for co-counsel MDL settlement fee splits.",
       "inputs": [
         "Judicial Panel on Multidistrict Litigation (JPML) docket analytics, FDA FAERS adverse-event spikes, and EPA contaminant zip-code maps",
         "Arizona ABS / co-counsel retainer infrastructure with e-sign intake and automated HITECH Act (45 CFR § 164.524) medical-record retrieval engine",
@@ -398,12 +398,12 @@
       "workflow": [
         "Identify emerging MDL mass torts with clear causation biomarkers (specific ICD-10 diagnosis codes + geographic/product exposure proof) and deep-pocket corporate defendants",
         "Run hyper-targeted CTV, paid social, and public-record outbound campaigns to sign injured claimants directly onto joint co-counsel retainer agreements",
-        "Execute automated HITECH patient-directed electronic medical record (EMR) pulls at the federal statutory cap (~$6.50/record) and use LLM clinical parsers to verify qualifying diagnosis and exposure dates within 72 hours",
-        "Securitize verified, deficiency-free case tranches into litigation-finance buyout facilities at $4,500–$9,000 per vetted retainer or hold on the balance sheet for $25,000–$80,000+ gross contingency fees at MDL settlement"
+        "Execute automated HITECH patient-directed electronic medical record (EMR) pulls at the federal statutory cap and use clinical parsers to verify qualifying diagnosis and exposure dates promptly",
+        "Securitize verified, deficiency-free case tranches into litigation-finance buyout facilities at contracted per-retainer valuations or hold on the balance sheet for co-counsel contingency fees at MDL settlement"
       ],
       "metrics": [
-        "All-in cost per medically verified, deficiency-free retained plaintiff ($1,200–$2,500)",
-        "HITECH medical-record retrieval turnaround time (hours) and clinical qualification pass rate (%)",
+        "All-in cost per medically verified, deficiency-free retained plaintiff",
+        "HITECH medical-record retrieval turnaround time (hours) and clinical qualification pass rate",
         "Secondary docket tranche sale multiple (2.5x–4.0x CAC) or net MDL settlement IRR"
       ],
       "platform_risks": [
@@ -411,8 +411,8 @@
           "failure_mode": "Daubert general-causation dismissal in the MDL or fraudulent duplicate claimant intake",
           "trigger": "Federal MDL judge excluding plaintiff expert witnesses under Rule 702 or lead vendors submitting synthetic/dual-represented claimants",
           "impact": "Write-down of single-tort docket value or MDL leadership rejecting duplicate retainers",
-          "detection_metric": "Real-time SSN/lexis duplicate-retainer cross-check, immediate HITECH EMR verification before media payout, and max 20% capital concentration in any single MDL",
-          "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload 50% of tranche cost basis early to institutional litigation funders"
+          "detection_metric": "Real-time SSN/lexis duplicate-retainer cross-check, immediate HITECH EMR verification before media payout, and strict capital-concentration caps in any single MDL",
+          "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload a portion of tranche cost basis early to institutional litigation funders"
         }
       ]
     },
@@ -451,7 +451,7 @@
       "id": "identity_graph_pixel_arbitrage",
       "track_id": "track_2",
       "name": "Identity-Graph Pixel & Search-Intent Deanonymization",
-      "mechanism": "Deploy first-party CNAME identity-resolution pixels and pre-click search/bidstream intent feeds (syncing visitor IP/device hashes against publisher co-op SHA-256 rainbow tables and property/B2B graphs) to resolve 35–55% of anonymous bouncing search visitors into verified names, emails, LinkedIn profiles, and physical home addresses.",
+      "mechanism": "Deploy first-party CNAME identity-resolution pixels and pre-click search/bidstream intent feeds (syncing visitor IP/device hashes against publisher co-op SHA-256 rainbow tables and property/B2B graphs) to resolve a substantial share of anonymous bouncing search visitors into verified names, emails, LinkedIn profiles, and physical home addresses.",
       "inputs": [
         "First-party CNAME identity-resolution pixel & Google Ads ValueTrack ({keyword}) URL tags",
         "Publisher co-op SHA-256 HEM spine + County Assessor / B2B LinkedIn enrichment graph",
@@ -463,16 +463,16 @@
         "Route resolved B2B executives to instant Slack/LinkedIn warm outreach, trigger physical next-day postcards to resolved homeowner addresses, and sync SHA-256 hashes into Meta/Google Custom Audiences"
       ],
       "metrics": [
-        "Anonymous visitor-to-identity match rate (35–55% target)",
-        "Cost per resolved identity ($0.10–$0.25) vs. net recovered revenue per 1,000 bounces",
-        "Postcard & B2B LinkedIn intercept conversion rate (%)"
+        "Anonymous visitor-to-identity match rate",
+        "Cost per resolved identity vs. net recovered revenue per 1,000 bounces",
+        "Postcard & B2B LinkedIn intercept conversion rate"
       ],
       "platform_risks": [
         {
-          "failure_mode": "Primary email domain blacklisting (>0.3% spam complaint rate) or California CIPA / state privacy demand letters",
+          "failure_mode": "Primary email domain blacklisting or California CIPA / state privacy demand letters",
           "trigger": "Blasting cold consumer Gmail addresses from primary brand domains saying 'we saw you on our site' or firing third-party pixels without geo-fencing/consent notice",
           "impact": "Google Workspace / ESP domain suspension or statutory privacy settlement costs",
-          "detection_metric": "Postmaster Tools spam rate >0.1%, bounce rate >2%, and edge geo-fence block verification",
+          "detection_metric": "Postmaster Tools spam rate, bounce rate, and edge geo-fence block verification",
           "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating"
         }
       ]
@@ -522,12 +522,12 @@
         "Provision number blocks assigned to terminating switches or international mobile networks that command elevated per-minute or per-SMS termination rates",
         "Promote free, high-retention voice or messaging services that organically drive millions of inbound call minutes or A2P verification messages",
         "Route inbound traffic through compliant SIP trunks to the terminating carrier switch and log CDR (Call Detail Record) duration and completion telemetry",
-        "Collect contractual revenue-share rebates (30–65% of intercarrier settlement receipts) on settled carrier invoices every 30–45 days"
+        "Collect contractual revenue-share rebates on settled carrier invoices across standard billing cycles"
       ],
       "metrics": [
         "Monthly settled inbound minutes of use (MOU) and A2P SMS termination volume",
-        "Effective net rebate per minute ($0.004–$0.03) or per international SMS ($0.02–$0.12)",
-        "Originating-carrier dispute/withholding rate (%) across settlement cycles"
+        "Effective net rebate per minute or per international SMS",
+        "Originating-carrier dispute/withholding rate across settlement cycles"
       ],
       "platform_risks": [
         {
@@ -535,7 +535,7 @@
           "trigger": "Exceeding FCCinbound-to-outbound traffic ratios on a single rural LEC switch or triggering synthetic autocall detection",
           "impact": "Tandem/end-office tariff step-down to bill-and-keep or carrier billing dispute freezes",
           "detection_metric": "Per-OCN inbound/outbound traffic ratio and zero synthetic/auto-dialed CDR patterns",
-          "fallback": "Distribute traffic across multiple global jurisdictions and non-access-stimulation SIP monetization models, and require 100% genuine human user initiation with STIR/SHAKEN attestation"
+          "fallback": "Distribute traffic across multiple global jurisdictions and non-access-stimulation SIP monetization models, and require verified genuine human user initiation with STIR/SHAKEN attestation"
         }
       ]
     }
@@ -565,8 +565,8 @@
       "failure_mode": "Ad-account ban, RSOC/AFD feed termination, or TCPA consent challenge",
       "trigger": "Using fake 'government stimulus' ad bait, forcing accidental ad clicks, or selling leads without one-to-one TCPA consent logs",
       "impact": "Ad account suspension, feed clawbacks, or buyer lead rejections",
-      "detection_metric": "Ad disapproval rate, buyer return rate >5%, and TrustedForm/Jornaya certificate match rate (100% required)",
-      "fallback": "Enforce 100% factual ad hooks, log cryptographic TrustedForm/Jornaya session certificates on every form submit, and diversify across 5+ direct lead buyers",
+      "detection_metric": "Ad disapproval rate, buyer return rate, and TrustedForm/Jornaya certificate match rate (strictly required)",
+      "fallback": "Enforce strictly factual ad hooks, log cryptographic TrustedForm/Jornaya session certificates on every form submit, and diversify across 5+ direct lead buyers",
       "play_id": "social_to_search_ping_post_arbitrage",
       "play_name": "Social-to-Search Ad Feed & Ping-Post Lead Arbitrage",
       "track_id": "track_2"
@@ -585,7 +585,7 @@
       "failure_mode": "Google Business Profile video-verification failure or network-wide account suspension",
       "trigger": "Creating fake storefront listings at UPS stores, virtual offices, or residential addresses without signage/licensing",
       "impact": "Immediate GBP suspension and loss of all accumulated reviews and Map Pack calls",
-      "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
+      "detection_metric": "complete physical signage, utility bill, and state contractor license verification readiness per profile",
       "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages",
       "play_id": "google_maps_gbp_lead_gen_network",
       "play_name": "Multi-Location Google Business Profile (GBP) Local-Pack Grid Arbitrage",
@@ -605,8 +605,8 @@
       "failure_mode": "DMCA takedown, trademark infringement, or ad-account circumvention ban",
       "trigger": "Ripping competitor video files/logos verbatim rather than adapting the underlying funnel structure with original creative",
       "impact": "DMCA strike, ad-account suspension, or affiliate network removal",
-      "detection_metric": "100% original creative asset attestation and zero DMCA/trademark notices",
-      "fallback": "Extract only the structural hook, quiz flow, and offer positioning while producing 100% original copy, design, and video assets",
+      "detection_metric": "strict original creative asset attestation and zero DMCA/trademark notices",
+      "fallback": "Extract only the structural hook, quiz flow, and offer positioning while producing wholly original copy, design, and video assets",
       "play_id": "ad_library_spend_velocity_arbitrage",
       "play_name": "Ad-Library Spend-Velocity & Funnel-Clone Arbitrage",
       "track_id": "track_1"
@@ -622,10 +622,10 @@
       "track_id": "track_2"
     },
     {
-      "failure_mode": "Cross-jurisdictional Rule 5.4 fee-splitting challenges, MDL claimant-fraud rejections, or 24–48 month settlement lockup",
+      "failure_mode": "Cross-jurisdictional Rule 5.4 fee-splitting challenges, MDL claimant-fraud rejections, or multi-year settlement lockup",
       "trigger": "Splitting fees in non-ABS jurisdictions without genuine legal services/joint responsibility by ABS attorneys, accepting unverified lead-brokered retainers, or undercapitalizing multi-year MDL hold times",
       "impact": "Disallowance of co-counsel fee division in restrictive states, court dismissal of uncorroborated claims, or working-capital exhaustion before settlement payout",
-      "detection_metric": "100% primary-record corroboration rate (detention/medical/ride logs) and state-by-state Rule 1.5(e)/5.4 ethics opinion sign-off",
+      "detection_metric": "full primary-record corroboration rate (detention/medical/ride logs) and state-by-state Rule 1.5(e)/5.4 ethics opinion sign-off",
       "fallback": "Ensure licensed ABS attorneys perform substantive legal intake/case-work or pair with an MSO (Management Services Organization) structure in restrictive states, enforce strict primary-document verification before filing, and blend fast-settling single-event injury cases with multi-year institutional dockets",
       "play_id": "arizona_abs_mass_tort_cocounsel",
       "play_name": "Arizona ABS Law-Firm Ownership & Survivor/Mass-Tort Co-Counsel Arbitrage",
@@ -635,8 +635,8 @@
       "failure_mode": "Daubert general-causation dismissal in the MDL or fraudulent duplicate claimant intake",
       "trigger": "Federal MDL judge excluding plaintiff expert witnesses under Rule 702 or lead vendors submitting synthetic/dual-represented claimants",
       "impact": "Write-down of single-tort docket value or MDL leadership rejecting duplicate retainers",
-      "detection_metric": "Real-time SSN/lexis duplicate-retainer cross-check, immediate HITECH EMR verification before media payout, and max 20% capital concentration in any single MDL",
-      "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload 50% of tranche cost basis early to institutional litigation funders",
+      "detection_metric": "Real-time SSN/lexis duplicate-retainer cross-check, immediate HITECH EMR verification before media payout, and strict capital-concentration caps in any single MDL",
+      "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload a portion of tranche cost basis early to institutional litigation funders",
       "play_id": "litigation_finance_mass_tort_docket_securitization",
       "play_name": "Litigation-Finance Mass-Tort Lead-to-Docket Securitization & Co-Counsel Syndicates",
       "track_id": "track_1"
@@ -652,10 +652,10 @@
       "track_id": "track_1"
     },
     {
-      "failure_mode": "Primary email domain blacklisting (>0.3% spam complaint rate) or California CIPA / state privacy demand letters",
+      "failure_mode": "Primary email domain blacklisting or California CIPA / state privacy demand letters",
       "trigger": "Blasting cold consumer Gmail addresses from primary brand domains saying 'we saw you on our site' or firing third-party pixels without geo-fencing/consent notice",
       "impact": "Google Workspace / ESP domain suspension or statutory privacy settlement costs",
-      "detection_metric": "Postmaster Tools spam rate >0.1%, bounce rate >2%, and edge geo-fence block verification",
+      "detection_metric": "Postmaster Tools spam rate, bounce rate, and edge geo-fence block verification",
       "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating",
       "play_id": "identity_graph_pixel_arbitrage",
       "play_name": "Identity-Graph Pixel & Search-Intent Deanonymization",
@@ -676,7 +676,7 @@
       "trigger": "Exceeding FCCinbound-to-outbound traffic ratios on a single rural LEC switch or triggering synthetic autocall detection",
       "impact": "Tandem/end-office tariff step-down to bill-and-keep or carrier billing dispute freezes",
       "detection_metric": "Per-OCN inbound/outbound traffic ratio and zero synthetic/auto-dialed CDR patterns",
-      "fallback": "Distribute traffic across multiple global jurisdictions and non-access-stimulation SIP monetization models, and require 100% genuine human user initiation with STIR/SHAKEN attestation",
+      "fallback": "Distribute traffic across multiple global jurisdictions and non-access-stimulation SIP monetization models, and require verified genuine human user initiation with STIR/SHAKEN attestation",
       "play_id": "telecom_voice_traffic_pumping_8yy_sms_arbitrage",
       "play_name": "Wholesale Telecom Voice Traffic Pumping, 8YY Toll-Free & A2P SMS Termination Arbitrage",
       "track_id": "track_2"

@@ -61,7 +61,7 @@
   "title": "SURPLUS FUNDS RECOVERY",
   "subtitle": "Find the Funds, Prove the Claim, Reach Owners and Heirs, and Build a Repeatable Recovery Pipeline",
   "chapter_count": 12,
-  "total_word_count": 68423,
+  "total_word_count": 68620,
   "expert_youtube_link_count": 194,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,94 +77,108 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T14:39:51Z",
+  "updated_at": "2026-11-26T23:39:54Z",
   "provenance_verification": {
     "volume_id": "vol-002-surplus-funds-recovery",
     "passed": true,
+    "verifier_revision": "ea48131b03290b74",
+    "corpus_sha256": "ef323b37e3c7ea08395049a21601ae442633e66ce222879953aa834d707b7eeb",
+    "content_sha256": "315db91bcd47902079ada8a0fa2a70998a084915e5bf6a021172e3d106ceb80b",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
-    "total_verified_elements": 236,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 664,
     "verified_counts": {
       "executive_summary": 12,
+      "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
       "callouts": 96,
-      "diagrams": 8
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 195,
+      "operator_plays": 10,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
     },
-    "claim_ledger_sha256": "1420fc7d5827c48e46f3334019397776f055c8b0331c59a48759d0be99392a05",
+    "claim_ledger_sha256": "e6a67cdb8a9a4675d643ea49c36bb20781ab8a13e6a97e762387a20141dd8674",
     "sample_claim_records": [
       {
-        "category": "executive_summary",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Ted Thomas, Bob Diamond, Tax Sale Academy, and Overage Acquisition describe the same starting point: an auction generate",
+        "claim_excerpt": "Start with a list of auctions; narrow the list to the properties that were sold for more money than the county originall",
         "references": [
           {
-            "channel": "Overage Acquisition",
-            "video_id": "q2gk3WmK5xs",
-            "cited_sec": 286,
-            "ceil_bound": 397,
-            "lexical_overlap": 42
+            "channel": "Ted Thomas",
+            "video_id": "p9uUtcmNpbk",
+            "cited_sec": 191,
+            "ceil_bound": 491,
+            "lexical_overlap": 15
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Illustrated tax-sale overage $90,000 Overage Acquisition illustrates a $100,000 auction sale against $10,000 in back tax",
+        "claim_excerpt": "You need a fee agreement, a power of attorney, an assignment, a letter of direction to the county.",
         "references": [
           {
-            "channel": "Overage Acquisition",
-            "video_id": "zed9ZTbgUfI",
-            "cited_sec": 50,
-            "ceil_bound": 153,
-            "lexical_overlap": 10
+            "channel": "Bob Diamond - America's Tax Sale Attorney",
+            "video_id": "qGPsbhsEAVQ",
+            "cited_sec": 420,
+            "ceil_bound": 887,
+            "lexical_overlap": 8
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Batch skip-tracing example $14 to $15 for 100 leads Eric Richardson quotes this batch cost for Skip Matrix using the cod",
+        "claim_excerpt": "Start by doing a Google search: such-and-such county, such-and-such state, excess funds list.",
+        "references": [
+          {
+            "channel": "Bob Diamond - America's Tax Sale Attorney",
+            "video_id": "1Pp-cjYnY2k",
+            "cited_sec": 292,
+            "ceil_bound": 479,
+            "lexical_overlap": 12
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "We have to work in a county in which we understand how they post their results, we understand how to file a claim.",
         "references": [
           {
             "channel": "Money Making Juggernaut",
             "video_id": "_vsvjD8JvgU",
-            "cited_sec": 175,
+            "cited_sec": 131,
             "ceil_bound": 284,
-            "lexical_overlap": 21
+            "lexical_overlap": 9
           }
         ]
       },
       {
-        "category": "key_metrics",
+        "category": "source_citations",
         "chapter_number": 1,
-        "claim_excerpt": "Student mail-campaign cost $0.85 per letter; $850 for 1,000 letters A student in Richardson's webinar reports 20 cents f",
+        "claim_excerpt": "Some finders get 50% of that action.",
         "references": [
           {
-            "channel": "Money Making Juggernaut",
-            "video_id": "vs2o6Zz48Oc",
-            "cited_sec": 1106,
-            "ceil_bound": 1416,
-            "lexical_overlap": 19
-          }
-        ]
-      },
-      {
-        "category": "key_metrics",
-        "chapter_number": 1,
-        "claim_excerpt": "Diamond's reported mathematical average $52,000 average claim Diamond reports this average in the 2024 discussion and de",
-        "references": [
-          {
-            "channel": "Bob Diamond - America's Tax Sale Attorney",
-            "video_id": "3GWaY7tvULM",
-            "cited_sec": 742,
-            "ceil_bound": 1607,
-            "lexical_overlap": 13
+            "channel": "Ted Thomas",
+            "video_id": "d5TLZqkPX14",
+            "cited_sec": 806,
+            "ceil_bound": 940,
+            "lexical_overlap": 6
           }
         ]
       }
-    ]
+    ],
+    "builder_source_sha256": "f8bc6d23a06fa8f95c753d4b"
   }
 }
