@@ -26,7 +26,7 @@
     "low": 86,
     "high": 92
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Rideshare Professor — 7e3yD_HEDec @ 00:01:28]. [Practitioner — tNUrWA8I5bI @ 00:22:58] [Practitioner — qwQ8yQbhunw @ 01:25:31] [Practitioner — qwQ8yQbhunw @ 00:30:42] [Practitioner — RSpmJqhFEIw @ 00:08:21] [Practitioner — SPoQzQlFhXg @ 00:08:24] [Practitioner — whkUEOIjybM @ 00:02:00] [Practitioner — qwQ8yQbhunw @ 00:11:06]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Etienne Elsaesser — APhEXHTB4uU @ 00:05:22]. [Money Prism — tNUrWA8I5bI @ 00:22:58] [King of Rentals — qwQ8yQbhunw @ 01:25:31] [King of Rentals — qwQ8yQbhunw @ 00:30:42] [Alex Auto — RSpmJqhFEIw @ 00:08:21] [Delano Green — SPoQzQlFhXg @ 00:08:24] [Brandon Ascari — whkUEOIjybM @ 00:02:00] [King of Rentals — qwQ8yQbhunw @ 00:11:06]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 23/25. Retained fee band $99,000–$660,000 USD/yr (gross $180,000–$1,200,000 USD/yr at 55% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 14–28% (25.45–50.91% on retained revenue).",

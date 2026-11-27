@@ -60,7 +60,7 @@
   "title": "BUSINESS ACQUISITION",
   "subtitle": "Buy Cash Flow, Not Hope: Source Belly to Belly, Pay 2.5-4.5x Earnings, Clear SBA 7(a) at 1.25x DSCR, Prove Every Add-Back With a QoE, Lock the Working Capital Peg, and Stabilize Before You Accelerate",
   "chapter_count": 12,
-  "total_word_count": 75078,
+  "total_word_count": 75115,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,13 +76,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:56Z",
+  "updated_at": "2026-11-27T02:24:31Z",
   "provenance_verification": {
     "volume_id": "vol-027-business-acquisition",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "6f224eca4f29e0c1dc22bc6a0e23823412afc7590a3b388ead410dd5219c8d92",
-    "content_sha256": "fa93beeec6445af30db4409319ddd40772efc815f34166dec2893b99dfe60011",
+    "content_sha256": "abf0a96ee808d463aa82f55f32418370f4f8975e755675135d514105ac1e4d5f",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "c844f7ea4b05a248778ae6de0fdde882e08bcd3c3e9e17f5ec8a81da78782e5c",
+    "claim_ledger_sha256": "6568fd27600766b07122bcda305b4c52ad8893a52533dc34f143283d623d1049",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -117,7 +117,17 @@
             "video_id": "QtvW_tq7sAQ",
             "cited_sec": 1015,
             "ceil_bound": 3127,
-            "lexical_overlap": 12
+            "lexical_overlap": 12,
+            "supported_tokens": [
+              "build",
+              "builde",
+              "building",
+              "business",
+              "everyth",
+              "everythe",
+              "everything",
+              "rapport"
+            ]
           }
         ]
       },
@@ -131,7 +141,12 @@
             "video_id": "oJcm3Bn-lXE",
             "cited_sec": 3474,
             "ceil_bound": 3601,
-            "lexical_overlap": 3
+            "lexical_overlap": 3,
+            "supported_tokens": [
+              "deal",
+              "good",
+              "still"
+            ]
           }
         ]
       },
@@ -145,7 +160,14 @@
             "video_id": "c1OtHjDpymM",
             "cited_sec": 360,
             "ceil_bound": 5009,
-            "lexical_overlap": 5
+            "lexical_overlap": 5,
+            "supported_tokens": [
+              "catchphrase",
+              "magic",
+              "multipl",
+              "multiple",
+              "multiples"
+            ]
           }
         ]
       },
@@ -159,7 +181,17 @@
             "video_id": "nOnsMlkLh10",
             "cited_sec": 1845,
             "ceil_bound": 4342,
-            "lexical_overlap": 12
+            "lexical_overlap": 12,
+            "supported_tokens": [
+              "alway",
+              "alwaye",
+              "always",
+              "control",
+              "deal",
+              "keep",
+              "mind",
+              "only"
+            ]
           }
         ]
       },
@@ -173,7 +205,14 @@
             "video_id": "nOnsMlkLh10",
             "cited_sec": 2591,
             "ceil_bound": 4342,
-            "lexical_overlap": 5
+            "lexical_overlap": 5,
+            "supported_tokens": [
+              "cash",
+              "debt",
+              "don",
+              "growth",
+              "suck"
+            ]
           }
         ]
       }

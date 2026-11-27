@@ -29,13 +29,13 @@ Third, every operator turns the shipment total into a per-unit figure and treats
 
 | Consensus Point | What The Practitioner Reported | Operator Move | Expert Source |
 | --- | --- | --- | --- |
-| The supplier invoice is only the starting point | Landed cost covers goods, freight, insurance, brokerage, duties, taxes and delivery to your warehouse | Build every quote up from the invoice; never price from the factory number alone | RRA Group \| [Freight Forwarding & Logistics — 007vdtJ5XrY @ 00:00:00] |
+| The supplier invoice is only the starting point | Landed cost covers goods, freight, insurance, brokerage, duties, taxes and delivery to your warehouse | Build every quote up from the invoice; never price from the factory number alone | [RRA Group \| Freight Forwarding & Logistics — 007vdtJ5XrY @ 00:00:00] |
 | Per-unit cost is the number you actually use | $10,000 of goods plus $1,200 freight, $500 duty and $300 fees comes to $12 per unit | Divide the shipment's total landed cost by the units actually received at the dock | [Intel by CandiMentor — CvHvBnjwlJg @ 00:05:57] |
 | The HTS code sets both the duty rate and the liability | If the supplier-suggested code is wrong, the importer of record owes the difference plus penalties | Own the classification yourself before the first order leaves the factory | [Trade Counsel — -WXoF_u08g0 @ 00:01:14] |
 | In most markets, duty and VAT are charged on CIF value | Dubai charges 5% duty on CIF value, then 5% import VAT on CIF plus duty | Calculate VAT on top of duty, not on the invoice price alone | [Witners Shipping — 8I51jDAoe-E @ 00:02:06] |
 | Insure the cargo, because carriers can limit their liability | Third-party cargo insurance costs roughly 1% of invoice value per shipment | Add an insurance line, or accept that you are carrying the risk yourself | [New York SBDC — LBisYGOUrx0 @ 00:08:54] |
 | Cost of goods must include duty, testing, inspection and insurance | These extras can be around 2% or more than 10%, enough to wipe out the margin | Put duty and inspection into cost of goods before you set the selling price | [John Galt Finance — 8RBtd8u_F-I @ 00:02:36] |
-| Date your estimates and check them against real bills | Rates change, so mark every estimate and update it when real quotes arrive | Date each worksheet and correct it against broker invoices | RRA Group \| [Freight Forwarding & Logistics — 007vdtJ5XrY @ 00:01:18] |
+| Date your estimates and check them against real bills | Rates change, so mark every estimate and update it when real quotes arrive | Date each worksheet and correct it against broker invoices | [RRA Group \| Freight Forwarding & Logistics — 007vdtJ5XrY @ 00:01:18] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -114,7 +114,7 @@ The economics checks are where small operators bleed quietly. Nama, a student in
 | --- | --- | --- | --- |
 | Late or missing Importer Security Filing | Security filing was late, wrong or missing before vessel loading in China | Customs can claim $5,000 per violation against the importer's bond | [Trade Counsel — -WXoF_u08g0 @ 00:03:34] |
 | Steel tariff base silently expanded | The 25% steel tariff moved from steel content to full customs value | Duty on a $100 part rose from about $10 to $25 per unit | [CFOmarketIQ — nUu4s78pX8E @ 00:00:17] |
-| Margin discovered only after shipping | Two high-ticket sales of about $7,000 and $4,000 landed in one day | Seller learned the hard way what margin survives after shipping costs | Marcus Lam \| High Ticket Dropshipping (AI) ([b7IMdD7nvhg @ 00:06:46]) |
+| Margin discovered only after shipping | Two high-ticket sales of about $7,000 and $4,000 landed in one day | Seller learned the hard way what margin survives after shipping costs | [Marcus Lam \| High Ticket Dropshipping (AI) — b7IMdD7nvhg @ 00:06:46] |
 | Customs duty left out of the model | Companies never assumed higher customs duties when US tariffs hit EU goods | Add-on COGS above 10% can eat all margin; many companies went bankrupt | [John Galt Finance — 8RBtd8u_F-I @ 00:02:36] |
 | Duty estimate drifting from the broker bill | The broker duty bill arrived about seven percent over the booked estimate | Only the variance moves; stock on hand and sold units each take a share | [SKUio — BAGqaHYyMlA @ 00:02:49] |
 | Supplier ships short against the purchase order | India factory scored 2.9 of 5 on its scorecard and shipped a purchase order short | Lines closed at the quantity received so the duty accrual matches shelf stock | [SKUio — DFZ8XDRkuCE @ 00:07:23] |

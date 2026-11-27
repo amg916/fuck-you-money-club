@@ -146,7 +146,7 @@
       "unit": "percent",
       "caption": "Ecommerce Paradise reports 30-50% acceptance when applying to 10-20 brands at once, while Daniel Boufford pegs distributor markups at 20-50% over brand direct.",
       "assumptions_note": "No practitioner gave a midpoint, so each typical marker sits at the low end of the quoted range. The quote close rate restates one sale per twenty quotes as a percentage.",
-      "note": "Sources: Ecommerce Paradise [hHXf1_WdANY @ 00:17:39; 00:09:24], Daniel Boufford [jYFh4ucNZuw @ 00:00:15], Build Assets Online [ocjVuvj0QJg @ 00:04:14], built with ali [pbk_t9e4Xpo @ 00:21:56]. [IWUFOfiPmUI @ 00:05:42]",
+      "note": "Sources: Ecommerce Paradise [hHXf1_WdANY @ 00:17:39; 00:09:24], Daniel Boufford [jYFh4ucNZuw @ 00:00:15], Build Assets Online [ocjVuvj0QJg @ 00:04:14], built with ali [pbk_t9e4Xpo @ 00:21:56]. [Ecommerce Paradise | High Ticket Dropshipping — hHXf1_WdANY @ 00:17:39] [91zki-xXArY @ 00:08:01]",
       "bars": [
         {
           "label": "Acceptance on batch applications",
@@ -193,7 +193,7 @@
       "subtitle": "Inventory days plus sales days minus payable days, checked before cash leaves",
       "caption": "Kurtis Hanni cut a client's cycle from 230 to 45 days, slashing required cash from $235,000 to $67,000; LedgerGurus typically sees e-commerce cycles of at least 90 days.",
       "assumptions_note": "Gate order runs from purchasing through exit. The 37.2% figure is One Minute Finance's annualized cost of letting a 2/10 net 30 discount lapse.",
-      "note": "Sources: Kurtis Hanni [0WBeNhRVKHY @ 00:09:32; 00:11:29], One Minute Finance [7yuWFm95LDw @ 00:07:28], LedgerGurus [F-Y1cubdesE @ 00:06:24], Brent Freeman - The CBB Group [KSfESWIcDGI @ 00:09:41]. [rNjMWAOJHwM @ 00:02:22] [1L4TNDjsICQ @ 00:25:03] [0WBeNhRVKHY @ 00:10:51]",
+      "note": "Sources: Kurtis Hanni [0WBeNhRVKHY @ 00:09:32; 00:11:29], One Minute Finance [7yuWFm95LDw @ 00:07:28], LedgerGurus [F-Y1cubdesE @ 00:06:24], Brent Freeman - The CBB Group [KSfESWIcDGI @ 00:09:41]. [0WBeNhRVKHY @ 00:10:51]",
       "nodes": [
         {
           "gate": "G1",

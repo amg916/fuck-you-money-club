@@ -13,7 +13,7 @@ Amex financial reviews freeze every personal and business card plus Membership R
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Reviews Caused by High-Velocity Spending | 65% of financial review cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cal Barton — 0pnnp262mLg @ 00:12:07] |
-| Spending Spikes in 40-Case Sample | 20 of 40 cases (50%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cal Barton — 3dq0zRBwn8E @ 00:10:17] [0EsrkpAxvQQ @ 00:00:53] |
+| Spending Spikes in 40-Case Sample | 20 of 40 cases (50%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cal Barton — 3dq0zRBwn8E @ 00:10:17] [Cal Barton — 3dq0zRBwn8E @ 00:01:59] |
 | Cardholders Keeping Accounts After Review | 25 of 28 reported decisions (about 90%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cal Barton — 3dq0zRBwn8E @ 00:11:51] |
 | Document Submission Deadline | 14 days from the date of the letter | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [RJ Financial — vfXgcEGNVuM @ 00:04:13] |
 

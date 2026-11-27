@@ -2621,43 +2621,43 @@
                 "How the fee splits across refunds and recurring reductions",
                 "Puleo/NUR bills 50 percent of refunds after receipt, plus 50 percent of realized monthly savings for 24 months; month 25 onward is all the client's",
                 "Poteck charges only a percentage of what was successfully refunded and files the recovery as a credit on the next invoice",
-                "[Puleo Energy — a4dO2n1QfzQ @ 00:06:15] [vs Poteck Power Corporation — 5_ptAtJKgqM @ 00:01:11]"
+                "[Puleo Energy — a4dO2n1QfzQ @ 00:06:15] vs [Poteck Power Corporation — 5_ptAtJKgqM @ 00:01:11]"
               ],
               [
                 "How far back the auditor digs into billing history",
                 "Puleo goes back as far as the state allows, typically about 36 months on average",
                 "Burke wants three to five years of bills plus special contracts, tariff sheets, meter information, and exemption certificates",
-                "[Puleo Energy — a4dO2n1QfzQ @ 00:00:54] [vs Daniel Burke — 4pb6YRGZx4s @ 00:03:08]"
+                "[Puleo Energy — a4dO2n1QfzQ @ 00:00:54] vs [Daniel Burke — 4pb6YRGZx4s @ 00:03:08]"
               ],
               [
                 "What the client hands over to start the audit",
                 "Ashokan asks the client to just provide the property address and takes it from there",
                 "Waste Consultants starts with the current invoice per account, then pulls historical copies from the vendor's online billing portal",
-                "[Ashokan Water Meter & Backflow — PRQE0XuoBbg @ 00:01:10] [vs Waste Consultants — zV8cq0gJWOA @ 00:01:50]"
+                "[Ashokan Water Meter & Backflow — PRQE0XuoBbg @ 00:01:10] vs [Waste Consultants — zV8cq0gJWOA @ 00:01:50]"
               ],
               [
                 "Whether to self-audit or hire a forensic specialist",
                 "ASHE's Energy to Care ECM walks facilities through performing their own utility bill audit with a free dashboard",
                 "Burke says finance should learn the basics, but a full multi-year forensic audit belongs with a specialist",
-                "[ASHE AHA — bPG_PW4MubQ @ 00:00:23] [vs Daniel Burke — 4pb6YRGZx4s @ 00:12:20]"
+                "[ASHE AHA — bPG_PW4MubQ @ 00:00:23] vs [Daniel Burke — 4pb6YRGZx4s @ 00:12:20]"
               ],
               [
                 "Who controls implementation of the audit findings",
                 "Puleo requires the client to approve and authorize every finding; nothing is implemented automatically",
                 "Vert negotiates with the utility on the client's behalf and keeps monitoring for tariff changes afterward",
-                "[Puleo Energy — a4dO2n1QfzQ @ 00:05:21] [vs Vert Energy Group — bQpXnGBfNJY @ 00:01:18]"
+                "[Puleo Energy — a4dO2n1QfzQ @ 00:05:21] vs [Vert Energy Group — bQpXnGBfNJY @ 00:01:18]"
               ],
               [
                 "How the demand charge is actually calculated and attacked",
                 "Oncor ratchet bills 80 percent of the highest 15-minute peak across the current and previous 11 months",
                 "Ergon demand tariff bills the highest half-hour reading between 4pm and 9pm, cut through load shifting and staggering",
-                "[Oncor — yHlhF0nEJ14 @ 00:01:46] [vs Ergon Energy — ArxvRqneZ_c @ 00:01:13]"
+                "[Oncor — yHlhF0nEJ14 @ 00:01:46] vs [Ergon Energy — ArxvRqneZ_c @ 00:01:13]"
               ],
               [
                 "What hit rate to expect when forecasting the pipeline",
                 "Puleo reports closer to 80 percent of its audits finding some error on the invoice",
                 "Poteck recovers funds in about 30 percent of cases, with some clients owed over $90,000",
-                "[Puleo Energy — a4dO2n1QfzQ @ 00:00:36] [vs Poteck Power Corporation — 5_ptAtJKgqM @ 00:00:52]"
+                "[Puleo Energy — a4dO2n1QfzQ @ 00:00:36] vs [Poteck Power Corporation — 5_ptAtJKgqM @ 00:00:52]"
               ]
             ]
           }
@@ -3041,7 +3041,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "d4024f9fc4be580c"
+      "revision": "bf783ec2f7ea4f1d"
     },
     {
       "id": "Q5",
@@ -3979,12 +3979,12 @@
         {
           "heading": "Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
-            "The fastest way to lose is procedural. The senior-homeowner guide reports deadlines as short as 30 days from the date on the assessment notice, and missing by a single day forfeits the year entirely, so the date goes on the calendar in two places the moment the notice lands [LopTSxbolHY @ 00:07:10]. Roy flags a nastier trap inside an already-filed Georgia appeal: when the county sends a 30-day notice of assessment change, ignoring it forfeits the appeal, because the county is asking the owner to accept its partial cut; Roy refiles and keeps asking for the original number, as on 409 Main Street in Hiram, where the county moved from $77,600 to roughly $73,000 against a $60,000 ask [oIIj8lWBYVY @ 00:08:18]. Roy also reports hand-delivered paperwork in some counties simply never showed up, so every filing needs a date-stamped receipt. Lane Property Tax Advocates adds a payment trap: paying the prior year late past January 31 can impair the right to arbitration or litigation, and the protest deadline is May 15 or 30 days after county notice [ePPknD36YQc @ 00:01:41]. Jimmy's firm keeps one staffer checking deadlines every day across Illinois's 102 counties [tHXC3Ph5z0Q @ 00:41:56]. [Practitioner — XhVfWjlDk3w @ 00:14:55]",
-            "Filing is not free of downside. Roy warns that the Paulding and Douglas appeal forms state outright that filing creates a review of the county's value, so a new roof or deck the assessor finds on the visit gets added back [oIIj8lWBYVY @ 00:05:10]. Jimmy adds that pulled permits give the assessor the right to reassess off-cycle, that finished basements routinely sit on the record as unfinished, and that the move when an assessor knocks asking to look around is to say you do not speak English [tHXC3Ph5z0Q @ 00:38:55]. Wins also invite retaliation. Roy reports Douglas County appealed six of eighteen properties Roy cut in one day; cuts of 10 to 15 percent rarely draw court, but 45 to 75 percent wins draw a Superior Court appeal citing the same boilerplate about inadequate weight given to uniformity [oIIj8lWBYVY @ 00:54:21]. Whoever appeals pays $300 to $500 in court fees, Roy's attorney bills about $350 an hour, and most cases settle in mediation. The floodplain house Roy dropped from $107,050 to $32,000, a 70 percent cut, was dragged to court for 2012 and again for 2013 [oIIj8lWBYVY @ 00:21:06]. [Quality Builders — tHXC3Ph5z0Q @ 00:24:31] [Practitioner — oIIj8lWBYVY @ 00:17:45]",
+            "The fastest way to lose is procedural. The senior-homeowner guide reports deadlines as short as 30 days from the date on the assessment notice, and missing by a single day forfeits the year entirely, so the date goes on the calendar in two places the moment the notice lands [LopTSxbolHY @ 00:07:10]. Roy flags a nastier trap inside an already-filed Georgia appeal: when the county sends a 30-day notice of assessment change, ignoring it forfeits the appeal, because the county is asking the owner to accept its partial cut; Roy refiles and keeps asking for the original number, as on 409 Main Street in Hiram, where the county moved from $77,600 to roughly $73,000 against a $60,000 ask [oIIj8lWBYVY @ 00:08:18]. Roy also reports hand-delivered paperwork in some counties simply never showed up, so every filing needs a date-stamped receipt. Lane Property Tax Advocates adds a payment trap: paying the prior year late past January 31 can impair the right to arbitration or litigation, and the protest deadline is May 15 or 30 days after county notice [ePPknD36YQc @ 00:01:41]. Jimmy's firm keeps one staffer checking deadlines every day across Illinois's 102 counties [tHXC3Ph5z0Q @ 00:41:56]. [The Wealthy Accountant — XhVfWjlDk3w @ 00:14:55]",
+            "Filing is not free of downside. Roy warns that the Paulding and Douglas appeal forms state outright that filing creates a review of the county's value, so a new roof or deck the assessor finds on the visit gets added back [oIIj8lWBYVY @ 00:05:10]. Jimmy adds that pulled permits give the assessor the right to reassess off-cycle, that finished basements routinely sit on the record as unfinished, and that the move when an assessor knocks asking to look around is to say you do not speak English [tHXC3Ph5z0Q @ 00:38:55]. Wins also invite retaliation. Roy reports Douglas County appealed six of eighteen properties Roy cut in one day; cuts of 10 to 15 percent rarely draw court, but 45 to 75 percent wins draw a Superior Court appeal citing the same boilerplate about inadequate weight given to uniformity [oIIj8lWBYVY @ 00:54:21]. Whoever appeals pays $300 to $500 in court fees, Roy's attorney bills about $350 an hour, and most cases settle in mediation. The floodplain house Roy dropped from $107,050 to $32,000, a 70 percent cut, was dragged to court for 2012 and again for 2013 [oIIj8lWBYVY @ 00:21:06]. [Quality Builders — tHXC3Ph5z0Q @ 00:24:31] [Save Paulding — oIIj8lWBYVY @ 00:17:45]",
             "The contingency math needs auditing before anyone builds a book on it. George Evers's small-account pitch says an $87,000 bill cut to $50,000 saves the client $35,000 and earns $11,000 at 35 percent, then restates the savings as $37,000 in the same breath; the 20-room hotel example books an $84,000 commission by treating the $240,000 income drop itself as client savings [7CfK4x3Fijc @ 00:01:41]. Roy's collections lag is the real cash-flow killer: 2012 Douglas County appeals were still unsettled in 2014, and Roy cannot collect a fee on work that has not settled [oIIj8lWBYVY @ 00:45:37]. Jimmy reports Illinois Property Tax Appeal Board matters take two to three years to adjudicate, the owner pays the bill meanwhile, and relief comes back as a refund check [tHXC3Ph5z0Q @ 00:26:05]. Wes Nichols of Paramount Property Tax Appeal supplies the upside case: a 1.5-point cap rate move on a single-tenant triple net cut modeled value from $28.2 million to $20.5 million, and rents would have had to jump from $2.00 to $2.75 to offset it [lvlw6rQ6uBQ @ 00:05:33]. Size every fee against the realistic settle date, not just the headline win."
           ],
           "table": {
-            "caption": "Firsthand failure modes and the economics behind each one [Quality Builders — tHXC3Ph5z0Q @ 00:24:31] [Save Paulding — oIIj8lWBYVY @ 00:04:53] [Practitioner — oIIj8lWBYVY @ 00:16:27]",
+            "caption": "Firsthand failure modes and the economics behind each one [Quality Builders — tHXC3Ph5z0Q @ 00:24:31] [Save Paulding — oIIj8lWBYVY @ 00:04:53] [Save Paulding — oIIj8lWBYVY @ 00:16:27]",
             "headers": [
               "Failure Mode",
               "What Happened",
@@ -4371,7 +4371,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "1c204b0877122d1e"
+      "revision": "8402195ed935f315"
     },
     {
       "id": "Q7",
@@ -4385,7 +4385,7 @@
       "subtitle": "Reclassifying building components into shorter lives, $350K and $750K benefit estimates, short-term rental and real-estate-professional use cases, a real study walkthrough, referral processes, and cases where cost seg backfires",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "CPAs, tax attorneys and engineering-led study shops agree cost segregation is a timing weapon: carve 25-40% of a building's basis into 5-, 7- and 15-year buckets and, with 100% bonus restored, write it off in year one. Engineered Tax Services turns a $2.5M depreciable basis from $64K of straight-line into $794K in year one; CostSegRx shows $25,921 saved on a $750K commercial buy at 24%. Studies run $500 DIY to $15K, averaging $3-6K, with the free benefit analysis back in 1-2 days and final reports inside about six weeks. Land value is, per CSA Partners' Chris Streit, the easiest thing for the IRS to deny. The fault lines: whether the loss is usable outside REPS or the short-term-rental loophole, what rate recapture hits at, whether 2026 bonus sits at 100% or 20%, and whether small deals beat the fee. [Engineered Tax Services — qEFJIGNNOkw @ 00:22:55] [qEFJIGNNOkw @ 00:13:12] [IFbN2m1Gw3Y @ 00:01:44] [NOA2tGOp9G8 @ 00:01:58] [Engineered Tax Services — qEFJIGNNOkw @ 00:20:51] [3bjz5YCldWA @ 00:22:05]",
+      "executive_summary": "CPAs, tax attorneys and engineering-led study shops agree cost segregation is a timing weapon: carve 25-40% of a building's basis into 5-, 7- and 15-year buckets and, with 100% bonus restored, write it off in year one. Engineered Tax Services turns a $2.5M depreciable basis from $64K of straight-line into $794K in year one; CostSegRx shows $25,921 saved on a $750K commercial buy at 24%. Studies run $500 DIY to $15K, averaging $3-6K, with the free benefit analysis back in 1-2 days and final reports inside about six weeks. Land value is, per CSA Partners' Chris Streit, the easiest thing for the IRS to deny. The fault lines: whether the loss is usable outside REPS or the short-term-rental loophole, what rate recapture hits at, whether 2026 bonus sits at 100% or 20%, and whether small deals beat the fee. [Engineered Tax Services — qEFJIGNNOkw @ 00:22:55] [qEFJIGNNOkw @ 00:13:12] [IFbN2m1Gw3Y @ 00:01:44] [Engineered Tax Services — qEFJIGNNOkw @ 00:20:51] [3bjz5YCldWA @ 00:22:05] [fV7tusLGp3E @ 00:10:56]",
       "key_metrics": [
         {
           "label": "Typical Reclassification Range on Good Candidates",
@@ -4393,7 +4393,7 @@
           "value": "25-40% of basis",
           "confidence": "attributed_practitioner_claim",
           "context": "Chris Streit of CSA Partners on the share of a good candidate property that moves into accelerated classes; mobile home parks run a little over 80% and warehouses 12-15%.",
-          "source": "Toby Mathis Esq | [Tax Planning & Asset Protection — beMOZDrXOJ8 @ 00:15:54]"
+          "source": "[Toby Mathis Esq | Tax Planning & Asset Protection — beMOZDrXOJ8 @ 00:15:54]"
         },
         {
           "label": "Year-One Write-Off With Bonus on a $2.5M Basis",
@@ -4417,7 +4417,7 @@
           "value": "About 4-5 audits per ~5,000 studies a year (1 in 1,000)",
           "confidence": "attributed_practitioner_claim",
           "context": "Chris Streit's firm volume versus audits it defends each year; land value, missing site visits and missing cost methodology are the red flags.",
-          "source": "Toby Mathis Esq | [Tax Planning & Asset Protection — beMOZDrXOJ8 @ 00:18:44]"
+          "source": "[Toby Mathis Esq | Tax Planning & Asset Protection — beMOZDrXOJ8 @ 00:18:44]"
         }
       ],
       "sections": [
@@ -4454,13 +4454,13 @@
                 "Bonus reach is limited to short-life assets",
                 "100% bonus covers lives under 20 years when the study is done in year one",
                 "Order the study in the first year of ownership to capture full bonus",
-                "Hall CPA | [Tax Smart Real Estate Investors — 6eVkkFsis9g @ 00:02:01]"
+                "[Hall CPA | Tax Smart Real Estate Investors — 6eVkkFsis9g @ 00:02:01]"
               ],
               [
                 "Owner tax status decides whether the loss is usable",
                 "A REP offsets all income; everyone else offsets only rental or passive income",
                 "Confirm REP or passive position before paying any study fee at all",
-                "Toby Mathis Esq | [Tax Planning & Asset Protection — beMOZDrXOJ8 @ 00:10:13]"
+                "[Toby Mathis Esq | Tax Planning & Asset Protection — beMOZDrXOJ8 @ 00:10:13]"
               ],
               [
                 "Short-term rental route as the alternative pathway",
@@ -4472,7 +4472,7 @@
                 "Passive allowance ceiling for non-REP owners",
                 "$25K allowance below $100K MAGI, phased out above $150K, suspended losses carry forward",
                 "High earners without REP status should expect the loss to sit suspended",
-                "Hall CPA | [Tax Smart Real Estate Investors — 6eVkkFsis9g @ 00:02:33]"
+                "[Hall CPA | Tax Smart Real Estate Investors — 6eVkkFsis9g @ 00:02:33]"
               ],
               [
                 "Large deals are the default use case",
@@ -4488,7 +4488,7 @@
           "heading": "Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "The worked numbers line up across shops. Engineered Tax Services runs a $3M building with $2.5M left after land: $64K a year straight-line, $172K accelerated without bonus, and $794K in year one with bonus, and because bonus is not prorated, a December close still books about $770K against roughly $6K of straight-line [qEFJIGNNOkw @ 00:13:12]. CostSegRx's $750K commercial file backs land out at 20%, or $150,000, straight from county tax records, adds $75,000 of improvements for a $675,000 basis, and lands $101,250 accelerated, $108,003 of first-year depreciation and $25,921 of savings at a 24% rate [IFbN2m1Gw3Y @ 00:01:44]. Its $350K Sarasota rental placed in service 7/15/2026 uses 25% land for a $262,500 basis, then $46,200 accelerated, $49,806 first-year and $11,953 saved at 24% [Ha5KYCa_Yjk @ 00:01:20]. Karlton Dennis opens his own 2023 duplex study at 80% bonus: $404,990 cost, $29,295 land, $375,695 basis, split into $83K of 5-year, $24K of 15-year and $266K of 27.5-year, which put $93,505 of year-one depreciation on his return [NOA2tGOp9G8 @ 00:13:45]. Each file shows the same shape: a fat first year, then thinner trailing depreciation, which CostSegRx quantifies at $14,711 with the study versus $17,307 without on the commercial deal and $7,865 versus $9,545 on the rental.",
-            "Execution is a short, mostly manual pipeline. Engineered Tax Services times it: a benefit analysis that takes 1-2 days and is 'not automated,' a site visit within 2-3 weeks, and a final report in no more than about 6 weeks [qEFJIGNNOkw @ 00:21:39]. In its real-estate-pro webinar the same firm quotes the benefit analysis at about 24 hours and no cost, prices an in-person visit at 'a couple hundred bucks,' and calls a virtual visit 'not ideal' if the study ever lands in audit; its calculator defaults to 20% land, 23% to 5-year and 5% to 15-year, turning a $5M property into $1.1M of bonus and then about $104K a year [sXpa52KOvog @ 00:29:02]. Pricing is down hard from the era when studies ran $20-25K and large projects $100K-plus. Mark Perlberg puts today's range at $500 DIY up to $15K, averaging $3-6K [3bjz5YCldWA @ 00:21:12]. Peter Harris budgets $4-5K for a 10-unit and about $20K for a 100-unit, and his own math shows why scale wins: the fee roughly quadruples while the reclassified basis jumps from $300K to $2.1M, about sevenfold, which on his 100-unit deal split across 10 investors hands each $210K of write-off in year one [lJFBf789ODI @ 00:12:14]. [Practitioner — lJFBf789ODI @ 00:11:09]",
+            "Execution is a short, mostly manual pipeline. Engineered Tax Services times it: a benefit analysis that takes 1-2 days and is 'not automated,' a site visit within 2-3 weeks, and a final report in no more than about 6 weeks [qEFJIGNNOkw @ 00:21:39]. In its real-estate-pro webinar the same firm quotes the benefit analysis at about 24 hours and no cost, prices an in-person visit at 'a couple hundred bucks,' and calls a virtual visit 'not ideal' if the study ever lands in audit; its calculator defaults to 20% land, 23% to 5-year and 5% to 15-year, turning a $5M property into $1.1M of bonus and then about $104K a year [sXpa52KOvog @ 00:29:02]. Pricing is down hard from the era when studies ran $20-25K and large projects $100K-plus. Mark Perlberg puts today's range at $500 DIY up to $15K, averaging $3-6K [3bjz5YCldWA @ 00:21:12]. Peter Harris budgets $4-5K for a 10-unit and about $20K for a 100-unit, and his own math shows why scale wins: the fee roughly quadruples while the reclassified basis jumps from $300K to $2.1M, about sevenfold, which on his 100-unit deal split across 10 investors hands each $210K of write-off in year one [lJFBf789ODI @ 00:12:14]. [Commercial Property Advisors — lJFBf789ODI @ 00:11:09]",
             "The defense file is built before the IRS ever asks. Chris Streit puts land value at the top of the red-flag list because 'it is the easiest thing for the IRS to deny'; examiners pull the county appraisal district number, and flat 80/20, 15% or 10% land splits have been 'lost in less than three minutes' [beMOZDrXOJ8 @ 00:21:41]. His next two flags are no site visit and no cost methodology such as RSMeans, and he warns that 'there are firms right now who can give you a report in 30 minutes with no site visit'; his own shop handles 70% of visits remotely but live [beMOZDrXOJ8 @ 00:23:34]. Engineered Tax Services pushes land value back to the CPA, notes a California property can be 80% land, and says the IRS audits land value more often [qEFJIGNNOkw @ 00:52:48]. Stefan Morris of Advise RE starts every analysis with the land-building allocation and treats it as a facts-and-circumstances call [8ZzVeQLb80E @ 00:00:26]. Audit odds are low but not zero: Streit's firm runs about 5,000 studies a year and sees roughly 4-5 audits, about 1 in 1,000, and Engineered Tax Services says 99% of IDRs close once the study is sent and covers clients through appeals."
           ],
           "table": {
@@ -4540,7 +4540,7 @@
                 "Yield by asset class from a cost-seg-only firm",
                 "Mobile home parks, warehouses, log cabins and high-rise condos compared",
                 "Mobile home park a little over 80%, warehouses 12-15%, cabins and condos weak",
-                "Toby Mathis Esq | [Tax Planning & Asset Protection — beMOZDrXOJ8 @ 00:17:33]"
+                "[Toby Mathis Esq | Tax Planning & Asset Protection — beMOZDrXOJ8 @ 00:17:33]"
               ]
             ]
           },
@@ -4620,19 +4620,19 @@
                 "Whether the engineer site visit must be physically in person",
                 "CSA Partners runs about 70 percent of its site visits remote or live",
                 "Engineered Tax Services says in person is worth \"a couple hundred bucks\" and virtual is \"not ideal\"",
-                "Toby Mathis Esq | [Tax Planning & Asset Protection — beMOZDrXOJ8 @ 00:22:34]; [Engineered Tax Services — sXpa52KOvog @ 00:25:23]"
+                "[Toby Mathis Esq | Tax Planning & Asset Protection — beMOZDrXOJ8 @ 00:22:34]; [Engineered Tax Services — sXpa52KOvog @ 00:25:23]"
               ],
               [
                 "How much study depth and fee an operator should pay for",
                 "Hall teaches a DIY mini study pricing movable items by make and model on eBay",
                 "Perlberg prices studies from $500 DIY up to $15,000, averaging $3,000 to $6,000",
-                "Hall CPA | [Tax Smart Real Estate Investors — 6eVkkFsis9g @ 00:03:20]; [Mark Perlberg, CPA — 3bjz5YCldWA @ 00:21:12]"
+                "[Hall CPA | Tax Smart Real Estate Investors — 6eVkkFsis9g @ 00:03:20]; [Mark Perlberg, CPA — 3bjz5YCldWA @ 00:21:12]"
               ],
               [
                 "Whether a planned sale kills the case for ordering a study",
                 "Jeff Webb calls a study \"a waste of time and money\" if you plan to sell",
                 "Morris says large deals \"almost always\" get a study, with REP losses carrying forward",
-                "Toby Mathis Esq | [Tax Planning & Asset Protection — 3G2c1STMThk @ 00:02:36]; [Advise RE — 8ZzVeQLb80E @ 00:05:40]"
+                "[Toby Mathis Esq | Tax Planning & Asset Protection — 3G2c1STMThk @ 00:02:36]; [Advise RE — 8ZzVeQLb80E @ 00:05:40]"
               ],
               [
                 "Who should actually prepare the cost segregation study for the owner",
@@ -4647,7 +4647,7 @@
           "heading": "Section 4: Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
             "The most common way a study backfires is a loss with nowhere to land. Clint Coons walks through Marcus: $300,000 of W-2 income, a $100,000 study-driven loss against $45,000 of rent, leaving a $55,000 loss suspended under Section 469. His verdict is flat: \"He saved nothing\" [fV7tusLGp3E @ 00:04:59]. LYFE Accounting reports the same trap at scale, describing a client now sitting on \"hundreds of thousands\" of passive losses that sit unusable, because passive losses only offset passive income unless the owner qualifies as a real estate professional [w16nUKkydYc @ 00:07:57]. Brendan Hall spells out the ceiling for non-professionals: a $25,000 passive allowance below $100,000 of MAGI, phased out above $150,000, with suspended losses carrying forward, while real estate professionals who materially participate are unlimited [6eVkkFsis9g @ 00:02:33]. Chris Streit builds his whole intake on this, running a two-part test of whether the buyer owns income-producing property and whether their tax status lets the loss offset all income or only rental and passive income [beMOZDrXOJ8 @ 00:10:13]. The economics check is simple: before paying a fee, map exactly which income the year-one loss will hit, whether through 750-hour professional status, the short-term-rental route, or other passive income already on the return.",
-            "The second failure mode is buying a study that cannot beat its own fee. Stefan Morris runs a Santa Monica purchase at $1 million with $800,000 of land: 25 percent of the $200,000 building yields $50,000 of bonus, roughly $13,000 to $14,000 of tax impact against a $5,000 to $6,000 study, which he calls \"not that interesting\" [8ZzVeQLb80E @ 00:02:41]. Engineered Tax Services flags the same geography problem, noting a California property can run 80 percent land, and they push the land number back to the CPA [qEFJIGNNOkw @ 00:23:12]. Clint Coons describes Ryan, buying at $180,000 with $90,000 of land, who is \"barely going to beat the fee\" [fV7tusLGp3E @ 00:10:56]. Bracket is the other half of the math: Coons prices a $10,000 deduction at $3,700 for a 37 percent filer but only $1,200 at 12 percent, and tells Lisa, who has a business sale coming, to time the study to the income arc rather than burn it in a low year [fV7tusLGp3E @ 00:05:56]. Morris's counterexample in the High Desert, a $200,000 to $300,000 deduction, clears a $5,000 fee easily, which is why the land-to-building allocation is the first line of every analysis. [3bjz5YCldWA @ 00:22:05]",
+            "The second failure mode is buying a study that cannot beat its own fee. Stefan Morris runs a Santa Monica purchase at $1 million with $800,000 of land: 25 percent of the $200,000 building yields $50,000 of bonus, roughly $13,000 to $14,000 of tax impact against a $5,000 to $6,000 study, which he calls \"not that interesting\" [8ZzVeQLb80E @ 00:02:41]. Engineered Tax Services flags the same geography problem, noting a California property can run 80 percent land, and they push the land number back to the CPA [qEFJIGNNOkw @ 00:23:12]. Clint Coons describes Ryan, buying at $180,000 with $90,000 of land, who is \"barely going to beat the fee\" [fV7tusLGp3E @ 00:10:56]. Bracket is the other half of the math: Coons prices a $10,000 deduction at $3,700 for a 37 percent filer but only $1,200 at 12 percent, and tells Lisa, who has a business sale coming, to time the study to the income arc rather than burn it in a low year [fV7tusLGp3E @ 00:05:56]. Morris's counterexample in the High Desert, a $200,000 to $300,000 deduction, clears a $5,000 fee easily, which is why the land-to-building allocation is the first line of every analysis. [lJFBf789ODI @ 00:05:57]",
             "Audit exposure clusters in a few predictable spots. Chris Streit says land value \"is the easiest thing for the IRS to deny,\" because the examiner reaches for the county appraisal district, and flat 80/20, 15 percent or 10 percent land splits have \"lost in less than three minutes\" [beMOZDrXOJ8 @ 00:21:41]. His other red flags are no site visit and no cost methodology such as RSMeans, and he warns that some firms now deliver a report in 30 minutes without a visit; Toby Mathis adds that cheap reports tend to \"sandbag\" the percentages [beMOZDrXOJ8 @ 00:24:52]. Streit's firm runs about 5,000 studies a year and sees roughly four or five audits, about one in 1,000. Engineered Tax Services claims 99 percent of IDRs close once the study is sent, with support through appeals and hourly billing if it goes to tax court [qEFJIGNNOkw @ 00:51:34]. The deepest trap is strategic rather than technical. Clint Coons says he never does a deal only on the tax side, and closes with a three-question filter: can you use the loss this year, how long will you hold, and does the deal work without the tax benefit, \"otherwise you got a bad deal wrapped up in a costume\" [fV7tusLGp3E @ 00:14:49]."
           ],
           "table": {
@@ -4663,7 +4663,7 @@
                 "Study loss has no income to offset this year",
                 "Marcus: $300,000 W-2, $100,000 loss, $45,000 rent, $55,000 suspended; \"He saved nothing\"",
                 "Confirm REP status, short-term-rental route, or existing passive income before ordering",
-                "Clint Coons Esq. | [Real Estate Asset Protection — fV7tusLGp3E @ 00:04:59]"
+                "[Clint Coons Esq. | Real Estate Asset Protection — fV7tusLGp3E @ 00:04:59]"
               ],
               [
                 "Passive losses pile up and sit unusable for years",
@@ -4675,25 +4675,25 @@
                 "Study fee eats most of the tax benefit",
                 "Santa Monica: $800,000 land on $1 million, $13,000 to $14,000 impact versus $5,000 to $6,000 fee",
                 "Run the land and building allocation first; land-heavy deals are \"not that interesting\"",
-                "[Advise RE — 8ZzVeQLb80E @ 00:02:41]; Clint Coons Esq. | [Real Estate Asset Protection — fV7tusLGp3E @ 00:10:56]"
+                "[Advise RE — 8ZzVeQLb80E @ 00:02:41]; [Clint Coons Esq. | Real Estate Asset Protection — fV7tusLGp3E @ 00:10:56]"
               ],
               [
                 "Selling early triggers recapture on accelerated depreciation",
                 "$100,000 at 32 percent plus $50,000 at 25 percent equals $42,500 owed back",
                 "Fix the hold period or 1031 plan before the study, since 1245 complicates exchanges",
-                "Clint Coons Esq. | [Real Estate Asset Protection — fV7tusLGp3E @ 00:09:03]"
+                "[Clint Coons Esq. | Real Estate Asset Protection — fV7tusLGp3E @ 00:09:03]"
               ],
               [
                 "Flat land percentage gets denied under IRS examination",
                 "Flat 80/20, 15 percent, or 10 percent land splits \"lost in less than three minutes\"",
                 "Anchor land to the county appraisal district figure the IRS itself uses",
-                "Toby Mathis Esq | [Tax Planning & Asset Protection — beMOZDrXOJ8 @ 00:21:41]"
+                "[Toby Mathis Esq | Tax Planning & Asset Protection — beMOZDrXOJ8 @ 00:21:41]"
               ],
               [
                 "Deduction burned in a low tax bracket year",
                 "A $10,000 deduction is worth $3,700 at 37 percent versus only $1,200 at 12 percent",
                 "Time the study to the income arc, such as a coming business sale",
-                "Clint Coons Esq. | [Real Estate Asset Protection — fV7tusLGp3E @ 00:05:56]"
+                "[Clint Coons Esq. | Real Estate Asset Protection — fV7tusLGp3E @ 00:05:56]"
               ],
               [
                 "Aggressive or misclassified components create penalty and compliance exposure",
@@ -5038,7 +5038,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "811456393981ea66"
+      "revision": "426effd2b1784be1"
     },
     {
       "id": "Q8",
@@ -5153,7 +5153,7 @@
           "heading": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "Tax Modern's line-by-line build of the 3115 is the most granular walkthrough: tax year is just the current year (1/1/2025 to 12/31/2025), filer type is individual even for a single-member LLC, the DCN code entered is 7, audit protection is answered yes, and the conference-request box is checked yes because it gives more options [hjpQzDqWetI @ 00:07:05]. The number that matters lands in Part IV, question 26: the cumulative 481A adjustment, entered as a negative figure because the study reduces taxable income [hjpQzDqWetI @ 00:10:16]. On the return itself, that same amount is booked as a positive other expense named 481A adjustment so it flows to Schedule E line 19, and a second signed copy of the 3115, with the depreciation spreadsheet and Rev. Proc. 2022-14 statements, is mailed to the IRS separately [hjpQzDqWetI @ 00:25:32]. Software is a real choke point: TurboTax online cannot produce the form, TurboTax desktop fills it only in forms mode with no attachments, so e-file first and paper-file via Form 8453. Keith Schrader keeps it lean: only pages 1, 2, 3 and 8 take entries, and Schedule E of the form carries five questions, including whether the filer ever lived in the property [XhVfWjlDk3w @ 00:01:47].",
-            "The catch-up math is mechanical once the study's cost summary is in hand. Schrader's duplex example: $400,000 purchase, $355,309 depreciable building, six years at 27.5-year straight line producing $77,522 of prior depreciation. The study carves out $85,600 of five-year and $6,893 of 15-year property, leaving $262,816 on the 27.5-year line, whose prior depreciation is restated to $57,342 [XhVfWjlDk3w @ 00:09:14]. Because the five-year class is fully expired, the remaining $66,922 ($85,600 minus $18,678 of reallocated prior depreciation) is keyed in as a manual current-year override; the 15-year bucket takes seven years of the table, 48.81%, or $3,433, less the $1,502 cited as already taken, for a $1,931 current deduction, and Schedule E depreciation jumps to roughly $78,000 [XhVfWjlDk3w @ 00:13:03]. For sizing deals before ordering a study, PorterKinney's rule of thumb is that 20 to 30% of a building lands in bonus-eligible classes, so a $1 million property throws off a $300,000 year-one deduction regardless of the down payment [G6l9WU9XBgI @ 00:01:56]. GavTax Advisory Services quotes the same band, 25% to 30%, or about $250,000 to $300,000 on a $1 million commercial building, tying that to the 100% bonus depreciation investors regained in 2025 under the One Big Beautiful Bill Act [jNwzCbQub20 @ 00:03:39]. [XhVfWjlDk3w @ 00:15:01] [Practitioner — XhVfWjlDk3w @ 00:07:10]",
+            "The catch-up math is mechanical once the study's cost summary is in hand. Schrader's duplex example: $400,000 purchase, $355,309 depreciable building, six years at 27.5-year straight line producing $77,522 of prior depreciation. The study carves out $85,600 of five-year and $6,893 of 15-year property, leaving $262,816 on the 27.5-year line, whose prior depreciation is restated to $57,342 [XhVfWjlDk3w @ 00:09:14]. Because the five-year class is fully expired, the remaining $66,922 ($85,600 minus $18,678 of reallocated prior depreciation) is keyed in as a manual current-year override; the 15-year bucket takes seven years of the table, 48.81%, or $3,433, less the $1,502 cited as already taken, for a $1,931 current deduction, and Schedule E depreciation jumps to roughly $78,000 [XhVfWjlDk3w @ 00:13:03]. For sizing deals before ordering a study, PorterKinney's rule of thumb is that 20 to 30% of a building lands in bonus-eligible classes, so a $1 million property throws off a $300,000 year-one deduction regardless of the down payment [G6l9WU9XBgI @ 00:01:56]. GavTax Advisory Services quotes the same band, 25% to 30%, or about $250,000 to $300,000 on a $1 million commercial building, tying that to the 100% bonus depreciation investors regained in 2025 under the One Big Beautiful Bill Act [jNwzCbQub20 @ 00:03:39]. [XhVfWjlDk3w @ 00:15:01] [The Wealthy Accountant — XhVfWjlDk3w @ 00:07:10]",
             "On the 179D side, Cherry Bekaert's Bill Harson describes the production line: collect drawings and pay applications, build the building as it stands in energy modeling software and run it for 365 hypothetical days, rebuild the same building to ASHRAE 90.1-2007 and run it again, then price the hypothetical cost savings, capped at 50% for the $5 per square foot maximum; a licensed professional engineer then inspects, confirms the building matches the model, and stamps the certification [0wGT1LCIPkY @ 00:19:08]. Cherry Bekaert's Ron Wayne Wright adds that Form 7205 is now mandatory and runs four sections: building and property data, the maximum-deduction calculation, the third-party certifier's contact information, and designer allocation details including every authorized signer [JZ5NlVOVnnw @ 00:12:27]. Engineered Tax Services pins down the bonus-rate labor math: contractors with at least four workers must hire at least one apprentice, with apprentice hours of 10% for 2022 starts, 12.5% for 2023 and 15% for 2024 or later, unlocking $2.50 at 25% savings and $5 at 50% [1NYU-FDekUs @ 00:01:54]. Eide Bailly's sequence is model, site survey of HVAC, envelope and lighting, then report and claim, which qualified a 200,000 square foot manufacturing addition at the full $1.80 per square foot for roughly $320,000 [OfVPZqJ7nxY @ 00:02:09]."
           ],
           "table": {
@@ -5687,7 +5687,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "328ee4f2977d0cb1"
+      "revision": "353727d5cb2a3289"
     },
     {
       "id": "Q9",
@@ -6350,7 +6350,7 @@
       "subtitle": "WOTC prescreening, IRS Form 8850 and DOL Form 9061, state workforce agency processing and IRS relief, R&D credit and Section 174A updates, 179D and 45L claims, sales and use tax refund expectations, and documenting contingencies",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Claim mechanics across WOTC, R&D, sales-tax refunds and 179D come down to one rule the practitioners keep repeating: the paper must exist before the benefit, and it must survive verification afterward. WOTC operators agree on a hard 28-day window for filing the paired Form 8850 and ETA 9061 with the state workforce agency. They also agree on a 120-hour floor and on credits of $1,200 to $9,600 per hire, with no cap on the number of hires. Cherry Bekaert's R&D team works three levers: the 280C election, which keeps 79% of the credit, the $500,000 payroll offset, and the new Form 6765 Section G. 179D engineers require a certified energy model before installation, prevailing wage and apprenticeship compliance, and a signed letter filed on Form 7205. The disagreements center on 8850 timing, SNAP lookback definitions, whether to amend prior R&D returns, and the minimum viable building size. [Workforce3One — w5ydUbSH5TI @ 00:03:41] [w5ydUbSH5TI @ 00:02:11] [jW2x9diynM0 @ 00:05:14] [Practitioner — IYUnmXCy8I0 @ 00:17:36]",
+      "executive_summary": "Claim mechanics across WOTC, R&D, sales-tax refunds and 179D come down to one rule the practitioners keep repeating: the paper must exist before the benefit, and it must survive verification afterward. WOTC operators agree on a hard 28-day window for filing the paired Form 8850 and ETA 9061 with the state workforce agency. They also agree on a 120-hour floor and on credits of $1,200 to $9,600 per hire, with no cap on the number of hires. Cherry Bekaert's R&D team works three levers: the 280C election, which keeps 79% of the credit, the $500,000 payroll offset, and the new Form 6765 Section G. 179D engineers require a certified energy model before installation, prevailing wage and apprenticeship compliance, and a signed letter filed on Form 7205. The disagreements center on 8850 timing, SNAP lookback definitions, whether to amend prior R&D returns, and the minimum viable building size. [Workforce3One — w5ydUbSH5TI @ 00:03:41] [w5ydUbSH5TI @ 00:02:11] [jW2x9diynM0 @ 00:05:14] [Cherry Bekaert — IYUnmXCy8I0 @ 00:17:36]",
       "key_metrics": [
         {
           "label": "WOTC Filing Deadline",
@@ -6374,7 +6374,7 @@
           "value": "79% retained ($100,000 credit becomes $79,000)",
           "confidence": "attributed_practitioner_claim",
           "context": "The Section 280C election reduces the R&D credit by 21%. It is one of the cited risks of amending prior returns.",
-          "source": "[Cherry Bekaert — nR3lgfqRNqg @ 00:13:08] [Practitioner — IYUnmXCy8I0 @ 00:17:36]"
+          "source": "[Cherry Bekaert — nR3lgfqRNqg @ 00:13:08] [Cherry Bekaert — IYUnmXCy8I0 @ 00:17:36]"
         },
         {
           "label": "179D Maximum Rate 2024",
@@ -6382,7 +6382,7 @@
           "value": "$5.65 per square foot (up from $5.36 in 2023)",
           "confidence": "attributed_practitioner_claim",
           "context": "The IRA raised 179D from $1.80 to $5 and indexed it to inflation. The maximum requires performance 50% better than ASHRAE 90.1.",
-          "source": "[Regenerative Shift — qYAmJlpkzAw @ 00:09:42] [Practitioner — sY8onoIne8Q @ 00:05:48]"
+          "source": "[Regenerative Shift — qYAmJlpkzAw @ 00:09:42] [Biz-Reps — sY8onoIne8Q @ 00:05:48]"
         }
       ],
       "sections": [
@@ -6453,11 +6453,11 @@
           "title": "Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "The WOTC math is mechanical once the packet is certified. Jason D. Knott pegs the credit at 40% of wages for hires who work 400 or more hours and 25% for hires who work 120 to 400 hours. There is no cap except for veterans and long-term family assistance recipients, whose caps sit in the Form 5884 instructions [RmnPUe0eO7s @ 00:01:32]. SC DEW publishes the per-group ceilings: $2,400 for ex-felons hired within a year of conviction or release, $4,000 in year one and $5,000 in year two for long-term TANF, $1,200 for summer youth hired May 1 to September 15, $5,600 for veterans unemployed six months or more, and $9,600 for disabled veterans unemployed six months or more [ujWX1IZPyFc @ 00:04:04]. Nicole Larrison frames the typical maximum as about $2,400, based on first-year qualified wages capped around $6,000. She stresses there is no limit to the number of new hires who qualify [xtpFtLZJyrM @ 00:08:58]. On the claim side, the IRS liaisons route taxable employers through Form 5884 into Form 3800, with a one-year carryback and a twenty-year carryforward. Tax-exempt employers use Form 5884-C against Social Security tax, for veteran hires only. The liaisons also warn against reducing payroll deposits in anticipation of the credit [onLA9L1sYIc @ 00:19:46].",
-            "Cherry Bekaert's R&D practice works the Section 174 and 280C levers with hard numbers. Domestic R&D is deductible again in 2025, and the method change is a one-page statement with no Form 3115. Unamortized 2022 to 2024 costs can be deducted in 2025 or spread over two years, and spreading can help with the QBI wage limit [IYUnmXCy8I0 @ 00:10:42]. The 280C election keeps 79% of the credit. The Section 174A session puts it plainly: 'if you're entitled to $100,000 of a credit, you get $79,000' [nR3lgfqRNqg @ 00:13:08]. Carolyn Smith Driscoll tells clients to run 280C both ways [IYUnmXCy8I0 @ 00:33:07]. Startups can apply up to $500,000 of credit against payroll, split 250 OASDI plus 250 Medicare. Startups also get 'five bites at the Apple' on the payroll offset [IYUnmXCy8I0 @ 00:34:55]. Form 6765 becomes mandatory for 2026. Filers with QREs under $1.5 million and gross receipts under $50 million are exempt from Section G. Officers go on line 38, and the IRS looks for 'whales' at the $10M level [nR3lgfqRNqg @ 00:30:16]. For refund claims, the CCM perfection window is extended to January 10, 2027. Disclosures now need three items, and job titles are enough. Cherry Bekaert adds that its prepared claims have drawn no 45-day letters [IYUnmXCy8I0 @ 00:43:20]. [Practitioner — IYUnmXCy8I0 @ 00:17:36]",
+            "Cherry Bekaert's R&D practice works the Section 174 and 280C levers with hard numbers. Domestic R&D is deductible again in 2025, and the method change is a one-page statement with no Form 3115. Unamortized 2022 to 2024 costs can be deducted in 2025 or spread over two years, and spreading can help with the QBI wage limit [IYUnmXCy8I0 @ 00:10:42]. The 280C election keeps 79% of the credit. The Section 174A session puts it plainly: 'if you're entitled to $100,000 of a credit, you get $79,000' [nR3lgfqRNqg @ 00:13:08]. Carolyn Smith Driscoll tells clients to run 280C both ways [IYUnmXCy8I0 @ 00:33:07]. Startups can apply up to $500,000 of credit against payroll, split 250 OASDI plus 250 Medicare. Startups also get 'five bites at the Apple' on the payroll offset [IYUnmXCy8I0 @ 00:34:55]. Form 6765 becomes mandatory for 2026. Filers with QREs under $1.5 million and gross receipts under $50 million are exempt from Section G. Officers go on line 38, and the IRS looks for 'whales' at the $10M level [nR3lgfqRNqg @ 00:30:16]. For refund claims, the CCM perfection window is extended to January 10, 2027. Disclosures now need three items, and job titles are enough. Cherry Bekaert adds that its prepared claims have drawn no 45-day letters [IYUnmXCy8I0 @ 00:43:20]. [Cherry Bekaert — IYUnmXCy8I0 @ 00:17:36]",
             "179D runs on engineering arithmetic. The Regenerative Shift panel sets the floor at 25% better than ASHRAE 90.1 and the maximum at 50%. The IRA lifted the rate from $1.80 to $5 per square foot and indexed it, to $5.36 in 2023 and $5.65 in 2024 [qYAmJlpkzAw @ 00:09:42]. Missing the prevailing wage and apprenticeship requirements triggers an 80% cut. The apprenticeship ratio is 4:1, and a good-faith effort counts as an exemption [qYAmJlpkzAw @ 00:23:38]. Models run in Trace, HAP, EnergyPlus or DOE-2, with the proposed and baseline models run side by side and a non-design engineer doing the site visit. One lighting-only 115,000 square foot plant hit 35% and $3.75 per square foot, for $431,438 [qYAmJlpkzAw @ 00:44:14]. Rich Smith's client Greg owned a 100,000 square foot mixed-use building that already had cost segregation and 45L. A $600K upgrade, modeled by architect John, produced a $500K deduction. That delivered about $185K of same-year savings instead of decades of depreciation [jW2x9diynM0 @ 00:03:02]. Smith also stacks 45L at up to $2,500 per energy-efficient unit, with a five-unit minimum. In one modeled $800K purchase with $200K down, 179D adds about $25K and 45L adds up to $15K on top of cost segregation [6593ENbIrIY @ 00:09:37]. [Rich Smith — 6593ENbIrIY @ 00:04:50] [IYUnmXCy8I0 @ 00:34:55]"
           ],
           "table": {
-            "caption": "Exact numbers and filing mechanics operators work with [nR3lgfqRNqg @ 00:30:16] [Practitioner — IYUnmXCy8I0 @ 00:17:36]",
+            "caption": "Exact numbers and filing mechanics operators work with [nR3lgfqRNqg @ 00:30:16] [Cherry Bekaert — IYUnmXCy8I0 @ 00:17:36]",
             "headers": [
               "Mechanic",
               "Exact Number or Rule",
@@ -6481,7 +6481,7 @@
                 "WOTC carryback and carryforward through Form 3800",
                 "Carry back one year and carry forward twenty years on unused credit",
                 "Taxable employers file Form 5884 first, then roll it into Form 3800",
-                "VA OSDBU (On Demand) ([onLA9L1sYIc @ 00:19:46])"
+                "[VA OSDBU (On Demand) — onLA9L1sYIc @ 00:19:46]"
               ],
               [
                 "Section 280C reduced R&D credit election",
@@ -6573,19 +6573,19 @@
                 "Proof needed to support target-group eligibility claims",
                 "IRS liaisons say the employee self-check box is enough, with no proof required",
                 "SC DEW says submit now and never hold the request waiting on documents",
-                "VA OSDBU (On Demand) ([onLA9L1sYIc @ 00:36:56]); [SC DEW — ujWX1IZPyFc @ 00:05:42]"
+                "[VA OSDBU (On Demand) — onLA9L1sYIc @ 00:36:56]; [SC DEW — ujWX1IZPyFc @ 00:05:42]"
               ],
               [
                 "SNAP recipient definition behind the $2,400 credit",
                 "SC DEW counts six consecutive months of benefits for ages 18 to 39",
                 "IRS liaisons accept the previous six months or three of the previous five",
-                "[SC DEW — ujWX1IZPyFc @ 00:01:38]; VA OSDBU (On Demand) ([onLA9L1sYIc @ 00:13:02])"
+                "[SC DEW — ujWX1IZPyFc @ 00:01:38]; [VA OSDBU (On Demand) — onLA9L1sYIc @ 00:13:02]"
               ],
               [
                 "Which state workforce agency receives the WOTC filing",
                 "VA OSDBU slides said to file in each employee's own state",
                 "Form instructions say the business's state; Louisiana says the program is identical everywhere",
-                "VA OSDBU (On Demand) ([onLA9L1sYIc @ 00:44:23]); [Louisiana Dept of Public Safety and Corrections — xtpFtLZJyrM @ 00:28:12]"
+                "[VA OSDBU (On Demand) — onLA9L1sYIc @ 00:44:23]; [Louisiana Dept of Public Safety and Corrections — xtpFtLZJyrM @ 00:28:12]"
               ],
               [
                 "Headline value pitched per qualifying WOTC hire",
@@ -6613,7 +6613,7 @@
           "paragraphs": [
             "The WOTC kill switch is the 28-day clock. Workforce3One says forms must be submitted within 28 days after the new employee starts [w5ydUbSH5TI @ 00:03:41], and Louisiana's Nicole Larrison calls it an IRS mandated deadline with no way around it, postmarked or uploaded inside the window [xtpFtLZJyrM @ 00:20:41]. SC DEW adds a mailroom trap: postage meter stamps do not satisfy the postmark rule, and email or fax submissions are refused outright, leaving only e-file or mail [ujWX1IZPyFc @ 00:07:11]. The IRS liaisons expect the state agency to decline anything past 28 days. The only reported escape hatch was narrow: Notice 2021-43 extended the deadline to November 8, 2021 solely for designated community resident and summer youth hires made during the empowerment zone lapse. The second trap is hours. Jason D. Knott warns that a hire working only 20 hours in the year produces no credit, since nothing federal is available below 120 hours [RmnPUe0eO7s @ 00:11:55], and Workforce3One repeats the 120-hour floor before filing. Knott's percentages bite at the margin too: 25 percent of wages between 120 and 400 hours, 40 percent at 400 or more. Rehires, relatives, and 1099 workers are dead on arrival per SC DEW.",
             "Sales Tax Sisters Stephanie and Eric Thomas report the refund side bites back. A material refund can trigger an audit of the whole company, because the state is not going to hand over $200,000 if you owe it a penny [LibBgjGxja4 @ 00:01:30]. The old shortcut of self-crediting on a return or filing an amended return is closing: one client tried it recently and was refused, with the state's position that it will not give you the use of a refund it has not verified [LibBgjGxja4 @ 00:02:28]. Expect desk audits, and expect clients who fat-finger an extra zero to grind through the full refund process anyway. Their remedy: documentation, documentation, documentation; do not throw money at this; keep records from the old system when switching platforms; and remember that automation is garbage in, garbage out, so the audit trail must cover the entire audit period [LibBgjGxja4 @ 00:05:34]. Auditor John Kelly of Professional Workshops Inc. confesses a parallel blind spot on the review side: he always forgets to read the minutes, and missing items buried there makes the auditor look really silly, even though reading minutes is required in five or six or 10 sections [loBLG0SW_90 @ 00:01:22].",
-            "On R&D, Cherry Bekaert's Vivian Kors and Brian Moors list the amending traps firsthand: a reduced credit under 280C, refund claims taking up to a year, IRS data scans that may wrongly trigger CCM, and deferred-tax-asset pricing exposure from ownership and rate changes [nR3lgfqRNqg @ 00:14:03]. They report court results running 90 to 95 percent unfavorable to taxpayers, citing Meyer Borgman, where payment was not contingent on success, and Moore, where the COO's time was undocumented; examiners attack funded research more than whether you performed qualified research [nR3lgfqRNqg @ 00:52:48]. Have contracts reviewed before execution, they advise. State windows slam shut fast: once a 30-day window closes you are out of luck, and one $5 million pool was exhausted by March. On 179D, Rich Smith warns the energy model must be certified before installation, so December calls are too late, and that documentation is just as important as the upgrade because without it 179D falls apart [jW2x9diynM0 @ 00:05:14]. The Regenerative Shift panel adds that missing prevailing wage and apprenticeship means an 80 percent cut, and the 90.1-2007 baseline gives way after 2027 to a lighting baseline 56 percent stricter and an envelope baseline 25 percent stricter [qYAmJlpkzAw @ 00:23:38]. [IYUnmXCy8I0 @ 00:34:55] [Cherry Bekaert — nR3lgfqRNqg @ 00:39:46] [Practitioner — nR3lgfqRNqg @ 00:49:10] [Practitioner — qYAmJlpkzAw @ 00:32:27]"
+            "On R&D, Cherry Bekaert's Vivian Kors and Brian Moors list the amending traps firsthand: a reduced credit under 280C, refund claims taking up to a year, IRS data scans that may wrongly trigger CCM, and deferred-tax-asset pricing exposure from ownership and rate changes [nR3lgfqRNqg @ 00:14:03]. They report court results running 90 to 95 percent unfavorable to taxpayers, citing Meyer Borgman, where payment was not contingent on success, and Moore, where the COO's time was undocumented; examiners attack funded research more than whether you performed qualified research [nR3lgfqRNqg @ 00:52:48]. Have contracts reviewed before execution, they advise. State windows slam shut fast: once a 30-day window closes you are out of luck, and one $5 million pool was exhausted by March. On 179D, Rich Smith warns the energy model must be certified before installation, so December calls are too late, and that documentation is just as important as the upgrade because without it 179D falls apart [jW2x9diynM0 @ 00:05:14]. The Regenerative Shift panel adds that missing prevailing wage and apprenticeship means an 80 percent cut, and the 90.1-2007 baseline gives way after 2027 to a lighting baseline 56 percent stricter and an envelope baseline 25 percent stricter [qYAmJlpkzAw @ 00:23:38]. [IYUnmXCy8I0 @ 00:34:55] [Cherry Bekaert — nR3lgfqRNqg @ 00:39:46] [Cherry Bekaert — nR3lgfqRNqg @ 00:49:10] [Regenerative Shift — qYAmJlpkzAw @ 00:32:27]"
           ],
           "table": {
             "caption": "Firsthand traps and the economic hit practitioners report [ujWX1IZPyFc @ 00:05:42]",
@@ -6628,7 +6628,7 @@
                 "Filing WOTC forms after the 28-day window closes",
                 "State agency likely declines; Louisiana calls it an IRS mandated deadline",
                 "Entire credit lost, up to $9,600 for a long-unemployed disabled veteran",
-                "[Louisiana Dept of Public Safety and Corrections — xtpFtLZJyrM @ 00:20:41]; VA OSDBU (On Demand) ([onLA9L1sYIc @ 00:46:05])"
+                "[Louisiana Dept of Public Safety and Corrections — xtpFtLZJyrM @ 00:20:41]; [VA OSDBU (On Demand) — onLA9L1sYIc @ 00:46:05]"
               ],
               [
                 "New hire works fewer than 120 hours in the year",
@@ -7003,7 +7003,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "7ae9561e5bdcbf97"
+      "revision": "af511174c8aec744"
     },
     {
       "id": "Q11",
@@ -7800,7 +7800,7 @@
           "paragraphs": [
             "PM Business Advisors lays out its sales tax recovery run in order. It pulls all of the client's data for the last three years, pushes it through its proprietary tool BART to flag refund opportunities, collects the supporting documentation, which is typically the invoice, and assembles the refund claim [ePf76grjr8U @ 00:00:59]. The claim gets reviewed with the client. Only once both sides agree the items are true overpayments does PMBA go to the company's vendors directly or to the state, doing 100 percent of the work until the check is in hand [ePf76grjr8U @ 00:01:15]. Cherry Bekaert's client confirms how light the lift is on the company side. The firm's team did the heavy lifting while the client only handed over schedules, even though much of the invoice paper lived in boxes [S7Qlojol4pE @ 00:04:31]. Atlantax Systems, which has run outsourced state and local compliance since 1991, shows how fast it onboards the related monthly filing work. Within 30 days its team validated the billing output data format, opened a client-specific bank account, mapped the returns in its proprietary Tax Pack compliance software and started processing jurisdictional returns [v9ZkvElAVE4 @ 00:01:28]. The same desk also sells transactional tax rating, exemption certificate management and reverse audits.",
             "Route Consultant's FedEx P&D math is built on one number. Amy Byers calls stops per resource FedEx's love language. If you run 10 resources six days a week, you divide the week's total stops by 60, and a result of 120 is your stops per resource [39UxCZgtvHU @ 00:38:17]. Instead of asking for a bulk truck or more money, she makes the case in that language. If Network 2.0 pushes a route from 100 stops per resource down to 80, that means two or three more drivers. FedEx then agrees the contract needs a couple hundred thousand dollars to hire people and put trucks on [39UxCZgtvHU @ 00:20:15]. The annual cycle runs on fixed clocks. Contractors get three MISO offers and seven days to pick one for a one-time bonus of 1 percent of annual revenue, or $10,000 on a $1,000,000 contract. If they pass, they get seven more days of traditional negotiation, and the bonus gets rolled into their rates instead of paid up front [-AnzYDP3LQw @ 00:04:13]. eTruckBiz supplies the density benchmark behind all of this: contractors can make money in the 115 to 120 stops-per-dispatch range, and down at 96 it just gets a lot harder [wO3DQr14wiU @ 00:02:47].",
-            "On CAM, the Commercial Real Estate Escalations Made Simple database case runs a 50,000-square-foot office building split 40, 20 and 40 percent across three tenants, with a $480,000 budget and $500,000 in actual operating expenses [mgDY9HBbVA8 @ 00:01:47]. The move is to annualize January-through-July actuals at the end of July and reset each tenant's July-through-December charges. The database deliberately leans slightly over so the year ends in small credits. In the example, the tenant letter shows $8,000 due with a breakdown of taxes, insurance and utilities [mgDY9HBbVA8 @ 00:02:51]. Adrian Schultz of I Love Winnipeg Real Estate takes the same approach from the landlord side. He projects the year off the highest CAM total of previous years because crediting a tenant is easier than collecting extra [hvDoePHFWi4 @ 00:04:00]. On customs refunds, Flexport's presenter, a former nine-year CBP auditor, lays out how CAPE phase one works. Importers upload a CSV of up to 9,999 entry numbers through the ACE portal. Only unliquidated entries or those no more than 80 days past liquidation qualify, and refunds pay only to a US bank account linked by ACH. Anyone else collecting needs a Form 4811 plus the notified party listed on every entry summary [xtorVFI9g4c @ 00:03:53]. [Practitioner — mgDY9HBbVA8 @ 00:04:36]"
+            "On CAM, the Commercial Real Estate Escalations Made Simple database case runs a 50,000-square-foot office building split 40, 20 and 40 percent across three tenants, with a $480,000 budget and $500,000 in actual operating expenses [mgDY9HBbVA8 @ 00:01:47]. The move is to annualize January-through-July actuals at the end of July and reset each tenant's July-through-December charges. The database deliberately leans slightly over so the year ends in small credits. In the example, the tenant letter shows $8,000 due with a breakdown of taxes, insurance and utilities [mgDY9HBbVA8 @ 00:02:51]. Adrian Schultz of I Love Winnipeg Real Estate takes the same approach from the landlord side. He projects the year off the highest CAM total of previous years because crediting a tenant is easier than collecting extra [hvDoePHFWi4 @ 00:04:00]. On customs refunds, Flexport's presenter, a former nine-year CBP auditor, lays out how CAPE phase one works. Importers upload a CSV of up to 9,999 entry numbers through the ACE portal. Only unliquidated entries or those no more than 80 days past liquidation qualify, and refunds pay only to a US bank account linked by ACH. Anyone else collecting needs a Form 4811 plus the notified party listed on every entry summary [xtorVFI9g4c @ 00:03:53]. [Commercial Real Estate Escalations Made Simple — mgDY9HBbVA8 @ 00:04:36]"
           ],
           "table": {
             "caption": "Exact tools, settings and numbers the practitioners run in recovery and renegotiation work",
@@ -8333,11 +8333,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "324d3f80677a678e"
+      "revision": "4af7b55b995f943f"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 75599,
+  "total_word_count": 75618,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol038_contingent_bill_audit_and_tax_credit_recovery_corpus.json.",
-  "updated_at": "2026-11-26T23:39:57Z"
+  "updated_at": "2026-11-27T02:24:33Z"
 }

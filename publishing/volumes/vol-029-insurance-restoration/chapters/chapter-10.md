@@ -118,7 +118,7 @@ The cash traps cut both directions. Barbara Day of AARP Florida reports that con
 | Mechanics lien plus five-day payment clause | Contracts slip in liens up front and demand payment in five days when claims take months | Locke and Willis write 20 business day cancellation terms instead of three to five days | [Claims Underground Podcast — bPBmUaKay2w @ 00:28:20] |
 | Undisclosed plumber referral kickbacks on water losses | Restorers paid plumbers $1,000 to $2,000 cash per water-loss referral without telling homeowners | Limit assignments to emergency work so nobody signs full repairs on the spot | [Floridians For Honest Lending — I-S4L6YL2wo @ 00:02:36] |
 | Separate consent capture in medical bulk billing | Capturing AOB outside the claim flow adds follow-ups, payment delays and front desk workload | Capture assignment on the EFTPOS screen with a yes or no prompt inside the claim | [Tyro Health — CbZ5Nrxx8Xw @ 00:01:42] |
-| Medicare bulk bill claim blocked at transmission | Gentu will not transmit a bulk bill claim until the assignment tick box is selected | Save the invoice and clear it later through the unresolved invoices waiting-for-assignment report | Magentus \| [Practice Management — kY8cf-6-nlQ @ 00:02:39] |
+| Medicare bulk bill claim blocked at transmission | Gentu will not transmit a bulk bill claim until the assignment tick box is selected | Save the invoice and clear it later through the unresolved invoices waiting-for-assignment report | [Magentus \| Practice Management — kY8cf-6-nlQ @ 00:02:39] |
 
 > **OPERATOR GATE — Kill the Deal Before the Signature If Any of These Hit**
 > 

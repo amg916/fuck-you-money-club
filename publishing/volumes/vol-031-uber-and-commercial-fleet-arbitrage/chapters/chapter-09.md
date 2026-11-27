@@ -14,7 +14,7 @@ Practitioners agree the personal auto policy that gets a driver or host onboarde
 | --- | --- | --- | --- |
 | Rideshare endorsement monthly cost | $15 to $40 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Freelancer's Wealth Blueprint — Hxl9pLAo8c0 @ 00:02:17] |
 | Uber Black sedan commercial premium | $8,161 per year cash price, $2,155 down | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Khushnud Numonov — IqvMzwtwzrI @ 00:05:26] |
-| Lula commercial fleet price per car | About $130 per car per month at two cars; under $100 at six to seven cars | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mike_[Thebusinessman — XGJGK0LyMno @ 00:13:30] |
+| Lula commercial fleet price per car | About $130 per car per month at two cars; under $100 at six to seven cars | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mike_Thebusinessman — XGJGK0LyMno @ 00:13:30] |
 | Platform contingent physical damage deductible | $2,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Fin Saint — kyXtImFfyxA @ 00:01:38] |
 
 ## The Practitioner Consensus
@@ -54,7 +54,7 @@ The paperwork is where speakers say coverage and deductions are won or lost. Fin
 | Rideshare commercial policy, 24/7 coverage | $3,000 to $5,000 per year with multiple drivers allowed | Reserved for full-timers, Black, SUV, taxi, and heavy private-client drivers | [The Rideshare Guy — F6U-c7e7avY @ 00:02:55] |
 | Uber Black commercial through Lancer Insurance | $8,161 cash, $2,155 down, 23.8 percent APR if financed | Paid upfront on a 0 percent card to dodge $611 in finance charges | [Khushnud Numonov — IqvMzwtwzrI @ 00:05:26] |
 | Period X owner-possession gap coverage | $50,000 / $100,000 / $30,000 limits; $90,000 max physical damage value | Covers HyreCar and Turo cars during gas runs, washes, and handoffs | [Conrad Layn — ePOpmhuk-EQ @ 00:09:06] |
-| Lula commercial fleet policy for private rentals | About $130 per car monthly; $1,000 collision and $3,000 comprehensive deductibles | Covers private rentals and business errands, never Turo trips or date nights | Mike_[Thebusinessman — XGJGK0LyMno @ 00:13:30] |
+| Lula commercial fleet policy for private rentals | About $130 per car monthly; $1,000 collision and $3,000 comprehensive deductibles | Covers private rentals and business errands, never Turo trips or date nights | [Mike_Thebusinessman — XGJGK0LyMno @ 00:13:30] |
 | Renter-purchased collision damage waivers | $15 to $30 per day through Bonzah, Rental Cover, or Allianz | Renters buy damage cover so the owner never files on commercial | [Alex Auto — k3tFtA9SWv4 @ 00:05:06] |
 
 **SOP — Standard Operating Procedure**
@@ -92,7 +92,7 @@ For rideshare drivers the argument is how far up the coverage ladder to climb. T
 
 | Decision Point | Playbook A | Playbook B / Counterpoint | Expert Source |
 | --- | --- | --- | --- |
-| Covering the rental car when it is not on a trip | Period X covers owner possession, accepts one car, activates same day, requires GPS tracker | Lula fleet policy covers private rentals and business errands, two-car start, about $130 monthly per car | [Conrad Layn — ePOpmhuk-EQ @ 00:07:41]; Mike_[Thebusinessman — XGJGK0LyMno @ 00:13:30] |
+| Covering the rental car when it is not on a trip | Period X covers owner possession, accepts one car, activates same day, requires GPS tracker | Lula fleet policy covers private rentals and business errands, two-car start, about $130 monthly per car | [Conrad Layn — ePOpmhuk-EQ @ 00:07:41]; [Mike_Thebusinessman — XGJGK0LyMno @ 00:13:30] |
 | Filing physical damage claims on a commercial policy | Alex Auto: one first-year claim gets you dropped, so sell renters waivers at $15-$30 daily | DGOTEXOTICS: start on full coverage, eat $2,000-$3,000 accidents out of pocket to protect the record | [Alex Auto — k3tFtA9SWv4 @ 00:02:49]; [DGOTEXOTICS — 7d0XER3HAlQ @ 00:08:17] |
 | How many cars before a fleet or commercial policy | Alex Auto: minimum of five cars, because five cars on a personal policy looks like business | Insurance Brokers of Arizona: over one vehicle is a fleet; some carriers want 10, others only 2-3 | [Alex Auto — k3tFtA9SWv4 @ 00:03:59]; [Insurance Brokers of Arizona — 03bV3jW-Yqc @ 00:00:40] |
 | Coverage tier for a working rideshare driver | Endorsement at $15-$40 monthly or rideshare insurance at $50-$200 monthly for UberX and Lyft | Commercial at $3,000-$5,000 yearly for Black, SUV, taxi; Uber Black ballpark runs $8,000-$9,500 yearly | [Freelancer's Wealth Blueprint — Hxl9pLAo8c0 @ 00:02:17]; [The Rideshare Guy — F6U-c7e7avY @ 00:02:55]; [Khushnud Numonov — IqvMzwtwzrI @ 00:00:54] |
@@ -112,7 +112,7 @@ Two more traps hit the wallet after the policy is bought. Freelancer's Wealth Bl
 
 | Failure Mode | What Happened Firsthand | Economics / Countermove | Expert Source |
 | --- | --- | --- | --- |
-| Hidden salvage title on a newly bought fleet car | Seller claimed clean title; Lula's Black Book check showed salvage after purchase | Dealer forced to refund; now ask underwriters to check the car before buying | Mike_[Thebusinessman — XGJGK0LyMno @ 00:15:58] |
+| Hidden salvage title on a newly bought fleet car | Seller claimed clean title; Lula's Black Book check showed salvage after purchase | Dealer forced to refund; now ask underwriters to check the car before buying | [Mike_Thebusinessman — XGJGK0LyMno @ 00:15:58] |
 | Financing the annual commercial premium through the agent | Balance of $6,006 at 23.8 percent APR meant $611 extra and $735 monthly | Paid in full on a 0 percent card: $340 fee minus $170 cashback, $441 saved | [Khushnud Numonov — IqvMzwtwzrI @ 00:10:07] |
 | Filing an early claim on a thin commercial fleet | One first-year claim gets you dropped; claim history works like a credit score | Self-pay $2,000-$3,000 accidents and have renters buy third-party damage waivers | [Alex Auto — k3tFtA9SWv4 @ 00:02:49]; [DGOTEXOTICS — 7d0XER3HAlQ @ 00:08:33] |
 | Relying on HyreCar coverage alone for DMV compliance | HyreCar coverage does not report insurance to the DMV on the owner's behalf | Registration can be suspended or non-renewed; Period X reports to the DMV | [Conrad Layn — ePOpmhuk-EQ @ 00:10:35] |

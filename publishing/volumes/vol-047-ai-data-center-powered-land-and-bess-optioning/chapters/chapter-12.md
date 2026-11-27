@@ -6,13 +6,13 @@
 
 ## Executive Summary
 
-Opposition to hyperscale AI campuses is now organized and winning votes. Polls show 65% to 70% of residents against local sites. Palm Beach County killed Project Tango’s expansion 5-1, Tulsa and the Seminole Nation passed moratoria, and 40 of 41 Ohio county ballot initiatives ban sites above 25 MW. Organizers attack water use, 97 dB noise, 16-degree heat islands, doubled power bills, construction jobs that shrink from 1,500 to three permanent roles, and land deals locked behind NDAs. The decentralized camp answers with smaller footprints: Span’s 16-GPU node at a claimed $3M per MW in six months, 20 MW sites paired with district heating to jump power queues, and 10 kW air-cooled racks that fit brownfield halls. Speakers split on whether closed-loop cooling exists at all, and on whether distributed loads strengthen or strain distribution grids. [Democracy Now! — Ac0-fBK0LVQ @ 00:04:14] [Latitude Media — D7D1CPOoub4 @ 00:20:50] [PBS NewsHour — fkB8mt1DEVw @ 00:04:45] [Practitioner — S_6FoEr75bs @ 00:59:08]
+Opposition to hyperscale AI campuses is now organized and winning votes. Polls show 65% to 70% of residents against local sites. Palm Beach County killed Project Tango’s expansion 5-1, Tulsa and the Seminole Nation passed moratoria, and 40 of 41 Ohio county ballot initiatives ban sites above 25 MW. Organizers attack water use, 97 dB noise, 16-degree heat islands, doubled power bills, construction jobs that shrink from 1,500 to three permanent roles, and land deals locked behind NDAs. The decentralized camp answers with smaller footprints: Span’s 16-GPU node at a claimed $3M per MW in six months, 20 MW sites paired with district heating to jump power queues, and 10 kW air-cooled racks that fit brownfield halls. Speakers split on whether closed-loop cooling exists at all, and on whether distributed loads strengthen or strain distribution grids. [Democracy Now! — Ac0-fBK0LVQ @ 00:04:14] [Latitude Media — D7D1CPOoub4 @ 00:20:50] [PBS NewsHour — fkB8mt1DEVw @ 00:04:45] [Careers Over Beers Podcast — S_6FoEr75bs @ 00:59:08]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Proposed hyperscale sites on native lands | 103 to 160 proposed hyperscale data centers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Democracy Now! ([Practitioner — Ac0-fBK0LVQ @ 00:04:14]) |
+| Proposed hyperscale sites on native lands | 103 to 160 proposed hyperscale data centers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Democracy Now! — Ac0-fBK0LVQ @ 00:04:14] |
 | Distributed node build cost versus 100 MW campus | $3M/MW and 6 months vs. $15M/MW and 3-5 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Latitude Media — D7D1CPOoub4 @ 00:20:50] |
 | Local opposition and top grievances | 65% opposed; electricity 72%, water 64%, noise 41% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PBS NewsHour — fkB8mt1DEVw @ 00:04:45] |
 | Ohio county ballot initiatives banning large sites | 40 of 41 ban data centers above 25 MW | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Latitude Media — D7D1CPOoub4 @ 00:50:40] |
@@ -31,11 +31,11 @@ Speakers also agree on how deals get made: quietly, through intermediaries, on l
 | --- | --- | --- | --- |
 | Opposition is the majority local position | Quinnipiac found 65% opposed, citing electricity 72%, water 64%, noise 41% | Assume organized local resistance exists before securing land or announcing a site | [PBS NewsHour — fkB8mt1DEVw @ 00:04:45] |
 | Elected bodies are voting hyperscale expansions down | Project Tango expansion denied 5-1 after zoning committee recommended denial | A staff recommendation to deny signals likely defeat at the final commission vote | [WPLG Local 10 — iYCYPKhdqcY @ 00:05:09] |
-| Moratoria are spreading across tribal and municipal governments | Tulsa passed a 9-month moratorium and the Seminole Nation passed one unanimously | Track tribal council and city agendas as closely as county zoning dockets | Democracy Now! ([Ac0-fBK0LVQ @ 00:04:14]) |
-| Construction jobs do not turn into lasting local employment | Up to 1,500 mostly non-local construction jobs, then as few as 3 in Rapid City | Opponents will check jobs pitches against the permanent headcount after construction | Democracy Now! ([OeYd0jErrF4 @ 00:01:42]) |
-| Ratepayer bills are a leading grievance at hearings | Montana bills almost doubled and one person in a trailer got a $900 bill | Expect residents to blame utility cost increases on large new loads | Democracy Now! ([Ac0-fBK0LVQ @ 00:11:38]) |
+| Moratoria are spreading across tribal and municipal governments | Tulsa passed a 9-month moratorium and the Seminole Nation passed one unanimously | Track tribal council and city agendas as closely as county zoning dockets | [Democracy Now! — Ac0-fBK0LVQ @ 00:04:14] |
+| Construction jobs do not turn into lasting local employment | Up to 1,500 mostly non-local construction jobs, then as few as 3 in Rapid City | Opponents will check jobs pitches against the permanent headcount after construction | [Democracy Now! — OeYd0jErrF4 @ 00:01:42] |
+| Ratepayer bills are a leading grievance at hearings | Montana bills almost doubled and one person in a trailer got a $900 bill | Expect residents to blame utility cost increases on large new loads | [Democracy Now! — Ac0-fBK0LVQ @ 00:11:38] |
 | Land is acquired through NDAs and soft-pitched leases | Leases pitched as temporary and probably never going to happen, with $10M farm offers | Once NDA terms surface, they become the opposition’s strongest argument | [Careers Over Beers Podcast — S_6FoEr75bs @ 00:06:46] |
-| Smaller decentralized sites draw less community fire | Smaller sites with surrounding solar can run off-grid, with less grid stress and less pushback | Reducing site size is a way to lower political risk, not only a sizing decision | [DCSMI — W92xU-lo1Gc @ 00:01:55] |
+| Smaller decentralized sites draw less community fire | Smaller sites with surrounding solar can run off-grid, with less grid stress and less pushback | Reducing site size is a way to lower political risk, not only a sizing decision | [Data Center Sales & Marketing Institute (DCSMI) — W92xU-lo1Gc @ 00:01:55] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
 
@@ -50,7 +50,7 @@ Opponents use their own repeatable methods, and site teams that ignore them lose
 | Mechanic | Exact Numbers Stated | How Operators Use It | Expert Source |
 | --- | --- | --- | --- |
 | Distributed 16-GPU home node build | Span Xfra claimed at $3M/MW and 6 months versus $15M/MW and 3-5 years | Deploy inference capacity in months without a 100 MW campus fight | [Latitude Media — D7D1CPOoub4 @ 00:20:50] |
-| District-heating pairing to jump the power queue | 20 MW data centers paired with heating; a 50 MW heat project beats a 100 MW data center | Pair compute with a heat customer to move up in UK and European grid allocation | [DCSMI — W92xU-lo1Gc @ 00:02:43] |
+| District-heating pairing to jump the power queue | 20 MW data centers paired with heating; a 50 MW heat project beats a 100 MW data center | Pair compute with a heat customer to move up in UK and European grid allocation | [Data Center Sales & Marketing Institute (DCSMI) — W92xU-lo1Gc @ 00:02:43] |
 | Low-power racks that fit brownfield halls | 10 kW air-cooled racks versus 100-150 kW liquid-cooled racks heading to 500 kW | Retrofit existing data centers instead of building new hyperscale shells | [Founders Explain The World — JvqqjgCu9mg @ 00:02:22] |
 | Behind-the-meter power to beat interconnection waits | Utilities quote 4-5 years for a grid connection; on-site power avoids August peaks | Use on-site generation for speed-to-power where diesel is not outlawed | [PBS NewsHour — fkB8mt1DEVw @ 00:08:04] |
 | Unused industrial interconnection headroom | ProLogis customers run at 25% of their 5, 10 and 20 MW interconnections | Look for stranded capacity already connected at existing industrial sites | [Latitude Media — D7D1CPOoub4 @ 00:27:26] |
@@ -92,12 +92,12 @@ Cooling claims are the third fault line. Project Tango's developers answered wat
 
 | Fault Line | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Footprint strategy for winning scarce grid power | Build 20 MW sites paired with district heating to jump ahead in the power queue | Chase tier-2 and tier-3 markets that still allow 100 MW greenfield builds or brownfield retrofits | Data Center Sales & Marketing Institute (DCSMI) ([W92xU-lo1Gc @ 00:02:43]); Data Center Sales & Marketing Institute (DCSMI) ([tWgTVIzYje8 @ 00:02:57]) |
+| Footprint strategy for winning scarce grid power | Build 20 MW sites paired with district heating to jump ahead in the power queue | Chase tier-2 and tier-3 markets that still allow 100 MW greenfield builds or brownfield retrofits | [Data Center Sales & Marketing Institute (DCSMI) — W92xU-lo1Gc @ 00:02:43]; [Data Center Sales & Marketing Institute (DCSMI) — tWgTVIzYje8 @ 00:02:57] |
 | Distributed versus concentrated build cost and speed | Span Xfra 16-GPU home nodes pitched at $3M/MW and six months to build | Hyperscalers prefer 50 MW behind 1-2 GW plants for one contract and brand protection | [Latitude Media — D7D1CPOoub4 @ 00:20:50]; [Latitude Media — D7D1CPOoub4 @ 00:35:16] |
-| Local tool for stopping or shaping projects | Moratoria and bans: Tulsa nine months, Seminole Nation unanimous, Muscogee resolution blocked | CSPM score routes 0-44 to conditional use permits, 45-79 to overlays, 80-100 to a ban | Democracy Now! ([Ac0-fBK0LVQ @ 00:04:14]); [Jeff Pierson — CmmE71lfGdw @ 00:05:01] |
+| Local tool for stopping or shaping projects | Moratoria and bans: Tulsa nine months, Seminole Nation unanimous, Muscogee resolution blocked | CSPM score routes 0-44 to conditional use permits, 45-79 to overlays, 80-100 to a ban | [Democracy Now! — Ac0-fBK0LVQ @ 00:04:14]; [Jeff Pierson — CmmE71lfGdw @ 00:05:01] |
 | Whether closed-loop cooling claims hold up | Project Tango pitches closed-loop cooling with offsite water disposal; eStruxture's 90 MW Calgary site runs closed loop | Glycol is 50% water, so a closed loop for water use does not exist | [WPLG Local 10 — iYCYPKhdqcY @ 00:02:48]; [CBC News: The National — Rj_icscgo_Q @ 00:04:19]; [Careers Over Beers Podcast — S_6FoEr75bs @ 00:43:31] |
-| How to test a water claim on site | Ask whether the loop is filled once or draws water every single day | Treat corporate closed-loop and water positivity claims as already dispelled by organizers | [PBS NewsHour — fkB8mt1DEVw @ 00:10:45]; Democracy Now! ([Ac0-fBK0LVQ @ 00:09:00]) |
-| Who pays for new generation and grid upgrades | FPL says data center companies fund 100% of new generation under Senate Bill 484 protections | Commissions approve upfront costs paid by ratepayers; Montana bills have almost doubled | [WPLG Local 10 — iYCYPKhdqcY @ 00:03:36]; Democracy Now! ([Ac0-fBK0LVQ @ 00:11:07]) |
+| How to test a water claim on site | Ask whether the loop is filled once or draws water every single day | Treat corporate closed-loop and water positivity claims as already dispelled by organizers | [PBS NewsHour — fkB8mt1DEVw @ 00:10:45]; [Democracy Now! — Ac0-fBK0LVQ @ 00:09:00] |
+| Who pays for new generation and grid upgrades | FPL says data center companies fund 100% of new generation under Senate Bill 484 protections | Commissions approve upfront costs paid by ratepayers; Montana bills have almost doubled | [WPLG Local 10 — iYCYPKhdqcY @ 00:03:36]; [Democracy Now! — Ac0-fBK0LVQ @ 00:11:07] |
 | Rack density and the need for new campuses | State-of-the-art racks draw 100-150 kW heading toward 500 kW with liquid cooling | SambaNova runs 10 kW air-cooled racks that fit existing brownfield data centers | [Founders Explain The World — JvqqjgCu9mg @ 00:02:22] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
@@ -112,9 +112,9 @@ The third trap is physical and hits operators as hard as neighbors. The Latitude
 
 | Failure Mode | What Practitioners Saw | Economics Check | Expert Source |
 | --- | --- | --- | --- |
-| NDA-first approach through subsidiaries and partners | Solar pitch pivots to a hyperscale data center after the NDA is signed | Leadership becomes accountable to corporations rather than to its own people | Democracy Now! ([Ac0-fBK0LVQ @ 00:03:27]) |
+| NDA-first approach through subsidiaries and partners | Solar pitch pivots to a hyperscale data center after the NDA is signed | Leadership becomes accountable to corporations rather than to its own people | [Democracy Now! — Ac0-fBK0LVQ @ 00:03:27] |
 | Eminent domain raised during easement negotiations | Georgia Power offered $57,000 for half of a residential backyard | Company says it uses eminent domain less than 1 percent of the time | [The New York Times — e8QyJw6I-Bc @ 00:03:37] |
-| Jobs promise collapses after construction ends | Up to 1,500 mostly non-local construction jobs over roughly two years | As few as three permanent full-time jobs, as seen in Rapid City | Democracy Now! ([OeYd0jErrF4 @ 00:01:42]) |
+| Jobs promise collapses after construction ends | Up to 1,500 mostly non-local construction jobs over roughly two years | As few as three permanent full-time jobs, as seen in Rapid City | [Democracy Now! — OeYd0jErrF4 @ 00:01:42] |
 | Behind-the-meter load hidden from the local utility | Builds can be invisible to utilities, much like cannabis grow houses | Spiky inference loads risk voltage and harmonics problems; storage is the fix | [Latitude Media — D7D1CPOoub4 @ 00:24:22] |
 | Interconnections sized far above actual usage | ProLogis customers use about 25% of their 5, 10 or 20 MW interconnections | L3 chargers sit at 15-30%; EV tariffs block load unless sites opt into C&I | [Latitude Media — D7D1CPOoub4 @ 00:39:37] |
 | Fence-line noise specs measured on the wrong scale | Vendors claim 55 dB at the fence using dBA weighting | Tonal noise needs dBC or dBZ measurement; sites run 24/7, not eight hours | [Careers Over Beers Podcast — S_6FoEr75bs @ 00:11:30] |

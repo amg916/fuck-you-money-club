@@ -12,7 +12,7 @@ Everflow's trainers and RedTrack's Paulina converge on the same mechanism: store
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Task Flow recurring commission | 20% monthly until customer cancels | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Daniel \| [Tech & Data — SWQet1wMMyA @ 00:03:03] |
+| Task Flow recurring commission | 20% monthly until customer cancels | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Daniel \| Tech & Data — SWQet1wMMyA @ 00:03:03] |
 | Everflow-managed random tracking domain | $40 per domain per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Everflow - Partner Marketing Platform — Ni95PXMEMzE @ 00:03:00] |
 | CRM milestone payout example | $50 for the lead; $200 when the retainer is signed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Everflow - Partner Marketing Platform — kLc_7B0eexA @ 00:02:24] |
 | Cloudflare dashboard purchase demonstration | One total sale worth 1450 Taka | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pixel Setup GTM Expert — HBs0vkiWarc @ 00:06:11] |
@@ -32,7 +32,7 @@ The baseline setup is an identified offer, an identified partner, and a link who
 | A stored identifier connects the original click with the eventual conversion | Everflow generates the transaction ID and the advertiser returns it when the action occurs. | [Everflow - Partner Marketing Platform — 2Q-xY6ABqXE @ 00:00:36] |
 | Backend communication connects merchant activity with advertising channel reporting | Paulina describes servers communicating through a generated unique identifier that connects clicks and conversions. | [RedTrack.io — oZcc_4NfA3g @ 00:02:43] |
 | Advertiser and partner postbacks carry information in different directions | The advertiser reports into Everflow, which uses the partner's postback to report onward. | [Everflow - Partner Marketing Platform — NSernIgs5XQ @ 00:03:03] |
-| Subscription commissions remain connected to the customer's actual billing activity | Daniel describes FirstPromoter recalculating commissions automatically when subscription events happen in the billing system. | Daniel \| [Tech & Data — SWQet1wMMyA @ 00:01:40] |
+| Subscription commissions remain connected to the customer's actual billing activity | Daniel describes FirstPromoter recalculating commissions automatically when subscription events happen in the billing system. | [Daniel \| Tech & Data — SWQet1wMMyA @ 00:01:40] |
 | The sold lead becomes the event sent back with revenue | LeadByte records buyer acceptance and sends the sold event with revenue as the Everflow amount. | [LeadByte — NYSR6kFlcI8 @ 00:00:39] |
 | Lead quality feedback changes which referrals reach the payout stage | Isaac's client rejects disconnected numbers immediately and blocks duplicate leads before a payout is triggered. | [Everflow - Partner Marketing Platform — kLc_7B0eexA @ 00:00:33] |
 
@@ -53,7 +53,7 @@ LeadByte's implementation puts the Everflow transaction ID into the landing form
 | Attach both Meta integrations to the Facebook traffic source | Donald selects the pixel and cost integrations, warning that costs will not be pulled otherwise. | [ClickFlare — cSLdoNWYxfE @ 00:05:44] |
 | Carry the tracker identifier into the Everflow affiliate offer | Append the ClickFlare click ID to the offer URL so Everflow can return it upon conversion. | [ClickFlare — cSLdoNWYxfE @ 00:07:39] |
 | Return an accepted lead's commercial result rather than only its form submission | Send the sold-lead event back from LeadByte with the respective revenue represented by Everflow's amount. | [LeadByte — NYSR6kFlcI8 @ 00:00:39] |
-| Keep the demonstrated recurring reward connected to an active subscription | Daniel selects a 20% monthly commission with duration set to until customer cancels. | Daniel \| [Tech & Data — SWQet1wMMyA @ 00:03:03] |
+| Keep the demonstrated recurring reward connected to an active subscription | Daniel selects a 20% monthly commission with duration set to until customer cancels. | [Daniel \| Tech & Data — SWQet1wMMyA @ 00:03:03] |
 
 **SOP — Standard Operating Procedure**
 
@@ -90,7 +90,7 @@ The Meta playbooks also take different routes through the stack. Donald puts Cli
 
 | Playbook or contrast | What the practitioner actually emphasizes | Expert Source |
 | --- | --- | --- |
-| Subscription-specific infrastructure instead of a heavier enterprise partner ecosystem | Daniel favors FirstPromoter's lighter launch and billing-linked workflow while describing PartnerStack's greater implementation overhead. | Daniel \| [Tech & Data — SWQet1wMMyA @ 00:05:53] |
+| Subscription-specific infrastructure instead of a heavier enterprise partner ecosystem | Daniel favors FirstPromoter's lighter launch and billing-linked workflow while describing PartnerStack's greater implementation overhead. | [Daniel \| Tech & Data — SWQet1wMMyA @ 00:05:53] |
 | Supported onboarding and broad partner management instead of immediate simplicity | AffiliateStrat describes mandatory four-week onboarding and presents tutorials and support as important strengths. | [AffiliateStrat — Z_YllaXsWGA @ 00:03:23] |
 | Delayed commercial confirmation instead of firing immediately on a purchase page | Paulina says the conversion timeline can wait until shipment or until the refund period expires. | [RedTrack.io — oZcc_4NfA3g @ 00:04:39] |
 | Coupon attribution instead of requiring the customer to click a tracking link | Bonnie associates the coupon with an offer and partner, then attributes the returning coupon conversion. | [Everflow - Partner Marketing Platform — BzxID19IQnM @ 00:12:12] |

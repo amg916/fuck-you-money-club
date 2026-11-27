@@ -61,7 +61,7 @@
   "title": "MASS-TORT CASE ACQUISITION, HITECH RECORD TRIAGE & LAW-FIRM MSOS",
   "subtitle": "Pick the tort by timing, sign only records-backed claimants, price every source on cost per retained case, demand digital charts at the $6.50 HITECH cap, and wrap the firm in a fixed-fee or cost-plus MSO that keeps case selection and settlement with lawyers",
   "chapter_count": 12,
-  "total_word_count": 72650,
+  "total_word_count": 72576,
   "expert_youtube_link_count": 206,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:58Z",
+  "updated_at": "2026-11-27T02:24:34Z",
   "provenance_verification": {
     "volume_id": "vol-046-mass-tort-intake-hitech-triage-and-law-firm-msos",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "8e63d17b5b464575bc4814168d458b70873c902e19d7e808d9dcff1f747b096f",
-    "content_sha256": "177e26883fe8c06d66443ebf167118d937fe3d5f0642803987ea3eb586dd13b5",
+    "content_sha256": "df4668712dcab7386af178c753c005cadfdf12df87593711e3a73df30107ebf9",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "5cabf168649be52efc1f31776c88201f36c5023e7e213562ff7fd6e1cd134c09",
+    "claim_ledger_sha256": "57747831a546be324298e6a022e5c479d2f26b41a41f3a970a4bcae1622aca41",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "yIQ0NYXRsmQ",
             "cited_sec": 72,
             "ceil_bound": 395,
-            "lexical_overlap": 17
+            "lexical_overlap": 17,
+            "supported_tokens": [
+              "additional",
+              "cas",
+              "cases",
+              "expectation",
+              "generally",
+              "hundred",
+              "hundrede",
+              "hundreds"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "Kez8eHItKyc",
             "cited_sec": 4,
             "ceil_bound": 155,
-            "lexical_overlap": 14
+            "lexical_overlap": 14,
+            "supported_tokens": [
+              "action",
+              "case",
+              "class",
+              "group",
+              "interest",
+              "intereste",
+              "interests",
+              "larger"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "ErJCmvkCs0o",
             "cited_sec": 41,
             "ceil_bound": 174,
-            "lexical_overlap": 12
+            "lexical_overlap": 12,
+            "supported_tokens": [
+              "action",
+              "appli",
+              "applie",
+              "applies",
+              "case",
+              "class",
+              "everyone",
+              "judge"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "hSl_yaMfnv0",
             "cited_sec": 177,
             "ceil_bound": 260,
-            "lexical_overlap": 17
+            "lexical_overlap": 17,
+            "supported_tokens": [
+              "baby",
+              "child",
+              "formula",
+              "individual",
+              "litigation",
+              "lost",
+              "lot",
+              "mass"
+            ]
           }
         ]
       },
@@ -174,7 +214,17 @@
             "video_id": "ET5Xa_RCeM8",
             "cited_sec": 111,
             "ceil_bound": 326,
-            "lexical_overlap": 16
+            "lexical_overlap": 16,
+            "supported_tokens": [
+              "action",
+              "actione",
+              "actions",
+              "class",
+              "fil",
+              "filing",
+              "lawsuit",
+              "lawsuite"
+            ]
           }
         ]
       }

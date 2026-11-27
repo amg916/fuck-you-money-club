@@ -266,7 +266,7 @@
       "subtitle": "From the $50K bond floor to $22M of stacked step-up exposure",
       "caption": "A bond is a revenue guarantee, not insurance. Size it from rolling 365-day duties, taxes and fees, and skip intermediate sizes rather than stepping up one size at a time.",
       "assumptions_note": "Values are in USD millions. Bond sufficiency is 10% of annual duties, taxes and fees with a $50K minimum. The AD/CVD bucket uses the single container example the speaker gave.",
-      "note": "Sources are Trade Risk Guaranty for bond sizing and step-up exposure and Ask The Customs Manager for the AD/CVD container example. [Trade Risk Guaranty — M68ZVWdgp9I @ 00:27:52] [Ze1pOvT4KsI @ 00:02:43] [M68ZVWdgp9I @ 00:06:32]",
+      "note": "Sources are Trade Risk Guaranty for bond sizing and step-up exposure and Ask The Customs Manager for the AD/CVD container example. [Trade Risk Guaranty — M68ZVWdgp9I @ 00:27:52] [Ze1pOvT4KsI @ 00:03:04] [M68ZVWdgp9I @ 00:06:32]",
       "chart_type": "stacked_comparison",
       "unit": "USD millions",
       "total_range": "$0.05M bond floor to $22M stacked exposure",

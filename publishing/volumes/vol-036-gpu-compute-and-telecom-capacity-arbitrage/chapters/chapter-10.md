@@ -35,7 +35,7 @@ The third point of agreement is that an exposed trunk is a liability that bills 
 | CPaaS carrier choice is fundamentally a margin decision | The giant gives speed, the budget alternative gives scale, the infrastructure owner gives power | Match the carrier tier to launch stage and real call volume | [Calderon Bridger — KrSK9_CmFMk @ 00:03:03] |
 | The carrier network sits inside voice AI latency | Phone network adds delay alongside speech-to-text, LLM generation, and text-to-speech stages | Treat carrier selection as a direct voice-agent naturalness lever | [Voice AI with Tim — kYOdE4uxQXQ @ 00:01:18] |
 | Toll fraud enters through stolen trunk credentials | Hijacked trunk or remote phone credentials let outsiders bill international calls to you | Lock credentials and restrict dial plans before any number goes live | [Mitel Academy — ijPHb8SEENo @ 00:01:32] |
-| STIR/SHAKEN is mandatory for North American carriers | Native SIP identity header verification and token signing called basic survival | Pick switches or wholesalers that sign calls natively or on your behalf | VoiceBuy \| [Cloud Telecom & VoIP — elbBH6g2MU8 @ 00:02:14] |
+| STIR/SHAKEN is mandatory for North American carriers | Native SIP identity header verification and token signing called basic survival | Pick switches or wholesalers that sign calls natively or on your behalf | [VoiceBuy \| Cloud Telecom & VoIP — elbBH6g2MU8 @ 00:02:14] |
 
 ## 2. Exact Street Mechanics, Tools & Numbers
 
@@ -98,7 +98,7 @@ Wiring a number into an agent splits into four competing playbooks. The no-code 
 | Voice AI carrier latency strategy | Twilio: pin the number to the nearest region, no official latency benchmarks published | Telnyx: private backbone with marketed sub-200 ms round trip, a self-reported benchmark to discount | [Voice AI with Tim — kYOdE4uxQXQ @ 00:05:59] |
 | Retail trunk versus wholesale carrier account | SIPStation retail starts around 25 dollars monthly, 3,000 minutes per trunk, 2.4 cents per minute | VoIP Innovations wholesale for resellers, MSPs, ITSPs, and carriers with a 250-per-month minimum commitment | [Sangoma — dTsrqOzzrOk @ 00:12:37]; [Sangoma — dTsrqOzzrOk @ 00:25:28] |
 | Hosted VoIP versus SIP trunking for a business | No IP-PBX on site means go cloud-hosted; dollar for dollar VoIP usually offers better value | An existing on-site IP-PBX or UCaaS stack makes adding a SIP trunk the easy path | [GetVoIP - Simplify your search — SUPHe70LM7s @ 00:08:32] |
-| Softswitch class for a carrier build | Class 4 for massive throughput, wholesale transit, high calls per second, and least cost routing | Class 5 for end-user UCaaS, hosted PBX, and high feature density with multi-tenant portals | VoiceBuy \| [Cloud Telecom & VoIP — elbBH6g2MU8 @ 00:01:22] |
+| Softswitch class for a carrier build | Class 4 for massive throughput, wholesale transit, high calls per second, and least cost routing | Class 5 for end-user UCaaS, hosted PBX, and high feature density with multi-tenant portals | [VoiceBuy \| Cloud Telecom & VoIP — elbBH6g2MU8 @ 00:01:22] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-DLA brokers on DIBBS agree the game is volume inside a narrow lane: register on SAM and DIBBS, pick three to five FSCs, screen each RFQ for approved-source restrictions, and quote every day, because roughly 99% of awards go to the cheapest bid and bid count tracks award count. Street mechanics are precise: read solicitations only to page 10, anchor price to procurement history, target 10 to 15% margin, take Net 30 since the government pays in 23 to 25 days, and call suppliers instead of emailing. Tooling splits the field, from FedOpp's browser-built batch files to DVN's DLA BUS catalog uploads and Gov Scraper at $100 a month. Practitioners clash over chasing RFQs older than 60 days, whether batch bidding needs thousands of NSNs, and how fast a bidding catalog can realistically be built. [Tris10 @ MeND — v4ulUMKE5xA @ 00:15:55] [MeND — v4ulUMKE5xA @ 00:05:57] [wxZNfwOuung @ 00:05:43]
+DLA brokers on DIBBS agree the game is volume inside a narrow lane: register on SAM and DIBBS, pick three to five FSCs, screen each RFQ for approved-source restrictions, and quote every day, because roughly 99% of awards go to the cheapest bid and bid count tracks award count. Street mechanics are precise: read solicitations only to page 10, anchor price to procurement history, target 10 to 15% margin, take Net 30 since the government pays in 23 to 25 days, and call suppliers instead of emailing. Tooling splits the field, from FedOpp's browser-built batch files to DVN's DLA BUS catalog uploads and Gov Scraper at $100 a month. Practitioners clash over chasing RFQs older than 60 days, whether batch bidding needs thousands of NSNs, and how fast a bidding catalog can realistically be built. [Tris10 @ MeND — v4ulUMKE5xA @ 00:15:55] [Tris10 @ MeND — v4ulUMKE5xA @ 00:05:57] [wxZNfwOuung @ 00:05:43]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Daily DLA solicitation volume | 2,000-3,000 solicitations per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The DLA Vendor Network (DVN) ([Practitioner — jjX9klCZFKI @ 00:32:59]) |
+| Daily DLA solicitation volume | 2,000-3,000 solicitations per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The DLA Vendor Network (DVN) — jjX9klCZFKI @ 00:32:59] |
 | Target bid margin | 10-15% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Secureframe — v7nJCLRc0uo @ 00:38:03] |
-| Average government payment time | 23-25 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tris10 @ [MeND — v4ulUMKE5xA @ 00:05:57] |
-| Active DIBBS vendor count | About 8,500 vendors, down from about 15,000 pre-pandemic | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The DLA Vendor Network (DVN) ([Practitioner — MyfmHjDF9HI @ 00:33:25]) |
+| Average government payment time | 23-25 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tris10 @ MeND — v4ulUMKE5xA @ 00:05:57] |
+| Active DIBBS vendor count | About 8,500 vendors, down from about 15,000 pre-pandemic | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The DLA Vendor Network (DVN) — MyfmHjDF9HI @ 00:33:25] |
 
 ## The Practitioner Consensus
 
@@ -30,12 +30,12 @@ The final consensus is that awards follow volume, price, and voice. Tris10 state
 | Consensus Point | What Operators Actually Do | Practitioner Number or Warning | Expert Source |
 | --- | --- | --- | --- |
 | Register on SAM and DIBBS before quoting anything | Pull UEI and CAGE through SAM, then complete the separate DIBBS registration | DIBBS registration is free and DLA verifies your business address by postcard | [Secureframe — v7nJCLRc0uo @ 00:16:04] |
-| DLA spending is heavily tilted toward small businesses | Position the shop as a small business competing for a giant buyer's daily needs | $51.4 billion spent last year with about 80% of awards to small businesses | The DLA Vendor Network (DVN) ([jjX9klCZFKI @ 00:10:46]) |
+| DLA spending is heavily tilted toward small businesses | Position the shop as a small business competing for a giant buyer's daily needs | $51.4 billion spent last year with about 80% of awards to small businesses | [The DLA Vendor Network (DVN) — jjX9klCZFKI @ 00:10:46] |
 | Stay inside a narrow Federal Supply Class lane | Start with three to five FSCs and search only those classes every day | Aim for a first $100,000 before expanding; don't go try to sell tires | [myContractScout — SeWe_WAhyVg @ 00:08:07] |
-| Screen approved-source restrictions before spending any sourcing time | Beginners hunt blank-PID items with no approved sources and work with local manufacturers | A blank PID means any supplier can fill the requirement on that RFQ | Tris10 @ [MeND — JE_OOJ3NAVk @ 00:09:49] |
+| Screen approved-source restrictions before spending any sourcing time | Beginners hunt blank-PID items with no approved sources and work with local manufacturers | A blank PID means any supplier can fill the requirement on that RFQ | [Tris10 @ MeND — JE_OOJ3NAVk @ 00:09:49] |
 | Isolate manufacturing RFQs that list zero approved sources | Add a filter where Approved Sources is null and hit apply on the view | Leaves only RFQs open to small manufacturers instead of named approved-source buys | [Loocey DLA & GovCon — LzmJyrGyMBw @ 00:00:34] |
 | The cheapest bid takes almost every single award | Build a cost expectation from past award prices before requesting any vendor quote | About 99% of awards go to the cheapest bid on the solicitation | [Humam Finding Sam — wxZNfwOuung @ 00:06:24] |
-| Bid volume directly drives the number of awards won | Submit quotes daily, including ones where you suspect you are already priced out | Direct correlation between bids put into the system and awards you win | Tris10 @ [MeND — v4ulUMKE5xA @ 00:15:55] |
+| Bid volume directly drives the number of awards won | Submit quotes daily, including ones where you suspect you are already priced out | Direct correlation between bids put into the system and awards you win | [Tris10 @ MeND — v4ulUMKE5xA @ 00:15:55] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -52,10 +52,10 @@ The bid form is where volume is won or lost. Tris10's rule on the DIBBS web quot
 | Raw DIBBS search button on the RFQ tab | Set category to Federal Supply Class, then click Search because Enter does nothing | Avoids dead searches on a portal that ignores keyboard submission entirely | [myContractScout — SeWe_WAhyVg @ 00:05:23] |
 | FedOpp No Bid list of failed solicitations | Solicitations that got no acceptable quote while DLA still needs the parts | Check DIBBS for a newly opened solicitation before quoting the part again | [FedOpp — qmdunkO7mts @ 00:02:01] |
 | FedOpp Urgent Need list for in-stock inventory | Email DLA button opens the available-material inbox; Export CSV downloads the list | Check the exported list against your own inventory to quote parts already held | [FedOpp — qmdunkO7mts @ 00:01:38] |
-| Payment terms field on the DIBBS quote | Net 30 instead of a 10-day term that costs a 2% haircut | Government pays within 23 to 25 days on average, so the discount is wasted | Tris10 @ [MeND — v4ulUMKE5xA @ 00:05:57] |
+| Payment terms field on the DIBBS quote | Net 30 instead of a 10-day term that costs a 2% haircut | Government pays within 23 to 25 days on average, so the discount is wasted | [Tris10 @ MeND — v4ulUMKE5xA @ 00:05:57] |
 | Military packaging standards and packaging partner quotes | ASTM D3951, MIL-STD-2073 and MIL-STD-129 decoded by govpacking.com | Packaging quotes come back within 24 hours, typically in about two hours | [Secureframe — v7nJCLRc0uo @ 00:40:51] |
 | Gov Scraper RFQ review and tracking software | $100 per month, 100+ users, one user won 52 awards in 6 months | Cuts RFQ review time from 8 to 10 minutes down to 30 seconds | [Secureframe — v7nJCLRc0uo @ 00:50:16] |
-| DLA BUS batch bidding software from DVN | 14-day free trial; requires at least 1 award and at least 50 bids | Not built for entry-level vendors; beta opened 50 seats with 40 still open | The DLA Vendor Network (DVN) ([jjX9klCZFKI @ 00:45:04]) |
+| DLA BUS batch bidding software from DVN | 14-day free trial; requires at least 1 award and at least 50 bids | Not built for entry-level vendors; beta opened 50 seats with 40 still open | [The DLA Vendor Network (DVN) — jjX9klCZFKI @ 00:45:04] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ Tooling and catalog strategy form the third fault line. Ki Hendris of National M
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| How old an RFQ is still worth quoting | Tris10 and Tristan Thomas work only the newest RFQs and reject 60 to 90 day lookbacks | DVN quoted a wiper-blade solicitation still open after its September 28 deadline had passed | Tris10 @ [MeND — v4ulUMKE5xA @ 00:04:14]; [Secureframe — v7nJCLRc0uo @ 00:20:44]; The DLA Vendor Network (DVN) ([MyfmHjDF9HI @ 00:25:44]) |
-| Delivery days entered against the required date | DVN bid 90 days against a 284-day requirement, noting bids can be revised later | Tristan Thomas quotes real lead time and won at 300 days versus 25 requested | The DLA Vendor Network (DVN) ([MyfmHjDF9HI @ 00:35:09]); [Secureframe — v7nJCLRc0uo @ 00:30:17] |
-| How to set the markup on a sourced part | DVN applied a 10% markup worth about $2 per unit and $642 total profit | Tristan Thomas targets 10 to 15% and switched to judging profit dollars for more awards | The DLA Vendor Network (DVN) ([MyfmHjDF9HI @ 00:31:22]); [Secureframe — v7nJCLRc0uo @ 00:39:17] |
-| Which approved-source status a newcomer should chase first | Tris10 and Loocey target blank-PID or null approved-source items for beginners and manufacturers | Humam Finding Sam priced a demo item carrying 3 approved sources off past award history | Tris10 @ [MeND — JE_OOJ3NAVk @ 00:09:49]; [Loocey DLA & GovCon — LzmJyrGyMBw @ 00:00:34]; [Humam Finding Sam — wxZNfwOuung @ 00:05:43] |
-| How the DIBBS batch quote file gets built | DVN's DLA BUS parses solicitation PDFs against a stored catalog behind a paid demo | FedOpp builds and checks each line in the browser and never submits any bids | The DLA Vendor Network (DVN) ([YlwuuaCoHzQ @ 00:18:15]); [FedOpp — iTxJkLPYuqc @ 00:00:04] |
-| How big a catalog you need before batch bidding | Attendee Elizabeth predicted that building the catalog would take about 10 years of work | The DVN host answered it takes a day for 14, and every bid NSN joins the catalog | The DLA Vendor Network (DVN) ([YlwuuaCoHzQ @ 00:17:26]); The DLA Vendor Network (DVN) ([jjX9klCZFKI @ 00:20:13]) |
-| Which code should drive the daily opportunity search | Attendee Bogdan reported working a single NAICS code to find DLA opportunities | The DVN host searched FSC 6220 and found 88 active solicitations, 26 open under AMSC G | The DLA Vendor Network (DVN) ([YlwuuaCoHzQ @ 00:25:08]); The DLA Vendor Network (DVN) ([YlwuuaCoHzQ @ 00:30:01]) |
+| How old an RFQ is still worth quoting | Tris10 and Tristan Thomas work only the newest RFQs and reject 60 to 90 day lookbacks | DVN quoted a wiper-blade solicitation still open after its September 28 deadline had passed | [Tris10 @ MeND — v4ulUMKE5xA @ 00:04:14]; [Secureframe — v7nJCLRc0uo @ 00:20:44]; [The DLA Vendor Network (DVN) — MyfmHjDF9HI @ 00:25:44] |
+| Delivery days entered against the required date | DVN bid 90 days against a 284-day requirement, noting bids can be revised later | Tristan Thomas quotes real lead time and won at 300 days versus 25 requested | [The DLA Vendor Network (DVN) — MyfmHjDF9HI @ 00:35:09]; [Secureframe — v7nJCLRc0uo @ 00:30:17] |
+| How to set the markup on a sourced part | DVN applied a 10% markup worth about $2 per unit and $642 total profit | Tristan Thomas targets 10 to 15% and switched to judging profit dollars for more awards | [The DLA Vendor Network (DVN) — MyfmHjDF9HI @ 00:31:22]; [Secureframe — v7nJCLRc0uo @ 00:39:17] |
+| Which approved-source status a newcomer should chase first | Tris10 and Loocey target blank-PID or null approved-source items for beginners and manufacturers | Humam Finding Sam priced a demo item carrying 3 approved sources off past award history | [Tris10 @ MeND — JE_OOJ3NAVk @ 00:09:49]; [Loocey DLA & GovCon — LzmJyrGyMBw @ 00:00:34]; [Humam Finding Sam — wxZNfwOuung @ 00:05:43] |
+| How the DIBBS batch quote file gets built | DVN's DLA BUS parses solicitation PDFs against a stored catalog behind a paid demo | FedOpp builds and checks each line in the browser and never submits any bids | [The DLA Vendor Network (DVN) — YlwuuaCoHzQ @ 00:18:15]; [FedOpp — iTxJkLPYuqc @ 00:00:04] |
+| How big a catalog you need before batch bidding | Attendee Elizabeth predicted that building the catalog would take about 10 years of work | The DVN host answered it takes a day for 14, and every bid NSN joins the catalog | [The DLA Vendor Network (DVN) — YlwuuaCoHzQ @ 00:17:26]; [The DLA Vendor Network (DVN) — jjX9klCZFKI @ 00:20:13] |
+| Which code should drive the daily opportunity search | Attendee Bogdan reported working a single NAICS code to find DLA opportunities | The DVN host searched FSC 6220 and found 88 active solicitations, 26 open under AMSC G | [The DLA Vendor Network (DVN) — YlwuuaCoHzQ @ 00:25:08]; [The DLA Vendor Network (DVN) — YlwuuaCoHzQ @ 00:30:01] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,11 +112,11 @@ Eligibility traps cost the most because they surface after the sourcing work is 
 
 | Trap | What The Practitioner Hit | Operator Fix Taught | Expert Source |
 | --- | --- | --- | --- |
-| Suppliers blind to NSN numbers | Suppliers had no idea what an NSN number is and no-bid or ignored RFQs | Map each NSN to the supplier part number via nsn-now public search, then call | Tris10 @ [MeND — JE_OOJ3NAVk @ 00:03:52] |
+| Suppliers blind to NSN numbers | Suppliers had no idea what an NSN number is and no-bid or ignored RFQs | Map each NSN to the supplier part number via nsn-now public search, then call | [Tris10 @ MeND — JE_OOJ3NAVk @ 00:03:52] |
 | Hidden surcharges in vendor quotes | Surcharges outside the vendor quote eat the margin or turn the bid into a loss | Send NSN, part number, drawings and delivery date and demand all-inclusive pricing | [Humam Finding Sam — wxZNfwOuung @ 00:08:30] |
-| DIBBS session timeouts and lockouts | DIBBS times out after three idle minutes and locks you out for 15 minutes | Never use the browser back button, and click Search instead of hitting Enter | The DLA Vendor Network (DVN) ([YlwuuaCoHzQ @ 00:13:28]); [myContractScout — SeWe_WAhyVg @ 00:07:04] |
-| Silent solicitation cancellations | 9 of 20 uploaded solicitations failed as already awarded, cancelled or closed | Recheck status before bidding because DLA will not tell you a buy was cancelled | The DLA Vendor Network (DVN) ([YlwuuaCoHzQ @ 00:10:29]) |
-| Approved-source knockouts | AMSC codes that limit a buy to approved sources can knock you out entirely | Run the AMSC filter and confirm the approved-source CAGE before any sourcing work | [FedOpp — bTlxn6BVHJ0 @ 00:02:02]; Tris10 @ [MeND — JE_OOJ3NAVk @ 00:08:55] |
+| DIBBS session timeouts and lockouts | DIBBS times out after three idle minutes and locks you out for 15 minutes | Never use the browser back button, and click Search instead of hitting Enter | [The DLA Vendor Network (DVN) — YlwuuaCoHzQ @ 00:13:28]; [myContractScout — SeWe_WAhyVg @ 00:07:04] |
+| Silent solicitation cancellations | 9 of 20 uploaded solicitations failed as already awarded, cancelled or closed | Recheck status before bidding because DLA will not tell you a buy was cancelled | [The DLA Vendor Network (DVN) — YlwuuaCoHzQ @ 00:10:29] |
+| Approved-source knockouts | AMSC codes that limit a buy to approved sources can knock you out entirely | Run the AMSC filter and confirm the approved-source CAGE before any sourcing work | [FedOpp — bTlxn6BVHJ0 @ 00:02:02]; [Tris10 @ MeND — JE_OOJ3NAVk @ 00:08:55] |
 | Margin overreach on the quote | Asking for a 20 to 30% margin gets you underbid on the award | Hold the 10 to 15% band and judge the profit dollar amount per award | [Secureframe — v7nJCLRc0uo @ 00:38:03] |
 | Quoting stale No Bid list items | No Bid list solicitations got no acceptable quote but DLA still needs the parts | Check whether a new solicitation is open on DIBBS before you quote the part | [FedOpp — qmdunkO7mts @ 00:02:01] |
 
@@ -139,7 +139,7 @@ Eligibility traps cost the most because they surface after the sourcing work is 
 - [ ] Anchor your price on procurement history and past awards before calling vendors, since about 99% of awards go to the cheapest bid [Humam Finding Sam — wxZNfwOuung @ 00:06:24].
 - [ ] Send the RFQ email asking lead time, stock, certs, country of origin, cert fees and traceability, then follow up by phone [Tris10 @ MeND — JE_OOJ3NAVk @ 00:14:37].
 - [ ] Price at a 10 to 15% margin and judge the profit dollar amount rather than the percentage alone [Secureframe — v7nJCLRc0uo @ 00:38:03].
-- [ ] Clear every yellow field, choose Net 30, set quote validity at 30 to 45 days, and keep bid volume high [Tris10 @ MeND — v4ulUMKE5xA @ 00:02:32]. [MeND — v4ulUMKE5xA @ 00:05:57]
+- [ ] Clear every yellow field, choose Net 30, set quote validity at 30 to 45 days, and keep bid volume high [Tris10 @ MeND — v4ulUMKE5xA @ 00:02:32]. [Tris10 @ MeND — v4ulUMKE5xA @ 00:05:57]
 
 ## Statutory & Primary Authorities
 

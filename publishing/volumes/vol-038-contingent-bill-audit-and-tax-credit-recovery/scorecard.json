@@ -26,7 +26,7 @@
     "low": 91,
     "high": 97
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Refund Retriever — P3sA9eO0D-k @ 00:00:52]. [Practitioner — JZ5NlVOVnnw @ 00:12:27] [Practitioner — KqRldQ_XlyA @ 00:08:28] [Practitioner — gIcFGhjFIKI @ 00:00:40] [Practitioner — qYAmJlpkzAw @ 00:34:57] [Practitioner — 39UxCZgtvHU @ 00:41:02]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [George Ghazarian, CPA — Exr84oxoKzc @ 00:02:54]. [Official ReadyATS — KqRldQ_XlyA @ 00:08:28] [Auditel, Inc. Telecom Expense Management — gIcFGhjFIKI @ 00:00:40] [Regenerative Shift — qYAmJlpkzAw @ 00:34:57] [Route Consultant — 39UxCZgtvHU @ 00:41:02]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $110,000–$900,000 USD/yr (gross $110,000–$900,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 30–56% (30–56% on retained revenue).",

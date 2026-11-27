@@ -61,7 +61,7 @@
   "title": "GPU COMPUTE & TELECOM CAPACITY ARBITRAGE",
   "subtitle": "Renting VRAM Instead of Hashing, Pricing the Job Instead of the Hour, Keeping Neocloud GPUs Busy, Packing Tokens per Weight Read, and Clearing 10DLC Vetting and STIR/SHAKEN Before the Carrier Margin Disappears",
   "chapter_count": 12,
-  "total_word_count": 72283,
+  "total_word_count": 72296,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:57Z",
+  "updated_at": "2026-11-27T02:24:33Z",
   "provenance_verification": {
     "volume_id": "vol-036-gpu-compute-and-telecom-capacity-arbitrage",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "c08b616b9ea1a25051a1d57264e35dafa6a3de9138bffa3822846e4b770bd73a",
-    "content_sha256": "96914b06f1283581944fd264d275497c75a3cd505423543e75423085fb5583fe",
+    "content_sha256": "a7e477d8c9d394b78a3c5f08c628b69a1212cdece1bbfeaf62e449e0f2d128b1",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "08854e13790f15251e61bdd0b8abc86d0a5b22a41e100eb0f4c1d904497907c4",
+    "claim_ledger_sha256": "ce3d9d3631df1db117c6beeb603b18384c68d9d4f3f83fa9d6ca633ffc26b5ba",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,16 @@
             "video_id": "CgsDEFaGLJ0",
             "cited_sec": 1642,
             "ceil_bound": 3927,
-            "lexical_overlap": 7
+            "lexical_overlap": 7,
+            "supported_tokens": [
+              "basically",
+              "consistent",
+              "everyth",
+              "everythe",
+              "everything",
+              "load",
+              "want"
+            ]
           }
         ]
       },
@@ -132,7 +141,17 @@
             "video_id": "CgsDEFaGLJ0",
             "cited_sec": 295,
             "ceil_bound": 3927,
-            "lexical_overlap": 14
+            "lexical_overlap": 14,
+            "supported_tokens": [
+              "anybody",
+              "chassi",
+              "chassie",
+              "chassis",
+              "immediately",
+              "look",
+              "looke",
+              "looking"
+            ]
           }
         ]
       },
@@ -146,7 +165,17 @@
             "video_id": "iuLuDflfEE4",
             "cited_sec": 934,
             "ceil_bound": 1243,
-            "lexical_overlap": 12
+            "lexical_overlap": 12,
+            "supported_tokens": [
+              "cheap",
+              "hav",
+              "having",
+              "market",
+              "markete",
+              "marketing",
+              "not",
+              "really"
+            ]
           }
         ]
       },
@@ -160,7 +189,16 @@
             "video_id": "mfQE_CptyLA",
             "cited_sec": 266,
             "ceil_bound": 1102,
-            "lexical_overlap": 7
+            "lexical_overlap": 7,
+            "supported_tokens": [
+              "dead",
+              "electric",
+              "especially",
+              "gpu",
+              "not",
+              "profitable",
+              "residential"
+            ]
           }
         ]
       },
@@ -174,7 +212,17 @@
             "video_id": "ET1JYocpu0M",
             "cited_sec": 445,
             "ceil_bound": 874,
-            "lexical_overlap": 10
+            "lexical_overlap": 10,
+            "supported_tokens": [
+              "almost",
+              "depend",
+              "depende",
+              "depending",
+              "much",
+              "pretty",
+              "rate",
+              "rent"
+            ]
           }
         ]
       }

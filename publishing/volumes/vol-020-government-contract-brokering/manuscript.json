@@ -346,7 +346,7 @@
           "value": "20 to 50 proposals per win",
           "confidence": "attributed_practitioner_claim",
           "context": "GovClose reports middlemen privately admitted this bid-to-win ratio, alongside 6 to 18 months before a new firm wins anything.",
-          "source": "GovClose | [DoD Contract Academy — GSss1UvHnQg @ 00:00:13]"
+          "source": "[GovClose | DoD Contract Academy — GSss1UvHnQg @ 00:00:13]"
         }
       ],
       "sections": [
@@ -398,7 +398,7 @@
               [
                 "Misrepresenting capability or who performed the work crosses into fraud",
                 "Never misstate your capability statement or who did the work on any invoice",
-                "GovCon Empire with Derrick Green “Theo” ([h72zKiJRBe4 @ 00:11:42])"
+                "[GovCon Empire with Derrick Green “Theo” — h72zKiJRBe4 @ 00:11:42]"
               ]
             ]
           }
@@ -515,7 +515,7 @@
                 "A paper prime that adds a fee and does no real management is procurement fraud risking debarment and prison",
                 "Middleman is alive and legal when the prime adds value and actually manages the vendor",
                 "Both camps require real management, so you cannot claim the vendor carries everything",
-                "GovCon Empire with Derrick Green “Theo” ([h72zKiJRBe4 @ 00:08:39]); [Kizzy Parks — 9DngtysNXpA @ 00:11:01]"
+                "[GovCon Empire with Derrick Green “Theo” — h72zKiJRBe4 @ 00:08:39]; [Kizzy Parks — 9DngtysNXpA @ 00:11:01]"
               ],
               [
                 "The simplified acquisition threshold dollar figure",
@@ -550,7 +550,7 @@
                 "J. White says federal contracts are mandated to pay within 15 days of an approved invoice",
                 "GovClose says the first payment can take up to a year; Stephanie waited months on net-30",
                 "Run the 60-to-90-day sub payroll float test whichever payment story proves true for you",
-                "[J. White - The Federal Code — LWdgQS6TyHg @ 00:04:02]; GovClose | [DoD Contract Academy — GSss1UvHnQg @ 00:02:11]"
+                "[J. White - The Federal Code — LWdgQS6TyHg @ 00:04:02]; [GovClose | DoD Contract Academy — GSss1UvHnQg @ 00:02:11]"
               ],
               [
                 "Consultant fees tied to winning the contract",
@@ -588,7 +588,7 @@
                 "Paper prime discovered in the middle of performance",
                 "A 15-man crew works 90 days, the scheme is caught around day 70 to 80, nothing paid",
                 "Treat every invoice as a legal statement and justify each charge, including change orders",
-                "GovCon Empire with Derrick Green “Theo” ([h72zKiJRBe4 @ 00:09:46]); GovCon Empire with Derrick Green “Theo” ([h72zKiJRBe4 @ 00:30:41])"
+                "[GovCon Empire with Derrick Green “Theo” — h72zKiJRBe4 @ 00:09:46]; [GovCon Empire with Derrick Green “Theo” — h72zKiJRBe4 @ 00:30:41]"
               ],
               [
                 "Overbidding blind against what the incumbent was paid",
@@ -618,7 +618,7 @@
                 "Proposal treadmill with no specialty behind the bids",
                 "Middlemen report 20 to 50 proposals per award and 6 to 18 months to a first win",
                 "Pick one problem and become known for something before chasing more RFPs",
-                "GovClose | [DoD Contract Academy — GSss1UvHnQg @ 00:00:41]; [GovCon TechLab — uYFWvLCSDgA @ 00:17:05]"
+                "[GovClose | DoD Contract Academy — GSss1UvHnQg @ 00:00:41]; [GovCon TechLab — uYFWvLCSDgA @ 00:17:05]"
               ]
             ]
           },
@@ -925,7 +925,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "92d56eed568244d3"
+      "revision": "827b63951f007a46"
     },
     {
       "id": "Q2",
@@ -1202,10 +1202,10 @@
           "paragraphs": [
             "The first losses happen inside the registration itself, and most are self-inflicted typos. The taxpayer name has to match the IRS record exactly, and Kizzy Parks had her one-time passcode verification fail because she typed a period after her middle initial. She also had a date rejected for not using double digits [wNMt73DArFc @ 00:07:15]. On another registration she hit the same wall by adding a period after 'Dr' [FWfV2m3K4jY @ 00:09:42]. The bigger trap is silence. Kizzy reports that you will typically get zero emails telling you it is time to continue entity validation, so she logs in at least weekly once the process starts [eIFlVzfusWo @ 00:02:23]. After you submit, the CAGE desk checks your physical address and may ask questions about your company. She warns that you must answer that email within three business days and should call the number at the bottom rather than freeze [FWfV2m3K4jY @ 00:23:28]. Speed varies a lot by step. Kizzy pulled a UEI in about three minutes, but the CAGE code is only issued after that address verification clears. The economics are simple: a stalled CAGE code means you cannot bid as a prime. Put a weekly login on the calendar, and keep the IRS letter and the lease or proof of residence on hand before you start. [wNMt73DArFc @ 00:06:21]",
             "Security failures cost real money. Kizzy Parks explains that SAM.gov holds the bank account every prime payment goes to. People have created dummy accounts to get in and change the banking details, and then 'poof your money is diverted to them.' That is why she is cautious about letting a third party register for you [wNMt73DArFc @ 00:03:30]. Neil McDonnell flags a leak beginners create themselves: posting the EIN on a website because no one told them not to. He treats the EIN like a Social Security number for the company and notes the UEI exists precisely to mask it [QIEmDXcWhSE @ 00:02:33]. Maintenance is the slow failure. FedOpp says to renew every 365 days and update the record whenever your address, bank, or contacts change. It also says never to request a second UEI, and warns that an expired registration can block awards [2Bp78kNCVGI @ 00:05:15]. When a CAGE code will not show up in a lookup, Federal Processing Registry lists the usual causes: an expired registration, incorrect data on file, or a submission that was never completed. The fix is to update the SAM.gov profile or contact DLA support [lcWf2_8nWcc @ 00:01:15]. Treat the SAM profile like a bank login, because that is effectively what it is.",
-            "Certification traps hit after approval as often as before. GovKidMethod warns that going over the three-year average size standard on your primary NAICS code costs you your small business status. In 8(a), it can get you kicked out of the program for growing too quickly, so he tells winners to spread contracts across different NAICS codes [LnPiGkUTs2E @ 00:22:47]. HUBZone status is fragile too. Firms must notify the SBA of material changes, such as a new office or falling below the 35% employee residency minimum, and the SBA may visit unannounced to check [LnPiGkUTs2E @ 00:20:45]. Nick Waters GovCon describes male owners who list their wife as majority owner while she works a 9-to-5, and says the SBA is getting very good at catching it. The woman must own at least 51%, run the day-to-day operations, typically be the highest paid, and show 40 hours a week on paper [sqfiBzNcTPI @ 00:08:56]. Kizzy Parks adds a marketing failure from her own career. A CDC small business rep praised her patriotic, freshly branded capability statement as pretty, then tore it apart because it had no NAICS codes. Pride turned into embarrassment in the middle of an in-person meeting [K_zNUytFOQo @ 00:08:54]. Content beats design every time. [Practitioner — sqfiBzNcTPI @ 00:09:45]"
+            "Certification traps hit after approval as often as before. GovKidMethod warns that going over the three-year average size standard on your primary NAICS code costs you your small business status. In 8(a), it can get you kicked out of the program for growing too quickly, so he tells winners to spread contracts across different NAICS codes [LnPiGkUTs2E @ 00:22:47]. HUBZone status is fragile too. Firms must notify the SBA of material changes, such as a new office or falling below the 35% employee residency minimum, and the SBA may visit unannounced to check [LnPiGkUTs2E @ 00:20:45]. Nick Waters GovCon describes male owners who list their wife as majority owner while she works a 9-to-5, and says the SBA is getting very good at catching it. The woman must own at least 51%, run the day-to-day operations, typically be the highest paid, and show 40 hours a week on paper [sqfiBzNcTPI @ 00:08:56]. Kizzy Parks adds a marketing failure from her own career. A CDC small business rep praised her patriotic, freshly branded capability statement as pretty, then tore it apart because it had no NAICS codes. Pride turned into embarrassment in the middle of an in-person meeting [K_zNUytFOQo @ 00:08:54]. Content beats design every time. [Nick Waters GovCon — sqfiBzNcTPI @ 00:09:45]"
           ],
           "table": {
-            "caption": "Firsthand failure modes with the fix each practitioner teaches [Practitioner — sqfiBzNcTPI @ 00:09:45]",
+            "caption": "Firsthand failure modes with the fix each practitioner teaches [Nick Waters GovCon — sqfiBzNcTPI @ 00:09:45]",
             "headers": [
               "Failure Mode",
               "What Happened Or Was Warned",
@@ -1576,7 +1576,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "14693534dcce9a23"
+      "revision": "97f789582ec73a08"
     },
     {
       "id": "Q3",
@@ -1590,7 +1590,7 @@
       "subtitle": "Micro-purchase thresholds and GPC card buys, finding sub-$10,000 opportunities on SAM.gov, Simplified Acquisition Procedures as low-hanging fruit, and FAR Part 12 and DFARS 212 rules for selling commercial products and services",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree that micro-purchases under $10,000 and simplified acquisitions under $250,000 are the fastest door into federal work for small firms. SamSearch reports that 65% of simplified acquisition contracts went to small businesses, versus 26% of traditional contract spending. The consensus play is relationship-driven. Micro-purchases are rarely advertised, so operators call buyers, accept purchase cards, and stack small jobs into past performance. The street mechanics include Humam's SAM.gov and FPDS filter chains, Eric Coffie's Sources Sought CSV drill, Sheenapreneur's intelligence on card limits, and Kizzy Parks' $1,300-a-month Coast Guard profit. The disagreements run deep. Speakers quote micro ceilings from $2,500 to $10,000 and split on whether SAM registration is required. They contradict each other on lowest-price versus best-value awards and on whether two or three quotes are needed. Commercial-item buys add a separate FAR Part 12 layer. [Eric Coffie — JVBkE6J1jPc @ 00:03:46] [e7wypJIJZpw @ 00:07:51] [JVBkE6J1jPc @ 00:01:34] [Z3BTLzceXHU @ 00:02:31]",
+      "executive_summary": "Practitioners agree that micro-purchases under $10,000 and simplified acquisitions under $250,000 are the fastest door into federal work for small firms. SamSearch reports that 65% of simplified acquisition contracts went to small businesses, versus 26% of traditional contract spending. The consensus play is relationship-driven. Micro-purchases are rarely advertised, so operators call buyers, accept purchase cards, and stack small jobs into past performance. The street mechanics include Humam's SAM.gov and FPDS filter chains, Eric Coffie's Sources Sought CSV drill, Sheenapreneur's intelligence on card limits, and Kizzy Parks' $1,300-a-month Coast Guard profit. The disagreements run deep. Speakers quote micro ceilings from $2,500 to $10,000 and split on whether SAM registration is required. They contradict each other on lowest-price versus best-value awards and on whether two or three quotes are needed. Commercial-item buys add a separate FAR Part 12 layer. [Eric Coffie — JVBkE6J1jPc @ 00:03:46] [e7wypJIJZpw @ 00:07:51] [B6uLsI5zZTQ @ 00:07:25] [Z3BTLzceXHU @ 00:02:31]",
       "key_metrics": [
         {
           "label": "Small-business share of simplified acquisitions",
@@ -2243,7 +2243,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "c656fb53157d83bc"
+      "revision": "ea8d2b6e5ac2a971"
     },
     {
       "id": "Q4",
@@ -2289,7 +2289,7 @@
           "value": "3 of 5 firms should say yes",
           "confidence": "attributed_practitioner_claim",
           "context": "Howard's benchmark for contacting five firms with past performance at the target agency. One of the two non-responders is probably landing in spam.",
-          "source": "GovClose | [DoD Contract Academy — z6ZNrmprd-o @ 00:04:59]"
+          "source": "[GovClose | DoD Contract Academy — z6ZNrmprd-o @ 00:04:59]"
         }
       ],
       "sections": [
@@ -2313,7 +2313,7 @@
                 "Subcontracting is a legitimate route to nine-figure work",
                 "A client won a nine-figure contract as a sub; subbing skips the proposal, accounting and payment burden",
                 "Partner with a vehicle holder as prime whenever you lack GSA or similar access",
-                "GovClose | [DoD Contract Academy — z6ZNrmprd-o @ 00:00:37]"
+                "[GovClose | DoD Contract Academy — z6ZNrmprd-o @ 00:00:37]"
               ],
               [
                 "The middleman prime stays fully responsible for delivery",
@@ -2398,7 +2398,7 @@
                 "Teaming outreach to agency incumbents",
                 "Contact about five firms with past performance at that agency; expect three yeses",
                 "Call instead of email, share only generalities and never the exact opportunity link",
-                "GovClose | [DoD Contract Academy — z6ZNrmprd-o @ 00:04:59]"
+                "[GovClose | DoD Contract Academy — z6ZNrmprd-o @ 00:04:59]"
               ],
               [
                 "Sub payment timing versus prime payment timing",
@@ -2472,7 +2472,7 @@
                 "Prime seat versus sub seat for first money",
                 "Prime on SDVOSB and WOSB status to get paid straight from the agency, mixing in subs when the money makes sense",
                 "Sub to offload proposal, accounting and collections while building past performance; one client won nine figures as a sub",
-                "[Sheenapreneur — MB8IFp5mwWc @ 00:02:18]; GovClose | [DoD Contract Academy — z6ZNrmprd-o @ 00:00:37]"
+                "[Sheenapreneur — MB8IFp5mwWc @ 00:02:18]; [GovClose | DoD Contract Academy — z6ZNrmprd-o @ 00:00:37]"
               ],
               [
                 "Whether certifications drive the first win",
@@ -2490,7 +2490,7 @@
                 "Which bid stage a new firm should attack",
                 "Work sources sought, RFIs and forecasts matching 50–80% of capability, then recruit five agency-experienced firms",
                 "New firms should focus on live solicitations rather than sources sought or pre-solicitation notices",
-                "GovClose | [DoD Contract Academy — z6ZNrmprd-o @ 00:03:02]; [Kizzy Parks — OKLXh8NcJxQ @ 00:27:45]"
+                "[GovClose | DoD Contract Academy — z6ZNrmprd-o @ 00:03:02]; [Kizzy Parks — OKLXh8NcJxQ @ 00:27:45]"
               ],
               [
                 "How many bids per week is sustainable",
@@ -2539,7 +2539,7 @@
                 "Carpet-bombing incumbents scraped from award lists",
                 "Mass email to incumbents is begging for work; even a million messages likely gets no response",
                 "Pitch five firms with agency past performance on a live notice; expect three of five to say yes",
-                "GovClose | [DoD Contract Academy — z6ZNrmprd-o @ 00:02:33]; GovClose | [DoD Contract Academy — z6ZNrmprd-o @ 00:04:59]"
+                "[GovClose | DoD Contract Academy — z6ZNrmprd-o @ 00:02:33]; [GovClose | DoD Contract Academy — z6ZNrmprd-o @ 00:04:59]"
               ],
               [
                 "Sending identical bids at volume without adjusting",
@@ -2892,7 +2892,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "d95bf344ccc125d1"
+      "revision": "6de603ccd9c73a14"
     },
     {
       "id": "Q5",
@@ -2947,7 +2947,7 @@
           "paragraphs": [
             "Every SLED-focused operator starts from the same premise: state, county, city and school-district buying is softer ground than the federal portal. SamSearch argues local work carries less competition than sam.gov, relaxed registration, a proximity edge, and the chance to stack in-state past performance [OmEqzgzoKlc @ 00:00:31]. It makes the same case for cities, which buy everything from cleaning to jiu-jitsu classes and lean toward local businesses over past performance [RY7zan9X3oY @ 00:01:40]. The same channel names the friction plainly: every city runs its own site and its own process, so the edge goes to whoever maps the portals first. Win the Bid frames the entry ramp around thresholds. Below the formal-bid line the goal is getting called for quotes, while bigger purchases go out as formal public bids [roNNP4jeQpc @ 00:00:55]. The Government Contracting Strategist & Host adds the discipline side: \"don't chase the map, choose a lane.\" That advice came in a week that surfaced 12,441 new opportunities nationwide, and the host flagged a $13,000 records-scanning job as the kind of small contract that opens doors [-S6wZyOulKA @ 00:02:54]. The consensus playbook is to pick a geography and a trade, register on the free local portals, and work the small, recurring buys before chasing marquee awards.",
             "On cooperative contracts, suppliers, a dealer and Sourcewell itself tell one story: the solicitation work is already done. Wheelen bid and won a Sourcewell award directly, then authorized US and Canadian distributors. Agencies simply pick a distributor and \"cut out the bid process\" [511aPYJ9WjI @ 00:01:00]. Foley Equipment runs the same mechanic from the dealer seat. Caterpillar won the national solicitation, cities buy straight from the Cat dealer, and a priced quote goes to council with no RFP or RFQ cycle [Hlnggncm3KQ @ 00:01:06]. Foley puts cooperative purchasing at roughly 20-30% of US purchases and says salespeople and city officials often don't know it exists, so Foley educates commissions and boards. Crosby Grindle of Provident has about 20 years in co-op buying. Grindle says co-op contracts satisfy the highest procurement tier and replace a conventional RFP that takes \"a year or more.\" Buyers also keep their local supplier while getting national pricing [V3qc9e4w-4M @ 00:14:30]. Sourcewell's own fire-apparatus pitch matches: a traditional bid can add up to a year, while co-op means \"most of that work's done for you\" [vTX0ljZ_Nro @ 00:00:42]. The operator takeaway every one of them repeats is that once the award exists, the sale becomes a quote, not a bid, and the person who explains the contract vehicle to the board controls the deal.",
-            "On federal set-asides, the agreement is blunter: the badge narrows the field but never delivers the work. Rick Howard of GovClose is an ex-acquisitions officer who reports managing $82B in DoD contracts. Howard warns that the certification won't win contracts; the product or service will, and nothing will \"land in your lap\" [Qij-5QQmwc8 @ 00:03:05]. GovKidMethod reaches the same verdict on 8(a): \"The SBA is not going to be bringing you contracts,\" so the advice is to wait until one or two prime contracts are in hand [xXM1cyLQ_jY @ 00:07:09]. Where speakers align is the math that makes set-asides worth targeting anyway. US Federal Contractor Registration lays out goals of 23% small business, 5% for minority, women and 8(a), 3% SDVOSB, and 3% HUBZone. In that breakdown, 69,000 WOSBs and 62,000 minority firms split their 5%, while 16,000 SDVOSBs share an extra 3% [yFsBD592FN8 @ 00:06:51]. Neil McDonnell's FY2023 count shows how thin each pool is: 11,152 SDVOSB, 2,845 WOSB, 1,534 HUBZone, and 872 8(a) set-aside awards out of 5,413,622 new contracts [4poj2n7iLrs @ 00:00:58]. The shared baseline is SAM registration, a matching size standard, and then direct outreach that turns a certification into an actual set-aside tag on a real requirement. [Practitioner — Qij-5QQmwc8 @ 00:02:02]"
+            "On federal set-asides, the agreement is blunter: the badge narrows the field but never delivers the work. Rick Howard of GovClose is an ex-acquisitions officer who reports managing $82B in DoD contracts. Howard warns that the certification won't win contracts; the product or service will, and nothing will \"land in your lap\" [Qij-5QQmwc8 @ 00:03:05]. GovKidMethod reaches the same verdict on 8(a): \"The SBA is not going to be bringing you contracts,\" so the advice is to wait until one or two prime contracts are in hand [xXM1cyLQ_jY @ 00:07:09]. Where speakers align is the math that makes set-asides worth targeting anyway. US Federal Contractor Registration lays out goals of 23% small business, 5% for minority, women and 8(a), 3% SDVOSB, and 3% HUBZone. In that breakdown, 69,000 WOSBs and 62,000 minority firms split their 5%, while 16,000 SDVOSBs share an extra 3% [yFsBD592FN8 @ 00:06:51]. Neil McDonnell's FY2023 count shows how thin each pool is: 11,152 SDVOSB, 2,845 WOSB, 1,534 HUBZone, and 872 8(a) set-aside awards out of 5,413,622 new contracts [4poj2n7iLrs @ 00:00:58]. The shared baseline is SAM registration, a matching size standard, and then direct outreach that turns a certification into an actual set-aside tag on a real requirement. [GovClose | DoD Contract Academy — Qij-5QQmwc8 @ 00:02:02]"
           ],
           "table": {
             "caption": "Where SLED, Co-op and Set-Aside Practitioners Agree",
@@ -2992,7 +2992,7 @@
                 "Certification alone never wins contracts",
                 "The product or service wins; contracts will not land in your lap because of the badge",
                 "Treat set-aside status as a filter, then sell hard on capability and outreach",
-                "GovClose | [DoD Contract Academy — Qij-5QQmwc8 @ 00:03:05]"
+                "[GovClose | DoD Contract Academy — Qij-5QQmwc8 @ 00:03:05]"
               ],
               [
                 "Set-aside pools are small and concentrated",
@@ -3104,7 +3104,7 @@
         {
           "heading": "3. Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
-            "The loudest split on this circuit is when to chase set-aside paper. GovKidMethod openly rejects the industry dogma of stacking certifications the moment SAM registration clears [xXM1cyLQ_jY @ 00:00:15]. Their sequencing is surgical: grab WOSB or EDWOSB soon after SAM because it costs little time, but hold off on 8(a), a nine-year program that normally demands two years in business and tax returns, until the firm has one or two prime contracts under its belt [xXM1cyLQ_jY @ 00:06:36]. SamSearch frames the same program as worth going through, pitching 8(a) sole-source awards up to $4.5M, or $7M in manufacturing, against a 51% disadvantaged-ownership and two-year bar [PPOCeCEkaBk @ 00:04:57]. The two camps are not arguing about whether 8(a) pays. They are arguing about whether a firm with no federal track record should start its nine-year clock before it has anything to sell into it. Rick Howard of GovClose, an ex-acquisitions officer who says he managed $82B in DoD contracts, cuts across both camps: the certification will not win contracts, the product or service will [Qij-5QQmwc8 @ 00:03:05]. The operator takeaway is to treat each certificate as a multiplier on an existing offer, sequenced by approval speed, not as an entry ticket. [Practitioner — Qij-5QQmwc8 @ 00:02:02]",
+            "The loudest split on this circuit is when to chase set-aside paper. GovKidMethod openly rejects the industry dogma of stacking certifications the moment SAM registration clears [xXM1cyLQ_jY @ 00:00:15]. Their sequencing is surgical: grab WOSB or EDWOSB soon after SAM because it costs little time, but hold off on 8(a), a nine-year program that normally demands two years in business and tax returns, until the firm has one or two prime contracts under its belt [xXM1cyLQ_jY @ 00:06:36]. SamSearch frames the same program as worth going through, pitching 8(a) sole-source awards up to $4.5M, or $7M in manufacturing, against a 51% disadvantaged-ownership and two-year bar [PPOCeCEkaBk @ 00:04:57]. The two camps are not arguing about whether 8(a) pays. They are arguing about whether a firm with no federal track record should start its nine-year clock before it has anything to sell into it. Rick Howard of GovClose, an ex-acquisitions officer who says he managed $82B in DoD contracts, cuts across both camps: the certification will not win contracts, the product or service will [Qij-5QQmwc8 @ 00:03:05]. The operator takeaway is to treat each certificate as a multiplier on an existing offer, sequenced by approval speed, not as an entry ticket. [GovClose | DoD Contract Academy — Qij-5QQmwc8 @ 00:02:02]",
             "On the veteran and HUBZone lanes, the practitioners read the same federal data and reach different temperatures. Rick Howard drills USASpending to show the VA sending over 90% of its awards in architecture, engineering and construction codes to SDVOSB or veteran set-asides, and tells uncertified firms to avoid those agencies outright [Qij-5QQmwc8 @ 00:13:41]. He also argues that plain veteran-owned status, without the service-disabled certification, does not move the needle at all [Qij-5QQmwc8 @ 00:24:43]. GovKidMethod sits at 50/50 on SDVOSB timing, citing a three-to-six-month VA certification timeline while waving off consultants who charge $2-3K for little added value. HUBZone produces the sharpest contrast. GovKidMethod warns there are few HUBZone set-aside opportunities, up to six months to certify, and an employee-residency ratio a growing firm can outgrow, so do not pursue it early [xXM1cyLQ_jY @ 00:14:21]. Neil McDonnell flips the problem from supply to demand: the 2018 set-aside calls helped move an extra $3B to HUBZone firms, and at the State Department about 100 firms responded in a single day, which led to a $200M set-aside [4poj2n7iLrs @ 00:11:57]. One camp waits for set-asides to appear; the other organizes firms to create them. [yFsBD592FN8 @ 00:05:43]",
             "Cooperative purchasing splits the room on framing. Foley Equipment sells Sourcewell to commissions and boards as a shortcut: Caterpillar already won the national solicitation, so a priced quote goes straight to council with no RFP or RFQ process [Hlnggncm3KQ @ 00:01:06]. FDIC International pitches the Wheelen contract the same way, saying agencies choose their distributor and cut out the bid process [511aPYJ9WjI @ 00:01:00]. Provident's webinar draws a hard line against that language: never pitch a co-op contract as a way to get around procurement. Instead, position it as satisfying the highest procurement tier because a lead agency already ran the competition, and tell buyers to read their own policy for best-value versus lowest-price authority [V3qc9e4w-4M @ 00:19:43]. The SLED hunters split on breadth. The Government Contracting Strategist & Host tells newcomers not to chase the map but to choose a lane, while SamSearch sells AI coverage of about 300 procurement sites. D'S Construction checks five bid sites every morning, working South Louisiana jobs under $50,000 and set-asides first [yxjYYFbCa5E @ 00:02:40]. Win the Bid splits the difference with a five-step routine that budgets 15 minutes a week to checking boards and calling the purchasing office. [Win the Bid — roNNP4jeQpc @ 00:01:55]"
           ],
@@ -3127,7 +3127,7 @@
                 "Whether SDVOSB certification is worth chasing for VA work",
                 "VA sends over 90% of A/E/C awards to SDVOSB or veteran set-asides",
                 "Speaker stays 50/50 on timing and calls $2-3K consultants low value",
-                "GovClose | [DoD Contract Academy — Qij-5QQmwc8 @ 00:13:41]; [GovKidMethod — xXM1cyLQ_jY @ 00:08:20]"
+                "[GovClose | DoD Contract Academy — Qij-5QQmwc8 @ 00:13:41]; [GovKidMethod — xXM1cyLQ_jY @ 00:08:20]"
               ],
               [
                 "Whether HUBZone status justifies early pursuit by new firms",
@@ -3157,7 +3157,7 @@
                 "Whether to pay for bid-intelligence subscriptions and databases",
                 "Skip the $110-a-month Central Bidding plan and get paper copies from the clerk",
                 "GovWin IQ is expensive but saves real time on federal market research",
-                "[D'S Construction — yxjYYFbCa5E @ 00:01:39]; GovClose | [DoD Contract Academy — Qij-5QQmwc8 @ 00:29:45]"
+                "[D'S Construction — yxjYYFbCa5E @ 00:01:39]; [GovClose | DoD Contract Academy — Qij-5QQmwc8 @ 00:29:45]"
               ]
             ]
           }
@@ -3182,7 +3182,7 @@
                 "Expecting a certification to deliver contracts on its own",
                 "Contracts will not land in your lap, and the SBA brings none",
                 "Lead with the product or service, then layer certifications on top",
-                "GovClose | [DoD Contract Academy — Qij-5QQmwc8 @ 00:03:39]; [GovKidMethod — xXM1cyLQ_jY @ 00:07:09]"
+                "[GovClose | DoD Contract Academy — Qij-5QQmwc8 @ 00:03:39]; [GovKidMethod — xXM1cyLQ_jY @ 00:07:09]"
               ],
               [
                 "Missing a mandatory pre-bid meeting on a local job",
@@ -3218,7 +3218,7 @@
                 "Trusting reported award data and asking questions too late",
                 "Award data lags; COs avoid one-on-one questions after a solicitation drops",
                 "Apply skepticism to trajectories and engage at the sources-sought or RFI stage",
-                "GovClose | [DoD Contract Academy — Qij-5QQmwc8 @ 00:37:47]; GovClose | [DoD Contract Academy — Qij-5QQmwc8 @ 01:08:51]"
+                "[GovClose | DoD Contract Academy — Qij-5QQmwc8 @ 00:37:47]; [GovClose | DoD Contract Academy — Qij-5QQmwc8 @ 01:08:51]"
               ]
             ]
           },
@@ -3557,7 +3557,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "2d249a18e7552902"
+      "revision": "c93505320c5db1b1"
     },
     {
       "id": "Q6",
@@ -4337,8 +4337,8 @@
           "title": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "The matrix has a set structure. Government Contract Blueprint uses seven columns: reference, requirement, type, proposal section, owner, status and evaluation factor. The evaluation factor column links Section L to Section M. Its sample row logs L 2.3, three past-performance examples, Volume 2 and relevance/quality, with the row owned by business development and its status set to in progress [jSDqXlz5MbI @ 00:03:32]. Bid and Comply adds a flag for mandatory pass/fail versus scored, and a status ladder of not started, in progress, complete and reviewed. In the final pass, an independent checker opens every page reference, and any blank evidence cell counts as a gap [c73xWsLDDhc @ 00:02:42]. Lindauer builds the outline to levels three and four and embeds evaluation adjectives such as 'demonstrated approach' in the headings. She allocates page budget by evaluation weight. In her Defense Health Agency example, Volume 1 was capped at 25 pages, with a 16-page narrative and a 5-page QC plan [zeJUuxLmj6s @ 00:07:09]. CHCEDC's crosswalk heading, '1.5 Transition Plan (C.3, L, M.5)', puts the Section C, L and M references in the title itself. Evaluators can then score each section without hunting for it, because, in the director's words, 'They're scoring it' [46vBsddH6zQ @ 00:33:39].",
-            "AI speeds up the shred, but everyone who uses it keeps a human on the final check. The Promptly App puts the manual baseline at four hours minimum with tools, and up to a week on a large RFP. Its workflow runs four prompts. Section L, the evaluation criteria and the SOW pages are extracted as three files. Text is pulled verbatim, with multi-part requirements split into A/B/C. Everything is then merged into a numbered outline workbook that later feeds the red team. The tool costs $9.99/month or $49.99/year [VvYb0nAHXrc @ 00:03:09]. Point2Pivot's DFO workflow loads the 65-page PDF into NotebookLM. That produced an 11-minute audio deep dive and a briefing doc used to check qualification. ChatGPT then built the writing prompt, and the full PDF, not the summary, went into ChatGPT and Claude side by side [LmEpAxUzd94 @ 00:16:35]. The verdict was 'Claude all the way,' because ChatGPT's sections came back 'very light.' Claude still invented a '64+' projects figure and broke the phase timing, jumping from weeks 9-32 to 33-40 [LmEpAxUzd94 @ 00:26:41]. APMP's warning covers the whole stack. Parsing software and AI are fine for complex documents, but 'Automation is no substitute for accuracy' [MSvfidBACFs @ 00:00:59]. [THE FEDERAL PROPOSAL EXPERTS — zeJUuxLmj6s @ 00:12:04] [Practitioner — LmEpAxUzd94 @ 00:11:08]",
-            "Pricing is where the numbers get concrete. Point2Pivot's DFO bid priced the initial period at $1,850 per day for 90 days, roughly $166K. The option period ran $1,925 per day for 30 days, roughly $57K. The all-inclusive total came to about $224K within the NCR, under a 70/30 technical-to-price weighting [LmEpAxUzd94 @ 00:38:35]. GovKidMethod's janitorial breakdown shows the traps buried in a low-barrier bid. Pad pricing for supplies. Build travel into the line items: 'don't expect them to be paying for your travel.' Price in the $125-per-instance deduction for service logged but not performed. Split the seasons, since the site runs 12 restrooms April through September and only 4 in winter; miss that and 'you would quickly over bid this contract' [wot0JsK9qCc @ 00:23:14]. When budgets are unclear, ProcuraFind first checks the FAQs and the question cutoff, then uses price bracketing such as '$50,000-$150,000.' Its number loads in PM, operational, admin, marketing and materials costs [UcFlKExo_dc @ 00:09:52]. For delivery, CHCEDC's rule is to submit early, because 12:01 for a noon deadline is rejected. Uploads should never wait for the final hour before the cutoff on the portal [46vBsddH6zQ @ 00:55:10]. [Practitioner — wot0JsK9qCc @ 00:20:18]"
+            "AI speeds up the shred, but everyone who uses it keeps a human on the final check. The Promptly App puts the manual baseline at four hours minimum with tools, and up to a week on a large RFP. Its workflow runs four prompts. Section L, the evaluation criteria and the SOW pages are extracted as three files. Text is pulled verbatim, with multi-part requirements split into A/B/C. Everything is then merged into a numbered outline workbook that later feeds the red team. The tool costs $9.99/month or $49.99/year [VvYb0nAHXrc @ 00:03:09]. Point2Pivot's DFO workflow loads the 65-page PDF into NotebookLM. That produced an 11-minute audio deep dive and a briefing doc used to check qualification. ChatGPT then built the writing prompt, and the full PDF, not the summary, went into ChatGPT and Claude side by side [LmEpAxUzd94 @ 00:16:35]. The verdict was 'Claude all the way,' because ChatGPT's sections came back 'very light.' Claude still invented a '64+' projects figure and broke the phase timing, jumping from weeks 9-32 to 33-40 [LmEpAxUzd94 @ 00:26:41]. APMP's warning covers the whole stack. Parsing software and AI are fine for complex documents, but 'Automation is no substitute for accuracy' [MSvfidBACFs @ 00:00:59]. [THE FEDERAL PROPOSAL EXPERTS — zeJUuxLmj6s @ 00:12:04] [Point2Pivot — LmEpAxUzd94 @ 00:11:08]",
+            "Pricing is where the numbers get concrete. Point2Pivot's DFO bid priced the initial period at $1,850 per day for 90 days, roughly $166K. The option period ran $1,925 per day for 30 days, roughly $57K. The all-inclusive total came to about $224K within the NCR, under a 70/30 technical-to-price weighting [LmEpAxUzd94 @ 00:38:35]. GovKidMethod's janitorial breakdown shows the traps buried in a low-barrier bid. Pad pricing for supplies. Build travel into the line items: 'don't expect them to be paying for your travel.' Price in the $125-per-instance deduction for service logged but not performed. Split the seasons, since the site runs 12 restrooms April through September and only 4 in winter; miss that and 'you would quickly over bid this contract' [wot0JsK9qCc @ 00:23:14]. When budgets are unclear, ProcuraFind first checks the FAQs and the question cutoff, then uses price bracketing such as '$50,000-$150,000.' Its number loads in PM, operational, admin, marketing and materials costs [UcFlKExo_dc @ 00:09:52]. For delivery, CHCEDC's rule is to submit early, because 12:01 for a noon deadline is rejected. Uploads should never wait for the final hour before the cutoff on the portal [46vBsddH6zQ @ 00:55:10]. [GovKidMethod — wot0JsK9qCc @ 00:20:18]"
           ],
           "table": {
             "caption": "Street Mechanics, Tools, and Hard Numbers for Building the Response [Presales Talk — V5HydwGhK8o @ 00:40:18]",
@@ -4436,7 +4436,7 @@
           "paragraphs": [
             "Every shop builds a compliance matrix, but they split on the tool used to build it. Keli Krueger-Huhra of CHCEDC builds it as a spreadsheet straight out of FAR 52.212-1, logging checks such as 10-point font and a 10-page maximum row by row [46vBsddH6zQ @ 00:23:38]. Shannon Lindauer of THE FEDERAL PROPOSAL EXPERTS rejects Excel and works in Word because “it’s easier to navigate and cut and paste from the solicitation.” They build the outline down to levels three and four and embed evaluation adjectives like “demonstrated approach” in the headings [zeJUuxLmj6s @ 00:02:40]. Bid and Comply runs a stricter row discipline: one requirement per row, a reference number on each, the client’s exact words, and a mandatory-versus-scored flag. When the client supplies its own compliance form, they fill that form and keep their matrix internal [c73xWsLDDhc @ 00:03:47]. Government Contract Blueprint also keeps the matrix internal unless the solicitation demands submission. It adds an evaluation-factor column that links every Section L instruction to its Section M score [jSDqXlz5MbI @ 00:00:26]. The format is a preference. What none of these shops will skip is tying each requirement to an owner, a status, and the exact place in the proposal that answers it.",
             "The sharpest split is over how much to write. CHCEDC teaches a one-page executive summary that reads standalone, carries no pricing, and gets written last: “So, you’re going to write this at the very end” [46vBsddH6zQ @ 00:47:28]. Lindauer cuts it outright: “If the government hasn’t expressly requested an executive summary, it shouldn’t be in your proposal” [zeJUuxLmj6s @ 00:03:31]. ProcuraFind writes more. It structures every response as Bio, Process, Budget, Differentiators. The bio runs one to two pages with references and testimonials. The process section gives five to seven high-level steps plus three to four case studies in Problem-Solution-Result format [UcFlKExo_dc @ 00:06:29]. GovKidMethod, breaking down an Army Corps janitorial job at Bardwell Lake, reports the opposite end: “the good news is they really don’t want a proposal they just want some information filled out with a price on it.” That job needed only a bid schedule, a contractor info sheet, and a single PDF by email. The low barrier to entry turned it into a pure price fight [wot0JsK9qCc @ 00:12:48]. CHCEDC takes a middle line on RFQs. Explain how you arrived at the price, confirm the delivered price, attach reps and certs, and “don’t do anything more than what they ask.”",
-            "Speed claims differ by an order of magnitude. Point2Pivot claims a good government RFP response in “about 15 minutes or less.” They ran a 65-page DFO solicitation through NotebookLM for a briefing doc and an 11-minute podcast, had ChatGPT build the prompt, then ran that prompt in ChatGPT and Claude side by side. ChatGPT 4.0 came back “very light,” and the verdict was “Claude all the way” [LmEpAxUzd94 @ 00:28:47]. The Promptly App sets a far heavier baseline: at least four hours with tools, and up to a week on a large RFP. Its four prompts cut that down. They pull Section L, evaluation criteria, and SOW text verbatim, split multi-part requirements into A/B/C, and merge everything into a numbered outline workbook. A human approves every file [VvYb0nAHXrc @ 00:03:24]. Lindauer, working manually in Word, budgets four to ten hours for the matrix alone [zeJUuxLmj6s @ 00:12:43]. APMP is the most skeptical of automation. Parsing software or AI is acceptable for complex documents, but “automation is no substitute for accuracy,” and the output must be verified before it feeds the compliance map [MSvfidBACFs @ 00:00:59]. Nobody here argues against using AI. The disagreement is over how much human verification time to budget on top of it. [46vBsddH6zQ @ 00:28:38] [Practitioner — LmEpAxUzd94 @ 00:09:50]"
+            "Speed claims differ by an order of magnitude. Point2Pivot claims a good government RFP response in “about 15 minutes or less.” They ran a 65-page DFO solicitation through NotebookLM for a briefing doc and an 11-minute podcast, had ChatGPT build the prompt, then ran that prompt in ChatGPT and Claude side by side. ChatGPT 4.0 came back “very light,” and the verdict was “Claude all the way” [LmEpAxUzd94 @ 00:28:47]. The Promptly App sets a far heavier baseline: at least four hours with tools, and up to a week on a large RFP. Its four prompts cut that down. They pull Section L, evaluation criteria, and SOW text verbatim, split multi-part requirements into A/B/C, and merge everything into a numbered outline workbook. A human approves every file [VvYb0nAHXrc @ 00:03:24]. Lindauer, working manually in Word, budgets four to ten hours for the matrix alone [zeJUuxLmj6s @ 00:12:43]. APMP is the most skeptical of automation. Parsing software or AI is acceptable for complex documents, but “automation is no substitute for accuracy,” and the output must be verified before it feeds the compliance map [MSvfidBACFs @ 00:00:59]. Nobody here argues against using AI. The disagreement is over how much human verification time to budget on top of it. [46vBsddH6zQ @ 00:28:38] [Point2Pivot — LmEpAxUzd94 @ 00:09:50]"
           ],
           "table": {
             "caption": "Side-by-side playbooks where proposal practitioners split on method",
@@ -4496,7 +4496,7 @@
           "heading": "Section 4: Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
             "The most common way to lose is administrative, not technical. Shannon Lindauer of THE FEDERAL PROPOSAL EXPERTS reports that many offerors are eliminated at the contracting officer’s first review for font, outline, or missing-content non-compliance. That is why they build the matrix before the kickoff meeting, and why their shop claims 100% compliant submissions [zeJUuxLmj6s @ 00:01:03]. CHCEDC focuses on the clock and the rules. A 12:01 upload against a noon deadline is rejected. Proposing exceptions to Section L can make the bid non-responsive. As they put it, “in a bid, responsiveness is unforgiving” [46vBsddH6zQ @ 00:58:15]. Bid and Comply opens with “Most tenders are not lost on price” and names three repeat mistakes. Teams build the matrix late, write “noted/complied” with no evidence behind the claim, and ignore clarifications instead of logging each one the day it arrives [c73xWsLDDhc @ 00:03:04]. The IDC Tirisano team adds a portal trap: there is no submit button. Whatever sits in the folder at 5:00 is the submission. Usi Pilo asked applicants not to start the workbook on 5 November for a 6 November close [Sh4XERIYcuY @ 01:00:10]. Every one of these losses happens before an evaluator reads a single technical strength.",
-            "Pricing traps are where operators lose money after winning. GovKidMethod flags the seasonality clause in the Bardwell Lake job: 12 restrooms serviced April through September, but only 4 in winter. As they warn, “if you didn’t catch this you would quickly over bid this contract and try and like bid out the whole year.” The same job carries a $125 deduction per instance where service is logged but not performed. Travel must be built into the line items, and supply costs should be padded [wot0JsK9qCc @ 00:24:01]. Virtual 24-7 sets the price floor at true cost, because “if you win a contract you can’t afford to do well, it will hurt your reputation and your chances of winning future contracts” [yH2TsdfzuTM @ 00:02:49]. Toledo Small Business Development Center is blunter: if you are unsure whether you will make a profit, “this should not be your contract” [WqniKXcYJAw @ 00:05:39]. Presales Talk shows how an unclarified spec can blow up a budget. With no RPO or RTO stated, 800 replication licenses could eat 50 Cr of a 100 Cr budget. A missing five-year growth plan on 300TB creates penalty and legal exposure. Their margin rule is that “no company work on a bid for negative margin.” Keep a negotiation buffer, and never reveal the margin [V5HydwGhK8o @ 01:25:20]. [Practitioner — wot0JsK9qCc @ 00:17:48]",
+            "Pricing traps are where operators lose money after winning. GovKidMethod flags the seasonality clause in the Bardwell Lake job: 12 restrooms serviced April through September, but only 4 in winter. As they warn, “if you didn’t catch this you would quickly over bid this contract and try and like bid out the whole year.” The same job carries a $125 deduction per instance where service is logged but not performed. Travel must be built into the line items, and supply costs should be padded [wot0JsK9qCc @ 00:24:01]. Virtual 24-7 sets the price floor at true cost, because “if you win a contract you can’t afford to do well, it will hurt your reputation and your chances of winning future contracts” [yH2TsdfzuTM @ 00:02:49]. Toledo Small Business Development Center is blunter: if you are unsure whether you will make a profit, “this should not be your contract” [WqniKXcYJAw @ 00:05:39]. Presales Talk shows how an unclarified spec can blow up a budget. With no RPO or RTO stated, 800 replication licenses could eat 50 Cr of a 100 Cr budget. A missing five-year growth plan on 300TB creates penalty and legal exposure. Their margin rule is that “no company work on a bid for negative margin.” Keep a negotiation buffer, and never reveal the margin [V5HydwGhK8o @ 01:25:20]. [GovKidMethod — wot0JsK9qCc @ 00:17:48]",
             "The third failure class is trusting the document, or the machine, too much. GovKidMethod read an FBO summary page that showed no set-aside, which implied full and open competition against large firms. The attached RFP declared a 100% small-business set-aside instead: “this is why you got a check because these guys don’t always fill the FBO page out properly” [wot0JsK9qCc @ 00:08:19]. Presales Talk says every RFP needs discovery because in “99% cases” the information is not clear, and warns “So don’t assume that RFP is right.” Their revised-RFP example changed 10 switches to 15 in the middle of a bid [V5HydwGhK8o @ 00:14:36]. Point2Pivot caught Claude inventing “64+” complex system transformation projects: “I suspect it kind of made that up.” The same draft had phase timing that jumped from weeks 9–32 to 33–40. The practitioner said they would keep the 64+ figure as a “psychological marker” only if it proved true [LmEpAxUzd94 @ 00:26:41]. The IDC Tirisano team flags a date trap. The submission deadline moved, but document validity is still judged against 19 October, so applicants must not edit the workbook dates. Using AI to break the workbook’s protection will also be caught, because the workbook will be audited [Sh4XERIYcuY @ 00:16:08]."
           ],
           "table": {
@@ -4871,7 +4871,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "d03fd5fe326f24ca"
+      "revision": "9b6f65a265ebfbe5"
     },
     {
       "id": "Q8",
@@ -4893,7 +4893,7 @@
           "value": "$30,000 per proposal; $300,000 across 10 proposals with nothing won",
           "confidence": "attributed_practitioner_claim",
           "context": "Jackie Lopez's ROI case for teaming to share proposal cost and raise P-win instead of bidding solo",
-          "source": "VA OSDBU (On Demand) ([Practitioner — iLuva0z2cMA @ 00:14:31])"
+          "source": "[VA OSDBU (On Demand) — iLuva0z2cMA @ 00:14:31]"
         },
         {
           "label": "Prime Upfront Capital on a $2M/yr Set-Aside Task Order",
@@ -4909,7 +4909,7 @@
           "value": "Services 50%; general construction 15% (85% to subs); specialty trade 25% (75% to subs)",
           "confidence": "attributed_practitioner_claim",
           "context": "Shane's breakdown, measured per base and option period with no averaging",
-          "source": "VA OSDBU (On Demand) ([Practitioner — iLuva0z2cMA @ 01:09:29])"
+          "source": "[VA OSDBU (On Demand) — iLuva0z2cMA @ 01:09:29]"
         },
         {
           "label": "SAM.gov Contract Award Target List Yield",
@@ -4947,7 +4947,7 @@
                 "Prime carries 100% liability to the government",
                 "Prime answers to the government even for sub bankruptcy and Service Contract Act issues",
                 "Primes vet subs hard, so subs should expect financial and reference checks up front",
-                "VA OSDBU (On Demand) ([iLuva0z2cMA @ 00:57:00])"
+                "[VA OSDBU (On Demand) — iLuva0z2cMA @ 00:57:00]"
               ],
               [
                 "Written workshare beats any handshake promise",
@@ -5008,7 +5008,7 @@
                 "Limitation on subcontracting by work type",
                 "Prime share: services 50%, general construction 15%, specialty trade 25%",
                 "Check every base and option period separately because there is no averaging",
-                "VA OSDBU (On Demand) ([iLuva0z2cMA @ 01:09:29])"
+                "[VA OSDBU (On Demand) — iLuva0z2cMA @ 01:09:29]"
               ],
               [
                 "Prime upfront capital on a set-aside task order",
@@ -5020,7 +5020,7 @@
                 "Price to win built from historical award data",
                 "Most bidders come in 5-10% under the prior contract price",
                 "Pull FPDS history or Google the contract number, then adjust for scope changes",
-                "VA OSDBU (On Demand) ([iLuva0z2cMA @ 01:26:27])"
+                "[VA OSDBU (On Demand) — iLuva0z2cMA @ 01:26:27]"
               ],
               [
                 "Workshare floor clause in the teaming agreement",
@@ -5084,7 +5084,7 @@
           "heading": "Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
             "Kizzy Parks breaks hardest from the teaming chorus. She says SBA, SCORE and similar outfits push the line that “government loves teams,” and she calls rushing to team “one of the most damaging” practices; her rule is to define the goal first, whether that is higher win odds, fatter margins, or a new client type, and then ask why a stronger party needs you at all [ol1KkwjDTqg @ 00:00:45]. Jackie Lopez reads the same market the opposite way, crediting teaming principles with having “significantly increased our Revenue” and pinning 50–60% of her growth on a reputation as a good teaming partner [iLuva0z2cMA @ 00:14:52]. Stephanie of GovCon TechLab lands between them with a one-line filter: “If you can't name the specific gap that you're trying to fill, then you don't really need to team,” and two WOSB cyber firms pairing up is a “hard pass” [JYbjE63rG-Y @ 00:12:00]. Mike Lore adds the relationship trap, warning operators to “avoid teaming just because it's somebody you already know” and to “team to win,” setting selection criteria before picking anyone [L-BpgTTiESM @ 00:08:57]. The practical split: Lopez teams early and often to lift P-win, while Parks teams only when her chips are on the table.",
-            "The sequencing fight is just as sharp. Kizzy Parks teaches middleman priming from day one: you win as prime, others deliver the service or product, and she closes by saying you need no past performance and no product to play [F6Hwh89ornQ @ 00:11:55]. Akiesha Foster runs the opposite clock, holding Level 3 certification and 12+ years of experience yet planning about 10 years as a tier-two sub before priming, because “start off as a subcontractor and then that will position you better so you can become a prime” [qnkHiXcQCHM @ 00:07:08]. Neil McDonnell rejects the ladder framing altogether, arguing subcontracting is not just for small or new firms and pushing three revenue streams in parallel: subbing under a small, priming, and subbing under a large, with all three in play once traction passes $3M [zqg5q_pZvdc @ 00:11:06]. Federal Contracts Lab treats prime and sub as responsibility levels rather than status, insists “Subcontracting is not a downgrade,” and prescribes a hybrid of subcontracting plus selective small primes in the same service and buyer type, summed up as “It's about sequence” [3eoJWm0WffU @ 00:14:25]. Foster's timing warning compounds the choice: teammates are typically picked six to 12 months before the RFP, so “don't wait to the last minute.” [Practitioner — zqg5q_pZvdc @ 00:03:18]",
+            "The sequencing fight is just as sharp. Kizzy Parks teaches middleman priming from day one: you win as prime, others deliver the service or product, and she closes by saying you need no past performance and no product to play [F6Hwh89ornQ @ 00:11:55]. Akiesha Foster runs the opposite clock, holding Level 3 certification and 12+ years of experience yet planning about 10 years as a tier-two sub before priming, because “start off as a subcontractor and then that will position you better so you can become a prime” [qnkHiXcQCHM @ 00:07:08]. Neil McDonnell rejects the ladder framing altogether, arguing subcontracting is not just for small or new firms and pushing three revenue streams in parallel: subbing under a small, priming, and subbing under a large, with all three in play once traction passes $3M [zqg5q_pZvdc @ 00:11:06]. Federal Contracts Lab treats prime and sub as responsibility levels rather than status, insists “Subcontracting is not a downgrade,” and prescribes a hybrid of subcontracting plus selective small primes in the same service and buyer type, summed up as “It's about sequence” [3eoJWm0WffU @ 00:14:25]. Foster's timing warning compounds the choice: teammates are typically picked six to 12 months before the RFP, so “don't wait to the last minute.” [Neil McDonnell — zqg5q_pZvdc @ 00:03:18]",
             "Paperwork depth splits the field. Parks tells middleman primes no exclusive agreement or NDA is needed with vendors, only “some type of written paper trail of pricing,” even by text or WhatsApp [F6Hwh89ornQ @ 00:07:00]. Stephanie demands the full seven-clause stack, including a mutual NDA, proposal-cost terms, termination if not awarded, a workshare floor where “no less than 30%” beats “approximately,” and mutual exclusivity per opportunity only, never blanket [JYbjE63rG-Y @ 00:14:55]. David Gallagher of Kutak Rock tempers both camps on enforceability: “The agreement to agree interpretation of a teaming agreement is by far the most common,” the enforceable EG&G v. Cube outcome “is rare,” and “Exclusivity is not critical, but it helps” [NB57wtT4xfs @ 00:48:53]. Karen Long, negotiating from the sub's seat, wants exclusivity at the task-order level rather than the IDIQ level and no unilateral right for the prime to drop you, warning that “if you're going to be exclusive you should understand what you are giving up” [W-f5dCQEEkE @ 00:09:32]. Gallagher's own baseline is blunt: “Never sign just a standard teaming agreement,” because no standard federal or DOD form exists, so you start from a template and tailor it."
           ],
           "table": {
@@ -5100,13 +5100,13 @@
                 "Default workshare split for a small prime",
                 "McDonnell calls a 51/49 split the normal arrangement for 20 years",
                 "Lopez always goes more than 50/50 with socioeconomics, setting a 51–52% minimum",
-                "[Neil McDonnell — zqg5q_pZvdc @ 00:08:46]; VA OSDBU (On Demand) ([iLuva0z2cMA @ 01:57:24])"
+                "[Neil McDonnell — zqg5q_pZvdc @ 00:08:46]; [VA OSDBU (On Demand) — iLuva0z2cMA @ 01:57:24]"
               ],
               [
                 "How much exclusivity to grant the prime",
                 "Gallagher says exclusivity is not critical, but it helps the deal",
                 "Long limits exclusivity to the task-order level and says it must not survive",
-                "Public Contracting Institute (PCI) ([NB57wtT4xfs @ 00:48:53]); [Streamline Government Contracts, LLC — W-f5dCQEEkE @ 00:09:32]"
+                "[Public Contracting Institute (PCI) — NB57wtT4xfs @ 00:48:53]; [Streamline Government Contracts, LLC — W-f5dCQEEkE @ 00:09:32]"
               ],
               [
                 "Which document is the prenup and which is the marriage",
@@ -5118,7 +5118,7 @@
                 "NDA and paperwork with vendors before bidding",
                 "Parks needs no NDA or exclusive deal, only a written pricing trail",
                 "Lopez signs an NDA before disclosing relationships and the teaming agreement before submission",
-                "[Kizzy Parks — F6Hwh89ornQ @ 00:06:44]; VA OSDBU (On Demand) ([iLuva0z2cMA @ 00:47:03])"
+                "[Kizzy Parks — F6Hwh89ornQ @ 00:06:44]; [VA OSDBU (On Demand) — iLuva0z2cMA @ 00:47:03]"
               ],
               [
                 "Getting onto large prime radar screens",
@@ -5130,7 +5130,7 @@
                 "Handling price pressure inside the team",
                 "ASI saw primes tell the CO the sub cannot go cheaper, or everyone cuts about 10%",
                 "Lopez prices from FPDS history, expects most bidders 5–10% under, and never splits price to win from price to execute",
-                "[ASI Education — jYYGaPkanFU @ 00:07:03]; VA OSDBU (On Demand) ([iLuva0z2cMA @ 01:26:27])"
+                "[ASI Education — jYYGaPkanFU @ 00:07:03]; [VA OSDBU (On Demand) — iLuva0z2cMA @ 01:26:27]"
               ],
               [
                 "Prime first or sub first for a newcomer",
@@ -5161,7 +5161,7 @@
                 "Prime pushes the sub off after award",
                 "A greed-driven prime removed Jackie Lopez from a five-year contract within six months",
                 "Her lawsuit recovered only part of the first year's profit",
-                "VA OSDBU (On Demand) ([iLuva0z2cMA @ 00:45:31])"
+                "[VA OSDBU (On Demand) — iLuva0z2cMA @ 00:45:31]"
               ],
               [
                 "Unsigned side deal for client access",
@@ -5197,7 +5197,7 @@
                 "Lock-down language traded away without leverage",
                 "David Gallagher's 2020 census hardware client sought lock-down language on units and price",
                 "The protective language was negotiated away for lack of leverage",
-                "Public Contracting Institute (PCI) ([NB57wtT4xfs @ 00:17:15])"
+                "[Public Contracting Institute (PCI) — NB57wtT4xfs @ 00:17:15]"
               ]
             ]
           },
@@ -5536,7 +5536,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "204f2e48a39d5a55"
+      "revision": "402cedb38cea3a13"
     },
     {
       "id": "Q9",
@@ -5759,7 +5759,7 @@
                 "Which NAICS code decides similarly situated sub status",
                 "Rosario: prove the sub's status in SAM under the awarded contract's NAICS code",
                 "Watson and PilieroMazza: sub must be small under the NAICS assigned to the subcontract",
-                "Natalie Rosario | [GovCon Coach — G44VRBscagY @ 00:01:00]; [Theodore Watson — 28K_7987r8w @ 00:04:26]"
+                "[Natalie Rosario | GovCon Coach — G44VRBscagY @ 00:01:00]; [Theodore Watson — 28K_7987r8w @ 00:04:26]"
               ],
               [
                 "How much general construction work the prime must self-perform",
@@ -5771,7 +5771,7 @@
                 "How the prime fills its own self-performance labor share",
                 "Rosario: lease one to two of the sub's employees for the duration",
                 "PilieroMazza and GovPrep: 1099 independent contractors count as subcontractors, not prime employees",
-                "Natalie Rosario | [GovCon Coach — G44VRBscagY @ 00:02:31]; [PilieroMazza PLLC — i9prjadeAyM @ 00:11:35]"
+                "[Natalie Rosario | GovCon Coach — G44VRBscagY @ 00:02:31]; [PilieroMazza PLLC — i9prjadeAyM @ 00:11:35]"
               ],
               [
                 "Whether a 100% pass-through to a similarly situated sub is acceptable",
@@ -5795,7 +5795,7 @@
                 "What unit actually measures compliance with the percentage cap",
                 "PilieroMazza and Vet GovCon: amount paid, dollars, not hours or headcount",
                 "Rosario: yearly prime-versus-sub labor hours submitted and kept accurate",
-                "[PilieroMazza PLLC — qxE-37z0qfw @ 00:06:28]; Natalie Rosario | [GovCon Coach — G44VRBscagY @ 00:03:32]"
+                "[PilieroMazza PLLC — qxE-37z0qfw @ 00:06:28]; [Natalie Rosario | GovCon Coach — G44VRBscagY @ 00:03:32]"
               ]
             ]
           }
@@ -6195,7 +6195,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "e169068b2d42296b"
+      "revision": "ab5294b8e7cb0fb6"
     },
     {
       "id": "Q10",
@@ -6217,7 +6217,7 @@
           "value": "About 25%",
           "confidence": "attributed_practitioner_claim",
           "context": "Tim Sullivan reports roughly a quarter of the FAR was moved to companion guides under the April executive order, and that moved material cannot support protests.",
-          "source": "Public Contracting Institute (PCI) ([Practitioner — Gisvrg813kY @ 00:18:42])"
+          "source": "[Public Contracting Institute (PCI) — Gisvrg813kY @ 00:18:42]"
         },
         {
           "label": "Part 12 vs Part 15 Award Speed",
@@ -6265,7 +6265,7 @@
                 "Only the contracting officer binds the government",
                 "CORs have no contracting authority; scope questions go back to the CO in writing",
                 "Never start extra work on a COR instruction without written CO confirmation",
-                "Public Contracting Institute (PCI) ([Gisvrg813kY @ 01:12:28])"
+                "[Public Contracting Institute (PCI) — Gisvrg813kY @ 01:12:28]"
               ],
               [
                 "COR limits sit inside a written designation",
@@ -6283,7 +6283,7 @@
                 "The FAR carries the force of law",
                 "Courts hold the FAR has the force and effect of law; violations sink solicitations",
                 "A FAR violation that impacted your offer is real protest leverage",
-                "Public Contracting Institute (PCI) ([Gisvrg813kY @ 00:13:10])"
+                "[Public Contracting Institute (PCI) — Gisvrg813kY @ 00:13:10]"
               ],
               [
                 "Your contract clauses govern, not generic FAR searches",
@@ -6295,7 +6295,7 @@
                 "Agency supplements add to and sometimes displace the FAR",
                 "DFARS and HSAR usually add requirements and occasionally displace FAR rules like data rights",
                 "Read the agency supplement alongside the FAR on every single award",
-                "Public Contracting Institute (PCI) ([UV6zJLRHfHw @ 00:09:38])"
+                "[Public Contracting Institute (PCI) — UV6zJLRHfHw @ 00:09:38]"
               ],
               [
                 "Overhaul model text is not implemented text",
@@ -6309,7 +6309,7 @@
         {
           "heading": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
-            "The clause-reading workflow starts with a keyword hunt. Gallagher's tactic is to Ctrl-F the solicitation for '52.2' to surface every FAR clause, then repeat for the supplement prefixes: DFARS clauses start with 252, GSA with 552 and VA with 852 [UV6zJLRHfHw @ 00:29:28]. Clauses show up in full text or by reference in Sections H, I and K, and the date matters: 52.243-1 dated April 1984 versus August 1987 is unchanged after 37 years, but Buy American versions from February 2009 and October 2022 differ materially. An undated clause most likely means the version in effect at signing, and Gallagher calls the idea of a self-refreshing clause wrong, just as there is no such thing as a self-deleting flow-down [UV6zJLRHfHw @ 00:38:30]. FedAccess's shortcut for the unfamiliar ones is to Google the clause together with its date [T_cRpZF2IUo @ 00:03:04]. Sullivan adds a tracing step: every clause says 'as prescribed by' a section, so trace each clause back to its prescription, and use the 52.3 matrix, which codes clauses R, A or O [Gisvrg813kY @ 00:57:25]. On fill-ins, Gallagher's rule is short: blank means blank, and the government cannot fill in a 52.244-2 blank six months later. [Public Contracting Institute (PCI) — UV6zJLRHfHw @ 00:56:54] [Practitioner — UV6zJLRHfHw @ 00:34:45]",
+            "The clause-reading workflow starts with a keyword hunt. Gallagher's tactic is to Ctrl-F the solicitation for '52.2' to surface every FAR clause, then repeat for the supplement prefixes: DFARS clauses start with 252, GSA with 552 and VA with 852 [UV6zJLRHfHw @ 00:29:28]. Clauses show up in full text or by reference in Sections H, I and K, and the date matters: 52.243-1 dated April 1984 versus August 1987 is unchanged after 37 years, but Buy American versions from February 2009 and October 2022 differ materially. An undated clause most likely means the version in effect at signing, and Gallagher calls the idea of a self-refreshing clause wrong, just as there is no such thing as a self-deleting flow-down [UV6zJLRHfHw @ 00:38:30]. FedAccess's shortcut for the unfamiliar ones is to Google the clause together with its date [T_cRpZF2IUo @ 00:03:04]. Sullivan adds a tracing step: every clause says 'as prescribed by' a section, so trace each clause back to its prescription, and use the 52.3 matrix, which codes clauses R, A or O [Gisvrg813kY @ 00:57:25]. On fill-ins, Gallagher's rule is short: blank means blank, and the government cannot fill in a 52.244-2 blank six months later. [Public Contracting Institute (PCI) — UV6zJLRHfHw @ 00:56:54] [Public Contracting Institute (PCI) — UV6zJLRHfHw @ 00:34:45]",
             "Post-award money runs on hard clocks. Sky and Michelle's numbers: notify the CO of a change typically within 30 days, recover the cost of the change plus reasonable profit, and remember commercial contracts allow no constructive change [h1yszOmFw3w @ 00:14:08]. Williams ties the same 30-day notice to the changes clause and warns that late claims are scraping the pan, because costs still have to be allowable, allocable and reasonable [pktnZU4AWIE @ 00:05:12]. Sullivan's rule while a dispute runs is to keep performing as directed and file a claim in parallel; the example is quoting $2M while the agency offers $1M [Gisvrg813kY @ 00:39:41]. The KW partners then stack the claim math: claims over $100,000 must be certified and start the disputes process, the limit is six years, CDA interest runs on claims, and REA preparation costs are recoverable but REAs earn no CDA interest [h1yszOmFw3w @ 01:01:54]. Their other clocks include a limitation-of-cost notice within 60 days of reaching 75%, a termination-for-convenience settlement proposal within one year with an inventory schedule inside 120 days, a 10-day cure notice for some default grounds, and 90 days to the board or a year to the Court of Federal Claims to appeal a default. [h1yszOmFw3w @ 00:27:49] [h1yszOmFw3w @ 00:55:17]",
             "On the front end, Neybor Consulting lays out the Part 12 economics: more than 60% of federal buys use commercial authority, FAR 2.0 raises the threshold to $7.5M or $15M in emergencies, and a Part 12 award takes about 45 days versus 5-plus months under Part 15 [TFl20T0yyig @ 00:02:10]. The timeline Neybor teaches is a synopsis of about 15 days, evaluation in 1 to 4 weeks and award in 30 to 60 days, with the contractor signing block 30 and the CO signing block 31; firm-fixed-price is the default, so price accordingly, and cost-type is prohibited [TFl20T0yyig @ 00:15:50]. FedAccess flags that SCA and Davis-Bacon wage determinations drive pricing and that 52.219-14 limitations on subcontracting matters for middleman strategies. GovSuccess pushes delivery math: compare FOB origin and destination quotes on a total-delivered-cost basis covering freight, packaging, appointments and unloading, because the lowest unit price may not produce the lowest supported delivery cost [QvsXldnQyAg @ 00:02:31]. Registration hygiene closes the loop. Federal Processing Registry says to update a CAGE record within 30 days of an address, ownership or structure change; DLA review takes 3 to 7 business days, and past 10 days you call the DLA Customer Interaction Center [ifMU9O8Ydmg @ 00:01:23]."
           ],
@@ -6326,7 +6326,7 @@
                 "Clause discovery in the solicitation",
                 "Ctrl-F '52.2', then 252 for DFARS, 552 for GSA, 852 for VA",
                 "Surface every FAR and supplement clause buried in the solicitation package",
-                "Public Contracting Institute (PCI) ([UV6zJLRHfHw @ 00:29:28])"
+                "[Public Contracting Institute (PCI) — UV6zJLRHfHw @ 00:29:28]"
               ],
               [
                 "Change notice to the contracting officer",
@@ -6403,7 +6403,7 @@
           "paragraphs": [
             "The first split is how deep to go into the regulation itself. FedAccess says the FAR runs 2,000 pages and flatly tells operators not to read it. Instead, read the clauses in your own solicitation, then Google each clause with its date [T_cRpZF2IUo @ 00:00:00]. ASI Education runs the opposite drill: memorize all 53 parts with the \"Colt 45\" mnemonic, read Part 52 one clause a day, and master Parts 15 and 13 [MTy_zJd0RsY @ 00:01:47]. ASI also anchors its read on 1.102(d): \"if it's not prohibited it's okay.\" Even the clause numbering gets read two ways. FedAccess parses 52.219-14 as subpart 2, section 219, and flags it as the limitations-on-subcontracting clause that matters for middleman strategies [T_cRpZF2IUo @ 00:02:44]. David Gallagher of Kutak Rock reads the digits after 52.2 as the FAR part that prescribes the clause, and says the \"numerology nomenclature\" alone tells you where a clause lives and why [UV6zJLRHfHw @ 00:30:26]. Gallagher adds that supplements carry their own prefixes: DFARS 252, GSA 552 and VA 852. The page count splits too, with ASI Education saying 1,000 plus pages and FedAccess saying 2,000. Pick one reading system, but trace every clause back to its prescription and date before you price.",
             "The FAR overhaul splits the room between operators sprinting for speed and operators slowing down to verify the text. Derrick Green \"Theo,\" an ex-CO at DoD, DHS, FEMA, VA and Houston, says to stop wasting six months pretending 200 vendors exist. Have pricing, staffing, insurance, references and an operational story ready, because you may get \"days, not months\" [k1EsNHPfqXY @ 00:09:13]. Neybor Consulting pushes the same tempo through Part 12. More than 60 percent of federal buys use commercial authority, FAR 2.0 raises the threshold to $7.5M or $15M in emergencies, and a Part 12 award lands in about 45 days versus 5+ months under Part 15 [TFl20T0yyig @ 00:02:10]. GovSuccess runs the counter-playbook. Its Part 34 breakdown warns that an overhaul model is not automatically the text your agency implemented. Its Part 47 breakdown adds that FAC 2026-01, effective March 13, 2026, still has to be checked against deviations [z7tDxORX_pQ @ 00:01:42]. Fed Gov Today guest Matthew Rose of Snowflake reports a pricing split as well: buyers are moving from paying for level of effort to paying for outcomes, yet utility-based pricing is still \"not the norm\" [MM4DJrI2Od0 @ 00:02:16]. Neybor's hedge is blunt: expect FFP and price accordingly.",
-            "When a fight starts, practitioners split on which lever to pull. Tim Sullivan says a FAR violation that impacted the protester means the solicitation is \"probably going down.\" Yet in one sole-source dispute, Sullivan skipped the protest and wrote to the competition advocate instead [Gisvrg813kY @ 00:23:38]. Sullivan also warns that the overhaul moved about 25 percent of the FAR into companion guides, and that material cannot support protests. On performance disputes, Sullivan's playbook is to keep performing as directed and file a claim in parallel, using the case where you quote $2M and the agency offers $1M [Gisvrg813kY @ 00:39:41]. Sky and Michelle, former Air Force procurement litigators, agree that the disputes clause demands continued performance. They add that a breach exists only for a cardinal change, so get counsel before stopping, and that commercial contracts allow no constructive change at all [h1yszOmFw3w @ 00:12:48]. GovSuccess refuses to blend the two paths. A protest file tracks action, interest, forum and filing rules. A claim file tracks contractual basis, relief and certification. A clarification request, debriefing, REA and claim are not interchangeable [-smvR-8_v1M @ 00:00:55]. Gallagher adds a subcontract wrinkle: the majority view keeps the Christian doctrine off subcontracts, and Chevron changes likely limit it further. [Practitioner — Gisvrg813kY @ 00:18:42]"
+            "When a fight starts, practitioners split on which lever to pull. Tim Sullivan says a FAR violation that impacted the protester means the solicitation is \"probably going down.\" Yet in one sole-source dispute, Sullivan skipped the protest and wrote to the competition advocate instead [Gisvrg813kY @ 00:23:38]. Sullivan also warns that the overhaul moved about 25 percent of the FAR into companion guides, and that material cannot support protests. On performance disputes, Sullivan's playbook is to keep performing as directed and file a claim in parallel, using the case where you quote $2M and the agency offers $1M [Gisvrg813kY @ 00:39:41]. Sky and Michelle, former Air Force procurement litigators, agree that the disputes clause demands continued performance. They add that a breach exists only for a cardinal change, so get counsel before stopping, and that commercial contracts allow no constructive change at all [h1yszOmFw3w @ 00:12:48]. GovSuccess refuses to blend the two paths. A protest file tracks action, interest, forum and filing rules. A claim file tracks contractual basis, relief and certification. A clarification request, debriefing, REA and claim are not interchangeable [-smvR-8_v1M @ 00:00:55]. Gallagher adds a subcontract wrinkle: the majority view keeps the Christian doctrine off subcontracts, and Chevron changes likely limit it further. [Public Contracting Institute (PCI) — Gisvrg813kY @ 00:18:42]"
           ],
           "table": {
             "caption": "Competing Playbooks on Reading, Speed, Pricing and Disputes",
@@ -6424,13 +6424,13 @@
                 "Decoding a clause number like 52.219-14",
                 "Read it as subpart 2, section 219, and treat it as the middleman limitations clause",
                 "Read the digits after 52.2 as the FAR part that prescribes the clause",
-                "[FedAccess — T_cRpZF2IUo @ 00:02:44]; Public Contracting Institute (PCI) ([UV6zJLRHfHw @ 00:30:26])"
+                "[FedAccess — T_cRpZF2IUo @ 00:02:44]; [Public Contracting Institute (PCI) — UV6zJLRHfHw @ 00:30:26]"
               ],
               [
                 "Tempo under the FAR overhaul and faster award cycles",
                 "Have pricing, staffing, insurance, references and an operational story ready for days-not-months turnarounds",
                 "Check deviations first, because the overhaul model is not your agency's implemented text",
-                "GovCon Empire with Derrick Green “Theo” ([k1EsNHPfqXY @ 00:09:13]); [Win Government Contracts with GovSuccess — z7tDxORX_pQ @ 00:01:42]"
+                "[GovCon Empire with Derrick Green “Theo” — k1EsNHPfqXY @ 00:09:13]; [Win Government Contracts with GovSuccess — z7tDxORX_pQ @ 00:01:42]"
               ],
               [
                 "Pricing model for commercial technology buys",
@@ -6442,19 +6442,19 @@
                 "Challenging a sole-source buy you think is flawed",
                 "Protest when a FAR violation impacted you, because the solicitation is probably going down",
                 "Skip the protest and write directly to the agency competition advocate instead",
-                "Public Contracting Institute (PCI) ([Gisvrg813kY @ 00:14:13]); Public Contracting Institute (PCI) ([Gisvrg813kY @ 00:23:38])"
+                "[Public Contracting Institute (PCI) — Gisvrg813kY @ 00:14:13]; [Public Contracting Institute (PCI) — Gisvrg813kY @ 00:23:38]"
               ],
               [
                 "Disputed government direction during contract performance",
                 "Keep performing as directed and file a claim in parallel with the work",
                 "Get counsel before stopping, since breach exists only for a cardinal change",
-                "Public Contracting Institute (PCI) ([Gisvrg813kY @ 00:39:41]); [How To Sell To & Win Federal Government Contracts — h1yszOmFw3w @ 00:12:48]"
+                "[Public Contracting Institute (PCI) — Gisvrg813kY @ 00:39:41]; [How To Sell To & Win Federal Government Contracts — h1yszOmFw3w @ 00:12:48]"
               ],
               [
                 "Undated clause sitting in a long-running contract",
                 "Some contractors assume undated clauses self-refresh to the newest published version",
                 "Gallagher says undated most likely means the version at signing, and self-refresh is wrong",
-                "Public Contracting Institute (PCI) ([UV6zJLRHfHw @ 00:38:30])"
+                "[Public Contracting Institute (PCI) — UV6zJLRHfHw @ 00:38:30]"
               ]
             ]
           }
@@ -6462,7 +6462,7 @@
         {
           "heading": "Section 4: Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
-            "The most expensive trap reported firsthand is working off a COR's say-so. Christopher Williams of Contract Warrior, a KO for 17 years, walks through a construction job where the COR ordered ductwork offset 6 feet north. Three weeks later, the contractor filed an REA of about $38k [pktnZU4AWIE @ 00:04:13]. The COR had no warrant and could not alter the scope of work. The 30-day notice under the changes clause was blown, and a late claim at that point is \"scraping the pan.\" Williams adds that costs still have to be allowable, allocable and reasonable, and that the COR could end up paying [pktnZU4AWIE @ 00:06:37]. Tim Sullivan hits the same wall from the lawyer side: a COR has no contracting authority, so loop scope questions back to the CO, in writing [Gisvrg813kY @ 01:12:28]. GovSuccess closes the escape hatch contractors bank on. Ratification is a separate process with conditions, and it is not a dependable business plan for work started without proper authorization. Job titles, relationships and urgency do not establish authority [x7xmTiXnwQ4 @ 00:00:50]. Sky and Michelle note that constructive changes often happen orally in meetings, which is exactly where unwritten direction gets lost. [Practitioner — pktnZU4AWIE @ 00:01:59]",
+            "The most expensive trap reported firsthand is working off a COR's say-so. Christopher Williams of Contract Warrior, a KO for 17 years, walks through a construction job where the COR ordered ductwork offset 6 feet north. Three weeks later, the contractor filed an REA of about $38k [pktnZU4AWIE @ 00:04:13]. The COR had no warrant and could not alter the scope of work. The 30-day notice under the changes clause was blown, and a late claim at that point is \"scraping the pan.\" Williams adds that costs still have to be allowable, allocable and reasonable, and that the COR could end up paying [pktnZU4AWIE @ 00:06:37]. Tim Sullivan hits the same wall from the lawyer side: a COR has no contracting authority, so loop scope questions back to the CO, in writing [Gisvrg813kY @ 01:12:28]. GovSuccess closes the escape hatch contractors bank on. Ratification is a separate process with conditions, and it is not a dependable business plan for work started without proper authorization. Job titles, relationships and urgency do not establish authority [x7xmTiXnwQ4 @ 00:00:50]. Sky and Michelle note that constructive changes often happen orally in meetings, which is exactly where unwritten direction gets lost. [Contract Warrior — pktnZU4AWIE @ 00:01:59]",
             "The money leaks come from pricing assumptions, not just authority. FedAccess reports a firm that lost money on Service Contract Act paid vacation. The channel also warns that the government can terminate for convenience and has done so shortly after award [T_cRpZF2IUo @ 00:05:54]. Tim Sullivan, who says there is no three-offeror rule, describes a client rated in the '50s that spent \"150 grand\" chasing an award; the case settled. Agencies can also award on initial proposals, so holding back for best-and-finals is a gamble [Gisvrg813kY @ 00:30:24]. Sullivan's other losses are procedural. A bid that took exception to the default clause was rejected as nonresponsive. Late is late, unless an electronic submission sent before 5:00 the prior day was delayed by the government's fault. GovSuccess flags a hidden cost in schedules: a sensor program had a June test slot with no priced retest, and money spent is not the same thing as completed technical work [z7tDxORX_pQ @ 00:02:18]. On supply deals, the same channel warns that the lowest unit price may not produce the lowest supported delivery cost. Compare FOB origin and destination quotes on freight, packaging, appointments and unloading [QvsXldnQyAg @ 00:02:49].",
             "The quietest failures are missed clocks and dirty records. Sky and Michelle lay out the deadlines that sink contractors: settlement proposals within 1 year of a termination for convenience, and inventory schedules within 120 days. A default can be appealed within 90 days to the board or within a year to the Court of Federal Claims, and default records damage you in SAM [h1yszOmFw3w @ 00:27:49]. Claims over $100,000 must be certified, and the claim window runs 6 years. REA preparation costs are recoverable, but REAs earn no CDA interest [h1yszOmFw3w @ 01:03:30]. GovSuccess warns operators not to import protest deadlines into a claim, and not to confuse the submission period with the appeal period. On registration, Federal Processing Registry says to update your CAGE code within 30 days of an address, ownership or structure change. DLA review takes 3 to 7 business days, and past 10 days you call the DLA Customer Interaction Center. \"Entity not found\" means you need to update IRS data [ifMU9O8Ydmg @ 00:01:23]. David Gallagher adds a drafting trap: if the 52.244-2 blank is left empty, the government cannot fill it in 6 months later, because \"blank means blank\" [UV6zJLRHfHw @ 00:44:39]. Unmarked data submissions, per Sky and Michelle, put your rights at risk."
           ],
@@ -6497,7 +6497,7 @@
                 "Chasing an award from deep in the competitive range",
                 "Client rated in the fifties fought on despite no three-offeror rule",
                 "Spent 150 grand chasing the award before the case settled",
-                "Public Contracting Institute (PCI) ([Gisvrg813kY @ 00:29:18])"
+                "[Public Contracting Institute (PCI) — Gisvrg813kY @ 00:29:18]"
               ],
               [
                 "Unpriced retest buried in a tight test schedule",
@@ -6854,7 +6854,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "cb2e62fcc6795e34"
+      "revision": "c788d70f9837f34e"
     },
     {
       "id": "Q11",
@@ -6868,7 +6868,7 @@
       "subtitle": "Finding RFQs by FSC, NSN and due date, extracting key RFQ data, finding the right supplier, urgent-need and no-bid lists, AMSC manufacturing RFQs, live solicitation review and bidding, batch quote files and the DLA BUS, and Intertek/SAI tools",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "DLA brokers on DIBBS agree the game is volume inside a narrow lane: register on SAM and DIBBS, pick three to five FSCs, screen each RFQ for approved-source restrictions, and quote every day, because roughly 99% of awards go to the cheapest bid and bid count tracks award count. Street mechanics are precise: read solicitations only to page 10, anchor price to procurement history, target 10 to 15% margin, take Net 30 since the government pays in 23 to 25 days, and call suppliers instead of emailing. Tooling splits the field, from FedOpp's browser-built batch files to DVN's DLA BUS catalog uploads and Gov Scraper at $100 a month. Practitioners clash over chasing RFQs older than 60 days, whether batch bidding needs thousands of NSNs, and how fast a bidding catalog can realistically be built. [Tris10 @ MeND — v4ulUMKE5xA @ 00:15:55] [MeND — v4ulUMKE5xA @ 00:05:57] [wxZNfwOuung @ 00:05:43]",
+      "executive_summary": "DLA brokers on DIBBS agree the game is volume inside a narrow lane: register on SAM and DIBBS, pick three to five FSCs, screen each RFQ for approved-source restrictions, and quote every day, because roughly 99% of awards go to the cheapest bid and bid count tracks award count. Street mechanics are precise: read solicitations only to page 10, anchor price to procurement history, target 10 to 15% margin, take Net 30 since the government pays in 23 to 25 days, and call suppliers instead of emailing. Tooling splits the field, from FedOpp's browser-built batch files to DVN's DLA BUS catalog uploads and Gov Scraper at $100 a month. Practitioners clash over chasing RFQs older than 60 days, whether batch bidding needs thousands of NSNs, and how fast a bidding catalog can realistically be built. [Tris10 @ MeND — v4ulUMKE5xA @ 00:15:55] [Tris10 @ MeND — v4ulUMKE5xA @ 00:05:57] [wxZNfwOuung @ 00:05:43]",
       "key_metrics": [
         {
           "label": "Daily DLA solicitation volume",
@@ -6876,7 +6876,7 @@
           "value": "2,000-3,000 solicitations per day",
           "confidence": "attributed_practitioner_claim",
           "context": "Ki Hendris of National Material Supply reports DLA posts 2,000 to 3,000 solicitations a day and often cancels and reissues them.",
-          "source": "The DLA Vendor Network (DVN) ([Practitioner — jjX9klCZFKI @ 00:32:59])"
+          "source": "[The DLA Vendor Network (DVN) — jjX9klCZFKI @ 00:32:59]"
         },
         {
           "label": "Target bid margin",
@@ -6892,7 +6892,7 @@
           "value": "23-25 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Tris10 picks Net 30 over a 10-day term that costs a 2% haircut, because the government pays within 23 to 25 days on average.",
-          "source": "Tris10 @ [MeND — v4ulUMKE5xA @ 00:05:57]"
+          "source": "[Tris10 @ MeND — v4ulUMKE5xA @ 00:05:57]"
         },
         {
           "label": "Active DIBBS vendor count",
@@ -6900,7 +6900,7 @@
           "value": "About 8,500 vendors, down from about 15,000 pre-pandemic",
           "confidence": "attributed_practitioner_claim",
           "context": "DVN reports the active DIBBS vendor pool shrank to about 8,500 from roughly 15,000 before the pandemic.",
-          "source": "The DLA Vendor Network (DVN) ([Practitioner — MyfmHjDF9HI @ 00:33:25])"
+          "source": "[The DLA Vendor Network (DVN) — MyfmHjDF9HI @ 00:33:25]"
         }
       ],
       "sections": [
@@ -6931,7 +6931,7 @@
                 "DLA spending is heavily tilted toward small businesses",
                 "Position the shop as a small business competing for a giant buyer's daily needs",
                 "$51.4 billion spent last year with about 80% of awards to small businesses",
-                "The DLA Vendor Network (DVN) ([jjX9klCZFKI @ 00:10:46])"
+                "[The DLA Vendor Network (DVN) — jjX9klCZFKI @ 00:10:46]"
               ],
               [
                 "Stay inside a narrow Federal Supply Class lane",
@@ -6943,7 +6943,7 @@
                 "Screen approved-source restrictions before spending any sourcing time",
                 "Beginners hunt blank-PID items with no approved sources and work with local manufacturers",
                 "A blank PID means any supplier can fill the requirement on that RFQ",
-                "Tris10 @ [MeND — JE_OOJ3NAVk @ 00:09:49]"
+                "[Tris10 @ MeND — JE_OOJ3NAVk @ 00:09:49]"
               ],
               [
                 "Isolate manufacturing RFQs that list zero approved sources",
@@ -6961,7 +6961,7 @@
                 "Bid volume directly drives the number of awards won",
                 "Submit quotes daily, including ones where you suspect you are already priced out",
                 "Direct correlation between bids put into the system and awards you win",
-                "Tris10 @ [MeND — v4ulUMKE5xA @ 00:15:55]"
+                "[Tris10 @ MeND — v4ulUMKE5xA @ 00:15:55]"
               ]
             ]
           }
@@ -7005,7 +7005,7 @@
                 "Payment terms field on the DIBBS quote",
                 "Net 30 instead of a 10-day term that costs a 2% haircut",
                 "Government pays within 23 to 25 days on average, so the discount is wasted",
-                "Tris10 @ [MeND — v4ulUMKE5xA @ 00:05:57]"
+                "[Tris10 @ MeND — v4ulUMKE5xA @ 00:05:57]"
               ],
               [
                 "Military packaging standards and packaging partner quotes",
@@ -7023,7 +7023,7 @@
                 "DLA BUS batch bidding software from DVN",
                 "14-day free trial; requires at least 1 award and at least 50 bids",
                 "Not built for entry-level vendors; beta opened 50 seats with 40 still open",
-                "The DLA Vendor Network (DVN) ([jjX9klCZFKI @ 00:45:04])"
+                "[The DLA Vendor Network (DVN) — jjX9klCZFKI @ 00:45:04]"
               ]
             ]
           },
@@ -7085,43 +7085,43 @@
                 "How old an RFQ is still worth quoting",
                 "Tris10 and Tristan Thomas work only the newest RFQs and reject 60 to 90 day lookbacks",
                 "DVN quoted a wiper-blade solicitation still open after its September 28 deadline had passed",
-                "Tris10 @ [MeND — v4ulUMKE5xA @ 00:04:14]; [Secureframe — v7nJCLRc0uo @ 00:20:44]; The DLA Vendor Network (DVN) ([MyfmHjDF9HI @ 00:25:44])"
+                "[Tris10 @ MeND — v4ulUMKE5xA @ 00:04:14]; [Secureframe — v7nJCLRc0uo @ 00:20:44]; [The DLA Vendor Network (DVN) — MyfmHjDF9HI @ 00:25:44]"
               ],
               [
                 "Delivery days entered against the required date",
                 "DVN bid 90 days against a 284-day requirement, noting bids can be revised later",
                 "Tristan Thomas quotes real lead time and won at 300 days versus 25 requested",
-                "The DLA Vendor Network (DVN) ([MyfmHjDF9HI @ 00:35:09]); [Secureframe — v7nJCLRc0uo @ 00:30:17]"
+                "[The DLA Vendor Network (DVN) — MyfmHjDF9HI @ 00:35:09]; [Secureframe — v7nJCLRc0uo @ 00:30:17]"
               ],
               [
                 "How to set the markup on a sourced part",
                 "DVN applied a 10% markup worth about $2 per unit and $642 total profit",
                 "Tristan Thomas targets 10 to 15% and switched to judging profit dollars for more awards",
-                "The DLA Vendor Network (DVN) ([MyfmHjDF9HI @ 00:31:22]); [Secureframe — v7nJCLRc0uo @ 00:39:17]"
+                "[The DLA Vendor Network (DVN) — MyfmHjDF9HI @ 00:31:22]; [Secureframe — v7nJCLRc0uo @ 00:39:17]"
               ],
               [
                 "Which approved-source status a newcomer should chase first",
                 "Tris10 and Loocey target blank-PID or null approved-source items for beginners and manufacturers",
                 "Humam Finding Sam priced a demo item carrying 3 approved sources off past award history",
-                "Tris10 @ [MeND — JE_OOJ3NAVk @ 00:09:49]; [Loocey DLA & GovCon — LzmJyrGyMBw @ 00:00:34]; [Humam Finding Sam — wxZNfwOuung @ 00:05:43]"
+                "[Tris10 @ MeND — JE_OOJ3NAVk @ 00:09:49]; [Loocey DLA & GovCon — LzmJyrGyMBw @ 00:00:34]; [Humam Finding Sam — wxZNfwOuung @ 00:05:43]"
               ],
               [
                 "How the DIBBS batch quote file gets built",
                 "DVN's DLA BUS parses solicitation PDFs against a stored catalog behind a paid demo",
                 "FedOpp builds and checks each line in the browser and never submits any bids",
-                "The DLA Vendor Network (DVN) ([YlwuuaCoHzQ @ 00:18:15]); [FedOpp — iTxJkLPYuqc @ 00:00:04]"
+                "[The DLA Vendor Network (DVN) — YlwuuaCoHzQ @ 00:18:15]; [FedOpp — iTxJkLPYuqc @ 00:00:04]"
               ],
               [
                 "How big a catalog you need before batch bidding",
                 "Attendee Elizabeth predicted that building the catalog would take about 10 years of work",
                 "The DVN host answered it takes a day for 14, and every bid NSN joins the catalog",
-                "The DLA Vendor Network (DVN) ([YlwuuaCoHzQ @ 00:17:26]); The DLA Vendor Network (DVN) ([jjX9klCZFKI @ 00:20:13])"
+                "[The DLA Vendor Network (DVN) — YlwuuaCoHzQ @ 00:17:26]; [The DLA Vendor Network (DVN) — jjX9klCZFKI @ 00:20:13]"
               ],
               [
                 "Which code should drive the daily opportunity search",
                 "Attendee Bogdan reported working a single NAICS code to find DLA opportunities",
                 "The DVN host searched FSC 6220 and found 88 active solicitations, 26 open under AMSC G",
-                "The DLA Vendor Network (DVN) ([YlwuuaCoHzQ @ 00:25:08]); The DLA Vendor Network (DVN) ([YlwuuaCoHzQ @ 00:30:01])"
+                "[The DLA Vendor Network (DVN) — YlwuuaCoHzQ @ 00:25:08]; [The DLA Vendor Network (DVN) — YlwuuaCoHzQ @ 00:30:01]"
               ]
             ]
           }
@@ -7146,7 +7146,7 @@
                 "Suppliers blind to NSN numbers",
                 "Suppliers had no idea what an NSN number is and no-bid or ignored RFQs",
                 "Map each NSN to the supplier part number via nsn-now public search, then call",
-                "Tris10 @ [MeND — JE_OOJ3NAVk @ 00:03:52]"
+                "[Tris10 @ MeND — JE_OOJ3NAVk @ 00:03:52]"
               ],
               [
                 "Hidden surcharges in vendor quotes",
@@ -7158,19 +7158,19 @@
                 "DIBBS session timeouts and lockouts",
                 "DIBBS times out after three idle minutes and locks you out for 15 minutes",
                 "Never use the browser back button, and click Search instead of hitting Enter",
-                "The DLA Vendor Network (DVN) ([YlwuuaCoHzQ @ 00:13:28]); [myContractScout — SeWe_WAhyVg @ 00:07:04]"
+                "[The DLA Vendor Network (DVN) — YlwuuaCoHzQ @ 00:13:28]; [myContractScout — SeWe_WAhyVg @ 00:07:04]"
               ],
               [
                 "Silent solicitation cancellations",
                 "9 of 20 uploaded solicitations failed as already awarded, cancelled or closed",
                 "Recheck status before bidding because DLA will not tell you a buy was cancelled",
-                "The DLA Vendor Network (DVN) ([YlwuuaCoHzQ @ 00:10:29])"
+                "[The DLA Vendor Network (DVN) — YlwuuaCoHzQ @ 00:10:29]"
               ],
               [
                 "Approved-source knockouts",
                 "AMSC codes that limit a buy to approved sources can knock you out entirely",
                 "Run the AMSC filter and confirm the approved-source CAGE before any sourcing work",
-                "[FedOpp — bTlxn6BVHJ0 @ 00:02:02]; Tris10 @ [MeND — JE_OOJ3NAVk @ 00:08:55]"
+                "[FedOpp — bTlxn6BVHJ0 @ 00:02:02]; [Tris10 @ MeND — JE_OOJ3NAVk @ 00:08:55]"
               ],
               [
                 "Margin overreach on the quote",
@@ -7207,7 +7207,7 @@
         "Anchor your price on procurement history and past awards before calling vendors, since about 99% of awards go to the cheapest bid [Humam Finding Sam — wxZNfwOuung @ 00:06:24].",
         "Send the RFQ email asking lead time, stock, certs, country of origin, cert fees and traceability, then follow up by phone [Tris10 @ MeND — JE_OOJ3NAVk @ 00:14:37].",
         "Price at a 10 to 15% margin and judge the profit dollar amount rather than the percentage alone [Secureframe — v7nJCLRc0uo @ 00:38:03].",
-        "Clear every yellow field, choose Net 30, set quote validity at 30 to 45 days, and keep bid volume high [Tris10 @ MeND — v4ulUMKE5xA @ 00:02:32]. [MeND — v4ulUMKE5xA @ 00:05:57]"
+        "Clear every yellow field, choose Net 30, set quote validity at 30 to 45 days, and keep bid volume high [Tris10 @ MeND — v4ulUMKE5xA @ 00:02:32]. [Tris10 @ MeND — v4ulUMKE5xA @ 00:05:57]"
       ],
       "statutory_citations": [
         {
@@ -7521,7 +7521,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "cdd0c46030b5745c"
+      "revision": "d910af17d2f8e7ef"
     },
     {
       "id": "Q12",
@@ -7627,7 +7627,7 @@
                 "The owner personally chases every outstanding dollar",
                 "No one cares about your business like you do; the squeaky wheel gets the grease",
                 "Check My Invoice weekly and escalate every discrepancy yourself, without waiting",
-                "Tris10 @ [MeND — yXqp5I7wQK0 @ 00:01:13]"
+                "[Tris10 @ MeND — yXqp5I7wQK0 @ 00:01:13]"
               ]
             ]
           }
@@ -7682,13 +7682,13 @@
                 "Shipment number format",
                 "Three company letters plus a sequence number, with Z added to the final shipment",
                 "Leaving off the Z has drawn DLA corrective action reports",
-                "Tris10 @ [MeND — weLOISkZc5k @ 00:11:28]"
+                "[Tris10 @ MeND — weLOISkZc5k @ 00:11:28]"
               ],
               [
                 "Escalation phone lines",
                 "DLA service desk 877-352-2255; DFAS 800-756-4571, selecting by contract DoDAAC",
                 "Send quantity disputes to DLA first, then invoice and payment disputes to DFAS",
-                "Tris10 @ [MeND — yXqp5I7wQK0 @ 00:11:33]"
+                "[Tris10 @ MeND — yXqp5I7wQK0 @ 00:11:33]"
               ]
             ]
           },
@@ -7762,25 +7762,25 @@
                 "Which government financing method to plan cash flow around",
                 "Progress payments on incurred costs at 80% large and 95% small; performance-based up to 90%, never both",
                 "Performance-based financing pays only on contract-identified events; an internal design review creates no entitlement",
-                "[Acquisition Pro Tips — WXCymE9NjBg @ 00:05:32]; [GovSuccess — jTTWqhTfPMM @ 00:00:56]"
+                "[Acquisition Pro Tips — WXCymE9NjBg @ 00:05:32]; [Win Government Contracts with GovSuccess — jTTWqhTfPMM @ 00:00:56]"
               ],
               [
                 "How to build the WAWF shipment number",
                 "First three company letters plus 00001, adding a Z on the final shipment",
                 "Three letters plus four numbers, or month letters followed by the year",
-                "Tris10 @ [MeND — weLOISkZc5k @ 00:11:28]; [annica at Bill Bright — WDekT_xRXC0 @ 00:06:41]"
+                "[Tris10 @ MeND — weLOISkZc5k @ 00:11:28]; [annica at Bill Bright — WDekT_xRXC0 @ 00:06:41]"
               ],
               [
                 "Which WAWF document to file for the work delivered",
                 "Services contract billed monthly per CLIN uses an Invoice 2-in-1 with final invoice marked No",
                 "Product shops file receiving report only for FAT or PLT, then combo for production shipments",
-                "[The Proposal Pro Coach — EesWMxgpXqk @ 00:09:15]; Tris10 @ [MeND — weLOISkZc5k @ 00:02:51]"
+                "[The Proposal Pro Coach — EesWMxgpXqk @ 00:09:15]; [Tris10 @ MeND — weLOISkZc5k @ 00:02:51]"
               ],
               [
                 "How to track whether DFAS actually paid the invoice",
                 "Check My Invoice every Friday and personally chase DLA and DFAS on discrepancies",
                 "Route WAWF alerts to organizational inboxes and monitor My Invoice proactively for interest",
-                "Tris10 @ [MeND — yXqp5I7wQK0 @ 00:03:10]; [Acquisition Pro Tips — WXCymE9NjBg @ 00:09:50]"
+                "[Tris10 @ MeND — yXqp5I7wQK0 @ 00:03:10]; [Acquisition Pro Tips — WXCymE9NjBg @ 00:09:50]"
               ],
               [
                 "Where the EIDL personal guarantee line sits and what to do next",
@@ -7796,7 +7796,7 @@
           "paragraphs": [
             "Debra Smith's sharpest war story is a supplier that advertised purchase-order terms, then refused to quote unless it got the agency name and point of contact. Smith read it as a setup: hand over those two facts and the sub finds the contract, bids direct and pushes the broker out, so the answer was that the information is confidential under company terms and conditions until the purchase order issues, by which point it is too late for anyone to bid [NusotbSsCa4 @ 00:12:42]. The rule Smith teaches is blunt: if a sub asks for agency and contact, run for the hills, and never claim to work for the county or agency [NusotbSsCa4 @ 00:15:24]. GovSuccess walks through a test-unit supplier whose forecast booked a payment at its own design review while the contract's financing event required a different documented accomplishment; the fix was rebuilding the forecast around the real trigger, modeling the cash gap and a second scenario with administrative delay [jTTWqhTfPMM @ 00:02:07]. It also warns against counting financing twice as revenue or cash, tracking what was submitted, approved, withheld, liquidated and collected. Business Cash Now adds that buyers may demand proof of financial capability, answered with a lender letter showing a half-million or million-dollar facility [4V1zq5q3VuQ @ 00:01:12].",
             "Most lost weeks trace to keystrokes. Josh's top-ten rejection list runs contract data mismatch, wrong DoDAAC, missing attachments, wrong invoice type, quantity and price errors, slow acceptance, wrong pay office, one-digit typos, missing final-invoice marks and bad timing, boiled down to measure twice, invoice once [WXCymE9NjBg @ 00:08:47]. The costliest error in the combo tutorial is typing the admin DoDAAC into ship-to: the invoice lands in the resource advisor's inbox instead of the acceptor's, nobody knows it exists, and because the vendor caused it, no interest accrues [cdachjXPX3k @ 00:15:08]. The Proposal Pro Coach admits a rushed read would have grabbed combo on a services contract because the clause headline said invoice and receiving report, until the full line showed services take an Invoice 2-in-1; that coach was also told that marking final invoice yes by mistake takes about a month to get the contract re-opened [EesWMxgpXqk @ 00:12:10]. Tristan Thomas of MeND Sourcing has seen companies draw DLA corrective action reports for leaving the Z off a final shipment number, and writes the exact piece count plus tracking number into Mark For and Comments so the receiving clerk does not short-count 3,414 pieces as 3,400 [weLOISkZc5k @ 00:11:42].",
-            "When money stalls, MeND Sourcing treats any 'See reason and remark code' status in My Invoice as a problem it owns: one hold was $1,899, another was large enough that the due date would pass unpaid, and on a CLIN of 3,409 pieces the company was paid for only 1,409 [yXqp5I7wQK0 @ 00:12:18]. The fix was a prepared file of quantity per exterior container, FedEx tracking numbers, proof-of-delivery PDFs and photos, then a call to the DLA service desk at 877-352-2255 for quantity, which opened a case and found two web SDRs from a labeling issue, then DFAS at 800-756-4571 for the accounting side. On the SBA side, The Money Rules runs the franchise math: on a $400,000 project, 10% down leaves a $360,000 loan at a 10% cap, about $4,757 a month, while a $350,000 loan can price to 11.5%, costing $163 more monthly and about $29,600 more interest over ten years [rlj1s_mZ7uo @ 00:05:29]. Skip's Ryder flags SBA's EIDL data migration, where the agency leaned on contractor row counts to reconcile nearly $400 billion in loans, while the inspector general has already found $84.3 billion of potentially fraudulent COVID EIDL loans [FZ6VO4mNzF4 @ 00:08:08]. [The Money Rules — rlj1s_mZ7uo @ 00:05:04] [yXqp5I7wQK0 @ 00:04:47]"
+            "When money stalls, MeND Sourcing treats any 'See reason and remark code' status in My Invoice as a problem it owns: one hold was $1,899, another was large enough that the due date would pass unpaid, and on a CLIN of 3,409 pieces the company was paid for only 1,409 [yXqp5I7wQK0 @ 00:12:18]. The fix was a prepared file of quantity per exterior container, FedEx tracking numbers, proof-of-delivery PDFs and photos, then a call to the DLA service desk at 877-352-2255 for quantity, which opened a case and found two web SDRs from a labeling issue, then DFAS at 800-756-4571 for the accounting side. On the SBA side, The Money Rules runs the franchise math: on a $400,000 project, 10% down leaves a $360,000 loan at a 10% cap, about $4,757 a month, while a $350,000 loan can price to 11.5%, costing $163 more monthly and about $29,600 more interest over ten years [rlj1s_mZ7uo @ 00:05:29]. Skip's Ryder flags SBA's EIDL data migration, where the agency leaned on contractor row counts to reconcile nearly $400 billion in loans, while the inspector general has already found $84.3 billion of potentially fraudulent COVID EIDL loans [FZ6VO4mNzF4 @ 00:08:08]. [Tris10 @ MeND — yXqp5I7wQK0 @ 00:09:18] [yXqp5I7wQK0 @ 00:04:47]"
           ],
           "table": {
             "caption": "Firsthand Payment Failures, Their Cost, and the Countermove Practitioners Used",
@@ -7829,7 +7829,7 @@
                 "Receiving site counts fewer pieces than were shipped and invoiced",
                 "Paid for 1,409 of 3,409 pieces until the discrepancy was chased",
                 "DLA service desk with tracking numbers and proof of delivery, then DFAS",
-                "Tris10 @ [MeND — yXqp5I7wQK0 @ 00:12:37]"
+                "[Tris10 @ MeND — yXqp5I7wQK0 @ 00:12:37]"
               ],
               [
                 "Improper invoice with missing details or wrong data",
@@ -7864,7 +7864,7 @@
           }
         }
       ],
-      "pull_quote": "\"A two-minute email can save 30 days of delay.\" — Acquisition Pro Tips (WXCymE9NjBg @ 00:11:37). [cdachjXPX3k @ 00:04:23]",
+      "pull_quote": "\"A two-minute email can save 30 days of delay.\" — Acquisition Pro Tips (WXCymE9NjBg @ 00:11:37).",
       "diagram_id": "diag-08-funding-and-payment-roadmap",
       "action_checklist": [
         "Build a payment-trigger worksheet listing clause, CLIN, trigger, evidence, submission route, acceptance owner, forecast date and actual receipt, with supplier and payroll outflows beside it [GovSuccess — jTTWqhTfPMM @ 00:03:06].",
@@ -8170,11 +8170,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "756163c6654b8da3"
+      "revision": "fa6d65914a396a7f"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 72701,
+  "total_word_count": 72715,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol020_government_contract_brokering_corpus.json.",
-  "updated_at": "2026-11-26T23:39:55Z"
+  "updated_at": "2026-11-27T02:24:30Z"
 }

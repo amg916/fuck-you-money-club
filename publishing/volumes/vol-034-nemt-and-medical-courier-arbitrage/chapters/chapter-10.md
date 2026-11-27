@@ -108,7 +108,7 @@ Losing a contract usually traces back to people and service fit, not price. Nemt
 
 Unit economics punish broker-heavy and underpriced work. Nemiton puts broker-only businesses at 5 to 15% margins against 25 to 40% for operators diversified into direct facility and private pay, roughly triple the margin on the same vehicles [6nWzJ25nMDg @ 00:00:36]. Sherry C. Wright of Campton Transport lays out the broker math firsthand: paid in sevens, $14 for 7 miles and about $25 for 28 miles, with nothing paid for wait time [_BmJ_SxXCUY @ 00:50:38]. Mike Boron of Ambiance Medical Transportation bought a Los Angeles company running about 90% broker, declined its ambulatory line, and exited broker wheelchair work at $27 a ride, only to watch the brokers pull the gurney trips they had used as a reward for taking wheelchairs [bGYVSmlvo90 @ 00:01:47]. Boron still turns down health plans offering $110 per discharge because 'You cannot make money at 100,' a rate the operation treats as unprofitable on its face [bGYVSmlvo90 @ 00:14:41]. The check every operator should run before signing: does the per-trip number survive fuel, insurance, repairs, and a vehicle-replacement reserve, or is it volume that only keeps the vans moving while the balance sheet bleeds. Boron's answer was to stop chasing volume and price for the work itself.
 
-**Firsthand Failure Modes and the Economics Checks Practitioners Applied [Practitioner — _BmJ_SxXCUY @ 00:26:44]**
+**Firsthand Failure Modes and the Economics Checks Practitioners Applied [Zenpath Radio — _BmJ_SxXCUY @ 00:26:44]**
 
 | Failure Mode | What Happened Firsthand | Economics Check | Expert Source |
 | --- | --- | --- | --- |

@@ -26,7 +26,7 @@
     "low": 82,
     "high": 88
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Matt Krause — bP4Dnpd58PE @ 00:06:30]. [Practitioner — 6bYvpf5qJSY @ 00:15:05] [Practitioner — An8HIad4rIg @ 00:03:12] [Practitioner — 29d2gRCN8Ng @ 00:07:10]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [The Finance Pro — 29d2gRCN8Ng @ 00:16:15]. [FreightBrokers — J9NA2KM5qzE @ 00:34:45] [MillionsExplained — An8HIad4rIg @ 00:03:12] [FreightBrokers — 6bYvpf5qJSY @ 00:15:05]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $200,000–$1,000,000 USD/yr (gross $1,000,000–$5,000,000 USD/yr at 20% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 3–8% (15–40% on retained revenue).",

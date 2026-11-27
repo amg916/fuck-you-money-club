@@ -13,7 +13,7 @@ Operators sharing GPUs on Kubernetes converge on one stack: the NVIDIA GPU opera
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Time-Slice Replica Resize Speed | 10 replicas reduced to 6 in a few seconds after a node label edit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rafay Systems — n-O8p7y9Z5A @ 00:02:13] |
-| HAMi-core Memory Cap Conversion | 0.35 GPU fraction converted to an 8,061 MB CUDA_DEVICE_MEMORY_LIMIT | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CNCF — Vw7DTM1SV60 @ 00:14:00] |
+| HAMi-core Memory Cap Conversion | 0.35 GPU fraction converted to an 8,061 MB CUDA_DEVICE_MEMORY_LIMIT | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CNCF (Cloud Native Computing Foundation) — Vw7DTM1SV60 @ 00:14:00] |
 | MIG Throughput at 50 Users on A100 | 0.76 to 1.0 requests/s per GPU | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Emmanuel Corels Academy — sRtvITK_o8I @ 00:03:35] |
 | Quota Plus MIG Utilization Gain | Overall GPU utilization roughly doubles | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Core Concept Learning — 56JbSXiXhhE @ 00:01:58] |
 
@@ -32,7 +32,7 @@ There is also broad agreement that no single mechanism wins; the mechanism has t
 | GPU operator is the mandatory base layer for sharing | Detects GPU nodes, installs NVIDIA drivers, manages GPU resources, and skips non-GPU nodes | Every sharing strategy is reconciled by the operator rather than configured by hand per node | [Techi Nik — f-FKoMHqRoI @ 00:00:35] |
 | Whole-card requests waste most of the purchased GPU | A pod requesting a full card may use only 20-30 percent, leaving 70 percent idle | Idle capacity is exactly the margin that a sharing layer recovers for other tenants | [Jitesh Powankar — Ul1dZowvKvE @ 00:00:34] |
 | Light tasks strand most of the streaming multiprocessors | A light task occupies about 10 percent of SMs while the other 90 percent sit idle | Separate CUDA contexts cannot run concurrently without a deliberate sharing mechanism in place | [The Code Architect — TwICQ_zP8Ys @ 00:02:40] |
-| Space versus time partitioning is an inherent trade-off | MIG gives fault isolation and memory-bandwidth QoS with fixed sizes; MPS is flexible but weakly isolated | Choose isolation or flexibility deliberately for each tenant and each workload class | [CNCF — nOgxv_R13Dg @ 00:05:00] |
+| Space versus time partitioning is an inherent trade-off | MIG gives fault isolation and memory-bandwidth QoS with fixed sizes; MPS is flexible but weakly isolated | Choose isolation or flexibility deliberately for each tenant and each workload class | [CNCF (Cloud Native Computing Foundation) — nOgxv_R13Dg @ 00:05:00] |
 | Time slicing provides zero memory isolation between tenants | Context-switch overhead and jitter, with absolutely no memory isolation between the processes | Untrusted or leaky tenants sharing time slices can crash their neighbors with OOM errors | [The Code Architect — TwICQ_zP8Ys @ 00:03:47] |
 | MIG slices behave as hard walls with guaranteed QoS | Time slicing works like a revolving door while MIG builds hard physical walls | Use MIG where tenants need guaranteed capacity rather than opportunistic borrowing of idle cycles | [Jitesh Powankar — Ul1dZowvKvE @ 00:03:05] |
 | Quotas, borrowing and MIG together lift cluster utilization | Guaranteed project quotas, over-quota borrowing and MIG roughly doubled overall GPU utilization | Fair-share policy, not slicing alone, is what keeps idle cards busy across contested teams | [Core Concept Learning — 56JbSXiXhhE @ 00:01:58] |
@@ -53,8 +53,8 @@ Fractional sharing with real memory enforcement is where the numbers get precise
 | Time-slice profile switch through a node label edit | Edit the nvidia.com label to profile six and 10 replicas become 6 within seconds | Resize tenant density on a live node without redeploying the operator | [Rafay Systems — n-O8p7y9Z5A @ 00:02:13] |
 | MIG single strategy applied on an A100 node | All-1g.5gb layout yields seven GPUs reported to Kubernetes as GPU 0 through 6 | Verify isolation by checking identical GPU UUIDs and distinct MIG UUIDs per pod | [Rafay Systems — YoZoDn_Fvq0 @ 00:01:58] |
 | KAI fractional GPU annotation on tenant pods | Annotate gpu-fraction 0.5 while keeping the nvidia.com/gpu limit set at 1 | Pack multiple tenant pods onto one card at the placement level | [vCluster — sXpJ4vSc-cM @ 00:38:38] |
-| HAMi-core runtime memory cap through CUDA interception | A 0.35 fraction converted to an 8,061 MB CUDA_DEVICE_MEMORY_LIMIT via LD_PRELOAD | Confine an OOM to the leaky pod instead of crashing its neighbors | [CNCF — Vw7DTM1SV60 @ 00:14:00] |
-| MPS resource limits for prioritized co-located jobs | Low-priority job capped at 10 percent; 50 percent caps fix the GPU burn memory imbalance | Benchmark limits empirically because no standard method for setting them exists yet | [CNCF — nOgxv_R13Dg @ 00:20:02] |
+| HAMi-core runtime memory cap through CUDA interception | A 0.35 fraction converted to an 8,061 MB CUDA_DEVICE_MEMORY_LIMIT via LD_PRELOAD | Confine an OOM to the leaky pod instead of crashing its neighbors | [CNCF (Cloud Native Computing Foundation) — Vw7DTM1SV60 @ 00:14:00] |
+| MPS resource limits for prioritized co-located jobs | Low-priority job capped at 10 percent; 50 percent caps fix the GPU burn memory imbalance | Benchmark limits empirically because no standard method for setting them exists yet | [CNCF (Cloud Native Computing Foundation) — nOgxv_R13Dg @ 00:20:02] |
 | MIG manager layout driven by a node label | GPU Operator MIG manager applies a named configuration set through a node label | Split inference GPUs into up to seven isolated instances with dedicated memory | [Core Concept Learning — 56JbSXiXhhE @ 00:01:37] |
 
 **SOP — Standard Operating Procedure**
@@ -93,10 +93,10 @@ The tenancy wrapper is the third fault line. vCluster's Saiyam and Mike Peterson
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
 | Time slicing versus MIG for multi-user inference serving | Time sharing delivered lower mean speech latency at 50 users on an A100 | Separate MIG instances moved throughput from 0.76 to 1.0 requests per second per GPU | [Emmanuel Corels Academy — sRtvITK_o8I @ 00:03:35] |
-| MIG raw speed versus flexible time-sliced fractions in production | MIG is usually faster but its partition sizes stay static and rigid | Memory-safe time slicing with HAMi-core keeps flexible fractions on a 24 GB L4 | [CNCF — Vw7DTM1SV60 @ 00:20:40] |
-| Where a fractional GPU request is actually enforced at runtime | KAI gpu-fraction annotation with the limit kept at 1 controls placement only | HAMi-core LD_PRELOAD turns a 0.35 fraction into an 8,061 MB CUDA_DEVICE_MEMORY_LIMIT | [CNCF — Vw7DTM1SV60 @ 00:10:30] |
-| Co-locating jobs on one GPU under heavy inference load | Plain time slicing pins the GPU at 100 percent and degrades badly | MPS capping the low-priority job at 10 percent gives near-dedicated performance | [CNCF — nOgxv_R13Dg @ 00:20:45] |
-| Whether the MPS daemon is worth running on shared nodes | Benchmark team measured the MPS daemon at about 20 MB with a slower start | Kubex treats the MPS daemon as another point of failure and avoids it | [CNCF — nOgxv_R13Dg @ 00:19:44]; [CNCF — Vw7DTM1SV60 @ 00:08:06] |
+| MIG raw speed versus flexible time-sliced fractions in production | MIG is usually faster but its partition sizes stay static and rigid | Memory-safe time slicing with HAMi-core keeps flexible fractions on a 24 GB L4 | [CNCF (Cloud Native Computing Foundation) — Vw7DTM1SV60 @ 00:20:40] |
+| Where a fractional GPU request is actually enforced at runtime | KAI gpu-fraction annotation with the limit kept at 1 controls placement only | HAMi-core LD_PRELOAD turns a 0.35 fraction into an 8,061 MB CUDA_DEVICE_MEMORY_LIMIT | [CNCF (Cloud Native Computing Foundation) — Vw7DTM1SV60 @ 00:10:30] |
+| Co-locating jobs on one GPU under heavy inference load | Plain time slicing pins the GPU at 100 percent and degrades badly | MPS capping the low-priority job at 10 percent gives near-dedicated performance | [CNCF (Cloud Native Computing Foundation) — nOgxv_R13Dg @ 00:20:45] |
+| Whether the MPS daemon is worth running on shared nodes | Benchmark team measured the MPS daemon at about 20 MB with a slower start | Kubex treats the MPS daemon as another point of failure and avoids it | [CNCF (Cloud Native Computing Foundation) — nOgxv_R13Dg @ 00:19:44]; [CNCF (Cloud Native Computing Foundation) — Vw7DTM1SV60 @ 00:08:06] |
 | Which tenancy wrapper sits around the shared GPU fleet | vCluster virtual clusters because namespaces give weak isolation and no CRDs | Run:ai departments with guaranteed quotas and over-quota borrowing reclaimed by preemption | [vCluster — sXpJ4vSc-cM @ 00:41:50]; [Core Concept Learning — 56JbSXiXhhE @ 00:00:56] |
 | How many time-slice replicas to advertise per physical GPU | More slices suit light chat usage spread across many tenant users | Fewer, faster slices suit heavy code-completion use, with usage monitored continuously | [vCluster — sXpJ4vSc-cM @ 00:56:01] |
 
@@ -112,12 +112,12 @@ The third failure class is drift, and it hits the teams that are already winning
 
 | Failure Mode | What Happened Firsthand | Economics or Operational Check | Expert Source |
 | --- | --- | --- | --- |
-| Phantom memory readings under time slicing on an L4 | nvidia-smi showed 13 GB while the pod's real usage was only 4 GB | Never size tenant fractions off nvidia-smi totals on time-sliced cards | [CNCF — Vw7DTM1SV60 @ 00:04:56] |
-| Leaky neighbor pushing a healthy model into OOM | A leaky classifier on the shared L4 caused LLM A to hit OOM | Enforce per-pod CUDA memory limits so only the offending classifier dies | [CNCF — Vw7DTM1SV60 @ 00:05:31] |
+| Phantom memory readings under time slicing on an L4 | nvidia-smi showed 13 GB while the pod's real usage was only 4 GB | Never size tenant fractions off nvidia-smi totals on time-sliced cards | [CNCF (Cloud Native Computing Foundation) — Vw7DTM1SV60 @ 00:04:56] |
+| Leaky neighbor pushing a healthy model into OOM | A leaky classifier on the shared L4 caused LLM A to hit OOM | Enforce per-pod CUDA memory limits so only the offending classifier dies | [CNCF (Cloud Native Computing Foundation) — Vw7DTM1SV60 @ 00:05:31] |
 | Fake fractional request on a Ray-managed GPU device | A 0.25 GPU request saturated the device and cascaded into OOM | Match vLLM GPU memory utilization to the Ray placement fraction every time | [The Code Architect — TwICQ_zP8Ys @ 00:05:31] |
 | No time-slicing replicas configured on the GPU node | Pods failed to schedule until the replica count was advertised by the node | Describe the node and confirm replicas before onboarding any tenant workload | [vCluster — KzJvhbdgvl8 @ 00:04:26] |
 | Partial gang placement on a default Kubernetes scheduler | An 8-pod job on 4 GPUs placed 4 pods and left 4 pending | Evaluate Kueue, Volcano or KAI so idle reserved GPUs stop burning money | [vCluster — sXpJ4vSc-cM @ 00:37:13] |
-| GPU operator reinstall leaving stale drivers behind on nodes | Deleting the operator left drivers, and reinstalling caused a breaking version mismatch | Keep a compatibility matrix in Git and run a 48-hour canary pool | [vCluster — sXpJ4vSc-cM @ 00:01:22]; [CNCF — nABVTFBmV2M @ 00:14:48] |
+| GPU operator reinstall leaving stale drivers behind on nodes | Deleting the operator left drivers, and reinstalling caused a breaking version mismatch | Keep a compatibility matrix in Git and run a 48-hour canary pool | [vCluster — sXpJ4vSc-cM @ 00:01:22]; [CNCF (Cloud Native Computing Foundation) — nABVTFBmV2M @ 00:14:48] |
 | Blind per-instance utilization on partitioned MIG GPUs | NVIDIA SMI does not attribute utilization per MIG instance during tests | Measure latency and throughput per job while ramping concurrency step by step | [Emmanuel Corels Academy — sRtvITK_o8I @ 00:03:12] |
 
 > **OPERATOR GATE — Do not open a shared GPU to a second tenant until these four checks pass**

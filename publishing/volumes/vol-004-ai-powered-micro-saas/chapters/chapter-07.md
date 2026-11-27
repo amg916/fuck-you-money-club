@@ -13,7 +13,7 @@ The practitioners converge on a simple operating model: define billable consumpt
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Recipe API invoice | $55: $40 monthly base plus 60 overages at $0.25 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Stripe Developers — o_6aujJ5WbM @ 00:02:33] |
-| Rails token package | $0.07 per 1,000 tokens, initially rounded up | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CJ Avilla (cjav_dev) ([Practitioner — v8cN4pEofy8 @ 01:02:22]) |
+| Rails token package | $0.07 per 1,000 tokens, initially rounded up | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CJ Avilla (cjav_dev) — v8cN4pEofy8 @ 01:02:22] |
 | Dodo monthly credit allocation | $10 monthly plan; 10,000 tokens after payment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dodo Payments — 4RR3Yj3Qeuw @ 00:08:52] |
 | Lago Cloud billing charge | 0.7% after the first $100,000, plus card fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Indie Hacker News — _lbbl0hdJIg @ 00:04:15] |
 
@@ -50,7 +50,7 @@ For model-sensitive pricing, Kimberly Hou creates a Metronome rate card with pro
 | --- | --- | --- |
 | Create separate recurring access and metered overage prices for the API. | Charge $40 monthly, include 40 requests, then charge $0.25 per additional request. | [Stripe Developers — o_6aujJ5WbM @ 00:00:40] |
 | Report completed API operations through customer-grouped background meter events. | Use the meter event name with customer ID and aggregated usage count in its payload. | [Stripe Developers — o_6aujJ5WbM @ 00:04:07] |
-| Store the metered subscription item reference for Rails token usage reporting. | Report suggestion tokens in a background job and retain the returned usage record ID. | CJ Avilla (cjav_dev) ([v8cN4pEofy8 @ 00:55:34]) |
+| Store the metered subscription item reference for Rails token usage reporting. | Report suggestion tokens in a background job and retain the returned usage record ID. | [CJ Avilla (cjav_dev) — v8cN4pEofy8 @ 00:55:34] |
 | Connect the Dodo usage meter and credit definition inside one product. | Select billing in credits and issue 10,000 initial credits through the configured product. | [Dodo Payments — 4RR3Yj3Qeuw @ 00:06:09] |
 | Create a Stripe customer credit grant with explicit commercial settings. | Choose $100, prepaid or promotional classification, effective date, expiry, and optional metadata. | [Stripe Developers — cUX0igMNEig @ 00:01:05] |
 | Make a PeakCommerce journey step perform the selected Metronome operation. | Map the selected plan, quantity, and account into the integration action before saving. | [PeakCommerce — fYMTmmNbGz4 @ 00:01:07] |
@@ -109,10 +109,10 @@ The operational warnings extend beyond arithmetic. Avilla discovers that success
 
 | Failure or operating trap | Observed correction or stated check | Expert Source |
 | --- | --- | --- |
-| The Rails token price initially charges each token instead of each thousand. | Avilla creates a replacement price dividing reported quantity by 1,000 with explicit rounding. | CJ Avilla (cjav_dev) ([v8cN4pEofy8 @ 01:01:30]) |
-| A frozen test clock interferes with the intended timestamps for repeated usage. | Avilla explains that the clock must advance or current-time reports remain pinned. | CJ Avilla (cjav_dev) ([v8cN4pEofy8 @ 01:09:53]) |
-| A subscription event leaves the local record incomplete despite active Stripe status. | Avilla retrieves the subscription again instead of relying on the earlier event payload. | CJ Avilla (cjav_dev) ([v8cN4pEofy8 @ 00:49:37]) |
-| Successful event retries still display errors saved by previous failed processing. | Avilla clears the processing errors field when updating the event after another attempt. | CJ Avilla (cjav_dev) ([v8cN4pEofy8 @ 00:48:37]) |
+| The Rails token price initially charges each token instead of each thousand. | Avilla creates a replacement price dividing reported quantity by 1,000 with explicit rounding. | [CJ Avilla (cjav_dev) — v8cN4pEofy8 @ 01:01:30] |
+| A frozen test clock interferes with the intended timestamps for repeated usage. | Avilla explains that the clock must advance or current-time reports remain pinned. | [CJ Avilla (cjav_dev) — v8cN4pEofy8 @ 01:09:53] |
+| A subscription event leaves the local record incomplete despite active Stripe status. | Avilla retrieves the subscription again instead of relying on the earlier event payload. | [CJ Avilla (cjav_dev) — v8cN4pEofy8 @ 00:49:37] |
+| Successful event retries still display errors saved by previous failed processing. | Avilla clears the processing errors field when updating the event after another attempt. | [CJ Avilla (cjav_dev) — v8cN4pEofy8 @ 00:48:37] |
 | Retried billing webhooks can grant credits more than once without event tracking. | AL SADDAT prescribes signature verification and stored processed event IDs for incoming webhooks. | [E Learning by AL SADDAT — 0K7i4CFP_qc @ 00:01:19] |
 | Self-hosted billing upgrades change the dashboard container's expected listening port. | Indie Hacker News says to check the reverse proxy after the move to port 8080. | [Indie Hacker News — _lbbl0hdJIg @ 00:03:39] |
 

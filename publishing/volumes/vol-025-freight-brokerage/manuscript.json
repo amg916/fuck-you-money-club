@@ -502,7 +502,7 @@
                 "One-click load posting inside the TMS",
                 "A single button posts the load to all connected load boards at once",
                 "Cuts posting time; the accounting module handles invoices, commissions, and settlements",
-                "AscendTMS - The Free (and Best) [TMS Software — zALRluYUGLI @ 00:01:21]"
+                "[AscendTMS - The Free (and Best) TMS Software — zALRluYUGLI @ 00:01:21]"
               ]
             ]
           },
@@ -984,7 +984,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "2f116218ac53b1d8"
+      "revision": "6133cdc0f257060e"
     },
     {
       "id": "Q2",
@@ -1207,7 +1207,7 @@
                 "Does the 371.3 records rule still bind brokers today?",
                 "Each party has the right to review the record; brokers cannot say no without facing a lawsuit.",
                 "Rule dates from over 40 years ago when carriers paid brokers commission; strip it.",
-                "[CDL Shorty — _uTvz6Ay4oQ @ 00:02:10] [vs Freight 360 — _7T74xDXmPk @ 00:01:54]"
+                "[CDL Shorty — _uTvz6Ay4oQ @ 00:02:10] vs [Freight 360 — _7T74xDXmPk @ 00:01:54]"
               ],
               [
                 "Are waiver clauses in broker-carrier agreements actually valid?",
@@ -1219,7 +1219,7 @@
                 "What counts as a fair broker margin on a load?",
                 "Brokers should only take 10%; anything from 15 to 60% is shady.",
                 "Average sits near 14%, or 15.3% in a FreightWaves study, not 40%.",
-                "[CDL Shorty — _uTvz6Ay4oQ @ 00:05:11] [vs Freight 360 — U9PKl6-ulL4 @ 00:24:56]"
+                "[CDL Shorty — _uTvz6Ay4oQ @ 00:05:11] vs [Freight 360 — U9PKl6-ulL4 @ 00:24:56]"
               ],
               [
                 "Does the DAT margin data tell the whole story?",
@@ -1243,7 +1243,7 @@
                 "Should the FMCSA spend its effort on broker transparency?",
                 "Brokers bank on non-enforcement, and opacity can conceal double brokering on loads.",
                 "FMCSA should focus on safety and fraud; under 10% of carriers have ratings.",
-                "[Trucking Justice - Pontificator — GjctUTtklxE @ 00:01:40] [vs Freight 360 — U9PKl6-ulL4 @ 00:19:12]"
+                "[Trucking Justice - Pontificator — GjctUTtklxE @ 00:01:40] vs [Freight 360 — U9PKl6-ulL4 @ 00:19:12]"
               ]
             ]
           }
@@ -1298,13 +1298,13 @@
                 "Negative-margin load on contract freight pricing",
                 "Tim lost $300 on a load: shipper paid $1,700, carrier got $2,000.",
                 "Contract margins run average, above average or negative; broker absorbs via cash flow.",
-                "[Freight Master Resources — dFv317bclEU @ 00:19:45] [and Freight 360 — _7T74xDXmPk @ 00:03:43]"
+                "[Freight Master Resources — dFv317bclEU @ 00:19:45] and [Freight 360 — _7T74xDXmPk @ 00:03:43]"
               ],
               [
                 "Carrier requesting records gets frozen out by brokers",
                 "Carriers who ask report hang-ups, covered loads and a black book listing.",
                 "Request only proof of payment, meaning amount, date and source, to narrow it.",
-                "[AFT Dispatch — a4BwE6nAs9k @ 00:03:07] [and Trucking Justice - Pontificator — GjctUTtklxE @ 00:00:16]"
+                "[AFT Dispatch — a4BwE6nAs9k @ 00:03:07] and [Trucking Justice - Pontificator — GjctUTtklxE @ 00:00:16]"
               ]
             ]
           },
@@ -1627,7 +1627,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "ccd469bffadbef2b"
+      "revision": "78a74af3b6c78158"
     },
     {
       "id": "Q3",
@@ -1977,12 +1977,12 @@
       "pull_quote": "\"The bond gets you in the game, but good systems keep you in the game.\" -- FreightBrokers (yiDO9s6ArZU @ 00:02:52).",
       "diagram_id": "diag-03-bond-premium-ladder",
       "action_checklist": [
-        "Square away your personal credit before applying, because with no business credit established the surety prices the bond off your personal score (Brandon Scott, lzC0i5OReRU @ 00:04:05). [Brandon Scott — lzC0i5OReRU @ 00:05:03]",
-        "Pull a BMC-84 quote through a bonding company's online form before filing authority; expect a quote back within 24 to 48 hours (Freight Broker TV, wSNSmdThc6A @ 00:05:15). [Truckadium — 1YErjMy4aFQ @ 00:02:02]",
-        "Shop the rate across several providers and ask every one for their best yearly price before paying (Freightskills, UfDvLSjdYbE @ 00:05:24). [Truckadium — 1YErjMy4aFQ @ 00:02:02]",
-        "Run the filing stack in order: OP-1 with the $300 fee, the $75,000 BMC-84 or BMC-85, the BOC-3 process agent, then unified carrier registration (ZipBonds, wD5QFpyjlRY @ 00:00:58). [ZipBonds — wD5QFpyjlRY @ 00:01:41]",
-        "In Motus, verify the regulated entity and create a separate BMC-84 or BMC-85 filing for each authority under the USDOT number (FMCSA, B48yGdlbTbo @ 00:01:22). [FMCSA — B48yGdlbTbo @ 00:01:22]",
-        "Keep the bond untouched by paying carriers on time, invoicing shippers quickly, using written agreements, and avoiding customers unlikely to pay (FreightBrokers, yiDO9s6ArZU @ 00:02:38). [FreightBrokers — yiDO9s6ArZU @ 00:02:52]"
+        "Square away your personal credit before applying, because with no business credit established the surety prices the bond off your personal score [Brandon Scott — lzC0i5OReRU @ 00:04:05].",
+        "Pull a BMC-84 quote through a bonding company's online form before filing authority; expect a quote back within 24 to 48 hours [Freight Broker TV — wSNSmdThc6A @ 00:05:15].",
+        "Shop the rate across several providers and ask every one for their best yearly price before paying [Freightskills — UfDvLSjdYbE @ 00:05:24].",
+        "Run the filing stack in order: OP-1 with the $300 fee, the $75,000 BMC-84 or BMC-85, the BOC-3 process agent, then unified carrier registration [ZipBonds — wD5QFpyjlRY @ 00:00:58].",
+        "In Motus, verify the regulated entity and create a separate BMC-84 or BMC-85 filing for each authority under the USDOT number [FMCSA — B48yGdlbTbo @ 00:01:22].",
+        "Keep the bond untouched by paying carriers on time, invoicing shippers quickly, using written agreements, and avoiding customers unlikely to pay [FreightBrokers — yiDO9s6ArZU @ 00:02:38]."
       ],
       "statutory_citations": [
         {
@@ -2280,7 +2280,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "f519beed2c6b97bc"
+      "revision": "99f2890b7d54221d"
     },
     {
       "id": "Q4",
@@ -2396,7 +2396,7 @@
           "paragraphs": [
             "Run the load math the way the practitioners do. Krause's baseline: the shipper pays $2,000 and the carrier gets $1,700. The $300 margin splits 60/40, so the agent pockets $180 and the brokerage $120 [hhT4X32MspU @ 00:00:50]. Mason's version uses a $2,500 shipper rate and $2,000 in carrier pay. That leaves a $500 margin, and a 50% split pays $250 a load. Two loads a day equals $500 a day, with no cap but no floor either: “If you don't sell, you don't earn” [4n9e0eEuFtM @ 00:02:08]. Connor's example runs smaller. A $1,000 load with $800 to the carrier leaves $200 profit, and a new 50% agent takes $100 [jgNUpO0VPws @ 01:03:51]. Krause's beginner example prices a $500 carrier cost plus 20% for a $100 margin, leaving the agent $60 to $70 [pXxS5GOHXZE @ 00:04:04]. Scale is where the seats diverge. In the same breakdown, Krause models one shipper at 5 loads a week. That pays the agent $900 a week against $1,500 for an owner. At five shippers, it pays the agent $4,500 against $7,500 for the owner. The agent stays ahead at low volume, because the owner's gross must first cover bond premium, a factoring cut, insurance, load board and software before any of it becomes real take-home. [hhT4X32MspU @ 00:06:43]",
             "The owner seat carries a cost stack and a cash-flow trap the agent never touches. Krause lists owner startup at $2,500 to $3,500 all-in, including the $300 federal filing and a $20 to $100 process agent. Recurring costs follow: bond premium of $900 to $2,500 a year, plus factoring cuts, insurance, load board and software. The agent's startup is roughly $0, possibly a background check [hhT4X32MspU @ 00:08:29]. The real trap is receivables. Krause walked away from more than $2M in awarded freight because the shipper paid in about 65 days, and neither the factoring company nor a bank would fund it: “I was literally winning too much freight too soon” [hhT4X32MspU @ 00:02:58]. That float is exactly what an agent rents from the brokerage. Dennis Brown adds that a broker can only run one factoring company because of the UCC filing, so that choice locks in early [wOYj-TrF9aI @ 00:32:14]. On margin expectations, Brown analyzed $70B in 2024 freight spend across the top 100 brokerages and found an average margin of 14.99%. He adds that brokers sometimes lose $100 to $500 on a load to keep a client [6bYvpf5qJSY @ 00:10:08]. Krause's year-one owner target lands in the same band: about $300K in business at a 15 to 20% margin. [6bYvpf5qJSY @ 00:14:37] [Matt Krause — hhT4X32MspU @ 00:03:28] [pXxS5GOHXZE @ 00:04:04]",
-            "The agent's paycheck runs on an activity engine. Krause sets the baseline at 100 activities a day. That should yield 10 to 15 decision-maker conversations a week and 1 to 3 quotes. Beginners start at 5 a day and add 5 daily [yeFtuLvEdO8 @ 00:03:43]. Robert, the TAB agent, makes 200 to 600 calls a day and says it takes 5 to 6 touches over 6 to 8 months to win a customer. Robert usually clears $100 to $200 a load and holds a $100 minimum. In August, Robert moved 186 loads for earnings “just above” five figures [bkrMqfq4evM @ 00:16:30]. Carl's surgical prospecting, shown on Krause's channel, cuts the dial count. 100 generic calls produce 2 quotes and 0 loads. 50 targeted calls produce 4 quotes and 1 load at a $200 margin, worth $4,000 a month [EJYdmoWKsmw @ 00:06:34]. Connor went the other way on channel. LinkedIn produced nothing for about a year. Then daily posts about the niche, life and jokes, plus 1,000 to 2,000 targeted connections, turned cold calls into warm ones. The first inbound lead moved three or four shipments the next day [jgNUpO0VPws @ 00:11:52]. Connor's first $10K commission month came after 4 to 5 months, with zero sales background. [bkrMqfq4evM @ 00:13:59]"
+            "The agent's paycheck runs on an activity engine. Krause sets the baseline at 100 activities a day. That should yield 10 to 15 decision-maker conversations a week and 1 to 3 quotes. Beginners start at 5 a day and add 5 daily [yeFtuLvEdO8 @ 00:03:43]. Robert, the TAB agent, makes 200 to 600 calls a day and says it takes 5 to 6 touches over 6 to 8 months to win a customer. Robert usually clears $100 to $200 a load and holds a $100 minimum. In August, Robert moved 186 loads for earnings “just above” five figures [bkrMqfq4evM @ 00:16:30]. Carl's surgical prospecting, shown on Krause's channel, cuts the dial count. 100 generic calls produce 2 quotes and 0 loads. 50 targeted calls produce 4 quotes and 1 load at a $200 margin, worth $4,000 a month [EJYdmoWKsmw @ 00:06:34]. Connor went the other way on channel. LinkedIn produced nothing for about a year. Then daily posts about the niche, life and jokes, plus 1,000 to 2,000 targeted connections, turned cold calls into warm ones. The first inbound lead moved three or four shipments the next day [jgNUpO0VPws @ 00:11:52]. Connor's first $10K commission month came after 4 to 5 months, with zero sales background. [e9-lormMK4w @ 00:08:15]"
           ],
           "table": {
             "caption": "Unit economics and cost numbers the practitioners actually run [6bYvpf5qJSY @ 00:14:37]",
@@ -2485,7 +2485,7 @@
               "step": 4,
               "title": "Retain, stack shippers, then scale",
               "action": "Lock in weekly contact with every shipper and add new clients monthly before filing authority.",
-              "detail": "Call every shipper weekly; Carl does it on Thursdays and keeps the talk about 75% personal. [Matt Krause — EJYdmoWKsmw @ 00:28:24] Aim for 2 to 4 new clients a month, since 5 to 10 small clients can produce a six-figure income. [FreightBrokers — wOYj-TrF9aI @ 00:33:57] [Matt Krause — hhT4X32MspU @ 00:08:29] [Practitioner — EJYdmoWKsmw @ 00:32:11]"
+              "detail": "Call every shipper weekly; Carl does it on Thursdays and keeps the talk about 75% personal. [Matt Krause — EJYdmoWKsmw @ 00:28:24] Aim for 2 to 4 new clients a month, since 5 to 10 small clients can produce a six-figure income. [FreightBrokers — wOYj-TrF9aI @ 00:33:57] [Matt Krause — hhT4X32MspU @ 00:08:29] [Matt Krause — EJYdmoWKsmw @ 00:32:11]"
             }
           ]
         },
@@ -2494,7 +2494,7 @@
           "paragraphs": [
             "The split number is the loudest fault line, and the ranges barely overlap. Matt Krause quotes agent splits of 50 to 80 percent, mostly landing at 60 to 70, with the high end reserved for agents who bring their own shippers, and tells agents to ask exactly what gets deducted before and after the split, from load board to software to insurance [hhT4X32MspU @ 00:04:19]. Nate Cross at Freight 360 pins the agent band at 50 to 70 percent, with the brokerage keeping 30 to 50 to fund the back office and profit [SPl9Y_xMJHA @ 00:02:46]. A separate Freight 360 episode pushes back hard: a cradle-to-grave agent may see 70 percent, but a pure freight finder makes half or less, and that speaker has never seen anything above 50, with most deals at 25 to 40 percent [e9-lormMK4w @ 00:24:30]. Connor Harutyunyan, an ALG agent, splits the difference with real numbers: new agents typically start around 50 percent, some shops pay 40, tenured high-volume agents earn 60 to 70, and Connor personally sits near 67 percent [jgNUpO0VPws @ 01:04:08]. The operator read: the percentage is negotiated off tenure, volume, and whether the agent owns the customer relationship end to end.",
             "Who owns the book is the second split, and Matt Krause contradicts Matt Krause. In one breakdown, an agent who leaves a brokerage gets to keep their clients and carry them to another shop [pXxS5GOHXZE @ 00:04:45]; in another, Krause warns that the agreement decides who owns the book, flags 1-to-2-year non-competes, then tells agents to run a walk-away test and get shipper ownership in writing [hhT4X32MspU @ 00:06:43]. Eagle Express sells the opposite contract outright: no non-compete, so 'your hard work will always belong to you,' paired with a pitch of 100 percent of profit margins, though the same offer carries a 5 percent admin fee on gross and requires transferring an active book [952lbvkEVvM @ 00:00:32]. Robert, a TAB agent on Bobby Loads, says the TAB contract keeps customers with the agent, but insists you verify your customers can transfer before you sign anything [bkrMqfq4evM @ 00:24:50]. The W-2 seat sits at the far pole, where the house owns the accounts outright. The working rule across these speakers: read the non-compete and non-solicit language, and confirm customer portability in writing, before the first dial.",
-            "Prospecting splits between raw volume and precision, and follow-up cadence splits even harder. Carl, the 24-year-old running a $6M annualized book on Matt Krause's channel, rejects the spray: 100 generic calls yield two quotes and zero loads, while 50 targeted calls yield four quotes and one load at a $200 margin, roughly $4,000 a month [EJYdmoWKsmw @ 00:06:34]. Once a shipper is won, Carl calls every one weekly on Thursdays, visits quarterly, and keeps the talk about 75 percent personal [EJYdmoWKsmw @ 00:28:24]. Dennis Brown opposes weekly touches on prospects, telling brokers to ask permission to follow up in 30, 60, or 90 days and then do exactly what the prospect said, because calling weekly makes you look like 'a jerk' [wOYj-TrF9aI @ 00:19:36]. Connor Harutyunyan skipped cold volume almost entirely: daily LinkedIn posts, 1,000 to 2,000 targeted connections in year one, direct messages, then phone calls, while dismissing mass email to bought lists of 800 to 1,000 a day as useless because 99 percent lands in spam [jgNUpO0VPws @ 00:36:03]. The reconciling detail is the audience: Carl's weekly rhythm serves existing shippers, Dennis's 30-60-90 rule serves prospects, so retention and prospecting run on separate clocks. [pXxS5GOHXZE @ 00:04:04] [Practitioner — EJYdmoWKsmw @ 00:29:33]"
+            "Prospecting splits between raw volume and precision, and follow-up cadence splits even harder. Carl, the 24-year-old running a $6M annualized book on Matt Krause's channel, rejects the spray: 100 generic calls yield two quotes and zero loads, while 50 targeted calls yield four quotes and one load at a $200 margin, roughly $4,000 a month [EJYdmoWKsmw @ 00:06:34]. Once a shipper is won, Carl calls every one weekly on Thursdays, visits quarterly, and keeps the talk about 75 percent personal [EJYdmoWKsmw @ 00:28:24]. Dennis Brown opposes weekly touches on prospects, telling brokers to ask permission to follow up in 30, 60, or 90 days and then do exactly what the prospect said, because calling weekly makes you look like 'a jerk' [wOYj-TrF9aI @ 00:19:36]. Connor Harutyunyan skipped cold volume almost entirely: daily LinkedIn posts, 1,000 to 2,000 targeted connections in year one, direct messages, then phone calls, while dismissing mass email to bought lists of 800 to 1,000 a day as useless because 99 percent lands in spam [jgNUpO0VPws @ 00:36:03]. The reconciling detail is the audience: Carl's weekly rhythm serves existing shippers, Dennis's 30-60-90 rule serves prospects, so retention and prospecting run on separate clocks. [pXxS5GOHXZE @ 00:04:04] [Matt Krause — EJYdmoWKsmw @ 00:29:33]"
           ],
           "table": {
             "caption": "Side-by-side playbooks where freight agents and brokers split on splits, ownership, scaling, and margin discipline",
@@ -2929,7 +2929,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "3b9f97c85164d2ab"
+      "revision": "0e9242c3c1f3b92a"
     },
     {
       "id": "Q5",
@@ -3770,7 +3770,7 @@
         {
           "title": "Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
-            "The opener is where the mechanics get specific. Dennis Brown says the hardest part of a cold call is the first 5 to 15 seconds, and retires stale lines like \"trucks in your area,\" \"save you money,\" and \"network of over 10,000 trucks\" as delivering very low return on investment. Brown's replacement, adapted from a sales-training call Brown personally received, runs: \"hey John, John this is Dennis, you're most likely going to hate me, I'm a freight broker, so do you want to hang up now or will you give me 30 seconds to tell you why I'm calling\" [-_16MS3HWhA @ 00:04:17]. A yes buys 30, 60 or 90 seconds for a hook built on market intelligence and a request for a quick follow-up call. Krause kills yes/no openers like \"is now a good time?\" because 9.5 out of 10 times the answer was \"in the middle of something,\" and instead asks, with no name intro, whether the prospect might help with \"something transportation related by chance\" [LNT0OaH1J8s @ 00:03:25]. Krause backs this with Gong data: \"did I catch you at a bad time\" books under 1%, 40% worse than average, while naming the reason upfront roughly doubles the odds [r0gf3CDabxw @ 00:09:19]. One researched nugget mentioned inside the first ten seconds, Krause adds, beats \"99.9%\" of callers [LNT0OaH1J8s @ 00:14:32]. [BCLv7SfCxIo @ 00:41:03] [Practitioner — -_16MS3HWhA @ 00:04:32]",
+            "The opener is where the mechanics get specific. Dennis Brown says the hardest part of a cold call is the first 5 to 15 seconds, and retires stale lines like \"trucks in your area,\" \"save you money,\" and \"network of over 10,000 trucks\" as delivering very low return on investment. Brown's replacement, adapted from a sales-training call Brown personally received, runs: \"hey John, John this is Dennis, you're most likely going to hate me, I'm a freight broker, so do you want to hang up now or will you give me 30 seconds to tell you why I'm calling\" [-_16MS3HWhA @ 00:04:17]. A yes buys 30, 60 or 90 seconds for a hook built on market intelligence and a request for a quick follow-up call. Krause kills yes/no openers like \"is now a good time?\" because 9.5 out of 10 times the answer was \"in the middle of something,\" and instead asks, with no name intro, whether the prospect might help with \"something transportation related by chance\" [LNT0OaH1J8s @ 00:03:25]. Krause backs this with Gong data: \"did I catch you at a bad time\" books under 1%, 40% worse than average, while naming the reason upfront roughly doubles the odds [r0gf3CDabxw @ 00:09:19]. One researched nugget mentioned inside the first ten seconds, Krause adds, beats \"99.9%\" of callers [LNT0OaH1J8s @ 00:14:32]. [BCLv7SfCxIo @ 00:41:03] [FreightBrokers — -_16MS3HWhA @ 00:04:32]",
             "Objection handling is scripted down to the pause. On the pet food account, the answer to \"we don't use brokers\" was \"Good. I'm glad to hear it,\" then silence, then: \"several of my customers said the exact same thing... Do you want to know why they eventually decided to work with us?\" [knW5LzcUJIw @ 00:01:28]. The ask was one test load with no lane replacement and no commitment; it arrived within about two weeks at roughly $1,500 revenue and $150 gross profit, and a post-delivery \"When's the next load on that lane shipping?\" won the next one on the spot [knW5LzcUJIw @ 00:04:03]. Krause's NEPQ playbook handles \"we're happy\" with \"I'm not quite sure if we'd even be the right fit for you yet,\" a 2 to 3 second pause, and a frequency question about how often carriers fall off a load last minute [ZG3bMHTCx1Y @ 00:03:18]. For \"send me your rates,\" Krause warns that giving a number puts you \"in a bidding war,\" so reframe around lead times, appointments and late penalties, then ask for the biggest operational challenge. In the longer script, Krause sorts objections into reflex (agree, then ask), wound (label it) and deflection (take it literally and add one question), noting \"none of those is a no\" [r0gf3CDabxw @ 00:17:41].",
             "The follow-up and the math close the loop. Krause defines the first call's only goal as becoming the broker the shipper would take a second call from, with the number saved as backup, then sends a one-paragraph email within the hour and holds the setup packet (agreement, W9, insurance) until there is a load [r0gf3CDabxw @ 00:32:07]. Krause's volume target is 30 to 50 touches a day full-time or 10 to 20 part-time, not 100 dials, and 800 touches a month yields about 25 backup slots; one shipper at five loads and $200 margin is $1,000 a week, five shippers $5,000 [r0gf3CDabxw @ 00:35:38]. Dennis Brown's unit economics run $150 to $250 profit per load, startup costs recovered in 10 to 20 loads, and $4,000 a month from 20 loads at $200 [BCLv7SfCxIo @ 00:41:03]. Once a load books, Krause's two-paragraph handover email names the carrier, roughly 2:00 p.m. Central pickup, 53-foot dry van, driver Carlos and the driver's direct number, then asks about loads in the next week or two \"before things get tight,\" aimed at the claim that over 80% of brokers lose repeat business after the first load [Bdydc4rCcVs @ 00:00:00]."
           ],
@@ -4321,7 +4321,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "9e13d550edd4e929"
+      "revision": "5d78c5820eaff44e"
     },
     {
       "id": "Q7",
@@ -4427,7 +4427,7 @@
                 "Vet every carrier by MC number before booking any freight",
                 "Search every caller's MC or DOT number for FMCSA data by habit",
                 "Presenter avoids carriers showing thin FMCSA data on authority and inspections",
-                "AscendTMS - The Free (and Best) [TMS Software — ICIyOtMiEqY @ 00:15:42]"
+                "[AscendTMS - The Free (and Best) TMS Software — ICIyOtMiEqY @ 00:15:42]"
               ]
             ]
           }
@@ -4476,7 +4476,7 @@
                 "Holding back a carrier quick-pay fee in the TMS",
                 "Apply the quick-pay percentage to the flat carrier rate inside financials",
                 "4% of an $1,800 carrier rate equals $72 held back",
-                "AscendTMS - The Free (and Best) [TMS Software — idL8PXMlKjQ @ 00:48:51]"
+                "[AscendTMS - The Free (and Best) TMS Software — idL8PXMlKjQ @ 00:48:51]"
               ],
               [
                 "Counting the full cost of broker quick pay",
@@ -4574,13 +4574,13 @@
                 "Which integrated load boards come free inside AscendTMS",
                 "Tour says 123LoadBoard, Trucker Path, NextLoad and C4 are free for being a customer",
                 "Ops training scopes Trucker Path and the 123LoadBoard courtesy subscription to premium subscribers",
-                "AscendTMS - The Free (and Best) [TMS Software — ICIyOtMiEqY @ 00:06:29]; AscendTMS - The Free (and Best) [TMS Software — idL8PXMlKjQ @ 00:57:37]"
+                "[AscendTMS - The Free (and Best) TMS Software — ICIyOtMiEqY @ 00:06:29]; [AscendTMS - The Free (and Best) TMS Software — idL8PXMlKjQ @ 00:57:37]"
               ],
               [
                 "Giving the shipper self-serve visibility into the load",
                 "Rose Rocket ships anonymous tracking links and a self-serve customer portal",
                 "AscendTMS customer portal not yet available; roadmap item with managed services as workaround",
-                "[FreightWaves — MobEZyaIjV4 @ 00:03:40]; AscendTMS - The Free (and Best) [TMS Software — idL8PXMlKjQ @ 01:06:39]"
+                "[FreightWaves — MobEZyaIjV4 @ 00:03:40]; [AscendTMS - The Free (and Best) TMS Software — idL8PXMlKjQ @ 01:06:39]"
               ],
               [
                 "Whether a carrier should book through a dispatcher",
@@ -4635,7 +4635,7 @@
                 "Trip-lease fraud hiding behind a seasoned MC number",
                 "Paper sign taped over the decal; new MC hauling under 14-month-old MC",
                 "Search every caller's MC in the TMS and avoid carriers with thin FMCSA data",
-                "[Entre Mike — oytUZVvyF80 @ 00:16:34]; AscendTMS - The Free (and Best) [TMS Software — ICIyOtMiEqY @ 00:15:42]"
+                "[Entre Mike — oytUZVvyF80 @ 00:16:34]; [AscendTMS - The Free (and Best) TMS Software — ICIyOtMiEqY @ 00:15:42]"
               ],
               [
                 "Factoring contract fees eating the cash advance",
@@ -4647,7 +4647,7 @@
                 "Unprocessed documents and stale load board postings",
                 "Documents not uploaded, typed and attached stay unprocessed; postings go stale",
                 "Attach every supporting document and refresh load board postings periodically",
-                "AscendTMS - The Free (and Best) [TMS Software — ICIyOtMiEqY @ 00:24:58]; AscendTMS - The Free (and Best) [TMS Software — idL8PXMlKjQ @ 01:01:31]"
+                "[AscendTMS - The Free (and Best) TMS Software — ICIyOtMiEqY @ 00:24:58]; [AscendTMS - The Free (and Best) TMS Software — idL8PXMlKjQ @ 01:01:31]"
               ]
             ]
           },
@@ -4970,7 +4970,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "fe9b1d239c8dcd15"
+      "revision": "f4ba1cf11352e5ab"
     },
     {
       "id": "Q8",
@@ -5072,7 +5072,7 @@
           "heading": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "Bobby Loads opens every update the same way: pull DAT national averages, then set a target well above them. In one week dry van sat at $3.03, flatbed at $3.66, and reefer at $3.44, with diesel at $5.31. The targets were 3.40-3.50 for vans and about $4 for flatbed [Gz22R2KL_e4 @ 00:00:23]. Another week put dry van at $3.08, flatbed at $3.77, and reefer at $3.44, with targets of $3.40-$3.50, $4-plus, and $3.60-$3.80 respectively [MDlMmII7ZrY @ 00:00:11]. On a Sunday, the read uses the previous 8 days of data. When the market softened to $2.72 van, $3.44 flatbed, and $3.19 reefer, the van target dropped to $3.00-$3.20 [ZSqNEq3Cx_g @ 00:00:34]. The heuristic for raw load-to-truck counts is to cut the loads in half and double or triple the truck count. A market only counts as tight if it still looks tight after that haircut [Gz22R2KL_e4 @ 00:03:56]. Memphis cleared that bar at 3,752 loads against 405 trucks. Chicago ran about 6,000 loads to 1,000 trucks, and Indianapolis showed 5,000-plus loads against fewer than 500 trucks. [Bobby Loads — fwtKyVFD-8o @ 00:14:39]",
-            "The unit economics are built per day, not per mile alone. The dry van daily target is $1,600-$2,000 or more. It is earned by running short hops between good markets instead of big miles into crappy areas, with sample hits like Decatur to Indy at $1,900 and $4.75 per mile [2vUXF3RIbqg @ 00:05:20]. Flatbed runs on a weekly rhythm: short runs during the week, then a gross pad load for the weekend, aiming for close to $10K per week. The same plan consolidates LTL out of Chicago and avoids Northwest Arkansas [Gz22R2KL_e4 @ 00:14:20]. The flatbed playbook stays South and Midwest, uses 800-1,200-mile Friday runs east, and then eats one on Monday. Bobby Loads' own drivers posted $12,120 on 2,773 miles at $4.37 and $13,700 on 3,099 miles at $4.42 [2vUXF3RIbqg @ 00:10:14]. Jonesboro, Arkansas flatbed freight paid $3,200 for 395 miles and $4,600 for 640 miles. Other specific loads show what the targets look like in practice: Montgomery to Gainesville at $7 per mile, an 822-mile run paying $4,450 for roughly $2,200 a day, Memphis to Dallas at $6,000 on 452 miles, and Shreveport to Oklahoma City at $9.90 per mile [MDlMmII7ZrY @ 00:11:55]. The rule underneath it all: the less you drive and the better the RPM, the better the profit. [Bobby Loads — MDlMmII7ZrY @ 00:14:26] [Bobby Loads — fwtKyVFD-8o @ 00:14:39] [Practitioner — 2vUXF3RIbqg @ 00:13:41]",
+            "The unit economics are built per day, not per mile alone. The dry van daily target is $1,600-$2,000 or more. It is earned by running short hops between good markets instead of big miles into crappy areas, with sample hits like Decatur to Indy at $1,900 and $4.75 per mile [2vUXF3RIbqg @ 00:05:20]. Flatbed runs on a weekly rhythm: short runs during the week, then a gross pad load for the weekend, aiming for close to $10K per week. The same plan consolidates LTL out of Chicago and avoids Northwest Arkansas [Gz22R2KL_e4 @ 00:14:20]. The flatbed playbook stays South and Midwest, uses 800-1,200-mile Friday runs east, and then eats one on Monday. Bobby Loads' own drivers posted $12,120 on 2,773 miles at $4.37 and $13,700 on 3,099 miles at $4.42 [2vUXF3RIbqg @ 00:10:14]. Jonesboro, Arkansas flatbed freight paid $3,200 for 395 miles and $4,600 for 640 miles. Other specific loads show what the targets look like in practice: Montgomery to Gainesville at $7 per mile, an 822-mile run paying $4,450 for roughly $2,200 a day, Memphis to Dallas at $6,000 on 452 miles, and Shreveport to Oklahoma City at $9.90 per mile [MDlMmII7ZrY @ 00:11:55]. The rule underneath it all: the less you drive and the better the RPM, the better the profit. [Bobby Loads — MDlMmII7ZrY @ 00:14:26] [Bobby Loads — fwtKyVFD-8o @ 00:14:39] [Bobby Loads — 2vUXF3RIbqg @ 00:13:41]",
             "The tool stack splits by job. Bobby Loads rates DAT best for dry van, reefer, flatbed, stepdeck, and Conestoga on volume and analytics, with a map similar to SONAR. Truckstop has the edge for double drops and RGNs but otherwise carries the same loads with weaker analytics [s-t9YGcOJ8U @ 00:00:37]. Contract Fortune calls DAT the McDonald's of posting. They prefer Truckstop's rate calculator, which lands within a couple hundred dollars, plus its national fuel averages. They recommend holding both memberships, noting DAT services ran about $300 against about $100 at Truckstop [ocF4fny2uH8 @ 00:08:23]. Trucking Made Successful runs the SONAR app plus Truckstop/FTR Intel because the daily register stopped showing new authorities [M0KZ3BZctSQ @ 00:00:15]. Bobby Loads pushes the DAT market-conditions package, priced at about $100 extra a month and pitched as worth 100 bucks on a single load. They pair it with DAT trend lines and RateView [ZSqNEq3Cx_g @ 00:00:10]. Load Hunter, a sponsored add-on, layers factoring credit scores, click-to-email and click-to-call templates, lane auto-email, a profit calculator, and broker reviews on top of the boards. Contract Fortune adds the clock on the broker side: brokers have 24-36 hours to cover freight, and that is the window a carrier negotiates inside."
           ],
           "table": {
@@ -5593,7 +5593,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "751206fc5c1a19ad"
+      "revision": "dc14820dd49cc220"
     },
     {
       "id": "Q9",
@@ -5607,7 +5607,7 @@
       "subtitle": "Reefer basics for new brokers, booking differences by trailer type, oversize/heavy-haul pay, container drayage from port pickup to empty return, intermodal lane bidding, and load-board search walkthroughs",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators working van, reefer, flatbed, heavy haul and drayage agree that dry van is the weakest seat and that margin sits in equipment and paperwork most operators avoid. Chief Carriers reports a 15-truck heavy-haul carrier near $8 million in revenue, almost double a regular flatbed operation. Reefer and flatbed are priced like van but booked off tighter checklists covering commodity, temperature, dimensions and securement. Load-board operators grade posts on true rate over all miles, deadhead and broker pay history, with Cole Fairbrook calling $2.35 a mile a loss. Drayage runs on SCAC, UIIA, TWIC, last free dates and empty returns, and one live intermodal bid landed at $1,450 on 600 round-trip miles plus accessorials. Disagreements cover what a SCAC costs and whether brokers strictly need one, LoadMatch's value, and whether to bid high or anchor to recent runs. [Dispatch Desk USA — w4fpPCLZG_I @ 00:07:18] [Chief Carriers — 7kg1eMOTev8 @ 00:06:08] [Practitioner — HTQaqqy_CPs @ 00:04:30]",
+      "executive_summary": "Operators working van, reefer, flatbed, heavy haul and drayage agree that dry van is the weakest seat and that margin sits in equipment and paperwork most operators avoid. Chief Carriers reports a 15-truck heavy-haul carrier near $8 million in revenue, almost double a regular flatbed operation. Reefer and flatbed are priced like van but booked off tighter checklists covering commodity, temperature, dimensions and securement. Load-board operators grade posts on true rate over all miles, deadhead and broker pay history, with Cole Fairbrook calling $2.35 a mile a loss. Drayage runs on SCAC, UIIA, TWIC, last free dates and empty returns, and one live intermodal bid landed at $1,450 on 600 round-trip miles plus accessorials. Disagreements cover what a SCAC costs and whether brokers strictly need one, LoadMatch's value, and whether to bid high or anchor to recent runs. [Dispatch Desk USA — w4fpPCLZG_I @ 00:07:18] [Chief Carriers — 7kg1eMOTev8 @ 00:06:08] [FreightBrokers — HTQaqqy_CPs @ 00:04:30]",
       "key_metrics": [
         {
           "label": "Heavy-haul carrier revenue on 15 trucks",
@@ -5868,7 +5868,7 @@
           "paragraphs": [
             "Load-board traps hit operators who read posted numbers at face value. Cole Fairbrook warns that brokers double- and triple-post loads, inflating apparent volume [bEWh0t-c_5o @ 00:03:05], spots a $15,000 post for 472 miles that is probably a typo for $1,500, and sets hard floors: $2.35 a mile is 'pretty much a loss,' the target has to be over the 250 mark, and Tampa at 1.88 means 'paying the broker' [bEWh0t-c_5o @ 00:20:05]. Real Trucking Money flags a $1.80 post on a $2.50-average lane as a cheap-broker signal, treats $1,200 for 700 miles as under $2 a mile, and says a post sitting six hours unbooked should raise questions [Xi2gMYEX18k @ 00:02:31]. The same channel ranks pay history over headline rate: three days to pay at $2.80 beats 45 days at $3.10, because 'cash flow keeps your truck moving.' Dispatch Desk USA warns that posting comments hide tarps, lumpers and appointments, that 'a posting you cannot run is not a load,' and that even Book It Now loads need an MC authority check on FMCSA SAFER first, plus a written rate confirmation and a hard rule to never pay anyone to book a load [w4fpPCLZG_I @ 00:03:35]. [Real Trucking Money — Xi2gMYEX18k @ 00:03:29] [Gx_gladG4ps @ 00:07:49]",
             "Drayage failures are measured in fees that do not exist in truckload. FreightBrokers lists delays at pickup, delivery or container return as the core cost difference from truckload freight [N1uEW-kxNvE @ 00:05:48]. Victor Mason describes a Los Angeles carrier ingating a container on the wrong booking; a dray out runs $500 to $4,000 and up to about $5,000, and because that box sat on top it cost about $700, which Mason deducted from the carrier's invoice [o2G4zRoNHt4 @ 00:07:39]. On CMA reefer boxes in NY/NJ, Mason quotes 3 free days, then $690 a day, then $895, then $1,040, reaching about $13,000 over 14 days, and recalls a customer paying about $30k a month in demurrage who shut that division down. Keisha at Drayage Academy opens with the three classic losses, false port trips, unpaid demurrage and returns to the wrong location, then hammers two rules: 'don't miss your LFD,' since the carrier is liable for a missed agreed pickup, and 'do not assume the empty container goes back to the same terminal where you picked it up' [fhPReUtDXkI @ 00:08:18]. Freightskills adds that holding a UIIA 'is not the only part,' and brokers who skip due diligence put themselves in danger [o6WTbGsyLqg @ 00:06:13]. [Victor Mason — o2G4zRoNHt4 @ 01:16:57] [o2G4zRoNHt4 @ 00:09:47] [Gx_gladG4ps @ 00:07:49]",
-            "Lane and equipment traps punish operators who chase headline rates. Cole Fairbrook's West Coast check found Ogden to Seattle posted at $2,000 against a $2,400 average with only seven loads, and a Portland-to-Denver round trip near $8,500 whose return option was a single load from an unapproved broker [bEWh0t-c_5o @ 00:42:32]; the same speaker warns that van freight hides catches like round trips, 17 drops and 48-hour drop trailers. Bobby Loads avoids California unless the load is something like 3,000 miles for $11K, calling it saturated with undercutting, and notes Southeast flatbed rates stay low because brokers price in the Florida-to-Georgia deadhead [jxL6kaRxoEo @ 00:03:43]. On open deck, Ennis at Never Stop Trucking warns that flatbed loads need frequent securement checks because falling cargo 'can kill someone' [K5sqFMIL3IQ @ 00:10:23]. Andrew Winkler at Chief Carriers lists the heavy-haul bottlenecks: pilot cars, routing, limited operating hours and no moving after dark, and relays that the hardest move the featured owner faced was not a heavy piece but a delicate fiberglass or carbon-fiber load on a stretch trailer [7kg1eMOTev8 @ 00:04:02]. That owner reached 15 trucks and about $8 million in revenue, which Winkler calls almost double what a regular flatbed carrier does. [Chief Carriers — 7kg1eMOTev8 @ 00:06:08] [Cole Fairbrook — bEWh0t-c_5o @ 00:28:15] [Practitioner — bEWh0t-c_5o @ 00:36:03]"
+            "Lane and equipment traps punish operators who chase headline rates. Cole Fairbrook's West Coast check found Ogden to Seattle posted at $2,000 against a $2,400 average with only seven loads, and a Portland-to-Denver round trip near $8,500 whose return option was a single load from an unapproved broker [bEWh0t-c_5o @ 00:42:32]; the same speaker warns that van freight hides catches like round trips, 17 drops and 48-hour drop trailers. Bobby Loads avoids California unless the load is something like 3,000 miles for $11K, calling it saturated with undercutting, and notes Southeast flatbed rates stay low because brokers price in the Florida-to-Georgia deadhead [jxL6kaRxoEo @ 00:03:43]. On open deck, Ennis at Never Stop Trucking warns that flatbed loads need frequent securement checks because falling cargo 'can kill someone' [K5sqFMIL3IQ @ 00:10:23]. Andrew Winkler at Chief Carriers lists the heavy-haul bottlenecks: pilot cars, routing, limited operating hours and no moving after dark, and relays that the hardest move the featured owner faced was not a heavy piece but a delicate fiberglass or carbon-fiber load on a stretch trailer [7kg1eMOTev8 @ 00:04:02]. That owner reached 15 trucks and about $8 million in revenue, which Winkler calls almost double what a regular flatbed carrier does. [Chief Carriers — 7kg1eMOTev8 @ 00:06:08] [Cole Fairbrook — bEWh0t-c_5o @ 00:28:15] [Cole Fairbrook — bEWh0t-c_5o @ 00:36:03]"
           ],
           "table": {
             "caption": "Firsthand traps with the dollar math practitioners attached to them [jxL6kaRxoEo @ 00:04:54]",
@@ -6258,7 +6258,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "70ab46b7822647d3"
+      "revision": "3b5fcff263113169"
     },
     {
       "id": "Q10",
@@ -6272,7 +6272,7 @@
       "subtitle": "Definitions and differences, carrier tactics for getting paid, broker obligations and policies, rate disputes, dispatcher responsibility, and how brokers profit from or lose on accessorials",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Carriers, dispatchers and brokers converge on one rule: if detention, layover and TONU terms are not in the rate confirmation or broker-carrier agreement before the truck rolls, the money is mostly gone. The street baseline is two free hours, then roughly $30-$75 per hour, with $50 cited most often by brokers. TONU clusters at $150-$200, and layover runs anywhere from $100 per night to $500 or more. Collection is a documentation game: timestamped arrival emails, warnings before free time expires, in/out times on the bill of lading, and invoices chased until paid. The fights are over who eats the cost when the shipper refuses. Some brokers pay from their own pocket, others pay only what the customer approves. The other split is whether brokers should pass accessorials through at cost or mark them up for margin. [Think Trucking — uHIZpxSLN-c @ 00:09:27] [A7rlv69JAj8 @ 00:05:06] [Q-HgB9nn1jI @ 00:03:01]",
+      "executive_summary": "Carriers, dispatchers and brokers converge on one rule: if detention, layover and TONU terms are not in the rate confirmation or broker-carrier agreement before the truck rolls, the money is mostly gone. The street baseline is two free hours, then roughly $30-$75 per hour, with $50 cited most often by brokers. TONU clusters at $150-$200, and layover runs anywhere from $100 per night to $500 or more. Collection is a documentation game: timestamped arrival emails, warnings before free time expires, in/out times on the bill of lading, and invoices chased until paid. The fights are over who eats the cost when the shipper refuses. Some brokers pay from their own pocket, others pay only what the customer approves. The other split is whether brokers should pass accessorials through at cost or mark them up for margin. [Think Trucking — uHIZpxSLN-c @ 00:09:27] [A7rlv69JAj8 @ 00:05:06] [Q-HgB9nn1jI @ 00:03:17]",
       "key_metrics": [
         {
           "label": "Industry-Standard Detention Policy",
@@ -6373,7 +6373,7 @@
           "heading": "2. Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "The street rate card is wide, and practitioners quote it to the dollar. The spread between low and high offers is where negotiation lives. Trucking Territory works with $30 for each extra hour past two, and $100 to $150 per night of layover when the broker is reasonable [Q-HgB9nn1jI @ 00:03:17]. Pauline Nabacwa reports the floor going lower: brokers offering $12, $15 or $20 an hour, or a flat $100, $150 or $200 for the whole wait. Pauline calls that cheap change against what the truck gives up [fpu1Fhdo9Vs @ 00:03:41]. Ernest at Never Stop Trucking adds the cap buried in many policies: a typical broker policy pays $50 an hour up to a $250 maximum, then flips to layover. Layover commonly lands at $200 to $250 a day, roughly $10 to $12 an hour once divided by 24. TONU is a flat $150 whether the driver deadheaded two miles or 200 [tvnlRLMXRJ4 @ 00:05:33]. Nate Cross at Freight 360 prices layover higher on the broker side, at around $500 depending on equipment. Nate sets TONU near $200 and extra stops at $50 to $100 each. Lumpers run roughly $75 up to $200, reimbursed against a receipt or advanced to the driver up front [A7rlv69JAj8 @ 00:05:06].",
-            "Collection runs on a timed email sequence, and Craig Bliss hands it out nearly word for word. On arrival, the carrier emails the broker something like: driver has arrived at the shipper as of 1300, detention will start at 1500 at $50 per hour, and a heads-up will follow before it starts [WU9uuEFffXU @ 00:02:33]. At about 90 minutes, a second email in the same chain notes the driver is still not loaded at 1430 and offers to help speed loading. At expiry, a third email says detention is now running. After loading, a final email carries total charges plus the bill of lading with in and out times. Think Trucking runs the same five-step drill. First, the clause goes on the rate con. Second, the carrier sends a timestamped written arrival notice rather than a phone call. Third comes a warning before free time ends. Fourth, in and out times go on the BOL, initialed by facility staff, with gate tickets and photos kept. Fifth, the invoice is chased until it lands on settlement [uHIZpxSLN-c @ 00:07:00]. Trucking Territory adds a field tactic: the two-hour call itself can push the broker to get the truck loaded faster to save money. If the next pickup is at risk, call that broker too and try to move the appointment to the next day [Q-HgB9nn1jI @ 00:04:47]. [Practitioner — 1Fdc8KYk8M0 @ 00:23:00]",
+            "Collection runs on a timed email sequence, and Craig Bliss hands it out nearly word for word. On arrival, the carrier emails the broker something like: driver has arrived at the shipper as of 1300, detention will start at 1500 at $50 per hour, and a heads-up will follow before it starts [WU9uuEFffXU @ 00:02:33]. At about 90 minutes, a second email in the same chain notes the driver is still not loaded at 1430 and offers to help speed loading. At expiry, a third email says detention is now running. After loading, a final email carries total charges plus the bill of lading with in and out times. Think Trucking runs the same five-step drill. First, the clause goes on the rate con. Second, the carrier sends a timestamped written arrival notice rather than a phone call. Third comes a warning before free time ends. Fourth, in and out times go on the BOL, initialed by facility staff, with gate tickets and photos kept. Fifth, the invoice is chased until it lands on settlement [uHIZpxSLN-c @ 00:07:00]. Trucking Territory adds a field tactic: the two-hour call itself can push the broker to get the truck loaded faster to save money. If the next pickup is at risk, call that broker too and try to move the appointment to the next day [Q-HgB9nn1jI @ 00:04:47]. [Freight Master Resources — 1Fdc8KYk8M0 @ 00:21:44]",
             "On the broker side, the mechanics turn on approval paperwork and, for some, margin. Brandon Scott emails the shipper the situation and the PO number, then gets the PO approved for detention. Brandon then issues the carrier a new rate confirmation showing the accumulated detention hours, so the final invoice includes it [V11p0IBJsTk @ 00:08:16]. Freight 360 does the same on TONU. The broker confirms what the customer typically pays on cancellation and invoices the customer the $200. The broker then cuts a fresh rate con to the driver for $200 and makes zero margin on the transaction [7sfi19fbIzU @ 00:02:52]. Brandon Manney teaches the opposite money play: ask every shipper its detention and layover rates during the sale, then pay the carrier less than collected. In Manney's example, a shipper pays $200 an hour for two hours, $400 total. The broker pays the carrier $100 an hour and keeps $200, or collects $500 on a layover and pays $400 or $300 [8Mhf3iqBflw @ 00:04:09]. Carriers can flip the paperwork too. Tim at Freight Master Resources has carriers draft their own detention and layover terms as a PDF and send them for signature through DocuSign or similar. That lets them negotiate from $75 an hour down to $40 or $50 instead of accepting $20 to $25 after three or four hours [1Fdc8KYk8M0 @ 00:07:39]."
           ],
           "table": {
@@ -6472,7 +6472,7 @@
           "paragraphs": [
             "The sharpest split is what happens when the shipper says no. ShipLeague's broker-side host is blunt: if you ask your customer for detention and the customer refuses, you still pay it, because the brokerage is the customer to the carrier and a shipper refusal is no excuse [OzmQFxT30NM @ 00:02:22]. Craig Bliss runs a brokerage the same way, paying carriers off the brokerage's own policy rather than the customer's, while admitting the common practice is to pay carriers only what the paying customer agreed to [WU9uuEFffXU @ 00:06:32]. Freightbrokerchic's guest Dexter takes the opposite line: as a carrier bills detention, the broker can only pay out what the customer has already authorized, and nobody reaches into their own pocket to lose money on a load [zvX7UreND4E @ 00:06:27]. Nate Cross at Freight 360 sits in the middle, carving out a messy zone where the customer refuses a TONU but the driver already rolled toward the pickup or turned down a good load, and the broker makes a judgment call to cover a small TONU out of pocket to protect a solid carrier relationship [7sfi19fbIzU @ 00:05:05]. For carriers, the payout depends on which of these three philosophies sits on the other end of the rate confirmation.",
             "Whether accessorials are a profit line or a pass-through is the second fault line. Brandon Manney teaches brokers to ask every shipper what it pays for detention and layover, then quote the carrier less: in the worked example the shipper pays $200 an hour, the carrier is told $100, and on two hours the broker banks $200 while the driver never learns the shipper's number [8Mhf3iqBflw @ 00:03:47]. Manney frames layover the same way, collecting $500 and paying the trucking company $400 or even $300 depending on what it will accept. Freight 360 teaches the reverse: detention is invoiced directly to the customer and passed directly through to the carrier, with no additional profit made by the broker [A7rlv69JAj8 @ 00:02:31]. On the Final Mile podcast the Freight 360 hosts went further, describing an agent whose customer approved a TONU the carrier never requested and who planned to keep it, and telling that agent flatly it was the carrier's money for wasted time [xe94bfEYHEU @ 00:11:49]. Think Trucking flags the same leakage on the carrier side: some carriers pass detention straight to company drivers, others keep it or pay less, so a driver should get the pass-through policy in writing before sitting at a dock where the carrier might collect $60 an hour and pay out $20 [uHIZpxSLN-c @ 00:07:49]. [A7rlv69JAj8 @ 00:04:05]",
-            "Even the headline numbers are contested between camps. ShipLeague calls $50 an hour after two hours free the industry standard [OzmQFxT30NM @ 00:03:56]. Never Stop Trucking says the two-hour window only works in the shipper's and broker's favor because most trucks load in 30 minutes to an hour and a half, and treats $50 an hour as the bare minimum for idling equipment, burning fuel and a stranded driver [tvnlRLMXRJ4 @ 00:03:38]. Pauline Nabacwa reports brokers offering $12, $15 or $20 an hour, or flat fees of $100 to $200, and calls it cheap change against the day lost. Layover bands swing wider still: Freightbrokerchic's guest pegs a customary $250 a day [zvX7UreND4E @ 00:04:50], Freight 360 says expect around $500 depending on equipment, and Brandon Manney says $500 to $1,000 or more. The TONU trigger splits as well. Never Stop Trucking says the common $150 is paid whether the driver deadheaded two miles or 200, but only once the truck physically reaches the pickup, not halfway there [tvnlRLMXRJ4 @ 00:07:56]. Freight 360 instead pays when the driver is actively working the load, including one already rolling toward the shipper an hour before pickup, and expects the customer to cover around $200. [fpu1Fhdo9Vs @ 00:03:41] [A7rlv69JAj8 @ 00:04:05] [uHIZpxSLN-c @ 00:01:25]"
+            "Even the headline numbers are contested between camps. ShipLeague calls $50 an hour after two hours free the industry standard [OzmQFxT30NM @ 00:03:56]. Never Stop Trucking says the two-hour window only works in the shipper's and broker's favor because most trucks load in 30 minutes to an hour and a half, and treats $50 an hour as the bare minimum for idling equipment, burning fuel and a stranded driver [tvnlRLMXRJ4 @ 00:03:38]. Pauline Nabacwa reports brokers offering $12, $15 or $20 an hour, or flat fees of $100 to $200, and calls it cheap change against the day lost. Layover bands swing wider still: Freightbrokerchic's guest pegs a customary $250 a day [zvX7UreND4E @ 00:04:50], Freight 360 says expect around $500 depending on equipment, and Brandon Manney says $500 to $1,000 or more. The TONU trigger splits as well. Never Stop Trucking says the common $150 is paid whether the driver deadheaded two miles or 200, but only once the truck physically reaches the pickup, not halfway there [tvnlRLMXRJ4 @ 00:07:56]. Freight 360 instead pays when the driver is actively working the load, including one already rolling toward the shipper an hour before pickup, and expects the customer to cover around $200. [fpu1Fhdo9Vs @ 00:03:41] [A7rlv69JAj8 @ 00:04:05] [tvnlRLMXRJ4 @ 00:03:18]"
           ],
           "table": {
             "caption": "Competing playbooks on detention, layover and TONU between brokers, carriers and dispatchers",
@@ -6907,7 +6907,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "1c6ded8c82a17d26"
+      "revision": "504e38fba8f08272"
     },
     {
       "id": "Q11",
@@ -7847,7 +7847,7 @@
           "paragraphs": [
             "Freight 360's stolen-load case is the clearest economics check on record. A broker moving a high-value, commonly excluded commodity bought a third-party all-risk policy that happened to include theft, the load was stolen, and the deductible was $25,000 [qTcDOmwZMjI @ 00:32:11]. The broker reached for the contingent policy to offset it, only to hit language requiring the broker to use its best endeavors to obtain proof of the carrier's cargo coverage, a subjective phrase the insurer can use to argue the broker never vetted the carrier because it bought outside cover [qTcDOmwZMjI @ 00:33:52]. Nate's correction: contingent covers theft only when the carrier's own policy also covers theft. Denials on the carrier side are just as technical. Ben from Freight 360 describes a reefer claim voided because an oil light came on and the driver did not reach one of five approved mechanics, and notes that recorded-line questions about vehicle service still do not hold up [FtL-2SOSFOU @ 00:04:07]. Adding reefer breakdown can bolt on 10 to 20 more exclusions, and MyFullCoverage warns that spoilage claims without temperature records get denied [x_fzUHiNELw @ 00:01:10]. The certificate itself hides the trap: a one- or two-page COI fronts a policy that probably runs around 60 pages.",
             "Cosmetic coverage is a recurring failure. When one Freight 360 customer demanded primary cargo or auto liability from a broker, the agent offered to list the owner's personal pickup truck on a primary policy that met the certificate and covered nothing the shipper actually needed [qTcDOmwZMjI @ 00:52:07]. A fully remote brokerage told to carry workers comp got the same treatment: real coverage was quoted around $25,000, so the agent charged $1,000 for an add-on whose binding language excludes everything. Palmer flags the internal version: a compliance policy you cannot actually execute becomes evidence against you, worse than having none [xQYjaYAvyms @ 00:06:28]. Overbuying limits backfires too. Palmer carried a $50 million umbrella at AFN after a truck accident case and dropped it after about a year, because plaintiffs' attorneys see big limits as 50 million reasons never to settle [xQYjaYAvyms @ 00:22:41]. On the ocean side, Cargolinked puts the cap in dollars: a $300,000 container lost overboard pays about $22,000, roughly 7 percent, and general average can demand 10 to 50 percent of CIF value as security with the final figure taking 2 to 5 years [rbmdGEpBKCI @ 00:02:04]. Insuring below CIF plus 10 percent gets claims cut in proportion.",
-            "Timing kills claims. Palmer, working alongside CargoNet, says victims who call three months later with no driver, no theft date and no location have near-zero recovery odds; the window is 24 to 48 hours before freight heads toward the port [xQYjaYAvyms @ 00:13:43]. The same practitioner lost Super Bowl TVs in 2006 after posting them on load boards, and now points out covert trackers that cost $750 then run about $15 [xQYjaYAvyms @ 00:26:34]. Palmer also ties premiums to loss frequency and severity, citing truckers whose rates jumped 51 percent or went from $13,000 to $28,000 per truck. Gaines warns that notating the bill of lading or phoning in missing pallets is not a claim; it takes formal written communication with a specified dollar amount [Ig6sI3O1a14 @ 00:06:19]. Quote Factory lists consignee errors that sink payouts: refusing or discarding damaged freight, missing the five-day window for concealed damage, and withholding the freight bill, which must be paid regardless [Ti9MeFBKijM @ 00:05:55]. Kingsley adds that calling in a recovery agent only after the shipping line rejects the claim can jeopardize it beyond repair. Freight 360's downstream cost is relationship damage: denied claims lose customers who then sit on unpaid invoices. [Practitioner — xQYjaYAvyms @ 00:01:56]"
+            "Timing kills claims. Palmer, working alongside CargoNet, says victims who call three months later with no driver, no theft date and no location have near-zero recovery odds; the window is 24 to 48 hours before freight heads toward the port [xQYjaYAvyms @ 00:13:43]. The same practitioner lost Super Bowl TVs in 2006 after posting them on load boards, and now points out covert trackers that cost $750 then run about $15 [xQYjaYAvyms @ 00:26:34]. Palmer also ties premiums to loss frequency and severity, citing truckers whose rates jumped 51 percent or went from $13,000 to $28,000 per truck. Gaines warns that notating the bill of lading or phoning in missing pallets is not a claim; it takes formal written communication with a specified dollar amount [Ig6sI3O1a14 @ 00:06:19]. Quote Factory lists consignee errors that sink payouts: refusing or discarding damaged freight, missing the five-day window for concealed damage, and withholding the freight bill, which must be paid regardless [Ti9MeFBKijM @ 00:05:55]. Kingsley adds that calling in a recovery agent only after the shipping line rejects the claim can jeopardize it beyond repair. Freight 360's downstream cost is relationship damage: denied claims lose customers who then sit on unpaid invoices. [CargoRex — xQYjaYAvyms @ 00:01:56]"
           ],
           "table": {
             "caption": "Firsthand traps, what went wrong, and the dollar consequence practitioners reported",
@@ -8237,11 +8237,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "1b3883423bfc652c"
+      "revision": "709f9c75b264064e"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 73499,
+  "total_word_count": 73474,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol025_freight_brokerage_corpus.json.",
-  "updated_at": "2026-11-26T23:39:56Z"
+  "updated_at": "2026-11-27T02:24:31Z"
 }

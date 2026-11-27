@@ -70,7 +70,7 @@ Closing mechanics run through marketplaces that put the price in writing and cha
    - Yogi then lists everywhere, re-pitches after about three months and liquidates unsold names [kickstartcommerce — gQJxEyrhqec @ 00:38:36].
 4. Close Inside Dan
    - Import every how-much reply as a Dan lead, state the price in writing, and offer installments or a 10% discount only to close.
-   - Verdea lets Dan support chase payment after agreement is reached, with some deals closing on one email [kickstartcommerce — 5UOGADHB0l0 @ 00:42:44]. [uIsWkqUglS4 @ 00:12:07]
+   - Verdea lets Dan support chase payment after agreement is reached, with some deals closing on one email [kickstartcommerce — 5UOGADHB0l0 @ 00:42:44]. [EA8QZJvkKP4 @ 00:06:21]
 
 > **INSIDER PRO-TIPS — Small Moves the Closers Swear By**
 > 

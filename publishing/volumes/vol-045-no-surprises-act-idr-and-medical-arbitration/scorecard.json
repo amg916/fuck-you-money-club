@@ -26,7 +26,7 @@
     "low": 91,
     "high": 97
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Jentry Harris — LNSPlo2_U3c @ 00:02:13]. [Practitioner — A7ARXTSHAk0 @ 00:07:03] [Practitioner — ASHyX7v13Eo @ 00:03:17] [Practitioner — Pqx2hpp_cLU @ 00:16:14] [Practitioner — 0BcGdvWG_UI @ 00:21:27] [Practitioner — 3HP5mg0UdCw @ 00:20:12] [Practitioner — rqdWr9ynZ_o @ 00:05:53]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [AGS Health — x0zeGvoXqsc @ 00:06:15]. [Collect Rx — Pqx2hpp_cLU @ 00:16:14] [Staffingly, Inc — ASHyX7v13Eo @ 00:03:17] [TopMedTalk — 0BcGdvWG_UI @ 00:21:27] [AarkNine Healthcare — 3HP5mg0UdCw @ 00:20:12] [AHealthcareZ - Healthcare Finance Explained — rqdWr9ynZ_o @ 00:05:53]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $110,000–$900,000 USD/yr (gross $110,000–$900,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 30–56% (30–56% on retained revenue).",

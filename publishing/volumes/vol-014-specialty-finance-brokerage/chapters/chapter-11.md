@@ -13,7 +13,7 @@ Brokers and lenders across the field agree that DSCR is the gatekeeper metric: d
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Five-Plus Unit DSCR Entry Box | 680 credit score, 25% minimum down, 6 months PITI reserves, 1.0 DSCR | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SEI Mortgage - Ryan Marks — OOFsomPO_Mc @ 00:02:05] |
-| Rent Gap Between Approval and Rejection | $11 per unit ($1,211 vs $1,200 a side; 1.19 vs 1.2 DSCR) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brandon Turner \| [Real Estate Investor — -W2ThDxeu-o @ 00:09:19] |
+| Rent Gap Between Approval and Rejection | $11 per unit ($1,211 vs $1,200 a side; 1.19 vs 1.2 DSCR) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brandon Turner \| Real Estate Investor — -W2ThDxeu-o @ 00:09:19] |
 | Debt Yield at Maturity: Paid vs Unpaid CMBS | 13.3% to 14.4% paid on schedule; sub-10% failed to pay off | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Academy For Commercial Lending — NHfs2vBPCys @ 00:03:06] |
 | Maximum Debt Service From NOI at 1.25x | $100,000 NOI / 1.25 = $80,000 annual ($6,667 monthly) maximum debt service | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Real Estate Finance Academy with Trevor Calton — 2cFIwSgUOQM @ 00:01:38] [2cFIwSgUOQM @ 00:04:47] |
 
@@ -30,7 +30,7 @@ Crossing from four units to five is where the consensus shifts the box. Ryan Mar
 | Consensus Point | What Practitioners Report | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
 | Property income fully replaces personal income verification | No job needed, no DTI test, the property itself is the qualifying income | Self-employed and loss-reporting investors qualify on rent coverage alone | [SEI Mortgage - Ryan Marks — OOFsomPO_Mc @ 00:04:12] |
-| Aggressive tax write-offs sink conventional bank approvals | Depreciation, cost segregation and bonus depreciation make returns show big losses | Route heavy write-off clients straight into DSCR programs before bank review | Brandon Turner \| [Real Estate Investor — -W2ThDxeu-o @ 00:05:36] |
+| Aggressive tax write-offs sink conventional bank approvals | Depreciation, cost segregation and bonus depreciation make returns show big losses | Route heavy write-off clients straight into DSCR programs before bank review | [Brandon Turner \| Real Estate Investor — -W2ThDxeu-o @ 00:05:36] |
 | Commercial lenders size loans with a cushion above 1.0 | Ratio usually sits around 1.25, sometimes 1.2 or 1.3 by market | Quote clients the lender's floor, never the bare break-even ratio | [Real Estate Finance Academy with Trevor Calton — 2cFIwSgUOQM @ 00:00:02] |
 | Break-even sits at 1.0 and 1.5 reads as strong | Below 1.0 operates at a loss; 1.5 or higher may earn better rates | Push clients toward 1.5 coverage when chasing pricing improvements on the loan | [REtipster — 7sx67OQUmsM @ 00:02:38] |
 | Five units and above is technically commercial financing territory | Roughly 680 credit, 25% down, six months reserves, higher rates and fees | Reprice the client's total cash needs before writing any five-plus offer | [SEI Mortgage - Ryan Marks — OOFsomPO_Mc @ 00:02:05] |
@@ -96,8 +96,8 @@ Pricing and exit structure draw the sharpest contrasts. Andrew Russell says DSCR
 | No-ratio loans on five-plus-unit commercial buildings | At 60 to 65% LTV the property need not cash flow at one | Five-plus must still debt cover; no ratio and extra down are off the table | [Eli the DSCR Pro — 6P1p0e_NBxs @ 00:04:29]; [SEI Mortgage - Ryan Marks — OOFsomPO_Mc @ 00:03:27] |
 | Purchase leverage and credit on commercial DSCR deals | Up to 80% LTV on five-to-20-unit and mixed-use purchases with gift funds allowed | 25% down minimum and 680 credit for five-plus, versus 600 on one-to-four | [Eli the DSCR Pro — 6P1p0e_NBxs @ 00:04:10]; [SEI Mortgage - Ryan Marks — OOFsomPO_Mc @ 00:02:05] |
 | Reserves required to close the DSCR loan | As little as three months reserves with 15% down on purchases | Six months PITI reserves, provable from 401k, brokerage or checking balances | [Jeff Trevarthen — O49frBQ6oe0 @ 00:03:52]; [SEI Mortgage - Ryan Marks — OOFsomPO_Mc @ 00:08:05] |
-| How heavily to weigh the prepayment penalty | Small penalty where nothing bad happens; shorter windows cost rate or closing costs | 3% on $240,000 is $7,200, so short holds belong in hard money | [I Am Andrew Russell — SExreBEJY5Q @ 00:04:16]; Brandon Turner \| [Real Estate Investor — -W2ThDxeu-o @ 00:13:00] |
-| Which rent number drives the coverage calculation | Middle of three appraisal rent comps plus 100% of existing leases in place | Appraiser's form 1007 market rent, not your lease or your pro forma | [SEI Mortgage - Ryan Marks — OOFsomPO_Mc @ 00:06:00]; Brandon Turner \| [Real Estate Investor — -W2ThDxeu-o @ 00:14:14] |
+| How heavily to weigh the prepayment penalty | Small penalty where nothing bad happens; shorter windows cost rate or closing costs | 3% on $240,000 is $7,200, so short holds belong in hard money | [I Am Andrew Russell — SExreBEJY5Q @ 00:04:16]; [Brandon Turner \| Real Estate Investor — -W2ThDxeu-o @ 00:13:00] |
+| Which rent number drives the coverage calculation | Middle of three appraisal rent comps plus 100% of existing leases in place | Appraiser's form 1007 market rent, not your lease or your pro forma | [SEI Mortgage - Ryan Marks — OOFsomPO_Mc @ 00:06:00]; [Brandon Turner \| Real Estate Investor — -W2ThDxeu-o @ 00:14:14] |
 | Whether DSCR and LTV alone are enough to screen a deal | LTV and DSCR are the primary metrics lenders use in most cases | Underwrite debt yield alongside DSCR; 8-9% multifamily, 11-13% special purpose | [Beyond Lenders — tlI9IYK5Dxg @ 00:00:20]; [Academy For Commercial Lending — NHfs2vBPCys @ 00:05:22] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
@@ -112,8 +112,8 @@ Structure traps finish the list. Ryan Marks' six-unit client took the interest-o
 
 | Trap | Firsthand Numbers | Operator Fix | Expert Source |
 | --- | --- | --- | --- |
-| Coverage misses the lender minimum by one hundredth | $2,400 rent over a $2,017 payment equals 1.19 against a 1.2 bar | Add about $2,700 down, buy the rate to 6.25, or get $1,211 a side | Brandon Turner \| [Real Estate Investor — -W2ThDxeu-o @ 00:09:19] |
-| Appraisal rent schedule cuts the deal on day 18 | Appraiser writes $1,100 market rent, coverage falls to 1.09, earnest money exposed | Pull rent comps before contract and run DSCR at both rents | Brandon Turner \| [Real Estate Investor — -W2ThDxeu-o @ 00:14:45] |
+| Coverage misses the lender minimum by one hundredth | $2,400 rent over a $2,017 payment equals 1.19 against a 1.2 bar | Add about $2,700 down, buy the rate to 6.25, or get $1,211 a side | [Brandon Turner \| Real Estate Investor — -W2ThDxeu-o @ 00:09:19] |
+| Appraisal rent schedule cuts the deal on day 18 | Appraiser writes $1,100 market rent, coverage falls to 1.09, earnest money exposed | Pull rent comps before contract and run DSCR at both rents | [Brandon Turner \| Real Estate Investor — -W2ThDxeu-o @ 00:14:45] |
 | Rate increase shrinks the maximum loan amount | A $6,667 payment cap supports $1,112,000 at 6% but $1 million at 7% | Model the loan at higher rates and shorter amortization before committing | [Real Estate Finance Academy with Trevor Calton — 2cFIwSgUOQM @ 00:04:47] |
 | Healthy DSCR hiding a weak debt yield at refinance | A 3.75% coupon cleared 1.35x DSCR with debt yield under 10% | Run debt yield from the start; clean payoffs carried 13.3-14.4% debt yields | [Academy For Commercial Lending — NHfs2vBPCys @ 00:04:37] |
 | Negative leverage dragging returns on a financed purchase | 8.19% loan constant over a 6.38% cap rate cut cash-on-cash to 3.68% | Pay less; a $5.5 million price lifted the cap rate to 8.71% | [Tactica RES — ZgYmvPS5gJY @ 00:07:09] |

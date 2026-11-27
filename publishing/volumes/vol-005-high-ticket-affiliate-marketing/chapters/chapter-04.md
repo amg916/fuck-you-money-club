@@ -13,7 +13,7 @@ SERPSUPPORT, James Oliver, and Chris Tzitzis describe the same shortcut: publish
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Forbes Advisor top-three keyword contraction | Around 10,400 to 3,300 in one month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Edward Sturm — NsptdY_L85A @ 00:03:21] |
-| Gymdesk citation opportunity | 230 citations; five prompts; six AI models | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CrowdReply \| [Rank in AI Answers — GCT2Tp-7xys @ 00:03:51] |
+| Gymdesk citation opportunity | 230 citations; five prompts; six AI models | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CrowdReply \| Rank in AI Answers — GCT2Tp-7xys @ 00:03:51] |
 | Reddit referral traffic reported by Spencer | Nearly 10,000 of 16,000 visitors | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Niche Pursuits Podcast — 846MuN1-tJw @ 00:25:58] |
 | iRunFar affiliate portfolio improvement | Organic traffic up 249%; revenue per buyer's guide up 140% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ahrefs — Sk8MAbD39Qw @ 00:02:41] |
 
@@ -30,7 +30,7 @@ The shared opportunity does not mean every hosted page receives the same treatme
 | Operating premise | Practitioner mechanics and boundary | Expert Source |
 | --- | --- | --- |
 | Borrow the host's established search credibility for the published page | SERPSUPPORT says the content provider brings the page while the host supplies credibility associated with its history, backlinks, and brand. | [SERPSUPPORT — xREoSqy-pj0 @ 00:01:03] |
-| Send visitors from the hosted article toward the affiliate offer | Oliver describes LinkedIn or Medium ranking the hosted content, receiving search traffic, and sending that traffic onward to the offer. | Traffic Cardinal EN — [Affiliate Press — caUORKmsfnU @ 00:08:37] |
+| Send visitors from the hosted article toward the affiliate offer | Oliver describes LinkedIn or Medium ranking the hosted content, receiving search traffic, and sending that traffic onward to the offer. | [Traffic Cardinal EN — Affiliate Press — caUORKmsfnU @ 00:08:37] |
 | Choose a platform already appearing for the actual search | The Agent Workshop searches first, identifies visible Reddit, YouTube, or LinkedIn pages, and proposes answering better on the same platform. | [The Agent Workshop — NPtudBqceS0 @ 00:03:29] |
 | Keep the discussion's visibility separate from the comment's visibility | Rankso says the thread is Google's displayed page; an individual contribution must still be relevant, visible, and helpful to readers. | [Rankso SEO — gGfsCEiyizs @ 00:00:33] |
 | Establish official website information before expanding external brand publishing | Affiliate Credo starts with an owned website, company information, homepage markup, and major social profiles connected back to that website. | [Affiliate Credo — d5gBmVpAghM @ 00:01:57] |
@@ -52,7 +52,7 @@ CrowdReply moves prospecting from Google's rankings to the pages AI models actua
 | Use the second publishing pass to link toward social posts | Nissen describes social-profile posting first and web-platform posting second, producing a tiered structure rather than only independent social updates. | [Jesper Nissen SEO — Lw3Y8hF75U8 @ 00:03:28] |
 | Build a multi-platform brand distribution list before publishing content | Affiliate Credo proposes fifty platform accounts and sells the weekly updated domain list through a $69 lifetime-access product. | [Affiliate Credo — d5gBmVpAghM @ 00:02:55] |
 | Separate search-oriented Reddit opportunities from merely recent community discussions | Rankso uses Top Ranked for search-query discoveries, then opens the native page and checks current unrestricted search visibility before drafting. | [Rankso SEO — gGfsCEiyizs @ 00:09:49] |
-| Find editorial placements by their observed AI citation frequency | CrowdReply tracks prompts daily, extracts cited sources, and approaches publishers about brand placements, link insertions, or inclusion in listicles. | CrowdReply \| [Rank in AI Answers — GCT2Tp-7xys @ 00:04:54] |
+| Find editorial placements by their observed AI citation frequency | CrowdReply tracks prompts daily, extracts cited sources, and approaches publishers about brand placements, link insertions, or inclusion in listicles. | [CrowdReply \| Rank in AI Answers — GCT2Tp-7xys @ 00:04:54] |
 | Investigate market saturation before paying for a borrowed-authority campaign | SEO Boardroom names placement expense, supporting links, and traffic pushes, then recommends researching region-specific keywords and weaker competing results. | [SEO Boardroom — L6ZLGvFvaT8 @ 00:06:16] |
 
 **SOP — Standard Operating Procedure**
@@ -93,7 +93,7 @@ The sharpest business disagreement concerns what deserves repeated investment. O
 | Whether discreet publisher partnerships would remain difficult to penalize | Tzitzis predicts partnerships will be harder to identify; Gabe later observes large publisher affiliate sections dropping without apparent manual actions. | [Chris Tzitzis — 2VEzLrILXug @ 00:11:26]; [Glenn Gabe — xnWWqklyf9s @ 00:00:36] |
 | Whether a manual penalty necessarily stops the underlying ranking mechanism | Sturm relays Float's subfolder-move rebound, then separately reports publisher deletion of the replacement pages and their subsequent loss of rankings. | [Edward Sturm — BKxRkkiogGw @ 00:05:45]; [Edward Sturm — BKxRkkiogGw @ 00:08:33] |
 | Whether European manual-action relief makes the market straightforward again | SEO Boardroom encourages regional experiments but retains algorithmic risk; Sturm emphasizes sections potentially losing inherited authority despite manual-action relief. | [SEO Boardroom — L6ZLGvFvaT8 @ 00:05:08]; [Edward Sturm — NsptdY_L85A @ 00:04:48] |
-| Whether short-lived rankings justify the repeated work of replacing pages | Oliver accepts brief rankings for recurring commissions in lucrative niches; Borisov describes repeated investment in temporary pages as a distracting treadmill. | Traffic Cardinal EN — [Affiliate Press — caUORKmsfnU @ 00:26:44]; [Alek Borisov — BF1KHGKUa78 @ 00:04:13] |
+| Whether short-lived rankings justify the repeated work of replacing pages | Oliver accepts brief rankings for recurring commissions in lucrative niches; Borisov describes repeated investment in temporary pages as a distracting treadmill. | [Traffic Cardinal EN — Affiliate Press — caUORKmsfnU @ 00:26:44]; [Alek Borisov — BF1KHGKUa78 @ 00:04:13] |
 | Whether Reddit promotion should conceal or explain the commercial relationship | Sturm describes companies using undisclosed brand ambassadors and no links; Rankso instructs product owners and affiliates to disclose relevant relationships. | [Edward Sturm — BKxRkkiogGw @ 00:17:08]; [Rankso SEO — gGfsCEiyizs @ 00:16:27] |
 | Whether owned affiliate growth needs more inventory or more attention | Powell focuses updates on important guides and cuts inventory; Goldie describes multiple smaller sites with fifty pages and regular backlink building. | [Ahrefs — Sk8MAbD39Qw @ 00:02:11]; [Julian Goldie SEO — hIETDrxi-7Q @ 00:17:18] |
 

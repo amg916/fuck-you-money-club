@@ -61,7 +61,7 @@
   "title": "SELF-FUNDED HEALTH, PBM & WORKERS' COMP ARBITRAGE",
   "subtitle": "Surplus Splits, Laser Counters, Captive Pools, PBM Spread Audits, Medicare-Plus Pricing, Broker Pay Disclosure, Gag-Clause Attestations, and Workers' Comp Mod and Lien Recovery",
   "chapter_count": 12,
-  "total_word_count": 75513,
+  "total_word_count": 75422,
   "expert_youtube_link_count": 214,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:57Z",
+  "updated_at": "2026-11-27T02:24:33Z",
   "provenance_verification": {
     "volume_id": "vol-040-self-funded-erisa-pbm-and-workers-comp-arbitrage",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "c7c72826aab41cd825e4150e1777f29e0dea9a0c6ce3a99c59a6b6a4cc3e86df",
-    "content_sha256": "123f8d45360c4fd101d15af6a5f680aae902c4cd7dc95236cee7805cfc88fc2a",
+    "content_sha256": "5d1a84afedb0f37649bba8042ec2bcaa8bdb0a1862efb2f587f4b5bfc9a715e2",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "c14a215daa5749ae2d619df93f619d5cd13edc1c4fbb401b92f04fd58f9711d1",
+    "claim_ledger_sha256": "b34b2edeab33f53ae196209a405a8cac7f01a1c16934b200ccd80e7d4d7635a5",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "wshiRRBh4Gs",
             "cited_sec": 249,
             "ceil_bound": 580,
-            "lexical_overlap": 26
+            "lexical_overlap": 26,
+            "supported_tokens": [
+              "000",
+              "120",
+              "560",
+              "back",
+              "been",
+              "chunk",
+              "could",
+              "credit"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "wshiRRBh4Gs",
             "cited_sec": 92,
             "ceil_bound": 580,
-            "lexical_overlap": 17
+            "lexical_overlap": 17,
+            "supported_tokens": [
+              "aetna",
+              "caremark",
+              "choose",
+              "cigna",
+              "cvs",
+              "else",
+              "express",
+              "got"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "XHSDGFk6y94",
             "cited_sec": 128,
             "ceil_bound": 203,
-            "lexical_overlap": 26
+            "lexical_overlap": 26,
+            "supported_tokens": [
+              "call",
+              "calle",
+              "called",
+              "carrier",
+              "carriere",
+              "carriers",
+              "employee",
+              "fill"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "VPeObJ32l7M",
             "cited_sec": 216,
             "ceil_bound": 284,
-            "lexical_overlap": 8
+            "lexical_overlap": 8,
+            "supported_tokens": [
+              "manageable",
+              "now",
+              "plan",
+              "someth",
+              "somethe",
+              "something",
+              "therefore",
+              "variable"
+            ]
           }
         ]
       },
@@ -174,7 +214,17 @@
             "video_id": "ExcUj28jzzc",
             "cited_sec": 227,
             "ceil_bound": 351,
-            "lexical_overlap": 25
+            "lexical_overlap": 25,
+            "supported_tokens": [
+              "actually",
+              "anywhere",
+              "back",
+              "cash",
+              "company",
+              "contract",
+              "depend",
+              "depende"
+            ]
           }
         ]
       }

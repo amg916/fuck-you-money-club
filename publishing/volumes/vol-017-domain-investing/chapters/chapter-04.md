@@ -15,7 +15,7 @@ Aged-domain operators agree on one gate: domain scores mislead, and page-level a
 | Free Backlink List Live Pass Rate | 31% (15 of 49 entries passed all six checks; 44 of 49 passed DR) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SearchGAPMethod — UXycltw74Bw @ 00:05:05] |
 | Referring Domain Spike Red Flag | 1,900 to 4,000 referring domains in roughly 9-10 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Frey Chu — mHkLfhpVYqc @ 00:09:08] |
 | Cross-Tool Backlink Count Spread | 14.9K (SE Ranking) to 65.62K (SEO Review Tools), roughly a 4x multiplier | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Edvido — XjoQwN4FcDU @ 00:01:32] |
-| Purchased Backlinks Still Live | 54% of 650 rechecked backlinks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ajit Sahane \| [AI SEO, Backlinks & Websites — 4HSXReKgl4o @ 00:00:40] |
+| Purchased Backlinks Still Live | 54% of 650 rechecked backlinks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ajit Sahane \| AI SEO, Backlinks & Websites — 4HSXReKgl4o @ 00:00:40] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -32,7 +32,7 @@ Topical continuity is the third consensus pillar. Abbas Ravji lays out how Googl
 | Domain score versus the actual linking page | Ignore headline DR and inspect the exact page where the link sits | Pass only when that specific page is indexed, followed, and genuinely used | [SearchGAPMethod — UXycltw74Bw @ 00:01:33] |
 | Page-level traffic on the strongest referring links | Open Best links in Ahrefs and sort the list by page traffic | Zero-traffic referring pages are shell backlinks and count as a red flag | [Frey Chu — mHkLfhpVYqc @ 00:06:21] |
 | Existence of any archive index for the domain | Look up the domain on Archive.org before placing any auction bid | No archive index at all means the domain is never bought | [Affiliate Credo — S8e33kDoWhQ @ 00:03:54] |
-| Scan gaps hiding redirects in the Wayback calendar | Open captures from the gap years and look for green redirect markers | A redirect to an unrelated or spammy domain kills the purchase outright | Shawna Newman (Skipblast) ([wkwOl5VePMM @ 00:01:41]) |
+| Scan gaps hiding redirects in the Wayback calendar | Open captures from the gap years and look for green redirect markers | A redirect to an unrelated or spammy domain kills the purchase outright | [Shawna Newman (Skipblast) — wkwOl5VePMM @ 00:01:41] |
 | Spam anchors in the dropped domain's backlink profile | Read the anchor text of the backlinks before building anything on it | Casino, pharma, or foreign-language spam anchors mean walk away immediately | [SERPSUPPORT — _rpmkLdcJvc @ 00:04:42] |
 | Topic match between old anchors and planned content | Compare historical anchors and rankings against the new site's content and outbound anchors | A topic switch tells Google the historical data is no longer reliable | [Abbas Ravji — gtVEsaXqXHo @ 00:04:40] |
 | Link velocity and sudden bursts of new backlinks | Check new backlinks per day and grouped similar links in Ahrefs | 305 automated spam backlinks in one day is obviously unnatural and gets disavowed | [Craig Campbell SEO — v_e7GOstIuc @ 00:04:11] |
@@ -96,7 +96,7 @@ Practitioners also disagree on which number to trust and who should be bidding a
 | How far to trust a toxicity score | Treat authority score 2 with toxicity 79 out of 100 as a removal trigger | Use Semrush toxicity only as a guide because it flags money-term anchors too | [MMX — oSf_C1HUEVA @ 00:01:01]; [Craig Campbell SEO — v_e7GOstIuc @ 00:01:36] |
 | Content on a rebuilt expired domain | Restore archive.org content page for page so Google sees no topic or anchor mismatch | Rewrite the entire page carrying your link because rewritten pages passed more juice | [Abbas Ravji — gtVEsaXqXHo @ 00:06:21]; [theseogeek — 13GEx8eLqzo @ 00:03:48] |
 | Whether to rebuild or redirect at all | Rebuild into a network and link out through on-topic buffer sites to the money site | Skip rebuilds after the March 2024 expired domain abuse policy and mine broken links for outreach | [Abbas Ravji — gtVEsaXqXHo @ 00:07:05]; [SERPSUPPORT — _rpmkLdcJvc @ 00:03:24] |
-| Redirects showing in the domain history | Ignore 302s as temporary but avoid domains sitting in 301s during their final year | Treat any redirect inside a Wayback scan gap as enough to walk away from the domain | [Affiliate Credo — S8e33kDoWhQ @ 00:04:00]; Shawna Newman (Skipblast) ([wkwOl5VePMM @ 00:02:58]) |
+| Redirects showing in the domain history | Ignore 302s as temporary but avoid domains sitting in 301s during their final year | Treat any redirect inside a Wayback scan gap as enough to walk away from the domain | [Affiliate Credo — S8e33kDoWhQ @ 00:04:00]; [Shawna Newman (Skipblast) — wkwOl5VePMM @ 00:02:58] |
 | Domains that dropped and were re-registered | Treat old Wayback with new Whois as a reborn mixed bag needing extra research | Prefer freshly dropped domains because they still look original and Google loves them | [Expired Domains — 5nQIZvvcgfY @ 00:02:30]; [Affiliate Credo — S8e33kDoWhQ @ 00:04:18] |
 | Who should be buying expired domains | Beginners should build the project fresh instead of waiting on the perfect drop | Experienced operators entering finance, legal or healthcare can justify the slow vetting work | [Frey Chu — mHkLfhpVYqc @ 00:00:51] |
 
@@ -116,9 +116,9 @@ Economics checks kill most deals before the bid. Frey Chu took magpress.com, bid
 | Empty results from a combined query | One long OR query for profile pages returned nothing across all 49 domains | Run one URL pattern per query because the search API fails on long OR chains | [SearchGAPMethod — UXycltw74Bw @ 00:07:47] |
 | Judging a platform from one profile | On Zomato two profiles carried followed website links while a third was nofollow | Sample three user pages before any verdict and record exactly which three you read | [SearchGAPMethod — UXycltw74Bw @ 00:07:31] |
 | Links that look followed but are cancelled | Profile links carried no rel attribute yet the page head said robots nofollow | Read the robots meta tag and pass only when missing or set to index follow | [SearchGAPMethod — UXycltw74Bw @ 00:03:39] |
-| Missing a redirect hidden in a scan gap | A student saw nothing odd while 2019 to 2021 scans showed green redirect days | Open the gap years, follow the redirect target, and walk if it points somewhere spammy | Shawna Newman (Skipblast) ([wkwOl5VePMM @ 00:01:08]) |
+| Missing a redirect hidden in a scan gap | A student saw nothing odd while 2019 to 2021 scans showed green redirect days | Open the gap years, follow the redirect target, and walk if it points somewhere spammy | [Shawna Newman (Skipblast) — wkwOl5VePMM @ 00:01:08] |
 | Restoring the wrong version of the site | A from-only timestamp downloaded later payday spam pages alongside the original Ruby site | Pin both from and to timestamps and preview snapshots with the list flag first | [Abbas Ravji — gtVEsaXqXHo @ 00:15:36] |
-| Paying for link reports nobody verified | Only 54 percent of 650 rechecked backlinks from Search Console were still live | Crawl every linking URL for live status, rel type, robots, canonical and indexability | Ajit Sahane \| [AI SEO, Backlinks & Websites — 4HSXReKgl4o @ 00:00:40] |
+| Paying for link reports nobody verified | Only 54 percent of 650 rechecked backlinks from Search Console were still live | Crawl every linking URL for live status, rel type, robots, canonical and indexability | [Ajit Sahane \| AI SEO, Backlinks & Websites — 4HSXReKgl4o @ 00:00:40] |
 
 > **OPERATOR GATE — Kill Rules Before You Bid**
 > 

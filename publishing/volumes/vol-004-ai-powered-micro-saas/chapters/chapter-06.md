@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-TechFuelAI, TK Kader, and Nomad Life Success converge on narrow problems, early payments, and customer feedback before expansive builds. Costoday and Business Mechanics put retention, acquisition payback, and usage costs underneath the recurring-revenue pitch. Credit practitioners describe direct AWS Founders applications, provider-linked Portfolio applications, Google tiers, Azure milestones, and Claude access through Bedrock. Their numbers and routes differ: AWS Portfolio ceilings range from $100,000 to $200,000, while Google's headline AI package differs sharply from its $2,000 start tier. Growthgrid describes additional-credit negotiations using spend and growth evidence. Harshith Vaddiparthy reports substantial credits alongside cash-flow pressure; Nomad Life Success reports a smaller $290 monthly result with fewer service hours. Launch execution ranges from hands-on outcome delivery to a tightly bounded, single-feature subscription. [Nomad Life Success — n4dQygORrz0 @ 00:05:45] [aOKH0EoSCCc @ 00:10:16]
+TechFuelAI, TK Kader, and Nomad Life Success converge on narrow problems, early payments, and customer feedback before expansive builds. Costoday and Business Mechanics put retention, acquisition payback, and usage costs underneath the recurring-revenue pitch. Credit practitioners describe direct AWS Founders applications, provider-linked Portfolio applications, Google tiers, Azure milestones, and Claude access through Bedrock. Their numbers and routes differ: AWS Portfolio ceilings range from $100,000 to $200,000, while Google's headline AI package differs sharply from its $2,000 start tier. Growthgrid describes additional-credit negotiations using spend and growth evidence. Harshith Vaddiparthy reports substantial credits alongside cash-flow pressure; Nomad Life Success reports a smaller $290 monthly result with fewer service hours. Launch execution ranges from hands-on outcome delivery to a tightly bounded, single-feature subscription. [Nomad Life Success — n4dQygORrz0 @ 00:05:45] [VmuCPx8GGTU @ 00:04:27]
 
 ### Key Metrics
 
@@ -14,7 +14,7 @@ TechFuelAI, TK Kader, and Nomad Life Success converge on narrow problems, early 
 | --- | --- | --- | --- |
 | Lean hosting example | $50/month hosting; $200/month revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TechFuelAI — 9Rig_F79rWo @ 00:02:20] |
 | Direct and provider-linked AWS packages | $1,000 Founders start; up to $200,000 Portfolio | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [XRaise — 8WJ85SV0c0U @ 00:00:55] |
-| Additional-credit reseller spend signal | $3,000/month or above | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Neta Arbel \| [Growthgrid — UEllU5g4QdQ @ 00:02:43] |
+| Additional-credit reseller spend signal | $3,000/month or above | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Neta Arbel \| Growthgrid — UEllU5g4QdQ @ 00:02:43] |
 | Content-brief subscription outcome | 10 subscribers; $290/month; 30 to 6 hands-on hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nomad Life Success — n4dQygORrz0 @ 00:05:45] |
 
 ## The Practitioner Consensus
@@ -113,7 +113,7 @@ Low maintenance requires deliberate support design, and the speakers do not all 
 | Credits can expire unused or run out before revenue supports the workload. | InnMind reports unused Azure balances and a Google allocation consumed at roughly $30,000 monthly. | [InnMind — a3Sjk-St_ng @ 00:05:41] |
 | An unconfirmed provider relationship can cause an AWS Portfolio application to fail. | XRaise directs declined applicants back to their provider and emphasizes matching company details. | [XRaise — 8WJ85SV0c0U @ 00:02:39] |
 | A budget alert can notify the founder without automatically stopping cloud consumption. | Trapture distinguishes alerts-only budgets from spending controls and warns about usage-driven surprise bills. | [Trapture Explains — VmuCPx8GGTU @ 00:07:01] |
-| Cloud migration for another allocation can delay delivery and consume remaining runway. | Growthgrid recommends exploring existing-provider discounts and funded optimization before considering a provider switch. | Neta Arbel \| [Growthgrid — UEllU5g4QdQ @ 00:06:18] |
+| Cloud migration for another allocation can delay delivery and consume remaining runway. | Growthgrid recommends exploring existing-provider discounts and funded optimization before considering a provider switch. | [Neta Arbel \| Growthgrid — UEllU5g4QdQ @ 00:06:18] |
 | Cheap subscriptions still create onboarding, support, and renewal work for the operator. | Business Mechanics describes support deterioration increasing churn when low-priced customer volume expands. | [Business Mechanics — Ju9H1oq7CM8 @ 00:10:06] |
 
 > **OPERATOR GATE — Practitioner checks before expanding workload or customer acquisition**

@@ -51,7 +51,7 @@ Run discovery, promotion, and payment management as separate pieces of work. Khr
 | Inspect the selected offer before submitting its individual application. | Pipedrive is shown offering 20% of revenue for the first twelve months. | [Kris the Entrepreneur — C-RMQqTVMOE @ 00:02:52] |
 | Treat the Webflow example as a program-specific revenue-share offer. | A1 Republic reads 50% commission for twelve months per new referred customer. | [A1 Republic — _i_IWLtQFGM @ 00:03:31] |
 | Create a destination-specific link for content about changing voices. | Select the ElevenLabs voice changer landing page when creating the custom link. | [AI Affiliator — zDC4zO_iL1A @ 00:00:56] |
-| Retrieve the particular Impact asset needed for the promotion. | Open Content and Assets, choose the partner, then copy its tracking link. | subscribe if i helped you :) ([rKrC1mctap4 @ 00:04:55]) |
+| Retrieve the particular Impact asset needed for the promotion. | Open Content and Assets, choose the partner, then copy its tracking link. | [subscribe if i helped you :) — rKrC1mctap4 @ 00:04:55] |
 | Read Crowdfire's advertised earnings alongside its stated payment schedule. | Mr. Money describes up to $420 through 35% of first-year customer payments. | [Mr. Money — v0C2IXH1NzQ @ 00:02:36] |
 | Connect a withdrawal method before trying to receive commissions. | Drew shows direct deposit, PayPal, or Stripe in the withdrawal setup. | [Drew Tutorial — fPXIdQyUtwQ @ 00:01:25] |
 | Distinguish the withdrawal request from the expected bank arrival. | Khris reads two to five business days after choosing Withdraw Funds. | [Khris Steven — -C4gk3OAfmk @ 00:13:32] |

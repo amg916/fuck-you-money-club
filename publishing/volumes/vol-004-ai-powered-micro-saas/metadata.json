@@ -61,7 +61,7 @@
   "title": "AI-POWERED MICRO SAAS",
   "subtitle": "Find Paid Pain, Build Narrow AI Tools, Secure Access, Meter Usage, and Keep Customers",
   "chapter_count": 12,
-  "total_word_count": 68614,
+  "total_word_count": 68588,
   "expert_youtube_link_count": 192,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:54Z",
+  "updated_at": "2026-11-27T02:24:28Z",
   "provenance_verification": {
     "volume_id": "vol-004-ai-powered-micro-saas",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "79028699a609bbd36212ce172705e3730fc8fc78a0d58ae29d0c353c3ddf2e99",
-    "content_sha256": "b13ab52b2c457f4eb9e3497995a15921da61a84c7174fe0263e1ca8ef3e51f50",
+    "content_sha256": "4a30fad4e86f27fadcdda5f6d29b7ef1677fce1d7a62f6ea55625a310593aac5",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "2172ccae1bd8cbe2da5c84299de1c9671a040ad2f06ad6bf05a32a82d0374532",
+    "claim_ledger_sha256": "faba6bc1e81ea1bfd1e61a145b5ee0b3e288f8356242b715fcc92246bea74312",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "9T1yWEq5kP0",
             "cited_sec": 792,
             "ceil_bound": 1540,
-            "lexical_overlap": 11
+            "lexical_overlap": 11,
+            "supported_tokens": [
+              "document",
+              "going",
+              "judgment",
+              "mechanical",
+              "precisely",
+              "separate",
+              "step",
+              "task"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "7MpAQeeep-U",
             "cited_sec": 268,
             "ceil_bound": 756,
-            "lexical_overlap": 17
+            "lexical_overlap": 17,
+            "supported_tokens": [
+              "around",
+              "build",
+              "builde",
+              "builds",
+              "choose",
+              "content",
+              "doesn",
+              "figure"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "Nnpz1wsTjBI",
             "cited_sec": 490,
             "ceil_bound": 711,
-            "lexical_overlap": 21
+            "lexical_overlap": 21,
+            "supported_tokens": [
+              "competitor",
+              "competitore",
+              "competitors",
+              "discord",
+              "join",
+              "joine",
+              "joined",
+              "look"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "_KaFS4Dxs5k",
             "cited_sec": 189,
             "ceil_bound": 635,
-            "lexical_overlap": 16
+            "lexical_overlap": 16,
+            "supported_tokens": [
+              "alternative",
+              "keyword",
+              "keyworde",
+              "keywords",
+              "like",
+              "look",
+              "platform",
+              "platforme"
+            ]
           }
         ]
       },
@@ -174,7 +214,17 @@
             "video_id": "8lmA9UgwNQs",
             "cited_sec": 142,
             "ceil_bound": 271,
-            "lexical_overlap": 12
+            "lexical_overlap": 12,
+            "supported_tokens": [
+              "anyth",
+              "anythe",
+              "anything",
+              "before",
+              "build",
+              "come",
+              "customer",
+              "customere"
+            ]
           }
         ]
       }

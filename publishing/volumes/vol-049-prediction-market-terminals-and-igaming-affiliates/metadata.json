@@ -61,7 +61,7 @@
   "title": "REGULATED PREDICTION-MARKET TERMINALS & LICENSED IGAMING AFFILIATES",
   "subtitle": "Cache the catalog, normalize Kalshi and Polymarket, gate every cross-venue pair on equivalence and book depth, make markets where retail buys longshots, read the rules before the first order, and run every affiliate deal through NGR math, FTD-first traffic and registration checks",
   "chapter_count": 12,
-  "total_word_count": 73589,
+  "total_word_count": 73503,
   "expert_youtube_link_count": 213,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:58Z",
+  "updated_at": "2026-11-27T02:24:35Z",
   "provenance_verification": {
     "volume_id": "vol-049-prediction-market-terminals-and-igaming-affiliates",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "67f39c12a3a069bbfcf430a8b0a4704b24434eb4692f7e3859ecaae222f267f5",
-    "content_sha256": "b1fa97b8e1dc6562432237ce3dcb24c77ce546f9204aeaead68d9dff7ea21ff3",
+    "content_sha256": "15ddb301c0d6ddd6871a89e6422f0409da2db17b371335522c59fa28da1b8d38",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "57208506e64fe16632318bc5d517a8a52b7a65bb4abbbdcd9757f0afda482559",
+    "claim_ledger_sha256": "201690e992bd7ae9b56c2f1c53f450bac578f4a64c4e2f61b47ff8239673920f",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "HtGMBJ7ynjs",
             "cited_sec": 277,
             "ceil_bound": 417,
-            "lexical_overlap": 24
+            "lexical_overlap": 24,
+            "supported_tokens": [
+              "equivalent",
+              "group",
+              "groupe",
+              "groups",
+              "lett",
+              "lette",
+              "letting",
+              "list"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "E2mgWN4ReqQ",
             "cited_sec": 594,
             "ceil_bound": 1079,
-            "lexical_overlap": 23
+            "lexical_overlap": 23,
+            "supported_tokens": [
+              "add",
+              "allow",
+              "allowe",
+              "allows",
+              "basically",
+              "cache",
+              "create",
+              "efficiently"
+            ]
           }
         ]
       },
@@ -146,7 +166,16 @@
             "video_id": "yYjo1lzNoGI",
             "cited_sec": 805,
             "ceil_bound": 1150,
-            "lexical_overlap": 7
+            "lexical_overlap": 7,
+            "supported_tokens": [
+              "don",
+              "exist",
+              "kalshi",
+              "market",
+              "order",
+              "ordere",
+              "orders"
+            ]
           }
         ]
       },
@@ -160,7 +189,17 @@
             "video_id": "yYjo1lzNoGI",
             "cited_sec": 695,
             "ceil_bound": 1150,
-            "lexical_overlap": 9
+            "lexical_overlap": 9,
+            "supported_tokens": [
+              "code",
+              "exterior",
+              "file",
+              "keys",
+              "never",
+              "separat",
+              "separate",
+              "separated"
+            ]
           }
         ]
       },
@@ -174,7 +213,17 @@
             "video_id": "AoLKXHhSRtM",
             "cited_sec": 66,
             "ceil_bound": 455,
-            "lexical_overlap": 21
+            "lexical_overlap": 21,
+            "supported_tokens": [
+              "actual",
+              "add",
+              "bot",
+              "build",
+              "builde",
+              "building",
+              "cheap",
+              "copy"
+            ]
           }
         ]
       }

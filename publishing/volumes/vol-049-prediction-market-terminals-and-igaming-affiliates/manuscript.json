@@ -716,7 +716,7 @@
                 "Who actually holds the edge between humans and the AI",
                 "AI as force multiplier: a trader scheduler built with Claude in one day",
                 "Humans own resolution nuance; counter-trading the losing LLM arena may pay off",
-                "[Inside Prediction Markets — gOWvAiqg_qw @ 00:18:27]; Three Markets – [The Prediction Market Podcast — iL5j83SC_fg @ 00:05:12]"
+                "[Inside Prediction Markets — gOWvAiqg_qw @ 00:18:27]; [Three Markets – The Prediction Market Podcast — iL5j83SC_fg @ 00:05:12]"
               ],
               [
                 "How much weight to give visible whale and tape flow",
@@ -1112,7 +1112,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "cf651ccdf2781948"
+      "revision": "af63df5a2266be98"
     },
     {
       "id": "Q2",
@@ -1854,7 +1854,7 @@
                 "Most markets resolve NO over time",
                 "Only 22% of markets resolve YES; 90/10 markets tend to drift to 95/5",
                 "Enter NO early in lopsided markets before the drift completes",
-                "Three Markets – [The Prediction Market Podcast — DvHXWcq2iWc @ 00:02:17]"
+                "[Three Markets – The Prediction Market Podcast — DvHXWcq2iWc @ 00:02:17]"
               ],
               [
                 "Makers beat takers on every venue",
@@ -1895,7 +1895,7 @@
           "paragraphs": [
             "Clay's first-touchdown playbook is the most granular manual workflow on the desk. Quote the top 10 players, price the team without the ball at the pregame line minus about 4 cents for roughly 5% ROI per player, refill in 900-contract lots, and before each snap drop the team with the ball to 1 cent before repricing after the play [tM5MKtoBoZ0 @ 00:14:55]. The take runs about $3K per primetime game, net negative in only two or three games a year, but Clay got courtsided at 4,000 contracts and 95 cents and now says that edge is dead [tM5MKtoBoZ0 @ 00:18:24]. The live focus has shifted to end-of-game football, the highest-ROI window because people have no idea what they're doing, plus hockey, tennis, soccer and Chinese basketball. Clay listens to referee audio rather than trusting sportsbook data feeds. Liquidity has transformed underneath all of it: early Kalshi college football spreads were 3-4 cents wide, and now roughly $70K sits at a 1-cent spread [tM5MKtoBoZ0 @ 00:10:42]. Novig goes further, with Henry and Chris pointing to 300-500K-contract walls quoted a penny wide with no fees [ZmMVHubZpns @ 00:06:04]. Clay pegs fair margins at 2-4% live and 1-2% pregame, and says landing in a 5% range is quite profitable.",
             "Steven's RFQ operation shows how fast quoting edges compress. RFQ started at the end of May, the World Cup made June and July easy, and from August competitors began offering 0.1% hold, pushing the focus to latency and combo quoting [ieRL4BXtMGA @ 00:08:22]. Pricing is about 80% top down, and some NFL markets carry 40-plus makers, so being five milliseconds behind means getting nothing [ieRL4BXtMGA @ 00:22:05]. Steven expects proprietary pricing to matter within three to four months, because low-hold SGP quotes suggest rivals originate their own numbers. The build is one developer working with Steven for nine months, because Steven's own builds were garbage, with developers originally sourced through coaching calls. Michael Hoffman, head of engineering on the Inside Prediction Markets trading team, came from StoneX FIX connectivity into about 100 exchanges, hires for distributed systems and messaging-bus skills, and discounts big-tech candidates [4UVkZUKEmPI @ 00:35:53]. Clay runs the opposite stack: no models, intuition only, and no appetite for troubleshooting, which makes tooling cost a real line item. Multi-venue order-book software runs about $0.02 per contract, tiered, which on Clay's roughly $5M a month of volume would cost more than $10K [tM5MKtoBoZ0 @ 00:25:32]. Hoffman stays black boxed from pricing entirely, walling engineering off from the trading book. [InGenius by Veritasium — CTUqmUHvd2Y @ 00:22:13] [ieRL4BXtMGA @ 00:06:55]",
-            "The contract math is simple. Event contracts pay $1 or $0, so YES at 67 cents plus NO at 33 cents equals a dollar, and InGenius by Veritasium's spread-capture template is to model 67% fair value, bid YES at 65 cents and NO at 31 cents, pay 96 cents and lock 4 cents, with the risk that only one side fills [CTUqmUHvd2Y @ 00:23:49]. The same team flags multi-outcome arbitrage, buying all YES for under $1 or all NO for under $2 in a three-outcome market, and notes the top 0.1% average more than 2,300 trades a day against a median of 78. On the taker side, Troy Cooks prices a 60-cent contract as returning 40 cents of profit and says OddsJam's Prediction Traders Tool, running the Sniper 2.0 model at a $250 average bet and about 10 bets a day, is pitched at +$5,000 over 30 days via copy trading [zMU9NWt0gdE @ 00:04:45]. For vetting traders, the Inside Prediction Markets team uses a distribution-based CLV band, checks sizing against optimal Kelly, and demands live results inside their own system rather than backtests [xM4qzY2FKFw @ 00:29:10]. Tax mechanics matter too: SharpMoney's Gary Conler notes Kalshi's terms call its contracts 1256 contracts, which would make profits capital gains outside the 90% loss rule [O3v0_n4fZLQ @ 00:22:29]. [DvHXWcq2iWc @ 00:04:39] [vT0qMNgOkxo @ 00:12:34]"
+            "The contract math is simple. Event contracts pay $1 or $0, so YES at 67 cents plus NO at 33 cents equals a dollar, and InGenius by Veritasium's spread-capture template is to model 67% fair value, bid YES at 65 cents and NO at 31 cents, pay 96 cents and lock 4 cents, with the risk that only one side fills [CTUqmUHvd2Y @ 00:23:49]. The same team flags multi-outcome arbitrage, buying all YES for under $1 or all NO for under $2 in a three-outcome market, and notes the top 0.1% average more than 2,300 trades a day against a median of 78. On the taker side, Troy Cooks prices a 60-cent contract as returning 40 cents of profit and says OddsJam's Prediction Traders Tool, running the Sniper 2.0 model at a $250 average bet and about 10 bets a day, is pitched at +$5,000 over 30 days via copy trading [zMU9NWt0gdE @ 00:04:45]. For vetting traders, the Inside Prediction Markets team uses a distribution-based CLV band, checks sizing against optimal Kelly, and demands live results inside their own system rather than backtests [xM4qzY2FKFw @ 00:29:10]. Tax mechanics matter too: SharpMoney's Gary Conler notes Kalshi's terms call its contracts 1256 contracts, which would make profits capital gains outside the 90% loss rule [O3v0_n4fZLQ @ 00:22:29]. [DvHXWcq2iWc @ 00:04:39] [xM4qzY2FKFw @ 00:15:52]"
           ],
           "table": {
             "caption": "Street mechanics, tools and unit economics as taught by the desk",
@@ -2015,7 +2015,7 @@
                 "Whether degen flow cancels the YES lean",
                 "Only 22% of markets resolve YES, so buy NO early at 90/10 and ride the drift to 95/5",
                 "Degens buying the 10 cent side may already offset acquiescence bias, so count them over time first",
-                "Three Markets – [The Prediction Market Podcast — DvHXWcq2iWc @ 00:02:17]"
+                "[Three Markets – The Prediction Market Podcast — DvHXWcq2iWc @ 00:02:17]"
               ],
               [
                 "Making versus taking as the core revenue engine",
@@ -2446,7 +2446,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "54738c4efea18b92"
+      "revision": "d53b828cf67ca359"
     },
     {
       "id": "Q4",
@@ -2684,7 +2684,7 @@
                 "Kalshi is the first CFTC regulated site, onshore, with stock-platform protections",
                 "Kalshi relies on a foreign corporation guarantor; ForecastEx US clearinghouse is probably safer",
                 "Know which guarantor stands behind each venue before parking real size there",
-                "[CryptoCoins — 1v9Cq8L6jqg @ 00:05:52]; John Lothian News (JLN) ([GaBqUuuLjrQ @ 00:02:35])"
+                "[CryptoCoins — 1v9Cq8L6jqg @ 00:05:52]; [John Lothian News (JLN) — GaBqUuuLjrQ @ 00:02:35]"
               ],
               [
                 "ForecastEx incentive coupon rate quoted by speakers",
@@ -2705,7 +2705,7 @@
                 "centsorsense backs the proposed CFTC ban on election, sports and awards contracts",
                 "OngPredicts rates Kalshi strongest in sports and economic data markets",
                 "Sports flow lives on Kalshi; ForecastEx lists only US-government-resolved questions",
-                "[centsorsense — qH8nQqkMNv8 @ 00:09:06]; [OngPredicts — 4SzgTKdaSHI @ 00:02:16]; John Lothian News (JLN) ([GaBqUuuLjrQ @ 00:06:57])"
+                "[centsorsense — qH8nQqkMNv8 @ 00:09:06]; [OngPredicts — 4SzgTKdaSHI @ 00:02:16]; [John Lothian News (JLN) — GaBqUuuLjrQ @ 00:06:57]"
               ],
               [
                 "One unified venue versus many separate platforms",
@@ -3119,7 +3119,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "6b47040166888136"
+      "revision": "6e1fa0220d017d72"
     },
     {
       "id": "Q5",
@@ -3141,7 +3141,7 @@
           "value": "$64 billion in 2025; projected to exceed $300 billion in 2026",
           "confidence": "attributed_practitioner_claim",
           "context": "Cited as a core reason the CFTC is paying close attention to prediction markets, alongside growth in contract diversity and DCM applications.",
-          "source": "🎓Profeissor.com🚀[Digital Assets, AI & FinTech — G-sfCPFFZ5o @ 00:02:09]"
+          "source": "[🎓Profeissor.com🚀Digital Assets, AI & FinTech — G-sfCPFFZ5o @ 00:02:09]"
         },
         {
           "label": "Sports Share of Prediction-Market Volume",
@@ -3165,7 +3165,7 @@
           "value": "23 core principles",
           "confidence": "attributed_practitioner_claim",
           "context": "Every prediction market registered as a DCM must comply, covering manipulation prevention, position limits, governance, conflicts, and system safeguards.",
-          "source": "🎓Profeissor.com🚀[Digital Assets, AI & FinTech — G-sfCPFFZ5o @ 00:05:19]"
+          "source": "[🎓Profeissor.com🚀Digital Assets, AI & FinTech — G-sfCPFFZ5o @ 00:05:19]"
         }
       ],
       "sections": [
@@ -3189,7 +3189,7 @@
                 "Event contracts are swaps or futures",
                 "Depending on structure, an event contract qualifies as a swap or a futures contract inside CFTC jurisdiction",
                 "Build every product as a listed derivative on a registered DCM, framed for hedging and price discovery",
-                "🎓Profeissor.com🚀[Digital Assets, AI & FinTech — G-sfCPFFZ5o @ 00:03:05]"
+                "[🎓Profeissor.com🚀Digital Assets, AI & FinTech — G-sfCPFFZ5o @ 00:03:05]"
               ],
               [
                 "Retail access requires a registered exchange",
@@ -3213,13 +3213,13 @@
                 "Sports contracts carry concentrated integrity risk",
                 "Small athlete groups hold concentrated control, so settlement must be objectively determinable",
                 "Wire league integrity frameworks and active trade surveillance into every sports listing from day one",
-                "🎓Profeissor.com🚀[Digital Assets, AI & FinTech — G-sfCPFFZ5o @ 00:11:09]"
+                "[🎓Profeissor.com🚀Digital Assets, AI & FinTech — G-sfCPFFZ5o @ 00:11:09]"
               ],
               [
                 "Mention markets are presumptively manipulable",
                 "Staff may view mention contracts as presumptively readily susceptible to manipulation under core principle three",
                 "Expect a heightened showing with contract-specific analysis and engage staff early in design",
-                "🎓Profeissor.com🚀[Digital Assets, AI & FinTech — YIkTrxNRVlc @ 00:02:59]"
+                "[🎓Profeissor.com🚀Digital Assets, AI & FinTech — YIkTrxNRVlc @ 00:02:59]"
               ],
               [
                 "Regulatory strategy works as a durable moat",
@@ -3262,19 +3262,19 @@
                 "Full up-front collateral",
                 "$100 contract at 60/40 odds means $60 and $40 posted at entry",
                 "No initial margin or later top-ups, so counterparty default risk largely disappears",
-                "[A Lawyer In Finance Explains  1.1M views — gpIcoaEPb7Q @ 00:02:20]"
+                "[A Lawyer In Finance Explains 1.1M views — gpIcoaEPb7Q @ 00:02:20]"
               ],
               [
                 "Railbird no-action relief conditions",
                 "QC Clearing, no third-party clearing members, website publication of timestamp, quantity, and price",
                 "Relief from unique swap identifiers plus Part 43 and Part 45 swap data reporting",
-                "[A Lawyer In Finance Explains  1.1M views — gpIcoaEPb7Q @ 00:05:39]"
+                "[A Lawyer In Finance Explains 1.1M views — gpIcoaEPb7Q @ 00:05:39]"
               ],
               [
                 "DCM listing obligations",
                 "23 statutory core principles; self-certification or CFTC approval per new contract",
                 "DCMs act as frontline self-regulators that establish trading rules and monitor activity",
-                "🎓Profeissor.com🚀[Digital Assets, AI & FinTech — G-sfCPFFZ5o @ 00:05:38]"
+                "[🎓Profeissor.com🚀Digital Assets, AI & FinTech — G-sfCPFFZ5o @ 00:05:38]"
               ],
               [
                 "Rulebook and incentive programs",
@@ -3354,7 +3354,7 @@
                 "Mention markets: fixable design problem or structurally broken",
                 "Staff advisory sets a rebuttable presumption of manipulation that strong contract design, trading rules and surveillance can overcome",
                 "DeWitt has always viewed mention markets as maybe inconsistent with Core Principle Three; Kalshi paused sports mentions and Robinhood blocks them",
-                "🎓Profeissor.com🚀[Digital Assets, AI & FinTech — YIkTrxNRVlc @ 00:03:18]; [PredictionNews — 9aHX4chc8YY @ 00:15:23]"
+                "[🎓Profeissor.com🚀Digital Assets, AI & FinTech — YIkTrxNRVlc @ 00:03:18]; [PredictionNews — 9aHX4chc8YY @ 00:15:23]"
               ],
               [
                 "Whether the industry needs a formal contract taxonomy",
@@ -3433,13 +3433,13 @@
                 "Facially neutral or single-player-controlled contract terms",
                 "A facility-remains-functional contract involves war unless the contract terms expressly exclude the war pathway",
                 "Injury, physical altercation, referee judgment call and discrete player-action contracts draw public-interest concern",
-                "🎓Profeissor.com🚀[Digital Assets, AI & FinTech — 4Vqws7tSo8E @ 00:08:04]; 🎓Profeissor.com🚀[Digital Assets, AI & FinTech — 4Vqws7tSo8E @ 00:13:43]"
+                "[🎓Profeissor.com🚀Digital Assets, AI & FinTech — 4Vqws7tSo8E @ 00:08:04]; [🎓Profeissor.com🚀Digital Assets, AI & FinTech — 4Vqws7tSo8E @ 00:13:43]"
               ],
               [
                 "Relying on federal injunctions after a state-court ambush",
                 "Nevada sued Polymarket and Massachusetts sued Kalshi directly in state court with no cease-and-desist first",
                 "Nevada's trial loss weakens the likelihood-of-success showing needed to keep trading while cases play out",
-                "[A Lawyer In Finance Explains  1.1M views — MHeX-gRNpCE @ 00:05:25]"
+                "[A Lawyer In Finance Explains 1.1M views — MHeX-gRNpCE @ 00:05:25]"
               ],
               [
                 "Listing company KPI contracts under only a CFTC license",
@@ -3784,7 +3784,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "d430abbe1dc8ced9"
+      "revision": "475581b15f445cc5"
     },
     {
       "id": "Q6",
@@ -3884,7 +3884,7 @@
                 "Tunnels encrypt only explicitly matched subnet pairs",
                 "Pairs the exact local subnet with the exact remote subnet in VPN policy",
                 "Unmatched traffic like the HR server bypasses the tunnel and drops",
-                "Hexward Labs | [Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:02:02]"
+                "[Hexward Labs | Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:02:02]"
               ],
               [
                 "Crypto settings must mirror exactly on both peers",
@@ -4044,7 +4044,7 @@
                 "Tunnel traffic selection model",
                 "Policy-based VPN pairs the exact local subnet with the exact remote subnet as a mandatory encryption list",
                 "Virtual tunnel interface takes a standard static route and secures any packet sent into it",
-                "Hexward Labs | [Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:01:45]; Hexward Labs | [Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:02:55]"
+                "[Hexward Labs | Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:01:45]; [Hexward Labs | Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:02:55]"
               ],
               [
                 "FTD cluster southbound switch attachment",
@@ -4100,13 +4100,13 @@
                 "Stale management tunnel status reading",
                 "Hexward warns registration completed only proves the tunnel was established at some past point",
                 "Compare heartbeat send and receive times and read the last disconnect reason field",
-                "Hexward Labs | [Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:03:57]"
+                "[Hexward Labs | Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:03:57]"
               ],
               [
                 "Remote access tunnel with no return path",
                 "Database replies target the coffee shop public IP and the internal network drops them",
                 "Create a dedicated local IP address pool on the firewall before configuring remote access",
-                "Hexward Labs | [Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:05:01]"
+                "[Hexward Labs | Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:05:01]"
               ],
               [
                 "Odds API call missing required parameter",
@@ -4132,12 +4132,12 @@
       "pull_quote": "'Kevin Durant gets injured, the Nets are going to move in a heartbeat, and definitely showing data five minutes delayed is not something that bettors want.' — OddsJam: Sports Betting Strategy & Education (ZTKIge6SyQI @ 00:00:15)",
       "diagram_id": "diag-02-odds-data-pipe-freshness-funnel",
       "action_checklist": [
-        "Install the OddsJam R package, set your API key, then run get day's best for a sport, market and date to pull the top line across every supported sportsbook (OddsJam: Sports Betting Strategy & Education, Gjuo-nBvRiM @ 00:03:01). [OddsJam: Sports Betting Strategy & Education — Gjuo-nBvRiM @ 00:02:40]",
-        "Scope every SportsGameOdds events query with specific odd IDs, a bookmaker ID, and include odds equals true to halve the odd ID list and speed responses (SportsGameOdds API, auctQZC3iOE @ 00:03:18). [SportsGameOdds API — auctQZC3iOE @ 00:03:50]",
-        "Store the odds key in .env.local, send it in the X-API-Key header from a server route, and cache responses for 30 seconds (SportsGameOdds API, JXdlRbDVFNY @ 00:01:42). [SportsGameOdds API — JXdlRbDVFNY @ 00:01:21]",
-        "Build an FMC point-to-point IKEv2 topology on the outside interfaces with protected network objects for each site, then add allow rules in both access control policies and deploy (Securing Networks with Cisco Firepower Threat Defense, W2EECB7yOaw @ 00:02:47). [Securing Networks with Cisco Firepower Threat Defense — W2EECB7yOaw @ 00:07:18]",
-        "Create a manual NAT exemption rule keeping source and destination as original, and disable proxy ARP on the egress interface while enabling route lookup (Silesio Carvalho, 1hYtt8kbt1g @ 00:10:27). [Silesio Carvalho — 1hYtt8kbt1g @ 00:12:41]",
-        "Create an SLA monitor on the outside interface and attach it to the static route so the firewall tracks link up and down (NET Learners, gd0RJEsarik @ 00:08:17). [Hexward Labs | Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:05:01]"
+        "Install the OddsJam R package, set your API key, then run get day's best for a sport, market and date to pull the top line across every supported sportsbook [OddsJam: Sports Betting Strategy & Education — Gjuo-nBvRiM @ 00:03:01].",
+        "Scope every SportsGameOdds events query with specific odd IDs, a bookmaker ID, and include odds equals true to halve the odd ID list and speed responses [SportsGameOdds API — auctQZC3iOE @ 00:03:18].",
+        "Store the odds key in .env.local, send it in the X-API-Key header from a server route, and cache responses for 30 seconds [SportsGameOdds API — JXdlRbDVFNY @ 00:01:42].",
+        "Build an FMC point-to-point IKEv2 topology on the outside interfaces with protected network objects for each site, then add allow rules in both access control policies and deploy [Securing Networks with Cisco Firepower Threat Defense — W2EECB7yOaw @ 00:02:47].",
+        "Create a manual NAT exemption rule keeping source and destination as original, and disable proxy ARP on the egress interface while enabling route lookup [Silesio Carvalho — 1hYtt8kbt1g @ 00:10:27].",
+        "Create an SLA monitor on the outside interface and attach it to the static route so the firewall tracks link up and down [NET Learners — gd0RJEsarik @ 00:08:17]."
       ],
       "statutory_citations": [
         {
@@ -4451,7 +4451,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "99f12d32c4e5b768"
+      "revision": "b12e9fb3bca81ef7"
     },
     {
       "id": "Q7",
@@ -4545,7 +4545,7 @@
                 "Retention at the operator decides revshare income",
                 "Player return rate and retention rate depend on the project, not the affiliate",
                 "Audit RTP, bonus policy, withdrawals and reputation before sending traffic",
-                "Traffic Cardinal EN — [Affiliate Press — GRpptuPlok4 @ 00:00:39]"
+                "[Traffic Cardinal EN — Affiliate Press — GRpptuPlok4 @ 00:00:39]"
               ],
               [
                 "LTV beats FTD counts as the real scoreboard",
@@ -4711,7 +4711,7 @@
                 "How to pick which program to promote first",
                 "Crestani prefers programs that have been around for a longer period of time",
                 "Konvertov checks RTP, bonus policy, withdrawal limits and reputation project by project",
-                "[John Crestani — rEP2Pyna6UA @ 00:05:55]; Traffic Cardinal EN — [Affiliate Press — GRpptuPlok4 @ 00:02:17]"
+                "[John Crestani — rEP2Pyna6UA @ 00:05:55]; [Traffic Cardinal EN — Affiliate Press — GRpptuPlok4 @ 00:02:17]"
               ],
               [
                 "Where the deal structure market is heading next",
@@ -4773,7 +4773,7 @@
                 "Operator collapse after traffic has already been sent",
                 "play a talk delayed payments across 4 to 6 casinos, then shut within 2 days",
                 "Only money actually received counts, because casinos can go bankrupt or not pay",
-                "Traffic Cardinal EN — [Affiliate Press — GRpptuPlok4 @ 00:16:06]; [CASINOAFFMASTERY — JUjTzv8yGw4 @ 00:06:04]"
+                "[Traffic Cardinal EN — Affiliate Press — GRpptuPlok4 @ 00:16:06]; [CASINOAFFMASTERY — JUjTzv8yGw4 @ 00:06:04]"
               ],
               [
                 "Bonus fraud that looks like strong performance",
@@ -5102,7 +5102,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "807ff890f1d661e6"
+      "revision": "1263da0ca646a666"
     },
     {
       "id": "Q8",
@@ -5208,7 +5208,7 @@
                 "Broken trust and mismatched fundamentals kill affiliate-operator deals",
                 "Deals fail on payment, localization, language, games, or odds mismatch, shaving, and distrust",
                 "Keep terms stable and never shave affiliate numbers after traffic starts landing",
-                "Peaky Ads – [Marketing Podcasts & Interviews — JCr5X66vWg4 @ 00:08:51]"
+                "[Peaky Ads – Marketing Podcasts & Interviews — JCr5X66vWg4 @ 00:08:51]"
               ]
             ]
           }
@@ -5331,7 +5331,7 @@
                 "Which commission model should a partnership run on",
                 "No model is best; rev share is less risky for operators, and both get swindled by bonus abusers",
                 "CPA is the safest but not the most profitable; RevShare pays out on every single deposit",
-                "[Odys Podcast: The High Stakes Growth Show — ohEZ5-gHckQ @ 00:04:43]; Push House | [Advertising Network — Qygo77RCGlw @ 00:03:12]"
+                "[Odys Podcast: The High Stakes Growth Show — ohEZ5-gHckQ @ 00:04:43]; [Push House | Advertising Network — Qygo77RCGlw @ 00:03:12]"
               ],
               [
                 "What a US sports CPA actually pays per player",
@@ -5343,13 +5343,13 @@
                 "Whether to work regulated markets or grey zones",
                 "Regulated markets perform better because one ad account gets optimized instead of 100 to 300",
                 "Some teams skip regulated markets for grey zones; unofficial offers pay better odds and run mirror domains",
-                "[Revpanda Group — qOL8mMQPJyI @ 00:07:53]; Push House | [Advertising Network — Qygo77RCGlw @ 00:05:25]"
+                "[Revpanda Group — qOL8mMQPJyI @ 00:07:53]; [Push House | Advertising Network — Qygo77RCGlw @ 00:05:25]"
               ],
               [
                 "Who holds negotiating leverage in the partnership itself",
                 "In the US only licensed brands operate, so affiliates chase operators and make the compromises",
                 "In Europe the leverage flips and operators are the ones chasing the affiliates for traffic",
-                "Peaky Ads – [Marketing Podcasts & Interviews — JCr5X66vWg4 @ 00:20:03]"
+                "[Peaky Ads – Marketing Podcasts & Interviews — JCr5X66vWg4 @ 00:20:03]"
               ],
               [
                 "Which traffic channels deserve investment going forward",
@@ -5361,7 +5361,7 @@
                 "How concentrated the GEO portfolio should be",
                 "Hold an ideal 40% Europe and 40% US split while building new regions",
                 "Focus on a single GEO like sunlight through a lens, or rotate tiers on EPC shifts with no fixed ratio",
-                "[NEXT — DmXIrgbAw-Y @ 00:10:27]; Peaky Ads – [Marketing Podcasts & Interviews — JCr5X66vWg4 @ 00:42:32]; [Revpanda Group — qOL8mMQPJyI @ 00:11:01]"
+                "[NEXT — DmXIrgbAw-Y @ 00:10:27]; [Peaky Ads – Marketing Podcasts & Interviews — JCr5X66vWg4 @ 00:42:32]; [Revpanda Group — qOL8mMQPJyI @ 00:11:01]"
               ],
               [
                 "Whether scale beats agility for affiliate publishers",
@@ -5392,7 +5392,7 @@
                 "Scam or short-lived operator drains the affiliate",
                 "Scam brands drain affiliates within 6 to 12 months while upfront, listing, and annual fees keep growing",
                 "Check how long the operator has run and confirm payment history with other affiliates first",
-                "Peaky Ads – [Marketing Podcasts & Interviews — JCr5X66vWg4 @ 00:48:53]; [Odys Podcast: The High Stakes Growth Show — ohEZ5-gHckQ @ 00:12:00]"
+                "[Peaky Ads – Marketing Podcasts & Interviews — JCr5X66vWg4 @ 00:48:53]; [Odys Podcast: The High Stakes Growth Show — ohEZ5-gHckQ @ 00:12:00]"
               ],
               [
                 "Traffic data left unsegmented across different GEOs",
@@ -5416,7 +5416,7 @@
                 "Regulatory reversal closes a core market overnight",
                 "Brazil ban left a 10,000-players-a-day SEO site with no legal outlet; Germany fell 50% year on year",
                 "Brazil-only operators shut down, and rerouting traffic to gray brands risks jail and will also be banned",
-                "Peaky Ads – [Marketing Podcasts & Interviews — JCr5X66vWg4 @ 00:27:51]; [NEXT — DmXIrgbAw-Y @ 00:04:19]"
+                "[Peaky Ads – Marketing Podcasts & Interviews — JCr5X66vWg4 @ 00:27:51]; [NEXT — DmXIrgbAw-Y @ 00:04:19]"
               ],
               [
                 "New operator buys tracking but has no acquisition plan",
@@ -5767,7 +5767,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "b26f73b70ff54ef4"
+      "revision": "344af527278aedc3"
     },
     {
       "id": "Q9",
@@ -5861,7 +5861,7 @@
                 "Banks underwrite on licenses, geolocation and responsible gaming controls",
                 "Acquirers ask for per-state licenses, age checks, geolocation, self-exclusion and AML",
                 "Assemble the full underwriting pack before approaching any card processor",
-                "High-Risk Merchant Accounts | [Adaptiv Payments — jerDG4rTmK8 @ 00:01:12]"
+                "[High-Risk Merchant Accounts | Adaptiv Payments — jerDG4rTmK8 @ 00:01:12]"
               ],
               [
                 "Affiliate fraud is common and often blended with real traffic",
@@ -5916,7 +5916,7 @@
                 "Card merchant category codes for gambling deposits",
                 "MCC 7995 with online indicator, 7801 for US-licensed operators",
                 "Register the correct code with the bank before processing deposits",
-                "High-Risk Merchant Accounts | [Adaptiv Payments — jerDG4rTmK8 @ 00:00:54]"
+                "[High-Risk Merchant Accounts | Adaptiv Payments — jerDG4rTmK8 @ 00:00:54]"
               ],
               [
                 "CPA fraud exposure from low qualifying deposits",
@@ -6069,7 +6069,7 @@
                 "Card liability gap on US gambling merchant codes",
                 "3-D Secure shifts no liability, and there is no chargeback allowance on US gambling codes",
                 "Offer an alternative payment method at the point of decline and keep a backup processor",
-                "High-Risk Merchant Accounts | [Adaptiv Payments — jerDG4rTmK8 @ 00:02:42]; High-Risk Merchant Accounts | [Adaptiv Payments — jerDG4rTmK8 @ 00:02:08]"
+                "[High-Risk Merchant Accounts | Adaptiv Payments — jerDG4rTmK8 @ 00:02:42]; [High-Risk Merchant Accounts | Adaptiv Payments — jerDG4rTmK8 @ 00:02:08]"
               ],
               [
                 "Stolen-card fraud rings exploiting weak onboarding",
@@ -6432,7 +6432,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "29e540cab4a308c6"
+      "revision": "4af9f60343b562b3"
     },
     {
       "id": "Q10",
@@ -6762,12 +6762,12 @@
       "pull_quote": "\"Price dictates everything when it comes to profitable sports betting.\" — OddsJam: Sports Betting Strategy & Education (ob0DiySE-UI @ 00:10:26).",
       "diagram_id": "diag-02-odds-data-pipe-freshness-funnel",
       "action_checklist": [
-        "For main lines, de-vig to Pinnacle on worst case or power and skip NBA sides where Pinnacle shows less than a 5K limit (OddsJam: Sports Betting Strategy & Education, iWi1gqgw35Y @ 00:04:47). [OddsJam: Sports Betting Strategy & Education — iWi1gqgw35Y @ 00:05:16]",
-        "Cap market width at 50, ideally closer to 25, so you only bet markets where books share a consensus price (Juiced Bets, andSdRbPQ4E @ 00:06:28). [Juiced Bets — andSdRbPQ4E @ 00:06:12]",
-        "On every prop, open line history for FanDuel, Bookmaker, or Pinnacle and bet the rec book when the sharp line dropped significantly in 60 minutes or less (OddsJam: Sports Betting Strategy & Education, wTrqHdI32FA @ 00:06:25). [Juiced Bets — andSdRbPQ4E @ 00:06:12]",
-        "Run Sharp Money with a 3x minimum over the sharp book limit, a 5-cent price ceiling, and a 2-hour-or-less window before start (OddsJam: Sports Betting Strategy & Education, J3KQ5FaneSs @ 00:07:45). [Juiced Bets — andSdRbPQ4E @ 00:06:12]",
-        "Set the OddsJam bankroll Kelly multiplier to quarter Kelly, going no higher than half Kelly, and stake the recommended amount on every play (OddsJam: Sports Betting Strategy & Education, ob0DiySE-UI @ 00:12:00). [Juiced Bets — andSdRbPQ4E @ 00:06:12]",
-        "Scan for arbitrage between a soft book like FanDuel and a liquid sharp exchange like ProphetX, then bet only the soft-book side (OddsJam Edge, V7_y5HtPs8c @ 00:12:43). [OddsJam Edge — V7_y5HtPs8c @ 00:12:24]"
+        "For main lines, de-vig to Pinnacle on worst case or power and skip NBA sides where Pinnacle shows less than a 5K limit [OddsJam: Sports Betting Strategy & Education — iWi1gqgw35Y @ 00:04:47].",
+        "Cap market width at 50, ideally closer to 25, so you only bet markets where books share a consensus price [Juiced Bets — andSdRbPQ4E @ 00:06:28].",
+        "On every prop, open line history for FanDuel, Bookmaker, or Pinnacle and bet the rec book when the sharp line dropped significantly in 60 minutes or less [OddsJam: Sports Betting Strategy & Education — wTrqHdI32FA @ 00:06:25].",
+        "Run Sharp Money with a 3x minimum over the sharp book limit, a 5-cent price ceiling, and a 2-hour-or-less window before start [OddsJam: Sports Betting Strategy & Education — J3KQ5FaneSs @ 00:07:45].",
+        "Set the OddsJam bankroll Kelly multiplier to quarter Kelly, going no higher than half Kelly, and stake the recommended amount on every play [OddsJam: Sports Betting Strategy & Education — ob0DiySE-UI @ 00:12:00].",
+        "Scan for arbitrage between a soft book like FanDuel and a liquid sharp exchange like ProphetX, then bet only the soft-book side [OddsJam Edge — V7_y5HtPs8c @ 00:12:43]."
       ],
       "statutory_citations": [
         {
@@ -7081,7 +7081,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "54a6bdde6cbfbe55"
+      "revision": "539783f343f01499"
     },
     {
       "id": "Q11",
@@ -7198,7 +7198,7 @@
           "title": "Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "The money mechanics start with the deal. Powerhouse Affiliate puts lifetime value per referred player at $500–$2,000, on revenue share of 25–50% for as long as the player keeps playing. The speaker cites leads paying up to $30 with conversion as high as 40%, and says one signup once paid them $11,000 a month [pihR_hy7xRU @ 00:00:15]. The Big Pond host switched from CPA to rev share after CPA paid $200 on players worth thousands, though the panel notes that fast payment now beats long-term relationships [jWqa6ck6G3Y @ 00:03:03]. The same session supplies the price sheet:\n- Middle East deals above €1,000 CPA plus 50% rev share.\n- Germany at €800–900 CPA with a 20% click-to-FTD guarantee, which at 10 clicks per FTD works out to an effective €1,600.\n- PPC affiliates asking roughly €15,000 prepaid per geo.\n- Affiliate acquisitions at about 4–5x annual revenue.\nSmall niche markets such as Hungary and Bulgaria offer higher ROI, and 5–10k a month per site can be enough. Fraser Bricknell has moved Tipman toward pay-per-bet-placed and add-to-bet-slip deals, calling add-to-bet-slips the number one priority. Marcin Kumiega of Volume estimates CPCs will climb 40 to 80% during World Cup peak moments [OlzqNLFabLI @ 00:54:43]. [Revpanda Group — OlzqNLFabLI @ 00:23:11]",
-            "On-page execution is spelled out in detail. Christian Strutt's checklist:\n- Score copy in Yoast or RankMath, because journalistic writing carries little SEO value.\n- Write titles like Best Online Casino UK: Our 2025 Picks.\n- Use CTA-led meta descriptions.\n- Run one H1, one H2 and multiple H3s.\n- Wire internal links through Link Whisper.\n- Drop claim-bonus-now CTAs mid-page.\nStrutt rewrote the homepage of an established casino on about 50k monthly visits and traffic doubled within days [Ag1Beu0lxIM @ 00:06:12]. Another homepage rewrite added $2,000 a day of organic traffic [EA4I4Vc4wFM @ 00:00:53]. Ari at Big Pond insists tech SEO comes first, because client-side rendering hides content from Google, so pages get pre-rendered. Slot descriptions get schema at scale, and blackjack coverage sits beside slots. A page titled 5 Pragmatic slots paying out big in Canada became a top-10 clicks page [0_KHkuMmtVQ @ 00:22:18]. Link economics have inverted: PR5 links once cost about $20, and some quotes now reach 7 grand per link. Maintenance is mechanical. Roughly 7% of links vanish each year, so Ari exports from Majestic, sorts by last seen, and submits to Giga Indexer, which takes about 72 hours. Wright says links are mostly bought, that digital PR is the future, and that awards generate backlinks [j9LMpZesI1o @ 00:27:54]. [Ag1Beu0lxIM @ 00:01:15] [Big Pond Digital — 0_KHkuMmtVQ @ 00:47:46]",
+            "On-page execution is spelled out in detail. Christian Strutt's checklist:\n- Score copy in Yoast or RankMath, because journalistic writing carries little SEO value.\n- Write titles like Best Online Casino UK: Our 2025 Picks.\n- Use CTA-led meta descriptions.\n- Run one H1, one H2 and multiple H3s.\n- Wire internal links through Link Whisper.\n- Drop claim-bonus-now CTAs mid-page.\nStrutt rewrote the homepage of an established casino on about 50k monthly visits and traffic doubled within days [Ag1Beu0lxIM @ 00:06:12]. Another homepage rewrite added $2,000 a day of organic traffic [EA4I4Vc4wFM @ 00:00:53]. Ari at Big Pond insists tech SEO comes first, because client-side rendering hides content from Google, so pages get pre-rendered. Slot descriptions get schema at scale, and blackjack coverage sits beside slots. A page titled 5 Pragmatic slots paying out big in Canada became a top-10 clicks page [0_KHkuMmtVQ @ 00:22:18]. Link economics have inverted: PR5 links once cost about $20, and some quotes now reach 7 grand per link. Maintenance is mechanical. Roughly 7% of links vanish each year, so Ari exports from Majestic, sorts by last seen, and submits to Giga Indexer, which takes about 72 hours. Wright says links are mostly bought, that digital PR is the future, and that awards generate backlinks [j9LMpZesI1o @ 00:27:54]. [Big Pond Digital — 0_KHkuMmtVQ @ 00:47:46] [Ag1Beu0lxIM @ 00:01:15]",
             "Paid and creative mechanics come from the media buyers. Powerhouse runs native on Revcontent, Taboola and MGID, and push or pop on RichAds, Adsterra, PropellerAds and HilltopAds. It uses news-style angles such as an unclaimed jackpot in the user's city instead of 100 free spins. It mines Adplexity and Anstrex to copy competitor landers, rework them with AI, and spot which networks rivals use [pihR_hy7xRU @ 00:02:54]. Artium of Diveroli Affiliate Marketing wraps creatives in local brands such as Mercado Pago in Argentina, but stops the funnel at it came from this brand. A fully branded slot hurts retention, because users then search for a game they cannot find. Local celebrities beat Ronaldo, and statics get tested before the winners earn video. Agency accounts carried about 2,000 spend each on credit cards [fpjGrq-HJJ4 @ 00:04:04]. Tracking is the hidden edge. Keitaro runs about $100–150 with a server, while the IO tracker costs at least $500 per person and pays off for teams of five or more. John Wright uses click-ID tracking and postbacks and segments Reddit traffic. For Bet365, which offers no postback, Wright builds per-VIP-cohort campaign links in the CRM. Marcin Kumiega's list of five media-buying mistakes opens with optimizing for sign-ups instead of FTDs and not filtering bots [OlzqNLFabLI @ 00:43:00]. [fpjGrq-HJJ4 @ 00:15:22]"
           ],
           "table": {
@@ -7748,7 +7748,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "b098c72768da93c8"
+      "revision": "21f9ea2338cbfb5c"
     },
     {
       "id": "Q12",
@@ -8064,7 +8064,7 @@
                 "Filing hybrid Frankenstein or redacted CCO annual reports to the CFTC",
                 "Hybrid and redacted reports are rejected because the CFTC cannot verify what was omitted",
                 "The unredacted home-regulator report is free versus six figures every year on outside lawyers",
-                "[A Lawyer In Finance Explains  1.1M views — BO0iMB23sU4 @ 00:04:59]; [A Lawyer In Finance Explains  1.1M views — BO0iMB23sU4 @ 00:01:36]"
+                "[A Lawyer In Finance Explains 1.1M views — BO0iMB23sU4 @ 00:04:59]; [A Lawyer In Finance Explains 1.1M views — BO0iMB23sU4 @ 00:01:36]"
               ],
               [
                 "Position limits set too low for energy merchants and hedgers",
@@ -8399,11 +8399,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "9a2fd6578fcd8654"
+      "revision": "7aca7c189c15603e"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 73589,
+  "total_word_count": 73503,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol049_prediction_market_terminals_and_igaming_affiliates_corpus.json.",
-  "updated_at": "2026-11-26T23:39:58Z"
+  "updated_at": "2026-11-27T02:24:35Z"
 }

@@ -61,7 +61,7 @@
   "title": "UNCLAIMED PROPERTY RECOVERY",
   "subtitle": "Free State Searches, Capped Finder Fees, Skip-Traced Heirs, Licensed Claim Filing, Bankruptcy and Royalty Recoveries, and Holder Audit Defense",
   "chapter_count": 12,
-  "total_word_count": 75631,
+  "total_word_count": 75581,
   "expert_youtube_link_count": 205,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:54Z",
+  "updated_at": "2026-11-27T02:24:28Z",
   "provenance_verification": {
     "volume_id": "vol-007-unclaimed-property-recovery",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "eb21e3dc6cb6fbb773282d1d9166b02148bd790858ea6ce35ccb28e8b9bfeb0a",
-    "content_sha256": "9a487747d76d3ca33cfc0953228b8a35bcf24ba66fedbc8686140bfc1082a640",
+    "content_sha256": "495732c8a8ae85dca49c14dba1bd86f04d58cf228dbf02af6fe10a2e0e36411a",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "17809ba767aab8829066534b9436e67dae46e910b28236fa02d0325407d03c09",
+    "claim_ledger_sha256": "534b22bb206799c85436bceda1bc446bdcd2a64316260eb234a2b0b8fbd24620",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "kZMkghcevh8",
             "cited_sec": 423,
             "ceil_bound": 498,
-            "lexical_overlap": 33
+            "lexical_overlap": 33,
+            "supported_tokens": [
+              "around",
+              "asset",
+              "call",
+              "calle",
+              "called",
+              "capp",
+              "cappe",
+              "capped"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "-VDHxOAAA7A",
             "cited_sec": 315,
             "ceil_bound": 367,
-            "lexical_overlap": 16
+            "lexical_overlap": 16,
+            "supported_tokens": [
+              "ass",
+              "best",
+              "bless",
+              "blesse",
+              "blessing",
+              "business",
+              "either",
+              "friend"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "-VDHxOAAA7A",
             "cited_sec": 315,
             "ceil_bound": 367,
-            "lexical_overlap": 23
+            "lexical_overlap": 23,
+            "supported_tokens": [
+              "ass",
+              "becom",
+              "become",
+              "becoming",
+              "bless",
+              "blesse",
+              "blessing",
+              "either"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "yLgvruGuIx0",
             "cited_sec": 48,
             "ceil_bound": 131,
-            "lexical_overlap": 19
+            "lexical_overlap": 19,
+            "supported_tokens": [
+              "approv",
+              "approve",
+              "approved",
+              "check",
+              "claim",
+              "essentially",
+              "instrument",
+              "issu"
+            ]
           }
         ]
       },
@@ -174,7 +214,17 @@
             "video_id": "IhEPmIRt3Ak",
             "cited_sec": 150,
             "ceil_bound": 238,
-            "lexical_overlap": 20
+            "lexical_overlap": 20,
+            "supported_tokens": [
+              "automatically",
+              "call",
+              "don",
+              "figure",
+              "look",
+              "out",
+              "phone",
+              "program"
+            ]
           }
         ]
       }

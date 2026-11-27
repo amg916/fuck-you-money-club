@@ -61,7 +61,7 @@
   "title": "PROBATE REAL ESTATE",
   "subtitle": "Letters before listings, overbid-ready court confirmations, step-up appraisals, Medicaid claim checks, call-first probate pipelines, attorney referral runways, and pre-completion wholesale contracts",
   "chapter_count": 12,
-  "total_word_count": 75957,
+  "total_word_count": 75958,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:55Z",
+  "updated_at": "2026-11-27T02:24:29Z",
   "provenance_verification": {
     "volume_id": "vol-016-probate-real-estate",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "ff5ea6d1e972fb9ae54cb6b8ad7b0ef7db7f95586175b0a3b05a90b74003347a",
-    "content_sha256": "69d38afce972c182c01db309aefbc2cd40aa8dcce4133407d535b80b85d7142b",
+    "content_sha256": "727455eb2fbedfa5a799b07a0e97f990270259eaad210ae009430fdb3ad03426",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "44e6aa22428cdf59355dee04ad348b892f41f256cf03e74c61c57e283cd27219",
+    "claim_ledger_sha256": "525adf28729ceecde932b8d975269876d828f56b2bad8341bf2ffd0c9fbddb2e",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "Ghymi1mvrRQ",
             "cited_sec": 66,
             "ceil_bound": 196,
-            "lexical_overlap": 23
+            "lexical_overlap": 23,
+            "supported_tokens": [
+              "administration",
+              "authority",
+              "compani",
+              "companie",
+              "companies",
+              "company",
+              "creditor",
+              "creditore"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "lAC-1ovhHAo",
             "cited_sec": 209,
             "ceil_bound": 287,
-            "lexical_overlap": 23
+            "lexical_overlap": 23,
+            "supported_tokens": [
+              "accept",
+              "clerk",
+              "court",
+              "days",
+              "even",
+              "expire",
+              "institution",
+              "institutione"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "HPpVk5fp1No",
             "cited_sec": 254,
             "ceil_bound": 500,
-            "lexical_overlap": 16
+            "lexical_overlap": 16,
+            "supported_tokens": [
+              "act",
+              "bank",
+              "belonging",
+              "belonginge",
+              "belongings",
+              "cannot",
+              "deal",
+              "distribute"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "_VnXEkxAEO0",
             "cited_sec": 277,
             "ceil_bound": 345,
-            "lexical_overlap": 37
+            "lexical_overlap": 37,
+            "supported_tokens": [
+              "appraisal",
+              "appraisale",
+              "appraisals",
+              "arise",
+              "complication",
+              "complicatione",
+              "complications",
+              "craft"
+            ]
           }
         ]
       },
@@ -174,7 +214,17 @@
             "video_id": "Hi5epLariAQ",
             "cited_sec": 270,
             "ceil_bound": 1290,
-            "lexical_overlap": 18
+            "lexical_overlap": 18,
+            "supported_tokens": [
+              "action",
+              "actione",
+              "actions",
+              "approval",
+              "approve",
+              "behalf",
+              "bill",
+              "court"
+            ]
           }
         ]
       }

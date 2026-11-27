@@ -35,7 +35,7 @@ The cash-heavy and high-risk verticals share one root cause: the card networks a
 | Vault relationships must be written into an agreement | Define roles, minimum cash threshold, response times and who pays for parts | Sign a vaulter agreement before any cash goes into the machine | [Philip Webb — 6k0qIHsvs0M @ 00:02:00] |
 | Real vault cash dwarfs what course sellers advertise | An $80 to $100 average withdrawal drains a $1,000 load very quickly | Plan on roughly $5,000 to $10,000 of cash per machine | [ATM Connect — kXEFZM-F90k @ 00:11:05] |
 | Card networks keep cannabis purchases off credit cards | Federal illegality keeps Visa, Mastercard and American Express out of dispensaries | Dispensaries need cash ATMs or cashless point-of-banking workarounds | [Velocity Merchant Services - VMS — uBEewd90EL8 @ 00:00:40] |
-| High-risk card accounts carry reserves and custom pricing | Banks hold back a share of each sale until history proves clean | Build a clean processing record to lower or remove the reserve | High-Risk Merchant Accounts \| [Adaptiv Payments — 7jkV0JkaEZA @ 00:01:27] |
+| High-risk card accounts carry reserves and custom pricing | Banks hold back a share of each sale until history proves clean | Build a clean processing record to lower or remove the reserve | [High-Risk Merchant Accounts \| Adaptiv Payments — 7jkV0JkaEZA @ 00:01:27] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
 

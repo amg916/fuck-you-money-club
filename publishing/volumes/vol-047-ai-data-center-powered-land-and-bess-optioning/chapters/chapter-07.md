@@ -13,7 +13,7 @@ Practitioners agree the large power transformer is the gating item for AI data c
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Large Transformer Lead Time (EPC Quote) | 122 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [REsource Labs — lFIWqD0EAkM @ 00:09:23] |
-| Fast-Track Substation Build | Under 6 months vs. 1.5 to 2 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [REsource Labs — lFIWqD0EAkM @ 00:03:28] [Practitioner — Br7K7fGD4uk @ 00:05:56] |
+| Fast-Track Substation Build | Under 6 months vs. 1.5 to 2 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [REsource Labs — lFIWqD0EAkM @ 00:03:28] [The Pharos Project — Br7K7fGD4uk @ 00:05:56] |
 | ERCOT SB6 Large-Load Threshold | Above 75 MW | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Keentel Engineering — u_aIABsRd0A @ 00:02:11] |
 | Weak-Grid Short-Circuit Ratio After Line Trip | About 3.9; controllers unstable below 3 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Keentel Engineering — u_aIABsRd0A @ 00:03:52] |
 

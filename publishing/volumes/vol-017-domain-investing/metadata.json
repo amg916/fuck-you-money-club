@@ -60,7 +60,7 @@
   "title": "DOMAIN INVESTING",
   "subtitle": "Buy Low on Comps, Vet Expired Names on Links and Archive History, List Wide on Afternic and Atom, Close Through Escrow or Lease-to-Own, Defend Against UDRP, and Survive the Renewal Bill",
   "chapter_count": 12,
-  "total_word_count": 72591,
+  "total_word_count": 72596,
   "expert_youtube_link_count": 210,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,13 +76,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:55Z",
+  "updated_at": "2026-11-27T02:24:30Z",
   "provenance_verification": {
     "volume_id": "vol-017-domain-investing",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "0378365ee491dcea37bb7054c4f6f9a20fd3f382c9487812357f595ee40c6c42",
-    "content_sha256": "971361e64a2d31611b911e184f020385623dfd9d4b1ea98fbf9492599213f4af",
+    "content_sha256": "c2c6ad69509f99a8c09fe061bec785a0753341c3d9139178d8a94fc28690d8b7",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "507787dcf84f6479dc8145d9f0054bee9d8af29d52b0979943fca74828dec22f",
+    "claim_ledger_sha256": "f8e94f44b28badfd65fb30bcc7c7665a74fa8113a85e0f6187fa6e8f4012cf1c",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -117,7 +117,17 @@
             "video_id": "12ohlClK0g8",
             "cited_sec": 329,
             "ceil_bound": 368,
-            "lexical_overlap": 15
+            "lexical_overlap": 15,
+            "supported_tokens": [
+              "000",
+              "already",
+              "buy",
+              "could",
+              "domain",
+              "lock",
+              "locke",
+              "locked"
+            ]
           }
         ]
       },
@@ -131,7 +141,17 @@
             "video_id": "dEguqGldBcI",
             "cited_sec": 1206,
             "ceil_bound": 2746,
-            "lexical_overlap": 16
+            "lexical_overlap": 16,
+            "supported_tokens": [
+              "dollar",
+              "dollare",
+              "dollars",
+              "domain",
+              "five",
+              "hundr",
+              "hundre",
+              "hundred"
+            ]
           }
         ]
       },
@@ -145,7 +165,17 @@
             "video_id": "LcmoZJ33ZJ4",
             "cited_sec": 131,
             "ceil_bound": 183,
-            "lexical_overlap": 17
+            "lexical_overlap": 17,
+            "supported_tokens": [
+              "future",
+              "investor",
+              "like",
+              "look",
+              "looke",
+              "looks",
+              "not",
+              "opportunity"
+            ]
           }
         ]
       },
@@ -159,7 +189,17 @@
             "video_id": "Ji9xSr9WZnA",
             "cited_sec": 420,
             "ceil_bound": 742,
-            "lexical_overlap": 15
+            "lexical_overlap": 15,
+            "supported_tokens": [
+              "been",
+              "call",
+              "calle",
+              "called",
+              "com",
+              "domain",
+              "domaine",
+              "domains"
+            ]
           }
         ]
       },
@@ -173,7 +213,17 @@
             "video_id": "ehERSgNWmRc",
             "cited_sec": 781,
             "ceil_bound": 1555,
-            "lexical_overlap": 15
+            "lexical_overlap": 15,
+            "supported_tokens": [
+              "000",
+              "bit",
+              "easily",
+              "half",
+              "like",
+              "recommendation",
+              "say",
+              "says"
+            ]
           }
         ]
       }

@@ -60,7 +60,7 @@
   "title": "INSURANCE RESTORATION",
   "subtitle": "Remove It Physically, Prove It on the Meter, Price It Line by Line, Collect It Clean: S500/S520 Field Mechanics, Mitigation Billing, Xactimate Repricing, Roof Supplements, Adjuster and TPA Negotiation, Plumber Referrals, LSA Launches, AOB Risk, Legal Deductibles and Storm Crew Margins from the Operators Who Run Them",
   "chapter_count": 12,
-  "total_word_count": 73465,
+  "total_word_count": 73514,
   "expert_youtube_link_count": 210,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,13 +76,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:56Z",
+  "updated_at": "2026-11-27T02:24:31Z",
   "provenance_verification": {
     "volume_id": "vol-029-insurance-restoration",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "22bd3fbabe4319df8a22b745c1c1e1a2ecf6d7cffd48b8f118e5750b33562b2f",
-    "content_sha256": "2253c455a1c099175ae416290fb868f9011d64358fb8ad0aa30b4d09d71b1c17",
+    "content_sha256": "4984190b5d9d9bdd1cf70db14ce97c397f3f4b7ad97d9bdfcd2ab12404c20c26",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "9a9ce802062668c43eeec3a90380e0eefd1b7bf1eee5a9e99091a8f1ffc93130",
+    "claim_ledger_sha256": "7a81b0e6b8a94295dd1345c5272bd9d8860125a3283e76be7d4371393052aced",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -117,7 +117,13 @@
             "video_id": "Dl8DpDk97_A",
             "cited_sec": 191,
             "ceil_bound": 384,
-            "lexical_overlap": 4
+            "lexical_overlap": 4,
+            "supported_tokens": [
+              "physical",
+              "proper",
+              "remediation",
+              "removal"
+            ]
           }
         ]
       },
@@ -131,7 +137,15 @@
             "video_id": "YdUmzaa5wO0",
             "cited_sec": 281,
             "ceil_bound": 538,
-            "lexical_overlap": 6
+            "lexical_overlap": 6,
+            "supported_tokens": [
+              "agent",
+              "bleach",
+              "essentially",
+              "mask",
+              "maske",
+              "masking"
+            ]
           }
         ]
       },
@@ -145,7 +159,15 @@
             "video_id": "bcid0F9jRTI",
             "cited_sec": 907,
             "ceil_bound": 5035,
-            "lexical_overlap": 6
+            "lexical_overlap": 6,
+            "supported_tokens": [
+              "beyond",
+              "category",
+              "originat",
+              "originate",
+              "originates",
+              "trap"
+            ]
           }
         ]
       },
@@ -159,7 +181,17 @@
             "video_id": "7gZTdFWoHgs",
             "cited_sec": 2235,
             "ceil_bound": 3217,
-            "lexical_overlap": 14
+            "lexical_overlap": 14,
+            "supported_tokens": [
+              "able",
+              "accurate",
+              "correctly",
+              "measure",
+              "meter",
+              "project",
+              "reading",
+              "readinge"
+            ]
           }
         ]
       },
@@ -173,7 +205,16 @@
             "video_id": "i4RGAC2VwaY",
             "cited_sec": 218,
             "ceil_bound": 326,
-            "lexical_overlap": 7
+            "lexical_overlap": 7,
+            "supported_tokens": [
+              "behind",
+              "get",
+              "legal",
+              "lot",
+              "there",
+              "time",
+              "weight"
+            ]
           }
         ]
       }

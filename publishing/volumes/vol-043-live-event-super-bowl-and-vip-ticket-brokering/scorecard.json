@@ -26,7 +26,7 @@
     "low": 92,
     "high": 98
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [CBS Mornings — RGn3Hcnvklg @ 00:02:11]. [Practitioner — ow9KXpcvvEg @ 00:03:17] [Practitioner — rT4gQkoEVDI @ 00:03:16] [Practitioner — Y_cqkCHiMu8 @ 00:45:23] [Practitioner — T7ujtjzkDcQ @ 00:17:30] [Practitioner — x5waP6wwK-Y @ 00:49:28] [Practitioner — Dl5FeuC7tUA @ 00:05:50]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [FOX 5 Washington DC — ZiwpM_Fr8eU @ 00:01:01]. [Morning Brew — ow9KXpcvvEg @ 00:03:17] [Ticket Flipping — hw92haJDs9Y @ 00:09:50] [Football Explainer — Y_cqkCHiMu8 @ 00:45:23] [Bear Bets: A FOX Sports Gambling Show — T7ujtjzkDcQ @ 00:17:30] [Grind City Media — x5waP6wwK-Y @ 00:49:28] [JCFB — Dl5FeuC7tUA @ 00:05:50]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $88,000–$720,000 USD/yr (gross $220,000–$1,800,000 USD/yr at 40% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 25/25. Net margin band 12–26% (30–65% on retained revenue).",

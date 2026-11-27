@@ -34,7 +34,7 @@ The third point of agreement is that development is a de-risking business and ba
 | Three-legged revenue stack | Arbitrage, ancillary services and capacity form the core revenue legs | Value lives in the financial model, not in the hardware data sheet | [STG Nations Energy — AVf_DgVRB3w @ 00:03:18] |
 | Location drives battery revenue | Markets, prices and grid need vary sharply from region to region | Pick nodes for price spread and service need, not for convenience | [Modo Energy — AtMNJWhrmXE @ 00:01:46] |
 | De-risking is how developers create value | Early, mid and late development stages each strip risk out of the project | Upgrade allocations of tens to hundreds of millions of dollars kill projects | [Modo Energy — LhT4VVDW7CI @ 00:14:10] |
-| Degradation is a real cost line | Accounting for degradation cuts over 22 percent of annual net profit at 1 MWh | Model degradation explicitly or the payback case will be overstated | Académie Énergie — Efficacité & Électricité ([V57-D23t6Lo @ 00:03:44]) |
+| Degradation is a real cost line | Accounting for degradation cuts over 22 percent of annual net profit at 1 MWh | Model degradation explicitly or the payback case will be overstated | [Académie Énergie — Efficacité & Électricité — V57-D23t6Lo @ 00:03:44] |
 | Bankability gaps cancel projects outright | No fire approval, a costly grid connection, or no long-term service plan | Each missing item leads directly to cancellation before construction starts | [BESS Engineer — r852ohYdDhc @ 00:01:48] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
@@ -113,7 +113,7 @@ The project-killers often sit outside the battery itself. Ravi Sharma of Deriva 
 | Failure Mode | What Happened or Was Measured | Economics Check | Expert Source |
 | --- | --- | --- | --- |
 | Traders cycling the battery past its redline for revenue | Running 200 cycles instead of 100 could cut asset life from 20 to 16 years | Gaining 5% revenue at the cost of 20% of asset life is a bad trade | [Clearspot — tFP2z1s7IrM @ 00:34:55] |
-| Leaving degradation out of the sizing model entirely | Accounting for degradation cuts over 22% of annual net profit at 1 MWh | Over 12% of profit lost at 2 MWh; model degradation before maximising NPV | Académie Énergie — Efficacité & Électricité ([V57-D23t6Lo @ 00:03:44]) |
+| Leaving degradation out of the sizing model entirely | Accounting for degradation cuts over 22% of annual net profit at 1 MWh | Over 12% of profit lost at 2 MWh; model degradation before maximising NPV | [Académie Énergie — Efficacité & Électricité — V57-D23t6Lo @ 00:03:44] |
 | Supplier delivering less than the full system that was expected | A supplier shipped a container plus cells only to the buyer | Make technical specifications a contract annex, not a separate marketing document | [Jerzy Kuzminski — fDBjJyTGWDQ @ 00:16:17] |
 | Hidden opex and efficiency loss eating the arbitrage margin | EMS fees take 20–30% of arbitrage revenue and SCADA can cost as much as the container | A quoted 92% round-trip efficiency becomes 85–87% after three years of operation | [Jerzy Kuzminski — fDBjJyTGWDQ @ 00:22:19] |
 | HVAC faults, coolant leaks and sensor failures during peak season | A 2-day outage in a Texas July can wipe out key revenue for the year | Check whether revenue was concentrated, for example $1M earned in only 2 days | [Clearspot — tFP2z1s7IrM @ 00:24:18] |
@@ -136,7 +136,7 @@ The project-killers often sit outside the battery itself. Ravi Sharma of Deriva 
 
 - [ ] Screen every candidate site on grid distance first: under 1 km is ideal, 1–2 miles is workable, and beyond 5 km the site is dead [Solar Grid Check — 9mZg--94z1I @ 00:03:12].
 - [ ] Simulate revenue hourly over 20 years with degradation and auxiliary load included, and reject top-2 minus bottom-2 times 365 shortcuts [Clearspot — tFP2z1s7IrM @ 00:21:13]. [tFP2z1s7IrM @ 00:17:11]
-- [ ] Lock floors or tolls running 10–15 years on the slice of revenue that has to service debt [Lockton Energy — UI-9nmVEA9U @ 00:14:39]. [Jerzy Kuzminski — fDBjJyTGWDQ @ 00:25:21]
+- [ ] Lock floors or tolls running 10–15 years on the slice of revenue that has to service debt [Lockton Energy — UI-9nmVEA9U @ 00:14:39].
 - [ ] Build buffer into the timeline because grid connection waits usually run 18 months and administration plus investor over-optimism add delay [Jerzy Kuzminski — fDBjJyTGWDQ @ 00:28:31].
 - [ ] On the landowner side, insist the decommissioning obligation sits in a bond or escrow account, not a promise [Solar Grid Check — 9mZg--94z1I @ 00:05:01].
 - [ ] On any acquired portfolio, compare past operation against OEM parameters, check whether revenue was concentrated in a few days, and set up data monitoring [Clearspot — tFP2z1s7IrM @ 01:10:35].

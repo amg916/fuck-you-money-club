@@ -61,7 +61,7 @@
   "title": "SURPLUS FUNDS RECOVERY",
   "subtitle": "Find the Funds, Prove the Claim, Reach Owners and Heirs, and Build a Repeatable Recovery Pipeline",
   "chapter_count": 12,
-  "total_word_count": 68620,
+  "total_word_count": 68621,
   "expert_youtube_link_count": 194,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:54Z",
+  "updated_at": "2026-11-27T02:24:27Z",
   "provenance_verification": {
     "volume_id": "vol-002-surplus-funds-recovery",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "ef323b37e3c7ea08395049a21601ae442633e66ce222879953aa834d707b7eeb",
-    "content_sha256": "315db91bcd47902079ada8a0fa2a70998a084915e5bf6a021172e3d106ceb80b",
+    "content_sha256": "6044d34f9bfdfcc8795ddfccb74ccc95d6dfa780a3b1c4a502c098e093dea024",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "e6a67cdb8a9a4675d643ea49c36bb20781ab8a13e6a97e762387a20141dd8674",
+    "claim_ledger_sha256": "e03fc5d23ea3fd17e5ce9cb068f28f45084bf6611984c5cde874c8aa0c58beef",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "p9uUtcmNpbk",
             "cited_sec": 191,
             "ceil_bound": 491,
-            "lexical_overlap": 15
+            "lexical_overlap": 15,
+            "supported_tokens": [
+              "ask",
+              "asked",
+              "auction",
+              "auctione",
+              "auctions",
+              "county",
+              "list",
+              "money"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "qGPsbhsEAVQ",
             "cited_sec": 420,
             "ceil_bound": 887,
-            "lexical_overlap": 8
+            "lexical_overlap": 8,
+            "supported_tokens": [
+              "agreement",
+              "assignment",
+              "county",
+              "direction",
+              "fee",
+              "letter",
+              "need",
+              "power"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "1Pp-cjYnY2k",
             "cited_sec": 292,
             "ceil_bound": 479,
-            "lexical_overlap": 12
+            "lexical_overlap": 12,
+            "supported_tokens": [
+              "county",
+              "doing",
+              "excess",
+              "fund",
+              "funde",
+              "funds",
+              "google",
+              "list"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "_vsvjD8JvgU",
             "cited_sec": 131,
             "ceil_bound": 284,
-            "lexical_overlap": 9
+            "lexical_overlap": 9,
+            "supported_tokens": [
+              "claim",
+              "county",
+              "file",
+              "post",
+              "result",
+              "resulte",
+              "results",
+              "understand"
+            ]
           }
         ]
       },
@@ -174,11 +214,19 @@
             "video_id": "d5TLZqkPX14",
             "cited_sec": 806,
             "ceil_bound": 940,
-            "lexical_overlap": 6
+            "lexical_overlap": 6,
+            "supported_tokens": [
+              "action",
+              "finder",
+              "findere",
+              "finders",
+              "get",
+              "some"
+            ]
           }
         ]
       }
     ],
-    "builder_source_sha256": "f8bc6d23a06fa8f95c753d4b"
+    "builder_source_sha256": "cb48ec80cf86cd32f0c9eae5"
   }
 }

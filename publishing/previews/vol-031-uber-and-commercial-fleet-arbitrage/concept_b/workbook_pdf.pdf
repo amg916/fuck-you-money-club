@@ -912,7 +912,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
 endobj
 49 0 obj
-<< /Length 4014 >>
+<< /Length 3925 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -924,33 +924,33 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-06) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Own the booking pipe with software that cannot be switched off by a platform, then prove your processes,) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (team model, and unit economics can carry the next block of cars before a single one is added.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm ([tNUrWA8I5bI @ 00:01:40] [Practitioner - d5fglf-rFOc @ 00:17:30] [Practitioner - tNUrWA8I5bI @ 00:24:15]) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q11-Q12) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Answer each field with your current fleet numbers first, then the target you are building toward.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Test your booking site end to end, from payment link to signed agreement, before you route renters to it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Write handover and verification steps as checklists a 1099 vendor could follow without calling you.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Model profit at your next car-count milestone before buying, and name the assumption that breaks it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Freeze fleet growth until the broken process named in the final field is fixed and running clean.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 355.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Name: booking_platform_choice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Prompt: Name the booking and rental management platform you will run off Turo, its monthly price at your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (current car count, any setup fee, and whether the plan caps vehicle count or staff accounts as you grow.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Example: Fleetwire at about $20 a month for five cars, with two staff accounts and payment links, scaling to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (roughly $240-$250 at 150 cars [Alex Auto - 0Q8BZGkkigM @ 00:01:39]. HQ Rentals was ruled out over its) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm ($450 to $500 setup fee [Alex Auto - 0Q8BZGkkigM @ 00:05:17] and the car cap that forced a migration) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm ([Mike_Thebusinessman - 1Va2FwAMf2A @ 00:06:27].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Name: turo_dependency_exit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Prompt: Describe how much of your booking flow still depends on Turo sync today, what breaks if Turo) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (revokes access again, and the steps you will take to move guests and reviews onto your own direct booking) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (site.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Example: Calendar blocking and message automations ran through the unofficial API that Turo shut off for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Fleetwire and CarSync [Fleet Brothers - VCL-xD3r5VU @ 00:01:08]. Fleetwire's owner sized about 25% of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (accounts as hybrid [Fleet Brothers - VCL-xD3r5VU @ 00:01:39]. Exit step: screenshot Turo testimonials and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (post them as images on the new booking site [DigiTree - Official - 9tsE8zvyMoY @ 00:02:33].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm ([tNUrWA8I5bI @ 00:01:40] [Arthur Fandunyan - d5fglf-rFOc @ 00:17:30] [Money Prism - tNUrWA8I5bI @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 530.92 Tm (00:24:15]) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 508.70 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 477.05 Tm (Q11-Q12) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 454.82 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Answer each field with your current fleet numbers first, then the target you are building toward.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Test your booking site end to end, from payment link to signed agreement, before you route renters to it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Write handover and verification steps as checklists a 1099 vendor could follow without calling you.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Model profit at your next car-count milestone before buying, and name the assumption that breaks it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Freeze fleet growth until the broken process named in the final field is fixed and running clean.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 340.05 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Name: booking_platform_choice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Prompt: Name the booking and rental management platform you will run off Turo, its monthly price at your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (current car count, any setup fee, and whether the plan caps vehicle count or staff accounts as you grow.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Example: Fleetwire at about $20 a month for five cars, with two staff accounts and payment links, scaling to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (roughly $240-$250 at 150 cars [Alex Auto - 0Q8BZGkkigM @ 00:01:39]. HQ Rentals was ruled out over its) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm ($450 to $500 setup fee [Alex Auto - 0Q8BZGkkigM @ 00:05:17] and the car cap that forced a migration) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm ([Mike_Thebusinessman - 1Va2FwAMf2A @ 00:06:27].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Name: turo_dependency_exit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Prompt: Describe how much of your booking flow still depends on Turo sync today, what breaks if Turo) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (revokes access again, and the steps you will take to move guests and reviews onto your own direct booking) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (site.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Example: Calendar blocking and message automations ran through the unofficial API that Turo shut off for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Fleetwire and CarSync [Fleet Brothers - VCL-xD3r5VU @ 00:01:08]. Fleetwire's owner sized about 25% of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (accounts as hybrid [Fleet Brothers - VCL-xD3r5VU @ 00:01:39]. Exit step: screenshot Turo testimonials and) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 22 of 83) Tj ET
 endstream
 endobj
@@ -958,53 +958,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R >>
 endobj
 51 0 obj
-<< /Length 5270 >>
+<< /Length 5265 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: deposit_hold_rules) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Write your deposit handling rules by rental length, stating when you hold a deposit on Stripe without) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (charging it, when you capture it or take cash instead, and the merchant fee you avoid or accept in each) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (case.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Rentals under seven days: deposit held on Stripe, not charged, dodging the 2.7 to 2.8 percent) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (merchant fee [Mike_Thebusinessman - 1Va2FwAMf2A @ 00:16:47]. Rentals longer than seven days:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (deposit captured upfront or taken in cash, because the Stripe hold falls off on the seventh day) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm ([Mike_Thebusinessman - 1Va2FwAMf2A @ 00:17:13].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: handover_evidence) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Define the evidence you capture at every handover and return, including odometer, fuel level, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (condition photos, how the signed agreement reaches both parties, and the fluid checks done before a car) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (goes back out to renters.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Odometer, fuel, and condition photos at every handover, with the signed agreement and photos) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (sent to both parties [Web Development Experts - uwU6N7flfU8 @ 00:01:50]. Every returned car is opened) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (for oil, coolant, washer fluid, and wipers before relisting [Car Rental Coach - lOTgf5qQVJ8 @ 00:02:35].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Listings include color and plate to separate identical models [Brandon Duff - c8x4Whu0UNg @ 00:05:36].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: guest_insurance_verification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Write the guest verification script you will follow before releasing any car, covering payment before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (reservation, the separate coverage lines you verify, the questions you ask the guest's insurer directly, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (the document you require on file.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: No reservation without payment; liability, comprehensive, and collision verified separately, and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (security deposit taken on rental day [Etienne Elsaesser - 3dvvSrh_cus @ 00:06:44]. Call the guest's insurer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (directly, confirm the policy is not brand new, ask about exclusions, and pull a binder before release [Etienne) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Elsaesser - VUKM00PHEmI @ 00:25:20]. No binder means the keys stay put.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: utilization_target) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Write your current fleet utilization, your target utilization, and the effective number of cars actually) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (working, then name the channel shift or pricing change you will use to close the gap between the two) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (utilization figures this quarter.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Current: 10 cars at 60% utilization, really only running six, just as a 50-car fleet at 60% is really) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (only running 30 cars [Bluebird Auto Rental Systems - 1Bh5Wvanfss @ 00:01:34]. Target: 84%, the average) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (King of Rentals hit after shifting to roughly 60-day rideshare rentals versus 65-70% on Turo [King of Rentals) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (- NQzlTWjz8a0 @ 00:06:38].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: vendor_team_model) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Describe how cleaning, delivery, and repair work will get done without you, including whether you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (hire employees or pay 1099 vendors per job, what the operations manager may approve alone, and your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (weekly check-in hours as owner.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: No employees; every cleaner, driver, and mechanic is a 1099 vendor paid per job [Etienne) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Elsaesser - 3dvvSrh_cus @ 00:20:01] [Etienne Elsaesser - 3dvvSrh_cus @ 00:09:28]. The operations) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (post them as images on the new booking site [DigiTree - Official - 9tsE8zvyMoY @ 00:02:33].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: deposit_hold_rules) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Write your deposit handling rules by rental length, stating when you hold a deposit on Stripe without) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (charging it, when you capture it or take cash instead, and the merchant fee you avoid or accept in each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (case.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Rentals under seven days: deposit held on Stripe, not charged, dodging the 2.7 to 2.8 percent) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (merchant fee [Mike_Thebusinessman - 1Va2FwAMf2A @ 00:16:47]. Rentals longer than seven days:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (deposit captured upfront or taken in cash, because the Stripe hold falls off on the seventh day) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm ([Mike_Thebusinessman - 1Va2FwAMf2A @ 00:17:13].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: handover_evidence) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Define the evidence you capture at every handover and return, including odometer, fuel level, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (condition photos, how the signed agreement reaches both parties, and the fluid checks done before a car) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (goes back out to renters.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Odometer, fuel, and condition photos at every handover, with the signed agreement and photos) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (sent to both parties [Web Development Experts - uwU6N7flfU8 @ 00:01:50]. Every returned car is opened) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (for oil, coolant, washer fluid, and wipers before relisting [Car Rental Coach - lOTgf5qQVJ8 @ 00:02:35].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Listings include color and plate to separate identical models [Brandon Duff - c8x4Whu0UNg @ 00:05:36].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: guest_insurance_verification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Write the guest verification script you will follow before releasing any car, covering payment before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (reservation, the separate coverage lines you verify, the questions you ask the guest's insurer directly, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (the document you require on file.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: No reservation without payment; liability, comprehensive, and collision verified separately, and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (security deposit taken on rental day [Etienne Elsaesser - 3dvvSrh_cus @ 00:06:44]. Call the guest's insurer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (directly, confirm the policy is not brand new, ask about exclusions, and pull a binder before release [Etienne) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Elsaesser - VUKM00PHEmI @ 00:25:20]. No binder means the keys stay put.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: utilization_target) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Write your current fleet utilization, your target utilization, and the effective number of cars actually) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (working, then name the channel shift or pricing change you will use to close the gap between the two) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (utilization figures this quarter.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Current: 10 cars at 60% utilization, really only running six, just as a 50-car fleet at 60% is really) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (only running 30 cars [Bluebird Auto Rental Systems - 1Bh5Wvanfss @ 00:01:34]. Target: 84%, the average) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (King of Rentals hit after shifting to roughly 60-day rideshare rentals versus 65-70% on Turo [King of Rentals) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (- NQzlTWjz8a0 @ 00:06:38].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: vendor_team_model) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Describe how cleaning, delivery, and repair work will get done without you, including whether you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (hire employees or pay 1099 vendors per job, what the operations manager may approve alone, and your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (weekly check-in hours as owner.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: No employees; every cleaner, driver, and mechanic is a 1099 vendor paid per job [Etienne) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 23 of 83) Tj ET
 endstream
 endobj
@@ -1012,47 +1012,47 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 53 0 R >>
 endobj
 53 0 obj
-<< /Length 4362 >>
+<< /Length 4442 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (manager can only approve things already approved before [Delano Green - ziuX0-egB7Y @ 00:06:33].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Owner reviews on Mondays, since the late shift otherwise runs till midnight [Russ Unlocked - y_X4A98Zuec) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (@ 00:24:47].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: scale_economics_model) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Model your fleet at your next size milestone, listing car count, revenue, total costs, resale loss,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (operating profit, margin, and lot overhead per car, and mark which single assumption would wipe out the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (profit if wrong.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Benchmark: 100 cars at $28K, 80% financed at 6%, 75% utilization at $55/day plus $18/day) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (extras, about $2M revenue and $240K operating profit at a 12% margin, with a $230K resale loss in the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (model [Money Prism - tNUrWA8I5bI @ 00:19:23]. Lot overhead runs $50 per car at 20 cars [King of Rentals) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (- by_FGx_s0B0 @ 00:04:58]. Fragile assumption: resale value.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: turo_account_safety) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: List the platform settings and habits that protect your host account from a ban, including how you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (handle trips you cannot fulfill, your minimum discount settings, and how much revenue you still give a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (middleman each month.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Never cancel from the host side; two or three host cancellations can get the account banned, so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Turo gets a phone call and cancels instead [Etienne Elsaesser - VUKM00PHEmI @ 00:07:36]. Minimum) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (discount settings stay on. Middleman share currently sits near the 25 to 30% of revenue Private Keys) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (reports giving away [Private Keys - LI8272h_0Ns @ 00:08:49].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: process_before_scale) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Name the broken process you must fix before adding another car, the evidence showing it is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (broken, the fix you will install, and the in-house repair or purchasing upgrade you will make once the fleet) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (justifies it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Broken process: returns sit unchecked for two days. Adding cars to a bad process just adds fuel to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (the fire [King of Rentals - 706e4cdleYQ @ 00:00:22]. Later upgrade: a $10K pop-up building on a $10K) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (cement pad with a lift and part-time mechanic, which saved over $60-70K in repairs [Car Rental Coach -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (lOTgf5qQVJ8 @ 00:12:08].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Your booking site takes payment, issues signed agreements, and blocks double bookings without any Turo) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (sync. Handover and guest verification checklists run without you, the next-milestone profit model survives a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (bad resale year, and the named broken process is fixed before another car is bought.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Action checklist not supplied.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 114.05 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Elsaesser - 3dvvSrh_cus @ 00:20:01] [Etienne Elsaesser - 3dvvSrh_cus @ 00:09:28]. The operations) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (manager can only approve things already approved before [Delano Green - ziuX0-egB7Y @ 00:06:33].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Owner reviews on Mondays, since the late shift otherwise runs till midnight [Russ Unlocked - y_X4A98Zuec) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (@ 00:24:47].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: scale_economics_model) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Model your fleet at your next size milestone, listing car count, revenue, total costs, resale loss,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (operating profit, margin, and lot overhead per car, and mark which single assumption would wipe out the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (profit if wrong.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Benchmark: 100 cars at $28K, 80% financed at 6%, 75% utilization at $55/day plus $18/day) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (extras, about $2M revenue and $240K operating profit at a 12% margin, with a $230K resale loss in the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (model [Money Prism - tNUrWA8I5bI @ 00:19:23]. Lot overhead runs $50 per car at 20 cars [King of Rentals) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (- by_FGx_s0B0 @ 00:04:58]. Fragile assumption: resale value.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: turo_account_safety) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: List the platform settings and habits that protect your host account from a ban, including how you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (handle trips you cannot fulfill, your minimum discount settings, and how much revenue you still give a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (middleman each month.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Never cancel from the host side; two or three host cancellations can get the account banned, so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Turo gets a phone call and cancels instead [Etienne Elsaesser - VUKM00PHEmI @ 00:07:36]. Minimum) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (discount settings stay on. Middleman share currently sits near the 25 to 30% of revenue Private Keys) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (reports giving away [Private Keys - LI8272h_0Ns @ 00:08:49].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: process_before_scale) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Name the broken process you must fix before adding another car, the evidence showing it is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (broken, the fix you will install, and the in-house repair or purchasing upgrade you will make once the fleet) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (justifies it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Broken process: returns sit unchecked for two days. Adding cars to a bad process just adds fuel to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (the fire [King of Rentals - 706e4cdleYQ @ 00:00:22]. Later upgrade: a $10K pop-up building on a $10K) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (cement pad with a lift and part-time mechanic, which saved over $60-70K in repairs [Car Rental Coach -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (lOTgf5qQVJ8 @ 00:12:08].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 237.02 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (Your booking site takes payment, issues signed agreements, and blocks double bookings without any Turo) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (sync. Handover and guest verification checklists run without you, the next-milestone profit model survives a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (bad resale year, and the named broken process is fixed before another car is bought.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 152.70 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 121.05 Tm ([ ] Action checklist not supplied.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 24 of 83) Tj ET
 endstream
 endobj
@@ -1060,19 +1060,20 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 55 0 R >>
 endobj
 55 0 obj
-<< /Length 608 >>
+<< /Length 672 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
-0.6 w 62.00 696.00 m 550.00 696.00 l S
-0.6 w 62.00 676.00 m 550.00 676.00 l S
-0.6 w 62.00 656.00 m 550.00 656.00 l S
-0.6 w 62.00 636.00 m 550.00 636.00 l S
-0.6 w 62.00 616.00 m 550.00 616.00 l S
-0.6 w 62.00 596.00 m 550.00 596.00 l S
-BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
+0.6 w 62.00 664.35 m 550.00 664.35 l S
+0.6 w 62.00 644.35 m 550.00 644.35 l S
+0.6 w 62.00 624.35 m 550.00 624.35 l S
+0.6 w 62.00 604.35 m 550.00 604.35 l S
+0.6 w 62.00 584.35 m 550.00 584.35 l S
+0.6 w 62.00 564.35 m 550.00 564.35 l S
+BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 25 of 83) Tj ET
 endstream
 endobj
@@ -6033,546 +6034,546 @@ xref
 0000078473 00000 n 
 0000079197 00000 n 
 0000079345 00000 n 
-0000083412 00000 n 
-0000083560 00000 n 
-0000088883 00000 n 
-0000089031 00000 n 
-0000093446 00000 n 
-0000093594 00000 n 
-0000094254 00000 n 
-0000094429 00000 n 
-0000094605 00000 n 
-0000094781 00000 n 
-0000094958 00000 n 
-0000095134 00000 n 
-0000095311 00000 n 
-0000095511 00000 n 
-0000100807 00000 n 
-0000100983 00000 n 
-0000101160 00000 n 
-0000101335 00000 n 
-0000101511 00000 n 
-0000101686 00000 n 
-0000101862 00000 n 
-0000102062 00000 n 
-0000107294 00000 n 
-0000107471 00000 n 
-0000107649 00000 n 
-0000107824 00000 n 
-0000108000 00000 n 
-0000108176 00000 n 
-0000108353 00000 n 
-0000108528 00000 n 
-0000108704 00000 n 
-0000108918 00000 n 
-0000114051 00000 n 
-0000114227 00000 n 
-0000114404 00000 n 
-0000114580 00000 n 
-0000114757 00000 n 
-0000114933 00000 n 
-0000115110 00000 n 
-0000115310 00000 n 
-0000120694 00000 n 
-0000120869 00000 n 
-0000121045 00000 n 
-0000121220 00000 n 
-0000121396 00000 n 
-0000121571 00000 n 
-0000121747 00000 n 
-0000121922 00000 n 
-0000122097 00000 n 
-0000122311 00000 n 
-0000127460 00000 n 
-0000127637 00000 n 
-0000127815 00000 n 
-0000127992 00000 n 
-0000128170 00000 n 
-0000128347 00000 n 
-0000128525 00000 n 
-0000128733 00000 n 
-0000133908 00000 n 
-0000134085 00000 n 
-0000134263 00000 n 
-0000134440 00000 n 
-0000134618 00000 n 
-0000134795 00000 n 
-0000134973 00000 n 
-0000135150 00000 n 
-0000135328 00000 n 
-0000135552 00000 n 
-0000140884 00000 n 
-0000141061 00000 n 
-0000141239 00000 n 
-0000141416 00000 n 
-0000141594 00000 n 
-0000141770 00000 n 
-0000141947 00000 n 
-0000142123 00000 n 
-0000142300 00000 n 
-0000142524 00000 n 
-0000147995 00000 n 
-0000148171 00000 n 
-0000148348 00000 n 
-0000148525 00000 n 
-0000148703 00000 n 
-0000148880 00000 n 
-0000149058 00000 n 
-0000149266 00000 n 
-0000154565 00000 n 
-0000154741 00000 n 
-0000154918 00000 n 
-0000155095 00000 n 
-0000155273 00000 n 
-0000155450 00000 n 
-0000155628 00000 n 
-0000155803 00000 n 
-0000155979 00000 n 
-0000156203 00000 n 
-0000160974 00000 n 
-0000161151 00000 n 
-0000161329 00000 n 
-0000161506 00000 n 
-0000161684 00000 n 
-0000161861 00000 n 
-0000162039 00000 n 
-0000162214 00000 n 
-0000162430 00000 n 
-0000167503 00000 n 
-0000167681 00000 n 
-0000167857 00000 n 
-0000168034 00000 n 
-0000168211 00000 n 
-0000168389 00000 n 
-0000168566 00000 n 
-0000168744 00000 n 
-0000168960 00000 n 
-0000174241 00000 n 
-0000174417 00000 n 
-0000174594 00000 n 
-0000174770 00000 n 
-0000174947 00000 n 
-0000175124 00000 n 
-0000175302 00000 n 
-0000175478 00000 n 
-0000175655 00000 n 
-0000175879 00000 n 
-0000180962 00000 n 
-0000181139 00000 n 
-0000181317 00000 n 
-0000181495 00000 n 
-0000181674 00000 n 
-0000181852 00000 n 
-0000182031 00000 n 
-0000182209 00000 n 
-0000182387 00000 n 
-0000182611 00000 n 
-0000187693 00000 n 
-0000187870 00000 n 
-0000188048 00000 n 
-0000188225 00000 n 
-0000188403 00000 n 
-0000188580 00000 n 
-0000188758 00000 n 
-0000188966 00000 n 
-0000194018 00000 n 
-0000194196 00000 n 
-0000194375 00000 n 
-0000194552 00000 n 
-0000194730 00000 n 
-0000194907 00000 n 
-0000195085 00000 n 
-0000195262 00000 n 
-0000195440 00000 n 
-0000195664 00000 n 
-0000200768 00000 n 
-0000200945 00000 n 
-0000201123 00000 n 
-0000201301 00000 n 
-0000201480 00000 n 
-0000201657 00000 n 
-0000201835 00000 n 
-0000202011 00000 n 
-0000202187 00000 n 
-0000202411 00000 n 
-0000207435 00000 n 
-0000207612 00000 n 
-0000207790 00000 n 
-0000207966 00000 n 
-0000208143 00000 n 
-0000208320 00000 n 
-0000208498 00000 n 
-0000208706 00000 n 
-0000213796 00000 n 
-0000213973 00000 n 
-0000214151 00000 n 
-0000214328 00000 n 
-0000214506 00000 n 
-0000214682 00000 n 
-0000214859 00000 n 
-0000215036 00000 n 
-0000215214 00000 n 
-0000215438 00000 n 
-0000220605 00000 n 
-0000220781 00000 n 
-0000220958 00000 n 
-0000221135 00000 n 
-0000221313 00000 n 
-0000221489 00000 n 
-0000221666 00000 n 
-0000221843 00000 n 
-0000222020 00000 n 
-0000222244 00000 n 
-0000227083 00000 n 
-0000227260 00000 n 
-0000227438 00000 n 
-0000227614 00000 n 
-0000227791 00000 n 
-0000227968 00000 n 
-0000228146 00000 n 
-0000228321 00000 n 
-0000228537 00000 n 
-0000233480 00000 n 
-0000233658 00000 n 
-0000233834 00000 n 
-0000234011 00000 n 
-0000234188 00000 n 
-0000234366 00000 n 
-0000234543 00000 n 
-0000234721 00000 n 
-0000234937 00000 n 
-0000240030 00000 n 
-0000240208 00000 n 
-0000240387 00000 n 
-0000240563 00000 n 
-0000240740 00000 n 
-0000240917 00000 n 
-0000241095 00000 n 
-0000241272 00000 n 
-0000241450 00000 n 
-0000241674 00000 n 
-0000246612 00000 n 
-0000246789 00000 n 
-0000246967 00000 n 
-0000247144 00000 n 
-0000247322 00000 n 
-0000247499 00000 n 
-0000247677 00000 n 
-0000247851 00000 n 
-0000248026 00000 n 
-0000248250 00000 n 
-0000253356 00000 n 
-0000253533 00000 n 
-0000253711 00000 n 
-0000253888 00000 n 
-0000254066 00000 n 
-0000254243 00000 n 
-0000254421 00000 n 
-0000254629 00000 n 
-0000259524 00000 n 
-0000259701 00000 n 
-0000259879 00000 n 
-0000260056 00000 n 
-0000260234 00000 n 
-0000260411 00000 n 
-0000260589 00000 n 
-0000260766 00000 n 
-0000260944 00000 n 
-0000261168 00000 n 
-0000266065 00000 n 
-0000266242 00000 n 
-0000266420 00000 n 
-0000266597 00000 n 
-0000266775 00000 n 
-0000266953 00000 n 
-0000267132 00000 n 
-0000267310 00000 n 
-0000267489 00000 n 
-0000267713 00000 n 
-0000272811 00000 n 
-0000272988 00000 n 
-0000273166 00000 n 
-0000273343 00000 n 
-0000273521 00000 n 
-0000273696 00000 n 
-0000273872 00000 n 
-0000274080 00000 n 
-0000278920 00000 n 
-0000279097 00000 n 
-0000279275 00000 n 
-0000279452 00000 n 
-0000279630 00000 n 
-0000279807 00000 n 
-0000279985 00000 n 
-0000280163 00000 n 
-0000280342 00000 n 
-0000280566 00000 n 
-0000285499 00000 n 
-0000285677 00000 n 
-0000285856 00000 n 
-0000286033 00000 n 
-0000286211 00000 n 
-0000286388 00000 n 
-0000286566 00000 n 
-0000286743 00000 n 
-0000286920 00000 n 
-0000287144 00000 n 
-0000292199 00000 n 
-0000292376 00000 n 
-0000292554 00000 n 
-0000292732 00000 n 
-0000292911 00000 n 
-0000293088 00000 n 
-0000293266 00000 n 
-0000293474 00000 n 
-0000298620 00000 n 
-0000298798 00000 n 
-0000298977 00000 n 
-0000299155 00000 n 
-0000299334 00000 n 
-0000299511 00000 n 
-0000299689 00000 n 
-0000299867 00000 n 
-0000300046 00000 n 
-0000300270 00000 n 
-0000305312 00000 n 
-0000305489 00000 n 
-0000305667 00000 n 
-0000305844 00000 n 
-0000306022 00000 n 
-0000306200 00000 n 
-0000306379 00000 n 
-0000306557 00000 n 
-0000306736 00000 n 
-0000306960 00000 n 
-0000311779 00000 n 
-0000311956 00000 n 
-0000312134 00000 n 
-0000312311 00000 n 
-0000312489 00000 n 
-0000312666 00000 n 
-0000312844 00000 n 
-0000313019 00000 n 
-0000313195 00000 n 
-0000313419 00000 n 
-0000318485 00000 n 
-0000318662 00000 n 
-0000318840 00000 n 
-0000319017 00000 n 
-0000319195 00000 n 
-0000319372 00000 n 
-0000319550 00000 n 
-0000319758 00000 n 
-0000324763 00000 n 
-0000324940 00000 n 
-0000325118 00000 n 
-0000325295 00000 n 
-0000325473 00000 n 
-0000325651 00000 n 
-0000325830 00000 n 
-0000326007 00000 n 
-0000326185 00000 n 
-0000326409 00000 n 
-0000331504 00000 n 
-0000331681 00000 n 
-0000331859 00000 n 
-0000332036 00000 n 
-0000332214 00000 n 
-0000332391 00000 n 
-0000332569 00000 n 
-0000332745 00000 n 
-0000332922 00000 n 
-0000333146 00000 n 
-0000338112 00000 n 
-0000338289 00000 n 
-0000338467 00000 n 
-0000338644 00000 n 
-0000338822 00000 n 
-0000338998 00000 n 
-0000339175 00000 n 
-0000339350 00000 n 
-0000339526 00000 n 
-0000339750 00000 n 
-0000345007 00000 n 
-0000345184 00000 n 
-0000345362 00000 n 
-0000345539 00000 n 
-0000345717 00000 n 
-0000345893 00000 n 
-0000346070 00000 n 
-0000346278 00000 n 
-0000351655 00000 n 
-0000351832 00000 n 
-0000352010 00000 n 
-0000352187 00000 n 
-0000352365 00000 n 
-0000352541 00000 n 
-0000352718 00000 n 
-0000352895 00000 n 
-0000353073 00000 n 
-0000353297 00000 n 
-0000358444 00000 n 
-0000358621 00000 n 
-0000358799 00000 n 
-0000358976 00000 n 
-0000359154 00000 n 
-0000359331 00000 n 
-0000359509 00000 n 
-0000359717 00000 n 
-0000365011 00000 n 
-0000365189 00000 n 
-0000365368 00000 n 
-0000365545 00000 n 
-0000365723 00000 n 
-0000365899 00000 n 
-0000366076 00000 n 
-0000366253 00000 n 
-0000366431 00000 n 
-0000366655 00000 n 
-0000371769 00000 n 
-0000371945 00000 n 
-0000372122 00000 n 
-0000372298 00000 n 
-0000372475 00000 n 
-0000372651 00000 n 
-0000372828 00000 n 
-0000373036 00000 n 
-0000378502 00000 n 
-0000378679 00000 n 
-0000378857 00000 n 
-0000379033 00000 n 
-0000379210 00000 n 
-0000379387 00000 n 
-0000379565 00000 n 
-0000379742 00000 n 
-0000379920 00000 n 
-0000380144 00000 n 
-0000385342 00000 n 
-0000385519 00000 n 
-0000385697 00000 n 
-0000385873 00000 n 
-0000386050 00000 n 
-0000386226 00000 n 
-0000386403 00000 n 
-0000386579 00000 n 
-0000386755 00000 n 
-0000386979 00000 n 
-0000392264 00000 n 
-0000392440 00000 n 
-0000392617 00000 n 
-0000392794 00000 n 
-0000392972 00000 n 
-0000393149 00000 n 
-0000393327 00000 n 
-0000393535 00000 n 
-0000398620 00000 n 
-0000398797 00000 n 
-0000398975 00000 n 
-0000399151 00000 n 
-0000399328 00000 n 
-0000399506 00000 n 
-0000399685 00000 n 
-0000399863 00000 n 
-0000400042 00000 n 
-0000400266 00000 n 
-0000405505 00000 n 
-0000405681 00000 n 
-0000405858 00000 n 
-0000406035 00000 n 
-0000406213 00000 n 
-0000406390 00000 n 
-0000406568 00000 n 
-0000406776 00000 n 
-0000411896 00000 n 
-0000412073 00000 n 
-0000412251 00000 n 
-0000412428 00000 n 
-0000412606 00000 n 
-0000412784 00000 n 
-0000412963 00000 n 
-0000413139 00000 n 
-0000413316 00000 n 
-0000413540 00000 n 
-0000418707 00000 n 
-0000418883 00000 n 
-0000419060 00000 n 
-0000419236 00000 n 
-0000419413 00000 n 
-0000419589 00000 n 
-0000419766 00000 n 
-0000419974 00000 n 
-0000425103 00000 n 
-0000425280 00000 n 
-0000425458 00000 n 
-0000425635 00000 n 
-0000425813 00000 n 
-0000425990 00000 n 
-0000426168 00000 n 
-0000426345 00000 n 
-0000426523 00000 n 
-0000426747 00000 n 
-0000431997 00000 n 
-0000432174 00000 n 
-0000432352 00000 n 
-0000432528 00000 n 
-0000432705 00000 n 
-0000432881 00000 n 
-0000433058 00000 n 
-0000433232 00000 n 
-0000433448 00000 n 
-0000438771 00000 n 
-0000438948 00000 n 
-0000439125 00000 n 
-0000439303 00000 n 
-0000439481 00000 n 
-0000439660 00000 n 
-0000439837 00000 n 
-0000440015 00000 n 
-0000440231 00000 n 
-0000445241 00000 n 
-0000445419 00000 n 
-0000445598 00000 n 
-0000445775 00000 n 
-0000445953 00000 n 
-0000446130 00000 n 
-0000446308 00000 n 
-0000446484 00000 n 
-0000446660 00000 n 
-0000446884 00000 n 
-0000451800 00000 n 
-0000451977 00000 n 
-0000452155 00000 n 
-0000452332 00000 n 
-0000452510 00000 n 
-0000452687 00000 n 
-0000452865 00000 n 
-0000453040 00000 n 
-0000453256 00000 n 
-0000458180 00000 n 
-0000458358 00000 n 
-0000458535 00000 n 
-0000458713 00000 n 
-0000458890 00000 n 
-0000459068 00000 n 
-0000459244 00000 n 
-0000459421 00000 n 
-0000459637 00000 n 
-0000464799 00000 n 
-0000464976 00000 n 
-0000465154 00000 n 
-0000465332 00000 n 
-0000465511 00000 n 
-0000465689 00000 n 
-0000465868 00000 n 
-0000466045 00000 n 
-0000466223 00000 n 
-0000466447 00000 n 
-0000471442 00000 n 
-0000471619 00000 n 
-0000471797 00000 n 
-0000471973 00000 n 
+0000083323 00000 n 
+0000083471 00000 n 
+0000088789 00000 n 
+0000088937 00000 n 
+0000093432 00000 n 
+0000093580 00000 n 
+0000094304 00000 n 
+0000094479 00000 n 
+0000094655 00000 n 
+0000094831 00000 n 
+0000095008 00000 n 
+0000095184 00000 n 
+0000095361 00000 n 
+0000095561 00000 n 
+0000100857 00000 n 
+0000101033 00000 n 
+0000101210 00000 n 
+0000101385 00000 n 
+0000101561 00000 n 
+0000101736 00000 n 
+0000101912 00000 n 
+0000102112 00000 n 
+0000107344 00000 n 
+0000107521 00000 n 
+0000107699 00000 n 
+0000107874 00000 n 
+0000108050 00000 n 
+0000108226 00000 n 
+0000108403 00000 n 
+0000108578 00000 n 
+0000108754 00000 n 
+0000108968 00000 n 
+0000114101 00000 n 
+0000114277 00000 n 
+0000114454 00000 n 
+0000114630 00000 n 
+0000114807 00000 n 
+0000114983 00000 n 
+0000115160 00000 n 
+0000115360 00000 n 
+0000120744 00000 n 
+0000120919 00000 n 
+0000121095 00000 n 
+0000121270 00000 n 
+0000121446 00000 n 
+0000121621 00000 n 
+0000121797 00000 n 
+0000121972 00000 n 
+0000122147 00000 n 
+0000122361 00000 n 
+0000127510 00000 n 
+0000127687 00000 n 
+0000127865 00000 n 
+0000128042 00000 n 
+0000128220 00000 n 
+0000128397 00000 n 
+0000128575 00000 n 
+0000128783 00000 n 
+0000133958 00000 n 
+0000134135 00000 n 
+0000134313 00000 n 
+0000134490 00000 n 
+0000134668 00000 n 
+0000134845 00000 n 
+0000135023 00000 n 
+0000135200 00000 n 
+0000135378 00000 n 
+0000135602 00000 n 
+0000140934 00000 n 
+0000141111 00000 n 
+0000141289 00000 n 
+0000141466 00000 n 
+0000141644 00000 n 
+0000141820 00000 n 
+0000141997 00000 n 
+0000142173 00000 n 
+0000142350 00000 n 
+0000142574 00000 n 
+0000148045 00000 n 
+0000148221 00000 n 
+0000148398 00000 n 
+0000148575 00000 n 
+0000148753 00000 n 
+0000148930 00000 n 
+0000149108 00000 n 
+0000149316 00000 n 
+0000154615 00000 n 
+0000154791 00000 n 
+0000154968 00000 n 
+0000155145 00000 n 
+0000155323 00000 n 
+0000155500 00000 n 
+0000155678 00000 n 
+0000155853 00000 n 
+0000156029 00000 n 
+0000156253 00000 n 
+0000161024 00000 n 
+0000161201 00000 n 
+0000161379 00000 n 
+0000161556 00000 n 
+0000161734 00000 n 
+0000161911 00000 n 
+0000162089 00000 n 
+0000162264 00000 n 
+0000162480 00000 n 
+0000167553 00000 n 
+0000167731 00000 n 
+0000167907 00000 n 
+0000168084 00000 n 
+0000168261 00000 n 
+0000168439 00000 n 
+0000168616 00000 n 
+0000168794 00000 n 
+0000169010 00000 n 
+0000174291 00000 n 
+0000174467 00000 n 
+0000174644 00000 n 
+0000174820 00000 n 
+0000174997 00000 n 
+0000175174 00000 n 
+0000175352 00000 n 
+0000175528 00000 n 
+0000175705 00000 n 
+0000175929 00000 n 
+0000181012 00000 n 
+0000181189 00000 n 
+0000181367 00000 n 
+0000181545 00000 n 
+0000181724 00000 n 
+0000181902 00000 n 
+0000182081 00000 n 
+0000182259 00000 n 
+0000182437 00000 n 
+0000182661 00000 n 
+0000187743 00000 n 
+0000187920 00000 n 
+0000188098 00000 n 
+0000188275 00000 n 
+0000188453 00000 n 
+0000188630 00000 n 
+0000188808 00000 n 
+0000189016 00000 n 
+0000194068 00000 n 
+0000194246 00000 n 
+0000194425 00000 n 
+0000194602 00000 n 
+0000194780 00000 n 
+0000194957 00000 n 
+0000195135 00000 n 
+0000195312 00000 n 
+0000195490 00000 n 
+0000195714 00000 n 
+0000200818 00000 n 
+0000200995 00000 n 
+0000201173 00000 n 
+0000201351 00000 n 
+0000201530 00000 n 
+0000201707 00000 n 
+0000201885 00000 n 
+0000202061 00000 n 
+0000202237 00000 n 
+0000202461 00000 n 
+0000207485 00000 n 
+0000207662 00000 n 
+0000207840 00000 n 
+0000208016 00000 n 
+0000208193 00000 n 
+0000208370 00000 n 
+0000208548 00000 n 
+0000208756 00000 n 
+0000213846 00000 n 
+0000214023 00000 n 
+0000214201 00000 n 
+0000214378 00000 n 
+0000214556 00000 n 
+0000214732 00000 n 
+0000214909 00000 n 
+0000215086 00000 n 
+0000215264 00000 n 
+0000215488 00000 n 
+0000220655 00000 n 
+0000220831 00000 n 
+0000221008 00000 n 
+0000221185 00000 n 
+0000221363 00000 n 
+0000221539 00000 n 
+0000221716 00000 n 
+0000221893 00000 n 
+0000222070 00000 n 
+0000222294 00000 n 
+0000227133 00000 n 
+0000227310 00000 n 
+0000227488 00000 n 
+0000227664 00000 n 
+0000227841 00000 n 
+0000228018 00000 n 
+0000228196 00000 n 
+0000228371 00000 n 
+0000228587 00000 n 
+0000233530 00000 n 
+0000233708 00000 n 
+0000233884 00000 n 
+0000234061 00000 n 
+0000234238 00000 n 
+0000234416 00000 n 
+0000234593 00000 n 
+0000234771 00000 n 
+0000234987 00000 n 
+0000240080 00000 n 
+0000240258 00000 n 
+0000240437 00000 n 
+0000240613 00000 n 
+0000240790 00000 n 
+0000240967 00000 n 
+0000241145 00000 n 
+0000241322 00000 n 
+0000241500 00000 n 
+0000241724 00000 n 
+0000246662 00000 n 
+0000246839 00000 n 
+0000247017 00000 n 
+0000247194 00000 n 
+0000247372 00000 n 
+0000247549 00000 n 
+0000247727 00000 n 
+0000247901 00000 n 
+0000248076 00000 n 
+0000248300 00000 n 
+0000253406 00000 n 
+0000253583 00000 n 
+0000253761 00000 n 
+0000253938 00000 n 
+0000254116 00000 n 
+0000254293 00000 n 
+0000254471 00000 n 
+0000254679 00000 n 
+0000259574 00000 n 
+0000259751 00000 n 
+0000259929 00000 n 
+0000260106 00000 n 
+0000260284 00000 n 
+0000260461 00000 n 
+0000260639 00000 n 
+0000260816 00000 n 
+0000260994 00000 n 
+0000261218 00000 n 
+0000266115 00000 n 
+0000266292 00000 n 
+0000266470 00000 n 
+0000266647 00000 n 
+0000266825 00000 n 
+0000267003 00000 n 
+0000267182 00000 n 
+0000267360 00000 n 
+0000267539 00000 n 
+0000267763 00000 n 
+0000272861 00000 n 
+0000273038 00000 n 
+0000273216 00000 n 
+0000273393 00000 n 
+0000273571 00000 n 
+0000273746 00000 n 
+0000273922 00000 n 
+0000274130 00000 n 
+0000278970 00000 n 
+0000279147 00000 n 
+0000279325 00000 n 
+0000279502 00000 n 
+0000279680 00000 n 
+0000279857 00000 n 
+0000280035 00000 n 
+0000280213 00000 n 
+0000280392 00000 n 
+0000280616 00000 n 
+0000285549 00000 n 
+0000285727 00000 n 
+0000285906 00000 n 
+0000286083 00000 n 
+0000286261 00000 n 
+0000286438 00000 n 
+0000286616 00000 n 
+0000286793 00000 n 
+0000286970 00000 n 
+0000287194 00000 n 
+0000292249 00000 n 
+0000292426 00000 n 
+0000292604 00000 n 
+0000292782 00000 n 
+0000292961 00000 n 
+0000293138 00000 n 
+0000293316 00000 n 
+0000293524 00000 n 
+0000298670 00000 n 
+0000298848 00000 n 
+0000299027 00000 n 
+0000299205 00000 n 
+0000299384 00000 n 
+0000299561 00000 n 
+0000299739 00000 n 
+0000299917 00000 n 
+0000300096 00000 n 
+0000300320 00000 n 
+0000305362 00000 n 
+0000305539 00000 n 
+0000305717 00000 n 
+0000305894 00000 n 
+0000306072 00000 n 
+0000306250 00000 n 
+0000306429 00000 n 
+0000306607 00000 n 
+0000306786 00000 n 
+0000307010 00000 n 
+0000311829 00000 n 
+0000312006 00000 n 
+0000312184 00000 n 
+0000312361 00000 n 
+0000312539 00000 n 
+0000312716 00000 n 
+0000312894 00000 n 
+0000313069 00000 n 
+0000313245 00000 n 
+0000313469 00000 n 
+0000318535 00000 n 
+0000318712 00000 n 
+0000318890 00000 n 
+0000319067 00000 n 
+0000319245 00000 n 
+0000319422 00000 n 
+0000319600 00000 n 
+0000319808 00000 n 
+0000324813 00000 n 
+0000324990 00000 n 
+0000325168 00000 n 
+0000325345 00000 n 
+0000325523 00000 n 
+0000325701 00000 n 
+0000325880 00000 n 
+0000326057 00000 n 
+0000326235 00000 n 
+0000326459 00000 n 
+0000331554 00000 n 
+0000331731 00000 n 
+0000331909 00000 n 
+0000332086 00000 n 
+0000332264 00000 n 
+0000332441 00000 n 
+0000332619 00000 n 
+0000332795 00000 n 
+0000332972 00000 n 
+0000333196 00000 n 
+0000338162 00000 n 
+0000338339 00000 n 
+0000338517 00000 n 
+0000338694 00000 n 
+0000338872 00000 n 
+0000339048 00000 n 
+0000339225 00000 n 
+0000339400 00000 n 
+0000339576 00000 n 
+0000339800 00000 n 
+0000345057 00000 n 
+0000345234 00000 n 
+0000345412 00000 n 
+0000345589 00000 n 
+0000345767 00000 n 
+0000345943 00000 n 
+0000346120 00000 n 
+0000346328 00000 n 
+0000351705 00000 n 
+0000351882 00000 n 
+0000352060 00000 n 
+0000352237 00000 n 
+0000352415 00000 n 
+0000352591 00000 n 
+0000352768 00000 n 
+0000352945 00000 n 
+0000353123 00000 n 
+0000353347 00000 n 
+0000358494 00000 n 
+0000358671 00000 n 
+0000358849 00000 n 
+0000359026 00000 n 
+0000359204 00000 n 
+0000359381 00000 n 
+0000359559 00000 n 
+0000359767 00000 n 
+0000365061 00000 n 
+0000365239 00000 n 
+0000365418 00000 n 
+0000365595 00000 n 
+0000365773 00000 n 
+0000365949 00000 n 
+0000366126 00000 n 
+0000366303 00000 n 
+0000366481 00000 n 
+0000366705 00000 n 
+0000371819 00000 n 
+0000371995 00000 n 
+0000372172 00000 n 
+0000372348 00000 n 
+0000372525 00000 n 
+0000372701 00000 n 
+0000372878 00000 n 
+0000373086 00000 n 
+0000378552 00000 n 
+0000378729 00000 n 
+0000378907 00000 n 
+0000379083 00000 n 
+0000379260 00000 n 
+0000379437 00000 n 
+0000379615 00000 n 
+0000379792 00000 n 
+0000379970 00000 n 
+0000380194 00000 n 
+0000385392 00000 n 
+0000385569 00000 n 
+0000385747 00000 n 
+0000385923 00000 n 
+0000386100 00000 n 
+0000386276 00000 n 
+0000386453 00000 n 
+0000386629 00000 n 
+0000386805 00000 n 
+0000387029 00000 n 
+0000392314 00000 n 
+0000392490 00000 n 
+0000392667 00000 n 
+0000392844 00000 n 
+0000393022 00000 n 
+0000393199 00000 n 
+0000393377 00000 n 
+0000393585 00000 n 
+0000398670 00000 n 
+0000398847 00000 n 
+0000399025 00000 n 
+0000399201 00000 n 
+0000399378 00000 n 
+0000399556 00000 n 
+0000399735 00000 n 
+0000399913 00000 n 
+0000400092 00000 n 
+0000400316 00000 n 
+0000405555 00000 n 
+0000405731 00000 n 
+0000405908 00000 n 
+0000406085 00000 n 
+0000406263 00000 n 
+0000406440 00000 n 
+0000406618 00000 n 
+0000406826 00000 n 
+0000411946 00000 n 
+0000412123 00000 n 
+0000412301 00000 n 
+0000412478 00000 n 
+0000412656 00000 n 
+0000412834 00000 n 
+0000413013 00000 n 
+0000413189 00000 n 
+0000413366 00000 n 
+0000413590 00000 n 
+0000418757 00000 n 
+0000418933 00000 n 
+0000419110 00000 n 
+0000419286 00000 n 
+0000419463 00000 n 
+0000419639 00000 n 
+0000419816 00000 n 
+0000420024 00000 n 
+0000425153 00000 n 
+0000425330 00000 n 
+0000425508 00000 n 
+0000425685 00000 n 
+0000425863 00000 n 
+0000426040 00000 n 
+0000426218 00000 n 
+0000426395 00000 n 
+0000426573 00000 n 
+0000426797 00000 n 
+0000432047 00000 n 
+0000432224 00000 n 
+0000432402 00000 n 
+0000432578 00000 n 
+0000432755 00000 n 
+0000432931 00000 n 
+0000433108 00000 n 
+0000433282 00000 n 
+0000433498 00000 n 
+0000438821 00000 n 
+0000438998 00000 n 
+0000439175 00000 n 
+0000439353 00000 n 
+0000439531 00000 n 
+0000439710 00000 n 
+0000439887 00000 n 
+0000440065 00000 n 
+0000440281 00000 n 
+0000445291 00000 n 
+0000445469 00000 n 
+0000445648 00000 n 
+0000445825 00000 n 
+0000446003 00000 n 
+0000446180 00000 n 
+0000446358 00000 n 
+0000446534 00000 n 
+0000446710 00000 n 
+0000446934 00000 n 
+0000451850 00000 n 
+0000452027 00000 n 
+0000452205 00000 n 
+0000452382 00000 n 
+0000452560 00000 n 
+0000452737 00000 n 
+0000452915 00000 n 
+0000453090 00000 n 
+0000453306 00000 n 
+0000458230 00000 n 
+0000458408 00000 n 
+0000458585 00000 n 
+0000458763 00000 n 
+0000458940 00000 n 
+0000459118 00000 n 
+0000459294 00000 n 
+0000459471 00000 n 
+0000459687 00000 n 
+0000464849 00000 n 
+0000465026 00000 n 
+0000465204 00000 n 
+0000465382 00000 n 
+0000465561 00000 n 
+0000465739 00000 n 
+0000465918 00000 n 
+0000466095 00000 n 
+0000466273 00000 n 
+0000466497 00000 n 
+0000471492 00000 n 
+0000471669 00000 n 
+0000471847 00000 n 
+0000472023 00000 n 
 trailer
 << /Size 588 /Root 1 0 R >>
 startxref
-473443
+473493
 %%EOF

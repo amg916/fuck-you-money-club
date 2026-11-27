@@ -108,7 +108,7 @@ Closing friction kills deals that were already won. Andrew Rosener told the Oreg
 
 The wholesale squeeze and carrying costs are the quieter traps. Shane Cultra said one bidder cost Shane $160,000 in lost names in a single week. Shane also said the $500 to $4,000 band is the most competitive and that losing 99% of auctions is routine [oeP4t891CPs @ 00:52:42]. Drew Rosner's old $255 proxy bid used to win about 80% of auctions. It now wins exactly zero, maybe one a month, with that tier running $300 to $500 [R695oEH1bvA @ 00:31:13]. Volume plays without exits compound the damage. Swetha registered 10,000 .xyz names at $1 each, then faced renewals of 100k a year rising to 200k [P7O7_GHUYb0 @ 00:41:58]. A panelist warned that a novice who outbids veterans has likely overpaid, because the odds a beginner found a diamond in the rough are real low. The same session put the cost of carrying 1,000 names at about $7K a year [KYAHTsYNIPI @ 00:42:24]. The economics check is to price every renewal against realistic sell-through. Drew's 10x rule assumes you sell about 10% of a portfolio in a lifetime. Quality beats count: one $3,500 name renews for $10, while hundreds of $69 names each bill annually. [KYAHTsYNIPI @ 00:44:37] [R695oEH1bvA @ 00:47:52]
 
-**Firsthand traps, what actually happened, and the economics check [HostMaria — anQ8Zjhrg_M @ 00:27:46] [Practitioner — oeP4t891CPs @ 00:50:13]**
+**Firsthand traps, what actually happened, and the economics check [HostMaria — anQ8Zjhrg_M @ 00:27:46] [domainsherpa — oeP4t891CPs @ 00:50:13]**
 
 | Trap Practitioners Walked Into | What Happened Firsthand | Economics Check | Expert Source |
 | --- | --- | --- | --- |

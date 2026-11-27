@@ -70,7 +70,7 @@ Parts are where margins get made or destroyed. Summit Imaging reports facilities
    - Charge $175/hr regular, $225 after hours, and $75 travel beyond 30 minutes, billed across labor, parts, travel, and shipping. Pair this with a $200/month PM membership that includes 2 hours and a 25-point inspection [Better Biomed Channel — YXLWY7VHfxM @ 00:35:36].
 4. Verify identifiers and vet parts suppliers
    - Look up device records in AccessGUDID, then qualify every parts vendor on quality evidence rather than price.
-   - Search AccessGUDID by brand, company, DI, or category [National Library of Medicine — iWPkoBanBfY @ 00:01:12]. Then demand full-scope ISO certification, retained records, IPC soldering certification, and site visits from suppliers [TechNation TV — 7d4lxsuW9Xs @ 00:59:23]. [URXL-ymHf4w @ 00:03:57]
+   - Search AccessGUDID by brand, company, DI, or category [National Library of Medicine — iWPkoBanBfY @ 00:01:12]. Then demand full-scope ISO certification, retained records, IPC soldering certification, and site visits from suppliers [TechNation TV — 7d4lxsuW9Xs @ 00:59:23]. [YXLWY7VHfxM @ 00:02:56]
 
 > **INSIDER PRO-TIPS — How the veterans actually work the angles**
 > 
@@ -98,7 +98,7 @@ Practitioners also split on where an independent should plant its flag. Jason of
 | Is the CBET certification worth the study time for a working tech? | Michelle does not think certification is necessary or that it makes someone a good tech. | Michelle still calls it the emerging industry standard and says take it when the employer pays. | [Traveling Alaskan Biomed Tech — UatkfSp7sHs @ 00:04:02]; [Traveling Alaskan Biomed Tech — UatkfSp7sHs @ 00:04:40] |
 | Are OEMs cooperating with third parties on parts, manuals and service information? | Crawford of Block Imaging calls OEM cooperation on x-ray equipment relatively high in practice. | Doug reports more OEMs refusing to provide parts and manuals to independent servicers over time. | [TechNation TV — C3pxzDnP6HM @ 00:21:17]; [TechNation TV — C3pxzDnP6HM @ 01:24:21] |
 | How many Class I devices escape UDI through the GMP exemption route? | Bratz cites 527 GMP-exempt Class I product codes and more than 60 GUDID attributes to report. | LexisNexis says only about 15 to 20 Class I products are GMP-exempt, with 57 attributes reported. | [Medical Device Academy — fB0ZiAL0q20 @ 00:08:50]; [LexisNexis Life Sciences Solutions — nxzxvwNJELg @ 00:04:52] |
-| How many quantitative markers should a cleaning validation study actually use? | FDA reviewers state that a total of two quantitative methods such as protein, TOC or hemoglobin suffices. | Pentax questioned dropping from three markers to two and the 6 to 10 cycle norm; FDA deferred. | Medical and Health Tips (MHT) ([8VMkq0EoUD4 @ 01:12:01]); Medical and Health Tips (MHT) ([8VMkq0EoUD4 @ 01:13:08]) |
+| How many quantitative markers should a cleaning validation study actually use? | FDA reviewers state that a total of two quantitative methods such as protein, TOC or hemoglobin suffices. | Pentax questioned dropping from three markers to two and the 6 to 10 cycle norm; FDA deferred. | [Medical and Health Tips (MHT) — 8VMkq0EoUD4 @ 01:12:01]; [Medical and Health Tips (MHT) — 8VMkq0EoUD4 @ 01:13:08] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -135,7 +135,7 @@ The paperwork failures are quieter, but they surface the moment a complaint or a
 ## Action Checklist
 
 - [ ] Normalize every parts supplier's warranty and DOA rate to the warranty term, demand complete assemblies, and track failures that land right after warranty expires [TechNation TV — 7d4lxsuW9Xs @ 00:14:22].
-- [ ] Run a Yelp “dentist” map search as a treasure map, then walk in for informational interviews and offer free 10 to 15 minute fixes as recon [Better Biomed Channel — YXLWY7VHfxM @ 00:26:46]. [YXLWY7VHfxM @ 00:46:29] [nxzxvwNJELg @ 00:04:52]
+- [ ] Run a Yelp “dentist” map search as a treasure map, then walk in for informational interviews and offer free 10 to 15 minute fixes as recon [Better Biomed Channel — YXLWY7VHfxM @ 00:26:46]. [Better Biomed Channel — YXLWY7VHfxM @ 00:42:26]
 - [ ] Set rates at $175 an hour regular, $225 after hours, and $75 travel for customers beyond 30 minutes, billing labor, parts, travel and shipping as separate lines [Better Biomed Channel — YXLWY7VHfxM @ 00:35:36].
 - [ ] Sell a $200-a-month PM membership covering 2 hours plus a 25-point inspection, targeting 20 offices per tech, or $4k a month per tech [Better Biomed Channel — YXLWY7VHfxM @ 00:46:29]. [YXLWY7VHfxM @ 00:47:34]
 - [ ] Pull device identifiers from AccessGUDID by brand, company, DI or category, filter by GMDN term or product code name, and download the full XML release plus daily or weekly updates when the 1,000-result display cap is too small [National Library of Medicine — iWPkoBanBfY @ 00:01:12].

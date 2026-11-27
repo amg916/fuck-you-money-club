@@ -13,7 +13,7 @@ Austin Reed and Automate AI Consulting treat delivery as installed workflows, pr
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Default workflow support window | 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Automate AI Consulting — 91lw5ubtLMc @ 00:04:45] |
-| Migration inventory and demonstration batch | 512 workflows inventoried; demonstration limited to 25 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nate Herk \| [AI Automation — t1PTmpas0bg @ 00:02:39] |
+| Migration inventory and demonstration batch | 512 workflows inventoried; demonstration limited to 25 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nate Herk \| AI Automation — t1PTmpas0bg @ 00:02:39] |
 | Expansion request pricing multiplier | 1.5x base rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nomad Life Success — KdD-2pmdFZI @ 00:03:28] |
 | White-label voice package pricing uplift | Up to 30% more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Chat Dash — 1Ewf_Nq5mow @ 00:06:06] |
 
@@ -48,11 +48,11 @@ Chat Dash's white-label setup begins with an agency account and profile. Add an 
 
 | Operation | Exact Mechanic | Number or Completion Detail | Expert Source |
 | --- | --- | --- | --- |
-| Move existing workflows between an old and a destination instance. | Read pending sheet rows, fetch workflow JSON, create workflows, then update status. | Herk inventories 512 workflows and limits the demonstration batch to 25. | Nate Herk \| [AI Automation — t1PTmpas0bg @ 00:02:39] |
+| Move existing workflows between an old and a destination instance. | Read pending sheet rows, fetch workflow JSON, create workflows, then update status. | Herk inventories 512 workflows and limits the demonstration batch to 25. | [Nate Herk \| AI Automation — t1PTmpas0bg @ 00:02:39] |
 | Deploy the demonstrated self-hosted n8n setup on a hosted server. | Choose Hostinger KVM 1 with the n8n template already selected. | The presenter describes the normal starting price as $5 per month. | [Metics Media — oRI0lA-ZQ3w @ 00:04:16] |
 | Move a priced scope addition into a separate billing document. | Create the Wave estimate and link its URL into the Notion row. | The fictional press kit page example is $950 due on approval. | [Quiet Client — csELc0aBrp4 @ 00:05:27] |
 | Classify new client requests before choosing the proposed price treatment. | Return JSON classification, suggested_price, and rationale using the base hourly rate. | Expansion uses 1.5x; new projects use 2x to 3x base rate. | [Nomad Life Success — KdD-2pmdFZI @ 00:03:09] |
-| Turn a field request into a written and priced change order. | Dictate the scope and feed it into prefilled pricing calculators. | The speaker describes five or six such orders that week in JobTread. | The Contractor AI \| [AI Systems for Contractors — J5BBjGKyoUE @ 00:24:32] |
+| Turn a field request into a written and priced change order. | Dictate the scope and feed it into prefilled pricing calculators. | The speaker describes five or six such orders that week in JobTread. | [The Contractor AI \| AI Systems for Contractors — J5BBjGKyoUE @ 00:24:32] |
 | Present voice-agent activity through an agency-branded client dashboard and account. | Import the VAPI assistant and assign it to the client subaccount. | Assign recurring Stripe subscription products to projects through agency billing. | Chat Dash ([1Ewf_Nq5mow @ 00:03:27]; [1Ewf_Nq5mow @ 00:05:19]) |
 
 **SOP — Standard Operating Procedure**
@@ -92,9 +92,9 @@ The handoff interface also changes with the job. Scott Bartnick rejects spreadsh
 | --- | --- | --- |
 | Choose between Reed's self-hosting default and Automate AI Consulting's small-business cloud default. | Reed recommends self-hosting for 99% of clients; Automate AI Consulting says most of their small-business clients prefer cloud simplicity. | [Austin Reed — mw1V2GoYHsk @ 00:01:08]; [Automate AI Consulting — 91lw5ubtLMc @ 00:01:28] |
 | Separate the free software edition from the machine and ongoing operational costs. | Metics Media distinguishes local computers, home servers, and VPS hosting; Hastie separately counts hosting, models, backups, and maintenance. | [Metics Media — oRI0lA-ZQ3w @ 00:01:18]; [Kelsey Hastie — cqaukVEOmJ4 @ 00:00:44] |
-| Compare disruption margins and immediate collection with premium hourly-rate multipliers. | Contractor AI describes 50% to 60% margins and full payment immediately; Nomad prices expansions at 1.5 times and new projects at two to three times. | The Contractor AI \| [AI Systems for Contractors — J5BBjGKyoUE @ 00:17:48]; [Nomad Life Success — KdD-2pmdFZI @ 00:03:28] |
+| Compare disruption margins and immediate collection with premium hourly-rate multipliers. | Contractor AI describes 50% to 60% margins and full payment immediately; Nomad prices expansions at 1.5 times and new projects at two to three times. | [The Contractor AI \| AI Systems for Contractors — J5BBjGKyoUE @ 00:17:48]; [Nomad Life Success — KdD-2pmdFZI @ 00:03:28] |
 | Allow changes through separate estimates or offer an explicit menu of alternatives. | WPTuts welcomes feasible changes with separate estimates; Quiet Client offers deadline movement, a fixed add-on fee, or declining with a referral. | [WPTuts — UgtrG88EDhU @ 00:01:33]; [Quiet Client — csELc0aBrp4 @ 00:03:04] |
-| Distinguish a workflow migration ledger from the agency's ongoing project management system. | Herk tracks migration status in Google Sheets; Bartnick assigns project owners and due dates rather than running agency projects in spreadsheets. | Nate Herk \| [AI Automation — t1PTmpas0bg @ 00:03:55]; [Scott Bartnick — d9zqCrUn7mY @ 00:04:34] |
+| Distinguish a workflow migration ledger from the agency's ongoing project management system. | Herk tracks migration status in Google Sheets; Bartnick assigns project owners and due dates rather than running agency projects in spreadsheets. | [Nate Herk \| AI Automation — t1PTmpas0bg @ 00:03:55]; [Scott Bartnick — d9zqCrUn7mY @ 00:04:34] |
 | Deliver a branded voice-agent portal or prepare a reviewed internal intake draft. | Chat Dash exposes calls, transcripts, and recordings to clients; Hastie's website-audit intake prepares an internal draft without automatically replying. | [Chat Dash — 1Ewf_Nq5mow @ 00:03:58]; [Kelsey Hastie — cqaukVEOmJ4 @ 00:01:04] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
@@ -109,12 +109,12 @@ Keep each practitioner's money claim attached to the thing being counted. Kelsey
 
 | Failure mode or economics trap | Reported experience and practitioner response | Expert Source |
 | --- | --- | --- |
-| An omitted exclusion produced an expense larger than the original job value. | Contractor AI reports a $130,000 tower-removal expense on a $120,000 job, followed by completing the original project. | The Contractor AI \| [AI Systems for Contractors — J5BBjGKyoUE @ 00:11:51] |
-| Workflow migration copies the build without transferring every operational dependency. | Herk says credentials, users, and executions do not move; Reed warns that switching API environments can break previously working flows. | Nate Herk \| [AI Automation — t1PTmpas0bg @ 00:08:56]; [Austin Reed — mw1V2GoYHsk @ 00:04:05] |
+| An omitted exclusion produced an expense larger than the original job value. | Contractor AI reports a $130,000 tower-removal expense on a $120,000 job, followed by completing the original project. | [The Contractor AI \| AI Systems for Contractors — J5BBjGKyoUE @ 00:11:51] |
+| Workflow migration copies the build without transferring every operational dependency. | Herk says credentials, users, and executions do not move; Reed warns that switching API environments can break previously working flows. | [Nate Herk \| AI Automation — t1PTmpas0bg @ 00:08:56]; [Austin Reed — mw1V2GoYHsk @ 00:04:05] |
 | Sequential duplicate protection leaves simultaneous requests and pending failures to investigate. | Hastie says concurrent requests can race and instructs operators to investigate pending rows when the model fails before deliberately retrying. | [Kelsey Hastie — cqaukVEOmJ4 @ 00:03:14] |
 | Sales promises and operations expectations can diverge before the client receives work. | Bartnick brings sales and operations together on onboarding, then uses the strategy plan to restate scope and obtain the client's agreement. | [Scott Bartnick — d9zqCrUn7mY @ 00:09:50] |
 | Time-value calculations can shrink after hosting, models, review, and maintenance costs. | Hastie's assumed $60 time value becomes $25 after stated costs; they say review can consume the time expected to be saved. | [Kelsey Hastie — cqaukVEOmJ4 @ 00:06:27]; [Kelsey Hastie — cqaukVEOmJ4 @ 00:06:48] |
-| Presentation claims and large client-revenue examples measure different business outcomes. | Chat Dash claims up to 30% higher pricing; Crawshaw reports over $600,000 in client revenue from four or five nodes. | [Chat Dash — 1Ewf_Nq5mow @ 00:06:06]; The AI Architects \| [Tom Crawshaw — ofC4OeNjDx8 @ 00:04:28] |
+| Presentation claims and large client-revenue examples measure different business outcomes. | Chat Dash claims up to 30% higher pricing; Crawshaw reports over $600,000 in client revenue from four or five nodes. | [Chat Dash — 1Ewf_Nq5mow @ 00:06:06]; [The AI Architects \| Tom Crawshaw — ofC4OeNjDx8 @ 00:04:28] |
 
 > **OPERATOR GATE — Check the missing handoff, the stalled request, and the unpaid extra**
 > 

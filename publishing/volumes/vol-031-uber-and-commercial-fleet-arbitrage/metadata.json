@@ -61,7 +61,7 @@
   "title": "UBER & COMMERCIAL FLEET ARBITRAGE",
   "subtitle": "Uber Fleet Partner SUVs at $600 a Week, Black-Car Private Clienteles at $100 an Hour, $350-$450 Weekly Gig Rentals, Co-Hosting Off the Gross, and the Plate, Insurance, Kill-Switch, and Booking-Software Gates That Guard the Margin",
   "chapter_count": 12,
-  "total_word_count": 73350,
+  "total_word_count": 73340,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:56Z",
+  "updated_at": "2026-11-27T02:24:32Z",
   "provenance_verification": {
     "volume_id": "vol-031-uber-and-commercial-fleet-arbitrage",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "8ae43b5cfd970bb79e9ea2775ca945e06a1eafcfcfcea8a0117b1dfac8e74748",
-    "content_sha256": "965dc47722bf34622f74d126bd33703c38ec6c93d8bafaf01693f1a8e1f35285",
+    "content_sha256": "c9e7ffd50bf79d4f0705c1797050eb4e5fd1642a3348dd1bec815e7d68579037",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "34c36845b7f34896eeeb8686b61ac8c36f771733cdc3f13a24511f3e908a04dd",
+    "claim_ledger_sha256": "c3ca2e1e1ee5cc856702335a73932e2a884a2a66b67ba4d9f7370f1dd9f9f654",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "7e3yD_HEDec",
             "cited_sec": 88,
             "ceil_bound": 535,
-            "lexical_overlap": 18
+            "lexical_overlap": 18,
+            "supported_tokens": [
+              "100",
+              "600",
+              "cadillac",
+              "cadillace",
+              "cadillacs",
+              "chevrolet",
+              "insane",
+              "investment"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "Bf1i8iZKK5M",
             "cited_sec": 345,
             "ceil_bound": 1607,
-            "lexical_overlap": 25
+            "lexical_overlap": 25,
+            "supported_tokens": [
+              "auto",
+              "avoid",
+              "car",
+              "come",
+              "commercial",
+              "cuz",
+              "driver",
+              "drivere"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "tKKCFcEvdl4",
             "cited_sec": 329,
             "ceil_bound": 390,
-            "lexical_overlap": 11
+            "lexical_overlap": 11,
+            "supported_tokens": [
+              "buy",
+              "five",
+              "make",
+              "mistake",
+              "no",
+              "out",
+              "people",
+              "start"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "4Y5_eWf85tM",
             "cited_sec": 351,
             "ceil_bound": 907,
-            "lexical_overlap": 19
+            "lexical_overlap": 19,
+            "supported_tokens": [
+              "actually",
+              "fully",
+              "goal",
+              "good",
+              "make",
+              "money",
+              "month",
+              "monthe"
+            ]
           }
         ]
       },
@@ -174,7 +214,17 @@
             "video_id": "70EXcECzC70",
             "cited_sec": 93,
             "ceil_bound": 143,
-            "lexical_overlap": 13
+            "lexical_overlap": 13,
+            "supported_tokens": [
+              "before",
+              "carefully",
+              "check",
+              "continu",
+              "continue",
+              "continuing",
+              "double",
+              "enter"
+            ]
           }
         ]
       }

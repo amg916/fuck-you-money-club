@@ -13,9 +13,9 @@ Operators entering the Microsoft channel converge on one route: register a Partn
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Direct Bill Revenue Threshold | $1,000,000 per year (up from roughly $300,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pax8 APAC — Xywyds1IfvM @ 00:04:31] |
-| CSP License Margin | 8-15% on the license | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | m365 Show \| [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:03:47] |
+| CSP License Margin | 8-15% on the license | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [m365 Show \| M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:03:47] |
 | Stacked M365 Incentive Ceiling | Up to 25.75% stacked | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Inside Microsoft AI Cloud Partner Program — jz1cE7UYBO4 @ 00:15:48] [jz1cE7UYBO4 @ 00:20:01] |
-| NCE Monthly-Term Premium | 20% ($100 seat becomes $120) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | m365 Show \| [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:45] |
+| NCE Monthly-Term Premium | 20% ($100 seat becomes $120) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [m365 Show \| M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:45] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -29,12 +29,12 @@ On economics, the consensus is that the license itself pays almost nothing. The 
 
 | Consensus Point | What Practitioners Report | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
-| Indirect reseller is the default entry lane | More than 90% of partners run indirect through Ingram Micro, Pax8 or Rhipe with no revenue minimum | Start under a distributor instead of chasing direct bill status on day one | m365 Show \| [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:02:15] |
+| Indirect reseller is the default entry lane | More than 90% of partners run indirect through Ingram Micro, Pax8 or Rhipe with no revenue minimum | Start under a distributor instead of chasing direct bill status on day one | [m365 Show \| M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:02:15] |
 | Direct bill bar was raised sharply in October | Threshold moved from roughly $300,000 a year to $1 million plus kept designations | Up to two-thirds of existing direct partners may need an indirect provider home | [Pax8 APAC — Xywyds1IfvM @ 00:04:31] |
 | Domain email and verifiable business identity are mandatory | Legal entity, domain email, verifiable address, phone and a live website are required | Gmail or Yahoo signups stall at validation, where most people get stuck | [Sub-Zero To Wealth — VP4hPTXkPIs @ 00:01:07] |
-| Build the account under the primary Entra tenant | Mixed email domains trigger the viral-user problem with duplicate or orphaned tenants | Lock the tenant choice before creating the Partner Center account, not after | m365 Show \| [M365, Azure Cloud, Power Platform & AI — uiVjifpxK38 @ 00:06:04] |
+| Build the account under the primary Entra tenant | Mixed email domains trigger the viral-user problem with duplicate or orphaned tenants | Lock the tenant choice before creating the Partner Center account, not after | [m365 Show \| M365, Azure Cloud, Power Platform & AI — uiVjifpxK38 @ 00:06:04] |
 | License margin alone is thin through a distributor | Distributor spread runs a $20 MSRP license bought at roughly $18 cost | Treat the license as pennies on the dollar and push designations and specializations | [The Crancer Group — -zF8JCzzp8w @ 00:00:43] |
-| Service bundling carries the profit on every seat | Business Premium at $22 plus $8 identity, device management and help desk equals $30 | Price every deal as a complete solution rather than a bare license line | m365 Show \| [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:01] |
+| Service bundling carries the profit on every seat | Business Premium at $22 plus $8 identity, device management and help desk equals $30 | Price every deal as a complete solution rather than a bare license line | [m365 Show \| M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:01] |
 | Incentives require separate enrollment beyond packages and designations | Benefits packages and Solutions Partner status do not automatically start incentive earnings | Enroll in Microsoft Commerce Incentives before expecting any rebate or co-op payout | [Inside Microsoft AI Cloud Partner Program — jz1cE7UYBO4 @ 00:21:41] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
@@ -49,10 +49,10 @@ The back-end numbers decide whether the channel pays. Ana Stranaghan of TD SYNNE
 
 | Mechanic | Exact Number or Setting | How Operators Use It | Expert Source |
 | --- | --- | --- | --- |
-| NCE monthly term premium over annual commitment | 20% premium, so a $100 seat bills at $120 | Reserve monthly terms for seasonal headcount like the 80/30-person landscaper example | m365 Show \| [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:45] |
-| NCE cancellation and quantity adjustment window | Seven days after the order, then seats can only be added | Confirm headcount inside the window; the speaker still advises overbuying slightly | m365 Show \| [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:05:42] |
-| Extended term billing on lapsed subscriptions | Monthly rate plus 3% after the May 2026 grace period ended | Renew on time so seats never drift into extended-term billing | m365 Show \| [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:06:24] |
-| Partner Center phone field formatting rule | Ten characters maximum with no spaces, dashes or country code | Enter digits only to avoid verification stalls that drag for days | m365 Show \| [M365, Azure Cloud, Power Platform & AI — uiVjifpxK38 @ 00:11:01] |
+| NCE monthly term premium over annual commitment | 20% premium, so a $100 seat bills at $120 | Reserve monthly terms for seasonal headcount like the 80/30-person landscaper example | [m365 Show \| M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:45] |
+| NCE cancellation and quantity adjustment window | Seven days after the order, then seats can only be added | Confirm headcount inside the window; the speaker still advises overbuying slightly | [m365 Show \| M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:05:42] |
+| Extended term billing on lapsed subscriptions | Monthly rate plus 3% after the May 2026 grace period ended | Renew on time so seats never drift into extended-term billing | [m365 Show \| M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:06:24] |
+| Partner Center phone field formatting rule | Ten characters maximum with no spaces, dashes or country code | Enter digits only to avoid verification stalls that drag for days | [m365 Show \| M365, Azure Cloud, Power Platform & AI — uiVjifpxK38 @ 00:11:01] |
 | M365 stacked incentive rates by component | Core 3.75%, Tier 1 5%, Tier 2 7%, PSTN 20%, customer-add 15% | Stack customer-add and PSTN earnings to approach the 25.75% ceiling | [Inside Microsoft AI Cloud Partner Program — jz1cE7UYBO4 @ 00:15:48] |
 | Benefits package annual pricing tiers | Core $895 for about $62,000 value; Solutions Partner $4,730 per year | Buy Core early; E3 and E5 benefits only come with Solutions Partner | [Inside Microsoft AI Cloud Partner Program — jz1cE7UYBO4 @ 00:04:08] |
 | Azure Global versus Azure plan offer IDs | MS-AZR-0145P versus 0017G, which cannot be added side by side | Run the transition workflow instead of adding 0017G to a 0145P tenant | [Microsoft Helps — 9Q30FhN41LI @ 00:16:50] |
@@ -93,12 +93,12 @@ Benefits-package pricing and payout timing come out differently depending on who
 | Fault Line | Position A | Position B | Expert Source |
 | --- | --- | --- | --- |
 | Direct bill versus indirect provider as the operating model | Go direct because the extra vendor layer adds cost and complexity; price typically below retail | Go indirect because the direct bar rose to $1 million and two-thirds of direct partners may move | [Spyglass MTG — yNBOfW1MoPs @ 00:00:35]; [Pax8 APAC — Xywyds1IfvM @ 00:05:09] |
-| Who owns first-line customer support in the indirect chain | The indirect reseller is not responsible for support and tickets fall back to the provider | First-line support is mandatory for all partners, with ASfP costing about $15,000 per year minimum | [Spyglass MTG — yNBOfW1MoPs @ 00:00:50]; m365 Show \| [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:11:05] |
-| Where the real margin actually lives for a new reseller | Service layer: $22 Business Premium plus $8 of identity, device and help desk equals $30 | Incentive layer: base resale is pennies on the dollar, advanced specializations pay thousands to hundreds of thousands | m365 Show \| [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:01]; [The Crancer Group — -zF8JCzzp8w @ 00:04:18] |
+| Who owns first-line customer support in the indirect chain | The indirect reseller is not responsible for support and tickets fall back to the provider | First-line support is mandatory for all partners, with ASfP costing about $15,000 per year minimum | [Spyglass MTG — yNBOfW1MoPs @ 00:00:50]; [m365 Show \| M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:11:05] |
+| Where the real margin actually lives for a new reseller | Service layer: $22 Business Premium plus $8 of identity, device and help desk equals $30 | Incentive layer: base resale is pennies on the dollar, advanced specializations pay thousands to hundreds of thousands | [m365 Show \| M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:01]; [The Crancer Group — -zF8JCzzp8w @ 00:04:18] |
 | Benefits package cost and the value it returns each year | About $345 per year, with roughly $30,000 in value pulled from a $4,000 package | Core at $895 for about $62,000 in value; Solutions Partner at $4,730 per year | [Microsoft AI Cloud Partner Program — RQe8RvOAGRw @ 00:01:38]; [Inside Microsoft AI Cloud Partner Program — jz1cE7UYBO4 @ 00:04:08] |
 | Incentive payout cadence and the $10K co-op threshold | Under $10K earnings Microsoft sends a check every six months; over $10K splits 60/40 | The 60% rebate pays monthly cash; co-op under $10K converts into a rebate lump sum | [The Crancer Group — -zF8JCzzp8w @ 00:03:04]; [Inside Microsoft AI Cloud Partner Program — jz1cE7UYBO4 @ 00:20:01] |
-| Which CSP distributors make the indirect shortlist | Ingram Micro, Pax8 and Rhipe named, with an alternate cut swapping Tech Data for Pax8 | Ingram Micro, TD Synnex, Sherweb and Pax8 named as the CSP distributors to approach | m365 Show \| [M365, Azure Cloud, Power Platform & AI — rD2YxxfsOa4 @ 00:03:23]; [Sub-Zero To Wealth — VP4hPTXkPIs @ 00:04:15] |
-| CSP versus Enterprise Agreement and the commoditization of seat resale | Under 300 seats use CSP; EA runs 20-35% cheaper above 500 users, so run the numbers | CSP is becoming commoditized across 300,000-plus CSPs, so lead with services rather than seats | m365 Show \| [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:07:59]; [MicroAge — Ap8gUtRq32o @ 00:20:35] |
+| Which CSP distributors make the indirect shortlist | Ingram Micro, Pax8 and Rhipe named, with an alternate cut swapping Tech Data for Pax8 | Ingram Micro, TD Synnex, Sherweb and Pax8 named as the CSP distributors to approach | [m365 Show \| M365, Azure Cloud, Power Platform & AI — rD2YxxfsOa4 @ 00:03:23]; [Sub-Zero To Wealth — VP4hPTXkPIs @ 00:04:15] |
+| CSP versus Enterprise Agreement and the commoditization of seat resale | Under 300 seats use CSP; EA runs 20-35% cheaper above 500 users, so run the numbers | CSP is becoming commoditized across 300,000-plus CSPs, so lead with services rather than seats | [m365 Show \| M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:07:59]; [MicroAge — Ap8gUtRq32o @ 00:20:35] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -112,8 +112,8 @@ The final economics check is whether the incentive engine actually pays. Stranag
 
 | Failure Mode | Mechanism Reported | Economics or Operational Hit | Expert Source |
 | --- | --- | --- | --- |
-| Over-committing seats on an NCE annual order | Customer planned 100 seats, needed 80, and quantities locked after the 7-day window | Pays for 20 unused seats because NCE seats can only be added, never reduced | m365 Show \| [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:06:10] |
-| Failing the Partner Center Security Score | MFA and the secure application model are not in place on the partner tenant | Partner loses the ability to transact for customers until the score is fixed | m365 Show \| [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:11:45] |
+| Over-committing seats on an NCE annual order | Customer planned 100 seats, needed 80, and quantities locked after the 7-day window | Pays for 20 unused seats because NCE seats can only be added, never reduced | [m365 Show \| M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:06:10] |
+| Failing the Partner Center Security Score | MFA and the secure application model are not in place on the partner tenant | Partner loses the ability to transact for customers until the score is fixed | [m365 Show \| M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:11:45] |
 | Incumbent refuses a CSP-to-CSP transfer request | Microsoft will not arbitrate disputes and some distributors do not participate in transfers | Customer must buy new unbundled licenses plus Teams at about $5.30 per seat | [MicroAge — Ap8gUtRq32o @ 00:20:13] |
 | Global admin cannot see the Customers tab | Global admin is a partner organization role, so customer access is withheld by design | Customer work stalls until admin agent or helpdesk agent roles are assigned properly | [Microsoft Helps — 9Q30FhN41LI @ 00:37:59] |
 | Geography mismatch or insufficient credit limit on an order | EU customer attached to a US partner, or distributor credit ceiling already reached | Both rank among the most common Partner Center errors that stop customer transactions | [Microsoft Helps — 9Q30FhN41LI @ 00:39:10]; [Microsoft Helps — 9Q30FhN41LI @ 00:41:01] |

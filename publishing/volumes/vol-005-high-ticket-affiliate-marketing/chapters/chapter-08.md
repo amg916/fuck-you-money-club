@@ -13,8 +13,8 @@ Lead arbitrage connects an audience, a payable action, and a buyer. Eric Beer te
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Publisher arbitrage spread | $5 received; $4 paid; 1,000 leads daily; $30,000 monthly | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Eric Beer — -V2ponSNAm8 @ 00:01:54] |
-| Paid-traffic lead economics | $2 CPC; 10% form completion; $20 CPL; $65 sale; $45 profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rafael Hernandez ⚡️ ([Practitioner — UGKIfB-aGpg @ 00:04:54]) |
-| Active auction buyer network | Four to six-plus active buyers per vertical | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rafael Hernandez ⚡️ ([Practitioner — A_xXkLg_0xI @ 00:05:29]) |
+| Paid-traffic lead economics | $2 CPC; 10% form completion; $20 CPL; $65 sale; $45 profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rafael Hernandez ⚡️ — UGKIfB-aGpg @ 00:04:54] |
+| Active auction buyer network | Four to six-plus active buyers per vertical | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rafael Hernandez ⚡️ — A_xXkLg_0xI @ 00:05:29] |
 | Booked-call agency pricing | Around $250 per booked call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Luke Pisacane — 0mw4i-MSxoc @ 00:08:39] |
 
 ## The Practitioner Consensus
@@ -30,10 +30,10 @@ Competitive delivery adds a buyer-selection layer to that audience-and-offer rel
 | Commercial component | Practitioner operating position | Expert Source |
 | --- | --- | --- |
 | An advertiser payout sits above the publisher's accepted lead price | Beer illustrates receiving five dollars and paying four dollars for each generated lead. | [Eric Beer — -V2ponSNAm8 @ 00:01:36] |
-| The publisher generates attention while the buyer closes the resulting business | Hernandez separates the lead-generating hunter from the buyer responsible for turning leads into sales. | Rafael Hernandez ⚡️ ([UGKIfB-aGpg @ 00:04:12]) |
+| The publisher generates attention while the buyer closes the resulting business | Hernandez separates the lead-generating hunter from the buyer responsible for turning leads into sales. | [Rafael Hernandez ⚡️ — UGKIfB-aGpg @ 00:04:12] |
 | A payable call requires the actual action specified by the offer | Marcus says house-cleaning callers must be interested in that service and meet the duration requirement. | [affiliatemarketingmc — iPXqbbPxjHQ @ 00:04:47] |
 | Affiliate recruitment needs performance numbers that match the publisher's business | Beer presents earnings per click as the comparison publishers use when considering competing offers. | [Eric Beer — Sn8_PckoYoI @ 00:01:44] |
-| Competitive bidding needs active buyers rather than an impressive integration diagram | Hernandez recommends four to six-plus buyers that are hungry, funded, and fast in each vertical. | Rafael Hernandez ⚡️ ([A_xXkLg_0xI @ 00:05:29]) |
+| Competitive bidding needs active buyers rather than an impressive integration diagram | Hernandez recommends four to six-plus buyers that are hungry, funded, and fast in each vertical. | [Rafael Hernandez ⚡️ — A_xXkLg_0xI @ 00:05:29] |
 | Location-specific premium buyers belong in the same bidding consideration process | Listflex considers every order and client together so geographic premiums can influence buyer selection. | [Listflex LLC — wv4e9QY42p8 @ 00:01:07] |
 
 ## Exact Street Mechanics, Tools & Numbers
@@ -92,8 +92,8 @@ The sellable unit also changes across the alternative playbooks. Eric Beer prese
 
 | Decision or distinction | Side-by-side practitioner positions | Expert Source |
 | --- | --- | --- |
-| Centralized paid acquisition versus local websites rented for recurring monthly payments | Hernandez scales one advertising account; Kyle ranks small sites and rents the resulting call flow. | Rafael Hernandez ⚡️ ([UGKIfB-aGpg @ 00:05:28]); [Kyle — YI86pVR46-E @ 00:03:51] |
-| Ping qualification fields differ from one demonstrated client configuration to another | Hernandez excludes personal contact fields; Listflex says a client may request email or phone initially. | Rafael Hernandez ⚡️ ([A_xXkLg_0xI @ 00:01:50]); [Listflex LLC — wv4e9QY42p8 @ 00:02:16] |
+| Centralized paid acquisition versus local websites rented for recurring monthly payments | Hernandez scales one advertising account; Kyle ranks small sites and rents the resulting call flow. | [Rafael Hernandez ⚡️ — UGKIfB-aGpg @ 00:05:28]; [Kyle — YI86pVR46-E @ 00:03:51] |
+| Ping qualification fields differ from one demonstrated client configuration to another | Hernandez excludes personal contact fields; Listflex says a client may request email or phone initially. | [Rafael Hernandez ⚡️ — A_xXkLg_0xI @ 00:01:50]; [Listflex LLC — wv4e9QY42p8 @ 00:02:16] |
 | Static buyer prices can coexist with responses carrying dynamically generated bids | PingTree retains direct-post prices; boberdoo also evaluates static filter-set prices through its fake-ping handling. | [PingTree Systems — IljcLX1_Ifw @ 00:01:56]; [boberdoo.com — SZ3UyKpdEjg @ 00:13:19] |
 | Large payouts compete against smaller actions that attract higher completion volume | Marcus compares lengthy lead forms with shorter name-and-email submissions rather than choosing by payout alone. | [affiliatemarketingmc — -vgLc6H8Nac @ 00:24:00] |
 | AI-generated video distribution differs from Nuvela's preferred Pinterest content balance | Powerhouse demonstrates an AI persona; Nuvela reports preferring roughly eighty percent human-created content. | [Powerhouse Affiliate — hI7Wb7R-89g @ 00:10:20]; [Nuvela — oumcg9JUhzE @ 00:03:06] |

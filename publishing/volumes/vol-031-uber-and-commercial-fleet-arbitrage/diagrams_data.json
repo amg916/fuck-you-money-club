@@ -8,7 +8,7 @@
       "subtitle": "Account setup, VIN-first insurance, one vehicle, renter vetting, weekly pricing",
       "caption": "Fleet operators sequence the launch so the costly mistakes happen on paper, not after the truck is bought: quote insurance on the VIN, start with one vehicle, and refuse renters who arrive without a limousine license and full payment.",
       "assumptions_note": "Step order follows the practitioner gates as reported. The $600 Suburban rate and $794 Houston permit stickers are single-operator figures, not market-wide rates.",
-      "note": "Sources are Norman Tutorials (70EXcECzC70 @ 00:01:33), TJackk (GBM9d0WqM-0 @ 00:20:42, 9mwQox6xtqw @ 00:02:56, 4NPuQA-V4ZA @ 00:04:57, UTnHLaPqh1s @ 00:04:02), and Rideshare Professor (tKKCFcEvdl4 @ 00:05:29, 7e3yD_HEDec @ 00:01:28, 4Y5_eWf85tM @ 00:13:13). [TJackk — GBM9d0WqM-0 @ 00:20:42] [706e4cdleYQ @ 00:06:24] [TJackk — 9mwQox6xtqw @ 00:02:56]",
+      "note": "Sources are Norman Tutorials (70EXcECzC70 @ 00:01:33), TJackk (GBM9d0WqM-0 @ 00:20:42, 9mwQox6xtqw @ 00:02:56, 4NPuQA-V4ZA @ 00:04:57, UTnHLaPqh1s @ 00:04:02), and Rideshare Professor (tKKCFcEvdl4 @ 00:05:29, 7e3yD_HEDec @ 00:01:28, 4Y5_eWf85tM @ 00:13:13). [TJackk — GBM9d0WqM-0 @ 00:20:42] [Rideshare Professor — 7e3yD_HEDec @ 00:01:28] [TJackk — 9mwQox6xtqw @ 00:02:56]",
       "stages": [
         {
           "step": "01",
@@ -97,7 +97,7 @@
       "subtitle": "Uber commission and driver share leave the owner $225 per vehicle",
       "caption": "Owners Risk models a small fleet where $1,500 in weekly fares loses 25% to Uber and $900 to the driver, leaving $225 per car and about $4,500 per month across five cars, with the warning that Uber's algorithm controls the margin.",
       "assumptions_note": "Gross, commission rate, driver share, per-car net, and five-car monthly net are as stated by Owners Risk; the $375 commission and $1,125 subtotal are arithmetic on those figures. The final bar is on a monthly, five-car basis.",
-      "note": "Owners Risk (oDmpBy9CTek @ 00:07:27). [Practitioner — oDmpBy9CTek @ 00:06:58]",
+      "note": "Owners Risk (oDmpBy9CTek @ 00:07:27). [Owners Risk — oDmpBy9CTek @ 00:06:58]",
       "bars": [
         {
           "label": "Weekly gross fares",
@@ -193,7 +193,7 @@
       "subtitle": "Four gates before taking direct bookings",
       "caption": "Operators who left the app agree Uber Black is a launchpad, not a business. Black Truck Mick grossed $15,070 in month one on a rented SUV, but only after pricing for the day and moving direct work to $100 an hour.",
       "assumptions_note": "Gate order is an editorial sequence of practitioner gates; rates and the $300 daily break-even reflect one rented SUV costing $1,250 a week.",
-      "note": "Fares and Frustrations (_UpXw8QDal8 @ 00:06:26), Business with Mide (4TzKcRuyrHY @ 00:00:44), Black Truck Mick (uODRGjORQF4 @ 00:10:28, uODRGjORQF4 @ 00:14:11), My Chauffeur Life (Y-1AudoR8JA @ 00:04:09), and Luxury Transportation Academy / Podcast (yg-RtCxYcG8 @ 00:09:02). [Fares and Frustrations — _UpXw8QDal8 @ 00:03:43] [d5fglf-rFOc @ 00:14:25] [oDmpBy9CTek @ 00:09:13] [Black Truck Mick — uODRGjORQF4 @ 00:16:19] [Black Truck Mick — uODRGjORQF4 @ 00:00:00]",
+      "note": "Fares and Frustrations (_UpXw8QDal8 @ 00:06:26), Business with Mide (4TzKcRuyrHY @ 00:00:44), Black Truck Mick (uODRGjORQF4 @ 00:10:28, uODRGjORQF4 @ 00:14:11), My Chauffeur Life (Y-1AudoR8JA @ 00:04:09), and Luxury Transportation Academy / Podcast (yg-RtCxYcG8 @ 00:09:02). [Fares and Frustrations — _UpXw8QDal8 @ 00:03:43] [d5fglf-rFOc @ 00:14:25] [oDmpBy9CTek @ 00:14:57] [Black Truck Mick — uODRGjORQF4 @ 00:16:19] [Black Truck Mick — uODRGjORQF4 @ 00:00:00]",
       "nodes": [
         {
           "gate": "G1",

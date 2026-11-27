@@ -15,7 +15,7 @@ Practitioners from boosters to former contracting officers agree on one floor: w
 | Middleman Win Odds on a VA Dumpster Set-Aside | 50% to 55% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kizzy Parks — kejmg4Gzuuc @ 00:10:01] [kejmg4Gzuuc @ 00:25:38] |
 | Out-of-Pocket Float on One Middleman Contract | $30,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GovCon TechLab — uYFWvLCSDgA @ 00:00:00] |
 | Simplified Acquisition Threshold for LOS Exemption | $350,000 for most acquisitions | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kizzy Parks — R-2hdJLvKUM @ 00:20:50] |
-| Proposals Written per Middleman Award | 20 to 50 proposals per win | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GovClose \| [DoD Contract Academy — GSss1UvHnQg @ 00:00:13] |
+| Proposals Written per Middleman Award | 20 to 50 proposals per win | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GovClose \| DoD Contract Academy — GSss1UvHnQg @ 00:00:13] |
 
 ## 1. The Practitioner Consensus: The Prime Owns Everything
 
@@ -35,7 +35,7 @@ The baseline kit is equally consistent. Kizzy Parks lists a CAGE code, a physica
 | Pass-through charges are allowed under 52.215-23 when the prime adds value | Document managing sources, coordinating deliveries, and quality assurance to justify the markup | [Dr. Wes Fisher — 7NhHddZW0kE @ 00:05:27] |
 | Revenue is not cash flow because the prime floats the sub | Confirm you can carry sub payroll 60 to 90 days on credit or reserves | [GovCon TechLab — uYFWvLCSDgA @ 00:07:27] |
 | CAGE code, physical address, and EIN are the baseline registration kit | Finish SAM registration before chasing bids, or partner with a CAGE code holder | [Kizzy Parks — 2GThNGqMOJQ @ 00:23:36] |
-| Misrepresenting capability or who performed the work crosses into fraud | Never misstate your capability statement or who did the work on any invoice | GovCon Empire with Derrick Green “Theo” ([h72zKiJRBe4 @ 00:11:42]) |
+| Misrepresenting capability or who performed the work crosses into fraud | Never misstate your capability statement or who did the work on any invoice | [GovCon Empire with Derrick Green “Theo” — h72zKiJRBe4 @ 00:11:42] |
 
 ## 2. Exact Street Mechanics, Tools & Numbers
 
@@ -92,12 +92,12 @@ Beyond the legality fight, practitioners pitch rival ways to make money off the 
 
 | Fault Line | One Camp Says | Other Camp Says | Operator Takeaway | Expert Source |
 | --- | --- | --- | --- | --- |
-| Whether the middleman model is legal at all | A paper prime that adds a fee and does no real management is procurement fraud risking debarment and prison | Middleman is alive and legal when the prime adds value and actually manages the vendor | Both camps require real management, so you cannot claim the vendor carries everything | GovCon Empire with Derrick Green “Theo” ([h72zKiJRBe4 @ 00:08:39]); [Kizzy Parks — 9DngtysNXpA @ 00:11:01] |
+| Whether the middleman model is legal at all | A paper prime that adds a fee and does no real management is procurement fraud risking debarment and prison | Middleman is alive and legal when the prime adds value and actually manages the vendor | Both camps require real management, so you cannot claim the vendor carries everything | [GovCon Empire with Derrick Green “Theo” — h72zKiJRBe4 @ 00:08:39]; [Kizzy Parks — 9DngtysNXpA @ 00:11:01] |
 | The simplified acquisition threshold dollar figure | Humam puts the threshold around $250,000 and applies subcontracting limits to set-asides above $150,000 | Former contracting attorney Steve says the threshold is $350,000 for most acquisitions right now | Check whether 52.219-14 is actually checked before assuming any subcontracting limit applies | [GovCon with Humam — NRMYxAAOPYo @ 00:04:41]; [Kizzy Parks — R-2hdJLvKUM @ 00:20:50]; [Dr. Wes Fisher — 7NhHddZW0kE @ 00:02:18] |
 | The 25% small business spending mandate claim | Kizzy Parks says the federal government has a mandate to spend 25% with small businesses | Steve says the goals are aspirational, with 28% hit against a 23% goal | Treat small business goals as aspirational targets across five categories, not as binding quotas | [Kizzy Parks — kejmg4Gzuuc @ 00:25:38]; [Kizzy Parks — R-2hdJLvKUM @ 00:24:29] |
 | Self-performance percentages the prime must hit | A student cites 50/75/85 limits; Humam lists 50% services, 50% supply, 15% and 25% construction | Fisher says administrative work can count toward the 50%, though a contracting officer may disagree | Know which contract bucket you sit in and exactly what counts as your own work | [Dr. Wes Fisher — 7NhHddZW0kE @ 00:07:37]; [GovCon with Humam — NRMYxAAOPYo @ 00:04:01] |
 | Who should hold the prime seat on the award | Michelle Brown says you must be the prime and keep 51 percent to control the money | J. White teaches winning the contract and letting the sub do the physical work | Whoever is prime controls the money, the people, and the activities on the contract | [Fed Biz Exchange — kgPkC78OKzs @ 00:07:16]; [J. White - The Federal Code — FYViP-mtnqI @ 00:01:11] |
-| How fast the government actually pays the prime | J. White says federal contracts are mandated to pay within 15 days of an approved invoice | GovClose says the first payment can take up to a year; Stephanie waited months on net-30 | Run the 60-to-90-day sub payroll float test whichever payment story proves true for you | [J. White - The Federal Code — LWdgQS6TyHg @ 00:04:02]; GovClose \| [DoD Contract Academy — GSss1UvHnQg @ 00:02:11] |
+| How fast the government actually pays the prime | J. White says federal contracts are mandated to pay within 15 days of an approved invoice | GovClose says the first payment can take up to a year; Stephanie waited months on net-30 | Run the 60-to-90-day sub payroll float test whichever payment story proves true for you | [J. White - The Federal Code — LWdgQS6TyHg @ 00:04:02]; [GovClose \| DoD Contract Academy — GSss1UvHnQg @ 00:02:11] |
 | Consultant fees tied to winning the contract | Contingent fees for soliciting or obtaining contracts have long been considered contrary to public policy | GAO in Cola Nut Travel cleared a consultant fee calculated as a share of performance profit | Tie consultant compensation to performance profit rather than to receipt of the award itself | [Frank Reilly — l13_GjjLw8g @ 00:00:00]; [Frank Reilly — l13_GjjLw8g @ 00:02:41] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
@@ -113,12 +113,12 @@ The third failure is bidding economics that never close, even when the paperwork
 | Failure Mode | Firsthand Damage Reported | Economics Check Before Bidding | Expert Source |
 | --- | --- | --- | --- |
 | Floating sub payroll while a late agency sits on invoices | Won four contracts yet floated $30,000 when net-30 payments arrived months late | Confirm you can float sub payroll for 60 to 90 days with credit or reserve | [GovCon TechLab — uYFWvLCSDgA @ 00:07:27] |
-| Paper prime discovered in the middle of performance | A 15-man crew works 90 days, the scheme is caught around day 70 to 80, nothing paid | Treat every invoice as a legal statement and justify each charge, including change orders | GovCon Empire with Derrick Green “Theo” ([h72zKiJRBe4 @ 00:09:46]); GovCon Empire with Derrick Green “Theo” ([h72zKiJRBe4 @ 00:30:41]) |
+| Paper prime discovered in the middle of performance | A 15-man crew works 90 days, the scheme is caught around day 70 to 80, nothing paid | Treat every invoice as a legal statement and justify each charge, including change orders | [GovCon Empire with Derrick Green “Theo” — h72zKiJRBe4 @ 00:09:46]; [GovCon Empire with Derrick Green “Theo” — h72zKiJRBe4 @ 00:30:41] |
 | Overbidding blind against what the incumbent was paid | A bidder offered $120,000 where the agency had paid only $40,000 the prior year | Pull the prior contract amount from the point of contact, USA Spending, or FPDS | [Kizzy Parks — 2GThNGqMOJQ @ 00:02:28] |
 | Stacking your markup on an already marked-up sub quote | A $5,000 sub quote plus a $2,000 markup loses the award on price | Ask what profit the sub added, gather up to 10 quotes, and split the difference | [Kizzy Parks — 2GThNGqMOJQ @ 00:09:25] |
 | Missed service deliveries on a recurring multi-year contract | On the VA dumpster bid the third missed pickup triggers a 2% deduction | Count the allowed discrepancies and deductions before trusting any vendor's pickup schedule | [Kizzy Parks — kejmg4Gzuuc @ 00:11:31] |
 | Paying for vendor portals and leads that never convert | Kizzy Parks spent about $2,000 on vendor portals and won zero contracts from them | Spend the effort opening and reading every solicitation attachment instead of buying portal access | [Kizzy Parks — 386MNSeLv9E @ 01:01:11]; [Kizzy Parks — iOVkNIsRYV4 @ 00:23:28] |
-| Proposal treadmill with no specialty behind the bids | Middlemen report 20 to 50 proposals per award and 6 to 18 months to a first win | Pick one problem and become known for something before chasing more RFPs | GovClose \| [DoD Contract Academy — GSss1UvHnQg @ 00:00:41]; [GovCon TechLab — uYFWvLCSDgA @ 00:17:05] |
+| Proposal treadmill with no specialty behind the bids | Middlemen report 20 to 50 proposals per award and 6 to 18 months to a first win | Pick one problem and become known for something before chasing more RFPs | [GovClose \| DoD Contract Academy — GSss1UvHnQg @ 00:00:41]; [GovCon TechLab — uYFWvLCSDgA @ 00:17:05] |
 
 > **OPERATOR GATE — Four Checks Before a Middleman Bid Leaves the Building**
 > 

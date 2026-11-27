@@ -60,7 +60,7 @@
   "title": "FREIGHT BROKERAGE",
   "subtitle": "Niche into steel, lumber and machinery, post the $75,000 bond at a negotiated premium, win five great shippers with relentless touches, price from the truck up, lock accessorials into the rate con, and fence out double brokers before the cargo goes dark",
   "chapter_count": 12,
-  "total_word_count": 73499,
+  "total_word_count": 73474,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,13 +76,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:56Z",
+  "updated_at": "2026-11-27T02:24:31Z",
   "provenance_verification": {
     "volume_id": "vol-025-freight-brokerage",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "d40a270b54e93f2e597e3d3bb5fb2b9a1fd0efc23d3502794d7c714bd60d1aa3",
-    "content_sha256": "acc489ab376e368e01cd51afbde72a1b083fc98e8f65e6836626960dd2f1648c",
+    "content_sha256": "7a495e66709088120d766b200ea3d8e4cd08784ca1b421ed7b44b75273c666d8",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "4c65a67f776c29d4bf41b29ff04f02e3adc9c4c14b1f890f2bf95d05be47fe3d",
+    "claim_ledger_sha256": "27a426a6f9ab422dfcc4e5173452622489c40fbf791c9224de027dd712adefcb",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -117,7 +117,17 @@
             "video_id": "bP4Dnpd58PE",
             "cited_sec": 390,
             "ceil_bound": 2197,
-            "lexical_overlap": 10
+            "lexical_overlap": 10,
+            "supported_tokens": [
+              "amount",
+              "chas",
+              "chase",
+              "chasing",
+              "lumber",
+              "machinery",
+              "money",
+              "same"
+            ]
           }
         ]
       },
@@ -131,7 +141,15 @@
             "video_id": "afV63okbAMs",
             "cited_sec": 817,
             "ceil_bound": 2286,
-            "lexical_overlap": 6
+            "lexical_overlap": 6,
+            "supported_tokens": [
+              "less",
+              "list",
+              "matter",
+              "mattere",
+              "matters",
+              "number"
+            ]
           }
         ]
       },
@@ -145,7 +163,17 @@
             "video_id": "afV63okbAMs",
             "cited_sec": 1698,
             "ceil_bound": 2286,
-            "lexical_overlap": 12
+            "lexical_overlap": 12,
+            "supported_tokens": [
+              "broker",
+              "brokere",
+              "brokering",
+              "brokers",
+              "double",
+              "freight",
+              "kill",
+              "kille"
+            ]
           }
         ]
       },
@@ -159,7 +187,17 @@
             "video_id": "M6mVy3VEVoY",
             "cited_sec": 2233,
             "ceil_bound": 3412,
-            "lexical_overlap": 11
+            "lexical_overlap": 11,
+            "supported_tokens": [
+              "000",
+              "500",
+              "700",
+              "broker",
+              "carry",
+              "carrye",
+              "carrying",
+              "liability"
+            ]
           }
         ]
       },
@@ -173,7 +211,16 @@
             "video_id": "xahcxGx0b30",
             "cited_sec": 377,
             "ceil_bound": 568,
-            "lexical_overlap": 7
+            "lexical_overlap": 7,
+            "supported_tokens": [
+              "client",
+              "cliente",
+              "clients",
+              "five",
+              "great",
+              "like",
+              "need"
+            ]
           }
         ]
       }

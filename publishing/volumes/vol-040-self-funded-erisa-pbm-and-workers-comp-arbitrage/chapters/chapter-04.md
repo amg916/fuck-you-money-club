@@ -15,7 +15,7 @@ Practitioners agree on the basic design of a medical stop-loss captive. A self-f
 | Stop-Loss Share of Total Health Spend | 15-20% of total spend; below-deductible claims 75-80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Captive Resources — BQVeLgnIx8A @ 00:09:40] |
 | Premium Returned to Captive Members | $35M returned over 10 years at a 93-101% captive loss ratio | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Christopher Martens — M8zhsS8szwY @ 00:55:23] |
 | Year-One Rx Savings After Captive Move | $215,000 saved in year one | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [BeneSmart - A Modern Approach to Benefits — WXjUaMhMjcQ @ 00:04:53] |
-| Health Captive Member Retention | 98%+ retention year in and year out | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Captive Resources — BQVeLgnIx8A @ 00:18:27] [Christopher Martens — M8zhsS8szwY @ 01:06:08] |
+| Health Captive Member Retention | 98%+ retention year in and year out | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Captive Resources — BQVeLgnIx8A @ 00:18:27] [8nD9sJwgMdE @ 00:03:15] |
 
 ## Section 1: The Practitioner Consensus - Ownership, Pooling and Control
 

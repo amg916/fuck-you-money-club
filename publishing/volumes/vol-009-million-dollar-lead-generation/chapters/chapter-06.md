@@ -13,7 +13,7 @@ Operators who source proprietary M&A deals agree that referrals and Rolodex netw
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Cold Email Reply Rate on Exit-Angle Campaign | Around 1% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ephraim Austin — esA2m5IlLT8 @ 00:03:20] |
-| Interested Replies per 3,000 Sends | 12 interested responses per 3,000 outreaches | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nico Holloman \| [Hologram Agency — PauebGoMxEw @ 00:05:07] |
+| Interested Replies per 3,000 Sends | 12 interested responses per 3,000 outreaches | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nico Holloman \| Hologram Agency — PauebGoMxEw @ 00:05:07] |
 | Buy-Side AI Analyst Daily Output | 1,000+ emails/day booking 10+ conversations/day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Willem — Gi8lgR2IK40 @ 00:06:37] |
 | Sell-Side Qualified Appointments per Month | 70+ qualified appointments/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Willem — Gi8lgR2IK40 @ 00:07:54] |
 
@@ -32,8 +32,8 @@ The third shared belief is that owners are already flooded, so generic outreach 
 | Referrals and the Rolodex are no longer a pipeline | Replaces network-driven flow with an account list, conversations, scale and qualification system | Scales conversations from 20 a day toward 1,000 a day while staying personalized | [Willem — Gi8lgR2IK40 @ 00:01:44] |
 | Content and referrals are too slow to rely on | Builds sending infrastructure, maps a $15M+ revenue TAM, then writes messaging and books calls | Calls with $15M, $25M and $30M companies inside the first 7 days | [Ephraim Austin — esA2m5IlLT8 @ 00:02:51] |
 | Write the acquisition criteria list before going to market | Defines sector and size first, then screens the whole universe before any outreach begins | Lawn care shrinks from 500 targets to about 100; POS software has 3-4 globally | [POTOMAC M&A — T64at1dT1Zs @ 00:03:38] |
-| Clone the best existing clients into the target profile | Builds an ideal customer avatar from top clients and filters proxies for $750K+ EBITDA | About 7,200 owners pulled for verification and AI scoring in one run | Nico Holloman \| [Hologram Agency — PauebGoMxEw @ 00:01:12] |
-| Hunt for a concrete reason the owner would sell | Refines shortlists by checking for death, disease, divorce or retirement behind a potential sale | Deliverability checks catch blocking minorities that can stop a deal from closing | John Colley \| [The Investment Banking Practitioner — dZiHOJKxvoE @ 00:03:49] |
+| Clone the best existing clients into the target profile | Builds an ideal customer avatar from top clients and filters proxies for $750K+ EBITDA | About 7,200 owners pulled for verification and AI scoring in one run | [Nico Holloman \| Hologram Agency — PauebGoMxEw @ 00:01:12] |
+| Hunt for a concrete reason the owner would sell | Refines shortlists by checking for death, disease, divorce or retirement behind a potential sale | Deliverability checks catch blocking minorities that can stop a deal from closing | [John Colley \| The Investment Banking Practitioner — dZiHOJKxvoE @ 00:03:49] |
 | Generic outreach gets ignored by owners who are already flooded | Uses AI research to write a first line complimenting two specific company achievements | Owners spot automated emails and have been burned by time-wasting buyers | [Willem — 2X_myL7Ao9A @ 00:02:02] |
 | Track and nurture the owners who are not ready yet | Keeps trackable multichannel follow-up running on the roughly 95 not ready at first pass | Repeat visits to a sell-a-business page trigger sales tasks or persona-specific campaigns | [BN.Digital — ssgz-uXMi6c @ 00:02:09] |
 
@@ -50,12 +50,12 @@ The copy itself is short and owner-facing. Ephraim Austin's email to Peakstone's
 | Pipeline Stage | Tool or Tactic Used | Exact Numbers Reported | Expert Source |
 | --- | --- | --- | --- |
 | Raw data pull and proxy segmentation | Apollo, LinkedIn, Google Maps, Fiverr or Upwork PitchBook scrapes, and Ocean lookalike lists | Segment by 50+ or 100+ employees, or 1,000+ reviews, when revenue is impossible | [Willem — Gi8lgR2IK40 @ 00:04:51] |
-| Owner list build from the avatar | Claude Code run against getleads.io using proxy filters for the target EBITDA band | $750K+ EBITDA proxy filter with about 7,200 owners pulled in one run | Nico Holloman \| [Hologram Agency — PauebGoMxEw @ 00:01:28] |
-| Email verification and catch-all recovery | listkit.io for the first pass, with catch-all addresses re-run through Omni Verifier | 6,400 leads split into 1,900 valid, 2,200 catch-all and 2,300 unusable | Nico Holloman \| [Hologram Agency — PauebGoMxEw @ 00:06:50] |
+| Owner list build from the avatar | Claude Code run against getleads.io using proxy filters for the target EBITDA band | $750K+ EBITDA proxy filter with about 7,200 owners pulled in one run | [Nico Holloman \| Hologram Agency — PauebGoMxEw @ 00:01:28] |
+| Email verification and catch-all recovery | listkit.io for the first pass, with catch-all addresses re-run through Omni Verifier | 6,400 leads split into 1,900 valid, 2,200 catch-all and 2,300 unusable | [Nico Holloman \| Hologram Agency — PauebGoMxEw @ 00:06:50] |
 | AI account research and list filtering | GodMode HQ title, geography, industry and revenue filters plus a website research prompt | 145 leads from owner titles, chemical manufacturing and $20M-$100M revenue | [Willem — PSsr4qdwaj8 @ 00:03:17] |
 | Personalized first lines at scale | clay.com spreadsheet AI pulling LinkedIn descriptions and writing two-compliment opening lines | 10,000-lead list engaged within days; $50M deal with an LOI in a couple days | [Willem — 2X_myL7Ao9A @ 00:05:29] |
 | Exit-angle copy aimed at equity holders | Subject 'future ownership', past deal reference, complimentary valuation overview and a soft CTA | Reply rate around 1%; $60M sell-side mandate from 12 calls over 4 months | [Ephraim Austin — esA2m5IlLT8 @ 00:04:20] |
-| Sequencing cadence and daily send volume | Email Bison sender running a three-step sequence on a 4-day then 7-day cadence | 2,000-3,000 sends a day; 12 interested replies per 3,000 sends | Nico Holloman \| [Hologram Agency — PauebGoMxEw @ 00:09:52] |
+| Sequencing cadence and daily send volume | Email Bison sender running a three-step sequence on a 4-day then 7-day cadence | 2,000-3,000 sends a day; 12 interested replies per 3,000 sends | [Nico Holloman \| Hologram Agency — PauebGoMxEw @ 00:09:52] |
 
 **SOP — Standard Operating Procedure**
 
@@ -95,7 +95,7 @@ The sharpest live argument is how much thinking to hand to AI. Willem claims AI 
 | Outreach channel used for first contact with business owners | Willem runs an AI analyst workflow sending 1,000+ emails daily and booking 10+ conversations | Jammore calls cold emails noise and pushes a personal lunch or diner meeting instead | [Willem — Gi8lgR2IK40 @ 00:06:37]; [POTOMAC M&A — T64at1dT1Zs @ 00:09:42] |
 | Who runs sourcing: an online platform or an in-house team | WallStreetMojo says online matchmaking platforms run cheaper than staffing full in-house teams | Jammore ranks building in-house capability above buy-side brokers and passive fishing | [WallStreetMojo — x21Z365qRBM @ 00:05:53]; [POTOMAC M&A — T64at1dT1Zs @ 00:06:20] |
 | Single-channel versus multichannel outreach sequencing from day one | Palmero starts single-channel early, then layers multichannel outreach for compounding results | BN.Digital integrates email, phone, LinkedIn, and snail mail at the top of funnel | [Marco Palmero — p5BRxk-zVCA @ 00:02:47]; [BN.Digital — ssgz-uXMi6c @ 00:00:34] |
-| How to size targets when private-company financials stay hidden | Willem segments by 50+ or 100+ employees or 1,000+ reviews instead of revenue | Holloman runs proxy filters for $750K+ EBITDA and AI scores each company 1 to 10 | [Willem — Gi8lgR2IK40 @ 00:04:51]; Nico Holloman \| [Hologram Agency — PauebGoMxEw @ 00:01:28] |
+| How to size targets when private-company financials stay hidden | Willem segments by 50+ or 100+ employees or 1,000+ reviews instead of revenue | Holloman runs proxy filters for $750K+ EBITDA and AI scores each company 1 to 10 | [Willem — Gi8lgR2IK40 @ 00:04:51]; [Nico Holloman \| Hologram Agency — PauebGoMxEw @ 00:01:28] |
 | Whether AI should be allowed to write the outreach copy | Willem has clay.com write a first line complimenting two achievements tied to buyer interest | Exxcelerate uses AI only for enrichment and pre-call reports, never to think or write copy | [Willem — 2X_myL7Ao9A @ 00:02:29]; [Exxcelerate — TE99yv49oy4 @ 00:19:27] |
 | Sell-side hook placed in the very first owner email | Willem leads with live market interest from buyers rather than the bank's track record | Ephraim Austin leads with a past deal reference plus a complimentary valuation overview | [Willem — Gi8lgR2IK40 @ 00:07:54]; [Ephraim Austin — esA2m5IlLT8 @ 00:04:20] |
 | Shape and moat of the 2030 M&A deal team | Drill expects execution to commoditize and teams of six with one analyst, one associate | Pörschmann would take a bet against that and leans on proprietary knowledge through MCPs | [SS&C Intralinks — rOwXkmrMljc @ 00:52:09]; [SS&C Intralinks — rOwXkmrMljc @ 00:55:31] |
@@ -114,9 +114,9 @@ The economics checks are blunt. Exxcelerate compared two clients: one with a CRM
 | --- | --- | --- | --- |
 | Spam-driven cold email sending collapse during 2024 | Exxcelerate traced the 2024 cold email crash directly back to spam | Diversify sending platforms, data sources, and domains across every client campaign | [Exxcelerate — TE99yv49oy4 @ 00:17:24] |
 | Sending from domains purchased by the client | Domains bought by clients underperformed domains bought and managed by the agency | Have the agency buy and control the sending domains for each campaign | [Exxcelerate — TE99yv49oy4 @ 00:11:13] |
-| Launching on unverified business owner email lists | Of 6,400 pulled leads, only 1,900 were valid while 2,300 were unusable | Verify with listkit.io, then push the 2,200 catch-alls through Omni Verifier | Nico Holloman \| [Hologram Agency — PauebGoMxEw @ 00:06:50] |
+| Launching on unverified business owner email lists | Of 6,400 pulled leads, only 1,900 were valid while 2,300 were unusable | Verify with listkit.io, then push the 2,200 catch-alls through Omni Verifier | [Nico Holloman \| Hologram Agency — PauebGoMxEw @ 00:06:50] |
 | Running a deal pipeline with no CRM behind it | A client without a CRM generated 400+ opportunities and closed zero deals | The client running a CRM closed a third deal from 200 to 300 opportunities | [Exxcelerate — TE99yv49oy4 @ 00:25:56] |
-| Blocking minority shareholder discovered too late in process | Colley has personally seen a blocking minority threaten whether a deal could close | Check deal deliverability during refining and summarize every target with a SWOT | John Colley \| [The Investment Banking Practitioner — dZiHOJKxvoE @ 00:04:27] |
+| Blocking minority shareholder discovered too late in process | Colley has personally seen a blocking minority threaten whether a deal could close | Check deal deliverability during refining and summarize every target with a SWOT | [John Colley \| The Investment Banking Practitioner — dZiHOJKxvoE @ 00:04:27] |
 | Underpaying for an outside deal sourcing provider | Palmero says below a certain price threshold you get 100% less in results | Weigh fees against deal size; $15K versus $30K on a $5M deal does not matter | [Marco Palmero — p5BRxk-zVCA @ 00:16:12]; [Marco Palmero — p5BRxk-zVCA @ 00:14:31] |
 | AI time savings that quietly vanish into process | Drill says clients use AI too, so saved hours get absorbed by more process interactions | Run the extra mile with additional advice and added value beyond the AI baseline | [SS&C Intralinks — rOwXkmrMljc @ 00:30:28] |
 
@@ -130,7 +130,7 @@ The economics checks are blunt. Exxcelerate compared two clients: one with a CRM
 
 ---
 
-> ### “Remember, in M&A, your sourcing strategy literally is your valuation strategy. — One Minute Finance (id39IYEm-oQ @ 00:09:06). [kk3kEZ_huBU @ 00:03:27]”
+> ### “Remember, in M&A, your sourcing strategy literally is your valuation strategy. — One Minute Finance (id39IYEm-oQ @ 00:09:06).”
 
 ## Action Checklist
 

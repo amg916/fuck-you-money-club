@@ -97,7 +97,7 @@
       "subtitle": "Fee, expense, and lien deductions before the client is paid",
       "caption": "A $10,000 settlement at a 33.33 percent contingency, a $250 expense reimbursement, and a medical lien negotiated from $500 to $350 leave a $6,066.67 client disbursement.",
       "assumptions_note": "Figures come from the LeanLaw SettleFlow demo; the $6,416.67 subtotal is arithmetic on those figures. Delegation cost varies, with receivers typically taking 25 percent per Hendershot Cowart and collection agencies taking a third per Private Investigator Videos.",
-      "note": "Sources - LeanLaw (pmUaXhIL3eA), Hendershot Cowart P.C. (-kyDpaMUqFY), Private Investigator Videos (q-khGCaOPck). [Practitioner — pmUaXhIL3eA @ 00:14:38] [LeanLaw - Your Legal Revenue Operations Partner — pmUaXhIL3eA @ 00:04:34] [Verdict — aWnv0AR52jY @ 00:17:03] [LeanLaw - Your Legal Revenue Operations Partner — pmUaXhIL3eA @ 00:10:41] [Practitioner — pmUaXhIL3eA @ 00:03:14] [Practitioner — pmUaXhIL3eA @ 00:05:57]",
+      "note": "Sources - LeanLaw (pmUaXhIL3eA), Hendershot Cowart P.C. (-kyDpaMUqFY), Private Investigator Videos (q-khGCaOPck). [LeanLaw - Your Legal Revenue Operations Partner — pmUaXhIL3eA @ 00:14:38] [LeanLaw - Your Legal Revenue Operations Partner — pmUaXhIL3eA @ 00:04:34] [Verdict — aWnv0AR52jY @ 00:17:03] [LeanLaw - Your Legal Revenue Operations Partner — pmUaXhIL3eA @ 00:10:41] [LeanLaw - Your Legal Revenue Operations Partner — pmUaXhIL3eA @ 00:03:14] [LeanLaw - Your Legal Revenue Operations Partner — pmUaXhIL3eA @ 00:05:57]",
       "bars": [
         {
           "label": "Gross Settlement",
@@ -146,7 +146,7 @@
       "unit": "percent",
       "caption": "Operators keep one-third to one-half of collections, Lance runs a straight 50/50 split, Schmidt pays original creditors 15 to 20 percent on future-pay buys, and wage garnishment tops out at 25 percent of gross pay per Greg.",
       "assumptions_note": "Where a practitioner gave a range, typical is either the figure they called standard or the arithmetic midpoint (17.5 for Schmidt's 15 to 20 percent). Single-figure claims show the same min, max, and typical.",
-      "note": "Sources - Cross the River, Find the Treasure (TiGcICs90xE), Judgment Recovery Training Online with Lance (L2dopNFjS6s), cynthia schmidt (t_Wf5tSZn4s), InfoUSA1 with Greg of Ford Judgment Recovery (OjrZdehs8Xk), LeanLaw (pmUaXhIL3eA). [cynthia schmidt — t_Wf5tSZn4s @ 00:02:29] [L2dopNFjS6s @ 00:03:01] [G2 Risk Solutions — 1PpzRRYapuA @ 00:11:01] [Practitioner — pmUaXhIL3eA @ 00:01:56]",
+      "note": "Sources - Cross the River, Find the Treasure (TiGcICs90xE), Judgment Recovery Training Online with Lance (L2dopNFjS6s), cynthia schmidt (t_Wf5tSZn4s), InfoUSA1 with Greg of Ford Judgment Recovery (OjrZdehs8Xk), LeanLaw (pmUaXhIL3eA). [cynthia schmidt — t_Wf5tSZn4s @ 00:02:29] [L2dopNFjS6s @ 00:03:01] [G2 Risk Solutions — 1PpzRRYapuA @ 00:11:01] [LeanLaw - Your Legal Revenue Operations Partner — pmUaXhIL3eA @ 00:01:56]",
       "bars": [
         {
           "label": "Operator Share of Collections",
@@ -229,7 +229,7 @@
       "subtitle": "One accountable lead, four contact and evidence spokes",
       "caption": "Regulation F turned contact limits into countable violations, so each channel gets a hard metric and the evidence file is built before any dispute reaches court.",
       "assumptions_note": "Role names are an organizing frame; every KPI is a limit or practice stated by the cited attorneys and practitioners. Practitioners split on whether seven-in-seven is a hard cap or a presumption.",
-      "note": "Sources - SeniorLiving.Org with Kaiser Jansen (9RtU4rpS3pw), Night Ferry (7HVra7o-cZg), Saul Ewing LLP (MM_dCPRf9LE), Meet Jermaine (XSfDS_s1URg), LawShelf (i6PAssklgJg), Hard Hat Economics (-FdK6kbQiio). [Night Ferry — 7HVra7o-cZg @ 00:04:04] [cKYmFnf_o2Q @ 00:03:01]",
+      "note": "Sources - SeniorLiving.Org with Kaiser Jansen (9RtU4rpS3pw), Night Ferry (7HVra7o-cZg), Saul Ewing LLP (MM_dCPRf9LE), Meet Jermaine (XSfDS_s1URg), LawShelf (i6PAssklgJg), Hard Hat Economics (-FdK6kbQiio). [Night Ferry — 7HVra7o-cZg @ 00:04:04] [cKYmFnf_o2Q @ 00:07:18]",
       "center": {
         "role": "Collection Compliance Lead",
         "headcount": "The operator plus any staff, trained before the first call",

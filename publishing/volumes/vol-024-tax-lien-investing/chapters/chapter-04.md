@@ -6,13 +6,13 @@
 
 ## Executive Summary
 
-Practitioners agree the statutory rate is only a ceiling and the auction format decides the real yield. Florida and Arizona bid interest down from 18% and 16%; New Jersey runs 18% to 0% and then flips into dollar premiums at 0% interest; Colorado and other overbid states fix the rate and auction the premium; Louisiana and Utah bid down ownership percentage instead. Institutional money and online platforms grind popular counties toward zero, yet a 0.25% Florida bid still collects a 5% penalty on fast redemption, Colorado pays about 13%, and Arizona proxy engines can award the full 16% to a lone bidder. Operators split on whether quarter-point fast-five plays and 1% ownership bids are smart bets or traps when liens sit unredeemed for years, and on whether to fight New Jersey institutions or pivot elsewhere. [Smart Capital — TL6AIsoe5m0 @ 00:35:11] [TL6AIsoe5m0 @ 00:16:55] [stFlmSmpP3Q @ 00:01:43] [Practitioner — FEsG-qPFvMc @ 00:01:54]
+Practitioners agree the statutory rate is only a ceiling and the auction format decides the real yield. Florida and Arizona bid interest down from 18% and 16%; New Jersey runs 18% to 0% and then flips into dollar premiums at 0% interest; Colorado and other overbid states fix the rate and auction the premium; Louisiana and Utah bid down ownership percentage instead. Institutional money and online platforms grind popular counties toward zero, yet a 0.25% Florida bid still collects a 5% penalty on fast redemption, Colorado pays about 13%, and Arizona proxy engines can award the full 16% to a lone bidder. Operators split on whether quarter-point fast-five plays and 1% ownership bids are smart bets or traps when liens sit unredeemed for years, and on whether to fight New Jersey institutions or pivot elsewhere. [Smart Capital — TL6AIsoe5m0 @ 00:35:11] [TL6AIsoe5m0 @ 00:16:55] [stFlmSmpP3Q @ 00:01:43] [Read The Corner — FEsG-qPFvMc @ 00:01:54]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Florida quarter-point penalty floor | 5% penalty collected even on a 0.25% winning bid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Sale Resources — XbThUArmcIE @ 00:01:24] [Practitioner — FEsG-qPFvMc @ 00:01:54] |
+| Florida quarter-point penalty floor | 5% penalty collected even on a 0.25% winning bid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Sale Resources — XbThUArmcIE @ 00:01:24] [Read The Corner — FEsG-qPFvMc @ 00:01:54] |
 | Colorado redemption payoff | About 13% in 2026 (9% above the federal discount rate) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Sale Secrets — stFlmSmpP3Q @ 00:01:09] |
 | Arizona proxy-bid win rate | 16% maximum awarded when a lone 5% bid wins under proxy | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Realauction — cleRXY7vybQ @ 00:02:20] |
 | Louisiana redemption rate under ownership bid-down | 95% to 97% of liens redeem | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Sale Resources — 3thEKo1DOwU @ 00:03:36] |
@@ -45,7 +45,7 @@ Real yield math splits into interest and penalty. Dustin Hahn explains interest 
 
 For pricing, Casey Demmon refuses a one-size premium formula for individuals, noting institutions with tens of millions in liens can run one because everything averages out; instead, call the county for redemption stats, get a figure like 1.8 years or two years, and model a fake $1,000 lien with a given premium against the return you need [cnd7EM15dyk @ 00:00:40]. The stacking angle changes that math: in some states, Casey Demmon says, the first-year holder gets first option on years two, three, and four, so a bidder can take year one at 1% and buy the later liens at 15% or 16% [0XlgBwC8tog @ 00:01:55]. Dustin Hahn confirms the New Jersey version, where you bid the rate down but subsequent liens added on top earn the full interest rate amount, calling it very powerful if done right [Ip2V3ixjk4k @ 00:04:58]. Smart Capital's Olivia runs a straight interest play for scale: an $8,000 lien won at a 12% bid-down rate with a two-year redemption collects roughly $1,900, about 24% total over two years, with a $200,000 house as collateral the whole time [TL6AIsoe5m0 @ 00:21:03]. Every model starts from expected hold time, not from the auction-day rate.
 
-**Bidding engine settings, payoff math, and cash rules operators work with [Practitioner — FEsG-qPFvMc @ 00:01:54]**
+**Bidding engine settings, payoff math, and cash rules operators work with [Read The Corner — FEsG-qPFvMc @ 00:01:54]**
 
 | Mechanic or Number | Exact Figure Reported | Operator Use | Expert Source |
 | --- | --- | --- | --- |
@@ -108,7 +108,7 @@ The second failure pattern is showing up where the capital in the room is far bi
 
 The third cluster is pure execution failure, where the bid or the paperwork breaks rather than the deal itself. The Realauction New Jersey tutorial flags that the fill tool types a number only across the page being viewed, not every item in a multi-page batch, and that bids still need the bid key or the submit bids click to register at all [hKsLdKqVOE0 @ 00:02:10]. Olivia at Smart Capital names fatigue as a real cost in multi-day batch auctions, noting that investors who bid in every batch make worse decisions in the last one, so experienced bidders pre-rank targets and set automated maximums wherever the platform allows it [TL6AIsoe5m0 @ 00:18:18]. Olivia also calls missed notices the single most common way investors lose a valid claim: a wrong address or a filing one day late has led courts to throw out entire foreclosures, taking the legal fees, the time, and sometimes the investment position with them [TL6AIsoe5m0 @ 00:25:09]. Brian Seinsticker supplies the endgame trap for ownership bid-down states: bid ownership down to 1% and a foreclosure leaves the investor sharing the property with a 99% previous owner who is unhappy about it, a setup Brian expects to breed confusion and disputes [3thEKo1DOwU @ 00:02:48]. Every one of these losses hit after the hard work of finding the lien was already done.
 
-**Firsthand failure modes and the economics check each one demands [Practitioner — FEsG-qPFvMc @ 00:01:54]**
+**Firsthand failure modes and the economics check each one demands [Read The Corner — FEsG-qPFvMc @ 00:01:54]**
 
 | Failure Mode | What Happens | Economics Check | Expert Source |
 | --- | --- | --- | --- |

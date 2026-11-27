@@ -92,7 +92,7 @@ Under the cell-site lease, the fight is whether the big tower keeps its rent or 
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Target parcel size for a battery storage lease site | LandGate targets 2 to 15 acres, small compared to solar farms | Land Owl targets about 5 to 20 acres, stacking adjacent parcels to clear the bar | [LandGate — Yes7DTfUfJs @ 00:00:17]; [Land Owl — yVhfvSQwGRQ @ 00:00:19] |
+| Target parcel size for a battery storage lease site | LandGate targets 2 to 15 acres, small compared to solar farms | Land Owl targets about 5 to 20 acres, stacking adjacent parcels to clear the bar | [LandApp by LandGate — Yes7DTfUfJs @ 00:00:17]; [Land Owl — yVhfvSQwGRQ @ 00:00:19] |
 | How close the substation must be to the parcel | Next to a substation or less than half a mile away | 0.35 and 0.47 miles pass on the map, but only the utility confirms capacity | [LandApp by LandGate — Yes7DTfUfJs @ 00:00:33]; [Land Owl — yVhfvSQwGRQ @ 00:01:00] |
 | How the landowner reaches the battery storage developer | Free marketplace listing, contact details exposed, no middleman, no obligation to accept | Hand the land to a firm that organizes investors, planning and suppliers start to finish | [LandApp by LandGate — Yes7DTfUfJs @ 00:02:15]; [The Power Hub — zXV1Vy_XECY @ 00:05:50] |
 | Which screening tool runs the first pass on land | Doxel free site check with 10 screenings and two submissions per day | Land id map layers for contours, soils, zoning, substations and last sale price | [Land Intel - Land Investing — P_Nhj8ZzbYw @ 00:00:54]; [Land Owl — yVhfvSQwGRQ @ 00:01:23] |

@@ -108,7 +108,7 @@ The scam surface is wide, and practitioners mapped it from both directions. Nobo
 
 Owner-side unit economics are mostly small tickets with real paperwork friction. Jordan Liles, who went in expecting a scam, warns that finding millions from a distant relative is too good to be true and points instead to forgotten prepaid cards near $25 or a clinic refund around $150 [lM8PdIOG7-E @ 00:04:00]. CBS News Sacramento's street test turned up $70 owed to Jody Cole from State Farm Mutual Automobile Insurance, pulled from 38,000 Cole results in California alone [0xrXfpILRzI @ 00:00:49]. Friction scales with name frequency: Knowledge Work Nexus hit a thousand results, could not sort them by state, and only spotted a real match because it carried a best friend's former address [wO5QkFr7vdQ @ 00:01:29]. On the holder side, the downside is far steeper. FundForge reports that in the Temple Inland audit, with complete files surviving only back to about 2003, Kelmar's estimation produced a first assessment of $2.1 million while only $147.30 of actual property was identified [hPHajccTyH0 @ 00:05:54]. The same channel's fix for holders is blunt: good records matter most, because without them an auditor may estimate, and estimates can be large.
 
-**Firsthand failure modes and the economics behind each trap [Practitioner — hPHajccTyH0 @ 00:03:13]**
+**Firsthand failure modes and the economics behind each trap [FundForge — hPHajccTyH0 @ 00:03:13]**
 
 | Failure Mode | What Practitioners Saw | Economics Check | Expert Source |
 | --- | --- | --- | --- |

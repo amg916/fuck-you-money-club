@@ -61,7 +61,7 @@
   "title": "GOVERNMENT SURPLUS AUCTIONS",
   "subtitle": "Fee-stacked bid ceilings, in-person inspections, SF-97 title paperwork, hammer-to-landed cost math, pallet freight traps, and resale-certificate discipline from the operators who buy at the government block",
   "chapter_count": 12,
-  "total_word_count": 74600,
+  "total_word_count": 74573,
   "expert_youtube_link_count": 212,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:56Z",
+  "updated_at": "2026-11-27T02:24:31Z",
   "provenance_verification": {
     "volume_id": "vol-026-government-surplus-auctions",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "0f1cd82d0a4bd002c37d1d61a1be7a90b6f2b8994c8489b840cf5c1c8d893aa5",
-    "content_sha256": "38f203bfa5f664c49ebb00ce098432388a07cb96ac8bb83057ebf5aec04f9a9b",
+    "content_sha256": "2388ba64828257c94d9dd66bad107f3d95337a1e226b50d74922e27a2d14a05c",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "ddb61630639c2da52d83f85c9612b8029362e0f6f0fecd5b13b6d32afd96ca24",
+    "claim_ledger_sha256": "43495acf89d50c1c7a340c87a03511cbc224562d88d14f3b9e19d87ff2cb6574",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "q09PUtJPIxs",
             "cited_sec": 159,
             "ceil_bound": 734,
-            "lexical_overlap": 27
+            "lexical_overlap": 27,
+            "supported_tokens": [
+              "100",
+              "auction",
+              "bid",
+              "charg",
+              "charge",
+              "charging",
+              "dollar",
+              "even"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "q09PUtJPIxs",
             "cited_sec": 252,
             "ceil_bound": 734,
-            "lexical_overlap": 13
+            "lexical_overlap": 13,
+            "supported_tokens": [
+              "aware",
+              "bidd",
+              "bidde",
+              "bidding",
+              "different",
+              "half",
+              "high",
+              "low"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "Z87d62pWVEk",
             "cited_sec": 831,
             "ceil_bound": 1175,
-            "lexical_overlap": 16
+            "lexical_overlap": 16,
+            "supported_tokens": [
+              "another",
+              "bidd",
+              "bidde",
+              "bidding",
+              "down",
+              "goes",
+              "let",
+              "next"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "Z87d62pWVEk",
             "cited_sec": 1044,
             "ceil_bound": 1175,
-            "lexical_overlap": 12
+            "lexical_overlap": 12,
+            "supported_tokens": [
+              "again",
+              "bidd",
+              "bidde",
+              "bidding",
+              "block",
+              "deadline",
+              "lose",
+              "miss"
+            ]
           }
         ]
       },
@@ -174,7 +214,17 @@
             "video_id": "x8_btciMVuY",
             "cited_sec": 83,
             "ceil_bound": 111,
-            "lexical_overlap": 14
+            "lexical_overlap": 14,
+            "supported_tokens": [
+              "condition",
+              "eat",
+              "fast",
+              "margin",
+              "no",
+              "often",
+              "return",
+              "returne"
+            ]
           }
         ]
       }

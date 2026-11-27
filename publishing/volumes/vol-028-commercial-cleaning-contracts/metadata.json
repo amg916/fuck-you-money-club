@@ -61,7 +61,7 @@
   "title": "COMMERCIAL CLEANING CONTRACTS",
   "subtitle": "From a sub-$1,000 launch and 100 calls a day to production-rate bids, loaded-wage margins, porter and medical accounts, public bids, QR-verified quality, BBP-ready teams, W2 control, and the franchise fee traps that turn owners into glorified employees",
   "chapter_count": 12,
-  "total_word_count": 74747,
+  "total_word_count": 74761,
   "expert_youtube_link_count": 210,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:56Z",
+  "updated_at": "2026-11-27T02:24:31Z",
   "provenance_verification": {
     "volume_id": "vol-028-commercial-cleaning-contracts",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "15f0a87c5d03eccd62b01c3d0372170aa05d49cab396867688855f5d55141d4f",
-    "content_sha256": "b9c4f5b7f0d78c1cec4cf01eb707d6e0c292d1d87e4458ef70b95d12d207a433",
+    "content_sha256": "a37c42b36e1495c7b862585046142333a0bfe53d8be3989e5519ca1630e6d7b2",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "93eca86c8c0e801faf17a93cfd7ad702b26cfb8f47f016c83e6c766eb85b1c5b",
+    "claim_ledger_sha256": "e859bf1a3dabfb07139f55f962e925623185fb98b6850d17ce51a04564a2db71",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "ZVDOV6jG8Dw",
             "cited_sec": 527,
             "ceil_bound": 893,
-            "lexical_overlap": 20
+            "lexical_overlap": 20,
+            "supported_tokens": [
+              "actually",
+              "after",
+              "business",
+              "campaign",
+              "client",
+              "dollar",
+              "dollare",
+              "dollars"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "ZVDOV6jG8Dw",
             "cited_sec": 595,
             "ceil_bound": 893,
-            "lexical_overlap": 11
+            "lexical_overlap": 11,
+            "supported_tokens": [
+              "employe",
+              "employee",
+              "employees",
+              "eventually",
+              "going",
+              "knew",
+              "pric",
+              "price"
+            ]
           }
         ]
       },
@@ -146,7 +166,14 @@
             "video_id": "7pVd69Als0I",
             "cited_sec": 57,
             "ceil_bound": 214,
-            "lexical_overlap": 5
+            "lexical_overlap": 5,
+            "supported_tokens": [
+              "everyth",
+              "everythe",
+              "everything",
+              "first",
+              "yourself"
+            ]
           }
         ]
       },
@@ -160,7 +187,17 @@
             "video_id": "QBuGc_Q36dg",
             "cited_sec": 339,
             "ceil_bound": 575,
-            "lexical_overlap": 11
+            "lexical_overlap": 11,
+            "supported_tokens": [
+              "around",
+              "don",
+              "happen",
+              "happene",
+              "happens",
+              "people",
+              "proposal",
+              "quickly"
+            ]
           }
         ]
       },
@@ -174,7 +211,17 @@
             "video_id": "QBuGc_Q36dg",
             "cited_sec": 294,
             "ceil_bound": 575,
-            "lexical_overlap": 24
+            "lexical_overlap": 24,
+            "supported_tokens": [
+              "ask",
+              "close",
+              "down",
+              "expectation",
+              "expectatione",
+              "expectations",
+              "facility",
+              "going"
+            ]
           }
         ]
       }

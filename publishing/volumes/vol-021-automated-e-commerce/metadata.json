@@ -60,7 +60,7 @@
   "title": "AUTOMATED E-COMMERCE",
   "subtitle": "Authorized-dealer dropshipping on $1,000-plus US brands, supplier accounts won by persistent outreach, contribution margin before CAC, landed cost beyond the invoice, a shorter cash cycle, register-first sales tax, tested 3PLs, scam-proof automation, budgeted returns, AI support with human refund gates, feed-first Google Shopping, and scaling on CAC payback",
   "chapter_count": 12,
-  "total_word_count": 73745,
+  "total_word_count": 73660,
   "expert_youtube_link_count": 207,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,13 +76,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:55Z",
+  "updated_at": "2026-11-27T02:24:30Z",
   "provenance_verification": {
     "volume_id": "vol-021-automated-e-commerce",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "cefd9118d1511f5cd64bc9d5cc3f3b9191be61020428df040ed5af738076b3a3",
-    "content_sha256": "39c80a0d446c4ede3b231543261fdbf51653d0b7610c847f1caa5ca849fbbcbd",
+    "content_sha256": "753fc4b75111740f3b086d235d88a7df9215e74dd942378d0a87005574671c9d",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "16828d23ade9f76461821270a0b1fa3b5fc2de33faffe4cf6feb5b467f1d6fd3",
+    "claim_ledger_sha256": "e7b1f2186eeb933acd7b644166712cb7aa5bc4a6b8b7924e40f098356e7fc0b2",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -117,7 +117,17 @@
             "video_id": "5jY7d_1m1t0",
             "cited_sec": 373,
             "ceil_bound": 656,
-            "lexical_overlap": 10
+            "lexical_overlap": 10,
+            "supported_tokens": [
+              "aim",
+              "experience",
+              "gross",
+              "margin",
+              "margine",
+              "margins",
+              "net",
+              "out"
+            ]
           }
         ]
       },
@@ -131,7 +141,17 @@
             "video_id": "ic0HLQbBhQA",
             "cited_sec": 673,
             "ceil_bound": 798,
-            "lexical_overlap": 11
+            "lexical_overlap": 11,
+            "supported_tokens": [
+              "cost",
+              "dealer",
+              "excel",
+              "map",
+              "market",
+              "price",
+              "send",
+              "sheet"
+            ]
           }
         ]
       },
@@ -145,7 +165,17 @@
             "video_id": "D6kFUv6fy_4",
             "cited_sec": 440,
             "ceil_bound": 523,
-            "lexical_overlap": 13
+            "lexical_overlap": 13,
+            "supported_tokens": [
+              "business",
+              "day",
+              "enough",
+              "model",
+              "profitable",
+              "target",
+              "targete",
+              "targeted"
+            ]
           }
         ]
       },
@@ -159,7 +189,16 @@
             "video_id": "Mf4bZiQ2-Fc",
             "cited_sec": 962,
             "ceil_bound": 1056,
-            "lexical_overlap": 7
+            "lexical_overlap": 7,
+            "supported_tokens": [
+              "000",
+              "anyth",
+              "anythe",
+              "anything",
+              "drop",
+              "seasonal",
+              "under"
+            ]
           }
         ]
       },
@@ -173,7 +212,17 @@
             "video_id": "YHmvKbjg81E",
             "cited_sec": 521,
             "ceil_bound": 1046,
-            "lexical_overlap": 8
+            "lexical_overlap": 8,
+            "supported_tokens": [
+              "click",
+              "google",
+              "impression",
+              "meta",
+              "pay",
+              "shopp",
+              "shoppe",
+              "shopping"
+            ]
           }
         ]
       }

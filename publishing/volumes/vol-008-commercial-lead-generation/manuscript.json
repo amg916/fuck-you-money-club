@@ -2031,7 +2031,7 @@
                 "Best entry model for a brand-new agency operator",
                 "Benjamin Bjørnholt pitches cold SMS, email or calls: run ads plus a setter, pay per shown appointment",
                 "Cameron England says pay per lead is the wrong model for over 95% of agency owners",
-                "Benjamin Bjø[rnholt — d7ES0xh_MqI @ 00:04:03]; [Cameron England — yRgel0EBz2s @ 00:00:22]"
+                "[Benjamin Bjørnholt — d7ES0xh_MqI @ 00:04:03]; [Cameron England — yRgel0EBz2s @ 00:00:22]"
               ],
               [
                 "Which buyer size to target with the first offer",
@@ -2059,7 +2059,7 @@
           "paragraphs": [
             "Lead quality disputes are the first margin killer, and the math is brutal on both leads and appointments. Cameron England prices leads at $20-75 with a 2-3x markup, then shows that a $20 CPL sold at $40 with 50% disputed only breaks even, while the agency is the one fronting the ad spend [yRgel0EBz2s @ 00:04:01]. Nick Wood lived it. Clients stopped at a comfort ceiling of 10-40 leads, then at 30 leads times $100 for 3 grand they red-penciled anything with no answer, no estimate or a location 20 minutes outside town, and every month became an argument over who eats it, even after paying a developer about $10,000 for tracking software with QuickBooks auto-invoicing [3YFMp1RGYG0 @ 00:03:30]. Ruben Frederic sees the same leak on appointments: one credited appointment wipes the margin, so credits have to stay at or below 10% [B6M6968u10c @ 00:15:31]. Michael Gardiner, despite making hundreds of thousands in profit on pay per call, ranks it last because no-shows are hard to track, every lead gets disputed, cash flow swings, and leads slip directly to the client, forcing the agency to run appointment setting itself [JJHRXPMJfuo @ 00:08:24].",
             "Cash flow and churn are the second trap. Cameron England lists no upfront cash as a core flaw: CAC runs about $1,000 on a 5K spend, a churned client leaves the agency roughly $1.5K down, and around 50% churn in the first month, and the fix offered is 7K upfront for 90 days [yRgel0EBz2s @ 00:07:50]. Billy Robinson traces churn back to what happens after the lead lands. A mortgage broker buying 25 leads at about 100 each reaches roughly 40%, converts about one, and never reorders, a speed-to-lead problem paid for through churn [-_uHG2CwBjA @ 00:01:30]. Ruben Frederic's lead book shows what that treadmill looks like at scale: about 25 clients acquired and about 25 lost each month, an agency stuck at $100K since January, and 18 people delivering roughly 170 leads a day [B6M6968u10c @ 00:07:44]. Pavlo puts a clock on it, with SMMA clients lasting three or four months and the same lead delivery losing clients inside 2-4 months, because owners call once during work hours, get no answer and never call again, while clients with real sales teams stayed 4-6+ months [OiTif_DfgUE @ 00:00:50].",
-            "Rising media costs and premature builds are the third trap. Billy Robinson's December 2023 finance campaigns saw CPL climb from $35 to $55, so 170,000 in sales returned only about 31,000 profit, a 20.5% margin against a roughly 35% norm, leaving about 15K on the table, with event matching, the Conversions API and bid caps as the fixes [NStq42nosUk @ 00:05:15]. Ruben Frederic reports the same squeeze across three years: cost per appointment rose from $15 to $60, and CPMs now run $70-100, up from about $30 [B6M6968u10c @ 00:25:33]. Jakub Jablonsky's expensive lesson was building a custom lead exchange for small buyers, roughly 110k and six months of work that does not get a recommendation now, with the added warning that 80% of marketers' leads are low quality [SygbkYDB3iM @ 00:01:04]. My First Million's hosts ran the price check before building: a trucking lead site would pay $100 per verified CDL driver and trucking companies $150, yet ads to a capture page produced leads at $250, a gap they still judged could be made profitable, and their blueprint warning is that lead gen under $100 per lead tends to struggle [Poc5H6aVTlw @ 00:01:15]. [Poc5H6aVTlw @ 00:03:24] [JJHRXPMJfuo @ 00:16:24]"
+            "Rising media costs and premature builds are the third trap. Billy Robinson's December 2023 finance campaigns saw CPL climb from $35 to $55, so 170,000 in sales returned only about 31,000 profit, a 20.5% margin against a roughly 35% norm, leaving about 15K on the table, with event matching, the Conversions API and bid caps as the fixes [NStq42nosUk @ 00:05:15]. Ruben Frederic reports the same squeeze across three years: cost per appointment rose from $15 to $60, and CPMs now run $70-100, up from about $30 [B6M6968u10c @ 00:25:33]. Jakub Jablonsky's expensive lesson was building a custom lead exchange for small buyers, roughly 110k and six months of work that does not get a recommendation now, with the added warning that 80% of marketers' leads are low quality [SygbkYDB3iM @ 00:01:04]. My First Million's hosts ran the price check before building: a trucking lead site would pay $100 per verified CDL driver and trucking companies $150, yet ads to a capture page produced leads at $250, a gap they still judged could be made profitable, and their blueprint warning is that lead gen under $100 per lead tends to struggle [Poc5H6aVTlw @ 00:01:15]. [SygbkYDB3iM @ 00:07:59] [JJHRXPMJfuo @ 00:16:24]"
           ],
           "table": {
             "caption": "Firsthand losses, disputes and margin squeezes with the economics behind each [Ruben Frederic — B6M6968u10c @ 00:12:52]",
@@ -2449,7 +2449,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "f0931c0ef1526c9b"
+      "revision": "9d20e06cb8dd3711"
     },
     {
       "id": "Q2",
@@ -2479,7 +2479,7 @@
           "value": "400% to 1,000% higher conversion when contacted within 1 to 5 minutes",
           "confidence": "attributed_practitioner_claim",
           "context": "Ten years of agency data on contacting leads by phone, text, or chatbot; the reason the whole automation stack live-transfers new Facebook leads to a rep.",
-          "source": "Nato Guajardo | [Insurance Agency Growth — VSivqJQ89ow @ 00:19:21]"
+          "source": "[Nato Guajardo | Insurance Agency Growth — VSivqJQ89ow @ 00:19:21]"
         },
         {
           "label": "Pay-Per-Appointment Price Band",
@@ -2526,7 +2526,7 @@
                 "Run one vertical and one traffic channel first",
                 "One funnel, one ICP, master Meta or Google before touching TikTok or SEO",
                 "Organic-only agencies sit in the same place three or four months later",
-                "Rafael Hernandez ⚡️ ([ngsR38BAFbc @ 00:04:16])"
+                "[Rafael Hernandez ⚡️ — ngsR38BAFbc @ 00:04:16]"
               ],
               [
                 "Optimize for qualified leads, not cheap form fills",
@@ -2538,13 +2538,13 @@
                 "Make prospects qualify themselves on the form",
                 "Ask investor status, loan amount, timing, business number and years in business",
                 "The algorithm stops prospecting unqualified people and sales stops wasting its time",
-                "Michael Nadalin | [Google Ads & Paid Ads Lead Gen — g88QMH5r_8M @ 00:00:44]"
+                "[Michael Nadalin | Google Ads & Paid Ads Lead Gen — g88QMH5r_8M @ 00:00:44]"
               ],
               [
                 "Contact every new lead within one to five minutes",
                 "Auto-call the assigned rep, live-transfer the lead, then fire text and email follow-up",
                 "Contact inside five minutes lifts conversion somewhere between 400 and 1,000 percent",
-                "Nato Guajardo | [Insurance Agency Growth — VSivqJQ89ow @ 00:19:21]"
+                "[Nato Guajardo | Insurance Agency Growth — VSivqJQ89ow @ 00:19:21]"
               ],
               [
                 "Show proof before asking for any payment",
@@ -2594,13 +2594,13 @@
                 "Meta exclusive home insurance leads",
                 "$1,000 spend produced 120 exclusive leads at $8 each",
                 "AI video creatives tested head to head with losing ads cut quickly",
-                "Nato Guajardo | [Insurance Agency Growth — VSivqJQ89ow @ 00:08:39]"
+                "[Nato Guajardo | Insurance Agency Growth — VSivqJQ89ow @ 00:08:39]"
               ],
               [
                 "Minimum workable Meta starting budget",
                 "$800 to $1,000 recommended to start advertising on Facebook",
                 "Budgets that are too small lose the auction and price per lead spikes",
-                "Nato Guajardo | [Insurance Agency Growth — VSivqJQ89ow @ 00:27:39]"
+                "[Nato Guajardo | Insurance Agency Growth — VSivqJQ89ow @ 00:27:39]"
               ],
               [
                 "Cold email sending infrastructure and volume",
@@ -2686,7 +2686,7 @@
                 "How much the lead form should ask before submission",
                 "Max Conversion collects name, email, phone and DOT number, with 63 of 103 conversions arriving as calls",
                 "Michael Nadalin runs long qualifying forms so unqualified people never register as conversions",
-                "[Max Conversion — bR17wETzk0c @ 00:01:30]; Michael Nadalin | [Google Ads & Paid Ads Lead Gen — g88QMH5r_8M @ 00:00:44]"
+                "[Max Conversion — bR17wETzk0c @ 00:01:30]; [Michael Nadalin | Google Ads & Paid Ads Lead Gen — g88QMH5r_8M @ 00:00:44]"
               ],
               [
                 "Which bidding strategy to trust on Google search",
@@ -2710,13 +2710,13 @@
                 "Proving value before payment versus locking a buyer first",
                 "Smart Capital sends a free 10-lead sample; Home Services Marketing offers a 30-day free trial",
                 "Rafael Hernandez finds a buyer, agrees a price, then runs ads so every lead has a home",
-                "[Smart Capital — ozWkxUTBug4 @ 00:06:04]; [Home Services Marketing — Vo1XNxLce-g @ 00:01:07]; Rafael Hernandez ⚡️ ([ngsR38BAFbc @ 00:05:42])"
+                "[Smart Capital — ozWkxUTBug4 @ 00:06:04]; [Home Services Marketing — Vo1XNxLce-g @ 00:01:07]; [Rafael Hernandez ⚡️ — ngsR38BAFbc @ 00:05:42]"
               ],
               [
                 "Buying leads from vendors versus generating exclusive leads",
                 "Agency Performance Partners lists Bold Penguin live transfers as an option despite uncontrolled quality",
                 "Nato Guajardo says vendors resell each lead to three or four agents, so build exclusive Facebook flow",
-                "[Agency Performance Partners — Y0_RWqy9tFM @ 00:03:11]; Nato Guajardo | [Insurance Agency Growth — VSivqJQ89ow @ 00:01:02]"
+                "[Agency Performance Partners — Y0_RWqy9tFM @ 00:03:11]; [Nato Guajardo | Insurance Agency Growth — VSivqJQ89ow @ 00:01:02]"
               ]
             ]
           }
@@ -2741,7 +2741,7 @@
                 "Selling leads below the cost to generate them",
                 "A $30 sale price on a $40 generated lead loses $10 on every lead shipped",
                 "Sync ad spend and sale price, then track profitability daily, weekly and monthly",
-                "Rafael Hernandez ⚡️ ([ngsR38BAFbc @ 00:06:33])"
+                "[Rafael Hernandez ⚡️ — ngsR38BAFbc @ 00:06:33]"
               ],
               [
                 "Signing clients whose customer value cannot support any lead price",
@@ -2783,7 +2783,7 @@
                 "Relying on salespeople to ask for reviews and referrals",
                 "With 12 to 15 salespeople told weekly to ask, they essentially never did",
                 "Automate review and referral requests at the moment of sale",
-                "Nato Guajardo | [Insurance Agency Growth — VSivqJQ89ow @ 00:21:40]"
+                "[Nato Guajardo | Insurance Agency Growth — VSivqJQ89ow @ 00:21:40]"
               ]
             ]
           },
@@ -3106,7 +3106,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "dbd5e35253e59ced"
+      "revision": "f67ba8d47421f5a8"
     },
     {
       "id": "Q3",
@@ -3267,7 +3267,7 @@
                 "Apify Apollo lead scraper on rotating free trials",
                 "Apollo search URL, Cookie Editor JSON, waits set between 5 and 15 seconds",
                 "48-hour free trial, repeated by creating a new account each time",
-                "Kirke Mä[nnik — 2OJzjgoV9mo @ 00:00:33]"
+                "[Kirke Männik — 2OJzjgoV9mo @ 00:00:33]"
               ],
               [
                 "US Business Tracker standalone Windows desktop application",
@@ -3335,7 +3335,7 @@
                 "Shared contact database versus scraped fresh sources",
                 "Apollo search, reveal emails, select all, export, then send inside Apollo itself",
                 "Scrape Google Maps or zip-code keyword grids to reach buyers databases miss",
-                "Cleverly | #[1 B2B Lead Generation Agency — VXChXeJuEhI @ 00:00:56]; [Will Butler — FJ2CA-mGueY @ 00:00:16]"
+                "[Cleverly | #1 B2B Lead Generation Agency — VXChXeJuEhI @ 00:00:56]; [Will Butler — FJ2CA-mGueY @ 00:00:16]"
               ],
               [
                 "Which LinkedIn timing trigger deserves the most trust",
@@ -3426,7 +3426,7 @@
                 "Scraper dependency on a vendor API that can change",
                 "Apollo changed its API and put external scrapers out of business overnight",
                 "Use a cookie-based Apify scraper that does not require an API at all",
-                "Kirke Mä[nnik — 2OJzjgoV9mo @ 00:00:00]"
+                "[Kirke Männik — 2OJzjgoV9mo @ 00:00:00]"
               ],
               [
                 "Target buyers who simply do not live on LinkedIn",
@@ -3739,7 +3739,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "7abee5a262e682c8"
+      "revision": "733829fc5e63ed88"
     },
     {
       "id": "Q4",
@@ -3821,7 +3821,7 @@
                 "Cross-check every provider because none has complete data",
                 "Apollo won't have all emails, and some it does have won't be valid",
                 "Treat any single provider's email as unconfirmed until another source or validator agrees",
-                "Mark Colgan | [Outbound & Pipeline for B2B SaaS — N-15SMLSc3c @ 00:00:12]"
+                "[Mark Colgan | Outbound & Pipeline for B2B SaaS — N-15SMLSc3c @ 00:00:12]"
               ],
               [
                 "Clay bills only for data that actually returns",
@@ -4404,7 +4404,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "d8a0d0aebc72a80f"
+      "revision": "5134a096dc31ac0a"
     },
     {
       "id": "Q5",
@@ -5129,7 +5129,7 @@
                 "Spread low volume across many inboxes",
                 "Cap each inbox low and add inboxes instead of raising per-inbox sends",
                 "Everything else is described as burning domains slowly over time",
-                "Sergio Perea | [Boost Hero — lvp7ODzi7I8 @ 00:00:32]"
+                "[Sergio Perea | Boost Hero — lvp7ODzi7I8 @ 00:00:32]"
               ],
               [
                 "Split mailboxes across multiple email providers",
@@ -5270,7 +5270,7 @@
             "Sequence length and who writes the copy also split the room. Tim from the Smartlead copywriting course says sequences shrank from five emails in 2018 and 2019 to two or three, and sets a hard cap: never send more than three emails per sequence, with a fresh template for each touch and never a 'just checking in' [doR2rhof6CM @ 01:29:20]. Vincent Robin goes leaner, running one email and one follow-up because more touches trigger spam reports, yet defends a bare 'just quick follow-up' line, saying hundreds still go out daily and answers still come back every day despite LinkedIn claims that bare follow-ups fail [7Sq3Ger8D3A @ 00:10:51]. On copy production, Tim leans on AI personalization tools like Twain.ai, Octave and Autobound, while Wesley built an entire Claude Code send machine but wrote the copy manually, saying 'that's something that I didn't use AI to do' [NWEL3WNYDhg @ 00:09:08]. The Smartlead 200,000-email operator splits the difference, running deep research in Claude Code trained on five to ten manually written emails before pushing personalized lines into Smartlead through the MCP [CAJAVLQEQ88 @ 00:05:51]. The one point Tim and Vincent share: nobody here still runs the five-email sequences of 2018."
           ],
           "table": {
-            "caption": "Competing Playbooks: Volume, Domain Risk, Sequences and Platform Choice [Practitioner — u6rzEjXQdmo @ 00:18:53]",
+            "caption": "Competing Playbooks: Volume, Domain Risk, Sequences and Platform Choice [Lead Gen Jay — u6rzEjXQdmo @ 00:18:53]",
             "headers": [
               "Decision Point",
               "Playbook A",
@@ -5331,7 +5331,7 @@
             "The last layer of traps lives inside settings and seat economics. Matt Lucero says 99% of low-volume complaints trace to triggers per day, max new leads per day, the mailbox daily limit or a time gap set too high, and that 100% follow-up priority starves new leads, the exact mistake behind campaigns that send mostly follow-ups [_iGjRSCPXuA @ 02:56:27]. The same tutorial flags that a stopped campaign cannot simply be resumed, only restarted through final review, a fix that took a couple of years to figure out, and that removing a mailbox mid-sequence strands its leads without later steps [J8lvEnIHcLk @ 02:08:33]. On the reply side, Hoani Taylor calls a high-volume master inbox a nightmare where mistakes cost calls, and found that asking GPT-4o mini to pick from 27 categories in one pass gets it wrong far more often than a tiered three-bucket first pass [7360Lif0HLQ @ 00:03:08]. Lead Gen Jay's economics check on Instantly: the $47 plan caps at 1,000 contacts, 125,000 contacts runs almost $1,000 a month, and leads must be deleted after campaigns, wiping history [u6rzEjXQdmo @ 00:05:31]. Audit those four sending limits and the platform bill before rewriting a single line of copy."
           ],
           "table": {
-            "caption": "Firsthand Failure Modes and the Fixes Practitioners Applied [C2lkX09G4h4 @ 00:09:16]",
+            "caption": "Firsthand Failure Modes and the Fixes Practitioners Applied [Smartlead — C2lkX09G4h4 @ 00:12:45]",
             "headers": [
               "Failure Mode",
               "What Happened",
@@ -5355,7 +5355,7 @@
                 "Per-inbox volume creep over two months",
                 "Raising sends from 50 to 100 to 150 burned domains while replies fell",
                 "Add more inboxes, lower per-inbox volume and keep warm-up running constantly",
-                "Sergio Perea | [Boost Hero — lvp7ODzi7I8 @ 00:03:53]"
+                "[Sergio Perea | Boost Hero — lvp7ODzi7I8 @ 00:03:53]"
               ],
               [
                 "Campaign stuck at low daily volume",
@@ -5399,12 +5399,12 @@
       "pull_quote": "\"Low volume per inbox is spread across a high inbox count. Everything else is just burning domain slowly.\" Sergio Perea | Boost Hero (lvp7ODzi7I8 @ 00:00:32).",
       "diagram_id": "diag-02-claude-code-smartlead-30-day-funnel",
       "action_checklist": [
-        "Size infrastructure from lead math: a three-email sequence means 100,000 sends needs about 35,000 leads, run at 25 per inbox per day with two inboxes per domain (Smartlead, C2lkX09G4h4 @ 00:01:00). [Smartlead — C2lkX09G4h4 @ 00:13:23]",
-        "Buy secondary lookalike domains, never send from the primary domain, and redirect each sending domain to the main site (Smartlead, NWEL3WNYDhg @ 00:01:36). [Smartlead — C2lkX09G4h4 @ 00:08:16]",
-        "Warm up fresh mailboxes for at least 14 days at 30 per day randomized between 20 and 30, weekdays only, and keep warm-up running after launch (Matt Lucero, _iGjRSCPXuA @ 00:51:01). [Smartlead — C2lkX09G4h4 @ 00:13:23]",
-        "Send only to verified leads and enable ignore leads in other campaigns so overlapping lists dedupe on import (Matt Lucero, _iGjRSCPXuA @ 00:26:33). [Matt Lucero — nWq972pdw00 @ 00:07:24]",
-        "Launch on 50 of 200 inboxes while the rest keep warming, add inboxes in groups of 50 over one to two weeks, and stop above a 2% bounce rate (Smartlead, C2lkX09G4h4 @ 00:12:45). [Smartlead — C2lkX09G4h4 @ 00:13:23]",
-        "Automate reply triage: Smartlead reply webhook into n8n, tiered GPT-4o mini classification, category update in Smartlead, then auto-reply or Slack alert (Hoani Taylor, 7360Lif0HLQ @ 00:01:01). [Hoani Taylor — 7360Lif0HLQ @ 00:09:08]"
+        "Size infrastructure from lead math: a three-email sequence means 100,000 sends needs about 35,000 leads, run at 25 per inbox per day with two inboxes per domain [Smartlead — C2lkX09G4h4 @ 00:01:00].",
+        "Buy secondary lookalike domains, never send from the primary domain, and redirect each sending domain to the main site [Smartlead — NWEL3WNYDhg @ 00:01:36].",
+        "Warm up fresh mailboxes for at least 14 days at 30 per day randomized between 20 and 30, weekdays only, and keep warm-up running after launch [Matt Lucero — _iGjRSCPXuA @ 00:51:01].",
+        "Send only to verified leads and enable ignore leads in other campaigns so overlapping lists dedupe on import [Matt Lucero — _iGjRSCPXuA @ 00:26:33].",
+        "Launch on 50 of 200 inboxes while the rest keep warming, add inboxes in groups of 50 over one to two weeks, and stop above a 2% bounce rate [Smartlead — C2lkX09G4h4 @ 00:12:45].",
+        "Automate reply triage: Smartlead reply webhook into n8n, tiered GPT-4o mini classification, category update in Smartlead, then auto-reply or Slack alert [Hoani Taylor — 7360Lif0HLQ @ 00:01:01]."
       ],
       "statutory_citations": [
         {
@@ -5702,7 +5702,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "ec9e28248152f95a"
+      "revision": "b1e8b8e7d4b26ba8"
     },
     {
       "id": "Q7",
@@ -5757,7 +5757,7 @@
           "paragraphs": [
             "Every serious LinkedIn operator starts the same place: the list and the offer, not the software. Matt Harriman calls starting with LinkedIn itself the biggest mistake, and makes operators answer who to target, why that person would want to talk, and what to say before a single request goes out [hm5isqC1d74 @ 00:00:12]. Harriman's math is blunt: a $50,000 client does not need 10,000 leads, only the right 300, and the 'posted on LinkedIn' filter in Sales Navigator is the most important part of the build. HeyReach's Amon, who credits LinkedIn outreach with over $5M for the agency and its clients across five years, puts it as 'your LinkedIn Outreach is only as strong as your offer' and defines a strong offer as a clear outcome, credibility through proof, a guarantee or derisking, and easy to buy [Cgx8HVnGOdY @ 00:07:34]. The HeyReach team pushes hyper-specific segments so the copy speaks to one person, warning that title-only lists are a mistake because a job title at a 20-person company means something completely different at a 500-person one; getting prospecting right moved reply rates from 20% to 40% [5JAMkYMtvhw @ 00:01:04]. Their demo names poor lists as a key reason campaigns fail [3o3gecljGlE @ 00:00:12]. [O8VBEriCr60 @ 00:08:38]",
             "On the connection request itself, the consensus is close to unanimous: no pitch. Amon measured blank requests at roughly 27% acceptance against 22% with text, then frames the opener as an observation followed by a question, using a direct ask only when the offer is strong, such as an insurance client's guaranteed 30 to 50% savings [Cgx8HVnGOdY @ 00:30:30]. HeyReach's team says they always advise leaving requests empty, citing a 5% lift over personalized notes, then sends a 3-to-5-sentence value-first first message with no pitch and the smallest possible ask, with the standing rule: 'Never reword your first message' [5JAMkYMtvhw @ 00:04:50]. Harry Long sends requests blank because a blank invite 'spikes curiosity' and raises acceptance, yet still tells operators to test both versions before locking anything in [DgzklijTLzE @ 00:06:00]. lemlist lands on the same line with sharper language: 'If you pitch in the connection request, you're dead,' LinkedIn 'isn't about pitching,' and the message should run Socratic, an observation that sparks curiosity rather than a feature dump or a calendar link dropped cold [-LtGmHnpioI @ 00:06:20]. Across all four, the first touch earns a conversation and nothing more; the meeting gets asked for later, once the prospect has replied and qualified.",
-            "The appointment-setting operators converge on two baselines: speed and qualification. Tommy Chryst sells speed-to-lead voice systems on the claim that calling within 5 minutes makes a company 8x more likely to get a response while the average company takes over 2 hours, backed by 400K+ automated calls [YQbr_FhZTo8 @ 00:00:14]. Zenscape's Alice bot rests on the same 5-minute rationale [HeluxMYTT0o @ 00:06:55], and Genesys Digital's mortgage setter books the next available slot with 'absolutely no human interaction' from the broker's side [I-riwAqQ3us @ 00:04:28]. On the buying side, ViB opens with 90% of B2B marketers calling appointment setting effective while only 21% prioritize it, and the 'one thing you must take away' is a clear targeting and qualification process; the pricing warning is to refuse vendors who charge per appointment set 'whatever the quality' and to pay per qualified appointment instead [w2J3Ou1jTR4 @ 00:02:43]. Typical vendors in ViB's account stack big onboarding fees, long-term contracts and hourly or retainer billing regardless of results, which is why operators on both sides tie payment to a booked, qualified meeting rather than to activity or raw appointment counts that may never show up. [HeyReach — 5JAMkYMtvhw @ 00:03:47] [Practitioner — w2J3Ou1jTR4 @ 00:02:01]"
+            "The appointment-setting operators converge on two baselines: speed and qualification. Tommy Chryst sells speed-to-lead voice systems on the claim that calling within 5 minutes makes a company 8x more likely to get a response while the average company takes over 2 hours, backed by 400K+ automated calls [YQbr_FhZTo8 @ 00:00:14]. Zenscape's Alice bot rests on the same 5-minute rationale [HeluxMYTT0o @ 00:06:55], and Genesys Digital's mortgage setter books the next available slot with 'absolutely no human interaction' from the broker's side [I-riwAqQ3us @ 00:04:28]. On the buying side, ViB opens with 90% of B2B marketers calling appointment setting effective while only 21% prioritize it, and the 'one thing you must take away' is a clear targeting and qualification process; the pricing warning is to refuse vendors who charge per appointment set 'whatever the quality' and to pay per qualified appointment instead [w2J3Ou1jTR4 @ 00:02:43]. Typical vendors in ViB's account stack big onboarding fees, long-term contracts and hourly or retainer billing regardless of results, which is why operators on both sides tie payment to a booked, qualified meeting rather than to activity or raw appointment counts that may never show up. [HeyReach — 5JAMkYMtvhw @ 00:03:47] [ViB — w2J3Ou1jTR4 @ 00:02:01]"
           ],
           "table": {
             "caption": "Practitioner consensus on LinkedIn outreach and appointment setting",
@@ -6351,7 +6351,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "a9963ca2344f6861"
+      "revision": "4ac63d0ade830bd8"
     },
     {
       "id": "Q8",
@@ -6397,7 +6397,7 @@
           "value": "Up to $51,000 per email",
           "confidence": "attributed_practitioner_claim",
           "context": "Operator sending roughly 600,000-700,000 cold emails a month warns incorrect US sends are a federal offense carrying fines and possible jail",
-          "source": "Namit Jindal | [Aerosend — OhSoUY7K_dU @ 00:00:00]"
+          "source": "[Namit Jindal | Aerosend — OhSoUY7K_dU @ 00:00:00]"
         }
       ],
       "sections": [
@@ -6451,7 +6451,7 @@
                 "Opt-outs go onto a permanent global block list",
                 "Deleting a lead list without blocklisting those contacts is where the real trouble opens up",
                 "Suppress every stop request across all sequences, domains, and future campaigns",
-                "Namit Jindal | [Aerosend — OhSoUY7K_dU @ 00:05:30]"
+                "[Namit Jindal | Aerosend — OhSoUY7K_dU @ 00:05:30]"
               ],
               [
                 "Become your own first case study through outreach",
@@ -6518,7 +6518,7 @@
                 "Physical address footer workaround",
                 "Buy a mailbox for about $7 a month and use that address",
                 "Keeps HQ or home location private while every email carries a legitimate address",
-                "Namit Jindal | [Aerosend — OhSoUY7K_dU @ 00:04:21]"
+                "[Namit Jindal | Aerosend — OhSoUY7K_dU @ 00:04:21]"
               ]
             ]
           },
@@ -6605,7 +6605,7 @@
                 "Unsubscribe link inside every cold email",
                 "Often skip both link and opt-out line, relying on reply detection and removal",
                 "Hyperlinked unsubscribe or a reply-stop instruction, then add the contact to the DNC list",
-                "[B2B Hero — qbyg7plwqnM @ 00:05:34]; Namit Jindal | [Aerosend — OhSoUY7K_dU @ 00:05:13]"
+                "[B2B Hero — qbyg7plwqnM @ 00:05:34]; [Namit Jindal | Aerosend — OhSoUY7K_dU @ 00:05:13]"
               ],
               [
                 "Where the prospect list comes from",
@@ -6617,7 +6617,7 @@
                 "How scared to be of penalties",
                 "Fines up to $51,000 per email plus possible jail, or up to $46,000 per violation",
                 "Enforcement usually starts with a warning and an order to halt processing, rarely headline fines",
-                "Namit Jindal | [Aerosend — OhSoUY7K_dU @ 00:00:00]; [Misar AI — _bfiWvgegAM @ 00:05:07]"
+                "[Namit Jindal | Aerosend — OhSoUY7K_dU @ 00:00:00]; [Misar AI — _bfiWvgegAM @ 00:05:07]"
               ]
             ]
           }
@@ -6667,7 +6667,7 @@
                 "Deleting lead lists without a global block list",
                 "Opted-out contacts keep receiving mail, get angry and report the sender",
                 "Add every stop request to a global DNC list and never email them again",
-                "Namit Jindal | [Aerosend — OhSoUY7K_dU @ 00:05:30]"
+                "[Namit Jindal | Aerosend — OhSoUY7K_dU @ 00:05:30]"
               ],
               [
                 "Half-filled Stripe profile for agency payments",
@@ -7018,7 +7018,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "5a9d9c430a21f35f"
+      "revision": "17faa8de298555e8"
     },
     {
       "id": "Q9",
@@ -7032,7 +7032,7 @@
       "subtitle": "Profile optimization and verification, multiple-profile approaches, contractor lead relevance, Local Services Ads changes and ranking, HVAC and plumbing marketing, and GBP service pricing",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Home-service practitioners agree that the Google Maps three-pack is the highest-intent, lowest-cost lead source an operator can own. The top three results take 90%+ of calls, proximity limits each profile to a few miles, and fresh photo reviews beat stale review totals. Steve Hunsaker valued five months of free Maps traffic at about $28K. Surge Digital Marketing reports LSA leads at $30-40, against $80-150 for shared Angi leads, as LSA migrates into Google Ads with target-CPL bidding. The street mechanics are tap cards plus CRM review automation, specific-primary-category builds, 60-second lead response, and satellite offices at $300-500 a month with DBAs and separate phone numbers. Practitioners split sharply on multiple profiles: some call them legitimate, some call them 'a little bit black hat,' and one runs them on fabricated addresses. They also split on Meta versus LSA as the better paid channel. [Surge Digital Marketing — pZ9P9Hmof3g @ 00:10:54] [pZ9P9Hmof3g @ 00:04:14] [Surge Digital Marketing — pZ9P9Hmof3g @ 00:06:58] [QnqQKoCeYa8 @ 00:02:13] [FcZZMpjLVNo @ 00:02:08] [Home Service Accelerator — PlZ43ZKMk34 @ 00:13:53]",
+      "executive_summary": "Home-service practitioners agree that the Google Maps three-pack is the highest-intent, lowest-cost lead source an operator can own. The top three results take 90%+ of calls, proximity limits each profile to a few miles, and fresh photo reviews beat stale review totals. Steve Hunsaker valued five months of free Maps traffic at about $28K. Surge Digital Marketing reports LSA leads at $30-40, against $80-150 for shared Angi leads, as LSA migrates into Google Ads with target-CPL bidding. The street mechanics are tap cards plus CRM review automation, specific-primary-category builds, 60-second lead response, and satellite offices at $300-500 a month with DBAs and separate phone numbers. Practitioners split sharply on multiple profiles: some call them legitimate, some call them 'a little bit black hat,' and one runs them on fabricated addresses. They also split on Meta versus LSA as the better paid channel. [Surge Digital Marketing — pZ9P9Hmof3g @ 00:10:54] [pZ9P9Hmof3g @ 00:04:14] [Surge Digital Marketing — pZ9P9Hmof3g @ 00:06:58] [QnqQKoCeYa8 @ 00:02:13] [Steve Hunsaker | Home Service Accelerator — PlZ43ZKMk34 @ 00:13:53] [FcZZMpjLVNo @ 00:02:08]",
       "key_metrics": [
         {
           "label": "Free Maps Traffic Value Over Five Months",
@@ -7040,7 +7040,7 @@
           "value": "About $28K (53,466 views, 1,957 interactions, 168 calls, 1,192 website clicks, Aug-Dec 2025)",
           "confidence": "attributed_practitioner_claim",
           "context": "Hunsaker valued 168 calls at $100 per conversion ($16,800). He then assumed a 10% conversion rate on 1,192 website clicks, giving about 119 conversions worth $11,920, and called the total free advertising.",
-          "source": "Steve Hunsaker | [Home Service Accelerator — PlZ43ZKMk34 @ 00:13:53] [Surge Digital Marketing — pZ9P9Hmof3g @ 00:10:54]"
+          "source": "[Steve Hunsaker | Home Service Accelerator — PlZ43ZKMk34 @ 00:13:53] [Surge Digital Marketing — pZ9P9Hmof3g @ 00:10:54]"
         },
         {
           "label": "LSA Cost Per Lead Versus Shared Leads",
@@ -7094,7 +7094,7 @@
                 "Review velocity beats a large stale review total",
                 "Drip one to two reviews daily instead of bursts; photo reviews carry geotags and extra weight",
                 "The review ask must run every working day, tied directly to job completion",
-                "Steve Hunsaker | [Home Service Accelerator — PlZ43ZKMk34 @ 00:05:05]"
+                "[Steve Hunsaker | Home Service Accelerator — PlZ43ZKMk34 @ 00:05:05]"
               ],
               [
                 "Proximity caps the reach of every single profile",
@@ -7173,7 +7173,7 @@
                 "Two-pronged review capture system",
                 "Tap card about 25 dollars; CRM review automation runs $20 to $30 monthly",
                 "In-person ask plus automation yields 40 reviews per 100 jobs versus 24 or 16 alone",
-                "Steve Hunsaker | [Home Service Accelerator — wdo4cRHVxXA @ 00:09:51]"
+                "[Steve Hunsaker | Home Service Accelerator — wdo4cRHVxXA @ 00:09:51]"
               ],
               [
                 "Pricing a GBP management service",
@@ -7253,7 +7253,7 @@
                 "Whether running multiple profiles counts as black hat",
                 "Andy Walker says 'this isn't black hat' because franchises run the exact same structure",
                 "Steve Hunsaker calls it 'a little bit black hat' and wants 100 to 300 reviews first",
-                "[Andy Walker — FcZZMpjLVNo @ 00:01:57]; Steve Hunsaker | [Home Service Accelerator — wdo4cRHVxXA @ 00:01:59]"
+                "[Andy Walker — FcZZMpjLVNo @ 00:01:57]; [Steve Hunsaker | Home Service Accelerator — wdo4cRHVxXA @ 00:01:59]"
               ],
               [
                 "Meta versus Google and LSA for paid lead flow",
@@ -7271,7 +7271,7 @@
                 "Service-area profile with the street address hidden",
                 "Clearing the address does not hurt ranking; use zip codes instead of a radius",
                 "A service-area blob without a pin gets penalized pretty drastically in Maps results",
-                "[PushLeads — vWdPlgxdJUA @ 00:03:23]; Steve Hunsaker | [Home Service Accelerator — wdo4cRHVxXA @ 00:04:45]"
+                "[PushLeads — vWdPlgxdJUA @ 00:03:23]; [Steve Hunsaker | Home Service Accelerator — wdo4cRHVxXA @ 00:04:45]"
               ],
               [
                 "How many categories a profile should carry",
@@ -7308,7 +7308,7 @@
                 "Editing the phone number or address on a ranking profile",
                 "Risks suspension of a page producing 168 calls in five months",
                 "Pick NAP once at setup and never edit it after verification",
-                "Steve Hunsaker | [Home Service Accelerator — PlZ43ZKMk34 @ 00:13:28]"
+                "[Steve Hunsaker | Home Service Accelerator — PlZ43ZKMk34 @ 00:13:28]"
               ],
               [
                 "Sharing one phone number across multiple business profiles",
@@ -7332,13 +7332,13 @@
                 "Buying Fiverr or PBN backlinks to push local rank",
                 "Practitioner calls those links garbage that do not move rankings",
                 "Sponsor local teams and join every chamber at $200 to $500 each",
-                "Israel Saucedo | [Get Bizzy LLC — Rp1Up2fDgPg @ 00:10:23]"
+                "[Israel Saucedo | Get Bizzy LLC — Rp1Up2fDgPg @ 00:10:23]"
               ],
               [
                 "Relying on customers who verbally promise to leave reviews",
                 "Verbal 'I'll review' follow-through lands at only 2 to 5%",
                 "Pair a roughly $25 tap card with $20 to $30 monthly CRM automation",
-                "Steve Hunsaker | [Home Service Accelerator — wdo4cRHVxXA @ 00:09:01]"
+                "[Steve Hunsaker | Home Service Accelerator — wdo4cRHVxXA @ 00:09:01]"
               ],
               [
                 "Gating review requests or paying customers for reviews",
@@ -7683,7 +7683,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "368b211d7ecb2a98"
+      "revision": "280de34235d7ac80"
     },
     {
       "id": "Q10",
@@ -7798,7 +7798,7 @@
           "heading": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "Ippei's pricing menu is the most detailed unit-economics breakdown from any speaker. Commission deals run on call tracking wired by API into the client's CRM, and he calls a 7% cut pretty fair [JuyXW9x-QMs @ 00:04:06]. For pay per call, he prices from the client's own math: 10 leads times a 30% close rate times a $2,000 ticket equals $6,000 in revenue, 7% of that is $420, so each lead is worth about $42, and calls longer than 30 seconds get auto-billed [JuyXW9x-QMs @ 00:08:51]. Flat fees land at $750 to $1,000 a month, a hybrid runs $300 a month plus 5% so ten sites produce roughly $3K monthly, and an upsell charges a $1,000 one-time setup for each extra site inside a 30-mile radius. His lead calculator scales the same logic: a site producing 20 leads a month at $60 a lead is worth renting to the owner for $1,200 a month [0G_j4pX14MI @ 00:21:23]. Digital Real Estate Secrets prices from the customer's job value instead, reasoning that wedding DJs earning $750 to $1,500 per wedding make a ten-call site worth at least $500, so he offers an exclusive, single-vendor auto-pay deal at $500 to $750 a month [cSXYPhrwhwo @ 00:06:11].",
-            "Build costs stay deliberately thin. Ippei puts each site at around $30 a month, so ten sites run $300 and a single $200 to $300 commission covers the whole portfolio, with leads arriving at two to three months and sites peaking between months three and six [wU1OKeR3fvI @ 00:12:14]. His scale path is 20 sites, then 30, funded by SEO retainers like a massage therapist paying $1,500 a month on a 12-month contract; at 30 sites, $300 per site yields $9,000 a month (about $8,000 net), $750 yields $22,500, and a $1,000 average approaches $30,000. He says each site takes about 10 hours to build with no GBP needed, and sells done-for-you builds at $500 a site or ten for $4,300 [Lr9XDVpYZ8M @ 00:04:39]. Labor comes from Philippine virtual assistants at $5 to $8 an hour, a figure he quotes as $3 to $5 elsewhere [0G_j4pX14MI @ 00:25:57]. Saravanan Ganesh's ceiling is more modest: an EMD averaging one to two calls a week with a couple of backlinks, if that, earns roughly $500 a month, so ten sites reach $5,000 [GHgraINYcOU @ 00:11:35]. Against paid search, Ippei's pitch to owners is blunt: $10 to $20 a month for an organically ranked site versus about $20 for a single AdWords click. [Ippei - Rank and Rent SEO — JuyXW9x-QMs @ 00:04:33] [0G_j4pX14MI @ 00:21:23] [Practitioner — wU1OKeR3fvI @ 00:17:38]",
+            "Build costs stay deliberately thin. Ippei puts each site at around $30 a month, so ten sites run $300 and a single $200 to $300 commission covers the whole portfolio, with leads arriving at two to three months and sites peaking between months three and six [wU1OKeR3fvI @ 00:12:14]. His scale path is 20 sites, then 30, funded by SEO retainers like a massage therapist paying $1,500 a month on a 12-month contract; at 30 sites, $300 per site yields $9,000 a month (about $8,000 net), $750 yields $22,500, and a $1,000 average approaches $30,000. He says each site takes about 10 hours to build with no GBP needed, and sells done-for-you builds at $500 a site or ten for $4,300 [Lr9XDVpYZ8M @ 00:04:39]. Labor comes from Philippine virtual assistants at $5 to $8 an hour, a figure he quotes as $3 to $5 elsewhere [0G_j4pX14MI @ 00:25:57]. Saravanan Ganesh's ceiling is more modest: an EMD averaging one to two calls a week with a couple of backlinks, if that, earns roughly $500 a month, so ten sites reach $5,000 [GHgraINYcOU @ 00:11:35]. Against paid search, Ippei's pitch to owners is blunt: $10 to $20 a month for an organically ranked site versus about $20 for a single AdWords click. [0G_j4pX14MI @ 00:21:23] [Ippei - Rank and Rent SEO — JuyXW9x-QMs @ 00:04:33] [Ippei - Rank and Rent SEO — wU1OKeR3fvI @ 00:17:38]",
             "Roofing contractors teach a different set of street mechanics. Bohn's commercial proposal leads with 4 to 20 roof photos showing split seams and popped fasteners, followed by a scope of work with a signature page, product info, and proof of insurance [sY92btEz6VQ @ 00:07:54]. At the presentation, scheduled within a week of the evaluation, the salesman signs the proposal, turns it around, and sets the pen down; when budgets stall, Bohn offers to split the roof across two years. ProLine's James runs omnipresent retargeting with 14 unique ads served every seven days by funnel stage, and tells roofers to geofence job sites with ads built on a street-view photo instead of a drone shot, backed by yard signs, door hangers, and referral asks at point of sale and after collection [XH8rj3P6nIs @ 00:07:11]. John Jenkins of The Roof Genius spends $200 to $400 on sponsored ads covering a 50-mile radius whenever a hurricane tracker points toward his area, and starts storm marketing in January for the June through October season [dqnresNFTyg @ 00:32:03]. Bensman caps experimentation with a $3,000 to $10,000 monthly test budget on LSA and PPC, adding one channel at a time instead of scattering $1K, $2K, and $3K across many [eQNS1yN6pQM @ 00:10:37]."
           ],
           "table": {
@@ -8332,7 +8332,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "a1b56ef5e37d359a"
+      "revision": "ae53ce28a1a89784"
     },
     {
       "id": "Q11",
@@ -9668,7 +9668,7 @@
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 72518,
+  "total_word_count": 72492,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol008_commercial_lead_generation_corpus.json.",
-  "updated_at": "2026-11-26T23:39:54Z"
+  "updated_at": "2026-11-27T02:24:28Z"
 }

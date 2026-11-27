@@ -35,7 +35,7 @@ On coverage, the insurance voices and the operators line up on a three-layer sta
 | Training a sub on your cleaning methods converts them to employees | Teaching a sub to clean a house or office a certain way signals employment | Require subs to bring their own training and quality methods instead | [The Janitorial Store — YC2NrvVJqlg @ 00:05:08] |
 | Worker claims are what open the audit file in the first place | Unemployment filings, workers comp injury claims, and Department of Labor overtime complaints trigger audits | Assume any released or injured worker can expose your classification setup | [recruiterbackoffice — VumHp7Ist1c @ 00:04:06] |
 | General liability is the non-negotiable base policy for every cleaner | Covers third-party slips on wet floors and damage to high-end surfaces | Buy general liability first, then layer comp and bonds as contracts demand | [The Professional Cleaner — DDLzG49aDvU @ 00:01:58] |
-| Workers comp and general liability do not overlap with each other | Comp handles employee job injuries while liability handles injuries to third parties | Carry both once you have employees because most businesses end up needing both | Bryan Gutowsky \| [Michigan Insurance — irbQWL_bLuA @ 00:04:23] |
+| Workers comp and general liability do not overlap with each other | Comp handles employee job injuries while liability handles injuries to third parties | Carry both once you have employees because most businesses end up needing both | [Bryan Gutowsky \| Michigan Insurance — irbQWL_bLuA @ 00:04:23] |
 
 ## 2. Exact Street Mechanics, Tools & Numbers
 

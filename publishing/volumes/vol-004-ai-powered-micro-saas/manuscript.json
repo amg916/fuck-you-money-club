@@ -1600,7 +1600,7 @@
               [
                 "Capture purchasing knowledge that remains inside conversations and customer experience",
                 "Crawford says buying behavior is often not written down, making a narrow segment and direct buyer understanding commercially valuable.",
-                "Jordan Crawford (Blueprint) ([RINTsdOTWfc @ 00:01:31])"
+                "[Jordan Crawford (Blueprint) — RINTsdOTWfc @ 00:01:31]"
               ],
               [
                 "Make specialized intelligence operate through the customer's existing industry systems",
@@ -1610,7 +1610,7 @@
               [
                 "Build proprietary learning through actual cases rather than interface decoration",
                 "Emam identifies real workflows, real decisions, proprietary data, and embedded operations as advantages that competitors cannot easily reproduce.",
-                "Indy Pixels | [Abdalla Emam — NwYdSzPW6yg @ 00:02:47]"
+                "[Indy Pixels | Abdalla Emam — NwYdSzPW6yg @ 00:02:47]"
               ],
               [
                 "Sell completed work against an existing services or labor budget",
@@ -1639,7 +1639,7 @@
               [
                 "Explore candidate segments serially before committing to the strongest buying lane",
                 "Crawford suggests picking a segment perhaps each month, rather than trying ten simultaneously, and comparing how easily customers adopt.",
-                "Jordan Crawford (Blueprint) ([RINTsdOTWfc @ 00:07:14])"
+                "[Jordan Crawford (Blueprint) — RINTsdOTWfc @ 00:07:14]"
               ],
               [
                 "Express the law-firm offer in recovered revenue rather than seats",
@@ -1649,7 +1649,7 @@
               [
                 "Assemble a niche generation product from frontend backend and model services",
                 "Høiberg uses Lovable for the interface, Supabase for stored characters and clips, and Replicate to host and run the AI models.",
-                "Simon Hø[iberg — QIA9Ry42Lbs @ 00:01:53]"
+                "[Simon Høiberg — QIA9Ry42Lbs @ 00:01:53]"
               ],
               [
                 "Turn a professional deliverable into individually evaluated intermediate reasoning tasks",
@@ -1784,7 +1784,7 @@
               [
                 "A working demonstration left paid model generation open to everyone",
                 "Høiberg used a mock user and omitted authentication, then identified that publishing would expose the Replicate account to unrestricted clip generation.",
-                "Simon Hø[iberg — QIA9Ry42Lbs @ 00:11:33]"
+                "[Simon Høiberg — QIA9Ry42Lbs @ 00:11:33]"
               ],
               [
                 "A prompt improvement repaired one problem while breaking other tested behavior",
@@ -2106,7 +2106,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "bdc5aba50b8fae25"
+      "revision": "33bcabc1bd6dced4"
     },
     {
       "id": "Q3",
@@ -2766,7 +2766,7 @@
               [
                 "Move the forgotten user filter into a database authorization policy instead.",
                 "Jovanović removes the application filter, exposes both users' notes, and demonstrates PostgreSQL applying the missing restriction through row-level security.",
-                "Milan Jovanović ([OwCgDPa0DnA @ 00:02:22])"
+                "[Milan Jovanović — OwCgDPa0DnA @ 00:02:22]"
               ],
               [
                 "Treat identity verification and row authorization as separate questions to answer.",
@@ -2825,7 +2825,7 @@
               [
                 "Set the claims-derived user before EF Core executes the application query.",
                 "Jovanović overrides the connection-opened method, reads the HTTP user's claim, executes the session-setting command, and registers the interceptor with the context.",
-                "Milan Jovanović ([OwCgDPa0DnA @ 00:07:44])"
+                "[Milan Jovanović — OwCgDPa0DnA @ 00:07:44]"
               ],
               [
                 "Keep Prisma access scoped without asking every route to remember a wrapper.",
@@ -2896,7 +2896,7 @@
               [
                 "Choose between an all-commands ownership policy and granular operation-specific policy organization.",
                 "Jovanović selects all commands for the notes example; Copplestone recommends one policy per operation and role to simplify the authorization mental model.",
-                "Milan Jovanović ([OwCgDPa0DnA @ 00:04:01]); [Microsoft Developer — vZT1Qx2xUCo @ 00:12:23]"
+                "[Milan Jovanović — OwCgDPa0DnA @ 00:04:01]; [Microsoft Developer — vZT1Qx2xUCo @ 00:12:23]"
               ],
               [
                 "Decide whether to combine policies or consolidate their conditions into one rule.",
@@ -2950,7 +2950,7 @@
               [
                 "Enabling a table policy did not constrain the elevated demonstration database connection.",
                 "Jovanović still selected every note as postgres, then created a less-privileged application role and changed the application's connection to use it.",
-                "Milan Jovanović ([OwCgDPa0DnA @ 00:05:07])"
+                "[Milan Jovanović — OwCgDPa0DnA @ 00:05:07]"
               ],
               [
                 "A non-superuser connection still bypassed policies because it owned the protected table.",
@@ -3277,7 +3277,7 @@
           "relevance": "Practitioner testimony on confirming the selected table's RLS state after enabling it."
         }
       ],
-      "revision": "f14c29ab65454555"
+      "revision": "10c97478f4ded4d5"
     },
     {
       "id": "Q5",
@@ -3307,7 +3307,7 @@
           "value": "20 queries; eight hits; 40%; 1.73-second average latency",
           "confidence": "attributed_practitioner_claim",
           "context": "Skillfyme reports these results for the integrated demonstration combining semantic caching, model selection, retrieval, and metrics.",
-          "source": "[Skillfyme — aYNSsflxcwg @ 01:23:13] [aYNSsflxcwg @ 00:44:09] [Practitioner — aYNSsflxcwg @ 01:26:25]"
+          "source": "[Skillfyme — aYNSsflxcwg @ 01:23:13] [aYNSsflxcwg @ 00:44:09] [Skillfyme — aYNSsflxcwg @ 01:26:25]"
         },
         {
           "label": "Eight-task routing demonstration",
@@ -3332,7 +3332,7 @@
           "title": "The Practitioner Consensus",
           "paragraphs": [
             "Start by separating three jobs that get called caching. IBM Technology distinguishes output caching, which returns an old answer without another model call, from prompt caching, which reuses the input's computed key-value states while the model still answers the new question. Their long-document example makes the distinction concrete: process the document once, then reuse its identical prefix for later questions instead of repeating that preparation. A short capital-of-France question offers much less opportunity because its input is already small. Aman Chauhan adds separate exact-response, semantic-response, and tool-result caches rather than treating these as names for the same mechanism. Exact matching can return a stored answer; semantic matching can recognize differently worded refund-policy questions; tool memoization can reuse an unchanged account lookup. Bi at Efficient NLP explains the agent-specific extension: KV reuse can survive the pause between turns while the system waits for a user or tool. The shared operating principle is repeated computation, but the saved work differs. Prompt caching saves repeated input processing; answer caching avoids generation on a hit; tool memoization avoids another repeated operation. IBM identifies system instructions, examples, documents, tool definitions, and conversation history as reusable material, while Bi emphasizes the server memory needed to retain it. IBM Technology [u57EnkQaUTY @ 00:01:40]; AmanAI Lab [QaVJRXlOcV4 @ 00:04:31]; Efficient NLP [Q_U4pRggC5I @ 00:00:32].",
-            "Count the work inside a request, not just the request itself. Aman Chauhan's account-balance example can make two LLM calls: one to select a tool and another to interpret the result. Each call can carry instructions, tool definitions, history, retrieved context, and the current question. Their growing conversation example moves from 2,000 to 2,500 to 3,000 input tokens, increasing both expense and latency. Skillfyme attacks the same waste from the front door: a greeting should not automatically trigger a full prompt, additional checks, vector search, and five retrieved chunks. Their baseline repeats five questions three times, producing 15 requests and approximately 72 seconds of processing, with repeated answers still varying. Hunter Sneed then separates low-stakes tasks from mission-critical work: sentiment classification can start cheaply, while demanding work receives stronger models or escalation after evaluation. The agreement is not that every task belongs on the smallest model. It is that the application should stop paying for work the task does not require. Hunter includes the classification call in the bill, and Skillfyme records cache hits, model selection, latency, and cost rather than judging the system only by whether an answer appeared. AmanAI Lab [QaVJRXlOcV4 @ 00:01:26]; Skillfyme [aYNSsflxcwg @ 00:00:00]; Hunter Sneed [raEBR_2VbXE @ 00:03:05]. [Practitioner — aYNSsflxcwg @ 00:07:06]",
+            "Count the work inside a request, not just the request itself. Aman Chauhan's account-balance example can make two LLM calls: one to select a tool and another to interpret the result. Each call can carry instructions, tool definitions, history, retrieved context, and the current question. Their growing conversation example moves from 2,000 to 2,500 to 3,000 input tokens, increasing both expense and latency. Skillfyme attacks the same waste from the front door: a greeting should not automatically trigger a full prompt, additional checks, vector search, and five retrieved chunks. Their baseline repeats five questions three times, producing 15 requests and approximately 72 seconds of processing, with repeated answers still varying. Hunter Sneed then separates low-stakes tasks from mission-critical work: sentiment classification can start cheaply, while demanding work receives stronger models or escalation after evaluation. The agreement is not that every task belongs on the smallest model. It is that the application should stop paying for work the task does not require. Hunter includes the classification call in the bill, and Skillfyme records cache hits, model selection, latency, and cost rather than judging the system only by whether an answer appeared. AmanAI Lab [QaVJRXlOcV4 @ 00:01:26]; Skillfyme [aYNSsflxcwg @ 00:00:00]; Hunter Sneed [raEBR_2VbXE @ 00:03:05]. [Skillfyme — aYNSsflxcwg @ 00:07:06]",
             "The business practitioners establish a second baseline: a working product needs evidence from actual users, not just attention. Supergrow's founder initially resisted lifetime deals because operating costs and demanding customers continue after the sale. Their eventual Rocket Hub deal was capped at roughly 150–200 buyers, with validation, subscription-acquisition funding, and advocates as the objectives rather than unlimited lifetime sales. Joseph at Super Demo interviewed more than 100 B2B SaaS founders about demonstration problems and followed expressed pain with willingness-to-pay experiments. They also manually created demos for founders on Reddit and Indie Hackers so people could immediately experience the product instead of starting from an empty account. Rajiv Ayyangar calls the commercial promise and actual experience inseparable: poor retention can mean the product does not deliver the promised outcome. Shiri Way starts even smaller, asking Hacker News for feedback and using the reactions to improve landing-page copy and messaging. These approaches share customer learning without sharing one acquisition channel or launch budget. Supergrow supplies a bounded lifetime cohort, Joseph supplies hands-on activation, Rajiv supplies the promise-and-retention test, and Shiri supplies direct conversations around an existing need. Culture of Code - The Podcast For Indie Hackers [zy1MTHNq9gI @ 00:08:53]; Starter Story [l4WEqPX52Cg @ 00:02:42]; The Startup Podcast [-qVCeiCpUNE @ 00:09:18]; Shiri Way [bnCnTUuyjgA @ 00:00:49]."
           ],
           "table": {
@@ -3877,7 +3877,7 @@
           "relevance": "Verbatim practitioner testimony on the Compose-based local LiteLLM and database setup."
         }
       ],
-      "revision": "6934459a447a0e25"
+      "revision": "4b23c4903cf3fb44"
     },
     {
       "id": "Q6",
@@ -3891,7 +3891,7 @@
       "subtitle": "Building a lean SaaS business, understanding ownership economics, exploring AWS, Google Cloud, Azure, and Claude startup credits, planning an AI SaaS launch, and pursuing low-maintenance recurring revenue.",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "TechFuelAI, TK Kader, and Nomad Life Success converge on narrow problems, early payments, and customer feedback before expansive builds. Costoday and Business Mechanics put retention, acquisition payback, and usage costs underneath the recurring-revenue pitch. Credit practitioners describe direct AWS Founders applications, provider-linked Portfolio applications, Google tiers, Azure milestones, and Claude access through Bedrock. Their numbers and routes differ: AWS Portfolio ceilings range from $100,000 to $200,000, while Google's headline AI package differs sharply from its $2,000 start tier. Growthgrid describes additional-credit negotiations using spend and growth evidence. Harshith Vaddiparthy reports substantial credits alongside cash-flow pressure; Nomad Life Success reports a smaller $290 monthly result with fewer service hours. Launch execution ranges from hands-on outcome delivery to a tightly bounded, single-feature subscription. [Nomad Life Success — n4dQygORrz0 @ 00:05:45] [aOKH0EoSCCc @ 00:10:16]",
+      "executive_summary": "TechFuelAI, TK Kader, and Nomad Life Success converge on narrow problems, early payments, and customer feedback before expansive builds. Costoday and Business Mechanics put retention, acquisition payback, and usage costs underneath the recurring-revenue pitch. Credit practitioners describe direct AWS Founders applications, provider-linked Portfolio applications, Google tiers, Azure milestones, and Claude access through Bedrock. Their numbers and routes differ: AWS Portfolio ceilings range from $100,000 to $200,000, while Google's headline AI package differs sharply from its $2,000 start tier. Growthgrid describes additional-credit negotiations using spend and growth evidence. Harshith Vaddiparthy reports substantial credits alongside cash-flow pressure; Nomad Life Success reports a smaller $290 monthly result with fewer service hours. Launch execution ranges from hands-on outcome delivery to a tightly bounded, single-feature subscription. [Nomad Life Success — n4dQygORrz0 @ 00:05:45] [VmuCPx8GGTU @ 00:04:27]",
       "key_metrics": [
         {
           "label": "Lean hosting example",
@@ -3915,7 +3915,7 @@
           "value": "$3,000/month or above",
           "confidence": "attributed_practitioner_claim",
           "context": "Growthgrid identifies this cloud-spend level as commercially interesting to a reseller packaging an account for further support.",
-          "source": "Neta Arbel | [Growthgrid — UEllU5g4QdQ @ 00:02:43]"
+          "source": "[Neta Arbel | Growthgrid — UEllU5g4QdQ @ 00:02:43]"
         },
         {
           "label": "Content-brief subscription outcome",
@@ -4150,7 +4150,7 @@
               [
                 "Cloud migration for another allocation can delay delivery and consume remaining runway.",
                 "Growthgrid recommends exploring existing-provider discounts and funded optimization before considering a provider switch.",
-                "Neta Arbel | [Growthgrid — UEllU5g4QdQ @ 00:06:18]"
+                "[Neta Arbel | Growthgrid — UEllU5g4QdQ @ 00:06:18]"
               ],
               [
                 "Cheap subscriptions still create onboarding, support, and renewal work for the operator.",
@@ -4462,7 +4462,7 @@
           "relevance": "Near-verbatim practitioner testimony on Lena's reported pricing, recurring revenue, and reduced service hours in Chapter Q6."
         }
       ],
-      "revision": "11a5ecf654a210df"
+      "revision": "5e6a632d632f72ef"
     },
     {
       "id": "Q7",
@@ -4492,7 +4492,7 @@
           "value": "$0.07 per 1,000 tokens, initially rounded up",
           "confidence": "attributed_practitioner_claim",
           "context": "CJ Avilla replaces the incorrectly configured per-token price with a metered price whose quantity transformation divides usage by 1,000.",
-          "source": "CJ Avilla (cjav_dev) ([Practitioner — v8cN4pEofy8 @ 01:02:22])"
+          "source": "[CJ Avilla (cjav_dev) — v8cN4pEofy8 @ 01:02:22]"
         },
         {
           "label": "Dodo monthly credit allocation",
@@ -4590,7 +4590,7 @@
               [
                 "Store the metered subscription item reference for Rails token usage reporting.",
                 "Report suggestion tokens in a background job and retain the returned usage record ID.",
-                "CJ Avilla (cjav_dev) ([v8cN4pEofy8 @ 00:55:34])"
+                "[CJ Avilla (cjav_dev) — v8cN4pEofy8 @ 00:55:34]"
               ],
               [
                 "Connect the Dodo usage meter and credit definition inside one product.",
@@ -4715,22 +4715,22 @@
               [
                 "The Rails token price initially charges each token instead of each thousand.",
                 "Avilla creates a replacement price dividing reported quantity by 1,000 with explicit rounding.",
-                "CJ Avilla (cjav_dev) ([v8cN4pEofy8 @ 01:01:30])"
+                "[CJ Avilla (cjav_dev) — v8cN4pEofy8 @ 01:01:30]"
               ],
               [
                 "A frozen test clock interferes with the intended timestamps for repeated usage.",
                 "Avilla explains that the clock must advance or current-time reports remain pinned.",
-                "CJ Avilla (cjav_dev) ([v8cN4pEofy8 @ 01:09:53])"
+                "[CJ Avilla (cjav_dev) — v8cN4pEofy8 @ 01:09:53]"
               ],
               [
                 "A subscription event leaves the local record incomplete despite active Stripe status.",
                 "Avilla retrieves the subscription again instead of relying on the earlier event payload.",
-                "CJ Avilla (cjav_dev) ([v8cN4pEofy8 @ 00:49:37])"
+                "[CJ Avilla (cjav_dev) — v8cN4pEofy8 @ 00:49:37]"
               ],
               [
                 "Successful event retries still display errors saved by previous failed processing.",
                 "Avilla clears the processing errors field when updating the event after another attempt.",
-                "CJ Avilla (cjav_dev) ([v8cN4pEofy8 @ 00:48:37])"
+                "[CJ Avilla (cjav_dev) — v8cN4pEofy8 @ 00:48:37]"
               ],
               [
                 "Retried billing webhooks can grant credits more than once without event tracking.",
@@ -5047,7 +5047,7 @@
           "relevance": "Practitioner testimony on automatically replenished prepaid balances."
         }
       ],
-      "revision": "745ce03171b465aa"
+      "revision": "6ba6e39433e0d756"
     },
     {
       "id": "Q8",
@@ -5103,7 +5103,7 @@
           "paragraphs": [
             "Recurring revenue starts with a service customers keep paying to use, not with a large invoice or a software launch. Dan Martell describes the customer proposition as monthly access, remote hosting, Internet accessibility, scalability, and regular updates. The customer avoids buying and maintaining the hardware and receives improvements through the subscription [UEHdYNXiIUU @ 00:06:11]. The Startup CFO turns that proposition into a measurement rule: count the recurring monthly equivalent, not whatever happened to be invoiced. A €12,000 annual subscription contributes €1,000 of MRR, rather than €12,000 in January; consulting and other nonrecurring work stay outside that recurring figure [Y6tSBvQhyak @ 00:18:19]. ChartMogul makes the same separation with a $1,200 annual payment: the cash arrives upfront, but its MRR contribution is $100. Its operating definition asks what the existing subscriber base would pay next month if nobody canceled, upgraded, or downgraded [zo3QHrXiprs @ 00:00:40]. CodeLucky starts with an equally concrete example: 100 customers paying $99 produce $9,900 MRR [hyC9WOKzUMc @ 00:00:54]. These explanations agree on the baseline: identify the active subscription relationship and its monthly recurring value before discussing growth. Annual cash, one-time work, and the monthly subscription base are different views of the business, not interchangeable revenue trophies.",
             "The next shared move is to break the headline into causes. Vickery Finance opens with two businesses that both report $20,000 MRR: one has a loyal base and gentle growth, while the other churns furiously and sprints to stand still. The number alone does not distinguish them [-XgJLhATOGI @ 00:00:00]. The Startup CFO makes the same point through the monthly bridge: previous MRR plus new business, reactivation, and expansion, minus contraction and churn. Large new sales alongside large losses can disguise a product customers do not keep [Y6tSBvQhyak @ 00:22:23]. Retention then determines how much acquisition remains in the business. The Startup Club by Slidebean models 100 new customers each month with 20% monthly churn: growth eventually stalls because the business loses about as many customers as it adds. Slidebean explicitly says revenue flatlining happened to its own business [s8_Vax8VUmM @ 00:03:38]. Hustle Audit describes the same ceiling in revenue terms: new recurring revenue added each month divided by monthly churn, with losses rising as the base gets larger [e-GPBm2gRsA @ 00:02:44]. The shared operating question is not simply whether new customers arrived. It is how much recurring business survived, what existing customers changed, and whether acquisition is expanding the base or merely replacing departures.",
-            "Customer counts and customer dollars need separate readings. At Web Summit, the speaker illustrates two accounts paying $1,000 and $5,000 monthly: losing either means 50% customer churn, but the revenue damage is radically different. Expanding the larger account can instead offset the smaller account's departure [5RR6M_d6eKc @ 00:13:02]. VCPete similarly describes remaining customers buying additional users or features, turning lost logos into a growing revenue relationship; its example ultimately identifies 108% net revenue retention [XaOgak-YulM @ 00:02:45]. Revenue quality also depends on what those relationships cost. Eric Andrews defines unit economics around one customer's monthly revenue, direct costs, marketing costs, lifetime profit, and the point at which the relationship breaks even [8eHInIdNfa0 @ 00:01:21]. One Minute Finance stresses the timing problem behind that calculation: sales and marketing are paid upfront while subscription receipts return in small monthly installments, so rapid sales growth can drain cash [Xpw9vNbYna0 @ 00:01:19]. Together, these accounts put recurring revenue inside an acquisition-and-retention engine rather than outside ordinary operating work. Track the customers that remain, the dollars those customers retain or expand, the gross profit their subscriptions generate, and the acquisition investment waiting to be recovered. Growth, retention, and recovery time answer different questions about the same customer relationship. [8eHInIdNfa0 @ 00:10:19]"
+            "Customer counts and customer dollars need separate readings. At Web Summit, the speaker illustrates two accounts paying $1,000 and $5,000 monthly: losing either means 50% customer churn, but the revenue damage is radically different. Expanding the larger account can instead offset the smaller account's departure [5RR6M_d6eKc @ 00:13:02]. VCPete similarly describes remaining customers buying additional users or features, turning lost logos into a growing revenue relationship; its example ultimately identifies 108% net revenue retention [XaOgak-YulM @ 00:02:45]. Revenue quality also depends on what those relationships cost. Eric Andrews defines unit economics around one customer's monthly revenue, direct costs, marketing costs, lifetime profit, and the point at which the relationship breaks even [8eHInIdNfa0 @ 00:01:21]. One Minute Finance stresses the timing problem behind that calculation: sales and marketing are paid upfront while subscription receipts return in small monthly installments, so rapid sales growth can drain cash [Xpw9vNbYna0 @ 00:01:19]. Together, these accounts put recurring revenue inside an acquisition-and-retention engine rather than outside ordinary operating work. Track the customers that remain, the dollars those customers retain or expand, the gross profit their subscriptions generate, and the acquisition investment waiting to be recovered. Growth, retention, and recovery time answer different questions about the same customer relationship."
           ],
           "table": {
             "caption": "The shared measurement foundations before the headline becomes useful.",
@@ -5151,7 +5151,7 @@
           "title": "Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "Build the customer history before decorating the dashboard. The Startup CFO starts with a table containing each account's MRR for every month, preferably built from invoices with amounts and coverage periods. A second table labels what happened: new business, reactivation, upsell, downsell, or churn [Y6tSBvQhyak @ 00:53:39]. LayerGryph's Excel or Google Sheets workflow begins with company name, start month, gross margin, benchmarks, and monthly sales and marketing spend. Its customer sheet takes one subscription per row, including plan, payment, start date, and an end date and reason when somebody leaves [8y6bKBc9cC8 @ 00:00:21]. ChartMogul also builds reliable MRR history from invoice line items, then adds subscription events such as scheduled changes and cancellations for a more current view [zo3QHrXiprs @ 00:01:59]. Vickery Finance reads the resulting walk in two directions: across a row to understand one month's starting point, gains, leaks, and ending point; down a column to see each movement's trend through the year [-XgJLhATOGI @ 00:02:16]. LayerGryph separately logs upgrades and downgrades so they flow into its waterfall. The operating sequence is concrete: record subscription facts, classify their changes, reconcile the monthly movement, and then inspect the summary that those records produce.",
-            "Read plan mix alongside the movement table. Vickery Finance's December example puts Growth at $12,324 of base MRR from 156 customers, while Scale produces $8,159 from only 41. Starter has the biggest customer crowd, but Growth carries more base revenue [mt0peG4dE4w @ 00:01:00]. Base MRR means customers times plan price without the expansion layered on; the walk's ending MRR includes that expansion history. For acquisition economics, CodeLucky teaches monthly fee divided by monthly churn: $99 divided by 5% produces $1,980 revenue-based LTV. Its $10,000 sales-and-marketing example acquires 50 customers at $200 CAC [hyC9WOKzUMc @ 00:02:20]. The Startup CFO's calculation instead applies gross margin to revenue before multiplying by lifetime, and calls for fully loaded sales and marketing costs divided by newly booked accounts [Y6tSBvQhyak @ 00:38:35]. One Minute Finance makes recovery time tangible: £6,000 of acquisition cost divided by £400 monthly gross profit takes 15 months [Xpw9vNbYna0 @ 00:06:48]. These practitioners present distinct measurements: plan revenue identifies where dollars sit, customer value measures the relationship over time, CAC identifies the acquisition investment, and payback describes how long that investment takes to return. Keep the stated revenue or gross-profit basis attached to each LTV figure. [Eric Andrews — 8eHInIdNfa0 @ 00:13:46]",
+            "Read plan mix alongside the movement table. Vickery Finance's December example puts Growth at $12,324 of base MRR from 156 customers, while Scale produces $8,159 from only 41. Starter has the biggest customer crowd, but Growth carries more base revenue [mt0peG4dE4w @ 00:01:00]. Base MRR means customers times plan price without the expansion layered on; the walk's ending MRR includes that expansion history. For acquisition economics, CodeLucky teaches monthly fee divided by monthly churn: $99 divided by 5% produces $1,980 revenue-based LTV. Its $10,000 sales-and-marketing example acquires 50 customers at $200 CAC [hyC9WOKzUMc @ 00:02:20]. The Startup CFO's calculation instead applies gross margin to revenue before multiplying by lifetime, and calls for fully loaded sales and marketing costs divided by newly booked accounts [Y6tSBvQhyak @ 00:38:35]. One Minute Finance makes recovery time tangible: £6,000 of acquisition cost divided by £400 monthly gross profit takes 15 months [Xpw9vNbYna0 @ 00:06:48]. These practitioners present distinct measurements: plan revenue identifies where dollars sit, customer value measures the relationship over time, CAC identifies the acquisition investment, and payback describes how long that investment takes to return. Keep the stated revenue or gross-profit basis attached to each LTV figure.",
             "Use cohorts to see whether retention is improving rather than letting new arrivals obscure old departures. The Startup Club by Slidebean reads a cohort table horizontally to follow a batch of customers from its signup month, then vertically to compare retention at the same age across successive batches [s8_Vax8VUmM @ 00:10:41]. LayerGryph includes monthly signup cohorts, logo churn, revenue churn, gross retention, net retention, and cancellation reasons. Its unit-economics page adds customer acquisition cost, customer value, and recovery time [8y6bKBc9cC8 @ 00:01:27]. ChartMogul recommends segmenting churn, including larger versus smaller customers, because the trend becomes more meaningful when unlike accounts are separated [zo3QHrXiprs @ 00:05:43]. At Web Summit, the funnel analysis adds another cohort use: follow the January visitors for several months, potentially five, to let them progress through the funnel before calculating conversion. Then examine results by lead source to find where spending produces a better return [5RR6M_d6eKc @ 00:08:00]. This is not limited to a retention heatmap. The speakers use customer groups to understand acquisition conversion, survival, and economic differences between segments. LayerGryph then rolls its dashboard into a one-page board summary. The summary comes after the subscription history, movements, cohorts, and unit economics that explain the numbers being shown."
           ],
           "table": {
@@ -5237,7 +5237,7 @@
           "title": "Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
             "The formulas are not fully interchangeable because the speakers draw different boundaries around value and cost. The Startup Club by Slidebean says software LTV is often treated as revenue because platform running costs are usually cheap, while other subscription models may use gross profit [s8_Vax8VUmM @ 00:01:48]. One Minute Finance rejects revenue-only LTV for its analysis: a customer bringing £30,000 over the relationship at 60% gross margin contributes £18,000 toward operating expenses and eventual profit [Xpw9vNbYna0 @ 00:04:08]. CAC has a similar split. Eric Andrews includes expenses that touch the customer during acquisition and conversion. In that approach, a sales team belongs in CAC, while an SEO manager may be excluded for not touching the customer directly [8eHInIdNfa0 @ 00:10:19]. The Startup CFO instead recommends fully loaded sales and marketing costs, including staff and operating costs, divided by newly booked accounts [Y6tSBvQhyak @ 00:39:37]. These are substantive differences in the numbers being compared, not different names for an identical result. Slidebean's revenue relationship, One Minute Finance's gross-profit relationship, Andrews's customer-touch cost boundary, and The Startup CFO's fully loaded boundary each have to remain attached to their respective calculation. Otherwise the same LTV-to-CAC label hides different definitions of value and investment.",
-            "The speakers also disagree about which attractive number deserves the most attention. Eric Andrews calls LTV to CAC the North Star and says payback is less important than the lifetime relationship: a long-lived customer can support a longer recovery period, while a short-lived consumer relationship cannot [8eHInIdNfa0 @ 00:17:24]. One Minute Finance puts much more weight on cash timing. Its two theoretical businesses both have 3:1 ratios, but one recovers acquisition spending in 12 months and the other in 30. The latter ties up cash for much longer. It also argues that a 7:1 ratio alongside flat growth can indicate underinvestment rather than a victory [Xpw9vNbYna0 @ 00:07:19]. Retention produces another clear contrast. VCPete becomes especially interested in enterprise companies with at least 125% net revenue retention and sees expansion as evidence of a valuable customer relationship [XaOgak-YulM @ 00:02:45]. ChartMogul acknowledges that above-100% net retention is desirable but personally finds gross retention more useful as an operator because upgrades do not conceal losses [zo3QHrXiprs @ 00:06:20]. The disagreement is about emphasis: ultimate customer value versus recovery speed, and expanding retained revenue versus the unoffset damage from cancellations and downgrades. Each speaker supplies a different reason to look past the most flattering headline. [Eric Andrews — 8eHInIdNfa0 @ 00:13:46]",
+            "The speakers also disagree about which attractive number deserves the most attention. Eric Andrews calls LTV to CAC the North Star and says payback is less important than the lifetime relationship: a long-lived customer can support a longer recovery period, while a short-lived consumer relationship cannot [8eHInIdNfa0 @ 00:17:24]. One Minute Finance puts much more weight on cash timing. Its two theoretical businesses both have 3:1 ratios, but one recovers acquisition spending in 12 months and the other in 30. The latter ties up cash for much longer. It also argues that a 7:1 ratio alongside flat growth can indicate underinvestment rather than a victory [Xpw9vNbYna0 @ 00:07:19]. Retention produces another clear contrast. VCPete becomes especially interested in enterprise companies with at least 125% net revenue retention and sees expansion as evidence of a valuable customer relationship [XaOgak-YulM @ 00:02:45]. ChartMogul acknowledges that above-100% net retention is desirable but personally finds gross retention more useful as an operator because upgrades do not conceal losses [zo3QHrXiprs @ 00:06:20]. The disagreement is about emphasis: ultimate customer value versus recovery speed, and expanding retained revenue versus the unoffset damage from cancellations and downgrades. Each speaker supplies a different reason to look past the most flattering headline.",
             "AI pressure produces a more fundamental split over what customers should keep renting. Dan Martell presents the monthly subscription as an attractive exchange: the company maintains the software and customers receive improvements without managing updates themselves [UEHdYNXiIUU @ 00:06:11]. Simon Høiberg reports a different commercial experiment. Founder Stack began as a short one-time-purchase campaign, kept selling consistently, and remained available alongside subscriptions. Høiberg says its unit economics work well after substantial infrastructure-efficiency work [pcAlM_s1Bz4 @ 00:03:56]. Fireship's challenge targets seat pricing: if agents replace work previously performed by people, buyers may not need the same human seats. It also argues that self-hosted coding models weaken vendor lock-in by making replacement tools easier to create [cxcb55zr2Q8 @ 00:00:29]. Applied Wizardry's discussion starts from cheaper software construction weakening the high-upfront-cost basis for recurring margins. One participant expects technical services that nontechnical users cannot describe to persist; another counters that developer infrastructure is only a small portion of software and that crystallized business logic is vulnerable [eYk3L_KjK_I @ 00:01:03]. These are different commercial directions: continuously maintained subscriptions, efficient one-time ownership, agent-driven replacement, and technical infrastructure that customers still prefer to externalize."
           ],
           "table": {
@@ -5276,7 +5276,7 @@
               [
                 "Martell values monthly subscriptions that deliver managed updates and additional capabilities.",
                 "Høiberg keeps a successful one-time bundle available alongside existing subscription offerings.",
-                "[Dan Martell — UEHdYNXiIUU @ 00:06:11]; Simon Hø[iberg — pcAlM_s1Bz4 @ 00:03:56]"
+                "[Dan Martell — UEHdYNXiIUU @ 00:06:11]; [Simon Høiberg — pcAlM_s1Bz4 @ 00:03:56]"
               ]
             ]
           }
@@ -5286,7 +5286,7 @@
           "title": "Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
             "The strongest retention warnings include businesses the speakers actually worked with. The Startup Club by Slidebean says its own revenue hit the flatline it illustrates with acquisition offset by churn [s8_Vax8VUmM @ 00:04:06]. At Web Summit, the speaker describes an early HubSpot constraint from board experience: one product at one price left nothing else to sell after the first purchase. Expansion required variable pricing axes through editions, users, or a value-related measure such as stored leads [5RR6M_d6eKc @ 00:14:17]. The same talk describes changing sales allocation after comparing HubSpot's very small business segment with its VAR channel. The former showed 1.5:1 LTV to CAC and had 12 reps; the latter showed 5:1 and had four. Twelve months later, the allocation was two and 25 respectively. VCPete reports the opposite kind of discovery at Workfront: marketing teams inside large companies provided an entry point, and successful use spread to other teams and departments [XaOgak-YulM @ 00:04:26]. Those experiences locate the bottleneck inside the customer relationship and route to market. A flat base, no expansion product, or an inferior segment can coexist with new sales. Workfront's land-and-expand experience and HubSpot's changes show what those speakers actually adjusted after reading customer economics.",
-            "Financial reporting can also manufacture confidence that the underlying records do not support. The Startup CFO describes seeing arguments over bookings, MRR, and accounting revenue, and flags the mismatch when a claimed $100,000 MRR business shows only $20,000 in accounting revenue. Small timing differences can be explained; a large unexplained gap is a red flag [Y6tSBvQhyak @ 00:35:36]. Vickery Finance identifies a different recurring argument: one person quotes customers at plan list prices while another includes accumulated net expansion, and both call the result MRR. Its workbook keeps base revenue and ending revenue separately named [mt0peG4dE4w @ 00:02:23]. One Minute Finance warns against counting advertising alone as CAC and against blending organic and paid acquisition until expensive paid channels look cheaper than they are [Xpw9vNbYna0 @ 00:09:11]. ChartMogul adds a planning distinction: annualized run rate is current MRR multiplied by 12, whereas its annual recurring revenue definition concerns annual customers. It warns against budgeting around annualization without considering retention [zo3QHrXiprs @ 00:03:23]. These checks concern identifiable mismatches: invoice timing versus recurring relationships, base prices versus expansion, blended acquisition versus channel costs, and an annualized snapshot versus retained revenue. The labels matter because each speaker's comparison depends on what the number actually includes. [Practitioner — gOBsunbMmfs @ 00:08:52]",
+            "Financial reporting can also manufacture confidence that the underlying records do not support. The Startup CFO describes seeing arguments over bookings, MRR, and accounting revenue, and flags the mismatch when a claimed $100,000 MRR business shows only $20,000 in accounting revenue. Small timing differences can be explained; a large unexplained gap is a red flag [Y6tSBvQhyak @ 00:35:36]. Vickery Finance identifies a different recurring argument: one person quotes customers at plan list prices while another includes accumulated net expansion, and both call the result MRR. Its workbook keeps base revenue and ending revenue separately named [mt0peG4dE4w @ 00:02:23]. One Minute Finance warns against counting advertising alone as CAC and against blending organic and paid acquisition until expensive paid channels look cheaper than they are [Xpw9vNbYna0 @ 00:09:11]. ChartMogul adds a planning distinction: annualized run rate is current MRR multiplied by 12, whereas its annual recurring revenue definition concerns annual customers. It warns against budgeting around annualization without considering retention [zo3QHrXiprs @ 00:03:23]. These checks concern identifiable mismatches: invoice timing versus recurring relationships, base prices versus expansion, blended acquisition versus channel costs, and an annualized snapshot versus retained revenue. The labels matter because each speaker's comparison depends on what the number actually includes.",
             "The passive-MRR pitch also leaves out distribution and the suppliers standing ahead of the founder. Hustle Audit describes launches that produce curious visitors and free signups but almost no paying customers; its recurring bottleneck is finding strangers, earning trust, and convincing them to pay, not merely shipping code [e-GPBm2gRsA @ 00:01:37]. Simon Høiberg argues that hosting, databases, AI providers, payment processing, and advertising all take their share before a small founder receives what remains. The response Høiberg advocates is replaceable dependencies, control over data and configuration, and owned distribution through an audience and email list [pcAlM_s1Bz4 @ 00:02:33]. Fireship adds pressure from cheaper, portable models and agent orchestration, arguing that abundant intelligence undermines charging per human [cxcb55zr2Q8 @ 00:03:55]. Applied Wizardry connects the pressure to business logic itself: nuanced outreach decisions involving prior relationships, replies, and sales stages may be easier to express in English than fixed program rules [eYk3L_KjK_I @ 00:02:04]. Høiberg's own account distinguishes existing results from future moves: the one-time bundle is selling and infrastructure has become more efficient, while portfolio-wide self-hosting, possible open source, owned hardware, and local model hosting remain plans. The reported alternative is ongoing operational work, not a completed escape from distribution, infrastructure, or customer retention."
           ],
           "table": {
@@ -5325,7 +5325,7 @@
               [
                 "Rented infrastructure and traffic providers receive payment before the small software founder.",
                 "Høiberg advocates replaceable dependencies, controlled data, and distribution through audience and email.",
-                "Simon Hø[iberg — pcAlM_s1Bz4 @ 00:02:33]"
+                "[Simon Høiberg — pcAlM_s1Bz4 @ 00:02:33]"
               ]
             ]
           },
@@ -5632,7 +5632,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "2a48e305aa0d0b54"
+      "revision": "1721c086bef9ee47"
     },
     {
       "id": "Q9",
@@ -5755,7 +5755,7 @@
               [
                 "Use extension-specific persistence rather than assuming background memory remains available throughout the browser session.",
                 "W3 NOTES says service workers sleep after about 30 seconds and teaches saving state through chrome.storage.",
-                "W3 NOTES | [The Internet Cash Flow Library — WqPZRP04bc0 @ 00:03:24]"
+                "[W3 NOTES | The Internet Cash Flow Library — WqPZRP04bc0 @ 00:03:24]"
               ],
               [
                 "Keep subscription prices, discounts, and frequencies in Shopify instead of embedding those settings in storefront code.",
@@ -5846,7 +5846,7 @@
               [
                 "W3 NOTES illustrates a small portfolio with four extensions each earning $250 in monthly recurring income.",
                 "Justas recommends establishing one strong application first and retaining dedicated ownership before adding more applications.",
-                "W3 NOTES | [The Internet Cash Flow Library — WqPZRP04bc0 @ 00:05:30]; [The SaaS Hub - The Shopify Podcast — Trud8JKFPok @ 00:55:41]"
+                "[W3 NOTES | The Internet Cash Flow Library — WqPZRP04bc0 @ 00:05:30]; [The SaaS Hub - The Shopify Podcast — Trud8JKFPok @ 00:55:41]"
               ],
               [
                 "Arseniy recommends starting with Shopify's free subscription app and adding custom design only where the store needs it.",
@@ -6217,7 +6217,7 @@
           "relevance": "Super Lemon founder testimony on discovering searchable demand before selecting the app opportunity."
         }
       ],
-      "revision": "177b51ffb1cb312a"
+      "revision": "506389b1258d29e1"
     },
     {
       "id": "Q10",
@@ -7991,7 +7991,7 @@
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 68614,
+  "total_word_count": 68588,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol004_ai_micro_saas_corpus.json.",
-  "updated_at": "2026-11-26T23:39:54Z"
+  "updated_at": "2026-11-27T02:24:27Z"
 }

@@ -54,7 +54,7 @@ Once a customer is live on the marketplace, every clock gets shorter. New licens
 | Return window for newly purchased marketplace licenses | 14 days free of charge, with an exception process outside that | Process reductions inside 14 days or request a channel account manager exception | [Pugh Computers Ltd — qQoPO5MwZ60 @ 00:14:25] |
 | Customer add-license requests raised from the Admin Console | Seven days to place the final order before the license disappears | Convert every console request into a real order within the week | [Pugh Computers Ltd — qQoPO5MwZ60 @ 00:11:02] |
 | Downsize timing ahead of the annual anniversary date | Downsize window roughly 30 days out; file orders two days early | Submit change orders two days before anniversary to avoid wrong renewal quantities | [SoftwareOne Platform — sNCywL0bfVI @ 00:00:55] |
-| Extended VIP agreement term built in the reseller console | Maximum of 50 months via manual customer anniversary date selection | Tick select customer anniversary and leave several days of order buffer | Luís Guzmá[n — OvtYYoCkO-w @ 00:02:18] |
+| Extended VIP agreement term built in the reseller console | Maximum of 50 months via manual customer anniversary date selection | Tick select customer anniversary and leave several days of order buffer | [Luís Guzmán — OvtYYoCkO-w @ 00:02:18] |
 | Provisioning speed from order to admin console availability | About 5 days under VIP versus minutes under VIP Marketplace | Drop the license buffer and order on demand, even on weekends | [Bechtle UK — v3ZCe1YINus @ 00:11:55] |
 
 **SOP — Standard Operating Procedure**

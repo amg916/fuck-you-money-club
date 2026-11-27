@@ -529,13 +529,13 @@
                 "Issuing bank such as Chase, Wells Fargo, or Capital One",
                 "Issues the card, checks available funds on every swipe, then releases money",
                 "Collects interchange as its cut for fronting money and managing accounts",
-                "Joe Wagner | [Merchant Services & Passive Income — N58l9UMrKHY @ 00:00:33]"
+                "[Joe Wagner | Merchant Services & Passive Income — N58l9UMrKHY @ 00:00:33]"
               ],
               [
                 "Card brands Visa, Mastercard, Discover, and American Express",
                 "Manage the network so transactions flow securely and fast, never issuing cards",
                 "Charge small fees called dues and assessments for using their network",
-                "Joe Wagner | [Merchant Services & Passive Income — N58l9UMrKHY @ 00:01:28]"
+                "[Joe Wagner | Merchant Services & Passive Income — N58l9UMrKHY @ 00:01:28]"
               ],
               [
                 "Payment processor such as Fiserv, Elavon, or Global Payments",
@@ -553,13 +553,13 @@
                 "Independent sales organization, the bridge to small business owners",
                 "Supplies terminals, software, customer service, onboarding, and the sales agents",
                 "Splits gross profit with agents in exchange for infrastructure and hand-holding support",
-                "Joe Wagner | [Merchant Services & Passive Income — N58l9UMrKHY @ 00:01:47]"
+                "[Joe Wagner | Merchant Services & Passive Income — N58l9UMrKHY @ 00:01:47]"
               ],
               [
                 "Merchant services agent working through an ISO rather than solo",
                 "Bridges the gap between merchants and processors while educating clients on options",
                 "Earns upfront commissions plus passive residual income from client relationships",
-                "Joe Wagner | [Merchant Services & Passive Income — 6dCPtuCCcvw @ 00:02:03]"
+                "[Joe Wagner | Merchant Services & Passive Income — 6dCPtuCCcvw @ 00:02:03]"
               ],
               [
                 "Durbin debit interchange cap passed in 2010 under Dodd-Frank",
@@ -671,7 +671,7 @@
         {
           "heading": "Section 3: Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
-            "The loudest split on the debit side is over who actually pocketed the Durbin money. CenturyPaymentsInc frames it as a clean merchant win: banks were charging retailers an average of 44 cents per debit transaction, the cap dropped that to 21 cents in October 2011, and the merchant walks away with lower bank charges and room to cut prices [Jn1CXq7YPYs @ 00:01:11]. All Things Money flips that verdict, citing George Mason University research showing small businesses saw no reduction in interchange fees and consumers saw minimal savings, while large retailers negotiated lower merchant service charges and kept the spread [F87ku5Df-mA @ 00:02:45]. The Electronic Payments Coalition goes further, claiming more than three-fourths of merchants never changed prices after implementation and 22 percent actually raised them, a six to eight billion dollar yearly 'merchant markup' [MXBPDGL9Iss @ 00:01:02]. Transaction Expert splits the difference with a ticket-size rule: if the average ticket runs about $30 or more, the check card got cheaper, and a large-ticket shop should have seen costs fall by 20 to 30 percent, while below that line the fixed per-item fee did the damage [cL-wn0WX_PA @ 00:03:09]. The operator takeaway is that the same law reads as a windfall or a tax depending on ticket size and on who sits between the merchant and the issuing bank. [cL-wn0WX_PA @ 00:04:13]",
+            "The loudest split on the debit side is over who actually pocketed the Durbin money. CenturyPaymentsInc frames it as a clean merchant win: banks were charging retailers an average of 44 cents per debit transaction, the cap dropped that to 21 cents in October 2011, and the merchant walks away with lower bank charges and room to cut prices [Jn1CXq7YPYs @ 00:01:11]. All Things Money flips that verdict, citing George Mason University research showing small businesses saw no reduction in interchange fees and consumers saw minimal savings, while large retailers negotiated lower merchant service charges and kept the spread [F87ku5Df-mA @ 00:02:45]. The Electronic Payments Coalition goes further, claiming more than three-fourths of merchants never changed prices after implementation and 22 percent actually raised them, a six to eight billion dollar yearly 'merchant markup' [MXBPDGL9Iss @ 00:01:02]. Transaction Expert splits the difference with a ticket-size rule: if the average ticket runs about $30 or more, the check card got cheaper, and a large-ticket shop should have seen costs fall by 20 to 30 percent, while below that line the fixed per-item fee did the damage [cL-wn0WX_PA @ 00:03:09]. The operator takeaway is that the same law reads as a windfall or a tax depending on ticket size and on who sits between the merchant and the issuing bank. [UMy8ceQ1bm4 @ 00:04:48]",
             "On pricing, the playbooks diverge sharply. James Shepherd of Multi-Merchant Processing runs a hard line: only interchange plus for every new client, passing through whatever the bank charges plus 0.25 percent, so when Durbin cut the issuer cost those merchants automatically captured 100 percent of the drop [_5A2a4Vu7A8 @ 00:09:27]. Mario at Residual Builders also ran interchange plus for many years, but pitched a fatter 0.60 percent margin on top of the card cost and sold it as the most transparent model on the statement, because the merchant sees each card type, its cost, and the agent margin [r78HBt5LE9U @ 00:08:48]. Joe Wagner pushes a different angle, telling agents their responsibility is to educate merchants on dual pricing or cash discounting while making sure they carry the best technology [6dCPtuCCcvw @ 00:00:45]. Mario then undercuts the cash discount pitch itself: after roughly ten years in market, most owners either already pass fees to customers or know the program and refuse it, so the novelty is gone and the industry is leaving what Mario calls phase three [lubvPaxm55o @ 00:12:21]. The practical fork is clear: interchange plus wins the transparency and Durbin pass-through argument, fee-passing programs win the total-savings argument, and the newest operators treat both as table stakes rather than the hook.",
             "The second fork is structural: where an agent plugs in and how wide they sell. Joe Wagner is blunt that unless you want to move the money and carry strict regulations yourself, selling through an ISO is how you succeed, and they tell reps not to overcomplicate the role [6dCPtuCCcvw @ 00:01:01]. Residual Builders agrees on the ISO path for most newcomers, noting that an ISO is far more likely to provide hand-holding, training, and support than a direct payment processor would, which is why many agents choose to work under one [r78HBt5LE9U @ 00:03:23]. Where Mario parts ways with the keep-it-simple camp is positioning: the days of the generalist, and of selling savings and support, are counted, and phase four belongs to vertical software where payment processing becomes the organic natural upsell [lubvPaxm55o @ 00:14:04]. Joe Wagner's own roles breakdown lands closer to Mario than the simplicity pitch suggests, calling ISVs that build booking apps and restaurant point of sale systems with integrated payments an increasingly powerful distribution partner for agents [N58l9UMrKHY @ 00:02:44]. The real split is not whether ISOs matter but whether a bare rate pitch still opens doors, or whether software now has to carry the conversation."
           ],
@@ -718,14 +718,14 @@
                 "Educate merchants on dual pricing or cash discounting and the best available technologies",
                 "Fee-passing programs are saturated after ten years; lead with vertical software instead",
                 "Fee-passing still closes deals but no longer differentiates the agent from competitors",
-                "Joe Wagner | [Merchant Services & Passive Income — 6dCPtuCCcvw @ 00:00:45]; [Residual Builders — lubvPaxm55o @ 00:12:21]"
+                "[Joe Wagner | Merchant Services & Passive Income — 6dCPtuCCcvw @ 00:00:45]; [Residual Builders — lubvPaxm55o @ 00:12:21]"
               ],
               [
                 "Which route an agent uses into the ecosystem",
                 "Sell through an ISO unless you want to move money under strict regulations yourself",
                 "An ISO gives hand-holding and training, while working direct with a processor gives less support",
                 "Most new agents start under an ISO for training, onboarding, and merchant support",
-                "Joe Wagner | [Merchant Services & Passive Income — 6dCPtuCCcvw @ 00:01:01]; [Residual Builders — r78HBt5LE9U @ 00:03:23]"
+                "[Joe Wagner | Merchant Services & Passive Income — 6dCPtuCCcvw @ 00:01:01]; [Residual Builders — r78HBt5LE9U @ 00:03:23]"
               ],
               [
                 "What the correct per-transaction debit cap number is",
@@ -1124,7 +1124,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "a0862c7ac0d32e21"
+      "revision": "9845ed6fa5175ed5"
     },
     {
       "id": "Q2",
@@ -2516,7 +2516,7 @@
           "value": "$25 under $5,000; $50 for $5,000 to $10,000; $100 flat above $10,000",
           "confidence": "attributed_practitioner_claim",
           "context": "One monthly fee replaces percentages, transaction, batch, PCI and annual fees; the highest monthly charge is $100 regardless of volume.",
-          "source": "Joe Wagner | [Merchant Services & Passive Income — 81tAw0Al6N0 @ 00:01:38]"
+          "source": "[Joe Wagner | Merchant Services & Passive Income — 81tAw0Al6N0 @ 00:01:38]"
         },
         {
           "label": "Debit Share of Card Transactions",
@@ -2554,7 +2554,7 @@
                 "Gas pump cash and credit pricing is the universal normalizer",
                 "Consumers already pay five or ten cents more per gallon on cards",
                 "Merchant recalls being the consumer and never thinking twice about it",
-                "Joe Wagner | [Merchant Services & Passive Income — KRZuPsngOLw @ 00:02:18]"
+                "[Joe Wagner | Merchant Services & Passive Income — KRZuPsngOLw @ 00:02:18]"
               ],
               [
                 "Typical spread runs three to four percent of the advertised price",
@@ -2584,7 +2584,7 @@
                 "No contract, free terminal and a short test run sell trust",
                 "Easy Pay provides a free terminal and asks for a 45 to 60 day test run",
                 "Merchants stay because they are happy, not because they are locked in",
-                "Joe Wagner | [Merchant Services & Passive Income — 9ImWZ__BWMs @ 00:01:18]"
+                "[Joe Wagner | Merchant Services & Passive Income — 9ImWZ__BWMs @ 00:01:18]"
               ]
             ]
           }
@@ -2639,7 +2639,7 @@
                 "Easy Pay flat monthly fee tiers replacing percentage pricing",
                 "$25 under $5,000; $50 up to $10,000; $100 flat above that",
                 "Merchant pays one fee and the highest monthly charge is $100",
-                "Joe Wagner | [Merchant Services & Passive Income — 81tAw0Al6N0 @ 00:01:38]"
+                "[Joe Wagner | Merchant Services & Passive Income — 81tAw0Al6N0 @ 00:01:38]"
               ],
               [
                 "Per-item fee fallback for very low average ticket merchants",
@@ -2731,7 +2731,7 @@
                 "What the merchant pays the processor each month",
                 "Flat $25, $50 or $100 monthly by volume tier, capped at $100 for any volume",
                 "Zero cost for most businesses processing over $10,000 a month, with free signage and equipment",
-                "Joe Wagner | [Merchant Services & Passive Income — 81tAw0Al6N0 @ 00:01:38]; [iSmart Payments -Credit Card Processing Solutions — x7WUlpG34a8 @ 00:01:46]"
+                "[Joe Wagner | Merchant Services & Passive Income — 81tAw0Al6N0 @ 00:01:38]; [iSmart Payments -Credit Card Processing Solutions — x7WUlpG34a8 @ 00:01:46]"
               ],
               [
                 "How much customer pushback to expect at checkout",
@@ -2743,7 +2743,7 @@
                 "How to open the pitch on the merchant's floor",
                 "Make the merchant feel annualized savings first, then normalize with the gas station example",
                 "Skip the fee-elimination hook and open directly on the fuel station cash and card question",
-                "Joe Wagner | [Merchant Services & Passive Income — KRZuPsngOLw @ 00:00:58]; [CCSalesPro — 3bPRCy508Lc @ 00:05:42]"
+                "[Joe Wagner | Merchant Services & Passive Income — KRZuPsngOLw @ 00:00:58]; [CCSalesPro — 3bPRCy508Lc @ 00:05:42]"
               ]
             ]
           }
@@ -2780,19 +2780,19 @@
                 "Leading the pitch with charging the customers",
                 "The merchant shuts the conversation down right there with I can't do that, not interested",
                 "Make them feel savings, then normalize with gas stations, Fandango and DMV examples first",
-                "Joe Wagner | [Merchant Services & Passive Income — tgxPcd70hpA @ 00:11:12]"
+                "[Joe Wagner | Merchant Services & Passive Income — tgxPcd70hpA @ 00:11:12]"
               ],
               [
                 "Grabbing the application late in the pitch",
                 "Pulling the app cold triggers a rapid-fire list of reasons not to sign today",
                 "Pull the app early on the crossed-out fees page and write month to month on it",
-                "Joe Wagner | [Merchant Services & Passive Income — tgxPcd70hpA @ 00:19:42]"
+                "[Joe Wagner | Merchant Services & Passive Income — tgxPcd70hpA @ 00:19:42]"
               ],
               [
                 "Over-explaining once the paperwork has started",
                 "One small unnecessary detail during the application triggers ten more rebuttals and a lost deal",
                 "Once asking for address and phone, ask only what the application in front of you needs",
-                "Joe Wagner | [Merchant Services & Passive Income — tgxPcd70hpA @ 00:24:41]"
+                "[Joe Wagner | Merchant Services & Passive Income — tgxPcd70hpA @ 00:24:41]"
               ],
               [
                 "Surcharging a debit-heavy merchant book",
@@ -3127,7 +3127,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "0b6fe2639651dd17"
+      "revision": "e414a39ea2e85cb0"
     },
     {
       "id": "Q5",
@@ -3242,7 +3242,7 @@
           "heading": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "The base math is simple. Ryan Anthony runs a $100 sale at 3%. On traditional pricing the merchant deposits $97. On a pass-through program the customer pays $103 and the merchant deposits the full $100 [KsqD8Ch93YI @ 00:02:39]. James Shepherd shows why the processor's statement rate never matches the shelf markup. A merchant doing $100,000 a month adds a 3.99% card price, so volume becomes $103,990. To collect the $3,990 and leave the merchant owing nothing, the processor charges roughly 3.84%, because fees now run on the extra $3,990 as well [ZRmKamGyTPc @ 00:03:07]. Shepherd also lists the statement tells that give away a competitor's dual pricing deal. The first is a high flat rate above 3% with no per-item cost. The second is money pulled out of the batch at settlement, shown as a separate 'consumer credit' style line. The third is a daily discount that matches the flat rate. The sneakiest version is a minimalist statement on a $30,000 month showing only a $20 monthly fee and an $8.95 PCI fee, for $28.95 total. Shepherd says to assume the merchant is paying far more and the processor simply chose not to print the offset [ZRmKamGyTPc @ 00:05:30]. Ginger Gay's cash discount receipt shows the same structure at the counter: a total, a fee notation line, then the grand total [HlgVERn_rhY @ 00:01:46].",
-            "On the hardware side, Clark Cramer of National E-Payments built Due Price, a digital label gun for retail shelves. The operator keys in the item price and the percentage, 3% or 4%. The gun then prints one label carrying both the cash price and the card price. That solves Huber's complaint that gas-station-style posting falls apart inside a store, where prices change every day [rj9tjHr1nNo @ 00:08:47]. For East Coast restaurants, Cramer's shop goes further and pays for the menu reprint itself so the merchant becomes compliant, because secret shoppers are still out handing down fines [rj9tjHr1nNo @ 00:11:14]. Ryan Anthony says his programs raise every price by the 4% going rate and then adjust each new price to land on a round number the merchant chooses. He pegs the recovered money at $2,000 to $5,000 a month for merchants processing between $20,000 and $200,000 a month [KsqD8Ch93YI @ 00:15:44]. Ginger Gay's dual pricing terminals print a receipt with both the cash and non-cash totals, so the customer can switch to cash right at the terminal. Her company also runs a white-label POS that builds dual pricing into the whole system [HlgVERn_rhY @ 00:03:27]. Every one of these tools exists to keep the posted price and the charged price identical, because that gap is where the fines land. [m1nRWuyd4rI @ 00:00:53]",
+            "On the hardware side, Clark Cramer of National E-Payments built Due Price, a digital label gun for retail shelves. The operator keys in the item price and the percentage, 3% or 4%. The gun then prints one label carrying both the cash price and the card price. That solves Huber's complaint that gas-station-style posting falls apart inside a store, where prices change every day [rj9tjHr1nNo @ 00:08:47]. For East Coast restaurants, Cramer's shop goes further and pays for the menu reprint itself so the merchant becomes compliant, because secret shoppers are still out handing down fines [rj9tjHr1nNo @ 00:11:14]. Ryan Anthony says his programs raise every price by the 4% going rate and then adjust each new price to land on a round number the merchant chooses. He pegs the recovered money at $2,000 to $5,000 a month for merchants processing between $20,000 and $200,000 a month [KsqD8Ch93YI @ 00:15:44]. Ginger Gay's dual pricing terminals print a receipt with both the cash and non-cash totals, so the customer can switch to cash right at the terminal. Her company also runs a white-label POS that builds dual pricing into the whole system [HlgVERn_rhY @ 00:03:27]. Every one of these tools exists to keep the posted price and the charged price identical, because that gap is where the fines land. [CCSalesPro — gBwNpKmRuWY @ 00:27:03]",
             "Card-not-present is where Shepherd and payroc's James Derby say these programs sell easiest. Online, dual pricing runs as an ACH price versus a card price. The customer clicks the invoice link or hosted payment page and picks one. Derby says agents treat ACH as the necessary component for true compliant dual pricing, because nobody can hand over cash through a virtual terminal [gBwNpKmRuWY @ 00:27:15]. He says payroc approved a lighter ACH tier that skips the three months of bank statements, limited to roughly $2,000 a day and $500 per transaction. He claims merchants on the program save up to about 90 to 95% of their total card acceptance bill [gBwNpKmRuWY @ 00:40:33]. For surcharging high-ticket B2B and service merchants, Derby calls the pass-through an art form. With a 3.5% all-in cost, the merchant passes 2% to the cardholder and eats 1.5%, dropping from 2.85% to a point and a half. Payroc's technology also identifies the card as it is entered and tells the cardholder whether the surcharge applies [gBwNpKmRuWY @ 00:24:51]. Ginger Gay adds a separate lever for those same buyers. Terminals that autofill Level 2 data, such as purchase order number, tax amount, and product description, average 8% savings on B2B and government cards, with no extra steps for staff [MTRmzsfsHTs @ 00:02:27]."
           ],
           "table": {
@@ -3342,7 +3342,7 @@
           "title": "Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
             "The practitioners who teach the surcharge cap disagree about where it sits. Ryan Anthony of Champion Payments tells merchants flatly that you cannot do 4%. He says Visa capped surcharging at 3% because the brand does not want shoppers to think Visa is more expensive to use [KsqD8Ch93YI @ 00:06:30]. Merchant Maverick reads the card rules differently. It tells viewers the surcharge can never exceed the fee on the credit card transaction and is capped at 4%, or 2% for merchants operating in Colorado [CTTa8diTsTU @ 00:01:51]. WKYC's legal segment lands between the two. It reports that Visa and Mastercard cap surcharges at 3 or 4% of the sale, then stresses that those card-company limits are rules businesses agree to in order to take the cards, not the law [AGTRnXUImOw @ 00:00:34]. The cash-discount side has the same split. Ginger Gay of Electronic Money Company says the cash-discount fee is typically 4% and calls that the maximum you can add on [HlgVERn_rhY @ 00:01:23]. Anthony argues the opposite: your prices are your prices, your discounts are your discounts, and 4% is only the going rate, with no limit on how far a merchant raises shelf prices or discounts cash. The lowest ceiling anyone states on camera for a surcharge is 3%, capped at actual cost.",
-            "The practitioners also split on which pass-through program to run. On the Global Legal Law Firm podcast, the hosts argue that a 3% surcharge does not even cover the merchant's fees and leaves the sales organization a thin margin. In their view, dual pricing is the only way to make money as an ISO while the merchant covers the full cost of card acceptance, and guest Clark Cramer of National E-Payments answers that it is exactly right [rj9tjHr1nNo @ 00:08:07]. Ryan Anthony ranks the three programs: dual pricing first because it is completely compliant and tells the customer the deal up front, cash discount second, and surcharging last [KsqD8Ch93YI @ 00:15:00]. Payroc product specialist James Derby, appearing with CCSalesPro host James Shepherd, argues the other way for card-not-present shops. He says a merchant that is 100% card not present will more than likely lean toward a surcharge model, because the cardholder chooses debit, prepaid, or credit at the moment of the transaction [gBwNpKmRuWY @ 00:23:56]. Derby also teaches a partial pass-through for high tickets. On a $2,000 average ticket, the merchant passes 2% to the cardholder and absorbs the remaining 1.5% of a 3.5% all-in rate. That takes a merchant who was paying 2.85% down to a point and a half, which Derby calls an art form, not a science [gBwNpKmRuWY @ 00:24:51]. [Practitioner — gBwNpKmRuWY @ 00:12:24]",
+            "The practitioners also split on which pass-through program to run. On the Global Legal Law Firm podcast, the hosts argue that a 3% surcharge does not even cover the merchant's fees and leaves the sales organization a thin margin. In their view, dual pricing is the only way to make money as an ISO while the merchant covers the full cost of card acceptance, and guest Clark Cramer of National E-Payments answers that it is exactly right [rj9tjHr1nNo @ 00:08:07]. Ryan Anthony ranks the three programs: dual pricing first because it is completely compliant and tells the customer the deal up front, cash discount second, and surcharging last [KsqD8Ch93YI @ 00:15:00]. Payroc product specialist James Derby, appearing with CCSalesPro host James Shepherd, argues the other way for card-not-present shops. He says a merchant that is 100% card not present will more than likely lean toward a surcharge model, because the cardholder chooses debit, prepaid, or credit at the moment of the transaction [gBwNpKmRuWY @ 00:23:56]. Derby also teaches a partial pass-through for high tickets. On a $2,000 average ticket, the merchant passes 2% to the cardholder and absorbs the remaining 1.5% of a 3.5% all-in rate. That takes a merchant who was paying 2.85% down to a point and a half, which Derby calls an art form, not a science [gBwNpKmRuWY @ 00:24:51]. [CCSalesPro — gBwNpKmRuWY @ 00:12:24]",
             "The practitioners do not agree on how hard customers push back. Clark Cramer of National E-Payments says merchants will not switch until a neighbor on their block goes first. Once programs are live, he says, cardholders do complain because they believe the merchant pockets the 3% or 5% difference as profit [rj9tjHr1nNo @ 00:14:28]. SwipeNow Payments reports a different experience. The manager of a restaurant running a 3% non-cash fee said the fee had not turned off any customers, that cash payers appreciate the discount, and that more nearby businesses are starting to adopt the program [9ldQhQgiuEY @ 00:02:13]. TODAY's consumer desk cites a 2026 JD Power study: more than one-third of small businesses surcharge credit cards, and 32% of those say customers occasionally or frequently cancel a purchase when the charge appears. Its guest adds that consumers tend not to be angry about fees disclosed at the very beginning [ahGJLcVvtj0 @ 00:01:42]. In Australia, the ban flips the argument entirely. Sydney bakery owner Sina Cleg tells ABC News the new rule is not a ban on card surcharges, only a ban on passing them on. She says roughly 1.6% now comes straight out of small-business profit, an annual hit as high as her bakery's rent [mlRKCgDApCY @ 00:00:28]."
           ],
           "table": {
@@ -3451,7 +3451,7 @@
                 "Cash share is too small to carry a cash discount",
                 "Sina Cleg's Sydney bakery went from 40% cash customers to only about 7 or 8%",
                 "She will slightly raise prices and offer a cash discount because the cost cannot be absorbed",
-                "ABC News (Australia) ([mlRKCgDApCY @ 00:01:50])"
+                "[ABC News (Australia) — mlRKCgDApCY @ 00:01:50]"
               ],
               [
                 "Merchants dropping credit cards entirely after a ban",
@@ -3796,7 +3796,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "6c22c8bb03fa9c80"
+      "revision": "64f4dda1a8f9bb18"
     },
     {
       "id": "Q6",
@@ -3842,7 +3842,7 @@
           "value": "Entire residual book gone after 3.5 years",
           "confidence": "attributed_practitioner_claim",
           "context": "Joe Wagner says the first company he signed with wiped out his residual income overnight over one sentence in a clause he had not been taught to look for.",
-          "source": "Joe Wagner | [Merchant Services & Passive Income — Em1hM53SuTA @ 00:04:20]"
+          "source": "[Joe Wagner | Merchant Services & Passive Income — Em1hM53SuTA @ 00:04:20]"
         }
       ],
       "sections": [
@@ -3866,7 +3866,7 @@
                 "Residual income is the markup charged over interchange cost",
                 "A $1,000 sale billed at 3% over 2% interchange leaves a $10 margin",
                 "Every merchant margin is split with the ISO per the rep agreement",
-                "Joe Wagner | [Merchant Services & Passive Income — ogeyMD07VYc @ 00:01:17]"
+                "[Joe Wagner | Merchant Services & Passive Income — ogeyMD07VYc @ 00:01:17]"
               ],
               [
                 "Income compounds across every card transaction in the portfolio",
@@ -3890,7 +3890,7 @@
                 "Percentage-based residual income rises with inflation automatically",
                 "Merchants raising prices 10% lift the rep's percentage payout by the same 10%",
                 "Volume growth at existing merchants raises income without any new sales",
-                "Joe Wagner | [Merchant Services & Passive Income — 6Gf0BTz5h5E @ 00:04:59]"
+                "[Joe Wagner | Merchant Services & Passive Income — 6Gf0BTz5h5E @ 00:04:59]"
               ],
               [
                 "Processor choice outweighs the size of the percentage split",
@@ -4025,7 +4025,7 @@
                 "How much weight the residual split deserves",
                 "Shepard calls 50% the industry average and 25% conservative for supported sub agents",
                 "Wagner says contractual protection beats any headline split, even a 100% offer",
-                "[CCSalesPro — ruAqtp4NcPA @ 00:03:50]; Joe Wagner | [Merchant Services & Passive Income — Em1hM53SuTA @ 00:00:00]"
+                "[CCSalesPro — ruAqtp4NcPA @ 00:03:50]; [Joe Wagner | Merchant Services & Passive Income — Em1hM53SuTA @ 00:00:00]"
               ],
               [
                 "Up-front money versus long-term residual percentage",
@@ -4086,13 +4086,13 @@
                 "One clause wipes out the whole residual book",
                 "Wagner lost the entire book after three and a half years overnight",
                 "Read vesting, termination and assignment language before signing the first merchant",
-                "Joe Wagner | [Merchant Services & Passive Income — Em1hM53SuTA @ 00:04:20]"
+                "[Joe Wagner | Merchant Services & Passive Income — Em1hM53SuTA @ 00:04:20]"
               ],
               [
                 "Residuals tied to ongoing production instead of accounts",
                 "Processors stop paying residuals once the rep stops selling new deals",
                 "Demand residuals that are life vested and tied only to the account",
-                "[CCSalesPro — VNId5AUIElE @ 00:07:19]; Joe Wagner | [Merchant Services & Passive Income — Em1hM53SuTA @ 00:01:21]"
+                "[CCSalesPro — VNId5AUIElE @ 00:07:19]; [Joe Wagner | Merchant Services & Passive Income — Em1hM53SuTA @ 00:01:21]"
               ],
               [
                 "Processor hides the Schedule A cost structure",
@@ -4445,7 +4445,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "ccfa1f2a7e09598f"
+      "revision": "a08ff058d09664ba"
     },
     {
       "id": "Q7",
@@ -4467,7 +4467,7 @@
           "value": "About 1% of monthly card volume ($10K volume = ~$100/mo; $1M portfolio = ~$10K/mo)",
           "confidence": "attributed_practitioner_claim",
           "context": "Wagner's baseline for what an agent earns monthly on each merchant's processed volume.",
-          "source": "Joe Wagner | [Merchant Services & Passive Income — 6fKRmYMx0m8 @ 00:01:36]"
+          "source": "[Joe Wagner | Merchant Services & Passive Income — 6fKRmYMx0m8 @ 00:01:36]"
         },
         {
           "label": "Residual Buyout Multiple",
@@ -4515,7 +4515,7 @@
                 "Residual sizing at roughly one percent of volume",
                 "About 1% of monthly card volume flows back to the agent every month",
                 "A $100K-a-month merchant is worth about $1,000 monthly in residual",
-                "Joe Wagner | [Merchant Services & Passive Income — 6fKRmYMx0m8 @ 00:01:36]"
+                "[Joe Wagner | Merchant Services & Passive Income — 6fKRmYMx0m8 @ 00:01:36]"
               ],
               [
                 "Average account value for planning quotas",
@@ -4527,13 +4527,13 @@
                 "Activation matters more than raw signups",
                 "12 deals with 11 active beats 25 deals with the same 11 active",
                 "Chase every inactive merchant until the terminal is live and processing",
-                "Joe Wagner | [Merchant Services & Passive Income — j2tVhd1OiOw @ 00:02:44]"
+                "[Joe Wagner | Merchant Services & Passive Income — j2tVhd1OiOw @ 00:02:44]"
               ],
               [
                 "ISO support drives long-term merchant retention",
                 "Signing 5 accounts and losing 3 each month means standing completely still",
                 "Vet ISO support hours, escalation, and training before signing any agreement",
-                "Joe Wagner | [Merchant Services & Passive Income — rStTwQf0M98 @ 00:01:17]"
+                "[Joe Wagner | Merchant Services & Passive Income — rStTwQf0M98 @ 00:01:17]"
               ],
               [
                 "Attrition baseline every portfolio must outrun",
@@ -4612,7 +4612,7 @@
                 "Daily activity target through the results pyramid",
                 "3 to 7 targets per day; LA office ran about 100 doors daily",
                 "Track contacts, pitches, targets, deals, and activations every single day",
-                "Joe Wagner | [Merchant Services & Passive Income — BzCJ4NGRI54 @ 00:05:18]"
+                "[Joe Wagner | Merchant Services & Passive Income — BzCJ4NGRI54 @ 00:05:18]"
               ]
             ]
           },
@@ -4698,13 +4698,13 @@
                 "What the rep leads the pitch with today",
                 "Seven pillars of a modern commerce system, because selling rates alone leaves the rep way behind",
                 "Emotional front-end offers: kiosks, Stripe-hold rescues, MCA ads, local SEO, reputation management",
-                "Joe Wagner | [Merchant Services & Passive Income — 3FBYq-eEJOk @ 00:00:48]; [Residual Builders — nqxmsddQ2LU @ 00:04:45]"
+                "[Joe Wagner | Merchant Services & Passive Income — 3FBYq-eEJOk @ 00:00:48]; [Residual Builders — nqxmsddQ2LU @ 00:04:45]"
               ],
               [
                 "Which prospecting channel builds the book fastest",
                 "Door-knocking numbers game: 44 deals in two weeks in rural Nevada",
                 "Warm market only: country club, golf, and weekly referrals with zero cold calls",
-                "Joe Wagner | [Merchant Services & Passive Income — BzCJ4NGRI54 @ 00:05:40]; [BRAD LEA TV — d8Yg3Q_Eyas @ 00:14:15]"
+                "[Joe Wagner | Merchant Services & Passive Income — BzCJ4NGRI54 @ 00:05:40]; [BRAD LEA TV — d8Yg3Q_Eyas @ 00:14:15]"
               ],
               [
                 "How to read surcharging legality before pitching it",
@@ -4735,7 +4735,7 @@
                 "Signing merchants under the wrong ISO contract",
                 "Joe Wagner lost residuals for the first four years with the wrong ISO",
                 "Screen every agreement for shady contracts and fine-print traps before signing merchants",
-                "Joe Wagner | [Merchant Services & Passive Income — 6fKRmYMx0m8 @ 00:04:00]"
+                "[Joe Wagner | Merchant Services & Passive Income — 6fKRmYMx0m8 @ 00:04:00]"
               ],
               [
                 "Building a book the agent does not own",
@@ -4753,13 +4753,13 @@
                 "Leaving free terminals sitting unactivated",
                 "Unactivated free terminals cost the ISO money and can create negative cash flow",
                 "Twelve deals with eleven active beats twenty-five deals with eleven active",
-                "Joe Wagner | [Merchant Services & Passive Income — j2tVhd1OiOw @ 00:02:08]"
+                "[Joe Wagner | Merchant Services & Passive Income — j2tVhd1OiOw @ 00:02:08]"
               ],
               [
                 "Partnering with an ISO that has weak support",
                 "Bad support drives attrition until the rep is signing five and losing three monthly",
                 "Five signed minus three lost each month means the book is standing still",
-                "Joe Wagner | [Merchant Services & Passive Income — rStTwQf0M98 @ 00:01:17]"
+                "[Joe Wagner | Merchant Services & Passive Income — rStTwQf0M98 @ 00:01:17]"
               ],
               [
                 "Chasing the quick yes with minimal value",
@@ -5110,7 +5110,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "b14e01bfcc932f01"
+      "revision": "ba3f9d0d6030b833"
     },
     {
       "id": "Q8",
@@ -5124,7 +5124,7 @@
       "subtitle": "Becoming your own ISO; wholesale vs. retail ISO registration for vertical SaaS; agent and ISO programs (Shaw Merchant Group, North American Bancard); a CPA's 2026 processor guide; the economics of owning a processor; branding; boarding merchants on the Valor portal; niche blue-ocean verticals; and closing 100+ MIDs a month",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators across the ISO ladder agree the fastest entry is not Visa/Mastercard registration but a 1099 agent or LLC-held agreement under a larger ISO or super ISO, then scaling through branded back-office programs. CCSalesPro prices a registered brand at six months and $30,000-$40,000 with no sales lift; Shaw Merchant Group and North American Bancard pitch per-authorization buy costs of 1.5 and 1.2 cents at zero basis points plus up-front bonuses up to $10,000 per merchant. Finance Blueprint's model shows a $100 sale yields a $2.61 merchant fee but only 32 cents retained before residuals, support and risk. The sharpest split: James Shepherd says outsource support and underwriting to a branded FSP, while Merchant Service Slayers insists any shop scaling past 100 MIDs a month must own tech, customer service and underwriting in-house. [Scott Shaw — tjdQFiCG9xo @ 00:00:35] [Merchant Service Slayers — pHeumyF-Dw4 @ 00:05:00] [_wQk1Avcku8 @ 00:08:09]",
+      "executive_summary": "Operators across the ISO ladder agree the fastest entry is not Visa/Mastercard registration but a 1099 agent or LLC-held agreement under a larger ISO or super ISO, then scaling through branded back-office programs. CCSalesPro prices a registered brand at six months and $30,000-$40,000 with no sales lift; Shaw Merchant Group and North American Bancard pitch per-authorization buy costs of 1.5 and 1.2 cents at zero basis points plus up-front bonuses up to $10,000 per merchant. Finance Blueprint's model shows a $100 sale yields a $2.61 merchant fee but only 32 cents retained before residuals, support and risk. The sharpest split: James Shepherd says outsource support and underwriting to a branded FSP, while Merchant Service Slayers insists any shop scaling past 100 MIDs a month must own tech, customer service and underwriting in-house. [Finance Blueprint — _wQk1Avcku8 @ 00:06:22] [KFKUpD0sDxk @ 00:04:10] [Scott Shaw — tjdQFiCG9xo @ 00:00:18]",
       "key_metrics": [
         {
           "label": "Cost and Time to Become a Registered ISO",
@@ -5228,7 +5228,7 @@
           "paragraphs": [
             "The partner-program numbers are concrete. Shaw Merchant Group advertises a cost structure as low as one and a half cents per authorization at zero basis points, customized lifetime residuals you set merchant by merchant, a $20,000 fast start bonus, up to $10,000 in upfront bonuses per merchant, and free PCI-compliant equipment that arrives pre-loaded [dvdrcApxBHo @ 00:00:23]. The North American Bancard version of the same pitch quotes 1.2 cents per authorization at zero basis points but a $2,000 fast start bonus, with the same up-to-$10,000 per-merchant upfront ceiling [tjdQFiCG9xo @ 00:00:35]. For operators ready to fly their own flag, Shaw's registered DBA program brands applications, statements, tools and the online application to your ISO, hands you a branded sub-agent portal with deal tracking and compensation reporting, lets you pick upfront bonuses or free equipment, lets you choose how much liability you participate in, and even masks its call centers under your name [wOJ4s_5GRDY @ 00:01:40]. James Shepherd of CCSalesPro describes the Maverick Payments version: statement, application, dashboard and support all branded, sometimes without registering the brand, and paid for out of a piece of the residual rather than per-seat or per-agent software fees [-sMJDgFoiSM @ 00:02:26].",
             "Finance Blueprint walks a hypothetical $100 card sale through the waterfall: interchange modeled at 1.8% plus 10 cents ($1.90), network assessment 0.13% (13 cents), processor and acquiring cost 0.08% plus 5 cents (13 cents), and the ISO markup 0.35% plus 10 cents (45 cents), for a $2.61 merchant charge [_wQk1Avcku8 @ 00:05:46]. Strip the 13 cents of processor cost and the shop keeps 32 cents; pay a 30% agent residual and another 9.6 cents walks out the door, leaving about 22.4 cents before support and risk [_wQk1Avcku8 @ 00:06:22]. The same model layers a $25 monthly platform fee per active merchant, $750 of direct acquisition spend per new active merchant, $8 per merchant per month for variable support, a 1.5 basis point fraud and unrecovered chargeback allowance, and 1.2% monthly churn, roughly 13.5% a year [_wQk1Avcku8 @ 00:12:01]. Natalie at DepositFix attacks the same thin-margin problem by pushing agents upmarket: a pizza shop doing $50,000 a month throws off maybe $50 in residuals, while one B2B introduction processing $2 million a month through invoices can pay over $2,000 a month, and 90% of agents ignore that segment [4idRDNmCnvE @ 00:00:16]. [_wQk1Avcku8 @ 00:14:51]",
-            "Scaling to volume is a machine, and Craig of Merchant Service Slayers lays out the build for an ISO closing over 100 MIDs a month, using the Go Free Payments operation as the template. A call center books telemarketing appointments that close at five to ten percent for new agents, while a seasoned closer who can get around the through-the-door objections lands 20 to 30 percent; online funnels close higher but cost more [pHeumyF-Dw4 @ 00:02:06]. New agents grind a five-hour training course, then a one-hour 'hot seat' role-play on script, product knowledge and the sales process, then a daily 8 a.m. Central training call and a Wednesday 4 p.m. 'Residual Warehouse' Q&A that runs 90 minutes to two hours [pHeumyF-Dw4 @ 00:03:20]. An inside sales team recycles leads that never closed six months or a year ago with a current promo, while outside reps run booked appointments face to face [pHeumyF-Dw4 @ 00:05:29]. On the boarding side, Valor PayTech's portal offers quick board for one store and one device or full board for multiple stores and devices; you enter the MCC, device type, processing platform and VAR details, choose surcharge or cash discount (the demo sets a custom 4% fee), and a serial number triggers auto-boarding of the merchant profile [MVL80SKYNYs @ 00:01:44]. [Practitioner — gBwNpKmRuWY @ 00:31:52]"
+            "Scaling to volume is a machine, and Craig of Merchant Service Slayers lays out the build for an ISO closing over 100 MIDs a month, using the Go Free Payments operation as the template. A call center books telemarketing appointments that close at five to ten percent for new agents, while a seasoned closer who can get around the through-the-door objections lands 20 to 30 percent; online funnels close higher but cost more [pHeumyF-Dw4 @ 00:02:06]. New agents grind a five-hour training course, then a one-hour 'hot seat' role-play on script, product knowledge and the sales process, then a daily 8 a.m. Central training call and a Wednesday 4 p.m. 'Residual Warehouse' Q&A that runs 90 minutes to two hours [pHeumyF-Dw4 @ 00:03:20]. An inside sales team recycles leads that never closed six months or a year ago with a current promo, while outside reps run booked appointments face to face [pHeumyF-Dw4 @ 00:05:29]. On the boarding side, Valor PayTech's portal offers quick board for one store and one device or full board for multiple stores and devices; you enter the MCC, device type, processing platform and VAR details, choose surcharge or cash discount (the demo sets a custom 4% fee), and a serial number triggers auto-boarding of the merchant profile [MVL80SKYNYs @ 00:01:44]. [CCSalesPro — gBwNpKmRuWY @ 00:31:52]"
           ],
           "table": {
             "caption": "Street-level numbers, settings and levers quoted by operators",
@@ -5777,7 +5777,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "3e32630fef05f2bf"
+      "revision": "b34dacee8bd8a58c"
     },
     {
       "id": "Q9",
@@ -5799,7 +5799,7 @@
           "value": "1.5% with at least 1,500 fraud reports and disputes in a month",
           "confidence": "attributed_practitioner_claim",
           "context": "Adaptiv Payments' figure for when Visa flags a US merchant, counting fraud reports and disputes together against card-not-present sales; Mastercard's program starts at 100 chargebacks and 1.5% of the prior month's transactions.",
-          "source": "High-Risk Merchant Accounts | [Adaptiv Payments — NdTgGwtE_N4 @ 00:00:51]"
+          "source": "[High-Risk Merchant Accounts | Adaptiv Payments — NdTgGwtE_N4 @ 00:00:51]"
         },
         {
           "label": "Per-Alert Pricing (Chargeback.io)",
@@ -5848,7 +5848,7 @@
                 "The bank, not the gateway, decides risk",
                 "Authorize.net and NMI are neither high-risk nor low-risk on their own; the underwriting bank decides",
                 "Shop for the acquiring bank that approves your industry before picking software",
-                "High-Risk Merchant Accounts | [Adaptiv Payments — D7Ea5oEHwpM @ 00:00:50]"
+                "[High-Risk Merchant Accounts | Adaptiv Payments — D7Ea5oEHwpM @ 00:00:50]"
               ],
               [
                 "Industry and delivery model trigger the label",
@@ -5866,7 +5866,7 @@
                 "Network monitoring thresholds are tight",
                 "Visa VAMP flags at 1.5% with 1,500 events; Mastercard at 100 chargebacks and 1.5%",
                 "Stay far under the limits because banks step in well before networks do",
-                "High-Risk Merchant Accounts | [Adaptiv Payments — NdTgGwtE_N4 @ 00:01:12]"
+                "[High-Risk Merchant Accounts | Adaptiv Payments — NdTgGwtE_N4 @ 00:01:12]"
               ],
               [
                 "Intercepted disputes stay off the ratio",
@@ -5910,7 +5910,7 @@
                 "Shopify outside-gateway surcharge",
                 "2% Basic, 1% Grow, 0.6% Advanced, 0.2% Plus",
                 "Price the platform surcharge before wiring an external high-risk gateway",
-                "High-Risk Merchant Accounts | [Adaptiv Payments — D7Ea5oEHwpM @ 00:01:29]"
+                "[High-Risk Merchant Accounts | Adaptiv Payments — D7Ea5oEHwpM @ 00:01:29]"
               ],
               [
                 "Alert network coverage",
@@ -5922,7 +5922,7 @@
                 "Alert go-live timing",
                 "CDRN and Ethoca under 24 hours; RDR days to weeks",
                 "Turn on CDRN and Ethoca first, then chase BIN and CAIDs for RDR",
-                "Scott E. Adams | [Chargeback Expert — gROmfVmEsYs @ 00:02:13]"
+                "[Scott E. Adams | Chargeback Expert — gROmfVmEsYs @ 00:02:13]"
               ],
               [
                 "CDRN decision window",
@@ -5946,7 +5946,7 @@
                 "Visa decline retry ceiling",
                 "Up to 20 retries in 30 days on approvable declines",
                 "Set gateway retry logic and never retry declines that will never approve",
-                "High-Risk Merchant Accounts | [Adaptiv Payments — D7Ea5oEHwpM @ 00:03:23]"
+                "[High-Risk Merchant Accounts | Adaptiv Payments — D7Ea5oEHwpM @ 00:03:23]"
               ]
             ]
           },
@@ -6008,7 +6008,7 @@
                 "Which alert networks to enroll in first",
                 "Rayess: start with Verifi RDR because it is configure once and autonomous",
                 "Adams: get CDRN and Ethoca live in about 24 hours, then add RDR",
-                "[Georges Rayess — gH8-LQ4srZY @ 00:02:28]; Scott E. Adams | [Chargeback Expert — gROmfVmEsYs @ 00:03:09]"
+                "[Georges Rayess — gH8-LQ4srZY @ 00:02:28]; [Scott E. Adams | Chargeback Expert — gROmfVmEsYs @ 00:03:09]"
               ],
               [
                 "How many alert providers a high-risk merchant needs",
@@ -6026,19 +6026,19 @@
                 "Response window after a pre-dispute alert lands",
                 "Verifi CDRN gives the merchant 72 hours to refund or let it flow",
                 "Adams: Ethoca rule of thumb is 24 hours, though slightly late often still works",
-                "[Verifi, A Visa Solution — 0mvbNuyEem8 @ 00:00:48]; Scott E. Adams | [Chargeback Expert — Ghanuu5dNMk @ 00:01:34]"
+                "[Verifi, A Visa Solution — 0mvbNuyEem8 @ 00:00:48]; [Scott E. Adams | Chargeback Expert — Ghanuu5dNMk @ 00:01:34]"
               ],
               [
                 "Whether RDR disputes count against your ratio",
                 "Adaptiv: disputes resolved through RDR do not count toward Visa's ratio",
                 "Adams: not supposed to count, but downstream processors often miss the M flag",
-                "High-Risk Merchant Accounts | [Adaptiv Payments — NdTgGwtE_N4 @ 00:03:15]; Scott E. Adams | [Chargeback Expert — 5mi35dvcRrA @ 00:03:50]"
+                "[High-Risk Merchant Accounts | Adaptiv Payments — NdTgGwtE_N4 @ 00:03:15]; [Scott E. Adams | Chargeback Expert — 5mi35dvcRrA @ 00:03:50]"
               ],
               [
                 "Refund fraud-flagged transactions or hold the line",
                 "Adams on Ethoca SAFE feed: lower-ticket and higher-risk merchants just refund them all",
                 "Adams on TC40 fraud flags via Inform: generally do not refund, stop the shipment instead",
-                "Scott E. Adams | [Chargeback Expert — Ghanuu5dNMk @ 00:02:49]; Scott E. Adams | [Chargeback Expert — gJ_2exzq6FA @ 00:03:02]"
+                "[Scott E. Adams | Chargeback Expert — Ghanuu5dNMk @ 00:02:49]; [Scott E. Adams | Chargeback Expert — gJ_2exzq6FA @ 00:03:02]"
               ],
               [
                 "Whether supplement-style brands need a high-risk account immediately",
@@ -6075,13 +6075,13 @@
                 "Refunding fraud after the bank already logged it",
                 "A logged fraud report counts toward Visa's ratio even after a refund",
                 "Stop fraud at checkout with address and CVV checks, 3-D Secure and velocity limits",
-                "High-Risk Merchant Accounts | [Adaptiv Payments — NdTgGwtE_N4 @ 00:02:37]"
+                "[High-Risk Merchant Accounts | Adaptiv Payments — NdTgGwtE_N4 @ 00:02:37]"
               ],
               [
                 "RDR refunds misread as chargebacks further down the chain",
                 "Gateways, ISOs or processors miss the M flag and see a chargeback",
                 "Track every RDR case carefully against what your processor reports as chargebacks",
-                "Scott E. Adams | [Chargeback Expert — 5mi35dvcRrA @ 00:04:08]"
+                "[Scott E. Adams | Chargeback Expert — 5mi35dvcRrA @ 00:04:08]"
               ],
               [
                 "Duplicate alerts from enrolling in both Verifi and Ethoca",
@@ -6105,7 +6105,7 @@
                 "Hiding a past account closure on the new application",
                 "Tweaking your business description to hide a past issue causes bigger problems later",
                 "Disclose the closure and bring statements plus a reason-code chargeback report",
-                "[PaymentProcessorCom — q9nKd4oVwnw @ 00:01:50]; High-Risk Merchant Accounts | [Adaptiv Payments — NdTgGwtE_N4 @ 00:04:27]"
+                "[PaymentProcessorCom — q9nKd4oVwnw @ 00:01:50]; [High-Risk Merchant Accounts | Adaptiv Payments — NdTgGwtE_N4 @ 00:04:27]"
               ]
             ]
           },
@@ -6428,7 +6428,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "dc71bd7c046e2c04"
+      "revision": "8dcce37529d4ba68"
     },
     {
       "id": "Q10",
@@ -6482,7 +6482,7 @@
           "number": 1,
           "heading": "The Practitioner Consensus",
           "paragraphs": [
-            "Location is the whole game. The Payout puts it bluntly: experienced operators say everything comes down to 'location, location, location,' and a weak placement clearing 50 transactions a month is the first reason machines fail [Q4wB_IBk6ik @ 00:01:40]. Mr.Money2.0 calls an ATM 'a location business disguised as a technology business.' They argue that density beats raw machine count, and that no operator should drive 45 minutes to service a $200-a-month unit [ipAviL3RhFM @ 00:00:53]. Juan Jeronimo runs 55-plus machines and says most people fail 'not because the ATM doesn't work, but because they put an ATM inside of a bad location.' They pin the gap between a $200 month and a $2,000 month on three filters: consistent traffic, cash-paying customers, and limited ATM competition [2iQEC3gV3oo @ 00:02:15]. CAPITAL COACH puts numbers on the range. A machine doing 100 transactions a month is slow, good locations do 300 to 1,000, and bad ones do 30. Their instruction before signing anything is to spend two weeks counting [R1wscXZLkbw @ 00:12:27]. CAPITAL COACH also warns that large operators have already locked up the best venues and are paying 30% to 50%-plus revenue share to hold them. A newcomer hunting for an open corner should expect to work second-tier, cash-heavy venues harder rather than inherit an easy win, and to walk away from any spot where the math fails. [Practitioner — ipAviL3RhFM @ 00:12:29]",
+            "Location is the whole game. The Payout puts it bluntly: experienced operators say everything comes down to 'location, location, location,' and a weak placement clearing 50 transactions a month is the first reason machines fail [Q4wB_IBk6ik @ 00:01:40]. Mr.Money2.0 calls an ATM 'a location business disguised as a technology business.' They argue that density beats raw machine count, and that no operator should drive 45 minutes to service a $200-a-month unit [ipAviL3RhFM @ 00:00:53]. Juan Jeronimo runs 55-plus machines and says most people fail 'not because the ATM doesn't work, but because they put an ATM inside of a bad location.' They pin the gap between a $200 month and a $2,000 month on three filters: consistent traffic, cash-paying customers, and limited ATM competition [2iQEC3gV3oo @ 00:02:15]. CAPITAL COACH puts numbers on the range. A machine doing 100 transactions a month is slow, good locations do 300 to 1,000, and bad ones do 30. Their instruction before signing anything is to spend two weeks counting [R1wscXZLkbw @ 00:12:27]. CAPITAL COACH also warns that large operators have already locked up the best venues and are paying 30% to 50%-plus revenue share to hold them. A newcomer hunting for an open corner should expect to work second-tier, cash-heavy venues harder rather than inherit an easy win, and to walk away from any spot where the math fails. [Mr.Money2.0 — ipAviL3RhFM @ 00:12:29]",
             "Surcharge is where the money lives, and practitioners agree on the band. The Payout puts a typical surcharge at $3.50 and calls it 'where most of the profit lives.' The operator nets roughly $1 to $2 per transaction after the location owner takes $0.50 to $1-plus and the processor takes a few cents [Q4wB_IBk6ik @ 00:00:37]. Revenue Stacks sets the standard range at $2.50 to $3.50, rising to $4 to $5 at bars and tourist spots [qJ7rTUZZ68c @ 00:00:41]. The Business Guy reports clubs and bars charging $7 to $8, with bar hosts sometimes taking a 50/50 split on a raised fee [gaNeKJoK-74 @ 00:11:07]. The consensus on gross versus net is just as firm. MASTER FINANCE TV starts with 200 withdrawals at $3.50 for $700 gross. They subtract $100 in network fees, $140 to the location and $90 back-end, which leaves a $370 operating surplus, and they note that 'nearly half' vanishes before the owner sees it [pxfdlwdIz2E @ 00:01:28]. Every one of these operators treats the gross surcharge as a vanity number. The working number is what survives the location split, processing, connectivity, and cash handling. On a mid-volume machine that lands between roughly $1 and $2 per swipe, which is why volume and venue quality matter far more than squeezing an extra fifty cents onto the posted fee.",
             "Startup budgets run well above the '$3,000 and you're in' pitch that Philip Webb disputes. Webb's student Tony expected to spend $4,000. Tony then absorbed $500 in corporation setup, $15 a month in bank fees, $1 per strap of cash, $100 a month in scouting gas, and $1,000 a month in extra vault cash. Webb concludes that working capital gets underestimated 'by as much as 300%' and that cash-flow timing beats total profitability [nAL1HBqHAl8 @ 00:01:31]. Juan Jeronimo rejects both the $20,000-to-$40,000 scare numbers and the $500 fantasy and lands on $5,500 to $8,500 all-in. That covers $2,500 to $2,800 for a new machine and $1,000 to $3,000 of vault cash depending on the location [2iQEC3gV3oo @ 00:00:42]. The Business Vault insists on sequencing: prove locations, measure volume, track costs, then expand. Profit and available cash are not the same thing, so reserves must be planned before growth [7OKwcgW5-rw @ 00:08:40]. Revenue Stacks turns that into a concrete rule. Put one machine in a bar, barbershop, or cash-heavy retail spot and run it six months. Fund the next machine only once the first clears $250 to $400 a month consistently, and grow the route from proven cash flow rather than from projections [qJ7rTUZZ68c @ 00:03:49]."
           ],
@@ -6561,7 +6561,7 @@
                 "New machine plus installation",
                 "$2,450 at cost plus a $350 install fee",
                 "Install fee can be waived once the operator learns to self-install",
-                "The Business Guy | [Asset Protection Planners — gaNeKJoK-74 @ 00:04:16]"
+                "[The Business Guy | Asset Protection Planners — gaNeKJoK-74 @ 00:04:16]"
               ],
               [
                 "Vault cash loaded per machine",
@@ -6579,7 +6579,7 @@
                 "Internet connection options for the machine",
                 "Owner's internet free, vendor at 20 cents per transaction, or own modem at $20/month",
                 "Pick the connection that fits venue volume and the owner relationship",
-                "The Business Guy | [Asset Protection Planners — gaNeKJoK-74 @ 00:12:34]"
+                "[The Business Guy | Asset Protection Planners — gaNeKJoK-74 @ 00:12:34]"
               ],
               [
                 "Dedicated 4G line per machine",
@@ -6659,7 +6659,7 @@
                 "New versus used ATM hardware purchase",
                 "Buy new: used Craigslist units can carry software sending card data to the seller, and non-EMV readers leave you personally liable",
                 "Buy used on Facebook Marketplace for $1,500 to $1,800 versus about $2,500 factory, then learn it head to toe",
-                "The Business Guy | [Asset Protection Planners — gaNeKJoK-74 @ 00:02:08]; [Lines & Gains — -6VRYcYBnSA @ 00:01:29]; [NateCity — d2GxgAYdUig @ 00:08:24]"
+                "[The Business Guy | Asset Protection Planners — gaNeKJoK-74 @ 00:02:08]; [Lines & Gains — -6VRYcYBnSA @ 00:01:29]; [NateCity — d2GxgAYdUig @ 00:08:24]"
               ],
               [
                 "Who actually collects the interchange money",
@@ -6671,19 +6671,19 @@
                 "What transaction processing really costs the operator",
                 "Free processing with no contract, so 100 transactions at $3.50 is $350 and 100 percent yours",
                 "Budget $0.50 per transaction, or $30 to $50 a month, or a $39 flat fee plus 25 cents per transaction",
-                "[Juan Jeronimo — eSIQwH_sArI @ 00:10:17]; [Mr.Money2.0 — ipAviL3RhFM @ 00:04:15]; [Revenue Stacks — qJ7rTUZZ68c @ 00:01:45]; The Business Guy | [Asset Protection Planners — gaNeKJoK-74 @ 00:05:36]"
+                "[Juan Jeronimo — eSIQwH_sArI @ 00:10:17]; [Mr.Money2.0 — ipAviL3RhFM @ 00:04:15]; [Revenue Stacks — qJ7rTUZZ68c @ 00:01:45]; [The Business Guy | Asset Protection Planners — gaNeKJoK-74 @ 00:05:36]"
               ],
               [
                 "Location owner share of each surcharge",
                 "Fallback offer of $0.25 to $1 per transaction or 15 to 20 percent of the surcharge",
                 "Expect 25 percent up to 35, 50/50 at bars with a raised fee, and 30 to 50 percent plus at prime spots",
-                "[Juan Jeronimo — eSIQwH_sArI @ 00:22:02]; The Business Guy | [Asset Protection Planners — gaNeKJoK-74 @ 00:11:07]; [CAPITAL COACH — R1wscXZLkbw @ 00:04:04]"
+                "[Juan Jeronimo — eSIQwH_sArI @ 00:22:02]; [The Business Guy | Asset Protection Planners — gaNeKJoK-74 @ 00:11:07]; [CAPITAL COACH — R1wscXZLkbw @ 00:04:04]"
               ],
               [
                 "Length of the location placement contract",
                 "Keep a contract in your car, sign on the spot, and go month-to-month with the host",
                 "Sign 5-year contracts and have 3 signed plus the bank account open before ordering any machine",
-                "The Business Guy | [Asset Protection Planners — gaNeKJoK-74 @ 00:08:12]; [Lines & Gains — -6VRYcYBnSA @ 00:08:57]"
+                "[The Business Guy | Asset Protection Planners — gaNeKJoK-74 @ 00:08:12]; [Lines & Gains — -6VRYcYBnSA @ 00:08:57]"
               ],
               [
                 "Passive side income versus real full-time job",
@@ -6695,7 +6695,7 @@
                 "Realistic all-in startup budget for one machine",
                 "$4,700 to $5,000 including an LLC of about $500 and about $2,000 in vault cash",
                 "$5,500 to $8,500 is realistic, and the '$3,000 and you're in' claim gets disputed outright",
-                "The Business Guy | [Asset Protection Planners — gaNeKJoK-74 @ 00:10:27]; [Juan Jeronimo — 2iQEC3gV3oo @ 00:00:42]; [Philip Webb — nAL1HBqHAl8 @ 00:00:00]"
+                "[The Business Guy | Asset Protection Planners — gaNeKJoK-74 @ 00:10:27]; [Juan Jeronimo — 2iQEC3gV3oo @ 00:00:42]; [Philip Webb — nAL1HBqHAl8 @ 00:00:00]"
               ]
             ]
           }
@@ -6708,7 +6708,7 @@
             "The budget blowups come from line items nobody prices in. Philip Webb's student Tony expected to start for $4,000 and then hit $500 in corporation setup, $15 a month in bank fees, $1 per strap of money, $100 a month in scouting gas and $1,000 a month in extra vault cash, which is why Webb says working capital gets underestimated by as much as 300 percent [nAL1HBqHAl8 @ 00:00:39]. CAPITAL COACH flags the attack side: operators field fake-processor 'test' calls and jackpotting malware aimed at draining the machine [R1wscXZLkbw @ 00:10:45]. money guy 2.0 warns of sellers pushing unplaced machines and pyramid-style selling, and says to demand transaction history before paying for anything [hulU30cthAs @ 00:08:02]. NateCity adds the slow-burn failure: a route that stops expanding declines, because stores close and clients drop the machine [d2GxgAYdUig @ 00:02:04]. Put together, the real startup line is not just the box and the cash; it is formation, bank fees, strap fees, gas, reserves and a prospecting pipeline that never shuts off. Webb's own rule is to wait 6 months and build properly rather than launch underfunded and fail in 90 days. [nAL1HBqHAl8 @ 00:03:14]"
           ],
           "table": {
-            "caption": "Firsthand losses, traps and the countermeasures operators teach [R1wscXZLkbw @ 00:04:04]",
+            "caption": "Firsthand losses, traps and the countermeasures operators teach [gaNeKJoK-74 @ 00:04:16]",
             "headers": [
               "Failure Mode",
               "What Happened Firsthand",
@@ -6744,7 +6744,7 @@
                 "Compromised used machine from an online classified listing",
                 "Used Craigslist ATMs can carry software that sends customer card data to the seller",
                 "Buy new hardware from established vendors instead of anonymous used listings",
-                "The Business Guy | [Asset Protection Planners — gaNeKJoK-74 @ 00:02:08]"
+                "[The Business Guy | Asset Protection Planners — gaNeKJoK-74 @ 00:02:08]"
               ],
               [
                 "Turnkey seller scams with machines never placed",
@@ -7079,7 +7079,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "9adbd1de34391d04"
+      "revision": "9ebcf69c56eedbf9"
     },
     {
       "id": "Q11",
@@ -7852,7 +7852,7 @@
                 "High-risk card accounts carry reserves and custom pricing",
                 "Banks hold back a share of each sale until history proves clean",
                 "Build a clean processing record to lower or remove the reserve",
-                "High-Risk Merchant Accounts | [Adaptiv Payments — 7jkV0JkaEZA @ 00:01:27]"
+                "[High-Risk Merchant Accounts | Adaptiv Payments — 7jkV0JkaEZA @ 00:01:27]"
               ]
             ]
           }
@@ -8395,11 +8395,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "b80b51ded8203d40"
+      "revision": "bb69c7d5e2bec131"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 77800,
+  "total_word_count": 77802,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol032_payment_processing_and_atm_arbitrage_corpus.json.",
-  "updated_at": "2026-11-26T23:39:56Z"
+  "updated_at": "2026-11-27T02:24:32Z"
 }

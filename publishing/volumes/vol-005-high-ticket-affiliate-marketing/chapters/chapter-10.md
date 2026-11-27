@@ -33,7 +33,7 @@ Tracking and control connect the front end to those economics. Niels Zee, speaki
 | Give the high-ticket product a clear difference before fighting expensive competitors. | Crakanthorp describes rival supplier deals, logistics, and backend metrics supporting higher acquisition costs. | [Max Crakanthorp — Q3nMwUqzuq8 @ 00:01:41] |
 | Compare a stated affiliate payout with the cost of acquiring the sale. | Gomes reports an e-commerce payout of $57 with sales costing less than $35 CPA. | [Aldo Gomes — rc7rwCDzbg4 @ 00:00:00] |
 | Know page-level commission revenue before choosing what to pay for visitors. | Zee divides commissions by visitors and illustrates 50-cent earnings against a 25-cent click. | [Jitendra Vaswani — E6Nq0auvJ-8 @ 00:10:01] |
-| Collect the visitor through owned infrastructure instead of only feeding the vendor. | Sattler uses a same-niche lead magnet, email capture, and repeated relevant offer sequences. | Marcel Sattler \| [Leading Native Advertising Expert — 7JPuuysCuKw @ 00:06:46] |
+| Collect the visitor through owned infrastructure instead of only feeding the vendor. | Sattler uses a same-niche lead magnet, email capture, and repeated relevant offer sequences. | [Marcel Sattler \| Leading Native Advertising Expert — 7JPuuysCuKw @ 00:06:46] |
 | Keep scaling gradual when the objective is controlling rising advertising costs. | Traffic Systems Affiliate says scaling too fast raises CPC and increases advertising costs. | [Traffic Systems Affiliate — RgtHvwDuzDs @ 00:04:06] |
 
 ## Exact Street Mechanics, Tools & Numbers
@@ -52,8 +52,8 @@ Sattler's native sequence starts before the offer page. The ad sells the click, 
 | Write the article headline around the words used in the chosen search. | For the quiet AC example, include quiet, portable, and AC in the headline. | [Aldo Gomes — rc7rwCDzbg4 @ 00:04:05] |
 | Build Facebook test pages with the AI development tools actually demonstrated. | Powerhouse uses VS Code and Claude Code, with pages published through Cloudflare Pages. | [Powerhouse Affiliate — cuIiOD3qJ2o @ 00:06:46] |
 | Launch the Facebook example slowly before increasing the daily campaign budget. | The $25 daily opening checks tracking, visitor collection, and potential CPMs first. | [Powerhouse Affiliate — cuIiOD3qJ2o @ 00:15:12] |
-| Bridge native readers into the video rather than switching formats abruptly. | Sattler inserts a short editorial and offers an emailed link for later viewing. | Marcel Sattler \| [Leading Native Advertising Expert — ddPVFbuyYS0 @ 00:07:10] |
-| Choose native offer payouts alongside what the prospect must pay upfront. | Sattler recommends at least $40 to $50 payout without an excessively high purchase price. | Marcel Sattler \| [Leading Native Advertising Expert — ddPVFbuyYS0 @ 00:14:18] |
+| Bridge native readers into the video rather than switching formats abruptly. | Sattler inserts a short editorial and offers an emailed link for later viewing. | [Marcel Sattler \| Leading Native Advertising Expert — ddPVFbuyYS0 @ 00:07:10] |
+| Choose native offer payouts alongside what the prospect must pay upfront. | Sattler recommends at least $40 to $50 payout without an excessively high purchase price. | [Marcel Sattler \| Leading Native Advertising Expert — ddPVFbuyYS0 @ 00:14:18] |
 | Turn comparison pages into immediate answers with visible commercial next steps. | Zee skips the introduction, enlarges calls to action, and negotiates partner discount codes. | [Jitendra Vaswani — E6Nq0auvJ-8 @ 00:07:27] |
 
 **SOP — Standard Operating Procedure**
@@ -94,9 +94,9 @@ Bidding choices differ by campaign job as well. Max Crakanthorp recommends manua
 | Whether visible affiliate brand ads establish that the vendor allows them. | Mana reports uneven enforcement, replacement user IDs, and ads surviving after commissions stop. | [Ivan Mana — HRjV85omYRA @ 00:05:22] |
 | Whether paying for an established brand's own search traffic is necessary. | Guaranteed PPC strongly favors defense; Rooney checks competitors, organic visibility, and data needs. | [Guaranteed PPC — ceHQ0dOvobM @ 00:16:46]; [Paul Rooney — 91G7BkMV6A8 @ 00:04:14] |
 | Whether Google affiliate traffic belongs on a review or comparison page. | Traffic Systems Affiliate rejects review pages; Zee explicitly builds comparison answers for commercial searches. | [Traffic Systems Affiliate — RgtHvwDuzDs @ 00:01:39]; [Jitendra Vaswani — E6Nq0auvJ-8 @ 00:06:19] |
-| Whether a native listicle should send readers straight to the checkout. | Sattler observes direct checkout links but prefers additional editorial explanation for health-related products. | Marcel Sattler \| [Leading Native Advertising Expert — zxw8X11thwQ @ 00:12:27] |
+| Whether a native listicle should send readers straight to the checkout. | Sattler observes direct checkout links but prefers additional editorial explanation for health-related products. | [Marcel Sattler \| Leading Native Advertising Expert — zxw8X11thwQ @ 00:12:27] |
 | Whether a brand keyword campaign necessarily produces sales before broader searches. | Gomes expected faster brand sales, but broader searches sold while their brand test stalled. | [Aldo Gomes — TpcIvpsamnM @ 00:02:10] |
-| Whether budget-constrained target bidding should remain unchanged when performance is uncomfortable. | Gales offers tighter targets, increased budgets, narrower targeting, or a maximize bidding strategy. | Jyll Saskin Gales \| [Google Ads Coach — hv2uV4hfAQE @ 00:03:31] |
+| Whether budget-constrained target bidding should remain unchanged when performance is uncomfortable. | Gales offers tighter targets, increased budgets, narrower targeting, or a maximize bidding strategy. | [Jyll Saskin Gales \| Google Ads Coach — hv2uV4hfAQE @ 00:03:31] |
 | Whether the cheapest Facebook objective supplies the traffic quality the affiliate wants. | Powerhouse starts with sales and purchases instead of choosing cheaper awareness or engagement traffic. | [Powerhouse Affiliate — cuIiOD3qJ2o @ 00:13:41] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
@@ -115,7 +115,7 @@ The final check is whether the reported campaign result matches the business res
 | A tracked sale still failed to enter the advertising platform's conversion reporting. | Gomes forgot audience optimization, failed a manual upload, then successfully sent a later sale. | [Aldo Gomes — TpcIvpsamnM @ 00:07:05] |
 | The brand campaign gathered clicks and checkout activity but still generated no sales. | Gomes added negative keywords, reduced spend, and stopped the campaign after the third day. | [Aldo Gomes — TpcIvpsamnM @ 00:06:33] |
 | An affiliate advertisement can remain visible after the product stops paying commissions. | Mana distinguishes vendor product bans from bans imposed by Google or Microsoft advertising. | [Ivan Mana — HRjV85omYRA @ 00:06:39] |
-| Sending every visitor directly to the vendor leaves subsequent monetization outside affiliate control. | Sattler illustrates a 30-day cookie ending before a vendor converts the customer after 45 days. | Marcel Sattler \| [Leading Native Advertising Expert — 7JPuuysCuKw @ 00:05:47] |
+| Sending every visitor directly to the vendor leaves subsequent monetization outside affiliate control. | Sattler illustrates a 30-day cookie ending before a vendor converts the customer after 45 days. | [Marcel Sattler \| Leading Native Advertising Expert — 7JPuuysCuKw @ 00:05:47] |
 | Turning off brand ads reduced the manufacturer's reported overall marketing efficiency ratio. | Guaranteed PPC reports 9.9 falling to 9.5 after waiting and checking seasonal comparability. | [Guaranteed PPC — ceHQ0dOvobM @ 00:15:26] |
 | Generic acquisition reporting can be inflated by cheaper searches for the existing brand. | Rooney excludes brand terms from non-brand campaigns and reports the two traffic types separately. | [Paul Rooney — 91G7BkMV6A8 @ 00:03:39] |
 | An established affiliate portfolio lost most of its previous organic search traffic. | Zee reports roughly 50% and later 95% losses, followed by increased Google Ads spending. | [Jitendra Vaswani — E6Nq0auvJ-8 @ 00:10:34] |

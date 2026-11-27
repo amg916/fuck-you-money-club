@@ -61,7 +61,7 @@
   "title": "INTELLECTUAL PROPERTY LICENSING",
   "subtitle": "Keep Title, Rent the Rights: Perceived Ownership on a $65 Provisional, 5% Royalty Anchors, 20-30 Company Outreach, Half-Projection Minimum Guarantees, Claim-Charted Portfolios, Audit Clauses and AI-Data Deletion Terms",
   "chapter_count": 12,
-  "total_word_count": 72559,
+  "total_word_count": 72534,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:55Z",
+  "updated_at": "2026-11-27T02:24:29Z",
   "provenance_verification": {
     "volume_id": "vol-013-intellectual-property-licensing",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "aaf19a35d1fdab9cdb7c2a76d17f21357f350dc18a32427e75532a6cacf1f82d",
-    "content_sha256": "3a327b6bf8ab0673461571eb64c29465a888912c7f3ea6997eafb66a1c08fb78",
+    "content_sha256": "d5cf0caa6552e9e1edb71a4af16fd10b666fe5cc0bb31a60d009f9203a878a69",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "3d97abc6d18a85327fb125ccb09eae2d80d40f623d10af5b87346b21ed4aa3ac",
+    "claim_ledger_sha256": "47f6d4ab9f3c0144bc905a2b561ae94023f71805ea035aab113b3c25263f713e",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "E7nUaZBoVeI",
             "cited_sec": 311,
             "ceil_bound": 387,
-            "lexical_overlap": 12
+            "lexical_overlap": 12,
+            "supported_tokens": [
+              "don",
+              "excit",
+              "excite",
+              "excited",
+              "idea",
+              "manufactur",
+              "manufacture",
+              "manufacturing"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "2dvDoXcllAw",
             "cited_sec": 234,
             "ceil_bound": 373,
-            "lexical_overlap": 23
+            "lexical_overlap": 23,
+            "supported_tokens": [
+              "abandon",
+              "abandone",
+              "abandoned",
+              "asset",
+              "brand",
+              "brutal",
+              "ceas",
+              "cease"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "2dvDoXcllAw",
             "cited_sec": 304,
             "ceil_bound": 373,
-            "lexical_overlap": 17
+            "lexical_overlap": 17,
+            "supported_tokens": [
+              "brand",
+              "day",
+              "dependent",
+              "its",
+              "license",
+              "lose",
+              "manufactur",
+              "manufacture"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "yUPS-UISPnQ",
             "cited_sec": 339,
             "ceil_bound": 675,
-            "lexical_overlap": 21
+            "lexical_overlap": 21,
+            "supported_tokens": [
+              "assignment",
+              "assignmente",
+              "assignments",
+              "disparity",
+              "dollar",
+              "dollare",
+              "dollars",
+              "five"
+            ]
           }
         ]
       },
@@ -174,7 +214,17 @@
             "video_id": "0MpPL7OXNr4",
             "cited_sec": 94,
             "ceil_bound": 115,
-            "lexical_overlap": 16
+            "lexical_overlap": 16,
+            "supported_tokens": [
+              "along",
+              "before",
+              "both",
+              "come",
+              "get",
+              "going",
+              "market",
+              "markete"
+            ]
           }
         ]
       }

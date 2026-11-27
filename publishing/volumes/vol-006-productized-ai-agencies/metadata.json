@@ -61,7 +61,7 @@
   "title": "PRODUCTIZED AI AGENCIES",
   "subtitle": "Sell the Outcome, Charge for Diagnosis, Build Reliable Agents, and Earn Retainers with Clear Scope and Human Handoffs",
   "chapter_count": 12,
-  "total_word_count": 68534,
+  "total_word_count": 68559,
   "expert_youtube_link_count": 194,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:54Z",
+  "updated_at": "2026-11-27T02:24:28Z",
   "provenance_verification": {
     "volume_id": "vol-006-productized-ai-agencies",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "affc6964db5d6846d5e2dff1b99396e6d157631c78e127bb089848b2ca341a75",
-    "content_sha256": "45974bfab4c419f695ce59c17c3dd103a367fbaea5ade2aa5f431dbaa03d959d",
+    "content_sha256": "d41a3307eee63e6170c584e598cce232c2320f6b02fc52fa33f2a551ad742f96",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "665e821ad0e02046e923eb1917687955829e4d73ee82243c6109a904af57c6b9",
+    "claim_ledger_sha256": "58c11e7ea3d84f72c9c2b9e0a4c4acb33507e005cbfa19de2d3cd47b6f8e9f56",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "J6tKdJPDJiw",
             "cited_sec": 13,
             "ceil_bound": 112,
-            "lexical_overlap": 17
+            "lexical_overlap": 17,
+            "supported_tokens": [
+              "bunch",
+              "easy",
+              "expand",
+              "relat",
+              "relate",
+              "related",
+              "start",
+              "system"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "XUYvDbAv1IA",
             "cited_sec": 74,
             "ceil_bound": 274,
-            "lexical_overlap": 8
+            "lexical_overlap": 8,
+            "supported_tokens": [
+              "000",
+              "around",
+              "average",
+              "consultancy",
+              "highest",
+              "made",
+              "month",
+              "now"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "49rzug0GIOY",
             "cited_sec": 1038,
             "ceil_bound": 1871,
-            "lexical_overlap": 22
+            "lexical_overlap": 22,
+            "supported_tokens": [
+              "capable",
+              "eyes",
+              "gain",
+              "gaine",
+              "gaining",
+              "open",
+              "opene",
+              "opening"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "pba8FIkOilY",
             "cited_sec": 1245,
             "ceil_bound": 1549,
-            "lexical_overlap": 17
+            "lexical_overlap": 17,
+            "supported_tokens": [
+              "agent",
+              "agente",
+              "agents",
+              "agnostic",
+              "build",
+              "built",
+              "configur",
+              "configure"
+            ]
           }
         ]
       },
@@ -174,7 +214,17 @@
             "video_id": "SAerRtQLD0I",
             "cited_sec": 93,
             "ceil_bound": 754,
-            "lexical_overlap": 13
+            "lexical_overlap": 13,
+            "supported_tokens": [
+              "care",
+              "com",
+              "comes",
+              "down",
+              "focu",
+              "focue",
+              "focus",
+              "literally"
+            ]
           }
         ]
       }

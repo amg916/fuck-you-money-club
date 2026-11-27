@@ -12,8 +12,8 @@ Practitioners from Matt Sands to Steven Hatcher, LMJ Land Services, PetroPeak In
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Lease Royalty Range | 12.5% to 25% of gross well revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steven Hatcher \| [Minerals Guy — WZxmCcTgeWk @ 00:00:49] [qru8bh4mMms @ 00:10:28] |
-| Royalty Cash Flow Decline on a 35.5 NMA Deal | About $600,000 in Year 1, about $250,000 in Year 2, about $20,000 by Year 10 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steven Hatcher \| [Minerals Guy — WZxmCcTgeWk @ 00:02:58] |
+| Lease Royalty Range | 12.5% to 25% of gross well revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Steven Hatcher \| Minerals Guy — WZxmCcTgeWk @ 00:00:49] [qru8bh4mMms @ 00:10:28] |
+| Royalty Cash Flow Decline on a 35.5 NMA Deal | About $600,000 in Year 1, about $250,000 in Year 2, about $20,000 by Year 10 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Steven Hatcher \| Minerals Guy — WZxmCcTgeWk @ 00:02:58] |
 | Disguised Per-Acre Offer | $6,000/NMA ($96,000 total) equals only $3,000/NRA | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — iVFjOPF8JW0 @ 00:09:06] |
 | Fixed vs Floating NPRI Stakes in Van Dyke | About $44 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Oliva Gibbs — QPk4GTvt5YU @ 00:12:22] |
 
@@ -30,7 +30,7 @@ The carve-outs are where the consensus gets sharpest. Matt Sands, John Jordan, a
 | Interest Type | What the Holder Gets | What the Holder Lacks or Loses | Expert Source |
 | --- | --- | --- | --- |
 | Fee simple estate holding surface and minerals together | Owns both estates and can grant an oil and gas lease directly | Nothing carved away until a deed severs or reserves the minerals | [Matt Sands — 3AnqzZSRGtg @ 00:04:23] |
-| Severed mineral estate held as a split estate | Executive right to lease plus reasonably necessary access across the surface | Must restore the surface and live within regulations and land-use limits | Steven Hatcher \| [Minerals Guy — hp69lw89Z-I @ 00:06:52] |
+| Severed mineral estate held as a split estate | Executive right to lease plus reasonably necessary access across the surface | Must restore the surface and live within regulations and land-use limits | [Steven Hatcher \| Minerals Guy — hp69lw89Z-I @ 00:06:52] |
 | Surface-only estate sitting under the dominant mineral estate | Owns the land above but subject to the mineral owner's access | Cannot lease the minerals, so never buy surface alone without them | [Venergy Momentum Oil & Gas — 175xk8ZQHpI @ 00:01:45] |
 | Royalty owner holding a share of production only | Cost-free share of production paid monthly while the well keeps producing | No lease signing, no bonus payment, and no delay rentals at all | [Matt Sands — 3AnqzZSRGtg @ 00:06:18] |
 | Non-participating royalty interest carved from the mineral estate | Perpetual share of production that survives lease expirations and turnovers | No leasing rights, no bonus, and dependent on the executive's lease terms | [Matt Sands — qru8bh4mMms @ 00:04:54] |
@@ -114,7 +114,7 @@ The third trap is the counterparty, or the paperwork, quietly reshaping the deal
 | Royalty decimals that do not reconcile to the lease royalty | NPRI read fixed versus floating moves Carl from .03125 to .0625 | Ann plus Bob plus Carl must sum to .25, otherwise return to the deeds | [LMJ Land Services — IBxLIQjDNto @ 00:02:02] |
 | Treating gross acres or deed consideration as real ownership and price | 320 acres is the fence, and the '$10' recital is not the sale price | Trace back to patent or back into NMA from payment received | [Tracy Lenz — 9zqL93Kdy1I @ 00:03:39] |
 | Accepting an offer quoted at an inflated assumed royalty rate | '$10,000/acre assuming 25%' is really about $5,000 at 12.5% | Ask the buyer which royalty rate the offer is based on | [Matt Sands — iVFjOPF8JW0 @ 00:14:51] |
-| Underwriting front-loaded wells as if cash flow stays flat | Year 1 near $600,000 falls to about $20,000 by Year 10 | Model the decline; most revenue arrives in years one through five | Steven Hatcher \| [Minerals Guy — WZxmCcTgeWk @ 00:02:58]; [Venergy Momentum Oil & Gas — 175xk8ZQHpI @ 00:03:56] |
+| Underwriting front-loaded wells as if cash flow stays flat | Year 1 near $600,000 falls to about $20,000 by Year 10 | Model the decline; most revenue arrives in years one through five | [Steven Hatcher \| Minerals Guy — WZxmCcTgeWk @ 00:02:58]; [Venergy Momentum Oil & Gas — 175xk8ZQHpI @ 00:03:56] |
 | Holding an override that dies when the lease is released | Uneconomic wells trigger release, which kills both the royalty and the ORRI | Verify lease status and producing wells on the state commission site | [Blue Mesa Minerals — PR8LyKmo8S4 @ 00:00:37]; [Matt Sands — pjmqehPUgL8 @ 00:23:49] |
 | Override shrunk by proportionate reduction or washout language | A 1/8 override on a 1/2 lease becomes 1/16 after reduction | Insist on '1/8 of 8/8' wording plus protective assignment language | [Matt Sands — pjmqehPUgL8 @ 00:18:45] |
 | Losing payments after an operator change or a title dispute | Funds sit in suspense while a new operator re-examines title | Keep your own documents and contact owner relations about suspense funds | [Matt Sands — qru8bh4mMms @ 00:23:29]; [Matt Sands — pjmqehPUgL8 @ 00:24:59] |

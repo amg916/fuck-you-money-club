@@ -26,7 +26,7 @@
     "low": 86,
     "high": 92
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Nick Saraev Unfiltered — J6tKdJPDJiw @ 00:00:13]. [Practitioner — 1mZ0bWq9y-M @ 00:01:59] [Practitioner — I1NSFLOBQvc @ 00:05:53] [Practitioner — RmYTguzXrVM @ 00:05:49]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Brendan Jowett — Ky2Z6kGp1Vk @ 00:07:54]. [Bo Sar — pba8FIkOilY @ 00:18:50] [Chris Koerner on The Koerner Office Podcast — bAzg8BugEVY @ 00:10:20] [Nick Saraev — RmYTguzXrVM @ 00:05:49]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $100,000–$1,000,000 USD/yr (gross $100,000–$1,000,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 20–40% (20–40% on retained revenue).",

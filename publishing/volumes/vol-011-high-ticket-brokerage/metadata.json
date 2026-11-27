@@ -60,7 +60,7 @@
   "title": "HIGH-TICKET BROKERAGE",
   "subtitle": "Commission-only closer seats, Main Street and double Lehman fee ladders, state-by-state M&A broker exemptions, license-state maps, genuine NCNDAs, 60/40 yacht splits and scrubbed jet specs, sub-60-word off-market outreach, SDE and EBITDA multiples, specialist-lane pricing, and seller notes with offset rights that protect closing certainty",
   "chapter_count": 12,
-  "total_word_count": 74456,
+  "total_word_count": 74462,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,13 +76,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:54Z",
+  "updated_at": "2026-11-27T02:24:29Z",
   "provenance_verification": {
     "volume_id": "vol-011-high-ticket-brokerage",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "45b90abf69d5c5b02e71eab555fd590438a9a2a5a850a2aad4590dc81ae9fd15",
-    "content_sha256": "78bf0881c8f39195592604caefe8e41a8665a631f26ad46e46b40854611c0634",
+    "content_sha256": "d621e58208c8426a5b9669ffc8324bd8818e5f6ca7b1002dc6d5e23410c855e8",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "8aa8ba31651474292e8e0aa30896898fe9bc2483f0fc94dbe7649176fb086c65",
+    "claim_ledger_sha256": "61da88e1fa146f265252e0cdf04e6310fb38d7c6d63d65e386b8fd9716246ee0",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -117,7 +117,14 @@
             "video_id": "t49Ab42PNxE",
             "cited_sec": 43,
             "ceil_bound": 442,
-            "lexical_overlap": 5
+            "lexical_overlap": 5,
+            "supported_tokens": [
+              "first",
+              "need",
+              "someone",
+              "talk",
+              "usually"
+            ]
           }
         ]
       },
@@ -131,7 +138,17 @@
             "video_id": "Wb6IlK5noKw",
             "cited_sec": 313,
             "ceil_bound": 620,
-            "lexical_overlap": 8
+            "lexical_overlap": 8,
+            "supported_tokens": [
+              "millionair",
+              "millionaire",
+              "millionaires",
+              "sal",
+              "sales",
+              "start",
+              "starte",
+              "started"
+            ]
           }
         ]
       },
@@ -145,7 +162,17 @@
             "video_id": "aFs-x6HJabU",
             "cited_sec": 358,
             "ceil_bound": 674,
-            "lexical_overlap": 9
+            "lexical_overlap": 9,
+            "supported_tokens": [
+              "000",
+              "20k",
+              "affiliat",
+              "affiliate",
+              "affiliates",
+              "less",
+              "make",
+              "money"
+            ]
           }
         ]
       },
@@ -159,7 +186,17 @@
             "video_id": "RHobLxb_gLQ",
             "cited_sec": 752,
             "ceil_bound": 1455,
-            "lexical_overlap": 13
+            "lexical_overlap": 13,
+            "supported_tokens": [
+              "correctly",
+              "everyth",
+              "everythe",
+              "everything",
+              "get",
+              "no",
+              "objection",
+              "objectione"
+            ]
           }
         ]
       },
@@ -173,7 +210,17 @@
             "video_id": "4HgyBCSnkLE",
             "cited_sec": 780,
             "ceil_bound": 1659,
-            "lexical_overlap": 13
+            "lexical_overlap": 13,
+            "supported_tokens": [
+              "book",
+              "cash",
+              "collect",
+              "collecte",
+              "collected",
+              "deal",
+              "deale",
+              "deals"
+            ]
           }
         ]
       }

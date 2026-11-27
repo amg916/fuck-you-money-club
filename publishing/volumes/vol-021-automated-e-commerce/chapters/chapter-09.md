@@ -112,7 +112,7 @@ Most of the remaining losses are self-inflicted communication and setup failures
 
 | Failure Mode | Firsthand Damage | Fix Taught | Expert Source |
 | --- | --- | --- | --- |
-| Scaling a product without checking real quality | Plastic Oxford shoes scaled to 50K monthly triggered a wave of chargebacks | Read YouTube and Amazon reviews, then demand supplier photo and video | Anatoliy Labinskiy \| [E-com business encyclopedia — XED26wvEepA @ 00:03:53] |
+| Scaling a product without checking real quality | Plastic Oxford shoes scaled to 50K monthly triggered a wave of chargebacks | Read YouTube and Amazon reviews, then demand supplier photo and video | [Anatoliy Labinskiy \| E-com business encyclopedia — XED26wvEepA @ 00:03:53] |
 | Shipping cheap orders without any tracking | eBay forced refunds on non-delivery claims with no proof of receipt | Pay for tracked shipping even at greater cost to block dishonest claims | [Dean Alma — GYROU1C9Mks @ 00:00:38] |
 | Pricing as if refund-and-keep cost zero | A $40 order swings roughly $70 against the seller after refund | Build expected return cost per order into product math from day one | [Dropshipping Deep Dive — 1L4TNDjsICQ @ 00:06:23] |
 | Missing the CJ damage dispute window | Three-day ordinary and seven-day electronics windows leave full cost on seller | Collect item, packaging, and label photos in the very first reply | [Dropshipping Deep Dive — 1L4TNDjsICQ @ 00:13:42] |

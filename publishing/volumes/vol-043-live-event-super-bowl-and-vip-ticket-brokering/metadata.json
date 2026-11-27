@@ -61,7 +61,7 @@
   "title": "LIVE-EVENT, SUPER BOWL & VIP TICKET BROKERING",
   "subtitle": "Allotment Sourcing, 48-to-72-Hour Resale Timing, PSL Fee Math, Paddock Club and Suite Hospitality, Ticketmaster and AXS Transfer Custody, BOTS Act Limits and the 25% Margin Flipping Playbook",
   "chapter_count": 12,
-  "total_word_count": 75400,
+  "total_word_count": 75366,
   "expert_youtube_link_count": 212,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:57Z",
+  "updated_at": "2026-11-27T02:24:34Z",
   "provenance_verification": {
     "volume_id": "vol-043-live-event-super-bowl-and-vip-ticket-brokering",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "1553f44254fbd7ee7dd7fc4cf1ecf89cd0d5d81e33f72c433258a9826093d008",
-    "content_sha256": "091c8c5654cc5c0165af6aad1c89df40a1d78a4c10658bf8c1d2ef286d40ef9d",
+    "content_sha256": "37646cb4a46244bba1b0edb2681f7aa6de655d3c41bd195637b8ffe5ce45a26a",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "63eb34e6d7ff0ec3d2338c35bbd6ebc27a7c2ab903fabf9021d4951314fbdbdc",
+    "claim_ledger_sha256": "77548d8396690618bf3cc07e9f6493db5b39c68644d542e0a319a0e20820e16d",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "RGn3Hcnvklg",
             "cited_sec": 131,
             "ceil_bound": 289,
-            "lexical_overlap": 21
+            "lexical_overlap": 21,
+            "supported_tokens": [
+              "average",
+              "buyer",
+              "buyere",
+              "buyers",
+              "commission",
+              "company",
+              "gets",
+              "pay"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "RGn3Hcnvklg",
             "cited_sec": 183,
             "ceil_bound": 289,
-            "lexical_overlap": 19
+            "lexical_overlap": 19,
+            "supported_tokens": [
+              "ability",
+              "folk",
+              "folke",
+              "folks",
+              "forensic",
+              "globally",
+              "happen",
+              "here"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "9L6opSvFpSA",
             "cited_sec": 54,
             "ceil_bound": 135,
-            "lexical_overlap": 17
+            "lexical_overlap": 17,
+            "supported_tokens": [
+              "capacity",
+              "ends",
+              "expect",
+              "given",
+              "high",
+              "limit",
+              "limite",
+              "limited"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "-GwKaOFdk_M",
             "cited_sec": 84,
             "ceil_bound": 140,
-            "lexical_overlap": 11
+            "lexical_overlap": 11,
+            "supported_tokens": [
+              "before",
+              "buy",
+              "event",
+              "hour",
+              "houre",
+              "hours",
+              "spot",
+              "sweet"
+            ]
           }
         ]
       },
@@ -174,7 +214,17 @@
             "video_id": "8OkQ2Oq5Lbc",
             "cited_sec": 48,
             "ceil_bound": 259,
-            "lexical_overlap": 33
+            "lexical_overlap": 33,
+            "supported_tokens": [
+              "200",
+              "500",
+              "area",
+              "areae",
+              "areas",
+              "bowl",
+              "corner",
+              "cornere"
+            ]
           }
         ]
       }

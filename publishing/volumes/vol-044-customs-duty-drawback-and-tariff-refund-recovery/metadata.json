@@ -61,7 +61,7 @@
   "title": "CUSTOMS DUTY DRAWBACK, TARIFF REFUND & ANTITRUST CLAIM RECOVERY",
   "subtitle": "Claim the 99% drawback refund most importers leave unclaimed, file clean CAPE declarations for IEEPA refunds, protest inside 180 days, size bonds at 10% of duties, and file for antitrust settlement money that only 4% of eligible consumers claim",
   "chapter_count": 12,
-  "total_word_count": 73226,
+  "total_word_count": 73239,
   "expert_youtube_link_count": 210,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:57Z",
+  "updated_at": "2026-11-27T02:24:34Z",
   "provenance_verification": {
     "volume_id": "vol-044-customs-duty-drawback-and-tariff-refund-recovery",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "a508cbeba4cd0f15bbd2b9810e1a8c76bdcfaa0bab3613e7c9692aaedaa400d4",
-    "content_sha256": "cabf74c13157edef91aa9cddf7a6a011ff98bfa8b1cc032649444521aea84b51",
+    "content_sha256": "63f4fe95db12e482af3f73f7147fe9d1836855f3cde4a33f80b457f178118486",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "2ad26f79ec386548bc89ad4959405e87c8b193d0771e686122996083ae2bc613",
+    "claim_ledger_sha256": "687e622a331d8f15973a5953dc23b0f3a0e3aece317652b6be3374c42dee67a2",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "eBt-U9nEjH0",
             "cited_sec": 57,
             "ceil_bound": 135,
-            "lexical_overlap": 22
+            "lexical_overlap": 22,
+            "supported_tokens": [
+              "applicable",
+              "deadlin",
+              "deadline",
+              "deadlines",
+              "good",
+              "goode",
+              "goods",
+              "key"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "6bp1bi4-zH4",
             "cited_sec": 186,
             "ceil_bound": 285,
-            "lexical_overlap": 19
+            "lexical_overlap": 19,
+            "supported_tokens": [
+              "accelerat",
+              "accelerate",
+              "accelerated",
+              "actually",
+              "claim",
+              "custom",
+              "custome",
+              "customs"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "6bp1bi4-zH4",
             "cited_sec": 186,
             "ceil_bound": 285,
-            "lexical_overlap": 24
+            "lexical_overlap": 24,
+            "supported_tokens": [
+              "accelerat",
+              "accelerate",
+              "accelerated",
+              "actually",
+              "after",
+              "bond",
+              "bonde",
+              "bonds"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "Pso0Iq3i3Xk",
             "cited_sec": 307,
             "ceil_bound": 414,
-            "lexical_overlap": 14
+            "lexical_overlap": 14,
+            "supported_tokens": [
+              "claim",
+              "execution",
+              "get",
+              "idea",
+              "meticulou",
+              "meticuloue",
+              "meticulous",
+              "mistake"
+            ]
           }
         ]
       },
@@ -174,7 +214,15 @@
             "video_id": "Pso0Iq3i3Xk",
             "cited_sec": 307,
             "ceil_bound": 414,
-            "lexical_overlap": 6
+            "lexical_overlap": 6,
+            "supported_tokens": [
+              "especially",
+              "first",
+              "not",
+              "own",
+              "time",
+              "try"
+            ]
           }
         ]
       }

@@ -61,7 +61,7 @@
   "title": "CELL-TOWER, DIGITAL-BILLBOARD & IOS LEASE ARBITRAGE",
   "subtitle": "Sell the rent stream at 16 to 19 times or strike the ROFR and make buyers bid, buy the billboard permit instead of the steel and underwrite at 85% fill, and lease gravel yards, truck stalls and substation-adjacent acres on day-one yield",
   "chapter_count": 12,
-  "total_word_count": 74150,
+  "total_word_count": 74148,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:57Z",
+  "updated_at": "2026-11-27T02:24:34Z",
   "provenance_verification": {
     "volume_id": "vol-042-cell-tower-billboard-and-ios-lease-arbitrage",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "12a2bd74106fd075d737a4e9a832d46d97d6e07439c9ffe346ee5d33c27d5968",
-    "content_sha256": "a3b99db146b2f674ccc80efca0f4decedd25ba77bc9186edf4d7723beb0c20d8",
+    "content_sha256": "5574626ba9c08cacdab9b0a7e96fc76b416e980667116cdeb120037540a2a4f2",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "8410be8b78e23a7452403906bd215f6df248b77fe1738b3b43bdd4f786caf07b",
+    "claim_ledger_sha256": "5d2c10c7a3fdfee499d276a3ca98403d45a782ba5bb944eeaebb4203b23f535a",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "kPzYR4RlrCM",
             "cited_sec": 202,
             "ceil_bound": 252,
-            "lexical_overlap": 22
+            "lexical_overlap": 22,
+            "supported_tokens": [
+              "become",
+              "buyout",
+              "circl",
+              "circle",
+              "circling",
+              "don",
+              "especially",
+              "hold"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "pE5ehBu0C4s",
             "cited_sec": 111,
             "ceil_bound": 312,
-            "lexical_overlap": 22
+            "lexical_overlap": 22,
+            "supported_tokens": [
+              "assign",
+              "assigne",
+              "assigning",
+              "build",
+              "builde",
+              "building",
+              "change",
+              "does"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "pSGbaA0AbTo",
             "cited_sec": 127,
             "ceil_bound": 480,
-            "lexical_overlap": 19
+            "lexical_overlap": 19,
+            "supported_tokens": [
+              "000",
+              "315",
+              "annual",
+              "cell",
+              "first",
+              "get",
+              "half",
+              "language"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "MtWLazzJb9Y",
             "cited_sec": 129,
             "ceil_bound": 453,
-            "lexical_overlap": 17
+            "lexical_overlap": 17,
+            "supported_tokens": [
+              "aggregator",
+              "annual",
+              "buyout",
+              "buyoute",
+              "buyouts",
+              "cluster",
+              "commonly",
+              "multiple"
+            ]
           }
         ]
       },
@@ -174,7 +214,17 @@
             "video_id": "vM7__l_6wgE",
             "cited_sec": 46,
             "ceil_bound": 130,
-            "lexical_overlap": 16
+            "lexical_overlap": 16,
+            "supported_tokens": [
+              "alway",
+              "alwaye",
+              "always",
+              "call",
+              "dollar",
+              "dollare",
+              "dollars",
+              "exchange"
+            ]
           }
         ]
       }

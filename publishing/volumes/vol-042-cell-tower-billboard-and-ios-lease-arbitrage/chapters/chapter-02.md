@@ -14,7 +14,7 @@ Seven practitioner channels, led by Tower Genius, converge on one point: the fin
 | --- | --- | --- | --- |
 | ROFR Bid Participation | 3 of 6 solicited buyers bid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tower Genius — 5MqJqF4hVEQ @ 00:01:28] |
 | ROFR Removal Premium | Over $200,000 on top of the best offer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tower Genius — H0Q5FZ_5RWA @ 00:04:14] |
-| AT&T vs US Cellular Buyout Multiple | 24-25x for AT&T versus about 5x for US Cellular | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | James Furlo \| [Furlo Capital — bk4EnTlbPdA @ 00:11:22] |
+| AT&T vs US Cellular Buyout Multiple | 24-25x for AT&T versus about 5x for US Cellular | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [James Furlo \| Furlo Capital — bk4EnTlbPdA @ 00:11:22] |
 | Expert-Negotiated Buyout Lift | Additional 35 percent on a seven-figure offer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tower Genius — SLOz0FJW1ew @ 00:01:57] |
 
 ## 1. The Practitioner Consensus: ROFR, Perpetual Easements and Who Controls the Dirt
@@ -50,9 +50,9 @@ On the lease side, the numbers practitioners quote set the floor for any negotia
 | Mechanic Or Lever | Exact Number Or Term Reported | How Operators Use It | Expert Source |
 | --- | --- | --- | --- |
 | ROFR match window after a bona fide LOI | Tenant gets 30, 45 or 60 days to match or beat by a dollar | Build the match window into every buyout closing timeline | [Tower Genius — H0Q5FZ_5RWA @ 00:01:10] |
-| Easement buyer pricing discount on the rental stream | Roughly 12 to 15 percent discount, underwriting about a 12 percent return | Compare that cost of capital against raising equity from investors | James Furlo \| [Furlo Capital — bk4EnTlbPdA @ 00:04:57] |
-| Tenant-specific buyout multiple during carrier consolidation | AT&T drew 24 to 25 times while US Cellular drew about five times | Expect buyers to shun leases tied to tenants facing consolidation | James Furlo \| [Furlo Capital — bk4EnTlbPdA @ 00:11:22] |
-| Hidden clawback buried inside the letter of intent | Some buyers withhold the first four months of rent from the payout | Normalize every written LOI to net cash before comparing offers | James Furlo \| [Furlo Capital — bk4EnTlbPdA @ 00:16:55] |
+| Easement buyer pricing discount on the rental stream | Roughly 12 to 15 percent discount, underwriting about a 12 percent return | Compare that cost of capital against raising equity from investors | [James Furlo \| Furlo Capital — bk4EnTlbPdA @ 00:04:57] |
+| Tenant-specific buyout multiple during carrier consolidation | AT&T drew 24 to 25 times while US Cellular drew about five times | Expect buyers to shun leases tied to tenants facing consolidation | [James Furlo \| Furlo Capital — bk4EnTlbPdA @ 00:11:22] |
+| Hidden clawback buried inside the letter of intent | Some buyers withhold the first four months of rent from the payout | Normalize every written LOI to net cash before comparing offers | [James Furlo \| Furlo Capital — bk4EnTlbPdA @ 00:16:55] |
 | Flat per-tenant revenue share versus a true percentage | $400 equals 20 percent of $2,000 rent but 10 percent of $4,000 | Demand percentage revenue share with annual reconciliation rights | [Vertical Consultants — eJhWsOIzk6A @ 00:01:05] |
 | Annual rent escalator currently pushed by tower companies | 0.99 percent annual offered versus the 3 percent landlord ask | Run inflation math across the full lease term before signing | [Tower Genius — RMRSHif8WD0 @ 00:02:48] |
 | Small cell substitution risk for mature urban rooftops | Five to ten small cells at $270 a year each versus a $6,000 macro | Consider offloading that rooftop risk to the lease buyout industry | [Tower Genius — mfnmRoHN1Uo @ 00:06:17] |
@@ -94,9 +94,9 @@ Even among sellers, practitioners split on which buyout structure to take and ho
 | --- | --- | --- | --- |
 | Sell the rent stream or keep holding it | Hold: once sold there is no other income and heirs eat a discount when the house sells | Sell: in small-cell saturated urban rooftop markets, offload obsolescence risk to buyout buyers | [Tower Genius — weiPEHNdlU0 @ 00:02:07]; [Tower Genius — mfnmRoHN1Uo @ 00:06:17] |
 | Right of first refusal in a new ground lease | Strike it outright because six offer requests drew bids on only three | Accept it when competing nearby parcels kill leverage and play the site long term | [Tower Genius — 5MqJqF4hVEQ @ 00:01:28]; [Tower Genius — H0Q5FZ_5RWA @ 00:02:32] |
-| Right of first refusal around a sold easement | Landlord swaps the carrier ROFR for hybrid language Verizon and later counterparties accepted | Seller asks the easement buyer for a first right of refusal to buy it back | [Tower Genius — H0Q5FZ_5RWA @ 00:03:22]; James Furlo \| [Furlo Capital — bk4EnTlbPdA @ 00:06:59] |
+| Right of first refusal around a sold easement | Landlord swaps the carrier ROFR for hybrid language Verizon and later counterparties accepted | Seller asks the easement buyer for a first right of refusal to buy it back | [Tower Genius — H0Q5FZ_5RWA @ 00:03:22]; [James Furlo \| Furlo Capital — bk4EnTlbPdA @ 00:06:59] |
 | Buyout structure offered to the landowner | Master lease keeps property rights intact with a simpler deal but a lower payout | Perpetual easement of often 99 years pays more upfront and can feed a 1031 exchange | [SiteBid Infrastructure — EsfznycDU6I @ 00:00:44]; [SiteBid Infrastructure — EsfznycDU6I @ 00:01:15] |
-| Easement length requested by different buyers | A 50 or 55 year easement leaves more runway when the building is resold later | A 99 year easement roughly doubles the term and is worth a little more | James Furlo \| [Furlo Capital — bk4EnTlbPdA @ 00:12:42] |
+| Easement length requested by different buyers | A 50 or 55 year easement leaves more runway when the building is resold later | A 99 year easement roughly doubles the term and is worth a little more | [James Furlo \| Furlo Capital — bk4EnTlbPdA @ 00:12:42] |
 | Revenue share on additional tower tenants | Flat $200 to $400 per added tenant that inflation and rising tower rents erode | Percentage of tower company receipts with a defined bucket and yearly reconciliation of the books | [Vertical Consultants — eJhWsOIzk6A @ 00:00:34]; [Vertical Consultants — eJhWsOIzk6A @ 00:01:23] |
 | Rooftop lease renewal length before a future sale | A 30 to 50 year renewal locks future buyers out of any renegotiation | A shorter term plus defined square footage preserves leverage to ding carriers for upgrades | [Tower Genius — WlOtjvRO-jU @ 00:02:09]; [Tower Genius — WlOtjvRO-jU @ 00:01:06] |
 
@@ -115,7 +115,7 @@ Control is the slow-burn loss. Self Storage Income runs three or four towers, on
 | Previously sold easement missed at closing | Florida owner paid $5,000 to an attorney-owned title company that missed the easement | Run the title search and confirm the landlord still receives rent before buying | [Tower Genius — Z2FKmFdZgvA @ 00:01:24] |
 | Lease optimization letter with a termination threat | Parents took a $500 to $1,000 cut and signed a 90-year extension | Sites usually move for eminent domain, not over a $500 rent reduction | [Tower Genius — Z2FKmFdZgvA @ 00:08:36]; [Tower Genius — RMRSHif8WD0 @ 00:07:09] |
 | Botched tax language in a rental stream sale | A church pastor called in tears, stuck with a liability the church could not exit | It is not just the price, it is the terms of the easement | [Tower Genius — SLOz0FJW1ew @ 00:00:40] |
-| Four-month rent clawback buried in the letter of intent | Headline number looked higher on paper but was actually a lower offer | Demand written letters of intent and sample easement documents before trusting calls | James Furlo \| [Furlo Capital — bk4EnTlbPdA @ 00:16:55]; James Furlo \| [Furlo Capital — bk4EnTlbPdA @ 00:18:34] |
+| Four-month rent clawback buried in the letter of intent | Headline number looked higher on paper but was actually a lower offer | Demand written letters of intent and sample easement documents before trusting calls | [James Furlo \| Furlo Capital — bk4EnTlbPdA @ 00:16:55]; [James Furlo \| Furlo Capital — bk4EnTlbPdA @ 00:18:34] |
 | Dish rooftop tenants decommissioning their equipment | Landlords get offered money to let abandoned Dish equipment stay on the roof | Refuse the money, force removal and restoration to the original condition | [Tower Genius — RMRSHif8WD0 @ 00:01:21] |
 | Sub-inflation rent escalators on new leases | Tower companies now offering 0.99% annual escalators far below CPI | Ask for 3% but expect it only when the site gives real leverage | [Tower Genius — RMRSHif8WD0 @ 00:02:48]; [Tower Genius — RMRSHif8WD0 @ 00:03:26] |
 | Unspecified rooftop lease premises on an old site | T-Mobile west coast rooftop ran about 20 years with no written dimensions | Define square footage so added antennas and RRUs can be billed later | [Tower Genius — WlOtjvRO-jU @ 00:01:23] |
@@ -134,12 +134,12 @@ Control is the slow-burn loss. Self Storage Income runs three or four towers, on
 
 ## Action Checklist
 
-- [ ] Strike the right of first refusal in a new lease or amendment, or swap in hybrid language carriers have accepted, so buyout buyers will compete later (Tower Genius, H0Q5FZ_5RWA @ 00:03:22). [Tower Genius — H0Q5FZ_5RWA @ 00:04:14]
-- [ ] On a rooftop renewal, define the leased square footage in writing and avoid 30 to 50 year terms that remove a future owner's renegotiation leverage (Tower Genius, WlOtjvRO-jU @ 00:01:06). [Tower Genius — WlOtjvRO-jU @ 00:01:23]
-- [ ] Structure revenue share as a percentage of tower company receipts with a broad bucket and a yearly reconciliation right instead of a flat per-tenant fee (Vertical Consultants, eJhWsOIzk6A @ 00:01:23). [Vertical Consultants — eJhWsOIzk6A @ 00:01:05]
-- [ ] Before signing the option agreement, check market rate and escalations, who pays utilities and taxes, and whether the carrier gets unlimited expansion rights (Nexus Towers, xSsNtRvjHBg @ 00:01:56). [Nexus Towers — xSsNtRvjHBg @ 00:02:26]
-- [ ] Shop a buyout to several buyers, narrow from five to two, and push back on price because many buyers will reopen underwriting when asked (James Furlo | Furlo Capital, bk4EnTlbPdA @ 00:18:08). [Tower Genius — Z2FKmFdZgvA @ 00:02:56]
-- [ ] In a perpetual easement sale, negotiate the financial terms, lease conditions and any reversion clauses carefully before signing (SiteBid Infrastructure, EsfznycDU6I @ 00:02:00). [SiteBid Infrastructure — EsfznycDU6I @ 00:01:15]
+- [ ] Strike the right of first refusal in a new lease or amendment, or swap in hybrid language carriers have accepted, so buyout buyers will compete later [Tower Genius — H0Q5FZ_5RWA @ 00:03:22].
+- [ ] On a rooftop renewal, define the leased square footage in writing and avoid 30 to 50 year terms that remove a future owner's renegotiation leverage [Tower Genius — WlOtjvRO-jU @ 00:01:06].
+- [ ] Structure revenue share as a percentage of tower company receipts with a broad bucket and a yearly reconciliation right instead of a flat per-tenant fee [Vertical Consultants — eJhWsOIzk6A @ 00:01:23].
+- [ ] Before signing the option agreement, check market rate and escalations, who pays utilities and taxes, and whether the carrier gets unlimited expansion rights [Nexus Towers — xSsNtRvjHBg @ 00:01:56].
+- [ ] Shop a buyout to several buyers, narrow from five to two, and push back on price because many buyers will reopen underwriting when asked [James Furlo | Furlo Capital — bk4EnTlbPdA @ 00:18:08].
+- [ ] In a perpetual easement sale, negotiate the financial terms, lease conditions and any reversion clauses carefully before signing [SiteBid Infrastructure — EsfznycDU6I @ 00:02:00].
 
 ## Statutory & Primary Authorities
 

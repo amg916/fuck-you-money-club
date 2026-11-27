@@ -4517,7 +4517,7 @@ BT /F1 9 Tf 1 0 0 1 186.00 441.57 Tm (25% ownership) Tj ET
 q 0 0 0 RG 306.00 436.57 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 312.00 441.57 Tm (federal) Tj ET
 q 0 0 0 RG 432.00 436.57 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 441.57 Tm (00:02:38] [and ALC) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 441.57 Tm (00:02:38] and [ALC) Tj ET
 q 0 0 0 RG 54.00 420.57 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 425.57 Tm () Tj ET
 q 0 0 0 RG 180.00 420.57 126.00 16.00 re S Q
@@ -4581,7 +4581,7 @@ BT /F1 9 Tf 1 0 0 1 186.00 313.57 Tm (broker-dealer chaperone) Tj ET
 q 0 0 0 RG 306.00 308.57 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 312.00 313.57 Tm (not go through a US) Tj ET
 q 0 0 0 RG 432.00 308.57 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 313.57 Tm ([and Mayer Brown -) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 313.57 Tm (and [Mayer Brown -) Tj ET
 q 0 0 0 RG 54.00 292.57 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 297.57 Tm () Tj ET
 q 0 0 0 RG 180.00 292.57 126.00 16.00 re S Q
@@ -4645,7 +4645,7 @@ BT /F1 9 Tf 1 0 0 1 186.00 185.57 Tm () Tj ET
 q 0 0 0 RG 306.00 180.57 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 312.00 185.57 Tm () Tj ET
 q 0 0 0 RG 432.00 180.57 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 185.57 Tm ([and International Business) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 185.57 Tm (and [International Business) Tj ET
 q 0 0 0 RG 54.00 164.57 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 169.57 Tm () Tj ET
 q 0 0 0 RG 180.00 164.57 126.00 16.00 re S Q
@@ -4677,7 +4677,7 @@ BT /F1 9 Tf 1 0 0 1 186.00 121.57 Tm (outright from the) Tj ET
 q 0 0 0 RG 306.00 116.57 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 312.00 121.57 Tm (only activity-specific) Tj ET
 q 0 0 0 RG 432.00 116.57 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 121.57 Tm (@ 00:02:37] [and Basic) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 121.57 Tm (@ 00:02:37] and [Basic) Tj ET
 q 0 0 0 RG 54.00 100.57 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 105.57 Tm () Tj ET
 q 0 0 0 RG 180.00 100.57 126.00 16.00 re S Q
@@ -4728,7 +4728,7 @@ BT /F1 9 Tf 1 0 0 1 186.00 700.00 Tm (overtrading incentive) Tj ET
 q 0 0 0 RG 306.00 695.00 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 312.00 700.00 Tm (portfolio) Tj ET
 q 0 0 0 RG 432.00 695.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 700.00 Tm ([and Series 7 Whisperer -) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 700.00 Tm (and [Series 7 Whisperer -) Tj ET
 q 0 0 0 RG 54.00 679.00 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 684.00 Tm () Tj ET
 q 0 0 0 RG 180.00 679.00 126.00 16.00 re S Q
@@ -10103,7 +10103,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 377 0 R >>
 endobj
 377 0 obj
-<< /Length 7652 >>
+<< /Length 7350 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -10142,48 +10142,41 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Med [RPROcS6hZSE @ 00:09:41]. The panel 
 BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (and that an option holds only 48 hours unless a contract and deposit follow. Alex Bengoechea warns the) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (aircraft market is unregulated, says the LOI is non-binding while the APA binds, keeps a lawyer on retainer,) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (and always uses escrow [p6XXGAWrnB8 @ 00:21:23]. Every one of these failures traces back to a missing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (document, a missing deposit or a missing screening check. [Practitioner - RPROcS6hZSE @ 00:31:01]) Tj ET
-BT /F0 10 Tf 1 0 0 1 54.00 160.90 Tm (Firsthand failures and the economics check each one demands) Tj ET
-q 0 0 0 RG 54.00 134.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 139.40 Tm (Failure Mode) Tj ET
-q 0 0 0 RG 180.00 134.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 139.40 Tm (What Happened Firsthand) Tj ET
-q 0 0 0 RG 306.00 134.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 139.40 Tm (Economics Check) Tj ET
-q 0 0 0 RG 432.00 134.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 139.40 Tm (Expert Source) Tj ET
-q 0 0 0 RG 54.00 118.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 123.40 Tm (Seasonal income collapse) Tj ET
-q 0 0 0 RG 180.00 118.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 123.40 Tm (Worked every day from May) Tj ET
-q 0 0 0 RG 306.00 118.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 123.40 Tm (Build residual income) Tj ET
-q 0 0 0 RG 432.00 118.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 123.40 Tm ([Gerry Mendria -) Tj ET
-q 0 0 0 RG 54.00 102.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 107.40 Tm () Tj ET
-q 0 0 0 RG 180.00 102.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 107.40 Tm (through Labor Day, then) Tj ET
-q 0 0 0 RG 306.00 102.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 107.40 Tm (outside peak season; the) Tj ET
-q 0 0 0 RG 432.00 102.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 107.40 Tm (5hRyQr7CMkA @ 00:02:44]) Tj ET
-q 0 0 0 RG 54.00 86.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 91.40 Tm () Tj ET
-q 0 0 0 RG 180.00 86.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 91.40 Tm (winter went dead with no) Tj ET
-q 0 0 0 RG 306.00 86.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 91.40 Tm (broker pivoted to an online) Tj ET
-q 0 0 0 RG 432.00 86.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 91.40 Tm () Tj ET
-q 0 0 0 RG 54.00 70.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 75.40 Tm () Tj ET
-q 0 0 0 RG 180.00 70.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 75.40 Tm (income) Tj ET
-q 0 0 0 RG 306.00 70.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 75.40 Tm (business) Tj ET
-q 0 0 0 RG 432.00 70.40 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 75.40 Tm () Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (document, a missing deposit or a missing screening check. [International Yacht Brokers Association -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (RPROcS6hZSE @ 00:31:01]) Tj ET
+BT /F0 10 Tf 1 0 0 1 54.00 145.67 Tm (Firsthand failures and the economics check each one demands) Tj ET
+q 0 0 0 RG 54.00 119.17 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 60.00 124.17 Tm (Failure Mode) Tj ET
+q 0 0 0 RG 180.00 119.17 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 186.00 124.17 Tm (What Happened Firsthand) Tj ET
+q 0 0 0 RG 306.00 119.17 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 312.00 124.17 Tm (Economics Check) Tj ET
+q 0 0 0 RG 432.00 119.17 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 438.00 124.17 Tm (Expert Source) Tj ET
+q 0 0 0 RG 54.00 103.17 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 60.00 108.17 Tm (Seasonal income collapse) Tj ET
+q 0 0 0 RG 180.00 103.17 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 186.00 108.17 Tm (Worked every day from May) Tj ET
+q 0 0 0 RG 306.00 103.17 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 312.00 108.17 Tm (Build residual income) Tj ET
+q 0 0 0 RG 432.00 103.17 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 438.00 108.17 Tm ([Gerry Mendria -) Tj ET
+q 0 0 0 RG 54.00 87.17 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 60.00 92.17 Tm () Tj ET
+q 0 0 0 RG 180.00 87.17 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 186.00 92.17 Tm (through Labor Day, then) Tj ET
+q 0 0 0 RG 306.00 87.17 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 312.00 92.17 Tm (outside peak season; the) Tj ET
+q 0 0 0 RG 432.00 87.17 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 438.00 92.17 Tm (5hRyQr7CMkA @ 00:02:44]) Tj ET
+q 0 0 0 RG 54.00 71.17 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 60.00 76.17 Tm () Tj ET
+q 0 0 0 RG 180.00 71.17 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 186.00 76.17 Tm (winter went dead with no) Tj ET
+q 0 0 0 RG 306.00 71.17 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 312.00 76.17 Tm (broker pivoted to an online) Tj ET
+q 0 0 0 RG 432.00 71.17 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 438.00 76.17 Tm () Tj ET
 BT /F2 8 Tf 272.40 30 Td (Page 91 of 199) Tj ET
 endstream
 endobj
@@ -10191,209 +10184,217 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 379 0 R >>
 endobj
 379 0 obj
-<< /Length 11656 >>
+<< /Length 12031 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
 q 0 0 0 RG 54.00 711.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 716.00 Tm (Wage clawback against) Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 716.00 Tm () Tj ET
 q 0 0 0 RG 180.00 711.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 716.00 Tm (Monthly pay of 2 to 3,000) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 716.00 Tm (income) Tj ET
 q 0 0 0 RG 306.00 711.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 716.00 Tm (Clarify up front whether) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 716.00 Tm (business) Tj ET
 q 0 0 0 RG 432.00 711.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 716.00 Tm ([Yacht Broker Masterclass -) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 716.00 Tm () Tj ET
 q 0 0 0 RG 54.00 695.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 700.00 Tm (commission) Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 700.00 Tm (Wage clawback against) Tj ET
 q 0 0 0 RG 180.00 695.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 700.00 Tm (treated as an advance and) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 700.00 Tm (Monthly pay of 2 to 3,000) Tj ET
 q 0 0 0 RG 306.00 695.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 700.00 Tm (base pay is a true salary or) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 700.00 Tm (Clarify up front whether) Tj ET
 q 0 0 0 RG 432.00 695.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 700.00 Tm (_Shd1I2mefI @ 00:03:06]) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 700.00 Tm ([Yacht Broker Masterclass -) Tj ET
 q 0 0 0 RG 54.00 679.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 684.00 Tm () Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 684.00 Tm (commission) Tj ET
 q 0 0 0 RG 180.00 679.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 684.00 Tm (recovered from the first sale) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 684.00 Tm (treated as an advance and) Tj ET
 q 0 0 0 RG 306.00 679.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 684.00 Tm (a recoverable advance) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 684.00 Tm (base pay is a true salary or) Tj ET
 q 0 0 0 RG 432.00 679.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 684.00 Tm () Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 684.00 Tm (_Shd1I2mefI @ 00:03:06]) Tj ET
 q 0 0 0 RG 54.00 663.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 668.00 Tm (Post-commission) Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 668.00 Tm () Tj ET
 q 0 0 0 RG 180.00 663.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 668.00 Tm (After a top-100 yacht sale) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 668.00 Tm (recovered from the first sale) Tj ET
 q 0 0 0 RG 306.00 663.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 668.00 Tm (Treat every commission as) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 668.00 Tm (a recoverable advance) Tj ET
 q 0 0 0 RG 432.00 663.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 668.00 Tm ([Yachts For Sale -) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 668.00 Tm () Tj ET
 q 0 0 0 RG 54.00 647.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 652.00 Tm (overspending) Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 652.00 Tm (Post-commission) Tj ET
 q 0 0 0 RG 180.00 647.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 652.00 Tm (under NDA, the broker) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 652.00 Tm (After a top-100 yacht sale) Tj ET
 q 0 0 0 RG 306.00 647.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 652.00 Tm (your last, because 18-month) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 652.00 Tm (Treat every commission as) Tj ET
 q 0 0 0 RG 432.00 647.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 652.00 Tm (FpmvbD9-7yc @ 00:23:00];) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 652.00 Tm ([Yachts For Sale -) Tj ET
 q 0 0 0 RG 54.00 631.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 636.00 Tm () Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 636.00 Tm (overspending) Tj ET
 q 0 0 0 RG 180.00 631.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 636.00 Tm (overspent on a car and) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 636.00 Tm (under NDA, the broker) Tj ET
 q 0 0 0 RG 306.00 631.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 636.00 Tm (droughts with no deal) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 636.00 Tm (your last, because 18-month) Tj ET
 q 0 0 0 RG 432.00 631.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 636.00 Tm ([Wealth Pilot -) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 636.00 Tm (FpmvbD9-7yc @ 00:23:00];) Tj ET
 q 0 0 0 RG 54.00 615.00 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 620.00 Tm () Tj ET
 q 0 0 0 RG 180.00 615.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 620.00 Tm (hotels) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 620.00 Tm (overspent on a car and) Tj ET
 q 0 0 0 RG 306.00 615.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 620.00 Tm (happen) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 620.00 Tm (droughts with no deal) Tj ET
 q 0 0 0 RG 432.00 615.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 620.00 Tm (WWrDBEGo6gM @) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 620.00 Tm ([Wealth Pilot -) Tj ET
 q 0 0 0 RG 54.00 599.00 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 604.00 Tm () Tj ET
 q 0 0 0 RG 180.00 599.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 604.00 Tm () Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 604.00 Tm (hotels) Tj ET
 q 0 0 0 RG 306.00 599.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 604.00 Tm () Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 604.00 Tm (happen) Tj ET
 q 0 0 0 RG 432.00 599.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 604.00 Tm (00:02:25]) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 604.00 Tm (WWrDBEGo6gM @) Tj ET
 q 0 0 0 RG 54.00 583.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 588.00 Tm (Overpriced listing won on) Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 588.00 Tm () Tj ET
 q 0 0 0 RG 180.00 583.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 588.00 Tm (Rival promised 35, the yacht) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 588.00 Tm () Tj ET
 q 0 0 0 RG 306.00 583.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 588.00 Tm (A listing a year on market) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 588.00 Tm () Tj ET
 q 0 0 0 RG 432.00 583.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 588.00 Tm ([Yachts For Sale -) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 588.00 Tm (00:02:25]) Tj ET
 q 0 0 0 RG 54.00 567.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 572.00 Tm (promises) Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 572.00 Tm (Overpriced listing won on) Tj ET
 q 0 0 0 RG 180.00 567.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 572.00 Tm (sat two years, was cut to 27,) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 572.00 Tm (Rival promised 35, the yacht) Tj ET
 q 0 0 0 RG 306.00 567.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 572.00 Tm (and still unsold means the) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 572.00 Tm (A listing a year on market) Tj ET
 q 0 0 0 RG 432.00 567.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 572.00 Tm (FpmvbD9-7yc @ 00:25:05]) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 572.00 Tm ([Yachts For Sale -) Tj ET
 q 0 0 0 RG 54.00 551.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 556.00 Tm () Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 556.00 Tm (promises) Tj ET
 q 0 0 0 RG 180.00 551.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 556.00 Tm (and sold for less) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 556.00 Tm (sat two years, was cut to 27,) Tj ET
 q 0 0 0 RG 306.00 551.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 556.00 Tm (market is telling you) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 556.00 Tm (and still unsold means the) Tj ET
 q 0 0 0 RG 432.00 551.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 556.00 Tm () Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 556.00 Tm (FpmvbD9-7yc @ 00:25:05]) Tj ET
 q 0 0 0 RG 54.00 535.00 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 540.00 Tm () Tj ET
 q 0 0 0 RG 180.00 535.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 540.00 Tm () Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 540.00 Tm (and sold for less) Tj ET
 q 0 0 0 RG 306.00 535.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 540.00 Tm (something) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 540.00 Tm (market is telling you) Tj ET
 q 0 0 0 RG 432.00 535.00 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 438.00 540.00 Tm () Tj ET
 q 0 0 0 RG 54.00 519.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 524.00 Tm (Survey-stage deal rejection) Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 524.00 Tm () Tj ET
 q 0 0 0 RG 180.00 519.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 524.00 Tm (A $25K generator problem) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 524.00 Tm () Tj ET
 q 0 0 0 RG 306.00 519.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 524.00 Tm (Negotiate an allowance or) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 524.00 Tm (something) Tj ET
 q 0 0 0 RG 432.00 519.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 524.00 Tm ([Current Yachts -) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 524.00 Tm () Tj ET
 q 0 0 0 RG 54.00 503.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 508.00 Tm () Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 508.00 Tm (Survey-stage deal rejection) Tj ET
 q 0 0 0 RG 180.00 503.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 508.00 Tm (surfaced at survey; about 1) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 508.00 Tm (A $25K generator problem) Tj ET
 q 0 0 0 RG 306.00 503.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 508.00 Tm (escrow holdback before) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 508.00 Tm (Negotiate an allowance or) Tj ET
 q 0 0 0 RG 432.00 503.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 508.00 Tm (wqPY1eV4vuQ @ 00:54:41]) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 508.00 Tm ([Current Yachts -) Tj ET
 q 0 0 0 RG 54.00 487.00 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 492.00 Tm () Tj ET
 q 0 0 0 RG 180.00 487.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 492.00 Tm (in 10 deals reject after) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 492.00 Tm (surfaced at survey; about 1) Tj ET
 q 0 0 0 RG 306.00 487.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 492.00 Tm (letting the deal die outright) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 492.00 Tm (escrow holdback before) Tj ET
 q 0 0 0 RG 432.00 487.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 492.00 Tm () Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 492.00 Tm (wqPY1eV4vuQ @ 00:54:41]) Tj ET
 q 0 0 0 RG 54.00 471.00 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 476.00 Tm () Tj ET
 q 0 0 0 RG 180.00 471.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 476.00 Tm (survey) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 476.00 Tm (in 10 deals reject after) Tj ET
 q 0 0 0 RG 306.00 471.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 476.00 Tm () Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 476.00 Tm (letting the deal die outright) Tj ET
 q 0 0 0 RG 432.00 471.00 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 438.00 476.00 Tm () Tj ET
 q 0 0 0 RG 54.00 455.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 460.00 Tm (Out-of-state aircraft tax hit) Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 460.00 Tm () Tj ET
 q 0 0 0 RG 180.00 455.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 460.00 Tm (An owner received a) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 460.00 Tm (survey) Tj ET
 q 0 0 0 RG 306.00 455.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 460.00 Tm (Put an aviation tax adviser) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 460.00 Tm () Tj ET
 q 0 0 0 RG 432.00 455.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 460.00 Tm ([Own The Jet -) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 460.00 Tm () Tj ET
 q 0 0 0 RG 54.00 439.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 444.00 Tm () Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 444.00 Tm (Out-of-state aircraft tax hit) Tj ET
 q 0 0 0 RG 180.00 439.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 444.00 Tm ($17,000 tax bill from a state) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 444.00 Tm (An owner received a) Tj ET
 q 0 0 0 RG 306.00 439.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 444.00 Tm (on the deal team instead of) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 444.00 Tm (Put an aviation tax adviser) Tj ET
 q 0 0 0 RG 432.00 439.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 444.00 Tm (i36Xg_tsVAY @ 00:21:44]) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 444.00 Tm ([Own The Jet -) Tj ET
 q 0 0 0 RG 54.00 423.00 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 428.00 Tm () Tj ET
 q 0 0 0 RG 180.00 423.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 428.00 Tm (the owner does not live in) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 428.00 Tm ($17,000 tax bill from a state) Tj ET
 q 0 0 0 RG 306.00 423.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 428.00 Tm (a general CPA) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 428.00 Tm (on the deal team instead of) Tj ET
 q 0 0 0 RG 432.00 423.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 428.00 Tm () Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 428.00 Tm (i36Xg_tsVAY @ 00:21:44]) Tj ET
 q 0 0 0 RG 54.00 407.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 412.00 Tm (Charter operational) Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 412.00 Tm () Tj ET
 q 0 0 0 RG 180.00 407.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 412.00 Tm (A Seakeeper failed) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 412.00 Tm (the owner does not live in) Tj ET
 q 0 0 0 RG 306.00 407.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 412.00 Tm (After a grounding, the) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 412.00 Tm (a general CPA) Tj ET
 q 0 0 0 RG 432.00 407.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 412.00 Tm ([International Aircraft Broker) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 412.00 Tm () Tj ET
 q 0 0 0 RG 54.00 391.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 396.00 Tm (breakdown) Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 396.00 Tm (Charter operational) Tj ET
 q 0 0 0 RG 180.00 391.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 396.00 Tm (mid-booking; client was) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 396.00 Tm (A Seakeeper failed) Tj ET
 q 0 0 0 RG 306.00 391.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 396.00 Tm (broker committed to zero) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 396.00 Tm (After a grounding, the) Tj ET
 q 0 0 0 RG 432.00 391.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 396.00 Tm (Institute IABI -) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 396.00 Tm ([International Aircraft Broker) Tj ET
 q 0 0 0 RG 54.00 375.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 60.00 380.00 Tm () Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 380.00 Tm (breakdown) Tj ET
 q 0 0 0 RG 180.00 375.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 380.00 Tm (upgraded to another boat) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 380.00 Tm (mid-booking; client was) Tj ET
 q 0 0 0 RG 306.00 375.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 380.00 Tm (margin on the next 5) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 380.00 Tm (broker committed to zero) Tj ET
 q 0 0 0 RG 432.00 375.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 380.00 Tm (Oxw138mRpnA @) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 380.00 Tm (Institute IABI -) Tj ET
 q 0 0 0 RG 54.00 359.00 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 364.00 Tm () Tj ET
 q 0 0 0 RG 180.00 359.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 186.00 364.00 Tm (plus a Sprinter for 13) Tj ET
+BT /F1 9 Tf 1 0 0 1 186.00 364.00 Tm (upgraded to another boat) Tj ET
 q 0 0 0 RG 306.00 359.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 312.00 364.00 Tm (charters) Tj ET
+BT /F1 9 Tf 1 0 0 1 312.00 364.00 Tm (margin on the next 5) Tj ET
 q 0 0 0 RG 432.00 359.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 364.00 Tm (00:20:16]) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 340.00 Tm (Kind: OPERATOR GATE) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 324.77 Tm (Title: Four checks before you sign, list, or wire) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 309.55 Tm (Body: Every item below maps to a loss, reversal, or bottleneck a named practitioner lived through. Clear all) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 294.32 Tm (four before committing time or client money.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 279.10 Tm (Items: Confirm in writing whether any base pay is a clawback advance recovered from your first sale before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 263.87 Tm (accepting a brokerage seat [Yacht Broker Masterclass - _Shd1I2mefI @ 00:03:06].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 248.65 Tm (Refuse to win a listing on a fantasy number: ask 30 to land near 27 rather than promise 35 and watch the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 233.42 Tm (yacht sit two years [Yachts For Sale - FpmvbD9-7yc @ 00:25:05].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 218.20 Tm (Run every closing through escrow; there is a way to do it without escrow, and the practitioner does not) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 202.97 Tm (recommend it [Alex Bengoechea - p6XXGAWrnB8 @ 00:21:23].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 187.75 Tm (Assemble the aviation tax adviser, finance, escrow agent, escrow agreement and broker contract up front,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 172.52 Tm (and take a deposit or retainer on acquisitions [Own The Jet - i36Xg_tsVAY @ 00:18:24].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 150.30 Tm (Pull Quote) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 118.65 Tm ("The first offer you get on this airplane is going to be one of your best." - Own The Jet \(i36Xg_tsVAY @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 103.42 Tm (00:00:00\).) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 364.00 Tm (Oxw138mRpnA @) Tj ET
+q 0 0 0 RG 54.00 343.00 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 60.00 348.00 Tm () Tj ET
+q 0 0 0 RG 180.00 343.00 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 186.00 348.00 Tm (plus a Sprinter for 13) Tj ET
+q 0 0 0 RG 306.00 343.00 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 312.00 348.00 Tm (charters) Tj ET
+q 0 0 0 RG 432.00 343.00 126.00 16.00 re S Q
+BT /F1 9 Tf 1 0 0 1 438.00 348.00 Tm (00:20:16]) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 324.00 Tm (Kind: OPERATOR GATE) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.77 Tm (Title: Four checks before you sign, list, or wire) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.55 Tm (Body: Every item below maps to a loss, reversal, or bottleneck a named practitioner lived through. Clear all) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 278.32 Tm (four before committing time or client money.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 263.10 Tm (Items: Confirm in writing whether any base pay is a clawback advance recovered from your first sale before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.87 Tm (accepting a brokerage seat [Yacht Broker Masterclass - _Shd1I2mefI @ 00:03:06].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.65 Tm (Refuse to win a listing on a fantasy number: ask 30 to land near 27 rather than promise 35 and watch the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.42 Tm (yacht sit two years [Yachts For Sale - FpmvbD9-7yc @ 00:25:05].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 202.20 Tm (Run every closing through escrow; there is a way to do it without escrow, and the practitioner does not) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.97 Tm (recommend it [Alex Bengoechea - p6XXGAWrnB8 @ 00:21:23].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.75 Tm (Assemble the aviation tax adviser, finance, escrow agent, escrow agreement and broker contract up front,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.52 Tm (and take a deposit or retainer on acquisitions [Own The Jet - i36Xg_tsVAY @ 00:18:24].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 134.30 Tm (Pull Quote) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 102.65 Tm ("The first offer you get on this airplane is going to be one of your best." - Own The Jet \(i36Xg_tsVAY @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 87.42 Tm (00:00:00\).) Tj ET
 BT /F2 8 Tf 272.40 30 Td (Page 92 of 199) Tj ET
 endstream
 endobj
@@ -11225,7 +11226,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 437 0 R >>
 endobj
 437 0 obj
-<< /Length 9356 >>
+<< /Length 9357 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -11257,7 +11258,7 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (concession. The payment rises only $81, 
 BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (as a customary fee outside the 3% concession limit, but it has to be in the offer before the appraisal is) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (ordered [5YNeLidiqqU @ 00:11:38]. Think Real Estate reports that well over 90% of sellers still agree to pay) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (a buyer broker when asked in the offer. The average buyer's agent commission sits at 2.37%, down from) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (2.45% [wBbi84Xi1Bc @ 00:01:32]. [5YNeLidiqqU @ 00:18:14] [Practitioner - r2vbi9gCm-o @ 00:11:04]) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (2.45% [wBbi84Xi1Bc @ 00:01:32]. [5YNeLidiqqU @ 00:18:14] [Daniel Botero - r2vbi9gCm-o @ 00:11:04]) Tj ET
 BT /F0 10 Tf 1 0 0 1 54.00 267.47 Tm (Fee capture structures, exact numbers and execution details taught by the closers [5YNeLidiqqU @) Tj ET
 BT /F0 10 Tf 1 0 0 1 54.00 252.97 Tm (00:18:14]) Tj ET
 q 0 0 0 RG 54.00 226.47 126.00 16.00 re S Q
@@ -13312,7 +13313,7 @@ BT /F1 9 Tf 1 0 0 1 186.00 556.00 Tm (About 7,000 contacts,) Tj ET
 q 0 0 0 RG 306.00 551.00 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 312.00 556.00 Tm (Reports cover listings,) Tj ET
 q 0 0 0 RG 432.00 551.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 556.00 Tm (ReminderMedia | ??[STAY) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 556.00 Tm ([ReminderMedia | ??STAY) Tj ET
 q 0 0 0 RG 54.00 535.00 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 540.00 Tm (reports) Tj ET
 q 0 0 0 RG 180.00 535.00 126.00 16.00 re S Q
@@ -13512,7 +13513,7 @@ BT /F1 9 Tf 1 0 0 1 186.00 482.60 Tm (revenue share within about) Tj ET
 q 0 0 0 RG 306.00 477.60 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 312.00 482.60 Tm (on service, paperless) Tj ET
 q 0 0 0 RG 432.00 477.60 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 482.60 Tm (ReminderMedia | ??[STAY) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 482.60 Tm ([ReminderMedia | ??STAY) Tj ET
 q 0 0 0 RG 54.00 461.60 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 466.60 Tm () Tj ET
 q 0 0 0 RG 180.00 461.60 126.00 16.00 re S Q
@@ -15141,7 +15142,7 @@ BT /F1 9 Tf 1 0 0 1 186.00 548.15 Tm (everyone wants to sell) Tj ET
 q 0 0 0 RG 306.00 543.15 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 312.00 548.15 Tm (question, never a call) Tj ET
 q 0 0 0 RG 432.00 543.15 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 548.15 Tm (00:06:25] [vs Wolf of Main) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 548.15 Tm (00:06:25] vs [Wolf of Main) Tj ET
 q 0 0 0 RG 54.00 527.15 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 532.15 Tm () Tj ET
 q 0 0 0 RG 180.00 527.15 126.00 16.00 re S Q
@@ -15173,7 +15174,7 @@ BT /F1 9 Tf 1 0 0 1 186.00 484.15 Tm (email copy and reveal the) Tj ET
 q 0 0 0 RG 306.00 479.15 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 312.00 484.15 Tm (are a buyer, not a broker,) Tj ET
 q 0 0 0 RG 432.00 479.15 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 484.15 Tm (FZ98S2zrji0 @ 00:08:35]) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 484.15 Tm (FZ98S2zrji0 @ 00:08:35] vs) Tj ET
 q 0 0 0 RG 54.00 463.15 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 468.15 Tm () Tj ET
 q 0 0 0 RG 180.00 463.15 126.00 16.00 re S Q
@@ -15181,7 +15182,7 @@ BT /F1 9 Tf 1 0 0 1 186.00 468.15 Tm (buyer only after opt-in) Tj ET
 q 0 0 0 RG 306.00 463.15 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 312.00 468.15 Tm (making an unsolicited offer) Tj ET
 q 0 0 0 RG 432.00 463.15 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 468.15 Tm ([vs Paul Macaluso -) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 468.15 Tm ([Paul Macaluso -) Tj ET
 q 0 0 0 RG 54.00 447.15 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 452.15 Tm () Tj ET
 q 0 0 0 RG 180.00 447.15 126.00 16.00 re S Q
@@ -15221,7 +15222,7 @@ BT /F1 9 Tf 1 0 0 1 186.00 388.15 Tm (references the letter) Tj ET
 q 0 0 0 RG 306.00 383.15 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 312.00 388.15 Tm (creative terms live on call) Tj ET
 q 0 0 0 RG 432.00 383.15 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 388.15 Tm (00:00:00] [vs LoCasa -) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 388.15 Tm (00:00:00] vs [LoCasa -) Tj ET
 q 0 0 0 RG 54.00 367.15 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 372.15 Tm () Tj ET
 q 0 0 0 RG 180.00 367.15 126.00 16.00 re S Q
@@ -15277,7 +15278,7 @@ BT /F1 9 Tf 1 0 0 1 186.00 276.15 Tm (revenue and EBITDA) Tj ET
 q 0 0 0 RG 306.00 271.15 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 312.00 276.15 Tm (couple of weeks before) Tj ET
 q 0 0 0 RG 432.00 271.15 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 276.15 Tm (00:06:51] [vs Wolf of Main) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 276.15 Tm (00:06:51] vs [Wolf of Main) Tj ET
 q 0 0 0 RG 54.00 255.15 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 260.15 Tm () Tj ET
 q 0 0 0 RG 180.00 255.15 126.00 16.00 re S Q
@@ -15317,7 +15318,7 @@ BT /F1 9 Tf 1 0 0 1 186.00 196.15 Tm (to 12% fees) Tj ET
 q 0 0 0 RG 306.00 191.15 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 312.00 196.15 Tm (CPAs and title companies) Tj ET
 q 0 0 0 RG 432.00 191.15 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 196.15 Tm ([vs Andrew LeBaron -) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 196.15 Tm (vs [Andrew LeBaron -) Tj ET
 q 0 0 0 RG 54.00 175.15 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 180.15 Tm () Tj ET
 q 0 0 0 RG 180.00 175.15 126.00 16.00 re S Q
@@ -15349,7 +15350,7 @@ BT /F1 9 Tf 1 0 0 1 186.00 132.15 Tm (probability-weighted stages) Tj ET
 q 0 0 0 RG 306.00 127.15 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 312.00 132.15 Tm (business and renewals, side) Tj ET
 q 0 0 0 RG 432.00 127.15 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 132.15 Tm (00:04:17] [vs Close -) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 132.15 Tm (00:04:17] vs [Close -) Tj ET
 q 0 0 0 RG 54.00 111.15 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 116.15 Tm () Tj ET
 q 0 0 0 RG 180.00 111.15 126.00 16.00 re S Q
@@ -15367,7 +15368,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 591 0 R >>
 endobj
 591 0 obj
-<< /Length 7021 >>
+<< /Length 7024 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -15408,7 +15409,7 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (stalled in a stage, and the pipeline can
 BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Centimillionaire Strategies moderator puts the whole funnel in perspective. Fairbridge closes on about 1% of) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (the transactions it reviews, even while deploying billions, and rejects 100% LTV, zero-equity deals outright.) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm ([60V2lsbfZos @ 00:24:23]) Tj ET
-BT /F0 10 Tf 1 0 0 1 54.00 145.67 Tm (Practitioner-reported failure modes, what broke, and the fix applied [Practitioner - 1PRKZu79Zg4 @) Tj ET
+BT /F0 10 Tf 1 0 0 1 54.00 145.67 Tm (Practitioner-reported failure modes, what broke, and the fix applied [Frankie Finance - 1PRKZu79Zg4 @) Tj ET
 BT /F0 10 Tf 1 0 0 1 54.00 131.17 Tm (00:20:15]) Tj ET
 q 0 0 0 RG 54.00 104.67 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 109.67 Tm (Failure Mode) Tj ET
@@ -15452,7 +15453,7 @@ BT /F1 9 Tf 1 0 0 1 186.00 716.00 Tm (address got the sender) Tj ET
 q 0 0 0 RG 306.00 711.00 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 312.00 716.00 Tm (primary domain) Tj ET
 q 0 0 0 RG 432.00 711.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 716.00 Tm ([and Nick Abraham -) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 716.00 Tm (and [Nick Abraham -) Tj ET
 q 0 0 0 RG 54.00 695.00 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 700.00 Tm () Tj ET
 q 0 0 0 RG 180.00 695.00 126.00 16.00 re S Q
@@ -16509,7 +16510,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 653 0 R >>
 endobj
 653 0 obj
-<< /Length 7649 >>
+<< /Length 7671 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -16522,7 +16523,7 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (00:06:26]. Jeffcoat's filter: unused ren
 BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (and core contractors stay in, because 'you win every ad back battle that you don't have to have') Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm ([jkHzL8ya984 @ 00:05:06]. Brent Freeman of the CBB Group shows the stack on a real P&L: $924K plus) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm ($15K interest, $40K depreciation and $210K owner comp yields $1.189M of SDE [pzqh4R8Hppk @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (00:04:53]. [Practitioner - jkHzL8ya984 @ 00:03:15]) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (00:04:53]. [Seller Accountant - jkHzL8ya984 @ 00:03:15]) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (With normalized earnings locked in, the multiple grid is remarkably well mapped. Campbell runs Main Street) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (SDE at 2-3.5x off comps and industry datasets, stacking $150K net, $100K owner pay and $50K add-backs) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (into $300K of SDE that lands near $825K at about 2.75x, while nudging the multiple to 3.25x adds $150K) Tj ET
@@ -16548,7 +16549,7 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (basis that charges a 20% return on the d
 BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (notes fill the gap at 10-20% of price over 3-7 years, often amortized over 10-plus years with a 3-5 year) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (balloon [a5Z--B3Uhrg @ 00:05:13]; a note funding the buyer's down payment sits on full standby for the) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (SBA loan's life [a5Z--B3Uhrg @ 00:06:31] and can cover at most half that injection [a5Z--B3Uhrg @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (00:07:20]. [Practitioner - pzqh4R8Hppk @ 00:13:50]) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (00:07:20]. [Brent Freeman - The CBB Group - pzqh4R8Hppk @ 00:13:50]) Tj ET
 BT /F0 10 Tf 1 0 0 1 54.00 160.90 Tm (Street numbers for building earnings, setting multiples and financing the deal) Tj ET
 q 0 0 0 RG 54.00 134.40 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 139.40 Tm (Mechanic) Tj ET
@@ -16835,7 +16836,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 659 0 R >>
 endobj
 659 0 obj
-<< /Length 12121 >>
+<< /Length 12138 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -16855,8 +16856,8 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (the trailing 12 months [In6A5W0WFdY @ 00
 BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm ($8K to $4K a month retroactively, $4K times 10 months, for a $40K adjustment, and treating a one-time $10) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (to 15K website overhaul as an add-back [oJsHo5vaDus @ 00:48:11]. The split playbook: underwrite to the) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (1.5 cushion and clean books when the deal needs bank money, and save retroactive savings adjustments) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (for the buyer who can actually pay for them without a lender's sign-off. [Practitioner - pzqh4R8Hppk @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (00:13:50]) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (for the buyer who can actually pay for them without a lender's sign-off. [Brent Freeman - The CBB Group -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (pzqh4R8Hppk @ 00:13:50]) Tj ET
 BT /F0 10 Tf 1 0 0 1 54.00 434.95 Tm (Contested valuation calls: two playbooks side by side) Tj ET
 q 0 0 0 RG 54.00 408.45 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 413.45 Tm (Contested Question) Tj ET
@@ -19835,7 +19836,7 @@ BT /F1 9 Tf 1 0 0 1 186.00 625.82 Tm (Unverifiable add-backs,) Tj ET
 q 0 0 0 RG 306.00 620.82 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 312.00 625.82 Tm (Tie three years of returns to) Tj ET
 q 0 0 0 RG 432.00 620.82 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 625.82 Tm ([Charles Weatherly -) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 625.82 Tm ([CHARLES WEATHERLY -) Tj ET
 q 0 0 0 RG 54.00 604.82 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 609.82 Tm (the final price) Tj ET
 q 0 0 0 RG 180.00 604.82 126.00 16.00 re S Q
@@ -20059,7 +20060,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 795 0 R >>
 endobj
 795 0 obj
-<< /Length 8477 >>
+<< /Length 8437 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -20095,7 +20096,7 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (transition plan. Books get reconciled mo
 BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm ([55kqfOfgIZw @ 00:01:47]. M&A Synergy AI pitches a generator that turns raw financials into a CIM of) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (100-plus slides, plus a financial model and sensitivity analysis. The vendor claims 40 hours of work cut to a) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (15-minute draft and 75 percent fewer diligence hours, and positions the tool as upgrading analysts rather) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (than replacing them [h3OE0enrIxg @ 00:03:34]. [Practitioner - tPnDBaB9oPU @ 00:01:56]) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (than replacing them [h3OE0enrIxg @ 00:03:34].) Tj ET
 BT /F0 10 Tf 1 0 0 1 54.00 206.57 Tm (Street Numbers for Structuring, Protecting and Closing the Deal) Tj ET
 q 0 0 0 RG 54.00 180.07 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 185.07 Tm (Mechanic) Tj ET
@@ -20283,7 +20284,7 @@ BT /F1 9 Tf 1 0 0 1 186.00 508.00 Tm (Nine screens, three years of) Tj ET
 q 0 0 0 RG 306.00 503.00 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 312.00 508.00 Tm (Receipt every add-back,) Tj ET
 q 0 0 0 RG 432.00 503.00 126.00 16.00 re S Q
-BT /F1 9 Tf 1 0 0 1 438.00 508.00 Tm ([Charles Weatherly -) Tj ET
+BT /F1 9 Tf 1 0 0 1 438.00 508.00 Tm ([CHARLES WEATHERLY -) Tj ET
 q 0 0 0 RG 54.00 487.00 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 492.00 Tm () Tj ET
 q 0 0 0 RG 180.00 487.00 126.00 16.00 re S Q
@@ -20392,7 +20393,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 801 0 R >>
 endobj
 801 0 obj
-<< /Length 14859 >>
+<< /Length 14819 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -20401,7 +20402,7 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Synergy AI pitches a generator that turn
 BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (75%, positioned as upgrading analysts rather than replacing them [h3OE0enrIxg @ 00:03:34]. Mark Sims) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (counters that AI is garbage in, garbage out, and that without one version of the truth two people will hand a) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (buyer two different August sales figures, net versus gross [uG64e1KV1S0 @ 00:31:12]. SMB Law Group) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (adds that AI and Claude prompts can mislead clients. [Practitioner - 1PRKZu79Zg4 @ 00:11:05]) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (adds that AI and Claude prompts can mislead clients.) Tj ET
 BT /F0 10 Tf 1 0 0 1 54.00 617.65 Tm (Competing Playbooks From Presentation Through Closing) Tj ET
 q 0 0 0 RG 54.00 591.15 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 596.15 Tm (Decision Point) Tj ET
@@ -20660,7 +20661,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 803 0 R >>
 endobj
 803 0 obj
-<< /Length 7126 >>
+<< /Length 7135 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -20702,7 +20703,7 @@ BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (missing reputation between counterpartie
 BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (is the answer: one closed deal cancels the better-capitalized advantage, and references should be offered) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (rather than hidden [8mBk6b5QR5I @ 00:12:08].) Tj ET
 BT /F0 10 Tf 1 0 0 1 54.00 145.67 Tm (Deal-Killer Ledger: What Broke, What It Cost, and the Check That Catches It [XuAjQG6VmJg @ 00:00:02]) Tj ET
-BT /F0 10 Tf 1 0 0 1 54.00 131.17 Tm ([Practitioner - 8mBk6b5QR5I @ 00:42:43]) Tj ET
+BT /F0 10 Tf 1 0 0 1 54.00 131.17 Tm ([Minds Capital Podcast - 8mBk6b5QR5I @ 00:42:43]) Tj ET
 q 0 0 0 RG 54.00 104.67 126.00 16.00 re S Q
 BT /F1 9 Tf 1 0 0 1 60.00 109.67 Tm (Failure Mode) Tj ET
 q 0 0 0 RG 180.00 104.67 126.00 16.00 re S Q
@@ -22803,710 +22804,710 @@ xref
 0000694143 00000 n 
 0000708773 00000 n 
 0000708923 00000 n 
-0000716629 00000 n 
-0000716779 00000 n 
-0000728490 00000 n 
-0000728667 00000 n 
-0000728845 00000 n 
-0000729022 00000 n 
-0000729200 00000 n 
-0000729392 00000 n 
-0000734906 00000 n 
-0000735084 00000 n 
-0000735263 00000 n 
-0000735440 00000 n 
-0000735618 00000 n 
-0000735795 00000 n 
-0000735973 00000 n 
-0000736181 00000 n 
-0000741023 00000 n 
-0000741198 00000 n 
-0000741374 00000 n 
-0000741551 00000 n 
-0000741729 00000 n 
-0000741907 00000 n 
-0000742086 00000 n 
-0000742264 00000 n 
-0000742443 00000 n 
-0000742667 00000 n 
-0000747371 00000 n 
-0000747549 00000 n 
-0000747728 00000 n 
-0000747906 00000 n 
-0000748085 00000 n 
-0000748260 00000 n 
-0000748436 00000 n 
-0000748644 00000 n 
-0000753350 00000 n 
-0000753527 00000 n 
-0000753705 00000 n 
-0000753881 00000 n 
-0000754058 00000 n 
-0000754236 00000 n 
-0000754415 00000 n 
-0000754592 00000 n 
-0000754770 00000 n 
-0000754994 00000 n 
-0000759674 00000 n 
-0000759851 00000 n 
-0000760029 00000 n 
-0000760206 00000 n 
-0000760384 00000 n 
-0000760560 00000 n 
-0000760737 00000 n 
-0000760945 00000 n 
-0000764560 00000 n 
-0000764710 00000 n 
-0000769638 00000 n 
-0000769788 00000 n 
-0000775570 00000 n 
-0000775720 00000 n 
-0000789118 00000 n 
-0000789268 00000 n 
-0000798678 00000 n 
-0000798828 00000 n 
-0000806560 00000 n 
-0000806710 00000 n 
-0000812815 00000 n 
-0000812965 00000 n 
-0000828671 00000 n 
-0000828821 00000 n 
-0000835912 00000 n 
-0000836062 00000 n 
-0000851689 00000 n 
-0000851839 00000 n 
-0000856127 00000 n 
-0000856304 00000 n 
-0000856481 00000 n 
-0000856658 00000 n 
-0000856834 00000 n 
-0000857010 00000 n 
-0000857187 00000 n 
-0000857362 00000 n 
-0000857538 00000 n 
-0000857762 00000 n 
-0000863819 00000 n 
-0000863996 00000 n 
-0000864174 00000 n 
-0000864351 00000 n 
-0000864529 00000 n 
-0000864706 00000 n 
-0000864884 00000 n 
-0000865092 00000 n 
-0000869826 00000 n 
-0000870002 00000 n 
-0000870179 00000 n 
-0000870355 00000 n 
-0000870532 00000 n 
-0000870709 00000 n 
-0000870887 00000 n 
-0000871095 00000 n 
-0000876019 00000 n 
-0000876196 00000 n 
-0000876374 00000 n 
-0000876551 00000 n 
-0000876729 00000 n 
-0000876905 00000 n 
-0000877082 00000 n 
-0000877290 00000 n 
-0000882184 00000 n 
-0000882361 00000 n 
-0000882539 00000 n 
-0000882715 00000 n 
-0000882892 00000 n 
-0000883068 00000 n 
-0000883245 00000 n 
-0000883420 00000 n 
-0000883596 00000 n 
-0000883820 00000 n 
-0000888742 00000 n 
-0000888919 00000 n 
-0000889097 00000 n 
-0000889273 00000 n 
-0000889450 00000 n 
-0000889626 00000 n 
-0000889803 00000 n 
-0000890011 00000 n 
-0000894900 00000 n 
-0000895076 00000 n 
-0000895253 00000 n 
-0000895429 00000 n 
-0000896839 00000 n 
-0000896989 00000 n 
-0000901644 00000 n 
-0000901794 00000 n 
-0000907559 00000 n 
-0000907709 00000 n 
-0000920542 00000 n 
-0000920692 00000 n 
-0000930065 00000 n 
-0000930215 00000 n 
-0000939408 00000 n 
-0000939558 00000 n 
-0000945786 00000 n 
-0000945936 00000 n 
-0000959668 00000 n 
-0000959818 00000 n 
-0000968927 00000 n 
-0000969077 00000 n 
-0000979569 00000 n 
-0000979747 00000 n 
-0000979924 00000 n 
-0000980101 00000 n 
-0000980279 00000 n 
-0000980455 00000 n 
-0000980631 00000 n 
-0000980839 00000 n 
-0000985824 00000 n 
-0000986001 00000 n 
-0000986179 00000 n 
-0000986356 00000 n 
-0000986534 00000 n 
-0000986711 00000 n 
-0000986889 00000 n 
-0000987097 00000 n 
-0000991948 00000 n 
-0000992126 00000 n 
-0000992305 00000 n 
-0000992482 00000 n 
-0000992660 00000 n 
-0000992835 00000 n 
-0000993011 00000 n 
-0000993187 00000 n 
-0000993403 00000 n 
-0000998295 00000 n 
-0000998474 00000 n 
-0000998652 00000 n 
-0000998831 00000 n 
-0000999007 00000 n 
-0000999184 00000 n 
-0000999361 00000 n 
-0000999539 00000 n 
-0000999755 00000 n 
-0001004586 00000 n 
-0001004764 00000 n 
-0001004943 00000 n 
-0001005121 00000 n 
-0001005300 00000 n 
-0001005477 00000 n 
-0001005655 00000 n 
-0001005863 00000 n 
-0001010838 00000 n 
-0001011015 00000 n 
-0001011193 00000 n 
-0001011370 00000 n 
-0001011548 00000 n 
-0001011724 00000 n 
-0001011901 00000 n 
-0001012077 00000 n 
-0001012254 00000 n 
-0001012478 00000 n 
-0001016964 00000 n 
-0001017114 00000 n 
-0001021805 00000 n 
-0001021955 00000 n 
-0001028141 00000 n 
-0001028291 00000 n 
-0001041253 00000 n 
-0001041403 00000 n 
-0001051003 00000 n 
-0001051153 00000 n 
-0001059222 00000 n 
-0001059372 00000 n 
-0001065521 00000 n 
-0001065671 00000 n 
-0001080150 00000 n 
-0001080300 00000 n 
-0001087375 00000 n 
-0001087525 00000 n 
-0001100081 00000 n 
-0001100258 00000 n 
-0001100434 00000 n 
-0001100611 00000 n 
-0001100788 00000 n 
-0001100980 00000 n 
-0001105973 00000 n 
-0001106150 00000 n 
-0001106328 00000 n 
-0001106505 00000 n 
-0001106683 00000 n 
-0001106860 00000 n 
-0001107038 00000 n 
-0001107213 00000 n 
-0001107389 00000 n 
-0001107613 00000 n 
-0001112392 00000 n 
-0001112569 00000 n 
-0001112747 00000 n 
-0001112924 00000 n 
-0001113102 00000 n 
-0001113280 00000 n 
-0001113459 00000 n 
-0001113667 00000 n 
-0001118392 00000 n 
-0001118569 00000 n 
-0001118747 00000 n 
-0001118924 00000 n 
-0001119102 00000 n 
-0001119279 00000 n 
-0001119457 00000 n 
-0001119633 00000 n 
-0001119810 00000 n 
-0001120034 00000 n 
-0001124945 00000 n 
-0001125122 00000 n 
-0001125300 00000 n 
-0001125477 00000 n 
-0001125655 00000 n 
-0001125832 00000 n 
-0001126010 00000 n 
-0001126218 00000 n 
-0001130989 00000 n 
-0001131165 00000 n 
-0001131342 00000 n 
-0001131519 00000 n 
-0001131697 00000 n 
-0001131874 00000 n 
-0001132052 00000 n 
-0001132229 00000 n 
-0001132407 00000 n 
-0001132631 00000 n 
-0001137417 00000 n 
-0001137567 00000 n 
-0001142350 00000 n 
-0001142500 00000 n 
-0001148315 00000 n 
-0001148465 00000 n 
-0001162236 00000 n 
-0001162386 00000 n 
-0001170089 00000 n 
-0001170239 00000 n 
-0001181068 00000 n 
-0001181218 00000 n 
-0001186977 00000 n 
-0001187127 00000 n 
-0001199303 00000 n 
-0001199453 00000 n 
-0001210012 00000 n 
-0001210162 00000 n 
-0001224086 00000 n 
-0001224236 00000 n 
-0001228379 00000 n 
-0001228556 00000 n 
-0001228733 00000 n 
-0001228910 00000 n 
-0001229088 00000 n 
-0001229264 00000 n 
-0001229441 00000 n 
-0001229619 00000 n 
-0001229798 00000 n 
-0001230022 00000 n 
-0001236100 00000 n 
-0001236277 00000 n 
-0001236455 00000 n 
-0001236632 00000 n 
-0001236810 00000 n 
-0001236987 00000 n 
-0001237165 00000 n 
-0001237373 00000 n 
-0001242194 00000 n 
-0001242370 00000 n 
-0001242547 00000 n 
-0001242723 00000 n 
-0001242900 00000 n 
-0001243077 00000 n 
-0001243255 00000 n 
-0001243432 00000 n 
-0001243610 00000 n 
-0001243834 00000 n 
-0001248559 00000 n 
-0001248736 00000 n 
-0001248914 00000 n 
-0001249091 00000 n 
-0001249269 00000 n 
-0001249445 00000 n 
-0001249622 00000 n 
-0001249830 00000 n 
-0001254500 00000 n 
-0001254677 00000 n 
-0001254855 00000 n 
-0001255032 00000 n 
-0001255210 00000 n 
-0001255387 00000 n 
-0001255565 00000 n 
-0001255742 00000 n 
-0001255920 00000 n 
-0001256144 00000 n 
-0001260929 00000 n 
-0001261107 00000 n 
-0001261286 00000 n 
-0001261462 00000 n 
-0001262796 00000 n 
-0001262946 00000 n 
-0001267945 00000 n 
-0001268095 00000 n 
-0001273993 00000 n 
-0001274143 00000 n 
-0001286566 00000 n 
-0001286716 00000 n 
-0001296893 00000 n 
-0001297043 00000 n 
-0001304029 00000 n 
-0001304179 00000 n 
-0001310416 00000 n 
-0001310566 00000 n 
-0001325791 00000 n 
-0001325941 00000 n 
-0001333366 00000 n 
-0001333516 00000 n 
-0001346714 00000 n 
-0001346891 00000 n 
-0001347067 00000 n 
-0001347244 00000 n 
-0001347428 00000 n 
-0001352158 00000 n 
-0001352334 00000 n 
-0001352511 00000 n 
-0001352689 00000 n 
-0001352866 00000 n 
-0001353044 00000 n 
-0001353220 00000 n 
-0001353397 00000 n 
-0001353613 00000 n 
-0001358699 00000 n 
-0001358876 00000 n 
-0001359054 00000 n 
-0001359231 00000 n 
-0001359409 00000 n 
-0001359586 00000 n 
-0001359764 00000 n 
-0001359972 00000 n 
-0001364797 00000 n 
-0001364974 00000 n 
-0001365152 00000 n 
-0001365328 00000 n 
-0001365505 00000 n 
-0001365681 00000 n 
-0001365858 00000 n 
-0001366066 00000 n 
-0001371223 00000 n 
-0001371399 00000 n 
-0001371576 00000 n 
-0001371752 00000 n 
-0001371929 00000 n 
-0001372105 00000 n 
-0001372282 00000 n 
-0001372490 00000 n 
-0001377390 00000 n 
-0001377566 00000 n 
-0001377743 00000 n 
-0001377920 00000 n 
-0001378098 00000 n 
-0001378275 00000 n 
-0001378453 00000 n 
-0001378630 00000 n 
-0001378808 00000 n 
-0001379032 00000 n 
-0001383960 00000 n 
-0001384137 00000 n 
-0001384315 00000 n 
-0001384491 00000 n 
-0001384668 00000 n 
-0001384860 00000 n 
-0001387811 00000 n 
-0001387961 00000 n 
-0001392813 00000 n 
-0001392963 00000 n 
-0001398934 00000 n 
-0001399084 00000 n 
-0001412920 00000 n 
-0001413070 00000 n 
-0001421601 00000 n 
-0001421751 00000 n 
-0001431723 00000 n 
-0001431873 00000 n 
-0001438071 00000 n 
-0001438221 00000 n 
-0001453135 00000 n 
-0001453285 00000 n 
-0001460465 00000 n 
-0001460615 00000 n 
-0001473286 00000 n 
-0001473461 00000 n 
-0001473638 00000 n 
-0001473815 00000 n 
-0001473992 00000 n 
-0001474184 00000 n 
-0001479193 00000 n 
-0001479370 00000 n 
-0001479548 00000 n 
-0001479725 00000 n 
-0001479903 00000 n 
-0001480081 00000 n 
-0001480260 00000 n 
-0001480468 00000 n 
-0001485423 00000 n 
-0001485598 00000 n 
-0001485774 00000 n 
-0001485951 00000 n 
-0001486129 00000 n 
-0001486306 00000 n 
-0001486484 00000 n 
-0001486692 00000 n 
-0001491435 00000 n 
-0001491611 00000 n 
-0001491788 00000 n 
-0001491965 00000 n 
-0001492143 00000 n 
-0001492319 00000 n 
-0001492496 00000 n 
-0001492672 00000 n 
-0001492849 00000 n 
-0001493073 00000 n 
-0001497683 00000 n 
-0001497860 00000 n 
-0001498038 00000 n 
-0001498215 00000 n 
-0001498393 00000 n 
-0001498571 00000 n 
-0001498750 00000 n 
-0001498958 00000 n 
-0001503625 00000 n 
-0001503802 00000 n 
-0001503980 00000 n 
-0001504157 00000 n 
-0001504335 00000 n 
-0001504513 00000 n 
-0001504692 00000 n 
-0001504870 00000 n 
-0001505049 00000 n 
-0001505273 00000 n 
-0001509760 00000 n 
-0001509951 00000 n 
-0001510127 00000 n 
-0001510303 00000 n 
-0001510478 00000 n 
-0001510670 00000 n 
-0001516893 00000 n 
-0001517070 00000 n 
-0001517247 00000 n 
-0001517424 00000 n 
-0001517600 00000 n 
-0001517778 00000 n 
-0001517956 00000 n 
-0001518133 00000 n 
-0001518308 00000 n 
-0001518485 00000 n 
-0001518662 00000 n 
-0001518840 00000 n 
-0001519016 00000 n 
-0001519193 00000 n 
-0001519370 00000 n 
-0001519548 00000 n 
-0001519724 00000 n 
-0001519901 00000 n 
-0001520079 00000 n 
-0001520257 00000 n 
-0001520435 00000 n 
-0001520612 00000 n 
-0001520789 00000 n 
-0001520967 00000 n 
-0001521144 00000 n 
-0001521321 00000 n 
-0001521500 00000 n 
-0001521678 00000 n 
-0001521855 00000 n 
-0001522032 00000 n 
-0001522209 00000 n 
-0001522386 00000 n 
-0001522565 00000 n 
-0001522743 00000 n 
-0001522921 00000 n 
-0001523099 00000 n 
-0001523274 00000 n 
-0001523450 00000 n 
-0001523906 00000 n 
-0001529915 00000 n 
-0001530093 00000 n 
-0001530271 00000 n 
-0001530449 00000 n 
-0001530627 00000 n 
-0001530805 00000 n 
-0001530982 00000 n 
-0001531159 00000 n 
-0001531336 00000 n 
-0001531514 00000 n 
-0001531690 00000 n 
-0001531867 00000 n 
-0001532045 00000 n 
-0001532223 00000 n 
-0001532400 00000 n 
-0001532575 00000 n 
-0001532752 00000 n 
-0001532930 00000 n 
-0001533108 00000 n 
-0001533285 00000 n 
-0001533463 00000 n 
-0001533641 00000 n 
-0001533817 00000 n 
-0001533994 00000 n 
-0001534171 00000 n 
-0001534348 00000 n 
-0001534525 00000 n 
-0001534702 00000 n 
-0001534879 00000 n 
-0001535057 00000 n 
-0001535235 00000 n 
-0001535412 00000 n 
-0001535589 00000 n 
-0001535766 00000 n 
-0001535942 00000 n 
-0001536118 00000 n 
-0001536558 00000 n 
-0001542420 00000 n 
-0001542596 00000 n 
-0001542772 00000 n 
-0001542949 00000 n 
-0001543126 00000 n 
-0001543303 00000 n 
-0001543481 00000 n 
-0001543658 00000 n 
-0001543834 00000 n 
-0001544011 00000 n 
-0001544188 00000 n 
-0001544367 00000 n 
-0001544545 00000 n 
-0001544723 00000 n 
-0001544899 00000 n 
-0001545076 00000 n 
-0001545254 00000 n 
-0001545432 00000 n 
-0001545611 00000 n 
-0001545790 00000 n 
-0001545966 00000 n 
-0001546143 00000 n 
-0001546320 00000 n 
-0001546499 00000 n 
-0001546676 00000 n 
-0001546853 00000 n 
-0001547030 00000 n 
-0001547206 00000 n 
-0001547383 00000 n 
-0001547560 00000 n 
-0001547738 00000 n 
-0001547916 00000 n 
-0001548094 00000 n 
-0001548271 00000 n 
-0001548447 00000 n 
-0001548879 00000 n 
-0001554772 00000 n 
-0001554949 00000 n 
-0001555127 00000 n 
-0001555305 00000 n 
-0001555482 00000 n 
-0001555660 00000 n 
-0001555836 00000 n 
-0001556012 00000 n 
-0001556189 00000 n 
-0001556367 00000 n 
-0001556544 00000 n 
-0001556720 00000 n 
-0001556896 00000 n 
-0001557074 00000 n 
-0001557252 00000 n 
-0001557430 00000 n 
-0001557608 00000 n 
-0001557787 00000 n 
-0001557964 00000 n 
-0001558139 00000 n 
-0001558317 00000 n 
-0001558495 00000 n 
-0001558671 00000 n 
-0001558848 00000 n 
-0001559026 00000 n 
-0001559205 00000 n 
-0001559383 00000 n 
-0001559562 00000 n 
-0001559741 00000 n 
-0001559919 00000 n 
-0001560097 00000 n 
-0001560276 00000 n 
-0001560455 00000 n 
-0001560634 00000 n 
-0001560813 00000 n 
-0001560992 00000 n 
-0001561171 00000 n 
-0001561350 00000 n 
-0001561527 00000 n 
-0001562005 00000 n 
-0001568056 00000 n 
-0001568235 00000 n 
-0001568414 00000 n 
-0001568592 00000 n 
-0001568771 00000 n 
-0001568950 00000 n 
-0001569129 00000 n 
-0001569307 00000 n 
-0001569486 00000 n 
-0001569665 00000 n 
-0001569844 00000 n 
-0001570021 00000 n 
-0001570201 00000 n 
-0001570380 00000 n 
-0001570559 00000 n 
-0001570738 00000 n 
-0001570916 00000 n 
-0001571094 00000 n 
-0001571272 00000 n 
-0001571451 00000 n 
-0001571629 00000 n 
-0001571807 00000 n 
-0001571985 00000 n 
-0001572164 00000 n 
-0001572343 00000 n 
-0001572522 00000 n 
-0001572700 00000 n 
-0001572880 00000 n 
-0001573059 00000 n 
-0001573238 00000 n 
-0001573416 00000 n 
-0001573595 00000 n 
-0001573774 00000 n 
-0001573953 00000 n 
-0001574131 00000 n 
-0001574307 00000 n 
-0001574482 00000 n 
-0001574968 00000 n 
-0001581010 00000 n 
-0001581187 00000 n 
-0001581364 00000 n 
-0001581542 00000 n 
-0001581720 00000 n 
-0001581899 00000 n 
-0001582078 00000 n 
-0001582257 00000 n 
-0001582436 00000 n 
-0001582614 00000 n 
-0001582792 00000 n 
-0001582971 00000 n 
-0001583151 00000 n 
-0001583328 00000 n 
-0001583507 00000 n 
-0001583686 00000 n 
-0001583864 00000 n 
-0001584043 00000 n 
-0001584221 00000 n 
-0001584399 00000 n 
-0001584578 00000 n 
-0001584756 00000 n 
-0001584936 00000 n 
-0001585115 00000 n 
-0001585294 00000 n 
-0001585474 00000 n 
-0001585653 00000 n 
-0001586049 00000 n 
+0000716327 00000 n 
+0000716477 00000 n 
+0000728563 00000 n 
+0000728740 00000 n 
+0000728918 00000 n 
+0000729095 00000 n 
+0000729273 00000 n 
+0000729465 00000 n 
+0000734979 00000 n 
+0000735157 00000 n 
+0000735336 00000 n 
+0000735513 00000 n 
+0000735691 00000 n 
+0000735868 00000 n 
+0000736046 00000 n 
+0000736254 00000 n 
+0000741096 00000 n 
+0000741271 00000 n 
+0000741447 00000 n 
+0000741624 00000 n 
+0000741802 00000 n 
+0000741980 00000 n 
+0000742159 00000 n 
+0000742337 00000 n 
+0000742516 00000 n 
+0000742740 00000 n 
+0000747444 00000 n 
+0000747622 00000 n 
+0000747801 00000 n 
+0000747979 00000 n 
+0000748158 00000 n 
+0000748333 00000 n 
+0000748509 00000 n 
+0000748717 00000 n 
+0000753423 00000 n 
+0000753600 00000 n 
+0000753778 00000 n 
+0000753954 00000 n 
+0000754131 00000 n 
+0000754309 00000 n 
+0000754488 00000 n 
+0000754665 00000 n 
+0000754843 00000 n 
+0000755067 00000 n 
+0000759747 00000 n 
+0000759924 00000 n 
+0000760102 00000 n 
+0000760279 00000 n 
+0000760457 00000 n 
+0000760633 00000 n 
+0000760810 00000 n 
+0000761018 00000 n 
+0000764633 00000 n 
+0000764783 00000 n 
+0000769711 00000 n 
+0000769861 00000 n 
+0000775643 00000 n 
+0000775793 00000 n 
+0000789191 00000 n 
+0000789341 00000 n 
+0000798752 00000 n 
+0000798902 00000 n 
+0000806634 00000 n 
+0000806784 00000 n 
+0000812889 00000 n 
+0000813039 00000 n 
+0000828745 00000 n 
+0000828895 00000 n 
+0000835986 00000 n 
+0000836136 00000 n 
+0000851763 00000 n 
+0000851913 00000 n 
+0000856201 00000 n 
+0000856378 00000 n 
+0000856555 00000 n 
+0000856732 00000 n 
+0000856908 00000 n 
+0000857084 00000 n 
+0000857261 00000 n 
+0000857436 00000 n 
+0000857612 00000 n 
+0000857836 00000 n 
+0000863893 00000 n 
+0000864070 00000 n 
+0000864248 00000 n 
+0000864425 00000 n 
+0000864603 00000 n 
+0000864780 00000 n 
+0000864958 00000 n 
+0000865166 00000 n 
+0000869900 00000 n 
+0000870076 00000 n 
+0000870253 00000 n 
+0000870429 00000 n 
+0000870606 00000 n 
+0000870783 00000 n 
+0000870961 00000 n 
+0000871169 00000 n 
+0000876093 00000 n 
+0000876270 00000 n 
+0000876448 00000 n 
+0000876625 00000 n 
+0000876803 00000 n 
+0000876979 00000 n 
+0000877156 00000 n 
+0000877364 00000 n 
+0000882258 00000 n 
+0000882435 00000 n 
+0000882613 00000 n 
+0000882789 00000 n 
+0000882966 00000 n 
+0000883142 00000 n 
+0000883319 00000 n 
+0000883494 00000 n 
+0000883670 00000 n 
+0000883894 00000 n 
+0000888816 00000 n 
+0000888993 00000 n 
+0000889171 00000 n 
+0000889347 00000 n 
+0000889524 00000 n 
+0000889700 00000 n 
+0000889877 00000 n 
+0000890085 00000 n 
+0000894974 00000 n 
+0000895150 00000 n 
+0000895327 00000 n 
+0000895503 00000 n 
+0000896913 00000 n 
+0000897063 00000 n 
+0000901718 00000 n 
+0000901868 00000 n 
+0000907633 00000 n 
+0000907783 00000 n 
+0000920616 00000 n 
+0000920766 00000 n 
+0000930139 00000 n 
+0000930289 00000 n 
+0000939482 00000 n 
+0000939632 00000 n 
+0000945860 00000 n 
+0000946010 00000 n 
+0000959742 00000 n 
+0000959892 00000 n 
+0000969001 00000 n 
+0000969151 00000 n 
+0000979643 00000 n 
+0000979821 00000 n 
+0000979998 00000 n 
+0000980175 00000 n 
+0000980353 00000 n 
+0000980529 00000 n 
+0000980705 00000 n 
+0000980913 00000 n 
+0000985898 00000 n 
+0000986075 00000 n 
+0000986253 00000 n 
+0000986430 00000 n 
+0000986608 00000 n 
+0000986785 00000 n 
+0000986963 00000 n 
+0000987171 00000 n 
+0000992022 00000 n 
+0000992200 00000 n 
+0000992379 00000 n 
+0000992556 00000 n 
+0000992734 00000 n 
+0000992909 00000 n 
+0000993085 00000 n 
+0000993261 00000 n 
+0000993477 00000 n 
+0000998369 00000 n 
+0000998548 00000 n 
+0000998726 00000 n 
+0000998905 00000 n 
+0000999081 00000 n 
+0000999258 00000 n 
+0000999435 00000 n 
+0000999613 00000 n 
+0000999829 00000 n 
+0001004660 00000 n 
+0001004838 00000 n 
+0001005017 00000 n 
+0001005195 00000 n 
+0001005374 00000 n 
+0001005551 00000 n 
+0001005729 00000 n 
+0001005937 00000 n 
+0001010912 00000 n 
+0001011089 00000 n 
+0001011267 00000 n 
+0001011444 00000 n 
+0001011622 00000 n 
+0001011798 00000 n 
+0001011975 00000 n 
+0001012151 00000 n 
+0001012328 00000 n 
+0001012552 00000 n 
+0001017038 00000 n 
+0001017188 00000 n 
+0001021879 00000 n 
+0001022029 00000 n 
+0001028215 00000 n 
+0001028365 00000 n 
+0001041327 00000 n 
+0001041477 00000 n 
+0001051077 00000 n 
+0001051227 00000 n 
+0001059296 00000 n 
+0001059446 00000 n 
+0001065595 00000 n 
+0001065745 00000 n 
+0001080224 00000 n 
+0001080374 00000 n 
+0001087452 00000 n 
+0001087602 00000 n 
+0001100158 00000 n 
+0001100335 00000 n 
+0001100511 00000 n 
+0001100688 00000 n 
+0001100865 00000 n 
+0001101057 00000 n 
+0001106050 00000 n 
+0001106227 00000 n 
+0001106405 00000 n 
+0001106582 00000 n 
+0001106760 00000 n 
+0001106937 00000 n 
+0001107115 00000 n 
+0001107290 00000 n 
+0001107466 00000 n 
+0001107690 00000 n 
+0001112469 00000 n 
+0001112646 00000 n 
+0001112824 00000 n 
+0001113001 00000 n 
+0001113179 00000 n 
+0001113357 00000 n 
+0001113536 00000 n 
+0001113744 00000 n 
+0001118469 00000 n 
+0001118646 00000 n 
+0001118824 00000 n 
+0001119001 00000 n 
+0001119179 00000 n 
+0001119356 00000 n 
+0001119534 00000 n 
+0001119710 00000 n 
+0001119887 00000 n 
+0001120111 00000 n 
+0001125022 00000 n 
+0001125199 00000 n 
+0001125377 00000 n 
+0001125554 00000 n 
+0001125732 00000 n 
+0001125909 00000 n 
+0001126087 00000 n 
+0001126295 00000 n 
+0001131066 00000 n 
+0001131242 00000 n 
+0001131419 00000 n 
+0001131596 00000 n 
+0001131774 00000 n 
+0001131951 00000 n 
+0001132129 00000 n 
+0001132306 00000 n 
+0001132484 00000 n 
+0001132708 00000 n 
+0001137494 00000 n 
+0001137644 00000 n 
+0001142427 00000 n 
+0001142577 00000 n 
+0001148392 00000 n 
+0001148542 00000 n 
+0001162313 00000 n 
+0001162463 00000 n 
+0001170188 00000 n 
+0001170338 00000 n 
+0001181167 00000 n 
+0001181317 00000 n 
+0001187076 00000 n 
+0001187226 00000 n 
+0001199419 00000 n 
+0001199569 00000 n 
+0001210128 00000 n 
+0001210278 00000 n 
+0001224202 00000 n 
+0001224352 00000 n 
+0001228495 00000 n 
+0001228672 00000 n 
+0001228849 00000 n 
+0001229026 00000 n 
+0001229204 00000 n 
+0001229380 00000 n 
+0001229557 00000 n 
+0001229735 00000 n 
+0001229914 00000 n 
+0001230138 00000 n 
+0001236216 00000 n 
+0001236393 00000 n 
+0001236571 00000 n 
+0001236748 00000 n 
+0001236926 00000 n 
+0001237103 00000 n 
+0001237281 00000 n 
+0001237489 00000 n 
+0001242310 00000 n 
+0001242486 00000 n 
+0001242663 00000 n 
+0001242839 00000 n 
+0001243016 00000 n 
+0001243193 00000 n 
+0001243371 00000 n 
+0001243548 00000 n 
+0001243726 00000 n 
+0001243950 00000 n 
+0001248675 00000 n 
+0001248852 00000 n 
+0001249030 00000 n 
+0001249207 00000 n 
+0001249385 00000 n 
+0001249561 00000 n 
+0001249738 00000 n 
+0001249946 00000 n 
+0001254616 00000 n 
+0001254793 00000 n 
+0001254971 00000 n 
+0001255148 00000 n 
+0001255326 00000 n 
+0001255503 00000 n 
+0001255681 00000 n 
+0001255858 00000 n 
+0001256036 00000 n 
+0001256260 00000 n 
+0001261045 00000 n 
+0001261223 00000 n 
+0001261402 00000 n 
+0001261578 00000 n 
+0001262912 00000 n 
+0001263062 00000 n 
+0001268061 00000 n 
+0001268211 00000 n 
+0001274109 00000 n 
+0001274259 00000 n 
+0001286682 00000 n 
+0001286832 00000 n 
+0001297009 00000 n 
+0001297159 00000 n 
+0001304145 00000 n 
+0001304295 00000 n 
+0001310532 00000 n 
+0001310682 00000 n 
+0001325907 00000 n 
+0001326057 00000 n 
+0001333482 00000 n 
+0001333632 00000 n 
+0001346830 00000 n 
+0001347007 00000 n 
+0001347183 00000 n 
+0001347360 00000 n 
+0001347544 00000 n 
+0001352274 00000 n 
+0001352450 00000 n 
+0001352627 00000 n 
+0001352805 00000 n 
+0001352982 00000 n 
+0001353160 00000 n 
+0001353336 00000 n 
+0001353513 00000 n 
+0001353729 00000 n 
+0001358815 00000 n 
+0001358992 00000 n 
+0001359170 00000 n 
+0001359347 00000 n 
+0001359525 00000 n 
+0001359702 00000 n 
+0001359880 00000 n 
+0001360088 00000 n 
+0001364913 00000 n 
+0001365090 00000 n 
+0001365268 00000 n 
+0001365444 00000 n 
+0001365621 00000 n 
+0001365797 00000 n 
+0001365974 00000 n 
+0001366182 00000 n 
+0001371339 00000 n 
+0001371515 00000 n 
+0001371692 00000 n 
+0001371868 00000 n 
+0001372045 00000 n 
+0001372221 00000 n 
+0001372398 00000 n 
+0001372606 00000 n 
+0001377506 00000 n 
+0001377682 00000 n 
+0001377859 00000 n 
+0001378036 00000 n 
+0001378214 00000 n 
+0001378391 00000 n 
+0001378569 00000 n 
+0001378746 00000 n 
+0001378924 00000 n 
+0001379148 00000 n 
+0001384076 00000 n 
+0001384253 00000 n 
+0001384431 00000 n 
+0001384607 00000 n 
+0001384784 00000 n 
+0001384976 00000 n 
+0001387927 00000 n 
+0001388077 00000 n 
+0001392929 00000 n 
+0001393079 00000 n 
+0001399050 00000 n 
+0001399200 00000 n 
+0001413036 00000 n 
+0001413186 00000 n 
+0001421677 00000 n 
+0001421827 00000 n 
+0001431799 00000 n 
+0001431949 00000 n 
+0001438147 00000 n 
+0001438297 00000 n 
+0001453171 00000 n 
+0001453321 00000 n 
+0001460510 00000 n 
+0001460660 00000 n 
+0001473331 00000 n 
+0001473506 00000 n 
+0001473683 00000 n 
+0001473860 00000 n 
+0001474037 00000 n 
+0001474229 00000 n 
+0001479238 00000 n 
+0001479415 00000 n 
+0001479593 00000 n 
+0001479770 00000 n 
+0001479948 00000 n 
+0001480126 00000 n 
+0001480305 00000 n 
+0001480513 00000 n 
+0001485468 00000 n 
+0001485643 00000 n 
+0001485819 00000 n 
+0001485996 00000 n 
+0001486174 00000 n 
+0001486351 00000 n 
+0001486529 00000 n 
+0001486737 00000 n 
+0001491480 00000 n 
+0001491656 00000 n 
+0001491833 00000 n 
+0001492010 00000 n 
+0001492188 00000 n 
+0001492364 00000 n 
+0001492541 00000 n 
+0001492717 00000 n 
+0001492894 00000 n 
+0001493118 00000 n 
+0001497728 00000 n 
+0001497905 00000 n 
+0001498083 00000 n 
+0001498260 00000 n 
+0001498438 00000 n 
+0001498616 00000 n 
+0001498795 00000 n 
+0001499003 00000 n 
+0001503670 00000 n 
+0001503847 00000 n 
+0001504025 00000 n 
+0001504202 00000 n 
+0001504380 00000 n 
+0001504558 00000 n 
+0001504737 00000 n 
+0001504915 00000 n 
+0001505094 00000 n 
+0001505318 00000 n 
+0001509805 00000 n 
+0001509996 00000 n 
+0001510172 00000 n 
+0001510348 00000 n 
+0001510523 00000 n 
+0001510715 00000 n 
+0001516938 00000 n 
+0001517115 00000 n 
+0001517292 00000 n 
+0001517469 00000 n 
+0001517645 00000 n 
+0001517823 00000 n 
+0001518001 00000 n 
+0001518178 00000 n 
+0001518353 00000 n 
+0001518530 00000 n 
+0001518707 00000 n 
+0001518885 00000 n 
+0001519061 00000 n 
+0001519238 00000 n 
+0001519415 00000 n 
+0001519593 00000 n 
+0001519769 00000 n 
+0001519946 00000 n 
+0001520124 00000 n 
+0001520302 00000 n 
+0001520480 00000 n 
+0001520657 00000 n 
+0001520834 00000 n 
+0001521012 00000 n 
+0001521189 00000 n 
+0001521366 00000 n 
+0001521545 00000 n 
+0001521723 00000 n 
+0001521900 00000 n 
+0001522077 00000 n 
+0001522254 00000 n 
+0001522431 00000 n 
+0001522610 00000 n 
+0001522788 00000 n 
+0001522966 00000 n 
+0001523144 00000 n 
+0001523319 00000 n 
+0001523495 00000 n 
+0001523951 00000 n 
+0001529960 00000 n 
+0001530138 00000 n 
+0001530316 00000 n 
+0001530494 00000 n 
+0001530672 00000 n 
+0001530850 00000 n 
+0001531027 00000 n 
+0001531204 00000 n 
+0001531381 00000 n 
+0001531559 00000 n 
+0001531735 00000 n 
+0001531912 00000 n 
+0001532090 00000 n 
+0001532268 00000 n 
+0001532445 00000 n 
+0001532620 00000 n 
+0001532797 00000 n 
+0001532975 00000 n 
+0001533153 00000 n 
+0001533330 00000 n 
+0001533508 00000 n 
+0001533686 00000 n 
+0001533862 00000 n 
+0001534039 00000 n 
+0001534216 00000 n 
+0001534393 00000 n 
+0001534570 00000 n 
+0001534747 00000 n 
+0001534924 00000 n 
+0001535102 00000 n 
+0001535280 00000 n 
+0001535457 00000 n 
+0001535634 00000 n 
+0001535811 00000 n 
+0001535987 00000 n 
+0001536163 00000 n 
+0001536603 00000 n 
+0001542465 00000 n 
+0001542641 00000 n 
+0001542817 00000 n 
+0001542994 00000 n 
+0001543171 00000 n 
+0001543348 00000 n 
+0001543526 00000 n 
+0001543703 00000 n 
+0001543879 00000 n 
+0001544056 00000 n 
+0001544233 00000 n 
+0001544412 00000 n 
+0001544590 00000 n 
+0001544768 00000 n 
+0001544944 00000 n 
+0001545121 00000 n 
+0001545299 00000 n 
+0001545477 00000 n 
+0001545656 00000 n 
+0001545835 00000 n 
+0001546011 00000 n 
+0001546188 00000 n 
+0001546365 00000 n 
+0001546544 00000 n 
+0001546721 00000 n 
+0001546898 00000 n 
+0001547075 00000 n 
+0001547251 00000 n 
+0001547428 00000 n 
+0001547605 00000 n 
+0001547783 00000 n 
+0001547961 00000 n 
+0001548139 00000 n 
+0001548316 00000 n 
+0001548492 00000 n 
+0001548924 00000 n 
+0001554817 00000 n 
+0001554994 00000 n 
+0001555172 00000 n 
+0001555350 00000 n 
+0001555527 00000 n 
+0001555705 00000 n 
+0001555881 00000 n 
+0001556057 00000 n 
+0001556234 00000 n 
+0001556412 00000 n 
+0001556589 00000 n 
+0001556765 00000 n 
+0001556941 00000 n 
+0001557119 00000 n 
+0001557297 00000 n 
+0001557475 00000 n 
+0001557653 00000 n 
+0001557832 00000 n 
+0001558009 00000 n 
+0001558184 00000 n 
+0001558362 00000 n 
+0001558540 00000 n 
+0001558716 00000 n 
+0001558893 00000 n 
+0001559071 00000 n 
+0001559250 00000 n 
+0001559428 00000 n 
+0001559607 00000 n 
+0001559786 00000 n 
+0001559964 00000 n 
+0001560142 00000 n 
+0001560321 00000 n 
+0001560500 00000 n 
+0001560679 00000 n 
+0001560858 00000 n 
+0001561037 00000 n 
+0001561216 00000 n 
+0001561395 00000 n 
+0001561572 00000 n 
+0001562050 00000 n 
+0001568101 00000 n 
+0001568280 00000 n 
+0001568459 00000 n 
+0001568637 00000 n 
+0001568816 00000 n 
+0001568995 00000 n 
+0001569174 00000 n 
+0001569352 00000 n 
+0001569531 00000 n 
+0001569710 00000 n 
+0001569889 00000 n 
+0001570066 00000 n 
+0001570246 00000 n 
+0001570425 00000 n 
+0001570604 00000 n 
+0001570783 00000 n 
+0001570961 00000 n 
+0001571139 00000 n 
+0001571317 00000 n 
+0001571496 00000 n 
+0001571674 00000 n 
+0001571852 00000 n 
+0001572030 00000 n 
+0001572209 00000 n 
+0001572388 00000 n 
+0001572567 00000 n 
+0001572745 00000 n 
+0001572925 00000 n 
+0001573104 00000 n 
+0001573283 00000 n 
+0001573461 00000 n 
+0001573640 00000 n 
+0001573819 00000 n 
+0001573998 00000 n 
+0001574176 00000 n 
+0001574352 00000 n 
+0001574527 00000 n 
+0001575013 00000 n 
+0001581055 00000 n 
+0001581232 00000 n 
+0001581409 00000 n 
+0001581587 00000 n 
+0001581765 00000 n 
+0001581944 00000 n 
+0001582123 00000 n 
+0001582302 00000 n 
+0001582481 00000 n 
+0001582659 00000 n 
+0001582837 00000 n 
+0001583016 00000 n 
+0001583196 00000 n 
+0001583373 00000 n 
+0001583552 00000 n 
+0001583731 00000 n 
+0001583909 00000 n 
+0001584088 00000 n 
+0001584266 00000 n 
+0001584444 00000 n 
+0001584623 00000 n 
+0001584801 00000 n 
+0001584981 00000 n 
+0001585160 00000 n 
+0001585339 00000 n 
+0001585519 00000 n 
+0001585698 00000 n 
+0001586094 00000 n 
 trailer
 << /Size 1080 /Root 1 0 R >>
 startxref
-1590221
+1590266
 %%EOF

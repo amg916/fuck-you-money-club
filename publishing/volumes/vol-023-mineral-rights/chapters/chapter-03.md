@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners converge on one rule: the lease is negotiated before signing or not at all. No standard form exists, leases run for decades, and royalty terms outweigh the bonus. Matt Sands prices a fair bonus at mineral value divided by 2 or 3 and calls trading royalty rate for bonus short-sighted, while the Energy Law Professor treats a zero or low bonus as a sign the operator is not serious about drilling. Leverage scales with acreage: Steven Hatcher's 5,000-acre owners command 1/4 cost-free royalties, while 5-acre owners in 1,280-acre units get pooled or excluded. Street mechanics cover tract participation math, 300% force-pool penalties, $300-per-acre deemed leases and Pugh audits. The sharpest split: holding out for better terms versus Hatcher's Haynesville holdouts who lost multi-million-dollar offers. [Steven Hatcher | Minerals Guy — hZZNvuvGfkc @ 00:02:04] [le24nqd0H0M @ 00:37:31]
+Practitioners converge on one rule: the lease is negotiated before signing or not at all. No standard form exists, leases run for decades, and royalty terms outweigh the bonus. Matt Sands prices a fair bonus at mineral value divided by 2 or 3 and calls trading royalty rate for bonus short-sighted, while the Energy Law Professor treats a zero or low bonus as a sign the operator is not serious about drilling. Leverage scales with acreage: Steven Hatcher's 5,000-acre owners command 1/4 cost-free royalties, while 5-acre owners in 1,280-acre units get pooled or excluded. Street mechanics cover tract participation math, 300% force-pool penalties, $300-per-acre deemed leases and Pugh audits. The sharpest split: holding out for better terms versus Hatcher's Haynesville holdouts who lost multi-million-dollar offers. [Steven Hatcher | Minerals Guy — hZZNvuvGfkc @ 00:02:04] [W5PjbHVyvWU @ 00:21:28]
 
 ### Key Metrics
 
@@ -15,7 +15,7 @@ Practitioners converge on one rule: the lease is negotiated before signing or no
 | Fair Lease Bonus Rule of Thumb | Mineral value divided by 2 or 3 ($3,000/NMA minerals supports about $1,000/acre bonus) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — xiP5PiaaYKE @ 00:06:17] |
 | Force-Pooling Risk Penalty | 300% ($18M of production on a $6M well before payout) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [behoge13 — le24nqd0H0M @ 00:35:49] |
 | Small-Tract Pooled Royalty Dilution | 3/16 x 5/40 = .0234375 ('really 2% rather than 18%') | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [behoge13 — le24nqd0H0M @ 00:13:55] |
-| Haynesville Peak Lease Bonus | $20,000 per acre across six parishes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steven Hatcher \| [Minerals Guy — hZZNvuvGfkc @ 00:02:04] |
+| Haynesville Peak Lease Bonus | $20,000 per acre across six parishes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Steven Hatcher \| Minerals Guy — hZZNvuvGfkc @ 00:02:04] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -30,11 +30,11 @@ Practitioners also agree that bargaining power is a function of acreage and the 
 | Consensus Point | What the Practitioner Reports | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
 | There is no standard oil and gas lease | The Producer's 88 form favors oil companies; landowner-friendly forms come from bank trusts and landowners associations | Treat the landman's printed form as an opening offer, never the final document | [Energy Law Professor — WBGDgooXnq8 @ 00:03:11] |
-| Never just sign the landman's form | Leases can last 20, 30 or 50 years and the owner's kids may live with the document | Negotiate every term before signing because the lease outlives the signer | Steven Hatcher \| [Minerals Guy — b97Q2qy5uEo @ 00:02:33] |
+| Never just sign the landman's form | Leases can last 20, 30 or 50 years and the owner's kids may live with the document | Negotiate every term before signing because the lease outlives the signer | [Steven Hatcher \| Minerals Guy — b97Q2qy5uEo @ 00:02:33] |
 | Royalty rate beats a bigger bonus | Trading royalty rate for bonus is short-sighted because mineral value tracks the royalty rate directly | Push for no post-production deductions or marketable-product language, especially in gas plays | [Matt Sands — xiP5PiaaYKE @ 00:06:37] |
-| Cost-free royalty language blocks deductions | An at-the-well royalty allows processing, treating, marketing and transportation deductions; cost-free bars GP&T | Read the royalty clause and Exhibit A for deduction wording before accepting the rate | Steven Hatcher \| [Minerals Guy — b97Q2qy5uEo @ 00:10:30] |
+| Cost-free royalty language blocks deductions | An at-the-well royalty allows processing, treating, marketing and transportation deductions; cost-free bars GP&T | Read the royalty clause and Exhibit A for deduction wording before accepting the rate | [Steven Hatcher \| Minerals Guy — b97Q2qy5uEo @ 00:10:30] |
 | A low bonus is a warning sign | A zero or low bonus signals the company is not serious about drilling the acreage | Use the bonus as a seriousness test even while prioritizing the royalty rate | [Energy Law Professor — WBGDgooXnq8 @ 00:22:32] |
-| Acreage size determines bargaining leverage | Around 5,000 acres earns a 1/4 gross cost-free royalty, top bonus, depth severance and a well commitment | Large owners can demand terms while small owners benchmark against neighboring leases | Steven Hatcher \| [Minerals Guy — hZZNvuvGfkc @ 00:00:23] |
+| Acreage size determines bargaining leverage | Around 5,000 acres earns a 1/4 gross cost-free royalty, top bonus, depth severance and a well commitment | Large owners can demand terms while small owners benchmark against neighboring leases | [Steven Hatcher \| Minerals Guy — hZZNvuvGfkc @ 00:00:23] |
 | Forced pooling caps small-owner holdout power | 39 of 50 states have forced pooling targeting unleased, unlocatable and NPRI owners; Texas very rarely applies it | Know your state's pooling regime before deciding whether to hold out | [behoge13 — le24nqd0H0M @ 00:28:31] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
@@ -92,13 +92,13 @@ Where the royalty is measured is the next fault line. Steven Hatcher | Minerals 
 
 | Contested Question | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| How much weight to put on bonus versus royalty | Demand a real bonus because zero or low bonus signals no serious drilling intent | Target value divided by 2 or 3 and never trade royalty rate for bonus | [Energy Law Professor — WBGDgooXnq8 @ 00:22:32] [vs Matt Sands — xiP5PiaaYKE @ 00:06:37] |
-| Whether a holdout owner should wait out the landman | An 800lb gorilla on a large block can wait for the landman to return | Haynesville holdouts lost multi-million-dollar offers after delineation drilling proved acreage worthless | Steven Hatcher \| [Minerals Guy — hZZNvuvGfkc @ 00:01:50] and Steven Hatcher \| [Minerals Guy — hZZNvuvGfkc @ 00:02:04] |
-| Lease the tract or stay unleased under force pooling | Lease for bonus plus royalty; the deemed-lease default pays $300 per acre and 1/8 | Stay unleased as fourth working-interest owner for 25% versus 18% as lessor | [behoge13 — le24nqd0H0M @ 00:37:31] [and behoge13 — le24nqd0H0M @ 00:38:59] |
-| Whether small tracts get protection in compulsory pooling | Texas Carson rule favors small tracts and allows more than an acreage share | Other states run zoning-like pooling with no small-tract exception at all | [Energy Law Professor — W5PjbHVyvWU @ 00:08:46] [and Energy Law Professor — W5PjbHVyvWU @ 00:12:47] |
-| Where the royalty gets measured and what gets deducted | At-the-well royalty lets lessee deduct processing, treating, marketing, and transportation costs | Cost-free royalty bars gathering, processing, and transportation deductions from the owner check | Steven Hatcher \| [Minerals Guy — b97Q2qy5uEo @ 00:10:30] [and Tracy Lenz — HGUBxgz_6Ak @ 00:08:05] |
+| How much weight to put on bonus versus royalty | Demand a real bonus because zero or low bonus signals no serious drilling intent | Target value divided by 2 or 3 and never trade royalty rate for bonus | [Energy Law Professor — WBGDgooXnq8 @ 00:22:32] vs [Matt Sands — xiP5PiaaYKE @ 00:06:37] |
+| Whether a holdout owner should wait out the landman | An 800lb gorilla on a large block can wait for the landman to return | Haynesville holdouts lost multi-million-dollar offers after delineation drilling proved acreage worthless | [Steven Hatcher \| Minerals Guy — hZZNvuvGfkc @ 00:01:50] and [Steven Hatcher \| Minerals Guy — hZZNvuvGfkc @ 00:02:04] |
+| Lease the tract or stay unleased under force pooling | Lease for bonus plus royalty; the deemed-lease default pays $300 per acre and 1/8 | Stay unleased as fourth working-interest owner for 25% versus 18% as lessor | [behoge13 — le24nqd0H0M @ 00:37:31] and [behoge13 — le24nqd0H0M @ 00:38:59] |
+| Whether small tracts get protection in compulsory pooling | Texas Carson rule favors small tracts and allows more than an acreage share | Other states run zoning-like pooling with no small-tract exception at all | [Energy Law Professor — W5PjbHVyvWU @ 00:08:46] and [Energy Law Professor — W5PjbHVyvWU @ 00:12:47] |
+| Where the royalty gets measured and what gets deducted | At-the-well royalty lets lessee deduct processing, treating, marketing, and transportation costs | Cost-free royalty bars gathering, processing, and transportation deductions from the owner check | [Steven Hatcher \| Minerals Guy — b97Q2qy5uEo @ 00:10:30] and [Tracy Lenz — HGUBxgz_6Ak @ 00:08:05] |
 | Whether a capable but shut-in well holds the lease | Oklahoma lets capability hold it; Louisiana continues pending written notice | Texas under Stanolind says capability alone does not hold the lease | [Energy Law Professor — 7sPTlHr4F7A @ 00:09:00] |
-| How steep the risk penalty should be on carried owners | Bennion v. ANR upheld no first-well penalty and 175% on the second well | A 300% penalty is called quite common in commission-ordered pooling elections | [Energy Law Professor — W5PjbHVyvWU @ 00:21:47] [and Energy Law Professor — W5PjbHVyvWU @ 00:21:28] |
+| How steep the risk penalty should be on carried owners | Bennion v. ANR upheld no first-well penalty and 175% on the second well | A 300% penalty is called quite common in commission-ordered pooling elections | [Energy Law Professor — W5PjbHVyvWU @ 00:21:47] and [Energy Law Professor — W5PjbHVyvWU @ 00:21:28] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 

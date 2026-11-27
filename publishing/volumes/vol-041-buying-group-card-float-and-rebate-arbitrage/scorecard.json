@@ -26,7 +26,7 @@
     "low": 90,
     "high": 96
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Czech It Out: Money Hacks — HNO_8rnhPeE @ 00:00:54]. [Practitioner — 638DPuaWt9s @ 00:18:50] [Practitioner — D6wFVrnYqb4 @ 00:04:35] [Practitioner — sVToTQaS_Dw @ 00:04:35] [Practitioner — Fk75okyk2W4 @ 00:05:50] [Practitioner — D6bPd67bgps @ 00:07:09] [Practitioner — M4SMio3nUKs @ 00:47:33]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Geobreeze Travel — 638DPuaWt9s @ 00:20:41]. [Business Credit Workshop — W98zAyWtnrI @ 00:04:35] [Spencer Johnson — Fk75okyk2W4 @ 00:05:50] [Grant Rudow — D6wFVrnYqb4 @ 00:04:35] [Cal Barton — D6bPd67bgps @ 00:07:09] [Finance With Sharan — M4SMio3nUKs @ 00:47:33]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 23/25. Retained fee band $87,500–$630,000 USD/yr (gross $250,000–$1,800,000 USD/yr at 35% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 8–20% (22.86–57.14% on retained revenue).",

@@ -61,7 +61,7 @@
   "title": "ENTERPRISE SOFTWARE RESELLING",
   "subtitle": "Thin License Margins, Fat Services Stacks: Tiered Partner Margins, Marketplace Private Offers, CSP Thresholds, Renewal Deadlines and Audit Defense from Working Resellers",
   "chapter_count": 12,
-  "total_word_count": 74975,
+  "total_word_count": 75011,
   "expert_youtube_link_count": 212,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:55Z",
+  "updated_at": "2026-11-27T02:24:30Z",
   "provenance_verification": {
     "volume_id": "vol-019-enterprise-software-reselling",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "35ce8c0f9b3ca6861cbf7f6496134175486de9adc5e1c21c2f0ba24ef4cd0e6a",
-    "content_sha256": "86ccc2b42010653ba78c8ed6f771a3e5454a22ddbf6b127738f7d376be76b0a8",
+    "content_sha256": "91f03c546332ab0f4ce310e855b87199edf25f4b7a68cfb8c5d8e552cdb568bf",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "640747a1fa97ab1b0c891f89b8947a95de97cdf60b85dc9ad6ab0f93ecdc04e7",
+    "claim_ledger_sha256": "2c8dc64be102a76311d321a52e553d446bab518f7bfd27829b846d5b11e24df9",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "z6rVTIy-FOg",
             "cited_sec": 179,
             "ceil_bound": 251,
-            "lexical_overlap": 27
+            "lexical_overlap": 27,
+            "supported_tokens": [
+              "add",
+              "added",
+              "buy",
+              "charge",
+              "company",
+              "compensat",
+              "compensate",
+              "compensated"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "tn0y9__lnqY",
             "cited_sec": 144,
             "ceil_bound": 227,
-            "lexical_overlap": 30
+            "lexical_overlap": 30,
+            "supported_tokens": [
+              "addition",
+              "care",
+              "client",
+              "cliente",
+              "clients",
+              "ease",
+              "erp",
+              "goal"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "WEqXH4PuF8c",
             "cited_sec": 133,
             "ceil_bound": 176,
-            "lexical_overlap": 25
+            "lexical_overlap": 25,
+            "supported_tokens": [
+              "chang",
+              "change",
+              "changes",
+              "competitive",
+              "continue",
+              "difficult",
+              "due",
+              "find"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "5n6g3xVFV88",
             "cited_sec": 258,
             "ceil_bound": 540,
-            "lexical_overlap": 14
+            "lexical_overlap": 14,
+            "supported_tokens": [
+              "add",
+              "added",
+              "almost",
+              "before",
+              "dollar",
+              "dollare",
+              "dollars",
+              "margin"
+            ]
           }
         ]
       },
@@ -174,7 +214,17 @@
             "video_id": "bek-1YEtW80",
             "cited_sec": 195,
             "ceil_bound": 332,
-            "lexical_overlap": 9
+            "lexical_overlap": 9,
+            "supported_tokens": [
+              "doesn",
+              "matter",
+              "msp",
+              "much",
+              "not",
+              "paid",
+              "represent",
+              "var"
+            ]
           }
         ]
       }

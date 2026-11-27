@@ -55,7 +55,7 @@ MONEY CENTRAL lays out the organ-and-specialty pay ladder in hard numbers. Emplo
 | Direct facility contracts | $28 to $65 an hour versus $18 to $28 on platform gigs | Hospital pays you directly, cutting out the courier company taking a cut in the middle | [MONEY CENTRAL — GN6voRihdrc @ 00:03:18] |
 | Independent launch budget | $300 to $600 total, with three-plus contracts reported at $5,000 to $9,000 monthly | Covers an LLC, commercial auto insurance, HIPAA training, and a background check | [MONEY CENTRAL — GN6voRihdrc @ 00:03:34] |
 | Seven-certificate compliance pack | $90 for seven courses, one to two hours each, cybersecurity four hours | Course assigned within 24 hours, two months to finish, certificate PDF downloads after passing | [HIPAA Training — zLJq8PlUMDQ @ 00:06:25] |
-| Tamper-evident specimen custody | Standard DOT urine sample divided between required bottles closed with tamper-evident seals | Donor initials seals and paperwork so identifiers and custody records link specimen to test | Green Spring US_[Zero — 8hlLcbvDBeM @ 00:01:03] |
+| Tamper-evident specimen custody | Standard DOT urine sample divided between required bottles closed with tamper-evident seals | Donor initials seals and paperwork so identifiers and custody records link specimen to test | [Green Spring US_Zero — 8hlLcbvDBeM @ 00:01:03] |
 
 **SOP — Standard Operating Procedure**
 

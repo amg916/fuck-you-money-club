@@ -60,7 +60,7 @@
   "title": "MINERAL RIGHTS",
   "subtitle": "Rebuild every decimal before you sign, convert every offer to net royalty acres, trade bonus for royalty, cure title before it costs you, and follow the drill bit from permit to payout.",
   "chapter_count": 12,
-  "total_word_count": 74779,
+  "total_word_count": 74808,
   "expert_youtube_link_count": 213,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,13 +76,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:56Z",
+  "updated_at": "2026-11-27T02:24:30Z",
   "provenance_verification": {
     "volume_id": "vol-023-mineral-rights",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "aeaf577dfce24da9231d4151e299b7be745c72cca46aab0a69b1140b9c7375e3",
-    "content_sha256": "41ee50a83cc1e76f0d8756f8ecb7c0e57abfbcd45a03abde2978a46d3a04707d",
+    "content_sha256": "26a7607209b23f8e055d3d505cad3195bff6eb3a3b9d5f79d851b9decffc810c",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "1ba85ceb8cba952cf8d2aee71337b1c6644a272caab0c96364fa1fd6bd3625ad",
+    "claim_ledger_sha256": "d2fe69c294146aadba2b1664ca642d862df4e3102dfa6ade71b35acd266b9cc8",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -117,7 +117,17 @@
             "video_id": "WZxmCcTgeWk",
             "cited_sec": 196,
             "ceil_bound": 286,
-            "lexical_overlap": 20
+            "lexical_overlap": 20,
+            "supported_tokens": [
+              "appreciate",
+              "cash",
+              "declin",
+              "decline",
+              "declining",
+              "different",
+              "even",
+              "flat"
+            ]
           }
         ]
       },
@@ -131,7 +141,16 @@
             "video_id": "IBxLIQjDNto",
             "cited_sec": 122,
             "ceil_bound": 165,
-            "lexical_overlap": 7
+            "lexical_overlap": 7,
+            "supported_tokens": [
+              "ann",
+              "bob",
+              "carl",
+              "equal",
+              "lease",
+              "plus",
+              "royalty"
+            ]
           }
         ]
       },
@@ -145,7 +164,17 @@
             "video_id": "37dcxhS1a6E",
             "cited_sec": 255,
             "ceil_bound": 291,
-            "lexical_overlap": 9
+            "lexical_overlap": 9,
+            "supported_tokens": [
+              "acr",
+              "acres",
+              "net",
+              "normaliz",
+              "normalize",
+              "normalized",
+              "old",
+              "rate"
+            ]
           }
         ]
       },
@@ -159,7 +188,17 @@
             "video_id": "3AnqzZSRGtg",
             "cited_sec": 689,
             "ceil_bound": 807,
-            "lexical_overlap": 15
+            "lexical_overlap": 15,
+            "supported_tokens": [
+              "control",
+              "interest",
+              "keep",
+              "keepe",
+              "lump",
+              "mineral",
+              "minerale",
+              "minerals"
+            ]
           }
         ]
       },
@@ -173,7 +212,17 @@
             "video_id": "QPk4GTvt5YU",
             "cited_sec": 133,
             "ceil_bound": 2493,
-            "lexical_overlap": 9
+            "lexical_overlap": 9,
+            "supported_tokens": [
+              "fix",
+              "fixed",
+              "lease",
+              "npri",
+              "royalty",
+              "stay",
+              "staye",
+              "stays"
+            ]
           }
         ]
       }

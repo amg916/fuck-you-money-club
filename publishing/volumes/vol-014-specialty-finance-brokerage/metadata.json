@@ -61,7 +61,7 @@
   "title": "SPECIALTY FINANCE BROKERAGE",
   "subtitle": "Score the File, Match the One Lender Whose Credit Box Fits, and Get Paid at Funding: Points and Packaging Deposits, Dealer-Channel Equipment Deals, Lifetime Factoring Residuals, SBA and DSCR Underwriting Math, MCA Takeout Ladders, and Capital-Stack Placement",
   "chapter_count": 12,
-  "total_word_count": 75991,
+  "total_word_count": 75966,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:55Z",
+  "updated_at": "2026-11-27T02:24:29Z",
   "provenance_verification": {
     "volume_id": "vol-014-specialty-finance-brokerage",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "32233ea62cf4db4d25a30c483fd2c6b5193dcbf9547bd620cc221c2d45163c21",
-    "content_sha256": "259be4074a240270ef144af6c8371327dcc766d486451beabf09249aa2ca06ff",
+    "content_sha256": "c696cfd767f31bdbbd2b67ba46ddcd8fcf9b7370755ea50b8cb71fd02bfd079e",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "6ffd25a952c1e2346a7926ff3406e0bca614940ef53b110bea261dfc2fbd6029",
+    "claim_ledger_sha256": "9951dec0d31acba432a9e891dac7f374ed72cdd7b3542d19e6ed87715f180b71",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "3V8HTzwHS90",
             "cited_sec": 698,
             "ceil_bound": 759,
-            "lexical_overlap": 23
+            "lexical_overlap": 23,
+            "supported_tokens": [
+              "asset",
+              "far",
+              "fil",
+              "files",
+              "full",
+              "fundable",
+              "match",
+              "matche"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "-HZRdtDpSRo",
             "cited_sec": 144,
             "ceil_bound": 249,
-            "lexical_overlap": 12
+            "lexical_overlap": 12,
+            "supported_tokens": [
+              "best",
+              "client",
+              "cliente",
+              "clients",
+              "different",
+              "fact",
+              "fit",
+              "going"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "v3GnrXphwvM",
             "cited_sec": 117,
             "ceil_bound": 765,
-            "lexical_overlap": 15
+            "lexical_overlap": 15,
+            "supported_tokens": [
+              "actually",
+              "clos",
+              "close",
+              "closing",
+              "deal",
+              "fund",
+              "funde",
+              "funds"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "FnBYMtrQW9M",
             "cited_sec": 722,
             "ceil_bound": 1168,
-            "lexical_overlap": 15
+            "lexical_overlap": 15,
+            "supported_tokens": [
+              "before",
+              "brokere",
+              "brokers",
+              "close",
+              "consistently",
+              "conversation",
+              "conversatione",
+              "conversations"
+            ]
           }
         ]
       },
@@ -174,11 +214,21 @@
             "video_id": "WUTiN5zYjnU",
             "cited_sec": 744,
             "ceil_bound": 949,
-            "lexical_overlap": 8
+            "lexical_overlap": 8,
+            "supported_tokens": [
+              "000",
+              "another",
+              "comfortable",
+              "income",
+              "make",
+              "might",
+              "month",
+              "variable"
+            ]
           }
         ]
       }
     ],
-    "builder_source_sha256": "a1af3bc96c9ef5999736281d"
+    "builder_source_sha256": "76482ff0df2da6f149e25c20"
   }
 }

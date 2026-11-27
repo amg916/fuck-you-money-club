@@ -35,7 +35,7 @@ The baseline prerequisites repeat across channels. First, run the play on busine
 | Test every new rail with a small amount first | Send $100 through any invoice or processor route before scaling | Avoids a few thousand dollars stuck in limbo mid-transfer | [Naam Wynn — AsYTdszcmx8 @ 00:05:53] |
 | Buy gift cards only while a promotion is live | Source cards only during promos, tracking active deals on GCgalore.com | Margin comes from the promo discount stacked on card rewards | [Geobreeze Travel — QTa7eNv00k4 @ 00:14:43] |
 | Reported sales must match or exceed the 1099-K | Report at least the 1099-K total on the return matching the EIN | Underreporting against the form invites an audit and large assessments | [James Baker CPA — w7-zxRnNOSo @ 00:01:47] |
-| Liquidated cash must fund income, never consumer purchases | Deploy cash into income plays like real estate, not Jays | Repayment is required and lifestyle spending cannot service the balance | KG \| [The Professional Borrower — csgx01xGzeM @ 00:00:31] |
+| Liquidated cash must fund income, never consumer purchases | Deploy cash into income plays like real estate, not Jays | Repayment is required and lifestyle spending cannot service the balance | [KG \| The Professional Borrower — csgx01xGzeM @ 00:00:31] |
 
 ## 2. Exact Street Mechanics, Tools & Numbers
 
@@ -53,7 +53,7 @@ For pure spend volume, the low-cost rails are where the 1% plays live. Frequent 
 | Lowe's gift cards bought at Dollar General | 89% buy rate on 10% off, a 1% loss | Only run it on a 2%+ card like BofA Platinum Honors at 2.62% | [Geobreeze Travel — 638DPuaWt9s @ 00:11:49] |
 | Credit card liquidation companies like CashU Pay | 5-6% fee, funds in 5-10 business days | A $100K job costs $5-6K, charged on top or deducted | [Alex Barajas — MrvMwsC_ZOg @ 00:01:54] |
 | Balance transfer checks from BofA and Chase | One-time fee of 3-5% of the amount | Some issuers require a phone call to get the checks | [George Waters — nRJlDybpS4s @ 00:01:05] |
-| PayPal invoices from trusted family or friends | PayPal takes about 2% off the transferred cash | Three to five people invoice $2,000, $2,000, and $1,000, then send funds back | KG \| [The Professional Borrower — csgx01xGzeM @ 00:04:28] |
+| PayPal invoices from trusted family or friends | PayPal takes about 2% off the transferred cash | Three to five people invoice $2,000, $2,000, and $1,000, then send funds back | [KG \| The Professional Borrower — csgx01xGzeM @ 00:04:28] |
 | Gift of College loads toward a 529 or loans | About $5 per $500 load, roughly 1% cost | Target caps loads at $100; Cumberland Farms works for loads | [Frequent Miler — p6KX6rsg_Rk @ 00:48:28] |
 | Pays checkout statement credits stacked on Dunkin' gift cards | 10 x $10 credits, $100 per eligible card | Buy $10 Dunkin' app gift cards and merge them into $120 cards | [DansDeals — ti02qu7iwX4 @ 00:01:03] |
 
@@ -94,8 +94,8 @@ What to do with liquidated cash is the sharpest split. Kai Gibson of KG | The Pr
 | --- | --- | --- | --- |
 | Liquidating the card limit into cash | Liquidators at 6% and up, with some freezing client funds for weeks or months | Liquidators at 5 to 6%, paid out in 5 to 10 business days via MF Capital or CashU Pay | [Naam Wynn — AsYTdszcmx8 @ 00:09:41]; [Alex Barajas — MrvMwsC_ZOg @ 00:01:54] |
 | Retail buy-and-return manufactured spend | Split $10 debit and $90 credit, return to debit, pay the card, keep the points | Rejects buy-and-return and gift-card-to-money-order as hassle carrying flag risk | [Elevate Business Consulting, LLC — EgyPkxlxqpI @ 00:01:58]; [Naam Wynn — AsYTdszcmx8 @ 00:08:23] |
-| Who generates the spend on your card | Trusted individuals hand you cash first, then spend on your card with zero fees | Three to five trusted PayPal contacts invoice you, and PayPal takes about 2% | [Alex Barajas — MrvMwsC_ZOg @ 00:06:00]; KG \| [The Professional Borrower — csgx01xGzeM @ 00:04:28] |
-| Investing the liquidated credit | Use credit to create passive income and unfollow anyone who calls it bad | Very very risky, and the investment has to be like guaranteed to work | KG \| [The Professional Borrower — csgx01xGzeM @ 00:01:18]; [Make Manage Grow Money — pjLnjZQ79Ng @ 00:03:12] |
+| Who generates the spend on your card | Trusted individuals hand you cash first, then spend on your card with zero fees | Three to five trusted PayPal contacts invoice you, and PayPal takes about 2% | [Alex Barajas — MrvMwsC_ZOg @ 00:06:00]; [KG \| The Professional Borrower — csgx01xGzeM @ 00:04:28] |
+| Investing the liquidated credit | Use credit to create passive income and unfollow anyone who calls it bad | Very very risky, and the investment has to be like guaranteed to work | [KG \| The Professional Borrower — csgx01xGzeM @ 00:01:18]; [Make Manage Grow Money — pjLnjZQ79Ng @ 00:03:12] |
 | Where the 0% money gets parked | Pay minimums and park the freed $1,000 in high-yield savings near 4% | Route 12 to 18 months of 0% into treasury notes, index positions, or digital media | [Monty The Card Nerd — 7n9y5L1-mD0 @ 00:01:56]; [WealthRoom AI — 8_GgpKDJJTE @ 00:04:50] |
 | Stacking lines of credit into real estate | Draw about $25K from lines for a $100K rental, where $1,000 rent nets $200 to $400 monthly | Fault arbitrage pitches that skip budgeting skills and an emergency-fund backstop | [Mr. Will Roundtree — a1MwAkYtYBE @ 00:07:02]; [Make Manage Grow Money — pjLnjZQ79Ng @ 00:02:19] |
 | Cheap fillers for minimum spend | Pays gives 10 x $10 statement credits per card, run across 30+ eligible cards | A buying group reimbursing $2,900 on $3,000 still pays off for a 50K bonus | [DansDeals — ti02qu7iwX4 @ 00:00:25]; [Chris Hutchins — Dbhznmaq0Bg @ 00:06:58] |
@@ -117,7 +117,7 @@ The economics check kills thin plays before they start. Chris Hutchins ran feder
 | Denied or drained cards after submission | Denials return within one to two business days, and cards can be drained later | Submit only listed denominations at full balance and balance-check every single card | [Geobreeze Travel — 638DPuaWt9s @ 00:18:43] |
 | Payment processor freezes the transfer | QuickBooks froze a transfer of roughly $5K for about six months | Test $100 to $500 first before routing any real volume through a processor | [George Waters — nRJlDybpS4s @ 00:02:27] |
 | Liquidator sits on client funds | Some liquidators froze client funds for weeks or even months at a time | Vet hard, and price real cost as the fee minus card rewards, so 6% minus 2% is 4% | [Naam Wynn — AsYTdszcmx8 @ 00:10:07] |
-| The channel closes after it spreads | The prepaid gift card route worked on the Apple Card until everybody used it | Expect methods to change once they spread and keep a second route ready | KG \| [The Professional Borrower — csgx01xGzeM @ 00:02:46] |
+| The channel closes after it spreads | The prepaid gift card route worked on the Apple Card until everybody used it | Expect methods to change once they spread and keep a second route ready | [KG \| The Professional Borrower — csgx01xGzeM @ 00:02:46] |
 | Merchant loophole gets patched mid-promo | Newegg gift cards stopped working for Pays credits, though triggered credits still posted | Pivot to Dunkin' app cards, $10 Sephora items, or Clover restaurant gift cards | [DansDeals — ti02qu7iwX4 @ 00:00:39] |
 
 > **OPERATOR GATE — Pre-Flight Checks Before Any Liquidation Cycle**

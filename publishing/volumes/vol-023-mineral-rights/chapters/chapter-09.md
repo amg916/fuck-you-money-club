@@ -14,7 +14,7 @@ Mineral buyers and sell-side advisors converge on one rule: follow the drill bit
 | --- | --- | --- | --- |
 | Producing Minerals Discount Rate | About 10% (vs. 15-20% rig on site, 20-30% inside an SEC five-year plan) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Modern Land Investor — 1c2UBDuXhrk @ 00:33:41] [Modern Land Investor — 1c2UBDuXhrk @ 00:37:52] |
 | Older-Well Purchase Multiple | 36x to 60x monthly royalty | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Modern Land Investor — 1c2UBDuXhrk @ 00:37:52] |
-| PDP Deal Payback | $95,000 paid; 40% recouped in 9 months; ~$155,000 projected (1.63 MOIC, 20% IRR) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steven Hatcher \| [Minerals Guy — zV7XrUzBPJQ @ 00:01:54] |
+| PDP Deal Payback | $95,000 paid; 40% recouped in 9 months; ~$155,000 projected (1.63 MOIC, 20% IRR) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Steven Hatcher \| Minerals Guy — zV7XrUzBPJQ @ 00:01:54] |
 | Royalty Rate Impact on Sale Value | A 25% royalty yields twice the sale value of a 12.5% royalty | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — RR2BlQf14H8 @ 00:05:59] |
 
 ## Section 1: The Practitioner Consensus
@@ -29,13 +29,13 @@ Buyers and sell-side advisors also agree on what the transaction actually is: a 
 
 | Consensus Principle | What the Practitioner Says | Operator Application | Expert Source |
 | --- | --- | --- | --- |
-| Buy only where operators are actively drilling | West Texas is Mecca; stay near active permitting and drilling activity | Screen every lead against current permits before making any offer | Steven Hatcher \| [Minerals Guy — I-uVEypiL9w @ 00:02:32] |
-| Proven, multi-zone, well-capitalized acreage with no speculation | Wants well-drilled direct offsets with primary, secondary and tertiary zones | Reject single-zone tracts because depletion leaves no residual value behind | Eckard Enterprises \| [Oil & Gas Investing — S-yENwSQhi0 @ 00:01:11] |
+| Buy only where operators are actively drilling | West Texas is Mecca; stay near active permitting and drilling activity | Screen every lead against current permits before making any offer | [Steven Hatcher \| Minerals Guy — I-uVEypiL9w @ 00:02:32] |
+| Proven, multi-zone, well-capitalized acreage with no speculation | Wants well-drilled direct offsets with primary, secondary and tertiary zones | Reject single-zone tracts because depletion leaves no residual value behind | [Eckard Enterprises \| Oil & Gas Investing — S-yENwSQhi0 @ 00:01:11] |
 | Title must be run from patent to present | No title company will underwrite title insurance on mineral interests | Budget a landman or title attorney review before money moves | [Modern Land Investor — 1c2UBDuXhrk @ 00:16:39] |
 | Corroborate ownership beyond the recorded deed alone | Fraudulent deeds exist; check operator title opinions and royalty checks | Demand division orders and check stubs before trusting any chain | [Cashflow Ninja — uhffuS4DlLQ @ 00:30:04] |
-| Sellers trade price and volume risk for certainty | Owners prefer a fixed sum over an uncertain multi-decade royalty stream | Pitch certainty and liquidity rather than the headline royalty upside | Steven Hatcher \| [Minerals Guy — Sz-1-E8zTqU @ 00:05:01] |
+| Sellers trade price and volume risk for certainty | Owners prefer a fixed sum over an uncertain multi-decade royalty stream | Pitch certainty and liquidity rather than the headline royalty upside | [Steven Hatcher \| Minerals Guy — Sz-1-E8zTqU @ 00:05:01] |
 | Partial sales are normal and widely accepted by buyers | Owners can sell any fraction, such as half, to diversify concentration | Offer to buy half when a full-interest sale stalls out | [Matt Sands — y5etlsUEcO0 @ 00:13:51] |
-| Owner education is the defense against knowledge arbitrage | Buyers historically held superior information; a second opinion levels it | Expect sophisticated sellers to arrive with independent valuations in hand | Steven Hatcher \| [Minerals Guy — ehsvjfRcJIM @ 00:05:33] |
+| Owner education is the defense against knowledge arbitrage | Buyers historically held superior information; a second opinion levels it | Expect sophisticated sellers to arrive with independent valuations in hand | [Steven Hatcher \| Minerals Guy — ehsvjfRcJIM @ 00:05:33] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
 
@@ -55,7 +55,7 @@ Hatcher puts hard numbers on three ways to make money. For PDP cash flow, he pai
 | Well Database forecasting software subscription | Free plan, or $250 for one month with no contract | Track permits, completions and forecasts alongside free state commission sites | [Matt Sands — RR2BlQf14H8 @ 00:15:56] |
 | Buyer price deck haircut on oil | $100 oil underwritten at $75-80; $60 oil underwritten near $50 | Expect offers built on decks well below current oil prices | [Matt Sands — y5etlsUEcO0 @ 00:23:04] |
 | EnergyNet auction listing for producing minerals | Sweet spot of $1,000 to $10,000 per month in royalty income | List right after a new well, before revenue falls toward 10% | [Blue Mesa Minerals — vogFrTHuYiY @ 00:06:17] |
-| Contract assignment flip with no capital deployed | Contracted at $220,000, assigned for $250,000, netting over $30,000 | Lock the seller first, then assign the contract to an end buyer | Steven Hatcher \| [Minerals Guy — zV7XrUzBPJQ @ 00:03:32] |
+| Contract assignment flip with no capital deployed | Contracted at $220,000, assigned for $250,000, netting over $30,000 | Lock the seller first, then assign the contract to an end buyer | [Steven Hatcher \| Minerals Guy — zV7XrUzBPJQ @ 00:03:32] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ Auctions and flipping draw the most direct contradictions. On the buy side, Blue
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Hold forever or sell for certainty | Hatcher treats minerals as a balance-sheet asset and sells to shift price and volume risk to the buyer | Sands and Williams warn buyers see a good buying opportunity, so selling now risks missing upside | Steven Hatcher \| [Minerals Guy — Sz-1-E8zTqU @ 00:05:01]; [Matt Sands — RR2BlQf14H8 @ 00:33:07] |
-| Dry gas exposure in the portfolio | Eckard avoids Marcellus and Haynesville dry gas except pure rate-of-return plays targeting 1.5 to 3x | Lewis pitches Oklahoma's fifth-place dry gas rank; Sands says buy depressed gas assets ahead of LNG exports | Eckard Enterprises \| [Oil & Gas Investing — S-yENwSQhi0 @ 00:03:19]; [Daniel Lewis — qZGXdB7E1lE @ 00:02:01]; [Cashflow Ninja — uhffuS4DlLQ @ 00:26:17] |
-| Core basin versus overlooked basin | Hatcher calls West Texas Mecca and buys near active permitting and drilling activity | Sands favors overlooked areas under regulatory pressure because the Permian costs multiples per acre | Steven Hatcher \| [Minerals Guy — I-uVEypiL9w @ 00:02:32]; [Cashflow Ninja — uhffuS4DlLQ @ 00:36:51] |
-| Producing only versus white-space appreciation | Eckard buys only proven, derisked acreage with well-drilled direct offsets, never speculative minerals | Hatcher paid $325,000 for 60 Benville Parish acres; four wells followed within nine months, projecting a 3x return | Eckard Enterprises \| [Oil & Gas Investing — S-yENwSQhi0 @ 00:01:11]; Steven Hatcher \| [Minerals Guy — zV7XrUzBPJQ @ 00:02:29] |
+| Hold forever or sell for certainty | Hatcher treats minerals as a balance-sheet asset and sells to shift price and volume risk to the buyer | Sands and Williams warn buyers see a good buying opportunity, so selling now risks missing upside | [Steven Hatcher \| Minerals Guy — Sz-1-E8zTqU @ 00:05:01]; [Matt Sands — RR2BlQf14H8 @ 00:33:07] |
+| Dry gas exposure in the portfolio | Eckard avoids Marcellus and Haynesville dry gas except pure rate-of-return plays targeting 1.5 to 3x | Lewis pitches Oklahoma's fifth-place dry gas rank; Sands says buy depressed gas assets ahead of LNG exports | [Eckard Enterprises \| Oil & Gas Investing — S-yENwSQhi0 @ 00:03:19]; [Daniel Lewis — qZGXdB7E1lE @ 00:02:01]; [Cashflow Ninja — uhffuS4DlLQ @ 00:26:17] |
+| Core basin versus overlooked basin | Hatcher calls West Texas Mecca and buys near active permitting and drilling activity | Sands favors overlooked areas under regulatory pressure because the Permian costs multiples per acre | [Steven Hatcher \| Minerals Guy — I-uVEypiL9w @ 00:02:32]; [Cashflow Ninja — uhffuS4DlLQ @ 00:36:51] |
+| Producing only versus white-space appreciation | Eckard buys only proven, derisked acreage with well-drilled direct offsets, never speculative minerals | Hatcher paid $325,000 for 60 Benville Parish acres; four wells followed within nine months, projecting a 3x return | [Eckard Enterprises \| Oil & Gas Investing — S-yENwSQhi0 @ 00:01:11]; [Steven Hatcher \| Minerals Guy — zV7XrUzBPJQ @ 00:02:29] |
 | Which sale channel fits the asset | Blue Mesa rule: small goes to an individual, big undeveloped to a broker, big with new wells to auction | Sands markets to reputable end buyers for a fixed, lower percentage than 6 to 10% auction commissions | [Blue Mesa Minerals — vogFrTHuYiY @ 00:04:34]; [Matt Sands — y5etlsUEcO0 @ 00:35:25] |
 | Buying inventory at auction | Blue Mesa has seen decent auction deals but never really good ones, since lots were passed over first | Sands notes EnergyNet is open to accredited investors only and warns of overpaying from auction fever | [Blue Mesa Minerals — 08zWLxyGaag @ 00:01:17]; [Cashflow Ninja — uhffuS4DlLQ @ 00:06:52] |
-| Flipping versus keeping every interest | Hatcher assigned a $220,000 Ohio contract for $250,000, netting over 30K with no capital used | Blue Mesa disagrees with buy-wait-for-a-well-then-auction flippers and keeps everything it buys | Steven Hatcher \| [Minerals Guy — zV7XrUzBPJQ @ 00:03:32]; [Blue Mesa Minerals — vogFrTHuYiY @ 00:09:28] |
+| Flipping versus keeping every interest | Hatcher assigned a $220,000 Ohio contract for $250,000, netting over 30K with no capital used | Blue Mesa disagrees with buy-wait-for-a-well-then-auction flippers and keeps everything it buys | [Steven Hatcher \| Minerals Guy — zV7XrUzBPJQ @ 00:03:32]; [Blue Mesa Minerals — vogFrTHuYiY @ 00:09:28] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -115,10 +115,10 @@ The final cluster is the paper itself. Steven Hatcher tells owners to throw away
 | Severing minerals without researching them | Host spent roughly $3,000 to $4,000 on a mineral-rights attorney, parked severed minerals in an entity, never earned a dime | Sands targets acreage 1 to 2 miles from active drilling moving your way, where even undrilled acreage may lease | [Modern Land Investor — 1c2UBDuXhrk @ 00:02:33] |
 | Assuming mineral title is insurable like surface | No title company will underwrite title insurance on minerals, and 640 gross acres can equal a quarter net acre | Run title from patent to present and have a landman, title attorney or oil-and-gas attorney review it | [Modern Land Investor — 1c2UBDuXhrk @ 00:16:39] |
 | Curative costs exceeding the size of the interest | Title problems can require reopening probate or filing a quiet-title suit before any deal closes | On a quarter net mineral acre, a $6,000 suit means pass or pay very little for it | [Modern Land Investor — 1c2UBDuXhrk @ 00:57:36] |
-| Buying a single producing zone for a legacy hold | Once the lone formation depletes, the position carries no residual value for the owner at all | Eckard demands primary, secondary and tertiary zones plus a well-capitalized lessee before buying anything | Eckard Enterprises \| [Oil & Gas Investing — S-yENwSQhi0 @ 00:02:04] |
+| Buying a single producing zone for a legacy hold | Once the lone formation depletes, the position carries no residual value for the owner at all | Eckard demands primary, secondary and tertiary zones plus a well-capitalized lessee before buying anything | [Eckard Enterprises \| Oil & Gas Investing — S-yENwSQhi0 @ 00:02:04] |
 | Pricing a brand-new well off its first checks | Revenue can drop to maybe 10% within a year, and $1,000 a month can become $200 | Underwrite the decline curve; sellers list new wells at auction because buyers may not realize the drop | [Blue Mesa Minerals — vogFrTHuYiY @ 00:07:40] |
 | Signing a cheap lease right before selling | In Reeves, Lea and Eddy counties, a 12% royalty instead of 25% halves the property's value | Lease first at the strongest royalty rate, then sell; Sands says be very careful when you do that | [Matt Sands — y5etlsUEcO0 @ 00:27:04] |
-| Overpaying on fraudulent or too-good-to-be-true deals | Fraudulent deeds circulate and shysters cold-call accredited investors with offers that look too good to be true | Corroborate ownership with operator title opinions and royalty checks; deal directly with owners, not Facebook crackpot deals | [Cashflow Ninja — uhffuS4DlLQ @ 00:30:41]; Steven Hatcher \| [Minerals Guy — zV7XrUzBPJQ @ 00:05:07] |
+| Overpaying on fraudulent or too-good-to-be-true deals | Fraudulent deeds circulate and shysters cold-call accredited investors with offers that look too good to be true | Corroborate ownership with operator title opinions and royalty checks; deal directly with owners, not Facebook crackpot deals | [Cashflow Ninja — uhffuS4DlLQ @ 00:30:41]; [Steven Hatcher \| Minerals Guy — zV7XrUzBPJQ @ 00:05:07] |
 
 > **OPERATOR GATE — Pre-Close Kill Switches**
 > 

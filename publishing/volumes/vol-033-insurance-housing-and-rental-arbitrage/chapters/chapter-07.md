@@ -15,7 +15,7 @@ Midterm rental operators agree the play is a furnished, lease-based stay of roug
 | Furnishing Cost Per Square Foot | $10 to $15 per square foot, including assembly labor | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bailey Kramer — De_DgYIghMo @ 00:03:12] |
 | MTR Base Rent Multiple | 1.5x to 2x long-term rates | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Furnished Finder — JG03P3JsuHc @ 00:25:43] |
 | Portfolio Occupancy Rate | 92% occupancy, under one week of vacancy between rentals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Midterm Rental Consulting — GC5LW4scQwo @ 00:00:55] |
-| Pet-Friendly Revenue Lift | 30% revenue increase | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Clint Coons Esq. \| [Real Estate Asset Protection — 2WVMiZV3TYI @ 00:16:39] |
+| Pet-Friendly Revenue Lift | 30% revenue increase | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Clint Coons Esq. \| Real Estate Asset Protection — 2WVMiZV3TYI @ 00:16:39] |
 
 ## The Practitioner Consensus
 
@@ -30,7 +30,7 @@ On money, the speakers converge on a middle-lane thesis: midterm beats a long-te
 | Consensus Point | What Practitioners Report | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
 | Minimum stay that defines a midterm rental | Stays of 28-plus nights, and 99.9% of midterm units are furnished | Set Airbnb minimums at 28 or 30 nights so every stay is lease-based | [Airbnb Hosting and Short Term Rental Tips — 264jEA_cXOw @ 00:00:44] |
-| Largest and most reliable tenant avatar | Travel nurses on 13-week contracts lead, displaced homeowners stay 3 to 9 months | Build bedroom count, workspace and pet policy around nurses and insurance families | Clint Coons Esq. \| [Real Estate Asset Protection — 2WVMiZV3TYI @ 00:05:28] |
+| Largest and most reliable tenant avatar | Travel nurses on 13-week contracts lead, displaced homeowners stay 3 to 9 months | Build bedroom count, workspace and pet policy around nurses and insurance families | [Clint Coons Esq. \| Real Estate Asset Protection — 2WVMiZV3TYI @ 00:05:28] |
 | Legal regime once you pass 30 days | Stays of 30-plus days fall under landlord-tenant law instead of STR rules | Use the 30-day line to route around HOA caps, lotteries and STR bans | [The Furnished Rental Strategist — iMXOGF4Engc @ 00:02:45] |
 | The lease is the safety net | Keep leases one to two pages with 30, 60 or 90-day terms rolling month-to-month | Skip addendums by letting the term roll month-to-month with no end date | [Jesse Vasquez — VtuboLMzJj0 @ 00:02:07] |
 | Revenue band versus a long-term lease | About one-third to 50% more gross than a long-term rental with fewer turnovers | Underwrite conservatively and budget for roughly two vacant months each year | [Real Life Planning with Cynthia Meyer — icpm0fFsk6Y @ 00:03:04] |
@@ -98,7 +98,7 @@ Pricing doctrine is the widest gap on the board. The Airbnb Hosting and Short Te
 | How big the midterm premium over long-term rent really is | Katie Lion sets base rent at roughly 1.5 to 2 times long-term market rates | Cynthia Meyer budgets one-third to 50% more gross while the consultant books 35 to 45% above comps | [Furnished Finder — JG03P3JsuHc @ 00:25:43]; [Real Life Planning with Cynthia Meyer — icpm0fFsk6Y @ 00:03:04]; [Midterm Rental Consulting — GC5LW4scQwo @ 00:01:11] |
 | Furnishing budget per square foot for a midterm unit | Bailey Kramer budgets $10 to $15 per square foot including assembly labor, mostly sourced from Wayfair | Cynthia Meyer budgets $7 to $10 using estate sales and IKEA while Hurst quotes about $7 | [Bailey Kramer — De_DgYIghMo @ 00:03:12]; [Real Life Planning with Cynthia Meyer — icpm0fFsk6Y @ 00:04:57]; [Short Term Rental Secrets — etWVAe5zZDc @ 00:41:06] |
 | How large a security deposit to collect up front | Jesse Vasquez takes half to one full month and verifies the EIN on corporate tenants | Katie Lion pegs the typical deposit at one-third to one-half of a month's rent | [Jesse Vasquez — VtuboLMzJj0 @ 00:08:09]; [Furnished Finder — JG03P3JsuHc @ 00:26:22] |
-| Which home size wins the midterm tenant pool and pricing | Clint Coons interview targets 4BR-plus homes to avoid agencies holding 200 to 500 doors | Hurst says 5BR units do not work, and Katie Lion says amenities and location outweigh size | Clint Coons Esq. \| [Real Estate Asset Protection — 2WVMiZV3TYI @ 00:10:38]; [Short Term Rental Secrets — etWVAe5zZDc @ 00:08:08]; [Furnished Finder — JG03P3JsuHc @ 00:58:40] |
+| Which home size wins the midterm tenant pool and pricing | Clint Coons interview targets 4BR-plus homes to avoid agencies holding 200 to 500 doors | Hurst says 5BR units do not work, and Katie Lion says amenities and location outweigh size | [Clint Coons Esq. \| Real Estate Asset Protection — 2WVMiZV3TYI @ 00:10:38]; [Short Term Rental Secrets — etWVAe5zZDc @ 00:08:08]; [Furnished Finder — JG03P3JsuHc @ 00:58:40] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -116,7 +116,7 @@ The economics checks are where optimistic pro formas get corrected fast. Cynthia
 | Collecting rent through peer-to-peer payment apps | Speaker was burned in 2017 by chargebacks on app-based rent payments | Avoid Zelle, Venmo and Cash App, automate payments, and hold keys until rent lands | [Jesse Vasquez — VtuboLMzJj0 @ 00:30:01] |
 | Blocking the calendar before a lease is signed | Tire kickers burn dates, and easy-button pitches are called outright lying | Hold dates only after signature and plan for three to four lease-ups yearly | [Airbnb Hosting and Short Term Rental Tips — 264jEA_cXOw @ 00:19:55] |
 | Ordering furniture early and skipping the dumpster rental | Closing delays happen, and flattened boxes once got hauled away in a Tesla | Order at closing, batch deliveries with a UPS or FedEx vacation hold, rent a dumpster | [Bailey Kramer — De_DgYIghMo @ 00:06:38] |
-| Launching the unit as non-pet-friendly from day one | The guest started without pets and says that choice left money on the table | Flip to dog-friendly listings, which raised revenue by 30% after the switch | Clint Coons Esq. \| [Real Estate Asset Protection — 2WVMiZV3TYI @ 00:16:39] |
+| Launching the unit as non-pet-friendly from day one | The guest started without pets and says that choice left money on the table | Flip to dog-friendly listings, which raised revenue by 30% after the switch | [Clint Coons Esq. \| Real Estate Asset Protection — 2WVMiZV3TYI @ 00:16:39] |
 | Chasing applicants who go quiet during the application | Tenants who ghost mid-application are warned to become bad tenants later on | Set 72-hour deadlines for lease signature and deposit, and judge by communication | [Midterm Rental Consulting — r-8W10XEuGg @ 00:06:59] |
 | Travel nurse contract cancellation in the opening weeks | Nurse contracts can cancel early and threaten an unplanned vacancy gap | Offer flexibility in weeks one and two, charge until refilled; theirs refilled in two days | [Midterm Rental Consulting — kaZB8y5juss @ 00:09:33] |
 

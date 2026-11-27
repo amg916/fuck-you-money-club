@@ -60,7 +60,7 @@
   "title": "LAND FLIPPING",
   "subtitle": "Buy Deep, Scrub Hard, Sell on Terms: Practitioner Playbooks for Priced Mail and Texting, Per-Acre Comping, Perc and Access Checks, Subdivides and Double Closes, Seller Financing, and RV and Energy Land Plays",
   "chapter_count": 12,
-  "total_word_count": 72969,
+  "total_word_count": 72972,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,13 +76,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:55Z",
+  "updated_at": "2026-11-27T02:24:30Z",
   "provenance_verification": {
     "volume_id": "vol-018-land-flipping",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "9fc6388d388e4e1f356ec323f96618eda09e51d3d6bec62ccfe3e75265cc4af0",
-    "content_sha256": "e72593a6f55df253b084718b3783f6a50795a3acf16878eaba9d5a880ee30dc6",
+    "content_sha256": "a5f5a84054fad62f29cb537e6541461f7420b4dd389a8bcdafb3a6e97a5f54dc",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "8d562bd33a3889d5c75fad93e7aa4bdfee12fbb6aa34430db7c73b5c5db241f2",
+    "claim_ledger_sha256": "ef6458b3607800d6d3ddf0edef7ce04386c8bbbb0dc29a8642bbc484a685d7e4",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -117,7 +117,17 @@
             "video_id": "Z_ZynszdCFo",
             "cited_sec": 302,
             "ceil_bound": 917,
-            "lexical_overlap": 20
+            "lexical_overlap": 20,
+            "supported_tokens": [
+              "common",
+              "definitely",
+              "does",
+              "fall",
+              "kill",
+              "land",
+              "maybe",
+              "not"
+            ]
           }
         ]
       },
@@ -131,7 +141,17 @@
             "video_id": "tF_EbilAGj4",
             "cited_sec": 904,
             "ceil_bound": 1088,
-            "lexical_overlap": 18
+            "lexical_overlap": 18,
+            "supported_tokens": [
+              "alway",
+              "alwaye",
+              "always",
+              "cash",
+              "collect",
+              "collecte",
+              "collected",
+              "conversation"
+            ]
           }
         ]
       },
@@ -145,7 +165,17 @@
             "video_id": "HE45qWS8txg",
             "cited_sec": 750,
             "ceil_bound": 889,
-            "lexical_overlap": 10
+            "lexical_overlap": 10,
+            "supported_tokens": [
+              "access",
+              "cuz",
+              "don",
+              "like",
+              "look",
+              "looke",
+              "looks",
+              "sometim"
+            ]
           }
         ]
       },
@@ -159,7 +189,17 @@
             "video_id": "hWcjM0400as",
             "cited_sec": 343,
             "ceil_bound": 509,
-            "lexical_overlap": 11
+            "lexical_overlap": 11,
+            "supported_tokens": [
+              "fastest",
+              "ignor",
+              "ignore",
+              "ignoring",
+              "lose",
+              "profit",
+              "profite",
+              "profits"
+            ]
           }
         ]
       },
@@ -173,7 +213,14 @@
             "video_id": "ZfyoS572Kbk",
             "cited_sec": 17780,
             "ceil_bound": 18369,
-            "lexical_overlap": 5
+            "lexical_overlap": 5,
+            "supported_tokens": [
+              "deal",
+              "exit",
+              "pick",
+              "picke",
+              "picks"
+            ]
           }
         ]
       }

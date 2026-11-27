@@ -14,7 +14,7 @@ Dual pricing and cash discounting sellers converge on one promise: post a cash p
 | --- | --- | --- | --- |
 | Cash Discount Residual Sweet Spot | $25 to $70 average ticket | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CCSalesPro — AnhJYbY3ptw @ 00:01:30] |
 | Signature Debit Per-Item Cost | 22 cents plus 5 basis points; roughly 30 to 32 cents all-in | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CCSalesPro — AnhJYbY3ptw @ 00:02:07] |
-| Easy Pay Flat Monthly Fee Tiers | $25 under $5,000; $50 for $5,000 to $10,000; $100 flat above $10,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joe Wagner \| [Merchant Services & Passive Income — 81tAw0Al6N0 @ 00:01:38] |
+| Easy Pay Flat Monthly Fee Tiers | $25 under $5,000; $50 for $5,000 to $10,000; $100 flat above $10,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Joe Wagner \| Merchant Services & Passive Income — 81tAw0Al6N0 @ 00:01:38] |
 | Debit Share of Card Transactions | Over 80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FTx POS — YyYXmSsR5as @ 00:00:58] |
 
 ## Section 1: The Practitioner Consensus — Two Prices, the Gas Pump Frame, and a Zero-Fee Statement
@@ -30,12 +30,12 @@ Operators also agree on the baseline prerequisites. First, the platform has to s
 | Consensus Point | What Practitioners Report | Why It Matters To An Operator | Expert Source |
 | --- | --- | --- | --- |
 | Two posted prices, with the customer choosing the payment method | Cash price always sits lower while the card price carries the fee | Merchant takes home full sale value instead of eating roughly three percent | [Chad The POS Guy — pNxf7ZuEt5w @ 00:00:15] |
-| Gas pump cash and credit pricing is the universal normalizer | Consumers already pay five or ten cents more per gallon on cards | Merchant recalls being the consumer and never thinking twice about it | Joe Wagner \| [Merchant Services & Passive Income — KRZuPsngOLw @ 00:02:18] |
+| Gas pump cash and credit pricing is the universal normalizer | Consumers already pay five or ten cents more per gallon on cards | Merchant recalls being the consumer and never thinking twice about it | [Joe Wagner \| Merchant Services & Passive Income — KRZuPsngOLw @ 00:02:18] |
 | Typical spread runs three to four percent of the advertised price | Cash payers get a three to four percent discount off advertised | That same three to four percent flows back to the business as profit | [Titan Merchant Services — lsC_M7zjTjY @ 00:01:26] |
 | Terminal calculates the card price so staff never do the math | Merchant keys one cash price and the terminal shows cash 100, card 104 | Usually a four percent differential applied automatically before the card runs | [CCSalesPro — 3bPRCy508Lc @ 00:03:30] |
 | Credit price must be displayed, not hidden behind cash-only pricing | Showing only the cheaper cash price then charging more is just surcharging | FTx says dual pricing carries no caps and works in all 50 states | [FTx POS — YyYXmSsR5as @ 00:01:56] |
 | Platform choice decides whether fees can be passed to customers at all | Toast and Square cannot pass the processing fee to the customer | Merchants on those systems keep paying about three percent out of pocket | [Chad The POS Guy — pNxf7ZuEt5w @ 00:00:48] |
-| No contract, free terminal and a short test run sell trust | Easy Pay provides a free terminal and asks for a 45 to 60 day test run | Merchants stay because they are happy, not because they are locked in | Joe Wagner \| [Merchant Services & Passive Income — 9ImWZ__BWMs @ 00:01:18] |
+| No contract, free terminal and a short test run sell trust | Easy Pay provides a free terminal and asks for a 45 to 60 day test run | Merchants stay because they are happy, not because they are locked in | [Joe Wagner \| Merchant Services & Passive Income — 9ImWZ__BWMs @ 00:01:18] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers — Register Math, Residual Math, and the Scripted Close
 
@@ -54,7 +54,7 @@ The sales sequence is equally scripted. Joe Wagner's four-step soft-blow method 
 | PaymentCloud cafe menu example with both prices shown | $17.66 cash versus $18.37 card, roughly a 4.02 percent fee | Both prices appear on the POS screen and bottom of the receipt | [PaymentCloud — xRGCXR9kPug @ 00:01:13] |
 | Merchant monthly fee burden under traditional card processing | $30,000 monthly sales at about 3 percent costs $900 | Merchant takes home $29,100 versus the full $30,000 with dual pricing | [Chad The POS Guy — pNxf7ZuEt5w @ 00:01:07] |
 | Annual cost of absorbing card fees on monthly volume | $300 to $400 per $10,000; $3,600 to $4,800 per year | Annualized loss is the number to put in front of merchants | [Electronic Money Company — QxwC71KUT-g @ 00:03:15] |
-| Easy Pay flat monthly fee tiers replacing percentage pricing | $25 under $5,000; $50 up to $10,000; $100 flat above that | Merchant pays one fee and the highest monthly charge is $100 | Joe Wagner \| [Merchant Services & Passive Income — 81tAw0Al6N0 @ 00:01:38] |
+| Easy Pay flat monthly fee tiers replacing percentage pricing | $25 under $5,000; $50 up to $10,000; $100 flat above that | Merchant pays one fee and the highest monthly charge is $100 | [Joe Wagner \| Merchant Services & Passive Income — 81tAw0Al6N0 @ 00:01:38] |
 | Per-item fee fallback for very low average ticket merchants | $5 ticket costs 6.4 percent; consider 59 cents per transaction | A percentage fee alone leaves the ISO underwater below $25 tickets | [CCSalesPro — AnhJYbY3ptw @ 00:03:45] |
 
 **SOP — Standard Operating Procedure**
@@ -96,9 +96,9 @@ The economics of the merchant-facing offer also diverge. Joe Wagner's Easy Pay m
 | How much shelf and menu disclosure is required | Display prices on menus, signs, point of sale screens and itemized receipts before launching | Shelf and menu are the merchant's call; states like New York require both prices posted | [O3 Merchant Services — y6h2-zKFtQ0 @ 00:02:04]; [CCSalesPro — 3bPRCy508Lc @ 00:04:09] |
 | Fee line item versus a separate card price | Signage announces a four percent fee added at checkout, so a $10 item rings $10.40 | Visa strongly opposes fee line items, so the customer picks cash or card price first | [Scott Shaw — hdPpKRl1Bhk @ 00:01:00]; [CCSalesPro — 3bPRCy508Lc @ 00:02:08] |
 | Whether surcharging is a usable alternative path | Surcharging carries many regulations and state rules that dual pricing simply does not have | Surcharging misses every debit card, caps at 3%, and works in only 47 states | [PaymentCloud — xRGCXR9kPug @ 00:02:28]; [FTx POS — YyYXmSsR5as @ 00:00:42] |
-| What the merchant pays the processor each month | Flat $25, $50 or $100 monthly by volume tier, capped at $100 for any volume | Zero cost for most businesses processing over $10,000 a month, with free signage and equipment | Joe Wagner \| [Merchant Services & Passive Income — 81tAw0Al6N0 @ 00:01:38]; [iSmart Payments -Credit Card Processing Solutions — x7WUlpG34a8 @ 00:01:46] |
+| What the merchant pays the processor each month | Flat $25, $50 or $100 monthly by volume tier, capped at $100 for any volume | Zero cost for most businesses processing over $10,000 a month, with free signage and equipment | [Joe Wagner \| Merchant Services & Passive Income — 81tAw0Al6N0 @ 00:01:38]; [iSmart Payments -Credit Card Processing Solutions — x7WUlpG34a8 @ 00:01:46] |
 | How much customer pushback to expect at checkout | Studies cited show cash discounting was not an issue 99.2 percent of the time | Customer confusion, extra staff explaining time, and an oversized gap can discourage sales | [Scott Shaw — hdPpKRl1Bhk @ 00:02:43]; [PaymentCloud — xRGCXR9kPug @ 00:03:36] |
-| How to open the pitch on the merchant's floor | Make the merchant feel annualized savings first, then normalize with the gas station example | Skip the fee-elimination hook and open directly on the fuel station cash and card question | Joe Wagner \| [Merchant Services & Passive Income — KRZuPsngOLw @ 00:00:58]; [CCSalesPro — 3bPRCy508Lc @ 00:05:42] |
+| How to open the pitch on the merchant's floor | Make the merchant feel annualized savings first, then normalize with the gas station example | Skip the fee-elimination hook and open directly on the fuel station cash and card question | [Joe Wagner \| Merchant Services & Passive Income — KRZuPsngOLw @ 00:00:58]; [CCSalesPro — 3bPRCy508Lc @ 00:05:42] |
 
 ## 4. Firsthand Failure Modes, Traps & Economics Checks
 
@@ -114,9 +114,9 @@ Structural traps sit underneath the pitch. Shepherd moved reps off the non-cash 
 | --- | --- | --- | --- |
 | Low average ticket collapses the rep's residual | A $10 ticket makes 32 cents equal 3.2% against a 3% fee, negative 20 basis points | Switch tiny-ticket merchants to per-item pricing such as 59 cents per transaction | [CCSalesPro — AnhJYbY3ptw @ 00:02:44] |
 | High ticket rewards cards bleed the margin | A $150 average jewelry or B2B account runs corporate reward cards at 2.5% interchange | Raise the percentage to cover rewards cards after checking average ticket and card mix | [CCSalesPro — AnhJYbY3ptw @ 00:04:12] |
-| Leading the pitch with charging the customers | The merchant shuts the conversation down right there with I can't do that, not interested | Make them feel savings, then normalize with gas stations, Fandango and DMV examples first | Joe Wagner \| [Merchant Services & Passive Income — tgxPcd70hpA @ 00:11:12] |
-| Grabbing the application late in the pitch | Pulling the app cold triggers a rapid-fire list of reasons not to sign today | Pull the app early on the crossed-out fees page and write month to month on it | Joe Wagner \| [Merchant Services & Passive Income — tgxPcd70hpA @ 00:19:42] |
-| Over-explaining once the paperwork has started | One small unnecessary detail during the application triggers ten more rebuttals and a lost deal | Once asking for address and phone, ask only what the application in front of you needs | Joe Wagner \| [Merchant Services & Passive Income — tgxPcd70hpA @ 00:24:41] |
+| Leading the pitch with charging the customers | The merchant shuts the conversation down right there with I can't do that, not interested | Make them feel savings, then normalize with gas stations, Fandango and DMV examples first | [Joe Wagner \| Merchant Services & Passive Income — tgxPcd70hpA @ 00:11:12] |
+| Grabbing the application late in the pitch | Pulling the app cold triggers a rapid-fire list of reasons not to sign today | Pull the app early on the crossed-out fees page and write month to month on it | [Joe Wagner \| Merchant Services & Passive Income — tgxPcd70hpA @ 00:19:42] |
+| Over-explaining once the paperwork has started | One small unnecessary detail during the application triggers ten more rebuttals and a lost deal | Once asking for address and phone, ask only what the application in front of you needs | [Joe Wagner \| Merchant Services & Passive Income — tgxPcd70hpA @ 00:24:41] |
 | Surcharging a debit-heavy merchant book | Over 80% of parent company card transactions were flagged debit and could not be surcharged | Run cash discounting or dual pricing instead and always display the credit price | [FTx POS — YyYXmSsR5as @ 00:00:58] |
 | Merchant locked into a POS that cannot pass fees | Toast and Square cannot pass the fee, so $30,000 monthly at 3% costs $900 | Move the merchant onto a point of sale system that supports cash discounting or dual pricing | [Chad The POS Guy — pNxf7ZuEt5w @ 00:00:48] |
 

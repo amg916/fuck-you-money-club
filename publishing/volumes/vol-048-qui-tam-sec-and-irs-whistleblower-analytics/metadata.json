@@ -61,7 +61,7 @@
   "title": "DATA-MINED QUI TAM, SEC & IRS WHISTLEBLOWER ANALYTICS",
   "subtitle": "Silence, Seal Discipline, and First-to-File Speed: How Relators, Data Miners, and Bounty Counsel Turn Lawfully Held Evidence Into 15 to 30 Percent Awards Across the False Claims Act, SEC, CFTC, and IRS Form 211 Programs",
   "chapter_count": 12,
-  "total_word_count": 75801,
+  "total_word_count": 75825,
   "expert_youtube_link_count": 213,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:58Z",
+  "updated_at": "2026-11-27T02:24:34Z",
   "provenance_verification": {
     "volume_id": "vol-048-qui-tam-sec-and-irs-whistleblower-analytics",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "4bc2132902ff8b4cdd885a2384d5c6da4d317605bae822df282910df93cc7421",
-    "content_sha256": "22fe3b5252e38efc7196e9b040d2a393bd6e480d495d0f34cdcf5db81ea5ce01",
+    "content_sha256": "ad8061eeb3a14275dc98f37cac1f0b0c1f6a3ef4f618c747f68a99449b055ace",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "5122a517d7b94776cf26444dfba442c45c2219d727325980cae87a1d3385ac90",
+    "claim_ledger_sha256": "a785ef4785c843e6183f4aae6b79914bbd8263d442b53c8d2a3067264e16a624",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "HocnawRgrAA",
             "cited_sec": 311,
             "ceil_bound": 3958,
-            "lexical_overlap": 12
+            "lexical_overlap": 12,
+            "supported_tokens": [
+              "entitl",
+              "entitle",
+              "entitled",
+              "government",
+              "judgment",
+              "recover",
+              "recovere",
+              "recovers"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "HocnawRgrAA",
             "cited_sec": 1927,
             "ceil_bound": 3958,
-            "lexical_overlap": 16
+            "lexical_overlap": 16,
+            "supported_tokens": [
+              "data",
+              "example",
+              "fraud",
+              "government",
+              "know",
+              "like",
+              "loan",
+              "min"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "3ugChIElhkM",
             "cited_sec": 40,
             "ceil_bound": 831,
-            "lexical_overlap": 20
+            "lexical_overlap": 20,
+            "supported_tokens": [
+              "already",
+              "cheat",
+              "doing",
+              "fraudster",
+              "fraudstere",
+              "fraudsters",
+              "government",
+              "imaginative"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "3ugChIElhkM",
             "cited_sec": 600,
             "ceil_bound": 831,
-            "lexical_overlap": 10
+            "lexical_overlap": 10,
+            "supported_tokens": [
+              "before",
+              "dirty",
+              "down",
+              "hand",
+              "hande",
+              "hands",
+              "know",
+              "process"
+            ]
           }
         ]
       },
@@ -174,7 +214,17 @@
             "video_id": "5-ptDaAQkvI",
             "cited_sec": 641,
             "ceil_bound": 5353,
-            "lexical_overlap": 26
+            "lexical_overlap": 26,
+            "supported_tokens": [
+              "compell",
+              "compelle",
+              "compelled",
+              "defendant",
+              "defens",
+              "defense",
+              "defenses",
+              "even"
+            ]
           }
         ]
       }

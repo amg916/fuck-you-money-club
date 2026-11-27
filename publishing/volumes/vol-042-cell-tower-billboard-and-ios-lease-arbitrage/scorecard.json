@@ -26,7 +26,7 @@
     "low": 88,
     "high": 94
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Tower Genius — kPzYR4RlrCM @ 00:03:22]. [Practitioner — 9d5MJAQGDk8 @ 00:13:45] [Practitioner — 6oamhwKj2wU @ 00:17:31] [Practitioner — ku_-0C-ZnV4 @ 00:12:22] [Practitioner — LftC_mcL69E @ 00:42:27]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Hustle Labs — IsQBWJcu3ro @ 00:05:10]. [Walt Runs The Numbers — 9d5MJAQGDk8 @ 00:04:39] [Mr. Finance — ku_-0C-ZnV4 @ 00:12:22] [Industrial Real Estate Show — LftC_mcL69E @ 00:42:27]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $120,000–$950,000 USD/yr (gross $120,000–$950,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 28–52% (28–52% on retained revenue).",

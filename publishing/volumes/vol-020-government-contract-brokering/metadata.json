@@ -61,7 +61,7 @@
   "title": "GOVERNMENT CONTRACT BROKERING",
   "subtitle": "Three Quotes, a 7-25% Markup, and the 50% Line: Middleman Primes, DIBBS Parts Brokering, FPDS Price Intelligence, Set-Aside Outreach, and Funding the 30-Day Payment Gap",
   "chapter_count": 12,
-  "total_word_count": 72701,
+  "total_word_count": 72715,
   "expert_youtube_link_count": 210,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:55Z",
+  "updated_at": "2026-11-27T02:24:30Z",
   "provenance_verification": {
     "volume_id": "vol-020-government-contract-brokering",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "29d7452a8a2310c332b81f65700c23b4b76fc13d868dc1fddf7c7b67fd9b5a1e",
-    "content_sha256": "252c5f87a78cee11afe7e18355895a288cb2cec025acd03e33f63ecf36444e74",
+    "content_sha256": "cbef7d329e524236f38b14827f094df9c2685b3c0fc03f87efb08aaabbff5720",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "eeb10cddc3c2d6be9fba1b8c278aeedeafa18e87a376bc6f7f7d4db9859ac99f",
+    "claim_ledger_sha256": "e9cd90ca83b4771d9668287bd75e8e74ee9ffd28ffd40b2ec768d4a3e259c29f",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "kejmg4Gzuuc",
             "cited_sec": 585,
             "ceil_bound": 1577,
-            "lexical_overlap": 13
+            "lexical_overlap": 13,
+            "supported_tokens": [
+              "before",
+              "document",
+              "even",
+              "going",
+              "need",
+              "open",
+              "opene",
+              "opening"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "IXmVYXIEfdQ",
             "cited_sec": 395,
             "ceil_bound": 687,
-            "lexical_overlap": 8
+            "lexical_overlap": 8,
+            "supported_tokens": [
+              "booth",
+              "boothe",
+              "booths",
+              "does",
+              "government",
+              "like",
+              "not",
+              "toll"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "R-2hdJLvKUM",
             "cited_sec": 202,
             "ceil_bound": 2002,
-            "lexical_overlap": 23
+            "lexical_overlap": 23,
+            "supported_tokens": [
+              "acquisition",
+              "apply",
+              "aside",
+              "business",
+              "don",
+              "hubzone",
+              "like",
+              "limitation"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "NRMYxAAOPYo",
             "cited_sec": 241,
             "ceil_bound": 511,
-            "lexical_overlap": 10
+            "lexical_overlap": 10,
+            "supported_tokens": [
+              "construction",
+              "contract",
+              "cost",
+              "coste",
+              "costs",
+              "general",
+              "least",
+              "must"
+            ]
           }
         ]
       },
@@ -174,7 +214,17 @@
             "video_id": "7NhHddZW0kE",
             "cited_sec": 155,
             "ceil_bound": 647,
-            "lexical_overlap": 11
+            "lexical_overlap": 11,
+            "supported_tokens": [
+              "apply",
+              "cannot",
+              "does",
+              "everyth",
+              "everythe",
+              "everything",
+              "out",
+              "sometim"
+            ]
           }
         ]
       }

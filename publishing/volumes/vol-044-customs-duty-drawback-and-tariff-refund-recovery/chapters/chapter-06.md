@@ -15,7 +15,7 @@ Brokers, exam coaches, a customs law office, and CBP's own protest team converge
 | Protest Volume Surge | 221 percent increase: about 28,000 per year before 2019 to nearly 60,000 in 2019 and 93,000 in 2020 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [U.S. Customs and Border Protection — lGkujBtNI0A @ 00:01:41] |
 | Protest Filing Window | 180 days after the date of liquidation | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FDAImports.com, LLC — vv45EYjpwXM @ 00:02:22] |
 | Accelerated Disposition Deemed Denial | Deemed denied after 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [U.S. Customs and Border Protection — lGkujBtNI0A @ 01:04:12] |
-| 2026 Form 7501 Block Renumbering | 23 of 43 block numbers moved; page one now 47 blocks in five zones | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CustomsPrep — [Customs Broker License Exam — qORXZ_TDyKg @ 00:00:20] |
+| 2026 Form 7501 Block Renumbering | 23 of 43 block numbers moved; page one now 47 blocks in five zones | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CustomsPrep — Customs Broker License Exam — qORXZ_TDyKg @ 00:00:20] |
 
 ## Section 1: The Practitioner Consensus
 

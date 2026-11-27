@@ -43,7 +43,7 @@ Seat selection starts on Ticketmaster's heat map. Ticket Flipping enables it to 
 
 The scarcity method replaces hype buying. Ticket Flipping calls the old way buying at presale or onsale against everyone else for the top 20 to 30 performers. Instead, it scans Flare's Latest Availability column, which tracks Ticketmaster and AXS inventory with 24-hour and 7-day change [Ticket Flipping — hw92haJDs9Y @ 00:00:38]. Rule one: 500 tickets tells you nothing until you divide by capacity, since that is 2.5% of a 20,000-seat venue but 83% of a 600-seat club. Rule two: direction beats the number, so a count falling from 900 to 210 beats a flat 210. Rule three: small venues move first. The filter keeps events with 30 to 500 tickets left, Spotify popularity above 49, an onsale at least a month old and a show at least a month out. The strongest signal is under 100 to 200 left and selling 20 to 50 a day; 200 tickets selling 50 a day means four days to sellout [Ticket Flipping — hw92haJDs9Y @ 00:10:09]. A Chrome extension tracks tickets left, so buyers can strike near 50 remaining [Ticket Flipping — JwHo6if-9Wo @ 00:08:19]. Emmanuel Ak runs the mirror check, always scanning resale before buying because people list early or hold insider tickets [Emmanuel Ak — RsyNgibgVJY @ 00:25:17]. Ticket Flipping says niche demand can return 25%, 50% or even 100% margin. [Ticket Flipping — hw92haJDs9Y @ 00:02:23]
 
-Acquisition runs through four doors. Ticket Flipping says 99% of brokers use presales, onsales, drop alerts and price alerts. Presales give the best prices and seats but need a password and cap buyers at 4 to 8 tickets, while secondary price alerts allow an unlimited amount of seats [Ticket Flipping — NGFBVOXqxpA @ 00:03:25]. In Flare, a drop alert on nine favorite sections fires by Slack and email when seats are added. A StubHub price alert can be set at $45, under an $87 minimum. Emmanuel Ak scales the primary side with proxies: a fixed IP per account and no VPNs. He once ran about 150 accounts and now runs about 70 on two devices, noting that 20 tickets at £500 is £10,000 [Emmanuel Ak — ETQnblEeP94 @ 00:14:48]. He then cross-lists through Listed to Vivid Seats, TickPick, TicketSwap and StubHub in about 30 minutes a day. He also uses vouched WhatsApp and Facebook groups for instant, zero-fee payouts. thumbsuprun adds a local layer: Facebook, Craigslist and street sales carry no fees. Repeat buyers become a client list, which turns into warm leads at playoff time [thumbsuprun — sQtHQZ6UoRM @ 00:03:17]. [NGFBVOXqxpA @ 00:04:09] [NGFBVOXqxpA @ 00:02:16] [Ticket Flipping — hw92haJDs9Y @ 00:11:21]
+Acquisition runs through four doors. Ticket Flipping says 99% of brokers use presales, onsales, drop alerts and price alerts. Presales give the best prices and seats but need a password and cap buyers at 4 to 8 tickets, while secondary price alerts allow an unlimited amount of seats [Ticket Flipping — NGFBVOXqxpA @ 00:03:25]. In Flare, a drop alert on nine favorite sections fires by Slack and email when seats are added. A StubHub price alert can be set at $45, under an $87 minimum. Emmanuel Ak scales the primary side with proxies: a fixed IP per account and no VPNs. He once ran about 150 accounts and now runs about 70 on two devices, noting that 20 tickets at £500 is £10,000 [Emmanuel Ak — ETQnblEeP94 @ 00:14:48]. He then cross-lists through Listed to Vivid Seats, TickPick, TicketSwap and StubHub in about 30 minutes a day. He also uses vouched WhatsApp and Facebook groups for instant, zero-fee payouts. thumbsuprun adds a local layer: Facebook, Craigslist and street sales carry no fees. Repeat buyers become a client list, which turns into warm leads at playoff time [thumbsuprun — sQtHQZ6UoRM @ 00:03:17]. [NGFBVOXqxpA @ 00:05:17] [NGFBVOXqxpA @ 00:02:16] [Ticket Flipping — hw92haJDs9Y @ 00:11:21]
 
 **Street mechanics with the exact numbers the practitioners stated**
 
@@ -119,7 +119,7 @@ The third trap is operational and capital drag. Ticket Flipping warns that secon
 - His group of ten is each paying $1,000, which he puts at $20,000.
 Margin on paper means nothing if cash, transfers or the seller of record fail. [thumbsuprun — sQtHQZ6UoRM @ 00:03:17]
 
-**Firsthand failure modes with the numbers operators reported and the check each one implies [NGFBVOXqxpA @ 00:05:17] [Practitioner — x5waP6wwK-Y @ 00:24:34]**
+**Firsthand failure modes with the numbers operators reported and the check each one implies [NGFBVOXqxpA @ 00:05:17] [Grind City Media — x5waP6wwK-Y @ 00:24:34]**
 
 | Failure Mode | Firsthand Evidence and Numbers | Operator Check | Expert Source |
 | --- | --- | --- | --- |
@@ -145,12 +145,12 @@ Margin on paper means nothing if cash, transfers or the seller of record fail. [
 
 ## Action Checklist
 
-- [ ] Turn on the seat heat map and buy just behind the price break, such as $89 seats listed at $110 to $115 (Ticket Flipping, GORTWFnPPt0 @ 00:03:18). [Ticket Flipping — GORTWFnPPt0 @ 00:04:44]
-- [ ] Filter for 30 to 500 tickets left, Spotify popularity above 49 and an onsale at least a month old before buying (Ticket Flipping, hw92haJDs9Y @ 00:04:48). [Ticket Flipping — hw92haJDs9Y @ 00:02:23]
-- [ ] Check Spotify monthly listeners and top cities against venue capacity before committing capital (Emmanuel Ak, RsyNgibgVJY @ 00:06:57). [Ticket Flipping — ajoRfqew338 @ 00:05:12]
-- [ ] Set drop alerts on sold-out sections and secondary price alerts below the current market price (Ticket Flipping, NGFBVOXqxpA @ 00:04:28). [Ticket Flipping — NGFBVOXqxpA @ 00:04:09]
-- [ ] Cross-list through Listed, and sell in WhatsApp or Facebook groups only when they are vouched (Emmanuel Ak, ETQnblEeP94 @ 00:16:42). [Emmanuel Ak — ETQnblEeP94 @ 00:32:36]
-- [ ] Build a repeat client list, send it renewal pricing and games, and work those warm leads at playoff time (thumbsuprun, sQtHQZ6UoRM @ 00:02:34). [Ticket Flipping — ajoRfqew338 @ 00:05:12]
+- [ ] Turn on the seat heat map and buy just behind the price break, such as $89 seats listed at $110 to $115 [Ticket Flipping — GORTWFnPPt0 @ 00:03:18].
+- [ ] Filter for 30 to 500 tickets left, Spotify popularity above 49 and an onsale at least a month old before buying [Ticket Flipping — hw92haJDs9Y @ 00:04:48].
+- [ ] Check Spotify monthly listeners and top cities against venue capacity before committing capital [Emmanuel Ak — RsyNgibgVJY @ 00:06:57].
+- [ ] Set drop alerts on sold-out sections and secondary price alerts below the current market price [Ticket Flipping — NGFBVOXqxpA @ 00:04:28].
+- [ ] Cross-list through Listed, and sell in WhatsApp or Facebook groups only when they are vouched [Emmanuel Ak — ETQnblEeP94 @ 00:16:42].
+- [ ] Build a repeat client list, send it renewal pricing and games, and work those warm leads at playoff time [thumbsuprun — sQtHQZ6UoRM @ 00:02:34].
 
 ## Statutory & Primary Authorities
 

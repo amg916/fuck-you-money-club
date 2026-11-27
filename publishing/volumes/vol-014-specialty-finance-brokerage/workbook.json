@@ -8,7 +8,7 @@
       "worksheet_id": "ws-01",
       "number": 1,
       "title": "Deal Economics and Brokerage Launch Scorecard",
-      "purpose": "Turn every incoming file into a priced, qualified, lender-matched opportunity before any heavy lifting begins. This worksheet forces the commission math, the point-pricing score, the packaging deposit, the lender appetite check, and the launch basics onto one page so weak files get cut early and fundable files move fast. [Real Estate Financing — OWlnOeMGBkg @ 00:05:18]",
+      "purpose": "Turn every incoming file into a priced, qualified, lender-matched opportunity before any heavy lifting begins. This worksheet forces the commission math, the point-pricing score, the packaging deposit, the lender appetite check, and the launch basics onto one page so weak files get cut early and fundable files move fast. [6P1p0e_NBxs @ 00:04:10]",
       "chapter_ref": "Q1-Q2",
       "instructions": [
         "Complete one copy of this worksheet for every new borrower file before you quote points or promise a timeline.",
@@ -85,7 +85,7 @@
       "worksheet_id": "ws-02",
       "number": 2,
       "title": "Compliance Positioning and Equipment Brokerage Build Sheet",
-      "purpose": "Protect the brokerage from licensing, securities, and paper-quality traps while building the lender trust and vendor channels that drive equipment deal flow. This worksheet pairs state-by-state compliance checks with lender network growth, the thirty-second deal summary, resale and lien tests, dealer outreach, lead economics, and a lender-ready day-one package. [Bill Rapp, CCIM - Director - Commloan — TlDScaCI3fE @ 00:05:28] [Commercial Loan Broker Institute — WUTiN5zYjnU @ 00:05:48] [tgEHrpyZE9U @ 00:06:32]",
+      "purpose": "Protect the brokerage from licensing, securities, and paper-quality traps while building the lender trust and vendor channels that drive equipment deal flow. This worksheet pairs state-by-state compliance checks with lender network growth, the thirty-second deal summary, resale and lien tests, dealer outreach, lead economics, and a lender-ready day-one package. [Bill Rapp, CCIM - Director - Commloan — TlDScaCI3fE @ 00:05:28] [Commercial Loan Broker Institute — WUTiN5zYjnU @ 00:05:48] [tgEHrpyZE9U @ 00:08:28]",
       "chapter_ref": "Q3-Q4",
       "instructions": [
         "Start with the licensing and securities fields, because a compliance failure can erase the fee and create judgment exposure far larger than the deal.",
@@ -316,7 +316,7 @@
       "worksheet_id": "ws-05",
       "number": 5,
       "title": "MCA Restructuring and Working Capital Offer Worksheet",
-      "purpose": "Map every merchant cash advance position from the original contracts, stop the stacking spiral, climb the takeout ladder from refinance to attorney-led restructure, and screen new revenue-based or working capital offers against hard refusal thresholds before a client signs. [MNdDLiTLoNY @ 00:01:57] [kMiyyMuSUDU @ 00:05:56] [8p8VFFvdliQ @ 00:02:49] [PH6WLL7kMUM @ 00:08:38] [1_YV2DUgR-g @ 00:14:46] [Real Estate Investor — -W2ThDxeu-o @ 00:09:19]",
+      "purpose": "Map every merchant cash advance position from the original contracts, stop the stacking spiral, climb the takeout ladder from refinance to attorney-led restructure, and screen new revenue-based or working capital offers against hard refusal thresholds before a client signs. [kMiyyMuSUDU @ 00:05:56] [8x-cfQhQpPU @ 00:03:30] [-W2ThDxeu-o @ 00:08:18] [PH6WLL7kMUM @ 00:08:38] [1_YV2DUgR-g @ 00:14:46] [8p8VFFvdliQ @ 00:02:49]",
       "chapter_ref": "Q9-Q10",
       "instructions": [
         "Pull original MCA agreements, bank statements, and the owner's license from the client's own records without alerting any funder.",
@@ -348,7 +348,7 @@
           "name": "legal_escalation",
           "type": "text",
           "prompt": "Note whether any funder has an active UCC enforcement action, confession of judgment, or lawsuit pending against the client. If any exists, record the attorney referral and date, because non-attorney relief companies should not handle those matters.",
-          "example": "Funder one filed a lawsuit last week after two missed debits. The file was referred to a restructuring attorney the same day, following the rule that any UCC enforcement, confession of judgment, or lawsuit goes to counsel rather than a non-attorney relief company [Gap Funding | 100% Real Estate Financing — OccRWwWbI2M @ 00:02:53]. Settlement-company talks are paused."
+          "example": "Funder one filed a lawsuit last week after two missed debits. The file was referred to a restructuring attorney the same day, following the rule that any UCC enforcement, confession of judgment, or lawsuit goes to counsel rather than a non-attorney relief company [Gap Funding | 100% Real Estate Financing — OWlnOeMGBkg @ 00:02:53]. Settlement-company talks are paused."
         },
         {
           "name": "takeout_ladder",
@@ -393,7 +393,7 @@
       "worksheet_id": "ws-06",
       "number": 6,
       "title": "DSCR, Capital Stack, and Specialty Credit Worksheet",
-      "purpose": "Size investment property and commercial real estate loans with DSCR, debt yield, and back-solved maximum loan math, then structure the capital stack, bridge exit, transferable tax credit purchase, or litigation funding request so each layer is priced and documented. [SExreBEJY5Q @ 00:03:48] [7OHPVFeEmD4 @ 00:05:11] [PH6WLL7kMUM @ 00:08:38] [2cFIwSgUOQM @ 00:04:47]",
+      "purpose": "Size investment property and commercial real estate loans with DSCR, debt yield, and back-solved maximum loan math, then structure the capital stack, bridge exit, transferable tax credit purchase, or litigation funding request so each layer is priced and documented. [SExreBEJY5Q @ 00:04:16] [7OHPVFeEmD4 @ 00:05:11] [PH6WLL7kMUM @ 00:08:38] [2cFIwSgUOQM @ 00:04:47]",
       "chapter_ref": "Q11-Q12",
       "instructions": [
         "Use market rent from your own comps alongside the client's rent, because the lender relies on the appraiser's rent schedule.",

@@ -134,12 +134,12 @@ Sizing and signal-reading errors quietly bleed rolls. The OddsJam beginner break
 
 ## Action Checklist
 
-- [ ] For main lines, de-vig to Pinnacle on worst case or power and skip NBA sides where Pinnacle shows less than a 5K limit (OddsJam: Sports Betting Strategy & Education, iWi1gqgw35Y @ 00:04:47). [OddsJam: Sports Betting Strategy & Education — iWi1gqgw35Y @ 00:05:16]
-- [ ] Cap market width at 50, ideally closer to 25, so you only bet markets where books share a consensus price (Juiced Bets, andSdRbPQ4E @ 00:06:28). [Juiced Bets — andSdRbPQ4E @ 00:06:12]
-- [ ] On every prop, open line history for FanDuel, Bookmaker, or Pinnacle and bet the rec book when the sharp line dropped significantly in 60 minutes or less (OddsJam: Sports Betting Strategy & Education, wTrqHdI32FA @ 00:06:25). [Juiced Bets — andSdRbPQ4E @ 00:06:12]
-- [ ] Run Sharp Money with a 3x minimum over the sharp book limit, a 5-cent price ceiling, and a 2-hour-or-less window before start (OddsJam: Sports Betting Strategy & Education, J3KQ5FaneSs @ 00:07:45). [Juiced Bets — andSdRbPQ4E @ 00:06:12]
-- [ ] Set the OddsJam bankroll Kelly multiplier to quarter Kelly, going no higher than half Kelly, and stake the recommended amount on every play (OddsJam: Sports Betting Strategy & Education, ob0DiySE-UI @ 00:12:00). [Juiced Bets — andSdRbPQ4E @ 00:06:12]
-- [ ] Scan for arbitrage between a soft book like FanDuel and a liquid sharp exchange like ProphetX, then bet only the soft-book side (OddsJam Edge, V7_y5HtPs8c @ 00:12:43). [OddsJam Edge — V7_y5HtPs8c @ 00:12:24]
+- [ ] For main lines, de-vig to Pinnacle on worst case or power and skip NBA sides where Pinnacle shows less than a 5K limit [OddsJam: Sports Betting Strategy & Education — iWi1gqgw35Y @ 00:04:47].
+- [ ] Cap market width at 50, ideally closer to 25, so you only bet markets where books share a consensus price [Juiced Bets — andSdRbPQ4E @ 00:06:28].
+- [ ] On every prop, open line history for FanDuel, Bookmaker, or Pinnacle and bet the rec book when the sharp line dropped significantly in 60 minutes or less [OddsJam: Sports Betting Strategy & Education — wTrqHdI32FA @ 00:06:25].
+- [ ] Run Sharp Money with a 3x minimum over the sharp book limit, a 5-cent price ceiling, and a 2-hour-or-less window before start [OddsJam: Sports Betting Strategy & Education — J3KQ5FaneSs @ 00:07:45].
+- [ ] Set the OddsJam bankroll Kelly multiplier to quarter Kelly, going no higher than half Kelly, and stake the recommended amount on every play [OddsJam: Sports Betting Strategy & Education — ob0DiySE-UI @ 00:12:00].
+- [ ] Scan for arbitrage between a soft book like FanDuel and a liquid sharp exchange like ProphetX, then bet only the soft-book side [OddsJam Edge — V7_y5HtPs8c @ 00:12:43].
 
 ## Statutory & Primary Authorities
 

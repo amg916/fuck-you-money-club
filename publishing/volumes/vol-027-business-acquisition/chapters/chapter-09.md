@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners from growthink, The Finance Lab, Transact Capital, A Simple Model and John Colley converge on one operating truth: adjusted EBITDA sets the price, but working capital and cash conversion decide what the buyer actually gets. growthink shows $250,000 of accepted add-backs worth about $1.5 million at six times, with the burden of proof on the seller. The Finance Lab's three-question test caps credible add-backs near 15 to 20 percent of reported EBITDA and sizes owner pay against a replacement salary. Transact Capital adjusts $1.8 million of reported working capital to $1.85 million, sets a $1.6 million twelve-month target, and books a $143,000 closing excess. Colley's bridge turns $20.7 million of EBITDA into $8.1 million of free cash flow. Fault lines run through owner-salary add-backs, debt-like liabilities, deferred revenue and lookback periods. [CandiMentor — siH_wi11PX8 @ 00:04:52] [UfQ-Ho_j61s @ 00:02:54] [The Investment Banking Practitioner — ha9dRzcYak4 @ 00:03:17] [Transact Capital — YAk3dxgnsBU @ 00:11:52] [The Finance Lab — hIU9zSg4cQg @ 00:00:59]
+Practitioners from growthink, The Finance Lab, Transact Capital, A Simple Model and John Colley converge on one operating truth: adjusted EBITDA sets the price, but working capital and cash conversion decide what the buyer actually gets. growthink shows $250,000 of accepted add-backs worth about $1.5 million at six times, with the burden of proof on the seller. The Finance Lab's three-question test caps credible add-backs near 15 to 20 percent of reported EBITDA and sizes owner pay against a replacement salary. Transact Capital adjusts $1.8 million of reported working capital to $1.85 million, sets a $1.6 million twelve-month target, and books a $143,000 closing excess. Colley's bridge turns $20.7 million of EBITDA into $8.1 million of free cash flow. Fault lines run through owner-salary add-backs, debt-like liabilities, deferred revenue and lookback periods. [CandiMentor — siH_wi11PX8 @ 00:04:52] [UfQ-Ho_j61s @ 00:02:54] [John Colley | The Investment Banking Practitioner — ha9dRzcYak4 @ 00:03:17] [Transact Capital — YAk3dxgnsBU @ 00:11:52] [The Finance Lab — hIU9zSg4cQg @ 00:00:59]
 
 ### Key Metrics
 
@@ -14,7 +14,7 @@ Practitioners from growthink, The Finance Lab, Transact Capital, A Simple Model 
 | --- | --- | --- | --- |
 | Enterprise value of accepted add-backs at 6x | $250,000 of add-backs = roughly $1.5 million of enterprise value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [growthink — UfQ-Ho_j61s @ 00:03:52] |
 | Add-back structural warning threshold | 15% to 20% of reported EBITDA | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Finance Lab — hIU9zSg4cQg @ 00:00:59] |
-| Healthy free cash flow conversion for industrials | 60% to 80% (Summit case: 39%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | John Colley \| [The Investment Banking Practitioner — ha9dRzcYak4 @ 00:03:17] [ha9dRzcYak4 @ 00:06:43] |
+| Healthy free cash flow conversion for industrials | 60% to 80% (Summit case: 39%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [John Colley \| The Investment Banking Practitioner — ha9dRzcYak4 @ 00:03:17] [ha9dRzcYak4 @ 00:06:43] |
 | Working capital excess delivered at closing | $143,000 excess lifts a $20 million price to $20.14 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Transact Capital — YAk3dxgnsBU @ 00:11:52] |
 
 ## Section 1: The Practitioner Consensus
@@ -55,7 +55,7 @@ The true-up follows a fixed sequence. A Simple Model lays it out: agree a target
 | Debt-like liability classification odds in negotiation | Commissions payable debt-like 80 percent of the time; vacation PTO is 50-50 | Credit cards stay in only if they replace the payables account | [Transact Capital — YAk3dxgnsBU @ 00:06:40] |
 | Working capital target lookback period selection | Six-month average $1.575 million versus twelve-month average $1.607 million | Use the twelve-month monthly average for stable businesses, most common in deals | [Transact Capital — YAk3dxgnsBU @ 00:09:42] |
 | Aged receivables carve-out from the peg calculation | Excluding AR over 90 days cuts $10 million down to $8.3 million | Let the seller chase old balances instead of paying for them | [A Simple Model — DbHq5BHo_XA @ 00:02:38] |
-| EBITDA to free cash flow conversion bridge | $20.7 million normalized EBITDA converts to $8.1 million free cash flow, 39 percent | Subtract maintenance CapEx, working capital change, cash taxes, and cash interest | John Colley \| [The Investment Banking Practitioner — ha9dRzcYak4 @ 00:06:43] |
+| EBITDA to free cash flow conversion bridge | $20.7 million normalized EBITDA converts to $8.1 million free cash flow, 39 percent | Subtract maintenance CapEx, working capital change, cash taxes, and cash interest | [John Colley \| The Investment Banking Practitioner — ha9dRzcYak4 @ 00:06:43] |
 
 **SOP — Standard Operating Procedure**
 
@@ -98,7 +98,7 @@ On net working capital, the definitional fights are where practitioners openly c
 | How to classify deferred revenue and customer deposits | Treat upfront customer cash as a customer loan usually classified as debt | Keep recurring deferred revenue, like subscriptions, inside working capital as normal trading | [MCM Capital — almKwAlo5T4 @ 00:02:08]; [Break Into Finance — S31vo0Umk5M @ 00:41:52] |
 | How long the target lookback period should run | Twelve-month average of adjusted NWC is most common for stable businesses | Cover at least two annual cycles, ideally three to four years monthly | [Transact Capital — YAk3dxgnsBU @ 00:09:42]; [Break Into Finance — S31vo0Umk5M @ 01:01:08] |
 | Whether credit cards and PTO count as debt | Credit cards are almost always debt-like; vacation and PTO is a 50/50 fight | Seller argues card balances recur, get paid monthly, and crystallize to cash | [Transact Capital — YAk3dxgnsBU @ 00:06:54]; [Break Into Finance — S31vo0Umk5M @ 00:34:27] |
-| Which number the headline price really anchors on | Enterprise value pegged on adjusted EBITDA multiples, with add-backs credited at the multiple | Price the implied free cash flow multiple; $180 million at 8.7x EBITDA is 22x FCF | [growthink — UfQ-Ho_j61s @ 00:02:54]; John Colley \| [The Investment Banking Practitioner — ha9dRzcYak4 @ 00:07:26] |
+| Which number the headline price really anchors on | Enterprise value pegged on adjusted EBITDA multiples, with add-backs credited at the multiple | Price the implied free cash flow multiple; $180 million at 8.7x EBITDA is 22x FCF | [growthink — UfQ-Ho_j61s @ 00:02:54]; [John Colley \| The Investment Banking Practitioner — ha9dRzcYak4 @ 00:07:26] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -114,7 +114,7 @@ The final economics check is whether the cash actually shows up. John Colley has
 | --- | --- | --- | --- |
 | Quality of earnings haircut triggers a last-mile retrade | Buyer pushes back post-QoE and haircuts add-backs, which is when deals blow up | Run an informal pre-market QoE so the adjusted EBITDA survives buyer diligence | [growthink — UfQ-Ho_j61s @ 00:18:34] |
 | Recurring costs dressed up as one-time add-backs | Bad debts showed up every year, proving they were not non-recurring | Only claim items tied to a genuine one-time event, with explanation attached | [growthink — UfQ-Ho_j61s @ 00:33:07] |
-| Pricing a deal on EBITDA that never converts | Summit's $20.7 million normalized EBITDA produced only $8.1 million of free cash flow | Investigate any conversion ratio below 60% before accepting the headline multiple | John Colley \| [The Investment Banking Practitioner — ha9dRzcYak4 @ 00:06:43] |
+| Pricing a deal on EBITDA that never converts | Summit's $20.7 million normalized EBITDA produced only $8.1 million of free cash flow | Investigate any conversion ratio below 60% before accepting the headline multiple | [John Colley \| The Investment Banking Practitioner — ha9dRzcYak4 @ 00:06:43] |
 | Agreeing to a working capital peg in the LOI blind | Net working capital formulas drive lots and lots of post-purchase disputes | Treat the LOI as a ceiling and nail the formula down up front | [Kirk Michie — QqemANnN2ZM @ 00:03:07] |
 | Paying full value for stale receivables inside the peg | Excluding receivables over 90 days cut $10 million of AR to $8.3 million | Let the seller chase the aged balances instead of buying the collection risk | [A Simple Model — DbHq5BHo_XA @ 00:02:38] |
 | Modeling the working capital baseline off a trough month | Straight-line assumption from a January trough left buyers injecting cash later | Map working capital monthly and set aside funds for the seasonal peak | [Break Into Finance — S31vo0Umk5M @ 00:19:44] |

@@ -61,7 +61,7 @@
   "title": "COMMERCIAL LEAD GENERATION",
   "subtitle": "Own the Asset, Price Backward from Buyer ROAS, and Touch Every Lead in Minutes - Pay-Per-Lead Arbitrage, Waterfall-Verified Lists, Protected Sending Fleets, One-to-One Consent and Ping-Post Routing from the Operators Who Run Them",
   "chapter_count": 12,
-  "total_word_count": 72518,
+  "total_word_count": 72492,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:54Z",
+  "updated_at": "2026-11-27T02:24:28Z",
   "provenance_verification": {
     "volume_id": "vol-008-commercial-lead-generation",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "7ee66891d52ef11b9d6df5a594c419dfb20611be829788ca3fac37141fbd625f",
-    "content_sha256": "9bc228c63ab3f63be19cf215cbc4205d736dee53dee627592023b8d6dae68df2",
+    "content_sha256": "4d1a53da487b37feee4edddf3b14e7933caa1862ad450a3d08ea2b333fcfe6a5",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "65e27d4de7145fd95d9a623cc5033b41d316a17e939fb4246d33ffcdc41fd607",
+    "claim_ledger_sha256": "9c5d812fa6c5c036a8926d685025fae343a6b9b235b735233ef68f2c70bbdd89",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,13 @@
             "video_id": "-_uHG2CwBjA",
             "cited_sec": 90,
             "ceil_bound": 734,
-            "lexical_overlap": 4
+            "lexical_overlap": 4,
+            "supported_tokens": [
+              "lead",
+              "problem",
+              "spe",
+              "speed"
+            ]
           }
         ]
       },
@@ -132,7 +138,12 @@
             "video_id": "B6M6968u10c",
             "cited_sec": 772,
             "ceil_bound": 1764,
-            "lexical_overlap": 3
+            "lexical_overlap": 3,
+            "supported_tokens": [
+              "agency",
+              "custom",
+              "not"
+            ]
           }
         ]
       },
@@ -146,7 +157,12 @@
             "video_id": "NStq42nosUk",
             "cited_sec": 55,
             "ceil_bound": 443,
-            "lexical_overlap": 3
+            "lexical_overlap": 3,
+            "supported_tokens": [
+              "model",
+              "retainer",
+              "trap"
+            ]
           }
         ]
       },
@@ -160,7 +176,10 @@
             "video_id": "4npGl2BQhgg",
             "cited_sec": 343,
             "ceil_bound": 621,
-            "lexical_overlap": 1
+            "lexical_overlap": 1,
+            "supported_tokens": [
+              "own"
+            ]
           }
         ]
       },
@@ -174,7 +193,15 @@
             "video_id": "yRgel0EBz2s",
             "cited_sec": 778,
             "ceil_bound": 1070,
-            "lexical_overlap": 6
+            "lexical_overlap": 6,
+            "supported_tokens": [
+              "build",
+              "builde",
+              "building",
+              "call",
+              "center",
+              "hard"
+            ]
           }
         ]
       }

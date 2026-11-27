@@ -13,7 +13,7 @@ Operators from hard money shops to coaching programs converge on one rule: match
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | SEP Capital Base Loan Pricing | 12% interest + 3 points for experienced flippers; 4-6 points for everyone else | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hard Money Mastermind — 9ISIUnJvomU @ 00:16:20] |
-| Transactional Funding Loss Record | 48 deals, zero losses, typical 30-day term (60 days max) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Toñ[o Flores — fv1IoI6DQn8 @ 00:03:10] |
+| Transactional Funding Loss Record | 48 deals, zero losses, typical 30-day term (60 days max) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Toño Flores — fv1IoI6DQn8 @ 00:03:10] |
 | High Roller Program Terms | 90% of purchase, 100% of rehab, 1 point, about 10%, no appraisal, 24-48 hour close | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Beyond The Deals Podcast — tbL4i7Pr1EM @ 00:17:56] |
 | C-Bucket Lender Share | 80% of lenders | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pace Morby — UtlUmrdNU8Y @ 00:05:30] |
 

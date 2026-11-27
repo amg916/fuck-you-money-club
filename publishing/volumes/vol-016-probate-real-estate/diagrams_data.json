@@ -146,7 +146,7 @@
       "unit": "USD",
       "caption": "Limited authority sales must survive a confirmation hearing that doubles as a live auction; 1 in 6 Los Angeles confirmations drew an overbid.",
       "assumptions_note": "Where a single figure was reported, min, max and typical are equal. For Las Vegas the typical value is set to the lower reported overbid because no midpoint was reported.",
-      "note": "Los Angeles figures per Bill Gross, the LA Probate Expert; opening bid formula per Win-Win Realtors TV; Las Vegas calendar per Mario Joyner. [Aronsohn & So, Probate Real Estate — Ivp-A8gsOnI @ 00:00:19] [Bill Gross, the LA Probate Expert — ih5FQvZZVck @ 00:03:52] [Mario Joyner- Las Vegas RE - Probate & Commercial — Eysvzbieyro @ 00:01:24] [GS1quJmfAA4 @ 00:08:46]",
+      "note": "Los Angeles figures per Bill Gross, the LA Probate Expert; opening bid formula per Win-Win Realtors TV; Las Vegas calendar per Mario Joyner. [Aronsohn & So, Probate Real Estate — Ivp-A8gsOnI @ 00:00:19] [Bill Gross, the LA Probate Expert — ih5FQvZZVck @ 00:03:52] [Mario Joyner- Las Vegas RE - Probate & Commercial — Eysvzbieyro @ 00:01:24] [GS1quJmfAA4 @ 00:06:30]",
       "bars": [
         {
           "label": "LA expected value per estate",
@@ -303,7 +303,7 @@
       "subtitle": "Authority first, then the house, then the capital",
       "caption": "Sheri Coleman reports as short as 6 weeks from family meeting to closing once a power of attorney and a single family contact are in place.",
       "assumptions_note": "The four weeks are a sequencing frame, not a reported duration; actual timing depends on asking price and finding the right buyer.",
-      "note": "Sequence per Florida Realtors YouTube, Dale Corpus, The Cobb Home Team, Ariana Jay, Brett Chotkevys, Serg Lupescu, and Unit Math. [Florida Realtors YouTube — yyvDp4R_T84 @ 00:01:18] [44RbpWBPcbI @ 00:01:41] [uJxayMyF-i4 @ 00:38:21]",
+      "note": "Sequence per Florida Realtors YouTube, Dale Corpus, The Cobb Home Team, Ariana Jay, Brett Chotkevys, Serg Lupescu, and Unit Math. [Florida Realtors YouTube — yyvDp4R_T84 @ 00:01:18] [S5zYm8kcrug @ 00:01:54] [uJxayMyF-i4 @ 00:38:21]",
       "weeks": [
         {
           "week": "Week 1",

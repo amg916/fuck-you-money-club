@@ -26,7 +26,7 @@
     "low": 91,
     "high": 97
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Ceostacks — UE0ReGj5sjU @ 00:06:39]. [Practitioner — 2IiIYnZmTg0 @ 00:03:12] [Practitioner — OGyxSOcL1F0 @ 00:08:25]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Alex Hitt — g-jix0jhcmU @ 00:01:24]. [Daniel Fazio — By4MPc6yyFA @ 00:29:18] [One Person Business — 2IiIYnZmTg0 @ 00:03:12] [Richard Yu — OGyxSOcL1F0 @ 00:08:25]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $50,000–$800,000 USD/yr (gross $50,000–$800,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 20–55% (20–55% on retained revenue).",

@@ -90,7 +90,7 @@ Alternative playbooks turn on the feature that cannot disappear during the move.
 
 | Position or alternative | Contrasting claim or attached limitation | Expert Source |
 | --- | --- | --- |
-| TechWealth Hub promotes selective Managed Payments with broad merchant-of-record support in public preview. | Captain Vova describes limited geographic tax coverage in the version they discuss. | [TechWealth Hub — KRdWGDk-GkY @ 00:04:13]; Captain Vova (Vova Feldman) ([5zGuxRrg_O0 @ 00:00:45]) |
+| TechWealth Hub promotes selective Managed Payments with broad merchant-of-record support in public preview. | Captain Vova describes limited geographic tax coverage in the version they discuss. | [TechWealth Hub — KRdWGDk-GkY @ 00:04:13]; [Captain Vova (Vova Feldman) — 5zGuxRrg_O0 @ 00:00:45] |
 | Yumi adds Stripe processing and describes a Lemon Squeezy total near 7.9%. | SoloBuild instead quotes the base and explicitly named international, PayPal, and subscription additions. | [Yumi Kato Reviews — jwFYqAi_nQY @ 00:00:47]; [SoloBuild — i05UCC3UvNY @ 00:03:53] |
 | How2Genius favors Paddle for quick setup and straightforward subscription and tax administration. | FastSpring receives their recommendation for greater checkout control, pricing flexibility, and international expansion. | [How2Genius — Y5VXhUB7aNM @ 00:03:07] |
 | Gaurav prioritizes Dodo when customers already possess active Lemon Squeezy license keys. | They report imported keys lose activations and the migration tool remains in beta. | [Gaurav Tiwari — cNc29NtuCYU @ 00:02:14]; [Gaurav Tiwari — cNc29NtuCYU @ 00:02:30] |

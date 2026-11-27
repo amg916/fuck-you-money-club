@@ -25,7 +25,7 @@ The second point of agreement is that a production rate, meaning square feet one
 
 Third, the walkthrough is a measuring job. Matt tells salespeople not to trust the square footage the prospect hands over, to measure every single thing, and points out how often a rep comes back with a great bid only for operations to find four restrooms nobody accounted for [zAGjNnpTUcY @ 00:20:54]. AJ's method is a laser measure pointed wall to wall, length times width for every area, summed into cleanable square footage rather than the whole building [vqE3IAR7B18 @ 00:05:55]. Once the hours exist, the speakers agree the hourly figure cannot be the cleaner's wage alone: Matt's follow-up breakdown says bidding is production rates, labor costs, material costs, back-office expenses, and other overhead, plus your profit [cVCpNgEj_zc @ 00:01:04]. There is also wide agreement on where per-foot pricing does belong. Carolyn Arellano quotes routine janitorial and commercial cleaning by the hour but prices carpet, tile, and VCT stripping and waxing by the square foot, the same split AJ uses for strip-and-wax, carpet cleaning, and pressure washing [IJlyq2UAXqU @ 00:01:14]. The prerequisite list that falls out is short: a tested production rate, a measured building, a tight service schedule that spells out what the crew will and will not touch, and a loaded rate before a number goes on paper.
 
-**Where the bidders line up: the non-negotiable foundations before pricing any account [Practitioner — fvJFWetfuFA @ 00:04:35]**
+**Where the bidders line up: the non-negotiable foundations before pricing any account [Business From Zero — fvJFWetfuFA @ 00:04:35]**
 
 | Consensus Principle | What Practitioners Say | Operator Implication | Expert Source |
 | --- | --- | --- | --- |

@@ -706,7 +706,7 @@
           "paragraphs": [
             "The most consistent firsthand pain is money spent before a single shovel moves. Mike Embry pays a non-refundable preliminary study fee of $30,000 to $100,000 after submitting a concept plan on a line, explaining that it exists to cover the overhead of the power company's engineering department. He warns you could be spending 60 to 140 thousand dollars just to find out whether the deal works [3rM3iGzRRUA @ 00:15:17]. After clearing zoning, which he puts at roughly $500,000 out of pocket, one deal required $22 million up front to secure the power [3rM3iGzRRUA @ 00:47:42]. The datacenterHawk hosts confirm utilities now charge for studies, and say CyrusOne's roughly 30MW will-serve letter with no expiry is the kind of commitment there is no way a utility grants today [dTHn2ejpXvM @ 00:13:48]. Thor Equities' panel adds the back-end squeeze: utilities mandate long-term contracts and minimum usage to recover costs, and water upgrade costs are fully borne by the developer [yg9V2befNR0 @ 00:53:09]. The economics check is simple. Every utility gate converts optionality into cash at risk, and a horizontal developer carries that cash long before any end user signs. Embry's answer is to always hold a fallback use for the dirt if the power answer comes back wrong.",
             "The second trap is believing the demand and grid numbers on the surface. The datacenterHawk hosts describe one utility that saw a single 400MW requirement shopped by four to five developers, which landed on its desk as 2GW of requests. They also estimate that of roughly 6GW of planned power in Dallas, 2 to 3GW will likely not be built by whoever announced it [dTHn2ejpXvM @ 00:15:10]. Embry lost a site outright on redundancy. TVA areas lack it, so his Decatur, Alabama site failed, and his verdict on another location was short: can't put a data center there [3rM3iGzRRUA @ 00:30:40]. Brandt Burnett reports that a substation that used to take a year now takes two and costs about 150% of what it did, while land prices have literally quadrupled since the pandemic [9IIIRj5ao20 @ 00:23:54]. He also shows how textbook screens collapse in practice. Apply a five-mile airport buffer and there are no Dallas sites left, so TIA-942 checklists hold only until another factor trumps them, and his defense is building an auditable roadmap [9IIIRj5ao20 @ 00:33:38]. The pattern across all three is that the queue, the substation schedule and the redundancy picture each look healthier on announcement than they do at diligence.",
-            "Paper and people produce the slowest-burning losses. Maclarens Lawyers call option legislation rigid and unforgiving. A residential option cannot be exercised in its first 42 days, and in 2021 a 66ZF certificate attached to the call did not waive cooling-off on the put, so a buyer walked from 13 contracts because no 66W was in place. They say such fights can take up many years of everyone's lives [q09nIjF9s5c @ 00:04:31]. On assembly, US Energy Weekly warns that big projects sign options with dozens of landowners and that one missing parcel breaks the whole block, while telling owners never to let a developer tie up land for years without paying [JwCWz91cMQc @ 00:01:22]. Sellers have caught on. The datacenterHawk hosts saw a 200-acre offer come in six times below market, a sign that landowners are smarter than they were, and part of why buying unpowered land, powering it and flipping it is getting harder [dTHn2ejpXvM @ 00:08:17]. Systems Leverage's dig into Stargate's Abilene site shows the community bill: residents report destroyed roads, and university recruitment fell from 40 to 12 with apartments at $2,600, while the announced financing leaves $5.6 billion unexplained [nx4eX4emlwE @ 00:07:02]. [Practitioner — nx4eX4emlwE @ 00:02:00]"
+            "Paper and people produce the slowest-burning losses. Maclarens Lawyers call option legislation rigid and unforgiving. A residential option cannot be exercised in its first 42 days, and in 2021 a 66ZF certificate attached to the call did not waive cooling-off on the put, so a buyer walked from 13 contracts because no 66W was in place. They say such fights can take up many years of everyone's lives [q09nIjF9s5c @ 00:04:31]. On assembly, US Energy Weekly warns that big projects sign options with dozens of landowners and that one missing parcel breaks the whole block, while telling owners never to let a developer tie up land for years without paying [JwCWz91cMQc @ 00:01:22]. Sellers have caught on. The datacenterHawk hosts saw a 200-acre offer come in six times below market, a sign that landowners are smarter than they were, and part of why buying unpowered land, powering it and flipping it is getting harder [dTHn2ejpXvM @ 00:08:17]. Systems Leverage's dig into Stargate's Abilene site shows the community bill: residents report destroyed roads, and university recruitment fell from 40 to 12 with apartments at $2,600, while the announced financing leaves $5.6 billion unexplained [nx4eX4emlwE @ 00:07:02]. [Systems Leverage — nx4eX4emlwE @ 00:04:41]"
           ],
           "table": {
             "caption": "Firsthand failure modes and the economics behind them",
@@ -1096,7 +1096,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "0ec76617eaa1a62a"
+      "revision": "0def38befa1c5707"
     },
     {
       "id": "Q2",
@@ -1212,7 +1212,7 @@
           "paragraphs": [
             "Build cost is now quoted per megawatt, and practitioners give hard ranges for every layer of the stack. Your Finance Uncle prices construction at $7-12M per MW, so a 10 MW site runs over $100M and a campus over 100 MW runs over $1B, then layers engineering fees of 15-20% (about $30M on a $200M build) and a 15-25% contingency on top [BXuRdYxfF2k @ 00:03:08]. Break Even cites JLL's shell-and-core benchmark of $11.3M per MW, putting 50 MW past half a billion dollars, adds roughly $25M per MW for AI fit-out, and pegs a 1 GW AI facility at $45-55B with Stargate projected at 1.2 GW across more than 4M sq ft [gMNnJebMwzw @ 00:01:10]. Within the build budget, electrical eats 40-45% and cooling 15-25%, and AI racks at 100+ kW versus 5-10 kW traditionally force liquid cooling [gMNnJebMwzw @ 00:07:58]. Economy Media frames component cost differently: electrical components run under 10% of build cost, yet nothing runs without them, transformer prices have doubled in just 4 years, and sourcing is concentrated in China, South Korea and Mexico [e0Dlr07jfjA @ 00:07:34]. The operator takeaway: the electrical line items, not the shell, decide whether the capital stack and the schedule both hold.",
             "Revenue mechanics run on the same per-megawatt unit. Break Even quotes lease pricing at $100-150 per kW per month in primary US markets and points to take-or-pay structures where tenants 'pay for what they reserved, whether they use it or not,' citing Applied Digital's May 2026 deal: 300 MW, a 15-year term, $7.5B base revenue and up to $18.2B with options [gMNnJebMwzw @ 00:06:05]. Your Finance Uncle breaks the revenue stack into space and power fees, cross-connects, metered power markup, remote hands and managed services, with ancillary fees adding 10-15%, and runs the math: at about $150/kW/month plus 15% ancillary, break-even sits at 60-65% utilization [BXuRdYxfF2k @ 00:09:33]. The pricing rule that follows cuts against instinct: when occupancy sags, hold price and lengthen terms rather than cut the rate, because cutting price is often the worst move a struggling operator can make [BXuRdYxfF2k @ 00:08:20]. On the opex side, the BESS Engineer shows two sites with the same 100 MW of IT load drawing 150 MW and 120 MW; that 30 MW gap at $0.10/kWh is about $26M a year, and under a 150 MW cap, PUE 1.2 supports 125 MW of IT, 25% more, provided cooling holds at peak [MnGAkKrZF_I @ 00:01:01].",
-            "The speed-to-power playbook practitioners teach runs in three distinct moves. First, buy power that already exists: BUILT BENEATH reports developers targeting old steel mills and auto plants for their existing power hookups, because the grid connection wait in the largest markets runs over 4 years [7L7MfK9coTY @ 00:03:02]. Second, go behind the grid: Mark Caskey's Steel Nation Microgrids, launched in November 2024, has six behind-the-grid builds of 200-850 MW, mostly near Columbus, Ohio, where permits clear in about 90 days versus '90 months' in Pennsylvania, and redundant 28-40 inch gas lines put Ohio and Utah projects at power in 14-15 months [ZcZ62ZBZTrA @ 00:16:36]. Caskey sizes 10-15 turbines for 200-300 MW, notes recip engines top out around 5-6 MW, and says buying or leasing naked turbines cuts 6-8 months off turbine waits of 2-3 years, running gas as primary supply and BESS as backup [ZcZ62ZBZTrA @ 00:25:42]. Third, compress the build once power is secured: Hyper's Matt Caldwell names power and land as the true bottlenecks, then builds private manufacturing capacity so clients never compete for slots on shared lines, arguing repeatable factory QA beats one-off field commissioning and pulls time to tenant revenue forward [oQVb9TRp6Og @ 00:01:25]. [Practitioner — Cym8njcfsfQ @ 00:07:07]"
+            "The speed-to-power playbook practitioners teach runs in three distinct moves. First, buy power that already exists: BUILT BENEATH reports developers targeting old steel mills and auto plants for their existing power hookups, because the grid connection wait in the largest markets runs over 4 years [7L7MfK9coTY @ 00:03:02]. Second, go behind the grid: Mark Caskey's Steel Nation Microgrids, launched in November 2024, has six behind-the-grid builds of 200-850 MW, mostly near Columbus, Ohio, where permits clear in about 90 days versus '90 months' in Pennsylvania, and redundant 28-40 inch gas lines put Ohio and Utah projects at power in 14-15 months [ZcZ62ZBZTrA @ 00:16:36]. Caskey sizes 10-15 turbines for 200-300 MW, notes recip engines top out around 5-6 MW, and says buying or leasing naked turbines cuts 6-8 months off turbine waits of 2-3 years, running gas as primary supply and BESS as backup [ZcZ62ZBZTrA @ 00:25:42]. Third, compress the build once power is secured: Hyper's Matt Caldwell names power and land as the true bottlenecks, then builds private manufacturing capacity so clients never compete for slots on shared lines, arguing repeatable factory QA beats one-off field commissioning and pulls time to tenant revenue forward [oQVb9TRp6Og @ 00:01:25]. [Infrastructure explained — Cym8njcfsfQ @ 00:07:07]"
           ],
           "table": {
             "caption": "Unit economics and execution numbers for hyperscale AI builds",
@@ -1263,7 +1263,7 @@
                 "Behind-the-grid gas turbine sizing and procurement",
                 "10-15 turbines for 200-300 MW; recip engines top out at 5-6 MW",
                 "Buy or lease naked turbines to cut 6-8 months off the wait",
-                "Data Center Sales & Marketing Institute (DCSMI) ([ZcZ62ZBZTrA @ 00:25:42])"
+                "[Data Center Sales & Marketing Institute (DCSMI) — ZcZ62ZBZTrA @ 00:25:42]"
               ]
             ]
           },
@@ -1325,43 +1325,43 @@
                 "Size of the Texas large-load interconnection queue today",
                 "More than 400 GW of requests, over five times record peak",
                 "232,000 MW proposed in February 2026, 72% from data centers",
-                "[The Power Engineer — BWtk0CSPH6g @ 00:01:12] [vs BUILT BENEATH — 7L7MfK9coTY @ 00:05:28]"
+                "[The Power Engineer — BWtk0CSPH6g @ 00:01:12] vs [BUILT BENEATH — 7L7MfK9coTY @ 00:05:28]"
               ],
               [
                 "How long the data center building itself takes",
                 "One to three years against five to fifteen for transmission lines",
                 "Building the box takes 18 months while electricity can take five years",
-                "[The Power Engineer — BWtk0CSPH6g @ 00:01:12] [vs Break Even — gMNnJebMwzw @ 00:05:29]"
+                "[The Power Engineer — BWtk0CSPH6g @ 00:01:12] vs [Break Even — gMNnJebMwzw @ 00:05:29]"
               ],
               [
                 "Lead time on gas turbines for behind-the-meter power",
                 "Two to three years, and naked turbines cut six to eight months",
                 "Large gas turbines take more than five years to arrive on site",
-                "Data Center Sales & Marketing Institute (DCSMI) ([ZcZ62ZBZTrA @ 00:12:16]) [vs BUILT BENEATH — 7L7MfK9coTY @ 00:07:52]"
+                "[Data Center Sales & Marketing Institute (DCSMI) — ZcZ62ZBZTrA @ 00:12:16] vs [BUILT BENEATH — 7L7MfK9coTY @ 00:07:52]"
               ],
               [
                 "Water draw of a running hyperscale data center campus",
                 "About 6,000 gallons per day per MW, with closed-loop losing little",
                 "About two McDonald's stores a day, with the rest recycled on site",
-                "[Build Core — tNNIXQhntOk @ 00:06:28] vs Data Center Sales & Marketing Institute (DCSMI) ([ZcZ62ZBZTrA @ 00:44:07])"
+                "[Build Core — tNNIXQhntOk @ 00:06:28] vs [Data Center Sales & Marketing Institute (DCSMI) — ZcZ62ZBZTrA @ 00:44:07]"
               ],
               [
                 "Whether to site the campus near railroad corridors",
                 "Common siting advice favors rail corridors, which also suit fiber routes",
                 "Rail vibration harms gas pipelines, so Caskey rejects the rule outright",
-                "Data Center Sales & Marketing Institute (DCSMI) ([ZcZ62ZBZTrA @ 00:19:27]) disagreeing with common siting advice"
+                "[Data Center Sales & Marketing Institute (DCSMI) — ZcZ62ZBZTrA @ 00:19:27] disagreeing with common siting advice"
               ],
               [
                 "Role of solar and behind-the-meter generation in supply",
                 "Solar is for show at 5-6%; run gas primary with BESS backup",
                 "Behind-the-meter asset gets stranded if the data center tenant leaves",
-                "Data Center Sales & Marketing Institute (DCSMI) ([ZcZ62ZBZTrA @ 00:31:23]) [vs Bloomberg Podcasts — cvNO9pZAhM0 @ 00:42:32]"
+                "[Data Center Sales & Marketing Institute (DCSMI) — ZcZ62ZBZTrA @ 00:31:23] vs [Bloomberg Podcasts — cvNO9pZAhM0 @ 00:42:32]"
               ],
               [
                 "Whether AI data center demand is a bubble now",
                 "More than half of projects worldwide are canceled or delayed",
                 "Moratoriums create pent-up demand worth years if not decades",
-                "[Economy Media — e0Dlr07jfjA @ 00:00:00] [vs JSA TV: Tech & Telecom News — oQVb9TRp6Og @ 00:04:02]"
+                "[Economy Media — e0Dlr07jfjA @ 00:00:00] vs [JSA TV: Tech & Telecom News — oQVb9TRp6Og @ 00:04:02]"
               ]
             ]
           }
@@ -1398,7 +1398,7 @@
                 "Transformers and grid gear ordered far too late",
                 "Large transformers take three to four years; grid gear two-plus years",
                 "Procure electrical gear, generators and cooling immediately after site selection",
-                "[BUILT BENEATH — 7L7MfK9coTY @ 00:06:39] [and MEP Engineer AJ — lTK_pU1_uFc @ 00:06:19]"
+                "[BUILT BENEATH — 7L7MfK9coTY @ 00:06:39] and [MEP Engineer AJ — lTK_pU1_uFc @ 00:06:19]"
               ],
               [
                 "Imported electrical components hit by price and tariff shocks",
@@ -1422,7 +1422,7 @@
                 "Chasing the wrong customers in a hot power market",
                 "Steel Nation chased EPCMs and the Mag 8 instead of 20-year clients",
                 "Stay in your lane and serve gas owners on roughly 10-year deals",
-                "Data Center Sales & Marketing Institute (DCSMI) ([ZcZ62ZBZTrA @ 00:39:17])"
+                "[Data Center Sales & Marketing Institute (DCSMI) — ZcZ62ZBZTrA @ 00:39:17]"
               ]
             ]
           },
@@ -1761,7 +1761,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "42a16c00a7c3d230"
+      "revision": "72f61422349682d2"
     },
     {
       "id": "Q3",
@@ -1875,7 +1875,7 @@
         {
           "heading": "Exact Street Mechanics, Tools & Numbers: Batch Clocks, Look-Backs, Deposits and Ride-Through",
           "paragraphs": [
-            "ERCOT's Batch Zero runs on a hard calendar, and the clock is the product. AG Springer of ERCOT laid out the batch at the February 26, 2026 workshop: a six-month cadence, an initial steady-state study of roughly 4.5 months plus stability screening, a 30-day commitment window, a roughly 3-month refinement study, a three-week RPG comment period, then TAC and Board, for 9-10 months end to end [9zpO8wwsfXc @ 00:18:27]. The study grid covers 2028-2032 with three cases per year (summer peak, peak net load as the no-solar case, and fall peak), generation added per PGRR 127, and any megawatts that cannot be served pushed into a 2033 allocation [9zpO8wwsfXc @ 00:20:54]. The commitment point is a one-way door: megawatts and financial commitment lock there, with no second decision point, specifically to avoid an 'infinite restudy loop' [9zpO8wwsfXc @ 00:55:06]. WhyPKD gives the downstream sequence from the PGRR 145 proposal: ERCOT delivers results by January 29 with annual allocations through 2032, required upgrades and CIAC costs, ILLEs accept on March 1, a refinement study follows in June, and projects that miss milestones lose capacity [EvpNriZrrME @ 00:03:20]. Size the request at the commitment window as if it were the final number, because under this design it is, and the only variable still moving in the refinement window is the transmission. [9zpO8wwsfXc @ 00:44:13] [Practitioner — 9zpO8wwsfXc @ 00:27:32]",
+            "ERCOT's Batch Zero runs on a hard calendar, and the clock is the product. AG Springer of ERCOT laid out the batch at the February 26, 2026 workshop: a six-month cadence, an initial steady-state study of roughly 4.5 months plus stability screening, a 30-day commitment window, a roughly 3-month refinement study, a three-week RPG comment period, then TAC and Board, for 9-10 months end to end [9zpO8wwsfXc @ 00:18:27]. The study grid covers 2028-2032 with three cases per year (summer peak, peak net load as the no-solar case, and fall peak), generation added per PGRR 127, and any megawatts that cannot be served pushed into a 2033 allocation [9zpO8wwsfXc @ 00:20:54]. The commitment point is a one-way door: megawatts and financial commitment lock there, with no second decision point, specifically to avoid an 'infinite restudy loop' [9zpO8wwsfXc @ 00:55:06]. WhyPKD gives the downstream sequence from the PGRR 145 proposal: ERCOT delivers results by January 29 with annual allocations through 2032, required upgrades and CIAC costs, ILLEs accept on March 1, a refinement study follows in June, and projects that miss milestones lose capacity [EvpNriZrrME @ 00:03:20]. Size the request at the commitment window as if it were the final number, because under this design it is, and the only variable still moving in the refinement window is the transmission. [9zpO8wwsfXc @ 00:44:13] [James Dickey — 9zpO8wwsfXc @ 00:27:32]",
             "The gating flowchart ERCOT's Jeff Bilow presented decides whether an existing position is treated as baseload or thrown back into the pot. Loads energizing by the end of 2027 must prove development activity; those that cannot get their studies invalidated, their energization date administratively set to 01/01/2028, and their megawatts reallocated [9zpO8wwsfXc @ 02:18:48]. Development activity means inclusion in the 05/01/2026 QSA, or site preparation or construction plus purchase of the high-voltage transformers and breakers, and ERCOT warned that 'clever people' are already trying to slip into the QSA without meeting the other requirements [9zpO8wwsfXc @ 02:34:36]. Operating loads face a six-month look-back, a June 1 snapshot reaching back to December 1, where a 500 MW load observed at 300 MW frees 200 MW for reallocation; an updated ramp schedule keeps the 500 MW as a one-time true-up that ERCOT staff called 'a free option to update your ramp schedule' [9zpO8wwsfXc @ 04:51:39]. A study only counts as valid with a complete dynamic model plus the DWG large load survey, and the Data Centers Technical Info presenter notes ERCOT approvals come back zero, partial or full across steady-state, short-circuit and dynamics work [S8vmSHwFrvE @ 00:08:36]. Model quality is now a gating asset.",
             "On the PJM side, Keentel Engineering breaks the CIFP large-load rules into three paths: bring your own generation matched on UCAP, demand response, or non-capacity-backed load that serves only as a bridge during supply shortfall with no capacity charges. The paths are not mutually exclusive, so the play is to enter on path 3 and migrate to path 1 [C9tZQM-x_Ho @ 00:02:08]. Because UCAP derates by outage history, the same channel says you need more nameplate than peak load, and co-location is not required since ownership or a PPA works [C9tZQM-x_Ho @ 00:06:52]. PJM's Jason Connell says the FERC show-cause response combines generation interconnection and large-load transmission service into 'one single cluster,' targeting an efficient transmission plan in under 12 months with a November filing [DU-7TmjHp7c @ 00:00:47]. Inside the fence, Keentel's 3,800 MW event breakdown gives the engineering fix: start the generators but delay transfer until the ride-through window expires, stagger campus timing, verify the loaded settings, add power-quality recording at the point of service, include sags in IST and retest after changes, because 'ride through is cheapest to engineer before equipment is purchased and installed' [WN6PtJ3kQDQ @ 00:13:03]. Path choice and transfer logic are both decided early or paid for later."
           ],
@@ -2039,7 +2039,7 @@
             "The paperwork traps are quieter but just as costly. Keentel Engineering's NERC team warns that a modest capacity addition changes regulatory status overnight: an 18 MVA site plus a 4 MVA battery hits 22 MVA, crossing the 20 MVA and 60 kV Category 2 registration line [f1C-d4m7OHg @ 00:03:20]. They add that a 4-second SCADA historian misses a 200 ms dip while PRC-030 triggers at 20 MW and 10% within 4 seconds, and that most audit findings are evidence failures, not engineering failures [f1C-d4m7OHg @ 00:08:11]. On the PJM forecast side, a signed utility contract does not mean the megawatts are counted; discounting falls to about 40% in middle years and about 33% later, and UCAP derates by outage history, so nameplate has to exceed peak load [C9tZQM-x_Ho @ 00:04:05]. Virginia's Chief Energy Officer flags a cost trap that survives self-supply: large loads pay 60% of minimum generation for 14 years even if they acquire their own capacity, effectively around 160% [nzC-XREeuz4 @ 00:16:43]. The same guest backs the market monitor calling Dominion's 70 GW of large-load requests against a 24 GW peak 'fantasy,' the phantom load that slips through because PJM does not vet utility supplemental forecasts."
           ],
           "table": {
-            "caption": "Firsthand traps and the economics checks practitioners attach to them [Practitioner — Lh1aLCJikCo @ 00:03:08]",
+            "caption": "Firsthand traps and the economics checks practitioners attach to them [Beyound The Signal — Lh1aLCJikCo @ 00:03:08]",
             "headers": [
               "Trap",
               "What Happened Or Was Measured",
@@ -2426,7 +2426,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "30743620b2818da2"
+      "revision": "622f0be57cffa45a"
     },
     {
       "id": "Q4",
@@ -2638,7 +2638,7 @@
         {
           "heading": "Section 3: Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
-            "Automation splits the grid operators into two camps. MISO's Westfall runs Pearl Street, a tool that “has no AI,” and reports benchmarking with 99% of constraints matching, plus upgrades and costs produced in under a day [nFQOwcyPbbE @ 00:25:02]. The catch is that transmission owners still adjust roughly 20% of those outputs, summed up in the line “Well, that ain't going to work.” PJM's Velock pushes back harder, framing AI as possibly “80% right” and “not ready for prime time yet” [nFQOwcyPbbE @ 00:46:21]. PJM's alternative playbook was brute force: staff doubled, about 200 agreements went out in a single day, the backlog was cut 63%, and the backlog clears by April. SPP sits between the two camps. It pairs GridUnity's SIMS, which delivered about 50% time savings, with SUGAR 2 automating phase 1 at roughly 8x speed, and Casey Cathey adds that Hitachi and Nvidia GPUs run 80% faster, dropping model solves from about a year to two months [6zj9DYoE8-U @ 00:27:38]. Cypress Creek's Matthew Crosby argues the unlock sits upstream: a technical conference on study criteria so automation has consistent rules to run against [-BTpIv2G5-0 @ 00:26:19]. Automated screens move fast, but transmission owners still rewrite roughly one in five results. [nFQOwcyPbbE @ 00:29:50] [Practitioner — nFQOwcyPbbE @ 00:35:56]",
+            "Automation splits the grid operators into two camps. MISO's Westfall runs Pearl Street, a tool that “has no AI,” and reports benchmarking with 99% of constraints matching, plus upgrades and costs produced in under a day [nFQOwcyPbbE @ 00:25:02]. The catch is that transmission owners still adjust roughly 20% of those outputs, summed up in the line “Well, that ain't going to work.” PJM's Velock pushes back harder, framing AI as possibly “80% right” and “not ready for prime time yet” [nFQOwcyPbbE @ 00:46:21]. PJM's alternative playbook was brute force: staff doubled, about 200 agreements went out in a single day, the backlog was cut 63%, and the backlog clears by April. SPP sits between the two camps. It pairs GridUnity's SIMS, which delivered about 50% time savings, with SUGAR 2 automating phase 1 at roughly 8x speed, and Casey Cathey adds that Hitachi and Nvidia GPUs run 80% faster, dropping model solves from about a year to two months [6zj9DYoE8-U @ 00:27:38]. Cypress Creek's Matthew Crosby argues the unlock sits upstream: a technical conference on study criteria so automation has consistent rules to run against [-BTpIv2G5-0 @ 00:26:19]. Automated screens move fast, but transmission owners still rewrite roughly one in five results. [nFQOwcyPbbE @ 00:29:50] [Energy Systems Integration Group — nFQOwcyPbbE @ 00:35:56]",
             "The second fault line is who gets into the queue and who pays once inside. Cypress Creek's Matthew Crosby opposed any term-sheet or IRP precondition for entering the queue while backing DFAX impact-based cost allocation [-BTpIv2G5-0 @ 00:45:40]. Keentel Engineering shows why the method moves real money: on a $40M upgrade, splitting by MW charges three projects $17.8M, $13.3M and $8.9M, while splitting by impact charges $23.5M, $14.1M and $2.4M [TM7qt8CCWxk @ 00:15:28]. As Keentel puts it, cost follows impact, not MW. Andy Knows It argues reform left the core economics intact, because Order 2023 “didn't change who pays,” and RMI found PJM's first reformed cluster of 2018-2020 applicants still carried long timelines and high costs [QxDqhnba2Jg @ 00:08:43]. On gating, Sarah Johnson of UW Madison, presenting for the Environmental Defense Fund, ran counterfactuals: a $900k per-generator entry fee adds about 7 GW, mostly non-renewable, while per-MW fees and later-study fees are weaker [M62wgLYBKBw @ 00:48:51]. Reprioritization adds about 8 GW total and 1.5 GW of renewables, mostly by removing small projects, and weighting renewables 3x yields 4.1 GW, of which 2.7 GW is renewable. Johnson also found raising fees still left many entrants, because wait times are so long there is a lot of true uncertainty.",
             "Service type and shortcut strategies draw the sharpest contrasts. Karen Herzfeld, from FERC Chairman Phillips' office, called connect-and-manage worth exploring while conceding it is unclear how it works with capacity markets [-BTpIv2G5-0 @ 00:38:00]. SPP's Casey Cathey countered on the same WIRES panel that connect-and-manage ignores stability, subsynchronous and EMT limits [-BTpIv2G5-0 @ 00:51:06]. Herzfeld noted alternative technologies must be evaluated but need not be deployed, and Cathey called the alternative-technology cost estimates burdensome. Cathey also warned that ERIS-based affected-system studies reduce interregional transmission, while Keentel Engineering pitches the ERIS downgrade as a deliberate option for arbitrage-focused BESS [TM7qt8CCWxk @ 00:13:03]. LBNL's Gorman adds that ERIS and NRIS timelines diverged around 2018-2019 and the low-cost ERIS share has fallen since about 2014, while Southern Company sees little meaning in the distinction. The most aggressive playbook comes from Stats in Motion: buy old solar farms for their grid position and add batteries to skip waits of more than five years [Z2FdaH10ZCY @ 00:01:07]. The same channel predicts PJM, as FERC ordered, will require full studies for retrofits. Before reform, Andy Knows It reports, entry was nearly free and developers filed on land they didn't control just to hold queue position; Order 2023 answered with site control, which Herzfeld put at 90% at entry and 100% by facility study. [-BTpIv2G5-0 @ 00:44:50]"
           ],
@@ -2691,7 +2691,7 @@
                 "Will federal planning reform clear the transmission bottleneck behind the queue?",
                 "Order 1920 adds a 20-year planning horizon updated every 5 years with GETs and reconductoring",
                 "Andy Knows It says Order 1920 requires long planning but does not help projects today",
-                "Decarbonize! ([DgivMHf303Y @ 00:05:09]); [Andy Knows It — QxDqhnba2Jg @ 00:11:51]"
+                "[Decarbonize! — DgivMHf303Y @ 00:05:09]; [Andy Knows It — QxDqhnba2Jg @ 00:11:51]"
               ]
             ]
           }
@@ -3091,7 +3091,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "e56ff056549db8a2"
+      "revision": "fc9b6a931921f4c1"
     },
     {
       "id": "Q5",
@@ -3828,7 +3828,7 @@
                 "Hosting capacity means headroom without network development or violations",
                 "Maximum additional load or DER connectable at a node without violating system constraints",
                 "PowerFactory combines load flow, protection and harmonic analysis in one automated workflow",
-                "DIgSILENT GmbH – [Power System Solutions — 7iequWeuZTQ @ 00:00:06]"
+                "[DIgSILENT GmbH – Power System Solutions — 7iequWeuZTQ @ 00:00:06]"
               ],
               [
                 "Substation and transformer builds set the connection schedule",
@@ -3987,7 +3987,7 @@
                 "How granular the published headroom number should be",
                 "Midhat (IREC): feeder-level maps show the lowest node, so one bottleneck paints the whole feeder red",
                 "DIgSILENT: PowerFactory reports per-node capacity and names the limiting factor and limiting component",
-                "[Atlas Public Policy — eIAGiv0LD8Y @ 00:08:25]; DIgSILENT GmbH – [Power System Solutions — 7iequWeuZTQ @ 00:03:16]"
+                "[Atlas Public Policy — eIAGiv0LD8Y @ 00:08:25]; [DIgSILENT GmbH – Power System Solutions — 7iequWeuZTQ @ 00:03:16]"
               ],
               [
                 "How often the map data gets refreshed",
@@ -4423,7 +4423,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "3ed1210cd6f96a72"
+      "revision": "98be43b8b4966aad"
     },
     {
       "id": "Q7",
@@ -4453,7 +4453,7 @@
           "value": "Under 6 months vs. 1.5 to 2 years",
           "confidence": "attributed_practitioner_claim",
           "context": "APG's Kansas substation build compared with what a large firm would take",
-          "source": "[REsource Labs — lFIWqD0EAkM @ 00:03:28] [Practitioner — Br7K7fGD4uk @ 00:05:56]"
+          "source": "[REsource Labs — lFIWqD0EAkM @ 00:03:28] [The Pharos Project — Br7K7fGD4uk @ 00:05:56]"
         },
         {
           "label": "ERCOT SB6 Large-Load Threshold",
@@ -5072,7 +5072,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "a7cedd60481d2197"
+      "revision": "18b58dead6be0bc0"
     },
     {
       "id": "Q8",
@@ -5118,7 +5118,7 @@
           "value": "About 30 percent of designed gas capacity at two-hour duration",
           "confidence": "attributed_practitioner_claim",
           "context": "Design rule passed along for buffering AI loads that drop 20 to 30 MW off 150 MW in seconds",
-          "source": "Uintah County Economic Development (Official) ([Practitioner — 169FuRa1T-0 @ 00:18:34])"
+          "source": "[Uintah County Economic Development (Official) — 169FuRa1T-0 @ 00:18:34]"
         }
       ],
       "sections": [
@@ -5166,7 +5166,7 @@
                 "Many smaller units beat a few giant turbines",
                 "With two giant turbines, one trip loses half of everything, so run N plus two with one always in the shop",
                 "Specify fleets of recips or small turbines sized around a constant maintenance rotation",
-                "Uintah County Economic Development (Official) ([169FuRa1T-0 @ 00:13:50])"
+                "[Uintah County Economic Development (Official) — 169FuRa1T-0 @ 00:13:50]"
               ],
               [
                 "Batteries buffer the AI load swings generators cannot follow",
@@ -5215,7 +5215,7 @@
                 "BESS starting heuristic for transient buffering",
                 "Battery capacity around 30 percent of designed gas capacity at two-hour duration",
                 "Starting point for absorbing second-by-second swings between recips or small turbines",
-                "Uintah County Economic Development (Official) ([169FuRa1T-0 @ 00:18:34])"
+                "[Uintah County Economic Development (Official) — 169FuRa1T-0 @ 00:18:34]"
               ],
               [
                 "Modular recip schedule from purchase order",
@@ -5320,19 +5320,19 @@
                 "Optimize heat rate or optimize speed to power?",
                 "Utility practice runs large efficient combined cycle plants as steady base load all the time",
                 "Developers accept less efficient aero units because being years early is worth billions",
-                "[America2050 — n3d_tHGh1Qk @ 00:04:52]; Uintah County Economic Development (Official) ([169FuRa1T-0 @ 00:12:46])"
+                "[America2050 — n3d_tHGh1Qk @ 00:04:52]; [Uintah County Economic Development (Official) — 169FuRa1T-0 @ 00:12:46]"
               ],
               [
                 "Natural gas or solar plus storage as primary?",
                 "Natural gas carries behind-the-meter load until nuclear likely takes over in the 2040s",
                 "Factory-assembled solar plus batteries avoids multi-year waits for gas turbine deliveries entirely",
-                "ELK TRADING Co LLC | [Natural Gas Trading — mRxFZBnZSiM @ 00:01:50]; [The Clean Energy Edge Podcast — CjD4mAL9NCA @ 00:04:14]"
+                "[ELK TRADING Co LLC | Natural Gas Trading — mRxFZBnZSiM @ 00:01:50]; [The Clean Energy Edge Podcast — CjD4mAL9NCA @ 00:04:14]"
               ],
               [
                 "Fuel cells or combustion engines and turbines?",
                 "Bloom says its solid oxide fuel cells can power an entire data center within 90 days",
                 "Fuel cells are extremely expensive per megawatt and best suited to small inference edge sites",
-                "[America2050 — n3d_tHGh1Qk @ 00:07:14]; Uintah County Economic Development (Official) ([169FuRa1T-0 @ 00:15:27])"
+                "[America2050 — n3d_tHGh1Qk @ 00:07:14]; [Uintah County Economic Development (Official) — 169FuRa1T-0 @ 00:15:27]"
               ],
               [
                 "Are buyers chasing cheap power or certainty?",
@@ -5426,7 +5426,7 @@
                 "Treating announced capacity as if it were built",
                 "Only about 2 GW of roughly 90 GW announced runs; about 60% is still plans",
                 "Qualify developers by asking who their air consultant is and their non-attainment plan",
-                "[America2050 — n3d_tHGh1Qk @ 00:08:36]; Uintah County Economic Development (Official) ([169FuRa1T-0 @ 00:22:28])"
+                "[America2050 — n3d_tHGh1Qk @ 00:08:36]; [Uintah County Economic Development (Official) — 169FuRa1T-0 @ 00:22:28]"
               ]
             ]
           },
@@ -5799,7 +5799,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "430717169de2a297"
+      "revision": "c6c6e6d46a6dba57"
     },
     {
       "id": "Q9",
@@ -6566,7 +6566,7 @@
                 "Degradation is a real cost line",
                 "Accounting for degradation cuts over 22 percent of annual net profit at 1 MWh",
                 "Model degradation explicitly or the payback case will be overstated",
-                "Académie Énergie — Efficacité & Électricité ([V57-D23t6Lo @ 00:03:44])"
+                "[Académie Énergie — Efficacité & Électricité — V57-D23t6Lo @ 00:03:44]"
               ],
               [
                 "Bankability gaps cancel projects outright",
@@ -6762,7 +6762,7 @@
                 "Leaving degradation out of the sizing model entirely",
                 "Accounting for degradation cuts over 22% of annual net profit at 1 MWh",
                 "Over 12% of profit lost at 2 MWh; model degradation before maximising NPV",
-                "Académie Énergie — Efficacité & Électricité ([V57-D23t6Lo @ 00:03:44])"
+                "[Académie Énergie — Efficacité & Électricité — V57-D23t6Lo @ 00:03:44]"
               ],
               [
                 "Supplier delivering less than the full system that was expected",
@@ -6814,7 +6814,7 @@
       "action_checklist": [
         "Screen every candidate site on grid distance first: under 1 km is ideal, 1–2 miles is workable, and beyond 5 km the site is dead [Solar Grid Check — 9mZg--94z1I @ 00:03:12].",
         "Simulate revenue hourly over 20 years with degradation and auxiliary load included, and reject top-2 minus bottom-2 times 365 shortcuts [Clearspot — tFP2z1s7IrM @ 00:21:13]. [tFP2z1s7IrM @ 00:17:11]",
-        "Lock floors or tolls running 10–15 years on the slice of revenue that has to service debt [Lockton Energy — UI-9nmVEA9U @ 00:14:39]. [Jerzy Kuzminski — fDBjJyTGWDQ @ 00:25:21]",
+        "Lock floors or tolls running 10–15 years on the slice of revenue that has to service debt [Lockton Energy — UI-9nmVEA9U @ 00:14:39].",
         "Build buffer into the timeline because grid connection waits usually run 18 months and administration plus investor over-optimism add delay [Jerzy Kuzminski — fDBjJyTGWDQ @ 00:28:31].",
         "On the landowner side, insist the decommissioning obligation sits in a bond or escrow account, not a promise [Solar Grid Check — 9mZg--94z1I @ 00:05:01].",
         "On any acquired portfolio, compare past operation against OEM parameters, check whether revenue was concentrated in a few days, and set up data monitoring [Clearspot — tFP2z1s7IrM @ 01:10:35]."
@@ -7131,7 +7131,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "6490a1838f45d158"
+      "revision": "f49c22af44d61b9d"
     },
     {
       "id": "Q11",
@@ -7247,7 +7247,7 @@
           "paragraphs": [
             "ABB's Turk and Nieto supply the cleanest sizing math. In the genset-delay case, the system is 1 MW and 2 MWh, sized for 1-2 h and modeled on two one-hour outages per year, saving 26.1 t CO2 per MW [U2apRbTTZuE @ 00:06:32]. The genset-replace case needs 2-8 h of storage and saves 180 t over a 15-year life, because the engines no longer run even for maintenance. When state of charge runs low, IT load must transfer to another server. A parallel fuel cell cuts the battery back to 1-2 h, with the BESS setting voltage and frequency while the fuel cell injects current, on fuels from methanol to ammonia cracked on site [U2apRbTTZuE @ 00:09:22]. The UPS line shrinks too. At 1 MW, five minutes of UPS takes six battery blocks, but behind a BESS 30 seconds is enough, covered by three ultracapacitor racks [U2apRbTTZuE @ 00:12:21]. Islanding speed is set by hardware outside the battery. The BESS has no bypass and picks up full load within 20 ms, so upstream breaker opening time is the limit, and ABB's target is under half a second. For land, RavenVolt's Daniel Hudson says a 10 MW system at 2 h or 4 h (20 or 40 MWh) needs about a quarter acre, and 20 MW about half an acre [biJIJcXR5mE @ 00:05:52].",
             "Power quality is where Keentel's Patel sees projects get blindsided. The trap is that teams chase THD, but compliance is measured as TDD at the point of common coupling, and 'a blindly placed filter might just push the resonance to a worse frequency' [BTkszCEW7nY @ 00:01:14]. On weak, low-SCR grids the PLL can lose stability, so EMT modeling is required. Because fault current is software-limited, overcurrent protection fails, and directional or differential protection is needed. Patel's mitigation ladder runs tier 1 software, tier 2 design, tier 3 filters and tier 4 STATCOMs, the 'heavy iron' reserved as an absolute last resort. Skipping studies just 'deferred risk without pricing it' [BTkszCEW7nY @ 00:03:16]. On controls, FlexGen warns that without orchestration, assets compete for inverter capacity. Its hybrid OS honors a 50 MW grid cap by throttling generation while the battery bridges, keeping the data center 'at 100% capacity without ever violating the grid's cap' [LhqvSN3OdlI @ 00:03:38]. Lyten's JP pitches the reactive end of the range. When servers drop off, VMS draws an equivalent load within one grid cycle (1/60 s) and needs no prior configuration. In controlled tests it was charging or discharging 98% of the time and held voltage within +/-0.4%, up to 22x tighter than the standard limit [7h6DABJ_xgs @ 00:17:01].",
-            "The 6th edition of UL 9540A, published in March, drops the old 'exit ramps' that let testing stop early. The sequence now runs cell, module, optional unit, then installation level; as Schwab puts it, 'the unit level test is now optional' [TtbHyJ6xzNg @ 00:06:54]. The installation test uses a fully populated enclosure of live cells, often hundreds, placed at the real separation distance, such as 3 ft. The thermal runaway prevention system is switched off in the enclosure of origin [TtbHyJ6xzNg @ 00:09:13]. Budget the calendar: about one day of burn takes about two weeks of prep, and moving from the 50 kWh at 3 ft baseline to 100 kWh at 2 ft triggers the Chapter 9 test [TtbHyJ6xzNg @ 00:15:29]. Rand Simulation's Chris Smith adds the thermal layer that suppliers miss by designing equipment in isolation. A 45C intake yields 55C exhaust, and at 50% reingestion the intake climbs to 50C and the exhaust to 60C, a loop running from derate to thermal runaway and fire. Smith evaluates at 30% and 60% design. On a synthetic Fort Stockton, Texas site of about 320 containers, a 7 mph southeast wind derated about half the units. Fitting 70-degree louvers on the HVAC exhausts then held aisles at 51-53C against a 54C intake threshold [LBt7MoTnFFQ @ 00:21:35]. [Rand Simulation — LBt7MoTnFFQ @ 00:14:15]"
+            "The 6th edition of UL 9540A, published in March, drops the old 'exit ramps' that let testing stop early. The sequence now runs cell, module, optional unit, then installation level; as Schwab puts it, 'the unit level test is now optional' [TtbHyJ6xzNg @ 00:06:54]. The installation test uses a fully populated enclosure of live cells, often hundreds, placed at the real separation distance, such as 3 ft. The thermal runaway prevention system is switched off in the enclosure of origin [TtbHyJ6xzNg @ 00:09:13]. Budget the calendar: about one day of burn takes about two weeks of prep, and moving from the 50 kWh at 3 ft baseline to 100 kWh at 2 ft triggers the Chapter 9 test [TtbHyJ6xzNg @ 00:15:29]. Rand Simulation's Chris Smith adds the thermal layer that suppliers miss by designing equipment in isolation. A 45C intake yields 55C exhaust, and at 50% reingestion the intake climbs to 50C and the exhaust to 60C, a loop running from derate to thermal runaway and fire. Smith evaluates at 30% and 60% design. On a synthetic Fort Stockton, Texas site of about 320 containers, a 7 mph southeast wind derated about half the units. Fitting 70-degree louvers on the HVAC exhausts then held aisles at 51-53C against a 54C intake threshold [LBt7MoTnFFQ @ 00:21:35]. [LBt7MoTnFFQ @ 00:27:17]"
           ],
           "table": {
             "caption": "Street mechanics: the exact sizing, power-quality, fire-test and thermal numbers practitioners use",
@@ -7451,7 +7451,7 @@
                 "SCADA and telemetry integration breakdown",
                 "Overseas suppliers misaligned with Australian standards, plus AEMO DNP3 buffer overflow",
                 "Late rework on data volume, retention and distributed SCADA complexity",
-                "Australian Control Engineering | [Smart Utilities — 8eadjA6Pqyo @ 00:00:20]"
+                "[Australian Control Engineering | Smart Utilities — 8eadjA6Pqyo @ 00:00:20]"
               ],
               [
                 "No post-incident plan after a battery fire",
@@ -7802,7 +7802,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "5a64f6817208b2f1"
+      "revision": "c5668bed89eb4687"
     },
     {
       "id": "Q12",
@@ -7816,7 +7816,7 @@
       "subtitle": "Water use, Indigenous land and 'data colonialism', utility land-taking for power lines, Florida's Project Tango, secrecy and local resistance, county preparedness, and decentralized, edge and tiny data centers as alternatives to hyperscale",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Opposition to hyperscale AI campuses is now organized and winning votes. Polls show 65% to 70% of residents against local sites. Palm Beach County killed Project Tango’s expansion 5-1, Tulsa and the Seminole Nation passed moratoria, and 40 of 41 Ohio county ballot initiatives ban sites above 25 MW. Organizers attack water use, 97 dB noise, 16-degree heat islands, doubled power bills, construction jobs that shrink from 1,500 to three permanent roles, and land deals locked behind NDAs. The decentralized camp answers with smaller footprints: Span’s 16-GPU node at a claimed $3M per MW in six months, 20 MW sites paired with district heating to jump power queues, and 10 kW air-cooled racks that fit brownfield halls. Speakers split on whether closed-loop cooling exists at all, and on whether distributed loads strengthen or strain distribution grids. [Democracy Now! — Ac0-fBK0LVQ @ 00:04:14] [Latitude Media — D7D1CPOoub4 @ 00:20:50] [PBS NewsHour — fkB8mt1DEVw @ 00:04:45] [Practitioner — S_6FoEr75bs @ 00:59:08]",
+      "executive_summary": "Opposition to hyperscale AI campuses is now organized and winning votes. Polls show 65% to 70% of residents against local sites. Palm Beach County killed Project Tango’s expansion 5-1, Tulsa and the Seminole Nation passed moratoria, and 40 of 41 Ohio county ballot initiatives ban sites above 25 MW. Organizers attack water use, 97 dB noise, 16-degree heat islands, doubled power bills, construction jobs that shrink from 1,500 to three permanent roles, and land deals locked behind NDAs. The decentralized camp answers with smaller footprints: Span’s 16-GPU node at a claimed $3M per MW in six months, 20 MW sites paired with district heating to jump power queues, and 10 kW air-cooled racks that fit brownfield halls. Speakers split on whether closed-loop cooling exists at all, and on whether distributed loads strengthen or strain distribution grids. [Democracy Now! — Ac0-fBK0LVQ @ 00:04:14] [Latitude Media — D7D1CPOoub4 @ 00:20:50] [PBS NewsHour — fkB8mt1DEVw @ 00:04:45] [Careers Over Beers Podcast — S_6FoEr75bs @ 00:59:08]",
       "key_metrics": [
         {
           "label": "Proposed hyperscale sites on native lands",
@@ -7824,7 +7824,7 @@
           "value": "103 to 160 proposed hyperscale data centers",
           "confidence": "attributed_practitioner_claim",
           "context": "Crystal Two Bulls counts these sites using a crowdsourced map built from organizer networks; Tulsa passed a 9-month moratorium and the Seminole Nation passed one unanimously.",
-          "source": "Democracy Now! ([Practitioner — Ac0-fBK0LVQ @ 00:04:14])"
+          "source": "[Democracy Now! — Ac0-fBK0LVQ @ 00:04:14]"
         },
         {
           "label": "Distributed node build cost versus 100 MW campus",
@@ -7884,19 +7884,19 @@
                 "Moratoria are spreading across tribal and municipal governments",
                 "Tulsa passed a 9-month moratorium and the Seminole Nation passed one unanimously",
                 "Track tribal council and city agendas as closely as county zoning dockets",
-                "Democracy Now! ([Ac0-fBK0LVQ @ 00:04:14])"
+                "[Democracy Now! — Ac0-fBK0LVQ @ 00:04:14]"
               ],
               [
                 "Construction jobs do not turn into lasting local employment",
                 "Up to 1,500 mostly non-local construction jobs, then as few as 3 in Rapid City",
                 "Opponents will check jobs pitches against the permanent headcount after construction",
-                "Democracy Now! ([OeYd0jErrF4 @ 00:01:42])"
+                "[Democracy Now! — OeYd0jErrF4 @ 00:01:42]"
               ],
               [
                 "Ratepayer bills are a leading grievance at hearings",
                 "Montana bills almost doubled and one person in a trailer got a $900 bill",
                 "Expect residents to blame utility cost increases on large new loads",
-                "Democracy Now! ([Ac0-fBK0LVQ @ 00:11:38])"
+                "[Democracy Now! — Ac0-fBK0LVQ @ 00:11:38]"
               ],
               [
                 "Land is acquired through NDAs and soft-pitched leases",
@@ -7908,7 +7908,7 @@
                 "Smaller decentralized sites draw less community fire",
                 "Smaller sites with surrounding solar can run off-grid, with less grid stress and less pushback",
                 "Reducing site size is a way to lower political risk, not only a sizing decision",
-                "[DCSMI — W92xU-lo1Gc @ 00:01:55]"
+                "[Data Center Sales & Marketing Institute (DCSMI) — W92xU-lo1Gc @ 00:01:55]"
               ]
             ]
           }
@@ -7939,7 +7939,7 @@
                 "District-heating pairing to jump the power queue",
                 "20 MW data centers paired with heating; a 50 MW heat project beats a 100 MW data center",
                 "Pair compute with a heat customer to move up in UK and European grid allocation",
-                "[DCSMI — W92xU-lo1Gc @ 00:02:43]"
+                "[Data Center Sales & Marketing Institute (DCSMI) — W92xU-lo1Gc @ 00:02:43]"
               ],
               [
                 "Low-power racks that fit brownfield halls",
@@ -8031,7 +8031,7 @@
                 "Footprint strategy for winning scarce grid power",
                 "Build 20 MW sites paired with district heating to jump ahead in the power queue",
                 "Chase tier-2 and tier-3 markets that still allow 100 MW greenfield builds or brownfield retrofits",
-                "Data Center Sales & Marketing Institute (DCSMI) ([W92xU-lo1Gc @ 00:02:43]); Data Center Sales & Marketing Institute (DCSMI) ([tWgTVIzYje8 @ 00:02:57])"
+                "[Data Center Sales & Marketing Institute (DCSMI) — W92xU-lo1Gc @ 00:02:43]; [Data Center Sales & Marketing Institute (DCSMI) — tWgTVIzYje8 @ 00:02:57]"
               ],
               [
                 "Distributed versus concentrated build cost and speed",
@@ -8043,7 +8043,7 @@
                 "Local tool for stopping or shaping projects",
                 "Moratoria and bans: Tulsa nine months, Seminole Nation unanimous, Muscogee resolution blocked",
                 "CSPM score routes 0-44 to conditional use permits, 45-79 to overlays, 80-100 to a ban",
-                "Democracy Now! ([Ac0-fBK0LVQ @ 00:04:14]); [Jeff Pierson — CmmE71lfGdw @ 00:05:01]"
+                "[Democracy Now! — Ac0-fBK0LVQ @ 00:04:14]; [Jeff Pierson — CmmE71lfGdw @ 00:05:01]"
               ],
               [
                 "Whether closed-loop cooling claims hold up",
@@ -8055,13 +8055,13 @@
                 "How to test a water claim on site",
                 "Ask whether the loop is filled once or draws water every single day",
                 "Treat corporate closed-loop and water positivity claims as already dispelled by organizers",
-                "[PBS NewsHour — fkB8mt1DEVw @ 00:10:45]; Democracy Now! ([Ac0-fBK0LVQ @ 00:09:00])"
+                "[PBS NewsHour — fkB8mt1DEVw @ 00:10:45]; [Democracy Now! — Ac0-fBK0LVQ @ 00:09:00]"
               ],
               [
                 "Who pays for new generation and grid upgrades",
                 "FPL says data center companies fund 100% of new generation under Senate Bill 484 protections",
                 "Commissions approve upfront costs paid by ratepayers; Montana bills have almost doubled",
-                "[WPLG Local 10 — iYCYPKhdqcY @ 00:03:36]; Democracy Now! ([Ac0-fBK0LVQ @ 00:11:07])"
+                "[WPLG Local 10 — iYCYPKhdqcY @ 00:03:36]; [Democracy Now! — Ac0-fBK0LVQ @ 00:11:07]"
               ],
               [
                 "Rack density and the need for new campuses",
@@ -8092,7 +8092,7 @@
                 "NDA-first approach through subsidiaries and partners",
                 "Solar pitch pivots to a hyperscale data center after the NDA is signed",
                 "Leadership becomes accountable to corporations rather than to its own people",
-                "Democracy Now! ([Ac0-fBK0LVQ @ 00:03:27])"
+                "[Democracy Now! — Ac0-fBK0LVQ @ 00:03:27]"
               ],
               [
                 "Eminent domain raised during easement negotiations",
@@ -8104,7 +8104,7 @@
                 "Jobs promise collapses after construction ends",
                 "Up to 1,500 mostly non-local construction jobs over roughly two years",
                 "As few as three permanent full-time jobs, as seen in Rapid City",
-                "Democracy Now! ([OeYd0jErrF4 @ 00:01:42])"
+                "[Democracy Now! — OeYd0jErrF4 @ 00:01:42]"
               ],
               [
                 "Behind-the-meter load hidden from the local utility",
@@ -8467,11 +8467,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "674129ff71d4a321"
+      "revision": "82d3face6db57830"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 74218,
+  "total_word_count": 74231,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol047_ai_data_center_powered_land_and_bess_optioning_corpus.json.",
-  "updated_at": "2026-11-26T23:39:58Z"
+  "updated_at": "2026-11-27T02:24:34Z"
 }

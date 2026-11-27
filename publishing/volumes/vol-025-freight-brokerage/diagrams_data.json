@@ -193,7 +193,7 @@
       "chart_type": "decision_tree",
       "caption": "Brown's startup rules - vet every party, hold a $100 floor, state 30-day terms, and keep 90%+ of time on prospecting - protect cash while 5-10 shippers build a six-figure book.",
       "assumptions_note": "Gate order is an editorial sequence. Each threshold is quoted from FreightBrokers sessions led by Dennis Brown.",
-      "note": "Source - FreightBrokers with Dennis Brown (UhCy0ncTrTI, j9lUdJynzFA, dciVQpw-BWM, kc6-g1EZ0Fk). [FreightBrokers — S0a8FejhkCA @ 00:45:28] [An8HIad4rIg @ 00:05:24] [1YErjMy4aFQ @ 00:01:46]",
+      "note": "Source - FreightBrokers with Dennis Brown (UhCy0ncTrTI, j9lUdJynzFA, dciVQpw-BWM, kc6-g1EZ0Fk). [FreightBrokers — S0a8FejhkCA @ 00:45:28] [An8HIad4rIg @ 00:05:24] [Truckadium — 1YErjMy4aFQ @ 00:02:02]",
       "nodes": [
         {
           "gate": "G1",
@@ -229,7 +229,7 @@
       "chart_type": "org_architecture",
       "caption": "Double brokering cost an estimated $2 to $3 billion in 2024, and a $75,000 bond paid Convoy carriers under 10 cents on the dollar. Defense is verification, not insurance.",
       "assumptions_note": "No practitioner reported desk staffing levels, so headcount is left unspecified. Spokes are controls, not mandated roles.",
-      "note": "Sources - Double Broker Bounty Hunter (J96nZa6x_Ek, 3dI5z6SHDPc, 3WxrmhqpsyY), Highway (b-vDBH9GpuA, sKKld4Wdyqg), Overdrive with Hank Seaton (jnoJihiGSEA) and Freight 360 (uGu6NcZkt28). [Double Broker Bounty Hunter — 3WxrmhqpsyY @ 00:08:37] [Matt Krause — afV63okbAMs @ 00:29:48] [uHIZpxSLN-c @ 00:03:40] [Highway — b-vDBH9GpuA @ 00:01:33]",
+      "note": "Sources - Double Broker Bounty Hunter (J96nZa6x_Ek, 3dI5z6SHDPc, 3WxrmhqpsyY), Highway (b-vDBH9GpuA, sKKld4Wdyqg), Overdrive with Hank Seaton (jnoJihiGSEA) and Freight 360 (uGu6NcZkt28). [Double Broker Bounty Hunter — 3WxrmhqpsyY @ 00:08:37] [The Finance Pro — 29d2gRCN8Ng @ 00:16:15] [VD-td9ERDAU @ 00:07:18] [Highway — b-vDBH9GpuA @ 00:01:33]",
       "center": {
         "role": "Carrier Vetting and Fraud Desk",
         "headcount": "Not reported by practitioners",

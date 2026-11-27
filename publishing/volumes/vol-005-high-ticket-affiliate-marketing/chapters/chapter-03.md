@@ -34,7 +34,7 @@ For booked-call funnels, the shared work continues after the video. Ryan Mathews
 | A social visitor is consuming content rather than actively shopping for a product. | Use an intermediate article, quiz, or capture page to warm interest before the sales page. | [ClickBank — -KA5MBuD72E @ 00:02:14] |
 | A free report still needs a clear offer, benefit, and immediate access instruction. | Explain the deliverable above the fold and repeat the access button after the supporting copy. | [Alex Cattoni — vC_LEc8pGp8 @ 00:06:46] |
 | A booked-call prospect must understand why answering questions is worth the effort. | Place testimonials on the survey page and continue building confidence around the calendar. | [Roland Bernath — RbYaW3a3yCY @ 00:02:38] |
-| A custom equipment buyer wants stock, delivery, and setup questions answered before purchasing. | Highlight the quote-request funnel on the homepage and menus so larger buyers can make contact. | Ecommerce Paradise \| [High Ticket Dropshipping — oCSQ3s1mmGQ @ 00:03:30] |
+| A custom equipment buyer wants stock, delivery, and setup questions answered before purchasing. | Highlight the quote-request funnel on the homepage and menus so larger buyers can make contact. | [Ecommerce Paradise \| High Ticket Dropshipping — oCSQ3s1mmGQ @ 00:03:30] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -49,7 +49,7 @@ On the call-booking route, Mathews adds an explicit button beneath the video tha
 | Build component and intended function | Exact implementation or stated number | Expert Source |
 | --- | --- | --- |
 | The opt-in form should keep its fields visually consistent and readable on mobile. | Clone the existing input, change its field type, and increase cramped top margin to about 20 pixels. | [Kenneth Fong — AOmfHMEGAsc @ 00:05:15] |
-| The quote funnel uses existing brand assets instead of rebuilding every section manually. | Ask Claude for the custom landing page and paste the output into a GemPages custom-code section. | Ecommerce Paradise \| [High Ticket Dropshipping — oCSQ3s1mmGQ @ 00:02:36] |
+| The quote funnel uses existing brand assets instead of rebuilding every section manually. | Ask Claude for the custom landing page and paste the output into a GemPages custom-code section. | [Ecommerce Paradise \| High Ticket Dropshipping — oCSQ3s1mmGQ @ 00:02:36] |
 | The email-course funnel needs copy that describes the actual course and its delivery. | Prompt GPT-4 with the free 30-day course, email delivery, first-person voice, and Problem Agitation Solution. | [Jayant Padhi — wj29osNl-zE @ 00:00:34] |
 | Qualified prospects sometimes reach the booking page without selecting an available appointment. | Send the recovery email after about 30 minutes and arrange alternative times through replies. | [Ryan Mathews — mhUqtWNsZ8A @ 00:01:54] |
 | An affiliate bridge can separate new platform users from customers who already need support. | Offer onboarding to new users and the $27 monthly support membership to existing users. | [Eran Bucai — zOMjnVrk_pQ @ 00:07:50] |

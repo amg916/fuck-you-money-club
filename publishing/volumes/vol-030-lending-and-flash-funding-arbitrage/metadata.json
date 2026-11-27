@@ -61,7 +61,7 @@
   "title": "LENDING & FLASH-FUNDING ARBITRAGE",
   "subtitle": "Back-to-back double closes, 1% transactional funding, Gator EMD chunks, title and wire controls, first-lien private money, exit-first bridge debt, and 0% business credit stacks",
   "chapter_count": 12,
-  "total_word_count": 74584,
+  "total_word_count": 74572,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:56Z",
+  "updated_at": "2026-11-27T02:24:32Z",
   "provenance_verification": {
     "volume_id": "vol-030-lending-and-flash-funding-arbitrage",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "ab132da845036892ad1c38907fc6532030c8eed3ef052a9d94517e123ca7cb22",
-    "content_sha256": "341e1d86309c7b4833107f699db6ffbf3ec9e18a5f5b3355f37ccd807b04068f",
+    "content_sha256": "62364645838c714e4d5c892ca979206e6a381cb37f11b0faef5adeb6d0988b82",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "deabaedd9d051db859eaa382611c437b2a1f339ec629634be049e1824661f179",
+    "claim_ledger_sha256": "1d4a7a1ab350465101e083f370c81a998720cc8ae8b9ef1d4e3beeab8460294e",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "lLbfcHAX30o",
             "cited_sec": 106,
             "ceil_bound": 324,
-            "lexical_overlap": 13
+            "lexical_overlap": 13,
+            "supported_tokens": [
+              "cash",
+              "clos",
+              "close",
+              "closed",
+              "closing",
+              "deal",
+              "deale",
+              "deals"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "1ZAn99Atwe8",
             "cited_sec": 137,
             "ceil_bound": 197,
-            "lexical_overlap": 22
+            "lexical_overlap": 22,
+            "supported_tokens": [
+              "contract",
+              "contracte",
+              "contracted",
+              "day",
+              "deposit",
+              "earnest",
+              "inspection",
+              "investor"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "qtTEzFSMqJg",
             "cited_sec": 574,
             "ceil_bound": 2080,
-            "lexical_overlap": 14
+            "lexical_overlap": 14,
+            "supported_tokens": [
+              "000",
+              "attorney",
+              "business",
+              "call",
+              "gotten",
+              "hud",
+              "item",
+              "line"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "qtTEzFSMqJg",
             "cited_sec": 878,
             "ceil_bound": 2080,
-            "lexical_overlap": 13
+            "lexical_overlap": 13,
+            "supported_tokens": [
+              "250",
+              "charge",
+              "deal",
+              "fee",
+              "initiation",
+              "only",
+              "somebody",
+              "submit"
+            ]
           }
         ]
       },
@@ -174,7 +214,16 @@
             "video_id": "Jfl-5LgDTaM",
             "cited_sec": 580,
             "ceil_bound": 832,
-            "lexical_overlap": 7
+            "lexical_overlap": 7,
+            "supported_tokens": [
+              "company",
+              "deal",
+              "important",
+              "kill",
+              "really",
+              "title",
+              "wrong"
+            ]
           }
         ]
       }

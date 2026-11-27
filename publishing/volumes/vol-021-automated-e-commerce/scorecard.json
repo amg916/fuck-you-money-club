@@ -26,7 +26,7 @@
     "low": 82,
     "high": 88
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Joe Verschoor — 5jY7d_1m1t0 @ 00:06:13]. [Practitioner — VCXWZQgbKXw @ 00:14:54] [Practitioner — VCXWZQgbKXw @ 00:25:21] [Practitioner — GtIbksKcl3Q @ 01:09:40] [Practitioner — r2ydHddjtIw @ 00:09:48]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Joe Verschoor — 5jY7d_1m1t0 @ 00:06:13]. [Adam Callinan — VCXWZQgbKXw @ 00:14:54] [Adam Callinan — VCXWZQgbKXw @ 00:25:21] [Understanding Accounting — GtIbksKcl3Q @ 01:09:40] [Marcus Lam | High Ticket Dropshipping (AI) — r2ydHddjtIw @ 00:09:48]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 23/25. Retained fee band $100,000–$800,000 USD/yr (gross $250,000–$2,000,000 USD/yr at 40% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 22/25. Net margin band 5–18% (12.5–45% on retained revenue).",

@@ -49,7 +49,7 @@
       "subtitle": "Image quality, preservation access, planning size, and candidate similarity measure different things.",
       "caption": "Transkribus supplies the image recommendation; ScottishArchivesTV states the Fixity Pro trial period; Rebecca Coford supplies the planning examples; Johannes demonstrates the Neo4j similarity threshold.",
       "assumptions_note": "Transkribus, ScottishArchivesTV, Rebecca Coford, and Johannes report independent measures with different units. These are not successive populations, and their widths do not establish attrition or conversion. Coford's five and ten are alternative plan sizes, not a measured reduction.",
-      "note": "Johannes calls 0.20 unusually low for the Neo4j demonstration. ScottishArchivesTV's trial duration is a tutorial-era product statement, not a research deadline. [Neo4j — NtfeEhpvcuk @ 00:07:01] [Practitioner — Gwcf300h1sA @ 00:04:47]",
+      "note": "Johannes calls 0.20 unusually low for the Neo4j demonstration. ScottishArchivesTV's trial duration is a tutorial-era product statement, not a research deadline. [Neo4j — NtfeEhpvcuk @ 00:07:01] [BYU Library Family History Center — Gwcf300h1sA @ 00:04:47]",
       "chart_type": "funnel",
       "stages": [
         {
@@ -302,7 +302,7 @@
       "subtitle": "Check coverage, inspect matches, retrieve evidence, and price the work.",
       "caption": "Regrid demonstrators explain coverage and import checks; Seth on REtipster demonstrates ownership and document research; Amy Moyes tests heirship; Vanessa Bland explains the consequences of omitting business expenses.",
       "assumptions_note": "The week headings are planning slots, not elapsed times reported by Regrid, Seth, Amy Moyes, or Vanessa Bland. Certificates, retrieval, and case resolution may remain outstanding beyond these slots; no four-week completion promise is implied.",
-      "note": "Regrid states a maximum 30-day sandbox token lifespan and limited trial coverage. Seth reports about 24–48 hours for abstractor document retrieval. Neither establishes an end-to-end heir-recovery timetable. [REtipster — aUiod-Jy68U @ 00:02:09] [4-lZwuXtY6Y @ 00:03:15] [GfyX48eCbRY @ 00:04:22] [probatedata — AZazHyPY6xU @ 00:04:12]",
+      "note": "Regrid states a maximum 30-day sandbox token lifespan and limited trial coverage. Seth reports about 24–48 hours for abstractor document retrieval. Neither establishes an end-to-end heir-recovery timetable. [REtipster — aUiod-Jy68U @ 00:02:09] [4-lZwuXtY6Y @ 00:03:15] [REtipster — 2ThZ61aal9k @ 00:04:38] [probatedata — AZazHyPY6xU @ 00:04:12]",
       "chart_type": "timeline_roadmap",
       "weeks": [
         {

@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Home-services call operators converge on emergency-intent search as the engine: pest control, plumbing, water damage and roofing calls are bought on duration buffers and sold or brokered for spreads. Marketcall quotes $20-$65 per pest call by zip, a $42 average payout against $20-$28 ad cost, and a 20-30% margin; Dollar_Earn_with_us runs call-only Google campaigns on a $10 budget with a 120-second conversion; Matt Wacek posts $5 Craigslist plumbing ads for a $16-per-90-second payout. Restoration operators price exclusive live calls from about $125 (Google Guaranteed) to $350-$1,000, and Shane O'Dazier reports $2.5K in pay-per-call returning $66K. Disagreements are sharp: Meta call-only ads versus landing pages, pay-per-call first versus attacking all fronts, and leased or flipped SEO assets versus one-and-done ad-generated calls with no back end. [99 Calls — 3QfUnDzO3pw @ 00:00:38] [Marketcall — g3sxn6A6bDc @ 00:06:09] [VYjafcPBU_0 @ 00:14:44] [g3sxn6A6bDc @ 00:19:03] [RestorationProfits — nAr6UU57eZY @ 00:13:21] [S1xXLvaXSvU @ 00:01:02]
+Home-services call operators converge on emergency-intent search as the engine: pest control, plumbing, water damage and roofing calls are bought on duration buffers and sold or brokered for spreads. Marketcall quotes $20-$65 per pest call by zip, a $42 average payout against $20-$28 ad cost, and a 20-30% margin; Dollar_Earn_with_us runs call-only Google campaigns on a $10 budget with a 120-second conversion; Matt Wacek posts $5 Craigslist plumbing ads for a $16-per-90-second payout. Restoration operators price exclusive live calls from about $125 (Google Guaranteed) to $350-$1,000, and Shane O'Dazier reports $2.5K in pay-per-call returning $66K. Disagreements are sharp: Meta call-only ads versus landing pages, pay-per-call first versus attacking all fronts, and leased or flipped SEO assets versus one-and-done ad-generated calls with no back end. [99 Calls — 3QfUnDzO3pw @ 00:00:38] [Marketcall — g3sxn6A6bDc @ 00:06:09] [VYjafcPBU_0 @ 00:14:44] [g3sxn6A6bDc @ 00:19:03] [S1xXLvaXSvU @ 00:01:02] [Shane O'Dazier | RestorationProfits — nAr6UU57eZY @ 00:13:21]
 
 ### Key Metrics
 
@@ -14,7 +14,7 @@ Home-services call operators converge on emergency-intent search as the engine: 
 | --- | --- | --- | --- |
 | Pest Control Payout vs Ad Cost Per Call | $42 average payout vs $20-$28 average ad cost (about $10-$20 profit per call) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Marketcall — g3sxn6A6bDc @ 00:06:41] |
 | Pest Control Payout Range and Buffer | $20-$65 per call on a 90-125 second buffer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Marketcall — g3sxn6A6bDc @ 00:03:56] |
-| Restoration Pay-Per-Call Spend vs Return | About $2.5K spent returned $66K (pay-per-click: $15K spent returned $76K) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| [RestorationProfits — nAr6UU57eZY @ 00:13:21] [kZagPRepCcc @ 00:12:32] |
+| Restoration Pay-Per-Call Spend vs Return | About $2.5K spent returned $66K (pay-per-click: $15K spent returned $76K) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Shane O'Dazier \| RestorationProfits — nAr6UU57eZY @ 00:13:21] [kZagPRepCcc @ 00:12:32] |
 | Craigslist Plumbing Post Economics | $5 per post; one qualified lead equals a 4x return | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Wacek — S1xXLvaXSvU @ 00:05:02] [S1xXLvaXSvU @ 00:01:02] |
 
 ## 1. The Practitioner Consensus
@@ -32,7 +32,7 @@ The baseline prerequisites repeat almost word for word across channels. 99 Calls
 | Emergency search intent drives the pest vertical | Pest control is search-based, an emergency, with relatively low CPC | Build campaigns on search rather than Facebook interruption traffic | [Ringba — earmbg_eCTg @ 00:01:09] |
 | Seasonality concentrates pest control call volume | May through September peak lifts call volume 40 to 60 percent | Have campaigns tested and profitable before the summer surge arrives | [Marketcall — g3sxn6A6bDc @ 00:02:28] |
 | Duration buffers define what counts as billable | Craigslist plumbing offer pays $16 on any call over 90 seconds | Model revenue only on calls clearing the network's stated duration | [Matt Wacek — S1xXLvaXSvU @ 00:01:02] |
-| Exclusive live calls beat shared texted leads | Pay-per-call is always exclusive; HomeAdvisor-style leads hit 3-4 contractors | Position calls to restoration buyers as exclusive direct live conversations | Shane O'Dazier \| [RestorationProfits — nAr6UU57eZY @ 00:02:05] |
+| Exclusive live calls beat shared texted leads | Pay-per-call is always exclusive; HomeAdvisor-style leads hit 3-4 contractors | Position calls to restoration buyers as exclusive direct live conversations | [Shane O'Dazier \| RestorationProfits — nAr6UU57eZY @ 00:02:05] |
 | Tracking and negative keywords are non-negotiable basics | Broad terms, weak pages, no tracking and no negatives sink campaigns | Install call tracking and negative lists before spending the first dollar | [99 Calls — 3QfUnDzO3pw @ 00:01:11] |
 | Generic landing pages underperform custom pest pages | Custom pages with dynamic keyword insertion match each specific pest search | Build pest-specific pages so query, images and copy all align | [Ringba — earmbg_eCTg @ 00:02:27] |
 | Keyword selection matters more than funnel design | Both Marketcall speakers agree keywords outweigh funnels for pest call performance | Spend optimization hours on keyword tiers and negatives before page tests | [Marketcall — g3sxn6A6bDc @ 00:49:24] |
@@ -50,11 +50,11 @@ Off-Google, the street mechanics get cheaper and scrappier. Matt Wacek's Craigsl
 | Mechanic | Exact Setting Or Number | Execution Detail | Expert Source |
 | --- | --- | --- | --- |
 | Pest offer payout and duration buffer | $20-$65 per call by zip on a 90-125 second buffer | Calls route to the highest-paying buyer, in about three seconds | [Marketcall — g3sxn6A6bDc @ 00:03:56] |
-| Google phone-call conversion setup | Conversion valued at $18 with a 120-second call length | Wait five to ten minutes before building the actual campaign | Dollar_Earn_with_[us — e4KqhdonStw @ 00:12:18] |
+| Google phone-call conversion setup | Conversion valued at $18 with a 120-second call length | Wait five to ten minutes before building the actual campaign | [Dollar_Earn_with_us — e4KqhdonStw @ 00:12:18] |
 | Budget and bid scaling cadence | Raise budget 15-20% every three to four days | Lift tCPA only 10-15% so learning phase never resets | [Marketcall — g3sxn6A6bDc @ 00:19:03] |
 | Bing expansion of proven pest campaigns | Import campaigns from Google and bid 20-30% lower | Reuse the winning Google structure instead of rebuilding from scratch | [Marketcall — g3sxn6A6bDc @ 00:23:27] |
 | Craigslist plumbing post economics | $5 per post against $16 per 90-second qualified call | One qualified lead returns roughly four times the posting fee | [Matt Wacek — S1xXLvaXSvU @ 00:05:02] |
-| Restoration exclusive call buying prices | About $125 Google Guaranteed; $350 minimum up to $1,000 elsewhere | 33 Mile Radius-style vendors sit at the top of the range | Shane O'Dazier \| [RestorationProfits — nAr6UU57eZY @ 00:05:47] |
+| Restoration exclusive call buying prices | About $125 Google Guaranteed; $350 minimum up to $1,000 elsewhere | 33 Mile Radius-style vendors sit at the top of the range | [Shane O'Dazier \| RestorationProfits — nAr6UU57eZY @ 00:05:47] |
 | Call tracking cost for local lead-gen sites | SignalWire about $0.04-$0.08 monthly per number, $0.10 or less per call | Chosen over Twilio and CallRail purely on running cost | [Matt Wacek — UCv624BvpV4 @ 00:02:00] |
 
 **SOP — Standard Operating Procedure**
@@ -92,13 +92,13 @@ On the contractor buy side, the channel ranking flips depending on who is talkin
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Water-damage launch channel for a restorer | Start with pay-per-call, run no Google Ads at the outset, dispute bad calls | Attack from all fronts with LSA, PPC, SEO, GBP and third-party leads | Shane O'Dazier \| [RestorationProfits — nAr6UU57eZY @ 00:19:20]; [Krstic SEO — kZagPRepCcc @ 00:12:32] |
+| Water-damage launch channel for a restorer | Start with pay-per-call, run no Google Ads at the outset, dispute bad calls | Attack from all fronts with LSA, PPC, SEO, GBP and third-party leads | [Shane O'Dazier \| RestorationProfits — nAr6UU57eZY @ 00:19:20]; [Krstic SEO — kZagPRepCcc @ 00:12:32] |
 | Rent calls through ads or own the asset | Ads-only call generation is one and done with no back end at all | Build, rank and sell SEO sites at a 20 to 35x monthly profit multiple | [Matt Wacek — YkRb2Yxl-X0 @ 00:03:59]; [Matt Wacek — YkRb2Yxl-X0 @ 00:04:25] |
-| How much landing page pest control needs | A basic Wix site plus call-only ads passes quality score and number verification | Custom per-pest pages with dynamic keyword insertion beat any general landing page | Dollar_Earn_with_[us — e4KqhdonStw @ 00:01:26]; [Ringba — earmbg_eCTg @ 00:02:27] |
+| How much landing page pest control needs | A basic Wix site plus call-only ads passes quality score and number verification | Custom per-pest pages with dynamic keyword insertion beat any general landing page | [Dollar_Earn_with_us — e4KqhdonStw @ 00:01:26]; [Ringba — earmbg_eCTg @ 00:02:27] |
 | Call CTA on Meta traffic for pest offers | Shagat runs a direct 'call now' CTA straight from the Meta ad | Alex Karupa says call-only fails on Meta, so route traffic to a landing page | [Marketcall — g3sxn6A6bDc @ 00:27:56]; [Marketcall — g3sxn6A6bDc @ 00:49:24] |
-| Cheapest contractor channel by cost per sale | Google Business Profile and local SEO lead at $75 to $125 per sale | Traditional SEO dropped because it sits at page bottom; Maps is the new SEO | [Contractor Marketing Pros — -dj0lXdjE3c @ 00:02:15]; Shane O'Dazier \| [RestorationProfits — nAr6UU57eZY @ 00:14:19] |
+| Cheapest contractor channel by cost per sale | Google Business Profile and local SEO lead at $75 to $125 per sale | Traditional SEO dropped because it sits at page bottom; Maps is the new SEO | [Contractor Marketing Pros — -dj0lXdjE3c @ 00:02:15]; [Shane O'Dazier \| RestorationProfits — nAr6UU57eZY @ 00:14:19] |
 | Billable call duration threshold on the offer | Craigslist plumbing offer pays $16 on any duration over 90 seconds | Water-damage terms negotiated at over 2 minutes or likely 60 to 90 seconds | [Matt Wacek — S1xXLvaXSvU @ 00:01:02]; [Krstic SEO — kZagPRepCcc @ 00:01:52] |
-| Call conversion setting inside Google Ads | Phone-call conversion at 120 seconds with an $18 value from day one | Conversion length 60 to 90 seconds, switch to Max Conversions after 15 to 30 conversions | Dollar_Earn_with_[us — e4KqhdonStw @ 00:12:18]; [Marketcall — g3sxn6A6bDc @ 00:17:41] |
+| Call conversion setting inside Google Ads | Phone-call conversion at 120 seconds with an $18 value from day one | Conversion length 60 to 90 seconds, switch to Max Conversions after 15 to 30 conversions | [Dollar_Earn_with_us — e4KqhdonStw @ 00:12:18]; [Marketcall — g3sxn6A6bDc @ 00:17:41] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -113,7 +113,7 @@ The third category is operational: systems, networks and fine print. Mo pulled $
 | Trap | What Happened Firsthand | Economics Check | Expert Source |
 | --- | --- | --- | --- |
 | Trusted publisher sends fake traffic | February fake traffic forced Mo to pay the publisher and refund the agency $20K | Total damage reached roughly $30K from a single bad traffic source | [ceohec — o9MWZuQA_gY @ 00:30:23] |
-| Bot calls on a pay-per-call vendor | Bot calls got billed, and missing three or four rings also triggered a charge | Quit one vendor after $400 in bot bills; expect to land 3 to 4 of 10 calls | Shane O'Dazier \| [RestorationProfits — nAr6UU57eZY @ 00:08:29] |
+| Bot calls on a pay-per-call vendor | Bot calls got billed, and missing three or four rings also triggered a charge | Quit one vendor after $400 in bot bills; expect to land 3 to 4 of 10 calls | [Shane O'Dazier \| RestorationProfits — nAr6UU57eZY @ 00:08:29] |
 | Broad-term roofing and water-damage ads | Josh in Houston spent $2,000 in one month on $50 to $150 clicks | Only 2 jobs booked before the campaign was paused entirely | [99 Calls — 3QfUnDzO3pw @ 00:00:38] |
 | Click fraud on high-cost roofing clicks | Fraudulent clicks landed at £200 per click on paid search campaigns | Three junk clicks a day equals £600 lost; counter with negatives and IP bans | [FatRank — sfm-ky0HkUw @ 00:04:34] |
 | Scaling budget too fast on Google | A big budget jump resets the learning phase Google needs for conversions | Raise budget 15 to 20% every 3 to 4 days and tCPA only 10 to 15% | [Marketcall — g3sxn6A6bDc @ 00:19:03] |

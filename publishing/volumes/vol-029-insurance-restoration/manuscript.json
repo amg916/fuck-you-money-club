@@ -452,7 +452,7 @@
           "heading": "Section 3: Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
             "The sharpest split is over who grades the job. Phill McGurk frames the IEP as the independent referee who performs post-remediation verification so the contractor never grades its own homework, and calls that independence the homeowner's ultimate quality control [Dl8DpDk97_A @ 00:05:15]. Jim Pearson, chairing the S520 consensus body, starts from field reality instead: most jobs have no IEP at all, so the 2024 edition forces the remediator to perform a post-remediation evaluation on every job, clean, dry and odor-free, and pushes IEP verification over to the S530 [JOiWfXdUwjM @ 00:23:10]. The Texas trainer behind Time's Dark Captains reads it tighter, arguing an IEP is needed to tell Condition 2 from Condition 1 and that remediators should not act as their own IEP under R520 page 93 [y00Yi4bnLx4 @ 00:37:12]. Nicole Bijlsma splits the difference by risk tier: the restorer or remediator evaluates recovery levels 0 to 1, while independent PRV covers levels 2 to 4, triggered by more than 10 square meters affected, occupant health concerns, or Category 2 or 3 water [r1JeD2hb2jM @ 00:30:41]. The operator playbook is to decide the recovery level at intake, because that single call determines whether your own sign-off closes the file or a third party has to.",
-            "Practitioners also fight over what counts as clean. Balanced Building Biology says the industry obsesses over total counts like under 1,000 spores, when rank order of species matters more, and indoor Aspergillus dominance is a problem even at lower totals [YdUmzaa5wO0 @ 00:01:44]. Bijlsma goes further, calling spore count the least important number and rank order far superior, and recommends one air and one surface sample in every suspect room [r1JeD2hb2jM @ 00:46:29]. Bijlsma anchors that comparison on the outdoor baseline, where Aspergillus and Penicillium typically make up only 5 to 10 percent of the count. Darren Floyd, with more than 30 years in the trade, offers the older playbook: there are no national thresholds, but some industrial hygienists use Penicillium and Aspergillus below about 3000 as a working line [cPAFOZbMKQE @ 00:51:22]. Mark Cornelius pushes back from the commercial side, warning that cleaning to zero is pricing remediation out of the market because mold is so often uninsured, and telling the industry to stop trying to turn it into rocket science [jFMj8u8OsU4 @ 00:25:17]. The working split is clear: lab-driven operators sell species ranking, while count-driven shops anchor on a number the client and payer can follow, and both camps need the clearance yardstick agreed before the first sample is pulled. [Practitioner — cPAFOZbMKQE @ 00:50:07]",
+            "Practitioners also fight over what counts as clean. Balanced Building Biology says the industry obsesses over total counts like under 1,000 spores, when rank order of species matters more, and indoor Aspergillus dominance is a problem even at lower totals [YdUmzaa5wO0 @ 00:01:44]. Bijlsma goes further, calling spore count the least important number and rank order far superior, and recommends one air and one surface sample in every suspect room [r1JeD2hb2jM @ 00:46:29]. Bijlsma anchors that comparison on the outdoor baseline, where Aspergillus and Penicillium typically make up only 5 to 10 percent of the count. Darren Floyd, with more than 30 years in the trade, offers the older playbook: there are no national thresholds, but some industrial hygienists use Penicillium and Aspergillus below about 3000 as a working line [cPAFOZbMKQE @ 00:51:22]. Mark Cornelius pushes back from the commercial side, warning that cleaning to zero is pricing remediation out of the market because mold is so often uninsured, and telling the industry to stop trying to turn it into rocket science [jFMj8u8OsU4 @ 00:25:17]. The working split is clear: lab-driven operators sell species ranking, while count-driven shops anchor on a number the client and payer can follow, and both camps need the clearance yardstick agreed before the first sample is pulled. [APPALeadership — cPAFOZbMKQE @ 00:50:07]",
             "On chemistry, the line between alternative playbook and violation runs through written disclosure. Andrew Melrose teaches a peroxide protocol they call the safest, paired with manually pulling mold from concrete and wood, while drywall and insulation simply have to go [iQ4PIKW3sEc @ 00:05:47]. Floyd gives the classic deviation case: mold was encapsulated instead of the drywall being removed because a computer and phone bank sat on the other side of the wall, and they insist a deviation is not a license to do something wrong but a detour to the same destination [cPAFOZbMKQE @ 00:09:16]. The 2024 S520 panel now defines fog, mist and knockdown and permits knockdown of particulates, without loosening the remove-rather-than-kill rule [JOiWfXdUwjM @ 00:45:30]. The Texas trainer is the hard-liner, citing S520 section 5.8.1.1 that chemicals are not a substitute for removal and reading the standard to forbid scrubber mode without negative pressure [y00Yi4bnLx4 @ 00:32:28]. The split for an operator is practical, not philosophical. Melrose and Floyd show workable variations when a material or a site constraint forces it, while the Texas reading treats any chemical shortcut as indefensible. Whichever side you run, the variation has to be documented, communicated to affected parties, and authorized in writing before a single sprayer or encapsulant comes off the truck."
           ],
           "table": {
@@ -888,7 +888,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "6802bc9b94689363"
+      "revision": "3860f92bd1a95f41"
     },
     {
       "id": "Q2",
@@ -910,7 +910,7 @@
           "value": "$400-$500 per roll; $2,000 small cash-pay floor",
           "confidence": "attributed_practitioner_claim",
           "context": "A sell/drop visit plus an equipment pickup puts a cash job near $800-$1,000 before any work, so a small cash pay is priced at $2,000.",
-          "source": "Shane O'Dazier | [RestorationProfits — 72Qh6dRR94U @ 00:02:07]"
+          "source": "[Shane O'Dazier | RestorationProfits — 72Qh6dRR94U @ 00:02:07]"
         },
         {
           "label": "Carrier Savings Per Water-Category Downgrade",
@@ -918,7 +918,7 @@
           "value": "30-40% of the estimate",
           "confidence": "attributed_practitioner_claim",
           "context": "Carriers argue cat 3 down to cat 2 and cat 2 down to cat 1 because each step cuts the bill. That is why Shane charges cat 3 pricing across the board.",
-          "source": "Shane O'Dazier | [RestorationProfits — NyqgMvKRX14 @ 00:08:48]"
+          "source": "[Shane O'Dazier | RestorationProfits — NyqgMvKRX14 @ 00:08:48]"
         },
         {
           "label": "Half-Day Roundup Equipment Billing",
@@ -926,7 +926,7 @@
           "value": "$30,000-$40,000 per year at 3-4 water jobs per week",
           "confidence": "attributed_practitioner_claim",
           "context": "Equipment days are billed as 3.4, 3.6 or 3.7 instead of a flat 3 on fans, dehumidifiers and scrubbers. Carriers pay it about half the time.",
-          "source": "Shane O'Dazier | [RestorationProfits — roHp-ZzbYvs @ 00:07:49]"
+          "source": "[Shane O'Dazier | RestorationProfits — roHp-ZzbYvs @ 00:07:49]"
         },
         {
           "label": "Per-Trip Monitoring Charge",
@@ -934,7 +934,7 @@
           "value": "$489 per trip vs roughly $150 hourly",
           "confidence": "attributed_practitioner_claim",
           "context": "An 'assess and reposition' return trip billed as a lump replaced roughly 3 hours at $50. It sat on a $7,300 invoice that was paid in full.",
-          "source": "Shane O'Dazier | [RestorationProfits — m97k7TBcJgY @ 00:05:45]"
+          "source": "[Shane O'Dazier | RestorationProfits — m97k7TBcJgY @ 00:05:45]"
         }
       ],
       "sections": [
@@ -958,37 +958,37 @@
                 "Carriers are structurally driven to pay as little as possible",
                 "Treat every accepted reduction as the new settled value of damages",
                 "Accepting a cut redefines what the damages were for good",
-                "Shane O'Dazier | [RestorationProfits — PqL0m54Gjb4 @ 00:04:07]"
+                "[Shane O'Dazier | RestorationProfits — PqL0m54Gjb4 @ 00:04:07]"
               ],
               [
                 "Submit estimates, never itemized invoices of finished work",
                 "Deliver the estimate before the work is complete, then convert it unchanged",
                 "Invoices invite line-by-line audits of actual hours and materials",
-                "Shane O'Dazier | [RestorationProfits — PqL0m54Gjb4 @ 00:07:14]"
+                "[Shane O'Dazier | RestorationProfits — PqL0m54Gjb4 @ 00:07:14]"
               ],
               [
                 "Xactimate is optional for getting paid in full",
                 "Dozens of coached contractors bill entirely outside the platform",
                 "Removes the adjuster's native price list from the negotiation table",
-                "Restoration Success Strategies | [Albi — kSobDHWEZJE @ 00:19:21]"
+                "[Restoration Success Strategies | Albi — kSobDHWEZJE @ 00:19:21]"
               ],
               [
                 "Dry logs are not the gate to collecting payment",
                 "Albi's own company and a near-$100M competitor run no dry logs",
                 "Upward-trending logs still get paid, so the logs are not what carriers check",
-                "Restoration Success Strategies | [Albi — kSobDHWEZJE @ 00:15:23]"
+                "[Restoration Success Strategies | Albi — kSobDHWEZJE @ 00:15:23]"
               ],
               [
                 "Restorers, not carriers, hold the first notice of loss",
                 "Build referral channels with plumbers, agents and property managers first",
                 "Managed repair moves only an estimated 12 to 15 percent of dollar volume",
-                "Restoration Success Strategies | [Albi — kSobDHWEZJE @ 00:17:24]"
+                "[Restoration Success Strategies | Albi — kSobDHWEZJE @ 00:17:24]"
               ],
               [
                 "Water category is where carriers fight hardest to cut",
                 "Carriers argue cat 3 down to cat 2 and cat 2 down to cat 1",
                 "Each category step down saves the carrier about 30 percent",
-                "Shane O'Dazier | [RestorationProfits — 72Qh6dRR94U @ 00:06:13]"
+                "[Shane O'Dazier | RestorationProfits — 72Qh6dRR94U @ 00:06:13]"
               ],
               [
                 "Field documentation still anchors the insurance-side file",
@@ -1019,31 +1019,31 @@
                 "Truck roll minimum on every trip out",
                 "$400 to $500 every single time the truck rolls",
                 "Two trips plus mid-job work sets the $2,000 small cash-pay floor",
-                "Shane O'Dazier | [RestorationProfits — 72Qh6dRR94U @ 00:02:07]"
+                "[Shane O'Dazier | RestorationProfits — 72Qh6dRR94U @ 00:02:07]"
               ],
               [
                 "Initial response and equipment setup delivery",
                 "$285 initial response plus $589 equipment setup and delivery",
                 "Billed per trip on the saved QuickBooks template, not per hour",
-                "Shane O'Dazier | [RestorationProfits — 5CbcT0WZWts @ 00:03:00]"
+                "[Shane O'Dazier | RestorationProfits — 5CbcT0WZWts @ 00:03:00]"
               ],
               [
                 "Monitoring billed as a lump trip",
                 "$489 per assess-and-reposition trip versus about $150 hourly",
                 "Replaces the 12 to 14 monitoring hours carriers kept cutting",
-                "Shane O'Dazier | [RestorationProfits — m97k7TBcJgY @ 00:05:45]"
+                "[Shane O'Dazier | RestorationProfits — m97k7TBcJgY @ 00:05:45]"
               ],
               [
                 "Custom hourly labor rate set by the owner",
                 "$87 an hour on a paid file; test $96 or $97 next",
                 "Odd custom rates still get paid; the $8,600 QuickBooks estimate paid in full",
-                "Shane O'Dazier | [RestorationProfits — m97k7TBcJgY @ 00:09:31]"
+                "[Shane O'Dazier | RestorationProfits — m97k7TBcJgY @ 00:09:31]"
               ],
               [
                 "Front-loaded stabilization block instead of long dry-downs",
                 "One dehumidifier and two fans for two days at $469",
                 "Up to four stabilization days written up top on a seven or eight day dry",
-                "Shane O'Dazier | [RestorationProfits — NyqgMvKRX14 @ 00:15:55]"
+                "[Shane O'Dazier | RestorationProfits — NyqgMvKRX14 @ 00:15:55]"
               ],
               [
                 "Response window from job order to arrival on site",
@@ -1118,31 +1118,31 @@
                 "Which estimating platform carries the mitigation bill",
                 "Shane builds a QuickBooks Online muddy scope with self-built line items and back-end pricing",
                 "RestorationEze enters measurements into Xactimate so totals match accepted insurance reimbursement rates",
-                "Shane O'Dazier | [RestorationProfits — NyqgMvKRX14 @ 00:02:31]; [RestorationEze — M1rrc7THcxU @ 00:01:00]"
+                "[Shane O'Dazier | RestorationProfits — NyqgMvKRX14 @ 00:02:31]; [RestorationEze — M1rrc7THcxU @ 00:01:00]"
               ],
               [
                 "When dry logs and moisture documentation reach the carrier",
                 "Shane submits the estimate before completion and releases dry logs only after price agreement",
                 "ReconSmart requires daily moisture readings, MICA logs, photos and precise measurements to prove work",
-                "Shane O'Dazier | [RestorationProfits — PqL0m54Gjb4 @ 00:11:45]; [ReconSmart Solutions LLC — 3DF6Xf4wlIg @ 00:06:39]"
+                "[Shane O'Dazier | RestorationProfits — PqL0m54Gjb4 @ 00:11:45]; [ReconSmart Solutions LLC — 3DF6Xf4wlIg @ 00:06:39]"
               ],
               [
                 "Whether water category changes the price you charge",
                 "Shane keeps one price and changes only the mitigation method when water is category three",
                 "Verisk XactScope assigns category and class per zone, such as category 2 class 1",
-                "Shane O'Dazier | [RestorationProfits — 72Qh6dRR94U @ 00:05:48]; [Verisk Property and Restoration Solutions — wTueMQ06kvA @ 00:02:08]"
+                "[Shane O'Dazier | RestorationProfits — 72Qh6dRR94U @ 00:05:48]; [Verisk Property and Restoration Solutions — wTueMQ06kvA @ 00:02:08]"
               ],
               [
                 "Whether a sketch and per-unit pricing are required",
                 "Shane writes lump story line items with no sketch, square footage or linear feet",
                 "Verisk requires a completed sketch of the damaged area before starting the XactScope estimate",
-                "Shane O'Dazier | [RestorationProfits — m97k7TBcJgY @ 00:01:00]; [Verisk Property and Restoration Solutions — wTueMQ06kvA @ 00:00:26]"
+                "[Shane O'Dazier | RestorationProfits — m97k7TBcJgY @ 00:01:00]; [Verisk Property and Restoration Solutions — wTueMQ06kvA @ 00:00:26]"
               ],
               [
                 "Which format fits which job size in Shane's shop",
                 "QuickBooks story estimate for jobs under roughly $13,000, time and material past $15,000 to $18,000",
                 "Time and material Google Sheet once a water job reaches roughly 20 grand or more",
-                "Shane O'Dazier | [RestorationProfits — 5CbcT0WZWts @ 00:07:58]; Shane O'Dazier | [RestorationProfits — NyqgMvKRX14 @ 00:05:04]"
+                "[Shane O'Dazier | RestorationProfits — 5CbcT0WZWts @ 00:07:58]; [Shane O'Dazier | RestorationProfits — NyqgMvKRX14 @ 00:05:04]"
               ],
               [
                 "How mitigation and rebuild live inside one Xactimate file",
@@ -1154,7 +1154,7 @@
                 "How dependent the business should be on insurance payment",
                 "Shane says jobs under about $5,000 can go cash pay while bigger losses go through insurance",
                 "Albi points to eight-figure companies running cash on delivery or financing instead of insurance",
-                "Shane O'Dazier | [RestorationProfits — 72Qh6dRR94U @ 00:01:02]; Restoration Success Strategies | [Albi — kSobDHWEZJE @ 00:19:50]"
+                "[Shane O'Dazier | RestorationProfits — 72Qh6dRR94U @ 00:01:02]; [Restoration Success Strategies | Albi — kSobDHWEZJE @ 00:19:50]"
               ]
             ]
           }
@@ -1192,19 +1192,19 @@
                 "Over-documenting every detail of the mitigation estimate",
                 "Every extra detail handed adjusters more lines to whittle down and argue",
                 "Less is more; submit an estimate carrying risk rather than an invoice with logs",
-                "Shane O'Dazier | [RestorationProfits — PqL0m54Gjb4 @ 00:01:07]"
+                "[Shane O'Dazier | RestorationProfits — PqL0m54Gjb4 @ 00:01:07]"
               ],
               [
                 "Labeling overhead and profit on mitigation estimates",
                 "Carriers reject the charge even when shown the Xactimate white paper allowing it",
                 "Raise base rates so margin exceeds what overhead and profit would have added",
-                "Shane O'Dazier | [RestorationProfits — NyqgMvKRX14 @ 00:09:56]"
+                "[Shane O'Dazier | RestorationProfits — NyqgMvKRX14 @ 00:09:56]"
               ],
               [
                 "Letting the carrier burn the mold allocation on access work",
                 "Insulation removal and disposal ate $3,000 of a $5,000 mold cap",
                 "Keep removal on the water estimate and only HEPA and cleaning on mold",
-                "Shane O'Dazier | [RestorationProfits — roHp-ZzbYvs @ 00:05:47]"
+                "[Shane O'Dazier | RestorationProfits — roHp-ZzbYvs @ 00:05:47]"
               ],
               [
                 "Treating equipment pickup as proof the structure is dry",
@@ -1216,7 +1216,7 @@
                 "Ignoring commercial owners who demand drying in stages",
                 "Hotel general managers and building owners kick contractors off the job entirely",
                 "Shane uses a limited scope waiver, while admitting signers can still sue anyway",
-                "Shane O'Dazier | [RestorationProfits — NyqgMvKRX14 @ 00:13:55]"
+                "[Shane O'Dazier | RestorationProfits — NyqgMvKRX14 @ 00:13:55]"
               ]
             ]
           },
@@ -1539,7 +1539,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "9530a58a0e155e6d"
+      "revision": "acdaf760b4b6095d"
     },
     {
       "id": "Q3",
@@ -1615,7 +1615,7 @@
                 "Build the sketch before writing any line items",
                 "Draw dimensioned rooms so quantities and roof squares flow automatically into items",
                 "Roof squares pass from the sketch into line items without manual entry",
-                "EstimateHub — [PDF to ESX converter for Xactimate — KeJzOY4eZHU @ 00:02:09]"
+                "[EstimateHub — PDF to ESX converter for Xactimate — KeJzOY4eZHU @ 00:02:09]"
               ],
               [
                 "Read Click-for-Detail on every default line item chosen",
@@ -1655,7 +1655,7 @@
           "paragraphs": [
             "Speed starts with search. EstimateTV teaches working from the Search tab rather than Macros. Type a term like paint and press return, and Xactimate returns the first 100 matches. The results include options such as one coat or two coats, a (V) marks a variable item, and a double-click adds the item to the room [sSaHviAzZ6w @ 00:01:33]. The faster route is the selector code box. Type a category code and press space, and every item in that category lists out. For example, type INS for insulation, then narrow with bat or foil. The codes to memorize are PNT for paint, DRY for drywall, RFG for roof and STG for siding [sSaHviAzZ6w @ 00:02:17]. The Restoration Advisors Group built a personal cheat sheet at scale. They selected all their estimates, exported them to PDF and combined two years of work into a single 15,000-page file. They then exported it to TXT, because Excel is not worth the bother, and use Ctrl-F on a term like Oak to surface every related item ever written [qQzYZWLmaSI @ 00:00:12]. That text later trained a chatbot on their website, which the speaker says is not going to replace estimate writing. Once a set of items works, save it. Adjuster TV notes that X1 desktop macros sync to mobile, so a macro built at the desk travels into the field [dtHSqRxkHLA @ 00:03:54].",
             "The unit economics are concrete. Daughtry Construction Group's rule for drying equipment is that 'these pay per 24 hour period per air mover and per dehumidifier.' Two air movers running three days is therefore a quantity of 6, and setup, teardown and daily monitoring hours are charged on top [HLwvN9mF1R0 @ 00:01:05]. Debris belongs on all work, roofs included. It is measured in tons, by pickup load or by 12, 20, 30 and 40-yard dumpster, at Dallas prices that Daughtry says vary by location and by month [HLwvN9mF1R0 @ 00:01:56]. Project management is the line most often missed. Their Dallas rates run about $80 an hour commercial and $70 residential, and final cleaning comes in near 29 cents a square foot commercial and 37 cents residential [HLwvN9mF1R0 @ 00:04:43]. Canei Adjusting supplies the drywall arithmetic from the carrier side. A patch quantity of 32 equals one 4x8 sheet. Joint tape runs 8 feet, or 4 feet if the ceiling stain touches the wall. The board specified is 5/8 drywall [BQZjEuyEaq4 @ 00:03:24]. Because Canei writes from the adjuster seat, those quantities show exactly what a carrier-side estimator expects to see on a ceiling patch.",
-            "Finishing mechanics separate a draft from a deliverable, and three practitioners walk through the exact clicks. Claim Daddy reprices after dropping in any macro. They set depreciation at 7.5 years on the second floor and 5 on the first and let automatic labor minimums apply. The sample water loss lands at roughly a $30,000 claim carrying about $6,000 in depreciation, a file they say would take about an hour working solo [Qu-NqEwWWPk @ 02:40:15]. Crest LLC shows the bulk version: Ctrl-A, Global Changes, Depreciation, uncheck do not change age, and enter 15 years. Labor-only items are skipped automatically [ZY8afiQROiI @ 00:00:35]. Crest also shows what happens when a contractor's real number replaces the line items. The worked example is a roofer at $8,600 excluding tax and O&P, then a bid of $8,200. The existing lines are zeroed through Taxes, O&P and Repaired. An RFG BID item is added as tax exempt with the note 'per Joe's roofing invoice', and an exclude note closes the loop [ZY8afiQROiI @ 00:11:10]. Estimate Mastery's closing routine is to resequence line numbers so they run clean, print the Final Draft report, and lay out photos at two images per page with annotations [Vj-mEgtLqUw @ 00:19:28]. [Practitioner — ZY8afiQROiI @ 00:12:24]"
+            "Finishing mechanics separate a draft from a deliverable, and three practitioners walk through the exact clicks. Claim Daddy reprices after dropping in any macro. They set depreciation at 7.5 years on the second floor and 5 on the first and let automatic labor minimums apply. The sample water loss lands at roughly a $30,000 claim carrying about $6,000 in depreciation, a file they say would take about an hour working solo [Qu-NqEwWWPk @ 02:40:15]. Crest LLC shows the bulk version: Ctrl-A, Global Changes, Depreciation, uncheck do not change age, and enter 15 years. Labor-only items are skipped automatically [ZY8afiQROiI @ 00:00:35]. Crest also shows what happens when a contractor's real number replaces the line items. The worked example is a roofer at $8,600 excluding tax and O&P, then a bid of $8,200. The existing lines are zeroed through Taxes, O&P and Repaired. An RFG BID item is added as tax exempt with the note 'per Joe's roofing invoice', and an exclude note closes the loop [ZY8afiQROiI @ 00:11:10]. Estimate Mastery's closing routine is to resequence line numbers so they run clean, print the Final Draft report, and lay out photos at two images per page with annotations [Vj-mEgtLqUw @ 00:19:28]. [Xactimate Training by Crest LLC — ZY8afiQROiI @ 00:12:24]"
           ],
           "table": {
             "caption": "Exact line-item numbers, software settings and unit economics taught by practitioners",
@@ -2204,7 +2204,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "42cd5bad6fbf365e"
+      "revision": "4687fdedf3ea0520"
     },
     {
       "id": "Q4",
@@ -2909,7 +2909,7 @@
           "value": "Up to 10% accepted; 3 to 4 minute call",
           "confidence": "attributed_practitioner_claim",
           "context": "Restoration company question-list process; reductions over 10% refused and undisputed amount collected.",
-          "source": "Shane O'Dazier | [RestorationProfits — 3xfQ7PdL-AA @ 00:06:23]"
+          "source": "[Shane O'Dazier | RestorationProfits — 3xfQ7PdL-AA @ 00:06:23]"
         },
         {
           "label": "Public Adjuster Fee Tiers",
@@ -3032,7 +3032,7 @@
                 "Question-list negotiation with the carrier adjuster",
                 "3 to 4 minutes instead of an hour; 10 percent maximum discount",
                 "Total every question, accept up to 10 percent, collect the undisputed amount",
-                "Shane O'Dazier | [RestorationProfits — 3xfQ7PdL-AA @ 00:06:23]"
+                "[Shane O'Dazier | RestorationProfits — 3xfQ7PdL-AA @ 00:06:23]"
               ],
               [
                 "Outsourced estimate and supplement pricing for contractors",
@@ -3085,7 +3085,7 @@
           "paragraphs": [
             "The sharpest split at the negotiation table is whether to settle at all. Chad Michael draws a hard line: never agree to settle with an insurance company, no matter where the claim sits in the process, and when an adjuster at $20K revises toward $30K against a $40K contractor number, the script is 'I can't agree to anything... send the money,' because an estimate is only a prediction of the future and the contractor holds the power [vkrXTVQcVQQ @ 00:00:59]. claimhelpme also rejects bargaining, stating 'I don't believe in negotiations' and pointing to the New York DFS definition of a public adjuster, yet still calls an informed settlement acceptable after watching $90K of repairs plus $20K of pack-out resolve for about $40K with a homeowner who was happy [2WVlG5yPBTU @ 00:02:01]. Shane O'Dazier runs a pragmatic middle playbook: the shop accepts reductions up to 10 percent, refuses anything deeper, collects the undisputed amount, and gives the front desk authority to approve cuts inside that band [3xfQ7PdL-AA @ 00:06:23]. The Roofing Insights panel supplies the counterweight, with one panelist stating flatly that insurance companies do make reasonable settlements, so walling off every carrier number is not universal doctrine [uykTx34p0Js @ 00:09:53].",
             "The second fault line is who sits across from the adjuster and who gets cut out. Vince Perri, running Elite Resolutions across Florida, Texas, North Carolina and California, lays out the Florida split: a contractor may suggest filing a claim and discuss a bid for usual and customary fees but may not negotiate, while a public adjuster puts more money in the client's pocket '10 times out of 10' [RRn3mzn9xCw @ 00:09:10]. Avner Gat goes further against restorers, warning that restoration companies offering to negotiate are not equipped, that clients call once those talks get stuck, and that 'You need a license in order to do that' [8x3Gfr6Uyr8 @ 00:02:41]. Anissa Coy of FirehouseEducation flips the whole premise: the restorer's real client is the insurer, bringing in a PA risks losing insurer work, and the restorer should never deal with the PA, only with the homeowner and the claims adjuster [GhZSitNz6aQ @ 00:05:11]. Mike of Repair King on Roofing Insights runs the reverse order of operations, finding the contractor first as the 'mechanic' and letting the contractor pick the PA, after watching a PA take 10 percent and simply go to appraisal, something Mike could have done without the fee [uykTx34p0Js @ 00:03:50].",
-            "Fees split the room just as hard. In the Roofing Insights debate, the insurer-side lawyer argues a 10 percent PA fee leaves the insured unable to fully fix the damage, running a $20K roof with a $1K deductible and a $2K fee, though the same lawyer prefers a PA at 10 percent over a lawyer at 45 percent and proposes no PA fee on uncontested dollars, which the PA refuses at that pay level [Qv99F8pvYNU @ 00:02:31]. Host Dimmitri Lipinski calls 10 percent reasonable and 25 to 35 percent a ripoff, arguing that getting 10 percent more while paying 25 percent is not a gain, and holds up a $25,000 claim where a PA charged a $1,500 flat fee as a must-hire case [uykTx34p0Js @ 00:06:28]. Builder's Perspective Public Adjusting times the hire instead of fighting the rate, waiting for the insurer's paperwork so the homeowner avoids paying 10 percent on that initial check [kWxJ6PIkM-M @ 00:00:00]. On tooling, Shane O'Dazier walked away from Xactimate after more than 1,000 claims, calling it the devil's tools owned by an insurance company, while the Roofing Insights lawyer concedes Xactimate is not the be-all and points toward retail-price contracts [3xfQ7PdL-AA @ 00:04:10]. [Practitioner — uykTx34p0Js @ 00:25:31]"
+            "Fees split the room just as hard. In the Roofing Insights debate, the insurer-side lawyer argues a 10 percent PA fee leaves the insured unable to fully fix the damage, running a $20K roof with a $1K deductible and a $2K fee, though the same lawyer prefers a PA at 10 percent over a lawyer at 45 percent and proposes no PA fee on uncontested dollars, which the PA refuses at that pay level [Qv99F8pvYNU @ 00:02:31]. Host Dimmitri Lipinski calls 10 percent reasonable and 25 to 35 percent a ripoff, arguing that getting 10 percent more while paying 25 percent is not a gain, and holds up a $25,000 claim where a PA charged a $1,500 flat fee as a must-hire case [uykTx34p0Js @ 00:06:28]. Builder's Perspective Public Adjusting times the hire instead of fighting the rate, waiting for the insurer's paperwork so the homeowner avoids paying 10 percent on that initial check [kWxJ6PIkM-M @ 00:00:00]. On tooling, Shane O'Dazier walked away from Xactimate after more than 1,000 claims, calling it the devil's tools owned by an insurance company, while the Roofing Insights lawyer concedes Xactimate is not the be-all and points toward retail-price contracts [3xfQ7PdL-AA @ 00:04:10]. [Roofing Insights — uykTx34p0Js @ 00:25:31]"
           ],
           "table": {
             "caption": "Contested negotiation-table questions and the rival playbooks practitioners run",
@@ -3100,7 +3100,7 @@
                 "Whether to settle with the carrier at all, or hold out",
                 "Never agree to settle at any stage; tell the adjuster you cannot agree to anything and to send the money",
                 "Accept reductions up to 10 percent, refuse deeper cuts, and collect the undisputed amount immediately",
-                "[Chad Michael - The Practitioner — vkrXTVQcVQQ @ 00:00:59]; Shane O'Dazier | [RestorationProfits — 3xfQ7PdL-AA @ 00:06:23]"
+                "[Chad Michael - The Practitioner — vkrXTVQcVQQ @ 00:00:59]; [Shane O'Dazier | RestorationProfits — 3xfQ7PdL-AA @ 00:06:23]"
               ],
               [
                 "Who should be allowed to negotiate the claim dollars with the adjuster",
@@ -3124,7 +3124,7 @@
                 "Whether to stay inside Xactimate when building the contractor estimate",
                 "Stay in Xactimate, switch DMO codes to the actual trade, and attach photo, code, and footnote per item",
                 "Leave Xactimate entirely after more than 1,000 claims, calling it devil's tools owned by an insurer",
-                "[Chad Michael - The Practitioner — vkrXTVQcVQQ @ 00:05:16]; Shane O'Dazier | [RestorationProfits — 3xfQ7PdL-AA @ 00:04:10]"
+                "[Chad Michael - The Practitioner — vkrXTVQcVQQ @ 00:05:16]; [Shane O'Dazier | RestorationProfits — 3xfQ7PdL-AA @ 00:04:10]"
               ],
               [
                 "How to handle an adjuster's extra demand like a city inspector form",
@@ -3520,7 +3520,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "f80bc58ee4660f75"
+      "revision": "558799922348edee"
     },
     {
       "id": "Q6",
@@ -3534,7 +3534,7 @@
       "subtitle": "Getting on TPA lists, winning the Contractor Connections and Alacrity game, Sedgwick claim handling and training, TPA licensure, healthcare and self-funded TPA models, types of adjusters including remote desk adjusters, and why homeowners avoid insurance-company contractors",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Restoration operators agree that third-party administrators now sit between contractors and carriers. Jon Schoen says very few adjusters still work for insurers, and The DYOJO host puts the TPA share at upwards of 80% of claims. Programs such as Contractor Connection bundle 30 to 40 carriers, each requiring separate approval. They charge contractors a 5 to 10% fee and impose a preset, discounted price list with no markup. The street mechanics are dictated: a day-stamped report sets dehu and air-mover counts, a 3-day drying cap applies, Xactimate is mandatory and documentation is uploaded twice. David Smith says he never lost a documented dispute and that a program can hand over a $250,000 fire nobody chased. Brian Close counters that guaranteed work is not always profitable, and public adjusters attack preferred vendors as volume shops that shortchange policyholders. [Chris Zimmerman — esg8I0BJFLM @ 00:02:22] [Practitioner — onSDIprTeAU @ 00:11:17] [onSDIprTeAU @ 00:19:10]",
+      "executive_summary": "Restoration operators agree that third-party administrators now sit between contractors and carriers. Jon Schoen says very few adjusters still work for insurers, and The DYOJO host puts the TPA share at upwards of 80% of claims. Programs such as Contractor Connection bundle 30 to 40 carriers, each requiring separate approval. They charge contractors a 5 to 10% fee and impose a preset, discounted price list with no markup. The street mechanics are dictated: a day-stamped report sets dehu and air-mover counts, a 3-day drying cap applies, Xactimate is mandatory and documentation is uploaded twice. David Smith says he never lost a documented dispute and that a program can hand over a $250,000 fire nobody chased. Brian Close counters that guaranteed work is not always profitable, and public adjusters attack preferred vendors as volume shops that shortchange policyholders. [Chris Zimmerman — esg8I0BJFLM @ 00:02:22] [The DYOJO (The DYOJO) — onSDIprTeAU @ 00:11:17] [onSDIprTeAU @ 00:19:10]",
       "key_metrics": [
         {
           "label": "TPA program fee charged to contractors",
@@ -3566,7 +3566,7 @@
           "value": "$250,000 fire loss",
           "confidence": "attributed_practitioner_claim",
           "context": "David Smith, an Oregon mitigation owner, says a program can hand a contractor a $250,000 fire they never had to chase.",
-          "source": "The DYOJO (The DYOJO) ([Practitioner — onSDIprTeAU @ 00:11:17])"
+          "source": "[The DYOJO (The DYOJO) — onSDIprTeAU @ 00:11:17]"
         }
       ],
       "sections": [
@@ -3575,7 +3575,7 @@
           "paragraphs": [
             "The restoration operators agree on the first fact of this market: the carrier adjuster is no longer the gatekeeper. Jon Schoen puts it flatly: 'very few adjusters now work for the insurance companies and most of their work goes through third- party administrators.' He traces the shift to TPAs offering to run claims for free while carriers cut adjuster headcount [-0hAYhkhJaw @ 00:04:23]. On The DYOJO panel, the host put the TPA share at upwards of 80% of claims. He quoted growth from 1.21B to 271B across 2010 to 2020 [onSDIprTeAU @ 00:19:10]. Schoen stresses that a program is not one door but dozens. Contractor Connection alone holds 30 to 40 carriers, including USAA, Nationwide, State Farm and Allstate, and a contractor must win approval from each carrier inside each program [-0hAYhkhJaw @ 00:01:00]. Sylvia Browy draws the same line from the adjuster side. She describes Sedgwick as a TPA that handles claims for others and sells no policies, in contrast to State Farm as a direct carrier [u947iwIhI7A @ 00:00:41]. The operating consequence is simple. Anyone running mitigation or repairs is negotiating with an administrator whose client is the carrier. Every approval, rotation slot and price list is set at that administrative layer, not at the homeowner's kitchen table.",
             "Every restoration voice agrees that the volume carries a toll. Schoen states the TPA will 'charge the contractor 5 10%' to do the work. On top of that sits a preset, discounted price list with line items removed: 'their price list is is preset you can't change it.' Outside programs, he marks the standard list up 20% [-0hAYhkhJaw @ 00:07:43]. Ty Penzone, a Washington repair contractor with 20-plus years in the trade, says the same thing in fewer words: 'the line items are what the line items are' [onSDIprTeAU @ 00:16:04]. Brian Close of American Restoration runs recon only and stays off programs. He frames program work as guaranteed work that is 'not always guaranteed to be profitable,' the fallback an owner reaches for before bankruptcy [onSDIprTeAU @ 00:02:58]. Schoen adds the sharpest edge. Even inside a program, 'you're still not guaranteed to get paid,' and a homeowner can walk off with the money [-0hAYhkhJaw @ 00:04:45]. The baseline prerequisite is margin discipline. A shop entering programs must price its overhead against a 5 to 10 percent fee, a frozen list with no markup, and collection risk the program does not absorb. Operators who cannot run lean on those terms are buying volume with their own balance sheet.",
-            "The third consensus point is documentation. It comes from the mitigation side as hard as from the repair side. David Smith, an Oregon mitigation owner with 11 years in, says reviewer pushback means you lack documentation, and that he never lost a dispute he had documented [onSDIprTeAU @ 00:37:35]. His rule is 'documentation, documentation, documentation, regardless of where your work is coming from.' That holds whether the end user is a carrier, a reviewer or a homeowner, because you will have to explain the reason for your repair process [onSDIprTeAU @ 00:48:01]. Schoen gets specific about what program reviewers want to see: moisture readings must show specific humidity dropping [-0hAYhkhJaw @ 00:08:21]. Ty Penzone treats the relationship as a partnership rather than a vendor transaction, and the panel credits TPAs with partnering with contractors straight through COVID [onSDIprTeAU @ 01:03:47]. The prerequisites the operators agree on stack up in order. First comes a local foundation before chasing programs. Next is a willingness to learn both the program's rules and each carrier's rules, plus admin capacity for duplicate uploads and estimating. Last is the habit of logging every reading and photo as if the file will be argued. [Practitioner — onSDIprTeAU @ 00:11:17]"
+            "The third consensus point is documentation. It comes from the mitigation side as hard as from the repair side. David Smith, an Oregon mitigation owner with 11 years in, says reviewer pushback means you lack documentation, and that he never lost a dispute he had documented [onSDIprTeAU @ 00:37:35]. His rule is 'documentation, documentation, documentation, regardless of where your work is coming from.' That holds whether the end user is a carrier, a reviewer or a homeowner, because you will have to explain the reason for your repair process [onSDIprTeAU @ 00:48:01]. Schoen gets specific about what program reviewers want to see: moisture readings must show specific humidity dropping [-0hAYhkhJaw @ 00:08:21]. Ty Penzone treats the relationship as a partnership rather than a vendor transaction, and the panel credits TPAs with partnering with contractors straight through COVID [onSDIprTeAU @ 01:03:47]. The prerequisites the operators agree on stack up in order. First comes a local foundation before chasing programs. Next is a willingness to learn both the program's rules and each carrier's rules, plus admin capacity for duplicate uploads and estimating. Last is the habit of logging every reading and photo as if the file will be argued. [The DYOJO (The DYOJO) — onSDIprTeAU @ 00:11:17]"
           ],
           "table": {
             "caption": "Where restoration practitioners agree on TPA and carrier program work",
@@ -3614,19 +3614,19 @@
                 "Guaranteed volume is not guaranteed profit",
                 "Brian Close calls program work guaranteed but not always guaranteed to be profitable",
                 "Treat programs as one channel and keep testing whether each file actually pays",
-                "The DYOJO (The DYOJO) ([onSDIprTeAU @ 00:02:58])"
+                "[The DYOJO (The DYOJO) — onSDIprTeAU @ 00:02:58]"
               ],
               [
                 "Documentation wins reviewer disputes",
                 "David Smith says he never lost a dispute that he had properly documented",
                 "Log readings, photos and reasons for repair as if every file gets challenged",
-                "The DYOJO (The DYOJO) ([onSDIprTeAU @ 00:37:35])"
+                "[The DYOJO (The DYOJO) — onSDIprTeAU @ 00:37:35]"
               ],
               [
                 "Diversify against a sudden model interrupt",
                 "Ty Penzone runs diversified business models so one program shift cannot sink him",
                 "Keep local and direct work alive alongside program rotation at all times",
-                "The DYOJO (The DYOJO) ([onSDIprTeAU @ 00:22:19])"
+                "[The DYOJO (The DYOJO) — onSDIprTeAU @ 00:22:19]"
               ]
             ]
           }
@@ -3687,7 +3687,7 @@
                 "Estimate lift from outside reviewer service",
                 "Sponsor Enliten claims at least 5 percent, up to 45 percent, 20 to 25 percent average",
                 "Presented during the sponsor segment as the gain on contractor estimates",
-                "The DYOJO (The DYOJO) ([onSDIprTeAU @ 00:39:23])"
+                "[The DYOJO (The DYOJO) — onSDIprTeAU @ 00:39:23]"
               ]
             ]
           },
@@ -3725,7 +3725,7 @@
               "step": 4,
               "title": "Place equipment to the report and document everything",
               "action": "Match dehu and air-mover counts to the program report and log daily readings.",
-              "detail": "Do not set 45 dehus and 75 fans in two rooms you will not get paid for. Document the reason for every repair step regardless of who the end user is [The DYOJO (The DYOJO) — onSDIprTeAU @ 00:48:01]. [Practitioner — NyqgMvKRX14 @ 00:04:33]"
+              "detail": "Do not set 45 dehus and 75 fans in two rooms you will not get paid for. Document the reason for every repair step regardless of who the end user is [The DYOJO (The DYOJO) — onSDIprTeAU @ 00:48:01]. [Water Damage Restoration Coach - Jon Schoen — -0hAYhkhJaw @ 00:12:25]"
             }
           ]
         },
@@ -3750,19 +3750,19 @@
                 "Program volume versus direct-only restoration work",
                 "Join every TPA program and accept the 5-10% fee plus preset pricing",
                 "Stay non-program, recon only, and treat programs as the pre-bankruptcy fallback",
-                "[Water Damage Restoration Coach - Jon Schoen — -0hAYhkhJaw @ 00:02:35]; [The DYOJO — onSDIprTeAU @ 00:02:58]"
+                "[Water Damage Restoration Coach - Jon Schoen — -0hAYhkhJaw @ 00:02:35]; [The DYOJO (The DYOJO) — onSDIprTeAU @ 00:02:58]"
               ],
               [
                 "Size of the upside from committing to programs",
                 "Commit fully because programs can hand you an unchased $250,000 fire",
                 "Going direct demands heavy marketing spend plus sweat equity and money",
-                "[The DYOJO — onSDIprTeAU @ 00:11:17]; [The DYOJO — onSDIprTeAU @ 00:33:09]"
+                "[The DYOJO (The DYOJO) — onSDIprTeAU @ 00:11:17]; [The DYOJO (The DYOJO) — onSDIprTeAU @ 00:33:09]"
               ],
               [
                 "Trusting the carrier's preferred mitigation vendor on a loss",
                 "Decline the intake mitigation offer and name your own chosen vendor",
                 "A network vendor repaired Ty Penzone's own burned house in 2008",
-                "[The Claim Squad Public Adjusters — h_W9kUbadMM @ 00:03:07]; [The DYOJO — onSDIprTeAU @ 00:34:09]"
+                "[The Claim Squad Public Adjusters — h_W9kUbadMM @ 00:03:07]; [The DYOJO (The DYOJO) — onSDIprTeAU @ 00:34:09]"
               ],
               [
                 "Bringing an outside advocate onto a program claim",
@@ -3774,7 +3774,7 @@
                 "Fighting program line items and desk reviewer cuts",
                 "Accept that the line items are simply what the line items are",
                 "Documented disputes never lost because pushback signals missing documentation in the file",
-                "[The DYOJO — onSDIprTeAU @ 00:16:04]; [The DYOJO — onSDIprTeAU @ 00:37:35]"
+                "[The DYOJO (The DYOJO) — onSDIprTeAU @ 00:16:04]; [The DYOJO (The DYOJO) — onSDIprTeAU @ 00:37:35]"
               ],
               [
                 "Switching or renegotiating with an incumbent plan administrator",
@@ -3812,7 +3812,7 @@
                 "Over-placing drying equipment beyond the program's allowances",
                 "The micia report pays a small dehu even when a large was placed",
                 "Match equipment to program math because 45 dehus and 75 fans go unpaid",
-                "[Water Damage Restoration Coach - Jon Schoen — -0hAYhkhJaw @ 00:06:02]; [The DYOJO — onSDIprTeAU @ 00:44:40]"
+                "[Water Damage Restoration Coach - Jon Schoen — -0hAYhkhJaw @ 00:06:02]; [The DYOJO (The DYOJO) — onSDIprTeAU @ 00:44:40]"
               ],
               [
                 "Running a drying job past the program's window cap",
@@ -3830,7 +3830,7 @@
                 "Building company solvency on a single volume channel",
                 "A flooring company fell from 125 homes yearly to one job a month in 2008",
                 "Diversify business models before a model interrupt hits the job pipeline",
-                "[The DYOJO — onSDIprTeAU @ 00:56:46]; [The DYOJO — onSDIprTeAU @ 00:22:19]"
+                "[The DYOJO (The DYOJO) — onSDIprTeAU @ 00:56:46]; [The DYOJO (The DYOJO) — onSDIprTeAU @ 00:22:19]"
               ],
               [
                 "Accepting the administrator's contract paper without any redlines",
@@ -4187,7 +4187,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "ce927b086774b76a"
+      "revision": "be6e29d45a86047b"
     },
     {
       "id": "Q7",
@@ -4400,8 +4400,8 @@
           "heading": "Section 3: Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
             "Odor control is the sharpest split. Annissa Coy at FirehouseEducation bans ozone outright on contents with an \"absolutely not,\" because it bleaches anything damp and takes years off leather. Coy runs hydroxyl inside the drying chamber instead, since it is safe for occupants and works on wet goods [MkCNqNRsk04 @ 00:06:05]. Chris, the umpire-appraiser teaching Encircle's bootcamp, reverses that ranking. On protein fires Chris rates ozone above hydroxy and calls hydroxy three to four times weaker. Chris still holds that the most effective removal is physical, not hydroxy, and warns that whoever over-oxidizes a house owns the result [33iGNdZ6fyE @ 02:59:48]. The lever Chris prefers was used by only 3 to 4 percent of attendees: fresh-air dilution. The reasoning is that bringing fresh air in carries less risk than applying another product [33iGNdZ6fyE @ 03:02:49]. Travis Chauncey at Abbotts Cleanup & Restoration runs a homeowner-grade version. Open doors and windows, put positive air pressure in some areas and negative air machines in the affected ones, and move to demolition only if the odor persists [iiCSRcut-WA @ 00:00:43]. The working read is that contents crews lean toward hydroxyl, while structure-side dispute experts lean toward physical removal plus dilution. None of these operators treats an oxidizer as a substitute for actual cleaning.",
-            "The packout call is driven by damage load, not habit. Annissa Coy of FirehouseEducation sends medium to heavy fire jobs, and anything that needs ultrasonic work, to the warehouse. Light smoke gets cleaned in place to avoid the expense and hassle. Coy still runs a partial packout on light jobs when the structure needs paint or carpet work [w85_KBcX690 @ 00:00:49]. Coy's four decision factors are degree of damage, need for ultrasonic, intensity of cleaning, and structural damage. Coy states flatly that structural damage often forces the crew to pack contents up and get them out of the way so it can handle the structure [w85_KBcX690 @ 00:01:56]. Brendy Riley, a project manager with 11 years at Octagon, treats the packout as one line in a PM-run logistics stack. That stack also covers textile pickup, art restoration, and storage pods dropped on site. Riley keeps homeowners physically involved in moving items rather than icing them out [WTz841eMFkk @ 00:04:35]. Chris on the Encircle bootcamp argues that the save rate is decided before the truck is loaded, because HEPA pre-cleaning ahead of packout raises the percentage of items saved [33iGNdZ6fyE @ 03:47:03]. So the real disagreement is where the deep cleaning happens. Both camps HEPA the soot off before anything goes into a box. [Practitioner — WTz841eMFkk @ 00:02:00]",
-            "The sharpest arguments over documentation tooling are about accuracy and about who structures the data. Kylee Kempton, the Matterport technician at Titan Restoration, pitches scanning as the cure for digging through 700 photos and making return trips to the site. Kempton claims correct scans are far more accurate than photos and that floor plans land within 1 to 2 percent [86mEe0yHwiw @ 00:04:07]. FirstLook Services runs Matterport and Leica RTC side by side and says accuracy is where Matterport falls off a cliff. In that firm's view Matterport is fine for quick-and-dirty floor plans and visuals but unfit for millimeter or centimeter construction documents, and mirrors throw phantom walls into Revit [C_iLoKezwu4 @ 00:01:16]. On the Encircle webinar, David Herring calls line items produced in the field a disservice. Herring argues for narrative damage descriptions instead and says they get about 90 percent more items cleared [uy09gaqf4AU @ 00:23:21]. Mark at Adjusterpedia still swears by a coded paper scope sheet printed on the back of the Xactanalysis claim info. Mark rejects separate roof, interior, and shed sheets as way too much, and insists that anyone skipping a scope sheet is probably not doing as good a job as possible [4EdiIO_RCX0 @ 00:00:19]. The playbooks diverge on capture medium but agree that structured input beats loose photos. [Practitioner — uy09gaqf4AU @ 00:24:31]"
+            "The packout call is driven by damage load, not habit. Annissa Coy of FirehouseEducation sends medium to heavy fire jobs, and anything that needs ultrasonic work, to the warehouse. Light smoke gets cleaned in place to avoid the expense and hassle. Coy still runs a partial packout on light jobs when the structure needs paint or carpet work [w85_KBcX690 @ 00:00:49]. Coy's four decision factors are degree of damage, need for ultrasonic, intensity of cleaning, and structural damage. Coy states flatly that structural damage often forces the crew to pack contents up and get them out of the way so it can handle the structure [w85_KBcX690 @ 00:01:56]. Brendy Riley, a project manager with 11 years at Octagon, treats the packout as one line in a PM-run logistics stack. That stack also covers textile pickup, art restoration, and storage pods dropped on site. Riley keeps homeowners physically involved in moving items rather than icing them out [WTz841eMFkk @ 00:04:35]. Chris on the Encircle bootcamp argues that the save rate is decided before the truck is loaded, because HEPA pre-cleaning ahead of packout raises the percentage of items saved [33iGNdZ6fyE @ 03:47:03]. So the real disagreement is where the deep cleaning happens. Both camps HEPA the soot off before anything goes into a box. [Octagon Cleaning and Restoration — WTz841eMFkk @ 00:02:00]",
+            "The sharpest arguments over documentation tooling are about accuracy and about who structures the data. Kylee Kempton, the Matterport technician at Titan Restoration, pitches scanning as the cure for digging through 700 photos and making return trips to the site. Kempton claims correct scans are far more accurate than photos and that floor plans land within 1 to 2 percent [86mEe0yHwiw @ 00:04:07]. FirstLook Services runs Matterport and Leica RTC side by side and says accuracy is where Matterport falls off a cliff. In that firm's view Matterport is fine for quick-and-dirty floor plans and visuals but unfit for millimeter or centimeter construction documents, and mirrors throw phantom walls into Revit [C_iLoKezwu4 @ 00:01:16]. On the Encircle webinar, David Herring calls line items produced in the field a disservice. Herring argues for narrative damage descriptions instead and says they get about 90 percent more items cleared [uy09gaqf4AU @ 00:23:21]. Mark at Adjusterpedia still swears by a coded paper scope sheet printed on the back of the Xactanalysis claim info. Mark rejects separate roof, interior, and shed sheets as way too much, and insists that anyone skipping a scope sheet is probably not doing as good a job as possible [4EdiIO_RCX0 @ 00:00:19]. The playbooks diverge on capture medium but agree that structured input beats loose photos. [Encircle — uy09gaqf4AU @ 00:24:31]"
           ],
           "table": {
             "caption": "Competing playbooks on odor, packout, capture, speed and estimate production",
@@ -4852,7 +4852,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "b036e8086b18a558"
+      "revision": "2b8b6490e6b3aef3"
     },
     {
       "id": "Q8",
@@ -4874,7 +4874,7 @@
           "value": "4:1 converted claims per free dry-out",
           "confidence": "attributed_practitioner_claim",
           "context": "Shane's guardrail for keeping free dry-outs profitable as a plumber incentive instead of a cash leak.",
-          "source": "Shane O'Dazier | [RestorationProfits — D4BavFC6d1E @ 00:12:00]"
+          "source": "[Shane O'Dazier | RestorationProfits — D4BavFC6d1E @ 00:12:00]"
         },
         {
           "label": "Referral Tree Threshold",
@@ -4882,7 +4882,7 @@
           "value": "At least 3 jobs within 90 days",
           "confidence": "attributed_practitioner_claim",
           "context": "The volume a plumber must send before Shane 'fences' the relationship and adds 'Miracle-Gro' to grow it.",
-          "source": "Shane O'Dazier | [RestorationProfits — xXe9Z763dDc @ 00:12:23]"
+          "source": "[Shane O'Dazier | RestorationProfits — xXe9Z763dDc @ 00:12:23]"
         },
         {
           "label": "136 Method Annual Run-Rate",
@@ -4890,7 +4890,7 @@
           "value": "3 jobs/week x $6,000 x 52 weeks = $936,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Shane's math for what three water jobs a week at a $6,000 average produces over a year.",
-          "source": "Shane O'Dazier | [RestorationProfits — xXe9Z763dDc @ 00:16:34]"
+          "source": "[Shane O'Dazier | RestorationProfits — xXe9Z763dDc @ 00:16:34]"
         },
         {
           "label": "Target Lead Close Rate",
@@ -4898,7 +4898,7 @@
           "value": "75-80% (under 70% means a missing system)",
           "confidence": "attributed_practitioner_claim",
           "context": "Albi's sales framework benchmark for converting inbound water damage leads into started jobs.",
-          "source": "Restoration Success Strategies | [Albi — mq8qI2hag0I @ 00:00:22]"
+          "source": "[Restoration Success Strategies | Albi — mq8qI2hag0I @ 00:00:22]"
         }
       ],
       "sections": [
@@ -4928,13 +4928,13 @@
                 "Discover what each individual plumber actually wants first",
                 "Ask before offering fees, leads, free tryouts, or any combination",
                 "Unsolicited cash erases differentiation and signals you are not different anymore",
-                "Shane O'Dazier | [RestorationProfits — D4BavFC6d1E @ 00:01:28]"
+                "[Shane O'Dazier | RestorationProfits — D4BavFC6d1E @ 00:01:28]"
               ],
               [
                 "No single incentive package works on every plumber",
                 "Drop the one-size bundle of swag, breakfasts, giveaways and fees",
                 "The top plumber rejected dry-outs, swag, fees, breakfasts and a motorcycle giveaway",
-                "Shane O'Dazier | [RestorationProfits — Rcmd8gVFzB8 @ 00:02:44]"
+                "[Shane O'Dazier | RestorationProfits — Rcmd8gVFzB8 @ 00:02:44]"
               ],
               [
                 "Pitch-first office visits kill the relationship before it starts",
@@ -4946,13 +4946,13 @@
                 "Target residential service plumbers, not construction or commercial shops",
                 "Ignore truck count and qualify plumbers by how many service-call leaks they see",
                 "Construction outfits send only warranty jobs; commercial referrals route through property managers",
-                "Shane O'Dazier | [RestorationProfits — D4BavFC6d1E @ 00:07:00]"
+                "[Shane O'Dazier | RestorationProfits — D4BavFC6d1E @ 00:07:00]"
               ],
               [
                 "Dominating plumbers separates top market players from everyone else",
                 "Pull productive plumbers away from the strongest local restoration competitor",
                 "Shane took a plumber from Nashville's best restoration company using this approach",
-                "Shane O'Dazier | [RestorationProfits — sUMKhFYRGSQ @ 00:04:19]"
+                "[Shane O'Dazier | RestorationProfits — sUMKhFYRGSQ @ 00:04:19]"
               ],
               [
                 "Every inbound call must be recorded, sourced and measured",
@@ -4971,7 +4971,7 @@
             "Closing the call is the back half of the engine. Restoration Made Simple sets a separate tracking number per site. A call whisper tells the answerer the source before they say hello, such as 'Denver North website lead' or 'plumbing referral 800 number' [8nQyv3vEI6A @ 00:04:29]. Their strategy four asks what city the caller is in, then relates with a shop fifteen minutes away or a tech in Littleton. Strategy eleven promises arrival in less than sixty minutes and a callback in three to five minutes, because a caller waiting on you is less likely to dial someone else. Their clients close ten to thirty percent more leads with these strategies [8nQyv3vEI6A @ 00:11:00]. Albi's phone rules are a scripted greeting, three qualifiers, no price ranges on the phone and no outsourced answering. On arrival that means a clean truck, a tucked shirt and street parking. On site, the ask is a crew within the next thirty minutes. The stronger ask is homeowner financing, or at least a deposit. An insurance objection gets a capped out-of-pocket cost with 0% APR for thirty-six months [mq8qI2hag0I @ 00:09:48]. Follow-up runs every twenty-four hours, and Albi reports that two of five leads lost at first close later with a good sequence [mq8qI2hag0I @ 00:13:51]."
           ],
           "table": {
-            "caption": "Street Mechanics: Scripts, Tools and Unit Economics for the Plumber Engine [Albi — mq8qI2hag0I @ 00:00:22]",
+            "caption": "Street Mechanics: Scripts, Tools and Unit Economics for the Plumber Engine [Restoration Success Strategies | Albi — mq8qI2hag0I @ 00:00:22]",
             "headers": [
               "Tool or Play",
               "Exact Mechanic",
@@ -4983,25 +4983,25 @@
                 "Shadow-plumber customer-posed scouting script",
                 "Pose as a customer about a water heater and pop-off valve, then ask about dry-outs",
                 "A branching flowchart routes every plumber answer into the next question",
-                "Shane O'Dazier | [RestorationProfits — D4BavFC6d1E @ 00:19:05]"
+                "[Shane O'Dazier | RestorationProfits — D4BavFC6d1E @ 00:19:05]"
               ],
               [
                 "CRM plumber profile with fee banding",
                 "Log each plumber's incentive preference and the fee they currently receive elsewhere",
                 "Fee bands logged as under $300, $300, $500, and over $500",
-                "Shane O'Dazier | [RestorationProfits — D4BavFC6d1E @ 00:21:22]"
+                "[Shane O'Dazier | RestorationProfits — D4BavFC6d1E @ 00:21:22]"
               ],
               [
                 "Slow leak pre-loaded card drip",
                 "Hand the technician a pre-loaded card after a real service call",
                 "$100 loaded upfront, then another $100 added every single week",
-                "Shane O'Dazier | [RestorationProfits — CV0x51fC7pw @ 00:02:34]"
+                "[Shane O'Dazier | RestorationProfits — CV0x51fC7pw @ 00:02:34]"
               ],
               [
                 "136 method annual revenue math",
                 "Reach three plumber-sourced jobs per week, then hold that pace all year",
                 "3 jobs x $6,000 x 52 weeks equals $936,000 annual run-rate",
-                "Shane O'Dazier | [RestorationProfits — xXe9Z763dDc @ 00:16:34]"
+                "[Shane O'Dazier | RestorationProfits — xXe9Z763dDc @ 00:16:34]"
               ],
               [
                 "CallRail tracking numbers and call whispers",
@@ -5019,7 +5019,7 @@
                 "On-site crew ask and financing close",
                 "Ask for a crew within thirty minutes, then financing or a deposit",
                 "Framework targets a seventy-five to eighty percent lead close rate",
-                "Restoration Success Strategies | [Albi — mq8qI2hag0I @ 00:09:48]"
+                "[Restoration Success Strategies | Albi — mq8qI2hag0I @ 00:09:48]"
               ]
             ]
           },
@@ -5066,7 +5066,7 @@
           "paragraphs": [
             "The loudest split in the plumber channel is cash. Restorex Disaster Restoration runs a money-first program out of Indianapolis, advertising the highest referral fees in its market, paid as a percentage of the dry-out that ranges from a couple hundred to a couple thousand dollars, with payment landing the next day or when the job starts [nFvUl2Kjwjs @ 00:00:37]. Jon Schoen lists cash as the first lever, either a flat dollar amount or a percentage of the job, with the market deciding which [HFcU3Nls6fM @ 00:00:20]. Marketing Ninjas takes the opposite position: a $250 fee gets beaten by a $300 fee, kickbacks stay transactional and sketchy, and plumbers never brag about a $150 check, so the playbook replaces cash with a four-tier ladder of priority dispatch, free dry-outs, dumpsters, co-branded materials, raffles and team dinners [5Ibyq8oHR7Y @ 00:00:17]. Shane O'Dazier sits in the middle. Shane tells operators never to pay unless the plumber asks, because unsolicited money means you are no longer different, and warns that a rival will always pay ten or twenty more; when money is on the table, Shane incentivizes the tech and gives more to the GM or owner, while noting some plumbing companies ban tech fees outright [D4BavFC6d1E @ 00:10:16].",
             "Free services split the field just as hard. Shane frames free dry-outs as the path to 500k of plumber referrals, labeling them \"water - free dryout\" on the job board, running different protocols such as top-down drying instead of hammers, and never charging a plumber for containment [ufmHlZ6tfKg @ 00:05:54]. Yet Shane also reports that free dry-outs, swag, referral fees, breakfasts and motorcycle giveaways all failed with the top plumber, and that the door only opened after roughly four months of servant marketing, when Shane ate a $300 mortar patch an hour away rather than marking it up to $600 [Rcmd8gVFzB8 @ 00:10:43]. Shane's guardrail is that free dry-outs need a 4:1 ratio of converted claims behind them [D4BavFC6d1E @ 00:12:00]. Jon Schoen runs a cheaper, event-driven playbook: a yearly bucket giveaway with one entry per referral for a used WaveRunner, four-wheeler or boat bought inexpensively, plus hot dog, burrito or chili lunches at Home Depot and Lowe's distributor counters, while warning those counters already rotate two or three restoration companies [HFcU3Nls6fM @ 00:02:43]. Shane's version is a slow, personal favor bank built one plumber at a time; Schoen's version is a cheap, repeatable circuit built around raffle entries and distributor-counter food that reaches many plumbers at once.",
-            "On the close, the phone camps diverge on what to say first. Restoration Made Simple teaches reading the caller, calm versus panicking, regular versus after-hours, and warns that pitching insurance to a self-pay caller loses them; its Strategy 11 promises arrival in under 60 minutes and a callback in three to five minutes so the homeowner waits instead of dialing a competitor [8nQyv3vEI6A @ 00:11:00]. Albi's framework is stricter: a scripted greeting, three qualifiers, no price ranges on the phone, no outsourced answering, and a target close rate of 75 to 80 percent, with anything under 70 percent signaling a missing system [mq8qI2hag0I @ 00:03:22]. Where Restoration Made Simple leans on local proof such as a shop fifteen minutes away and a tech in Littleton, Albi pushes a harder money ask on site: homeowner financing that makes the job cost incurred, or at minimum a deposit, plus 0% APR for 36 months when the insurance objection surfaces [mq8qI2hag0I @ 00:10:38]. claimhelpme rejects the common habit of taking the undisputed amount, starting, and supplementing later, telling contractors to review the carrier estimate immediately and ask the carrier to stop the check, because otherwise they are selling from weakness instead of knowledge [eLQHV7yIGx8 @ 00:00:39]. [Albi — mq8qI2hag0I @ 00:00:22]"
+            "On the close, the phone camps diverge on what to say first. Restoration Made Simple teaches reading the caller, calm versus panicking, regular versus after-hours, and warns that pitching insurance to a self-pay caller loses them; its Strategy 11 promises arrival in under 60 minutes and a callback in three to five minutes so the homeowner waits instead of dialing a competitor [8nQyv3vEI6A @ 00:11:00]. Albi's framework is stricter: a scripted greeting, three qualifiers, no price ranges on the phone, no outsourced answering, and a target close rate of 75 to 80 percent, with anything under 70 percent signaling a missing system [mq8qI2hag0I @ 00:03:22]. Where Restoration Made Simple leans on local proof such as a shop fifteen minutes away and a tech in Littleton, Albi pushes a harder money ask on site: homeowner financing that makes the job cost incurred, or at minimum a deposit, plus 0% APR for 36 months when the insurance objection surfaces [mq8qI2hag0I @ 00:10:38]. claimhelpme rejects the common habit of taking the undisputed amount, starting, and supplementing later, telling contractors to review the carrier estimate immediately and ask the carrier to stop the check, because otherwise they are selling from weakness instead of knowledge [eLQHV7yIGx8 @ 00:00:39]. [Restoration Success Strategies | Albi — mq8qI2hag0I @ 00:00:22]"
           ],
           "table": {
             "caption": "Side-by-side plumber referral and closing playbooks where practitioners split",
@@ -5087,37 +5087,37 @@
                 "When money goes on the table",
                 "Shane says never pay unless the plumber asks, then incentivize the tech and give more to the GM or owner.",
                 "Jon Schoen leads with cash as lever one, either a flat amount or a percentage of the job depending on the market.",
-                "Shane O'Dazier | [RestorationProfits — D4BavFC6d1E @ 00:10:46]; [Water Damage Restoration Coach - Jon Schoen — HFcU3Nls6fM @ 00:00:20]"
+                "[Shane O'Dazier | RestorationProfits — D4BavFC6d1E @ 00:10:46]; [Water Damage Restoration Coach - Jon Schoen — HFcU3Nls6fM @ 00:00:20]"
               ],
               [
                 "Plumber already has a go-to restorer",
                 "Marketing Ninjas positions as the backup, asks what it would take to be number one, and mirrors the answer back.",
                 "Shane took a plumber from Nashville's best restoration company by using the right bait for the right fish.",
-                "[Marketing Ninjas — n7ECptsaJTQ @ 00:01:05]; Shane O'Dazier | [RestorationProfits — sUMKhFYRGSQ @ 00:04:19]"
+                "[Marketing Ninjas — n7ECptsaJTQ @ 00:01:05]; [Shane O'Dazier | RestorationProfits — sUMKhFYRGSQ @ 00:04:19]"
               ],
               [
                 "First contact with a new plumber",
                 "Shane calls as a customer, not a solicitor, asks about a water heater move and failed pop-off valve, then asks do y'all dry them out.",
                 "Marketing Ninjas warns a flyer or gift card with a pitch blows it, and runs discovery questions instead.",
-                "Shane O'Dazier | [RestorationProfits — D4BavFC6d1E @ 00:18:13]; [Marketing Ninjas — n7ECptsaJTQ @ 00:00:26]"
+                "[Shane O'Dazier | RestorationProfits — D4BavFC6d1E @ 00:18:13]; [Marketing Ninjas — n7ECptsaJTQ @ 00:00:26]"
               ],
               [
                 "Internet versus plumbers sequencing",
                 "Shane uses the internet to reach critical mass first, then plumbers, because the internet attracts the biggest jobs.",
                 "Homeway averaged 6 to 10 jobs a week almost all from plumbers and only used internet marketing in the last 6 to 8 months.",
-                "Shane O'Dazier | [RestorationProfits — xXe9Z763dDc @ 00:17:14]; Restoration Success Strategies | [Albi — Fj9S8rNJ5d4 @ 00:05:41]"
+                "[Shane O'Dazier | RestorationProfits — xXe9Z763dDc @ 00:17:14]; [Restoration Success Strategies | Albi — Fj9S8rNJ5d4 @ 00:05:41]"
               ],
               [
                 "Handling insurance money at the close",
                 "Albi caps out-of-pocket, offers 0% APR for 36 months, and takes financing or a deposit so cost is incurred.",
                 "claimhelpme reviews the carrier estimate immediately, asks the carrier to stop the check, and refuses to take undisputed and supplement later.",
-                "Restoration Success Strategies | [Albi — mq8qI2hag0I @ 00:12:09]; [claimhelpme — eLQHV7yIGx8 @ 00:00:39]"
+                "[Restoration Success Strategies | Albi — mq8qI2hag0I @ 00:12:09]; [claimhelpme — eLQHV7yIGx8 @ 00:00:39]"
               ],
               [
                 "What the call taker promises on the phone",
                 "Restoration Made Simple promises arrival in under 60 minutes and a callback in 3 to 5 minutes to hold the caller.",
                 "Albi forbids price ranges on the phone and refuses to outsource answering, running a scripted greeting and three qualifiers.",
-                "[Restoration Made Simple — 8nQyv3vEI6A @ 00:11:00]; Restoration Success Strategies | [Albi — mq8qI2hag0I @ 00:03:22]"
+                "[Restoration Made Simple — 8nQyv3vEI6A @ 00:11:00]; [Restoration Success Strategies | Albi — mq8qI2hag0I @ 00:03:22]"
               ]
             ]
           }
@@ -5127,7 +5127,7 @@
           "paragraphs": [
             "Shane's targeting trap is judging plumbers by truck count. A one-truck service plumber sees leaks, while a twenty-truck construction outfit only sends warranty jobs, so the target is service over construction and residential over commercial, where the property manager controls the referral and the contract has to be with the owner [D4BavFC6d1E @ 00:06:47]. Shane also says to avoid multi-family and commercial policies in the first few years. Guessing what a plumber wants flips a positive relationship negative fast, and triangulating questions catch liars, such as the plumber who claims to refer nobody but still wants a referral fee [D4BavFC6d1E @ 00:22:40]. The relationship can also turn on you after it lands. A referring plumber may fire you if you use another plumber, so Shane offers them the work with an \"adjuster's only given me this amount\" framing, while warning that retail plumbers who quoted $5,500 for half a day can charge $4,000 for a $600 task, which makes them the wrong hire for recon [MLuoMdYemWU @ 00:09:34]. Marketing Ninjas adds that plumbers see twelve rivals a month; in the extreme, one client brings a monkey into the plumbing offices, and the playbook adds branded shutoff tags and photo books [n7ECptsaJTQ @ 00:02:20]. [Shane O'Dazier | RestorationProfits — MLuoMdYemWU @ 00:08:06]",
             "The recon and big-loss traps hit cash flow. Shane warns that a $25K reconstruction job is tempting but ties you up six to fourteen weeks and puts the review at risk, and that on the internet side one \"Yahoo\" spending $25K a month wrecks the metrics that once delivered six jobs a week inside a 33-mile radius [xXe9Z763dDc @ 00:07:36]. Rowdy Legs of Homeway in Memphis reached $6.7M doing recon-only for one partner, and the split cost Homeway five to six jobs a week [Fj9S8rNJ5d4 @ 00:05:01]. Vinnie Mac's client Jim of Pride Restoration in St. Louis turned a Google Guarantee lead that cost a couple hundred dollars into a 70-unit, three-floor pipe burst worth more than $2M, but the payer moved from Farmers to the plumber's insurer to the owner's insurer with a PA involved [KYZjCfsaWhs @ 00:04:29]. Vinnie Mac's checks: hold cash reserves, file a preliminary notice of lien, partner with or refer to a larger firm when the job is too big, and remember a large loss can end in bankruptcy if you don't get paid [KYZjCfsaWhs @ 00:10:18]. Answering only 30 percent of calls, Vinnie Mac adds, burns the ad spend that produced the lead in the first place. [KYZjCfsaWhs @ 00:01:17]",
-            "The closing failures are mostly unmeasured leaks. Restoration Made Simple sees clients spending $5k, $10k or $30k a month on marketing without tracking it, against lead costs of $300, $500 or $800 and as high as $1,500 to $1,600 in some regions; the fix is CallRail recording every call, a separate tracking number per site, call whispers like \"plumbing referral 800 number,\" and source-level job averages that expose $3,000 versus $8,000 gaps [8nQyv3vEI6A @ 00:05:36]. Albi treats a close rate under 70 percent as a missing system and counts follow-up as recoverable revenue: follow up every 24 hours, and two of five leads that don't close initially later close with a good sequence; silence is part of the close [mq8qI2hag0I @ 00:13:51]. Shane frames the deeper failure as ownership: 99 percent of owners are weak at sales and marketing, an operator has about five years to figure it out, and franchises sell pipe dreams [sUMKhFYRGSQ @ 00:02:20]. Delegating too early backfires as well, because marketing hires fail 80 percent of the time, so Shane puts founder-first marketing ahead of hiring until the referral tree reaches at least three jobs within 90 days [xXe9Z763dDc @ 00:19:11]. [8nQyv3vEI6A @ 00:02:32] [Albi — mq8qI2hag0I @ 00:00:22]"
+            "The closing failures are mostly unmeasured leaks. Restoration Made Simple sees clients spending $5k, $10k or $30k a month on marketing without tracking it, against lead costs of $300, $500 or $800 and as high as $1,500 to $1,600 in some regions; the fix is CallRail recording every call, a separate tracking number per site, call whispers like \"plumbing referral 800 number,\" and source-level job averages that expose $3,000 versus $8,000 gaps [8nQyv3vEI6A @ 00:05:36]. Albi treats a close rate under 70 percent as a missing system and counts follow-up as recoverable revenue: follow up every 24 hours, and two of five leads that don't close initially later close with a good sequence; silence is part of the close [mq8qI2hag0I @ 00:13:51]. Shane frames the deeper failure as ownership: 99 percent of owners are weak at sales and marketing, an operator has about five years to figure it out, and franchises sell pipe dreams [sUMKhFYRGSQ @ 00:02:20]. Delegating too early backfires as well, because marketing hires fail 80 percent of the time, so Shane puts founder-first marketing ahead of hiring until the referral tree reaches at least three jobs within 90 days [xXe9Z763dDc @ 00:19:11]. [8nQyv3vEI6A @ 00:02:32] [Restoration Success Strategies | Albi — mq8qI2hag0I @ 00:00:22]"
           ],
           "table": {
             "caption": "Firsthand traps, what they cost, and the economics check practitioners run [8nQyv3vEI6A @ 00:05:36]",
@@ -5142,19 +5142,19 @@
                 "Targeting plumbers by truck count",
                 "A 20-truck construction outfit only sends warranty jobs while a 1-truck service plumber sees leaks.",
                 "Target service over construction and residential over commercial, where the property manager controls the referral.",
-                "Shane O'Dazier | [RestorationProfits — D4BavFC6d1E @ 00:06:04]"
+                "[Shane O'Dazier | RestorationProfits — D4BavFC6d1E @ 00:06:04]"
               ],
               [
                 "Paying cash before the plumber asks",
                 "Armando ran the script and got jobs, and Shane said unsolicited cash means you are not different anymore.",
                 "A rival pays 10 or 20 more, so a cash-only relationship cannot hold the million dollar plumber.",
-                "Shane O'Dazier | [RestorationProfits — D4BavFC6d1E @ 00:02:17]"
+                "[Shane O'Dazier | RestorationProfits — D4BavFC6d1E @ 00:02:17]"
               ],
               [
                 "Getting tied up in reconstruction",
                 "The $25K recon job is tempting but ties you up 6 to 14 weeks and risks the review.",
                 "Homeway's recon-only split for one partner cost 5 to 6 water jobs per week.",
-                "Shane O'Dazier | [RestorationProfits — xXe9Z763dDc @ 00:07:36]; Restoration Success Strategies | [Albi — Fj9S8rNJ5d4 @ 00:05:01]"
+                "[Shane O'Dazier | RestorationProfits — xXe9Z763dDc @ 00:07:36]; [Restoration Success Strategies | Albi — Fj9S8rNJ5d4 @ 00:05:01]"
               ],
               [
                 "Payer shifting on a large loss",
@@ -5172,7 +5172,7 @@
                 "Hiring retail plumbers for recon work",
                 "Retail plumbers quoted $5,500 for half a day and can charge $4,000 for a $600 task.",
                 "Offer referral plumbers the work with an adjuster's only given me this amount framing to avoid getting fired.",
-                "Shane O'Dazier | [RestorationProfits — MLuoMdYemWU @ 00:07:14]"
+                "[Shane O'Dazier | RestorationProfits — MLuoMdYemWU @ 00:07:14]"
               ],
               [
                 "Taking the undisputed check and supplementing later",
@@ -5501,7 +5501,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "ff890a17c762b98c"
+      "revision": "a2583e9bfd68afe7"
     },
     {
       "id": "Q9",
@@ -5523,7 +5523,7 @@
           "value": "$50-200K including loans, not cash, plus one referral source",
           "confidence": "attributed_practitioner_claim",
           "context": "Albi's baseline capital requirement for opening a water damage restoration company in 2026.",
-          "source": "Restoration Success Strategies | [Albi — 3PlUwHvZkxE @ 00:00:00]"
+          "source": "[Restoration Success Strategies | Albi — 3PlUwHvZkxE @ 00:00:00]"
         },
         {
           "label": "Emergency Mitigation Gross Margin",
@@ -5531,7 +5531,7 @@
           "value": "70%+ gross margins",
           "confidence": "attributed_practitioner_claim",
           "context": "Albi's reason for running emergency water mitigation only and referring rebuilds out until $3-5M in revenue.",
-          "source": "Restoration Success Strategies | [Albi — 3PlUwHvZkxE @ 00:03:12]"
+          "source": "[Restoration Success Strategies | Albi — 3PlUwHvZkxE @ 00:03:12]"
         },
         {
           "label": "LSA Cost Per Lead in Top-Cost States",
@@ -5572,7 +5572,7 @@
                 "Launch on emergency water mitigation only",
                 "Mitigation carries 70%+ gross margins while rebuilds add complexity before scale",
                 "Refer reconstruction to a GC for a 10% kickback until $3-5M revenue",
-                "Restoration Success Strategies | [Albi — 3PlUwHvZkxE @ 00:02:56]"
+                "[Restoration Success Strategies | Albi — 3PlUwHvZkxE @ 00:02:56]"
               ],
               [
                 "Restoration company always goes in before the GC",
@@ -5634,13 +5634,13 @@
                 "Sprinter response van with full vehicle wrap",
                 "About $60K new, $6,500 wrap, roughly $800 per month financed",
                 "Scale the company by adding trucks instead of hiring middle managers",
-                "Restoration Success Strategies | [Albi — 3PlUwHvZkxE @ 00:05:08]"
+                "[Restoration Success Strategies | Albi — 3PlUwHvZkxE @ 00:05:08]"
               ],
               [
                 "Starter drying equipment package for first trucks",
                 "$45K buys 8 dehus, 80 air movers, 1 extractor, 4 scrubbers",
                 "Finance at 8-10% to protect the 60-90 day cash cushion",
-                "Restoration Success Strategies | [Albi — 3PlUwHvZkxE @ 00:05:22]"
+                "[Restoration Success Strategies | Albi — 3PlUwHvZkxE @ 00:05:22]"
               ],
               [
                 "On-site closing kit for the homeowner walkthrough",
@@ -5670,7 +5670,7 @@
                 "Termination clause in the restoration agreement package",
                 "Customer owes 20% of the gross job after estimate and negotiation",
                 "Blocks homeowners from firing the contractor after the estimating work is done",
-                "Shane O'Dazier | [RestorationProfits — b1-Dcqk4F9g @ 00:10:02]"
+                "[Shane O'Dazier | RestorationProfits — b1-Dcqk4F9g @ 00:10:02]"
               ]
             ]
           },
@@ -5732,7 +5732,7 @@
                 "Contract posture on assignment and termination clauses",
                 "Keep the AOB clause even where a state voids it and charge 20% of gross if fired after estimate",
                 "Phase emergency work into a fixed-price 24 to 48 hour contract and think twice before Florida assignments",
-                "Shane O'Dazier | [RestorationProfits — b1-Dcqk4F9g @ 00:10:02]; [C&R Magazine — t7tJ735gl4s @ 00:10:25]"
+                "[Shane O'Dazier | RestorationProfits — b1-Dcqk4F9g @ 00:10:02]; [C&R Magazine — t7tJ735gl4s @ 00:10:25]"
               ],
               [
                 "Getting paid after the Florida AOB ban took hold",
@@ -5744,13 +5744,13 @@
                 "Whether a new shop should touch reconstruction work at all",
                 "Mitigation only at 70%+ gross until $3M to $5M, refer rebuilds to a GC for 10% kickback",
                 "Homeowners ask full-service firms whether reconstruction is in-house or subcontracted before hiring them",
-                "Restoration Success Strategies | [Albi — 3PlUwHvZkxE @ 00:03:24]; [PushLeads — wnVxHv3JM28 @ 00:04:54]"
+                "[Restoration Success Strategies | Albi — 3PlUwHvZkxE @ 00:03:24]; [PushLeads — wnVxHv3JM28 @ 00:04:54]"
               ],
               [
                 "Choosing the second referral source after online marketing",
                 "Prefer plumbers over insurance agents as the second lead source behind Google channels",
                 "Route relationship marketing across agents, plumbers, and property managers with commission-paid relationship managers",
-                "Restoration Success Strategies | [Albi — 3PlUwHvZkxE @ 00:08:55]; Restoration Success Strategies | [Albi — MDZLPIkMaI8 @ 00:05:44]"
+                "[Restoration Success Strategies | Albi — 3PlUwHvZkxE @ 00:08:55]; [Restoration Success Strategies | Albi — MDZLPIkMaI8 @ 00:05:44]"
               ],
               [
                 "Drawing the LSA service area at launch and after",
@@ -5849,7 +5849,7 @@
       "pull_quote": "'You can't catch a job sliding if you never wrote down where it was supposed to land.' — George Gabriel (KnWhJDOPsTc @ 00:02:28).",
       "diagram_id": "diag-05-negotiation-table-gates",
       "action_checklist": [
-        "Line up $50K to $200K of purchasing power including loans, then put about $45K into 8 dehus, 80 air movers, 1 extractor, and 4 scrubbers at 8 to 10%, keeping a 60 to 90 day cash cushion [Restoration Success Strategies | Albi — 3PlUwHvZkxE @ 00:05:22]. [Albi — 3PlUwHvZkxE @ 00:00:00]",
+        "Line up $50K to $200K of purchasing power including loans, then put about $45K into 8 dehus, 80 air movers, 1 extractor, and 4 scrubbers at 8 to 10%, keeping a 60 to 90 day cash cushion [Restoration Success Strategies | Albi — 3PlUwHvZkxE @ 00:05:22]. [Restoration Success Strategies | Albi — 3PlUwHvZkxE @ 00:00:00]",
         "Spend the first $1,000 to $2,000 on education and take WRT and ASD together with hands-on work at a flood house [Restoration Made Simple — aBQA1Wn_LNQ @ 00:02:10].",
         "Clear LSA verification: owner background check, a Certificate of Insurance showing $1M liability, an IICRC firm certification whose name matches Google exactly, and at least 3 reviews [Water Damage Restoration Marketing - Vinnie Mac — O0STLVhCL2c @ 00:11:50].",
         "Put a tracking number with a 'Google Local Service' whisper on the profile and qualify every caller on issue, location, homeowner status, decision-maker, and insurance [Water Damage Restoration Marketing - Vinnie Mac — 2akNGTmJry8 @ 00:28:42].",
@@ -6168,7 +6168,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "e2e89a9ad938e644"
+      "revision": "3b20546a67074998"
     },
     {
       "id": "Q10",
@@ -6496,7 +6496,7 @@
                 "Medicare bulk bill claim blocked at transmission",
                 "Gentu will not transmit a bulk bill claim until the assignment tick box is selected",
                 "Save the invoice and clear it later through the unresolved invoices waiting-for-assignment report",
-                "Magentus | [Practice Management — kY8cf-6-nlQ @ 00:02:39]"
+                "[Magentus | Practice Management — kY8cf-6-nlQ @ 00:02:39]"
               ]
             ]
           },
@@ -6835,7 +6835,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "63af36ded5081451"
+      "revision": "37bbe82a02a7897a"
     },
     {
       "id": "Q11",
@@ -7530,7 +7530,7 @@
           "value": "$24.80 per shingle against $368.78 per square",
           "confidence": "attributed_practitioner_claim",
           "context": "Haag-based Roof Dura worksheet used to decide replace rear and left slopes, repair right slope with 22 shingles; excludes vents.",
-          "source": "[Claim Daddy — yytgxtBGSF8 @ 00:26:11] [Practitioner — yytgxtBGSF8 @ 00:16:26]"
+          "source": "[Claim Daddy — yytgxtBGSF8 @ 00:26:11] [Claim Daddy — yytgxtBGSF8 @ 00:16:26]"
         }
       ],
       "sections": [
@@ -8135,11 +8135,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "33f399f9f5bfabc2"
+      "revision": "423b8224d576f770"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 73465,
+  "total_word_count": 73514,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol029_insurance_restoration_corpus.json.",
-  "updated_at": "2026-11-26T23:39:56Z"
+  "updated_at": "2026-11-27T02:24:31Z"
 }

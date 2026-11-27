@@ -88,7 +88,7 @@ Outcome pricing is where the practitioners openly contradict each other. The Inn
 
 Cadence and positioning split the field as well. The Innovation Attorney reprices roughly every 90 days against a target of at least 60% gross margin at P50 users [ubYfOw6FSPA @ 00:22:19], while Hartuv reviews pricing per product version or per sales cycle and insists somebody must own it [jOL79tUtq3o @ 00:28:03]. On price level, Ulrik of Willingness to Pay runs two opposite plays: shrink the market by halving price, turning a $1B market into $0.5B but winning around 30% of it, or go premium, where a price of 20 with triple CAC and triple delivery still leaves 7 in profit versus 5 at a price of 10 [cdQzCVUJybY @ 00:04:53]. The non-negotiable is the closing line: whatever you do, don't try to just be in the middle [cdQzCVUJybY @ 00:11:59]. The same channel also pushes back on recurring-revenue purism, telling founders not to get too married to the idea, because money is money and start, ad-hoc and exit fees can sit beside the subscription. Rob Walling's survey shows where independent founders actually sit: about 47% monthly and 36% annual, with metered at 6.6% and revenue share near 2.3%. Pick an extreme on price, then choose the review cadence your margin volatility demands. [lC6Gpn0ugFI @ 00:01:21] [cdQzCVUJybY @ 00:01:48]
 
-**Side-by-side playbooks where practitioners split on units, cadence and price level [xmq83cmzth4 @ 00:05:52] [Practitioner — Ieuyh9RZzvM @ 00:01:55]**
+**Side-by-side playbooks where practitioners split on units, cadence and price level [xmq83cmzth4 @ 00:05:52] [Willingness to Pay — Ieuyh9RZzvM @ 00:01:55]**
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |

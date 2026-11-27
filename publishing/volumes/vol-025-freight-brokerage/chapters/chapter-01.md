@@ -55,7 +55,7 @@ On the phone, the scripts are tight. Krause's gatekeeper line is “Hey, is Mike
 | High-low anchor quote | Market about $1,000; standard option $1,100; guaranteed option $1,250 | Respond within five minutes and let the shipper choose a certainty tier | [Matt Krause — bP4Dnpd58PE @ 00:23:31] |
 | Owner income formula | Loads times margin times weeks; 5 loads x $200 = $50K per year | Five shippers at that pace produce $250K of margin, not a paycheck | [Matt Krause — VD-td9ERDAU @ 00:02:03] |
 | Break-even load count | $10K monthly overhead divided by $200 per load equals 50 loads | Know the required monthly load count before adding payroll or office spend | [The Finance Pro — 29d2gRCN8Ng @ 00:04:04] |
-| One-click load posting inside the TMS | A single button posts the load to all connected load boards at once | Cuts posting time; the accounting module handles invoices, commissions, and settlements | AscendTMS - The Free (and Best) [TMS Software — zALRluYUGLI @ 00:01:21] |
+| One-click load posting inside the TMS | A single button posts the load to all connected load boards at once | Cuts posting time; the accounting module handles invoices, commissions, and settlements | [AscendTMS - The Free (and Best) TMS Software — zALRluYUGLI @ 00:01:21] |
 
 **SOP — Standard Operating Procedure**
 

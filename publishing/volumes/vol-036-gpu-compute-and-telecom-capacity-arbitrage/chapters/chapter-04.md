@@ -96,7 +96,7 @@ On getting public IPs and routing into a GPU room, four playbooks compete. Glove
 | Rack density ceiling when hardware refreshes | Legacy colo capping draw at 4 kW per rack forces horizontal sprawl to twenty cabinets | High-density hall at 20 kW per rack lets growth fill existing cabinets vertically | [Colovore LLC — JMz8luHLVxc @ 00:01:15] |
 | Small-footprint entry into a real data center | Split a full rack among friends so every added tenant lowers everyone's monthly cost | Buy half or quarter cabinets with combination, card, or fingerprint locks from the operator | [Techno Tim — zbkqRPIUYAo @ 00:01:29]; [Lawrence Systems — gsN_CJJDy_o @ 00:21:37] |
 | Cooling strategy and power overhead | Filtered outdoor free-air cooling instead of AC that eats 30 to 40% of facility power | Chilled-water plant with million-gallon tanks chilled at night to cut expensive daytime peak load | [Alec Glover — TZp1yBea0o4 @ 00:10:00]; [Lawrence Systems — gsN_CJJDy_o @ 00:10:02] |
-| Delivering power to AI-density racks | Overhead busway with hot-swappable tap-off boxes feeding 120 kW racks without de-energizing the row | Sidecar power rack converting AC to 800 V HVDC, roughly 1.1 MW with 5+1 redundancy | Cakka \| [Cybersecurity — psGPevLhvpI @ 00:02:28]; [Open Compute Project — OXIIIfjjDgU @ 00:03:13] |
+| Delivering power to AI-density racks | Overhead busway with hot-swappable tap-off boxes feeding 120 kW racks without de-energizing the row | Sidecar power rack converting AC to 800 V HVDC, roughly 1.1 MW with 5+1 redundancy | [Cakka \| Cybersecurity — psGPevLhvpI @ 00:02:28]; [Open Compute Project — OXIIIfjjDgU @ 00:03:13] |
 | Upstream routing and public address space | Dedicated internet plans at the building so you run your own BGP router | GRE tunnel over a commodity ISP to a remote router with transit, private ASN stripped upstream | [Alec Glover — TZp1yBea0o4 @ 00:05:52]; [Null0 Labs — Pr9psxw4Z_o @ 00:07:09] |
 | Remote access link between home and rack | Hardware site-to-site VPN from the home router straight into the colo rack | Software WireGuard tunnel to 44Net that bypasses CGNAT with zero port forwards | [Techno Tim — zbkqRPIUYAo @ 00:06:36]; [FEPLabs Radio — ou57Rm_y3fs @ 00:08:04] |
 
@@ -118,7 +118,7 @@ The recurring bill is where colo budgets leak. IPTP Networks puts every cross-co
 | Generators out of phase on the paralleling bus | First generator with a bad sine wave blocks the others from latching on | A site can run on one of seven generators, far short of critical load | [Lawrence Systems — gsN_CJJDy_o @ 00:07:08] |
 | Cross-connect creep across partners and carriers | Every connection to another provider or partner requires its own cross-connect | Four cross-connects cost $2,000 to $6,000 upfront plus $100 to $300 monthly each | [IPTP Networks — 3EnjHW-36GI @ 00:02:34] |
 | Upgrading buried PDUs on live racks | Growing power needs means a stressful two-person live swap of PDUs, done twice | Eaton universal PDU swaps only the cable, scaling from about 3 kW to 17 kW | [Lawrence Systems — gsN_CJJDy_o @ 00:28:16] |
-| Phase imbalance at AI rack density | A 120 kW rack drawing heavily on one phase creates harmonic distortion | Overheats the upstream transformer; 152 amps per phase at 480 V forces busway delivery | Cakka \| [Cybersecurity — psGPevLhvpI @ 00:05:22] |
+| Phase imbalance at AI rack density | A 120 kW rack drawing heavily on one phase creates harmonic distortion | Overheats the upstream transformer; 152 amps per phase at 480 V forces busway delivery | [Cakka \| Cybersecurity — psGPevLhvpI @ 00:05:22] |
 
 > **OPERATOR GATE — Four Checks Before You Sign a Colo Quote or Light Up a Warehouse**
 > 
@@ -134,12 +134,12 @@ The recurring bill is where colo budgets leak. IPTP Networks puts every cross-co
 
 ## Action Checklist
 
-- [ ] Call several facilities for quotes and compare rack space, bandwidth, IPs, and one-time fees line by line before committing to a shared or full rack (Techno Tim, zbkqRPIUYAo @ 00:00:50). [IPTP Networks — 3EnjHW-36GI @ 00:02:34]
-- [ ] Ask every provider the same set of questions across all six cost areas so quotes become directly comparable (IPTP Networks, 3EnjHW-36GI @ 00:03:17). [IPTP Networks — 3EnjHW-36GI @ 00:02:34]
-- [ ] Wire three-phase power from the start and put UPS between the transformer and the rack PDUs before calling a warehouse a data center (Alec Glover, TZp1yBea0o4 @ 00:03:21). [Cakka | Cybersecurity — psGPevLhvpI @ 00:00:38]
-- [ ] Size air conditioning with many smaller units at N+1 or better so any single failure still leaves cooling running in every zone (Alec Glover, TZp1yBea0o4 @ 00:08:24). [Alec Glover — TZp1yBea0o4 @ 00:10:48]
-- [ ] If the building ISP will not offer BGP, run a GRE tunnel to your own router in a transit-rich rack elsewhere and peer from there (Null0 Labs, Pr9psxw4Z_o @ 01:02:09). [Null0 Labs — Pr9psxw4Z_o @ 00:02:11]
-- [ ] Open an ARIN account and point of contact now, and budget $550 for the initial ASN plus $150 a year in maintenance (Jeremy Cioara, 5WW8432TcR4 @ 00:03:15). [Jeremy Cioara — 5WW8432TcR4 @ 00:03:15]
+- [ ] Call several facilities for quotes and compare rack space, bandwidth, IPs, and one-time fees line by line before committing to a shared or full rack [Techno Tim — zbkqRPIUYAo @ 00:00:50].
+- [ ] Ask every provider the same set of questions across all six cost areas so quotes become directly comparable [IPTP Networks — 3EnjHW-36GI @ 00:03:17].
+- [ ] Wire three-phase power from the start and put UPS between the transformer and the rack PDUs before calling a warehouse a data center [Alec Glover — TZp1yBea0o4 @ 00:03:21].
+- [ ] Size air conditioning with many smaller units at N+1 or better so any single failure still leaves cooling running in every zone [Alec Glover — TZp1yBea0o4 @ 00:08:24].
+- [ ] If the building ISP will not offer BGP, run a GRE tunnel to your own router in a transit-rich rack elsewhere and peer from there [Null0 Labs — Pr9psxw4Z_o @ 01:02:09].
+- [ ] Open an ARIN account and point of contact now, and budget $550 for the initial ASN plus $150 a year in maintenance [Jeremy Cioara — 5WW8432TcR4 @ 00:03:15].
 
 ## Statutory & Primary Authorities
 

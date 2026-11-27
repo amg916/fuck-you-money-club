@@ -26,7 +26,7 @@
     "low": 87,
     "high": 93
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Jesse Vasquez — O1Wmu9p-zdc @ 00:02:33]. [Practitioner — iwB0c3u7Gpo @ 00:01:56] [Practitioner — D63ppvOFpvk @ 00:33:02] [Practitioner — z5rgPmF_Dm4 @ 00:17:49] [Practitioner — g075AOuQIwk @ 00:29:18] [Practitioner — -wmwnisQl4w @ 00:08:27] [Practitioner — 5tg19JIMU0o @ 00:03:14]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [John Racine — iNwc9csMvTA @ 00:08:21]. [Colin Wright — iwB0c3u7Gpo @ 00:03:14] [Richie Matthews — VtVf0h80q0w @ 00:05:51] [Short Term Sage - Airbnb, Vacation Rental Host — z5rgPmF_Dm4 @ 00:17:49] [Rafa Loza — 894g1JF-IuM @ 00:08:30] [Rich Somers — g075AOuQIwk @ 00:29:18] [Landlord Diaries - The Monthly Rentals Podcast — -wmwnisQl4w @ 00:08:27] [Jose Luiz Morales — 5tg19JIMU0o @ 00:03:14]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 23/25. Retained fee band $81,000–$630,000 USD/yr (gross $180,000–$1,400,000 USD/yr at 45% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 12–26% (26.67–57.78% on retained revenue).",

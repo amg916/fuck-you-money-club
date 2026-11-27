@@ -61,7 +61,7 @@
   "title": "CONTINGENT CORPORATE BILL-AUDIT & TAX-CREDIT RECOVERY",
   "subtitle": "No Savings, No Fee: GSR Late-Package Refunds, Surcharge Rerating, Carrier Contract Engineering, Utility and Expense Audits, Property Tax Appeals, Cost Segregation and 179D, WOTC Capture, Shared-Savings Deals, and Reverse Audits",
   "chapter_count": 12,
-  "total_word_count": 75599,
+  "total_word_count": 75618,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:57Z",
+  "updated_at": "2026-11-27T02:24:33Z",
   "provenance_verification": {
     "volume_id": "vol-038-contingent-bill-audit-and-tax-credit-recovery",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "73f4f3dfcaea91af5fb5a766a4703d7f9630f4dd3f0ba4e0367ccb52c6390e4e",
-    "content_sha256": "20797e3e40da1bb513bb0491a7e3c792e1e9bbd8d154b6ba1461eb764e0908b4",
+    "content_sha256": "56ac0209ac51e05ce29e0531796bc39ba8c6bd93c147e85727ba6c0099f53d65",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "0e262b5d563d2494577a1fb033c01d2ed7ed5184ec0571a8b57cbe36e65c9af8",
+    "claim_ledger_sha256": "137034568e89c34d93635362ee8efb2e6b3fbb466cf13e707677bc671260906d",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "P3sA9eO0D-k",
             "cited_sec": 52,
             "ceil_bound": 141,
-            "lexical_overlap": 19
+            "lexical_overlap": 19,
+            "supported_tokens": [
+              "activity",
+              "com",
+              "constantly",
+              "credential",
+              "credentiale",
+              "credentials",
+              "functionality",
+              "invoic"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "JeLyjRF9HEk",
             "cited_sec": 85,
             "ceil_bound": 146,
-            "lexical_overlap": 18
+            "lexical_overlap": 18,
+            "supported_tokens": [
+              "automatically",
+              "available",
+              "caus",
+              "cause",
+              "caused",
+              "client",
+              "deny",
+              "failure"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "bNqu0vah45U",
             "cited_sec": 61,
             "ceil_bound": 108,
-            "lexical_overlap": 13
+            "lexical_overlap": 13,
+            "supported_tokens": [
+              "advantage",
+              "ahead",
+              "audit",
+              "commitment",
+              "cost",
+              "day",
+              "free",
+              "invoice"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "5eTaFaKQdHY",
             "cited_sec": 107,
             "ceil_bound": 158,
-            "lexical_overlap": 13
+            "lexical_overlap": 13,
+            "supported_tokens": [
+              "contingent",
+              "fee",
+              "no",
+              "our",
+              "portion",
+              "result",
+              "resulte",
+              "results"
+            ]
           }
         ]
       },
@@ -174,7 +214,17 @@
             "video_id": "eTB0fyueR5A",
             "cited_sec": 438,
             "ceil_bound": 543,
-            "lexical_overlap": 22
+            "lexical_overlap": 22,
+            "supported_tokens": [
+              "action",
+              "actione",
+              "actions",
+              "fee",
+              "lower",
+              "only",
+              "our",
+              "refunde"
+            ]
           }
         ]
       }

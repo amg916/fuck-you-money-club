@@ -135,7 +135,7 @@
       ],
       "caption": "A $300 estimate against an $850 bill exceeds the $400 per-provider threshold, qualifying for PPDR within 120 days for a $25 fee.",
       "assumptions_note": "Intermediate results are simple subtraction of the reported $850, $300, $400, and $25 figures; collections and late-fee accrual are suspended while the case is pending.",
-      "note": "Attributed to CMSHHSgov (RRI2VT8QiiI) for the threshold, example, and fee, and DAS Health (e5b1ICVPSZs) for the collections freeze. [DAS Health — e5b1ICVPSZs @ 00:42:00] [zsaby8gJNmg @ 00:04:43] [ZpELLvKSrF8 @ 00:26:16] [Practitioner — RRI2VT8QiiI @ 00:42:52]"
+      "note": "Attributed to CMSHHSgov (RRI2VT8QiiI) for the threshold, example, and fee, and DAS Health (e5b1ICVPSZs) for the collections freeze. [DAS Health — e5b1ICVPSZs @ 00:42:00] [zsaby8gJNmg @ 00:06:36] [ZpELLvKSrF8 @ 00:26:16] [CMSHHSgov — RRI2VT8QiiI @ 00:42:52]"
     },
     {
       "diagram_id": "diag-04-surprise-bill-dollar-ranges",

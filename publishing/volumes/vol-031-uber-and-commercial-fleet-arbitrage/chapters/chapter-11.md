@@ -13,8 +13,8 @@ Operators building off-Turo stacks converge on one rule: own the booking pipe. A
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Fleetwire Entry-to-Scale Pricing | About $20/month for 5 cars, up to roughly $240-$250/month at 150 cars | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alex Auto — 0Q8BZGkkigM @ 00:01:39] |
-| Fleet Finesse Plan Pricing | $69/month standard (no setup fee, no car caps); $197/month deluxe with custom domain | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mike_[Thebusinessman — 1Va2FwAMf2A @ 00:05:18] |
-| Stripe Deposit Hold Economics | 2.7%-2.8% merchant fee avoided by holding; hold falls off on day 7 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mike_[Thebusinessman — 1Va2FwAMf2A @ 00:16:47] |
+| Fleet Finesse Plan Pricing | $69/month standard (no setup fee, no car caps); $197/month deluxe with custom domain | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mike_Thebusinessman — 1Va2FwAMf2A @ 00:05:18] |
+| Stripe Deposit Hold Economics | 2.7%-2.8% merchant fee avoided by holding; hold falls off on day 7 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mike_Thebusinessman — 1Va2FwAMf2A @ 00:16:47] |
 | Fleetwire Turo Dependency Share | About 5% Turo-only accounts; about 25% hybrid Turo-plus-direct accounts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Fleet Brothers — VCL-xD3r5VU @ 00:01:39] |
 
 ## Section 1: The Practitioner Consensus
@@ -33,7 +33,7 @@ Third, operators and vendors alike treat a direct-booking website as core stack,
 | Marketplace API access is revocable | Turo revoked whitelisted-IP unofficial API access used by Fleetwire and CarSync | Treat Turo calendar sync and message automation as features that can vanish overnight | [Fleet Brothers — VCL-xD3r5VU @ 00:00:35] |
 | Remote contracts and payment links | Software saves meeting every customer in person to sign and pay each time | Send agreements, invoices, and payment links renters finish from their own phone | [Alex Auto — 0Q8BZGkkigM @ 00:01:02] |
 | Hard double-booking blocks | System throws a warning when a vehicle is already assigned to another reservation | Real-time synced availability replaces whiteboards and memory as the fleet grows | [RENTALL — hPnlMkTp3JI @ 00:06:22] |
-| Rental software doubles as the CRM | Customers, vehicles, metrics, and availability live in one centralized database, not your phone | Build renter history once and reuse it on every repeat booking | Mike_[Thebusinessman — 1Va2FwAMf2A @ 00:00:56] |
+| Rental software doubles as the CRM | Customers, vehicles, metrics, and availability live in one centralized database, not your phone | Build renter history once and reuse it on every repeat booking | [Mike_Thebusinessman — 1Va2FwAMf2A @ 00:00:56] |
 | Own the website and the traffic | Build a site on your own domain, run your own ads, keep the audience | Direct bookings turn marketplace renters into data and traffic you control | [FleetBold — fNmLkHa3FiA @ 00:02:23] |
 | Skip building software from scratch | A rental firm tried custom development and found it unnecessarily complicated before switching | Configure off-the-shelf rental software instead of funding an in-house IT build | [Capterra — 1Zq5flVE29o @ 00:00:21] |
 
@@ -51,8 +51,8 @@ Listing, verification, and dispatch controls round out the build. Brandon Duff w
 | --- | --- | --- | --- |
 | Fleetwire, entry-level recommendation | About $20 a month for five cars up to $240-$250 at 150 cars | Two staff accounts, payment links, direct Stripe connection for remote card payments | [Alex Auto — 0Q8BZGkkigM @ 00:02:02] |
 | Fleetwire, inside-the-dashboard account | 14-day free trial, $34 monthly plan, roughly 30 percent off annually | Upgrade to the $69 or $89 tier mainly for e-signature rental agreements | [Brandon Duff — c8x4Whu0UNg @ 00:09:24] |
-| Fleet Finesse standard plan | $69 a month with no setup fee and no caps on cars or staff | AI-built site on Fleet Finesse domain; link your own site's book-now buttons per car | Mike_[Thebusinessman — 1Va2FwAMf2A @ 00:05:18] |
-| Fleet Finesse deluxe plan | $197 a month adding custom web domain and custom email domain | Only needed if you want your own domain running throughout the booking pages | Mike_[Thebusinessman — 1Va2FwAMf2A @ 00:06:53] |
+| Fleet Finesse standard plan | $69 a month with no setup fee and no caps on cars or staff | AI-built site on Fleet Finesse domain; link your own site's book-now buttons per car | [Mike_Thebusinessman — 1Va2FwAMf2A @ 00:05:18] |
+| Fleet Finesse deluxe plan | $197 a month adding custom web domain and custom email domain | Only needed if you want your own domain running throughout the booking pages | [Mike_Thebusinessman — 1Va2FwAMf2A @ 00:06:53] |
 | HQ Rentals customized setup | About $90 a month plus roughly $450 to $500 one-time setup fee | Vendor configures the system around your business before you go live | [Alex Auto — 0Q8BZGkkigM @ 00:04:55] |
 | Rent Centric custom build | Quote-only pricing with roughly $1,000 one-time setup fee charged up front | Built for 30-to-50-car operators needing multiple locations and many staff seats | [Alex Auto — 0Q8BZGkkigM @ 00:05:17] |
 | Limo Anywhere refund handling | Void before processor batch time, credit after; example batch at 9 p.m. | Check the transaction's post time before choosing the void or credit button | [Limo Anywhere: Livery Software & Training — 8ejH3mv4ka8 @ 00:01:22] |
@@ -92,13 +92,13 @@ Practitioners also split on how hard to lean on Turo while building the private 
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Entry-level monthly pricing for a small fleet | FleetWire at about $20 to $25 monthly for five cars, scaling near $250 at 150 cars | Fleet Finesse at a flat $69 monthly with unlimited cars, staff, and orders, no setup fee | [Alex Auto — 0Q8BZGkkigM @ 00:01:39]; Mike_[Thebusinessman — 1Va2FwAMf2A @ 00:05:18] |
+| Entry-level monthly pricing for a small fleet | FleetWire at about $20 to $25 monthly for five cars, scaling near $250 at 150 cars | Fleet Finesse at a flat $69 monthly with unlimited cars, staff, and orders, no setup fee | [Alex Auto — 0Q8BZGkkigM @ 00:01:39]; [Mike_Thebusinessman — 1Va2FwAMf2A @ 00:05:18] |
 | Setup-fee platforms for larger multi-location operations | HQ Rentals from about $90 monthly plus a $450 to $500 one-time setup fee | Rent Centric custom build on a phone quote with roughly $1,000 setup up front | [Alex Auto — 0Q8BZGkkigM @ 00:05:17] |
-| Whether HQ Rentals is usable for your team | Staff made too many mistakes on the HQ learning curve and a car cap forced migration | Spanish rental marketing head rates HQ five stars, integration needed no technical knowledge at all | Mike_[Thebusinessman — 1Va2FwAMf2A @ 00:06:27]; [Capterra — 1Zq5flVE29o @ 00:01:26] |
+| Whether HQ Rentals is usable for your team | Staff made too many mistakes on the HQ learning curve and a car cap forced migration | Spanish rental marketing head rates HQ five stars, integration needed no technical knowledge at all | [Mike_Thebusinessman — 1Va2FwAMf2A @ 00:06:27]; [Capterra — 1Zq5flVE29o @ 00:01:26] |
 | Build your own system versus buying rental software | In-house company build from scratch proved unnecessarily complicated, so they switched to HQ instead | HQ is cheaper than building your own system, but you still need to budget for it | [Capterra — 1Zq5flVE29o @ 00:00:21]; [How To Mr — reD8ApAoQBQ @ 00:01:37] |
-| How to run the customer-facing booking website | Fleet Finesse AI site on their subdomain, with your own domain's Book Now buttons linked per car | FleetBold site on your own domain and brand so you run ads and own the traffic | Mike_[Thebusinessman — 1Va2FwAMf2A @ 00:07:19]; [FleetBold — fNmLkHa3FiA @ 00:02:05] |
+| How to run the customer-facing booking website | Fleet Finesse AI site on their subdomain, with your own domain's Book Now buttons linked per car | FleetBold site on your own domain and brand so you run ads and own the traffic | [Mike_Thebusinessman — 1Va2FwAMf2A @ 00:07:19]; [FleetBold — fNmLkHa3FiA @ 00:02:05] |
 | How much to depend on Turo inside your stack | Hybrid Turo plus direct is about 25 percent of Fleetwire customers using two-way calendar sync | Relying simply on Turo makes you crash out and loses you money and revenue | [Fleet Brothers — VCL-xD3r5VU @ 00:01:39]; [Alex Auto — 0Q8BZGkkigM @ 00:08:15] |
-| How to collect deposits and recurring rent payments | Stripe hold on short rentals avoids 2.7 to 2.8 percent fees, capture on long-term rentals | Weekly bond plus Pay Advantage direct debit, bond returned with charges taken off first | Mike_[Thebusinessman — 1Va2FwAMf2A @ 00:17:02]; [Web Development Experts — uwU6N7flfU8 @ 00:04:04] |
+| How to collect deposits and recurring rent payments | Stripe hold on short rentals avoids 2.7 to 2.8 percent fees, capture on long-term rentals | Weekly bond plus Pay Advantage direct debit, bond returned with charges taken off first | [Mike_Thebusinessman — 1Va2FwAMf2A @ 00:17:02]; [Web Development Experts — uwU6N7flfU8 @ 00:04:04] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -108,13 +108,13 @@ Platform dependency is the outside risk nobody controls. Fleet Brothers broke th
 
 Bluebird frames the silent leak as utilization: a 50-car fleet running at 60 percent utilization is really only running 30 cars, and the classic 8 a.m. disaster is the one car the system swears is ready sitting out back with a dented door nobody logged, while the damage photos sit buried on somebody's phone [1Bh5Wvanfss @ 00:01:34]. The countermeasure practitioners use is hard evidence at handover. Weekly Car Rental Software records odometer, fuel, and condition photos, has the renter take a selfie and sign with a finger, then emails both parties the signed agreement with every photo attached, so there is never an argument about the condition the car left in [uwU6N7flfU8 @ 00:02:28]. For livery dispatch, Limo Anywhere's batch edit only works in strict order: assign the car first, then the driver, and only then change the status to Offered so the jobs land in the driver's app [Ql6WZs_7w1U @ 00:01:34]. Flight tracking carries its own mismatch: automated FlightStats data on the dispatch screen and manual FlightAware or FlightView lookups can show different times because each third party updates on its own schedule, and multi-flight reservations allow only one pickup and one drop-off, with every other flight entered as a stop or wait [i-JktDdUTEs @ 00:08:28].
 
-**Firsthand failure modes and the countermeasures operators reported [Thebusinessman — 1Va2FwAMf2A @ 00:05:18]**
+**Firsthand failure modes and the countermeasures operators reported [Mike_Thebusinessman — 1Va2FwAMf2A @ 00:05:18]**
 
 | Failure Mode | What Happened | Countermeasure | Expert Source |
 | --- | --- | --- | --- |
-| Hard vehicle cap on the rental platform | HQ Rentals capped the fleet count so the team could not add or delete vehicles | Migrated to Fleet Finesse, which does not cap cars, staff, orders, or reservations | Mike_[Thebusinessman — 1Va2FwAMf2A @ 00:06:27] |
-| Oversized vehicle photos on the booking site | High-quality photos above 5 megabytes slowed load time on the customer-facing booking pages | Compress every vehicle photo to 5 megabytes or less before uploading it | Mike_[Thebusinessman — 1Va2FwAMf2A @ 00:09:22] |
-| Stripe deposit hold expiring mid-rental | The Stripe hold falls off on the seventh day, leaving month-long rentals without a deposit | Capture the deposit as a rental charge or collect cash on long-term rentals | Mike_[Thebusinessman — 1Va2FwAMf2A @ 00:17:25] |
+| Hard vehicle cap on the rental platform | HQ Rentals capped the fleet count so the team could not add or delete vehicles | Migrated to Fleet Finesse, which does not cap cars, staff, orders, or reservations | [Mike_Thebusinessman — 1Va2FwAMf2A @ 00:06:27] |
+| Oversized vehicle photos on the booking site | High-quality photos above 5 megabytes slowed load time on the customer-facing booking pages | Compress every vehicle photo to 5 megabytes or less before uploading it | [Mike_Thebusinessman — 1Va2FwAMf2A @ 00:09:22] |
+| Stripe deposit hold expiring mid-rental | The Stripe hold falls off on the seventh day, leaving month-long rentals without a deposit | Capture the deposit as a rental charge or collect cash on long-term rentals | [Mike_Thebusinessman — 1Va2FwAMf2A @ 00:17:25] |
 | Turo cutting third-party API access overnight | Turo revoked whitelisted IP access, breaking calendar sync and message automations for CarSync and Fleetwire | Run direct rentals and lean on platforms like Getaround that still share data | [Fleet Brothers — VCL-xD3r5VU @ 00:05:53] |
 | Voiding a card transaction after the batch | Void only works before the processor batches out, which is 9 p.m. in the example | Check the posted time, void before the cutoff, and issue a credit after it | [Limo Anywhere: Livery Software & Training — 8ejH3mv4ka8 @ 00:01:22] |
 | Conflicting flight arrival times between trackers | Automated FlightStats data and manual FlightAware or FlightView lookups can show different arrival times | Set a per-reservation offset such as 15 minutes after gate arrival to auto-update pickup | [Limo Anywhere: Livery Software & Training — i-JktDdUTEs @ 00:08:28] |

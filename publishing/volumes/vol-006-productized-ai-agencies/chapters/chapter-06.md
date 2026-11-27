@@ -33,7 +33,7 @@ The CRM specialists describe a parallel problem behind the prospecting screen: r
 | Give profile visitors a clear next step beyond simply following. | Clark pairs a website or demo destination with a newsletter or lead magnet. | [Tommy Clark — MXBaHCO4WI8 @ 00:06:52] |
 | Show the business behind the individual with a useful company page. | Prouty says prospects inspect company pages for expertise, authority, and the service offered. | [Chris Prouty — 8yepbhYel-Q @ 00:00:50] |
 | Use actual audience interactions as context for making the connection. | Simmons references engagement with your content or a colleague's content when reaching out. | [HubSpot Marketing — uPo9D-wZv6s @ 00:05:41] |
-| Stop treating disconnected imports as a dependable picture of customers. | Tuwiner describes forms, imported lists, and different teams accumulating inconsistent CRM information. | Jacob Tuwiner \| [AI Sales Automation — LxiIsByGTbU @ 00:00:26] |
+| Stop treating disconnected imports as a dependable picture of customers. | Tuwiner describes forms, imported lists, and different teams accumulating inconsistent CRM information. | [Jacob Tuwiner \| AI Sales Automation — LxiIsByGTbU @ 00:00:26] |
 | Give representatives account research and buying-role contacts inside their CRM. | RevPartners combines enrichment, persona information, and signals before assigning target account tiers. | [RevPartners - RevOps + GTM Engineering on HubSpot — jV1Kp0j9lp0 @ 00:11:46] |
 
 ## Exact Street Mechanics, Tools & Numbers
@@ -50,7 +50,7 @@ AIMS Consulting Services connects HubSpot, installs the MoltSets skill in Claude
 | --- | --- | --- |
 | Start paid bidding below the recommendation while watching actual daily delivery. | Holmgren starts manual bidding at roughly two-thirds of the recommendation and checks budget spending. | [Adam Holmgren — qy4FW_qglNo @ 00:04:47] |
 | Use relevant client proof instead of an immediate meeting demand. | Jay waits 48 hours after acceptance, engages with two or three posts, then shares value. | [Lead Gen Jay — R32IyS7IErQ @ 00:05:36] |
-| Budget for the list-building product before automating the sending process. | Cleverly quotes Sales Navigator at about $120 monthly and suggests around 20 requests daily. | Cleverly \| #[1 B2B Lead Generation Agency — h66nRoG6w0E @ 00:00:28]; Cleverly \| #[1 B2B Lead Generation Agency — h66nRoG6w0E @ 00:09:42] |
+| Budget for the list-building product before automating the sending process. | Cleverly quotes Sales Navigator at about $120 monthly and suggests around 20 requests daily. | [Cleverly \| #1 B2B Lead Generation Agency — h66nRoG6w0E @ 00:00:28]; [Cleverly \| #1 B2B Lead Generation Agency — h66nRoG6w0E @ 00:09:42] |
 | Import influencer audiences through the appropriate LinkedIn search URL. | Berman uses connections-of searches when connected and followers-of searches when not connected. | [Alex Berman — Kjfkoa15cNU @ 00:06:01]; [Alex Berman — Kjfkoa15cNU @ 00:06:52] |
 | Compare employment records using a profile that persists across jobs. | Saruggia keeps the LinkedIn URL as the identifier while employer and work email change. | [Michael Saruggia - GTM Engineering — DHX8uoA53OI @ 00:09:45] |
 | Request missing CRM information without replacing information already held. | AIMS specifies missing fields, email verification, waterfall enrichment, and preservation of existing data. | [AIMS Consulting Services — fk7OXnsQu-o @ 00:03:25]; [AIMS Consulting Services — fk7OXnsQu-o @ 00:03:57] |
@@ -95,7 +95,7 @@ The CRM implementations differ in scope and in how much architecture they put be
 | Choose between a manual prospecting routine and integrated campaign automation. | Dang reports better manual execution; Expandi promotes conditional campaigns with email fallback and live tracking. | [Patrick Dang — lzh20RhrVW4 @ 00:16:41]; [Expandi — IqCv6BL9r6o @ 00:02:50] |
 | Choose a publishing schedule rather than conflating different volume recommendations. | Clark starts with five posts weekly; Jay recommends three weekly case studies; Dang publishes daily. | [Tommy Clark — MXBaHCO4WI8 @ 00:09:54]; [Lead Gen Jay — R32IyS7IErQ @ 00:01:15]; [Patrick Dang — lzh20RhrVW4 @ 00:04:15] |
 | Choose how profile photography should support credibility and recognition. | Clark rejects AI headshots; Simmons encourages AI assistance when a suitable photograph is unavailable. | [Tommy Clark — MXBaHCO4WI8 @ 00:05:11]; [HubSpot Marketing — uPo9D-wZv6s @ 00:03:23] |
-| Choose which enrichment implementation matches the practitioner's demonstrated service scope. | Tuwiner emphasizes custom HubSpot rules; AIMS demonstrates a Claude Code skill and missing-field enrichment. | Jacob Tuwiner \| [AI Sales Automation — LxiIsByGTbU @ 00:03:16]; [AIMS Consulting Services — fk7OXnsQu-o @ 00:02:23] |
+| Choose which enrichment implementation matches the practitioner's demonstrated service scope. | Tuwiner emphasizes custom HubSpot rules; AIMS demonstrates a Claude Code skill and missing-field enrichment. | [Jacob Tuwiner \| AI Sales Automation — LxiIsByGTbU @ 00:03:16]; [AIMS Consulting Services — fk7OXnsQu-o @ 00:02:23] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 

@@ -550,7 +550,7 @@
                 "Holders must attempt owner contact before remitting any funds",
                 "Payers make a good faith effort, usually a letter, then report and remit under penalty",
                 "Owners who moved never see that letter, which is why files reach the state",
-                "Base_[Rate — RycXVSWGZ3I @ 00:01:40]"
+                "[Base_Rate — RycXVSWGZ3I @ 00:01:40]"
               ],
               [
                 "Self-filing directly with the state costs the owner nothing",
@@ -809,12 +809,12 @@
       "pull_quote": "\"The system moved without you. It usually does.\" — attributed to Base_Rate (RycXVSWGZ3I @ 00:03:42).",
       "diagram_id": "diag-01-search-entry-sequence",
       "action_checklist": [
-        "Run missingmoney.com first for a multi-state sweep, then use the unclaimed.org map for states running separate systems such as California and Pennsylvania (Money Missed, sfcrjWHv_7k @ 00:08:19). [This Guy Knows Tech — 74IHdXzW4aQ @ 00:02:15]",
-        "Search every state lived in, worked in, or banked in, then rerun with maiden names, nicknames, and common misspellings (Unclaimed Money: Find What You're Owed, J4RhFyo0R7c @ 00:04:10). [This Guy Knows Tech — 74IHdXzW4aQ @ 00:02:15]",
+        "Run missingmoney.com first for a multi-state sweep, then use the unclaimed.org map for states running separate systems such as California and Pennsylvania [Money Missed — sfcrjWHv_7k @ 00:08:19].",
+        "Search every state lived in, worked in, or banked in, then rerun with maiden names, nicknames, and common misspellings [Unclaimed Money: Find What You're Owed — J4RhFyo0R7c @ 00:04:10].",
         "Search deceased parents and grandparents by name, since property tied to them may legally belong to heirs, and search old business names (Hoang Le CFP, EA, Real Estate Agent, kZMkghcevh8 @ 00:04:24). [Unclaimed Money: Find What You're Owed — J4RhFyo0R7c @ 00:03:15]",
-        "Sweep federal registries after state portals come back empty, including Department of Labor owed wages, PBGC, HUD FHA refunds, FDIC failed banks, and bankruptcy court funds (This Guy Knows Tech, 74IHdXzW4aQ @ 00:03:01). [This Guy Knows Tech — 74IHdXzW4aQ @ 00:02:15]",
-        "For a lost 401K, pull the company's Form 5500 from the Department of Labor's lookup, which lists the plan administrator and phone number on the first page (InvestigateTV, YWsshlY3kF4 @ 00:01:36). [InvestigateTV — YWsshlY3kF4 @ 00:01:36]",
-        "Recheck names and deceased loved ones' names at least once a year, because new property keeps getting reported (InvestigateTV, IhEPmIRt3Ak @ 00:03:02). [InvestigateTV — IhEPmIRt3Ak @ 00:02:30]"
+        "Sweep federal registries after state portals come back empty, including Department of Labor owed wages, PBGC, HUD FHA refunds, FDIC failed banks, and bankruptcy court funds [This Guy Knows Tech — 74IHdXzW4aQ @ 00:03:01].",
+        "For a lost 401K, pull the company's Form 5500 from the Department of Labor's lookup, which lists the plan administrator and phone number on the first page [InvestigateTV — YWsshlY3kF4 @ 00:01:36].",
+        "Recheck names and deceased loved ones' names at least once a year, because new property keeps getting reported [InvestigateTV — IhEPmIRt3Ak @ 00:03:02]."
       ],
       "statutory_citations": [
         {
@@ -1096,7 +1096,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "f55e3516b5b08a4f"
+      "revision": "67d0a3015dd2441c"
     },
     {
       "id": "Q2",
@@ -1110,7 +1110,7 @@
       "subtitle": "State funds versus surplus funds, investigator roles, state selection, startup funding, beginner workflows, income examples, and reasons operators struggle or quit",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "State unclaimed funds operators agree the pool is enormous, estimated at 49 to 80-plus billion depending on the speaker, and that registration is usually a light lift of ID, paperwork, and sometimes a background check. The consensus launch order is: read the state's fee cap and claim-package rules, pick one niche and one or two states, set up a visible business footprint, and prospect daily with follow-up. Street mechanics center on downloading or buying state lists, filtering for big claims, with David Church refusing anything under 10,000 dollars at a 10% cap, skip tracing for free or roughly 14 to 15 dollars per 100 leads, loaded-opener scripts, and notarized agreements. The sharpest split is outreach: Wilkerson and Church lean on cold calls and follow-up, while Joe Green largely rejects cold calling and skip tracing for inbound social-media lead flow. [Surplus Institute / David Church / Unclaimed Funds — IIBKDdChS-k @ 00:02:24] [PGvJEv9Y_Go @ 00:15:55]",
+      "executive_summary": "State unclaimed funds operators agree the pool is enormous, estimated at 49 to 80-plus billion depending on the speaker, and that registration is usually a light lift of ID, paperwork, and sometimes a background check. The consensus launch order is: read the state's fee cap and claim-package rules, pick one niche and one or two states, set up a visible business footprint, and prospect daily with follow-up. Street mechanics center on downloading or buying state lists, filtering for big claims, with David Church refusing anything under 10,000 dollars at a 10% cap, skip tracing for free or roughly 14 to 15 dollars per 100 leads, loaded-opener scripts, and notarized agreements. The sharpest split is outreach: Wilkerson and Church lean on cold calls and follow-up, while Joe Green largely rejects cold calling and skip tracing for inbound social-media lead flow. [Surplus Institute / David Church / Unclaimed Funds — IIBKDdChS-k @ 00:02:24] [PGvJEv9Y_Go @ 00:15:44]",
       "key_metrics": [
         {
           "label": "Locator Payout at a 10% State Cap",
@@ -1763,7 +1763,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "a07b47364ddec2bf"
+      "revision": "1f788912675c5731"
     },
     {
       "id": "Q3",
@@ -2045,7 +2045,7 @@
             "Owner-side unit economics are mostly small tickets with real paperwork friction. Jordan Liles, who went in expecting a scam, warns that finding millions from a distant relative is too good to be true and points instead to forgotten prepaid cards near $25 or a clinic refund around $150 [lM8PdIOG7-E @ 00:04:00]. CBS News Sacramento's street test turned up $70 owed to Jody Cole from State Farm Mutual Automobile Insurance, pulled from 38,000 Cole results in California alone [0xrXfpILRzI @ 00:00:49]. Friction scales with name frequency: Knowledge Work Nexus hit a thousand results, could not sort them by state, and only spotted a real match because it carried a best friend's former address [wO5QkFr7vdQ @ 00:01:29]. On the holder side, the downside is far steeper. FundForge reports that in the Temple Inland audit, with complete files surviving only back to about 2003, Kelmar's estimation produced a first assessment of $2.1 million while only $147.30 of actual property was identified [hPHajccTyH0 @ 00:05:54]. The same channel's fix for holders is blunt: good records matter most, because without them an auditor may estimate, and estimates can be large."
           ],
           "table": {
-            "caption": "Firsthand failure modes and the economics behind each trap [Practitioner — hPHajccTyH0 @ 00:03:13]",
+            "caption": "Firsthand failure modes and the economics behind each trap [FundForge — hPHajccTyH0 @ 00:03:13]",
             "headers": [
               "Failure Mode",
               "What Practitioners Saw",
@@ -2416,7 +2416,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "480f4f912c1a82bc"
+      "revision": "ae0c0f57a91b5e7c"
     },
     {
       "id": "Q4",
@@ -2446,7 +2446,7 @@
           "value": "15% of recovered funds, written notarized contract required",
           "confidence": "attributed_practitioner_claim",
           "context": "Location service providers are capped at 15% under Abandoned Property Law Section 1416; the state sends 100% of the check to the owner, who then pays the provider.",
-          "source": "Как се прави ([Practitioner — 9BVp_yhswZY @ 00:05:25])"
+          "source": "[Как се прави — 9BVp_yhswZY @ 00:05:25]"
         },
         {
           "label": "Colorado Average Claim Payout",
@@ -2492,7 +2492,7 @@
                 "State holds funds in perpetual custody",
                 "New York holds escheated money in trust with no statute of limitations on claims",
                 "Search for money lost decades ago, including parents and grandparents",
-                "Как се прави ([cF0HhlLh7NI @ 00:02:56])"
+                "[Как се прави — cF0HhlLh7NI @ 00:02:56]"
               ],
               [
                 "Utility deposits escheat on a fast clock",
@@ -2504,13 +2504,13 @@
                 "Name variations unlock buried records",
                 "Maiden names, misspellings and previous addresses expose matches that a bank typo hid for years",
                 "Build a full variant list before typing a single query into the portal",
-                "Как се прави ([9BVp_yhswZY @ 00:02:54])"
+                "[Как се прави — 9BVp_yhswZY @ 00:02:54]"
               ],
               [
                 "Old addresses beat your current zip code",
                 "A reporter found two claims tied to former Queens and Albany addresses by keeping filters broad",
                 "Never restrict the first search to the zip code you live in today",
-                "Как се прави ([cF0HhlLh7NI @ 00:04:40])"
+                "[Как се прави — cF0HhlLh7NI @ 00:04:40]"
               ],
               [
                 "Search is free and finders duplicate it",
@@ -2559,7 +2559,7 @@
                 "New York through ouf.osc.ny.gov",
                 "Start broad with surname, upload W-2 or 1099 PDFs when address proof is requested",
                 "Simple claims paid within 30 days, manual reviews running up to 90 days",
-                "Как се прави ([cF0HhlLh7NI @ 00:05:07])"
+                "[Как се прави — cF0HhlLh7NI @ 00:05:07]"
               ],
               [
                 "Iowa Great Iowa Treasure Hunt portal",
@@ -2681,7 +2681,7 @@
                 "Heir claim thresholds for deceased relatives' property",
                 "New York kin file under $1,000 with death certificate, small estates affidavit, and table of heirs",
                 "Georgia heirs claiming under $7,500 can use a simplified affidavit under Senate Bill 403",
-                "Как се прави ([cF0HhlLh7NI @ 00:05:41]); [GardenShop.Pro — DVmNNFdoDzE @ 00:07:04]"
+                "[Как се прави — cF0HhlLh7NI @ 00:05:41]; [GardenShop.Pro — DVmNNFdoDzE @ 00:07:04]"
               ]
             ]
           }
@@ -2736,7 +2736,7 @@
                 "New York estate claims at $1,000 or more frozen",
                 "The state hits pause on the payout until the Surrogate's Court appoints a formal representative",
                 "Claims under $1,000 avoid the court step and pay surviving kin under intestacy laws",
-                "Как се прави ([cF0HhlLh7NI @ 00:05:57])"
+                "[Как се прави — cF0HhlLh7NI @ 00:05:57]"
               ],
               [
                 "Massachusetts dividend records showing no dollar value",
@@ -3065,7 +3065,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "7187c534b1c4da48"
+      "revision": "c998b38d2ba09c8a"
     },
     {
       "id": "Q5",
@@ -3079,7 +3079,7 @@
       "subtitle": "Corporate-name searches and state walkthroughs for Tennessee, Virginia, Missouri, North Dakota, Colorado, South Carolina, Pennsylvania, Minnesota, Connecticut, Georgia, Rhode Island, and Oklahoma",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners hunting business-name unclaimed funds agree on one core truth: the money sits in perpetual state custody, the search is free, and most misses come from searching wrong. Как се прави walkthroughs in North Dakota, Minnesota, South Carolina and Oklahoma hammer the same portal trap: put the company in the last-name field and leave first name blank, or commercial records vanish. Every operator stacks name variants (DBAs, truncations, dropped suffixes, acquired entities, old zip codes) and backs claims with FEIN proof, officer authority and a historical-address link. Numbers run from Colorado's 10 MB, five-file upload rules and 6 to 12 month merger cycles to Georgia's 10% agent cap versus 30% CDR cap. The sharpest split: explainer channels tell owners to skip locators, while David Church works business lists as a locator, targeting 15 to 20 corporations to land two or three. [Как се прави — M3F5IgHI7Ow @ 00:02:51] [Practitioner — WHTvjELqLw0 @ 00:06:40]",
+      "executive_summary": "Practitioners hunting business-name unclaimed funds agree on one core truth: the money sits in perpetual state custody, the search is free, and most misses come from searching wrong. Как се прави walkthroughs in North Dakota, Minnesota, South Carolina and Oklahoma hammer the same portal trap: put the company in the last-name field and leave first name blank, or commercial records vanish. Every operator stacks name variants (DBAs, truncations, dropped suffixes, acquired entities, old zip codes) and backs claims with FEIN proof, officer authority and a historical-address link. Numbers run from Colorado's 10 MB, five-file upload rules and 6 to 12 month merger cycles to Georgia's 10% agent cap versus 30% CDR cap. The sharpest split: explainer channels tell owners to skip locators, while David Church works business lists as a locator, targeting 15 to 20 corporations to land two or three. [Как се прави — M3F5IgHI7Ow @ 00:02:51] [Как се прави — WHTvjELqLw0 @ 00:06:40]",
       "key_metrics": [
         {
           "label": "Locator Volume Conversion Rate",
@@ -3095,7 +3095,7 @@
           "value": "10 MB per file, 5 files per upload session",
           "confidence": "attributed_practitioner_claim",
           "context": "PDF, TIFF, PNG or JPEG only, no password protection or encryption; large merger packets go up in sequential sessions under the same numeric claim ID",
-          "source": "Как се прави ([Practitioner — 2_XKdBsmJ5c @ 00:04:44])"
+          "source": "[Как се прави — 2_XKdBsmJ5c @ 00:04:44]"
         },
         {
           "label": "Merged or Dissolved Entity Claim Cycle",
@@ -3103,7 +3103,7 @@
           "value": "6 to 12 months (vs 90 to 150 days for standard cash claims under $5,000)",
           "confidence": "attributed_practitioner_claim",
           "context": "Colorado audits the unbroken chain of legal ownership on merged or dissolved company claims using certified articles of merger or dissolution plus a certificate of good standing",
-          "source": "Как се прави ([Practitioner — 2_XKdBsmJ5c @ 00:03:58])"
+          "source": "[Как се прави — 2_XKdBsmJ5c @ 00:03:58]"
         },
         {
           "label": "Georgia General Agent Fee Cap",
@@ -3111,7 +3111,7 @@
           "value": "10% maximum",
           "confidence": "attributed_practitioner_claim",
           "context": "General third-party agents need a notarized form UP 1061 power of attorney; fee agreements are unenforceable for the first 24 months after remittance and the state mails the check to the business, not the locator",
-          "source": "Как се прави ([Practitioner — WHTvjELqLw0 @ 00:06:40])"
+          "source": "[Как се прави — WHTvjELqLw0 @ 00:06:40]"
         }
       ],
       "sections": [
@@ -3141,13 +3141,13 @@
                 "Dormancy clocks run short on the most common business assets",
                 "North Dakota takes utility refunds after one year, vendor payments after two, minerals after three",
                 "Prioritize utility deposits and vendor credits tied to recent relocations first",
-                "Как се прави ([7MUtjq4bwU0 @ 00:01:48])"
+                "[Как се прави — 7MUtjq4bwU0 @ 00:01:48]"
               ],
               [
                 "State custody is perpetual with no claim deadline at all",
                 "South Carolina holds escheated assets permanently with zero statute of limitations on owner claims",
                 "Treat twenty-year-old entities and addresses as fully claimable live inventory",
-                "Как се прави ([KJU4iu_xIgw @ 00:01:37])"
+                "[Как се прави — KJU4iu_xIgw @ 00:01:37]"
               ],
               [
                 "The state search, claim and payout cost the owner nothing",
@@ -3165,7 +3165,7 @@
                 "Business claims carry a heavier proof burden than individual claims",
                 "FEIN proof, officer authority letter, historical address link and signer photo ID are all required",
                 "Build the full four-part evidence package before clicking the claim button",
-                "Как се прави ([NPH35-KUMjQ @ 00:04:20])"
+                "[Как се прави — NPH35-KUMjQ @ 00:04:20]"
               ]
             ]
           }
@@ -3190,25 +3190,25 @@
                 "Business name field placement on state search portals",
                 "Company name in the last-name box, first-name box left completely blank",
                 "Any first-name character filters commercial records down to zero matches",
-                "Как се прави ([7MUtjq4bwU0 @ 00:02:53])"
+                "[Как се прави — 7MUtjq4bwU0 @ 00:02:53]"
               ],
               [
                 "Colorado claim document upload specifications",
                 "PDF, TIFF, PNG or JPEG only, 10 MB per file, five files per session",
                 "Split large merger packets into sequential uploads under one claim ID",
-                "Как се прави ([2_XKdBsmJ5c @ 00:04:44])"
+                "[Как се прави — 2_XKdBsmJ5c @ 00:04:44]"
               ],
               [
                 "Minnesota digital file naming and security rules",
                 "Names under 100 characters using letters, numbers, dashes or underscores, unencrypted",
                 "Rename files and strip passwords before uploading to avoid outright rejection",
-                "Как се прави ([NPH35-KUMjQ @ 00:05:34])"
+                "[Как се прави — NPH35-KUMjQ @ 00:05:34]"
               ],
               [
                 "Georgia approved claim payout method and timing",
                 "30 to 90 days processing, paper checks only to the registered address",
                 "Keep the registered business address current before the check gets mailed",
-                "Как се прави ([WHTvjELqLw0 @ 00:04:39])"
+                "[Как се прави — WHTvjELqLw0 @ 00:04:39]"
               ],
               [
                 "Connecticut CT Big Match automated refund checks",
@@ -3220,7 +3220,7 @@
                 "Georgia general agent versus claimant designated representative caps",
                 "General agents max 10%; CDRs pass background checks, pay $1,200 yearly, charge up to 30%",
                 "CDR route adds background checks but triples the allowable fee ceiling",
-                "Как се прави ([WHTvjELqLw0 @ 00:07:12])"
+                "[Как се прави — WHTvjELqLw0 @ 00:07:12]"
               ],
               [
                 "Locator target selection from state business spreadsheets",
@@ -3294,25 +3294,25 @@
                 "Outsourcing a Georgia claim to a third party",
                 "General agent capped at 10% with a notarized UP 1061, unenforceable for the first 24 months",
                 "Claimant's designated representative pays $1,200 yearly, passes background checks, and charges up to 30%",
-                "Как се прави ([WHTvjELqLw0 @ 00:06:40])"
+                "[Как се прави — WHTvjELqLw0 @ 00:06:40]"
               ],
               [
                 "How to structure the very first name query",
                 "Run the exact full legal name with LLC, then the truncated root, then misspellings",
                 "Drop LLC, Inc., or Corp. on the first pass, then run trade names and DBAs",
-                "Как се прави ([7MUtjq4bwU0 @ 00:05:58]); Как се прави ([RtDPQUDYTy0 @ 00:03:17])"
+                "[Как се прави — 7MUtjq4bwU0 @ 00:05:58]; [Как се прави — RtDPQUDYTy0 @ 00:03:17]"
               ],
               [
                 "What to do when the search returns nothing",
                 "Flip Georgia's less specific match toggle to catch typos and missing suffixes",
                 "Manually run Acme, Acme MFG, and Acme Manufacturing because holders truncate names",
-                "Как се прави ([WHTvjELqLw0 @ 00:02:51]); Как се прави ([2_XKdBsmJ5c @ 00:03:25])"
+                "[Как се прави — WHTvjELqLw0 @ 00:02:51]; [Как се прави — 2_XKdBsmJ5c @ 00:03:25]"
               ],
               [
                 "How often to sweep the state portals",
                 "Once a year as part of the annual accounting closeout on the state portal",
                 "Bi-annual searches in Q1 and Q3 plus phone calls for micro balances under one dollar",
-                "[GardenShop.Pro — fntI1mKZpK0 @ 00:06:11]; Как се прави ([an41g6w5nlU @ 00:06:12])"
+                "[GardenShop.Pro — fntI1mKZpK0 @ 00:06:11]; [Как се прави — an41g6w5nlU @ 00:06:12]"
               ],
               [
                 "Where the deal flow comes from",
@@ -3324,7 +3324,7 @@
                 "How wide the search net should go",
                 "One missingmoney.com search tracks money remitted to almost any state in the country",
                 "Federal money needs Form 3911, the bankruptcy locator, FDIC checks, and savings bond lookups",
-                "Как се прави ([7MUtjq4bwU0 @ 00:06:31]); [Garden Shop Pro — 7Fc0D2RuIJE @ 00:03:44]"
+                "[Как се прави — 7MUtjq4bwU0 @ 00:06:31]; [Garden Shop Pro — 7Fc0D2RuIJE @ 00:03:44]"
               ]
             ]
           }
@@ -3349,31 +3349,31 @@
                 "Typing anything into the first name field",
                 "The algorithm filters out commercial entities and returns zero business matches",
                 "Leave first name blank and put the full corporate title in last or business name",
-                "Как се прави ([7MUtjq4bwU0 @ 00:02:53])"
+                "[Как се прави — 7MUtjq4bwU0 @ 00:02:53]"
               ],
               [
                 "Searching only the exact current legal name",
                 "Holders truncate names and drop Incorporated or LLC before remitting to the state",
                 "Run every variant such as Acme, Acme MFG, and Acme Manufacturing on each pass",
-                "Как се прави ([2_XKdBsmJ5c @ 00:03:25])"
+                "[Как се прави — 2_XKdBsmJ5c @ 00:03:25]"
               ],
               [
                 "Uploading encrypted, oversized, or badly named files",
                 "The state system cannot process them and rejects the documents outright",
                 "Use unencrypted PDF or JPEG under 10 MB, five per session, names under 100 characters",
-                "Как се прави ([2_XKdBsmJ5c @ 00:04:44]); Как се прави ([NPH35-KUMjQ @ 00:05:34])"
+                "[Как се прави — 2_XKdBsmJ5c @ 00:04:44]; [Как се прави — NPH35-KUMjQ @ 00:05:34]"
               ],
               [
                 "Claiming an absorbed entity's assets without merger papers",
                 "The state will not release dormant mineral royalties sitting under the old company name",
                 "File certified articles of merger proving an unbroken legal chain of ownership",
-                "Как се прави ([2_XKdBsmJ5c @ 00:05:33])"
+                "[Как се прави — 2_XKdBsmJ5c @ 00:05:33]"
               ],
               [
                 "Letting the state refund check sit in a drawer",
                 "The check voids after 90 days and funds bounce back to the central database",
                 "Process and cash the disbursement immediately upon receipt to avoid refiling from scratch",
-                "Как се прави ([KJU4iu_xIgw @ 00:05:27])"
+                "[Как се прави — KJU4iu_xIgw @ 00:05:27]"
               ],
               [
                 "Dissolved Delaware corporation past its survival window",
@@ -3708,7 +3708,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "f7c889f3c8b9f3d6"
+      "revision": "f4aae4d249072418"
     },
     {
       "id": "Q6",
@@ -4445,7 +4445,7 @@
           "section": 1,
           "title": "The Practitioner Consensus",
           "paragraphs": [
-            "Tamara is a licensed private investigator who works tax-foreclosure surplus and state unclaimed property. She describes every state treasury as a lost-and-found that holds money into perpetuity. The Ohio Division of Unclaimed Funds runs on the same terms: roughly $4B held, $109.5M returned last year, and accrued interest paid to the claimant [YoID4SzRBaI @ 00:01:01] [lQrAftswAO4 @ 00:07:03]. The first rule both sides repeat is to stop searching only living names. Tamara tells families to run every deceased relative, because some assets have sat untouched for decades. Ohio outreach administrator Susie Wagner says most of the state's $4B belongs to people over 50, and she points to State Fair finds such as a $50,000 insurance heir and $71,000 in forgotten dividends [lQrAftswAO4 @ 00:28:13]. That turns a database lookup into a genealogy job. Tamara works files where the owner has been dead 40 to 50 years. Those files require a complete family tree plus a death certificate for every intermediate heir in the chain [YoID4SzRBaI @ 00:05:40]. The treasury calls registered locators heir finders and gives them a database of millions of names. Tamara uses the forms and treasury contacts she already has to speed up payouts. Finding the money is not the hard part. The operator's edge is rebuilding the family that can legally collect it. [lQrAftswAO4 @ 00:24:35] [Practitioner — lQrAftswAO4 @ 00:29:47]",
+            "Tamara is a licensed private investigator who works tax-foreclosure surplus and state unclaimed property. She describes every state treasury as a lost-and-found that holds money into perpetuity. The Ohio Division of Unclaimed Funds runs on the same terms: roughly $4B held, $109.5M returned last year, and accrued interest paid to the claimant [YoID4SzRBaI @ 00:01:01] [lQrAftswAO4 @ 00:07:03]. The first rule both sides repeat is to stop searching only living names. Tamara tells families to run every deceased relative, because some assets have sat untouched for decades. Ohio outreach administrator Susie Wagner says most of the state's $4B belongs to people over 50, and she points to State Fair finds such as a $50,000 insurance heir and $71,000 in forgotten dividends [lQrAftswAO4 @ 00:28:13]. That turns a database lookup into a genealogy job. Tamara works files where the owner has been dead 40 to 50 years. Those files require a complete family tree plus a death certificate for every intermediate heir in the chain [YoID4SzRBaI @ 00:05:40]. The treasury calls registered locators heir finders and gives them a database of millions of names. Tamara uses the forms and treasury contacts she already has to speed up payouts. Finding the money is not the hard part. The operator's edge is rebuilding the family that can legally collect it. [lQrAftswAO4 @ 00:24:35] [ohiocommerce — lQrAftswAO4 @ 00:29:47]",
             "Every skip tracer here agrees the claimant is rarely the easiest person to reach. Sean Boujie calls skip tracing a separate skill set, because foreclosed owners end up living in cars, in basements, or on a friend's couch. He uses MicroBilt for its strength in finding relatives and associates. He then mails letters to those relatives under the ex-owner's name and leaves messages for them, because there is always an aunt. The higher upfront spend lifts his hit rate 40 to 50% [ujbTh1In_c4 @ 00:02:37]. Joe of Unclaimed CEO names ignoring the possible relatives shown on TruePeopleSearch as the first of his three biggest skip tracing mistakes. Relatives vouch for you, and that is what produces callbacks [B3w-Sxl2QnE @ 00:02:39]. David Church runs the same play on deceased files. He starts with the newest-dated mobile numbers, because kids keep their deceased parents' phones. He then works the 'R' relatives flag, because a claimant who cannot be found means the funds escheat [hA6VJ_GqGyc @ 00:00:39]. Eric of Money Making Juggernaut closed a California deal this way, through the owner's son, who held power of attorney [XEcv7z100aA @ 00:13:35]. Across every one of these operators, the family is the way in, and the person on the file is often the last one reached.",
             "The third point of agreement is that free data holds back a serious operation. Joe Green puts free people-search sites at 50 to 60% accuracy, with updates only two or three times a year. BeenVerified runs 70 to 80% and refreshes every two to three months [Qf591_R7CN4 @ 00:02:37]. David Wilkerson, who came over from off-market real estate, rates free sites even lower, at 40 to 50%, and uses them only for single manual skips. Once deals start landing, he says you have to pay for data and move into bulk cold calls and voice drops [Tx1_986LmrY @ 00:01:57]. Shai Korn of Skip Matrix sums up the argument in one line: your tools are everything [XEcv7z100aA @ 00:52:24]. On the claim side, the baseline prerequisite is paperwork. Ohio division counsel Kelly Lister and Wagner require an unexpired ID, proof of address from a utility or government agency, a W-2 or 1099 as SSN proof, and a W-9 on every claim. Decedent claims under $3,000 cumulative go through an expedited path: an unredacted death certificate, marriage or birth certificates, and a table of heirship. Claims of $3,000 or more need a probate order dated within two years, a reopened estate for a newly discovered asset, and the estate TIN [lQrAftswAO4 @ 00:42:53]."
           ],
@@ -4628,7 +4628,7 @@
                 "Whether to tell prospects they can file the claim themselves",
                 "Tamara hands over the treasury registration number and says clients do not need assistance",
                 "Mississippi explainer says never ever pay a percentage for money already legally yours",
-                "[Open Book Entrepreneur — YoID4SzRBaI @ 00:08:07]; Как се прави ([LEhDouSnx9s @ 00:06:24])"
+                "[Open Book Entrepreneur — YoID4SzRBaI @ 00:08:07]; [Как се прави — LEhDouSnx9s @ 00:06:24]"
               ],
               [
                 "Real-world accuracy of free people-search websites for claimant phones",
@@ -5058,7 +5058,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "ab45c8892709a8df"
+      "revision": "339b3b306677687a"
     },
     {
       "id": "Q8",
@@ -5072,7 +5072,7 @@
       "subtitle": "Cold-call scripts, phone versus SMS, direct-mail tools, alternatives to cold calling, a seven-deal case study, recovery-letter scrutiny, scam warnings, and DNC-list cautions",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Recovery agents in this niche sell into a trust deficit: state treasuries, the BBB, and consumer-safety channels all tell prospects that claiming is free and that any fee, urgency, or out-of-the-blue contact signals a scam. Practitioners answer with contingency-only terms (David Church pitches 10% with no upfront cost), data-loaded openings that name the payer, address, and dormant date, and legitimacy assets such as websites, QR-coded mailers, and premium business cards. Street mechanics range from Church's phone script and David Wilkerson's slow-intro, KPI-tracked dialing to Eric Richardson's 85-cent Stamp letters and Joe Green's greeting cards, dollar-stuffed mailers, and doorstep envelopes. The sharpest split is cold calling: Wilkerson and Church treat follow-up dials as the job, Green refuses to cold call at all, and Richardson warns that unscrubbed DNC calls drew a federal class action. [Unclaimed CEO — WlbnzGtdoSY @ 00:04:39] [wp5vC44yQQg @ 00:01:58]",
+      "executive_summary": "Recovery agents in this niche sell into a trust deficit: state treasuries, the BBB, and consumer-safety channels all tell prospects that claiming is free and that any fee, urgency, or out-of-the-blue contact signals a scam. Practitioners answer with contingency-only terms (David Church pitches 10% with no upfront cost), data-loaded openings that name the payer, address, and dormant date, and legitimacy assets such as websites, QR-coded mailers, and premium business cards. Street mechanics range from Church's phone script and David Wilkerson's slow-intro, KPI-tracked dialing to Eric Richardson's 85-cent Stamp letters and Joe Green's greeting cards, dollar-stuffed mailers, and doorstep envelopes. The sharpest split is cold calling: Wilkerson and Church treat follow-up dials as the job, Green refuses to cold call at all, and Richardson warns that unscrubbed DNC calls drew a federal class action. [Unclaimed CEO — WlbnzGtdoSY @ 00:04:39] [wp5vC44yQQg @ 00:02:30]",
       "key_metrics": [
         {
           "label": "Mentor-Taught Cold-Call Volume",
@@ -5707,7 +5707,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "34ae62e24d26991d"
+      "revision": "37345ab970ab4010"
     },
     {
       "id": "Q9",
@@ -5923,7 +5923,7 @@
           "paragraphs": [
             "The sharpest split is how the fee gets priced and when it gets collected. Eric Richardson of Money Making Juggernaut runs two parallel county playbooks: a contingency agreement at 15% to 30% on claims of roughly $10,000 and up, and a flat $150 packet process on claims between $500 and about $8,000, invoiced through PayPal, Stripe, or Square before any work starts, because informing people of unclaimed funds is itself valuable [xocEKVSCJtU @ 00:08:13]. David Church of Surplus Institute prices by difficulty instead: on a roughly $15,000 Florida overage owed to a deceased father's estate, David came in at 40% because of the paperwork involved, leaving the son 60% [V_ycS3i_CMY @ 00:03:32]. On state funds, David took a straight 10%, a $5,400 cashier's check on a $54,000 claim, the share David says they are allowed to get [kb-pXZgQdoE @ 00:00:57]. Jay, a Money Making Juggernaut student, took about $1,500 on the son's own $7,000 claim, then wrote the mother's estate contract so the agreed percentage also applied to any interest the funds accumulated. A $155,000 balance that had sat with the New Jersey treasury since the 1980s grew to $185,000, and Jay's cut jumped from a projected $18,000 to $31,000 [ZvJ4yCc9em4 @ 00:04:00]. That clause alone added roughly $13,000 to one check.",
             "Practitioners also split on who carries the notary and how much paper goes to the clerk. Joe Green of Unclaimed CEO pre-fills the client's basic information, mails the documents, and sends a mobile notary to the client's house or a public place where they feel comfortable, then charges the notary fee on the back end so the client never has to arrange anything [pZG8hK4VPVM @ 00:01:44]. Eric Richardson pushes that step onto the client on $150 packet deals, sending them to their bank, Amscot, FedEx, or UPS, where notarizing might cost $15, rather than paying a notary out of the $150 [xocEKVSCJtU @ 00:09:24]. On filing volume, Joe Green warns that many online teachers stuff claims with unnecessary documents the county already holds: 'just give them what they're asking for so they can process the claim faster' [pZG8hK4VPVM @ 00:02:23]. David Church lived the opposite case on a state claim where the will had burned in a house fire. The state denied, the state advocate denied, and David traded more than 30 emails while pushing the heir for tax records, CPA files, old bank statements, and old emails before an affidavit backed by birth and death certificates finally moved the claim [pOEq9UMUFHU @ 00:04:21].",
-            "The attorney question splits the room. Eric Richardson calls an attorney 'your best friend' in this business: for probate on deceased owners, for interpleader fights, for counties that will not work with third-party companies, and for closing skeptical clients who can look up a bar license. Eric steers students toward contingent attorneys whose cost runs up to about $8,000 on the high end [zrj6RA8N9HA @ 00:05:14]. Spring Porter of Spring Solutions takes the do-it-yourself line on collecting a stiffed fee. On an $1,100 Virginia bankruptcy unclaimed funds deal, Spring refused to pay an attorney four or five hundred dollars when the county website lists every form, and warns that lawyers 'don't always have the best case management,' missing process server certificates, forgetting promissory notes, and stopping at judgment without hunting assets [2Q7vcVR_cDs @ 00:11:50]. David Church splits the difference, budgeting a few hundred dollars of lawyer fees on a difficult Florida estate overage and still expecting to net north of $4,000 [V_ycS3i_CMY @ 00:04:50]. On pace, Jay spent months befriending a skeptical elderly client with weekly calls before any paperwork moved, while David refuses to chase anyone who wants to go around: 'I don't want to beg people for the business' [pOEq9UMUFHU @ 00:01:56]. [2Q7vcVR_cDs @ 00:01:10]"
+            "The attorney question splits the room. Eric Richardson calls an attorney 'your best friend' in this business: for probate on deceased owners, for interpleader fights, for counties that will not work with third-party companies, and for closing skeptical clients who can look up a bar license. Eric steers students toward contingent attorneys whose cost runs up to about $8,000 on the high end [zrj6RA8N9HA @ 00:05:14]. Spring Porter of Spring Solutions takes the do-it-yourself line on collecting a stiffed fee. On an $1,100 Virginia bankruptcy unclaimed funds deal, Spring refused to pay an attorney four or five hundred dollars when the county website lists every form, and warns that lawyers 'don't always have the best case management,' missing process server certificates, forgetting promissory notes, and stopping at judgment without hunting assets [2Q7vcVR_cDs @ 00:11:50]. David Church splits the difference, budgeting a few hundred dollars of lawyer fees on a difficult Florida estate overage and still expecting to net north of $4,000 [V_ycS3i_CMY @ 00:04:50]. On pace, Jay spent months befriending a skeptical elderly client with weekly calls before any paperwork moved, while David refuses to chase anyone who wants to go around: 'I don't want to beg people for the business' [pOEq9UMUFHU @ 00:01:56]. [2Q7vcVR_cDs @ 00:03:06]"
           ],
           "table": {
             "caption": "Side-by-side closing and fee-collection playbooks from practitioners who disagree",
@@ -5982,7 +5982,7 @@
         {
           "heading": "Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
-            "The costliest failure is the client who gets the check and never pays. Spring Porter of Spring Solutions hit exactly that on an $1,100 Virginia bankruptcy unclaimed funds file and laid out the escalation: a 10-day demand letter, then a small claims complaint with the signed contract, invoice, and emails attached as exhibits, service by sheriff or process server, a hearing or default judgment, and finally garnishment of a bank account or employer or a lien on property [2Q7vcVR_cDs @ 00:03:22]. The threat alone worked for Spring: once the letter was announced, the client called and set up $400 down and $150 a month on a promissory note [2Q7vcVR_cDs @ 00:07:57]. Spring also reports debtors who ignore service and even the judgment, which forces post-judgment skip tracing, with the old bankruptcy petition on PACER serving as a starting map of employers, banks, and property [2Q7vcVR_cDs @ 00:09:19]. David Church shows the preventive version: present as a professional who has worked the case, keep in touch with the client through a four-month claim, and send a professional-looking invoice for the amount owed, which brought back a $5,400 cashier's check [kb-pXZgQdoE @ 00:00:41]. [2Q7vcVR_cDs @ 00:01:10]",
+            "The costliest failure is the client who gets the check and never pays. Spring Porter of Spring Solutions hit exactly that on an $1,100 Virginia bankruptcy unclaimed funds file and laid out the escalation: a 10-day demand letter, then a small claims complaint with the signed contract, invoice, and emails attached as exhibits, service by sheriff or process server, a hearing or default judgment, and finally garnishment of a bank account or employer or a lien on property [2Q7vcVR_cDs @ 00:03:22]. The threat alone worked for Spring: once the letter was announced, the client called and set up $400 down and $150 a month on a promissory note [2Q7vcVR_cDs @ 00:07:57]. Spring also reports debtors who ignore service and even the judgment, which forces post-judgment skip tracing, with the old bankruptcy petition on PACER serving as a starting map of employers, banks, and property [2Q7vcVR_cDs @ 00:09:19]. David Church shows the preventive version: present as a professional who has worked the case, keep in touch with the client through a four-month claim, and send a professional-looking invoice for the amount owed, which brought back a $5,400 cashier's check [kb-pXZgQdoE @ 00:00:41]. [2Q7vcVR_cDs @ 00:03:06]",
             "Claims also die inside the file. On David Church's daughter-heir state claim, tax records, CPA files, old bank branches, and old emails all came up empty after the will burned; the affidavit route got the daughter only one third of the claim, and the state sent the other two thirds to the deceased siblings' children [pOEq9UMUFHU @ 00:05:34]. The clock kills more deals. Joe Green of Unclaimed CEO says that in most cases counties have 365 days to find the owner before the money goes to the state or into the next fiscal year budget, while some Florida counties hold surplus only about three months [ug2uUK_s2yk @ 00:03:04]. Grant of Overage Acquisition is blunt about the stakes: if the prior homeowner never files with specific documentation, the equity is forfeited to the county or state, and 'they get to keep it' [La2LN9HMPbs @ 00:04:34]. David's Florida overage on a deceased 98-year-old owner was about to go to the state, so David tried every number, individually skip traced a relative, and reached the son on the very last listed phone [V_ycS3i_CMY @ 00:01:07]. The son first told David the funds were uncollectible because the property was never moved into the son's name.",
             "Trust and fraud cut both ways. Jay's New Jersey client had had personal information stolen before, which Jay calls grounds to hang up on any caller; closing took months of patient calls, about five months of processing, and roughly 12 hours of on-and-off work that Eric Richardson prices at over $2,700 per hour [ZvJ4yCc9em4 @ 00:05:27]. On the government side, Lynn Hall, manager of DC's unclaimed property unit, says COVID brought bad actors and a lot of fraud, so DC stopped mailing fast-track checks directly and created its own fraud unit, and under the Revised Uniform Unclaimed Property Act of 2021 heir finders face a fee cap and lost access to full owner lists [xfSFTtM1yT8 @ 00:18:36]. Joe Green warns operators not to start making deals and then discover at filing that they never registered in a state that requires it [bAARnig4bT4 @ 00:05:15]. David Church flags an overhead trap aimed at operators themselves: a 'Corporate Compliance Center' notice from a Sacramento address demanding $179 for entity, officer, and payment details while never asking for minutes, and 'these guys are not going to show up at your audit and defend you' [gitQwM01Fgc @ 00:05:08]. [ZvJ4yCc9em4 @ 00:12:20]"
           ],
@@ -6342,7 +6342,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "0b51d21db8263910"
+      "revision": "3661fa4d82a24ef9"
     },
     {
       "id": "Q10",
@@ -6380,7 +6380,7 @@
           "value": "$1,030.14",
           "confidence": "attributed_practitioner_claim",
           "context": "Porter combined the Middle District of Alabama and Western District of Missouri payouts with an earlier Eastern District of Virginia recovery. This was not the total of only the two checks received that day.",
-          "source": "[Spring Solutions, LLC — ckzrLZgtcYI @ 00:04:00] [ckzrLZgtcYI @ 00:01:15]"
+          "source": "[Spring Solutions, LLC — ckzrLZgtcYI @ 00:04:00]"
         },
         {
           "label": "Western District of Missouri commission",
@@ -6388,7 +6388,7 @@
           "value": "$335.34 at 30%",
           "confidence": "attributed_practitioner_claim",
           "context": "Porter reported a $1,117.83 recovery and a requested 30% fee, producing the stated $335.34 commission.",
-          "source": "[Spring Solutions, LLC — ckzrLZgtcYI @ 00:02:52] [Practitioner — NxCoaATrtq4 @ 00:30:56]"
+          "source": "[Spring Solutions, LLC — ckzrLZgtcYI @ 00:02:52]"
         }
       ],
       "sections": [
@@ -6445,7 +6445,7 @@
           "paragraphs": [
             "For a focused lead search, use Whitman's district-and-amount example: Northern District of Georgia, $10,000–$20,000 claims. Richardson also describes sorting fresh entries above $10,000 or ordering balances from highest to lowest [NxCoaATrtq4 @ 00:10:25]. For a broad personal search, Badwolf recommends leaving the court field empty and running the name separately as creditor and debtor, with case number and time frame left open when those details are not being used [suC7b2tuNcc @ 00:05:00]. Porter demonstrates a different route in Eastern New York, where the district's search requires a case number, debtor name, or creditor name. Entering bank names, or simply 'bank,' produces creditor leads; the example selected is a $31,802 Citibank balance [5A3cah6ujY4 @ 00:02:03]. Porter tries CourtListener first, finds that the case does not appear, and moves to PACER. There, the sequence is Find Cases, docket report, the unclaimed-funds entry near the bottom, and then the claims register. The Citibank filing is claim number three; its supporting document identifies the person who filed and provides a telephone number. Porter treats that as a contact lead while acknowledging the employee may no longer be there. The document also supplies supporting information for the recovery application [5A3cah6ujY4 @ 00:05:37].",
             "Richardson's tool-assisted route combines skip tracing and documentary proof inside Bankruptcy Surplus. Richardson names BeenVerified and Skip Matrix as other research options, then describes the platform's phone numbers, relatives' details, email addresses, social links, and notice-of-deposit documents [NxCoaATrtq4 @ 00:16:48]. The marketing stack includes calls, texts, voicemail drops, emails, and follow-up triggers; Richardson reports four to five incoming calls per day and describes asking interested callers for an email address so the proof can be sent immediately [NxCoaATrtq4 @ 00:18:33]. Porter supplies the manual follow-through. When a client returned something signed but omitted another requirement, Porter texted a photograph of the signed contract and used casual language to remind the client that the remaining documents were still needed. Porter also suggests asking about Facebook as another communication route [YKjd__UIhB8 @ 00:02:05]. The CRM must include prospects, not only signed clients: Porter recounts forgetting earlier mailings and being caught unprepared when recipients called back. Record working and nonworking numbers, email, preferred communication, case information, the fund amount, and the agreed percentage. Porter specifically warns against remembering a different fee than the one originally discussed. Those notes let the operator resume the actual conversation rather than ask the returning prospect what was offered [YKjd__UIhB8 @ 00:03:26].",
-            "The economics are negotiated percentages on particular recoveries, with different operators choosing different deal sizes. Richardson quotes Bankruptcy Surplus at $300 monthly and describes 30–60 days as the ideal payment window, while noting that probate and additional work can extend it [NxCoaATrtq4 @ 00:27:36]. Richardson's guest accepted 20% on a straightforward recovery slightly above $34,000, but reports three or four months for the New York process, including a court Zoom call and successive processing periods of 21–35 days [waps0YmW8BI @ 00:07:14]. Porter shows the smaller-deal version: a 30% fee on $1,117.83 in Western Missouri produced $335.34, and that recovery joined Alabama and an earlier Virginia deal in a combined $1,030.14 commission total. Porter estimates about an hour of work, including travel, notarization, copies, and mailing, while explicitly separating that work from the waiting time [ckzrLZgtcYI @ 00:02:52]. On pricing, Porter urges negotiation rather than losing a client over a demand for half the recovery. Porter describes starting high and settling somewhere in the middle, and explains that 35% or 40% will not always be accepted. The specific tactic is to discuss the work being performed and adjust the percentage instead of treating the opening request as immovable [YKjd__UIhB8 @ 00:07:01]. [ckzrLZgtcYI @ 00:01:15]"
+            "The economics are negotiated percentages on particular recoveries, with different operators choosing different deal sizes. Richardson quotes Bankruptcy Surplus at $300 monthly and describes 30–60 days as the ideal payment window, while noting that probate and additional work can extend it [NxCoaATrtq4 @ 00:27:36]. Richardson's guest accepted 20% on a straightforward recovery slightly above $34,000, but reports three or four months for the New York process, including a court Zoom call and successive processing periods of 21–35 days [waps0YmW8BI @ 00:07:14]. Porter shows the smaller-deal version: a 30% fee on $1,117.83 in Western Missouri produced $335.34, and that recovery joined Alabama and an earlier Virginia deal in a combined $1,030.14 commission total. Porter estimates about an hour of work, including travel, notarization, copies, and mailing, while explicitly separating that work from the waiting time [ckzrLZgtcYI @ 00:02:52]. On pricing, Porter urges negotiation rather than losing a client over a demand for half the recovery. Porter describes starting high and settling somewhere in the middle, and explains that 35% or 40% will not always be accepted. The specific tactic is to discuss the work being performed and adjust the percentage instead of treating the opening request as immovable [YKjd__UIhB8 @ 00:07:01]."
           ],
           "table": {
             "caption": "Search paths, operating tools, and attributed deal economics",
@@ -6942,7 +6942,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "cc772da8aa294b1f"
+      "revision": "e2e25c6c299b6548"
     },
     {
       "id": "Q11",
@@ -7171,13 +7171,13 @@
                 "Finder pricing on recovered Texas oil royalties",
                 "Finder fee capped at 10% with a written agreement and DPS license",
                 "Heir-finders charge a percentage while the state claim itself costs nothing",
-                "[Royalty Clerk — 8RccEFzRtl8 @ 00:04:39]; Как се прави ([oUFeGA0MPoM @ 00:07:27])"
+                "[Royalty Clerk — 8RccEFzRtl8 @ 00:04:39]; [Как се прави — oUFeGA0MPoM @ 00:07:27]"
               ],
               [
                 "First stop for lost life insurance money",
                 "NAIC Locator, then missingmoney.com, then the $75 MIB search as a last resort",
                 "Transfer agents Computershare and TSX Trust first, then missingmoney.com and state sites",
-                "[Garden Shop Pro — HMzGGSvJ104 @ 00:04:40]; Как се прави ([oUFeGA0MPoM @ 00:05:23])"
+                "[Garden Shop Pro — HMzGGSvJ104 @ 00:04:40]; [Как се прави — oUFeGA0MPoM @ 00:05:23]"
               ],
               [
                 "Which state insurance department to contact first",
@@ -7585,7 +7585,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "494f46666b3b0834"
+      "revision": "30cfcd71b2072bb0"
     },
     {
       "id": "Q12",
@@ -8238,7 +8238,7 @@
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 75631,
+  "total_word_count": 75581,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol007_unclaimed_property_recovery_corpus.json.",
-  "updated_at": "2026-11-26T23:39:54Z"
+  "updated_at": "2026-11-27T02:24:28Z"
 }

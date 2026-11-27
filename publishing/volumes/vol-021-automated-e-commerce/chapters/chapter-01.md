@@ -29,7 +29,7 @@ Niche selection is the first lever everyone names. Joe Verschoor ranks niche as 
 
 | Consensus Point | What Practitioners Report | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
-| Authorized dealer model, not brand building | Manufacturer to distributor or dealer to client; brands add online dealers once brick-and-mortar caps growth | Pitch yourself as the brand's online marketing and promotion arm | Marcus Lam \| High Ticket Dropshipping (AI) ([ic0HLQbBhQA @ 00:01:41]) |
+| Authorized dealer model, not brand building | Manufacturer to distributor or dealer to client; brands add online dealers once brick-and-mortar caps growth | Pitch yourself as the brand's online marketing and promotion arm | [Marcus Lam \| High Ticket Dropshipping (AI) — ic0HLQbBhQA @ 00:01:41] |
 | Customer money funds the supplier invoice | A $2,000 saddle sale pays a roughly $1,000 wholesale invoice with no inventory held | Cash flow runs positive from the very first order | [Anton Kraly - Drop Ship Lifestyle — D6kFUv6fy_4 @ 00:01:07] |
 | Google Shopping is the primary traffic engine | Called the cornerstone and the 80/20 of high-ticket, with Facebook and TikTok for remarketing | Build product feeds and Shopping campaigns before touching Meta at all | [WatchMeDropship — xJp0s6G8Hew @ 00:42:52] |
 | Margins land in the 15-30% band | Brands give 15, 20, up to 30% to resellers who follow their guidelines | Price every product at MAP and model profit from dealer cost | [Peak Flow Media — YmrOjrklnxM @ 00:02:08] |
@@ -55,7 +55,7 @@ Ad mechanics are tight and incremental. Kenny tested products at $15-20 a day, w
 | Ad test budget sized to first sale | £300 at £0.50 per click buys about 600 visitors in two weeks | At 1.5% conversion roughly ten £1,000 sales; one sale breaks even | [Dropship Circle - High Ticket Dropshipping — WAF10Ijm6RE @ 00:23:41] |
 | Startup cost stack before any ad spend | LLC $299, accountant $300-500, theme $60-350, total setup about $650 | The remainder of a $2,000 starting budget goes into Google Ads | [Peak Flow Media — YmrOjrklnxM @ 00:08:06] |
 | Numeric product validation thresholds | Niche volume 3,000-20,000+, CPC $0.80-$3+, individual product searches 50+ monthly | If search volume runs low, require competition to be low too | [Asonjf — r79NEO4JF2M @ 00:14:34] |
-| Dealer portal pricing sheet from the supplier | Sell at $1,300 to make $300; Excel lists MAP, dealer cost, market price | Load MAP as retail price and map margin per SKU | Marcus Lam \| High Ticket Dropshipping (AI) ([ic0HLQbBhQA @ 00:10:43]) |
+| Dealer portal pricing sheet from the supplier | Sell at $1,300 to make $300; Excel lists MAP, dealer cost, market price | Load MAP as retail price and map margin per SKU | [Marcus Lam \| High Ticket Dropshipping (AI) — ic0HLQbBhQA @ 00:10:43] |
 
 **SOP — Standard Operating Procedure**
 
@@ -70,7 +70,7 @@ Ad mechanics are tight and incremental. Kenny tested products at $15-20 a day, w
    - Send a personalized email to each brand, follow up, and call when email stalls; copy the five best stores in the niche on the free Dawn theme [Theo Clarke Podcast — 8V2vAoy6GNA @ 00:11:20]
 4. Launch Shopping and scale in steps
    - Start Google Shopping at $15-20 a day, wait for products to prove themselves, then raise budgets about 20% at a time.
-   - A new ad account has no conversion data, so the first sale can take two weeks; increase spend incrementally every few days rather than dumping $200 a day into a campaign [Asonjf — 91zki-xXArY @ 00:14:38] [91zki-xXArY @ 00:16:19] [91zki-xXArY @ 00:08:01] [pbk_t9e4Xpo @ 00:19:03] [Practitioner — pbk_t9e4Xpo @ 00:23:55]
+   - A new ad account has no conversion data, so the first sale can take two weeks; increase spend incrementally every few days rather than dumping $200 a day into a campaign [Asonjf — 91zki-xXArY @ 00:14:38] [91zki-xXArY @ 00:16:19] [91zki-xXArY @ 00:08:01] [pbk_t9e4Xpo @ 00:19:03] [built with ali — pbk_t9e4Xpo @ 00:23:55]
 
 > **INSIDER PRO-TIPS — Edges the Operators Actually Use**
 > 
@@ -114,7 +114,7 @@ Timeline and effort are where expectations break. Brook Hiddink tells students t
 | --- | --- | --- | --- |
 | Single supplier carrying half of total store revenue | First supplier produced over $2M, then shut its dealer program in June 2023 | Name stores broadly so each added supplier becomes its own income stream | [Theo Clarke Podcast — 8V2vAoy6GNA @ 00:27:19] |
 | Product defect spreading across the whole supplier line | Recall hit a roughly $2,000 product; Kenny phoned customers and made promises | Two products and two brands were 85 to 90% of revenue | [Asonjf — 91zki-xXArY @ 00:24:02] |
-| Chargebacks on high-ticket disputes draining operating cash flow | Disputes take 30 to 60 days and banks sometimes side with customers | $200K monthly low-ticket revenue was lost to chargebacks before the pivot | Ecommerce Paradise \| [High Ticket Dropshipping — EaAeDMJIPLQ @ 00:02:06]; Marcus Lam \| High Ticket Dropshipping (AI) ([7B1m62WaDkw @ 00:01:49]) |
+| Chargebacks on high-ticket disputes draining operating cash flow | Disputes take 30 to 60 days and banks sometimes side with customers | $200K monthly low-ticket revenue was lost to chargebacks before the pivot | [Ecommerce Paradise \| High Ticket Dropshipping — EaAeDMJIPLQ @ 00:02:06]; [Marcus Lam \| High Ticket Dropshipping (AI) — 7B1m62WaDkw @ 00:01:49] |
 | Breaking MAP or entering niches with loose MAP enforcement | Suppliers pull the wholesale account when dealers ignore minimum advertised pricing | Ali never made substantial revenue in niches without strict MAP enforcement | [WatchMeDropship — xJp0s6G8Hew @ 00:36:38]; [built with ali — pbk_t9e4Xpo @ 00:21:56] |
 | Broad keywords and big-box competition burning the ad budget | Broad two-to-three-word keywords burn budget; big-box retailers outbid dealers on ads | Target make, model and SKU with exact-match negative keywords instead | [WatchMeDropship — xJp0s6G8Hew @ 00:41:34]; [Asonjf — r79NEO4JF2M @ 00:05:34] |
 | Expecting instant sales right after switching on ads | Most quit around two weeks; month one should be modeled at zero sales | Budget roughly $500 at $10 to $20 per day for month one | [Theo Clarke Podcast — 8V2vAoy6GNA @ 00:29:57] |

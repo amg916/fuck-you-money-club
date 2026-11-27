@@ -15,7 +15,7 @@ Agency operators and compliance explainers converge on a lean, repeatable model:
 | Starter Retainer for First Three Clients | $1,500-$3,000 per month, raised to $4,000-$6,000 once case studies exist | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Snovio — MmWpOeG5GW4 @ 00:02:46] |
 | Daily Cold Send Cap per Mailbox | 25 cold emails per account, two accounts per secondary domain | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Smartlead — dTLQCIO7Tf0 @ 00:02:25] |
 | Monthly Cost to Launch an Agency Stack | About $105 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Michael Gardiner - B2B Strategies — H_dWU8gzLA4 @ 00:10:04] |
-| CAN-SPAM Penalty Exposure per Email | Up to $51,000 per email | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Namit Jindal \| [Aerosend — OhSoUY7K_dU @ 00:00:00] |
+| CAN-SPAM Penalty Exposure per Email | Up to $51,000 per email | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Namit Jindal \| Aerosend — OhSoUY7K_dU @ 00:00:00] |
 
 ## Section 1: The Practitioner Consensus - Protect the Primary Domain, Target Tight, Treat Opt-Outs as Permanent
 
@@ -34,7 +34,7 @@ The third consensus point fuses legal survival with performance: tight relevance
 | Niche down instead of selling lead gen to anyone | Ten roofing campaigns teach the objections and converting offers, which becomes the sellable asset | Pick one boring industry like recruiting firms or commercial real estate | [Snovio — MmWpOeG5GW4 @ 00:02:13] |
 | US cold email to business addresses needs no prior consent | CAN-SPAM regulates the exit with opt-out, not the entry with opt-in consent | Focus US effort on honest headers, a physical address, and working opt-out | [Cold Pipeline — tfCx05hBH78 @ 00:00:18] |
 | GDPR B2B outreach rests on a documented legitimate interest | Purpose, necessity, and balancing must each pass or another lawful basis is needed | Write the narrow campaign purpose down before the list is ever built | [Misar AI — _bfiWvgegAM @ 00:01:31] |
-| Opt-outs go onto a permanent global block list | Deleting a lead list without blocklisting those contacts is where the real trouble opens up | Suppress every stop request across all sequences, domains, and future campaigns | Namit Jindal \| [Aerosend — OhSoUY7K_dU @ 00:05:30] |
+| Opt-outs go onto a permanent global block list | Deleting a lead list without blocklisting those contacts is where the real trouble opens up | Suppress every stop request across all sequences, domains, and future campaigns | [Namit Jindal \| Aerosend — OhSoUY7K_dU @ 00:05:30] |
 | Become your own first case study through outreach | Without doing outreach for yourself you will not get good or make money in lead gen | Run your own agency campaigns before promising results to paying clients | [Michael Gardiner - B2B Strategies — H_dWU8gzLA4 @ 00:16:32] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers - Sending Math, Copy Structure, Pricing, and the First-Client Play
@@ -55,7 +55,7 @@ Pricing and first-client tactics are where the agency playbooks get concrete. Sn
 | Test threshold before any copy edits | Reach at least 2,000 contacts and keep bounce rate below 2 percent | Anything smaller is too small a sample to draw a conclusion | [Smartlead — dTLQCIO7Tf0 @ 00:13:34] |
 | Beginner judgment threshold on new copy | Email at least 500 people, then wait a day or two | Beginners quit after 100 to 200 sends and kill campaigns too early | [Smartlead — A58LBIib2rc @ 00:06:31] |
 | First-client prospect list size | Minimum 3,000 verified prospects matching the predefined ICP and titles | Going cheap on list size just prolongs the path to a first client | [Smartlead — A58LBIib2rc @ 00:05:48] |
-| Physical address footer workaround | Buy a mailbox for about $7 a month and use that address | Keeps HQ or home location private while every email carries a legitimate address | Namit Jindal \| [Aerosend — OhSoUY7K_dU @ 00:04:21] |
+| Physical address footer workaround | Buy a mailbox for about $7 a month and use that address | Keeps HQ or home location private while every email carries a legitimate address | [Namit Jindal \| Aerosend — OhSoUY7K_dU @ 00:04:21] |
 
 **SOP — Standard Operating Procedure**
 
@@ -96,9 +96,9 @@ The compliance voices split on how much ceremony an exit needs. B2B Hero admits 
 | Warm-up length before any real campaign | At least four weeks of warm-up, described as non-negotiable with no damage-free shortcut | At least 15 days, or buy pre-warmed inboxes and launch campaigns from day one | [Snovio — MmWpOeG5GW4 @ 00:03:54]; [Smartlead — dTLQCIO7Tf0 @ 00:02:43] |
 | How many emails in one sequence | Three emails maximum because most positive replies come from the first email | One sequence of five to eight steps inside the starter retainer package | [Smartlead — dTLQCIO7Tf0 @ 00:07:58]; [Snovio — MmWpOeG5GW4 @ 00:02:46] |
 | How to price the first clients | Fixed monthly fee of $1,500 to $3,000, never per lead, for the first three clients | Free trial window or five free leads to test quality, with pricing agreed beforehand | [Snovio — MmWpOeG5GW4 @ 00:02:29]; [Smartlead — A58LBIib2rc @ 00:07:58] |
-| Unsubscribe link inside every cold email | Often skip both link and opt-out line, relying on reply detection and removal | Hyperlinked unsubscribe or a reply-stop instruction, then add the contact to the DNC list | [B2B Hero — qbyg7plwqnM @ 00:05:34]; Namit Jindal \| [Aerosend — OhSoUY7K_dU @ 00:05:13] |
+| Unsubscribe link inside every cold email | Often skip both link and opt-out line, relying on reply detection and removal | Hyperlinked unsubscribe or a reply-stop instruction, then add the contact to the DNC list | [B2B Hero — qbyg7plwqnM @ 00:05:34]; [Namit Jindal \| Aerosend — OhSoUY7K_dU @ 00:05:13] |
 | Where the prospect list comes from | Scrape publicly listed business emails from LinkedIn with scrap.io, since people publish them to be contacted | Avoid buying pre-existing lists gathered before your purpose existed, and scraped lists keep you responsible | [Dekker the Marketer — ZXT4QpFi6yY @ 00:03:30]; [AUTOMATED AF — apGqiy7nBZs @ 00:04:19] |
-| How scared to be of penalties | Fines up to $51,000 per email plus possible jail, or up to $46,000 per violation | Enforcement usually starts with a warning and an order to halt processing, rarely headline fines | Namit Jindal \| [Aerosend — OhSoUY7K_dU @ 00:00:00]; [Misar AI — _bfiWvgegAM @ 00:05:07] |
+| How scared to be of penalties | Fines up to $51,000 per email plus possible jail, or up to $46,000 per violation | Enforcement usually starts with a warning and an order to halt processing, rarely headline fines | [Namit Jindal \| Aerosend — OhSoUY7K_dU @ 00:00:00]; [Misar AI — _bfiWvgegAM @ 00:05:07] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -116,7 +116,7 @@ The compliance traps that actually bite are operational, not theoretical. Namit 
 | No backup infrastructure when mailboxes burn | Live mailboxes will eventually burn and must be swapped out mid-campaign | Keep an equal set of domains and mailboxes warming in reserve at all times | [Smartlead — dTLQCIO7Tf0 @ 00:15:06] |
 | Judging copy after too few contacts | Beginners reach 100 or 200 people, get disheartened and quit the campaign | Email at least 500 people and wait a day or two before rewriting | [Smartlead — A58LBIib2rc @ 00:06:31] |
 | Pushing every reply straight into a meeting | Busy prospects with unanswered questions get turned off and drift away | Answer questions fully, then gently point them to a calendar before any freebie | [Smartlead — A58LBIib2rc @ 00:07:00] |
-| Deleting lead lists without a global block list | Opted-out contacts keep receiving mail, get angry and report the sender | Add every stop request to a global DNC list and never email them again | Namit Jindal \| [Aerosend — OhSoUY7K_dU @ 00:05:30] |
+| Deleting lead lists without a global block list | Opted-out contacts keep receiving mail, get angry and report the sender | Add every stop request to a global DNC list and never email them again | [Namit Jindal \| Aerosend — OhSoUY7K_dU @ 00:05:30] |
 | Half-filled Stripe profile for agency payments | Businesses get shut down on Stripe and lose all their subscriptions overnight | Fill the profile out completely and honestly and keep two payment processors | [Michael Gardiner - B2B Strategies — H_dWU8gzLA4 @ 00:03:26] |
 | Scaling before the reply math is proven | Seven positive replies came from only 154 contacts two days after launch | Track contacts needed per positive reply, keep bounces under 2 percent, then scale | [Smartlead — dTLQCIO7Tf0 @ 00:14:30] |
 

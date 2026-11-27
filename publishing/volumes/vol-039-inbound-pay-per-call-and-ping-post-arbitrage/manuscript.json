@@ -756,7 +756,7 @@
                 "Whether home services is a beginner lane or a trap",
                 "Ventura: water damage pays $70 to $1,000 per qualified call with 85% booking on exclusive calls",
                 "Leonidas: home services is extremely competitive in the US, and out-of-area or after-hours callers break conversions",
-                "[John Ventura — KAXRt_1Gm_4 @ 00:03:28]; Leonidas @ [PPCBasic — mpyPMRohxDQ @ 00:00:58]"
+                "[John Ventura — KAXRt_1Gm_4 @ 00:03:28]; [Leonidas @ PPCBasic — mpyPMRohxDQ @ 00:00:58]"
               ],
               [
                 "Which traffic channel generates inbound calls most reliably",
@@ -1152,7 +1152,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "d6a7c5547e4fb5ea"
+      "revision": "99151ad90ca2dc8f"
     },
     {
       "id": "Q2",
@@ -1166,7 +1166,7 @@
       "subtitle": "Ringba account, campaign and target setup, trackable numbers, seller ring trees and RingbaX buyer campaigns, dynamic ring tree targets, programmatic RTB mechanics, overflow routing, and Retreaver and TrackDrive campaign setup",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Ringba, TrackDrive, ExclusiveLiveCall, ceohec, and Decoding Ads all describe call RTB as ping-post for live phone calls. The platform pings buyers with call data, bids and durations come back in a couple hundred milliseconds, and the call routes to the best expected payout before the phone rings. The consensus prerequisites are unique tracking numbers per publisher, owning your own numbers, eligibility filters on geo, hours, caps, and concurrency, and failover so an unanswered winner never kills a paid call. The street mechanics include Ringba ring trees with a $29.01 minimum-revenue floor over static fallbacks, and RingbaX's 10-second dial and 3,000 ms ping timeouts. They also include ceohec's Retreaver build at about 4 cents a minute, with TTL 45, a 5-second timeout, and an 8-second billing buffer. Practitioners split on static versus RTB buyers, Ringba versus Retreaver, and highest-bid versus earnings-per-call routing. [TrackDrive — 9uZila67hss @ 00:03:50] [ceohec — RWVdTqjVYE8 @ 00:09:59] [WOqDYpchQOo @ 00:03:31] [Ringba — uDzWrD17wqg @ 00:01:04]",
+      "executive_summary": "Ringba, TrackDrive, ExclusiveLiveCall, ceohec, and Decoding Ads all describe call RTB as ping-post for live phone calls. The platform pings buyers with call data, bids and durations come back in a couple hundred milliseconds, and the call routes to the best expected payout before the phone rings. The consensus prerequisites are unique tracking numbers per publisher, owning your own numbers, eligibility filters on geo, hours, caps, and concurrency, and failover so an unanswered winner never kills a paid call. The street mechanics include Ringba ring trees with a $29.01 minimum-revenue floor over static fallbacks, and RingbaX's 10-second dial and 3,000 ms ping timeouts. They also include ceohec's Retreaver build at about 4 cents a minute, with TTL 45, a 5-second timeout, and an 8-second billing buffer. Practitioners split on static versus RTB buyers, Ringba versus Retreaver, and highest-bid versus earnings-per-call routing. [TrackDrive — 9uZila67hss @ 00:03:50] [ceohec — RWVdTqjVYE8 @ 00:09:59] [WOqDYpchQOo @ 00:03:31] [Ringba — uDzWrD17wqg @ 00:02:04]",
       "key_metrics": [
         {
           "label": "Ping-to-route decision time",
@@ -1795,7 +1795,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "f50bc19879465e97"
+      "revision": "65fcbce8bb040545"
     },
     {
       "id": "Q3",
@@ -3806,7 +3806,7 @@
           "value": "20% ready, 50% testing, 22% have an idea, 7% not started",
           "confidence": "attributed_practitioner_claim",
           "context": "ActiveProspect and boberdoo webinar poll of lead-gen operators, taken 111 days before January 27 enforcement.",
-          "source": "[ActiveProspect, Inc. — uXTg2yB_ZTM @ 00:08:03] [Practitioner — uXTg2yB_ZTM @ 00:03:47]"
+          "source": "[ActiveProspect, Inc. — uXTg2yB_ZTM @ 00:08:03] [ActiveProspect, Inc. — uXTg2yB_ZTM @ 00:03:47]"
         }
       ],
       "sections": [
@@ -3917,7 +3917,7 @@
                 "DNC scrubbing subscription for outbound lists",
                 "Scrubbing service runs about $150 a month for his campaigns",
                 "Paired with double opt-in before any automated text, email or voicemail blast",
-                "Eli Rivera | [The AI Growth Operator — OwaZv3PLkqg @ 00:10:05]"
+                "[Eli Rivera | The AI Growth Operator — OwaZv3PLkqg @ 00:10:05]"
               ],
               [
                 "SMS length and list-age deliverability limits",
@@ -3991,25 +3991,25 @@
                 "Whether one-to-one consent is enforceable law right now",
                 "Agent CRM says one-to-one consent was paused, then thrown out entirely, but agents should act as if it is in play",
                 "Eric Troutman says no stay was entered, the commission sits split 2-2, so treat January 27 as live",
-                "[Agent CRM — TFi09QYEol8 @ 00:00:36] [vs Seasalt AI — KBFaRW7QmVQ @ 00:30:23]"
+                "[Agent CRM — TFi09QYEol8 @ 00:00:36] vs [Seasalt AI — KBFaRW7QmVQ @ 00:30:23]"
               ],
               [
                 "Whether B2B outreach falls inside the new consent rule",
                 "Eli Rivera calls B2B status unclear and errs on the side of caution for commercial real estate campaigns",
                 "Mike Fitzpatrick relays that attorneys told him B2B outreach is not covered by the rule at all",
-                "Eli Rivera | [The AI Growth Operator — OwaZv3PLkqg @ 00:06:41] [vs Mike Fitzpatrick — N9n3qM6ZlfI @ 00:16:46]"
+                "[Eli Rivera | The AI Growth Operator — OwaZv3PLkqg @ 00:06:41] vs [Mike Fitzpatrick — N9n3qM6ZlfI @ 00:16:46]"
               ],
               [
                 "Dollar exposure quoted per text, call, or violation",
                 "Eli Rivera quotes $500 to $1,500 per incident while Amy Chan quotes $500 to $2,000 per text or call",
                 "Mike Fitzpatrick quotes $100 per violation but warns that class actions can reach into the millions",
-                "Eli Rivera | [The AI Growth Operator — OwaZv3PLkqg @ 00:07:15]; [Seasalt AI — KBFaRW7QmVQ @ 00:14:15] [vs Mike Fitzpatrick — N9n3qM6ZlfI @ 00:22:25]"
+                "[Eli Rivera | The AI Growth Operator — OwaZv3PLkqg @ 00:07:15]; [Seasalt AI — KBFaRW7QmVQ @ 00:14:15] vs [Mike Fitzpatrick — N9n3qM6ZlfI @ 00:22:25]"
               ],
               [
                 "Checkbox user experience on the consent step of the form",
                 "TechMarketer runs single select per item with no select all and no pre-checked boxes anywhere",
                 "LeadCaptureIO runs large checkboxes, up to 20 or more companies, plus a select all link for conversion",
-                "[TechMarketer — B9lfPgUUls0 @ 00:00:43] [vs LeadCaptureIO — FQR1fK6va5I @ 00:00:13]"
+                "[TechMarketer — B9lfPgUUls0 @ 00:00:43] vs [LeadCaptureIO — FQR1fK6va5I @ 00:00:13]"
               ],
               [
                 "Exclusive single-company lead model versus shared multi-buyer lead model",
@@ -4021,13 +4021,13 @@
                 "Whether DNC scrubbing is still required on consented leads",
                 "Eli Rivera recommends double opt-in plus a DNC scrubbing service costing $150 a month",
                 "Eric Troutman says proper one-to-one consent means no DNC scrub is needed on those contacts",
-                "Eli Rivera | [The AI Growth Operator — OwaZv3PLkqg @ 00:10:05] [vs Seasalt AI — KBFaRW7QmVQ @ 00:54:46]"
+                "[Eli Rivera | The AI Growth Operator — OwaZv3PLkqg @ 00:10:05] vs [Seasalt AI — KBFaRW7QmVQ @ 00:54:46]"
               ],
               [
                 "How long a captured consent can be worked before it goes stale",
                 "Michael Ponto says if legal allows 90 days post-submission, providers must switch 90 days early",
                 "Eric Troutman says complete one-to-one written consent does not expire in 90 days or 18 months",
-                "[ActiveProspect, Inc. — 2YZuiPP4QWc @ 00:07:36] [vs Seasalt AI — KBFaRW7QmVQ @ 00:45:32]"
+                "[ActiveProspect, Inc. — 2YZuiPP4QWc @ 00:07:36] vs [Seasalt AI — KBFaRW7QmVQ @ 00:45:32]"
               ]
             ]
           }
@@ -4427,7 +4427,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "d6ddbf5e7f694230"
+      "revision": "0ae71db1497aa0d3"
     },
     {
       "id": "Q7",
@@ -4578,7 +4578,7 @@
                 "Flight-booking campaign bidding and network settings",
                 "Maximize clicks, $2 max CPC, partners, display and broad off",
                 "Keeps spend on search during a 9pm to 6am IST schedule",
-                "Adshot Media | [Google Ads Experts — 9FAM3f3MDl0 @ 00:05:43]"
+                "[Adshot Media | Google Ads Experts — 9FAM3f3MDl0 @ 00:05:43]"
               ],
               [
                 "Facebook health insurance bid cap and window",
@@ -4682,7 +4682,7 @@
                 "Minimum call length that counts as a conversion",
                 "Count any call lasting more than 15 seconds as a phone call lead conversion",
                 "Default 60-second call length in Google, adjustable upward to 600 seconds for flight booking",
-                "[Hasib Ashad - Google Ads — Y4oieZQ07T8 @ 00:03:55]; Adshot Media | [Google Ads Experts — 9FAM3f3MDl0 @ 00:00:57]"
+                "[Hasib Ashad - Google Ads — Y4oieZQ07T8 @ 00:03:55]; [Adshot Media | Google Ads Experts — 9FAM3f3MDl0 @ 00:00:57]"
               ],
               [
                 "Which vertical and business model to enter first",
@@ -4719,7 +4719,7 @@
                 "Google ad account suspended in the middle of a test",
                 "Account suspended for 'detected suspicious payment' during a pest-control call test",
                 "Use AI-assisted suspension appeals because accounts in this industry keep getting suspended",
-                "[Soares Junior — mRb5vDti0sI @ 00:05:22]; OnlineSyndrome | [Marketing & Technology Firm — wybWVvxFiI0 @ 00:00:58]"
+                "[Soares Junior — mRb5vDti0sI @ 00:05:22]; [OnlineSyndrome | Marketing & Technology Firm — wybWVvxFiI0 @ 00:00:58]"
               ],
               [
                 "Smart campaign burning clicks without producing calls",
@@ -5094,7 +5094,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "36a21ce3338eaf38"
+      "revision": "8f5da76321cb614f"
     },
     {
       "id": "Q8",
@@ -5108,7 +5108,7 @@
       "subtitle": "Water damage restoration sites and call-only case studies, roofing and plumbing lead generation, $150 lead economics, pest control paid search and the Marketcall pest playbook, Craigslist calls, local lead-gen results, and landing your own local clients",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Home-services call operators converge on emergency-intent search as the engine: pest control, plumbing, water damage and roofing calls are bought on duration buffers and sold or brokered for spreads. Marketcall quotes $20-$65 per pest call by zip, a $42 average payout against $20-$28 ad cost, and a 20-30% margin; Dollar_Earn_with_us runs call-only Google campaigns on a $10 budget with a 120-second conversion; Matt Wacek posts $5 Craigslist plumbing ads for a $16-per-90-second payout. Restoration operators price exclusive live calls from about $125 (Google Guaranteed) to $350-$1,000, and Shane O'Dazier reports $2.5K in pay-per-call returning $66K. Disagreements are sharp: Meta call-only ads versus landing pages, pay-per-call first versus attacking all fronts, and leased or flipped SEO assets versus one-and-done ad-generated calls with no back end. [99 Calls — 3QfUnDzO3pw @ 00:00:38] [Marketcall — g3sxn6A6bDc @ 00:06:09] [VYjafcPBU_0 @ 00:14:44] [g3sxn6A6bDc @ 00:19:03] [RestorationProfits — nAr6UU57eZY @ 00:13:21] [S1xXLvaXSvU @ 00:01:02]",
+      "executive_summary": "Home-services call operators converge on emergency-intent search as the engine: pest control, plumbing, water damage and roofing calls are bought on duration buffers and sold or brokered for spreads. Marketcall quotes $20-$65 per pest call by zip, a $42 average payout against $20-$28 ad cost, and a 20-30% margin; Dollar_Earn_with_us runs call-only Google campaigns on a $10 budget with a 120-second conversion; Matt Wacek posts $5 Craigslist plumbing ads for a $16-per-90-second payout. Restoration operators price exclusive live calls from about $125 (Google Guaranteed) to $350-$1,000, and Shane O'Dazier reports $2.5K in pay-per-call returning $66K. Disagreements are sharp: Meta call-only ads versus landing pages, pay-per-call first versus attacking all fronts, and leased or flipped SEO assets versus one-and-done ad-generated calls with no back end. [99 Calls — 3QfUnDzO3pw @ 00:00:38] [Marketcall — g3sxn6A6bDc @ 00:06:09] [VYjafcPBU_0 @ 00:14:44] [g3sxn6A6bDc @ 00:19:03] [S1xXLvaXSvU @ 00:01:02] [Shane O'Dazier | RestorationProfits — nAr6UU57eZY @ 00:13:21]",
       "key_metrics": [
         {
           "label": "Pest Control Payout vs Ad Cost Per Call",
@@ -5132,7 +5132,7 @@
           "value": "About $2.5K spent returned $66K (pay-per-click: $15K spent returned $76K)",
           "confidence": "attributed_practitioner_claim",
           "context": "Water damage company results for one quarter; disputes on unqualified calls kept pay-per-call cost low",
-          "source": "Shane O'Dazier | [RestorationProfits — nAr6UU57eZY @ 00:13:21] [kZagPRepCcc @ 00:12:32]"
+          "source": "[Shane O'Dazier | RestorationProfits — nAr6UU57eZY @ 00:13:21] [kZagPRepCcc @ 00:12:32]"
         },
         {
           "label": "Craigslist Plumbing Post Economics",
@@ -5182,7 +5182,7 @@
                 "Exclusive live calls beat shared texted leads",
                 "Pay-per-call is always exclusive; HomeAdvisor-style leads hit 3-4 contractors",
                 "Position calls to restoration buyers as exclusive direct live conversations",
-                "Shane O'Dazier | [RestorationProfits — nAr6UU57eZY @ 00:02:05]"
+                "[Shane O'Dazier | RestorationProfits — nAr6UU57eZY @ 00:02:05]"
               ],
               [
                 "Tracking and negative keywords are non-negotiable basics",
@@ -5231,7 +5231,7 @@
                 "Google phone-call conversion setup",
                 "Conversion valued at $18 with a 120-second call length",
                 "Wait five to ten minutes before building the actual campaign",
-                "Dollar_Earn_with_[us — e4KqhdonStw @ 00:12:18]"
+                "[Dollar_Earn_with_us — e4KqhdonStw @ 00:12:18]"
               ],
               [
                 "Budget and bid scaling cadence",
@@ -5255,7 +5255,7 @@
                 "Restoration exclusive call buying prices",
                 "About $125 Google Guaranteed; $350 minimum up to $1,000 elsewhere",
                 "33 Mile Radius-style vendors sit at the top of the range",
-                "Shane O'Dazier | [RestorationProfits — nAr6UU57eZY @ 00:05:47]"
+                "[Shane O'Dazier | RestorationProfits — nAr6UU57eZY @ 00:05:47]"
               ],
               [
                 "Call tracking cost for local lead-gen sites",
@@ -5324,7 +5324,7 @@
                 "Water-damage launch channel for a restorer",
                 "Start with pay-per-call, run no Google Ads at the outset, dispute bad calls",
                 "Attack from all fronts with LSA, PPC, SEO, GBP and third-party leads",
-                "Shane O'Dazier | [RestorationProfits — nAr6UU57eZY @ 00:19:20]; [Krstic SEO — kZagPRepCcc @ 00:12:32]"
+                "[Shane O'Dazier | RestorationProfits — nAr6UU57eZY @ 00:19:20]; [Krstic SEO — kZagPRepCcc @ 00:12:32]"
               ],
               [
                 "Rent calls through ads or own the asset",
@@ -5336,7 +5336,7 @@
                 "How much landing page pest control needs",
                 "A basic Wix site plus call-only ads passes quality score and number verification",
                 "Custom per-pest pages with dynamic keyword insertion beat any general landing page",
-                "Dollar_Earn_with_[us — e4KqhdonStw @ 00:01:26]; [Ringba — earmbg_eCTg @ 00:02:27]"
+                "[Dollar_Earn_with_us — e4KqhdonStw @ 00:01:26]; [Ringba — earmbg_eCTg @ 00:02:27]"
               ],
               [
                 "Call CTA on Meta traffic for pest offers",
@@ -5348,7 +5348,7 @@
                 "Cheapest contractor channel by cost per sale",
                 "Google Business Profile and local SEO lead at $75 to $125 per sale",
                 "Traditional SEO dropped because it sits at page bottom; Maps is the new SEO",
-                "[Contractor Marketing Pros — -dj0lXdjE3c @ 00:02:15]; Shane O'Dazier | [RestorationProfits — nAr6UU57eZY @ 00:14:19]"
+                "[Contractor Marketing Pros — -dj0lXdjE3c @ 00:02:15]; [Shane O'Dazier | RestorationProfits — nAr6UU57eZY @ 00:14:19]"
               ],
               [
                 "Billable call duration threshold on the offer",
@@ -5360,7 +5360,7 @@
                 "Call conversion setting inside Google Ads",
                 "Phone-call conversion at 120 seconds with an $18 value from day one",
                 "Conversion length 60 to 90 seconds, switch to Max Conversions after 15 to 30 conversions",
-                "Dollar_Earn_with_[us — e4KqhdonStw @ 00:12:18]; [Marketcall — g3sxn6A6bDc @ 00:17:41]"
+                "[Dollar_Earn_with_us — e4KqhdonStw @ 00:12:18]; [Marketcall — g3sxn6A6bDc @ 00:17:41]"
               ]
             ]
           }
@@ -5392,7 +5392,7 @@
                 "Bot calls on a pay-per-call vendor",
                 "Bot calls got billed, and missing three or four rings also triggered a charge",
                 "Quit one vendor after $400 in bot bills; expect to land 3 to 4 of 10 calls",
-                "Shane O'Dazier | [RestorationProfits — nAr6UU57eZY @ 00:08:29]"
+                "[Shane O'Dazier | RestorationProfits — nAr6UU57eZY @ 00:08:29]"
               ],
               [
                 "Broad-term roofing and water-damage ads",
@@ -5761,7 +5761,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "495dcb0136eb713f"
+      "revision": "c7baab301678dbf2"
     },
     {
       "id": "Q9",
@@ -5775,7 +5775,7 @@
       "subtitle": "Insurance vertical pros and cons, inbound standards and expectations, inbound scripts and getting back on script, live transfer sales and role plays, opener-to-closer transfers, buffer times, buying qualified calls, call center software and recording, and TCPA for agents",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Buyer-side insurance operators agree that inbound calls and live transfers are a paid conversation, and the whole game is protecting revenue per call. Integrity Connect and Ringba run final expense inbounds on billable buffers, PRiMeCalls sets buffers from 20 to 180 seconds, and agents who drop below roughly a $5 to $9 RPC get paused or removed. Carlos Corona pushes at least 10 buyers and AI catch-all agents, while John Ventura sells a single platform with dead-air refunds. The scripts converge: open with a question, never quote price inside 90 seconds, and qualify area, health, bank account and age early. Willie Goldberg's test turned 49 transfers at $25 into 5 sales. Adeline runs an $18 RPC while taking about 40% of calls. Disagreements center on refunds, buyer concentration, and follow-up. [PRiMeCalls — B5upgjqvbi4 @ 00:02:34] [Integrity Connect Inbounds — -YRrdoKG1xs @ 00:07:47] [Willie Goldberg — A4zDgHX2VWI @ 00:01:15]",
+      "executive_summary": "Buyer-side insurance operators agree that inbound calls and live transfers are a paid conversation, and the whole game is protecting revenue per call. Integrity Connect and Ringba run final expense inbounds on billable buffers, PRiMeCalls sets buffers from 20 to 180 seconds, and agents who drop below roughly a $5 to $9 RPC get paused or removed. Carlos Corona pushes at least 10 buyers and AI catch-all agents, while John Ventura sells a single platform with dead-air refunds. The scripts converge: open with a question, never quote price inside 90 seconds, and qualify area, health, bank account and age early. Willie Goldberg's test turned 49 transfers at $25 into 5 sales. Adeline runs an $18 RPC while taking about 40% of calls. Disagreements center on refunds, buyer concentration, and follow-up. [PRiMeCalls — B5upgjqvbi4 @ 00:02:34] [FFL Success Zone | Integrity Connect Inbounds — -YRrdoKG1xs @ 00:07:47] [Willie Goldberg — A4zDgHX2VWI @ 00:01:15]",
       "key_metrics": [
         {
           "label": "Live Transfer Close Rate and Cost Per Sale",
@@ -5791,7 +5791,7 @@
           "value": "About $18 RPC while taking about 40% of calls; below about $9 RPC gets the agent removed",
           "confidence": "attributed_practitioner_claim",
           "context": "Adeline's revenue per call on the Integrity Connect x Ringba final expense inbound program",
-          "source": "FFL Success Zone | [Integrity Connect Inbounds — -YRrdoKG1xs @ 00:07:47]"
+          "source": "[FFL Success Zone | Integrity Connect Inbounds — -YRrdoKG1xs @ 00:07:47]"
         },
         {
           "label": "Final Expense Billable Buffer Lengths",
@@ -5807,7 +5807,7 @@
           "value": "4-5x return: $500 spent yields $2,000-2,500 issued",
           "confidence": "attributed_practitioner_claim",
           "context": "Return reported for agencies buying billable inbound calls through the Integrity Connect x Ringba program",
-          "source": "FFL Success Zone | [Integrity Connect Inbounds — N3imbfBa8rI @ 00:45:09]"
+          "source": "[FFL Success Zone | Integrity Connect Inbounds — N3imbfBa8rI @ 00:45:09]"
         }
       ],
       "sections": [
@@ -5844,7 +5844,7 @@
                 "Revenue per call decides who keeps getting routed calls",
                 "A $5 RPC forces publishers to make calls for about $4; a $20 RPC allows about $17",
                 "Taking more billable calls buys the agent better-funded, higher-intent traffic over time",
-                "FFL Success Zone | [Integrity Connect Inbounds — N3imbfBa8rI @ 00:14:24]"
+                "[FFL Success Zone | Integrity Connect Inbounds — N3imbfBa8rI @ 00:14:24]"
               ],
               [
                 "Qualified inside the buffer means the call is billable",
@@ -5879,7 +5879,7 @@
           "paragraphs": [
             "Buffer discipline is the first mechanic every buyer learns. PRiMeCalls publishes campaign-specific buffers: 20 seconds on final expense raw inbound, 180 seconds on final expense inbound transfer, 90 seconds each on FE Spanish, FEX straight inbound, and FEX AI inbound, and 60 seconds on CTV call inbound [B5upgjqvbi4 @ 00:00:36]. On a 20-second call the agent only verifies a live person and hangs up before 20 seconds if nobody greets them. On 60, 90, and 180-second calls the agent asks four questions inside the buffer: interested in a final expense policy, under 85, has a checking or savings account, and understands the plans are not free [B5upgjqvbi4 @ 00:01:08]. The hard rule is never to quote pricing during the buffer, because a price inside the buffer makes the call billable, and disputes on calls past the buffer are usually denied. Integrity Connect runs the same no-price rule inside 90 seconds [N3imbfBa8rI @ 00:17:51]. The billable charge on that program runs $55, which is exactly why Trey says other agents pounce with a price early, and why Trey held up Melissa's patient first 90 seconds, covering not free, most affordable payment, and spouse or kids on the line if needed, as the model [XaPPDdvtCAA @ 00:26:43].",
             "The scripts that close are sequenced, not improvised. Melissa's order on Integrity Connect inbounds starts with a recorded-line opener and the line that price is going to be dependent on age, a few health questions, and a few discount questions, then moves through state, age, living independently, a written-down name and direct number with a digital business card by text, broker framing, a beneficiary story, and a $15,000 average burial cost [XaPPDdvtCAA @ 00:09:33]. The close lands on Americo at $10k for $50 a month or $15k for $75. Adeline kills the Social Security number objection by saying no medical exam early and again right before asking, and presents Transamerica FE Express at $10k for $59, $20k for $80, and $30k for $100 [-YRrdoKG1xs @ 00:27:27]. Alexander Strate frames the application as two minutes of health and two minutes of money, then counters a tight budget by pushing the draft date up to 30 days out [xdbb7zNo-kk @ 00:06:24]. Peter Roberts shops about 26 companies and, for a prospect with COPD, quotes Royal Neighbors of America at $7,000 for $88 a month, the only South Carolina option with no two-year wait, and a carrier that pays claims in 24 to 48 hours [6NKrG957hww @ 00:08:31]. [FFL Success Zone | Integrity Connect Inbounds — XaPPDdvtCAA @ 00:27:02]",
-            "The buying platforms and performance standards are where the unit economics get enforced. John Ventura's dashboard example shows $347 paid per enrollment against a $79 cost, with 700 calls turning into 180 policies, and the platform lets agents listen, barge, and whisper on live calls [UFWPlbDFPOg @ 00:04:29]. Ventura's traffic flow runs CMS-approved, benefit-led ads into a quiz funnel, reveals the phone number, then has an IVR re-ask the same questions to make sure the caller is the right person before connecting [UFWPlbDFPOg @ 00:16:27]. For agents building their own stack, JustCall's review prices Ringba at $127 a month with an IVR builder that screens each caller before an agent picks up and recording billed at one cent a minute [DOcBtaUIjpE @ 00:03:52]. On the Integrity Connect x Ringba program, the standard is a 50-call running total: an RPC under $5, possibly raised to $8, gets the agent turned off, and the stated target is taking three calls out of every 10 past 90 seconds [N3imbfBa8rI @ 00:26:18]. Penalties escalate from a temporary pause to a one-week pause to removal. Agencies on the program report a 4 to 5x return, with $500 spent yielding $2,000 to $2,500 issued, and reformed agents climb to a $26 to $27 RPC. [Integrity Connect Inbounds — N3imbfBa8rI @ 00:45:09] [FFL Success Zone | Integrity Connect Inbounds — N3imbfBa8rI @ 00:48:27]"
+            "The buying platforms and performance standards are where the unit economics get enforced. John Ventura's dashboard example shows $347 paid per enrollment against a $79 cost, with 700 calls turning into 180 policies, and the platform lets agents listen, barge, and whisper on live calls [UFWPlbDFPOg @ 00:04:29]. Ventura's traffic flow runs CMS-approved, benefit-led ads into a quiz funnel, reveals the phone number, then has an IVR re-ask the same questions to make sure the caller is the right person before connecting [UFWPlbDFPOg @ 00:16:27]. For agents building their own stack, JustCall's review prices Ringba at $127 a month with an IVR builder that screens each caller before an agent picks up and recording billed at one cent a minute [DOcBtaUIjpE @ 00:03:52]. On the Integrity Connect x Ringba program, the standard is a 50-call running total: an RPC under $5, possibly raised to $8, gets the agent turned off, and the stated target is taking three calls out of every 10 past 90 seconds [N3imbfBa8rI @ 00:26:18]. Penalties escalate from a temporary pause to a one-week pause to removal. Agencies on the program report a 4 to 5x return, with $500 spent yielding $2,000 to $2,500 issued, and reformed agents climb to a $26 to $27 RPC. [FFL Success Zone | Integrity Connect Inbounds — N3imbfBa8rI @ 00:45:09] [FFL Success Zone | Integrity Connect Inbounds — N3imbfBa8rI @ 00:48:27]"
           ],
           "table": {
             "caption": "Buffers, platforms, seat prices, and transfer economics quoted by the operators [N3imbfBa8rI @ 00:19:18]",
@@ -5900,7 +5900,7 @@
                 "Integrity Connect agent performance standard",
                 "50-call running total; an RPC under $5, possibly $8, turns the agent off",
                 "Target three of every 10 calls past 90 seconds to stay live on routing",
-                "FFL Success Zone | [Integrity Connect Inbounds — N3imbfBa8rI @ 00:26:18]"
+                "[FFL Success Zone | Integrity Connect Inbounds — N3imbfBa8rI @ 00:26:18]"
               ],
               [
                 "Ventura qualified-call buying platform",
@@ -5930,7 +5930,7 @@
                 "Inbound agent RPC benchmark and removal floor",
                 "Adeline runs about $18 RPC taking roughly 40% of calls; below about $9 gets removed",
                 "Take more calls to earn the $15 to $20 traffic tier from publishers",
-                "FFL Success Zone | [Integrity Connect Inbounds — -YRrdoKG1xs @ 00:07:47]"
+                "[FFL Success Zone | Integrity Connect Inbounds — -YRrdoKG1xs @ 00:07:47]"
               ]
             ]
           },
@@ -6004,19 +6004,19 @@
                 "When to put a price or close on the table",
                 "Derek Maybin runs three questions to Visa Mastercard or American Express in 4.5 minutes",
                 "Trey praises never rushing and says prices given too early sound expensive",
-                "[Cody Askins — lRuXMEO6hbI @ 00:15:28]; FFL Success Zone | [Integrity Connect Inbounds — XaPPDdvtCAA @ 00:28:10]"
+                "[Cody Askins — lRuXMEO6hbI @ 00:15:28]; [FFL Success Zone | Integrity Connect Inbounds — XaPPDdvtCAA @ 00:28:10]"
               ],
               [
                 "Using the draft date as a budget lever",
                 "Strate pushes the draft date up to 30 days out to overcome a tight budget",
                 "Adeline keeps draft dates out of the close because prospects call again and get rewritten",
-                "[FFL Agent Academy — xdbb7zNo-kk @ 00:11:48]; FFL Success Zone | [Integrity Connect Inbounds — -YRrdoKG1xs @ 00:29:50]"
+                "[FFL Agent Academy — xdbb7zNo-kk @ 00:11:48]; [FFL Success Zone | Integrity Connect Inbounds — -YRrdoKG1xs @ 00:29:50]"
               ],
               [
                 "Handling Direct Express and other non-bank payers",
                 "Askins refuses direct bill, Direct Express cards, and money orders outright",
                 "Melissa drops Americo and pivots to Transamerica or Corebridge to keep the sale alive",
-                "[Cody Askins — E5sK0JQaXSY @ 00:07:55]; FFL Success Zone | [Integrity Connect Inbounds — XaPPDdvtCAA @ 00:33:25]"
+                "[Cody Askins — E5sK0JQaXSY @ 00:07:55]; [FFL Success Zone | Integrity Connect Inbounds — XaPPDdvtCAA @ 00:33:25]"
               ],
               [
                 "Live transfers versus cheaper lead types for agents",
@@ -6065,7 +6065,7 @@
                 "Cherry-picking calls and starving the publisher of revenue",
                 "An RPC under $5 over a 50-call running total gets the agent turned off",
                 "Take three of every ten calls past 90 seconds; reformed agents reach $26 to $27 RPC",
-                "FFL Success Zone | [Integrity Connect Inbounds — N3imbfBa8rI @ 00:26:38]; FFL Success Zone | [Integrity Connect Inbounds — N3imbfBa8rI @ 00:50:00]"
+                "[FFL Success Zone | Integrity Connect Inbounds — N3imbfBa8rI @ 00:26:38]; [FFL Success Zone | Integrity Connect Inbounds — N3imbfBa8rI @ 00:50:00]"
               ],
               [
                 "Recycled and resold live transfer leads from vendors",
@@ -6083,7 +6083,7 @@
                 "Relying on think-about-it follow-up calls to close",
                 "About 20 percent buy on follow-up, but relying on it means going broke",
                 "Submit for approval first so the numbers are real before the prospect leaves",
-                "FFL Success Zone | [Integrity Connect Inbounds — -YRrdoKG1xs @ 00:24:44]; FFL Success Zone | [Integrity Connect Inbounds — -YRrdoKG1xs @ 00:25:29]"
+                "[FFL Success Zone | Integrity Connect Inbounds — -YRrdoKG1xs @ 00:24:44]; [FFL Success Zone | Integrity Connect Inbounds — -YRrdoKG1xs @ 00:25:29]"
               ],
               [
                 "Cheap co-reg leads without traceable consent records",
@@ -6428,7 +6428,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "0dccbe1d0b6c0ed1"
+      "revision": "528750fc824c7940"
     },
     {
       "id": "Q10",
@@ -7216,7 +7216,7 @@
           "heading": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "Network entry is a numbers game. Ryan Moran's sourcing stack starts with the major newbie-friendly networks. He adds Offer Vault's pay-per-call filter, Google phrase searches like '[vertical] affiliate network,' partner links in site headers and footers, '[company] site:linkedin.com' searches to reach affiliate managers, and Facebook groups. His numbers: apply to 8 to 12 networks and expect 4 to 6 acceptances [NC4s18S7p00 @ 00:04:32]. Because reviews 'can take weeks,' Moran calls the network right after applying and asks lingo-heavy questions to 'feign competence' [NC4s18S7p00 @ 00:05:31]. Matt Wacek counts roughly 290 pay-per-call offers among about 61,000 on Offervault and says getting accepted matters more than niche. He vets networks on payout frequency, a reply within one business day, and payout thresholds that may sit at $1,000 [pgr3PBjow6g @ 00:05:09]. Wacek pushes emergency niches: fire, smoke, or water damage, plumbing, car accidents, and addiction recovery. Ringba's routing example shows why capacity vetting matters. Network A claimed 'unlimited' capacity and Network B gave a 100-per-day cap, yet of 50 calls sent to each, A paid 8 while B paid 19 [20s5iGyl_MY @ 00:52:19]. The fix is to demand guaranteed concurrency slots. Also remember that a 20-second connect turns a two-minute duration into two minutes and twenty seconds. [XKj8PVuNBOs @ 00:05:51]",
-            "Ringba's negotiation session treats payout as permanently movable. Never make the first offer. Deflecting turned a $10 payout into $15, a 50% bump against an account manager's 30% minimum margin [Jvd7AeYwbns @ 00:08:36]. Negotiate over live chat to buy time, confirm every change in writing, such as '$12.50,' and verify that it landed in tracking. The blind-price play asks for +10% as the guaranteed floor, since networks average 35 to 100% margin. It then claims Network B pays more, 10 to 20% and up to a 60% probe, after checking on Offervault that Network B actually carries the offer [Jvd7AeYwbns @ 00:16:24]. The research-price play gets quotes from 3 networks, makes them go first, and pushes +10%, then adds another +10% when returning to the incumbent. The takeaway moves half the volume with a 24-hour or 1-hour deadline and a Ringba target already configured, and it leaves the network some margin. 'Never Bluff the takeaway,' because once a bluff is exposed you are stuck in negotiations with those people forever [Jvd7AeYwbns @ 00:27:08]. Call-quality leverage starts with listening to 100 unsorted recordings at 2 to 3x speed, which echoes the rule to listen to 100% of your calls [AMwEMCOuhA0 @ 00:53:49]. From there, compute buyer revenue per call: 3 sales in 10 calls producing $884 equals $88.40 a call. [RhODbxB4ylU @ 00:43:56] [Ringba — Jvd7AeYwbns @ 00:05:07] [Practitioner — Jvd7AeYwbns @ 00:45:09]",
+            "Ringba's negotiation session treats payout as permanently movable. Never make the first offer. Deflecting turned a $10 payout into $15, a 50% bump against an account manager's 30% minimum margin [Jvd7AeYwbns @ 00:08:36]. Negotiate over live chat to buy time, confirm every change in writing, such as '$12.50,' and verify that it landed in tracking. The blind-price play asks for +10% as the guaranteed floor, since networks average 35 to 100% margin. It then claims Network B pays more, 10 to 20% and up to a 60% probe, after checking on Offervault that Network B actually carries the offer [Jvd7AeYwbns @ 00:16:24]. The research-price play gets quotes from 3 networks, makes them go first, and pushes +10%, then adds another +10% when returning to the incumbent. The takeaway moves half the volume with a 24-hour or 1-hour deadline and a Ringba target already configured, and it leaves the network some margin. 'Never Bluff the takeaway,' because once a bluff is exposed you are stuck in negotiations with those people forever [Jvd7AeYwbns @ 00:27:08]. Call-quality leverage starts with listening to 100 unsorted recordings at 2 to 3x speed, which echoes the rule to listen to 100% of your calls [AMwEMCOuhA0 @ 00:53:49]. From there, compute buyer revenue per call: 3 sales in 10 calls producing $884 equals $88.40 a call. [RhODbxB4ylU @ 00:43:56] [Ringba — Jvd7AeYwbns @ 00:05:07] [Ringba — Jvd7AeYwbns @ 00:45:09]",
             "Building the buyer side is a local ground game. Adam's process picks one geographic market, ideally a suburban, middle-class area with 10 to 20-plus buyers. From there he builds a Google Maps list of 50-plus targets within a 10-mile radius, capturing name, address, phone, reviews, and ads [RhODbxB4ylU @ 00:43:56]. Pricing intel comes from posing as a buyer to 1-800-Dentist, and static pricing is never promised. Outreach runs through simultaneous dialing of 10 offices on the Dialfire dialer, which takes a $25 deposit and a roughly $20 headset. The cold calls are persistent, and Adam claims there is 'no TCPA requirement for business.' The hook is five free calls, each a $50 value costing $10 to generate, with an upside example of a $4,000 prepayment [RhODbxB4ylU @ 00:56:05]. Paid accounts open with a $200 prepayment through Stripe or Square, a signed form, and an IO, and 20 calls a week equals $2,000 a week. ExclusiveLiveCall's buyer session prices backwards from job value: a $15,000 roofing job takes 5 to 10 qualified opportunities to win [XKj8PVuNBOs @ 00:07:59]. For buyers who balk at prepay, ExclusiveLiveCall's Flex Payments uses a refunded $1 card check to unlock $250 in call credit. That credit grows to $500, $1,000, and $2,500 after four payments [ag1bHGTo0cU @ 00:00:55]. [ExclusiveLiveCall — Cu3vdN7Cn84 @ 00:03:45]"
           ],
           "table": {
@@ -7280,7 +7280,7 @@
               "Route duplicate callers to different networks. The Ringba masterclass states 'you can route all your duplicate calls to different networks and get paid twice for the same caller,' and says duplicate routing alone pays for the tracking platform [Ringba — AMwEMCOuhA0 @ 00:56:56].",
               "Cold-call your competitors' ads to reach their buyers, build a pitch deck for outbound call centers, and visit call centers in person [Ringba — AMwEMCOuhA0 @ 01:00:15].",
               "Don't compete on payout alone. Network A pays $200 per call but monetizes only 10% of traffic, while Network B pays $150 with broader coverage [ExclusiveLiveCall — Cu3vdN7Cn84 @ 00:03:45].",
-              "Get the network's average conversion first, in chat, before you negotiate. A 20% versus 30% gap is pitched as '33% higher quality,' and the same data becomes your case for going direct [Ringba — Jvd7AeYwbns @ 00:34:08]. [Ringba — RhODbxB4ylU @ 00:21:05] [Practitioner — Jvd7AeYwbns @ 00:43:49]"
+              "Get the network's average conversion first, in chat, before you negotiate. A 20% versus 30% gap is pitched as '33% higher quality,' and the same data becomes your case for going direct [Ringba — Jvd7AeYwbns @ 00:34:08]. [Ringba — RhODbxB4ylU @ 00:21:05] [Ringba — Jvd7AeYwbns @ 00:43:49]"
             ]
           },
           "sop_steps": [
@@ -7316,7 +7316,7 @@
           "paragraphs": [
             "The sharpest split is over whether you should ever run a network yourself. The Ringba instructor lays out a one-year ladder that ends with your own affiliates, but flatly calls the network model “grueling,” says you are “just a broker,” and would not open one [AMwEMCOuhA0 @ 00:08:40]; if you build anyway, they recommend calling it an agency instead of a network [AMwEMCOuhA0 @ 01:10:25]. Adam at Ringba argues from the other end of the same stack: a self-serve buyer network of 50 to 100 direct buyers effectively becomes your own offer, and while a pure arbitrage affiliate’s business “is worth zero,” 1,000 Midwest dentists make the company an acquisition target [RhODbxB4ylU @ 00:05:25]. ExclusiveLiveCall sells a shortcut around the build: their white-label portal supplies publishers, routing, QA and billing while you own branding, buyers, pricing and margin, profiting on anything priced above wholesale [U9jGHjNPQdQ @ 00:02:02]. Adam warns that building the software yourself costs “millions”; ExclusiveLiveCall pegs the do-it-yourself path at “years” and “hundreds of thousands of dollars.” The operator choice is three-way: stay an affiliate and route to direct buyers, grind out a self-serve buyer network on licensed tracking, or rent a white-label backend and spend every hour signing local buyers.",
             "Buyer credit is the second fault line. Adam’s rule at Ringba is prepayment and no credit except for proven large accounts, opening a new dentist with a $200 prepayment and a few calls, then collecting through Stripe or Square with a signed form and an IO [RhODbxB4ylU @ 00:59:28]. Adam also gives away 5 free calls, a $50 value each that costs $10 to produce, to establish a track record before the money conversation. ExclusiveLiveCall argues that big prepayments backfire: taking “$1,000 down” and then underdelivering invites disputes that put your merchant services at risk [ag1bHGTo0cU @ 00:00:21]. Their Flex Payments flow runs a refunded $1 card check to unlock a $250 call credit, deducts each call (a $60 call, for example) with 7 days to pay, and grows the line to $500, $1,000 and up to $2,500 after four payments, while buyers can contest bad calls before being charged [ag1bHGTo0cU @ 00:01:37]. On the affiliate side, Matt Wacek treats a $1,000 network payout threshold as a normal vetting variable next to weekly or biweekly payout frequency [pgr3PBjow6g @ 00:05:22]. Palmer McColl at EDM, who once collected $4,000 prepaid for 100 final-expense leads at $40 each, now lines up net 7 weekly and net 15 monthly terms on both sides of every trade [jlh0b0MH-CY @ 00:23:01]. [Ringba — RhODbxB4ylU @ 00:21:05] [XKj8PVuNBOs @ 00:07:59]",
-            "How to win on price splits the Ringba and ExclusiveLiveCall camps. Ringba’s negotiation playbook is adversarial by design: never make the first offer, claim a rival pays 10 to 20 percent more (up to a 60 percent probe), verify on Offervault that the rival actually carries the offer, exploit rivalries among roughly 50 networks, and move half the volume on a 24-hour deadline [Jvd7AeYwbns @ 00:16:24]. ExclusiveLiveCall’s publisher pitch says “don’t just compete on the number”: Network A at $200 per call that monetizes only 10 percent of traffic loses to Network B at $150 with broader coverage, because publishers weigh payout, coverage, conversion, stability, caps and payment reliability together [Cu3vdN7Cn84 @ 00:04:19]. Call grading diverges too. Ringba suggests skipping calls under 7 to 10 minutes when average handle time is 15 and computing revenue per call, such as $884 across 10 calls equaling $88.40 [Jvd7AeYwbns @ 00:34:08], while ExclusiveLiveCall says a 40-second call can beat a 5-minute one because AI verdict judges content, not duration. Even the starting point is contested: Matt Wacek says pick emergency niches like water damage and plumbing, Alex Shkarupa of Market Call says “don’t start with vertical, always start with the traffic source” [-VZM1ri4RdE @ 00:22:46], and ExclusiveLiveCall says learn one vertical such as roofing in one market first. [Cu3vdN7Cn84 @ 00:18:45] [RhODbxB4ylU @ 00:43:56] [Practitioner — Jvd7AeYwbns @ 00:42:34]"
+            "How to win on price splits the Ringba and ExclusiveLiveCall camps. Ringba’s negotiation playbook is adversarial by design: never make the first offer, claim a rival pays 10 to 20 percent more (up to a 60 percent probe), verify on Offervault that the rival actually carries the offer, exploit rivalries among roughly 50 networks, and move half the volume on a 24-hour deadline [Jvd7AeYwbns @ 00:16:24]. ExclusiveLiveCall’s publisher pitch says “don’t just compete on the number”: Network A at $200 per call that monetizes only 10 percent of traffic loses to Network B at $150 with broader coverage, because publishers weigh payout, coverage, conversion, stability, caps and payment reliability together [Cu3vdN7Cn84 @ 00:04:19]. Call grading diverges too. Ringba suggests skipping calls under 7 to 10 minutes when average handle time is 15 and computing revenue per call, such as $884 across 10 calls equaling $88.40 [Jvd7AeYwbns @ 00:34:08], while ExclusiveLiveCall says a 40-second call can beat a 5-minute one because AI verdict judges content, not duration. Even the starting point is contested: Matt Wacek says pick emergency niches like water damage and plumbing, Alex Shkarupa of Market Call says “don’t start with vertical, always start with the traffic source” [-VZM1ri4RdE @ 00:22:46], and ExclusiveLiveCall says learn one vertical such as roofing in one market first. [Cu3vdN7Cn84 @ 00:18:45] [RhODbxB4ylU @ 00:43:56] [Ringba — Jvd7AeYwbns @ 00:42:34]"
           ],
           "table": {
             "caption": "Competing playbooks on network building, credit, pricing leverage, and starting points",
@@ -7377,7 +7377,7 @@
           "heading": "Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
             "The most expensive trap the Ringba instructor documents is invisible overflow. Networks keep buyers maxed out, so when an affiliate’s traffic spikes the extra calls are dropped, nobody notifies you, and “networks will not reimburse you for advertising costs if they don’t have the capacity to handle your calls” [20s5iGyl_MY @ 00:36:19]. Globally, 25 percent of calls are abandoned for lack of capacity, with a South Carolina example dropping 80 percent. In the instructor’s routing example, Network A claimed “unlimited” capacity, itself a warning sign, and paid on only 8 of 50 calls, while Network B, with a stated 100-per-day cap, paid on 19 [20s5iGyl_MY @ 00:52:19]. Margin is the second silent drain: networks take 35 to 100 percent on average and the instructor has seen 100 to 400 percent, plus no visibility, favoritism, and no recourse in disputes without your own recordings [20s5iGyl_MY @ 00:24:29]. Duration math hides a further leak, because if it takes 20 seconds to connect to the buyer, a two-minute duration really means two minutes and twenty seconds. Ryan Moran adds a geography trap: one network may pay more yet run an inaccurate zip list, so you pay for leads nobody handles, and only testing reveals the actual truth [NC4s18S7p00 @ 00:04:00]. [Ringba — RhODbxB4ylU @ 00:21:05]",
-            "Undercapitalization kills most launches. The Ringba instructor warns that most affiliates are gone within six months [AMwEMCOuhA0 @ 00:19:02], admits their first TV ad lost 100 percent of its spend, and sets the bar bluntly: spend up to 3x the payout before judging a source, because “if you can’t get to 300 percent of the payout you’re probably not going to succeed” [AMwEMCOuhA0 @ 00:53:15]. Their kill rule is simple: $80 clicks against a $30 payout is a no-go, while $0.50 to $2 clicks against a $10 payout is workable, modeled on 60 to 70 percent click-to-call and half of calls passing 1:30. Alex Shkarupa reports the same failure pattern from the Market Call media desk: too few or weak creatives when “hundreds” may be needed, a $1,000 budget that is too small, timing, and luck. Shkarupa also reports that a Spanish front end feeding English calls failed, and that debt and ACA in Spanish are now oversaturated [-VZM1ri4RdE @ 00:12:09]. ExclusiveLiveCall’s math is the sober reminder: a $200 payout minus $100 in Google Ads leaves $100 before any other expense [gE-RO0bjnYg @ 00:10:32]. Adam at Ringba adds that accounting has to be rebuilt every time the business gets 300 percent bigger. [RhODbxB4ylU @ 00:43:56] [Ringba — RhODbxB4ylU @ 00:01:36] [Practitioner — AMwEMCOuhA0 @ 00:38:44]",
+            "Undercapitalization kills most launches. The Ringba instructor warns that most affiliates are gone within six months [AMwEMCOuhA0 @ 00:19:02], admits their first TV ad lost 100 percent of its spend, and sets the bar bluntly: spend up to 3x the payout before judging a source, because “if you can’t get to 300 percent of the payout you’re probably not going to succeed” [AMwEMCOuhA0 @ 00:53:15]. Their kill rule is simple: $80 clicks against a $30 payout is a no-go, while $0.50 to $2 clicks against a $10 payout is workable, modeled on 60 to 70 percent click-to-call and half of calls passing 1:30. Alex Shkarupa reports the same failure pattern from the Market Call media desk: too few or weak creatives when “hundreds” may be needed, a $1,000 budget that is too small, timing, and luck. Shkarupa also reports that a Spanish front end feeding English calls failed, and that debt and ACA in Spanish are now oversaturated [-VZM1ri4RdE @ 00:12:09]. ExclusiveLiveCall’s math is the sober reminder: a $200 payout minus $100 in Google Ads leaves $100 before any other expense [gE-RO0bjnYg @ 00:10:32]. Adam at Ringba adds that accounting has to be rebuilt every time the business gets 300 percent bigger. [RhODbxB4ylU @ 00:43:56] [Ringba — RhODbxB4ylU @ 00:01:36] [Ringba — AMwEMCOuhA0 @ 00:38:44]",
             "Trust failures end relationships faster than bad math. Palmer McColl warns that one fraudulent inbound call “puts a halt to everything,” which is why EDM vets publisher sourcing, creatives (rejecting “$40,000 free” final-expense ads) and experience before going live [jlh0b0MH-CY @ 00:26:36]. The Ringba instructor warns that paying affiliates too quickly means “you will get fraud” [AMwEMCOuhA0 @ 01:13:11], and buyer QA polices callback fraud, which shows up under 1:30 and is common at small call centers. ExclusiveLiveCall reports the publisher-side mirror image: late payment can turn 20 calls a day into zero, and operators should not “manufacture disputes because you’re having a bad cash flow week” [Cu3vdN7Cn84 @ 00:07:09]. Concentration is the last trap. Adam says a market with only two buyers means your business is hinged on those two, so start where 10 to 20-plus buyers cluster, while ExclusiveLiveCall states flatly that “one buyer is not a network” and layers direct, network and RTB demand into a geographic puzzle [XKj8PVuNBOs @ 00:09:48]. Single-source publishers get the same treatment: separate sources so one bad source out of 10 does not kill the other nine, because 10,000 bad calls means 10,000 problems. [AMwEMCOuhA0 @ 00:53:49]"
           ],
           "table": {
@@ -7752,7 +7752,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "cae1f81c635410bc"
+      "revision": "1b3e6abdaafe00cf"
     },
     {
       "id": "Q12",
@@ -7962,7 +7962,7 @@
           "paragraphs": [
             "The sharpest split is over what a billable call even is. Nate on Yoder runs a 90-second threshold and tells buyers to hang up before 90 seconds or get charged, adding that some buyers need 120 seconds instead [-GEw-hz8tiY @ 00:06:29]. DigitalTriggers attacks that network model head-on: networks pay only on calls past 90 seconds, after treating callers through IVRs where each keypress loses about 20% of callers, and only for in-network zips, and leading a pitch with duration creates an adversarial conversation with local businesses [1agI5uDKUlQ @ 00:01:58]. The DigitalTriggers direct-sale criteria run in strict order: the caller is in market with no cherry-picking, in territory by county as verified by listening, over 30 seconds, and voicemail is billable because home services miss 20 to 30% of calls and some clients miss 10 to 15 per day worth $90 to $400 each [1agI5uDKUlQ @ 00:11:57]. ExclusiveLiveCall lands between the camps, arguing duration is imperfect because a 70-second call can be legitimate while a 4-minute call is not, and routing that judgment to AI Verdict, which scores calls on conversation content instead of the clock [scPdPdSnQWY @ 00:06:04]. Pick the definition in writing before you pick the buyer.",
             "The second fight is rate versus quality, and the practitioners who buy calls refuse to buy on price. Nate argues a $10-per-call vendor that needs 20 calls to produce one sale angers agents, while a $50-per-call vendor converting 1 in 3 or 4 is the better buy; the math is that a $200 CPA at $50 per call means 1 in 4 calls must close [-GEw-hz8tiY @ 00:10:00]. TrackDrive frames the same trap from the seller side: a great rate with strict rules can earn less than a modest rate with fair ones, so the rate alone never tells you whether a deal is profitable [yYZ5s6jFzQs @ 00:03:06]. ExclusiveLiveCall agrees and pushes it further, telling operators never to choose a campaign based only on the payout and to read every payout alongside its billable event, because a $150 qualified-call campaign cannot be compared directly with an $800 acquisition campaign [scPdPdSnQWY @ 00:01:55]. John Ventura is the counterweight, running a pure spread model where affiliates accept $35 and buyers pay $50 or more for a $15 margin, scaling that to $7,500 a day at 500 calls and pitching it as straight profit on every single call [KeC4mKXnzs4 @ 00:02:36]. Spread operators chase volume; quality buyers chase close rate.",
-            "Cash terms and buyer sourcing split the room again. ceohec runs weekly net 7 with some monthly net 3 deals and insists on taking buyer payment upfront, because buyers who don't close aren't incentivized to pay; the only exception is a massive deal backed by invoice insurance [SkS03nygdoY @ 00:01:48]. ExclusiveLiveCall accepts post-paid net 7, 15, or 30 terms but calls them extending credit, starts new buyers on smaller limits, and models prepaid as a $1,000 deposit that auto-recharges at a $200 balance tied to routing [b7P50zcQzTs @ 00:04:31]. On sourcing, John Ventura says finding buyers was the hardest part of the first 3 to 6 months, so beginners should start with a network or aggregator, then listen to call greetings to identify end buyers and pitch them directly [x3UYaJjRdx0 @ 00:05:57]. DigitalTriggers flips the hierarchy and sells to networks only when no direct buyer exists, since a network might pay $12 where a direct sale gets $90, roughly 6 to 15 times more per call; direct buyers get won with a PPC ad-spend test or a 30-day test instead of a duration debate [1agI5uDKUlQ @ 00:13:51]. Network loyalists stay put for reliable pay; direct sellers chase the multiple. [Practitioner — 1agI5uDKUlQ @ 00:06:01]"
+            "Cash terms and buyer sourcing split the room again. ceohec runs weekly net 7 with some monthly net 3 deals and insists on taking buyer payment upfront, because buyers who don't close aren't incentivized to pay; the only exception is a massive deal backed by invoice insurance [SkS03nygdoY @ 00:01:48]. ExclusiveLiveCall accepts post-paid net 7, 15, or 30 terms but calls them extending credit, starts new buyers on smaller limits, and models prepaid as a $1,000 deposit that auto-recharges at a $200 balance tied to routing [b7P50zcQzTs @ 00:04:31]. On sourcing, John Ventura says finding buyers was the hardest part of the first 3 to 6 months, so beginners should start with a network or aggregator, then listen to call greetings to identify end buyers and pitch them directly [x3UYaJjRdx0 @ 00:05:57]. DigitalTriggers flips the hierarchy and sells to networks only when no direct buyer exists, since a network might pay $12 where a direct sale gets $90, roughly 6 to 15 times more per call; direct buyers get won with a PPC ad-spend test or a 30-day test instead of a duration debate [1agI5uDKUlQ @ 00:13:51]. Network loyalists stay put for reliable pay; direct sellers chase the multiple. [DigitalTriggers — 1agI5uDKUlQ @ 00:06:01]"
           ],
           "table": {
             "caption": "Competing playbooks on billability, pricing, cash terms, sourcing, and QA posture",
@@ -8413,11 +8413,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "9f96384a075d743e"
+      "revision": "eb5561023d1bff10"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 72845,
+  "total_word_count": 72851,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol039_inbound_pay_per_call_and_ping_post_arbitrage_corpus.json.",
-  "updated_at": "2026-11-26T23:39:57Z"
+  "updated_at": "2026-11-27T02:24:33Z"
 }

@@ -12,8 +12,8 @@ Restoration operators launching in 2026 converge on a narrow wedge: emergency wa
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Startup Purchasing Power | $50-200K including loans, not cash, plus one referral source | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Restoration Success Strategies \| [Albi — 3PlUwHvZkxE @ 00:00:00] |
-| Emergency Mitigation Gross Margin | 70%+ gross margins | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Restoration Success Strategies \| [Albi — 3PlUwHvZkxE @ 00:03:12] |
+| Startup Purchasing Power | $50-200K including loans, not cash, plus one referral source | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Restoration Success Strategies \| Albi — 3PlUwHvZkxE @ 00:00:00] |
+| Emergency Mitigation Gross Margin | 70%+ gross margins | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Restoration Success Strategies \| Albi — 3PlUwHvZkxE @ 00:03:12] |
 | LSA Cost Per Lead in Top-Cost States | $400-500 per lead in CA/FL/NY/TX; $120, $200 or $60 elsewhere; one client pays $40-60 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Water Damage Restoration Marketing - Vinnie Mac — 2akNGTmJry8 @ 00:32:17] |
 | Markup Required for a 30% Margin | 43% markup, or $3,440 on an $8,000 job | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Roofing Insights — ppn4akh1gPo @ 00:02:55] |
 
@@ -29,7 +29,7 @@ On paper, contract specialists who otherwise fight over details agree on one seq
 
 | Consensus Point | What Practitioners Say | Operator Takeaway | Expert Source |
 | --- | --- | --- | --- |
-| Launch on emergency water mitigation only | Mitigation carries 70%+ gross margins while rebuilds add complexity before scale | Refer reconstruction to a GC for a 10% kickback until $3-5M revenue | Restoration Success Strategies \| [Albi — 3PlUwHvZkxE @ 00:02:56] |
+| Launch on emergency water mitigation only | Mitigation carries 70%+ gross margins while rebuilds add complexity before scale | Refer reconstruction to a GC for a 10% kickback until $3-5M revenue | [Restoration Success Strategies \| Albi — 3PlUwHvZkxE @ 00:02:56] |
 | Restoration company always goes in before the GC | Mitigation and reconstruction are sequential phases, not competing options for the homeowner | Wrong order lets mold grow in 24-48 hours and invites a carrier denial | [PushLeads — wnVxHv3JM28 @ 00:01:01] |
 | Startup capital stays modest when education comes first | Typical launches need $50-100K while bootstrappers start with $10-30K | Spend the first $1-2K on WRT and ASD taken together hands-on | [Restoration Made Simple — aBQA1Wn_LNQ @ 00:01:42] |
 | Google placements drive the majority of inbound restoration calls | About 80% of phone calls come from Google Guaranteed or Google Maps | Prioritize LSA and Maps visibility before chasing secondary lead channels | [Water Damage Restoration Marketing - Vinnie Mac — O0STLVhCL2c @ 00:08:54] |
@@ -49,13 +49,13 @@ Paid-lead setup is equally specific. Vinnie Mac sets the LSA budget above intend
 
 | Line Item | Figure or Setting | How Operators Use It | Expert Source |
 | --- | --- | --- | --- |
-| Sprinter response van with full vehicle wrap | About $60K new, $6,500 wrap, roughly $800 per month financed | Scale the company by adding trucks instead of hiring middle managers | Restoration Success Strategies \| [Albi — 3PlUwHvZkxE @ 00:05:08] |
-| Starter drying equipment package for first trucks | $45K buys 8 dehus, 80 air movers, 1 extractor, 4 scrubbers | Finance at 8-10% to protect the 60-90 day cash cushion | Restoration Success Strategies \| [Albi — 3PlUwHvZkxE @ 00:05:22] |
+| Sprinter response van with full vehicle wrap | About $60K new, $6,500 wrap, roughly $800 per month financed | Scale the company by adding trucks instead of hiring middle managers | [Restoration Success Strategies \| Albi — 3PlUwHvZkxE @ 00:05:08] |
+| Starter drying equipment package for first trucks | $45K buys 8 dehus, 80 air movers, 1 extractor, 4 scrubbers | Finance at 8-10% to protect the 60-90 day cash cushion | [Restoration Success Strategies \| Albi — 3PlUwHvZkxE @ 00:05:22] |
 | On-site closing kit for the homeowner walkthrough | Infrared camera around $500-800, moisture meter and hydro sensor | Run a double visual close; one extra job pays for all three | [Restoration Made Simple — aBQA1Wn_LNQ @ 00:03:20] |
 | LSA cost per lead by state market tier | $400-500 in CA, FL, TX and NY; $120-220 in IL, MO, OK and LA | Set weekly budgets against local lead cost before judging channel performance | [Water Damage Restoration Marketing - Vinnie Mac — O0STLVhCL2c @ 00:35:33] |
 | Starting LSA weekly budget for a new restoration profile | $1,500-$2,000 per week, never starting out at $250 per week | Fund enough volume to compete with franchises bidding in the same market | [Water Damage Restoration Marketing - Vinnie Mac — IDqwheOOgb0 @ 00:36:19] |
 | Real PPC cost per booked water damage job | Four clicks at $34 each for one booked job equals $136 | Cut wrong-intent clicks instead of hunting for a cheaper cost per click | [Restoration Growth Co — zkR_04H9hBQ @ 00:00:26] |
-| Termination clause in the restoration agreement package | Customer owes 20% of the gross job after estimate and negotiation | Blocks homeowners from firing the contractor after the estimating work is done | Shane O'Dazier \| [RestorationProfits — b1-Dcqk4F9g @ 00:10:02] |
+| Termination clause in the restoration agreement package | Customer owes 20% of the gross job after estimate and negotiation | Blocks homeowners from firing the contractor after the estimating work is done | [Shane O'Dazier \| RestorationProfits — b1-Dcqk4F9g @ 00:10:02] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,10 +92,10 @@ Even inside one agency, the Google playbook shifts year to year. Vinnie Mac's 20
 
 | Decision Point | Playbook A (As Taught) | Playbook B (As Taught) | Expert Source |
 | --- | --- | --- | --- |
-| Contract posture on assignment and termination clauses | Keep the AOB clause even where a state voids it and charge 20% of gross if fired after estimate | Phase emergency work into a fixed-price 24 to 48 hour contract and think twice before Florida assignments | Shane O'Dazier \| [RestorationProfits — b1-Dcqk4F9g @ 00:10:02]; [C&R Magazine — t7tJ735gl4s @ 00:10:25] |
+| Contract posture on assignment and termination clauses | Keep the AOB clause even where a state voids it and charge 20% of gross if fired after estimate | Phase emergency work into a fixed-price 24 to 48 hour contract and think twice before Florida assignments | [Shane O'Dazier \| RestorationProfits — b1-Dcqk4F9g @ 00:10:02]; [C&R Magazine — t7tJ735gl4s @ 00:10:25] |
 | Getting paid after the Florida AOB ban took hold | Service authorization with direction to pay, 90-day net terms, plus a letter of protection on insurance proceeds | Assignment plus direction to pay so the contractor's name lands on the check past the mortgage company | [Contractor Talk Podcast — Tg526FvHOmY @ 00:42:17]; [C&R Magazine — t7tJ735gl4s @ 00:07:14] |
-| Whether a new shop should touch reconstruction work at all | Mitigation only at 70%+ gross until $3M to $5M, refer rebuilds to a GC for 10% kickback | Homeowners ask full-service firms whether reconstruction is in-house or subcontracted before hiring them | Restoration Success Strategies \| [Albi — 3PlUwHvZkxE @ 00:03:24]; [PushLeads — wnVxHv3JM28 @ 00:04:54] |
-| Choosing the second referral source after online marketing | Prefer plumbers over insurance agents as the second lead source behind Google channels | Route relationship marketing across agents, plumbers, and property managers with commission-paid relationship managers | Restoration Success Strategies \| [Albi — 3PlUwHvZkxE @ 00:08:55]; Restoration Success Strategies \| [Albi — MDZLPIkMaI8 @ 00:05:44] |
+| Whether a new shop should touch reconstruction work at all | Mitigation only at 70%+ gross until $3M to $5M, refer rebuilds to a GC for 10% kickback | Homeowners ask full-service firms whether reconstruction is in-house or subcontracted before hiring them | [Restoration Success Strategies \| Albi — 3PlUwHvZkxE @ 00:03:24]; [PushLeads — wnVxHv3JM28 @ 00:04:54] |
+| Choosing the second referral source after online marketing | Prefer plumbers over insurance agents as the second lead source behind Google channels | Route relationship marketing across agents, plumbers, and property managers with commission-paid relationship managers | [Restoration Success Strategies \| Albi — 3PlUwHvZkxE @ 00:08:55]; [Restoration Success Strategies \| Albi — MDZLPIkMaI8 @ 00:05:44] |
 | Drawing the LSA service area at launch and after | Go wider than narrow, stretching south Chicago into Indiana for fringe opportunities | Start with a tight home-base area and use cities and zip codes instead of whole counties | [Water Damage Restoration Marketing - Vinnie Mac — IDqwheOOgb0 @ 00:27:59]; [Water Damage Restoration Marketing - Vinnie Mac — O0STLVhCL2c @ 00:21:11] |
 | Treating 'cheap' and job-seeker searches in Google Ads | Keep 'cost' and 'cheap' live and send technician searches to a $5/day careers campaign | Preload cheap, free, job, salary, and DIY as negatives and review them every week | [Restoration Growth Co — zkR_04H9hBQ @ 00:07:41]; [PushLeads — 9FnufX3pXj4 @ 00:04:03] |
 | Reading the LSA migration into Performance Max for Pay-Per-Lead | Google is migrating poorly, one client's bids landed 40% below suggested, fix with API access and AI audit | Export data now, clean the GBP, and ride out up to a 2-week stabilization period | [PushLeads — 9FnufX3pXj4 @ 00:08:04]; [Hook Agency — BCYwigE5kQU @ 00:04:51] |
@@ -134,7 +134,7 @@ Collections is where unsigned paper and slow timelines cost real money. Shane O'
 
 ## Action Checklist
 
-- [ ] Line up $50K to $200K of purchasing power including loans, then put about $45K into 8 dehus, 80 air movers, 1 extractor, and 4 scrubbers at 8 to 10%, keeping a 60 to 90 day cash cushion [Restoration Success Strategies | Albi — 3PlUwHvZkxE @ 00:05:22]. [Albi — 3PlUwHvZkxE @ 00:00:00]
+- [ ] Line up $50K to $200K of purchasing power including loans, then put about $45K into 8 dehus, 80 air movers, 1 extractor, and 4 scrubbers at 8 to 10%, keeping a 60 to 90 day cash cushion [Restoration Success Strategies | Albi — 3PlUwHvZkxE @ 00:05:22]. [Restoration Success Strategies | Albi — 3PlUwHvZkxE @ 00:00:00]
 - [ ] Spend the first $1,000 to $2,000 on education and take WRT and ASD together with hands-on work at a flood house [Restoration Made Simple — aBQA1Wn_LNQ @ 00:02:10].
 - [ ] Clear LSA verification: owner background check, a Certificate of Insurance showing $1M liability, an IICRC firm certification whose name matches Google exactly, and at least 3 reviews [Water Damage Restoration Marketing - Vinnie Mac — O0STLVhCL2c @ 00:11:50].
 - [ ] Put a tracking number with a 'Google Local Service' whisper on the profile and qualify every caller on issue, location, homeowner status, decision-maker, and insurance [Water Damage Restoration Marketing - Vinnie Mac — 2akNGTmJry8 @ 00:28:42].

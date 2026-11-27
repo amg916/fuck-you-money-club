@@ -54,7 +54,7 @@ Apollo gets filtered harder than most users bother. Prospeo's walkthrough notes 
 | Evaboot Chrome extension inside Sales Navigator interface | One-click export with email finding, data cleaning, and match-filter flags | $9 per 100 credits; one credit per lead, one per email found | [JB - Evaboot — rryPKFY2BRI @ 00:08:16] |
 | Apify Google Maps Scraper with contact enrichment | Search term plus location, only the company contact enrichment add-on enabled | About $4 per thousand scraped places, cheaper than Sales Navigator plus ICPS | [Lead Gen PH — i-oQ5e48OF8 @ 00:09:29] |
 | Lead Academy Google My Business scraper via Discord | City-list file for a state run through the Discord export search command | $99 monthly; 887 unique leads pulled across five New Jersey cities | [Georgey Tishin — p1rfyeLoS2s @ 00:06:19] |
-| Apify Apollo lead scraper on rotating free trials | Apollo search URL, Cookie Editor JSON, waits set between 5 and 15 seconds | 48-hour free trial, repeated by creating a new account each time | Kirke Mä[nnik — 2OJzjgoV9mo @ 00:00:33] |
+| Apify Apollo lead scraper on rotating free trials | Apollo search URL, Cookie Editor JSON, waits set between 5 and 15 seconds | 48-hour free trial, repeated by creating a new account each time | [Kirke Männik — 2OJzjgoV9mo @ 00:00:33] |
 | US Business Tracker standalone Windows desktop application | Launch the EXE, enter your own SerpApi key, run US-only searches | Up to 100 leads per search; lifetime license for one PC | [Denyfr Software — N_mWpddWHYs @ 00:01:13] |
 
 **SOP — Standard Operating Procedure**
@@ -92,7 +92,7 @@ The cost debate runs from zero-dollar hacks to paid convenience, and every pract
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Shared contact database versus scraped fresh sources | Apollo search, reveal emails, select all, export, then send inside Apollo itself | Scrape Google Maps or zip-code keyword grids to reach buyers databases miss | Cleverly \| #[1 B2B Lead Generation Agency — VXChXeJuEhI @ 00:00:56]; [Will Butler — FJ2CA-mGueY @ 00:00:16] |
+| Shared contact database versus scraped fresh sources | Apollo search, reveal emails, select all, export, then send inside Apollo itself | Scrape Google Maps or zip-code keyword grids to reach buyers databases miss | [Cleverly \| #1 B2B Lead Generation Agency — VXChXeJuEhI @ 00:00:56]; [Will Butler — FJ2CA-mGueY @ 00:00:16] |
 | Which LinkedIn timing trigger deserves the most trust | Changed jobs in last 90 days, contacted during their first month in role | Less than one year in company, ideally near 11 months, since changed-jobs is hit or miss | [Sell Better — 3Y7sW7ob3hY @ 00:03:09]; [Marcus Chan — HL8AeTPufLU @ 00:04:56] |
 | Platform intent filters versus self-sourced intent signals | Sales Navigator intent feature narrows a thousand leads down to the warmest | Skip Apollo intent; check LinkedIn company pages for roles unfilled over two months | [Sell Better — 3Y7sW7ob3hY @ 00:13:57]; [Prospeo — QnSW0B2oztg @ 00:04:10] |
 | Free Google Maps extraction versus paid automated scrapers | Instant Data Scraper pulls names, ratings and websites in under three seconds for free | Lead Academy scraper at $99 monthly returned 816 companies while free crawling took hours | [Mac Creator Workflow — kRxM5oUoNno @ 00:00:58]; [Georgey Tishin — p1rfyeLoS2s @ 00:03:50] |
@@ -117,7 +117,7 @@ Tooling fragility is the third trap. Kirke Männik opens by noting Apollo change
 | Sales Navigator results landing outside the search criteria | Maybe at least 20% mismatch, including an intern returned for head of sales | Use match-filter and no-match-reason columns to drop off-target leads before outreach | [JB - Evaboot — rryPKFY2BRI @ 00:05:44] |
 | Broad state-level Google Maps queries hiding most businesses | Searching HVAC across all of New Jersey surfaces far fewer listings | Query city by city; the gap is roughly 500 versus 5,000 results | [Georgey Tishin — p1rfyeLoS2s @ 00:00:53] |
 | Aggressive scraping triggering temporary platform request blocks | Platforms temporarily block requests when too much data is pulled too fast | Start with smaller runs, set wait durations, then scale up gradually afterward | [Alex Vacca — Ouq5ayjDmmI @ 00:11:55]; [Luke Weiler — zR0U-wv3Bh8 @ 00:03:26] |
-| Scraper dependency on a vendor API that can change | Apollo changed its API and put external scrapers out of business overnight | Use a cookie-based Apify scraper that does not require an API at all | Kirke Mä[nnik — 2OJzjgoV9mo @ 00:00:00] |
+| Scraper dependency on a vendor API that can change | Apollo changed its API and put external scrapers out of business overnight | Use a cookie-based Apify scraper that does not require an API at all | [Kirke Männik — 2OJzjgoV9mo @ 00:00:00] |
 | Target buyers who simply do not live on LinkedIn | Hotel managers and purchasing staff often lack LinkedIn profiles entirely | Scrape every US zip code by keyword, then exclude known hotels in Disco Like | [Smartlead — BRZJjgou7ic @ 00:01:39] |
 
 > **OPERATOR GATE — Four checks before a list touches a sending inbox**

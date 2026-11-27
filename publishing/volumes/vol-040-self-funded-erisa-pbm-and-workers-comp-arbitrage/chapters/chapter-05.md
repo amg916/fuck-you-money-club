@@ -133,12 +133,12 @@ The third trap lives in PBM-owned pharmacies. RxPreferred's repackaging game lur
 
 ## Action Checklist
 
-- [ ] Learn the seven-player money flow cold, plan sponsor, health plan, PBM, manufacturer, wholesaler, pharmacy and patient, until you can redraw it on a napkin (AHealthcareZ - Healthcare Finance Explained, vT0NNXYjQ_Y @ 00:00:50). [AHealthcareZ - Healthcare Finance Explained — vT0NNXYjQ_Y @ 00:03:31]
-- [ ] If self-funded, carve the PBM out of the medical carrier and bid small independents or a competing insurer's PBM (AHealthcareZ - Healthcare Finance Explained, -xH2R8NZ4pU @ 00:12:22). [Vault of Profit — 351RCg-LQ6I @ 00:10:55]
-- [ ] Partner with a transparent PBM that passes 100 percent of manufacturer rebates and discounts to the plan sponsor, and run fee-discovery tools to surface hidden PBM fees (Benefits On The Fly, 0ga6iJF0H1I @ 00:01:57). [Benefits On The Fly — 0ga6iJF0H1I @ 00:01:57]
-- [ ] Push for a flat, non-percentage fee per claim so PBM compensation is delinked from drug price, rebate retention and spread (American Health Law Association, bO0c-bD-CEA @ 00:16:42). [American Health Law Association — bO0c-bD-CEA @ 00:16:42]
-- [ ] Audit the formulary for low-efficacy, heavily advertised drugs and steer to evidence-proven medications that cost a fraction as much (Benefits On The Fly, 0ga6iJF0H1I @ 00:02:12). [Benefits On The Fly — 0ga6iJF0H1I @ 00:01:57]
-- [ ] Check generic cash prices against the copay, since a $1.80 cash cream beat a $10 copay, and use first-line generics like methotrexate before jumping to specialty drugs (AHealthcareZ - Healthcare Finance Explained, -xH2R8NZ4pU @ 00:04:25). [CancerCare — f8oI5KtxoXM @ 00:03:45]
+- [ ] Learn the seven-player money flow cold, plan sponsor, health plan, PBM, manufacturer, wholesaler, pharmacy and patient, until you can redraw it on a napkin [AHealthcareZ - Healthcare Finance Explained — vT0NNXYjQ_Y @ 00:00:50].
+- [ ] If self-funded, carve the PBM out of the medical carrier and bid small independents or a competing insurer's PBM [AHealthcareZ - Healthcare Finance Explained — -xH2R8NZ4pU @ 00:12:22].
+- [ ] Partner with a transparent PBM that passes 100 percent of manufacturer rebates and discounts to the plan sponsor, and run fee-discovery tools to surface hidden PBM fees [Benefits On The Fly — 0ga6iJF0H1I @ 00:01:57].
+- [ ] Push for a flat, non-percentage fee per claim so PBM compensation is delinked from drug price, rebate retention and spread [American Health Law Association — bO0c-bD-CEA @ 00:16:42].
+- [ ] Audit the formulary for low-efficacy, heavily advertised drugs and steer to evidence-proven medications that cost a fraction as much [Benefits On The Fly — 0ga6iJF0H1I @ 00:02:12].
+- [ ] Check generic cash prices against the copay, since a $1.80 cash cream beat a $10 copay, and use first-line generics like methotrexate before jumping to specialty drugs [AHealthcareZ - Healthcare Finance Explained — -xH2R8NZ4pU @ 00:04:25].
 
 ## Statutory & Primary Authorities
 

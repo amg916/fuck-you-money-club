@@ -61,7 +61,7 @@
   "title": "NO SURPRISES ACT (IDR) MEDICAL ARBITRATION & OUT-OF-NETWORK RECOVERY",
   "subtitle": "Screen eligibility before filing, hard-calendar the 30-business-day negotiation and 4-business-day IDR windows, price every final offer against the QPA and the fee load, collect the award before booking it, and reconcile every remittance to the deposit",
   "chapter_count": 12,
-  "total_word_count": 74606,
+  "total_word_count": 74586,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:58Z",
+  "updated_at": "2026-11-27T02:24:34Z",
   "provenance_verification": {
     "volume_id": "vol-045-no-surprises-act-idr-and-medical-arbitration",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "3b3919c9c98db65c921f2043e3b9c4b1cf025b42a8138d12396e7af169675558",
-    "content_sha256": "c5a8e565a64a286a2971d16691112716e0131afe6aefe9c54a2accb3802e4f4d",
+    "content_sha256": "8c00e95706fc09fa650eee1f35a8fa3004fc4ea1ee0f8060c6b3dceaf10dbb68",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "62b9f8e1b3e03605b6d327cb2c637cf68f6d1e1460829ce0328ff6277639739f",
+    "claim_ledger_sha256": "4776f970926b194f3093e8a7d3e1dd59fc643f37a9f12b8108b2a2221add8ba0",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,13 @@
             "video_id": "LNSPlo2_U3c",
             "cited_sec": 133,
             "ceil_bound": 204,
-            "lexical_overlap": 4
+            "lexical_overlap": 4,
+            "supported_tokens": [
+              "000",
+              "plan",
+              "qpa",
+              "roughly"
+            ]
           }
         ]
       },
@@ -132,7 +138,17 @@
             "video_id": "T6j0qhLPruk",
             "cited_sec": 186,
             "ceil_bound": 342,
-            "lexical_overlap": 14
+            "lexical_overlap": 14,
+            "supported_tokens": [
+              "correct",
+              "good",
+              "median",
+              "network",
+              "not",
+              "out",
+              "presum",
+              "presume"
+            ]
           }
         ]
       },
@@ -146,7 +162,14 @@
             "video_id": "j1DGgPw1__E",
             "cited_sec": 2010,
             "ceil_bound": 3500,
-            "lexical_overlap": 5
+            "lexical_overlap": 5,
+            "supported_tokens": [
+              "high",
+              "idr",
+              "risk",
+              "strategy",
+              "very"
+            ]
           }
         ]
       },
@@ -160,7 +183,17 @@
             "video_id": "j1DGgPw1__E",
             "cited_sec": 1597,
             "ceil_bound": 3500,
-            "lexical_overlap": 8
+            "lexical_overlap": 8,
+            "supported_tokens": [
+              "day",
+              "deadline",
+              "idr",
+              "invalidate",
+              "miss",
+              "tracker",
+              "trackere",
+              "trackers"
+            ]
           }
         ]
       },
@@ -174,7 +207,17 @@
             "video_id": "YJ1Bgt_KIyw",
             "cited_sec": 444,
             "ceil_bound": 1249,
-            "lexical_overlap": 24
+            "lexical_overlap": 24,
+            "supported_tokens": [
+              "after",
+              "arbiter",
+              "best",
+              "consider",
+              "considere",
+              "considering",
+              "information",
+              "must"
+            ]
           }
         ]
       }

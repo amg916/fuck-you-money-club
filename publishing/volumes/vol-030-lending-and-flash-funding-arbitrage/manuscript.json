@@ -3151,7 +3151,7 @@
           "value": "10% of price: $200,000 on a $2,000,000 home",
           "confidence": "attributed_practitioner_claim",
           "context": "Local custom at contract signing, which can come within 5 days of an accepted offer, wired to the buyer's attorney",
-          "source": "Charles Nedder | [Greenwich CT Real Estate — xyiyeiBkCqQ @ 00:01:49]"
+          "source": "[Charles Nedder | Greenwich CT Real Estate — xyiyeiBkCqQ @ 00:01:49]"
         },
         {
           "label": "Lender Fund-Seasoning Window",
@@ -3215,13 +3215,13 @@
                 "Missed deadlines turn protected money into exposed money",
                 "Missing a date or waiving a contingency without understanding the risk leaves the deposit exposed",
                 "Treat each contract date as a hard line rather than a soft target",
-                "Charles Nedder | [Greenwich CT Real Estate — xyiyeiBkCqQ @ 00:03:38]"
+                "[Charles Nedder | Greenwich CT Real Estate — xyiyeiBkCqQ @ 00:03:38]"
               ],
               [
                 "Escrow will not release on one side's request",
                 "The holder cannot release the funds unless both parties agree on where they go",
                 "Expect a negotiation, not an automatic refund, once the windows close",
-                "Robert Greenblatt | [South Jersey Real Estate — CCWuS-x3COc @ 00:01:39]"
+                "[Robert Greenblatt | South Jersey Real Estate — CCWuS-x3COc @ 00:01:39]"
               ],
               [
                 "Deposit size signals how committed the buyer is",
@@ -3258,7 +3258,7 @@
                 "Greenwich deposit held by attorneys",
                 "10% at signing, or $200,000 on a $2 million home",
                 "Wire to the buyer's attorney, who forwards it with the signed contract to the seller's attorney's escrow",
-                "Charles Nedder | [Greenwich CT Real Estate — xyiyeiBkCqQ @ 00:01:49]"
+                "[Charles Nedder | Greenwich CT Real Estate — xyiyeiBkCqQ @ 00:01:49]"
               ],
               [
                 "Funding deadline after acceptance",
@@ -3276,7 +3276,7 @@
                 "Wholesaler inspection window",
                 "14-day inspection period on a $100 example deposit",
                 "Cancel by text or email notice before day 14; escrow releases with no further instructions",
-                "One Percent | [Wholesaling Real Estate — YO8RBYT_lQ0 @ 00:01:49]"
+                "[One Percent | Wholesaling Real Estate — YO8RBYT_lQ0 @ 00:01:49]"
               ],
               [
                 "Fund seasoning for lender sourcing",
@@ -3350,7 +3350,7 @@
                 "How big the deposit should be",
                 "Flat 3% script: $19,500 on a $650,000 offer and $30,000 on a $1,000,000 offer",
                 "Idaho reference point near 1%, about $5,000 on a half-million home; Greenwich custom is 10% at signing",
-                "[Brandy Battres — mgqTnWybcW8 @ 00:00:29]; [The Treasure Valley Home Show — 5lKK7iczAKk @ 00:20:39]; Charles Nedder | [Greenwich CT Real Estate — xyiyeiBkCqQ @ 00:01:49]"
+                "[Brandy Battres — mgqTnWybcW8 @ 00:00:29]; [The Treasure Valley Home Show — 5lKK7iczAKk @ 00:20:39]; [Charles Nedder | Greenwich CT Real Estate — xyiyeiBkCqQ @ 00:01:49]"
               ],
               [
                 "What actually drives the percentage",
@@ -3362,13 +3362,13 @@
                 "Who physically holds the money",
                 "Title company or closing attorney holds it in an escrow account under the property address",
                 "Seller's attorney escrow account in Greenwich; brokerage trust account or title company in Idaho",
-                "Katie Anderson | [PENSACOLA AREA REALTOR — NMjK2yG_6ys @ 00:00:31]; Charles Nedder | [Greenwich CT Real Estate — xyiyeiBkCqQ @ 00:01:03]; [The Treasure Valley Home Show — 5lKK7iczAKk @ 00:08:43]"
+                "[Katie Anderson | PENSACOLA AREA REALTOR — NMjK2yG_6ys @ 00:00:31]; [Charles Nedder | Greenwich CT Real Estate — xyiyeiBkCqQ @ 00:01:03]; [The Treasure Valley Home Show — 5lKK7iczAKk @ 00:08:43]"
               ],
               [
                 "What triggers release on cancellation",
                 "Escrow holder cannot release without both parties agreeing, so walking away becomes a negotiation",
                 "Wholesale contract section five releases the deposit on inspection-period cancellation with no further written instructions",
-                "Robert Greenblatt | [South Jersey Real Estate — CCWuS-x3COc @ 00:01:39]; One Percent | [Wholesaling Real Estate — YO8RBYT_lQ0 @ 00:02:47]"
+                "[Robert Greenblatt | South Jersey Real Estate — CCWuS-x3COc @ 00:01:39]; [One Percent | Wholesaling Real Estate — YO8RBYT_lQ0 @ 00:02:47]"
               ],
               [
                 "How many exits the contract offers",
@@ -3386,7 +3386,7 @@
                 "Whether a wholesaler posts a deposit at all",
                 "Wholesaler fronts the deposit, such as $100, until an end buyer steps in and refunds it with the assignment fee",
                 "Script to skip the deposit: tell the seller deposits delay the process and limit the cash offer",
-                "One Percent | [Wholesaling Real Estate — YO8RBYT_lQ0 @ 00:00:51]; One Percent | [Wholesaling Real Estate — YO8RBYT_lQ0 @ 00:03:19]"
+                "[One Percent | Wholesaling Real Estate — YO8RBYT_lQ0 @ 00:00:51]; [One Percent | Wholesaling Real Estate — YO8RBYT_lQ0 @ 00:03:19]"
               ]
             ]
           }
@@ -3802,7 +3802,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "3a8e99d9da214253"
+      "revision": "494a6082853e9d9c"
     },
     {
       "id": "Q6",
@@ -3816,7 +3816,7 @@
       "subtitle": "Free and lender-issued proof of funds letters for cash offers, transactional-funding POF, property tax and HOA prorations that change closing math, unpaid property taxes, and how buyers and title companies fend off wire fraud",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Wholesalers and closers converge on one rule: the money has to look real before contract and move clean at settlement. Brent Daniels pulls free proof-of-funds letters from local hard money lenders, doubleclose.com and besttransactionalfunding.com; Jerry Norton says about 90% of agents accept a soft letter and the rest get a five-to-seven-day contingency; Steph Davis used a father's line-of-credit statement and Tailwind letters at $1.99 each or $9.99 a month. Transactional lenders fund 100% of A-to-B legs, often within hours. At closing, Matthew Halliday and Julee Felsman break prorations into daily math, 14-month escrow cushions and 115% hold-and-pay collections. Title and escrow operators warn wires are gone once sent, citing $160,000 and $250,000 losses. The split: Norton fires agents who reject soft letters, while Davis downgrades to a financed offer. [Flipping Mastery TV — 9NXVYf_SZCA @ 00:03:34] [Sunny Fedorenko — j0SpK9C7lHs @ 00:02:21] [faIlHE0Vtco @ 00:08:14] [Think Escrow! — f-7Rw_JAZOA @ 00:08:49] [Guaranteed Rate — faIlHE0Vtco @ 00:11:22]",
+      "executive_summary": "Wholesalers and closers converge on one rule: the money has to look real before contract and move clean at settlement. Brent Daniels pulls free proof-of-funds letters from local hard money lenders, doubleclose.com and besttransactionalfunding.com; Jerry Norton says about 90% of agents accept a soft letter and the rest get a five-to-seven-day contingency; Steph Davis used a father's line-of-credit statement and Tailwind letters at $1.99 each or $9.99 a month. Transactional lenders fund 100% of A-to-B legs, often within hours. At closing, Matthew Halliday and Julee Felsman break prorations into daily math, 14-month escrow cushions and 115% hold-and-pay collections. Title and escrow operators warn wires are gone once sent, citing $160,000 and $250,000 losses. The split: Norton fires agents who reject soft letters, while Davis downgrades to a financed offer. [Flipping Mastery TV — 9NXVYf_SZCA @ 00:03:34] [Sunny Fedorenko — j0SpK9C7lHs @ 00:02:21] [faIlHE0Vtco @ 00:08:14] [Think Escrow! — f-7Rw_JAZOA @ 00:08:49] [Julee Felsman | Workshop Team | Guaranteed Rate — faIlHE0Vtco @ 00:11:22]",
       "key_metrics": [
         {
           "label": "Soft Proof of Funds Acceptance Rate Among Agents",
@@ -3840,7 +3840,7 @@
           "value": "About 115% of the previous year's tax bill collected by title, overage refunded",
           "confidence": "attributed_practitioner_claim",
           "context": "Applies to September and early October closings when the county lien has no amount and payment is refused",
-          "source": "Julee Felsman | Workshop Team | [Guaranteed Rate — faIlHE0Vtco @ 00:11:22]"
+          "source": "[Julee Felsman | Workshop Team | Guaranteed Rate — faIlHE0Vtco @ 00:11:22]"
         },
         {
           "label": "Escrow Wire Fraud Down Payment Losses",
@@ -3918,7 +3918,7 @@
           "paragraphs": [
             "The letter-generation stack is cheap and fast. Brent Daniels runs three free routes: a local hard money lender's website where the investor types the property address and gets approved online for what the lender will advance on that asset, the proof of funds request form at doubleclose.com that emails the letter back, and besttransactionalfunding.com as the third option [AcL3tusr27o @ 00:07:15]. Steph Davis recommends Tailwind Funding, owned by a friend, at $1.99 per letter or $9.99 a month for unlimited letters; the investor enters the name exactly as it appears on the purchase contract, the property address and the purchase price, and the letter is emailed immediately, with no obligation to actually borrow from that lender [FOfp5iWKVkc @ 00:04:20]. Foreclosure University issues free letters through a funding request form but will not produce one without the buyer's individual or company name, the seller's name, the property address, the amount needed and contact information, and it demands every address even on bulk REO portfolios [rNJDrR6nTIk @ 00:00:16]. Jerry Norton's flipster software gives Pro and Prime members unlimited custom letters carrying the buyer's name, address and offer amount, generated by filling a couple of blanks and stored in a dashboard that emails them directly [R83ectOeUdU @ 00:11:20].",
             "When an agent rejects the letter, the operators run scripted fallbacks. Flipping Mastery TV says roughly 90 percent of agents accept a soft letter as a box to check and about 10 percent want something hard; to that minority the operator offers a five-to-seven-day contingency, explaining that the investors who fund the deal will not look at it without an executed contract, so the agent can terminate if hard proof never arrives [9NXVYf_SZCA @ 00:04:07]. Jerry Norton's verbal script is to say the deal is being bought with hard money, hand over the soft letter, and promise a hard commitment letter once the property is under contract and approved; if the agent still balks, Norton's verdict is that the agent does not trust the buyer and the buyer needs a new agent [R83ectOeUdU @ 00:07:11]. Steph Davis used their father's line-of-credit statement for bank-owned offers and says it worked 99 percent of the time, with one or two agents questioning the name mismatch until told it was a money partner; Davis suggests paying a trusted friend or relative a couple hundred dollars or cutting them in on the deal [FOfp5iWKVkc @ 00:02:35]. If a bank still refuses a transactional letter, Davis rewrites the bid with a financing contingency and accepts a weaker offer [FUjDeT5p55I @ 00:02:13].",
-            "Closing-table math follows the same calendar logic every time. Matthew Halliday's worked example on Escrow Escapes: annual taxes estimated at $3,600 run roughly $10 a day, so a seller who owned the home 180 days of the tax period owes about $1,800, depending on what was already paid [kfe6mMfaivM @ 00:02:49]. Julee Felsman maps Oregon's version: the tax year runs July 1 to June 30, bills are due November 15, a closing from July 2 through November 14 earns the buyer a seller credit, a closing after November 15 means the buyer owes the seller, and lenders target 14 months of the prior year's taxes in escrow before the October bill [faIlHE0Vtco @ 00:08:14]. Felsman's shortcut is that prorations plus the escrow deposit total 11 to 12 months of taxes for most of the year, rising to 13 to 15 months during the September-to-early-October hold-and-pay window, when title collects about 115 percent of last year's bill, charges a $60 to $100 service fee and refunds the overage [faIlHE0Vtco @ 00:16:43]. House Math shows the stakes of skipping the bill on a paid-off property: penalties and interest can run more than 10 percent a year, and a county tax lien usually jumps ahead of even a mortgage [IDV1BO2CYmg @ 00:01:25]. [Guaranteed Rate — faIlHE0Vtco @ 00:11:22]"
+            "Closing-table math follows the same calendar logic every time. Matthew Halliday's worked example on Escrow Escapes: annual taxes estimated at $3,600 run roughly $10 a day, so a seller who owned the home 180 days of the tax period owes about $1,800, depending on what was already paid [kfe6mMfaivM @ 00:02:49]. Julee Felsman maps Oregon's version: the tax year runs July 1 to June 30, bills are due November 15, a closing from July 2 through November 14 earns the buyer a seller credit, a closing after November 15 means the buyer owes the seller, and lenders target 14 months of the prior year's taxes in escrow before the October bill [faIlHE0Vtco @ 00:08:14]. Felsman's shortcut is that prorations plus the escrow deposit total 11 to 12 months of taxes for most of the year, rising to 13 to 15 months during the September-to-early-October hold-and-pay window, when title collects about 115 percent of last year's bill, charges a $60 to $100 service fee and refunds the overage [faIlHE0Vtco @ 00:16:43]. House Math shows the stakes of skipping the bill on a paid-off property: penalties and interest can run more than 10 percent a year, and a county tax lien usually jumps ahead of even a mortgage [IDV1BO2CYmg @ 00:01:25]. [Julee Felsman | Workshop Team | Guaranteed Rate — faIlHE0Vtco @ 00:11:22]"
           ],
           "table": {
             "caption": "Street Tools, Prices and Closing Numbers Operators Actually Use [faIlHE0Vtco @ 00:16:43]",
@@ -3963,7 +3963,7 @@
                 "Oregon hold-and-pay tax collection window",
                 "About 115 percent of prior year's bill plus $60 to $100 fee",
                 "Budget 13 to 15 months of taxes for September closings, then collect refund",
-                "Julee Felsman | Workshop Team | [Guaranteed Rate — faIlHE0Vtco @ 00:11:22]"
+                "[Julee Felsman | Workshop Team | Guaranteed Rate — faIlHE0Vtco @ 00:11:22]"
               ],
               [
                 "Chicago Title cashier's check threshold for closing funds",
@@ -4061,7 +4061,7 @@
                 "Delivering large closing funds to title or escrow",
                 "Cashier's check accepted under $100,000 and verified by phone, wire required above",
                 "Cashier's check accepted only when delivered at least five days in advance",
-                "[Kelsie Toole — -9IO2PFhhdE @ 00:06:13]; Think Escrow! ([f-7Rw_JAZOA @ 00:06:57])"
+                "[Kelsie Toole — -9IO2PFhhdE @ 00:06:13]; [Think Escrow! — f-7Rw_JAZOA @ 00:06:57]"
               ],
               [
                 "Who handles and verifies the wiring instructions",
@@ -4104,13 +4104,13 @@
                 "Fake escrow email during a multiple-offer bidding war",
                 "Buyer wired the good-faith deposit and funds left the state within half an hour",
                 "Speed of diversion means verification must happen before the wire, not after",
-                "Think Escrow! ([f-7Rw_JAZOA @ 00:10:18])"
+                "[Think Escrow! — f-7Rw_JAZOA @ 00:10:18]"
               ],
               [
                 "Escrow company skipped daily trust account reconciliation",
                 "Fraudsters generated outgoing wires in $10,000 and $20,000 increments over several days",
                 "About $250,000 lost that daily review of the bank account would have caught faster",
-                "Think Escrow! ([f-7Rw_JAZOA @ 00:07:41])"
+                "[Think Escrow! — f-7Rw_JAZOA @ 00:07:41]"
               ],
               [
                 "Down payment wired off a hijacked email thread",
@@ -4435,7 +4435,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "115de131ef35317b"
+      "revision": "b5dd726cbea2cdfe"
     },
     {
       "id": "Q7",
@@ -4449,7 +4449,7 @@
       "subtitle": "Gator lending vs. transactional lending, EMD funding and lender criteria, contracts for earnest money deposits, the seven Gator strategies, live-call deals and 200% returns, practitioner case studies, starting with little money, and critical reviews of the course and upsell concerns",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Gator lending, as Pace Morby teaches it, means funding the small, fast checks big lenders ignore, wholesaler earnest money deposits first, and charging a flat chunk instead of interest. The consensus economics: $1,000 to $3,000 out, $1,500 to $3,000 back, with headline deals such as $1,500 returning $5,000 and $5,000 returning $3,000 in ten days. Safety rests on getting onto the HUD, a contract clause routing the deposit back to the lender, signed seller releases and title confirmation by email and phone. Abdiel Garcia Rodriguez publishes hard terms: 5% or $350 upfront, EMD loans up to 60 days, transactional money at 2% plus 0.2% per day. Crushing REI counters that EMD is overrated and posted about 10% of the time in Michigan, while Tom McKay's guest spent close to $10,000 across the stack and saw EMD offers draw no engagement. [Pace Morby — A3l3Dg0cJLk @ 00:03:40] [Pace Morby — 7yVZPbb03bc @ 00:12:40] [min0RpX32uc @ 00:02:38] [Abdiel Garcia Rodriguez — min0RpX32uc @ 00:07:09]",
+      "executive_summary": "Gator lending, as Pace Morby teaches it, means funding the small, fast checks big lenders ignore, wholesaler earnest money deposits first, and charging a flat chunk instead of interest. The consensus economics: $1,000 to $3,000 out, $1,500 to $3,000 back, with headline deals such as $1,500 returning $5,000 and $5,000 returning $3,000 in ten days. Safety rests on getting onto the HUD, a contract clause routing the deposit back to the lender, signed seller releases and title confirmation by email and phone. Abdiel Garcia Rodriguez publishes hard terms: 5% or $350 upfront, EMD loans up to 60 days, transactional money at 2% plus 0.2% per day. Crushing REI counters that EMD is overrated and posted about 10% of the time in Michigan, while Tom McKay's guest spent close to $10,000 across the stack and saw EMD offers draw no engagement. [Pace Morby — A3l3Dg0cJLk @ 00:03:40] [Pace Morby — 7yVZPbb03bc @ 00:12:40] [min0RpX32uc @ 00:02:59] [Abdiel Garcia Rodriguez — min0RpX32uc @ 00:07:09]",
       "key_metrics": [
         {
           "label": "EMD Chunk Return on a Small Advance",
@@ -4710,7 +4710,7 @@
           "paragraphs": [
             "The most repeated failure point is getting the deposit back out of escrow. Pace Morby warns that when an agent submits commission instructions, the Gator has to make sure title knows the EMD is lent and expects a return, and on the Texas deal Stewart Title's escrow officer said policy requires signed authorization even if it is within the contract [qbBAO0ozP-0 @ 00:14:14]. The pivot was having the seller pre-sign Stewart's EMD release form, held with a sticky note, because Texas and Utah are mutual release states and the Section seven clause only works 90% of the time [qbBAO0ozP-0 @ 00:19:17]. On a $250,000 deposit, the attorney required notice to the seller before cancellation, so the team sent UPS overnight letters and posted timestamped notices on the door to recover the money, and the lesson Pace drew is that cancellation processes differ by title company [T5jtdYhM6tQ @ 00:09:18]. Abdiel Garcia Rodriguez builds the guardrail into intake: funding only inside the inspection period with at least 48 hours remaining, plus a written understanding from title or escrow, and a signed mutual release in the file [min0RpX32uc @ 00:05:30]. Skip any one of those steps and the money can end up paid to the assignor instead of the lender.",
             "Borrower risk scales with the tier. Crushing REI calls EMD lending an unsecured loan aimed mostly at broke newbies, since large wholesalers likely keep $1,000 on hand, and reports that a buyer on one of their own assigned deals borrowed EMD and the deal still fell through because the buyer had no funding [jDAbeOWsBX4 @ 00:09:06]. Pace Morby labels second-lien renovation money, Gator 3.0, the most dangerous tier, using the example of a contractor named Juan taking a $60,000 deposit [aIHVhFGaNAw @ 00:24:36]. Roger and Diane Oquist lived it: an Oklahoma loan split three ways ended with about $1,000 lost after a non-judicial foreclosure that cost roughly $6,000 and took a couple of months, because with a deed-in-lieu all the liens follow the property while foreclosure clears them [S9WonQBbHG8 @ 00:32:39]. Their fix afterward was a maximum of one or two deals per borrower, lower ARVs, and weekly reports plus a timeline instead of monthly payments, after admitting they were not getting weekly or bi-weekly progress reports at the time [S9WonQBbHG8 @ 00:40:17]. A second $25,000 deal with the same borrower was recovered, but another borrower ran and turned out to be carrying a separate lien.",
-            "The economics checks cut both ways. Pace Morby's case for the chunk model is that 10% on $5,000 is only $500 a year, against $10,000 earned on a $5,000 probate deal, but building to that level takes about a year [7yVZPbb03bc @ 00:13:41]. Late fees are a real line item: Pace had $65,000 in first position for 11 days returning $30,000 with a $500-per-day late fee that had accrued about $7,000, and a Mississippi loan of $60,000 ran 35 days late at $150 a day for $5,250 in late fees and $15,300 total [S9WonQBbHG8 @ 00:44:44]. Fraud is the other check: on deals over $1 million, Pace says to physically visit the office or send a FaceTime proxy, with the California and Utah Attorneys General slated to present on fraud including fake title companies, and to charge $200 to $1,000 upfront because that fee also filters out bad deals [T5jtdYhM6tQ @ 00:10:08]. Tom McKay's audit is that roughly 90% of the success stories show no completed deals, and Mike says 'can fund EMD' posts draw no engagement [cvQX0jcvIFc @ 00:12:20]. Run the numbers against deal flow, too: the rule of thumb on the Oquist call is underwrite 10, you get one. [S9WonQBbHG8 @ 00:40:17] [Pace Morby — A3l3Dg0cJLk @ 00:03:40] [Pace Morby — S9WonQBbHG8 @ 00:38:22]"
+            "The economics checks cut both ways. Pace Morby's case for the chunk model is that 10% on $5,000 is only $500 a year, against $10,000 earned on a $5,000 probate deal, but building to that level takes about a year [7yVZPbb03bc @ 00:13:41]. Late fees are a real line item: Pace had $65,000 in first position for 11 days returning $30,000 with a $500-per-day late fee that had accrued about $7,000, and a Mississippi loan of $60,000 ran 35 days late at $150 a day for $5,250 in late fees and $15,300 total [S9WonQBbHG8 @ 00:44:44]. Fraud is the other check: on deals over $1 million, Pace says to physically visit the office or send a FaceTime proxy, with the California and Utah Attorneys General slated to present on fraud including fake title companies, and to charge $200 to $1,000 upfront because that fee also filters out bad deals [T5jtdYhM6tQ @ 00:10:08]. Tom McKay's audit is that roughly 90% of the success stories show no completed deals, and Mike says 'can fund EMD' posts draw no engagement [cvQX0jcvIFc @ 00:12:20]. Run the numbers against deal flow, too: the rule of thumb on the Oquist call is underwrite 10, you get one. [S9WonQBbHG8 @ 00:40:17] [Pace Morby — S9WonQBbHG8 @ 00:38:22] [Pace Morby — A3l3Dg0cJLk @ 00:03:40]"
           ],
           "table": {
             "caption": "Firsthand traps, what broke, and the fix practitioners adopted",
@@ -4781,12 +4781,12 @@
       "pull_quote": "\"People are paying 25 grand to find your 25 grand.\" — Pace Morby (OBl7C-hFLY4 @ 00:04:58).",
       "diagram_id": "diag-01-double-close-sequence",
       "action_checklist": [
-        "Build a Prime Corporate Services line of credit to fund EMD loans without your own cash; a student with poor credit got a $2,000 line in two weeks (Pace Morby, 7yVZPbb03bc @ 00:18:27). [Pace Morby — T5jtdYhM6tQ @ 00:05:26]",
-        "Call investor-friendly title and escrow officers off a list; roughly every 10th said they could have used you last week (Pace Morby, z2rCv8gn1cE @ 00:24:54). [Pace Morby — z2rCv8gn1cE @ 00:24:54]",
-        "Pitch wholesalers in Facebook groups with three offers: underwriting deals, reviving dead leads, and transactional lending (Pace Morby, -9RSC5hpr9o @ 00:08:42). [Pace Morby — 7yVZPbb03bc @ 00:12:40]",
-        "Paper every EMD loan with a JV agreement, EMD loan agreement, assignment of EMD, and signed mutual release (Abdiel Garcia Rodriguez, min0RpX32uc @ 00:02:59). [Abdiel Garcia Rodriguez — min0RpX32uc @ 00:03:23]",
-        "Make funding conditional on being on the HUD so your fee is paid at closing (Pace Morby, 7yVZPbb03bc @ 00:12:40). [Abdiel Garcia Rodriguez — min0RpX32uc @ 00:03:23]",
-        "Ask every borrower how many deals they have completed; 25 completed deals is a signal (Pace Morby, OBl7C-hFLY4 @ 00:06:41). [Pace Morby — 7yVZPbb03bc @ 00:12:40]"
+        "Build a Prime Corporate Services line of credit to fund EMD loans without your own cash; a student with poor credit got a $2,000 line in two weeks [Pace Morby — 7yVZPbb03bc @ 00:18:27].",
+        "Call investor-friendly title and escrow officers off a list; roughly every 10th said they could have used you last week [Pace Morby — z2rCv8gn1cE @ 00:24:54].",
+        "Pitch wholesalers in Facebook groups with three offers: underwriting deals, reviving dead leads, and transactional lending [Pace Morby — -9RSC5hpr9o @ 00:08:42].",
+        "Paper every EMD loan with a JV agreement, EMD loan agreement, assignment of EMD, and signed mutual release [Abdiel Garcia Rodriguez — min0RpX32uc @ 00:02:59].",
+        "Make funding conditional on being on the HUD so your fee is paid at closing [Pace Morby — 7yVZPbb03bc @ 00:12:40].",
+        "Ask every borrower how many deals they have completed; 25 completed deals is a signal [Pace Morby — OBl7C-hFLY4 @ 00:06:41]."
       ],
       "statutory_citations": [
         {
@@ -5100,7 +5100,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "ce14805448837857"
+      "revision": "965d5067768ce61c"
     },
     {
       "id": "Q8",
@@ -5255,7 +5255,7 @@
                 "EMD profit-share joint venture between two LLCs",
                 "$1K to $4K return on top of a $5K refundable deposit",
                 "JV agreement between LLCs, personal guarantee and irrevocable earnest-money document",
-                "Chris Bounds | [AI Deal Flow for Real Estate — FG5mYU_-AVQ @ 00:02:29]"
+                "[Chris Bounds | AI Deal Flow for Real Estate — FG5mYU_-AVQ @ 00:02:29]"
               ],
               [
                 "Gap funding that goes outside of escrow",
@@ -5329,43 +5329,43 @@
                 "Double-close funding fee charged to the wholesaler",
                 "Roughly 1 to 1.5 points, about $1,000 to $1,500 on a $100K loan",
                 "1% or less, rolled into the buyer's premium so funding feels like $0",
-                "[Hard Money Mike — i2EHd_tEf1w @ 00:03:54] [vs EZ Real Estate Platform — KDMCbsw9VKs @ 00:04:21]"
+                "[Hard Money Mike — i2EHd_tEf1w @ 00:03:54] vs [EZ Real Estate Platform — KDMCbsw9VKs @ 00:04:21]"
               ],
               [
                 "Maximum funding window before it stops being transactional",
                 "Always under 24 hours, money simply moving from one account to another",
                 "Up to three business days allowed for short-sale back-to-back closings",
-                "[Ryan Schrope — wpikXXbAYnE @ 00:23:28] [vs OrotonEquities — vtoojcHUwHU @ 00:01:17]"
+                "[Ryan Schrope — wpikXXbAYnE @ 00:23:28] vs [OrotonEquities — vtoojcHUwHU @ 00:01:17]"
               ],
               [
                 "How much underwriting the lender performs before wiring",
                 "No underwriting at all, just two contracts plus a title introduction",
                 "Acquisition reviewed only, refundable period must run through close of escrow",
-                "[Clicks Geek — cgY-PRTdUB4 @ 00:01:58] [vs Fund My Real Estate Deal — yWKbp0xDuE8 @ 00:02:38]"
+                "[Clicks Geek — cgY-PRTdUB4 @ 00:01:58] vs [Fund My Real Estate Deal — yWKbp0xDuE8 @ 00:02:38]"
               ],
               [
                 "How earnest money deposit funding gets priced and paid",
                 "Percentage of deposit, 40% or $2K on $5K, market range 20 to 50%",
                 "Flat joint-venture return of $1K to $4K paid at assignment or closing",
-                "[Ryan Schrope — wpikXXbAYnE @ 00:15:06] vs Chris Bounds | [AI Deal Flow for Real Estate — FG5mYU_-AVQ @ 00:01:53]"
+                "[Ryan Schrope — wpikXXbAYnE @ 00:15:06] vs [Chris Bounds | AI Deal Flow for Real Estate — FG5mYU_-AVQ @ 00:01:53]"
               ],
               [
                 "Spread size where double closing beats a simple assignment",
                 "On a thin $100K to $105K spread, just sell the contract instead",
                 "Double close anything with a spread over $25K as a standing rule",
-                "[Hard Money Mike — i2EHd_tEf1w @ 00:04:22] [vs EZ Real Estate Platform — KDMCbsw9VKs @ 00:26:24]"
+                "[Hard Money Mike — i2EHd_tEf1w @ 00:04:22] vs [EZ Real Estate Platform — KDMCbsw9VKs @ 00:26:24]"
               ],
               [
                 "How much of the purchase price the lender actually covers",
                 "Small lenders fund 100% while larger lenders want 15 to 20% down",
                 "Lender puts up 100% of the cash including all closing costs required",
-                "[Hard Money Mike — i2EHd_tEf1w @ 00:04:52] [vs Clicks Geek — cgY-PRTdUB4 @ 00:01:09]"
+                "[Hard Money Mike — i2EHd_tEf1w @ 00:04:52] vs [Clicks Geek — cgY-PRTdUB4 @ 00:01:09]"
               ],
               [
                 "Fee schedule tied to geography versus tied to deal volume",
                 "Florida 1% under $100K, 1.5% above, 2 to 2.5% outside Florida",
                 "2 points standard, sliding to 1.25 points once a client hits nine deals",
-                "[Lex Levinrad Real Estate Training and Coaching — aX6Stxr8SfM @ 00:02:08] [vs OrotonEquities — vtoojcHUwHU @ 00:02:29]"
+                "[Lex Levinrad Real Estate Training and Coaching — aX6Stxr8SfM @ 00:02:08] vs [OrotonEquities — vtoojcHUwHU @ 00:02:29]"
               ]
             ]
           }
@@ -5749,7 +5749,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "2cd9f7fe503010f2"
+      "revision": "a0dfee23759b1116"
     },
     {
       "id": "Q9",
@@ -5779,7 +5779,7 @@
           "value": "48 deals, zero losses, typical 30-day term (60 days max)",
           "confidence": "attributed_practitioner_claim",
           "context": "Toño Flores's transactional funding volume for the year, used for EMDs, double closings and the stack method",
-          "source": "Toñ[o Flores — fv1IoI6DQn8 @ 00:03:10]"
+          "source": "[Toño Flores — fv1IoI6DQn8 @ 00:03:10]"
         },
         {
           "label": "High Roller Program Terms",
@@ -6414,7 +6414,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "7a2bbeffdd4271d4"
+      "revision": "91678d72ec5fd4c5"
     },
     {
       "id": "Q10",
@@ -6428,7 +6428,7 @@
       "subtitle": "Promissory notes, deeds of trust, mortgages and pledges, land contracts, seller-financing notes, the private lender document set, liens and insurance, business loan agreements, usury laws (including California and litigation finance), predatory lending, and real estate joint venture agreements",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Private lenders and JV operators converge on one rule: the promissory note is the IOU, but the recorded deed of trust or mortgage is what lets you take the house. Hard Money Mastermind runs about 80 pages per loan, puts personal guarantees on 98% of deals, and treats the closing instruction letter as the single most important document. The Real Estate Lender pegs recording at $38, the lender title premium near $1,850, and insurance around $2,400 a year. Usury is the kill switch: Lender Link fixes California at a 10% APR cap with points included, Scott Horne pegs Texas at 18% individual and 24% corporate, and fees can turn a six-month loan into 50%. The split comes on JVs: Clint Coons calls JV agreements lawsuit generators, while Molly Tennant teaches them for quick $20,000 closing money. [Investor Army — ltZrMvVSfdw @ 00:02:46] [Bp3FsnPecRY @ 00:04:04] [Hard Money Mastermind — bNJYDcDSFxU @ 00:07:02] [Scott Horne's Owner Finance Network — XdrwPF-D1FI @ 00:00:32] [Ayala Law PA — 0cBnXayz9w4 @ 00:01:58]",
+      "executive_summary": "Private lenders and JV operators converge on one rule: the promissory note is the IOU, but the recorded deed of trust or mortgage is what lets you take the house. Hard Money Mastermind runs about 80 pages per loan, puts personal guarantees on 98% of deals, and treats the closing instruction letter as the single most important document. The Real Estate Lender pegs recording at $38, the lender title premium near $1,850, and insurance around $2,400 a year. Usury is the kill switch: Lender Link fixes California at a 10% APR cap with points included, Scott Horne pegs Texas at 18% individual and 24% corporate, and fees can turn a six-month loan into 50%. The split comes on JVs: Clint Coons calls JV agreements lawsuit generators, while Molly Tennant teaches them for quick $20,000 closing money. [Investor Army — ltZrMvVSfdw @ 00:02:46] [Bp3FsnPecRY @ 00:04:04] [Hard Money Mastermind — bNJYDcDSFxU @ 00:07:02] [Scott Horne's Owner Finance Network — XdrwPF-D1FI @ 00:00:32] [XdrwPF-D1FI @ 00:07:09]",
       "key_metrics": [
         {
           "label": "Share of Loans Carrying Personal Guarantees",
@@ -6530,7 +6530,7 @@
           "paragraphs": [
             "Jason's hard money stack runs about 80 pages per loan, and the build order is worth copying. On top of the note and recorded mortgage or deed of trust sit an assignment of rents, the LLC documents and corporate resolution signed by all members, a commercial-purpose affidavit, a construction security agreement, an AML declaration and an ACH authorization; powers of attorney and remote online notaries go on the avoid list [bNJYDcDSFxU @ 00:09:55]. The document Jason calls most important is the closing instruction letter, three to four pages the title company must sign, because the title company does not represent the lender; the commitment gets verified directly with the insurer, sticking to Chicago, Fidelity, First American or Old Republic, and money wires only after the HUD-1 and the signed letter are in hand [bNJYDcDSFxU @ 00:11:31]. William Dolan layers on an assignment of contractor agreements and a lender's title policy with riders [hy-UeKXcTUA @ 00:02:41]. Manuel Angelus tells lenders to actually read the policy exceptions on a premium of about $1,850, then name themselves mortgagee and loss payee on insurance running about $2,400 a year, and reverify during the loan because vacancy after 30 to 60 days, builder's risk and flood are the gaps that bite [Bp3FsnPecRY @ 00:05:58]. [Bp3FsnPecRY @ 00:05:27]",
             "The underwriting math is stated in plain dollars. Investor Army's flip runs a $40,000 purchase plus $30,000 of repairs against a $100,000 ARV, with the lender advancing $70,000 and leaning on a 30% leverage position for protection [ltZrMvVSfdw @ 00:00:44]. Manuel Angelus works a bigger deal: $285,000 purchase, $65,000 rehab, $460,000 estimated ARV and a $200,000 loan, which pencils to roughly 70% LTV, about 57% LTC and about 43% of ARV, paying about $1,666.67 a month at 10% interest-only [Bp3FsnPecRY @ 00:04:04]. Clint Coons, walking through the JV agreement on Toby Mathis's channel, routes funder money to escrow instead of the investor: $50,000 within 5 days for acquisition, $20,000 within 20 days for rehab and an interest reserve booked at $8,000 even though $800 a month over 8 months computes to $6,400, for $78,000 total secured by a second deed of trust behind Green Turtle LLC [FiBdpAVfzMo @ 00:15:41]. Scott Horne then shows how fees wreck the headline rate: a $50,000 fee on a $200,000 six-month loan works out to 50%, and $2,500 charged on $10,000 of 30-day earnest money works out to 300% [XdrwPF-D1FI @ 00:04:46]. Every one of these operators runs the full-term APR before quoting a rate to anyone. [Bp3FsnPecRY @ 00:05:58] [XdrwPF-D1FI @ 00:07:09]",
-            "Usury compliance is engineered, not hoped for. In California, Daghbandan identifies two exits from the 10% cap: a loan arranged by a licensed real estate broker who earned a fee and secured by real property, or a loan made by a California Finance Lender; the exemption is an ongoing requirement, so an unlicensed holder adding rate, points or even an extra $50,000 advance at the same rate on a modification loses it, while a pure 12-month time extension is fine and late charges, default interest and prepayment penalties sit outside usury entirely [W1fiiFnsFhE @ 00:02:48]. In Texas, Scott Horne points to the 60-day cure available through a usury savings clause, while warning that borrowers can still sue for up to about 4 years [XdrwPF-D1FI @ 00:07:09]. On equity-style deals the payout is scripted in advance: Clint Coons's LLC example nets $100,000, returns the funder's $75,000, and splits the remaining $25,000 at $12,500 each [6bibMzU1L3U @ 00:08:35]. The JV agreement waterfall pays sale costs, a first lien capped at $150,000, any other second lien of $20,000 to $30,000, Party A's $78,000 plus $12,000 of Exhibit B additions for $90,000, Party B's receipted costs, then a 50/50 split [FiBdpAVfzMo @ 00:19:36]. [Practitioner — FiBdpAVfzMo @ 00:20:28]"
+            "Usury compliance is engineered, not hoped for. In California, Daghbandan identifies two exits from the 10% cap: a loan arranged by a licensed real estate broker who earned a fee and secured by real property, or a loan made by a California Finance Lender; the exemption is an ongoing requirement, so an unlicensed holder adding rate, points or even an extra $50,000 advance at the same rate on a modification loses it, while a pure 12-month time extension is fine and late charges, default interest and prepayment penalties sit outside usury entirely [W1fiiFnsFhE @ 00:02:48]. In Texas, Scott Horne points to the 60-day cure available through a usury savings clause, while warning that borrowers can still sue for up to about 4 years [XdrwPF-D1FI @ 00:07:09]. On equity-style deals the payout is scripted in advance: Clint Coons's LLC example nets $100,000, returns the funder's $75,000, and splits the remaining $25,000 at $12,500 each [6bibMzU1L3U @ 00:08:35]. The JV agreement waterfall pays sale costs, a first lien capped at $150,000, any other second lien of $20,000 to $30,000, Party A's $78,000 plus $12,000 of Exhibit B additions for $90,000, Party B's receipted costs, then a 50/50 split [FiBdpAVfzMo @ 00:19:36]. [Toby Mathis Esq | Tax Planning & Asset Protection — FiBdpAVfzMo @ 00:20:28]"
           ],
           "table": {
             "caption": "Exact numbers, costs and execution rules quoted by the lenders and attorneys [FiBdpAVfzMo @ 00:19:36]",
@@ -6575,13 +6575,13 @@
                 "Pre-formed Wyoming single-member LLCs used as JV deal vehicles",
                 "$50 per year carrying cost and formation inside 24 hours",
                 "Pre-form at least 3 LLCs owned by the Corp with you as manager",
-                "Clint Coons Esq. | [Real Estate Asset Protection — 6bibMzU1L3U @ 00:10:04]"
+                "[Clint Coons Esq. | Real Estate Asset Protection — 6bibMzU1L3U @ 00:10:04]"
               ],
               [
                 "Escrowed JV funding tranches secured by a second deed of trust",
                 "$50K in 5 days, $20K in 20 days, $8K reserve, $78K total",
                 "Funds go to escrow and never directly into the investor's hands",
-                "Toby Mathis Esq | [Tax Planning & Asset Protection — FiBdpAVfzMo @ 00:12:10]"
+                "[Toby Mathis Esq | Tax Planning & Asset Protection — FiBdpAVfzMo @ 00:12:10]"
               ]
             ]
           },
@@ -6643,7 +6643,7 @@
                 "Vehicle for a funder plus investor flip",
                 "Pre-form three Wyoming single-member LLCs, admit the funder as a 50/50 member with personal guarantees",
                 "Written JV agreement as the fallback, funded through escrow and backed by a second deed of trust",
-                "Clint Coons Esq. | [Real Estate Asset Protection — 6bibMzU1L3U @ 00:02:55]; Toby Mathis Esq | [Tax Planning & Asset Protection — FiBdpAVfzMo @ 00:01:57]"
+                "[Clint Coons Esq. | Real Estate Asset Protection — 6bibMzU1L3U @ 00:02:55]; [Toby Mathis Esq | Tax Planning & Asset Protection — FiBdpAVfzMo @ 00:01:57]"
               ],
               [
                 "Small bring-to-close or short-term money",
@@ -6687,12 +6687,12 @@
         {
           "heading": "Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
-            "The first failure mode is the money partner who stops funding mid-deal. Clint Coons describes a gap funder who wires $20K, leaves the project $25K short, and lets the hard money lender foreclose before a breach suit can even be filed. Time pressure compounds it. A Florida LLC was still incomplete on day 6 of a 10-day close and had to be replaced the same day by a Wyoming LLC, which carries $50 a year in costs [6bibMzU1L3U @ 00:10:04]. The second failure mode is a runaway operator. Coons's walkthrough cites a $400K demolition horror story. The responses are to bar Party B from exceeding the budget by $8K without approval, and to force a listing within 7 days of completion. Price drops are scripted at 8%, then 5% at 60, 90 and 120 days, down to a $490K break-even floor, after which the property converts to a rental [FiBdpAVfzMo @ 00:25:12]. Scott Horne flags the structural trap: a JV built only to dodge usury limits is a sham. The funder has to genuinely participate or hold real ownership in the LLC or on the deed [XdrwPF-D1FI @ 00:08:27]. Molly Tennant adds that breach is pursued separately, so breach disclosures belong in the agreement up front [TTA8OtC6qJs @ 00:01:56]. [JExnsYGsNd8 @ 00:01:57] [Bp3FsnPecRY @ 00:05:27] [Practitioner — FiBdpAVfzMo @ 00:32:16]",
+            "The first failure mode is the money partner who stops funding mid-deal. Clint Coons describes a gap funder who wires $20K, leaves the project $25K short, and lets the hard money lender foreclose before a breach suit can even be filed. Time pressure compounds it. A Florida LLC was still incomplete on day 6 of a 10-day close and had to be replaced the same day by a Wyoming LLC, which carries $50 a year in costs [6bibMzU1L3U @ 00:10:04]. The second failure mode is a runaway operator. Coons's walkthrough cites a $400K demolition horror story. The responses are to bar Party B from exceeding the budget by $8K without approval, and to force a listing within 7 days of completion. Price drops are scripted at 8%, then 5% at 60, 90 and 120 days, down to a $490K break-even floor, after which the property converts to a rental [FiBdpAVfzMo @ 00:25:12]. Scott Horne flags the structural trap: a JV built only to dodge usury limits is a sham. The funder has to genuinely participate or hold real ownership in the LLC or on the deed [XdrwPF-D1FI @ 00:08:27]. Molly Tennant adds that breach is pursued separately, so breach disclosures belong in the agreement up front [TTA8OtC6qJs @ 00:01:56]. [JExnsYGsNd8 @ 00:01:57] [Bp3FsnPecRY @ 00:05:27] [Toby Mathis Esq | Tax Planning & Asset Protection — FiBdpAVfzMo @ 00:32:16]",
             "Closing-table failures are where private lenders lose principal without any borrower default. Jason at Hard Money Mastermind refuses powers of attorney and remote online notaries, and reminds lenders that the title company does not represent them. He verifies the title commitment directly with the insurer. He wires only after the HUD-1 and a signed three-to-four-page closing instruction letter are in hand [bNJYDcDSFxU @ 00:17:38]. Manuel Angelus at The Real Estate Lender puts it bluntly: an unrecorded lien is a secret between friends. A $38 recording fee is what sets priority, and property taxes still jump ahead of everyone [Bp3FsnPecRY @ 00:02:26]. Angelus also warns that insurance quietly fails mid-loan. Vacancy exclusions kick in at 30 to 60 days, builder's risk may be missing, and flood leaves gaps. The lender has to be named mortgagee and loss payee and must reverify coverage during the term, not just at closing [Bp3FsnPecRY @ 00:05:58]. William Dolan of Esquire Advice raises the authority trap. Operating agreements often list stale managers, so the person signing for the borrowing LLC may have no power to bind it. And once bankruptcy hits, unsecured lenders collect little [hy-UeKXcTUA @ 00:04:29].",
             "Rate and default math is the third trap, and it cuts both ways. Ayala Law's live trial involved a $5M balloon loan. Delayed refinancing let 21% default interest accrue daily, and a new lender retroactively assessed default interest on past late payments under a no-waiver clause. The balance swelled to about $6.4M, and the lawsuit itself then blocked the refinance [0cBnXayz9w4 @ 00:03:19]. On the lender side, Nema Daghbandan warns about modifications of California loans by an unlicensed holder. Adding rate or points, or even advancing an extra $50,000 at the same rate, loses the exemption because no licensed party is involved anymore. That turns an exempt loan into usury exposure [W1fiiFnsFhE @ 00:04:14]. Scott Horne shows how fees blow up APR. A $50K fee on a $200K six-month loan works out to 50%, and $2,500 on $10K of 30-day earnest money works out to 300%. Texas borrowers can sue for up to about four years for interest, principal, fees and possibly treble damages, even after a 60-day savings-clause cure [XdrwPF-D1FI @ 00:06:38]. Quad's Mississippi case shows the borrower's audit: a 33.04% APR against a 14% cap on loans above $5,000 is a 19-point excess [eFyovu8iZIA @ 01:02:26]."
           ],
           "table": {
-            "caption": "Firsthand failure modes with the economics check or fix each practitioner applied [Bp3FsnPecRY @ 00:05:58] [Practitioner — FiBdpAVfzMo @ 00:36:13]",
+            "caption": "Firsthand failure modes with the economics check or fix each practitioner applied [Bp3FsnPecRY @ 00:05:58] [Toby Mathis Esq | Tax Planning & Asset Protection — FiBdpAVfzMo @ 00:36:13]",
             "headers": [
               "Failure Mode",
               "What Went Wrong",
@@ -6704,13 +6704,13 @@
                 "Gap funder walks away mid-project",
                 "Funder wires $20K, leaves a $25K hole, and the hard money lender forecloses first",
                 "Admit the funder as an LLC member who signs the personal guarantee too",
-                "Clint Coons Esq. | [Real Estate Asset Protection — 6bibMzU1L3U @ 00:01:36]"
+                "[Clint Coons Esq. | Real Estate Asset Protection — 6bibMzU1L3U @ 00:01:36]"
               ],
               [
                 "Operator blows the rehab budget",
                 "A $400K demolition horror story drained the venture with no spending limits",
                 "Cap overruns at $8K without approval and script price drops to a $490K floor",
-                "Toby Mathis Esq | [Tax Planning & Asset Protection — FiBdpAVfzMo @ 00:25:12]"
+                "[Toby Mathis Esq | Tax Planning & Asset Protection — FiBdpAVfzMo @ 00:25:12]"
               ],
               [
                 "Unrecorded lien or lapsed insurance",
@@ -7095,7 +7095,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "6c1621361261c0b2"
+      "revision": "6e137d83433fea34"
     },
     {
       "id": "Q11",
@@ -7150,7 +7150,7 @@
           "paragraphs": [
             "The operators who originate and broker bridge debt agree on one idea that carries the whole product: a bridge loan is a short-term instrument sized on equity and underwritten on the exit. Easy Lending USA frames it as one subtype inside the hard money family. It is sized on the as-is appraisal with no rehab budget, runs 12 to 18 months, and is driven by the exit, whether a sale or a DSCR refinance [GcefOZxHIAg @ 00:01:06]. Michael Daniel Investments says every bridge loan has an exit and the lender asks about it before almost anything else. The same channel warns that both exits, sale and refinance, depend on other people performing [0EcBhBq5U08 @ 00:01:28]. MKK Capital calls the exit plan non-negotiable and ranks it after collateral, asset-type experience, and liquidity in its commercial review order [k0m3lOvAU7U @ 00:01:06]. Zach Smith, the COO interviewed on Rene Nelson's channel, puts it bluntly: \"We look at exit first.\" The shop will even lend on as-stabilized value when the exit math holds [VIt86OFRY3Y @ 00:06:13]. The shared read is that collateral and the takeout path carry the file, while borrower income matters less than on a conventional mortgage. Speed is the product being bought, and every speaker prices that speed above long-term debt.",
             "On the residential side, the consumer-facing lenders converge on one use case: buying the next home with a non-contingent offer before the departing residence sells. Jeb Smith, a Coldwell Banker agent in Southern California, says the whole point is to avoid contingent offers, which sellers pass over when multiple bids land. The same agent calls equity \"the key component\" behind roughly 80% combined LTV [xOBdb3zZB9Y @ 00:01:33]. Ryan Marks of SEI Mortgage caps combined LTV across both homes at 75%. The three triggers on that list are non-contingent offers, relocation, and speed, and the loan comes interest-only with deferred payments over a 6 to 12 month term [d8gbJrywXFE @ 00:01:40]. Steve Ferguson's standard bridge sits as a lien on the departing residence, in second position or first if the home is free and clear, at up to about 70% of value. Fees run higher because the bank has a short window to earn [AGFnuSOGL68 @ 00:01:10]. Tim Talks Real Estate agrees on the 6 to 12 month term and the hot-market, non-contingent fit, while calling bridge debt one of the most expensive short-term loans available [AkHsQo6uSuU @ 00:01:24]. Across all four, the cost buys the removal of the sale contingency, and equity in the departing home decides who gets in.",
-            "The line-of-credit operators share a parallel rule: build the capacity before the crisis. Fast Business Lending says you apply when cash flow is strong, not when you're desperate, and lock in a bank line ahead of trouble [-EPbq7NKBZY @ 00:04:00]. Korean Atlanta Mentorship claims 26 lines of credit totaling $494K, including a $280K HELOC, and gives the same advice: get credit before you need it [NgkU4dL1_sU @ 00:04:36]. The business-credit camp adds that lenders judge how the entity is set up, not just the owner. Velocity Channel's presenter CJ says lenders research the company online and that a gmail.com address gets the applicant written off. CJ adds that lenders date the business from the day its bank account opens, regardless of incorporation date [5IAt1l4ev5w @ 00:04:31]. Noelle Randall says approval needs a registered LLC, a business address, a dedicated phone line, and clean personal credit. Randall's summary is that when the business is set up the right way, banks will lend [UkLPuHL4krM @ 00:07:21]. The core mechanic all of them rely on is revolving access: interest runs only on what is drawn, repaid principal refills the line, and unused capacity sits in reserve at no cost. Bridge lenders underwrite the exit; line lenders underwrite credit score, time in business, and monthly revenue. [Practitioner — NgkU4dL1_sU @ 00:01:58]"
+            "The line-of-credit operators share a parallel rule: build the capacity before the crisis. Fast Business Lending says you apply when cash flow is strong, not when you're desperate, and lock in a bank line ahead of trouble [-EPbq7NKBZY @ 00:04:00]. Korean Atlanta Mentorship claims 26 lines of credit totaling $494K, including a $280K HELOC, and gives the same advice: get credit before you need it [NgkU4dL1_sU @ 00:04:36]. The business-credit camp adds that lenders judge how the entity is set up, not just the owner. Velocity Channel's presenter CJ says lenders research the company online and that a gmail.com address gets the applicant written off. CJ adds that lenders date the business from the day its bank account opens, regardless of incorporation date [5IAt1l4ev5w @ 00:04:31]. Noelle Randall says approval needs a registered LLC, a business address, a dedicated phone line, and clean personal credit. Randall's summary is that when the business is set up the right way, banks will lend [UkLPuHL4krM @ 00:07:21]. The core mechanic all of them rely on is revolving access: interest runs only on what is drawn, repaid principal refills the line, and unused capacity sits in reserve at no cost. Bridge lenders underwrite the exit; line lenders underwrite credit score, time in business, and monthly revenue. [Korean Atlanta Mentorship — NgkU4dL1_sU @ 00:01:58]"
           ],
           "table": {
             "caption": "Where bridge and line-of-credit practitioners line up",
@@ -7370,7 +7370,7 @@
           "paragraphs": [
             "Exit failure is the trap every bridge speaker circles back to. Michael Daniel Investments says both exits, a sale or a refinance, depend on other people, and when the timeline slips the borrower is forced to pay for more time or sell in a hurry; the fix is building slack into the schedule and calling the lender early, before the squeeze arrives [0EcBhBq5U08 @ 00:02:24]. Easy Lending USA lists the four mistakes it sees: using a bridge for a big rehab, closing without a clear exit, ignoring seasoning, and treating bridge debt as long-term money. Seasoning bites hard because property owned under 12 months gets valued at cost basis, not appraisal, so missing receipts shrink the loan [GcefOZxHIAg @ 00:05:18]. MKK Capital calls the exit plan non-negotiable, ranking it behind collateral, matched experience, and liquidity, and expects a refinance after stabilization or a sale [k0m3lOvAU7U @ 00:01:06]. Jeb Smith names the residential version of the same failure: carrying a bridge creates pressure to sell below target, and the fees run higher than a HELOC with a mandatory refinance stacked on top [xOBdb3zZB9Y @ 00:04:23]. Speed costs extra, and Daniel warns a thin deal lets that premium eat the profit outright.",
             "Rene Nelson's guest Zach Smith, COO of a private bridge lender, walks through the ways borrowers wreck their own deals. Rehab budgets are the first miss: unit turns run $25K to $30K, not the $5K to $10K that borrowers budget, and a plan built on the low number blows up [VIt86OFRY3Y @ 00:21:33]. Reserves are the second. In one deal a borrower diverted reserve money into another flip, and the lender had to cross-collateralize to save the deal [VIt86OFRY3Y @ 00:37:31]. The third trap sits in the loan terms themselves: Smith flags Dutch interest as a red flag, along with junk fees such as $250-500 draw charges and surprise inspections [VIt86OFRY3Y @ 00:53:05]. Pricing compounds the damage: Smith puts interest-only carry at about 1% of the balance per month, at rates of 11-12% set by what investors need to earn rather than any index. Smith also calls no-money-down structures a house of cards, and Nelson adds that lenders want roughly 40% down. Michael Daniel Investments supplies the interrogation that catches these traps before signing: ask the extension cost, whether there is a prepayment penalty, how draws are staged, and what exit the lender expects [0EcBhBq5U08 @ 00:03:02]. Wrong uses, per Smith, are thin margins, no exit, and borrowers already overleveraged. [Fast Business Lending — -EPbq7NKBZY @ 00:02:17] [VIt86OFRY3Y @ 00:45:03] [Rene Nelson — VIt86OFRY3Y @ 00:15:21] [UkLPuHL4krM @ 00:06:12]",
-            "On the credit-line side, the failures are pricing and profile mistakes. Fast Business Lending prices a $20K draw on a $50K line: a bank line at prime plus margin costs about $583 over six months, while online lenders run $1,800 to $3,488, and a 1.55% monthly flat fee works out to roughly 31% APR, which the loan officer calls a mathematical trap [-EPbq7NKBZY @ 00:02:35]. Velocity Channel warns that maxing personal loans and cards drags the score and makes consolidation loans expensive, and that personal credit should be guarded and used only to build wealth [J25bp-FJXOA @ 00:01:04]. The same channel's part two flags profile mistakes that cap limits: a gmail.com address gets a file written off, and business age counts from the day the business bank account opened, so a company incorporated ten years ago with an account opened yesterday started yesterday [5IAt1l4ev5w @ 00:04:31]. The Conversation Capital adds the funder's view: 72% of SMEs are not compliant, and funders reject applications because records are not well detailed or well pooled [nU-tvSUTP8g @ 00:51:07]. The check is simple: compute the real annualized cost of every draw, and fix the paper trail before applying. [Practitioner — nU-tvSUTP8g @ 00:42:17]"
+            "On the credit-line side, the failures are pricing and profile mistakes. Fast Business Lending prices a $20K draw on a $50K line: a bank line at prime plus margin costs about $583 over six months, while online lenders run $1,800 to $3,488, and a 1.55% monthly flat fee works out to roughly 31% APR, which the loan officer calls a mathematical trap [-EPbq7NKBZY @ 00:02:35]. Velocity Channel warns that maxing personal loans and cards drags the score and makes consolidation loans expensive, and that personal credit should be guarded and used only to build wealth [J25bp-FJXOA @ 00:01:04]. The same channel's part two flags profile mistakes that cap limits: a gmail.com address gets a file written off, and business age counts from the day the business bank account opened, so a company incorporated ten years ago with an account opened yesterday started yesterday [5IAt1l4ev5w @ 00:04:31]. The Conversation Capital adds the funder's view: 72% of SMEs are not compliant, and funders reject applications because records are not well detailed or well pooled [nU-tvSUTP8g @ 00:51:07]. The check is simple: compute the real annualized cost of every draw, and fix the paper trail before applying. [The Conversation Capital — nU-tvSUTP8g @ 00:42:17]"
           ],
           "table": {
             "caption": "Firsthand traps and the economics check each speaker applies [UkLPuHL4krM @ 00:06:12]",
@@ -7744,7 +7744,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "8c7a0d69ee0f652d"
+      "revision": "fca95b5288d46d5a"
     },
     {
       "id": "Q12",
@@ -7885,7 +7885,7 @@
               [
                 "Same-sitting application blitz across issuers",
                 "Submit four to five applications in one sitting so no inquiry posts before the next",
-                "Gap Funding | 100% [Real Estate Financing — ItOMPgJwT_4 @ 00:01:26]"
+                "[Gap Funding | 100% Real Estate Financing — ItOMPgJwT_4 @ 00:01:26]"
               ],
               [
                 "Card-funded vendor payments for real expenses",
@@ -7957,43 +7957,43 @@
                 "Application timing across the target banks",
                 "Submit four to five applications in one sitting before any inquiry posts",
                 "Apply Chase first, then US Bank, with Bank of America after that",
-                "Gap Funding | 100% [Real Estate Financing — ItOMPgJwT_4 @ 00:01:26] [vs BetterWealth — ojWjbXNf-HI @ 00:24:19]"
+                "[Gap Funding | 100% Real Estate Financing — ItOMPgJwT_4 @ 00:01:26] vs [BetterWealth — ojWjbXNf-HI @ 00:24:19]"
               ],
               [
                 "Personal cards inside the same stack",
                 "Cap personal card applications at two per six months to protect the profile",
                 "Add two personal 0% products alongside five business cards on a $50K flip",
-                "[BetterWealth — ojWjbXNf-HI @ 00:06:00] vs Gap Funding | 100% [Real Estate Financing — ItOMPgJwT_4 @ 00:04:16]"
+                "[BetterWealth — ojWjbXNf-HI @ 00:06:00] vs [Gap Funding | 100% Real Estate Financing — ItOMPgJwT_4 @ 00:04:16]"
               ],
               [
                 "Cost of liquidating card limits into cash",
                 "MF Capital liquidation runs about 6% on up to 90% of limits",
                 "Plastiq and similar processors charge between 2.5% and 4% to liquidate",
-                "[Naam Wynn — bdodeCpS6JI @ 00:13:07] [vs Andrew Kraft — S_u_YpirRNM @ 00:04:45]"
+                "[Naam Wynn — bdodeCpS6JI @ 00:13:07] vs [Andrew Kraft — S_u_YpirRNM @ 00:04:45]"
               ],
               [
                 "Fastest route into Amex business cards",
                 "Existing Amex customers get a soft pull after landing the Chase Ink cards",
                 "Open a Delta Gold personal card, then return around day 60 for Blue cards",
-                "[Christopher Grant — -M4ZoYEoh3k @ 00:22:23] [vs Colin Matthew — WAqBw-d5K44 @ 00:05:52]"
+                "[Christopher Grant — -M4ZoYEoh3k @ 00:22:23] vs [Colin Matthew — WAqBw-d5K44 @ 00:05:52]"
               ],
               [
                 "Bank relationship seasoning before applying for cards",
                 "Fund Chase checking with $4K to $10K and wait five business days",
                 "Open business checking and savings, then let it sit three to six months",
-                "[Colin Matthew — WAqBw-d5K44 @ 00:02:39] [vs Marvin Francois — 6xdE38E2F8Q @ 00:11:55]"
+                "[Colin Matthew — WAqBw-d5K44 @ 00:02:39] vs [Marvin Francois — 6xdE38E2F8Q @ 00:11:55]"
               ],
               [
                 "Hard inquiry tolerance on each credit bureau",
                 "Allow at most one inquiry per bureau over the prior 12 months",
                 "Three inquiries on any single bureau means flat denial at most banks",
-                "[Naam Wynn — LktXzMB-Sis @ 00:04:52] [vs Colin Matthew — WAqBw-d5K44 @ 00:01:42]"
+                "[Naam Wynn — LktXzMB-Sis @ 00:04:52] vs [Colin Matthew — WAqBw-d5K44 @ 00:01:42]"
               ],
               [
                 "Navy Federal's place in the funding stack",
                 "Skip Navy Federal entirely because it offers no 0% business card",
                 "Use Navy Federal relationship approvals around $20K inside the CRD framework",
-                "[BetterWealth — ojWjbXNf-HI @ 00:13:31] [vs Marvin Francois — Ksec0I8vpLQ @ 00:14:01]"
+                "[BetterWealth — ojWjbXNf-HI @ 00:13:31] vs [Marvin Francois — Ksec0I8vpLQ @ 00:14:01]"
               ]
             ]
           }
@@ -8036,7 +8036,7 @@
                 "Mortgage application while the personal double stack is maxed",
                 "Personal 0% cards raise reported utilization and can sink a mortgage or HELOC approval",
                 "Pay personal cards first from sale proceeds and never run both simultaneously",
-                "Gap Funding | 100% [Real Estate Financing — ItOMPgJwT_4 @ 00:05:21]"
+                "[Gap Funding | 100% Real Estate Financing — ItOMPgJwT_4 @ 00:05:21]"
               ],
               [
                 "Building only arbitrage units with stacked capital",
@@ -8361,11 +8361,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "3b2f2f0c46e625c6"
+      "revision": "52bd0674547cbc6a"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 74584,
+  "total_word_count": 74572,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol030_lending_and_flash_funding_arbitrage_corpus.json.",
-  "updated_at": "2026-11-26T23:39:56Z"
+  "updated_at": "2026-11-27T02:24:31Z"
 }

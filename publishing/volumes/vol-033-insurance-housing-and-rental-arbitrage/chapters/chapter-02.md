@@ -117,7 +117,7 @@ Operational leaks show up in collections and counterparties. Jamie Banks found a
 | Listing buried in insurance and placement search results | Calendar peppered with random weekend bookings stops the listing from showing up | Run a duplicate listing with an open calendar dedicated to longer placements | [She's Got Assets — pWVHjrvUQkc @ 00:22:25] |
 | Utility overage that cannot be collected after checkout | An Airbnb heating overage was effectively uncollectable from the departed guest | Direct lease with a $300 utility cap and overage billed back | [Olivia Tati — bUvn66qXbaE @ 00:27:34] |
 | Government contract cash-flow gap on landlord rent | Government pays net 30 while partner landlords must be paid up front | Pay landlords first and invoice later; insurance relocation pays within about 24 hours | [Landlord Diaries - The Monthly Rentals Podcast — -wmwnisQl4w @ 00:38:46] |
-| Fixed overhead from stacking traditional arbitrage leases | A partner holding about 10 arbitrage units faced scary monthly overhead | Reverse arbitrage: client first, then property, contracted only for the stay | FIRE ♦ [Rich Rice — qW_BPyW-9Ug @ 00:17:08] |
+| Fixed overhead from stacking traditional arbitrage leases | A partner holding about 10 arbitrage units faced scary monthly overhead | Reverse arbitrage: client first, then property, contracted only for the stay | [FIRE ♦ Rich Rice — qW_BPyW-9Ug @ 00:17:08] |
 | Price slide as furnished rental markets mature | Philly, LA and Boston operators may see a $500 decrease year over year | Own corporate relationships; corporations pay premiums for access to 25-40 properties | [Jesse Vasquez — a7yG_MgRly4 @ 00:03:48] |
 
 > **OPERATOR GATE — Four checks before a unit goes live for insurance placements**

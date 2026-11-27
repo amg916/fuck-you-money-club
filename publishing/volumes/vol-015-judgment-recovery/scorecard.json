@@ -26,7 +26,7 @@
     "low": 76,
     "high": 82
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Judgment Recovery Training Online — U_rmTsuyYV8 @ 00:00:54]. [Practitioner — -FdK6kbQiio @ 00:03:12] [Practitioner — 3AJVt6F_pYQ @ 00:12:22] [Practitioner — NL1hJNjxmU4 @ 00:05:52] [Practitioner — RwXTJhX-rxo @ 00:08:42]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Hard Hat Economics — -FdK6kbQiio @ 00:02:16]. [Danny Klein — 3AJVt6F_pYQ @ 00:12:22] [Law Frog RN, Esq. — NL1hJNjxmU4 @ 00:05:52] [KillDebt & ParkerGPT: The New Way To Law — RwXTJhX-rxo @ 00:08:42]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 21/25. Retained fee band $60,000–$500,000 USD/yr (gross $60,000–$500,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 20–40% (20–40% on retained revenue).",

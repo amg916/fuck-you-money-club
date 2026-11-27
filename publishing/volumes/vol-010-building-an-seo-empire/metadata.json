@@ -61,7 +61,7 @@
   "title": "BUILDING AN SEO EMPIRE",
   "subtitle": "Building an SEO Empire Through CTR and Click Signals, Rank & Rent, Parasite SEO, Programmatic Pages, Expired Domains, Backlinks, and AI Search/GEO",
   "chapter_count": 12,
-  "total_word_count": 65085,
+  "total_word_count": 64238,
   "expert_youtube_link_count": 192,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:54Z",
+  "updated_at": "2026-11-27T02:24:28Z",
   "provenance_verification": {
     "volume_id": "vol-010-building-an-seo-empire",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "39871d81097c2a76214e5ad700483523eaca5d4ac1784200f4ce39f77a9f459e",
-    "content_sha256": "bf681dc0fed09218e5396abad05ced2ba9c98db92815fdf4a1545f7e09f17c0e",
+    "content_sha256": "5da111528a51650826e128db846aae06d072cf2505db02b9db7b6a5f3fb036fc",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "96cb3d6ad764715e452164a1cee48db2c3853bb95e44c2592406c5b685ed33ea",
+    "claim_ledger_sha256": "2ac063a9020b6d136d3f83bb74c438357a0ca0669693c3e0c8827d4c59fb9a42",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,16 @@
             "video_id": "xDMs5FogvQ8",
             "cited_sec": 68,
             "ceil_bound": 1167,
-            "lexical_overlap": 7
+            "lexical_overlap": 7,
+            "supported_tokens": [
+              "convert",
+              "keyword",
+              "keyworde",
+              "keywords",
+              "number",
+              "start",
+              "tip"
+            ]
           }
         ]
       },
@@ -132,7 +141,17 @@
             "video_id": "_DewVbSSXe0",
             "cited_sec": 374,
             "ceil_bound": 494,
-            "lexical_overlap": 19
+            "lexical_overlap": 19,
+            "supported_tokens": [
+              "build",
+              "cluster",
+              "clustere",
+              "clusters",
+              "dedicat",
+              "dedicate",
+              "dedicated",
+              "group"
+            ]
           }
         ]
       },
@@ -146,7 +165,17 @@
             "video_id": "6etBe1gPZqE",
             "cited_sec": 333,
             "ceil_bound": 361,
-            "lexical_overlap": 10
+            "lexical_overlap": 10,
+            "supported_tokens": [
+              "actually",
+              "add",
+              "area",
+              "areae",
+              "areas",
+              "few",
+              "month",
+              "ones"
+            ]
           }
         ]
       },
@@ -160,7 +189,17 @@
             "video_id": "wdldIiHzAcs",
             "cited_sec": 284,
             "ceil_bound": 368,
-            "lexical_overlap": 11
+            "lexical_overlap": 11,
+            "supported_tokens": [
+              "agent",
+              "agente",
+              "agents",
+              "estate",
+              "first",
+              "not",
+              "real",
+              "second"
+            ]
           }
         ]
       },
@@ -174,7 +213,17 @@
             "video_id": "uJ0bhk9MeDE",
             "cited_sec": 66,
             "ceil_bound": 1293,
-            "lexical_overlap": 18
+            "lexical_overlap": 18,
+            "supported_tokens": [
+              "api",
+              "client",
+              "commission",
+              "connect",
+              "crm",
+              "digital",
+              "estate",
+              "fee"
+            ]
           }
         ]
       }

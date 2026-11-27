@@ -61,7 +61,7 @@
   "title": "INBOUND PAY-PER-CALL & RTB PING-POST ARBITRAGE",
   "subtitle": "Own the Tracking Layer, Gate Every Caller with IVR, Bid in Milliseconds, Prove One-to-One Consent, and Broker the Spread from Network Offers to Direct Buyers Who Pay Up Front",
   "chapter_count": 12,
-  "total_word_count": 72845,
+  "total_word_count": 72851,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:57Z",
+  "updated_at": "2026-11-27T02:24:33Z",
   "provenance_verification": {
     "volume_id": "vol-039-inbound-pay-per-call-and-ping-post-arbitrage",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "421e29194eaff2ff0706eaffb0443940c26c3252e2ecdfb8fbd94b5fb3d89cd4",
-    "content_sha256": "8372475bcff299649193601c95cc7f3365951426bd7b93975ca2725b23a3147a",
+    "content_sha256": "cd1f3533729df4559ba671614ddc84d59ea7c976d1da1d5d7e99d0efad99e9e7",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "b48b74a5f22f9b002c11348002d047b82fd798208d632266551fe88fc47a20e0",
+    "claim_ledger_sha256": "3508fffea67cdd7fb4fc832b7ff3e435c3039032e111d52816c1398e37dec6d6",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "4kaOQgGnpJo",
             "cited_sec": 441,
             "ceil_bound": 914,
-            "lexical_overlap": 11
+            "lexical_overlap": 11,
+            "supported_tokens": [
+              "aware",
+              "call",
+              "guys",
+              "important",
+              "own",
+              "really",
+              "track",
+              "tracke"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "m-08JHhJeok",
             "cited_sec": 358,
             "ceil_bound": 2466,
-            "lexical_overlap": 25
+            "lexical_overlap": 25,
+            "supported_tokens": [
+              "action",
+              "citi",
+              "citie",
+              "cities",
+              "click",
+              "commission",
+              "cost",
+              "discourage"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "ewNftdwX784",
             "cited_sec": 404,
             "ceil_bound": 960,
-            "lexical_overlap": 21
+            "lexical_overlap": 21,
+            "supported_tokens": [
+              "ago",
+              "call",
+              "calle",
+              "calls",
+              "debt",
+              "like",
+              "might",
+              "pay"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "8qGNYXEyrqI",
             "cited_sec": 84,
             "ceil_bound": 233,
-            "lexical_overlap": 14
+            "lexical_overlap": 14,
+            "supported_tokens": [
+              "anyth",
+              "anythe",
+              "anything",
+              "buy",
+              "call",
+              "doesn",
+              "like",
+              "line"
+            ]
           }
         ]
       },
@@ -174,7 +214,17 @@
             "video_id": "J58YYa45MF4",
             "cited_sec": 271,
             "ceil_bound": 852,
-            "lexical_overlap": 25
+            "lexical_overlap": 25,
+            "supported_tokens": [
+              "apartment",
+              "chain",
+              "complex",
+              "complexe",
+              "complexes",
+              "fenc",
+              "fence",
+              "fences"
+            ]
           }
         ]
       }

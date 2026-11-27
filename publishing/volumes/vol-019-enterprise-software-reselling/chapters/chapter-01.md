@@ -78,7 +78,7 @@ The day-to-day motion runs on fast qualification, joint deals and adoption follo
 > - Force every VAR quote to break out whatever is lumped under 'taxes'; Fox has seen importation and customs fees disguised as taxes, and logistics and tax variance between VARs can exceed markup variance [Staying Connected — BJPNVL1CIiM @ 00:08:17].
 > - Charge a minimum monthly amount so a subscriber whose usage fees fall below the cost of cutting an invoice still pays its way [Stuart Sutton — yasPH-UlTQo @ 00:08:10].
 > - If a vendor refuses a budgetary number until it talks to the client, do not present it; a $50,000 surprise on a $5,000 buyer embarrasses the VAR [Channel Marketing Academy — vLO0gA3TgxE @ 00:02:14].
-> - Record customer case-study calls on Riverside.fm for separate per-person video and audio tracks plus a transcript, edit in CapCut, and book at least an hour, with 90 minutes better [Tom Bruining — meEqyWq6yX0 @ 00:07:33]. [Practitioner — 7shzxv1SUFc @ 01:18:47]
+> - Record customer case-study calls on Riverside.fm for separate per-person video and audio tracks plus a transcript, edit in CapCut, and book at least an hour, with 90 minutes better [Tom Bruining — meEqyWq6yX0 @ 00:07:33]. [SAMexpert TV – Microsoft Licensing and Cloud — 7shzxv1SUFc @ 01:18:47]
 
 ## Section 3: Where Practitioners Disagree & Alternative Playbooks
 

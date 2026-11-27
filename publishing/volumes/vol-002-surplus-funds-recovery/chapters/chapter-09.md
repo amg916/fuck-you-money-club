@@ -109,7 +109,7 @@ The filing clock and the client relationship can fail independently. Fullmer des
 
 | Failure or exposure | Reported consequence and specific response | Expert Source |
 | --- | --- | --- |
-| Signing instructions overlooked because the documents looked familiar | TSYon reports using the wrong ink and driving back up a mountain late at night to sign again. | [TSYon Notary Services -    Winners YOUniversity — EoPxW-Qz9Ck @ 00:09:23] |
+| Signing instructions overlooked because the documents looked familiar | TSYon reports using the wrong ink and driving back up a mountain late at night to sign again. | [TSYon Notary Services - Winners YOUniversity — EoPxW-Qz9Ck @ 00:09:23] |
 | Attorney email missed until the usual notary was unavailable | Fullmer opened a deadline-sensitive email Sunday with the document due Monday and used remote notarization instead of the closed bank. | [Nick Fullmer- Overage Syndicate — GjL_3X5KneE @ 00:00:21] |
 | One missing death certificate stalls an already valuable case | Richardson says student Christian's $138,000 deal remained in stalemate for over a year because the certificate was missing. | [Money Making Juggernaut — MVCNlj7HQBQ @ 00:12:31] |
 | The advertised surplus includes money owed to other interests | Taren uses a $50,000 surplus with a $22,000 second mortgage to show why the gross number overstates the owner's deal. | [Alfred Taren — ouYE5P3UJdQ @ 00:01:15] |

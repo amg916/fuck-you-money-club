@@ -60,7 +60,7 @@
   "title": "HEIR HUNTING",
   "subtitle": "Trace the Family, Prove the Heir, Verify the Assets — Documented Kinship, Probate Discovery, Recovery Claims, and Curative Title",
   "chapter_count": 12,
-  "total_word_count": 67782,
+  "total_word_count": 67759,
   "expert_youtube_link_count": 192,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,13 +76,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:54Z",
+  "updated_at": "2026-11-27T02:24:27Z",
   "provenance_verification": {
     "volume_id": "vol-001-heir-hunting",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "ae8b1c5d85d7117d65a565ed7bde438ffa5374c884bd9017554f897b0ef71455",
-    "content_sha256": "49fc097fce6f88f8b9405f172ec8923af5277eb72b8eded74dbe481fa71137f5",
+    "content_sha256": "b3556c4ea9bf175adc3a5a96a34f52623a2ee23779cdf9b5f572510fb50fe9f0",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "73e87c63d5a4eabfb7df0aff9f6931af94c5f990ae39520675a7c9b53d187ee4",
+    "claim_ledger_sha256": "767024deb19c7e053dcf7fef3fdf859e7e9026a122a92e2c7cd8b7b61f13ae4d",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -117,7 +117,17 @@
             "video_id": "aOXjjN53MT8",
             "cited_sec": 155,
             "ceil_bound": 198,
-            "lexical_overlap": 17
+            "lexical_overlap": 17,
+            "supported_tokens": [
+              "chart",
+              "heir",
+              "heire",
+              "heirs",
+              "level",
+              "liv",
+              "living",
+              "no"
+            ]
           }
         ]
       },
@@ -131,7 +141,17 @@
             "video_id": "R5XtgGL0gkQ",
             "cited_sec": 2427,
             "ceil_bound": 3273,
-            "lexical_overlap": 14
+            "lexical_overlap": 14,
+            "supported_tokens": [
+              "citation",
+              "citatione",
+              "citations",
+              "create",
+              "everyth",
+              "everythe",
+              "everything",
+              "evidence"
+            ]
           }
         ]
       },
@@ -145,7 +165,17 @@
             "video_id": "rR4YCKGVNmg",
             "cited_sec": 585,
             "ceil_bound": 1766,
-            "lexical_overlap": 10
+            "lexical_overlap": 10,
+            "supported_tokens": [
+              "confirm",
+              "confirme",
+              "confirmed",
+              "mark",
+              "only",
+              "possible",
+              "relationship",
+              "sourc"
+            ]
           }
         ]
       },
@@ -159,7 +189,17 @@
             "video_id": "EPZo6YVIMi4",
             "cited_sec": 35,
             "ceil_bound": 347,
-            "lexical_overlap": 16
+            "lexical_overlap": 16,
+            "supported_tokens": [
+              "administrator",
+              "appoint",
+              "appointe",
+              "appointed",
+              "appropriate",
+              "been",
+              "beneficiary",
+              "contingency"
+            ]
           }
         ]
       },
@@ -173,7 +213,17 @@
             "video_id": "X-Q-bm1y9no",
             "cited_sec": 160,
             "ceil_bound": 241,
-            "lexical_overlap": 9
+            "lexical_overlap": 9,
+            "supported_tokens": [
+              "effort",
+              "efforte",
+              "efforts",
+              "file",
+              "report",
+              "researcher",
+              "respect",
+              "taken"
+            ]
           }
         ]
       }

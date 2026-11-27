@@ -324,7 +324,7 @@
         {
           "heading": "Section 1: The Practitioner Consensus",
           "paragraphs": [
-            "The baseline every practitioner agrees on is that the sales are real and open to anyone. GovAuctions frames it bluntly: agencies are legally required to dispose of seized and surplus property, cannot hold it indefinitely, and push it to the public through auctions, with most lots needing no special license or dealer credentials [x8_btciMVuY @ 00:00:15]. UX Auctions sets the bar at two conditions: if you are old enough to sign a contract and you can pay, you can bid, no dealer license and no connections required [Z87d62pWVEk @ 00:02:42]. Greg Berry, who founded Municibid in 2006 after watching a town council sell a police car worth $3,000 for $300 or $400 to one or two interested people, says anyone in the United States and Canada can bid, and roughly 80 percent of the bidder base is businesses: landscapers buying dump trucks, snow removal outfits buying plow trucks, construction firms buying heavy equipment [pRzKRg71z4s @ 00:09:43]. The supply is also not a trickle. Matthew Lesko pegs GSA Auctions alone at $250 million a year in vehicles, furniture, electronics, and machinery, with roughly 300 sales running at any time and an estimated one and a half to two billion dollars in federal property moving annually [Ezeprg6O_GU @ 00:00:02]. [Practitioner — pRzKRg71z4s @ 00:02:00]",
+            "The baseline every practitioner agrees on is that the sales are real and open to anyone. GovAuctions frames it bluntly: agencies are legally required to dispose of seized and surplus property, cannot hold it indefinitely, and push it to the public through auctions, with most lots needing no special license or dealer credentials [x8_btciMVuY @ 00:00:15]. UX Auctions sets the bar at two conditions: if you are old enough to sign a contract and you can pay, you can bid, no dealer license and no connections required [Z87d62pWVEk @ 00:02:42]. Greg Berry, who founded Municibid in 2006 after watching a town council sell a police car worth $3,000 for $300 or $400 to one or two interested people, says anyone in the United States and Canada can bid, and roughly 80 percent of the bidder base is businesses: landscapers buying dump trucks, snow removal outfits buying plow trucks, construction firms buying heavy equipment [pRzKRg71z4s @ 00:09:43]. The supply is also not a trickle. Matthew Lesko pegs GSA Auctions alone at $250 million a year in vehicles, furniture, electronics, and machinery, with roughly 300 sales running at any time and an estimated one and a half to two billion dollars in federal property moving annually [Ezeprg6O_GU @ 00:00:02]. [homebusinessmag — pRzKRg71z4s @ 00:02:00]",
             "The second consensus point is that no single site holds the market, so finding sales is legwork. East Coast Classics calls the search the hardest part of the whole process, says Google is your best friend for queries like public auctions or public surplus in your area, and reports that in Delaware the state sells through US Gov Bid, New Castle County through GovDeals, and the city of Wilmington through Public Surplus, all within minutes of each other [q09PUtJPIxs @ 00:01:38]. MrDavidAdelman makes the same complaint: there is no consolidated place listing everything, local, state, and federal governments tend not to cooperate, and listings may only mention some of the items being sold, so call the local or state office, check the newspaper, and look at notices posted in city and county buildings [gnsqwRYhRPY @ 00:01:51]. UX Auctions maps the channels: cities and counties on GovDeals, Public Surplus, and Municibid, the federal fleet through GSA Auctions and GSA Fleet sales, some agencies through hired local auction companies, and impounded cars straight off city tow lots, with a sale sometimes listed only a week or two [Z87d62pWVEk @ 00:04:23]. GovAuctions adds that the biggest challenge across three platforms is simply not missing lots [ubzNe62V_y4 @ 00:01:21].",
             "Every speaker who touches condition lands on the same rule: government property sells as is, and the bidder carries the risk. UX Auctions points to fine print on a real Florida listing stating the description rests on a limited 5 to 10 minute visual inspection, then reminds buyers there is no warranty and no returns, so zoom in on tires, dash, body, and engine bay or go see it [Z87d62pWVEk @ 00:08:55]. Greg Berry tells Municibid buyers to be buyer beware, ask every question, and use the on-site viewing most selling agencies allow to kick the tires before bidding, adding that pretty much everything on Municibid sells as is and largely out of warranty [pRzKRg71z4s @ 00:15:01]. East Coast Classics is the harshest on this point: get off your rump, make the phone call, schedule an appointment, and physically inspect, because one car that read and photographed well online could be smelled before reaching the windows and turned out to be a former K9 unit [q09PUtJPIxs @ 00:05:55]. GovAuctions closes the loop for resellers: condition is often unknown, there are no returns, and shipping can eat into your margin fast, so know what you are looking at before you bid [x8_btciMVuY @ 00:01:05]."
           ],
@@ -420,13 +420,13 @@
                 "GSA proxy bidding",
                 "Greater proxy always wins; identical proxies go to the earlier bidder",
                 "Enter your true maximum early rather than nibbling at increments",
-                "GSA (General Services Administration) ([JzuRczRAlW8 @ 00:02:23])"
+                "[GSA (General Services Administration) — JzuRczRAlW8 @ 00:02:23]"
               ],
               [
                 "GSA Buy Now listings",
                 "First bidder at the fixed price wins and goes straight to payment",
                 "Keep a credit card on your profile to lock fixed-price lots instantly",
-                "GSA (General Services Administration) ([JzuRczRAlW8 @ 00:02:46])"
+                "[GSA (General Services Administration) — JzuRczRAlW8 @ 00:02:46]"
               ],
               [
                 "Keyed versus keyless vehicles",
@@ -530,7 +530,7 @@
                 "How the bid itself gets placed and decided",
                 "Enter a proxy maximum and let GSA bid only as much as needed to lead",
                 "Sealed bids by mail or email stay closed until the invitation for bid date",
-                "GSA (General Services Administration) ([JzuRczRAlW8 @ 00:02:03]); GSA (General Services Administration) ([Dga3YkAiGmw @ 00:00:46])"
+                "[GSA (General Services Administration) — JzuRczRAlW8 @ 00:02:03]; [GSA (General Services Administration) — Dga3YkAiGmw @ 00:00:46]"
               ],
               [
                 "Which big platform a beginner should work first",
@@ -936,7 +936,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "69ee4fc73497ee99"
+      "revision": "efe437b6789255fb"
     },
     {
       "id": "Q2",
@@ -1211,10 +1211,10 @@
           "paragraphs": [
             "The most expensive surprises hide behind inspection limits. East Coast Classics lays out the preview ceiling: you can start the car, feel the brakes, engage the transmission, test HVAC, lights, and electrical, and plug in an OBD reader, 'and the biggest is you cannot drive the car,' with a fixed preview window and no makeup session, so the bid has to compensate for that blindness [g9Wt5wG1aGM @ 00:03:20]. Street Rat Garage reports the same wall on GovDeals: call ahead, start it, roll it forward and back, but no test drive and no shop inspection [cqTAqIJLC10 @ 00:08:33]. Tool Demos shows what slips through. The $900 Expedition was cheap because of an audible engine noise, and a scope capture referenced to cylinder 1 plus an amp-clamp relative compression test exposed a scored cylinder-3 exhaust cam lobe and a destroyed roller follower [EFXJtp6q_B8 @ 00:02:08]. Auto Dealer Startup refuses to bid blind on codes even in a dealer-clear lane, walking from a 2019 with an inoperable OBD port because 'I got to be able to pull that code on it,' and reading a clear distance of zero as a car that sat or had a dead battery [dzr9aYx98oY @ 00:11:30]. East Coast Classics' NJ State Police impound Jaguar, with a seized engine, blown brakes, and a leaking radiator, is the endpoint of skipping that discipline.",
             "The second trap is the gap between hammer price and all-in cost. Junk Solutions Experts LLC won a school-district F-150 at $2,000 and was at $2,250 after buyer's premium and tax, warning 'that can take a little bit out of your profit' [El3cLMGi_9s @ 00:13:42]. UX Auctions' 157,119-mile Southport fire department F-250 hammered at $4,150 after 47 bids and landed at $4,669 with fees [IUAs4NGQfyo @ 00:05:15]. Top 5 Autos pegs buyer premium at about 5% on GSA Auctions, up to 10% on GovPlanet, and up to 15% at sheriff auctions, plus $300-900 for transport [WFVGJDWST7I @ 00:08:09]. JR stacks the full bill on a long-distance buy: $13,000 for the F-150, $888 Arizona tax paid by credit card, transport quotes of $780 for 650 miles or $1,400 for 2,200 miles, a gate pass at pickup, and an extra 2% owed to New York because AZ-NY reciprocity applied. Without reciprocity, JR warns of double tax and filing DTF-804, DTF-802, and AU-11, and that truck also carried an open recall [14j6GQVGkBk @ 00:08:40]. On a $1,000-class fleet car, a 15% premium plus a transport bill can swallow most of the spread before a wrench turns, which is why every operator who posted real numbers quoted the all-in figure, not the hammer. [14j6GQVGkBk @ 00:07:12] [Top 5 Autos — WFVGJDWST7I @ 00:05:16]",
-            "The last cluster is self-inflicted: bidding emotion and pickup logistics. Street Rat Garage watched a buyer drop a one-and-done $5,000 bid on a Carmel Explorer and overpay by about $600 when the next comparable unit went for $4,400, and warns to read the screens, because 'current bid' is real money while 'asking' means nobody has bid yet [6chXsHCTJA4 @ 00:10:04]. The same sale saw a seized Trackhawk hammer at $64,000 on a bill of sale with unknown miles, a number Street Rat Garage figured needed about $70k on resale to clear a profit [6chXsHCTJA4 @ 00:18:29]. Tool Demos' verdict on whether government auctions are worth it hinges on the same trap: 'You can definitely get into bidding wars with people and that's how the price gets out of control' [EFXJtp6q_B8 @ 00:09:31]. Junk Solutions Experts LLC adds the pickup squeeze: weekday-only pickup, a locked account and accruing storage if you no-show, and a seller who sat on marking an item picked up for about 1.5 weeks over Thanksgiving, which froze the speaker's probation bid slots until a call to GovDeals, because 'unless they mark that it's been picked up, Gov deals doesn't know' [El3cLMGi_9s @ 00:09:47]. Win at the right number, then have the weekday trailer run locked before the auction closes. [Practitioner — TCWzENE_0pw @ 00:05:57]"
+            "The last cluster is self-inflicted: bidding emotion and pickup logistics. Street Rat Garage watched a buyer drop a one-and-done $5,000 bid on a Carmel Explorer and overpay by about $600 when the next comparable unit went for $4,400, and warns to read the screens, because 'current bid' is real money while 'asking' means nobody has bid yet [6chXsHCTJA4 @ 00:10:04]. The same sale saw a seized Trackhawk hammer at $64,000 on a bill of sale with unknown miles, a number Street Rat Garage figured needed about $70k on resale to clear a profit [6chXsHCTJA4 @ 00:18:29]. Tool Demos' verdict on whether government auctions are worth it hinges on the same trap: 'You can definitely get into bidding wars with people and that's how the price gets out of control' [EFXJtp6q_B8 @ 00:09:31]. Junk Solutions Experts LLC adds the pickup squeeze: weekday-only pickup, a locked account and accruing storage if you no-show, and a seller who sat on marking an item picked up for about 1.5 weeks over Thanksgiving, which froze the speaker's probation bid slots until a call to GovDeals, because 'unless they mark that it's been picked up, Gov deals doesn't know' [El3cLMGi_9s @ 00:09:47]. Win at the right number, then have the weekday trailer run locked before the auction closes. [Engine Auction — TCWzENE_0pw @ 00:05:57]"
           ],
           "table": {
-            "caption": "Firsthand failure modes and the economics behind them [UX Auctions — IUAs4NGQfyo @ 00:05:15] [Practitioner — TCWzENE_0pw @ 00:05:57]",
+            "caption": "Firsthand failure modes and the economics behind them [UX Auctions — IUAs4NGQfyo @ 00:05:15] [Engine Auction — TCWzENE_0pw @ 00:05:57]",
             "headers": [
               "Failure Mode",
               "What Happened Firsthand",
@@ -1282,12 +1282,12 @@
       "pull_quote": "\"You get a good deal either at the beginning or at the end.\" — Street Rat Garage (6chXsHCTJA4 @ 00:12:27).",
       "diagram_id": "diag-04-fleet-vehicle-price-ranges",
       "action_checklist": [
-        "Run GovDeals Advanced Search by ZIP and a 150-mile radius, then open 'Sellers other items' to see the seller's full inventory (Street Rat Garage, cqTAqIJLC10 @ 00:04:05). [Junk Solutions Experts LLC — El3cLMGi_9s @ 00:01:54]",
-        "Read the condition report for 'as is' language and pay the $12 to $15 VIN history fee before bidding (Top 5 Autos, WFVGJDWST7I @ 00:04:44). [Top 5 Autos — WFVGJDWST7I @ 00:04:44]",
-        "On site, check all four tires, match the door sticker VIN and paint code to the listing, check brake fluid, and smell and rub the oil (UX Auctions, IUAs4NGQfyo @ 00:01:14). [UX Auctions — IUAs4NGQfyo @ 00:00:19]",
-        "Walk the lot the day before with your run list, start every unlocked unit, and plug in an OBD reader since no maintenance records are handed over (Handyman Process, FZRiWN_dcS4 @ 00:01:50). [Top 5 Autos — WFVGJDWST7I @ 00:04:44]",
-        "Set a KBB stop price, then add buyer premium, sales tax, and $780-$1,400 transport quotes to get the true all-in before bidding (JR, 14j6GQVGkBk @ 00:02:42). [JR — 14j6GQVGkBk @ 00:02:42] [14j6GQVGkBk @ 00:07:12]",
-        "Clear new-account probation by completing three cheap auctions, meaning bid, win, pick up, before chasing a vehicle (Junk Solutions Experts LLC, El3cLMGi_9s @ 00:15:45). [Junk Solutions Experts LLC — El3cLMGi_9s @ 00:01:54]"
+        "Run GovDeals Advanced Search by ZIP and a 150-mile radius, then open 'Sellers other items' to see the seller's full inventory [Street Rat Garage — cqTAqIJLC10 @ 00:04:05].",
+        "Read the condition report for 'as is' language and pay the $12 to $15 VIN history fee before bidding [Top 5 Autos — WFVGJDWST7I @ 00:04:44].",
+        "On site, check all four tires, match the door sticker VIN and paint code to the listing, check brake fluid, and smell and rub the oil [UX Auctions — IUAs4NGQfyo @ 00:01:14].",
+        "Walk the lot the day before with your run list, start every unlocked unit, and plug in an OBD reader since no maintenance records are handed over [Handyman Process — FZRiWN_dcS4 @ 00:01:50].",
+        "Set a KBB stop price, then add buyer premium, sales tax, and $780-$1,400 transport quotes to get the true all-in before bidding [JR — 14j6GQVGkBk @ 00:02:42]. [14j6GQVGkBk @ 00:07:12]",
+        "Clear new-account probation by completing three cheap auctions, meaning bid, win, pick up, before chasing a vehicle [Junk Solutions Experts LLC — El3cLMGi_9s @ 00:15:45]."
       ],
       "statutory_citations": [
         {
@@ -1585,7 +1585,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "630386706f422525"
+      "revision": "525189af70b97f9e"
     },
     {
       "id": "Q3",
@@ -2366,7 +2366,7 @@
         {
           "title": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
-            "Iron King's numbers show exactly how a cheap hammer price turns into real money. Quentin bought a 2010 LVSR 10x10 with a C15, Allison, and hooklift out of Yermo, California for $9,000, then found the suspension and ABS ECUs missing; Oshkosh has discontinued the ECU, and a replacement runs $10,000 'if you can even find one,' pushing the total to $25,000 to $30,000 or leaving a '9 to $10,000 paperweight' [vlBL3apKXg0 @ 00:06:27]. The MTVR cost $4,400 as a non-runner against roughly $7,000 for runners, but 90 to 95 percent sell without doors, windshield, or turret cap, and replacements cost $6,000 for doors from a single maker, $500 for glass, and $400 for the turret cap [vlBL3apKXg0 @ 00:20:47]. Add $10,000 to $12,000 in tires and that truck lands near $26,000 [vlBL3apKXg0 @ 00:24:22]. Scratch Fab's GovPlanet military forklift, a likely 1976 silent hoist rated at 10,000 lb with about 980 hours, exposes the pickup-day costs nobody lists: no oil in the engine, a hydraulic system needing about 20 gallons when only 10 were brought, a hot-wired ignition, no brakes, and a reserved trailer whose removable gooseneck was too tall, which cost hours on site [45dQRk6d9Sw @ 00:20:30]. [vlBL3apKXg0 @ 00:20:30] [Practitioner — 45dQRk6d9Sw @ 00:00:44]",
+            "Iron King's numbers show exactly how a cheap hammer price turns into real money. Quentin bought a 2010 LVSR 10x10 with a C15, Allison, and hooklift out of Yermo, California for $9,000, then found the suspension and ABS ECUs missing; Oshkosh has discontinued the ECU, and a replacement runs $10,000 'if you can even find one,' pushing the total to $25,000 to $30,000 or leaving a '9 to $10,000 paperweight' [vlBL3apKXg0 @ 00:06:27]. The MTVR cost $4,400 as a non-runner against roughly $7,000 for runners, but 90 to 95 percent sell without doors, windshield, or turret cap, and replacements cost $6,000 for doors from a single maker, $500 for glass, and $400 for the turret cap [vlBL3apKXg0 @ 00:20:47]. Add $10,000 to $12,000 in tires and that truck lands near $26,000 [vlBL3apKXg0 @ 00:24:22]. Scratch Fab's GovPlanet military forklift, a likely 1976 silent hoist rated at 10,000 lb with about 980 hours, exposes the pickup-day costs nobody lists: no oil in the engine, a hydraulic system needing about 20 gallons when only 10 were brought, a hot-wired ignition, no brakes, and a reserved trailer whose removable gooseneck was too tall, which cost hours on site [45dQRk6d9Sw @ 00:20:30]. [vlBL3apKXg0 @ 00:20:30] [Scratch Fab — 45dQRk6d9Sw @ 00:02:06]",
             "Casey LaDelle's lot walk is a running checklist of where value hides and where it leaks out. On a 3,500-gallon fuel and lube conversion, confirm the product pumps and valves are still there, because boneyards rob them, and the hose reels, pumps, and valves can be worth more than the truck itself, which makes a part-out play viable [XAvSq6gx5KQ @ 00:04:29]. Any truck with a MaxForce engine is a hard skip for resale, since lenders refuse to finance them; the exception is a part-out, like the blower truck bought around $10,000 where the body sells for $10,000 and the roughly $5,000 cab-chassis is the profit [XAvSq6gx5KQ @ 00:39:09]. Fresh, shiny DOT tape signals a recent respray, and on lowboys the 8/12/8 tire layout means tens of thousands of dollars in rubber, so tread condition swings trailer value hard [XAvSq6gx5KQ @ 01:10:12]. Welding and Wheeling adds the hour-meter check: the sale bill on a Clark 825 claimed 10,000 hours while the meter read 981, so the buyer looked for evidence of a rollover before trusting either number, then pulled the valve cover and found sludge [UpuweWTtiG4 @ 00:39:43]. Every one of these checks takes minutes on preview day and can save five figures at the hammer.",
             "IronPlanet's mechanics reward buyers who set their numbers before the sale starts. Its walkthrough sells items by lot number with no time slots; priority bids placed early fire automatically, the auctioneer replays them and lowers the ask when nobody bids, and choice groups let the winner take one or more similar units at the final price [-1B3hGKjbz0 @ 00:00:27]. The company's webinar team describes the Make Offer side: sellers accept, counter, or reject, set a threshold that filters out a '$20' joke offer, and buyers get 48 hours to answer a counter, which can be done on mobile [rn9oCm5t39A @ 00:50:07]. Dave Doing Things ran that channel on a rusty 2015 Silverado with 82,000 km listed at 14,500: an opening $10,000 offer, an IronPlanet call asking for more, a suspicious $11,000 rival, a sold tag, a relist, a drop to $8,000, then $9,000, finally closing with the seller absorbing the 10 percent fee so the truck shows sold at $10,000 while Dave pays about $9,100 [8FXm7sOaFwg @ 00:02:52]. Settlement runs through a secure account, the seller releases to the buyer's transporter, and the full cycle takes four to five weeks, so haul-out scheduling belongs in the plan [KyKSH6vNrZ8 @ 00:01:46]. [IronPlanet Marketing — rn9oCm5t39A @ 00:37:37]"
           ],
@@ -2901,7 +2901,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "32d2e41d5c5e8009"
+      "revision": "35b10a96712de1fd"
     },
     {
       "id": "Q5",
@@ -3174,7 +3174,7 @@
         {
           "heading": "Section 4: Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
-            "The first trap is believing the clock. Kevin24Seven thought they had won at about $9,500, then watched repeated 30-second extensions push the hammer to $12,500, and on another truck a quote-unquote win at $8,000 ran to $10,200 through overtime after overtime, with no known cap on how many extensions fire [F0AkAibFp2g @ 00:09:46] [gXjTPh7cGHU @ 00:07:32]. Priority bids are exposed the moment the roughly five-minute window opens, so a listing can jump to about $12,000 almost instantly and then climb again. The second trap is heart-bidding. Reviewing a January 12 round, Kevin24Seven found a 2008 M1123 sold at $50,000, then a $45,000 hard-top turbo truck whose own listing showed lights not all working and visible blow-by, plus a string of soft-top trucks at $33,000 to $39,000 [5QTEGYGbQsw @ 00:01:37] [5QTEGYGbQsw @ 00:05:49]. Their read: these trucks are worth about $15,000 because they will need work, $25,000 to $30,000 is the personal ceiling even with money to blow, and $50,000 buys a Bronco Badlands that is more capable off-road and reliable on road trips. Set the ceiling before the window opens; Kevin24Seven's own rule was never over $15,000, and they still had to fight to $12,500 for a near-new truck. [Practitioner — 5QTEGYGbQsw @ 00:09:56]",
+            "The first trap is believing the clock. Kevin24Seven thought they had won at about $9,500, then watched repeated 30-second extensions push the hammer to $12,500, and on another truck a quote-unquote win at $8,000 ran to $10,200 through overtime after overtime, with no known cap on how many extensions fire [F0AkAibFp2g @ 00:09:46] [gXjTPh7cGHU @ 00:07:32]. Priority bids are exposed the moment the roughly five-minute window opens, so a listing can jump to about $12,000 almost instantly and then climb again. The second trap is heart-bidding. Reviewing a January 12 round, Kevin24Seven found a 2008 M1123 sold at $50,000, then a $45,000 hard-top turbo truck whose own listing showed lights not all working and visible blow-by, plus a string of soft-top trucks at $33,000 to $39,000 [5QTEGYGbQsw @ 00:01:37] [5QTEGYGbQsw @ 00:05:49]. Their read: these trucks are worth about $15,000 because they will need work, $25,000 to $30,000 is the personal ceiling even with money to blow, and $50,000 buys a Bronco Badlands that is more capable off-road and reliable on road trips. Set the ceiling before the window opens; Kevin24Seven's own rule was never over $15,000, and they still had to fight to $12,500 for a near-new truck. [Kevin24Seven — 5QTEGYGbQsw @ 00:09:56]",
             "Delivered trucks routinely hide work the listing never mentioned. Midnight Machine Shop's 2003 truck arrived with radio cables hacked off and a bundle of cut wiring through the floor, coolant overflow lines cut when the radiator was pulled, the fan-clutch quick connect left open so turning the wheel pumped power-steering fluid straight out, and an injection pump that appeared stuck after years sitting in a field [oACqhA0f4EM @ 00:07:08]. Midwestern Garage's listing said the brakes were inoperable with the master cylinder removed; in reality the brakes held pressure, but there was no steering box, no power-steering reservoir and no fuel pump [3QWRjujnz2E @ 00:02:04]. The Midnight Mechanic's 2002 truck ran but would not steer; the hydro-boost brake test pointed to a power-steering leak, and after bleeding by turning lock to lock about 40 times it still stalled at stop signs unless the throttle was feathered [_tJQ6S_OaBc @ 00:07:02]. Rasmussen Equipment's accidental-buy M1114 showed up with a destroyed engine breather, missing start and headlight switches, saltwater rust through the slant back, and a fluid leak from the coolers that kept it stuck on the trailer [B8X-aaJ2DpY @ 00:10:04]. Budget for the missing parts, not the photographed ones.",
             "The paperwork and the yard bleed time and money even on clean trucks. Split Builds paid within three business days, then waited the full 12 weeks for end-use clearance from October to January, with only seven days after clearance to collect before a daily storage rate kicks in [CkfJvTDwa2w @ 00:02:08]. Kevin24Seven tallied a roughly $10,200 win at $12,290.40 once a $1,030 transaction fee and a $50 SF-97 fee landed, then added about $1,000 to ship from Georgia to Missouri [gXjTPh7cGHU @ 00:09:22]. At pickup, Rasmussen Equipment waited nearly two hours in the Yermo desert after a yard hand claimed no lunch break and then left for lunch, and on an earlier visit watched a forklift operator smash the side and mirror of another buyer's Humvee and bounce it on the forks onto a transport trailer; their standing rule is to tell the yard not to use a forklift unless it has to [zqnmA4kt0RU @ 00:05:14]. Titling can stall after delivery: Rattlesnake Defense's West Virginia DMV rejected the notarized form as not a certificate, and nobody would accept the six-digit serial as a VIN for insurance [WzbjxUJRWKI @ 00:07:32]. Map the title route in your state before the hammer drops."
           ],
@@ -3566,7 +3566,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "06e942c7abf7350e"
+      "revision": "e694e36ae720891e"
     },
     {
       "id": "Q6",
@@ -3580,7 +3580,7 @@
       "subtitle": "SF-97 and MCO paperwork, bill-of-sale-only items, salvage-title registration, Humvee street-legal steps and total build costs, buying without a dealer license, Copart mistakes, and post-purchase GovDeals F-150 and Escape verdicts",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators buying government surplus agree that paperwork decides value. Kevin24Seven and Dirt Legal treat the SF-97 as the key to a clean title on GovPlanet Humvees. End-user approval runs 3-5 months and the SF-97 another 4-5. Zero Tax Tags and Wisdom & Authority Title Solutions warn that a bill of sale alone transfers nothing, and that a missing MCO usually means no title record. The street numbers are blunt. A $12,500 Humvee hit $14,800 after shipping and tax, $17,777 bare-bones, and $35,547 fully built. A basic four-man build pencils out at $21,335. Fees run 7-12% on GovDeals, 8% at Flying Wheels' New Hampshire auction, and 0% on GSA fleet sales. The disagreements are about three things: Missouri plate-versus-title sequencing, paid title services versus DIY, and whether New Hampshire's bill-of-sale registration travels to other states. [Kevin24Seven — Vl0TRUioSn0 @ 00:01:15] [Kevin24Seven — Vl0TRUioSn0 @ 00:08:43] [tBIT1SUqIz8 @ 00:18:14] [Kevin24Seven — d2qrhLbKEbI @ 00:19:39]",
+      "executive_summary": "Operators buying government surplus agree that paperwork decides value. Kevin24Seven and Dirt Legal treat the SF-97 as the key to a clean title on GovPlanet Humvees. End-user approval runs 3-5 months and the SF-97 another 4-5. Zero Tax Tags and Wisdom & Authority Title Solutions warn that a bill of sale alone transfers nothing, and that a missing MCO usually means no title record. The street numbers are blunt. A $12,500 Humvee hit $14,800 after shipping and tax, $17,777 bare-bones, and $35,547 fully built. A basic four-man build pencils out at $21,335. Fees run 7-12% on GovDeals, 8% at Flying Wheels' New Hampshire auction, and 0% on GSA fleet sales. The disagreements are about three things: Missouri plate-versus-title sequencing, paid title services versus DIY, and whether New Hampshire's bill-of-sale registration travels to other states. [Dirt Legal — 9EAPaeoXhFs @ 00:01:46] [tBIT1SUqIz8 @ 00:18:14] [Kevin24Seven — Vl0TRUioSn0 @ 00:08:43] [Vl0TRUioSn0 @ 00:01:15] [Kevin24Seven — d2qrhLbKEbI @ 00:19:39]",
       "key_metrics": [
         {
           "label": "Bare-bones GovPlanet Humvee all-in cost",
@@ -3588,7 +3588,7 @@
           "value": "$17,777 (about $18k); about $20k with a few frills; $35,547 full build",
           "confidence": "attributed_practitioner_claim",
           "context": "Running total on a $12,500 winning bid after shipping, registration, taxes, and $2,977.30 in maintenance",
-          "source": "[Kevin24Seven — Vl0TRUioSn0 @ 00:08:43] [Kevin24Seven — Vl0TRUioSn0 @ 00:01:15]"
+          "source": "[Kevin24Seven — Vl0TRUioSn0 @ 00:08:43] [Vl0TRUioSn0 @ 00:01:15]"
         },
         {
           "label": "Basic four-man Humvee build total",
@@ -3684,7 +3684,7 @@
           "paragraphs": [
             "Kevin24Seven's GovPlanet run is the most complete buy-side playbook. On price, a Humvee showing $4,800 will clear at least $6,000-7,000. The live close runs about 15 minutes, with a 30-second extension after every bid. A $7,000 bid that looked like a win ended at $12,000, against a pre-set $15,000 walk-away [k5WD_GKlQhs @ 00:21:20]. Waldo's World shows how that extension clock can work in a patient buyer's favor. Lots ran online in batches five minutes apart, and a rival's last-second bids kept stretching the Marine lot by at least two minutes each time. The two lots ended up overlapping, and a low bid on the Army truck went uncontested, buying it sight unseen [UhFstJrc_44 @ 00:54:25]. After the win, Kevin24Seven says to expect three to five months for EUC approval. There are no storage fees during that wait, and about two weeks to collect once approval lands [k5WD_GKlQhs @ 00:25:16]. Transport went through VeriTread with LTI for about $800, roughly $150 more than self-pickup, and the operator advises budgeting a flat $1,000 [k5WD_GKlQhs @ 00:26:01]. The SF-97 then took another four to five months to arrive, so the money stays parked for most of a year before the truck sees pavement.",
             "Kevin24Seven reports titling in Missouri without a middleman and without mods. First, buy a DOR 551 at the DMV for about $30. Then take it, the SF-97, and the truck to a Troop C highway patrol inspection station, by appointment only [k5WD_GKlQhs @ 00:29:40]. The companion video compresses the same route into three moves. Get the DOR 551, which the operator compares to titling a dune buggy. Wait out the SF-97, the paper that shows the truck was not stolen: about three months to clear for pickup, then two to three more for the form. Then present everything at highway patrol, walk out with a street VIN and a title, and apply for plates. If one DMV stonewalls, try another, because all DMVs are not created equal [VvAg_yxxkPo @ 00:01:58]. Insurance came through State Farm at roughly $30 a month after Progressive failed, with the advice to move straight to the next carrier. Missouri also runs no diesel emissions test [k5WD_GKlQhs @ 00:32:00]. Waldo's World reports a lighter path for the bill-of-sale crowd: New Hampshire registration needs only a bill of sale, while other states vary [UhFstJrc_44 @ 00:53:21]. The playbook is to call the state first and match the paperwork to the counter.",
-            "The build sheets show where the true cost lands. Kevin24Seven's basic four-man build starts at $11,000 for the truck including fees, then adds:\n- $675 for five run-flat inserts at $135 each\n- $4,500 for a NOS four-man soft-top kit with doors from eBay\n- $200 for fiberglass repair\n- $350 for gauges\n- $510 for rear seats and supports\n- $800 for Dirt Legal titling\n- $300 for rear belts and brackets\n- $2,500 for repairs\n- $500 for a spare\nThe total comes to $21,335 [d2qrhLbKEbI @ 00:19:39]. The earlier hardtop truck ran $2,977.30 in maintenance alone, led by a $937 start box and a $552 steering box [Vl0TRUioSn0 @ 00:04:08]. Upgrades then stacked on top: a $1,995 top, $3,575 hard doors, $2,422 for five tires, $2,394 rock rails, a $1,077 winch, and a $600 tire carrier the operator would not really recommend. That pushed the full build to $35,547, against a bare-bones $17,777 [Vl0TRUioSn0 @ 00:09:22]. Waldo's World prices the parts that sink a cheap non-runner: about $4,000 for a set of four doors, $800 per tire on 16.5-inch rims, and roughly $2,500 for an alternator, with used parts on eBay as the main source [UhFstJrc_44 @ 00:53:56]. Doors, tires, and electrical boxes decide whether a bargain stays a bargain. [d2qrhLbKEbI @ 00:14:13] [Kevin24Seven — Vl0TRUioSn0 @ 00:08:43] [pN1E-KA7qxw @ 00:35:03] [Practitioner — d2qrhLbKEbI @ 00:07:11]"
+            "The build sheets show where the true cost lands. Kevin24Seven's basic four-man build starts at $11,000 for the truck including fees, then adds:\n- $675 for five run-flat inserts at $135 each\n- $4,500 for a NOS four-man soft-top kit with doors from eBay\n- $200 for fiberglass repair\n- $350 for gauges\n- $510 for rear seats and supports\n- $800 for Dirt Legal titling\n- $300 for rear belts and brackets\n- $2,500 for repairs\n- $500 for a spare\nThe total comes to $21,335 [d2qrhLbKEbI @ 00:19:39]. The earlier hardtop truck ran $2,977.30 in maintenance alone, led by a $937 start box and a $552 steering box [Vl0TRUioSn0 @ 00:04:08]. Upgrades then stacked on top: a $1,995 top, $3,575 hard doors, $2,422 for five tires, $2,394 rock rails, a $1,077 winch, and a $600 tire carrier the operator would not really recommend. That pushed the full build to $35,547, against a bare-bones $17,777 [Vl0TRUioSn0 @ 00:09:22]. Waldo's World prices the parts that sink a cheap non-runner: about $4,000 for a set of four doors, $800 per tire on 16.5-inch rims, and roughly $2,500 for an alternator, with used parts on eBay as the main source [UhFstJrc_44 @ 00:53:56]. Doors, tires, and electrical boxes decide whether a bargain stays a bargain. [d2qrhLbKEbI @ 00:14:13] [Kevin24Seven — Vl0TRUioSn0 @ 00:08:43] [pN1E-KA7qxw @ 00:35:03] [Kevin24Seven — d2qrhLbKEbI @ 00:07:11]"
           ],
           "table": {
             "caption": "Line-item street numbers from purchase through titling and build-out [d2qrhLbKEbI @ 00:16:39]",
@@ -3898,7 +3898,7 @@
             }
           ],
           "table": {
-            "caption": "Firsthand traps and the economics check each one forces [Vl0TRUioSn0 @ 00:04:08] [Practitioner — d2qrhLbKEbI @ 00:07:11]",
+            "caption": "Firsthand traps and the economics check each one forces [Vl0TRUioSn0 @ 00:04:08] [Kevin24Seven — d2qrhLbKEbI @ 00:07:11]",
             "headers": [
               "Trap",
               "What Happened",
@@ -4285,7 +4285,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "6af3aa80c4286b79"
+      "revision": "44b40432e828f22d"
     },
     {
       "id": "Q7",
@@ -4976,14 +4976,14 @@
           "value": "£190 hammer becomes £375 landed",
           "confidence": "attributed_practitioner_claim",
           "context": "John Pye pallet: £190 hammer + £38 VAT + £47.50 premium + £75 delivery; resold for £427 on Whatnot",
-          "source": "Shifting Stock | [Matthew Wright — Oe4lvXbQ80I @ 00:00:24]"
+          "source": "[Shifting Stock | Matthew Wright — Oe4lvXbQ80I @ 00:00:24]"
         }
       ],
       "sections": [
         {
           "heading": "Section 1: The Practitioner Consensus",
           "paragraphs": [
-            "Local government surplus is a recurring pipeline, and every source here describes the same supply. At Bibb County Schools, inventory specialist Mike Fordham walks the warehouses, inventories what is there, and starts items at $100. Lots run “in to the thousands” online. The district plans sales “every three to six months,” and buyers range from farmers and community centers to foreign schools buying buses [QOcs7dzmhGk @ 00:00:35]. In Springfield, Florida Auction Network sold Crown Victorias, Harley-Davidsons and work trucks pulled from Panama City PD, Public Works, Panama City Beach PD and the Bay County Sheriff's Office. 102 of 149 items sold, mostly to repeat buyers. One first-timer came to “make investments in turn around and make a little extra cash” [5kDb2ezDhgo @ 00:01:02]. Sacramento's state surplus sale draws from state agencies, CHP confiscations and TSA surrenders, with prices from “$5” to “thousands” [9u351Sc6VXo @ 00:02:42]. At the OSU Technical College annual sale, Adam of R25 Country watched about 40 iMacs go as one lot for $775. A 3D printer that cost “40 something,000” new sold for $500, while other items “they couldn't give away” [sbKbkYznbo4 @ 00:20:47]. The crowd that shows up sets the floor. Flippers make their money on the gap between original cost and hammer price. [Practitioner — sbKbkYznbo4 @ 00:12:59]",
+            "Local government surplus is a recurring pipeline, and every source here describes the same supply. At Bibb County Schools, inventory specialist Mike Fordham walks the warehouses, inventories what is there, and starts items at $100. Lots run “in to the thousands” online. The district plans sales “every three to six months,” and buyers range from farmers and community centers to foreign schools buying buses [QOcs7dzmhGk @ 00:00:35]. In Springfield, Florida Auction Network sold Crown Victorias, Harley-Davidsons and work trucks pulled from Panama City PD, Public Works, Panama City Beach PD and the Bay County Sheriff's Office. 102 of 149 items sold, mostly to repeat buyers. One first-timer came to “make investments in turn around and make a little extra cash” [5kDb2ezDhgo @ 00:01:02]. Sacramento's state surplus sale draws from state agencies, CHP confiscations and TSA surrenders, with prices from “$5” to “thousands” [9u351Sc6VXo @ 00:02:42]. At the OSU Technical College annual sale, Adam of R25 Country watched about 40 iMacs go as one lot for $775. A 3D printer that cost “40 something,000” new sold for $500, while other items “they couldn't give away” [sbKbkYznbo4 @ 00:20:47]. The crowd that shows up sets the floor. Flippers make their money on the gap between original cost and hammer price. [R25 Country — sbKbkYznbo4 @ 00:12:59]",
             "Before any money moves, every reseller follows the same rule: know the exit price. Shannon Jean puts it flatly: “I always tell you don't buy anything unless you know what you can sell it for.” She adds “Don't buy a vehicle without inspecting it,” and tells buyers to question sellers and schedule inspections on anything they can't verify from photos [u0nFlfog1Y0 @ 00:11:46]. At the City of Jackson impound sale of more than 500 seized, abandoned and stolen vehicles, organizers say some vehicles don't run. They say “We don't guarantee title, but we gonna give you the paperwork you need to get a title,” and tell first-timers to “bring somebody with you” [rAJhvok5Ewk @ 00:00:12]. Chase Thrifts learned the floor-level version at the IUPUI surplus auction. Arrive early: working and non-working tags can't be read from 30 feet away, and once the crowd fills in you are bidding blind on electronics [aKiF3bLLJJ4 @ 00:01:52]. Sacramento's state sale builds this in with a full preview window from 9:00 to 3:00 the day before the 10:00 auction. Lines get long, so the preview is where serious buyers do their sorting [9u351Sc6VXo @ 00:01:46]. The consensus: inspect first, price second, bid last. Inspection is what separates a $10 win from a dead lot you still have to haul.",
             "The third point of agreement: margin and logistics decide whether a lot is a deal, not the hammer price. 2plot ai avoids low-margin categories like clothes and looks for items that are expensive to buy into but carry high margin. The account also warns that new GovDeals accounts can win only 3 items, and that failing to pick up gets you banned [R8bNgZVNLAk @ 00:02:40]. Shannon Jean stresses that GovDeals requires pickup, unlike shipped B-Stock lots. Buy close or send the job through uShip, and lock in pickup dates with the seller right after winning [u0nFlfog1Y0 @ 00:06:04]. Competition is the other filter. At IUPUI, repair companies were “buying out everything” and computers sold by the pallet for thousands. Chase Thrifts came away with a single $10 lot, a sign of how hard the crowded categories are for small buyers [aKiF3bLLJJ4 @ 00:01:18]. Side Stacks answers with geography: rural areas have less competition, and the play “really just depends on where you live and what is for sale in your area.” Operators should also use their own skills to fix, repaint or repurpose what other buyers pass on [JwkoiixPFmM @ 00:09:20]. The operator who controls transport, picks categories with room in them and avoids crowded lanes keeps the spread."
           ],
@@ -5044,7 +5044,7 @@
         {
           "heading": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
-            "The search stack starts with GovDeals location filters. Shannon Jean searches within 100 miles and pulled an 85-inch TV from a school for about $150. Her motto: “I always say don't watch Netflix, watch auctions” [i3yWMCnu2ac @ 00:02:24]. She then widens to a 250-mile radius by zip, which surfaced 88 locations, and works mostly from “view all listings” plus keyword search. She values lots with Perplexity's Comet browser agent, saying “you definitely need an assistant.” Her reserve rule is to bid your own number, because high bidders who miss reserve get contacted to negotiate [u0nFlfog1Y0 @ 00:01:46]. Side Stacks sets the radius by market: 250 miles around Boise, 50 for Las Vegas and Salt Lake City. He then targets lots like zero-turn mowers bought at $2,000 to $3,000 against roughly $10,000 retail and flipped for $4,000 to $5,000. He calls that an easy $1,000 to $2,000 in an afternoon [JwkoiixPFmM @ 00:01:04]. Selling to a specific buyer widens the math. Side Stacks would send roughly 600 MREs bought for $1,300 to a survival company. Resale Rabbit plans to sell DeWalt roofing nails, $125 a box at Home Depot, to a roofer at half price: 7 boxes at $50 for $350. “I bet if I sell him these at Half Price he would uh probably buy them all” [iiaRVwB0tHk @ 00:23:10]. [Practitioner — iiaRVwB0tHk @ 00:24:49]",
+            "The search stack starts with GovDeals location filters. Shannon Jean searches within 100 miles and pulled an 85-inch TV from a school for about $150. Her motto: “I always say don't watch Netflix, watch auctions” [i3yWMCnu2ac @ 00:02:24]. She then widens to a 250-mile radius by zip, which surfaced 88 locations, and works mostly from “view all listings” plus keyword search. She values lots with Perplexity's Comet browser agent, saying “you definitely need an assistant.” Her reserve rule is to bid your own number, because high bidders who miss reserve get contacted to negotiate [u0nFlfog1Y0 @ 00:01:46]. Side Stacks sets the radius by market: 250 miles around Boise, 50 for Las Vegas and Salt Lake City. He then targets lots like zero-turn mowers bought at $2,000 to $3,000 against roughly $10,000 retail and flipped for $4,000 to $5,000. He calls that an easy $1,000 to $2,000 in an afternoon [JwkoiixPFmM @ 00:01:04]. Selling to a specific buyer widens the math. Side Stacks would send roughly 600 MREs bought for $1,300 to a survival company. Resale Rabbit plans to sell DeWalt roofing nails, $125 a box at Home Depot, to a roofer at half price: 7 boxes at $50 for $350. “I bet if I sell him these at Half Price he would uh probably buy them all” [iiaRVwB0tHk @ 00:23:10]. [Resale Rabbit — iiaRVwB0tHk @ 00:24:49]",
             "Landed cost is the number the operators actually trade on. Shifting Stock's John Pye pallet shows the stack: a £190 hammer plus £38 VAT, £47.50 premium and £75 delivery lands at £375. It sold for £427 on Whatnot, about £50 gross and £10 to £15 after allocation. That is why Matthew Wright collects pallets himself whenever he can instead of paying £35 to £40 per pallet on a truckload [Oe4lvXbQ80I @ 00:14:32]. Shannon Jean runs freight math the same way. Costco offers free freight within 300 miles, and residential delivery and liftgate run $50 each; she always unchecks the liftgate. A $10,990-retail Costco patio lot sold for $2,000 and landed at 42 percent all-in, against her target of 20 to 25 percent and never above 30 [i3yWMCnu2ac @ 00:12:13]. For local pickup, 2plot ai rents instead of buying: a U-Haul trailer runs about $200, because starting out already takes “a fair few amount of thousands” of capital before the first flip [R8bNgZVNLAk @ 00:03:58]. Liquidation Motivation shows the extreme case. Freight of about $4,000 on a 3PL returns load nearly equals the cost of the load. “So, it costs me almost as much to ship the load as I can buy the load” [PyTXQNvVkKc @ 00:01:32].",
             "Exit channels are where the lots turn into cash. 2plot ai built a custom app whose agent lists to eBay and Facebook Marketplace and handles price reductions automatically. Its first “Pirate's Bargain” sale cleared $3,000, after the manual first run barely paid [R8bNgZVNLAk @ 00:11:55]. Resale Rabbit sorts by sell-through speed. On a $75 pallet, three GCS DNCB cone heaters with solds of about $450 to $550 each project to roughly $1,200. Table legs netting about $15 skip eBay entirely: “we've got so much backlog for eBay I'm not even going to bother with eBay.” They go to a local auction instead [iiaRVwB0tHk @ 00:32:01]. Liquidation Motivation puts car parts on eBay as a “long tail” category, slower to sell but reliable when priced right. Untouched big boxes holding single small items are prized because nobody has cherry-picked them, and every unit needs a testing process before listing [PyTXQNvVkKc @ 00:05:53]. Shannon Jean's other exit is repurposing: unusual government vehicles can become businesses, such as a fire-truck birthday party booked at $200. Her research loop runs on eBay sold data and the Comet agent [i3yWMCnu2ac @ 00:01:58]. Across the group, the exit is chosen before the bid. Fast movers go online, bulky or slow pieces go local, and odd assets get a second life. [u0nFlfog1Y0 @ 00:08:46] [Shannon Jean — i3yWMCnu2ac @ 00:07:49]"
           ],
@@ -5107,7 +5107,7 @@
             "body": "Small moves that widen the spread between the hammer price and the exit price.",
             "items": [
               "Uncheck the $50 liftgate on freighted lots and buy patio stock from September to December, when it is out of season [Shannon Jean — i3yWMCnu2ac @ 00:07:49]",
-              "Sell niche lots straight to the end user: roofing nails to a roofer at half of Home Depot's $125 box price [Resale Rabbit — iiaRVwB0tHk @ 00:23:10] [Practitioner — iiaRVwB0tHk @ 00:24:49]",
+              "Sell niche lots straight to the end user: roofing nails to a roofer at half of Home Depot's $125 box price [Resale Rabbit — iiaRVwB0tHk @ 00:23:10] [Resale Rabbit — iiaRVwB0tHk @ 00:24:49]",
               "Hold out-of-season summer stock like fans and frozen drink makers if you have space; it can pay off later [Shifting Stock | Matthew Wright — Oe4lvXbQ80I @ 00:03:52]",
               "Buy the oversized untouched boxes holding single small items, because nobody has cherry-picked them [Liquidation Motivation — PyTXQNvVkKc @ 00:05:10]"
             ]
@@ -5144,7 +5144,7 @@
           "paragraphs": [
             "The sharpest split is whether local surplus flipping pays for the hours it eats. Side Stacks pitches it as fast money: zero-turn mowers that retail near $10K land at $2K to $3K on government auction and flip for $4K to $5K, which they call 'an easy1 to $2,000 you can make in an afternoon' [JwkoiixPFmM @ 00:01:04]. Shannon Jean treats auction hunting as a daily habit and tells followers 'don't watch Netflix, watch auctions,' pulling an 85-inch TV for roughly $150 out of a school listing found with a 100-mile location search [i3yWMCnu2ac @ 00:02:24]. 2plot ai ran the real ledger and came back sour. They spent $1,400 on San Antonio ISD kitchen equipment and estimated $9,000 to $12,000 in value, a number they later called 'extremely optimistic.' The result was roughly $1,500 of profit after four months of holding plus a six-hour round trip. Asked whether it was worth it, the answer was 'I don't think so,' and the model was 'not sustainable' unless run at scale [R8bNgZVNLAk @ 00:09:01]. Chase Thrifts lands closer to 2plot ai, admitting after opening their store in December that they 'really undervalued my time' [aKiF3bLLJJ4 @ 00:05:18]. The afternoon-flip pitch and the four-month-hold reality both come off the same auction platforms, and the operator has to decide which one their own labor rate supports. [R8bNgZVNLAk @ 00:03:58]",
             "Practitioners also split on how far to reach for inventory and who pays to move it. Shannon Jean runs a GovDeals location search by zip at a 250-mile radius, which surfaced 88 locations. They stress that GovDeals requires pickup, unlike B-Stock shipping, so the play is to buy close or hand the haul to uShip, then lock pickup dates with the seller after winning [u0nFlfog1Y0 @ 00:06:04]. Side Stacks tunes the radius to the local market instead of using one fixed number: 250 miles around Boise, but only 50 miles for Las Vegas and Salt Lake, where the nearby listing volume carries the search [JwkoiixPFmM @ 00:01:19]. Liquidation Motivation goes the opposite direction entirely, pulling a 24-pallet 3PL returns load out of New Jersey and eating roughly $4,000 of freight. In their words, 'it costs me almost as much to ship the load as I can buy the load,' a cost they accept because the pallets land at $200 to $300 each and individual auto parts inside run into four figures [PyTXQNvVkKc @ 00:01:32]. Shifting Stock sits between the two camps, telling buyers to collect pallets themselves whenever possible because truckload shipping adds £35 to £40 per pallet on top of hammer, VAT, and buyer's premium [Oe4lvXbQ80I @ 00:14:32]. Distance is a margin decision first and a geography decision second.",
-            "The exit channel is where playbooks diverge hardest. 2plot ai refused to list by hand and built a custom app whose agent posts inventory to eBay and Facebook Marketplace and manages price reductions automatically; the first 'Pirate's Bargain' sale pushed through that system cleared $3,000 [R8bNgZVNLAk @ 00:10:37]. Shannon Jean also leans on software, but on the buy side: the Perplexity Comet browser agent runs valuations on listings before bidding, and they flatly say 'you definitely need an assistant' to keep pace with the volume of government lots [u0nFlfog1Y0 @ 00:13:22]. Resale Rabbit skips platforms altogether for bulk trade goods, planning to sell seven boxes of roofing nails, which run $125 a box at Home Depot, straight to a roofer at roughly $50 each: 'I bet if I sell him these at Half Price he would uh probably buy them all' [iiaRVwB0tHk @ 00:23:10]. Shifting Stock pushed a John Pye returns pallet through a Whatnot live sale for £427, which worked out to only about £50 gross once the landed cost came off the top [Oe4lvXbQ80I @ 00:13:48]. Nobody trusts a single channel. The real disagreement is whether to automate marketplace listings, presell bulk lots to trade buyers who already burn that inventory, or run whole pallets through live auctions and accept thinner per-item returns in exchange for speed. [Practitioner — iiaRVwB0tHk @ 00:27:25]"
+            "The exit channel is where playbooks diverge hardest. 2plot ai refused to list by hand and built a custom app whose agent posts inventory to eBay and Facebook Marketplace and manages price reductions automatically; the first 'Pirate's Bargain' sale pushed through that system cleared $3,000 [R8bNgZVNLAk @ 00:10:37]. Shannon Jean also leans on software, but on the buy side: the Perplexity Comet browser agent runs valuations on listings before bidding, and they flatly say 'you definitely need an assistant' to keep pace with the volume of government lots [u0nFlfog1Y0 @ 00:13:22]. Resale Rabbit skips platforms altogether for bulk trade goods, planning to sell seven boxes of roofing nails, which run $125 a box at Home Depot, straight to a roofer at roughly $50 each: 'I bet if I sell him these at Half Price he would uh probably buy them all' [iiaRVwB0tHk @ 00:23:10]. Shifting Stock pushed a John Pye returns pallet through a Whatnot live sale for £427, which worked out to only about £50 gross once the landed cost came off the top [Oe4lvXbQ80I @ 00:13:48]. Nobody trusts a single channel. The real disagreement is whether to automate marketplace listings, presell bulk lots to trade buyers who already burn that inventory, or run whole pallets through live auctions and accept thinner per-item returns in exchange for speed. [Resale Rabbit — iiaRVwB0tHk @ 00:27:25]"
           ],
           "table": {
             "caption": "Competing playbooks for local surplus buying and flipping",
@@ -5171,7 +5171,7 @@
                 "Paying freight versus collecting pallets yourself",
                 "Liquidation Motivation pays about $4,000 freight on a 24-pallet New Jersey 3PL returns load",
                 "Shifting Stock collects pallets personally to dodge £35 to £40 per pallet truckload shipping",
-                "[Liquidation Motivation — PyTXQNvVkKc @ 00:01:32]; [Shifting Stock — Oe4lvXbQ80I @ 00:14:32]"
+                "[Liquidation Motivation — PyTXQNvVkKc @ 00:01:32]; [Shifting Stock | Matthew Wright — Oe4lvXbQ80I @ 00:14:32]"
               ],
               [
                 "Handling reserves and opening prices on lots",
@@ -5183,7 +5183,7 @@
                 "Inspected pallets versus untouched sealed boxes",
                 "Shifting Stock says viewing pallets in person is the main way to minimize losses",
                 "Liquidation Motivation prizes sealed big boxes because nobody has cherry-picked the good items out",
-                "[Shifting Stock — Oe4lvXbQ80I @ 00:15:59]; [Liquidation Motivation — PyTXQNvVkKc @ 00:05:10]"
+                "[Shifting Stock | Matthew Wright — Oe4lvXbQ80I @ 00:15:59]; [Liquidation Motivation — PyTXQNvVkKc @ 00:05:10]"
               ],
               [
                 "Exit channel for resold surplus goods",
@@ -5203,7 +5203,7 @@
         {
           "heading": "Section 4: Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
-            "The first trap is administrative, and it bites before a single item gets resold. 2plot ai warns that new GovDeals accounts are capped at three items and that failing to pick up a win gets the account banned, so every bid has to come with a confirmed truck, trailer, and calendar slot [R8bNgZVNLAk @ 00:02:40]. Vehicles carry their own paper risk. At the City of Jackson impound auction, with more than 500 seized, abandoned, and stolen vehicles on the lot, the auction staff stated plainly, 'We don't guarantee title, but we gonna give you the paperwork you need to get a title.' They told first-timers to bring somebody who knows cars, warned that some units don't run, and stacked a $10 non-refundable entry fee plus $7.50 notary per vehicle on top of the hammer [rAJhvok5Ewk @ 00:00:12]. Shannon Jean hit the same wall reviewing a 1957 Thunderbird near $10K with no keys and no title, and repeats the rule 'Don't buy a vehicle without inspecting it' [u0nFlfog1Y0 @ 00:08:46]. Live university sales punish late arrivals too. Chase Thrifts found the working and non-working tags on IUPUI computer lots unreadable from 30 feet away, which means bidding blind on condition unless you show up early and walk the rows before bidding opens [aKiF3bLLJJ4 @ 00:01:52]. [Practitioner — sbKbkYznbo4 @ 00:36:42]",
+            "The first trap is administrative, and it bites before a single item gets resold. 2plot ai warns that new GovDeals accounts are capped at three items and that failing to pick up a win gets the account banned, so every bid has to come with a confirmed truck, trailer, and calendar slot [R8bNgZVNLAk @ 00:02:40]. Vehicles carry their own paper risk. At the City of Jackson impound auction, with more than 500 seized, abandoned, and stolen vehicles on the lot, the auction staff stated plainly, 'We don't guarantee title, but we gonna give you the paperwork you need to get a title.' They told first-timers to bring somebody who knows cars, warned that some units don't run, and stacked a $10 non-refundable entry fee plus $7.50 notary per vehicle on top of the hammer [rAJhvok5Ewk @ 00:00:12]. Shannon Jean hit the same wall reviewing a 1957 Thunderbird near $10K with no keys and no title, and repeats the rule 'Don't buy a vehicle without inspecting it' [u0nFlfog1Y0 @ 00:08:46]. Live university sales punish late arrivals too. Chase Thrifts found the working and non-working tags on IUPUI computer lots unreadable from 30 feet away, which means bidding blind on condition unless you show up early and walk the rows before bidding opens [aKiF3bLLJJ4 @ 00:01:52]. [R25 Country — sbKbkYznbo4 @ 00:36:42]",
             "The second trap is margin leakage, where a good hammer price turns into a bad landed cost. Shifting Stock broke down a John Pye returns pallet: a £190 hammer became £375 once £38 VAT, a £47.50 buyer's premium, and £75 delivery were stacked on [Oe4lvXbQ80I @ 00:00:24]. After the Whatnot sale and cost allocation, that same pallet cleared roughly £10 to £15, a thin result against the hours spent sorting and streaming it [Oe4lvXbQ80I @ 00:16:26]. Shannon Jean shows the same squeeze on a Costco patio lot that retailed at $10,990 and sold for $2,000, which came to 42% all-in. Their own target is 20% to 25% of retail and always below 30%, so that lot sat well outside the buy box, and they steer patio buying into the September through December window instead [i3yWMCnu2ac @ 00:12:13]. Taxes are the leak nobody budgets for. Chase Thrifts received a PayPal 1099 showing about $30,000 in sales and owed $2,500 in taxes, which wiped out the $2,000 they had saved toward a truck they wanted to fund at $5,000 [aKiF3bLLJJ4 @ 00:04:03]. The economics check is to model hammer, premium, VAT or sales tax, freight, and the year-end tax bill before bidding, never after the win lands.",
             "The third trap is condition and velocity: inventory that looks like profit on the auction page but sits, breaks, or depreciates in the garage. Liquidation Motivation found a used transmission valve body that had been swapped into a return box and was garbage, and their closing rule for anyone chasing 3PL loads is to build a testing process before selling returned auto parts [PyTXQNvVkKc @ 00:22:45]. 2plot ai bought a $400 steamer from San Antonio ISD that turned out to need roughly $2,000 of service, while a spliced cord on another unit got fixed for about $4, so repair math swings the whole lot either way [R8bNgZVNLAk @ 00:07:32]. Resale Rabbit hit the bandwidth ceiling, admitting 'we've got so much backlog for eBay I'm not even going to bother with eBay' and pushing table legs that sell around $30, netting about $15, to a local auction instead [iiaRVwB0tHk @ 00:32:01]. dylanknowsball. shows the slow-turn version on eBay consignment cards: a March stack of 14 cards bought for $39.11 produced only two sales totaling $20.30 across five months, while an earlier December stack moved 20 of 32 cards for $153.76 [doO2y672wlk @ 00:01:47]. Velocity, not just spread, decides whether the capital ever comes back."
           ],
@@ -5611,7 +5611,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "6c8012377e49bc11"
+      "revision": "f1d481f40882b0ac"
     },
     {
       "id": "Q9",
@@ -5625,7 +5625,7 @@
       "subtitle": "Surplus Hunter sourcing channels, buying a first pallet, Amazon return pallet unboxings, pallets versus truckloads, B-Stock freight guidance, mentorship, and pallet types and buildup",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators who actually cut open returns pallets agree on three things: start local, buy at a fraction of retail, and treat freight as the line between profit and a wash. Levi Salas pushes beginners into local pallets that turn in two to three days instead of truckloads that took two weeks to arrive. T.J. Lovelady pays roughly 10% of MSRP and watched a $280 Liquidation.com bid balloon toward $1,000 once $543.96 freight landed. Operation Liquidation pays 15% of retail and hopes for 50-60% back. Jona Shone netted £385.47 after Whatnot's 13% cut on a £1,000 tool pallet, while Niche Pursuits showed teen wages zeroing out $4,000 of revenue. Matt Goldberg rejects buying returns pallets from middlemen entirely, brokering surplus for finder's fees without touching goods. [Levi Salas | Whatnot Selling & Liquidation — bGxomNwtOhQ @ 00:00:00] [Lvrvr_hNtcE @ 00:18:11] [Jona Shone — WG6vp4_R0nc @ 00:42:34] [bGxomNwtOhQ @ 00:01:15] [Operation Liquidation — f12reX7DS-U @ 00:01:01]",
+      "executive_summary": "Operators who actually cut open returns pallets agree on three things: start local, buy at a fraction of retail, and treat freight as the line between profit and a wash. Levi Salas pushes beginners into local pallets that turn in two to three days instead of truckloads that took two weeks to arrive. T.J. Lovelady pays roughly 10% of MSRP and watched a $280 Liquidation.com bid balloon toward $1,000 once $543.96 freight landed. Operation Liquidation pays 15% of retail and hopes for 50-60% back. Jona Shone netted £385.47 after Whatnot's 13% cut on a £1,000 tool pallet, while Niche Pursuits showed teen wages zeroing out $4,000 of revenue. Matt Goldberg rejects buying returns pallets from middlemen entirely, brokering surplus for finder's fees without touching goods. [T.J. Lovelady — Lvrvr_hNtcE @ 00:19:19] [orDRxYfVypw @ 00:17:52] [Jona Shone — WG6vp4_R0nc @ 00:42:34] [Operation Liquidation — f12reX7DS-U @ 00:01:01]",
       "key_metrics": [
         {
           "label": "Liquidation.com Actual Freight on a 446 lb Lot",
@@ -5682,7 +5682,7 @@
                 "Start with local pallets before buying truckload freight",
                 "Delaware buyers waited about 8 days, a truckload took 2 weeks, local pallets cycle in 2-3 days",
                 "Put limited capital into local pallets and prioritize fast turnover over margin",
-                "Levi Salas | [Whatnot Selling & Liquidation — bGxomNwtOhQ @ 00:01:15]"
+                "[Levi Salas | Whatnot Selling & Liquidation — bGxomNwtOhQ @ 00:01:15]"
               ],
               [
                 "Buy near a distribution center in your own region",
@@ -5718,7 +5718,7 @@
                 "Middleman mixed returns pallets are overpriced for resellers",
                 "Direct retailer returns are tied up, so wholesale mixed pallet buyers become busy fools",
                 "Go upstream to reverse-logistics firms and returns handlers instead of resellers",
-                "Matt Goldberg | [The Surplus Hunter — Ey5jcenBhe8 @ 00:06:31]"
+                "[Matt Goldberg | The Surplus Hunter — Ey5jcenBhe8 @ 00:06:31]"
               ]
             ]
           }
@@ -5729,7 +5729,7 @@
           "paragraphs": [
             "The freight math is where landed cost gets made or broken, and T.J. Lovelady walks through it line by line. On Liquidation.com, a $1,999 MSRP lot showed a $280 current bid against a $209 minimum, shipped from Las Vegas, weighing 446 lb [Lvrvr_hNtcE @ 00:18:11]. The listing advertised $100 minimum shipping, but the actual quote came to $543.96, and with a $40 residential fee and a $40 no-dock fee freight climbs to about $650, pushing the all-in total near $1,000 [Lvrvr_hNtcE @ 00:19:39]. On Bulk.com, the old flat $200 shipping has become weight-based; a Mount Juliet, Tennessee buy came to $437 plus $123 shipping, about $500 total, versus over $600 under the old model. Shannon Jean's B-Stock checklist attacks the same surprises: shipping cost is driven by zip code, weight and truck space, buyer-arranged freight should be lined up before buying and quoted on freightquote.com [_JpPAyxnPLc @ 00:01:05], and liftgate and residential accessorials are 'pretty nominal' and 'You can see those fees before you buy' [_JpPAyxnPLc @ 00:02:35]. The listing's edit link shows real-time rates for a warehouse, residence or storage unit address, so the landed number is knowable before the bid goes in.",
             "Once the pallet lands, the processing workflow is remarkably consistent across operators. Niche Pursuits splits everything into two piles, quick-to-price versus hard-to-price [orDRxYfVypw @ 00:03:57]. Their first pallet held about 500 items, about 300 of which went to bins, with value pegged near $1,800 and realistic profit of '$500… $600.' T.J. Lovelady scans barcodes with the Amazon seller app, noting some yards forbid digging through pallets [Lvrvr_hNtcE @ 00:03:38], then logs every item into an Excel sheet; disorganization, they warn, means losing money on items that never get listed. They work out of a 10x20 storage unit rented at about $97 a month. They cross-list on Amazon, eBay, Poshmark and Facebook Marketplace and must delist everywhere the moment something sells [Lvrvr_hNtcE @ 00:08:15]. Pricing runs aggressive until the pallet breaks even, after which a $100 item can go for $20. ConnorTV prices the simplest way possible: scan the item on Amazon, then discount for Facebook Marketplace, which is how a sink showing $320 on Amazon was slotted to sell for $200-plus and 'doubled the price of the pallet' [0RUIANcUFdg @ 00:09:31]. Operation Liquidation routes large items to Facebook Marketplace and dumps cheap leftovers into a garage-sale box. [WG6vp4_R0nc @ 00:25:28]",
-            "The exit channel sets the final math, and the speakers who closed out a pallet report their numbers in full. Jona Shone sold an entire Gem Wholesale tool pallet on a Whatnot live auction with every item starting at £1 [WG6vp4_R0nc @ 00:09:34]. Individual results swung hard: a Stanley organizer worth £82 went for £27, a DeWalt grinder fetched £125 and a Yale lock that retails around £250 with a broken seal went for £75. After 4 hours 26 minutes live, gross hit £1,592.50, Whatnot took 13%, net landed at £1,385.47 and profit at £385.47 for two people across a full day [WG6vp4_R0nc @ 00:42:34]. T.J. Lovelady's haul shows the other end of the spread: about 77 pairs of shoes for $180, roughly $2.50 a pair, with Easy Spirit reselling at $25 to $35 for about $1,800 total [3LlA-ruuv7E @ 00:12:20], and a total spend near $650 against roughly $7,800 in value. Operation Liquidation works item by item off a 15% buy: running boards retailing at $149.95 cost $22.50 and target $100 plus shipping, and are no longer sold on Amazon [f12reX7DS-U @ 00:08:25]. Their clam ice tent at $489.99 retail cost about $75 and lists at $150 to $200. [T.J. Lovelady — Lvrvr_hNtcE @ 00:19:19] [Practitioner — 3LlA-ruuv7E @ 00:20:19] [Practitioner — f12reX7DS-U @ 00:23:32] [Practitioner — drW14-jA62E @ 00:05:47]"
+            "The exit channel sets the final math, and the speakers who closed out a pallet report their numbers in full. Jona Shone sold an entire Gem Wholesale tool pallet on a Whatnot live auction with every item starting at £1 [WG6vp4_R0nc @ 00:09:34]. Individual results swung hard: a Stanley organizer worth £82 went for £27, a DeWalt grinder fetched £125 and a Yale lock that retails around £250 with a broken seal went for £75. After 4 hours 26 minutes live, gross hit £1,592.50, Whatnot took 13%, net landed at £1,385.47 and profit at £385.47 for two people across a full day [WG6vp4_R0nc @ 00:42:34]. T.J. Lovelady's haul shows the other end of the spread: about 77 pairs of shoes for $180, roughly $2.50 a pair, with Easy Spirit reselling at $25 to $35 for about $1,800 total [3LlA-ruuv7E @ 00:12:20], and a total spend near $650 against roughly $7,800 in value. Operation Liquidation works item by item off a 15% buy: running boards retailing at $149.95 cost $22.50 and target $100 plus shipping, and are no longer sold on Amazon [f12reX7DS-U @ 00:08:25]. Their clam ice tent at $489.99 retail cost about $75 and lists at $150 to $200. [T.J. Lovelady — Lvrvr_hNtcE @ 00:19:19] [T.J. Lovelady — 3LlA-ruuv7E @ 00:20:19] [Operation Liquidation — f12reX7DS-U @ 00:23:32] [Sea Auctions — drW14-jA62E @ 00:05:47]"
           ],
           "table": {
             "caption": "Street Numbers: Platforms, Freight, and Exit Channels Tested by Operators [f12reX7DS-U @ 00:08:25]",
@@ -5842,7 +5842,7 @@
                 "Whether to buy returns pallets at all or broker surplus instead",
                 "Goldberg brokers surplus for finder's fees, never touching goods or using own money",
                 "Lovelady buys mixed returns at roughly 10% of MSRP and unboxes everything",
-                "Matt Goldberg | [The Surplus Hunter — 6Ln8SD4VKv4 @ 00:01:48]; [T.J. Lovelady — Lvrvr_hNtcE @ 00:12:51]"
+                "[Matt Goldberg | The Surplus Hunter — 6Ln8SD4VKv4 @ 00:01:48]; [T.J. Lovelady — Lvrvr_hNtcE @ 00:12:51]"
               ],
               [
                 "Acceptable buy price as a share of retail value on returns",
@@ -5854,7 +5854,7 @@
                 "Starting scale for a capital-limited beginner entering liquidation buying",
                 "Local pallets with a smaller margin but two-to-three-day cash cycles",
                 "Truckloads demanding 2,000 sq ft of space and waits of up to two weeks",
-                "Levi Salas | [Whatnot Selling & Liquidation — bGxomNwtOhQ @ 00:01:15]"
+                "[Levi Salas | Whatnot Selling & Liquidation — bGxomNwtOhQ @ 00:01:15]"
               ],
               [
                 "Primary exit channel for unboxed returns inventory after sorting",
@@ -5872,7 +5872,7 @@
                 "How the broker splits profit with members who find deals",
                 "Member finds the seller only, Goldberg executes, member earns a 33% finder's fee",
                 "Paid tier at 199 a month, member keeps 100% with WhatsApp guidance only",
-                "Matt Goldberg | [The Surplus Hunter — gRoLw2uovek @ 00:02:45]"
+                "[Matt Goldberg | The Surplus Hunter — gRoLw2uovek @ 00:02:45]"
               ],
               [
                 "Learning curve for the physical wooden pallet resale trade",
@@ -5933,7 +5933,7 @@
                 "Freight delays freezing cash on long-distance pallet and truckload buys",
                 "Delaware buyers waited about eight days; one truckload took two weeks",
                 "Start with local pallets that turn in two to three day cycles",
-                "Levi Salas | [Whatnot Selling & Liquidation — bGxomNwtOhQ @ 00:00:19]"
+                "[Levi Salas | Whatnot Selling & Liquidation — bGxomNwtOhQ @ 00:00:19]"
               ],
               [
                 "Delivery surprises for buyers without a loading dock or forklift",
@@ -6278,7 +6278,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "972bc203841354d4"
+      "revision": "dfdfb48d0c58918d"
     },
     {
       "id": "Q10",
@@ -6604,7 +6604,7 @@
                 "Passing fiber without cleaning, inspecting and checking loss events",
                 "50 m 16-strand artifact cable measured 3.92 dB with strands 2 and 7 failing",
                 "Clean, inspect and cap cords; verify the reference before trusting results",
-                "Advanced Test Equipment Corp. (ATEC) ([t4jkcrLcddU @ 00:04:18])"
+                "[Advanced Test Equipment Corp. (ATEC) — t4jkcrLcddU @ 00:04:18]"
               ]
             ]
           },
@@ -6943,7 +6943,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "4e6cf3fdc120929f"
+      "revision": "3e63ecafe24257e2"
     },
     {
       "id": "Q11",
@@ -6973,7 +6973,7 @@
           "value": "6% state + 1% Miami-Dade surtax, up to 1.5% in Hillsborough (7% to 7.5%)",
           "confidence": "attributed_practitioner_claim",
           "context": "Cueto's figure for what every wholesale purchase costs when no valid resale certificate is presented, multiplied across monthly inventory spend.",
-          "source": "Santiago Cueto | [Miami Business Litigation Lawyer — K5oBesJVonE @ 00:01:39]"
+          "source": "[Santiago Cueto | Miami Business Litigation Lawyer — K5oBesJVonE @ 00:01:39]"
         },
         {
           "label": "Multistate Form Coverage",
@@ -7014,7 +7014,7 @@
                 "Seller's permit and resale certificate are not interchangeable documents",
                 "The permit authorizes charging, collecting, and remitting; the certificate proves inventory is bought for resale",
                 "Obtain the permit first, then issue certificates to every supplier you buy inventory from",
-                "Hands Off Sales Tax (HOST) ([InXP0n0EggQ @ 00:00:00])"
+                "[Hands Off Sales Tax (HOST) — InXP0n0EggQ @ 00:00:00]"
               ],
               [
                 "Sales tax is supposed to fall only on the ultimate consumer",
@@ -7038,7 +7038,7 @@
                 "The unexempted tax rate compounds across monthly inventory spend",
                 "Florida runs 6% state plus county surtax, reaching 7% to 7.5% per wholesale purchase",
                 "Model the certificate as a direct percentage lift on gross margin for every buy",
-                "Santiago Cueto | [Miami Business Litigation Lawyer — K5oBesJVonE @ 00:01:39]"
+                "[Santiago Cueto | Miami Business Litigation Lawyer — K5oBesJVonE @ 00:01:39]"
               ],
               [
                 "Wholesale suppliers ask for the certificate before quoting bulk pricing",
@@ -7076,13 +7076,13 @@
                 "Florida DR-1 Business Tax Application filed online",
                 "Create a user profile, select sales and use tax registration, then submit online",
                 "Online applications are typically approved within about three business days",
-                "Santiago Cueto | [Miami Business Litigation Lawyer — K5oBesJVonE @ 00:06:36]"
+                "[Santiago Cueto | Miami Business Litigation Lawyer — K5oBesJVonE @ 00:06:36]"
               ],
               [
                 "Florida DR-13 Annual Resale Certificate",
                 "Print from the e-Services portal and push the new copy to every vendor",
                 "Expires every December 31; next year's certificate posts online each November",
-                "Santiago Cueto | [Miami Business Litigation Lawyer — K5oBesJVonE @ 00:07:40]"
+                "[Santiago Cueto | Miami Business Litigation Lawyer — K5oBesJVonE @ 00:07:40]"
               ],
               [
                 "Streamlined Sales Tax (SST) resale certificate",
@@ -7112,7 +7112,7 @@
                 "FL Tax Verify mobile app on the vendor side",
                 "Vendor enters the buyer's certificate number and receives a transaction authorization number",
                 "Uses the 13-digit certificate number; the authorization number is the vendor's audit proof",
-                "Santiago Cueto | [Miami Business Litigation Lawyer — K5oBesJVonE @ 00:09:55]"
+                "[Santiago Cueto | Miami Business Litigation Lawyer — K5oBesJVonE @ 00:09:55]"
               ]
             ]
           },
@@ -7210,7 +7210,7 @@
                 "How the selling merchant clears your certificate",
                 "Merchant looks over the form and approves, or verifies the seller's permit with the state",
                 "Vendor runs the FL Tax Verify app for a transaction authorization number per sale",
-                "[Matt Sokol Business — vwdB1U0_hGs @ 00:05:47]; Santiago Cueto | [Miami Business Litigation Lawyer — K5oBesJVonE @ 00:09:55]"
+                "[Matt Sokol Business — vwdB1U0_hGs @ 00:05:47]; [Santiago Cueto | Miami Business Litigation Lawyer — K5oBesJVonE @ 00:09:55]"
               ]
             ]
           }
@@ -7247,13 +7247,13 @@
                 "Skipping a zero-dollar sales tax return",
                 "Registered Florida dealers miss filings on their assigned schedule",
                 "Late fees and penalties triggered even when sales were zero",
-                "Santiago Cueto | [Miami Business Litigation Lawyer — K5oBesJVonE @ 00:11:16]"
+                "[Santiago Cueto | Miami Business Litigation Lawyer — K5oBesJVonE @ 00:11:16]"
               ],
               [
                 "Letting the annual DR-13 certificate expire",
                 "Owners go months on a lapsed certificate before anyone notices",
                 "Vendors charge tax from January 1st and retroactive refunds are a nightmare",
-                "Santiago Cueto | [Miami Business Litigation Lawyer — K5oBesJVonE @ 00:10:37]"
+                "[Santiago Cueto | Miami Business Litigation Lawyer — K5oBesJVonE @ 00:10:37]"
               ],
               [
                 "Using the certificate on items you will not resell",
@@ -7594,7 +7594,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "c924d2f445a5a401"
+      "revision": "82c918e2e440aa6c"
     },
     {
       "id": "Q12",
@@ -7624,7 +7624,7 @@
           "value": "6.75% profit; $50,895 total over 195 pieces = $261 per unit",
           "confidence": "attributed_practitioner_claim",
           "context": "MeND's Excel template rolling material, overhead, labor, other direct costs, G&A, and packaging into a per-unit price used to answer counteroffers.",
-          "source": "Tris10 @ [MeND — Y895jCYSE5A @ 00:11:46]"
+          "source": "[Tris10 @ MeND — Y895jCYSE5A @ 00:11:46]"
         },
         {
           "label": "Texas Certificate Production Window",
@@ -7664,7 +7664,7 @@
                 "Pre-award document requests from the contracting officer signal a near win",
                 "Answer traceability, capability questionnaire, counteroffer, or cost breakdown requests fast and fully",
                 "Any one of the four requests means the contract is very close",
-                "Tris10 @ [MeND — Y895jCYSE5A @ 00:01:58] - Tristan Thomas on pre-award requests"
+                "[Tris10 @ MeND — Y895jCYSE5A @ 00:01:58] - Tristan Thomas on pre-award requests"
               ],
               [
                 "Price leads DLA evaluation, followed by delivery time and spur score",
@@ -7694,7 +7694,7 @@
                 "Read the full award down to the asterisks before ordering parts",
                 "Highlight contract number, PR number, Box 7 administrator, and the facility box",
                 "Missed caveats on shipping, packaging, or inspection sink fulfillment and credibility",
-                "Tris10 @ [MeND — sG-wAF0b7kQ @ 00:02:51] - Tristan Thomas on award review"
+                "[Tris10 @ MeND — sG-wAF0b7kQ @ 00:02:51] - Tristan Thomas on award review"
               ],
               [
                 "File surplus-fund claims immediately with the core supporting documents",
@@ -7709,7 +7709,7 @@
           "title": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "Thomas's bid formula at the Secureframe summit is plain arithmetic: take the vendor cost, for example 250 units at $185 for $46,250, add packaging (MeND's minimum charge is $350), add any labeling cost and $250 if DCMA inspection applies, add freight only when the award is not FOB origin, then stack the profit on the subtotal and divide by quantity to get the bid price entered in DIBBS [v7nJCLRc0uo @ 00:38:23]. The target margin is 10 to 15 percent; bidders opening at 20 to 25 percent simply get underbid [v7nJCLRc0uo @ 00:10:01]. The bigger lever came when MeND stopped chasing a percentage and asked whether the $7,035 profit justified the work; if $6,500 or $6,000 would do, the lower bid price made MeND more competitive and produced far more awards [v7nJCLRc0uo @ 00:39:51]. The same logic powers MeND's informal cost breakdown template: material, material overhead, labor, and other direct costs roll up to manufacturing cost, then G&A and packaging, then a 6.75 percent profit, producing $50,895 across 195 pieces, or $261 a unit [Y895jCYSE5A @ 00:11:19]. Thomas sends that Excel sheet whenever an officer pushes back on price.",
-            "When an officer asks for traceability plus a 45 to 60 day quote extension, Thomas first confirms the vendor still holds the old price, since requests in February 2025 still referenced quotes pulled in June and July 2024, then resubmits the same quote in DIBBS. Every document goes over as a PDF, never a PNG, JPEG, or raw screenshot the government system may not display, and the vendor price is redacted unless the email forbids it; if Thomas charges $3 and pays $1.25, there is no reason to show the $1.25 [Y895jCYSE5A @ 00:05:27]. Replies go on the original email thread so the officer can trace the history. Acceptable proof includes the vendor's quote PDF with logo and manufacturer part number, a branded Word quote, or the vendor's pricing email with signature. Counteroffers are negotiable: the officer anchors on the last purchase price plus inflation, and MeND answered one by blaming raw-material scarcity rather than a 3 percent CPI, attaching an informal cost breakdown [Y895jCYSE5A @ 00:09:47]. On another, a $3 bid met a $1.50 counteroffer and settled at $2.50. Go-to-Market Solutions flags the clause to check before pricing: FOB origin shifts risk to the government at the UPS scan, while FOB destination leaves damage and freight on the seller [szkqa7FwjYE @ 00:01:07]. [Y895jCYSE5A @ 00:01:58]",
+            "When an officer asks for traceability plus a 45 to 60 day quote extension, Thomas first confirms the vendor still holds the old price, since requests in February 2025 still referenced quotes pulled in June and July 2024, then resubmits the same quote in DIBBS. Every document goes over as a PDF, never a PNG, JPEG, or raw screenshot the government system may not display, and the vendor price is redacted unless the email forbids it; if Thomas charges $3 and pays $1.25, there is no reason to show the $1.25 [Y895jCYSE5A @ 00:05:27]. Replies go on the original email thread so the officer can trace the history. Acceptable proof includes the vendor's quote PDF with logo and manufacturer part number, a branded Word quote, or the vendor's pricing email with signature. Counteroffers are negotiable: the officer anchors on the last purchase price plus inflation, and MeND answered one by blaming raw-material scarcity rather than a 3 percent CPI, attaching an informal cost breakdown [Y895jCYSE5A @ 00:09:47]. On another, a $3 bid met a $1.50 counteroffer and settled at $2.50. Go-to-Market Solutions flags the clause to check before pricing: FOB origin shifts risk to the government at the UPS scan, while FOB destination leaves damage and freight on the seller [szkqa7FwjYE @ 00:01:07]. [Y895jCYSE5A @ 00:03:32]",
             "Award decoding is a checklist Thomas runs on every DLA award before a purchase order goes to the vendor [sG-wAF0b7kQ @ 00:03:44]. Box 7 names the administrator: DLA appears on destination-inspection awards, while DCMA should appear when inspection is at origin. If the facility box in box 9 is blank, inspection happens at destination; if it holds a CAGE code, inspection happens at that location before anything ships. The PR number ties the award back to the RFQ, and its prefix flags the contract type: a PR starting with '100' marks an indefinite delivery contract, while '700' or '090' marks a standalone buy for an exact quantity [sG-wAF0b7kQ @ 00:15:16]. Thomas's IDC example showed a flat $250,000 on page one that was only the maximum value, with 2,712 guaranteed pieces, four estimated orders of at least 2,260 each, a $31 unit price, 175-day delivery, and packaging in groups of 25; nothing ships until a delivery order arrives. Go-to-Market Solutions says inspection at your own CAGE location must be requested in the bid with facility address, then confirmed on the award, with a call to the contracting officer if it is unclear [szkqa7FwjYE @ 00:03:13]."
           ],
           "table": {
@@ -7731,7 +7731,7 @@
                 "Informal cost breakdown sent with counteroffer replies",
                 "6.75 percent profit; $50,895 across 195 pieces equals $261 per unit",
                 "Build it with vendor input and attach the Excel file to justify price",
-                "Tris10 @ [MeND — Y895jCYSE5A @ 00:11:46] - Tristan Thomas on cost breakdowns"
+                "[Tris10 @ MeND — Y895jCYSE5A @ 00:11:46] - Tristan Thomas on cost breakdowns"
               ],
               [
                 "Gov Scraper for daily RFQ research across DIBBS",
@@ -7823,7 +7823,7 @@
                 "Responding to a contracting officer counteroffer on unit price",
                 "Hold firm and tell the buyer this is our price; the MeND team has still won the award",
                 "Meet in the middle, such as $2.50 against a $1.50 ask on a $3 bid, backed by an informal cost breakdown",
-                "Tris10 @ [MeND — Y895jCYSE5A @ 00:08:22]; Tris10 @ [MeND — Y895jCYSE5A @ 00:09:02]"
+                "[Tris10 @ MeND — Y895jCYSE5A @ 00:08:22]; [Tris10 @ MeND — Y895jCYSE5A @ 00:09:02]"
               ],
               [
                 "Setting the profit layer on a DLA bid price",
@@ -7835,7 +7835,7 @@
                 "Controlling where DCMA inspection of supplies takes place",
                 "Request inspection at your own CAGE location in the bid, then confirm it on the award",
                 "Read the facility box on the award: blank means destination, a CAGE code means origin",
-                "[Go-to-Market Solutions — szkqa7FwjYE @ 00:03:13]; Tris10 @ [MeND — sG-wAF0b7kQ @ 00:03:59]"
+                "[Go-to-Market Solutions — szkqa7FwjYE @ 00:03:13]; [Tris10 @ MeND — sG-wAF0b7kQ @ 00:03:59]"
               ],
               [
                 "Handling packaging requirements on awarded DLA contracts",
@@ -7884,19 +7884,19 @@
                 "Misreading a flat $250,000 IDC award as real booked revenue",
                 "Clients send over awards excited about the dollar figure while the line quantity shows zero",
                 "Only the guaranteed minimum of 2,712 pieces is assured; $250,000 is just the contract ceiling",
-                "Tris10 @ [MeND — sG-wAF0b7kQ @ 00:12:58]"
+                "[Tris10 @ MeND — sG-wAF0b7kQ @ 00:12:58]"
               ],
               [
                 "Answering traceability requests with stale vendor pricing still on file",
                 "Traceability requests arriving in February 2025 hit quotes originally pulled in June and July 2024",
                 "Resubmitting at an old price can erase margin, so re-confirm the vendor still holds it first",
-                "Tris10 @ [MeND — Y895jCYSE5A @ 00:03:32]"
+                "[Tris10 @ MeND — Y895jCYSE5A @ 00:03:32]"
               ],
               [
                 "Sending screenshots or PNG files to the contracting officer",
                 "Government systems cannot see PNGs or render small images, so key details get lost",
                 "Convert every traceability file to PDF and redact your cost unless told you cannot",
-                "Tris10 @ [MeND — Y895jCYSE5A @ 00:05:11]"
+                "[Tris10 @ MeND — Y895jCYSE5A @ 00:05:11]"
               ],
               [
                 "Underestimating per-item packaging cost when building the bid price",
@@ -8243,11 +8243,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "86401cb052adf7d3"
+      "revision": "7e1b69fda6bc562b"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 74600,
+  "total_word_count": 74573,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol026_government_surplus_auctions_corpus.json.",
-  "updated_at": "2026-11-26T23:39:56Z"
+  "updated_at": "2026-11-27T02:24:31Z"
 }

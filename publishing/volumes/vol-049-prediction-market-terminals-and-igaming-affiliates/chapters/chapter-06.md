@@ -34,7 +34,7 @@ On the network side, the practitioners securing traffic between sites agree on t
 | One endpoint should return everything the app needs | Queries /v2/events for every game event with all betting markets attached | Player props such as passing yards arrive alongside game lines in one call | [SportsGameOdds API — auctQZC3iOE @ 00:00:58] |
 | API keys stay hidden from end users at all times | Stores the key in .env.local so it never reaches the browser | Blocks key theft while the dashboard still pulls live odds server-side | [SportsGameOdds API — JXdlRbDVFNY @ 00:01:21] |
 | Cross-book price gaps are the core money angle | Compares the same NFL game across two bookmakers in the raw response | Price splits like 210 versus 250 and 150 versus 238 open arbitrage | [Coding with Ado — MkF4ThP7PRs @ 00:07:13] |
-| Tunnels encrypt only explicitly matched subnet pairs | Pairs the exact local subnet with the exact remote subnet in VPN policy | Unmatched traffic like the HR server bypasses the tunnel and drops | Hexward Labs \| [Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:02:02] |
+| Tunnels encrypt only explicitly matched subnet pairs | Pairs the exact local subnet with the exact remote subnet in VPN policy | Unmatched traffic like the HR server bypasses the tunnel and drops | [Hexward Labs \| Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:02:02] |
 | Crypto settings must mirror exactly on both peers | Matches IKE policy, IKE proposal and pre-shared key on each side | Mismatched settings stop the VPN from establishing between the firewalls entirely | [NET Learners — gd0RJEsarik @ 00:25:51] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
@@ -97,7 +97,7 @@ On the secure-connectivity side, cipher posture is where the engineers part ways
 | Query scope per API call | OddsJam R package sport-only call returns football odds across a broad spread of markets | SportsGameOdds trims odd IDs, sets bookmaker ID, and uses include odds equals true | [OddsJam: Sports Betting Strategy & Education — Gjuo-nBvRiM @ 00:02:22]; [SportsGameOdds API — auctQZC3iOE @ 00:03:18] |
 | IKE version and cipher strength | JP runs IKEv1 with DES, SHA and DH group five forced by an evaluation-license ASA | Silesio forces IKEv2, deletes weak ciphers, and keeps only Diffie-Hellman group 14 on both peers | [JP's Networking channel — -wMPo0JDEtI @ 00:01:12]; [Silesio Carvalho — 1hYtt8kbt1g @ 00:03:49] |
 | Pre-shared key handling between peers | Nanda leaves automatic so FMC generates one random key and configures it on both FTDs | NET Learners and Silesio type manual keys that must match the far-side firewall exactly | [Securing Networks with Cisco Firepower Threat Defense — W2EECB7yOaw @ 00:07:18]; [NET Learners — gd0RJEsarik @ 00:04:29]; [Silesio Carvalho — 1hYtt8kbt1g @ 00:02:40] |
-| Tunnel traffic selection model | Policy-based VPN pairs the exact local subnet with the exact remote subnet as a mandatory encryption list | Virtual tunnel interface takes a standard static route and secures any packet sent into it | Hexward Labs \| [Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:01:45]; Hexward Labs \| [Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:02:55] |
+| Tunnel traffic selection model | Policy-based VPN pairs the exact local subnet with the exact remote subnet as a mandatory encryption list | Virtual tunnel interface takes a standard static route and secures any packet sent into it | [Hexward Labs \| Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:01:45]; [Hexward Labs \| Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:02:55] |
 | FTD cluster southbound switch attachment | Single-attached FTDs lose health score on one port loss and the master exits the cluster | Dual-attached FTDs lose equal ports on a switch failure and both stay in the cluster | [Cisco Secure Firewall — -2AQt4ZxwmU @ 00:03:50]; [Cisco Secure Firewall — -2AQt4ZxwmU @ 00:05:39] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
@@ -116,8 +116,8 @@ On the odds side, the failures are smaller but they burn build time. Coding with
 | Tunnel shows up but pings fail | NET Learners saw VPN up and capture allow yet the two PCs could not ping | Check the tunnel access control setting, then disable Windows firewall on the test PC | [NET Learners — gd0RJEsarik @ 00:24:16] |
 | IKE policy or proposal mismatch | NET Learners warns that different IKE settings on each side will never establish the VPN | Build an identical IKEv2 policy and proposal on both the FMC and FDM sides | [NET Learners — gd0RJEsarik @ 00:26:15] |
 | Snort restart while forming HA | Daily Support reports both FTDs restart Snort and temporarily interrupt traffic during HA setup | Deploy all pending changes first, then select primary and secondary firewalls for the pair | [Daily Support — 9TXcuMRP0Sc @ 00:02:49] |
-| Stale management tunnel status reading | Hexward warns registration completed only proves the tunnel was established at some past point | Compare heartbeat send and receive times and read the last disconnect reason field | Hexward Labs \| [Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:03:57] |
-| Remote access tunnel with no return path | Database replies target the coffee shop public IP and the internal network drops them | Create a dedicated local IP address pool on the firewall before configuring remote access | Hexward Labs \| [Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:05:01] |
+| Stale management tunnel status reading | Hexward warns registration completed only proves the tunnel was established at some past point | Compare heartbeat send and receive times and read the last disconnect reason field | [Hexward Labs \| Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:03:57] |
+| Remote access tunnel with no return path | Database replies target the coffee shop public IP and the internal network drops them | Create a dedicated local IP address pool on the firewall before configuring remote access | [Hexward Labs \| Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:05:01] |
 | Odds API call missing required parameter | Ado's first Node.js axios call errored with missing regions or bookmakers key | Send regions us, odds format american and the API key from process.env each call | [Coding with Ado — MkF4ThP7PRs @ 00:04:31] |
 
 > **OPERATOR GATE — Pre-Deploy Gate for Odds Pipes and Tunnels**
@@ -134,12 +134,12 @@ On the odds side, the failures are smaller but they burn build time. Coding with
 
 ## Action Checklist
 
-- [ ] Install the OddsJam R package, set your API key, then run get day's best for a sport, market and date to pull the top line across every supported sportsbook (OddsJam: Sports Betting Strategy & Education, Gjuo-nBvRiM @ 00:03:01). [OddsJam: Sports Betting Strategy & Education — Gjuo-nBvRiM @ 00:02:40]
-- [ ] Scope every SportsGameOdds events query with specific odd IDs, a bookmaker ID, and include odds equals true to halve the odd ID list and speed responses (SportsGameOdds API, auctQZC3iOE @ 00:03:18). [SportsGameOdds API — auctQZC3iOE @ 00:03:50]
-- [ ] Store the odds key in .env.local, send it in the X-API-Key header from a server route, and cache responses for 30 seconds (SportsGameOdds API, JXdlRbDVFNY @ 00:01:42). [SportsGameOdds API — JXdlRbDVFNY @ 00:01:21]
-- [ ] Build an FMC point-to-point IKEv2 topology on the outside interfaces with protected network objects for each site, then add allow rules in both access control policies and deploy (Securing Networks with Cisco Firepower Threat Defense, W2EECB7yOaw @ 00:02:47). [Securing Networks with Cisco Firepower Threat Defense — W2EECB7yOaw @ 00:07:18]
-- [ ] Create a manual NAT exemption rule keeping source and destination as original, and disable proxy ARP on the egress interface while enabling route lookup (Silesio Carvalho, 1hYtt8kbt1g @ 00:10:27). [Silesio Carvalho — 1hYtt8kbt1g @ 00:12:41]
-- [ ] Create an SLA monitor on the outside interface and attach it to the static route so the firewall tracks link up and down (NET Learners, gd0RJEsarik @ 00:08:17). [Hexward Labs | Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:05:01]
+- [ ] Install the OddsJam R package, set your API key, then run get day's best for a sport, market and date to pull the top line across every supported sportsbook [OddsJam: Sports Betting Strategy & Education — Gjuo-nBvRiM @ 00:03:01].
+- [ ] Scope every SportsGameOdds events query with specific odd IDs, a bookmaker ID, and include odds equals true to halve the odd ID list and speed responses [SportsGameOdds API — auctQZC3iOE @ 00:03:18].
+- [ ] Store the odds key in .env.local, send it in the X-API-Key header from a server route, and cache responses for 30 seconds [SportsGameOdds API — JXdlRbDVFNY @ 00:01:42].
+- [ ] Build an FMC point-to-point IKEv2 topology on the outside interfaces with protected network objects for each site, then add allow rules in both access control policies and deploy [Securing Networks with Cisco Firepower Threat Defense — W2EECB7yOaw @ 00:02:47].
+- [ ] Create a manual NAT exemption rule keeping source and destination as original, and disable proxy ARP on the egress interface while enabling route lookup [Silesio Carvalho — 1hYtt8kbt1g @ 00:10:27].
+- [ ] Create an SLA monitor on the outside interface and attach it to the static route so the firewall tracks link up and down [NET Learners — gd0RJEsarik @ 00:08:17].
 
 ## Statutory & Primary Authorities
 

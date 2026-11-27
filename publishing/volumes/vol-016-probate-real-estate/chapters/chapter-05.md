@@ -82,7 +82,7 @@ The back office runs on photographs and inventory software. EstateSail founder R
 | Small-item tagging and day-two pricing | Color-coded dots for items under $20-25, then a standard Day 2 markdown | [Smile Abroad with Sam & Spencer — q0NbvHAFXsA @ 00:13:07] |
 | What actually moves at a DIY estate sale | Big furniture sold slowest while the small items flew off tables | [Smile Abroad with Sam & Spencer — q0NbvHAFXsA @ 00:11:37] |
 | Clearance level after a hired estate sale | Homes are typically 80-90% cleared once the sale closes, leaving a haul-off remainder | [At Home with Jody — eQ9rTXDlJQM @ 00:11:16] |
-| Bulk listing throughput inside estate sale software | Upload up to 60 items at a time in a single bulk batch | EstateSail \| [The All-In-One Estate Sale Manager — bx6BgPRa2JY @ 00:06:59] |
+| Bulk listing throughput inside estate sale software | Upload up to 60 items at a time in a single bulk batch | [EstateSail \| The All-In-One Estate Sale Manager — bx6BgPRa2JY @ 00:06:59] |
 
 **SOP — Standard Operating Procedure**
 
@@ -123,7 +123,7 @@ Practitioners also split on how much the family should touch before professional
 | Estate liquidator versus buyout company for leftovers | Buyout for small volume; Ruth's buyout finished in two to three weeks | Buyout is pennies on the dollar, possibly with a small charge added | [Horizon Real Estate & Probate and Trust Help — zSsn_jeexks @ 00:08:13]; [Cesar Espinoza - Houston Probate Realtor — l68yR0_4B4g @ 00:06:08] |
 | Empty the house before listing or sell as-is | Cleaning out first is not necessarily required; sell as-is with belongings left | Listing the house before the estate sale is a mistake to avoid | [Local Probate Help — Bggg_tJ_y2g @ 00:08:15]; [At Home with Jody — eQ9rTXDlJQM @ 00:10:43] |
 | Pre-sort the contents or leave them alone | Walk each room and do a rough sort, setting aside high-value items | No pre-sorting needed; never box or store items before the sale | [Horizon Real Estate & Probate and Trust Help — zSsn_jeexks @ 00:05:48]; [Executorium — aHu-G7VTUnc @ 00:12:27]; [Illinois Probate Solutions — dHEXFlygm_8 @ 00:02:24] |
-| Open in-home sale or online auction format | Open the doors; about 50 buyers lined up at 7 a.m. | Photograph items for online bidding so the public never learns the vacant address | [Smile Abroad with Sam & Spencer — q0NbvHAFXsA @ 00:07:24]; 23ABC News \| [KERO — uvfLAJ4V3PM @ 00:00:53] |
+| Open in-home sale or online auction format | Open the doors; about 50 buyers lined up at 7 a.m. | Photograph items for online bidding so the public never learns the vacant address | [Smile Abroad with Sam & Spencer — q0NbvHAFXsA @ 00:07:24]; [23ABC News \| KERO — uvfLAJ4V3PM @ 00:00:53] |
 | When the junk hauler enters the house | Hauler clears the estate before the estate sale in one and a half to two loads | Never just hire a cleanup company first; hauler takes what is left after the sale | [JM Junk Removers — 0dYqJW59Zxg @ 00:00:17]; [Illinois Probate Solutions — dHEXFlygm_8 @ 00:01:26]; [JunkRemovalWeb — L8fzGwXd_kk @ 00:08:59] |
 | How much to trust online reviews when vetting | Google reviews may be inflated and BBB is a paid organization | 31 percent of consumers require 4.5 stars and 74 percent want reviews from the last three months | [Executorium — aHu-G7VTUnc @ 00:08:33]; [JunkRemovalWeb — L8fzGwXd_kk @ 00:11:14] |
 
@@ -144,7 +144,7 @@ The third trap is bad unit economics on the truck and in the field. JM Junk Remo
 | Load-only pricing on multi-load estate cleanouts | Labor charge added $400 to $500 and saved the business | Budget four man-hours per load plus a $1-per-mile trip fee | [JM Junk Removers — 0dYqJW59Zxg @ 00:07:55]; [JM Junk Removers — 0dYqJW59Zxg @ 00:09:47] |
 | Boxing contents and paying for storage units | 99 percent of storage facilities bar sales; storage runs $100 to $200 monthly | Leave items in place and decide what to box after the sale | [Illinois Probate Solutions — dHEXFlygm_8 @ 00:02:24]; [Smile Abroad with Sam & Spencer — q0NbvHAFXsA @ 00:00:53] |
 | Theft accusation on a vacant property secure | Brian was accused of theft and cleared only by photographs | Shoot 60-plus photos per grass cut and 150 to 200 per winterization | [Property Preservation Insiders — 4pX2VabEor4 @ 00:25:29]; [Property Preservation Insiders — 4pX2VabEor4 @ 01:19:01] |
-| Vacant house exposed during an estate sale | Public sale advertising reveals the address of a possibly empty house | Make the home look lived-in, lock the primary bedroom, check windows daily | [Selling Inherited Property - The Prepared Heir — rnWBVJVgbTw @ 00:07:03]; 23ABC News \| [KERO — uvfLAJ4V3PM @ 00:00:53] |
+| Vacant house exposed during an estate sale | Public sale advertising reveals the address of a possibly empty house | Make the home look lived-in, lock the primary bedroom, check windows daily | [Selling Inherited Property - The Prepared Heir — rnWBVJVgbTw @ 00:07:03]; [23ABC News \| KERO — uvfLAJ4V3PM @ 00:00:53] |
 | Shoplifting on a crowded DIY sale floor | About 50 people were lined up at 7 a.m. on opening day | Post helpers on the floor and run one entrance and one exit | [Smile Abroad with Sam & Spencer — q0NbvHAFXsA @ 00:08:55] |
 
 > **OPERATOR GATE — Four Checks Before Anything Leaves the House**

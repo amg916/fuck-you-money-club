@@ -26,7 +26,7 @@
     "low": 91,
     "high": 97
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Alec Glover — CgsDEFaGLJ0 @ 00:27:22]. [Practitioner — o6WzuMA5VL8 @ 00:22:48] [Practitioner — tPYmvdc5oE0 @ 00:16:34] [Practitioner — Auj5NAlVFVk @ 00:00:38] [Practitioner — Ym3TP9rlzCk @ 00:03:19] [Practitioner — psGPevLhvpI @ 00:01:57] [Practitioner — CgsDEFaGLJ0 @ 00:46:11]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [SiliconANGLE theCUBE — VjfoLNKgo3A @ 00:03:51]. [Caleb Writes Code — 9u2hCf8FlW0 @ 00:04:32] [Remy Runs — o6WzuMA5VL8 @ 00:25:21] [Hostrunway — Auj5NAlVFVk @ 00:00:38] [Tensor Garage — Ym3TP9rlzCk @ 00:03:19] [Cakka | Cybersecurity — psGPevLhvpI @ 00:01:57] [Caleb Writes Code — 9u2hCf8FlW0 @ 00:01:55]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $97,500–$780,000 USD/yr (gross $150,000–$1,200,000 USD/yr at 65% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 18–38% (27.69–58.46% on retained revenue).",

@@ -34,7 +34,7 @@ The third point of agreement is strict consistency between the feed, the store a
 | Price outranks every other feed optimization lever | Benchmark competitors and stay close to the average market price | A competitor 20% cheaper beats even the best-built product feed | [Grow My Ads — hY8ZBC3A4uQ @ 00:02:10] |
 | Feed price, sale price and availability must match the site | Change these fields at the source store because Google checks daily | Any discrepancy triggers fast disapproval or outright product suspension | [KeyCommerce — UcU7Ishu1lY @ 00:04:19] |
 | Never overwrite or change existing product IDs | Keep the previous ID format when migrating to a new feed app | A changed ID creates a new product and wipes learned history | [Wixpa Google Shopping Feed — RHJvGN_6sf0 @ 00:02:18] |
-| Use the deepest accurate Google product category | Move vague paths into specific ones, like Clothing & Closet Storage | Casey Gill calls the corrected path a much better optimization | Jyll Saskin Gales \| [Google Ads Coach — Q-KrwvAVhR4 @ 00:00:41] |
+| Use the deepest accurate Google product category | Move vague paths into specific ones, like Clothing & Closet Storage | Casey Gill calls the corrected path a much better optimization | [Jyll Saskin Gales \| Google Ads Coach — Q-KrwvAVhR4 @ 00:00:41] |
 | Business details must mirror the live website exactly | Keep Merchant Center business info identical to what the store shows | Mismatched business information leads directly to misrepresentation bans | [Max Crakanthorp — FZOo2bNTrzo @ 00:08:23] |
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
@@ -52,7 +52,7 @@ Promotions, images and tooling round out the mechanics. KeyCommerce sets promoti
 | Title length and attribute order | Run titles at 110 to 130 of the 150 allowed characters | Frontload the keyword, then size, color, material and gender, no stuffing | [Ecom Chris — XQTEnn-3t0E @ 00:02:11] |
 | Image minimums and framing rules | 100x100 non-apparel, 250x250 apparel, product filling 75-90% of frame | White, gray or light background, maximum 64 MP or 16 MB | [Kai Cromwell - eCommerce SEO — W6w0BjjlBs4 @ 00:01:55] |
 | Lifestyle imagery as additional images | Lifestyle images deliver a reported 2-3x CTR lift | Keep the white-background main image and add lifestyle shots as extras | [Grow My Ads — hY8ZBC3A4uQ @ 00:13:00] |
-| Price-bucket custom labels for PMax | Buckets from 100 to 10,000 with a separate 2,000+ label | Give the 2,000+ bucket its own tROAS and exclude 100+ click low-ROAS products | Tim Sutton \| Google Ads \| [Launchpresso — APb0cOGKROE @ 00:05:06] |
+| Price-bucket custom labels for PMax | Buckets from 100 to 10,000 with a separate 2,000+ label | Give the 2,000+ bucket its own tROAS and exclude 100+ click low-ROAS products | [Tim Sutton \| Google Ads \| Launchpresso — APb0cOGKROE @ 00:05:06] |
 | Hygiene filter for top performers | ROAS above 1.9 breakeven, at least 50 clicks, 6-12 months | Tag winners with a custom label pushed through a supplemental feed | [Abdul Rauf Ali — V0LAr3jchLs @ 00:08:40] |
 | Promotion end-time setting in Merchant Center | Set the end time to 11:59 p.m. on the final day | Google otherwise ends the promotion at midnight the day before | [KeyCommerce — jmjy6G9akyM @ 00:01:32] |
 | Title testing cadence and budget floor | One change per SKU, run for 1-2 weeks | At $40-50 per day there is not enough data to read results | [Ecom Chris — d9kULGtUBD4 @ 00:28:56] |

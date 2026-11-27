@@ -494,7 +494,7 @@
           "value": "8-15% on the license",
           "confidence": "attributed_practitioner_claim",
           "context": "Margin earned on resold Microsoft licenses before any service bundling, which is why the partner earns on the service layer",
-          "source": "m365 Show | [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:03:47]"
+          "source": "[m365 Show | M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:03:47]"
         },
         {
           "label": "Stacked M365 Incentive Ceiling",
@@ -510,7 +510,7 @@
           "value": "20% ($100 seat becomes $120)",
           "confidence": "attributed_practitioner_claim",
           "context": "Premium for monthly NCE terms versus annual; annual paid monthly adds 5% and triennial saves 12-18%",
-          "source": "m365 Show | [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:45]"
+          "source": "[m365 Show | M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:45]"
         }
       ],
       "sections": [
@@ -534,7 +534,7 @@
                 "Indirect reseller is the default entry lane",
                 "More than 90% of partners run indirect through Ingram Micro, Pax8 or Rhipe with no revenue minimum",
                 "Start under a distributor instead of chasing direct bill status on day one",
-                "m365 Show | [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:02:15]"
+                "[m365 Show | M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:02:15]"
               ],
               [
                 "Direct bill bar was raised sharply in October",
@@ -552,7 +552,7 @@
                 "Build the account under the primary Entra tenant",
                 "Mixed email domains trigger the viral-user problem with duplicate or orphaned tenants",
                 "Lock the tenant choice before creating the Partner Center account, not after",
-                "m365 Show | [M365, Azure Cloud, Power Platform & AI — uiVjifpxK38 @ 00:06:04]"
+                "[m365 Show | M365, Azure Cloud, Power Platform & AI — uiVjifpxK38 @ 00:06:04]"
               ],
               [
                 "License margin alone is thin through a distributor",
@@ -564,7 +564,7 @@
                 "Service bundling carries the profit on every seat",
                 "Business Premium at $22 plus $8 identity, device management and help desk equals $30",
                 "Price every deal as a complete solution rather than a bare license line",
-                "m365 Show | [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:01]"
+                "[m365 Show | M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:01]"
               ],
               [
                 "Incentives require separate enrollment beyond packages and designations",
@@ -595,25 +595,25 @@
                 "NCE monthly term premium over annual commitment",
                 "20% premium, so a $100 seat bills at $120",
                 "Reserve monthly terms for seasonal headcount like the 80/30-person landscaper example",
-                "m365 Show | [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:45]"
+                "[m365 Show | M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:45]"
               ],
               [
                 "NCE cancellation and quantity adjustment window",
                 "Seven days after the order, then seats can only be added",
                 "Confirm headcount inside the window; the speaker still advises overbuying slightly",
-                "m365 Show | [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:05:42]"
+                "[m365 Show | M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:05:42]"
               ],
               [
                 "Extended term billing on lapsed subscriptions",
                 "Monthly rate plus 3% after the May 2026 grace period ended",
                 "Renew on time so seats never drift into extended-term billing",
-                "m365 Show | [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:06:24]"
+                "[m365 Show | M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:06:24]"
               ],
               [
                 "Partner Center phone field formatting rule",
                 "Ten characters maximum with no spaces, dashes or country code",
                 "Enter digits only to avoid verification stalls that drag for days",
-                "m365 Show | [M365, Azure Cloud, Power Platform & AI — uiVjifpxK38 @ 00:11:01]"
+                "[m365 Show | M365, Azure Cloud, Power Platform & AI — uiVjifpxK38 @ 00:11:01]"
               ],
               [
                 "M365 stacked incentive rates by component",
@@ -699,13 +699,13 @@
                 "Who owns first-line customer support in the indirect chain",
                 "The indirect reseller is not responsible for support and tickets fall back to the provider",
                 "First-line support is mandatory for all partners, with ASfP costing about $15,000 per year minimum",
-                "[Spyglass MTG — yNBOfW1MoPs @ 00:00:50]; m365 Show | [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:11:05]"
+                "[Spyglass MTG — yNBOfW1MoPs @ 00:00:50]; [m365 Show | M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:11:05]"
               ],
               [
                 "Where the real margin actually lives for a new reseller",
                 "Service layer: $22 Business Premium plus $8 of identity, device and help desk equals $30",
                 "Incentive layer: base resale is pennies on the dollar, advanced specializations pay thousands to hundreds of thousands",
-                "m365 Show | [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:01]; [The Crancer Group — -zF8JCzzp8w @ 00:04:18]"
+                "[m365 Show | M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:01]; [The Crancer Group — -zF8JCzzp8w @ 00:04:18]"
               ],
               [
                 "Benefits package cost and the value it returns each year",
@@ -723,13 +723,13 @@
                 "Which CSP distributors make the indirect shortlist",
                 "Ingram Micro, Pax8 and Rhipe named, with an alternate cut swapping Tech Data for Pax8",
                 "Ingram Micro, TD Synnex, Sherweb and Pax8 named as the CSP distributors to approach",
-                "m365 Show | [M365, Azure Cloud, Power Platform & AI — rD2YxxfsOa4 @ 00:03:23]; [Sub-Zero To Wealth — VP4hPTXkPIs @ 00:04:15]"
+                "[m365 Show | M365, Azure Cloud, Power Platform & AI — rD2YxxfsOa4 @ 00:03:23]; [Sub-Zero To Wealth — VP4hPTXkPIs @ 00:04:15]"
               ],
               [
                 "CSP versus Enterprise Agreement and the commoditization of seat resale",
                 "Under 300 seats use CSP; EA runs 20-35% cheaper above 500 users, so run the numbers",
                 "CSP is becoming commoditized across 300,000-plus CSPs, so lead with services rather than seats",
-                "m365 Show | [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:07:59]; [MicroAge — Ap8gUtRq32o @ 00:20:35]"
+                "[m365 Show | M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:07:59]; [MicroAge — Ap8gUtRq32o @ 00:20:35]"
               ]
             ]
           }
@@ -754,13 +754,13 @@
                 "Over-committing seats on an NCE annual order",
                 "Customer planned 100 seats, needed 80, and quantities locked after the 7-day window",
                 "Pays for 20 unused seats because NCE seats can only be added, never reduced",
-                "m365 Show | [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:06:10]"
+                "[m365 Show | M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:06:10]"
               ],
               [
                 "Failing the Partner Center Security Score",
                 "MFA and the secure application model are not in place on the partner tenant",
                 "Partner loses the ability to transact for customers until the score is fixed",
-                "m365 Show | [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:11:45]"
+                "[m365 Show | M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:11:45]"
               ],
               [
                 "Incumbent refuses a CSP-to-CSP transfer request",
@@ -1129,7 +1129,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "b2e1ee5f917cf7ec"
+      "revision": "44c7518093e8c8c1"
     },
     {
       "id": "Q2",
@@ -1909,7 +1909,7 @@
           "heading": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "The core mechanic Pax8's demo team teaches is reconciling the holy trinity: the Microsoft 365 tenant, the billing engine such as Xero, and the PSA. Left unsynced, gaps between those three systems run into the tens of thousands, and one US client saved $130,000 a year once they were closed [NVSw5ZYgQzw @ 00:14:03]. Setup is quick: the PSA integration takes 10 to 15 minutes using an API user with a public and private key, with formal integrations for ConnectWise, Autotask, Syncro, Tigerpaw and RepairShopr plus open APIs; the operator then binds each company and product one-to-one and exports products with MSRP pre-populated [NVSw5ZYgQzw @ 00:16:35]. Billing sync is one-way, pushing quantity changes and recurring additions, with two-way sync reserved for Pax8 Pro. Ordering supports future effective dates, $0 line items for bundles and auto-proration, a seat change from 10 to 11 took about 30 seconds on screen, and Pax8 can generate PDF invoices for Xero batch import [NVSw5ZYgQzw @ 01:00:32]. The Pax8 co-founder lists the plumbing that matters more than the catalogue: monthly billing with proration and co-termination, plus provisioning, billing and consumption APIs, are what MSPs need to get through quote-to-cash [phXe8eJoVeo @ 00:21:57].",
-            "Larry Cobran of MSP CFO supplies the per-client math. Cobran's portfolio method treats clients like stores: five stores averaging 18% move to 20% just by lifting the one 6% outlier to 16%, and outliers hide across clients, agreements, engineers and ticket types. The delta compares the labor portion of an agreement against shadow billable value: a $3,000 labor portion against 20 hours at $200, or $4,000, is a negative delta meaning the client is overserved or underpriced [TxvzhnvDnxA @ 00:07:18]. One real 2024 client was only $21,000 off in aggregate, yet the bottom five clients made up 12.3% of managed-service revenue. The data only works if techs log 100% of hours against at least an eight-hour day, for example 6.7 hours of client work plus 1.3 hours admin, and never mark agreement-covered work as non-billable [TxvzhnvDnxA @ 00:16:57]. Root cause then runs through revenue per endpoint, billable per hour, hours per ticket and tickets per endpoint, against an agreement-efficiency target of 1.2 to 1.3 where the example sat at 0.75 [TxvzhnvDnxA @ 00:18:22]. Pax8's profitability playbook closes the loop: inspect margins consistently through PSA and MSP CFO dashboards and raise rates gradually on unprofitable clients [KcmWalqZBzk @ 00:01:18]. [TxvzhnvDnxA @ 00:09:33] [Pax8 — TxvzhnvDnxA @ 00:15:30] [Practitioner — TxvzhnvDnxA @ 00:03:13]",
+            "Larry Cobran of MSP CFO supplies the per-client math. Cobran's portfolio method treats clients like stores: five stores averaging 18% move to 20% just by lifting the one 6% outlier to 16%, and outliers hide across clients, agreements, engineers and ticket types. The delta compares the labor portion of an agreement against shadow billable value: a $3,000 labor portion against 20 hours at $200, or $4,000, is a negative delta meaning the client is overserved or underpriced [TxvzhnvDnxA @ 00:07:18]. One real 2024 client was only $21,000 off in aggregate, yet the bottom five clients made up 12.3% of managed-service revenue. The data only works if techs log 100% of hours against at least an eight-hour day, for example 6.7 hours of client work plus 1.3 hours admin, and never mark agreement-covered work as non-billable [TxvzhnvDnxA @ 00:16:57]. Root cause then runs through revenue per endpoint, billable per hour, hours per ticket and tickets per endpoint, against an agreement-efficiency target of 1.2 to 1.3 where the example sat at 0.75 [TxvzhnvDnxA @ 00:18:22]. Pax8's profitability playbook closes the loop: inspect margins consistently through PSA and MSP CFO dashboards and raise rates gradually on unprofitable clients [KcmWalqZBzk @ 00:01:18]. [TxvzhnvDnxA @ 00:09:33] [Pax8 — TxvzhnvDnxA @ 00:15:30] [Pax8 — TxvzhnvDnxA @ 00:03:13]",
             "The packaging mechanic that turns a thin licence into a service is the opt-out bundle. Josh, who worked Pax8's go-to-market team before joining Usecure, found UK MSPs already owned the tools but bolted them on as a two-quid-a-month add-on with no service wrap; the fix is good, better, best tiers, with a waiver for any client who declines the recommended tier [oQIMe7F_kaw @ 00:05:23]. Sham of Blackpoint Europe runs the same play for MDR and SOC: the customer must sign a waiver to decline, and opt-in adoption runs over 90%; Blackpoint's account management team builds the waiver and pre-renewal conversations, and fence-sitters get a 180-day historical scan showing prior compromise such as wire-fraud prerequisites [fM8cQVJ3oh8 @ 00:08:39]. Pax8 arms the upsell with data: Pax8 Pro uses Microsoft APIs to flag clients buying a la carte instead of the M365 Business Premium bundle, idle resource groups and unused E5 security features, then generates SOW templates to pull through professional services [hsCUDuKzpaw @ 00:03:10]. The white-label MCAT report runs in one to two minutes, self-deletes after 30 days, and in the demo surfaced a 241-a-month saving framed to the client as two grand over 12 months [NVSw5ZYgQzw @ 00:57:26]. [Tubblog - The Hub for MSPs — NVSw5ZYgQzw @ 00:15:04] [usecure — oQIMe7F_kaw @ 00:11:57]"
           ],
           "table": {
@@ -2035,7 +2035,7 @@
                 "What to do with unprofitable or underpriced clients",
                 "Inspect per-client profitability, then raise rates gradually on unprofitable existing clients",
                 "Firing is the 10th decision; fix the client first, as lunch-and-learns did for a law firm",
-                "[Pax8 — KcmWalqZBzk @ 00:01:18]; [Pax8 / MSP CFO — TxvzhnvDnxA @ 00:26:05]"
+                "[Pax8 — KcmWalqZBzk @ 00:01:18]; [Pax8 — TxvzhnvDnxA @ 00:26:05]"
               ],
               [
                 "How to package security services for SMB customers",
@@ -2459,7 +2459,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "52651d3f1e6f1c9e"
+      "revision": "88a9ad7185117e27"
     },
     {
       "id": "Q4",
@@ -2620,7 +2620,7 @@
                 "Extended VIP agreement term built in the reseller console",
                 "Maximum of 50 months via manual customer anniversary date selection",
                 "Tick select customer anniversary and leave several days of order buffer",
-                "Luís Guzmá[n — OvtYYoCkO-w @ 00:02:18]"
+                "[Luís Guzmán — OvtYYoCkO-w @ 00:02:18]"
               ],
               [
                 "Provisioning speed from order to admin console availability",
@@ -3110,7 +3110,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "7f2c73f5e485273b"
+      "revision": "77748daffbfac7bc"
     },
     {
       "id": "Q5",
@@ -3148,7 +3148,7 @@
           "value": "20 user accounts (previously more than 100)",
           "confidence": "attributed_practitioner_claim",
           "context": "itGenius reports it can now apply to Google for split licensing on accounts as small as 20 users, mixing premium and light licenses",
-          "source": "itGenius 🤓 [Biz Tech Experts — aAQpTV4Ybnk @ 00:02:25]"
+          "source": "[itGenius 🤓 Biz Tech Experts — aAQpTV4Ybnk @ 00:02:25]"
         },
         {
           "label": "Grey-market nonprofit panel seat price",
@@ -3204,13 +3204,13 @@
                 "Partners beat Google direct for small Workspace accounts",
                 "Google's sales team targets larger accounts and is less likely to talk to small businesses",
                 "Small accounts should route through a reseller or switch partners instead of going direct",
-                "itGenius 🤓 [Biz Tech Experts — LHbzmi3Otpg @ 00:01:11]"
+                "[itGenius 🤓 Biz Tech Experts — LHbzmi3Otpg @ 00:01:11]"
               ],
               [
                 "Reseller margin is the real discount source on Workspace",
                 "Partners buy wholesale, sell retail, and share off-book discounts with 50 to 100-plus seat accounts",
                 "Larger accounts should negotiate partner margin rather than accept public per-seat pricing",
-                "itGenius 🤓 [Biz Tech Experts — aAQpTV4Ybnk @ 00:00:50]"
+                "[itGenius 🤓 Biz Tech Experts — aAQpTV4Ybnk @ 00:00:50]"
               ],
               [
                 "Workspace clients churn slowly once onboarded and supported",
@@ -3271,7 +3271,7 @@
                 "Google Workspace split billing",
                 "Previously limited to 100-plus users, now applied for at as few as 20",
                 "Premium seats for heavy users, lighter licenses for field workers needing only identity",
-                "itGenius 🤓 [Biz Tech Experts — aAQpTV4Ybnk @ 00:02:25]"
+                "[itGenius 🤓 Biz Tech Experts — aAQpTV4Ybnk @ 00:02:25]"
               ],
               [
                 "Google Cloud Marketplace channel private offers",
@@ -3339,7 +3339,7 @@
                 "Workspace buying route for an existing customer account",
                 "Go direct to Google sales when you have 100-plus employees in a covered market",
                 "Switch to a better partner that uses margin and account leverage for deals",
-                "itGenius 🤓 [Biz Tech Experts — LHbzmi3Otpg @ 00:03:42]"
+                "[itGenius 🤓 Biz Tech Experts — LHbzmi3Otpg @ 00:03:42]"
               ],
               [
                 "How a new operator enters Workspace reselling",
@@ -3418,7 +3418,7 @@
                 "Reseller stalling a release back to direct billing",
                 "Partner can delay or stall a Google-initiated release because the process is manual",
                 "Ask the reseller directly first, then set billing within the grace period",
-                "itGenius 🤓 [Biz Tech Experts — LHbzmi3Otpg @ 00:02:29]"
+                "[itGenius 🤓 Biz Tech Experts — LHbzmi3Otpg @ 00:02:29]"
               ],
               [
                 "Microsoft 365 to Workspace migration math",
@@ -3759,7 +3759,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "4fde46cf635ace30"
+      "revision": "fbbcfa02584b1bfc"
     },
     {
       "id": "Q6",
@@ -5794,7 +5794,7 @@
           "number": 1,
           "title": "The Practitioner Consensus",
           "paragraphs": [
-            "Every operator who has opened up a client's books reports the same blind spot: leadership undercounts its SaaS footprint by a wide margin. SaaS Procurement Insider says leaders guess 40 to 70 vendors and a proper audit lands two to four times higher, driven by shadow IT, departmental buys, and free trials quietly auto-renewing on a credit card [udHdwtjP7yM @ 00:00:00]. Zylo co-founder Ben, presenting with SAP Concur, gives the enterprise version: a financial services firm estimated $100M in spend and discovery surfaced $300M, while a high-growth tech company that believed it ran 70 apps actually had 223, with 118 arriving through expense reports [ARjBgExQ3oQ @ 00:16:23]. Zylo's index adds that 37% of apps are bought by employees and expensed, and IT now buys only about 18% of software, so the purchase trail sits with finance, business units and individual staff rather than one owner [ARjBgExQ3oQ @ 00:10:21]. Mike Austin of MetrixData 360 frames the same gap as an ownership failure: shadow IT thrives where nobody owns the category, illustrated by a manager approving a tool at '20 bucks a month' [lB5ThkY4hMA @ 00:34:04]. The baseline prerequisite is an honest master list of who pays for what, built before anyone argues about which tool to buy. [Practitioner — ARjBgExQ3oQ @ 00:15:17]",
+            "Every operator who has opened up a client's books reports the same blind spot: leadership undercounts its SaaS footprint by a wide margin. SaaS Procurement Insider says leaders guess 40 to 70 vendors and a proper audit lands two to four times higher, driven by shadow IT, departmental buys, and free trials quietly auto-renewing on a credit card [udHdwtjP7yM @ 00:00:00]. Zylo co-founder Ben, presenting with SAP Concur, gives the enterprise version: a financial services firm estimated $100M in spend and discovery surfaced $300M, while a high-growth tech company that believed it ran 70 apps actually had 223, with 118 arriving through expense reports [ARjBgExQ3oQ @ 00:16:23]. Zylo's index adds that 37% of apps are bought by employees and expensed, and IT now buys only about 18% of software, so the purchase trail sits with finance, business units and individual staff rather than one owner [ARjBgExQ3oQ @ 00:10:21]. Mike Austin of MetrixData 360 frames the same gap as an ownership failure: shadow IT thrives where nobody owns the category, illustrated by a manager approving a tool at '20 bucks a month' [lB5ThkY4hMA @ 00:34:04]. The baseline prerequisite is an honest master list of who pays for what, built before anyone argues about which tool to buy. [SAP Concur — ARjBgExQ3oQ @ 00:15:17]",
             "The consensus build order starts with money, then identity. SaaS Procurement Insider pulls every vendor payment from the last 12 months out of the ERP and invoices, starting from the SaaS cost category, then cross-references the SSO directory, calling authentication data a 'goldmine'; invoices plus SSO get an operator 80% of the way [udHdwtjP7yM @ 00:03:50]. CloudEagle teaches the identical sequence for smaller shops: start from accounting records, cross-check the IT admin list, and capture app, owner, license count and renewal date [M0ICfl_2HyY @ 00:01:48]. Zylo's 'follow the money' pillar runs across Concur and the ERP with AI normalization, and the Concur integration pulls a full year of history, scans every expense category because miscategorization is common, and tracks spend down to the individual employee [ARjBgExQ3oQ @ 00:22:55]. NinjaOne's review-cycle playbook then layers identity on top, integrating the SaaS management platform with Entra ID or Okta and tracking four metrics: inventory by department, active versus dormant users, allocation versus utilization, and security posture covering MFA, SSO and access controls [ORh7DquM3lY @ 00:01:31]. Across all four, the master list is the asset: vendor, annual cost, cost center, renewal date and contract owner are the fields that later drive every cut and every negotiation.",
             "On the size of the prize, practitioners converge on roughly a third of spend. Mike Austin says Gartner's 30% SaaS waste figure is 'conservative,' that he routinely finds 30 to 40% waste in Microsoft 365, and that on a $10M SaaS budget that means $3M burned [lB5ThkY4hMA @ 00:15:17]. Zylo's SaaS Management Index puts license waste at 44% in any 30-day period, against average annual software spend of about $50M, making software the second-largest operating expense after people [ARjBgExQ3oQ @ 00:09:33]. SaaS Procurement Insider expects a first audit to surface 15 to 30% of spend to eliminate or right-size, and opens the right-size conversation with the vendor 90 days before renewal [udHdwtjP7yM @ 00:15:33]. NinjaOne sets the same clock, holding reviews 60 to 90 days ahead of major renewals so there is time to optimize, with quarterly cycles for high-change environments, semi-annual for stable clients, and an annual baseline before renewals, M&A, layoffs or audits [ORh7DquM3lY @ 00:01:07]. The shared logic is blunt: auto-renewal at last year's count is where the money leaks, so the audit has to finish while there is still leverage to cut seats, downgrade tiers, or walk away entirely. [Q3VZHAsymcg @ 00:02:15]"
           ],
@@ -5897,7 +5897,7 @@
                 "Microsoft 365 tier downgrades through Entra ID and Graph connectors",
                 "Target unassigned subscriptions and inactive users, priced at negotiated cost not MSRP",
                 "4,454 inactive Apps for Enterprise users could move E5 to E1",
-                "Flexera | [ITAM, FinOps & SaaS Management — PNMNLFBOp7E @ 00:03:47]"
+                "[Flexera | ITAM, FinOps & SaaS Management — PNMNLFBOp7E @ 00:03:47]"
               ],
               [
                 "Manual audit versus paid platform break-even point",
@@ -5983,7 +5983,7 @@
                 "Inactivity threshold that triggers license reclamation",
                 "Start at 90 days, shorter for daily-use apps, and transfer owned documents and workspaces first",
                 "Cancel any tool with zero logins in the last quarter before the renewal conversation starts",
-                "[Zylo — ftGGihhAn3g @ 00:02:37]; [CloudEagle — M0ICfl_2HyY @ 00:03:15]"
+                "[Zylo | The Leader in Enterprise SaaS Management — ftGGihhAn3g @ 00:02:37]; [CloudEagle — M0ICfl_2HyY @ 00:03:15]"
               ],
               [
                 "Who judges whether a dormant user keeps the seat",
@@ -6011,7 +6011,7 @@
           "paragraphs": [
             "The most expensive trap is cutting seats while the vendor still holds the only usage records. Mike Austin of MetrixData 360 watched a client cut 30% of its Adobe licenses, only for Adobe to use assignment history to demand more: the client was assessed at 250 licenses against 200 actually in use, because Adobe contracts require month-to-month usage records, which Austin calls an unofficial audit [lB5ThkY4hMA @ 00:16:32]. Bad information also comes from the sell side; one client was told by both its Microsoft rep and its reseller that it could not reduce licenses at the anniversary, and Austin says it can [lB5ThkY4hMA @ 00:18:14]. Flexera puts the downside in numbers: two-thirds of enterprises expect an audit within 12 months, and 25% of audited organizations pay over $1,000,000 in true-ups [XMooFDnRJEE @ 00:00:00]. ITAM Now shows how the paperwork itself bites inside ServiceNow SAM: entitlements must be imported with manufacturer part numbers rather than reseller numbers from CDW, SHI, SoftwareOne or SoftChoice, and the import failed until an agreement type was set, with an enterprise agreement allowing overage until true-up [JLEo4uQ_STM @ 00:05:01]. Clean entitlement and assignment records, kept in-house, are the only real defense when the vendor runs its own recount.",
             "The second failure is trusting license data that cannot see real usage. MetrixData 360's Mike Austin says Snow's SaaS connector cannot judge whether a user needs E5 or F5, Adobe Pro versus Reader needs telemetry, and inventories alone never show usage [lB5ThkY4hMA @ 00:19:23]. Flexera's rightsizing demo shows what the telemetry surfaces once connected: 4,454 users with no activity in Apps for Enterprise who could drop from E5 to E1, non-Power BI users who could move from E5 to E3, and users holding both E3 and E5 at once, with savings priced at actual negotiated cost rather than MSRP [PNMNLFBOp7E @ 00:03:47]. YouAttest flags the quieter leak: default birthright licenses handed out automatically go unflagged and add up over time [NCcXkxFkX8k @ 00:05:05]. SaaS Procurement Insider adds that the data itself is gated; SSO sits behind the vendor's top tier because vendors know SSO access gives buyers the data to negotiate against them, so the play is to ask for SSO at no extra cost framed as security and compliance, and to treat any refusal to hand over user lists, last login, 90-day login counts and session duration as a signal [udHdwtjP7yM @ 00:07:20]. Session length matters too: 90-second averages mean view-only use.",
-            "Shadow IT failures land as breach costs and legal exposure, not just wasted seats. IronEdge Group's panel cites IBM's 2025 Cost of a Data Breach figures: unsanctioned shadow AI adds an average of $670,000 per breach against a stated US average breach cost of about $3.3M [nsIixe4EZI0 @ 00:09:02]. The same panel warns that Copilot indexes SharePoint, so without correct permissions and sensitivity labels payroll data can surface to ordinary users [nsIixe4EZI0 @ 00:16:16]. The Tech Compliance Blueprint says over 60% of all breaches originate through third-party SaaS vendors while the enterprise stays legally accountable, and passive questionnaires are unenforceable without contract terms: right to audit, MFA and encryption warranties, 24-to-48-hour incident notice, and standalone cyber insurance for Tier 1 vendors [WiNczR6ugRY @ 00:01:32]. Mike Austin of MetrixData 360 traces the cost side to ownership: shadow IT thrives without an owner, one manager waved through a tool at 20 bucks a month, and help desk tickets showed mind-mapping software bought 150 times in 60 days [lB5ThkY4hMA @ 00:34:04]. Small approvals priced at $5 or $20 a month, often never purchased at all because free trials let tools spread, are exactly how waste and attack surface compound together inside the business, one card swipe at a time. [SAP Concur — ARjBgExQ3oQ @ 00:09:33]"
+            "Shadow IT failures land as breach costs and legal exposure, not just wasted seats. IronEdge Group's panel cites IBM's 2025 Cost of a Data Breach figures: unsanctioned shadow AI adds an average of $670,000 per breach against a stated US average breach cost of about $3.3M [nsIixe4EZI0 @ 00:09:02]. The same panel warns that Copilot indexes SharePoint, so without correct permissions and sensitivity labels payroll data can surface to ordinary users [nsIixe4EZI0 @ 00:16:16]. The Tech Compliance Blueprint says over 60% of all breaches originate through third-party SaaS vendors while the enterprise stays legally accountable, and passive questionnaires are unenforceable without contract terms: right to audit, MFA and encryption warranties, 24-to-48-hour incident notice, and standalone cyber insurance for Tier 1 vendors [WiNczR6ugRY @ 00:01:32]. Mike Austin of MetrixData 360 traces the cost side to ownership: shadow IT thrives without an owner, one manager waved through a tool at 20 bucks a month, and help desk tickets showed mind-mapping software bought 150 times in 60 days [lB5ThkY4hMA @ 00:34:04]. Small approvals priced at $5 or $20 a month, often never purchased at all because free trials let tools spread, are exactly how waste and attack surface compound together inside the business, one card swipe at a time. [MetrixData 360 — lB5ThkY4hMA @ 00:26:16]"
           ],
           "table": {
             "caption": "Firsthand traps with the economics check and counter-move each practitioner applied",
@@ -6038,7 +6038,7 @@
                 "True-up shock from an unmanaged software license audit",
                 "25% of audited organizations end up paying over $1,000,000 in true-ups",
                 "Two-thirds of enterprises expect an audit within 12 months, so normalize the inventory early",
-                "Flexera | [ITAM, FinOps & SaaS Management — XMooFDnRJEE @ 00:00:00]"
+                "[Flexera | ITAM, FinOps & SaaS Management — XMooFDnRJEE @ 00:00:00]"
               ],
               [
                 "Entitlement import failure inside ServiceNow SAM records",
@@ -6050,7 +6050,7 @@
                 "Bundle overspend hidden inside Microsoft E5 licensing tiers",
                 "4,454 users showed no Apps for Enterprise activity; some users held both E3 and E5",
                 "Move inactive users from E5 to E1 and price savings at negotiated cost, not MSRP",
-                "Flexera | [ITAM, FinOps & SaaS Management — PNMNLFBOp7E @ 00:03:47]"
+                "[Flexera | ITAM, FinOps & SaaS Management — PNMNLFBOp7E @ 00:03:47]"
               ],
               [
                 "Birthright licenses silently accumulating across the user base",
@@ -6401,7 +6401,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "0544f0402fcabde6"
+      "revision": "f9293569ec595cbf"
     },
     {
       "id": "Q10",
@@ -6637,7 +6637,7 @@
                 "Pressure posture toward the vendor rep",
                 "Anchor low, expect several rounds, and quote market rates or rival bids against Oracle",
                 "Never beat vendors up on price; trade case studies, reference calls, or branding instead",
-                "[Redress Compliance — sALcv-71Klw @ 00:01:13]; Zylo | [The Leader in Enterprise SaaS Management — YYskploUvNc @ 00:00:42]"
+                "[Redress Compliance — sALcv-71Klw @ 00:01:13]; [Zylo | The Leader in Enterprise SaaS Management — YYskploUvNc @ 00:00:42]"
               ],
               [
                 "Handling the auto-renewal clause in the paper",
@@ -7068,7 +7068,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "1a57edbb2d9d43bf"
+      "revision": "a24b5d38070bed71"
     },
     {
       "id": "Q11",
@@ -7098,7 +7098,7 @@
           "value": "$3.2M ARR return against $385k spend (80 new AEs x $40k ARR for a one-month-faster ramp)",
           "confidence": "attributed_practitioner_claim",
           "context": "Gong deal in Q4 2021 where procurement held a $200k budget; signed six hours later without discounting.",
-          "source": "Caliber (Formerly pclub.io) ([Practitioner — lmaQjDuWaSY @ 00:03:57]) [Caliber (Formerly pclub.io) — lmaQjDuWaSY @ 00:03:36]"
+          "source": "[Caliber (Formerly pclub.io) — lmaQjDuWaSY @ 00:03:57] [Caliber (Formerly pclub.io) — lmaQjDuWaSY @ 00:03:36]"
         },
         {
           "label": "Quota-to-OTE Multiple",
@@ -7156,13 +7156,13 @@
                 "Become vendor of choice before discussing price",
                 "Confirm selection with the \"if price were not an issue\" test, then make price final",
                 "Stops procurement from negotiating before the value is locked in",
-                "Caliber (Formerly pclub.io) ([B5SsF-kHahw @ 00:01:06])"
+                "[Caliber (Formerly pclub.io) — B5SsF-kHahw @ 00:01:06]"
               ],
               [
                 "Put the champion inside the procurement room",
                 "Hand the champion a prepared talk track and directly ask them to attend",
                 "Counters procurement pressure in a $385k deal facing a $200k budget",
-                "Caliber (Formerly pclub.io) ([lmaQjDuWaSY @ 00:05:28])"
+                "[Caliber (Formerly pclub.io) — lmaQjDuWaSY @ 00:05:28]"
               ],
               [
                 "Set quota as a multiple of OTE",
@@ -7217,7 +7217,7 @@
                 "Procurement business case built with the CRO",
                 "80 new AEs times $40k ARR for a one-month-faster ramp",
                 "$3.2M ARR return against $385k spend, signed six hours later",
-                "Caliber (Formerly pclub.io) ([lmaQjDuWaSY @ 00:03:11])"
+                "[Caliber (Formerly pclub.io) — lmaQjDuWaSY @ 00:03:11]"
               ],
               [
                 "Discount authority ladder handled by rules",
@@ -7315,7 +7315,7 @@
                 "How to answer cash-driven price resistance from procurement",
                 "Caliber confirms it is the last objection, then concedes quarterly billing or net 60/90 terms",
                 "Orloff classifies it as a constraint and offers delayed or split payment instead of a lower price",
-                "Caliber (Formerly pclub.io) ([lmaQjDuWaSY @ 00:08:22]); Caliber (Formerly pclub.io) ([B5SsF-kHahw @ 00:10:49])"
+                "[Caliber (Formerly pclub.io) — lmaQjDuWaSY @ 00:08:22]; [Caliber (Formerly pclub.io) — B5SsF-kHahw @ 00:10:49]"
               ],
               [
                 "Who controls discounts and when they actually land",
@@ -7376,7 +7376,7 @@
                 "Offering payment terms to procurement too early",
                 "Caliber warns against offering terms before cash is confirmed as the last objection",
                 "Confirm it is the last objection, then concede quarterly, net 60/90, or delayed payment",
-                "Caliber (Formerly pclub.io) ([lmaQjDuWaSY @ 00:08:39])"
+                "[Caliber (Formerly pclub.io) — lmaQjDuWaSY @ 00:08:39]"
               ],
               [
                 "Quota cliffs and over-optimistic capacity planning",
@@ -7733,7 +7733,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "f52b82891d47513e"
+      "revision": "7ac2c609e4b472aa"
     },
     {
       "id": "Q12",
@@ -7952,7 +7952,7 @@
             "Cadence and positioning split the field as well. The Innovation Attorney reprices roughly every 90 days against a target of at least 60% gross margin at P50 users [ubYfOw6FSPA @ 00:22:19], while Hartuv reviews pricing per product version or per sales cycle and insists somebody must own it [jOL79tUtq3o @ 00:28:03]. On price level, Ulrik of Willingness to Pay runs two opposite plays: shrink the market by halving price, turning a $1B market into $0.5B but winning around 30% of it, or go premium, where a price of 20 with triple CAC and triple delivery still leaves 7 in profit versus 5 at a price of 10 [cdQzCVUJybY @ 00:04:53]. The non-negotiable is the closing line: whatever you do, don't try to just be in the middle [cdQzCVUJybY @ 00:11:59]. The same channel also pushes back on recurring-revenue purism, telling founders not to get too married to the idea, because money is money and start, ad-hoc and exit fees can sit beside the subscription. Rob Walling's survey shows where independent founders actually sit: about 47% monthly and 36% annual, with metered at 6.6% and revenue share near 2.3%. Pick an extreme on price, then choose the review cadence your margin volatility demands. [lC6Gpn0ugFI @ 00:01:21] [cdQzCVUJybY @ 00:01:48]"
           ],
           "table": {
-            "caption": "Side-by-side playbooks where practitioners split on units, cadence and price level [xmq83cmzth4 @ 00:05:52] [Practitioner — Ieuyh9RZzvM @ 00:01:55]",
+            "caption": "Side-by-side playbooks where practitioners split on units, cadence and price level [xmq83cmzth4 @ 00:05:52] [Willingness to Pay — Ieuyh9RZzvM @ 00:01:55]",
             "headers": [
               "Decision Point",
               "Playbook A",
@@ -8400,11 +8400,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "5393386967b6775a"
+      "revision": "3c1ac134f0052fa5"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 72439,
+  "total_word_count": 72444,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol037_saas_discount_and_gpo_arbitrage_corpus.json.",
-  "updated_at": "2026-11-26T23:39:57Z"
+  "updated_at": "2026-11-27T02:24:33Z"
 }

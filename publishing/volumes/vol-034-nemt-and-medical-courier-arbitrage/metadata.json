@@ -61,7 +61,7 @@
   "title": "NEMT & MEDICAL COURIER DISPATCH ARBITRAGE",
   "subtitle": "Land the contract before the van, price every route on miles, hours and deadhead, stack STAT and direct facility work over gig apps, enroll before you bill, diversify off broker dependence, and prove every trip",
   "chapter_count": 12,
-  "total_word_count": 75550,
+  "total_word_count": 75530,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:57Z",
+  "updated_at": "2026-11-27T02:24:32Z",
   "provenance_verification": {
     "volume_id": "vol-034-nemt-and-medical-courier-arbitrage",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "025e4d102360c3951b3ac16baa676c21186da29eb94c1ddfae40e02fbdfe625b",
-    "content_sha256": "eaca80573cf054c88bb3175f4d812ae8ee77ed431dc742d6ffc9e0ba86b41d7b",
+    "content_sha256": "7cb953b89e075d7c3db2dae464829ec8a0f577a0ef18b6cf635a77c0084efa86",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "8bba644313286c2d6a37b2b9e92739d43b8da2c0aea23105e06e49fee366154c",
+    "claim_ledger_sha256": "16a81eb9def437edf0dd4a769e3bb7cdfdcd850fb737c1aa7555290a3184d3df",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "Z7JVP9RYCwc",
             "cited_sec": 71,
             "ceil_bound": 372,
-            "lexical_overlap": 8
+            "lexical_overlap": 8,
+            "supported_tokens": [
+              "business",
+              "dash",
+              "door",
+              "easy",
+              "eats",
+              "get",
+              "not",
+              "uber"
+            ]
           }
         ]
       },
@@ -132,7 +142,15 @@
             "video_id": "bOb6m3Jtaqs",
             "cited_sec": 854,
             "ceil_bound": 959,
-            "lexical_overlap": 6
+            "lexical_overlap": 6,
+            "supported_tokens": [
+              "close",
+              "none",
+              "servic",
+              "service",
+              "too",
+              "use"
+            ]
           }
         ]
       },
@@ -146,7 +164,17 @@
             "video_id": "bzwpVnDnULQ",
             "cited_sec": 167,
             "ceil_bound": 1049,
-            "lexical_overlap": 16
+            "lexical_overlap": 16,
+            "supported_tokens": [
+              "automatically",
+              "bigger",
+              "capacity",
+              "does",
+              "expand",
+              "higher",
+              "kind",
+              "level"
+            ]
           }
         ]
       },
@@ -160,7 +188,15 @@
             "video_id": "zQaL3OdQ2D8",
             "cited_sec": 269,
             "ceil_bound": 568,
-            "lexical_overlap": 6
+            "lexical_overlap": 6,
+            "supported_tokens": [
+              "business",
+              "commercial",
+              "insurance",
+              "liability",
+              "need",
+              "solo"
+            ]
           }
         ]
       },
@@ -174,7 +210,17 @@
             "video_id": "eOHfnK5euaw",
             "cited_sec": 272,
             "ceil_bound": 545,
-            "lexical_overlap": 9
+            "lexical_overlap": 9,
+            "supported_tokens": [
+              "business",
+              "extremely",
+              "important",
+              "name",
+              "neutral",
+              "someth",
+              "somethe",
+              "something"
+            ]
           }
         ]
       }

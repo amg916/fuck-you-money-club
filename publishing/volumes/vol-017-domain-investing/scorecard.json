@@ -26,7 +26,7 @@
     "low": 80,
     "high": 86
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Thinking Blueprint — 12ohlClK0g8 @ 00:05:29]. [Practitioner — l5aojx7kWb8 @ 00:01:56] [Practitioner — UXycltw74Bw @ 00:05:52] [Practitioner — 72rBKTbIECI @ 00:01:53]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Domain Reseller — 72rBKTbIECI @ 00:03:47]. [The Dividend Domain — l5aojx7kWb8 @ 00:01:56] [SearchGAPMethod — UXycltw74Bw @ 00:07:12] [Domain Reseller — 72rBKTbIECI @ 00:01:53]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 19/25. Retained fee band $20,000–$300,000 USD/yr (gross $20,000–$300,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 15–40% (15–40% on retained revenue).",

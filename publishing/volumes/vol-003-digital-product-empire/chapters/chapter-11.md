@@ -34,7 +34,7 @@ The launch mechanics begin with a publication and a readable first issue. Shista
 | Give each issue a repeatable structure readers recognize | The Dope Act publisher uses an introduction, community recognition, deeper writing, and actions readers can take. | [beehiiv — a-8NoqWX86M @ 00:02:08] |
 | Match the title and subtitle to reader value | Acharya recommends a clear title and a subtitle explaining what readers receive by opening the email. | [Shistata Acharya — c3ZVbyfXE1Q @ 00:01:22] |
 | Build recurring revenue without excluding standalone product buyers | Mr. Money presents digital products as an extension of newsletter trust for readers who do not want subscriptions. | [Mr. Money — 3yBrjrexD08 @ 00:03:39] |
-| Keep paid subscriptions alongside other expertise monetization routes | Write • Build • Scale recommends mini courses, coaching, cohorts, ebooks, and templates as additional newsletter income streams. | Write • Build • [Scale — HDQk5g412yI @ 00:24:02] |
+| Keep paid subscriptions alongside other expertise monetization routes | Write • Build • Scale recommends mini courses, coaching, cohorts, ebooks, and templates as additional newsletter income streams. | [Write • Build • Scale — HDQk5g412yI @ 00:24:02] |
 
 ## Exact Street Mechanics, Tools & Numbers
 
@@ -53,8 +53,8 @@ For expertise sales, Write • Build • Scale starts by finding repeated questi
 | Review completed campaign performance after the reporting interval | The weekly-inbox tutorial places detailed reports under Monetize, Ads, Reports and gives a 96-hour reporting interval after sending. | [beehiiv — BtzD0OT77Mo @ 00:02:16] |
 | Apply to a Boosts market matching the publication | Solo Narrator selects a relevant market and clicks Apply, noting that some marketplace features may require a paid subscription. | [Solo Narrator — CLhun0LXdmg @ 00:01:26] |
 | Create the challenge signup and tag its acquisition | The Dope Act build creates a signup form, acquisition tag, and seven-email sequence linking readers back to the community wall. | [beehiiv — a-8NoqWX86M @ 00:09:03] |
-| Sell a narrow entry product before broader support | Write • Build • Scale quotes $27 to $150 for mini courses and emphasizes solving one specific reader problem. | Write • Build • [Scale — HDQk5g412yI @ 00:03:20] |
-| Turn a coaching offer into a defined transformation | Structure multiple sessions around the desired outcome; the recommended package price is $1,000 to $3,000 rather than isolated $200 calls. | Write • Build • [Scale — HDQk5g412yI @ 00:14:42] |
+| Sell a narrow entry product before broader support | Write • Build • Scale quotes $27 to $150 for mini courses and emphasizes solving one specific reader problem. | [Write • Build • Scale — HDQk5g412yI @ 00:03:20] |
+| Turn a coaching offer into a defined transformation | Structure multiple sessions around the desired outcome; the recommended package price is $1,000 to $3,000 rather than isolated $200 calls. | [Write • Build • Scale — HDQk5g412yI @ 00:14:42] |
 | Presell a live cohort using a staged launch | McGarry builds the waitlist first, sells to it before public enrollment, and uses webinars and a final enrollment deadline. | [Matt McGarry - GrowLetter — 1JVlUJAc6to @ 00:32:47] |
 
 **SOP — Standard Operating Procedure**
@@ -97,8 +97,8 @@ Recorded products and live cohorts produce the sharpest disagreement about what 
 | Separate a minimalist publication from an automation engine | Hayes presents Buttondown as lightweight and Markdown-focused without discovery or ad tools; Cole uses Kit for business sequences and automations. | [Hayes Tutorials — uSqFZ-Rz98U @ 00:00:52]; [Nicolas Cole — RaVsgiJeovE @ 00:02:06] |
 | Resolve conflicting claims about free advertising network access | Acharya says advertising is available free; Stack Receipts places the ad network and paid subscriptions on paid plans. | [Shistata Acharya — c3ZVbyfXE1Q @ 00:02:50]; [Stack Receipts — fd2DFt_F31U @ 00:04:28] |
 | Distinguish the reported software plan names and prices | AshuRex quotes Scale at $49 monthly; Stack Receipts quotes Light at $59 monthly for 1,000 subscribers. | [AshuRex — Pv4BDrAVY-o @ 00:08:48]; [Stack Receipts — fd2DFt_F31U @ 00:00:54] |
-| Choose live execution support or narrow recorded products | McGarry favors live cohorts over traditional information products; Write • Build • Scale reports multiple six figures from recorded mini courses. | [Matt McGarry - GrowLetter — 1JVlUJAc6to @ 00:05:23]; Write • Build • [Scale — HDQk5g412yI @ 00:01:10] |
-| Set cohort duration without pretending the speakers agree | McGarry recommends two to four weeks and caps duration at five; Write • Build • Scale also describes eight- and 12-week formats. | [Matt McGarry - GrowLetter — 1JVlUJAc6to @ 00:13:35]; Write • Build • [Scale — HDQk5g412yI @ 00:16:10] |
+| Choose live execution support or narrow recorded products | McGarry favors live cohorts over traditional information products; Write • Build • Scale reports multiple six figures from recorded mini courses. | [Matt McGarry - GrowLetter — 1JVlUJAc6to @ 00:05:23]; [Write • Build • Scale — HDQk5g412yI @ 00:01:10] |
+| Set cohort duration without pretending the speakers agree | McGarry recommends two to four weeks and caps duration at five; Write • Build • Scale also describes eight- and 12-week formats. | [Matt McGarry - GrowLetter — 1JVlUJAc6to @ 00:13:35]; [Write • Build • Scale — HDQk5g412yI @ 00:16:10] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -115,7 +115,7 @@ The economics check is to keep each speaker's revenue figure attached to its act
 | A payment application fails before withdrawals can work | AshuRex reports Stripe rejection, then describes their US LLC, US bank, Stripe, Wise, and Indian-bank withdrawal route. | [AshuRex — Pv4BDrAVY-o @ 00:11:55] |
 | Self-clicking operators lose access after paying for software | AshuRex says operators using their own clicks and fake accounts were banned, and recommends real readers and naturally positioned advertising. | [AshuRex — Pv4BDrAVY-o @ 00:09:34] |
 | A longer cohort makes attendance and absorption harder | McGarry reports improving their program by reducing six weeks to four, and recommends no more than two sessions weekly. | [Matt McGarry - GrowLetter — 1JVlUJAc6to @ 00:13:35] |
-| Creator enthusiasm substitutes for a product readers want | Write • Build • Scale recommends repeated audience questions and goal-and-obstacle conversations instead of assuming passion proves commercial demand. | Write • Build • [Scale — HDQk5g412yI @ 00:05:14] |
+| Creator enthusiasm substitutes for a product readers want | Write • Build • Scale recommends repeated audience questions and goal-and-obstacle conversations instead of assuming passion proves commercial demand. | [Write • Build • Scale — HDQk5g412yI @ 00:05:14] |
 | An unfinished advertising draft outlasts its claimed offer | beehiiv allows five days after claiming; its tutorial shows moving ads between posts or canceling claims when publishing plans change. | [beehiiv — ELxfeUy81Vk @ 00:00:57]; [beehiiv — ELxfeUy81Vk @ 00:02:32] |
 | Advertising averages fail to cover the software subscription | Stack Receipts contrasts $39 average monthly advertising at 1,000 subscribers with Light at $49 annually billed or $59 monthly billed. | [Stack Receipts — fd2DFt_F31U @ 00:05:30] |
 | A newsletter stalls because the next issue feels unspecified | The Dope Act publisher observes creators running out of direction and recommends a repeatable format that can be filled in and improved. | [beehiiv — a-8NoqWX86M @ 00:02:26] |

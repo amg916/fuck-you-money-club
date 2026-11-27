@@ -118,7 +118,7 @@ On the instrument side, the failures come from trusting a number without checkin
 | Counting on an old local laptop price | Whole laptops fell from 98 cents a pound to 15 cents locally | Route laptops to HiBid at $4 to $5 when the yard pays 15 cents | [Storage Unit Scrapper — 4TJbVuWoX3A @ 01:11:32] |
 | Cleaning low-value metal for a tiny price upgrade | Dirty aluminum pays 18 cents a pound as-is at the yard | Time and effort to clean it to pure aluminum is not worth it | [Storage Unit Scrapper — bAvpAOGu8Kw @ 00:06:37] |
 | Trusting a meter on a mismatched current transformer | Meter set to 1200/1 on a 1600/1 CT under-reads by 25 percent | Confirm ratio settings before accepting any load or capacity number | [Data Center MEP System — SQ3IcEPrZ9g @ 00:18:28] |
-| Passing fiber without cleaning, inspecting and checking loss events | 50 m 16-strand artifact cable measured 3.92 dB with strands 2 and 7 failing | Clean, inspect and cap cords; verify the reference before trusting results | Advanced Test Equipment Corp. (ATEC) ([t4jkcrLcddU @ 00:04:18]) |
+| Passing fiber without cleaning, inspecting and checking loss events | 50 m 16-strand artifact cable measured 3.92 dB with strands 2 and 7 failing | Clean, inspect and cap cords; verify the reference before trusting results | [Advanced Test Equipment Corp. (ATEC) — t4jkcrLcddU @ 00:04:18] |
 
 > **OPERATOR GATE — Four Hard Stops Before Cash Moves or Boxes Ship**
 > 

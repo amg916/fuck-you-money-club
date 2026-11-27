@@ -229,7 +229,7 @@
       "subtitle": "Contract vehicles at the center, risk controls on every spoke",
       "caption": "Public sector resellers win on contract vehicles, not relationships, and pair schedule and marketplace roles with pricing and vendor-risk controls.",
       "assumptions_note": "Roles are grouped from the Chapter Q11 mechanics; no practitioner stated a headcount, so none is given.",
-      "note": "Sources: Clovity [fwAcWt5Q8oA @ 00:06:37]; GSA trainer [NVfgGOTkm4Q @ 00:02:34, 00:10:16]; How To Sell To & Win Federal Government Contracts [p3DsAuDE32c @ 00:12:11]; AWS Public Sector [F4gkR0s1Blw @ 00:02:10]; SecureOps with Ayden Connor [fOUGaSjlTBY @ 00:00:17]; Leegality [DeATzRK3azc @ 00:03:22]. [FinOps Foundation — iIwpcQbBkmM @ 00:14:16] [Practitioner — NVfgGOTkm4Q @ 00:02:34]",
+      "note": "Sources: Clovity [fwAcWt5Q8oA @ 00:06:37]; GSA trainer [NVfgGOTkm4Q @ 00:02:34, 00:10:16]; How To Sell To & Win Federal Government Contracts [p3DsAuDE32c @ 00:12:11]; AWS Public Sector [F4gkR0s1Blw @ 00:02:10]; SecureOps with Ayden Connor [fOUGaSjlTBY @ 00:00:17]; Leegality [DeATzRK3azc @ 00:03:22]. [FinOps Foundation — iIwpcQbBkmM @ 00:14:16] [GSA (General Services Administration) — NVfgGOTkm4Q @ 00:02:34]",
       "center": {
         "role": "Public sector reseller lead",
         "headcount": "Not stated in practitioner testimony",
@@ -267,7 +267,7 @@
       "total_range": "$100 list price to $72 ISV net revenue",
       "caption": "A 20 percent private offer discount takes a $100 list to $80, and a 10 percent listing fee leaves the ISV $72.",
       "assumptions_note": "The list price bucket is the reference total; the other three buckets decompose it. The $8 listing fee is 10 percent of the $80 customer price, as stated in the example.",
-      "note": "Source: Amazon Web Services worked example [qWl-wamuA-Q @ 00:10:25]. [LGgw20GtaDQ @ 00:03:47]",
+      "note": "Source: Amazon Web Services worked example [qWl-wamuA-Q @ 00:10:25]. [1Rg0jWCs65Y @ 00:06:40]",
       "buckets": [
         {
           "label": "List price reference",
@@ -303,7 +303,7 @@
       "subtitle": "Leverage exists before signature",
       "caption": "Lock auditor terms, close license gaps, harden contract escalators and negotiate with a credible walk-away.",
       "assumptions_note": "Weekly grouping is a sequencing frame only; practitioners cited 30-day respond and settle deadlines but no weekly schedule.",
-      "note": "Sources: SAMexpert TV [7shzxv1SUFc @ 00:10:22, 00:18:31, 00:54:49, 01:09:04, 01:15:49]; SAMexpert TV [S-D4c7b8-94 @ 00:14:57]; Virtualization Options LLC [xP4R2F8hbBw @ 00:06:54]; Virtualization Options LLC [fTqBORy9ePo @ 00:03:00, 00:05:39]; Heartland Business Systems [jqaG0NHe-0c @ 00:00:57]. [Microsoft Licensing and Cloud — 7shzxv1SUFc @ 00:18:31]",
+      "note": "Sources: SAMexpert TV [7shzxv1SUFc @ 00:10:22, 00:18:31, 00:54:49, 01:09:04, 01:15:49]; SAMexpert TV [S-D4c7b8-94 @ 00:14:57]; Virtualization Options LLC [xP4R2F8hbBw @ 00:06:54]; Virtualization Options LLC [fTqBORy9ePo @ 00:03:00, 00:05:39]; Heartland Business Systems [jqaG0NHe-0c @ 00:00:57]. [SAMexpert TV – Microsoft Licensing and Cloud — 7shzxv1SUFc @ 00:18:31]",
       "weeks": [
         {
           "week": "Week 1",

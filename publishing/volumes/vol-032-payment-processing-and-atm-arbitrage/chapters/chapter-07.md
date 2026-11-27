@@ -12,7 +12,7 @@ Practitioners agree a merchant residual pays roughly 1% of monthly card volume, 
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Residual Payout Rate | About 1% of monthly card volume ($10K volume = ~$100/mo; $1M portfolio = ~$10K/mo) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joe Wagner \| [Merchant Services & Passive Income — 6fKRmYMx0m8 @ 00:01:36] |
+| Residual Payout Rate | About 1% of monthly card volume ($10K volume = ~$100/mo; $1M portfolio = ~$10K/mo) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Joe Wagner \| Merchant Services & Passive Income — 6fKRmYMx0m8 @ 00:01:36] |
 | Residual Buyout Multiple | 20X monthly residual ($2K/mo sells for $40K) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CCSalesPro — Aqf6gQvEgnw @ 00:00:16] |
 | Industry Attrition Rate | 23-24% (some portfolios 20-40%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CCSalesPro — iouhW_rMFI0 @ 00:02:16] |
 | Average Account Residual | About $300/month per account; 28 sales = roughly $100K/year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Seve Ortale — Ag2X5cwBdI0 @ 00:07:41] |
@@ -29,10 +29,10 @@ Support is the retention engine, and it ranks above payout terms. Wagner puts me
 
 | Consensus Point | What Practitioners Report | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
-| Residual sizing at roughly one percent of volume | About 1% of monthly card volume flows back to the agent every month | A $100K-a-month merchant is worth about $1,000 monthly in residual | Joe Wagner \| [Merchant Services & Passive Income — 6fKRmYMx0m8 @ 00:01:36] |
+| Residual sizing at roughly one percent of volume | About 1% of monthly card volume flows back to the agent every month | A $100K-a-month merchant is worth about $1,000 monthly in residual | [Joe Wagner \| Merchant Services & Passive Income — 6fKRmYMx0m8 @ 00:01:36] |
 | Average account value for planning quotas | Typical account pays about $300 a month; 28 sales reach roughly $100K yearly | Plan new-account quotas around the $300 average, not outlier deals | [Seve Ortale — Ag2X5cwBdI0 @ 00:07:41] |
-| Activation matters more than raw signups | 12 deals with 11 active beats 25 deals with the same 11 active | Chase every inactive merchant until the terminal is live and processing | Joe Wagner \| [Merchant Services & Passive Income — j2tVhd1OiOw @ 00:02:44] |
-| ISO support drives long-term merchant retention | Signing 5 accounts and losing 3 each month means standing completely still | Vet ISO support hours, escalation, and training before signing any agreement | Joe Wagner \| [Merchant Services & Passive Income — rStTwQf0M98 @ 00:01:17] |
+| Activation matters more than raw signups | 12 deals with 11 active beats 25 deals with the same 11 active | Chase every inactive merchant until the terminal is live and processing | [Joe Wagner \| Merchant Services & Passive Income — j2tVhd1OiOw @ 00:02:44] |
+| ISO support drives long-term merchant retention | Signing 5 accounts and losing 3 each month means standing completely still | Vet ISO support hours, escalation, and training before signing any agreement | [Joe Wagner \| Merchant Services & Passive Income — rStTwQf0M98 @ 00:01:17] |
 | Attrition baseline every portfolio must outrun | Industry attrition runs 23 to 24%, with some portfolios at 20 to 40% | Every lost account erases future buyout value, not just this month's check | [CCSalesPro — iouhW_rMFI0 @ 00:02:16] |
 | Owning the residual as a transferable asset | Lifetime residual is probably a better asset than an agent's own home | Confirm the agreement actually lets the agent own and sell the residual | [CCSalesPro — RMbvSJJrPMQ @ 00:00:45] |
 | Buyout multiples set the portfolio's exit value | 20X is common, so a $2K monthly residual sells for about $40K | Treat the book as a sellable asset from the very first signed account | [CCSalesPro — Aqf6gQvEgnw @ 00:00:16] |
@@ -55,7 +55,7 @@ When it is time to sell, residuals can go back to the processor or to third part
 | Portfolio pricing model for future buyout value | 200 accounts, $2.4M volume: 5 bps sells near $5K, 15 bps near $30K | Hold margin at signup because buyers pay a multiple of it later | [CCSalesPro — iouhW_rMFI0 @ 00:02:48] |
 | Standard buyout structure with earn-out tranches | 12X upfront, 4X after a year under 10% attrition, then 4X later | Accept earn-outs only when paid on the residual as it stands then | [CCSalesPro — Aqf6gQvEgnw @ 00:01:22] |
 | Partial portfolio sale for working capital | Selling $4K of a $10K monthly book nets about $70 to $80K | Sell a slice for capital and keep servicing and selling the remainder | [CCSalesPro — wqM5pwZDSBQ @ 00:02:54] |
-| Daily activity target through the results pyramid | 3 to 7 targets per day; LA office ran about 100 doors daily | Track contacts, pitches, targets, deals, and activations every single day | Joe Wagner \| [Merchant Services & Passive Income — BzCJ4NGRI54 @ 00:05:18] |
+| Daily activity target through the results pyramid | 3 to 7 targets per day; LA office ran about 100 doors daily | Track contacts, pitches, targets, deals, and activations every single day | [Joe Wagner \| Merchant Services & Passive Income — BzCJ4NGRI54 @ 00:05:18] |
 
 **SOP — Standard Operating Procedure**
 
@@ -96,8 +96,8 @@ Prospecting doctrine diverges hard. Joe Wagner runs the results pyramid as a pur
 | Who buys the residual when the agent sells | ISO buyback is fast and may pay 20X because price increases are planned | Get one independent third-party bid first; some ISOs hold right of first refusal and match | [CCSalesPro — qaQA_RMy-_c @ 00:00:13]; [CCSalesPro — qaQA_RMy-_c @ 00:01:57] |
 | How the buyout earn-out gets structured on paper | Common structure: 12X upfront, 4X after a year if attrition stays under 10 percent, 4X later | Accept only an earn-out paid on the residual as it stands then; reject all-or-nothing terms | [CCSalesPro — Aqf6gQvEgnw @ 00:01:22]; [CCSalesPro — Aqf6gQvEgnw @ 00:02:27] |
 | How aggressively to price the merchant account | Keep margin: 15 basis points turns a roughly $5,000 buyout into roughly $30,000 | Zero-fee cash discount removes any reason for the merchant to ever leave | [CCSalesPro — iouhW_rMFI0 @ 00:02:48]; [Residual Income for Beginners — GNbDvrGPlnM @ 00:02:23] |
-| What the rep leads the pitch with today | Seven pillars of a modern commerce system, because selling rates alone leaves the rep way behind | Emotional front-end offers: kiosks, Stripe-hold rescues, MCA ads, local SEO, reputation management | Joe Wagner \| [Merchant Services & Passive Income — 3FBYq-eEJOk @ 00:00:48]; [Residual Builders — nqxmsddQ2LU @ 00:04:45] |
-| Which prospecting channel builds the book fastest | Door-knocking numbers game: 44 deals in two weeks in rural Nevada | Warm market only: country club, golf, and weekly referrals with zero cold calls | Joe Wagner \| [Merchant Services & Passive Income — BzCJ4NGRI54 @ 00:05:40]; [BRAD LEA TV — d8Yg3Q_Eyas @ 00:14:15] |
+| What the rep leads the pitch with today | Seven pillars of a modern commerce system, because selling rates alone leaves the rep way behind | Emotional front-end offers: kiosks, Stripe-hold rescues, MCA ads, local SEO, reputation management | [Joe Wagner \| Merchant Services & Passive Income — 3FBYq-eEJOk @ 00:00:48]; [Residual Builders — nqxmsddQ2LU @ 00:04:45] |
+| Which prospecting channel builds the book fastest | Door-knocking numbers game: 44 deals in two weeks in rural Nevada | Warm market only: country club, golf, and weekly referrals with zero cold calls | [Joe Wagner \| Merchant Services & Passive Income — BzCJ4NGRI54 @ 00:05:40]; [BRAD LEA TV — d8Yg3Q_Eyas @ 00:14:15] |
 | How to read surcharging legality before pitching it | Not legal in all states, and the 4 percent card-brand cap is a gray area | Surcharging is illegal in seven states and misconfiguration exposes merchants to fines | [Residual Income for Beginners — uV3SWzHlom0 @ 00:20:01]; [Residual Income for Beginners — GNbDvrGPlnM @ 00:24:04] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
@@ -112,11 +112,11 @@ Service gaps are where competitors take the account. CCSalesPro describes reps c
 
 | Failure Mode | What Went Wrong Firsthand | Economics Check | Expert Source |
 | --- | --- | --- | --- |
-| Signing merchants under the wrong ISO contract | Joe Wagner lost residuals for the first four years with the wrong ISO | Screen every agreement for shady contracts and fine-print traps before signing merchants | Joe Wagner \| [Merchant Services & Passive Income — 6fKRmYMx0m8 @ 00:04:00] |
+| Signing merchants under the wrong ISO contract | Joe Wagner lost residuals for the first four years with the wrong ISO | Screen every agreement for shady contracts and fine-print traps before signing merchants | [Joe Wagner \| Merchant Services & Passive Income — 6fKRmYMx0m8 @ 00:04:00] |
 | Building a book the agent does not own | More common than not, agreements do not let the agent own the asset | Confirm ownership before counting on the 20X multiple common in buyouts | [CCSalesPro — RMbvSJJrPMQ @ 00:01:43]; [CCSalesPro — Aqf6gQvEgnw @ 00:00:16] |
 | Accepting a long-term earn-out or holdback | Nine times out of ten those long-term earn-outs and holdbacks never pay out | Take an extra week and skip the deal if the upfront payment is unsatisfying | [CCSalesPro — Aqf6gQvEgnw @ 00:01:43]; [CCSalesPro — Aqf6gQvEgnw @ 00:04:04] |
-| Leaving free terminals sitting unactivated | Unactivated free terminals cost the ISO money and can create negative cash flow | Twelve deals with eleven active beats twenty-five deals with eleven active | Joe Wagner \| [Merchant Services & Passive Income — j2tVhd1OiOw @ 00:02:08] |
-| Partnering with an ISO that has weak support | Bad support drives attrition until the rep is signing five and losing three monthly | Five signed minus three lost each month means the book is standing still | Joe Wagner \| [Merchant Services & Passive Income — rStTwQf0M98 @ 00:01:17] |
+| Leaving free terminals sitting unactivated | Unactivated free terminals cost the ISO money and can create negative cash flow | Twelve deals with eleven active beats twenty-five deals with eleven active | [Joe Wagner \| Merchant Services & Passive Income — j2tVhd1OiOw @ 00:02:08] |
+| Partnering with an ISO that has weak support | Bad support drives attrition until the rep is signing five and losing three monthly | Five signed minus three lost each month means the book is standing still | [Joe Wagner \| Merchant Services & Passive Income — rStTwQf0M98 @ 00:01:17] |
 | Chasing the quick yes with minimal value | A VX520 dropped where a full POS was wanted, and the next agent steals the account | Each lost $200 to $350 monthly account costs roughly $1,000 of buyout value | [CCSalesPro — iouhW_rMFI0 @ 00:00:14]; [CCSalesPro — iouhW_rMFI0 @ 00:01:16] |
 | Competing on rate against bundled POS switching offers | Seve Ortale lost an account to a Skytab $5,000 switching payment | Selling on rate misses about 90 percent of the sale; POS features drive the decision | [Seve Ortale — Ag2X5cwBdI0 @ 00:08:21]; [Seve Ortale — Ag2X5cwBdI0 @ 00:08:46] |
 

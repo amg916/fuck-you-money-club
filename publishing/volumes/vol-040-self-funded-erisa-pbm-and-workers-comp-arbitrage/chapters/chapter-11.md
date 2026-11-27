@@ -15,7 +15,7 @@ Workers comp brokers, consultants, and a carrier converge on one model: the expe
 | Share of Mods Estimated to Be Wrong | 60 to 70 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Coyle Group - Business Insurance — V5MJi6gMjSg @ 00:04:19] |
 | Medical-Only Claim Weighting | 70 percent reduction; $100 claim enters as $30 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Texas Mutual Insurance Co — gt3I3IxlEkE @ 00:01:45] [cgxTiDoClOs @ 00:09:20] |
 | Illinois Split Point | $30,000 (Indiana $18,500, Wisconsin $21,500) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [JJ Doorhy & Associates — cgxTiDoClOs @ 00:14:58] |
-| Credit Mod vs Minimum Mod Premium Gap | $400,000 at 0.8 vs $200,000 at 0.4 minimum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Amaxx \| [Workers' Comp for Employers — z2GYx81GGEM @ 00:05:12] |
+| Credit Mod vs Minimum Mod Premium Gap | $400,000 at 0.8 vs $200,000 at 0.4 minimum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Amaxx \| Workers' Comp for Employers — z2GYx81GGEM @ 00:05:12] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -49,7 +49,7 @@ The payroll side of the equation gets its own street mechanics. Coyle says the b
 
 | Mechanic | Exact Numbers | How Operators Use It | Expert Source |
 | --- | --- | --- | --- |
-| Minimum mod formula pulled from the NCCI worksheet | Stabilizing value divided by expected totals equals the lowest possible mod | Sets the zero-claim floor and shows how much savings room remains | Amaxx \| [Workers' Comp for Employers — z2GYx81GGEM @ 00:01:47] |
+| Minimum mod formula pulled from the NCCI worksheet | Stabilizing value divided by expected totals equals the lowest possible mod | Sets the zero-claim floor and shows how much savings room remains | [Amaxx \| Workers' Comp for Employers — z2GYx81GGEM @ 00:01:47] |
 | Minimum mod payoff on a midsize workers comp account | $200,000 premium at 1.10 versus a 0.77 minimum saves at least $60,000 | Gives leadership a concrete bogey and a road map to build toward | [The Coyle Group - Business Insurance — njIghi8P9jQ @ 00:01:46] |
 | State split points combined with the W factor | $30,000 Illinois, $18,500 Indiana, $21,500 Wisconsin; W of 0.40 example | Only 40 cents of each excess dollar above the split enters the formula | [JJ Doorhy & Associates — cgxTiDoClOs @ 00:14:58] |
 | Illinois union contractor's credit stacked after the mod | 1 to 40 percent extra credit, about 30 percent average, only at 1.00 or below | Same $200,000 contractor pays $126,000 at 0.90 versus $220,000 at 1.10 | [JJ Doorhy & Associates — cgxTiDoClOs @ 00:08:39] |
@@ -97,7 +97,7 @@ The frequency-over-severity mechanic is universal, but the dollar line where a l
 | Who checks the mod for errors and how they get paid | Contingency mod-audit consultant reviews up to three years back and keeps fifty percent of refunds | Specialist broker verifies the mod and hunts refunds for new clients with no fee or contingency | [The Coyle Group - Business Insurance — V5MJi6gMjSg @ 00:04:37]; [The Coyle Group - Business Insurance — V5MJi6gMjSg @ 00:04:54] |
 | How often experience mods are actually calculated wrong | Experts cited believe 60 to 70 percent of mods across all workers comp policies are wrong | Software calculation means errors still occur but less often, so audit every couple of years | [The Coyle Group - Business Insurance — V5MJi6gMjSg @ 00:04:19]; [The Coyle Group - Business Insurance — Nfw1Tq_wDio @ 00:04:38] |
 | Dollar line where a single loss stops counting in full | Worksheet caps primary losses at $5,000 per claim, with the old NCCI cap phased up to $17,000 | Split points of $30,000 Illinois, $18,500 Indiana and $21,500 Wisconsin with W factor weighting above | [Scott Simmonds — UkIk-T0NP3M @ 00:03:44]; [ClinardInsGroup — -hUWvUBIr1A @ 00:01:36]; [JJ Doorhy & Associates — cgxTiDoClOs @ 00:14:35] |
-| Who runs the minimum mod calculation for the business | Divide the stabilizing value by expected totals straight off the NCCI rating worksheet yourself | Hand the data to a broker; if the current broker never computed it, they likely cannot help | Amaxx \| [Workers' Comp for Employers — z2GYx81GGEM @ 00:01:47]; [The Coyle Group - Business Insurance — njIghi8P9jQ @ 00:02:20]; [Wade Associates — dLKCbT6-S3c @ 00:01:52] |
+| Who runs the minimum mod calculation for the business | Divide the stabilizing value by expected totals straight off the NCCI rating worksheet yourself | Hand the data to a broker; if the current broker never computed it, they likely cannot help | [Amaxx \| Workers' Comp for Employers — z2GYx81GGEM @ 00:01:47]; [The Coyle Group - Business Insurance — njIghi8P9jQ @ 00:02:20]; [Wade Associates — dLKCbT6-S3c @ 00:01:52] |
 | Where to place the workers comp policy itself | Online or payroll-provider purchase often delivers little support, and portal-suggested codes may cost more | Dedicated work comp carrier with in-house nurses, placed through a skilled broker who audits the codes | [The Coyle Group - Business Insurance — Nfw1Tq_wDio @ 00:08:21]; [ClinardInsGroup — -hUWvUBIr1A @ 00:02:10]; [The Coyle Group - Business Insurance — 7sfUUlxeHHk @ 00:09:16] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
@@ -134,12 +134,12 @@ The economics trap that fools strong performers is complacency below 1.0. Michae
 
 ## Action Checklist
 
-- [ ] Calculate the minimum mod by dividing the stabilizing value by expected totals on the NCCI rating worksheet, then price the gap against current premium (Amaxx | Workers' Comp for Employers, z2GYx81GGEM @ 00:01:47). [Amaxx | Workers' Comp for Employers — z2GYx81GGEM @ 00:01:47]
-- [ ] Request five years of loss runs from the broker and have them walk through claim counts, payouts and reserves with leadership (The Coyle Group - Business Insurance, Nfw1Tq_wDio @ 00:07:36). [The Coyle Group - Business Insurance — Nfw1Tq_wDio @ 00:07:03]
-- [ ] Report every claim as quickly as possible so the adjuster reaches the injured worker before an attorney gets involved (JJ Doorhy & Associates, cgxTiDoClOs @ 00:20:28). [Texas Mutual Insurance Co — gt3I3IxlEkE @ 00:02:51]
-- [ ] Stand up a return-to-work and light duty program so claims close as medical-only, where only 30 cents on the dollar enters the formula (JJ Doorhy & Associates, cgxTiDoClOs @ 00:16:45). [JJ Doorhy & Associates — cgxTiDoClOs @ 00:14:35]
-- [ ] Audit the experience mod for accuracy every couple of years and pursue refunds on prior policy errors (The Coyle Group - Business Insurance, Nfw1Tq_wDio @ 00:04:38). [The Coyle Group - Business Insurance — V5MJi6gMjSg @ 00:04:19]
-- [ ] Audit class codes starting from the governing classification and run the research past underwriters and audit departments before audit time (The Coyle Group - Business Insurance, 7sfUUlxeHHk @ 00:05:02). [The Coyle Group - Business Insurance — 7sfUUlxeHHk @ 00:08:11]
+- [ ] Calculate the minimum mod by dividing the stabilizing value by expected totals on the NCCI rating worksheet, then price the gap against current premium [Amaxx | Workers' Comp for Employers — z2GYx81GGEM @ 00:01:47].
+- [ ] Request five years of loss runs from the broker and have them walk through claim counts, payouts and reserves with leadership [The Coyle Group - Business Insurance — Nfw1Tq_wDio @ 00:07:36].
+- [ ] Report every claim as quickly as possible so the adjuster reaches the injured worker before an attorney gets involved [JJ Doorhy & Associates — cgxTiDoClOs @ 00:20:28].
+- [ ] Stand up a return-to-work and light duty program so claims close as medical-only, where only 30 cents on the dollar enters the formula [JJ Doorhy & Associates — cgxTiDoClOs @ 00:16:45].
+- [ ] Audit the experience mod for accuracy every couple of years and pursue refunds on prior policy errors [The Coyle Group - Business Insurance — Nfw1Tq_wDio @ 00:04:38].
+- [ ] Audit class codes starting from the governing classification and run the research past underwriters and audit departments before audit time [The Coyle Group - Business Insurance — 7sfUUlxeHHk @ 00:05:02].
 
 ## Statutory & Primary Authorities
 

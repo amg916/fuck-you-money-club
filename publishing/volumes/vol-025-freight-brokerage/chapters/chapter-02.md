@@ -91,13 +91,13 @@ The alternative playbooks split on what a carrier should do instead of chasing r
 
 | Fault Line | Pro-Disclosure / Aggressive Play | Broker-Side / Alternative Play | Expert Source |
 | --- | --- | --- | --- |
-| Does the 371.3 records rule still bind brokers today? | Each party has the right to review the record; brokers cannot say no without facing a lawsuit. | Rule dates from over 40 years ago when carriers paid brokers commission; strip it. | [CDL Shorty — _uTvz6Ay4oQ @ 00:02:10] [vs Freight 360 — _7T74xDXmPk @ 00:01:54] |
+| Does the 371.3 records rule still bind brokers today? | Each party has the right to review the record; brokers cannot say no without facing a lawsuit. | Rule dates from over 40 years ago when carriers paid brokers commission; strip it. | [CDL Shorty — _uTvz6Ay4oQ @ 00:02:10] vs [Freight 360 — _7T74xDXmPk @ 00:01:54] |
 | Are waiver clauses in broker-carrier agreements actually valid? | Carrier says FMCSA acknowledging waivers is not a statement of their legality at all. | Broker counsel cites the confidentiality clause and knows of no change in enforcement. | [Trucking Justice - Pontificator — GjctUTtklxE @ 00:00:51] |
-| What counts as a fair broker margin on a load? | Brokers should only take 10%; anything from 15 to 60% is shady. | Average sits near 14%, or 15.3% in a FreightWaves study, not 40%. | [CDL Shorty — _uTvz6Ay4oQ @ 00:05:11] [vs Freight 360 — U9PKl6-ulL4 @ 00:24:56] |
+| What counts as a fair broker margin on a load? | Brokers should only take 10%; anything from 15 to 60% is shady. | Average sits near 14%, or 15.3% in a FreightWaves study, not 40%. | [CDL Shorty — _uTvz6Ay4oQ @ 00:05:11] vs [Freight 360 — U9PKl6-ulL4 @ 00:24:56] |
 | Does the DAT margin data tell the whole story? | DAT sample is 500,000 shipments from 521 brokers, said to cover only about 20%. | DAT shows flatbed 15.14%, reefer 13.82% and van 13.01% average margins. | [Freight Master Resources — dFv317bclEU @ 00:21:26] |
 | Will transparency open shipper doors for small carriers? | OOIDA and SBTC petitioned FMCSA in May 2020 over broker waiver clauses. | Shippers want a single point of contact and brokers bundle inconsistent lanes together. | [Matt Krause — WsoJiATaDqk @ 00:04:52] |
 | Records request or straight rate negotiation as carrier leverage? | Request itemized electronic records within 48 hours under the proposed rule changes. | Brokers make as much as you let them; negotiating earns about $100 more. | [Freight Master Resources — dFv317bclEU @ 00:26:17] |
-| Should the FMCSA spend its effort on broker transparency? | Brokers bank on non-enforcement, and opacity can conceal double brokering on loads. | FMCSA should focus on safety and fraud; under 10% of carriers have ratings. | [Trucking Justice - Pontificator — GjctUTtklxE @ 00:01:40] [vs Freight 360 — U9PKl6-ulL4 @ 00:19:12] |
+| Should the FMCSA spend its effort on broker transparency? | Brokers bank on non-enforcement, and opacity can conceal double brokering on loads. | FMCSA should focus on safety and fraud; under 10% of carriers have ratings. | [Trucking Justice - Pontificator — GjctUTtklxE @ 00:01:40] vs [Freight 360 — U9PKl6-ulL4 @ 00:19:12] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -116,8 +116,8 @@ The transparency fight carries its own firsthand costs for carriers who push. Vi
 | Short or illiquid BMC-85 trust fund agreement | A short or illiquid trust fails, and missing evidence exposes the registration. | Trust assets must liquidate to cash within seven calendar days. | [A3E ECOSYSTEM — b64rVWfkAsc @ 00:06:22] |
 | Undisclosed prior DOT number within three years | FMCSA links applicants to prior DOT numbers by email, phone and tax ID. | Disclose it; separate brokerage with different address, phone, email and owner. | [Truckers Authority — jyVHYDl8PgQ @ 00:17:57] |
 | Filings never verified by the applicant after submission | Delays in completing filings can lead to dismissal and a lost fee. | Applicants must verify their own filings rather than assume they posted. | [FMCSA — qJ2zB-OEb8o @ 00:10:09] |
-| Negative-margin load on contract freight pricing | Tim lost $300 on a load: shipper paid $1,700, carrier got $2,000. | Contract margins run average, above average or negative; broker absorbs via cash flow. | [Freight Master Resources — dFv317bclEU @ 00:19:45] [and Freight 360 — _7T74xDXmPk @ 00:03:43] |
-| Carrier requesting records gets frozen out by brokers | Carriers who ask report hang-ups, covered loads and a black book listing. | Request only proof of payment, meaning amount, date and source, to narrow it. | [AFT Dispatch — a4BwE6nAs9k @ 00:03:07] [and Trucking Justice - Pontificator — GjctUTtklxE @ 00:00:16] |
+| Negative-margin load on contract freight pricing | Tim lost $300 on a load: shipper paid $1,700, carrier got $2,000. | Contract margins run average, above average or negative; broker absorbs via cash flow. | [Freight Master Resources — dFv317bclEU @ 00:19:45] and [Freight 360 — _7T74xDXmPk @ 00:03:43] |
+| Carrier requesting records gets frozen out by brokers | Carriers who ask report hang-ups, covered loads and a black book listing. | Request only proof of payment, meaning amount, date and source, to narrow it. | [AFT Dispatch — a4BwE6nAs9k @ 00:03:07] and [Trucking Justice - Pontificator — GjctUTtklxE @ 00:00:16] |
 
 > **OPERATOR GATE — Clear These Four Before the First Load Moves**
 > 

@@ -4,32 +4,32 @@
   "approved": true,
   "edition_status": "approved_master",
   "preview_only": true,
-  "renderer_revision": "f298b47d91555855",
-  "source_inputs_sha256": "0a9e3619cd8519d1ee0f0f8f8be004d5dd2380f2b5885395ca0d66aa31429ab5",
+  "renderer_revision": "d1b19de3702076d7",
+  "source_inputs_sha256": "c29bd5a03fe13e9409ebc85bcaea5387b587c077f0901b0578d22d3d2e0cb310",
   "files": {
     "digital_pdf.pdf": {
-      "bytes": 1628400,
-      "sha256": "4729321db748f0e6f196c5b7790652e730270ef99d0d5cacbfa73597e6382a71"
+      "bytes": 1625590,
+      "sha256": "9c6c26e3d97527935ff56c21bab4929d530ee04d5564f787f3117991b6a2a0c0"
     },
     "print_6x9_pdf.pdf": {
-      "bytes": 2058203,
-      "sha256": "b525b0c2f1f7fcb5a6836cec1afe1b32ed5243afe139c2c6789417bccca12d7b"
+      "bytes": 2057585,
+      "sha256": "a2de22b3ce130bad1633c784b47bda6d59c328aade9e3de74b179720fc202d94"
     },
     "workbook_pdf.pdf": {
       "bytes": 500049,
       "sha256": "5c76d3c05e56c7ab93da7a869434fd2fd730c1c3d367b21009e68260aaeb2c98"
     },
     "book.epub": {
-      "bytes": 215435,
-      "sha256": "7efcef8e0441ad174bef2fde6a49bb47f99b92d1767e564aeb5be8c35c2dfd14"
+      "bytes": 215425,
+      "sha256": "fb7b9cbf97ecbb38090d7328de13d98158c5b4a063a9aa0171b7135fc0cc00cc"
     },
     "art/cover.svg": {
       "bytes": 4240,
       "sha256": "fd8b57a3f502ff0b55b6c4289dfe8ef16299c058898cc2d6073d3651115b6fd2"
     },
     "art/scorecard.svg": {
-      "bytes": 73565,
-      "sha256": "8a571502c225e67114b584a2f5eb25415fb0ee9dedf26633a4acc1b91a26b7f0"
+      "bytes": 73530,
+      "sha256": "83b7c457d83902f6b1e506340224edf9e44aac63295ddf70449a9e5aeb94a4d2"
     },
     "art/diag_01.svg": {
       "bytes": 10321,
@@ -44,8 +44,8 @@
       "sha256": "a0d2716970a94f23dcab2fde2026b6e5452486023125f97768dab079990a2895"
     },
     "art/diag_04.svg": {
-      "bytes": 6236,
-      "sha256": "6ab1ef317786f8eb0d6fde0301e67730213522efc59d6703e6ad644cd4aecd5d"
+      "bytes": 6189,
+      "sha256": "eea58d6f71ded6f6761fddac89f4de964e507c1ecef5a9a4e744d0c358b6c55c"
     },
     "art/diag_05.svg": {
       "bytes": 7350,

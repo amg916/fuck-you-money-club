@@ -14,7 +14,7 @@ Adobe and Google Workspace operators agree that list price is a negotiable ancho
 | --- | --- | --- | --- |
 | Adobe Creative Cloud Pro list price | $69.99 per month after the introductory deal, about $840 per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tech Meets East — xCgcup4z6CI @ 00:02:28] |
 | Adobe student first-year discount peak | 77% off the first year of Creative Cloud (Black Friday student sale) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Daniel Studios — lyQ4gisVObM @ 00:00:12] |
-| Workspace split-billing eligibility floor | 20 user accounts (previously more than 100) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | itGenius 🤓 [Biz Tech Experts — aAQpTV4Ybnk @ 00:02:25] |
+| Workspace split-billing eligibility floor | 20 user accounts (previously more than 100) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [itGenius 🤓 Biz Tech Experts — aAQpTV4Ybnk @ 00:02:25] |
 | Grey-market nonprofit panel seat price | Under $2 per seat, resold from $0-cost panels holding 500-plus seats | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [InboxKit — 0Vk8NzIt_RM @ 00:00:29] |
 
 ## 1. The Practitioner Consensus: List Price Is an Anchor, the Margin Lives With Partners
@@ -33,8 +33,8 @@ On the Google Workspace side, the consensus is that the money sits in the partne
 | The bundle beats single apps for multi-app users | Standalone apps sit near 22 to 23 dollars while creatives usually need several apps | Anyone running Photoshop, Illustrator and Lightroom together should buy full Creative Cloud | [Daniel Studios — kt871J4EiG4 @ 00:03:33] |
 | Annual paid monthly is a disguised one-year contract | Leaving early costs half of every remaining payment left on the contract | Confirm which commitment a discount locks in before entering any card details | [Tech Meets East — ZnXsR4iADwM @ 00:02:30] |
 | Adobe now discounts only where customers can leave | Price increase deferral covers consumer, prosumer and small business tiers, not enterprise | Freelancers and small studios hold leverage; enterprise seats still absorb list increases | [Tech Meets East — ZnXsR4iADwM @ 00:16:53] |
-| Partners beat Google direct for small Workspace accounts | Google's sales team targets larger accounts and is less likely to talk to small businesses | Small accounts should route through a reseller or switch partners instead of going direct | itGenius 🤓 [Biz Tech Experts — LHbzmi3Otpg @ 00:01:11] |
-| Reseller margin is the real discount source on Workspace | Partners buy wholesale, sell retail, and share off-book discounts with 50 to 100-plus seat accounts | Larger accounts should negotiate partner margin rather than accept public per-seat pricing | itGenius 🤓 [Biz Tech Experts — aAQpTV4Ybnk @ 00:00:50] |
+| Partners beat Google direct for small Workspace accounts | Google's sales team targets larger accounts and is less likely to talk to small businesses | Small accounts should route through a reseller or switch partners instead of going direct | [itGenius 🤓 Biz Tech Experts — LHbzmi3Otpg @ 00:01:11] |
+| Reseller margin is the real discount source on Workspace | Partners buy wholesale, sell retail, and share off-book discounts with 50 to 100-plus seat accounts | Larger accounts should negotiate partner margin rather than accept public per-seat pricing | [itGenius 🤓 Biz Tech Experts — aAQpTV4Ybnk @ 00:00:50] |
 | Workspace clients churn slowly once onboarded and supported | 70 percent of 7,000-plus small businesses stayed two to five years, 10 percent longer | A reseller book compounds as recurring revenue with setup support as the retention hook | [Vendasta — i4hzXM9eyQY @ 00:01:50] |
 
 ## 2. Exact Street Mechanics, Tools & Numbers
@@ -54,7 +54,7 @@ Getting onto Google's wholesale price sheet starts with Partner Advantage. HowTo
 | Adobe official special-offers page | Businesses 35 percent off and students 71 percent off Creative Cloud | Recheck every season and quarter because the official offers keep rotating | [Daniel Studios — kt871J4EiG4 @ 00:00:50] |
 | Adobe 2026 price ladder | $7.99 Photoshop mobile and web, $19.99 Firefly Pro, $22.99 Photoshop, $54.99 Standard, $69.99 Pro | Buy the lowest rung covering the job and climb only for credits or desktop apps | [Tech Meets East — IIVbCmH7kHA @ 00:18:03] |
 | Adobe renewal downgrade move | Adobe emails 30 days before a renewal price change; Creative Cloud Standard costs $54.99 | Drop to Standard at renewal when the heavy AI features go unused | [Tech Meets East — IIVbCmH7kHA @ 00:24:24] |
-| Google Workspace split billing | Previously limited to 100-plus users, now applied for at as few as 20 | Premium seats for heavy users, lighter licenses for field workers needing only identity | itGenius 🤓 [Biz Tech Experts — aAQpTV4Ybnk @ 00:02:25] |
+| Google Workspace split billing | Previously limited to 100-plus users, now applied for at as few as 20 | Premium seats for heavy users, lighter licenses for field workers needing only identity | [itGenius 🤓 Biz Tech Experts — aAQpTV4Ybnk @ 00:02:25] |
 | Google Cloud Marketplace channel private offers | ISV discounts at SKU, transaction, partner or customer level; reseller adds markup in the UI | Reseller extends the offer to the customer and books the deal as partner of record | [Partner Insight — LPPIZuIcjuA @ 00:05:37] |
 
 **SOP — Standard Operating Procedure**
@@ -92,7 +92,7 @@ Analysts and channel builders also split on whether giving product away buys gro
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Workspace buying route for an existing customer account | Go direct to Google sales when you have 100-plus employees in a covered market | Switch to a better partner that uses margin and account leverage for deals | itGenius 🤓 [Biz Tech Experts — LHbzmi3Otpg @ 00:03:42] |
+| Workspace buying route for an existing customer account | Go direct to Google sales when you have 100-plus employees in a covered market | Switch to a better partner that uses margin and account leverage for deals | [itGenius 🤓 Biz Tech Experts — LHbzmi3Otpg @ 00:03:42] |
 | How a new operator enters Workspace reselling | Enroll directly in Partner Advantage with a business website and domain email | Join a wholesale layer like Vendasta to skip red tape and get competitive rates | [HowTo With Glen — o7bsmkpf6kA @ 00:00:51]; [Vendasta — i4hzXM9eyQY @ 00:02:33] |
 | Where reseller differentiation actually comes from in practice | Distributor go-to-market hub with co-branded marketing assets and a self-service cloud marketplace | Consulting by people-first engineers as the special touch on top of discounted licensing | [Ingram Micro Cloud — ggEr5VKX-S8 @ 00:00:46] |
 | Which Adobe billing rung saves the most money | Annual prepaid saves the most when you are sure of full-year use | Monthly versus yearly shows no significant pricing difference at student checkout | [Daniel Studios — kt871J4EiG4 @ 00:02:24]; [Daniel Studios — 4XzZib-kFMg @ 00:02:11] |
@@ -115,7 +115,7 @@ Rook Technology Consulting runs the economics check every switch pitch skips. A 
 | Adobe annual-paid-monthly early termination fee | Cancel early and Adobe charges 50 percent of every remaining payment | A three-month freelance job can trigger half of eight or nine unused months | [Tech Meets East — ZnXsR4iADwM @ 00:02:30] |
 | Adobe retention offer of free months at cancellation | Accepting three free months can start a brand new one-year commitment | Decline the offer unless you actually want another full year locked in | [Tech Meets East — ZnXsR4iADwM @ 00:07:28] |
 | Grey-market nonprofit, edu and legacy Workspace panels | Panels resold under $2 per seat are getting suspended very aggressively by Google | Ask Google support directly which license type your domain actually runs on | [InboxKit — 0Vk8NzIt_RM @ 00:03:07] |
-| Reseller stalling a release back to direct billing | Partner can delay or stall a Google-initiated release because the process is manual | Ask the reseller directly first, then set billing within the grace period | itGenius 🤓 [Biz Tech Experts — LHbzmi3Otpg @ 00:02:29] |
+| Reseller stalling a release back to direct billing | Partner can delay or stall a Google-initiated release because the process is manual | Ask the reseller directly first, then set billing within the grace period | [itGenius 🤓 Biz Tech Experts — LHbzmi3Otpg @ 00:02:29] |
 | Microsoft 365 to Workspace migration math | A $7,000 current setup becomes $9,800 in year one after transition costs | Payback lands near twenty-seven months on $2,200 of annual ongoing savings | [Rook Technology Consulting — -uYS0eABgbk @ 00:01:05] |
 | Workspace annual plan seat lock after staffing drops | Annual rate is lower but committed license counts cannot drop until renewal | Model post-busy-season staffing cuts and reseller terms before choosing the plan | [Rook Technology Consulting — -uYS0eABgbk @ 00:01:37] |
 | Adobe unlimited Firefly promotion fine print | Unlimited generations work only on Firefly web and mobile; one subscriber still got charged credits | Adobe reserves the right to change, limit, or end the offer anytime | [Tech Meets East — ZnXsR4iADwM @ 00:18:03] |

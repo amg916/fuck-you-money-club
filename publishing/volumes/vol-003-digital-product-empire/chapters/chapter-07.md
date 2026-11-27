@@ -31,7 +31,7 @@ The front end opens the relationship; the next purchase gives the system its lar
 | --- | --- | --- |
 | Recover acquisition spending through a deliberately connected paid offer stack. | Pete sends paid reach toward an offer rather than only a freebie. | [Pete McPherson DYEB — wYKYVjEiqLY @ 00:00:18] |
 | Compare acquisition cost against spending across the entire customer checkout journey. | Montoya includes the opening purchase, bumps, upsells, and downsells in cart value. | [Jonathan Montoya — lJzDn-Qma9o @ 00:11:00] |
-| Make the first product solve one specific problem for the intended client. | Mateo requires quick consumption, a quick result, and high-ticket customer relevance. | Mateo \| [M31 — Q4J9fiMh3C0 @ 00:00:35] |
+| Make the first product solve one specific problem for the intended client. | Mateo requires quick consumption, a quick result, and high-ticket customer relevance. | [Mateo \| M31 — Q4J9fiMh3C0 @ 00:00:35] |
 | Present a paid opportunity immediately after capturing the new subscriber's interest. | Nick replaces a passive thank-you destination with an offer that can recover advertising. | [Nick Tsai — Mw5p6Dsd_y8 @ 00:00:36] |
 | Continue beyond checkout when the business ultimately sells higher-ticket personal help. | Pam adds an upsell and a private invitation with video and calendar. | [Pam Obasa — Kgj8rFDeRIs @ 00:06:15] |
 | Let the next purchase belong to an established affiliate partner when appropriate. | Montoya sends customers toward a partner's challenge, webinar, or sales team. | [Jonathan Montoya — QdGtcnjJSno @ 00:06:21] |
@@ -95,7 +95,7 @@ Budget, payback timing, and sales-page length also divide the playbooks. Fazio c
 | Distinguish immediate acquisition recovery from recovery through several days of follow-up. | Fazio wants immediate cash recovery; Solo Marketer allows an automated multi-day payback. | [Daniel Fazio — By4MPc6yyFA @ 00:03:12]; [Solo Marketer Funnels — gba265EaF2g @ 00:00:46] |
 | Set refund treatment according to the practitioner's actual product and selling approach. | Pete refuses immediate-tool refunds; Solo Marketer favors reassurance even for digital products. | [Pete McPherson DYEB — wYKYVjEiqLY @ 00:12:26]; [Solo Marketer Funnels — gba265EaF2g @ 00:12:03] |
 | Keep small digital-product advertising tests separate from Fazio's agency acquisition budgets. | Max suggests $20 or $30 daily; Fazio calls $200 daily the minimum. | [Max Auren — kmRwEjvxk-w @ 00:07:59]; [Daniel Fazio — By4MPc6yyFA @ 00:16:34] |
-| Match the amount of sales persuasion to the speaker's traffic and offer. | Mateo skips long creator stories; Online Business Made Easy teaches Star, Story, Solution. | Mateo \| [M31 — Q4J9fiMh3C0 @ 00:03:45]; [Online Business Made Easy — swjcIFF0Ehs @ 00:06:32] |
+| Match the amount of sales persuasion to the speaker's traffic and offer. | Mateo skips long creator stories; Online Business Made Easy teaches Star, Story, Solution. | [Mateo \| M31 — Q4J9fiMh3C0 @ 00:03:45]; [Online Business Made Easy — swjcIFF0Ehs @ 00:06:32] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -109,7 +109,7 @@ Scaling exposes numbers that a cheap opt-in or successful checkout can hide. In 
 
 | Observed Problem | Reported Response or Consequence | Expert Source |
 | --- | --- | --- |
-| A client's thirty-day challenge made moving buyers into high-ticket unusually difficult. | Mateo emphasizes quick consumption and an easy result before the next purchase. | Mateo \| [M31 — Q4J9fiMh3C0 @ 00:01:52] |
+| A client's thirty-day challenge made moving buyers into high-ticket unusually difficult. | Mateo emphasizes quick consumption and an easy result before the next purchase. | [Mateo \| M31 — Q4J9fiMh3C0 @ 00:01:52] |
 | Some buyers requested refunds after recognizing content already watched on YouTube. | Max reports approximately five such refunds across thousands of paid product sales. | [Max Auren — kmRwEjvxk-w @ 00:06:04] |
 | A done-for-you service trial failed to perform like earlier introductory products. | Matt attributes the problem to subscription hesitation and prospects preferring a demo. | [Matt from Growbo — ZWpExzy5MUg @ 00:12:31] |
 | An order bump failed to respond during a live dummy-account demonstration. | The presenter identified an unconnected payment processor as the missing setup. | [Solo Marketer Funnels — gba265EaF2g @ 00:11:02] |

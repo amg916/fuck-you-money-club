@@ -61,7 +61,7 @@
   "title": "ISO PAYMENT PROCESSING & ATM ARBITRAGE",
   "subtitle": "Board Merchants on Interchange Plus, Capture Level 3 Savings, Pass Fees Through Compliant Dual Pricing, Protect a Vested Residual Book, Defend High-Risk Accounts with Chargeback Alerts, and Build Location-First ATM Routes on Signed Agreements and Disciplined Vault Cash",
   "chapter_count": 12,
-  "total_word_count": 77800,
+  "total_word_count": 77802,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:56Z",
+  "updated_at": "2026-11-27T02:24:32Z",
   "provenance_verification": {
     "volume_id": "vol-032-payment-processing-and-atm-arbitrage",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "7944a80d8cc89f9173e4fd2b689bdbd287ed332ed2b6667b96ae0e34dedb3d75",
-    "content_sha256": "cd7a1ef4d0547ca92dcddd72fb88e86787989992e654904d8fbd1e099306c03e",
+    "content_sha256": "0508b3ecd1d6807b5f5bb6dd11a94fcb28524c7d3bb24f937ec24fafc2ab3fa8",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "a0e8f1dfd7eb7b0e83ffc95ff9ce47bd9cbc3628199ff27a30b65942f9320ed3",
+    "claim_ledger_sha256": "b62c7e4fde3bdba632a722aa02a9b13d60f7cb8c5cc4792eaeb136fb80f4a930",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "6dCPtuCCcvw",
             "cited_sec": 61,
             "ceil_bound": 147,
-            "lexical_overlap": 20
+            "lexical_overlap": 20,
+            "supported_tokens": [
+              "around",
+              "follow",
+              "followe",
+              "following",
+              "industry",
+              "iso",
+              "money",
+              "mov"
+            ]
           }
         ]
       },
@@ -132,7 +142,17 @@
             "video_id": "N58l9UMrKHY",
             "cited_sec": 33,
             "ceil_bound": 257,
-            "lexical_overlap": 35
+            "lexical_overlap": 35,
+            "supported_tokens": [
+              "account",
+              "available",
+              "bank",
+              "call",
+              "calle",
+              "called",
+              "check",
+              "checke"
+            ]
           }
         ]
       },
@@ -146,7 +166,17 @@
             "video_id": "lubvPaxm55o",
             "cited_sec": 265,
             "ceil_bound": 981,
-            "lexical_overlap": 12
+            "lexical_overlap": 12,
+            "supported_tokens": [
+              "224",
+              "280",
+              "assume",
+              "buck",
+              "bucke",
+              "bucks",
+              "goes",
+              "income"
+            ]
           }
         ]
       },
@@ -160,7 +190,17 @@
             "video_id": "lubvPaxm55o",
             "cited_sec": 502,
             "ceil_bound": 981,
-            "lexical_overlap": 22
+            "lexical_overlap": 22,
+            "supported_tokens": [
+              "absolutely",
+              "business",
+              "cash",
+              "constantly",
+              "fill",
+              "find",
+              "location",
+              "locatione"
+            ]
           }
         ]
       },
@@ -174,7 +214,17 @@
             "video_id": "r78HBt5LE9U",
             "cited_sec": 528,
             "ceil_bound": 695,
-            "lexical_overlap": 9
+            "lexical_overlap": 9,
+            "supported_tokens": [
+              "add",
+              "card",
+              "charge",
+              "cost",
+              "going",
+              "margin",
+              "own",
+              "profit"
+            ]
           }
         ]
       }

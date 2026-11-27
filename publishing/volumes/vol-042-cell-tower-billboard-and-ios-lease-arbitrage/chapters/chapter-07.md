@@ -33,7 +33,7 @@ The third point of agreement is the ground deal: the landowner gets a minority c
 | Frozen supply creates pricing power | The 1965 Highway Beautification Act left grandfathered non-conforming signs that cannot be newly built | Grandfathered faces command premium rates because advertisers have few legal alternatives nearby | [Business Breakdown — exXUEqaAB2k @ 00:10:03] |
 | Traffic floors decide which sites qualify | Minimum 5,000 vehicles per day off-highway and 20,000 per day on highway locations | Pull counts first and drop any parcel below the floor before contacting owners | [Franchise Inspectors — mNNTe8Yz_PI @ 00:04:28] |
 | Landowner takes a minority share of gross | Landowner cut commonly runs 15 to 20 percent of gross billboard revenue | Model land cost as roughly one-fifth of revenue when pricing any new lease | [Mr. Money — t4mEx2qxaZ8 @ 00:02:23] |
-| Long lease terms protect the investment | Twenty-year minimum, or ten years plus two to three automatic renewals totaling 40-60 years | Never sign short terms that leave a build exposed to an early renewal cliff | Robert_[Wallace — 0Lv5_kKNNWg @ 00:03:42] |
+| Long lease terms protect the investment | Twenty-year minimum, or ten years plus two to three automatic renewals totaling 40-60 years | Never sign short terms that leave a build exposed to an early renewal cliff | [Robert_Wallace — 0Lv5_kKNNWg @ 00:03:42] |
 | Local service beats the national chains | Independents win against Lamar, Outfront and Clear Channel by being local and maintaining boards | Keep signs painted, trees cut and lights working as the main competitive weapon | [The Bell Board Podcast — nCrchtKHbFw @ 00:30:49] |
 | Digital multiplies sellable inventory per structure | Converting a two-sided static board turns two ads into sixteen, eight per side | Treat static-to-digital conversion as the main upside lever on existing permitted structures | [Ken McElroy — bteMgQqmSCk @ 00:00:58] |
 
@@ -53,7 +53,7 @@ Practitioners give hard numbers for both build costs and revenue. Bama Billboard
 | Target parcel list | 10-15 parcels pulled from county GIS with PPIN and owner details | Record each parcel's identifiers and owner contact, then mail lease letters to owners | [Bama Billboards — rxbKA112Tdc @ 00:01:30] |
 | State permit cost and timeline | $500-$2,000 per permit with a 60-120 day approval window | File in parallel with lease signing so the clock starts as early as possible | [Mr. Money — t4mEx2qxaZ8 @ 00:04:27] |
 | Structure cost ladder | Wood $5-10K, I-frame $15-20K, monopole $50-90K, digital $100-200K | Match structure type to capital available and the resale multiple you are targeting | [Bama Billboards — rxbKA112Tdc @ 00:04:51] |
-| Rent commencement trigger | 360-month term; rent starts after permits, installation and posted ads | Write commencement into the lease so no land rent accrues during the permitting dead time | Robert_[Wallace — hxwD9JLVZs8 @ 00:05:26] |
+| Rent commencement trigger | 360-month term; rent starts after permits, installation and posted ads | Write commencement into the lease so no land rent accrues during the permitting dead time | [Robert_Wallace — hxwD9JLVZs8 @ 00:05:26] |
 | Platform pricing for idle digital inventory | Owner's weekly or monthly rate converted to an hourly rate plus markup | Connect the player to the platform, owner approves each ad yes or no | [Codie Sanchez — DXWpZSGVI4w @ 00:08:14] |
 | Ground lease buyout offers | 12-15x annual rent on old 30-year leases; 10x easement equals 10% return | Target legacy leases and mail buyout offers to convert rent into owned land | [The Bell Board Podcast — nCrchtKHbFw @ 00:07:38] |
 
@@ -92,7 +92,7 @@ Digital is where the loudest disagreement lives. Ken McElroy pitches conversion 
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Land control on new sites | Stay on ground leases: 20-year minimum or 10 years with two to three auto-renewals | Own the dirt: buy out old 30-year leases with 12–15x rent offers | Robert_[Wallace — 0Lv5_kKNNWg @ 00:03:42]; [The Bell Board Podcast — nCrchtKHbFw @ 00:07:38] |
+| Land control on new sites | Stay on ground leases: 20-year minimum or 10 years with two to three auto-renewals | Own the dirt: buy out old 30-year leases with 12–15x rent offers | [Robert_Wallace — 0Lv5_kKNNWg @ 00:03:42]; [The Bell Board Podcast — nCrchtKHbFw @ 00:07:38] |
 | Landowner rent structure | Low flat rate or 18–20% revenue split, whichever is higher for the landowner | Mostly flat leases, because percentage deals spark disputes such as a $17 blinds trade | [Bama Billboards — rxbKA112Tdc @ 00:02:54]; [The Bell Board Podcast — nCrchtKHbFw @ 00:47:38] |
 | When the first rent check is due | No rent until the sign is fully built and has power to it | Rent starts within 180 days of the permits being issued by the jurisdiction | The Bell Board Podcast ([yE0a5pCCcZ0 @ 00:27:37]; [yE0a5pCCcZ0 @ 00:28:50]) |
 | Static versus digital conversion | Spend $250–400K and turn two ads into 16, eight per side | Conversion lost the existing advertiser and buyers balked at one-eighth share pricing | [Ken McElroy — bteMgQqmSCk @ 00:00:58]; [The Bell Board Podcast — yE0a5pCCcZ0 @ 00:12:38] |

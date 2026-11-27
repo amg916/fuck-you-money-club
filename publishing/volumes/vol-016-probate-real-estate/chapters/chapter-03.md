@@ -14,7 +14,7 @@ Probate-side agents, tax explainers and cash buyers agree on the order of operat
 | --- | --- | --- | --- |
 | Step-Up Zero-Gain Sale | $800,000 sale minus $800,000 date-of-death basis = $0 taxable gain (vs. CPA's roughly $180,000 estimate) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tricia Garcia Real Estate — qNeCeQehzRg @ 00:03:15] |
 | Court-Confirmation Price Floor | 90% of referee value: $800,000 appraisal sets a $720,000 minimum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt McGilvray — fi8ZbbtnVgM @ 00:02:33] |
-| Vacant-House Indecision Burn | $3,000 to $6,000 over 6 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sell That Wreck! [With Stephanie Burt — 6xUa7KjeSSY @ 00:04:23] |
+| Vacant-House Indecision Burn | $3,000 to $6,000 over 6 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sell That Wreck! With Stephanie Burt — 6xUa7KjeSSY @ 00:04:23] |
 | Hold-Until-Death Tax Erased | $1,442,169 total added tax avoided | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hans Goldstein: Tax & Exit Planning — RKZ0VLSjISY @ 00:01:40] |
 
 ## The Practitioner Consensus
@@ -33,8 +33,8 @@ Third, the house starts bleeding the day it goes vacant, so protection and heir 
 | Confirm who is legally appointed to act first | Executor, administrator or trustee must verify appointment by court, trust or will before decisions | Confirm authority with the trust or probate attorney as checklist item number one | [Horizon Real Estate & Probate and Trust Help — lo2f0qbkjaQ @ 00:00:55] |
 | Date-of-death value resets the tax basis for heirs | Parents paid about $80,000, house worth $500,000 at death, a $500,000 sale shows $0 gain | Order a professional date-of-death appraisal early because it becomes the tax benchmark | [Alix — McUc7Xu_MHo @ 00:03:23] |
 | Lifetime gifts carry over the parent's original low basis | A $10,000 house gifted while worth $200,000 triggers a $190,000 gain; a one-dollar sale does not fix it | Let property pass at death through will, revocable trust or intestacy to keep the step-up | [Cortes Law Firm — oqbFju_2Muc @ 00:01:23] |
-| Vacant houses lose insurance coverage and decay fast | Standard policies often stop covering after 30 to 60 days vacant; one cold snap bursts pipes | Call the insurer, keep heat at 55 to 60 degrees, and walk the house weekly | Sell That Wreck! [With Stephanie Burt — 6xUa7KjeSSY @ 00:01:35] |
-| Heirs must align early and lock it in writing | A house sitting six months while heirs debate burns $3,000 to $6,000 in carrying costs | Get every heir on the same page fast and sign a simple written agreement | Sell That Wreck! [With Stephanie Burt — 6xUa7KjeSSY @ 00:04:23] |
+| Vacant houses lose insurance coverage and decay fast | Standard policies often stop covering after 30 to 60 days vacant; one cold snap bursts pipes | Call the insurer, keep heat at 55 to 60 degrees, and walk the house weekly | [Sell That Wreck! With Stephanie Burt — 6xUa7KjeSSY @ 00:01:35] |
+| Heirs must align early and lock it in writing | A house sitting six months while heirs debate burns $3,000 to $6,000 in carrying costs | Get every heir on the same page fast and sign a simple written agreement | [Sell That Wreck! With Stephanie Burt — 6xUa7KjeSSY @ 00:04:23] |
 | Surface inheritance resentment while the owner is still alive | Ramsey hosts told a future heir to have her uncle explain the will to her father now | Force hard estate conversations before death so the executor never inherits family drama | [Real Estate The Ramsey Way — eC2q1zU3G2A @ 00:04:14] |
 
 ## Exact Street Mechanics, Tools & Numbers
@@ -112,8 +112,8 @@ Pricing and tax errors are where the biggest numbers move. Kim Ward of ProbateBi
 
 | Failure Mode | What It Cost or Triggered | Operator Fix Taught | Expert Source |
 | --- | --- | --- | --- |
-| Shutting off utilities to save money on a vacant house | One cold snap bursts the pipes; the cost matched a full first-floor flooring replacement | Fully winterize by draining the lines, or hold heat at 55 to 60 degrees with weekly walk-throughs | Sell That Wreck! [With Stephanie Burt — 6xUa7KjeSSY @ 00:00:46] |
-| Assuming the old homeowner's policy still covers the vacant house | Standard policies quietly stop covering after 30 to 60 days of vacancy | Tell the carrier it is vacant; vacant home insurance costs up to three times more but protects the estate | Sell That Wreck! [With Stephanie Burt — 6xUa7KjeSSY @ 00:01:35]; [Horizon Real Estate & Probate and Trust Help — lo2f0qbkjaQ @ 00:02:40] |
+| Shutting off utilities to save money on a vacant house | One cold snap bursts the pipes; the cost matched a full first-floor flooring replacement | Fully winterize by draining the lines, or hold heat at 55 to 60 degrees with weekly walk-throughs | [Sell That Wreck! With Stephanie Burt — 6xUa7KjeSSY @ 00:00:46] |
+| Assuming the old homeowner's policy still covers the vacant house | Standard policies quietly stop covering after 30 to 60 days of vacancy | Tell the carrier it is vacant; vacant home insurance costs up to three times more but protects the estate | [Sell That Wreck! With Stephanie Burt — 6xUa7KjeSSY @ 00:01:35]; [Horizon Real Estate & Probate and Trust Help — lo2f0qbkjaQ @ 00:02:40] |
 | Signing a listing or purchase contract before court letters arrive | Delays later in the process when everyone realizes the paperwork was never in place | Wait for Letters Testamentary or Letters of Administration before signing any listing agreement | [Alix — McUc7Xu_MHo @ 00:02:09] |
 | Using a Zillow or Redfin estimate as the date-of-death basis | The IRS wants a real appraisal; getting one saved the client family over $40,000 | Order a professional date-of-death appraisal early so the CPA has a clean, defensible basis | [Tricia Garcia Real Estate — qNeCeQehzRg @ 00:03:15] |
 | Parents deeding or 'selling' the house to kids for one dollar | A $10,000 purchase now worth $200,000 still triggers a $190,000 gain; a gifted basis turns a $410,000 sale into roughly $310,000 of gain | Let the house pass at death so heirs inherit at the stepped-up date-of-death value | [Cortes Law Firm — oqbFju_2Muc @ 00:01:23]; [The Legacy Desk — qlBYQPngO0o @ 00:04:11] |

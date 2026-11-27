@@ -30,7 +30,7 @@ On copy, the consensus is short, plain, and stripped of anything a filter can gr
 | Consensus Rule | What The Operator Actually Does | Stated Reason Or Number | Expert Source |
 | --- | --- | --- | --- |
 | Never send from the primary company domain | Buy lookalike secondary domains like gofish.com and hellofish.com, three to five inboxes each | Keeps cold-email reputation damage off the main brand domain entirely | [Smartlead — NWEL3WNYDhg @ 00:01:36] |
-| Spread low volume across many inboxes | Cap each inbox low and add inboxes instead of raising per-inbox sends | Everything else is described as burning domains slowly over time | Sergio Perea \| [Boost Hero — lvp7ODzi7I8 @ 00:00:32] |
+| Spread low volume across many inboxes | Cap each inbox low and add inboxes instead of raising per-inbox sends | Everything else is described as burning domains slowly over time | [Sergio Perea \| Boost Hero — lvp7ODzi7I8 @ 00:00:32] |
 | Split mailboxes across multiple email providers | Run roughly 67 Google, 67 Outlook and the rest SMTP across 200 inboxes | Agencies have been seen losing every single inbox overnight on one provider | [Smartlead — C2lkX09G4h4 @ 00:08:16] |
 | Keep warm-up running permanently on every inbox | Leave warm-up switched on for every connected inbox on every plan | Described flatly as not optional for any serious outbound sender | [Smartlead — vQSB7GXedMM @ 00:02:02] |
 | Send only to verified email addresses | Verify every lead before import instead of trusting a 95% accurate list | Full verification across 35K leads brought the bounce rate to 0.3% | [Smartlead — C2lkX09G4h4 @ 00:10:20] |
@@ -88,7 +88,7 @@ The second fault line is whether domains are assets or consumables. Michael Saru
 
 Sequence length and who writes the copy also split the room. Tim from the Smartlead copywriting course says sequences shrank from five emails in 2018 and 2019 to two or three, and sets a hard cap: never send more than three emails per sequence, with a fresh template for each touch and never a 'just checking in' [doR2rhof6CM @ 01:29:20]. Vincent Robin goes leaner, running one email and one follow-up because more touches trigger spam reports, yet defends a bare 'just quick follow-up' line, saying hundreds still go out daily and answers still come back every day despite LinkedIn claims that bare follow-ups fail [7Sq3Ger8D3A @ 00:10:51]. On copy production, Tim leans on AI personalization tools like Twain.ai, Octave and Autobound, while Wesley built an entire Claude Code send machine but wrote the copy manually, saying 'that's something that I didn't use AI to do' [NWEL3WNYDhg @ 00:09:08]. The Smartlead 200,000-email operator splits the difference, running deep research in Claude Code trained on five to ten manually written emails before pushing personalized lines into Smartlead through the MCP [CAJAVLQEQ88 @ 00:05:51]. The one point Tim and Vincent share: nobody here still runs the five-email sequences of 2018.
 
-**Competing Playbooks: Volume, Domain Risk, Sequences and Platform Choice [Practitioner — u6rzEjXQdmo @ 00:18:53]**
+**Competing Playbooks: Volume, Domain Risk, Sequences and Platform Choice [Lead Gen Jay — u6rzEjXQdmo @ 00:18:53]**
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
@@ -108,13 +108,13 @@ Dirty data is the second silent killer. At 35,000 leads, a list that is 95% accu
 
 The last layer of traps lives inside settings and seat economics. Matt Lucero says 99% of low-volume complaints trace to triggers per day, max new leads per day, the mailbox daily limit or a time gap set too high, and that 100% follow-up priority starves new leads, the exact mistake behind campaigns that send mostly follow-ups [_iGjRSCPXuA @ 02:56:27]. The same tutorial flags that a stopped campaign cannot simply be resumed, only restarted through final review, a fix that took a couple of years to figure out, and that removing a mailbox mid-sequence strands its leads without later steps [J8lvEnIHcLk @ 02:08:33]. On the reply side, Hoani Taylor calls a high-volume master inbox a nightmare where mistakes cost calls, and found that asking GPT-4o mini to pick from 27 categories in one pass gets it wrong far more often than a tiered three-bucket first pass [7360Lif0HLQ @ 00:03:08]. Lead Gen Jay's economics check on Instantly: the $47 plan caps at 1,000 contacts, 125,000 contacts runs almost $1,000 a month, and leads must be deleted after campaigns, wiping history [u6rzEjXQdmo @ 00:05:31]. Audit those four sending limits and the platform bill before rewriting a single line of copy.
 
-**Firsthand Failure Modes and the Fixes Practitioners Applied [C2lkX09G4h4 @ 00:09:16]**
+**Firsthand Failure Modes and the Fixes Practitioners Applied [Smartlead — C2lkX09G4h4 @ 00:12:45]**
 
 | Failure Mode | What Happened | Practitioner Fix | Expert Source |
 | --- | --- | --- | --- |
 | Single-provider inbox concentration | Agencies lost every inbox overnight when all mailboxes sat on one provider | Split 200 inboxes into 67 Google, 67 Outlook and the remaining on SMTP | [Smartlead — C2lkX09G4h4 @ 00:08:16] |
 | Bounce spike from an unverified list | A 95% accurate list at 35,000 leads produced well over 1,000 bounces | Verify every address and stop the campaign once bounces exceed 2% | [Smartlead — C2lkX09G4h4 @ 00:13:23] |
-| Per-inbox volume creep over two months | Raising sends from 50 to 100 to 150 burned domains while replies fell | Add more inboxes, lower per-inbox volume and keep warm-up running constantly | Sergio Perea \| [Boost Hero — lvp7ODzi7I8 @ 00:03:53] |
+| Per-inbox volume creep over two months | Raising sends from 50 to 100 to 150 burned domains while replies fell | Add more inboxes, lower per-inbox volume and keep warm-up running constantly | [Sergio Perea \| Boost Hero — lvp7ODzi7I8 @ 00:03:53] |
 | Campaign stuck at low daily volume | Triggers per day, max new leads, mailbox cap or time gap throttled real sends | Lower the time gap and raise the maximum limits so the campaign sends through | [Matt Lucero — _iGjRSCPXuA @ 02:56:27] |
 | Burned accounts despite clean settings | Copy and infrastructure both checked out yet the accounts still failed to land | Crash the car and get a new car by buying fresh email accounts | [Smartlead — J8lvEnIHcLk @ 01:34:27] |
 | AI reply misclassification in the inbox | One-pass classification across 27 categories got replies wrong far more often | Tier into interested, not interested and automated, then feed misclassified replies back as examples | [Hoani Taylor — 7360Lif0HLQ @ 00:03:08] |
@@ -134,12 +134,12 @@ The last layer of traps lives inside settings and seat economics. Matt Lucero sa
 
 ## Action Checklist
 
-- [ ] Size infrastructure from lead math: a three-email sequence means 100,000 sends needs about 35,000 leads, run at 25 per inbox per day with two inboxes per domain (Smartlead, C2lkX09G4h4 @ 00:01:00). [Smartlead — C2lkX09G4h4 @ 00:13:23]
-- [ ] Buy secondary lookalike domains, never send from the primary domain, and redirect each sending domain to the main site (Smartlead, NWEL3WNYDhg @ 00:01:36). [Smartlead — C2lkX09G4h4 @ 00:08:16]
-- [ ] Warm up fresh mailboxes for at least 14 days at 30 per day randomized between 20 and 30, weekdays only, and keep warm-up running after launch (Matt Lucero, _iGjRSCPXuA @ 00:51:01). [Smartlead — C2lkX09G4h4 @ 00:13:23]
-- [ ] Send only to verified leads and enable ignore leads in other campaigns so overlapping lists dedupe on import (Matt Lucero, _iGjRSCPXuA @ 00:26:33). [Matt Lucero — nWq972pdw00 @ 00:07:24]
-- [ ] Launch on 50 of 200 inboxes while the rest keep warming, add inboxes in groups of 50 over one to two weeks, and stop above a 2% bounce rate (Smartlead, C2lkX09G4h4 @ 00:12:45). [Smartlead — C2lkX09G4h4 @ 00:13:23]
-- [ ] Automate reply triage: Smartlead reply webhook into n8n, tiered GPT-4o mini classification, category update in Smartlead, then auto-reply or Slack alert (Hoani Taylor, 7360Lif0HLQ @ 00:01:01). [Hoani Taylor — 7360Lif0HLQ @ 00:09:08]
+- [ ] Size infrastructure from lead math: a three-email sequence means 100,000 sends needs about 35,000 leads, run at 25 per inbox per day with two inboxes per domain [Smartlead — C2lkX09G4h4 @ 00:01:00].
+- [ ] Buy secondary lookalike domains, never send from the primary domain, and redirect each sending domain to the main site [Smartlead — NWEL3WNYDhg @ 00:01:36].
+- [ ] Warm up fresh mailboxes for at least 14 days at 30 per day randomized between 20 and 30, weekdays only, and keep warm-up running after launch [Matt Lucero — _iGjRSCPXuA @ 00:51:01].
+- [ ] Send only to verified leads and enable ignore leads in other campaigns so overlapping lists dedupe on import [Matt Lucero — _iGjRSCPXuA @ 00:26:33].
+- [ ] Launch on 50 of 200 inboxes while the rest keep warming, add inboxes in groups of 50 over one to two weeks, and stop above a 2% bounce rate [Smartlead — C2lkX09G4h4 @ 00:12:45].
+- [ ] Automate reply triage: Smartlead reply webhook into n8n, tiered GPT-4o mini classification, category update in Smartlead, then auto-reply or Slack alert [Hoani Taylor — 7360Lif0HLQ @ 00:01:01].
 
 ## Statutory & Primary Authorities
 

@@ -13,7 +13,7 @@ Practitioners agree on one core model. B2B and government invoices for work alre
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Day-One Advance Rate | Up to 80% or 90% of the invoice immediately | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Joe Camberato — qWXtw52gtTw @ 00:01:59] |
-| Factor Discount Per Batch | Typically 3%; industry average 3% to 4.5%; 1% per additional period | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CPA Financial Exchange Group — LWEWnYj0IZ4 @ 00:07:50] [LWEWnYj0IZ4 @ 00:02:32] |
+| Factor Discount Per Batch | Typically 3%; industry average 3% to 4.5%; 1% per additional period | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CPA Financial Exchange Group — LWEWnYj0IZ4 @ 00:07:50] [LWEWnYj0IZ4 @ 00:18:00] |
 | Referral Broker Commission | 20% commission for the life of the deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Universal Funding Corporation — 3PlJmybrzHs @ 00:01:26] |
 | Hard-to-Place Deal Split | Fifty-fifty commission split | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Factor Finders — 8C1D2A4YVvQ @ 00:01:50] |
 

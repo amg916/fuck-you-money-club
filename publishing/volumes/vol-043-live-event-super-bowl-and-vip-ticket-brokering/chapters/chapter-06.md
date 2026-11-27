@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners agree a personal seat license buys zero tickets. It is a one-time fee for the right, and the obligation, to buy season tickets for one specific seat, and it is forfeited if renewals stop. Teams favor PSLs because the cash arrives during construction and escapes the NFL's 34% ticket-revenue share, and 21 to 22 NFL teams now use them. Buffalo sold over 53,000 licenses priced from $750 to $50,000 for roughly $262 million gross. On the street, TicketWire buyers skip 20-plus-year waitlists by using team-linked marketplaces, pslsource.com, and Facebook groups, and their lowball offers saved $3,000 to $4,000. The economics hinge on 10% ten-year financing, 12%-per-side resale fees, and recouping costs by selling individual games. Practitioners split on whether licenses behave like appreciating real estate or a one-way bet where the team's downside is capped at zero. [JCFB — Dl5FeuC7tUA @ 00:03:05] [w0cU0-OiMB8 @ 00:01:54] [Dl5FeuC7tUA @ 00:02:02] [THE MARKUP FILES — rT4gQkoEVDI @ 00:01:40]
+Practitioners agree a personal seat license buys zero tickets. It is a one-time fee for the right, and the obligation, to buy season tickets for one specific seat, and it is forfeited if renewals stop. Teams favor PSLs because the cash arrives during construction and escapes the NFL's 34% ticket-revenue share, and 21 to 22 NFL teams now use them. Buffalo sold over 53,000 licenses priced from $750 to $50,000 for roughly $262 million gross. On the street, TicketWire buyers skip 20-plus-year waitlists by using team-linked marketplaces, pslsource.com, and Facebook groups, and their lowball offers saved $3,000 to $4,000. The economics hinge on 10% ten-year financing, 12%-per-side resale fees, and recouping costs by selling individual games. Practitioners split on whether licenses behave like appreciating real estate or a one-way bet where the team's downside is capped at zero. [JCFB — Dl5FeuC7tUA @ 00:03:05] [w0cU0-OiMB8 @ 00:01:54] [Dl5FeuC7tUA @ 00:02:02] [rT4gQkoEVDI @ 00:02:41]
 
 ### Key Metrics
 
@@ -98,7 +98,7 @@ On the buy side, the TicketWire crew run opposite playbooks out of the same sect
 | Facebook groups versus fee-charging third-party PSL marketplaces | Facebook season ticket groups list SBLs to sell or trade directly | The third-party fee buys security in the purchase you are making | [TicketWire — M80btlo7xJc @ 00:03:13] |
 | Finance the license over time or pay everything upfront? | Buffalo fans reported a 10% interest rate on a 10-year payment plan | The Titans offered a 10% discount for paying the license in full upfront | [9NEWS — w0cU0-OiMB8 @ 00:03:07] |
 | Is a PSL an appreciating asset or a sunk cost? | MPR says holders get title to a seat and some licenses grew a lot | THE MARKUP FILES says there is no guaranteed return for the buyer at sale | [MPR News — V-6dQZRMe2Y @ 00:02:27]; [THE MARKUP FILES — rT4gQkoEVDI @ 00:15:09] |
-| Skip the license entirely through partial plans or priority lists | Jets rolled out a 10-game pack without a PSL that excludes seven games | Bills fans can join the priority list with a $150 per seat deposit | WKBW TV \| [Buffalo, NY — gBkBFmKTfls @ 00:01:34]; [WGRZ-TV — -hTj-NHHeDc @ 00:01:46] |
+| Skip the license entirely through partial plans or priority lists | Jets rolled out a 10-game pack without a PSL that excludes seven games | Bills fans can join the priority list with a $150 per seat deposit | [WKBW TV \| Buffalo, NY — gBkBFmKTfls @ 00:01:34]; [WGRZ-TV — -hTj-NHHeDc @ 00:01:46] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 

@@ -108,7 +108,7 @@ Capital drag is the quiet killer. Hahn warns that about 5% of liens fail to rede
 
 The trap that survives every auction is the lien nobody recorded. Alex Goldovsky says “25% of the issues are related to unrecorded municipal liens,” meaning code violations and permits that run $100 a day in Arizona, plus utilities that attach to the property in Philadelphia for gas, Michigan for water, and about half the US; his shop ran about 160,000 searches in 2025 with human searchers because AI is “too dangerous” [O6HhpnnQADM @ 00:16:00]. The Florida title attorney behind Lien Clearing 101 reports rehabbers in blighted areas blocked “almost every time” by code enforcement, special assessment, and municipal liens, or by unclear title from absentee owners, defunct corporations, and estates where an heir still lives in the house [zPDMr-7eAOc @ 00:00:33]. When title has ghosts on it, Jennifer Felton of ReLaw puts the bill on the table: one client paid $25K to get people off title, uncontested quiet title runs a grand or two, court $10–15K, disputed $100K+, with one to four years on the clock [B0yvMIdmaaQ @ 00:23:16]. She also watched a client’s transfer into an entity void her title coverage, because title insurance only insures the past [B0yvMIdmaaQ @ 00:30:00]. [Jose Luiz Morales — B0yvMIdmaaQ @ 00:13:24] [vA4ImBMyenY @ 00:10:04]
 
-**Firsthand Failure Modes and the Economics Behind Each Loss [O6HhpnnQADM @ 00:25:57] [Practitioner — B0yvMIdmaaQ @ 00:01:56]**
+**Firsthand Failure Modes and the Economics Behind Each Loss [O6HhpnnQADM @ 00:25:57] [Jose Luiz Morales — B0yvMIdmaaQ @ 00:01:56]**
 
 | Failure Mode | What Happened Firsthand | Economics Check | Expert Source |
 | --- | --- | --- | --- |

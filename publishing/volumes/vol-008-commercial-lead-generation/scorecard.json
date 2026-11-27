@@ -26,7 +26,7 @@
     "low": 86,
     "high": 92
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Billy Robinson — -_uHG2CwBjA @ 00:01:30]. [Practitioner — B6M6968u10c @ 00:01:59] [Practitioner — B6M6968u10c @ 00:08:26]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Belkins — RZgWzmwugYU @ 00:06:57]. [Ruben Frederic — B6M6968u10c @ 00:05:54] [Ruben Frederic — B6M6968u10c @ 00:08:26]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 23/25. Retained fee band $100,000–$750,000 USD/yr (gross $100,000–$750,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 20–40% (20–40% on retained revenue).",

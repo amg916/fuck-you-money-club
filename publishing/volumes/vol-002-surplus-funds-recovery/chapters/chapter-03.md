@@ -12,7 +12,7 @@ Free lists start with county searches, but the working lead comes from the recor
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Tarrant reconstruction example | $27,748.92 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Next Level VA — 2e4YGOesnUY @ 01:06:23] [Practitioner — 2e4YGOesnUY @ 00:01:57] |
+| Tarrant reconstruction example | $27,748.92 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Next Level VA — 2e4YGOesnUY @ 01:06:23] [Next Level VA — 2e4YGOesnUY @ 00:01:57] |
 | Texas preliminary proceeds | $17,933 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Texas FundFinding — 8UHfSY8oKfQ @ 00:06:40] |
 | Manual weekly research workload | 10 to 20 hours per week or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alfred Taren — YCb5jYZX_A8 @ 00:05:10] |
 | Judicial claim work budget | $2,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bob Diamond - America's Tax Sale Attorney — 4O5XeYwMAts @ 00:03:29] |

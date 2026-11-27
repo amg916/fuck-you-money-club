@@ -13,7 +13,7 @@ Practitioners agree that insurance relocation housing pays because displaced fam
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | House Quote vs Hotel Bill | $8,100/month quoted vs about $15,000/month in hotel rooms | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jesse Vasquez — Ncr7TdF1G34 @ 00:04:12] [O1Wmu9p-zdc @ 00:04:45] |
-| Pre-Approved Monthly Housing Budgets | $8,000, $12,000, or up to $18,000 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jorge Garcia \| [Roadmap Lodging — PJdlrM6k8ks @ 00:03:33] |
+| Pre-Approved Monthly Housing Budgets | $8,000, $12,000, or up to $18,000 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jorge Garcia \| Roadmap Lodging — PJdlrM6k8ks @ 00:03:33] |
 | Arbitrage Cash Flow Per Property | About $3,000/month on $2,500 rent with $7,500 agency payment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jose Luiz Morales — 5tg19JIMU0o @ 00:31:24] |
 | Insurance Guest Extension Rate | About 90% extend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TurboTenant — mVLtwRhKCcA @ 00:19:24] |
 
@@ -30,7 +30,7 @@ The financial backbone everyone agrees on is the guarantor. Jesse Vasquez descri
 | Consensus Point | What Practitioners Report | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
 | Hotels are the incumbent placement to beat | Family of seven in two Holiday Inn Express rooms at over $500 a night, about $15,000 a month | Quote the house well under the hotel bill and still clear premium rent | [Jesse Vasquez — Ncr7TdF1G34 @ 00:04:12] |
-| ALE covers far more than the rent line | Rent, meals, laundry, transportation, and storage are all paid under Additional Living Expenses | Housing is one line inside a funded claim budget, not a favor | Jorge Garcia \| [Roadmap Lodging — tVKu7I7bzh8 @ 00:00:53] |
+| ALE covers far more than the rent line | Rent, meals, laundry, transportation, and storage are all paid under Additional Living Expenses | Housing is one line inside a funded claim budget, not a favor | [Jorge Garcia \| Roadmap Lodging — tVKu7I7bzh8 @ 00:00:53] |
 | Three-bed, two-bath is the standard configuration | A 3/2 is the single best configuration, though a 3/1 still got booked | Do not buy a two-bedroom specifically to chase insurance placements | [Bailey Kramer — J-7ks576i8Q @ 00:04:22] |
 | Claims skew heavily toward larger family households | Typical claims are three-to-four-bedroom households; studios and one-bedrooms rarely appear at all | Size inventory for families arriving with kids, pets, and multiple vehicles | [Jesse Vasquez — 0EJuemJoH-0 @ 00:23:07] |
 | Pet-friendly homes win the incoming placement queue | An ALE agent cited a batch of twelve claims that all had pets | A no-pets policy removes the house from most incoming relocation requests | [Vida Arias — mrB_eHKg6Pc @ 00:20:19] |

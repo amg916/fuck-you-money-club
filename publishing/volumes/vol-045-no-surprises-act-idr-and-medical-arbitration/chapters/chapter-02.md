@@ -12,7 +12,7 @@ Practitioners converge on one map: since January 1, 2022, the No Surprises Act c
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Ground Ambulance Balance Bill Left Standing | $3,180 billed; $1,340 allowed; $1,840 balance bill | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AS DESIGNED \| [Risk & Insurance Stories — w_lpas-cNkc @ 00:06:25] |
+| Ground Ambulance Balance Bill Left Standing | $3,180 billed; $1,340 allowed; $1,840 balance bill | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AS DESIGNED \| Risk & Insurance Stories — w_lpas-cNkc @ 00:06:25] |
 | Out-of-Network Share of Ground Ambulance Transports | Over 50% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Law & Business — 88cpe80FbyY @ 00:01:41] |
 | Uninsured Patient-Provider Dispute Trigger | $400 over the good faith estimate; $25 fee; 120 days from the first bill | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Law Unpacked — 0NouMpFWLHI @ 00:02:32] |
 | Help Desk Complaint Wipeout | $9,800 of $14,238 wiped within 6 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bill Fighter — OWN7CBskcIQ @ 00:09:41] |
@@ -111,8 +111,8 @@ The third failure layer is structural: loopholes and counterparties that outlast
 
 | Failure Mode | What Happened Firsthand | Economics Check | Expert Source |
 | --- | --- | --- | --- |
-| Self-funded plan meets an emergency ground ambulance | A county-dispatched 6-minute ride billed $3,180 and the state ambulance law never reached the self-funded plan | A neighbor on a fully insured plan paid $268 for the same kind of ride from the same company | AS DESIGNED \| [Risk & Insurance Stories — w_lpas-cNkc @ 00:07:45] |
-| Plan-year reset in the middle of one illness | Surgery on December 27 and infection treatment on January 2 landed in two different plan years | The already-met $6,000 deductible was charged again plus $1,480 coinsurance for a $7,480 share | AS DESIGNED \| [Risk & Insurance Stories — w_lpas-cNkc @ 00:11:32] |
+| Self-funded plan meets an emergency ground ambulance | A county-dispatched 6-minute ride billed $3,180 and the state ambulance law never reached the self-funded plan | A neighbor on a fully insured plan paid $268 for the same kind of ride from the same company | [AS DESIGNED \| Risk & Insurance Stories — w_lpas-cNkc @ 00:07:45] |
+| Plan-year reset in the middle of one illness | Surgery on December 27 and infection treatment on January 2 landed in two different plan years | The already-met $6,000 deductible was charged again plus $1,480 coinsurance for a $7,480 share | [AS DESIGNED \| Risk & Insurance Stories — w_lpas-cNkc @ 00:11:32] |
 | Labs quietly shipped to an out-of-network lab | A first-visit free annual checkup produced EOBs showing over $2,000 owed, and the doctor never mentioned the lab | Appeal under ancillary lab protections before asking for reduced payment, a payment plan, or assistance | [Insured and Informed — wySlaLru-l4 @ 00:00:44] |
 | Urgent care and clinic blind spot in coverage | Urgent care facilities fall outside the law unless licensed for emergency care, and clinics are generally outside too | A bill outside the boundary needs a different strategy than a No Surprises Act challenge | [FOX 26 Houston — 9dOW3txIHG0 @ 00:01:30]; [Problem Solved Lab — ofqIwNzp8lA @ 00:02:05] |
 | Waiver signature collected in the chaos of admission | Providers must deliver a good faith estimate and notice form, but hospitals often do not follow the rules | Do not assume your signature makes the out-of-network charge legit, and challenge it anyway | [Share My Lesson — Q11eG-8d-Hw @ 00:03:19] |

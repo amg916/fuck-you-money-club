@@ -26,7 +26,7 @@
     "low": 87,
     "high": 93
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Greg Isenberg — 9T1yWEq5kP0 @ 00:13:12]. [Practitioner — aOKH0EoSCCc @ 00:11:12] [Practitioner — gOBsunbMmfs @ 00:03:16] [Practitioner — Ju9H1oq7CM8 @ 00:09:49] [Practitioner — smAcRrXdcgw @ 00:04:35]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [The Startup CFO — Y6tSBvQhyak @ 00:39:37]. [Business Mechanics — Ju9H1oq7CM8 @ 00:04:37] [Costoday — aOKH0EoSCCc @ 00:11:12] [iTechnoLabs - Best App Development Company — gOBsunbMmfs @ 00:02:03] [Paul Ogonowski — smAcRrXdcgw @ 00:04:35]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 23/25. Retained fee band $50,000–$700,000 USD/yr (gross $50,000–$700,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 22/25. Net margin band 15–45% (15–45% on retained revenue).",

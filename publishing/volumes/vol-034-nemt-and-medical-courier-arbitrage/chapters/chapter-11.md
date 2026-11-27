@@ -6,15 +6,15 @@
 
 ## Executive Summary
 
-NEMT operators agree on four things. Brokers set most payouts. The broker-to-provider spread is where broker profit lives. The operator's own margin comes from trip selectivity, paid deadhead, priced wait time and a deliberate private pay book. ThatNEMTGirl grossed $125,000 in 2024 on one multi-load wheelchair van with one broker by refusing $35 filler trips. Shantasia_RN puts $10,000 of monthly revenue at roughly 200 trips averaging $50, with a floor of $500 per vehicle per week. The street mechanics are a base or load fee plus $2 to $5 per mile, $15 to $30 per 30 minutes of wait, radius-based deadhead charges and a monthly cost-per-mile check. Practitioners split on uniform versus tiered pricing, on whether to hand out rate sheets freely, and on how hard to chase broker volume versus private pay. [Nemt University — DoH4BLPOrvI @ 00:05:12] [qceSg9X8F0E @ 00:03:45] [ThatNEMTGirl — govQRXzu6Rg @ 00:01:22] [RN — Dr_9wzpyoaE @ 00:00:15]
+NEMT operators agree on four things. Brokers set most payouts. The broker-to-provider spread is where broker profit lives. The operator's own margin comes from trip selectivity, paid deadhead, priced wait time and a deliberate private pay book. ThatNEMTGirl grossed $125,000 in 2024 on one multi-load wheelchair van with one broker by refusing $35 filler trips. Shantasia_RN puts $10,000 of monthly revenue at roughly 200 trips averaging $50, with a floor of $500 per vehicle per week. The street mechanics are a base or load fee plus $2 to $5 per mile, $15 to $30 per 30 minutes of wait, radius-based deadhead charges and a monthly cost-per-mile check. Practitioners split on uniform versus tiered pricing, on whether to hand out rate sheets freely, and on how hard to chase broker volume versus private pay. [Nemt University — DoH4BLPOrvI @ 00:05:12] [qceSg9X8F0E @ 00:03:45] [ThatNEMTGirl — govQRXzu6Rg @ 00:01:22] [Shantasia_RN — Dr_9wzpyoaE @ 00:00:15]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Single-van, single-broker annual gross | $125,000 in 2024 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ThatNEMTGirl — govQRXzu6Rg @ 00:01:22] |
-| Trips required for $10,000 monthly revenue | About 200 completed trips at a $50 average reimbursement | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shantasia_[RN — 3tRytphhdUU @ 00:01:00] |
-| Minimum weekly revenue per vehicle | $500 per week per vehicle; $2,500 per week across five vehicles | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shantasia_[RN — Dr_9wzpyoaE @ 00:00:15] |
+| Trips required for $10,000 monthly revenue | About 200 completed trips at a $50 average reimbursement | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Shantasia_RN — 3tRytphhdUU @ 00:01:00] |
+| Minimum weekly revenue per vehicle | $500 per week per vehicle; $2,500 per week across five vehicles | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Shantasia_RN — Dr_9wzpyoaE @ 00:00:15] |
 | Weekday mileage charge range | $3 to $5 per mile on weekdays; $5 to $7 off hours and weekends; $5 to $10 on holidays | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [RouteGenie — qceSg9X8F0E @ 00:05:09] |
 
 ## Section 1: The Practitioner Consensus - Brokers Set the Floor, Operators Build the Margin
@@ -32,7 +32,7 @@ Speakers also converge on trip selectivity and payer mix. ThatNEMTGirl tells ope
 | Brokers dictate most trip payouts | Majority of volume comes from brokers who decide the payout | Treat broker rate as floor; raise prices on out-of-zone special requests | [RouteGenie — BuyVTPmpWAQ @ 00:00:22] |
 | Broker spread funds the broker's profit | Broker is paid per member served; providers are paid per trip | Use a scarce specialized service as leverage for higher prices | [RouteGenie — FBWU2kTGLwI @ 00:01:17] |
 | Price from your own cost structure | Copying the other guy's price means you just have a job | List insurance, drivers, vehicle, hosting and marketing before quoting any rate | [NEMT Growth Machine — wens2SHO0_A @ 00:00:25] |
-| Revenue is not the same as profit | Payroll, fuel, maintenance, insurance, taxes and software eat gross revenue | Judge every vehicle and contract on profit, never on gross | Shantasia_[RN — 3tRytphhdUU @ 00:01:22] |
+| Revenue is not the same as profit | Payroll, fuel, maintenance, insurance, taxes and software eat gross revenue | Judge every vehicle and contract on profit, never on gross | [Shantasia_RN — 3tRytphhdUU @ 00:01:22] |
 | Be selective about which broker trips you take | You work with the broker, not for the broker | Drop low-paying short trips that burn gas and add wear | [ThatNEMTGirl — govQRXzu6Rg @ 00:03:33] |
 | Private pay is where rate control lives | Private pay lets you charge per mile, deadhead and tolls | Build a private pay book alongside broker work to protect margin | [RouteGenie — EPbM9tmaF8E @ 00:01:52] |
 | Wait time must be priced and disclosed | Clients often do not know a driver can wait at the appointment | Put the wait-time price clearly on your rate sheet before booking | [MJ Business Academy — aA7hgZoPF_Q @ 00:06:05] |
@@ -55,7 +55,7 @@ How the price reaches the customer matters as much as the number. McKenzie charg
 | Wait time and additional attendant fees | $15 to $30 per 30 minutes; attendant $5 to $10 | Same wait-time band shown for weekdays, weekends and holidays | [RouteGenie — qceSg9X8F0E @ 00:05:09] |
 | Radius-based deadhead mileage charge | 25-mile radius against a 40-mile pickup gives 15 billed deadhead miles | Charged each way on trips originating or ending outside the radius | [RouteGenie — 9j6I5bSKP24 @ 00:02:19] |
 | Per-leg base fee with no free miles | Base fee charged twice on every round trip | Keeps the quote simple enough for caller mental math | [NEMT Growth Machine — wens2SHO0_A @ 00:04:46] |
-| Monthly revenue trip-count target | 200 completed trips at $50 average equals $10,000 | Revenue figure only; payroll, fuel and insurance still come out | Shantasia_[RN — 3tRytphhdUU @ 00:01:00] |
+| Monthly revenue trip-count target | 200 completed trips at $50 average equals $10,000 | Revenue figure only; payroll, fuel and insurance still come out | [Shantasia_RN — 3tRytphhdUU @ 00:01:00] |
 
 **SOP — Standard Operating Procedure**
 
@@ -114,8 +114,8 @@ The last set of traps are operational leaks. RouteGenie cites a study where 46 p
 | --- | --- | --- | --- |
 | Accepting broker rates that ignore driver wait time | LogistiCare, now Modivcare, pays nothing at all for driver wait time on trips. | Small companies opt out when rates cap drivers near minimum wage with no benefits. | [RouteGenie — FBWU2kTGLwI @ 00:00:00] |
 | Chasing every short low-dollar ambulatory trip offered | Ten $35 short ambulatory trips produce only $350 for the whole day. | Two $250 payouts beat that volume with less gas and wear and tear. | [ThatNEMTGirl — govQRXzu6Rg @ 00:02:52] |
-| Confusing gross trip revenue with actual business profit | A $50 average trip needs about 200 completed trips for $10,000 revenue. | Subtract payroll, fuel, maintenance, insurance, taxes, software, and office costs before celebrating. | Shantasia_[RN — 3tRytphhdUU @ 00:01:00] |
-| Buying a second van before demand is proven | The extra van brought another driver, more payroll, more insurance, and more headaches. | Add vehicles only when unclaimed trips sit visible in the broker portal. | Shantasia_[RN — 3tRytphhdUU @ 00:01:44] |
+| Confusing gross trip revenue with actual business profit | A $50 average trip needs about 200 completed trips for $10,000 revenue. | Subtract payroll, fuel, maintenance, insurance, taxes, software, and office costs before celebrating. | [Shantasia_RN — 3tRytphhdUU @ 00:01:00] |
+| Buying a second van before demand is proven | The extra van brought another driver, more payroll, more insurance, and more headaches. | Add vehicles only when unclaimed trips sit visible in the broker portal. | [Shantasia_RN — 3tRytphhdUU @ 00:01:44] |
 | Leaving a stale rate sheet in circulation with facilities | Facilities hold rate sheets six months to two years and expect the old prices. | Label prices as variable; gas at $7 to $8 a gallon forced a surcharge. | [MJ Business Academy — aA7hgZoPF_Q @ 00:01:53] |
 | Running without a no-show policy clients agree to | 46 percent of scheduled appointments were canceled by patients in a cited study. | Set no-show penalties and cancellation windows that clients accept before any booking. | [RouteGenie — eKdj-HOLoXU @ 00:00:33] |
 | Billing by hand without verifying coverage before the trip | Manual billing is slow, inefficient, and inaccurate, which delays every reimbursement. | Confirm Medicaid or private pay status and patient details before dispatching. | [RouteGenie — EPbM9tmaF8E @ 00:02:56] |
@@ -134,12 +134,12 @@ The last set of traps are operational leaks. RouteGenie cites a study where 46 p
 
 ## Action Checklist
 
-- [ ] Set a service radius around your base and charge deadhead miles beyond it; a 25-mile radius on a 40-mile pickup means billing 15 deadhead miles each way (RouteGenie, 9j6I5bSKP24 @ 00:02:19). [RouteGenie — 9j6I5bSKP24 @ 00:02:19]
-- [ ] Build the rate structure from load fee, per-mile rate, no-show fee, minimum charge, flat rate fee, and weekend and holiday fees (RouteGenie, BuyVTPmpWAQ @ 00:02:30). [RouteGenie — BuyVTPmpWAQ @ 00:01:52]
-- [ ] Charge the base fee per leg with no free miles so a caller can do quick mental math on the total (NEMT Growth Machine, wens2SHO0_A @ 00:04:46). [NEMT Growth Machine — wens2SHO0_A @ 00:05:27]
-- [ ] After every quote call, send the caller a text message and an email so the price is in writing when they finish shopping around (NEMT Growth Machine, wens2SHO0_A @ 00:06:17). [NEMT Growth Machine — wens2SHO0_A @ 00:05:27]
-- [ ] Publish a branded rate sheet that clearly states wait time and its cost, and carry it on facility marketing visits (MJ Business Academy, aA7hgZoPF_Q @ 00:06:05). [MJ Business Academy — aA7hgZoPF_Q @ 00:10:21]
-- [ ] Match operating hours to when brokers request trips, such as 6:00 a.m. to 6:00 p.m. weekdays and 6:00 a.m. to 4:00 p.m. Saturdays (ThatNEMTGirl, govQRXzu6Rg @ 00:04:12). [ThatNEMTGirl — govQRXzu6Rg @ 00:03:33]
+- [ ] Set a service radius around your base and charge deadhead miles beyond it; a 25-mile radius on a 40-mile pickup means billing 15 deadhead miles each way [RouteGenie — 9j6I5bSKP24 @ 00:02:19].
+- [ ] Build the rate structure from load fee, per-mile rate, no-show fee, minimum charge, flat rate fee, and weekend and holiday fees [RouteGenie — BuyVTPmpWAQ @ 00:02:30].
+- [ ] Charge the base fee per leg with no free miles so a caller can do quick mental math on the total [NEMT Growth Machine — wens2SHO0_A @ 00:04:46].
+- [ ] After every quote call, send the caller a text message and an email so the price is in writing when they finish shopping around [NEMT Growth Machine — wens2SHO0_A @ 00:06:17].
+- [ ] Publish a branded rate sheet that clearly states wait time and its cost, and carry it on facility marketing visits [MJ Business Academy — aA7hgZoPF_Q @ 00:06:05].
+- [ ] Match operating hours to when brokers request trips, such as 6:00 a.m. to 6:00 p.m. weekdays and 6:00 a.m. to 4:00 p.m. Saturdays [ThatNEMTGirl — govQRXzu6Rg @ 00:04:12].
 
 ## Statutory & Primary Authorities
 

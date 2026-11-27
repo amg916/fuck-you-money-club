@@ -4,7 +4,7 @@
       "diagram_id": "diag-01-local-intent-to-rental-income",
       "chapter_number": 1,
       "title": "Local Intent, Connected Pages, and Rental Income",
-      "subtitle": "[Practitioner methods from Real Estate SEO & Web Design — xDMs5FogvQ8 @ 00:01:08], [Jacob Shireman — Iktexen_-cc @ 00:18:56], [Manan Gupta — _DewVbSSXe0 @ 00:06:14], [Caleb Ulku — nW4AstHjEtc @ 00:10:29], [and Ippei - Rank and Rent SEO — uJ0bhk9MeDE @ 00:07:50].",
+      "subtitle": "Practitioner methods from [Real Estate SEO & Web Design — xDMs5FogvQ8 @ 00:01:08], [Jacob Shireman — Iktexen_-cc @ 00:18:56], [Manan Gupta — _DewVbSSXe0 @ 00:06:14], [Caleb Ulku — nW4AstHjEtc @ 00:10:29], and [Ippei - Rank and Rent SEO — uJ0bhk9MeDE @ 00:07:50].",
       "chart_type": "process_flow",
       "note": "[Ippei - Rank and Rent SEO — uJ0bhk9MeDE @ 00:07:50] reports continuing rent of $2,000 per month for the Grand Rapids tree-service website; [Real Estate SEO & Web Design — xDMs5FogvQ8 @ 00:03:19] reports a $1.3 million waterfront transaction connected to a living-in-Lake-St.-Louis article.",
       "stages": [
@@ -41,7 +41,7 @@
       "title": "LinkedIn Redirect Case Measures",
       "subtitle": "[SEO Jesus — AGcswUV4IEA @ 00:00:00] describes the purchased asset; [SEO Jesus — AGcswUV4IEA @ 00:06:50] displays the traffic movement.",
       "chart_type": "funnel",
-      "note": "The required funnel format contains separate case measures, not a conversion funnel. Dollar cost, DR, refer[ring-domain count, and displayed traffic are different units. SEO Jesus — AGcswUV4IEA @ 00:06:23] says one week is too early for reliable data; [SEO Jesus — AGcswUV4IEA @ 00:09:01] says mixed experiments and missing separate tracking links obscured attribution.",
+      "note": "The required funnel format contains separate case measures, not a conversion funnel. Dollar cost, DR, referring-domain count, and displayed traffic are different units. [SEO Jesus — AGcswUV4IEA @ 00:06:23] says one week is too early for reliable data; [SEO Jesus — AGcswUV4IEA @ 00:09:01] says mixed experiments and missing separate tracking links obscured attribution.",
       "stages": [
         {
           "label": "Expired-Domain Purchase",
@@ -79,9 +79,9 @@
       "diagram_id": "diag-03-semantic-architecture-reference-measures",
       "chapter_number": 3,
       "title": "Semantic Architecture Reference Measures",
-      "subtitle": "Separate observations from Koray Tuğberk GÜBÜ[R — ww7yHUSX5Ak @ 00:02:44], [Behzad Hussain — NQCo-V1utn8 @ 00:00:38], [Semrush — vnkjR9TE9Ok @ 00:03:35], [and Koray in the Pavel Klimakov interview — 9RNJrGhH7ek @ 00:01:34].",
+      "subtitle": "Separate observations from [Koray Tuğberk GÜBÜR — ww7yHUSX5Ak @ 00:02:44], [Behzad Hussain — NQCo-V1utn8 @ 00:00:38], [Semrush — vnkjR9TE9Ok @ 00:03:35][Pavel Klimakov — 9RNJrGhH7ek @ 00:01:34].",
       "chart_type": "waterfall",
-      "note": "The digest supplies no additive six-bar waterfall. Each bar therefore stands independently with kind 'total'; these different units must not be accumulated or subtracted. Koray Tuğberk GÜBÜ[R — ww7yHUSX5Ak @ 00:05:41] also distinguishes a logged crawl from calculated relevance.",
+      "note": "The digest supplies no additive six-bar waterfall. Each bar therefore stands independently with kind 'total'; these different units must not be accumulated or subtracted. [Koray Tuğberk GÜBÜR — ww7yHUSX5Ak @ 00:05:41] also distinguishes a logged crawl from calculated relevance.",
       "bars": [
         {
           "label": "Finance Pages",
@@ -128,7 +128,7 @@
       "subtitle": "Robbie Richards ([P5ET0IvFReQ @ 00:02:38]; [P5ET0IvFReQ @ 00:02:50]) presents the attorney cluster. WeStudyFunnels ([PpHWPSjRYPI @ 00:01:51]; [PpHWPSjRYPI @ 00:04:06]) examines the treadmill query.",
       "chart_type": "horizontal_bars",
       "unit": "Source-specific units shown in each bar; no shared scale",
-      "note": "Each min, max, and typical repeats a reported point value because the digest supplies no ra[nges or typical-value estimates for these observations. Robbie Richards — P5ET0IvFReQ @ 00:03:19] inspects competing URLs; [WeStudyFunnels — PpHWPSjRYPI @ 00:05:39] warns that low backlink-led difficulty can coexist with strong domains targeting the exact query.",
+      "note": "Each min, max, and typical repeats a reported point value because the digest supplies no ranges or typical-value estimates for these observations. [Robbie Richards — P5ET0IvFReQ @ 00:03:19] inspects competing URLs; [WeStudyFunnels — PpHWPSjRYPI @ 00:05:39] warns that low backlink-led difficulty can coexist with strong domains targeting the exact query.",
       "bars": [
         {
           "label": "Attorney Cluster Keywords",
@@ -171,9 +171,9 @@
       "diagram_id": "diag-05-backlink-route-specific-checks",
       "chapter_number": 5,
       "title": "Backlink Route-Specific Checks",
-      "subtitle": "Domain a[cquisition, digital PR, and journalist-pitch checks from Grumpy SEO Guy — ez24lr3G_Mc @ 00:23:17], [Vasco's SEO Tips — voMel_srl_w @ 00:08:41], [Iron Goo — Z5OwRBCX5ww @ 00:10:26], [and Visibility on Purpose — B1uNyKgJlXc @ 00:12:34].",
+      "subtitle": "Domain acquisition, digital PR, and journalist-pitch checks from [Grumpy SEO Guy — ez24lr3G_Mc @ 00:23:17], [Vasco's SEO Tips — voMel_srl_w @ 00:08:41], [Iron Goo — Z5OwRBCX5ww @ 00:10:26], and [Visibility on Purpose — B1uNyKgJlXc @ 00:12:34].",
       "chart_type": "decision_tree",
-      "note": "These are route-specific checks, not a claim that purchasing domai[ns and pitching journalists form one acquisition method. Grumpy SEO Guy — ez24lr3G_Mc @ 00:05:19] says not to interlink portfolio sites; [Iron Goo — Z5OwRBCX5ww @ 00:12:13] says to expect a handful of good links rather than 50 and to judge who linked.",
+      "note": "These are route-specific checks, not a claim that purchasing domains and pitching journalists form one acquisition method. [Grumpy SEO Guy — ez24lr3G_Mc @ 00:05:19] says not to interlink portfolio sites; [Iron Goo — Z5OwRBCX5ww @ 00:12:13] says to expect a handful of good links rather than 50 and to judge who linked.",
       "nodes": [
         {
           "gate": "G1",
@@ -205,9 +205,9 @@
       "diagram_id": "diag-06-ad-monetization-measurement-architecture",
       "chapter_number": 11,
       "title": "Ad Monetization and Placement Measures",
-      "subtitle": "[Revenue controls from Casey Botticello — uSKcihbY0hs @ 00:21:27], [Meghan's Media — XXTUzO1Y_1U @ 00:03:53], [CanEye — FyVNDOxiU6o @ 00:04:15], [and Carl Broadbent — feVaD3YiPFE @ 00:08:53].",
+      "subtitle": "Revenue controls from [Casey Botticello — uSKcihbY0hs @ 00:21:27], [Meghan's Media — XXTUzO1Y_1U @ 00:03:53], [CanEye — FyVNDOxiU6o @ 00:04:15], and [Carl Broadbent — feVaD3YiPFE @ 00:08:53].",
       "chart_type": "org_architecture",
-      "note": "This is an architecture of monetization measures, not a staffing chart; the digest supplies no team headcou[nt. The spokes retain separate accounts and denominators. She Knows SEO — xRuzXK8HIFo @ 00:06:05] says resul[ts change significantly between sessions and page views. Meghan's Media — NRcTFL8qghY @ 00:04:05] recommends checking each placement's dollar contribution before removal.",
+      "note": "This is an architecture of monetization measures, not a staffing chart; the digest supplies no team headcount. The spokes retain separate accounts and denominators. [She Knows SEO — xRuzXK8HIFo @ 00:06:05] says results change significantly between sessions and page views. [Meghan's Media — NRcTFL8qghY @ 00:04:05] recommends checking each placement's dollar contribution before removal.",
       "center": {
         "role": "Ad-monetized website [David Kowalski — OzPRqoG7brI @ 00:10:53]",
         "headcount": "Measures rather than personnel; no staffing count supplied",
@@ -243,7 +243,7 @@
       "subtitle": "Matt Diggity ([4DgWUgtZGqQ @ 00:00:14]; [4DgWUgtZGqQ @ 00:09:16]) reports the client case; [B2BSEOio — uI61LP8Ue30 @ 00:01:19] reports the healthcare account's indexing counts.",
       "chart_type": "stacked_comparison",
       "total_range": "Separate case measures, not additive buckets or a combined total",
-      "note": "The required comparison format holds independent observations, not parts of one stack. Equal low and high values encode reported points, not estimated ranges; 1,700 [encodes only the stated lower threshold for 'over 1,700.' Matt Diggity — 4DgWUgtZGqQ @ 00:04:06] emphasizes input inspection and internal-link opportunities; [B2BSEOio — uI61LP8Ue30 @ 00:04:09] attributes the healthcare failure to largely untouched, repetitive AI pages.",
+      "note": "The required comparison format holds independent observations, not parts of one stack. Equal low and high values encode reported points, not estimated ranges; 1,700 encodes only the stated lower threshold for 'over 1,700.' [Matt Diggity — 4DgWUgtZGqQ @ 00:04:06] emphasizes input inspection and internal-link opportunities; [B2BSEOio — uI61LP8Ue30 @ 00:04:09] attributes the healthcare failure to largely untouched, repetitive AI pages.",
       "buckets": [
         {
           "label": "Client Articles Produced",
@@ -275,9 +275,9 @@
       "diagram_id": "diag-08-commercial-model-reference-roadmap",
       "chapter_number": 12,
       "title": "Commercial Model Reference Roadmap",
-      "subtitle": "[Source practices from Gautam Prachi — ctFRKtUiETo @ 00:05:09], [Samik Choudhury — xbFsXyB1UZo @ 00:01:41], [Frey Chu — NoUJBS6-yNQ @ 00:12:47], [and Jaryd Krause - Buying Online Businesses — O0q1EG7DNIc @ 00:06:44].",
+      "subtitle": "Source practices from [Gautam Prachi — ctFRKtUiETo @ 00:05:09], [Samik Choudhury — xbFsXyB1UZo @ 00:01:41], [Frey Chu — NoUJBS6-yNQ @ 00:12:47], and [Jaryd Krause - Buying Online Businesses — O0q1EG7DNIc @ 00:06:44].",
       "chart_type": "timeline_roadmap",
-      "note": "Week labels are the requested presentation slots, not speaker-reported deadlines or a transcript-backed four-week implementatio[n schedule. The entries cover separate commercial models. Gautam Prachi — ctFRKtUiETo @ 00:05:09] supplies the 14-day trial duration; [Contentbase — 3Fkd3FP40iU @ 00:02:49] says the programmatic approach requires technical expertise and SEO understanding and is not a set-it-and-forget-it solution.",
+      "note": "Week labels are the requested presentation slots, not speaker-reported deadlines or a transcript-backed four-week implementation schedule. The entries cover separate commercial models. [Gautam Prachi — ctFRKtUiETo @ 00:05:09] supplies the 14-day trial duration; [Contentbase — 3Fkd3FP40iU @ 00:02:49] says the programmatic approach requires technical expertise and SEO understanding and is not a set-it-and-forget-it solution.",
       "weeks": [
         {
           "week": "Week 1",

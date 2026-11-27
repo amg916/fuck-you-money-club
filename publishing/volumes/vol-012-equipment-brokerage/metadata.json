@@ -60,7 +60,7 @@
   "title": "EQUIPMENT BROKERAGE",
   "subtitle": "Consign the Iron, Price on Condition, Measure the Wear, Clear the Lien, and Broker the Money Behind the Seller",
   "chapter_count": 12,
-  "total_word_count": 74400,
+  "total_word_count": 74440,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,13 +76,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:55Z",
+  "updated_at": "2026-11-27T02:24:29Z",
   "provenance_verification": {
     "volume_id": "vol-012-equipment-brokerage",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "39a164659ceaf6b17b59c253caf762803e8a0138a150ac48bade69acc21e8526",
-    "content_sha256": "df54a8e3c90c9a11849f13450f5aa3be4deb614bfee27d7a592afbdd8472b1e4",
+    "content_sha256": "7460bb4d6ee83c9badd9423475a0406405afe95240a39aa932ea94878123044b",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "19518f9dc7481ae1e5abda0d90c6900a4c998cd03f05c9ad19e2e38ef2699818",
+    "claim_ledger_sha256": "7a4dbe3dbaf2f9dffacafd92f3fabd818f1f9cbda7ef6de124a2993710d291dd",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -117,7 +117,17 @@
             "video_id": "_c4_PRT-_rE",
             "cited_sec": 42,
             "ceil_bound": 219,
-            "lexical_overlap": 14
+            "lexical_overlap": 14,
+            "supported_tokens": [
+              "average",
+              "bas",
+              "based",
+              "commission",
+              "commissione",
+              "commissions",
+              "five",
+              "higher"
+            ]
           }
         ]
       },
@@ -131,7 +141,17 @@
             "video_id": "hHppnxoaqWo",
             "cited_sec": 19,
             "ceil_bound": 126,
-            "lexical_overlap": 15
+            "lexical_overlap": 15,
+            "supported_tokens": [
+              "does",
+              "firsthand",
+              "four",
+              "learn",
+              "learne",
+              "learned",
+              "not",
+              "piec"
+            ]
           }
         ]
       },
@@ -145,7 +165,17 @@
             "video_id": "C4UjO7bAqGI",
             "cited_sec": 76,
             "ceil_bound": 772,
-            "lexical_overlap": 15
+            "lexical_overlap": 15,
+            "supported_tokens": [
+              "actually",
+              "biggest",
+              "client",
+              "generate",
+              "income",
+              "mistake",
+              "only",
+              "potential"
+            ]
           }
         ]
       },
@@ -159,7 +189,17 @@
             "video_id": "9pYbF2gxpys",
             "cited_sec": 3,
             "ceil_bound": 257,
-            "lexical_overlap": 22
+            "lexical_overlap": 22,
+            "supported_tokens": [
+              "business",
+              "careful",
+              "due",
+              "equipment",
+              "execution",
+              "heavy",
+              "investment",
+              "involv"
+            ]
           }
         ]
       },
@@ -173,7 +213,17 @@
             "video_id": "h_gTFo7GYEo",
             "cited_sec": 35,
             "ceil_bound": 143,
-            "lexical_overlap": 28
+            "lexical_overlap": 28,
+            "supported_tokens": [
+              "105",
+              "972m",
+              "average",
+              "before",
+              "being",
+              "days",
+              "estate",
+              "game"
+            ]
           }
         ]
       }

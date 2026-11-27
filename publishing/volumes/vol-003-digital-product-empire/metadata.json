@@ -61,7 +61,7 @@
   "title": "DIGITAL PRODUCT EMPIRE",
   "subtitle": "Solve One Buyer Problem, Build AI-Assisted Products, and Sell Through Templates, Offer Stacks, Newsletters, Communities, and Faceless Content",
   "chapter_count": 12,
-  "total_word_count": 67275,
+  "total_word_count": 67282,
   "expert_youtube_link_count": 192,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:54Z",
+  "updated_at": "2026-11-27T02:24:27Z",
   "provenance_verification": {
     "volume_id": "vol-003-digital-product-empire",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "1921594cae4766168f465044030d32f3cd4f1a63ade51aa4ec19130b73ac407e",
-    "content_sha256": "8c3ea840344403efeb4c59623ecde8984dd899ee494f22f98420dbc2b8dc9383",
+    "content_sha256": "850ef02a9f6dce5575f0ee2942c1eef0d29545d66e300701b202a9cc3af9742a",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "8887e86257b1984b4cb9906be1e4da39029b4ce21b7e886f1417f6b603fb74d6",
+    "claim_ledger_sha256": "167809c5706d1e5778ea6026775417bdcac2eb1dd6797219643200aee5e961df",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "UE0ReGj5sjU",
             "cited_sec": 399,
             "ceil_bound": 704,
-            "lexical_overlap": 19
+            "lexical_overlap": 19,
+            "supported_tokens": [
+              "000",
+              "digital",
+              "first",
+              "list",
+              "liste",
+              "listing",
+              "low",
+              "once"
+            ]
           }
         ]
       },
@@ -132,7 +142,13 @@
             "video_id": "EZ9234g-l7Q",
             "cited_sec": 229,
             "ceil_bound": 1718,
-            "lexical_overlap": 4
+            "lexical_overlap": 4,
+            "supported_tokens": [
+              "doesn",
+              "necessary",
+              "niche",
+              "revolutionary"
+            ]
           }
         ]
       },
@@ -146,7 +162,17 @@
             "video_id": "4e4pRrWsJvU",
             "cited_sec": 1470,
             "ceil_bound": 1650,
-            "lexical_overlap": 8
+            "lexical_overlap": 8,
+            "supported_tokens": [
+              "automat",
+              "automate",
+              "automated",
+              "email",
+              "fully",
+              "sequence",
+              "six",
+              "use"
+            ]
           }
         ]
       },
@@ -160,7 +186,17 @@
             "video_id": "QopRRjoOyyg",
             "cited_sec": 549,
             "ceil_bound": 880,
-            "lexical_overlap": 10
+            "lexical_overlap": 10,
+            "supported_tokens": [
+              "apps",
+              "bar",
+              "dashboard",
+              "digital",
+              "download",
+              "downloade",
+              "downloads",
+              "search"
+            ]
           }
         ]
       },
@@ -174,7 +210,17 @@
             "video_id": "TGNTFquVxZU",
             "cited_sec": 741,
             "ceil_bound": 947,
-            "lexical_overlap": 16
+            "lexical_overlap": 16,
+            "supported_tokens": [
+              "check",
+              "checke",
+              "checking",
+              "logg",
+              "logge",
+              "logging",
+              "messag",
+              "message"
+            ]
           }
         ]
       }

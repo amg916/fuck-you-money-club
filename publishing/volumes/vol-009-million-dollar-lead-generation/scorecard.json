@@ -26,7 +26,7 @@
     "low": 83,
     "high": 89
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Connor Murray — DBGq--oFsQ8 @ 00:06:22]. [Practitioner — 5XU6PUsdwEM @ 00:31:48] [Practitioner — giIGT_MMd5k @ 00:04:36] [Practitioner — MNUNce5QMnc @ 00:02:01] [Practitioner — dJvSueGEJVg @ 00:25:45]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Alex Hormozi — O1As2zxy0es @ 00:04:31]. [GrowthSpree - AI Native B2B Marketing Agency — fdPFLXFJlwo @ 00:01:57] [M&A Science — YxW3Kc2feRY @ 00:22:58] [DSR Ghostwriting — dJvSueGEJVg @ 00:25:45]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $150,000–$1,200,000 USD/yr (gross $150,000–$1,200,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 20–40% (20–40% on retained revenue).",

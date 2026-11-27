@@ -61,7 +61,7 @@
   "title": "BUYING GROUP, COMMERCIAL CARD-FLOAT & REBATE ARBITRAGE",
   "subtitle": "Buying-group spreads of 2-5 percent turned into points, $500-$1,000 orders that survive cancellation, liquidation fees of 5-6 percent netted against rewards, 0% intro stacks spaced six months apart, Plum 60-day float vs. the 1.5 percent early-pay discount, Spark and Ink flat-rate engines, Amex financial-review survival, and portal stacks that only pay when every statement is cleared in full",
   "chapter_count": 12,
-  "total_word_count": 73655,
+  "total_word_count": 73669,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:57Z",
+  "updated_at": "2026-11-27T02:24:33Z",
   "provenance_verification": {
     "volume_id": "vol-041-buying-group-card-float-and-rebate-arbitrage",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "55ddd5bd6332980591571963bdf1f53c3f99a13657aec90593b70cf0afb76677",
-    "content_sha256": "ca372cf7e3433e3c196bb210093cd0774f41e42d806ffb65f3c37e1a3c26d716",
+    "content_sha256": "642ae005805447525089e9b2d1cbb655a09c49d70a48620059d869c39d683af4",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "46b0f91c05ab4f4c83efd883a369b2ab74ae85f8932012fc22e19bc299a6129d",
+    "claim_ledger_sha256": "038f9799a006fe8739febed05177210cd06661727fc55a07a4cde81bca6bf0cd",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,16 @@
             "video_id": "HNO_8rnhPeE",
             "cited_sec": 54,
             "ceil_bound": 552,
-            "lexical_overlap": 7
+            "lexical_overlap": 7,
+            "supported_tokens": [
+              "account",
+              "back",
+              "bank",
+              "receive",
+              "send",
+              "soon",
+              "transfer"
+            ]
           }
         ]
       },
@@ -132,7 +141,17 @@
             "video_id": "_lyxCWYwwJA",
             "cited_sec": 81,
             "ceil_bound": 177,
-            "lexical_overlap": 8
+            "lexical_overlap": 8,
+            "supported_tokens": [
+              "compare",
+              "fees",
+              "group",
+              "includ",
+              "include",
+              "including",
+              "offer",
+              "transport"
+            ]
           }
         ]
       },
@@ -146,7 +165,15 @@
             "video_id": "lPhNLTTiENE",
             "cited_sec": 22,
             "ceil_bound": 391,
-            "lexical_overlap": 6
+            "lexical_overlap": 6,
+            "supported_tokens": [
+              "alternativ",
+              "alternative",
+              "alternatives",
+              "discount",
+              "inconvenient",
+              "workflow"
+            ]
           }
         ]
       },
@@ -160,7 +187,17 @@
             "video_id": "qcQs8Xq3hPg",
             "cited_sec": 319,
             "ceil_bound": 489,
-            "lexical_overlap": 8
+            "lexical_overlap": 8,
+            "supported_tokens": [
+              "account",
+              "approval",
+              "manage",
+              "member",
+              "membere",
+              "members",
+              "month",
+              "require"
+            ]
           }
         ]
       },
@@ -174,7 +211,17 @@
             "video_id": "7kHlVyx4a9E",
             "cited_sec": 1543,
             "ceil_bound": 2268,
-            "lexical_overlap": 8
+            "lexical_overlap": 8,
+            "supported_tokens": [
+              "buy",
+              "buying",
+              "cost",
+              "coupon",
+              "priority",
+              "toggle",
+              "under",
+              "uplift"
+            ]
           }
         ]
       }

@@ -26,7 +26,7 @@
     "low": 76,
     "high": 82
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Kizzy Parks — kejmg4Gzuuc @ 00:09:45]. [Practitioner — EpUc9OVjb4g @ 00:18:59] [Practitioner — v7nJCLRc0uo @ 00:11:08] [Practitioner — rlj1s_mZ7uo @ 00:03:10] [Practitioner — 2GThNGqMOJQ @ 00:04:35]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [CHCEDC — 46vBsddH6zQ @ 00:58:15]. [ELINT Capital — EpUc9OVjb4g @ 00:18:59] [Secureframe — v7nJCLRc0uo @ 00:11:08] [The Money Rules — rlj1s_mZ7uo @ 00:03:10] [Kizzy Parks — 2GThNGqMOJQ @ 00:04:35]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 23/25. Retained fee band $120,000–$1,000,000 USD/yr (gross $120,000–$1,000,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 19/25. Net margin band 15–30% (15–30% on retained revenue).",

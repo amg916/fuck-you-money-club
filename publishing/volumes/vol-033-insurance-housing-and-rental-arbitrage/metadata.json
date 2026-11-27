@@ -61,7 +61,7 @@
   "title": "INSURANCE HOUSING & CORPORATE RENTAL ARBITRAGE",
   "subtitle": "Getting booked by ALE Solutions, CRS, and Sedgwick, pricing claim homes off Coverage D and hotel bills, pitching landlords as a corporate housing company, lining up demand before the lease, scaling with VAs, and locking sublease, exit, and landlord-policy protections in writing",
   "chapter_count": 12,
-  "total_word_count": 73885,
+  "total_word_count": 73870,
   "expert_youtube_link_count": 215,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-26T23:39:56Z",
+  "updated_at": "2026-11-27T02:24:32Z",
   "provenance_verification": {
     "volume_id": "vol-033-insurance-housing-and-rental-arbitrage",
     "passed": true,
-    "verifier_revision": "ea48131b03290b74",
+    "verifier_revision": "55f7793977880c52",
     "corpus_sha256": "49822580cdface3ab1b528297ba6e4b1ee26ba26467e25cf20db276e7a2e2a00",
-    "content_sha256": "658f4ae9b244fc8559746f502d1f2b2e6352dad00924df10c3bfa27d625788ef",
+    "content_sha256": "9823897ba3fa5cc8fac53d8f9685fdf14248db61ddc2deb97c584f7c2b1e1766",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "9799882ccc58ed16f99724642d37bb2e5449279519a775c5e6b326b53fcd56d0",
+    "claim_ledger_sha256": "660ae4b098b9eec29d309b8648a4ae25d3244ed27c7f5bce787e132915dbcd9e",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -118,7 +118,17 @@
             "video_id": "O1Wmu9p-zdc",
             "cited_sec": 153,
             "ceil_bound": 546,
-            "lexical_overlap": 9
+            "lexical_overlap": 9,
+            "supported_tokens": [
+              "choose",
+              "easy",
+              "family",
+              "gett",
+              "gette",
+              "getting",
+              "home",
+              "part"
+            ]
           }
         ]
       },
@@ -132,7 +142,16 @@
             "video_id": "DFn2vbuykUY",
             "cited_sec": 77,
             "ceil_bound": 275,
-            "lexical_overlap": 7
+            "lexical_overlap": 7,
+            "supported_tokens": [
+              "charge",
+              "does",
+              "here",
+              "mean",
+              "not",
+              "price",
+              "put"
+            ]
           }
         ]
       },
@@ -146,7 +165,15 @@
             "video_id": "J-7ks576i8Q",
             "cited_sec": 1173,
             "ceil_bound": 1262,
-            "lexical_overlap": 6
+            "lexical_overlap": 6,
+            "supported_tokens": [
+              "famili",
+              "familie",
+              "families",
+              "fees",
+              "ones",
+              "pay"
+            ]
           }
         ]
       },
@@ -160,7 +187,17 @@
             "video_id": "J-7ks576i8Q",
             "cited_sec": 262,
             "ceil_bound": 1262,
-            "lexical_overlap": 11
+            "lexical_overlap": 11,
+            "supported_tokens": [
+              "bathroom",
+              "bathroome",
+              "bathrooms",
+              "bedroom",
+              "bedroome",
+              "bedrooms",
+              "being",
+              "best"
+            ]
           }
         ]
       },
@@ -174,11 +211,21 @@
             "video_id": "70ZSuGbTIJo",
             "cited_sec": 294,
             "ceil_bound": 852,
-            "lexical_overlap": 20
+            "lexical_overlap": 20,
+            "supported_tokens": [
+              "actually",
+              "additional",
+              "client",
+              "cliente",
+              "clients",
+              "don",
+              "expense",
+              "holder"
+            ]
           }
         ]
       }
     ],
-    "builder_source_sha256": "ddac5374eb37698530988509"
+    "builder_source_sha256": "cbe93bc2ce95e67683aa3560"
   }
 }

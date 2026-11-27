@@ -15,7 +15,7 @@ Practitioners across six channels agree that residual income is a markup busines
 | Industry Average Residual Split | About 50% (25% treated as a conservative sub-agent split) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CCSalesPro — ruAqtp4NcPA @ 00:03:50] |
 | Average Monthly Residual Per Account | About $30 per account per month, roughly two months behind the sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CCSalesPro — VNId5AUIElE @ 00:05:54] |
 | Merchants Needed for $10K Monthly Residual | 50 merchants (35 at $400 each plus a 15-client safety buffer) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Residual Builders — 4z4EyZ1Rkbk @ 00:05:05] |
-| Book Lost to One Agreement Clause | Entire residual book gone after 3.5 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joe Wagner \| [Merchant Services & Passive Income — Em1hM53SuTA @ 00:04:20] |
+| Book Lost to One Agreement Clause | Entire residual book gone after 3.5 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Joe Wagner \| Merchant Services & Passive Income — Em1hM53SuTA @ 00:04:20] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -29,11 +29,11 @@ The third consensus is that the partner and the paperwork matter more than the p
 
 | Consensus Point | What Practitioners Say | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
-| Residual income is the markup charged over interchange cost | A $1,000 sale billed at 3% over 2% interchange leaves a $10 margin | Every merchant margin is split with the ISO per the rep agreement | Joe Wagner \| [Merchant Services & Passive Income — ogeyMD07VYc @ 00:01:17] |
+| Residual income is the markup charged over interchange cost | A $1,000 sale billed at 3% over 2% interchange leaves a $10 margin | Every merchant margin is split with the ISO per the rep agreement | [Joe Wagner \| Merchant Services & Passive Income — ogeyMD07VYc @ 00:01:17] |
 | Income compounds across every card transaction in the portfolio | Reps earn a split of every transaction, scaling into thousands monthly | Portfolio size, not any single deal, drives the size of the monthly check | [Electronic Money Company — J2MM1Nbrie8 @ 00:00:41] |
 | Residuals should be life vested and tied only to the account | Pay continues after selling stops for as long as accounts stay active | Walk away from plans that cut residual pay when production stops | [CCSalesPro — VNId5AUIElE @ 00:07:19] |
 | Residual streams can be inherited by family after the rep dies | Lifetime and beyond, passed on to family, relatives or ministries | Confirm inheritance terms before building a book meant to last decades | [CCSalesPro — bAuRUu51g3c @ 00:03:19] |
-| Percentage-based residual income rises with inflation automatically | Merchants raising prices 10% lift the rep's percentage payout by the same 10% | Volume growth at existing merchants raises income without any new sales | Joe Wagner \| [Merchant Services & Passive Income — 6Gf0BTz5h5E @ 00:04:59] |
+| Percentage-based residual income rises with inflation automatically | Merchants raising prices 10% lift the rep's percentage payout by the same 10% | Volume growth at existing merchants raises income without any new sales | [Joe Wagner \| Merchant Services & Passive Income — 6Gf0BTz5h5E @ 00:04:59] |
 | Processor choice outweighs the size of the percentage split | Who a rep signs with matters more than any percentage split offered | Vet how long residuals last and who controls them before comparing splits | [Electronic Money Company — AdPAOJ52cvk @ 00:00:20] |
 | Merchant retention is the real protection for residual income | Sneaky rate hikes, hidden fees and bad tech support drive merchants out | Pick partners with honest pricing and responsive in-house merchant support | [Electronic Money Company — CGOJATo9AMI @ 00:00:37] |
 
@@ -92,7 +92,7 @@ Pricing and prospecting playbooks also diverge. Gaye says dual pricing pays agen
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| How much weight the residual split deserves | Shepard calls 50% the industry average and 25% conservative for supported sub agents | Wagner says contractual protection beats any headline split, even a 100% offer | [CCSalesPro — ruAqtp4NcPA @ 00:03:50]; Joe Wagner \| [Merchant Services & Passive Income — Em1hM53SuTA @ 00:00:00] |
+| How much weight the residual split deserves | Shepard calls 50% the industry average and 25% conservative for supported sub agents | Wagner says contractual protection beats any headline split, even a 100% offer | [CCSalesPro — ruAqtp4NcPA @ 00:03:50]; [Joe Wagner \| Merchant Services & Passive Income — Em1hM53SuTA @ 00:00:00] |
 | Up-front money versus long-term residual percentage | Norton runs 250 traditional, 500 choice programs, plus 150 lease bonus on top | Electronic Money Company sells no leases, calling them quick money now and little later | [CCSalesPro — bAuRUu51g3c @ 00:04:53]; [Electronic Money Company — Fc87Q5Igrbc @ 00:01:10] |
 | Giving away free terminals to close the deal | Electronic Money Company allows free terminals but deducts the cost from rep residuals | Shepard says extra up-front bonuses pay for not providing free equipment to merchants | [Electronic Money Company — Fc87Q5Igrbc @ 00:01:46]; [CCSalesPro — VNId5AUIElE @ 00:05:25] |
 | Which pricing program the rep is allowed to sell | Dual pricing pays the highest residual, with comparative pricing kept as a backup | Some processors force dual pricing only at the highest rate, so reps walk away | [Electronic Money Company — Fc87Q5Igrbc @ 00:00:39]; [Electronic Money Company — HAEcBxhwNkI @ 00:01:01] |
@@ -112,8 +112,8 @@ The ramp is where new reps break. Rich Norton says the first year is the most ch
 
 | Failure Mode | What Happened Or Was Warned | Economics Check | Expert Source |
 | --- | --- | --- | --- |
-| One clause wipes out the whole residual book | Wagner lost the entire book after three and a half years overnight | Read vesting, termination and assignment language before signing the first merchant | Joe Wagner \| [Merchant Services & Passive Income — Em1hM53SuTA @ 00:04:20] |
-| Residuals tied to ongoing production instead of accounts | Processors stop paying residuals once the rep stops selling new deals | Demand residuals that are life vested and tied only to the account | [CCSalesPro — VNId5AUIElE @ 00:07:19]; Joe Wagner \| [Merchant Services & Passive Income — Em1hM53SuTA @ 00:01:21] |
+| One clause wipes out the whole residual book | Wagner lost the entire book after three and a half years overnight | Read vesting, termination and assignment language before signing the first merchant | [Joe Wagner \| Merchant Services & Passive Income — Em1hM53SuTA @ 00:04:20] |
+| Residuals tied to ongoing production instead of accounts | Processors stop paying residuals once the rep stops selling new deals | Demand residuals that are life vested and tied only to the account | [CCSalesPro — VNId5AUIElE @ 00:07:19]; [Joe Wagner \| Merchant Services & Passive Income — Em1hM53SuTA @ 00:01:21] |
 | Processor hides the Schedule A cost structure | Processor refuses to share Schedule A costs with its own sales rep | Treat refusal as a huge red flag and model residual per merchant | [CCSalesPro — ruAqtp4NcPA @ 00:03:06] |
 | Stealth rate and fee increases on merchants | Six-month small-print increases until merchants realize they were bamboozled | Short-term residual bump is traded for losing the merchant long term | [Electronic Money Company — AdPAOJ52cvk @ 00:04:15]; [Electronic Money Company — Fc87Q5Igrbc @ 00:02:57] |
 | The 1-800 support line bypasses the rep | Support lowers pricing or adds products without telling the rep | Confused merchant churns to another processor and the residual disappears | [Electronic Money Company — HAEcBxhwNkI @ 00:03:03] |

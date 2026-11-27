@@ -108,7 +108,7 @@ Hosting traps hit before any revenue lands. Craft Computing's eight-V100 DGX clo
 
 Supply and concentration risk is the economics check most buyers skip. Cloud Ninjas trades used H100 through B300 servers. They report that H200s are scarce because hyperscalers are holding them, while H100s only trickle out. An order for 1,000 is 'very difficult,' and even a filled order of 128 was hard because OEM and configuration had to match [Cloud Ninjas — NvI2zdq5I3Q @ 00:05:08]. AI Andrew flags HBM as the choke point: it is sold out through 2026, and the squeeze is expected to run to late 2027. He also notes that 69% of operators run racks under 10 kW, while an NVL72 costs about $3M and draws about 120 kW [AI Andrew — vj8GAlW7mQo @ 00:07:38]. Tomorrow Engineered stacks up the Cerebras warnings. Memory has been stuck at 44 GB since 2021. DeepSeek V4 Pro needs about 40 systems, over $20M and 1 MW. The prefill/decode hardware ratio is fixed at order time. UAE customers made up 86% of 2025 revenue [Tomorrow Engineered — yYBoW-BKDl8 @ 00:19:11]. CyberPulse shows what a stack miss costs. Gaudi 3 missed $500M, Intel posted a $16.6B quarterly loss and an $18.8B annual loss, Intel was dropped from the Dow, and Falcon Shores was cancelled [CyberPulse — Z69EERVnY6w @ 00:08:39].
 
-**Firsthand traps, losses and economics checks reported by practitioners [Practitioner — Z69EERVnY6w @ 00:04:31]**
+**Firsthand traps, losses and economics checks reported by practitioners [CyberPulse — Z69EERVnY6w @ 00:04:31]**
 
 | Trap | Firsthand Evidence | Economics or Ops Check | Expert Source |
 | --- | --- | --- | --- |

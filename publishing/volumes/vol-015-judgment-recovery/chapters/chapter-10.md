@@ -15,7 +15,7 @@ Commercial recovery operators converge on one ladder: soft collection, a letter 
 | Agency Recovery on a $1M Placement | $170,000 to $350,000 in the first few months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Danny Klein — 3AJVt6F_pYQ @ 00:10:08] |
 | US Agency Contingency Fee and Success Rate | 20-25% of amount collected; success often above 50 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Business Disputes Register — bgQht-y6jWY @ 00:00:38] |
 | UK No-Collect-No-Fee Collection Rate | 15% plus VAT, no take-on fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Shergroup TV — aPUKKsyL_NM @ 00:01:38] |
-| Consumer Contact Data Decay | 60 to 70% incorrect after two years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Receivables Info \| [Debt Collection News — 1M9DIxuxJGA @ 00:24:47] |
+| Consumer Contact Data Decay | 60 to 70% incorrect after two years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Receivables Info \| Debt Collection News — 1M9DIxuxJGA @ 00:24:47] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -31,7 +31,7 @@ The hardest consensus point is that winning a judgment is the middle of the job,
 | --- | --- | --- | --- |
 | Letter before action opens formal recovery | Send a 7-day demand naming debtor, address and exact amount, ideally via solicitor | Signals escalation cheaply before any court fees are incurred | [Thomas Higgins Limited — MxMjZqkhltA @ 00:01:02] |
 | Soft collection always precedes legal escalation | Run 30 days of emails, letters and calls, then issue a free LBA | Filters out payers before any fixed-fee legal work begins | [Shergroup TV — aPUKKsyL_NM @ 00:02:33] |
-| The litigation threat drives debtors to settle | Use the prospect of suit to pull evasive debtors into mediation | Keeps the irreversible nuclear option in reserve while forcing engagement | Taurus Collections (UK) [Ltd — PQz21Mf4OZc @ 00:02:09] |
+| The litigation threat drives debtors to settle | Use the prospect of suit to pull evasive debtors into mediation | Keeps the irreversible nuclear option in reserve while forcing engagement | [Taurus Collections (UK) Ltd — PQz21Mf4OZc @ 00:02:09] |
 | Most debtors are refusing, not confused or unaware | Treat roughly 90% of files as deliberate non-payers needing real pressure | Scripts get built for refusal rather than polite invoice reminders | [Danny Klein — 3AJVt6F_pYQ @ 00:09:25] |
 | Place delinquent accounts before they age further | Assign receivables to a collection agency after six months of delinquency | Martinez cites $170,000 to $350,000 recovered per $1M file early on | [Danny Klein — 3AJVt6F_pYQ @ 00:10:27] |
 | A judgment alone is not a lien on anything | Follow judgment with asset discovery, paperwork, levy and a sheriff sale | The sheriff will not search for assets, so the creditor must hunt | [The Tribe — r1sk4alg3RM @ 00:28:03] |
@@ -52,10 +52,10 @@ Inside the agency, the mechanics are people, scripts and data. Mike Martinez hir
 | No-collect-no-fee collection tier | 15% plus VAT with no take-on fee charged | Rewrite terms so collection costs land on the customer | [Shergroup TV — aPUKKsyL_NM @ 00:01:38] |
 | High Court enforcement for larger judgments | £161 fixed fee at recording, mostly recovered from debtor | Route judgments over £600 to High Court enforcement officers | [Shergroup TV — aPUKKsyL_NM @ 00:07:37] |
 | US contingency agency placement on invoices | 20-25% of amount collected on debts over $2,000 | Expect success often above 50 percent despite no enforcement power | [The Business Disputes Register — bgQht-y6jWY @ 00:00:38] |
-| Mediation budget before any lawsuit is filed | $1,500 to $5,000 per day, fee split 50/50 | Settle confidentially with payment plans or future-service discounts | Taurus Collections (UK) [Ltd — PQz21Mf4OZc @ 00:02:54] |
-| Litigation budget when the debtor will not engage | $10k, $20k or $50k retainer; discovery $400-$600 hourly | Budget tens of thousands and 12 to 18 months to judgment | Taurus Collections (UK) [Ltd — PQz21Mf4OZc @ 00:03:10] |
+| Mediation budget before any lawsuit is filed | $1,500 to $5,000 per day, fee split 50/50 | Settle confidentially with payment plans or future-service discounts | [Taurus Collections (UK) Ltd — PQz21Mf4OZc @ 00:02:54] |
+| Litigation budget when the debtor will not engage | $10k, $20k or $50k retainer; discovery $400-$600 hourly | Budget tens of thousands and 12 to 18 months to judgment | [Taurus Collections (UK) Ltd — PQz21Mf4OZc @ 00:03:10] |
 | Automated court date and docket tracking | Octoparse no-code scraper, local or cloud, CSV and Excel export | Replace manual docket checks with scheduled scraping tasks and templates | [Martin Kravchenko — aB0whCtGI5k @ 00:01:27] |
-| Skip-trace data waterfall for locating debtors | About 120 connected data sources, retested no less than quarterly | Scrub deceased and bankrupt, score recovery, then run skip tracing | Receivables Info \| [Debt Collection News — 1M9DIxuxJGA @ 00:08:38] |
+| Skip-trace data waterfall for locating debtors | About 120 connected data sources, retested no less than quarterly | Scrub deceased and bankrupt, score recovery, then run skip tracing | [Receivables Info \| Debt Collection News — 1M9DIxuxJGA @ 00:08:38] |
 
 **SOP — Standard Operating Procedure**
 
@@ -92,13 +92,13 @@ Practitioners split hard on what a UCC filing is for. The Tribe treats collatera
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| Whether to place debts with an outside agency | Place debts over $2,000 with an agency at 20 to 25 percent of collections | Avoid agencies that only harass, fail to work and damage the creditor's name | [The Business Disputes Register — bgQht-y6jWY @ 00:00:38] [vs Zindo — Xpf-6IU1qtQ @ 00:00:35] |
-| When to hand off delinquent receivables | Assign delinquent receivables to a collection agency after six months of delinquency | Run 30 days of emails, letters and calls, then a free letter before action | [Danny Klein — 3AJVt6F_pYQ @ 00:10:27] [vs Shergroup TV — aPUKKsyL_NM @ 00:02:33] |
-| Mediation versus filing suit on disputed invoices | Mediate for weeks to a couple of months at low thousands, confidentially | Litigate for 12 to 18 months as the public, binary nuclear option | Taurus Collections (UK) [Ltd — PQz21Mf4OZc @ 00:06:33] |
-| Tone used on the debtor during collection contact | Treat collections as customer service, balancing firmness with empathy and alternative plans | Run the pressure script of lawsuit, credit damage, garnishment, bank levy and property lien | [Retrievables Collection Attorneys — YT8Fu3qHWM0 @ 00:02:23] [vs Danny Klein — 3AJVt6F_pYQ @ 00:08:55] |
-| How to test a new data waterfall strategy | Retroactive testing on accounts with known outcomes and no operational impact | Small-percentage production champion/challenger tests while the bulk runs the existing strategy | Receivables Info \| [Debt Collection News — 1M9DIxuxJGA @ 00:21:30] |
-| What a UCC-1 filing is actually used for | Lender security perfected on collateral, enforced by self-help repossession and sale | Filing framed as "not about a loan" separating strawman debtor from secured party | [The Tribe — r1sk4alg3RM @ 00:42:03] [vs R.E.A.D.Y. Nation — CPZ9XWAJAIY @ 00:05:17] |
-| Which enforcement officer handles a UK judgment debt | County court bailiff for debts under £600, high court officer above that | High Court writ of control over £600, fixed fee £161 mostly recovered | [Thomas Higgins Limited — MxMjZqkhltA @ 00:02:58] [vs Shergroup TV — aPUKKsyL_NM @ 00:07:37] |
+| Whether to place debts with an outside agency | Place debts over $2,000 with an agency at 20 to 25 percent of collections | Avoid agencies that only harass, fail to work and damage the creditor's name | [The Business Disputes Register — bgQht-y6jWY @ 00:00:38] vs [Zindo — Xpf-6IU1qtQ @ 00:00:35] |
+| When to hand off delinquent receivables | Assign delinquent receivables to a collection agency after six months of delinquency | Run 30 days of emails, letters and calls, then a free letter before action | [Danny Klein — 3AJVt6F_pYQ @ 00:10:27] vs [Shergroup TV — aPUKKsyL_NM @ 00:02:33] |
+| Mediation versus filing suit on disputed invoices | Mediate for weeks to a couple of months at low thousands, confidentially | Litigate for 12 to 18 months as the public, binary nuclear option | [Taurus Collections (UK) Ltd — PQz21Mf4OZc @ 00:06:33] |
+| Tone used on the debtor during collection contact | Treat collections as customer service, balancing firmness with empathy and alternative plans | Run the pressure script of lawsuit, credit damage, garnishment, bank levy and property lien | [Retrievables Collection Attorneys — YT8Fu3qHWM0 @ 00:02:23] vs [Danny Klein — 3AJVt6F_pYQ @ 00:08:55] |
+| How to test a new data waterfall strategy | Retroactive testing on accounts with known outcomes and no operational impact | Small-percentage production champion/challenger tests while the bulk runs the existing strategy | [Receivables Info \| Debt Collection News — 1M9DIxuxJGA @ 00:21:30] |
+| What a UCC-1 filing is actually used for | Lender security perfected on collateral, enforced by self-help repossession and sale | Filing framed as "not about a loan" separating strawman debtor from secured party | [The Tribe — r1sk4alg3RM @ 00:42:03] vs [R.E.A.D.Y. Nation — CPZ9XWAJAIY @ 00:05:17] |
+| Which enforcement officer handles a UK judgment debt | County court bailiff for debts under £600, high court officer above that | High Court writ of control over £600, fixed fee £161 mostly recovered | [Thomas Higgins Limited — MxMjZqkhltA @ 00:02:58] vs [Shergroup TV — aPUKKsyL_NM @ 00:07:37] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -114,9 +114,9 @@ Back-office data rots on a clock. Will Turner of TEC Services puts consumer data
 | --- | --- | --- | --- |
 | Soft negotiating posture from a new collector | Martinez started as a pushover, accepting offers like $50 a month | Benchmark against his million-dollar file recovering $170,000 to $350,000 early | [Danny Klein — 3AJVt6F_pYQ @ 00:05:07] |
 | Absentee ownership and baller syndrome complacency | 2019 brought a $1M Navy Federal lawsuit with $40k in the bank | Payroll for 25 employees was due; recovery required learning KPIs and leadership | [Danny Klein — 3AJVt6F_pYQ @ 00:12:12] |
-| Filing suit before trying any mediated settlement | Suing first is irreversible and turns the dispute public and binary | Retainers of $10k to $50k plus discovery at $400 to $600 hourly | Taurus Collections (UK) [Ltd — PQz21Mf4OZc @ 00:08:12] |
+| Filing suit before trying any mediated settlement | Suing first is irreversible and turns the dispute public and binary | Retainers of $10k to $50k plus discovery at $400 to $600 hourly | [Taurus Collections (UK) Ltd — PQz21Mf4OZc @ 00:08:12] |
 | Unsecured creditor seizing debtor property without process | Taking property without a security interest is the tort and crime of conversion | Only secured parties get self-help repossession and sale under 9-609 and 9-610 | [The Tribe — r1sk4alg3RM @ 00:09:38] |
-| Running a stale, set-and-forget data waterfall | After two years, 60 to 70 percent of consumer data is not correct | Keep part of inventory in A/B testing and retest no less than quarterly | Receivables Info \| [Debt Collection News — 1M9DIxuxJGA @ 00:24:47] |
+| Running a stale, set-and-forget data waterfall | After two years, 60 to 70 percent of consumer data is not correct | Keep part of inventory in A/B testing and retest no less than quarterly | [Receivables Info \| Debt Collection News — 1M9DIxuxJGA @ 00:24:47] |
 | Sitting on a debtor's representation letter for weeks | A two-week processing delay and one unwanted letter supported standing in Sixty v. IQ Data | Document procedures, honor deadlines, audit fees, run reporting and collection as one program | [Saul Ewing LLP — MM_dCPRf9LE @ 00:32:32] |
 | Leaving a paid-off UCC lien sitting on file | Lenders reluctant to take second position deny or limit new funding | Get the lender to file a UCC-3 after payoff, or dispute with proof and an oath | [Credit Commerce & Currency — TEEr5IdEtHY @ 00:03:40] |
 

@@ -32,7 +32,7 @@ On the hunt itself, nearly every speaker gives the same entry order: state datab
 | State custody never expires on the underlying claim | States are legally required to hold unclaimed property indefinitely, so owners face no deadline pressure | Old files remain live inventory; never discard a lead on age alone | [Hoang Le CFP, EA, Real Estate Agent — kZMkghcevh8 @ 00:00:50] |
 | Payroll and wages run the shortest dormancy clock | Almost every state applies a one-year payroll dormancy period running from the date of issuance | Final paychecks surface in state databases faster than old bank balances do | [Lorman Education Services — 2TghvbJiOis @ 00:13:15] |
 | Property follows the state of the owner's last known address | Money generally goes to the state of the last known address, often the state the owner left | Run every former state of residence, not just the current home state | [Unclaimed Money: Find What You're Owed — J4RhFyo0R7c @ 00:02:41] |
-| Holders must attempt owner contact before remitting any funds | Payers make a good faith effort, usually a letter, then report and remit under penalty | Owners who moved never see that letter, which is why files reach the state | Base_[Rate — RycXVSWGZ3I @ 00:01:40] |
+| Holders must attempt owner contact before remitting any funds | Payers make a good faith effort, usually a letter, then report and remit under penalty | Owners who moved never see that letter, which is why files reach the state | [Base_Rate — RycXVSWGZ3I @ 00:01:40] |
 | Self-filing directly with the state costs the owner nothing | Owners can run the exact same searches and file claims directly with the state at zero cost | Any agent pitch must sell handling and speed, never exclusive access to money | [Money Grammar — 5l8zepw8oWY @ 00:07:36] |
 | Paid finders operate legally under state registration and fee caps | Most states register paid finder services and cap their charges, commonly between 10 and 30 percent | Confirm each state's cap before quoting a contingency percentage to any claimant | [Money Missed — sfcrjWHv_7k @ 00:12:17] |
 | States hold the largest single pool of unclaimed money nationwide | State-level funds are the biggest niche, covering bank accounts, insurance claims, stocks, and uncashed company checks | Build the core pipeline on state lists before chasing county or bankruptcy niches | [Money Making Juggernaut — 7WZONOtYbjc @ 00:01:25] |
@@ -134,12 +134,12 @@ Holder-side traps are where small balances turn punitive. Unclaimed Money Recove
 
 ## Action Checklist
 
-- [ ] Run missingmoney.com first for a multi-state sweep, then use the unclaimed.org map for states running separate systems such as California and Pennsylvania (Money Missed, sfcrjWHv_7k @ 00:08:19). [This Guy Knows Tech — 74IHdXzW4aQ @ 00:02:15]
-- [ ] Search every state lived in, worked in, or banked in, then rerun with maiden names, nicknames, and common misspellings (Unclaimed Money: Find What You're Owed, J4RhFyo0R7c @ 00:04:10). [This Guy Knows Tech — 74IHdXzW4aQ @ 00:02:15]
+- [ ] Run missingmoney.com first for a multi-state sweep, then use the unclaimed.org map for states running separate systems such as California and Pennsylvania [Money Missed — sfcrjWHv_7k @ 00:08:19].
+- [ ] Search every state lived in, worked in, or banked in, then rerun with maiden names, nicknames, and common misspellings [Unclaimed Money: Find What You're Owed — J4RhFyo0R7c @ 00:04:10].
 - [ ] Search deceased parents and grandparents by name, since property tied to them may legally belong to heirs, and search old business names (Hoang Le CFP, EA, Real Estate Agent, kZMkghcevh8 @ 00:04:24). [Unclaimed Money: Find What You're Owed — J4RhFyo0R7c @ 00:03:15]
-- [ ] Sweep federal registries after state portals come back empty, including Department of Labor owed wages, PBGC, HUD FHA refunds, FDIC failed banks, and bankruptcy court funds (This Guy Knows Tech, 74IHdXzW4aQ @ 00:03:01). [This Guy Knows Tech — 74IHdXzW4aQ @ 00:02:15]
-- [ ] For a lost 401K, pull the company's Form 5500 from the Department of Labor's lookup, which lists the plan administrator and phone number on the first page (InvestigateTV, YWsshlY3kF4 @ 00:01:36). [InvestigateTV — YWsshlY3kF4 @ 00:01:36]
-- [ ] Recheck names and deceased loved ones' names at least once a year, because new property keeps getting reported (InvestigateTV, IhEPmIRt3Ak @ 00:03:02). [InvestigateTV — IhEPmIRt3Ak @ 00:02:30]
+- [ ] Sweep federal registries after state portals come back empty, including Department of Labor owed wages, PBGC, HUD FHA refunds, FDIC failed banks, and bankruptcy court funds [This Guy Knows Tech — 74IHdXzW4aQ @ 00:03:01].
+- [ ] For a lost 401K, pull the company's Form 5500 from the Department of Labor's lookup, which lists the plan administrator and phone number on the first page [InvestigateTV — YWsshlY3kF4 @ 00:01:36].
+- [ ] Recheck names and deceased loved ones' names at least once a year, because new property keeps getting reported [InvestigateTV — IhEPmIRt3Ak @ 00:03:02].
 
 ## Statutory & Primary Authorities
 

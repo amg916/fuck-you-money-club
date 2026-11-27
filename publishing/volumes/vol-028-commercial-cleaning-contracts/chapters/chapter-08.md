@@ -45,7 +45,7 @@ Landing the work follows a tested outreach script. Darian Jarrett walks up to ac
 
 Floor care and specialty add-ons are where the margin stacks. OctoClean charges 35 to 45 cents per square foot to strip and refinish VCT or sheet vinyl, sets a $450 minimum even for a closet, adds an hourly furniture-moving charge with a three-hour minimum, and budgets $2,000 to $5,000 for a metal-base 175 RPM machine, an 18-gallon shovelnose wet vac, a Doodle Bug, black strip pads and the 3M flat mop applicator [X3MX2xOshA4 @ 00:05:33]. S.N.M. Cleaning Service stripped just under 20,000 square feet in two nights using stripper at 10 to 1, an auto scrubber making three passes with slurry pickup on the third, a 175 swing machine in tight areas, and five coats of finish [8s441oHT2b4 @ 00:01:09]. Steam Boss mixes stripper at 20 ounces per gallon of hot water, dwells it about 10 minutes, rinses several times and lays four coats [jt0SYjId62I @ 00:01:31]. On exteriors, Austin Davis quoted brushing a full building, then switched to downstreamed Cleansol BC, about $120 per five-gallon bucket with a two-to-three-minute dwell, and finished a $2,500 job in two and a half hours [M2j87yHQY10 @ 00:02:05]. Darian Jarrett applies the same line-item rule to punch-list returns, billing an average of $75 an hour plus fuel on long commutes. Every add-on carries its own price. [c9LRSgPQlvE @ 00:08:09]
 
-**Street numbers for bidding post-construction, floor care and specialty add-ons [c9LRSgPQlvE @ 00:01:55]**
+**Street numbers for bidding post-construction, floor care and specialty add-ons [Darian Jarrett — c9LRSgPQlvE @ 00:02:15]**
 
 | Line Item | Practitioner Number or Spec | How It Gets Used on the Job | Expert Source |
 | --- | --- | --- | --- |

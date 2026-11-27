@@ -13,7 +13,7 @@ State unclaimed property portals across Texas, New York, Pennsylvania, Massachus
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Texas Average Claim Turnaround | 37 business days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [WFAA — 0UUN2j2_dFU @ 00:01:42] |
-| New York Finder Fee Cap | 15% of recovered funds, written notarized contract required | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Как се прави ([Practitioner — 9BVp_yhswZY @ 00:05:25]) |
+| New York Finder Fee Cap | 15% of recovered funds, written notarized contract required | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Как се прави — 9BVp_yhswZY @ 00:05:25] |
 | Colorado Average Claim Payout | $918 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GardenShop.Pro — GWa4tWyuEoA @ 00:00:46] |
 | Montana Automatic Payout Ceiling | Up to $1,000 without a formal claim | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GardenShop.Pro — 3iluxKs2wP8 @ 00:02:43] |
 
@@ -30,10 +30,10 @@ Third, every practitioner who addresses fees says the state route is free and th
 | Consensus Point | What The Practitioners Report | Operator Move | Expert Source |
 | --- | --- | --- | --- |
 | Holders must remit after losing owner contact | Businesses and financial institutions turn money over to the state; Texas holds more than $10 billion | Treat any business that ever owed you money as a possible reporting holder | [KHOU 11 — uY7XnXFfpv4 @ 00:00:18] |
-| State holds funds in perpetual custody | New York holds escheated money in trust with no statute of limitations on claims | Search for money lost decades ago, including parents and grandparents | Как се прави ([cF0HhlLh7NI @ 00:02:56]) |
+| State holds funds in perpetual custody | New York holds escheated money in trust with no statute of limitations on claims | Search for money lost decades ago, including parents and grandparents | [Как се прави — cF0HhlLh7NI @ 00:02:56] |
 | Utility deposits escheat on a fast clock | Iowa utility deposits and refunds escheat after one year versus three years for bank accounts | Re-run searches yearly because new utility money keeps landing in state custody | [GardenShop.Pro — OFnbGkVuoHQ @ 00:01:32] |
-| Name variations unlock buried records | Maiden names, misspellings and previous addresses expose matches that a bank typo hid for years | Build a full variant list before typing a single query into the portal | Как се прави ([9BVp_yhswZY @ 00:02:54]) |
-| Old addresses beat your current zip code | A reporter found two claims tied to former Queens and Albany addresses by keeping filters broad | Never restrict the first search to the zip code you live in today | Как се прави ([cF0HhlLh7NI @ 00:04:40]) |
+| Name variations unlock buried records | Maiden names, misspellings and previous addresses expose matches that a bank typo hid for years | Build a full variant list before typing a single query into the portal | [Как се прави — 9BVp_yhswZY @ 00:02:54] |
+| Old addresses beat your current zip code | A reporter found two claims tied to former Queens and Albany addresses by keeping filters broad | Never restrict the first search to the zip code you live in today | [Как се прави — cF0HhlLh7NI @ 00:04:40] |
 | Search is free and finders duplicate it | Montana finder letters ask 10% to 40% for searching the same free public database | File direct through the state portal and keep 100% of the recovered deposit | [GardenShop.Pro — 3iluxKs2wP8 @ 00:07:21] |
 | Search every state you ever lived in | Every state has unclaimed property, so check each state website where you previously lived | Map every prior state of residence and run each portal plus family names | [WFAA — 0UUN2j2_dFU @ 00:01:59] |
 
@@ -51,7 +51,7 @@ Turnaround numbers are specific and swing with claim complexity. WFAA reports th
 | --- | --- | --- | --- |
 | Texas through claimittexas.org | Enter name plus city; listings display the dollar amount beside each property | Average turnaround of 37 business days across all claim types last year | [WFAA — 0UUN2j2_dFU @ 00:01:42] |
 | Pennsylvania Treasury unclaimed property database | Green rows need office contact, white rows single owner, gray rows joint ownership | Amounts shown only as under 100 or over 100 until the form request | [Michael Curtis — 0YK26E_fzYA @ 00:03:35] |
-| New York through ouf.osc.ny.gov | Start broad with surname, upload W-2 or 1099 PDFs when address proof is requested | Simple claims paid within 30 days, manual reviews running up to 90 days | Как се прави ([cF0HhlLh7NI @ 00:05:07]) |
+| New York through ouf.osc.ny.gov | Start broad with surname, upload W-2 or 1099 PDFs when address proof is requested | Simple claims paid within 30 days, manual reviews running up to 90 days | [Как се прави — cF0HhlLh7NI @ 00:05:07] |
 | Iowa Great Iowa Treasure Hunt portal | Isolate category codes UT01 for utility deposits and UT02 for utility refunds | Exact character matches are prioritized at the very top of the results | [GardenShop.Pro — OFnbGkVuoHQ @ 00:02:52] |
 | Montana TAP portal at mycash.mt.gov | Tax records drive automatic matching, but manual surname searches are still encouraged | House Bill 88 auto-pays up to $1,000 with no formal claim filed | [GardenShop.Pro — 3iluxKs2wP8 @ 00:02:43] |
 | Colorado Great Colorado Payback portal | Filter by previous Colorado zip codes, former cities and old street addresses | Database holds over 16.5 million records, so common names need filtering | [GardenShop.Pro — GWa4tWyuEoA @ 00:02:33] |
@@ -98,7 +98,7 @@ States also disagree on whether the owner has to lift a finger at all. GardenSho
 | How much the portal reveals before claiming | Pennsylvania only bands each row as under 100 or over 100, so exact value stays unknown | Maryland hides exact dollar amounts until identity is proven and the claim is officially filed | [Michael Curtis — 0YK26E_fzYA @ 00:04:38]; [GardenShop.Pro — 1IpkVjkkXHg @ 00:06:34] |
 | Colorado water and telecom versus electric and gas deposits | Municipal water, sewer, and telecom deposits escheat to the state portal after one year | Electric and gas deposits bypass the treasury into the low-income energy fund; call Xcel at 1-800-895-4999 | [GardenShop.Pro — GWa4tWyuEoA @ 00:01:51] |
 | Montana investor-owned utilities versus rural electric cooperatives | NorthWestern Energy or Montana-Dakota Utilities deposits escheat to the TAP portal after one year | Co-ops like Flathead Electric often hold deposits and capital credits in their own internal registries | [GardenShop.Pro — 3iluxKs2wP8 @ 00:04:19] |
-| Heir claim thresholds for deceased relatives' property | New York kin file under $1,000 with death certificate, small estates affidavit, and table of heirs | Georgia heirs claiming under $7,500 can use a simplified affidavit under Senate Bill 403 | Как се прави ([cF0HhlLh7NI @ 00:05:41]); [GardenShop.Pro — DVmNNFdoDzE @ 00:07:04] |
+| Heir claim thresholds for deceased relatives' property | New York kin file under $1,000 with death certificate, small estates affidavit, and table of heirs | Georgia heirs claiming under $7,500 can use a simplified affidavit under Senate Bill 403 | [Как се прави — cF0HhlLh7NI @ 00:05:41]; [GardenShop.Pro — DVmNNFdoDzE @ 00:07:04] |
 
 ## Section 4: Firsthand Failure Modes, Traps & Economics Checks
 
@@ -117,7 +117,7 @@ Search-side traps cost just as much. GardenShop.Pro stresses that utility accoun
 | Kansas standard audit window on submitted documents | The state generally takes up to 90 days to audit a standard claim's documents | Complex estate claims can add another 90 days on top of the standard audit | [GardenShop.Pro — E2EtkM2OBvI @ 00:06:42] |
 | Moving out without leaving a forwarding address | Named the single biggest mistake that drops deposits into the one-year dormancy trap | Leave a forwarding address, keep deposit records, cash refunds immediately, and update USPS info | [GardenShop.Pro — GWa4tWyuEoA @ 00:06:34] |
 | Strict identity verification on high-value safe deposit property | Colorado says there is nothing worse than sending the property to the wrong person | Average claim around $970, with the largest single payout to one person reaching 1 to 2 million | [CBS Colorado — GBOIDnAjQvc @ 00:00:56] |
-| New York estate claims at $1,000 or more frozen | The state hits pause on the payout until the Surrogate's Court appoints a formal representative | Claims under $1,000 avoid the court step and pay surviving kin under intestacy laws | Как се прави ([cF0HhlLh7NI @ 00:05:57]) |
+| New York estate claims at $1,000 or more frozen | The state hits pause on the payout until the Surrogate's Court appoints a formal representative | Claims under $1,000 avoid the court step and pay surviving kin under intestacy laws | [Как се прави — cF0HhlLh7NI @ 00:05:57] |
 | Massachusetts dividend records showing no dollar value | One owner showed 14 dividend records, but the portal would not reveal how much was held | Claimant files on every owner record blind and learns the value only after filing | [Michael Curtis — W_7Iapx9lzk @ 00:06:47] |
 
 > **OPERATOR GATE — Four Checks Before Any Claim Goes Out the Door**

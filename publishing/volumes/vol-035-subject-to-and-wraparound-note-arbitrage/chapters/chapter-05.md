@@ -45,7 +45,7 @@ Funding the entry fee is where the third lien comes in. Pace defines the entry f
 
 Pace's straight seller-finance rental shows how to defer the down payment entirely. He took over tenants paying $1,650 a month and structured a $100k note at 0%, $375 a month for 240 months, explicitly not sub-to [Ke0nzzYXEfk @ 00:00:27]. Susan's original ask was $20k down, 8% carry, and a 10-year balloon; he pushed back, closed escrow March 31, 2020, and set the down payment as $5k at month six and another $5k at month twelve [Ke0nzzYXEfk @ 00:01:58]. The cash-flow table carries it: $1,650 rent minus $375 seller payment, $150 taxes and insurance, and a $200 vacancy and repair reserve nets $925 a month, so six months of net covers each $5k installment from tenant cash. He also sets a hard line on the Morby Method: if there's not active income coming in on the deal, he will not do one [rQCg4GFRLAI @ 00:05:44]. His Maricopa VA underwriting shows the same discipline on cash flow. Payments of 1313 plus 165 solar plus 325 on the seller note total 1803 against 2,200 rent, and his recalculated cost of $1,818 against $2,200 leaves $382 before the private money lender is paid, which he labels a non-cash flowing deal [t7aFESM6V_k @ 00:11:06].
 
-**Hybrid deal stacks and the exact numbers practitioners closed on [Flipping Mastery TV — 6Bdxz-HKeFI @ 00:05:33]**
+**Hybrid deal stacks and the exact numbers practitioners closed on [hIflx_8aWVI @ 00:02:24]**
 
 | Deal or Lever | Exact Numbers Stated | Execution Detail | Expert Source |
 | --- | --- | --- | --- |

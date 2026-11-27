@@ -26,7 +26,7 @@
     "low": 89,
     "high": 95
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Southern Economic Development Council — yg9V2befNR0 @ 00:25:19]. [Practitioner — C9tZQM-x_Ho @ 00:04:37] [Practitioner — tsZSfPjuuck @ 00:04:34] [Practitioner — s-MjCamBeVI @ 00:05:55] [Practitioner — LBt7MoTnFFQ @ 00:26:45] [Practitioner — TM7qt8CCWxk @ 00:04:28]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Keentel Engineering — AgfRaZtdbh8 @ 00:01:22]. [Keentel Engineering — gGBYCEdn18o @ 00:01:59] [Behind the Ordinary — s-MjCamBeVI @ 00:05:55] [Build Core — tNNIXQhntOk @ 00:04:34] [Rand Simulation — LBt7MoTnFFQ @ 00:26:45] [Keentel Engineering — TM7qt8CCWxk @ 00:04:28]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $110,000–$900,000 USD/yr (gross $110,000–$900,000 USD/yr at 100% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 30–54% (30–54% on retained revenue).",

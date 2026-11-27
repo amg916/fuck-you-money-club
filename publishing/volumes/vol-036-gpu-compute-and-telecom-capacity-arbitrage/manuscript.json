@@ -734,7 +734,7 @@
               "SimplePod wants 30-series cards, not more 4090s or 5090s; 3090s and 3060s rent consistently at low power draw [Red Panda Mining — mfQE_CptyLA @ 00:08:39].",
               "Pin the CPU clock: locking a 7950X at 1600 MHz cut system draw from 600 W to 318 W, but never power-limit below 90% on Salad or the rig gets degraded [BearMarketMiner — egH5hKD913Y @ 00:21:18].",
               "Test used GPUs in person before paying, price-check on gpudeals.net, seat the 12V cable fully and run a 14-gauge power cable [Modern Mining — WJnsgbZsg0U @ 00:14:04].",
-              "Play OEMs against each other: Glover cites Dell at $1M versus Supermicro at $750K, with OEM margins around 10% and sometimes 8% [Alec Glover — CgsDEFaGLJ0 @ 00:54:07]. [TheAIGRID — vahdFdoK6y4 @ 00:06:16] [Practitioner — CgsDEFaGLJ0 @ 00:57:52]"
+              "Play OEMs against each other: Glover cites Dell at $1M versus Supermicro at $750K, with OEM margins around 10% and sometimes 8% [Alec Glover — CgsDEFaGLJ0 @ 00:54:07]. [TheAIGRID — vahdFdoK6y4 @ 00:06:16] [Alec Glover — CgsDEFaGLJ0 @ 00:57:52]"
             ]
           },
           "sop_steps": [
@@ -769,7 +769,7 @@
           "paragraphs": [
             "Alec Glover and Red Panda Mining run opposite hardware playbooks. Glover's rule for any rental business is to buy the newest generation: it costs a premium, depreciates in a friendlier way, and stays rentable longer, while low-end stock is what sits idle when the market slows [CgsDEFaGLJ0 @ 00:01:08]. Looking back on a warehouse cloud scaled to 1,000 GPUs, Glover says the move now would be decommissioned H100s and H200s in a DIY facility that can be certified [iuLuDflfEE4 @ 00:11:02]. Red Panda Mining goes the other way on purpose. They bought a pallet of ten Gigabyte G481-HA0 servers at $500 each, run PCIe 3.0 boards, and openly flag that this gear may command lower rates than AMD Epyc systems [mfQE_CptyLA @ 00:12:51]. Their V100 buy follows the same logic: Tesla V100 16 GB cards at roughly CA$400 to 420 each rent for 8 to 20 cents an hour, against 8 to 15 cents for a 5060 Ti that costs about CA$800 before tax, so the older card earns similar rent for half the capital [ET1JYocpu0M @ 00:07:02]. Glover is optimizing for durability and certification; Red Panda is optimizing for payback speed, targeting a four-to-six-month ROI on the V100 box.",
             "The build-versus-buy line splits by card class. Alec Glover says that for enterprise cards a vendor charges only a 10 to 15 percent margin over building, so paying roughly $10K extra on a $100K server for the warranty is the smart trade, and building only makes sense for consumer GPUs [iuLuDflfEE4 @ 00:03:03]. On bus bandwidth, Glover measured about 24 GB/s on Gen4 x16 versus 48 on Gen5, yet putting Gen5 cards on Gen4/DDR4 hosts saved about $10K per server and their 5090 inference customer never noticed [CgsDEFaGLJ0 @ 00:07:16]. Glover still concedes Gen5 is always more expensive than Gen4 but carries twice the throughput. Red Panda Mining draws a harder line for the top cards: 4090s on a Gen3 Octominer are a waste, so they are planning a separate 7U PCIe 5.0 MCIO build for eight 4090s and reserving the Gen3 box for 3070s or CMP 170HX cards [X2uIX3DDPu0 @ 00:07:29]. Yet the same channel's ten 170HX cards, unlocked to 64 GB each and running LLM inference over a PCIe 2.0 x4 link, are pulling real rentals, matching their own read that renters want multi-GPU nodes to pool VRAM for large LLMs [SJbOF9Ufm0Q @ 00:05:28].",
-            "Platform choice is where the playbooks fork hardest. Alec Glover calls the roughly 25 percent cut taken by Vast, RunPod, and ShadeForm cheap, because the marketplace absorbs marketing, sales, and support, while resellers such as HydroHost, ShadeForm, and FluidStack take only 7.5 to 15 percent but want one- to two-year contracts [iuLuDflfEE4 @ 00:15:18]. Red Panda Mining pays that same 25 percent on Vast but splits their fleet: invite-only SimplePod demands redundant internet and generators, wants 30-series cards rather than more 4090s and 5090s, and keeps their 3090s and 3060s rented at low draw, while Vast renters appear to be crypto-mining instead [mfQE_CptyLA @ 00:08:39]. Modern Mining runs Salad instead, accepting a 10 percent cash-out fee plus a 40-cent deduction and an 18-cent hourly cap on a 4090 [WJnsgbZsg0U @ 00:37:51]. BearMarketMiner, after $10,000 of testing, gives the most split verdict: on OctaSpace a 4060 Ti rented about as often as a 5090, so start with a 4060 Ti, yet they also conclude high-end is definitely the way to go, and their Salad 5090 kept earning until its three-month job ended [egH5hKD913Y @ 00:04:39]. The right card depends on which marketplace's renters you are courting. [Red Panda Mining — X2uIX3DDPu0 @ 00:02:15]"
+            "Platform choice is where the playbooks fork hardest. Alec Glover calls the roughly 25 percent cut taken by Vast, RunPod, and ShadeForm cheap, because the marketplace absorbs marketing, sales, and support, while resellers such as HydroHost, ShadeForm, and FluidStack take only 7.5 to 15 percent but want one- to two-year contracts [iuLuDflfEE4 @ 00:15:18]. Red Panda Mining pays that same 25 percent on Vast but splits their fleet: invite-only SimplePod demands redundant internet and generators, wants 30-series cards rather than more 4090s and 5090s, and keeps their 3090s and 3060s rented at low draw, while Vast renters appear to be crypto-mining instead [mfQE_CptyLA @ 00:08:39]. Modern Mining runs Salad instead, accepting a 10 percent cash-out fee plus a 40-cent deduction and an 18-cent hourly cap on a 4090 [WJnsgbZsg0U @ 00:37:51]. BearMarketMiner, after $10,000 of testing, gives the most split verdict: on OctaSpace a 4060 Ti rented about as often as a 5090, so start with a 4060 Ti, yet they also conclude high-end is definitely the way to go, and their Salad 5090 kept earning until its three-month job ended [egH5hKD913Y @ 00:04:39]. The right card depends on which marketplace's renters you are courting. [Alec Glover — CgsDEFaGLJ0 @ 00:04:55]"
           ],
           "table": {
             "caption": "Opposing playbooks on hardware, platforms, and business model",
@@ -1220,7 +1220,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "7ba3698f53c858a9"
+      "revision": "e3dc1d03c1abead6"
     },
     {
       "id": "Q2",
@@ -1498,7 +1498,7 @@
             "Supply and concentration risk is the economics check most buyers skip. Cloud Ninjas trades used H100 through B300 servers. They report that H200s are scarce because hyperscalers are holding them, while H100s only trickle out. An order for 1,000 is 'very difficult,' and even a filled order of 128 was hard because OEM and configuration had to match [Cloud Ninjas — NvI2zdq5I3Q @ 00:05:08]. AI Andrew flags HBM as the choke point: it is sold out through 2026, and the squeeze is expected to run to late 2027. He also notes that 69% of operators run racks under 10 kW, while an NVL72 costs about $3M and draws about 120 kW [AI Andrew — vj8GAlW7mQo @ 00:07:38]. Tomorrow Engineered stacks up the Cerebras warnings. Memory has been stuck at 44 GB since 2021. DeepSeek V4 Pro needs about 40 systems, over $20M and 1 MW. The prefill/decode hardware ratio is fixed at order time. UAE customers made up 86% of 2025 revenue [Tomorrow Engineered — yYBoW-BKDl8 @ 00:19:11]. CyberPulse shows what a stack miss costs. Gaudi 3 missed $500M, Intel posted a $16.6B quarterly loss and an $18.8B annual loss, Intel was dropped from the Dow, and Falcon Shores was cancelled [CyberPulse — Z69EERVnY6w @ 00:08:39]."
           ],
           "table": {
-            "caption": "Firsthand traps, losses and economics checks reported by practitioners [Practitioner — Z69EERVnY6w @ 00:04:31]",
+            "caption": "Firsthand traps, losses and economics checks reported by practitioners [CyberPulse — Z69EERVnY6w @ 00:04:31]",
             "headers": [
               "Trap",
               "Firsthand Evidence",
@@ -1885,7 +1885,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "bea1cd45b9987027"
+      "revision": "a4caaa0791bdea13"
     },
     {
       "id": "Q3",
@@ -2805,7 +2805,7 @@
                 "Delivering power to AI-density racks",
                 "Overhead busway with hot-swappable tap-off boxes feeding 120 kW racks without de-energizing the row",
                 "Sidecar power rack converting AC to 800 V HVDC, roughly 1.1 MW with 5+1 redundancy",
-                "Cakka | [Cybersecurity — psGPevLhvpI @ 00:02:28]; [Open Compute Project — OXIIIfjjDgU @ 00:03:13]"
+                "[Cakka | Cybersecurity — psGPevLhvpI @ 00:02:28]; [Open Compute Project — OXIIIfjjDgU @ 00:03:13]"
               ],
               [
                 "Upstream routing and public address space",
@@ -2878,7 +2878,7 @@
                 "Phase imbalance at AI rack density",
                 "A 120 kW rack drawing heavily on one phase creates harmonic distortion",
                 "Overheats the upstream transformer; 152 amps per phase at 480 V forces busway delivery",
-                "Cakka | [Cybersecurity — psGPevLhvpI @ 00:05:22]"
+                "[Cakka | Cybersecurity — psGPevLhvpI @ 00:05:22]"
               ]
             ]
           },
@@ -2898,12 +2898,12 @@
       "pull_quote": "I ran a thousand GPUs in a warehouse for almost three years straight, and it only cost me $25,000 a month. Doing this in a typical tier three data center would cost you almost 3 to five times as much money. — Alec Glover (TZp1yBea0o4 @ 00:00:00)",
       "diagram_id": "diag-07-colocation-quote-buckets",
       "action_checklist": [
-        "Call several facilities for quotes and compare rack space, bandwidth, IPs, and one-time fees line by line before committing to a shared or full rack (Techno Tim, zbkqRPIUYAo @ 00:00:50). [IPTP Networks — 3EnjHW-36GI @ 00:02:34]",
-        "Ask every provider the same set of questions across all six cost areas so quotes become directly comparable (IPTP Networks, 3EnjHW-36GI @ 00:03:17). [IPTP Networks — 3EnjHW-36GI @ 00:02:34]",
-        "Wire three-phase power from the start and put UPS between the transformer and the rack PDUs before calling a warehouse a data center (Alec Glover, TZp1yBea0o4 @ 00:03:21). [Cakka | Cybersecurity — psGPevLhvpI @ 00:00:38]",
-        "Size air conditioning with many smaller units at N+1 or better so any single failure still leaves cooling running in every zone (Alec Glover, TZp1yBea0o4 @ 00:08:24). [Alec Glover — TZp1yBea0o4 @ 00:10:48]",
-        "If the building ISP will not offer BGP, run a GRE tunnel to your own router in a transit-rich rack elsewhere and peer from there (Null0 Labs, Pr9psxw4Z_o @ 01:02:09). [Null0 Labs — Pr9psxw4Z_o @ 00:02:11]",
-        "Open an ARIN account and point of contact now, and budget $550 for the initial ASN plus $150 a year in maintenance (Jeremy Cioara, 5WW8432TcR4 @ 00:03:15). [Jeremy Cioara — 5WW8432TcR4 @ 00:03:15]"
+        "Call several facilities for quotes and compare rack space, bandwidth, IPs, and one-time fees line by line before committing to a shared or full rack [Techno Tim — zbkqRPIUYAo @ 00:00:50].",
+        "Ask every provider the same set of questions across all six cost areas so quotes become directly comparable [IPTP Networks — 3EnjHW-36GI @ 00:03:17].",
+        "Wire three-phase power from the start and put UPS between the transformer and the rack PDUs before calling a warehouse a data center [Alec Glover — TZp1yBea0o4 @ 00:03:21].",
+        "Size air conditioning with many smaller units at N+1 or better so any single failure still leaves cooling running in every zone [Alec Glover — TZp1yBea0o4 @ 00:08:24].",
+        "If the building ISP will not offer BGP, run a GRE tunnel to your own router in a transit-rich rack elsewhere and peer from there [Null0 Labs — Pr9psxw4Z_o @ 01:02:09].",
+        "Open an ARIN account and point of contact now, and budget $550 for the initial ASN plus $150 a year in maintenance [Jeremy Cioara — 5WW8432TcR4 @ 00:03:15]."
       ],
       "statutory_citations": [
         {
@@ -3217,7 +3217,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "789bd85542500662"
+      "revision": "1e414e2b2e4fdaa2"
     },
     {
       "id": "Q5",
@@ -3430,7 +3430,7 @@
           "heading": "Section 3: Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
             "The build-versus-buy fight is the sharpest split in the room. Jean of 451/S&P, speaking on Vantage, tracks a repeating arc: shops start with a first-party tool, try to roll their own, then end up buying a capable third-party platform [N1u_6ENlZV4 @ 00:06:38]. Nathan Perry of the AWS OPTICS team, after 11 years inside Amazon, goes further and labels the early custom-build confidence 'Dunning Kruger', a lesson the Amazon team paid to learn [tPYmvdc5oE0 @ 00:19:27]. Adam Richter, also on the optics team, does not ban building. Richter wires up a live FinOps agent on camera with Kiro CLI, Strands and the Billing and Cost Management MCP, but warns that the moment you build, you own support and security yourself [JqwiGt78aOI @ 00:09:22]. ProsperOps takes the opposite pole from every dashboard vendor: Erik Carlin states flatly that the platform does not provide recommendations, it acts, with ProsperBot buying and reshaping RIs and Savings Plans autonomously across more than $1B in annual compute [_ScBbR2FfCA @ 00:00:23]. The operator choice is three-way: buy visibility, build an agent you will maintain forever, or hand the commitment portfolio to an autonomous engine and judge it purely on incremental savings net of its own charge. [Vantage — N1u_6ENlZV4 @ 00:23:28]",
-            "How fast automation should fire is the second fault line. Tatum Tummins of Kion, who spent 7.5 years running FinOps in healthcare, argues that a human review cycle of 30 to 60 days simply lets waste accrue in the meantime, and pushes policy straight into automated guardrails: orphan definitions, snapshot retention, lights-off for dev and sandbox, and enforced tag key-value pairs [NE8Ua2YVa6Q @ 00:06:12]. Nathan Perry runs Amazon's own estate with a counterweight, keeping policy- and threshold-triggered automation paired with human oversight and logging every single action, calling that balance crucial to building trust and driving adoption [tPYmvdc5oE0 @ 00:13:10]. Adam Richter sits even further toward caution for agents, preferring to start read-only or human-in-the-loop before granting any write access [JqwiGt78aOI @ 00:19:37]. The Microsoft team of Vikram Desai and Hande Adiguzel lands on a hybrid: the GitHub Copilot CLI agent pulls Advisor usage and rate recommendations, overlays existing RIs and savings plans, then ships the change as a Terraform pull request for human approval [b7TiwS4_Ytw @ 00:20:35]. Kion's fast lane looks like an AI-written Cloud Custodian policy that snapshots unattached EBS volumes older than 7 days and then deletes them; the Microsoft lane routes every change through a reviewer first. [NE8Ua2YVa6Q @ 00:08:34] [Practitioner — NE8Ua2YVa6Q @ 00:01:56]",
+            "How fast automation should fire is the second fault line. Tatum Tummins of Kion, who spent 7.5 years running FinOps in healthcare, argues that a human review cycle of 30 to 60 days simply lets waste accrue in the meantime, and pushes policy straight into automated guardrails: orphan definitions, snapshot retention, lights-off for dev and sandbox, and enforced tag key-value pairs [NE8Ua2YVa6Q @ 00:06:12]. Nathan Perry runs Amazon's own estate with a counterweight, keeping policy- and threshold-triggered automation paired with human oversight and logging every single action, calling that balance crucial to building trust and driving adoption [tPYmvdc5oE0 @ 00:13:10]. Adam Richter sits even further toward caution for agents, preferring to start read-only or human-in-the-loop before granting any write access [JqwiGt78aOI @ 00:19:37]. The Microsoft team of Vikram Desai and Hande Adiguzel lands on a hybrid: the GitHub Copilot CLI agent pulls Advisor usage and rate recommendations, overlays existing RIs and savings plans, then ships the change as a Terraform pull request for human approval [b7TiwS4_Ytw @ 00:20:35]. Kion's fast lane looks like an AI-written Cloud Custodian policy that snapshots unattached EBS volumes older than 7 days and then deletes them; the Microsoft lane routes every change through a reviewer first. [NE8Ua2YVa6Q @ 00:08:34] [AWS Events — NE8Ua2YVa6Q @ 00:01:56]",
             "The repatriation debate splits cleanly between cloud economics and owned iron. CloudExpert Solutions frames CapEx as the losing bet: $2M on servers over five years, traffic drops by year three, the hardware is outdated by year five, and you carry the full risk, while OpEx scales from 10 to 50 to 5 servers with 'zero waste' [dpje7Qql0SU @ 00:02:47]. Nick Gioftsos, a systems and cloud engineer working in Azure and Microsoft 365, opens with the counter-punch: a $200 box doing the same workload as a client's $4,000 cloud bill, with the team sitting idle for three hours during a regional hiccup, and a warning that cloud-only engineers are building careers on rented land [rGnDq9evKng @ 00:00:00]. Caleb Writes Code runs the GPU version of the same math and lands on the rental side: $200 a month in subscriptions for six years totals $14,400 against roughly $30,000 for one H100, so 'the math doesn't really work in our favor' for owning [SmYNK0kqaDI @ 00:01:03]. Hostrunway pitches the middle path: dedicated bare metal with H100, H200 and B300 GPUs, no hypervisor, no noisy neighbors, billed month-to-month with no lock-in [Auj5NAlVFVk @ 00:02:13]. Even Gioftsos concedes the cloud isn't going away."
           ],
           "table": {
@@ -3866,7 +3866,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "4fdafa9c98aa4966"
+      "revision": "d4de3e6bd96863ca"
     },
     {
       "id": "Q6",
@@ -3949,7 +3949,7 @@
                 "Neoclouds undercut hyperscalers on GPU pricing",
                 "Neoclouds run up to 30-50% cheaper depending on the contract length signed",
                 "Benchmark your own workload during a roughly week-long POC before signing anything",
-                "Toronto Machine Learning Society (TMLS) ([_oWJ0t-RW7o @ 00:06:30])"
+                "[Toronto Machine Learning Society (TMLS) — _oWJ0t-RW7o @ 00:06:30]"
               ],
               [
                 "Scheduler quality converts directly into daily cash",
@@ -4097,7 +4097,7 @@
                 "Own GPUs versus rent the price spread",
                 "Buy an H100 at $25K, earning 28% CAGR only at 100% utilization",
                 "Rent neocloud capacity 30 to 50% cheaper depending on contract length",
-                "[Caleb Writes Code — 9u2hCf8FlW0 @ 00:00:50]; Toronto Machine Learning Society (TMLS) ([_oWJ0t-RW7o @ 00:06:30])"
+                "[Caleb Writes Code — 9u2hCf8FlW0 @ 00:00:50]; [Toronto Machine Learning Society (TMLS) — _oWJ0t-RW7o @ 00:06:30]"
               ],
               [
                 "Single best provider versus a heterogeneous provider mix",
@@ -4121,7 +4121,7 @@
                 "Slurm versus Kubernetes as the cluster control plane",
                 "Run Slurm on Kubernetes through SUNK with backfill and priority scheduling",
                 "Managed Kubernetes plus VMs because Slurm limits isolation and serving",
-                "[SkyPilot — vdP0fhqpYZs @ 00:01:56]; Toronto Machine Learning Society (TMLS) ([_oWJ0t-RW7o @ 00:11:41])"
+                "[SkyPilot — vdP0fhqpYZs @ 00:01:56]; [Toronto Machine Learning Society (TMLS) — _oWJ0t-RW7o @ 00:11:41]"
               ],
               [
                 "Proprietary integrated stack versus an open fleet layer",
@@ -4533,7 +4533,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "c75293a3dbd0eb21"
+      "revision": "87294648a9d46ed6"
     },
     {
       "id": "Q7",
@@ -4563,7 +4563,7 @@
           "value": "0.35 GPU fraction converted to an 8,061 MB CUDA_DEVICE_MEMORY_LIMIT",
           "confidence": "attributed_practitioner_claim",
           "context": "HAMi-core intercepts CUDA calls via LD_PRELOAD so that only the leaky classifier OOMs instead of the neighboring LLM",
-          "source": "[CNCF — Vw7DTM1SV60 @ 00:14:00]"
+          "source": "[CNCF (Cloud Native Computing Foundation) — Vw7DTM1SV60 @ 00:14:00]"
         },
         {
           "label": "MIG Throughput at 50 Users on A100",
@@ -4621,7 +4621,7 @@
                 "Space versus time partitioning is an inherent trade-off",
                 "MIG gives fault isolation and memory-bandwidth QoS with fixed sizes; MPS is flexible but weakly isolated",
                 "Choose isolation or flexibility deliberately for each tenant and each workload class",
-                "[CNCF — nOgxv_R13Dg @ 00:05:00]"
+                "[CNCF (Cloud Native Computing Foundation) — nOgxv_R13Dg @ 00:05:00]"
               ],
               [
                 "Time slicing provides zero memory isolation between tenants",
@@ -4688,13 +4688,13 @@
                 "HAMi-core runtime memory cap through CUDA interception",
                 "A 0.35 fraction converted to an 8,061 MB CUDA_DEVICE_MEMORY_LIMIT via LD_PRELOAD",
                 "Confine an OOM to the leaky pod instead of crashing its neighbors",
-                "[CNCF — Vw7DTM1SV60 @ 00:14:00]"
+                "[CNCF (Cloud Native Computing Foundation) — Vw7DTM1SV60 @ 00:14:00]"
               ],
               [
                 "MPS resource limits for prioritized co-located jobs",
                 "Low-priority job capped at 10 percent; 50 percent caps fix the GPU burn memory imbalance",
                 "Benchmark limits empirically because no standard method for setting them exists yet",
-                "[CNCF — nOgxv_R13Dg @ 00:20:02]"
+                "[CNCF (Cloud Native Computing Foundation) — nOgxv_R13Dg @ 00:20:02]"
               ],
               [
                 "MIG manager layout driven by a node label",
@@ -4768,25 +4768,25 @@
                 "MIG raw speed versus flexible time-sliced fractions in production",
                 "MIG is usually faster but its partition sizes stay static and rigid",
                 "Memory-safe time slicing with HAMi-core keeps flexible fractions on a 24 GB L4",
-                "[CNCF — Vw7DTM1SV60 @ 00:20:40]"
+                "[CNCF (Cloud Native Computing Foundation) — Vw7DTM1SV60 @ 00:20:40]"
               ],
               [
                 "Where a fractional GPU request is actually enforced at runtime",
                 "KAI gpu-fraction annotation with the limit kept at 1 controls placement only",
                 "HAMi-core LD_PRELOAD turns a 0.35 fraction into an 8,061 MB CUDA_DEVICE_MEMORY_LIMIT",
-                "[CNCF — Vw7DTM1SV60 @ 00:10:30]"
+                "[CNCF (Cloud Native Computing Foundation) — Vw7DTM1SV60 @ 00:10:30]"
               ],
               [
                 "Co-locating jobs on one GPU under heavy inference load",
                 "Plain time slicing pins the GPU at 100 percent and degrades badly",
                 "MPS capping the low-priority job at 10 percent gives near-dedicated performance",
-                "[CNCF — nOgxv_R13Dg @ 00:20:45]"
+                "[CNCF (Cloud Native Computing Foundation) — nOgxv_R13Dg @ 00:20:45]"
               ],
               [
                 "Whether the MPS daemon is worth running on shared nodes",
                 "Benchmark team measured the MPS daemon at about 20 MB with a slower start",
                 "Kubex treats the MPS daemon as another point of failure and avoids it",
-                "[CNCF — nOgxv_R13Dg @ 00:19:44]; [CNCF — Vw7DTM1SV60 @ 00:08:06]"
+                "[CNCF (Cloud Native Computing Foundation) — nOgxv_R13Dg @ 00:19:44]; [CNCF (Cloud Native Computing Foundation) — Vw7DTM1SV60 @ 00:08:06]"
               ],
               [
                 "Which tenancy wrapper sits around the shared GPU fleet",
@@ -4823,13 +4823,13 @@
                 "Phantom memory readings under time slicing on an L4",
                 "nvidia-smi showed 13 GB while the pod's real usage was only 4 GB",
                 "Never size tenant fractions off nvidia-smi totals on time-sliced cards",
-                "[CNCF — Vw7DTM1SV60 @ 00:04:56]"
+                "[CNCF (Cloud Native Computing Foundation) — Vw7DTM1SV60 @ 00:04:56]"
               ],
               [
                 "Leaky neighbor pushing a healthy model into OOM",
                 "A leaky classifier on the shared L4 caused LLM A to hit OOM",
                 "Enforce per-pod CUDA memory limits so only the offending classifier dies",
-                "[CNCF — Vw7DTM1SV60 @ 00:05:31]"
+                "[CNCF (Cloud Native Computing Foundation) — Vw7DTM1SV60 @ 00:05:31]"
               ],
               [
                 "Fake fractional request on a Ray-managed GPU device",
@@ -4853,7 +4853,7 @@
                 "GPU operator reinstall leaving stale drivers behind on nodes",
                 "Deleting the operator left drivers, and reinstalling caused a breaking version mismatch",
                 "Keep a compatibility matrix in Git and run a 48-hour canary pool",
-                "[vCluster — sXpJ4vSc-cM @ 00:01:22]; [CNCF — nABVTFBmV2M @ 00:14:48]"
+                "[vCluster — sXpJ4vSc-cM @ 00:01:22]; [CNCF (Cloud Native Computing Foundation) — nABVTFBmV2M @ 00:14:48]"
               ],
               [
                 "Blind per-instance utilization on partitioned MIG GPUs",
@@ -5182,7 +5182,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "86841dc4ab55dc70"
+      "revision": "e47f9cfa4ed17661"
     },
     {
       "id": "Q8",
@@ -5253,43 +5253,43 @@
                 "Decode speed is bound by memory bandwidth, not FLOPS",
                 "A 70B model streams about 140 GB per token while compute units wait",
                 "Batch more sequences behind each weight load to raise tokens per GPU",
-                "[DataMListic — X8CwAqYxH1E @ 00:00:00] [and AI WITH Rithesh — lasG5MsR-gE @ 00:07:36]"
+                "[DataMListic — X8CwAqYxH1E @ 00:00:00] and [AI WITH Rithesh — lasG5MsR-gE @ 00:07:36]"
               ],
               [
                 "Legacy KV cache allocation wastes most of the reserved memory",
                 "Traditional systems waste 60 to 80%; a 512-token reservation hit about 20% utilization",
                 "Fix KV allocation before inefficient memory hoarding forces extra hardware purchases",
-                "[KodeKloud — qdPkA5mxLhg @ 00:07:05] [and IBM Technology — McLdlg5Gc9s @ 00:01:07]"
+                "[KodeKloud — qdPkA5mxLhg @ 00:07:05] and [IBM Technology — McLdlg5Gc9s @ 00:01:07]"
               ],
               [
                 "PagedAttention with 16-token pages nearly eliminates fragmentation waste",
                 "Fragmentation drops under 4% and utilization reaches about 95% in testing",
                 "Expect 4 to 5 times more concurrent users on the same card",
-                "[Neural AI Flair — 18AkpuX3vkY @ 00:01:19] [and KodeKloud — qdPkA5mxLhg @ 00:08:35]"
+                "[Neural AI Flair — 18AkpuX3vkY @ 00:01:19] and [KodeKloud — qdPkA5mxLhg @ 00:08:35]"
               ],
               [
                 "Continuous batching beats static batching by a very wide margin",
                 "Static batching left 14 of 32 slots idle; continuous batching keeps GPU essentially full",
                 "Keep runtimes without continuous batching, such as Ollama, on prototype duty only",
-                "[DataMListic — X8CwAqYxH1E @ 00:01:41] [and Uplatz — jp2pwEpUg-Q @ 00:04:37]"
+                "[DataMListic — X8CwAqYxH1E @ 00:01:41] and [Uplatz — jp2pwEpUg-Q @ 00:04:37]"
               ],
               [
                 "vLLM and SGLang dominate private open-source LLM deployments today",
                 "Private deployments almost always run vLLM or SGLang, both built on paged attention",
                 "Shortlist these two engines first when standing up self-hosted inference capacity",
-                "[Vizuara — f4WDLg2sbx4 @ 00:02:31] [and Crusoe AI — R74kx7GKEbs @ 00:00:54]"
+                "[Vizuara — f4WDLg2sbx4 @ 00:02:31] and [Crusoe AI — R74kx7GKEbs @ 00:00:54]"
               ],
               [
                 "Inference, not training, carries the dominant share of lifecycle cost",
                 "Training is 10 to 20% of lifecycle cost while inference takes 80 to 90%",
                 "Tokens per GPU optimization is where the serving budget actually gets recovered",
-                "[Lukasz Gawenda — gkl2KlJ7FP0 @ 00:00:16] [and Uplatz — jp2pwEpUg-Q @ 00:00:00]"
+                "[Lukasz Gawenda — gkl2KlJ7FP0 @ 00:00:16] and [Uplatz — jp2pwEpUg-Q @ 00:00:00]"
               ],
               [
                 "Engine fit follows workload shape rather than brand loyalty or hype",
                 "llama.cpp to fit and interact, vLLM to batch, SGLang to reuse prefixes",
                 "Map each endpoint's traffic pattern before committing to a single serving engine",
-                "[Tensor Garage — Ym3TP9rlzCk @ 00:12:15] [and System Decisions — KSQQ4-K5eW0 @ 00:05:30]"
+                "[Tensor Garage — Ym3TP9rlzCk @ 00:12:15] and [System Decisions — KSQQ4-K5eW0 @ 00:05:30]"
               ]
             ]
           }
@@ -5321,7 +5321,7 @@
                 "vLLM max-num-batched-tokens budget for chunked prefill scheduling",
                 "12K budget; chunked prefill splits a 30K request into 8 chunks",
                 "Smaller budget improves inter-token latency; larger budget improves time to first token",
-                "[Lukasz Gawenda — ycEQJIyZ2sU @ 00:09:44] [and Vizuara — IDjyrXKsC5U @ 00:37:00]"
+                "[Lukasz Gawenda — ycEQJIyZ2sU @ 00:09:44] and [Vizuara — IDjyrXKsC5U @ 00:37:00]"
               ],
               [
                 "Small-lab sequence and length caps for first vLLM tests",
@@ -5351,7 +5351,7 @@
                 "SGLang cache-aware router and radix cache on shared prefixes",
                 "Router raises cache hit rate from 20% up to 75%",
                 "Throughput climbs up to 1.9 times on repeated-context workloads",
-                "[AI WITH Rithesh — lasG5MsR-gE @ 00:18:11] [and Neural AI Flair — 18AkpuX3vkY @ 00:03:22]"
+                "[AI WITH Rithesh — lasG5MsR-gE @ 00:18:11] and [Neural AI Flair — 18AkpuX3vkY @ 00:03:22]"
               ]
             ]
           },
@@ -5835,7 +5835,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "b9e417d183bffc00"
+      "revision": "fe183f9a88a14cce"
     },
     {
       "id": "Q9",
@@ -6608,7 +6608,7 @@
                 "STIR/SHAKEN is mandatory for North American carriers",
                 "Native SIP identity header verification and token signing called basic survival",
                 "Pick switches or wholesalers that sign calls natively or on your behalf",
-                "VoiceBuy | [Cloud Telecom & VoIP — elbBH6g2MU8 @ 00:02:14]"
+                "[VoiceBuy | Cloud Telecom & VoIP — elbBH6g2MU8 @ 00:02:14]"
               ]
             ]
           }
@@ -6767,7 +6767,7 @@
                 "Softswitch class for a carrier build",
                 "Class 4 for massive throughput, wholesale transit, high calls per second, and least cost routing",
                 "Class 5 for end-user UCaaS, hosted PBX, and high feature density with multi-tenant portals",
-                "VoiceBuy | [Cloud Telecom & VoIP — elbBH6g2MU8 @ 00:01:22]"
+                "[VoiceBuy | Cloud Telecom & VoIP — elbBH6g2MU8 @ 00:01:22]"
               ]
             ]
           }
@@ -7145,7 +7145,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "910d6a3f2dfcbf3e"
+      "revision": "5c420345362c0935"
     },
     {
       "id": "Q11",
@@ -7159,7 +7159,7 @@
       "subtitle": "TCR brand and campaign registration, Twilio, Commio, and Bandwidth portal walkthroughs, rejection error codes and fixes, first-time-approval submissions, opt-in and opt-out flows, carrier vetting Q&A, MSP checklists, carrier throttling, and bulk SMS sending",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Sixteen practitioners, including carrier-side vendors, Twilio's developer team, MSPs, and agency operators, agree on one reality: unregistered 10DLC traffic is getting squeezed out, and registration lives or dies on the opt-in call to action. Every number needs a brand (legal name and EIN matched to IRS records) and a campaign (use case, samples, consent flow). Operators report brand fees of $4, $40 secondary vetting, $15 per DCA vetting attempt, and package costs of $20-$60. Default tiers sit near 2,000 segments/day on T-Mobile and 75 TPM on AT&T. A vetting score of 80-100 unlocks 4,500 TPM and 200,000/day. The disagreements center on three questions: whether resubmissions cost money, whether CPaaS platforms throttle below carrier limits, and whether TCR has reduced spam at all. [BuzzerBeep — 9W2MLkN5lf4 @ 00:02:06] [Telgorithm — dgkKW0cbz1E @ 00:23:54] [ttmM4fmBHDU @ 00:00:39] [Telgorithm — dgkKW0cbz1E @ 00:28:46]",
+      "executive_summary": "Sixteen practitioners, including carrier-side vendors, Twilio's developer team, MSPs, and agency operators, agree on one reality: unregistered 10DLC traffic is getting squeezed out, and registration lives or dies on the opt-in call to action. Every number needs a brand (legal name and EIN matched to IRS records) and a campaign (use case, samples, consent flow). Operators report brand fees of $4, $40 secondary vetting, $15 per DCA vetting attempt, and package costs of $20-$60. Default tiers sit near 2,000 segments/day on T-Mobile and 75 TPM on AT&T. A vetting score of 80-100 unlocks 4,500 TPM and 200,000/day. The disagreements center on three questions: whether resubmissions cost money, whether CPaaS platforms throttle below carrier limits, and whether TCR has reduced spam at all. [BuzzerBeep — 9W2MLkN5lf4 @ 00:02:06] [Telgorithm — dgkKW0cbz1E @ 00:23:54] [ttmM4fmBHDU @ 00:03:25] [Telgorithm — dgkKW0cbz1E @ 00:28:46]",
       "key_metrics": [
         {
           "label": "External Vetting Fee",
@@ -7359,7 +7359,7 @@
         {
           "heading": "Section 3: Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
-            "The sharpest split on the money side is what a rejection actually costs. Austin Marland tells operators that resubmitting carries no repeat fee, that one approval cleared in 3 days, and that extreme cases stretch to 2 weeks [ttmM4fmBHDU @ 00:08:00]. TwilioDevs flatly contradicts the free-retry framing: registering a brand is $4, secondary vetting is $40, and resubmission adds fees on top of that [KWvbRToRnGg @ 00:13:45]. Telgorithm puts a hard number on the downside. DCA vetting costs $15 per attempt, so three rejections burn $45. The vetting layer only appeared after cannabis traffic slipped through, back when campaign approvals literally took seconds. DCA queues were running 6 to 8 weeks, while Telgorithm claims 3 to 5 days [dgkKW0cbz1E @ 00:28:46]. Paradigm Escape lived the messy middle, grinding through roughly 15 attempts on a call to action that kept bouncing, with a $10 to $15 charge landing just before approval finally came through [wpj7_7cz4Kk @ 00:03:14]. The operator read is blunt. Budget the rejection loop as a real cost line instead of trusting the free-resubmit story. Front-load the opt-in, policy, and sample work before the first click, and treat every bounce as both a fee and a multi-week delay on the client's go-live. [Practitioner — dgkKW0cbz1E @ 00:33:17]",
+            "The sharpest split on the money side is what a rejection actually costs. Austin Marland tells operators that resubmitting carries no repeat fee, that one approval cleared in 3 days, and that extreme cases stretch to 2 weeks [ttmM4fmBHDU @ 00:08:00]. TwilioDevs flatly contradicts the free-retry framing: registering a brand is $4, secondary vetting is $40, and resubmission adds fees on top of that [KWvbRToRnGg @ 00:13:45]. Telgorithm puts a hard number on the downside. DCA vetting costs $15 per attempt, so three rejections burn $45. The vetting layer only appeared after cannabis traffic slipped through, back when campaign approvals literally took seconds. DCA queues were running 6 to 8 weeks, while Telgorithm claims 3 to 5 days [dgkKW0cbz1E @ 00:28:46]. Paradigm Escape lived the messy middle, grinding through roughly 15 attempts on a call to action that kept bouncing, with a $10 to $15 charge landing just before approval finally came through [wpj7_7cz4Kk @ 00:03:14]. The operator read is blunt. Budget the rejection loop as a real cost line instead of trusting the free-resubmit story. Front-load the opt-in, policy, and sample work before the first click, and treat every bounce as both a fee and a multi-week delay on the client's go-live. [Telgorithm — dgkKW0cbz1E @ 00:33:17]",
             "Throughput numbers are where vendors pitch against each other hardest. Will Craig of Signal House quotes standard limits of 240 SMS segments per minute and 150 MMS per minute on AT&T, and 2,000 segments per day on T-Mobile. Those scale to 4,500 SMS per minute, 2,400 MMS per minute, and 200,000 per day. Craig argues that legacy CPaaS providers cap API calls, around 1 per second, which works out to 60 messages per minute [sVsWkczKncU @ 00:02:27]. The Signal House tactic is to ask whether a cap is the carrier rate limit or the provider's internal rate limit. Craig also warns that resellers share one API limit across every customer, which kills speed-to-lead. Telgorithm frames the default tier as 2,000 per day on T-Mobile and 75 TPM on AT&T, with external vetting scores of 80 to 100 unlocking 4,500 TPM and 200,000 per day [dgkKW0cbz1E @ 00:24:25]. Commio's dashboard showed a marketing campaign at 60 texts per minute and roughly 3,000 per day on T-Mobile, with paid vetting sold as the lever to raise it [WOoSDFU7S3k @ 00:03:19]. RingLogix pushes most customers toward Low Volume Mix instead: 2 to 5 sub-use cases, 2,000 per day, 75 per minute, easier approval, no extra vetting, and lower cost [gmCqaG2hBKQ @ 00:17:53]. The real choice is to pay for vetting and fight for headroom, or accept the low-volume ceiling and ship.",
             "The deepest fight is over whether the registry, and the consent standard behind it, actually earns its keep. Telgorithm's registry interview concedes there is nothing preventing you from running unregistered. Some senders may see acceptable termination for another year, with a few messages blocked or dropped. The registry also warns that the avenues keep shrinking and that many DCAs now refuse unregistered traffic as a liability to their carrier connection [IQ19nUV4NVA @ 00:01:17]. The host of the Telecom Application Development Summit session with Tim McLain goes the other way entirely. The host claims spam has risen 520-fold since TCR began and that the system doesn't work, and notes that Commio gets no campaign discount [SRizDef5BbE @ 00:25:13]. On consent itself, Clerk AI treats an inbound text from a customer as consent and auto-sends a STOP notice to never-contacted numbers. Clerk AI admits a compliance team may still set a stricter standard [CiI0Bewk8SU @ 00:01:43]. BuzzerBeep pulls hard the other way for MSPs. Per CTIA, opt-in is non-transferable, and a client's HR phone list is not your opt-in list. Every opt-in needs its time, method, wording shown, and number recorded. BuzzerBeep's checklist reduces it to who is sending, what you will send, how people agree, and who runs it [9W2MLkN5lf4 @ 00:02:25]."
           ],
@@ -7796,7 +7796,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "cbf25c813f460261"
+      "revision": "acb3ce216f893d1b"
     },
     {
       "id": "Q12",
@@ -8467,7 +8467,7 @@
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 72283,
+  "total_word_count": 72296,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol036_gpu_compute_and_telecom_capacity_arbitrage_corpus.json.",
-  "updated_at": "2026-11-26T23:39:57Z"
+  "updated_at": "2026-11-27T02:24:32Z"
 }

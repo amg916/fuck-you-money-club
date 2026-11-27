@@ -12,7 +12,7 @@ Operators selling lead generation and services into finance converge on recurrin
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Hybrid Retainer Versus Full Retainer | $2K per month hybrid retainer versus $5K per month full retainer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rafael Hernandez ⚡️ ([Practitioner — XPcFTfp7i8E @ 00:05:05]) |
+| Hybrid Retainer Versus Full Retainer | $2K per month hybrid retainer versus $5K per month full retainer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rafael Hernandez ⚡️ — XPcFTfp7i8E @ 00:05:05] |
 | Form D Filing Window | Within 15 days of the SPV close | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [All Things SPVs — F1OsgcF_bhg @ 00:09:25] |
 | Retail Communication Threshold | More than 25 retail investors within any 30-calendar-day period | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Financial Regulation Courses — CmOezPFI5ew @ 00:00:28] |
 | Retention Required For A Real Exit Multiple | 80 percent plus yearly retention for a six-plus exit multiple | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alex Hormozi — O1As2zxy0es @ 00:10:50] |
@@ -30,7 +30,7 @@ When the lead flow touches securities, the regulatory instructors and filing ope
 | Consensus Point | What Practitioners Do | Why It Matters To Operators | Expert Source |
 | --- | --- | --- | --- |
 | Recurring revenue beats one-off website build fees | Sell monthly maintenance plans at around $200 per month per client | A full year of recurring payments outearns a build fee that only covers rent | [Darrel Wilson Clips — Yu60z9o8jdQ @ 00:01:57] |
-| Hybrid retainer plus pay per result wins signatures | Client funds ads while operator runs own brand, small retainer plus per-lead bonus | Client pays more only when results actually scale, lowering resistance on the pitch | Rafael Hernandez ⚡️ ([XPcFTfp7i8E @ 00:02:25]) |
+| Hybrid retainer plus pay per result wins signatures | Client funds ads while operator runs own brand, small retainer plus per-lead bonus | Client pays more only when results actually scale, lowering resistance on the pitch | [Rafael Hernandez ⚡️ — XPcFTfp7i8E @ 00:02:25] |
 | Take performance pay whenever the client will give it | Pitch performance first, fall back to straight retainer when cold leads refuse it | Every client ends up on a different deal structure, and that is the business | [Daniel Fazio Highlights — bQCztTB4VbQ @ 00:02:52] |
 | Lock every introduction behind a non-circumvention clause | Bar introduced contacts from going around you without paying your broker fee | Lead and client lists are worth thousands to millions in sales and real estate | [Pryderi Podcast — rnUvOWiFpDQ @ 00:00:29] |
 | Trust moves capital, not returns alone | Meet managers face to face and ask every hard question before allocating money | The fastest $10 million investor exited after seven months and one bad month | [Centimillionaire Strategies — N8Z0FPf2yLw @ 00:08:33] |
@@ -49,8 +49,8 @@ For operators raising money through an SPV, the All Things SPVs instructor walks
 
 | Mechanic | Exact Number Or Tool | How Operators Use It | Expert Source |
 | --- | --- | --- | --- |
-| Hybrid retainer cut for lead gen clients | $2K monthly hybrid retainer versus a $5K full retainer | Lower the entry ticket and earn the real money on each delivered result | Rafael Hernandez ⚡️ ([XPcFTfp7i8E @ 00:05:05]) |
-| Unqualified lead resale split with the client | Fifty/fifty on a $1,000 lead, $500 to each side | Client half issued as lead credits spent back buying leads from operator | Rafael Hernandez ⚡️ ([XPcFTfp7i8E @ 00:03:37]) |
+| Hybrid retainer cut for lead gen clients | $2K monthly hybrid retainer versus a $5K full retainer | Lower the entry ticket and earn the real money on each delivered result | [Rafael Hernandez ⚡️ — XPcFTfp7i8E @ 00:05:05] |
+| Unqualified lead resale split with the client | Fifty/fifty on a $1,000 lead, $500 to each side | Client half issued as lead credits spent back buying leads from operator | [Rafael Hernandez ⚡️ — XPcFTfp7i8E @ 00:03:37] |
 | RFP lead sourcing subscription for web design | lootleads.ai at roughly $100 per month subscription cost | Pull RFP posters with contact name, phone, email, and proposal deadline | [Darrel Wilson Clips — Yu60z9o8jdQ @ 00:00:00] |
 | Monthly maintenance retainer on website clients | $200 per month per client for an entire year | Stack monthly plans on top of a few-thousand-dollar build fee | [Darrel Wilson Clips — Yu60z9o8jdQ @ 00:01:57] |
 | Form D timing and minimum investment entry | File within 15 days of close with a typical $1,000 minimum | Decline to disclose offering size and claim 506(b) plus 3(c)(1) | [All Things SPVs — F1OsgcF_bhg @ 00:09:25] |
@@ -92,9 +92,9 @@ On the capital side, the split is over who brings investors in and how much pape
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
-| How to structure agency client pricing deals | Charge performance whenever the client accepts it, and close cold-traffic holdouts on retainer only | Small retainer covering team and software plus a set price per lead, call, appointment, or sale | [Daniel Fazio Highlights — bQCztTB4VbQ @ 00:02:36]; Rafael Hernandez ⚡️ ([XPcFTfp7i8E @ 00:02:25]) |
+| How to structure agency client pricing deals | Charge performance whenever the client accepts it, and close cold-traffic holdouts on retainer only | Small retainer covering team and software plus a set price per lead, call, appointment, or sale | [Daniel Fazio Highlights — bQCztTB4VbQ @ 00:02:36]; [Rafael Hernandez ⚡️ — XPcFTfp7i8E @ 00:02:25] |
 | Flat fee versus performance share on referrals | Max argues for flat fees and Connor stopped doing performance deals entirely | Zark puts every referral-sourced client on base plus performance and gets paid a profuse amount | [Daniel Fazio Highlights — bQCztTB4VbQ @ 00:05:42] |
-| Which recurring revenue engine to build first | Monthly maintenance plan, for example 200 dollars every month for an entire year | Hybrid retainer at two thousand per month instead of a five thousand flat retainer | [Darrel Wilson Clips — Yu60z9o8jdQ @ 00:01:57]; Rafael Hernandez ⚡️ ([XPcFTfp7i8E @ 00:05:05]) |
+| Which recurring revenue engine to build first | Monthly maintenance plan, for example 200 dollars every month for an entire year | Hybrid retainer at two thousand per month instead of a five thousand flat retainer | [Darrel Wilson Clips — Yu60z9o8jdQ @ 00:01:57]; [Rafael Hernandez ⚡️ — XPcFTfp7i8E @ 00:05:05] |
 | Scaling a proven single service location | Own it as a private chain when build-out costs under six months of first-year profit | Franchise when a new location costs around a million dollars, handing capital risk to investors | [Alex Hormozi — O1As2zxy0es @ 00:05:45]; [Alex Hormozi — O1As2zxy0es @ 00:09:28] |
 | Licensing the model versus owning every location | License for day-one cash flow and speed, as Gym Launch did with little starting capital | Convert to owned locations when licensees earn too much money on cheap build-outs | [Alex Hormozi — O1As2zxy0es @ 00:11:08]; [Alex Hormozi — O1As2zxy0es @ 00:07:38] |
 | Who brings investor capital into the deal | Placement agent builds trust face-to-face and curates access for overloaded family office allocators | SPV sponsor raises directly and always skips the sales compensation and finder fee pages | [Centimillionaire Strategies — N8Z0FPf2yLw @ 00:02:22]; [All Things SPVs — F1OsgcF_bhg @ 00:11:52] |

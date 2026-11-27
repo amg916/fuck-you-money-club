@@ -134,12 +134,12 @@ The third failure cluster is getting stuck at approval and filing. Thee Freight 
 
 ## Action Checklist
 
-- [ ] Square away your personal credit before applying, because with no business credit established the surety prices the bond off your personal score (Brandon Scott, lzC0i5OReRU @ 00:04:05). [Brandon Scott — lzC0i5OReRU @ 00:05:03]
-- [ ] Pull a BMC-84 quote through a bonding company's online form before filing authority; expect a quote back within 24 to 48 hours (Freight Broker TV, wSNSmdThc6A @ 00:05:15). [Truckadium — 1YErjMy4aFQ @ 00:02:02]
-- [ ] Shop the rate across several providers and ask every one for their best yearly price before paying (Freightskills, UfDvLSjdYbE @ 00:05:24). [Truckadium — 1YErjMy4aFQ @ 00:02:02]
-- [ ] Run the filing stack in order: OP-1 with the $300 fee, the $75,000 BMC-84 or BMC-85, the BOC-3 process agent, then unified carrier registration (ZipBonds, wD5QFpyjlRY @ 00:00:58). [ZipBonds — wD5QFpyjlRY @ 00:01:41]
-- [ ] In Motus, verify the regulated entity and create a separate BMC-84 or BMC-85 filing for each authority under the USDOT number (FMCSA, B48yGdlbTbo @ 00:01:22). [FMCSA — B48yGdlbTbo @ 00:01:22]
-- [ ] Keep the bond untouched by paying carriers on time, invoicing shippers quickly, using written agreements, and avoiding customers unlikely to pay (FreightBrokers, yiDO9s6ArZU @ 00:02:38). [FreightBrokers — yiDO9s6ArZU @ 00:02:52]
+- [ ] Square away your personal credit before applying, because with no business credit established the surety prices the bond off your personal score [Brandon Scott — lzC0i5OReRU @ 00:04:05].
+- [ ] Pull a BMC-84 quote through a bonding company's online form before filing authority; expect a quote back within 24 to 48 hours [Freight Broker TV — wSNSmdThc6A @ 00:05:15].
+- [ ] Shop the rate across several providers and ask every one for their best yearly price before paying [Freightskills — UfDvLSjdYbE @ 00:05:24].
+- [ ] Run the filing stack in order: OP-1 with the $300 fee, the $75,000 BMC-84 or BMC-85, the BOC-3 process agent, then unified carrier registration [ZipBonds — wD5QFpyjlRY @ 00:00:58].
+- [ ] In Motus, verify the regulated entity and create a separate BMC-84 or BMC-85 filing for each authority under the USDOT number [FMCSA — B48yGdlbTbo @ 00:01:22].
+- [ ] Keep the bond untouched by paying carriers on time, invoicing shippers quickly, using written agreements, and avoiding customers unlikely to pay [FreightBrokers — yiDO9s6ArZU @ 00:02:38].
 
 ## Statutory & Primary Authorities
 

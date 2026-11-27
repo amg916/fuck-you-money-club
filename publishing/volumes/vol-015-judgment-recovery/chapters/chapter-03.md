@@ -15,7 +15,7 @@ Practitioners agree the judgment is only the halfway mark: the court goes hands-
 | Texas Receiver Cut | 25% of whatever is collected | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hendershot Cowart P.C. — -kyDpaMUqFY @ 00:01:44] |
 | Federal Wage Garnishment Cap | Lesser of 25% of disposable earnings or earnings above 30x the federal minimum wage | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LawShelf — fQZc8moX-c4 @ 00:01:13] |
 | Georgia Bank Garnishment Freeze | 3 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Downs Law — K1KakWduA04 @ 00:01:17] |
-| California Writ of Execution Life | 180 days; issued in 3 copies; deposits from $30 to $1,500 or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Lawyer Tips by The Sterling Firm #lawyer #[law — UV-WyQ1-NC4 @ 00:02:17] |
+| California Writ of Execution Life | 180 days; issued in 3 copies; deposits from $30 to $1,500 or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Lawyer Tips by The Sterling Firm #lawyer #law — UV-WyQ1-NC4 @ 00:02:17] |
 
 ## 1. The Practitioner Consensus
 
@@ -35,7 +35,7 @@ Speed is the third point of agreement, bounded by the appeal clock. The Private 
 | Three primary collection methods run side by side | Record a fifa lien, garnish wages or bank funds, run post-judgment discovery | Open lien, garnishment and discovery tracks together from day one | [Downs Law — K1KakWduA04 @ 00:00:23] |
 | Post-judgment discovery comes before the writs | Discovery locates non-exempt assets before execution, garnishment or turnover issue | Aim writs only after discovery shows where non-exempt assets sit | [Hendershot Cowart P.C. — -kyDpaMUqFY @ 00:00:03] |
 | Enforcement starts the day after appeals expire | Wait out the appellate timeframe, then begin enforcement the very next day | Calendar the appeal deadline and queue writs for the following morning | [Calhoun School of Law — ObrPaCTQ6ZQ @ 00:01:16] |
-| Judgments lapse unless the creditor renews them | A judgment stays valid for 10 years and can be renewed | Diary renewal well ahead of the ten-year expiry date | Lawyer Tips by The Sterling Firm #lawyer #[law — UV-WyQ1-NC4 @ 00:00:01] |
+| Judgments lapse unless the creditor renews them | A judgment stays valid for 10 years and can be renewed | Diary renewal well ahead of the ten-year expiry date | [Lawyer Tips by The Sterling Firm #lawyer #law — UV-WyQ1-NC4 @ 00:00:01] |
 
 ## 2. Exact Street Mechanics, Tools & Numbers
 
@@ -50,9 +50,9 @@ When the obvious accounts run dry, practitioners turn to pressure. Jeffrey Leon'
 | Tool or Move | Exact Mechanic | Numbers and Cost | Expert Source |
 | --- | --- | --- | --- |
 | Georgia bank garnishment on a known bank | Garnish bank funds where the bank is known; funds go into court | Funds frozen for 3 days, then deposited into court for collection | [Downs Law — K1KakWduA04 @ 00:01:17] |
-| California wage levy served on the employer | Employer withholds and remits a share of net wages after service | $30 deposit; 25% of net wages; starts 10 days after service; up to 10 years | Lawyer Tips by The Sterling Firm #lawyer #[law — UV-WyQ1-NC4 @ 00:04:15] |
-| California writ of execution under CCP 681-688 | Writ issued in three copies to support levies by the levying officer | Valid 180 days; deposits run from $30 to $1,500 or more | Lawyer Tips by The Sterling Firm #lawyer #[law — UV-WyQ1-NC4 @ 00:02:17] |
-| Business till tap and keeper levy | Levying officer taps the register or installs a keeper at the business | Till tap $85; keeper $300 per 8 hours; sale notice $1,500, 10 days ahead | Lawyer Tips by The Sterling Firm #lawyer #[law — UV-WyQ1-NC4 @ 00:06:05] |
+| California wage levy served on the employer | Employer withholds and remits a share of net wages after service | $30 deposit; 25% of net wages; starts 10 days after service; up to 10 years | [Lawyer Tips by The Sterling Firm #lawyer #law — UV-WyQ1-NC4 @ 00:04:15] |
+| California writ of execution under CCP 681-688 | Writ issued in three copies to support levies by the levying officer | Valid 180 days; deposits run from $30 to $1,500 or more | [Lawyer Tips by The Sterling Firm #lawyer #law — UV-WyQ1-NC4 @ 00:02:17] |
+| Business till tap and keeper levy | Levying officer taps the register or installs a keeper at the business | Till tap $85; keeper $300 per 8 hours; sale notice $1,500, 10 days ahead | [Lawyer Tips by The Sterling Firm #lawyer #law — UV-WyQ1-NC4 @ 00:06:05] |
 | Texas turnover order served on any bank | Order served on any bank, which then searches for the debtor's accounts | Broader than garnishment, which requires the creditor to know the bank | [Hendershot Cowart P.C. — -kyDpaMUqFY @ 00:01:03] |
 | Federal wage garnishment ceiling under CCPA Title III | Caps how much of a paycheck any wage garnishment can reach | Lesser of 25% of disposable earnings or earnings above 30 times minimum wage | [LawShelf — fQZc8moX-c4 @ 00:01:13] |
 | New York individual bank account exemption | First slice of an individual debtor's bank balance is protected from levy | First $3,000 in the account is protected; notice of exemptions before levy | [The National Law Review — R3nWxu374QE @ 00:18:10] |
@@ -115,7 +115,7 @@ The third failure mode is the creditor becoming the defendant. Eric Nano warns t
 | Suing a dry-hole defendant with no reachable assets | Fees pile up against a judgment-proof debtor with nothing to seize | Pull Dun & Bradstreet reports before filing to avoid suing a dry hole | [The National Law Review — R3nWxu374QE @ 01:00:03] |
 | Handing the file to a Texas receiver too early | The receiver typically takes 25% of whatever is collected from the debtor | Run discovery, execution, garnishment, and turnover orders before appointing a receiver | [Hendershot Cowart P.C. — -kyDpaMUqFY @ 00:01:30] |
 | Signing a contingency deal with a collection agency | Agencies mostly make phone calls while keeping a third, possibly permanently | Run active recovery with asset searches, sworn disclosures, and targeted seizures | [Private Investigator Videos — q-khGCaOPck @ 00:11:17] |
-| Letting the judgment lapse past its enforcement window | Limitation periods run 5, 10, or 20 years depending on the jurisdiction | Calendar renewal dates early because judgments can be renewed before they expire | [Private Investigator Videos — q-khGCaOPck @ 00:08:23]; Lawyer Tips by The Sterling Firm #lawyer #[law — UV-WyQ1-NC4 @ 00:00:01] |
+| Letting the judgment lapse past its enforcement window | Limitation periods run 5, 10, or 20 years depending on the jurisdiction | Calendar renewal dates early because judgments can be renewed before they expire | [Private Investigator Videos — q-khGCaOPck @ 00:08:23]; [Lawyer Tips by The Sterling Firm #lawyer #law — UV-WyQ1-NC4 @ 00:00:01] |
 | Leaving the judgment unrecorded when bankruptcy hits | An unrecorded judgment leaves the creditor sitting unsecured in the bankruptcy | Record immediately, appear, use the 341 meeting, file proofs of claim, seek stay relief | The National Law Review ([R3nWxu374QE @ 00:47:09]; [R3nWxu374QE @ 00:49:17]) |
 | Chasing out-of-state assets with the home-state lawyer | An Illinois judgment against Florida assets requires hiring a Florida lawyer | Budget local counsel and check homestead protection, since the uniform act is not uniform | The National Law Review ([R3nWxu374QE @ 00:21:52]; [R3nWxu374QE @ 00:36:58]) |
 | Levying without honoring the debtor's exemptions | Improper execution exposes the creditor to lawsuits and court sanctions | Give individuals exemption notice; New York protects the first $3,000 in accounts | The National Law Review ([R3nWxu374QE @ 00:53:02]; [R3nWxu374QE @ 00:18:10]) |
