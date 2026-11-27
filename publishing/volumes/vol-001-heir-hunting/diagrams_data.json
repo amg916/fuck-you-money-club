@@ -7,7 +7,7 @@
       "subtitle": "Check the opportunity before extending the family search.",
       "caption": "Leslie Lawson recommends preliminary case screening; John and Char check funds and competing claims; HeirSearch and PBI Research Services describe kinship verification.",
       "assumptions_note": "Leslie Lawson, John and Char, HeirSearch, Daniel Curran, and PBI Research Services describe separate practices. This sequence combines those practices without implying a shared firm, fee model, or guaranteed recovery.",
-      "note": "PBI Research Services reports finding at least one relative over 95% of the time, not proving every beneficiary's entitlement. Daniel Curran's charity-will example demonstrates that research can still be written off. [Boyes Turner — SLqhAWEXEv4 @ 00:17:21] [PBI Research Services — rR4YCKGVNmg @ 00:11:55]",
+      "note": "PBI Research Services reports finding at least one relative over 95% of the time, not proving every beneficiary's entitlement. Daniel Curran's charity-will example demonstrates that research can still be written off. [Boyes Turner — SLqhAWEXEv4 @ 00:17:21] [PBI Research Services — rR4YCKGVNmg @ 00:11:55] [TTfaOSBvLDc @ 00:03:51]",
       "chart_type": "process_flow",
       "stages": [
         {
@@ -144,7 +144,7 @@
       "subtitle": "Separate display depth, competing identities, located relatives, and signed beneficiaries.",
       "caption": "James Tanner demonstrates FamilySearch generations; Christa Cowen separates Daniel Jones identities; Heir Hunters reports the Victor and Wearing cases; Amy Moyes on Ancestry reports signed maternal heirs in the Eileen Holmes case.",
       "assumptions_note": "James Tanner, Christa Cowen, Heir Hunters, and Amy Moyes describe different units and cases. Equal minimum, maximum, and typical entries preserve each quoted count or ceiling; they do not assert a statistical distribution or typical case size.",
-      "note": "Tanner's four generations are a display ceiling. Cowen's five men are competing identities, not heirs. Heir Hunters did not confirm the Wearing estate value, and Amy Moyes's eighteen signatures were a progress report. [Heir Hunters — E36sRJaPZRg @ 00:42:03]",
+      "note": "Tanner's four generations are a display ceiling. Cowen's five men are competing identities, not heirs. Heir Hunters did not confirm the Wearing estate value, and Amy Moyes's eighteen signatures were a progress report. [Heir Hunters — E36sRJaPZRg @ 00:42:03] [Ancestry — ClFseOLAURA @ 00:33:40] [Heir Hunters — CsI5yytLtKs @ 00:41:24]",
       "chart_type": "horizontal_bars",
       "unit": "Reported count; the counted item is identified in each label",
       "bars": [
@@ -192,7 +192,7 @@
       "subtitle": "Separate candidates, test evidence, document uncertainty, and verify the economic premise.",
       "caption": "Christa Cowen on Ancestry separates namesakes; FamilySearch presenters distinguish negative evidence and require written conflict analysis; Katherine Moore separates genetic leads from confirmation; Heir Hunters illustrates unknown estate value.",
       "assumptions_note": "Christa Cowen, FamilySearch presenters, Katherine Moore, and Heir Hunters supply distinct checks. Genetic confirmation applies when genetic evidence is used; no DNA threshold automatically establishes identity or inheritance.",
-      "note": "Katherine Moore's 228 cM match advanced an identification investigation but did not replace further testing and investigation. Heir Hunters' 53-heir Wearing case did not establish the estate's value. [BYU Library Family History Center — 2bVJc1zapFE @ 00:04:53]",
+      "note": "Katherine Moore's 228 cM match advanced an identification investigation but did not replace further testing and investigation. Heir Hunters' 53-heir Wearing case did not establish the estate's value. [BYU Library Family History Center — 2bVJc1zapFE @ 00:04:53] [Heir Hunters — CsI5yytLtKs @ 00:41:24] [nRRFhMEip8c @ 00:06:21]",
       "chart_type": "decision_tree",
       "nodes": [
         {
@@ -265,7 +265,7 @@
       "subtitle": "Different services carry different quoted costs and exclusions.",
       "caption": "GenealogyMagazine quotes ordinary copies; Jamel Gibbs quotes preliminary title searches; Alex Goldovansky on Logan Fullmer quotes mortgage-release work; Al Nicoletti on Courtney Fricke quotes a single probate.",
       "assumptions_note": "GenealogyMagazine, Jamel Gibbs, Alex Goldovansky, and Al Nicoletti supply independent US-dollar price references. These are not components of a reported combined transaction budget and must not be summed into an asserted total.",
-      "note": "Nicoletti explains that additional deceased owners and downstream estates multiply probate expense. Goldovansky notes lender-dependent difficulty and cases that cannot be resolved. [BYU Library Family History Center — TBB8OPPFSsM @ 00:35:50]",
+      "note": "Nicoletti explains that additional deceased owners and downstream estates multiply probate expense. Goldovansky notes lender-dependent difficulty and cases that cannot be resolved. [BYU Library Family History Center — TBB8OPPFSsM @ 00:35:50] [h4Qz3EvAAnw @ 00:05:43]",
       "chart_type": "stacked_comparison",
       "total_range": "No combined total reported; independent quoted prices in USD",
       "buckets": [
@@ -302,7 +302,7 @@
       "subtitle": "Check coverage, inspect matches, retrieve evidence, and price the work.",
       "caption": "Regrid demonstrators explain coverage and import checks; Seth on REtipster demonstrates ownership and document research; Amy Moyes tests heirship; Vanessa Bland explains the consequences of omitting business expenses.",
       "assumptions_note": "The week headings are planning slots, not elapsed times reported by Regrid, Seth, Amy Moyes, or Vanessa Bland. Certificates, retrieval, and case resolution may remain outstanding beyond these slots; no four-week completion promise is implied.",
-      "note": "Regrid states a maximum 30-day sandbox token lifespan and limited trial coverage. Seth reports about 24–48 hours for abstractor document retrieval. Neither establishes an end-to-end heir-recovery timetable. [REtipster — aUiod-Jy68U @ 00:02:09] [4-lZwuXtY6Y @ 00:03:15] [REtipster — 2ThZ61aal9k @ 00:04:38] [probatedata — AZazHyPY6xU @ 00:04:12]",
+      "note": "Regrid states a maximum 30-day sandbox token lifespan and limited trial coverage. Seth reports about 24–48 hours for abstractor document retrieval. Neither establishes an end-to-end heir-recovery timetable. [REtipster — aUiod-Jy68U @ 00:02:09] [4-lZwuXtY6Y @ 00:03:15] [REtipster — 2ThZ61aal9k @ 00:04:38] [probatedata — AZazHyPY6xU @ 00:04:47]",
       "chart_type": "timeline_roadmap",
       "weeks": [
         {

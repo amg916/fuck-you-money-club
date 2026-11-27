@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Buyer searches start with a decision, not a traffic target. Vasco Aires, Greg Jeffries, and Grow and Convert prioritize comparisons and alternatives because searchers already recognize products and need help choosing. Grow and Convert reports alternative-content conversion above 7.5% to product-related actions; ODi Productions reports 56 organic pages approaching 20,000 monthly organic visits. Execution ranges from free autocomplete research and tightly linked product clusters to Semrush competitor audits and Tony Hayes's mass-page reverse engineering. Jamie IF pushes decisive verdicts and differentiated recommendations; Taylor Scher emphasizes actual feature differences. The disagreements matter: handwritten content versus automation, separate pages versus merged intent, and budget replacements versus feature-driven switching. The operating checks are equally concrete: inspect search results, match the buyer, maintain prices, and distinguish rankings from sales. [The SEO Desk — DyyeBcHNuHU @ 00:09:29] [ZciLGXWg1uA @ 00:04:08]
+Buyer searches start with a decision, not a traffic target. Vasco Aires, Greg Jeffries, and Grow and Convert prioritize comparisons and alternatives because searchers already recognize products and need help choosing. Grow and Convert reports alternative-content conversion above 7.5% to product-related actions; ODi Productions reports 56 organic pages approaching 20,000 monthly organic visits. Execution ranges from free autocomplete research and tightly linked product clusters to Semrush competitor audits and Tony Hayes's mass-page reverse engineering. Jamie IF pushes decisive verdicts and differentiated recommendations; Taylor Scher emphasizes actual feature differences. The disagreements matter: handwritten content versus automation, separate pages versus merged intent, and budget replacements versus feature-driven switching. The operating checks are equally concrete: inspect search results, match the buyer, maintain prices, and distinguish rankings from sales. [The SEO Desk — DyyeBcHNuHU @ 00:09:29] [ZciLGXWg1uA @ 00:04:08] [3VdHNnSitDw @ 00:11:32]
 
 ### Key Metrics
 
@@ -72,7 +72,7 @@ Make the recommendation visible, then give the reader the deeper comparison. Jam
 
 > **INSIDER PRO-TIPS — Small moves inside the buyer's decision**
 > 
-> Specific research, positioning, and conversion moves used by the practitioners.
+> Specific research, positioning, and conversion moves used by the practitioners. [ToolTester Pro — boGwMjAxtuk @ 00:03:46]
 > - Use vendor footer comparisons to uncover names that Google and YouTube autocomplete did not surface. Greg finds additional comparison candidates on LearnWorlds. [SEO Affiliate Domination — cjhrLqpWHc0 @ 00:01:47]
 > - Write the buying guide before the product sections so its criteria generate meaningful best-for segments rather than generic praise. [Seeking Profit — fo-OxsDnUVQ @ 00:05:23]
 > - Compare two established competitors, then introduce your own software as a third option for the job it serves better. [Vasco's SEO Tips — 9emLMxmFCYA @ 00:09:39]
@@ -118,7 +118,7 @@ The economics check also applies to the asset and the evidence behind the recomm
 
 > **OPERATOR GATE — Checks the practitioners actually put in the way**
 > 
-> Use the stated fit, intent, maintenance, and asset checks before expanding the campaign.
+> Use the stated fit, intent, maintenance, and asset checks before expanding the campaign. [The SEO Desk — DyyeBcHNuHU @ 00:09:29]
 > - Does the alternative genuinely fit the searcher's request? Alex says to pass when the relationship is too much of a stretch, rather than assume a ranking will generate sales. [Alex COLLINSEO — MzA9HXeEoMA @ 00:06:11]
 > - Does each intent group receive the right next action? Tony distinguishes an affiliate-program invitation from a pricing or trial offer instead of using one generic pitch. [Affiliate Marketing How To — H6zM2ZJJCzk @ 00:14:17]
 > - Have the changing facts actually been checked? Keep a short list of vulnerable facts and make the last-check date real. [The SEO Desk — DyyeBcHNuHU @ 00:09:29]

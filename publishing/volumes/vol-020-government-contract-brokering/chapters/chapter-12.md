@@ -74,7 +74,7 @@ After you submit, you track the money in My Invoice. Tristan Thomas checks it ev
 
 > **INSIDER PRO-TIPS — Street-level moves that protect the deal and speed up payment**
 > 
-> Practitioners use these moves to keep competitors away from their awards and to keep invoices moving through the DoD payment chain.
+> Practitioners use these moves to keep competitors away from their awards and to keep invoices moving through the DoD payment chain. [annica at Bill Bright — WDekT_xRXC0 @ 00:01:01]
 > - Never give a would-be supplier the agency name and point of contact before you hold the PO. Debra Smith caught a sub using that request to try to undercut her and bid directly, so now she says the information is confidential under her terms and conditions and moves on to another supplier [Debra Smith — NusotbSsCa4 @ 00:12:21]
 > - When WAWF rejects an invoice, copy the rejected document, fix only the field that failed, and resubmit instead of rebuilding from scratch [Acquisition Pro Tips — cdachjXPX3k @ 00:14:51]
 > - Never enter the admin DoDAAC as the ship-to code. The invoice goes to the wrong resource advisor's inbox, sits unseen, and earns no interest because the error is yours [Acquisition Pro Tips — cdachjXPX3k @ 00:15:08]
@@ -122,7 +122,7 @@ When money stalls, MeND Sourcing treats any 'See reason and remark code' status 
 
 > **OPERATOR GATE — Four Checks Before Any Quote, Invoice, or Payment Chase Goes Out**
 > 
-> Every item below is a pitfall a named practitioner hit or watched others hit. Clear all four before you release information to a sub, press submit in WAWF, or assume DFAS has paid.
+> Every item below is a pitfall a named practitioner hit or watched others hit. Clear all four before you release information to a sub, press submit in WAWF, or assume DFAS has paid. [Acquisition Pro Tips — WXCymE9NjBg @ 00:07:17]
 > - Withhold the agency name and point of contact from any sub until the purchase order is in hand; a sub demanding both is a signal to walk [Debra Smith — NusotbSsCa4 @ 00:15:24].
 > - Match the document type to the WAWF payment instructions clause every time: combo for supplies, Invoice 2-in-1 for services, since the wrong type is the fastest route to rejection [Acquisition Pro Tips — WXCymE9NjBg @ 00:05:10].
 > - Confirm the ship-to DoDAAC is not the admin DoDAAC before submit, or the invoice sits in the wrong inbox and accrues no interest [Acquisition Pro Tips — cdachjXPX3k @ 00:15:08].

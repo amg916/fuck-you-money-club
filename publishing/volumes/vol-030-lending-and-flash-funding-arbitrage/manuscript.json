@@ -134,7 +134,7 @@
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
       "track_id": "track_1",
       "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
       "inputs": [
         "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
         "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -148,7 +148,7 @@
       ],
       "metrics": [
         "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-        "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+        "Net retained interchange spread in basis points after bank processor fees and client revenue share",
         "Vendor card-acceptance retention rate across repeat monthly invoices"
       ],
       "platform_risks": [
@@ -160,7 +160,7 @@
           "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts for card-averse vendors, and focus on fragmented long-tail vendor bases"
         }
       ],
-      "practitioner_reference": "[Tom McKay - FlipAnythingUSA — cvQX0jcvIFc @ 00:17:05] [David Olds REI — KG3yn1b1Yr4 @ 00:07:27]"
+      "practitioner_reference": "[Naam Wynn — bdodeCpS6JI @ 00:05:22]"
     },
     {
       "id": "agency_ad_spend_card_multiplier_rebate_cycling",
@@ -380,7 +380,7 @@
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
       ],
-      "practitioner_reference": "[Fast Business Lending — -EPbq7NKBZY @ 00:04:00] [Ryan Schrope — j30R1Cef6PE @ 00:18:13] [Forefront Enterprises — Qe97wvpylvo @ 00:00:46] [Katherine Brough — h1TnczbK_bE @ 00:02:06]"
+      "practitioner_reference": "[Fast Business Lending — -EPbq7NKBZY @ 00:04:00] [Closer Control — qtTEzFSMqJg @ 00:16:14] [Ryan Schrope — j30R1Cef6PE @ 00:18:13] [Forefront Enterprises — Qe97wvpylvo @ 00:00:46]"
     },
     {
       "id": "free_llc_fintech_bounty_stacking",
@@ -476,7 +476,7 @@
           "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload a portion of tranche cost basis early to institutional litigation funders"
         }
       ],
-      "practitioner_reference": "[Brent Daniels - Wholesaling Inc — 1CnG4yCPR4M @ 00:07:52] [TownCenter Partners Litigation Finance — YahUsg3anlA @ 00:00:57] [Katherine Brough — h1TnczbK_bE @ 00:02:06]"
+      "practitioner_reference": "[Brent Daniels - Wholesaling Inc — 1CnG4yCPR4M @ 00:07:52] [TownCenter Partners Litigation Finance — YahUsg3anlA @ 00:00:57] [Katherine Brough — h1TnczbK_bE @ 00:02:06] [Odardo LLC — aHsBrb_hBYw @ 00:03:18]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -581,7 +581,7 @@
           "number": 1,
           "title": "The Practitioner Consensus",
           "paragraphs": [
-            "Every practitioner here defines the double close the same way: two separate contracts, two separate closings, same property, run back-to-back. Kevin Tacher of Independence Title says the art is making closing A and closing B close independently, so a title claim on one never touches the other, and the shop records deed one by e-recording, typically same day or next, before following with deed two [lLbfcHAX30o @ 00:01:09]. Ryan Schrope, who has run over 135 lending transactions in a year, draws the hard line: an A-to-B contract plus a B-to-C contract closing on the same day, and if only one contract exists, it is just an assignment, not a double close [j30R1Cef6PE @ 00:07:19]. Pete Russell of Velocity Capital frames the flow in plain numbers: seller contract at $100,000, separate end-buyer contract at $150,000, the funder wires the full $100,000 to the attorney or title company, the first closing records, the second closing settles, and the closing company disburses profit to the wholesaler and principal plus fee to the funder [qtTEzFSMqJg @ 00:05:21]. Because the seller only signs closing one and the end buyer only signs closing two, usually remotely and at separate times, neither side ever sees the other's number, which is the entire point of running the structure.",
+            "Every practitioner here defines the double close the same way: two separate contracts, two separate closings, same property, run back-to-back. Kevin Tacher of Independence Title says the art is making closing A and closing B close independently, so a title claim on one never touches the other, and the shop records deed one by e-recording, typically same day or next, before following with deed two [lLbfcHAX30o @ 00:01:09]. Ryan Schrope, who has run over 135 lending transactions in a year, draws the hard line: an A-to-B contract plus a B-to-C contract closing on the same day, and if only one contract exists, it is just an assignment, not a double close [j30R1Cef6PE @ 00:07:19]. Pete Russell of Velocity Capital frames the flow in plain numbers: seller contract at $100,000, separate end-buyer contract at $150,000, the funder wires the full $100,000 to the attorney or title company, the first closing records, the second closing settles, and the closing company disburses profit to the wholesaler and principal plus fee to the funder [qtTEzFSMqJg @ 00:05:21]. Because the seller only signs closing one and the end buyer only signs closing two, usually remotely and at separate times, neither side ever sees the other's number, which is the entire point of running the structure. [Ryan Schrope — j30R1Cef6PE @ 00:02:00]",
             "The consensus driver is protecting the spread. Russell has had deals die at the table: an attorney and seller went line by line through a HUD, saw the wholesaler's business name next to $30,000, decided it was unearned and walked out, while savvy buyers who spot a big assignment fee come back weeks later claiming mold in the crawl space and demanding $10,000 to $15,000 off [qtTEzFSMqJg @ 00:09:34]. Ricky of Flip Lab puts the tolerance line near $20,000: above that, plenty of sellers and buyers start 'looking in your pockets,' so on a big spread paying $5,000 to $7,000 to double close is worth it because less can go wrong [Qk7hhsytc9Y @ 00:04:42]. Jerry Norton of Flipping Mastery TV sets the comfort zone lower, saying most cash buyers shrug at fees under $10,000 or $15,000 but balk at $20,000, $25,000, $30,000 or higher, and adds the forced case: bank REOs and short sales carry no-assignment clauses, so the double close becomes mandatory [Jfl-5LgDTaM @ 00:04:32]. Dave Dinkle of LearnREInvesting has watched sellers refuse to close over an investor profit of only $2,500, so 'too large' sits squarely in the eye of the beholder [_QXnSUQsTNw @ 00:02:41].",
             "The baseline prerequisites repeat across every channel. First, a closing company that genuinely handles double closes: Norton warns the wrong title company will kill the deal, so he hard-codes the investor-friendly closer into both the seller and buyer contracts [Jfl-5LgDTaM @ 00:09:40], and Schrope asks 'do you understand the double close' on the very first call, because some title shops have never done one and some refuse outright [j30R1Cef6PE @ 00:12:42]. Second, an end buyer whose cash is actually sitting in escrow before anyone wires leg one, a condition every funder in this group treats as non-negotiable. Third, regulation is herding wholesalers into this structure. Russell reports Tennessee closers shutting down pass-through funding and blind HUDs, yet says not one attorney, escrow or title company nationwide has told clients no on a straight double close, and David Olds, whose company owns a title operation in six states, notes closers like it because they book two sets of fees, roughly an extra $300 [KG3yn1b1Yr4 @ 00:07:54]. Dinkle sees the same shift from the funding side: as more states ban assignments, sales of contracts and joint venture agreements, investors are adopting double closings as standard operating procedure rather than a last resort [_QXnSUQsTNw @ 00:03:58]."
           ],
@@ -697,7 +697,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "How the operators squeeze cost and friction out of the double close",
-            "body": "Small moves the practitioners use to keep fees down and keep both legs closing on schedule.",
+            "body": "Small moves the practitioners use to keep fees down and keep both legs closing on schedule. [Closer Control — qtTEzFSMqJg @ 00:14:38]",
             "items": [
               "Keep B-to-C closing costs on the end buyer as if it were an assignment, then ask the title company for a break on A-to-B costs since they earn double in about an hour [Closer Control — qtTEzFSMqJg @ 00:13:04]",
               "Confirm the closer will wire, not mail a check, and lock their wire instructions on the very first call so nothing stalls at the finish line [Ryan Schrope — j30R1Cef6PE @ 00:14:04]",
@@ -856,7 +856,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Any Double Close Goes To The Table",
-            "body": "Every gate below traces to a deal that stalled, blew up, or bled money for a named operator. Clear all four before committing the A-to-B leg.",
+            "body": "Every gate below traces to a deal that stalled, blew up, or bled money for a named operator. Clear all four before committing the A-to-B leg. [Flipping Mastery TV — Jfl-5LgDTaM @ 00:09:40]",
             "items": [
               "No money moves on the A leg until the end buyer's B-to-C funds are sitting in escrow, because promised same-day funding is worth nothing until it lands [Ryan Schrope — j30R1Cef6PE @ 00:18:13].",
               "Tell the closing agent exactly which structure you want before sending contracts, and ask your transactional funder first if unsure, since an ABC closing means different things to different agents [LearnREInvesting — _QXnSUQsTNw @ 00:04:14].",
@@ -1172,7 +1172,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "fa680dd0774119e6"
+      "revision": "b73d96e2806d7984"
     },
     {
       "id": "Q2",
@@ -1348,7 +1348,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Street Moves That Cut Cost and Keep the Spread Intact",
-            "body": "Small structural choices the operators use to shave fees, find the right closer, and protect the buyer's exit.",
+            "body": "Small structural choices the operators use to shave fees, find the right closer, and protect the buyer's exit. [Brett Flory — QQEovor5ZiA @ 00:01:59]",
             "items": [
               "Crowdsource your closer: post in local fix-and-flip or investor groups asking which escrow officers or closing attorneys actually do double escrows, since some do and some don't [Brent Daniels - Wholesaling Inc — 1CnG4yCPR4M @ 00:03:10].",
               "Hunt for title companies or attorneys that let the end buyer wire funds in the morning and use that money to close your A-to-B leg; a lot won't, but the ones that do let you skip the lender [Biz Matthew — ntGitnGf_xo @ 00:04:08].",
@@ -1386,7 +1386,7 @@
         {
           "heading": "Section 3: Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
-            "The sharpest split is the fee threshold that flips an operator from assigning to double closing. Lex Levinrad runs the most conservative line: consider double closing once the assignment fee clears roughly $10,000. The Levinrad shop says it double closes almost all of its deals, partly because a $50,000 line on the HUD invites an end buyer to renegotiate down to $25,000 at the table [ogZEBPqsJc4 @ 00:02:14]. Jamil Damji's Key Glee team used to double close anything over $15,000 in profit. They moved the trigger to $20,000 after finding that sellers rarely say anything as long as they get what the purchase contract promised [KMD0dZIIYwc @ 00:02:12]. David Olds, citing more than 1,500 wholesale deals, sits at the opposite pole. Anything up to $100,000 goes out as an assignment, protected by a big enough deposit from the buyer. Olds reserves double closes for timing gaps or for fees so large the buyer should not see them [oXZTulq2Qx0 @ 00:03:22]. Biz Matthew goes further still, arguing that assignments are the way to go no matter what, even for large amounts. In that view, a buyer uncomfortable with a $40,000 to $50,000 fee is simply the wrong buyer for the business [ntGitnGf_xo @ 00:07:16].",
+            "The sharpest split is the fee threshold that flips an operator from assigning to double closing. Lex Levinrad runs the most conservative line: consider double closing once the assignment fee clears roughly $10,000. The Levinrad shop says it double closes almost all of its deals, partly because a $50,000 line on the HUD invites an end buyer to renegotiate down to $25,000 at the table [ogZEBPqsJc4 @ 00:02:14]. Jamil Damji's Key Glee team used to double close anything over $15,000 in profit. They moved the trigger to $20,000 after finding that sellers rarely say anything as long as they get what the purchase contract promised [KMD0dZIIYwc @ 00:02:12]. David Olds, citing more than 1,500 wholesale deals, sits at the opposite pole. Anything up to $100,000 goes out as an assignment, protected by a big enough deposit from the buyer. Olds reserves double closes for timing gaps or for fees so large the buyer should not see them [oXZTulq2Qx0 @ 00:03:22]. Biz Matthew goes further still, arguing that assignments are the way to go no matter what, even for large amounts. In that view, a buyer uncomfortable with a $40,000 to $50,000 fee is simply the wrong buyer for the business [ntGitnGf_xo @ 00:07:16]. [David Olds REI — oXZTulq2Qx0 @ 00:02:13]",
             "Practitioners also disagree on whose nerves the double close is actually protecting. Biz Matthew frames it as a seller tool first. A paranoid seller who wants the wholesaler physically at the closing table, and who might kill the deal otherwise, is the best reason to buy and resell [ntGitnGf_xo @ 00:01:40]. Brent Daniels points the risk at the other side, warning that cash buyers who see the fee get chippy and salty and throw wrenches in late. The Daniels rule is to assign under $15,000 and to double escrow or double close above it. Operators then shift back toward assignments once repeat buyers stop counting their money [1CnG4yCPR4M @ 00:12:25]. Jamil Damji adds a third beneficiary, the end buyer's exit. An assigned deal records at the contract price, so a rehabber who paid $200,000 on a $150,000 contract can face an under-appraisal or a refused loan from a retail lender. A double close records the price the buyer actually paid [KMD0dZIIYwc @ 00:03:30]. Gerald Harris argues from licensing rather than psychology. Harris tells licensed agents that straight assignments sit in a gray area under a higher ethical standard, and that closing and reselling with transactional funding is the cleaner break, including on the broker split [0Nli9p7r9jI @ 00:07:20].",
             "The funding leg itself splits into competing playbooks. Brent Daniels separates two structures. In a double escrow, the cash buyer's money comes in and funds the wholesaler's purchase, so no money comes out of pocket. In a true double close, the title company demands that the wholesaler wire their own funds, and that is where transactional funding enters [1CnG4yCPR4M @ 00:03:46]. Biz Matthew confirms that some title companies and attorneys will use a buyer's morning wire to close the A to B leg. A lot of them will not, which pushes operators back to a transactional lender [ntGitnGf_xo @ 00:04:26]. On hold length the speakers diverge hard. Michael of The Virtual Investor says that if no buyer is lined up, or a conventional-loan buyer is a month out, the right tool is a private or hard money lender rather than a transactional lender [kCbwtS3VKw4 @ 00:02:45]. Jerry Norton of Flipping Mastery TV instead stretches transactional money across a 30 to 90 day wholetail, naming a Phoenix lender at 18% interest with no prepayment penalty. Norton's example is a $200,000 buy resold at $250,000 to a homeowner, which still beats a $10,000 investor assignment after $6,000 in funding fees [qWrqNQvtTO8 @ 00:05:27]. Norton's math only works because the retail spread dwarfs the extra commissions and fees that cut into the wholesale profit."
           ],
@@ -1507,7 +1507,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Pre-Close Kill Switch Checks",
-            "body": "Run these four checks before choosing between assigning, double escrowing, or funding the A to B leg. Each one comes from a loss, a squeeze, or a blown closing that operators reported firsthand.",
+            "body": "Run these four checks before choosing between assigning, double escrowing, or funding the A to B leg. Each one comes from a loss, a squeeze, or a blown closing that operators reported firsthand. [Sure Flow Capital Partners — sXh1jFRArig @ 00:00:40] [Odardo LLC — aHsBrb_hBYw @ 00:02:08]",
             "items": [
               "Lock the B to C contract before calling a funder. Transactional lenders review both the purchase and the sale agreement, and they wire only when both sides of the transaction are complete [Jamil Damji — bnkxqdwWmdQ @ 00:00:38].",
               "Price the double close as two full closings. That means two sets of title work, possibly title insurance on each leg, recording fees, transfer taxes on each deed, and the transactional funding fee, all on an itemized estimate [Odardo LLC — aHsBrb_hBYw @ 00:02:25].",
@@ -1823,7 +1823,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "ca6052cc2df29666"
+      "revision": "6ef1ca1d9f2a3a8c"
     },
     {
       "id": "Q3",
@@ -1997,7 +1997,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Spread Protection Moves From The Funding Desk",
-            "body": "These are the moves the funders and wholesalers use to keep fees from eating the spread and to keep the deal alive through closing day.",
+            "body": "These are the moves the funders and wholesalers use to keep fees from eating the spread and to keep the deal alive through closing day. [The Full Deal REI — H-3pmQVYvCI @ 00:03:17]",
             "items": [
               "Compare net dollar costs, not percentages. Check the minimum fee, because it can dominate smaller A-to-B transactions, and confirm exactly which funding amount the percentage applies to [LearnREInvesting — 0u7L7Q7CE5o @ 00:02:10].",
               "Use one title company for both sides, and build the funding fee plus two sets of closing costs into your numbers before you sign with the seller, not after [The Full Deal REI — H-3pmQVYvCI @ 00:03:17].",
@@ -2156,7 +2156,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill the Funder or the Deal Before Closing Day",
-            "body": "Practitioner-reported pitfalls that should stop a double close before a single wire is requested.",
+            "body": "Practitioner-reported pitfalls that should stop a double close before a single wire is requested. [LearnREInvesting — 0u7L7Q7CE5o @ 00:03:07]",
             "items": [
               "Walk if the funder demands a big upfront application fee or pushes a 24-hour funding deadline, and confirm your title company has heard of them [The Full Deal REI — H-3pmQVYvCI @ 00:06:51].",
               "Get the total expected funding charge on the actual A-to-B amount in writing, including wire, processing, document rush, extended hold and split title company fees [LearnREInvesting — 0u7L7Q7CE5o @ 00:02:30].",
@@ -2488,7 +2488,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "4d53a51780341aa9"
+      "revision": "7fddcb561eef7c61"
     },
     {
       "id": "Q4",
@@ -2662,7 +2662,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Four Plays That Squeeze Cost, Time, and Risk Out of the Closing File",
-            "body": "Operators pull these levers inside the title file to cut fees, lock contracts, and close faster than the deal would close on its own.",
+            "body": "Operators pull these levers inside the title file to cut fees, lock contracts, and close faster than the deal would close on its own. [Flip With Rick — itXS_PDnxa8 @ 00:05:08]",
             "items": [
               "Ask for the reissue credit on any double close or quick resale; title applies a 50 to 55% discount on the second-side policy only when asked [Flip With Rick — itXS_PDnxa8 @ 00:14:39].",
               "Call a title company's legal department and have the staff attorney hand over the assignment, double-close, and creative-deal documents the company is comfortable closing, free, because the company wants the business [Jamil Damji — _4J_JXkaaMg @ 00:10:26].",
@@ -2821,7 +2821,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill-Switch Checks Before Money or Paper Moves",
-            "body": "Four practitioner-tested checks that stop the failures above before they cost a deal, a deposit, or the closing funds.",
+            "body": "Four practitioner-tested checks that stop the failures above before they cost a deal, a deposit, or the closing funds. [Realtypath — XlKk96ekJTE @ 01:03:08] [XlKk96ekJTE @ 00:27:02]",
             "items": [
               "Do not wire a dollar until the escrow company has been called a second time to verify the instructions directly, and send a true wire, never an ACH transfer [Tom Olsewski - Team Olsewski — haXXzqITogY @ 00:01:08].",
               "Submit the executed contract and pull title immediately; waiting for a cash buyer can turn a small title defect into a 90 to 120 day delay [Flip With Rick — itXS_PDnxa8 @ 00:10:47].",
@@ -3121,7 +3121,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "9b22aa5a6d57aed5"
+      "revision": "acd18ed7683cfd7f"
     },
     {
       "id": "Q5",
@@ -3295,7 +3295,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Field moves that keep the deposit recoverable",
-            "body": "Four practitioner moves that keep the deposit on the buyer's side of the ledger.",
+            "body": "Four practitioner moves that keep the deposit on the buyer's side of the ledger. [One Percent | Wholesaling Real Estate — YO8RBYT_lQ0 @ 00:02:05]",
             "items": [
               "Leave cosmetic items like paint and carpet at the door. Use the inspection contingency for water heater straps, HVAC, plumbing and electrical issues, so a seller refusal on real defects becomes a clean exit with the deposit [Andrew Finney Team — ND7J57hzroE @ 00:02:01]",
               "On a 10-day inspection period where the seller will not give credits or a price cut, make sure the contract is cancelled by day 9 or day 10 [Larry Mastropieri — CSHBzTZo3Yc @ 00:00:45]",
@@ -3454,7 +3454,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Any Deposit Goes At Risk",
-            "body": "Every loss these operators reported traces back to a missed date, a stripped contingency, unsourced cash, or a hijacked wire. Clear all four before money moves.",
+            "body": "Every loss these operators reported traces back to a missed date, a stripped contingency, unsourced cash, or a hijacked wire. Clear all four before money moves. [The Treasure Valley Home Show — 5lKK7iczAKk @ 00:37:58] [y9awo1XfRU4 @ 00:01:28]",
             "items": [
               "Calendar every contractual deadline at ratification and cancel in writing by day nine or ten of a 10-day inspection period; Mastropieri's team reads all deadlines aloud at an 8 a.m. operations call across roughly 40 live deals [Larry Mastropieri — CSHBzTZo3Yc @ 00:01:27].",
               "Never drop the loan contingency to win a multiple-bid fight, because without it the buyer is on the hook for the house whether they can afford it or not [Andrew Finney Team — ND7J57hzroE @ 00:03:18].",
@@ -3802,7 +3802,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "494a6082853e9d9c"
+      "revision": "a4cde47d6d49990c"
     },
     {
       "id": "Q6",
@@ -3976,7 +3976,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small Details That Keep Letters Accepted and Closing Math Clean",
-            "body": "Execution details the practitioners use to stop agents, banks and closing statements from tripping up a funded deal.",
+            "body": "Execution details the practitioners use to stop agents, banks and closing statements from tripping up a funded deal. [Flipping Mastery TV — 9NXVYf_SZCA @ 00:03:34]",
             "items": [
               "Match the name on the proof to the name on the offer; agents tie bank statements to the buyer and will challenge a Jerry Norton statement attached to a John Doe offer [Flipping Mastery TV — 9NXVYf_SZCA @ 00:03:21].",
               "Pull transactional lender letters without borrowing from them; enter the contract name, property address and loan amount online and the letter is emailed back [FlipThisWholesaler — FOfp5iWKVkc @ 00:03:50].",
@@ -4135,7 +4135,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "No Money Moves Until These Four Checks Clear",
-            "body": "Every gate below comes from a loss, a near-miss, or a surprise line item practitioners hit firsthand. Clear all four before funds leave the account or a pen touches the closing statement.",
+            "body": "Every gate below comes from a loss, a near-miss, or a surprise line item practitioners hit firsthand. Clear all four before funds leave the account or a pen touches the closing statement. [Julee Felsman | Workshop Team | Guaranteed Rate — faIlHE0Vtco @ 00:11:22]",
             "items": [
               "Verify every wire, not just changed ones, by calling escrow on a number established early and independently; never reply to the email or use a phone number printed in the message being verified [Katherine Brough — h1TnczbK_bE @ 00:02:06].",
               "Treat any request to wire to a new bank account as a red flag, because title companies rarely change banking relationships and their information never changes [PropLogix — k03c-6thJPg @ 00:03:52].",
@@ -4435,7 +4435,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "b5dd726cbea2cdfe"
+      "revision": "01ba26e52a707afa"
     },
     {
       "id": "Q7",
@@ -4465,7 +4465,7 @@
           "value": "85%",
           "confidence": "attributed_practitioner_claim",
           "context": "Pace's estimate of the share of wholesalers who lack earnest money, the core demand behind Gator 1.0.",
-          "source": "[Pace Morby — iVg9EsSij2c @ 00:00:00]"
+          "source": "[Pace Morby — iVg9EsSij2c @ 00:00:00] [iVg9EsSij2c @ 00:00:46]"
         },
         {
           "label": "Transactional Funding Day-Rate",
@@ -4609,7 +4609,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Lock the Release Before You Wire",
-            "body": "The money is made at contracting and at title, not at closing. These are the moves practitioners use to make sure the deposit comes back to the gator.",
+            "body": "The money is made at contracting and at title, not at closing. These are the moves practitioners use to make sure the deposit comes back to the gator. [Pace Morby — 7yVZPbb03bc @ 00:12:40]",
             "items": [
               "Have the seller pre-sign the title company's EMD release form at contracting and leave it in the file with a sticky note, because title policy can demand signed authorization even when the contract already allows the return [Pace Morby — qbBAO0ozP-0 @ 00:14:54].",
               "In mutual release states such as Texas and Utah the seller must consent to release EMD, so Pace's contract has the seller waive that consent up front [Pace Morby — A3l3Dg0cJLk @ 00:03:40].",
@@ -5100,7 +5100,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "965d5067768ce61c"
+      "revision": "eef5502d176d1981"
     },
     {
       "id": "Q8",
@@ -5274,7 +5274,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Insider Pro-Tips From Working Funders",
-            "body": "Operational habits the funders credit for keeping capital safe and deal flow clean.",
+            "body": "Operational habits the funders credit for keeping capital safe and deal flow clean. [EZ Real Estate Platform — KDMCbsw9VKs @ 00:04:21]",
             "items": [
               "Close both legs at the same title company at the same time, and get it in writing, signed by title, that the funder's money wires back immediately upon receipt -- typically within 30 minutes [Ryan Schrope — N4o948Y1Q-U @ 00:08:38].",
               "Issue proof-of-funds letters for the exact offer amount, never a range, because a range lets the seller push the price up; the letter is free, one page, out within 24 hours and valid 30 days [EZ Real Estate Platform — KDMCbsw9VKs @ 00:08:31].",
@@ -5314,7 +5314,7 @@
           "paragraphs": [
             "Pricing is the loudest split on the street. Hard Money Mike quotes roughly a point to a point and a half, which is $1,000 to $1,500 on a $100K transactional loan [i2EHd_tEf1w @ 00:03:54]. Ryan Schrope charges 1.5%, or $7,500 on a $500K acquisition, and pegs the going market at 1 to 3% before widening that range to 1 to 5% [wpikXXbAYnE @ 00:18:05]. OrotonEquities publishes a volume ladder instead of a flat rate: 2 points standard, 1.75 at three or more deals, 1.5 at six or more, and 1.25 at nine or more [vtoojcHUwHU @ 00:02:29]. Pete at EZ Real Estate Platform undercuts the field at 1% or less, and Greg, speaking alongside Pete, describes the category as a race to the bottom sliding from 2 points to 1 point to 75 basis points [KDMCbsw9VKs @ 00:11:47]. Their answer is to stop competing on rate entirely: the 1% fee and roughly $2K of closing costs get rolled into a buyer's premium, so the wholesaler sees funding as effectively free. The operator choice: compete on rate and watch margin compress toward three-quarters of a point, or bundle the fee into the premium the way Pete and Greg do so the end buyer's side absorbs it. [wpikXXbAYnE @ 00:15:06]",
             "Underwriting depth and the funding window split operators into two camps. Clicks Geek runs a no-friction model: bring two purchase and sale agreements, connect the lender to the title company, and the deal closes with no underwriting and no delays [cgY-PRTdUB4 @ 00:01:58]. Mandy Cartahenna on Fund My Real Estate Deal never underwrites the exit either, but reviews the acquisition side and insists that for a double close or end-buyer EMD the refundable period runs all the way through close of escrow [yWKbp0xDuE8 @ 00:02:38]. The window itself is contested. Ryan Schrope treats transactional money as strictly under 24 hours, describing an average double close as literally money moving from one account to another [wpikXXbAYnE @ 00:23:28]. OrotonEquities markets the opposite edge: competitors give 24 hours, while its STF program allows up to three business days for short-sale back-to-backs, returns funds with no charge if the buyer defaults, and still demands a mortgage commitment or proof of funds from the end buyer [vtoojcHUwHU @ 00:01:17]. Cartahenna draws the hard line between the two: one to three days stays transactional, five or more becomes a bridge loan. Pick a lane before you advertise it, because the window you promise dictates whether your capital is a same-day flip or a multi-day exposure.",
-            "EMD pricing and the assign-versus-double-close threshold produce two more forks. Ryan Schrope prices earnest money as a percentage of the deposit, charging 40%, or $2K on a $5K EMD, against a market of 20 to 50%, and admits the number sounds a bit crazy until you grasp how niche the product is [wpikXXbAYnE @ 00:15:06]. The funder featured on Chris Bounds' channel structures the same capital as a joint venture between LLCs, spotting the earnest money for a negotiated $1K to $4K return paid at assignment or closing, backed by a personal guarantee and an irrevocable earnest-money document [FG5mYU_-AVQ @ 00:01:53]. On when to double close at all, Hard Money Mike draws a conservative line: on a $100K to $105K spread the funding takes out too much of the money, so sell the contract instead [i2EHd_tEf1w @ 00:04:22]. Pete at EZ Real Estate Platform runs a mechanical rule of thumb, double closing anything over $25K and steering $25K to $60K spreads into double closes so neither seller nor buyer backs out of an assignment [KDMCbsw9VKs @ 00:26:24]. Real Estate Wealth Network goes further still, preferring to skip assignment fees even when the contract allows them. As a lender, your pitch to borrowers should match their spread: thin deals assign, fat deals hide behind a double close. [KDMCbsw9VKs @ 00:04:21]"
+            "EMD pricing and the assign-versus-double-close threshold produce two more forks. Ryan Schrope prices earnest money as a percentage of the deposit, charging 40%, or $2K on a $5K EMD, against a market of 20 to 50%, and admits the number sounds a bit crazy until you grasp how niche the product is [wpikXXbAYnE @ 00:15:06]. The funder featured on Chris Bounds' channel structures the same capital as a joint venture between LLCs, spotting the earnest money for a negotiated $1K to $4K return paid at assignment or closing, backed by a personal guarantee and an irrevocable earnest-money document [FG5mYU_-AVQ @ 00:01:53]. On when to double close at all, Hard Money Mike draws a conservative line: on a $100K to $105K spread the funding takes out too much of the money, so sell the contract instead [i2EHd_tEf1w @ 00:04:22]. Pete at EZ Real Estate Platform runs a mechanical rule of thumb, double closing anything over $25K and steering $25K to $60K spreads into double closes so neither seller nor buyer backs out of an assignment [KDMCbsw9VKs @ 00:26:24]. Real Estate Wealth Network goes further still, preferring to skip assignment fees even when the contract allows them. As a lender, your pitch to borrowers should match their spread: thin deals assign, fat deals hide behind a double close. [EZ Real Estate Platform — KDMCbsw9VKs @ 00:04:21]"
           ],
           "table": {
             "caption": "Head-to-head practitioner splits on pricing, timing, underwriting, and deal structure [KDMCbsw9VKs @ 00:11:47]",
@@ -5433,7 +5433,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before a single dollar leaves your account",
-            "body": "Every loss reported by these funders traces back to wiring before the end buyer's money was locked, trusting an unvetted closer, or funding paperwork that was never battle-tested. Clear all four gates on every deal.",
+            "body": "Every loss reported by these funders traces back to wiring before the end buyer's money was locked, trusting an unvetted closer, or funding paperwork that was never battle-tested. Clear all four gates on every deal. [Hard Money Mike — i2EHd_tEf1w @ 00:03:54]",
             "items": [
               "Release funds only when both A-B and B-C sides are signed and the end buyer's money already sits in escrow [Oakwood Lending — VxkBvKoeA38 @ 00:02:33]",
               "Obtain the title company's signed written commitment to wire your money back immediately upon receipt, typically within 30 minutes [Ryan Schrope — N4o948Y1Q-U @ 00:08:38]",
@@ -5749,7 +5749,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "a0dfee23759b1116"
+      "revision": "a5dc4802a8079c87"
     },
     {
       "id": "Q9",
@@ -5923,7 +5923,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small moves operators use to squeeze more out of every lead and every dollar",
-            "body": "Referral pay, wall-card prospecting, charity-routed payoffs and public listings are tactics operators run every week to feed deal flow and clear lender balances.",
+            "body": "Referral pay, wall-card prospecting, charity-routed payoffs and public listings are tactics operators run every week to feed deal flow and clear lender balances. [Pace Morby — UtlUmrdNU8Y @ 00:00:52]",
             "items": [
               "Pay referral partners about 15% of the origination fee, even when they never asked for it; referrals drive most of SEP Capital's business [Hard Money Mastermind — 9ISIUnJvomU @ 00:09:17].",
               "Pull the business cards off brokerage walls and call every realtor; originator Lisa used it to land a $1.5M St. Pete condo loan against an ARV of about $2.6-2.7M [Hard Money Mastermind — 9ISIUnJvomU @ 00:19:07]. [pWyy8qqZobI @ 00:00:52]",
@@ -5961,7 +5961,7 @@
         {
           "heading": "Section 3: Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
-            "Leverage is the sharpest split. Gabrial Carter on Beyond The Deals Podcast says flatly, \"we never get up to 100%,\" because the fund wants every investor to have skin in the game. Carter argues that lenders who do go to 100% carry higher foreclosure and REO rates. Even the firm's High Roller tier stops at 90% of purchase and 100% of rehab, and only for borrowers with 3-4 deals and a 680+ score [tbL4i7Pr1EM @ 00:08:26]. Harley Green on Real Estate Explainer pushes harder: up to 75% of ARV, and borrowers go to 0% down after 3 completed deals with Invest Away [1UWrNExO1Ak @ 00:12:45]. Vertical Capital will run 100% financing on double closes \"all day.\" The exposure window is 2-3 hours, the funds sit in escrow, and a lender's policy protects the position [5a6OhvT6Dcw @ 00:12:51]. Hard Money Mike frames the market ceiling as 90% of purchase plus 100% of rehab on hard money, against 80% of as-is value with zero rehab money on DSCR [QMbtBhGx9os @ 00:01:11]. The operator read: 100% money exists, but only on same-day transactional windows or after a borrower has stacked a track record. On a first flip, expect leverage to drop about 10%. Carter tells borrowers to read that cut as the lender's verdict that the deal is thin, not as an insult.",
+            "Leverage is the sharpest split. Gabrial Carter on Beyond The Deals Podcast says flatly, \"we never get up to 100%,\" because the fund wants every investor to have skin in the game. Carter argues that lenders who do go to 100% carry higher foreclosure and REO rates. Even the firm's High Roller tier stops at 90% of purchase and 100% of rehab, and only for borrowers with 3-4 deals and a 680+ score [tbL4i7Pr1EM @ 00:08:26]. Harley Green on Real Estate Explainer pushes harder: up to 75% of ARV, and borrowers go to 0% down after 3 completed deals with Invest Away [1UWrNExO1Ak @ 00:12:45]. Vertical Capital will run 100% financing on double closes \"all day.\" The exposure window is 2-3 hours, the funds sit in escrow, and a lender's policy protects the position [5a6OhvT6Dcw @ 00:12:51]. Hard Money Mike frames the market ceiling as 90% of purchase plus 100% of rehab on hard money, against 80% of as-is value with zero rehab money on DSCR [QMbtBhGx9os @ 00:01:11]. The operator read: 100% money exists, but only on same-day transactional windows or after a borrower has stacked a track record. On a first flip, expect leverage to drop about 10%. Carter tells borrowers to read that cut as the lender's verdict that the deal is thin, not as an insult. [tbL4i7Pr1EM @ 00:18:44]",
             "The second fault line is which side of the funding game actually protects capital. Toño Flores talked to six private lenders in a single week and heard nothing but horror stories: slow projects, borrowers who go silent, ARVs that came in low, and foreclosures. In each case \"paperwork protection\" turned into a legal battle. Flores moved the money into transactional funding instead and reports 48 deals in one year with zero losses. Flores pegs the risk at roughly 0.001%, on holds that typically run 30 days and never pass 60 [fv1IoI6DQn8 @ 00:03:10]. Harley Green counters with a longer-hold book: more than $10M funded on 4-9 month fix-and-flip paper and not a single foreclosure [1UWrNExO1Ak @ 00:12:18]. Inside transactional funding, earnest money is contested ground. Vertical Capital has never lent on an EMD because the money is unsecured until it lands in title escrow, and names cross-collateralization as the only structure that could make it work [5a6OhvT6Dcw @ 00:09:28]. Pace Morby's Gator crowd funds EMDs as a core play, but only behind a JV agreement written \"100% of the time\" by attorney Shawn St. Clair [9-Vzu27aIq0 @ 00:00:45]. Flores lists EMDs, double closings and the stack method as the working menu. The real split is in the paper, not the product. [1UWrNExO1Ak @ 00:17:54]",
             "Practitioners also diverge on how hands-on a lender should be and how fast to demand money back. Beth Pinkley Johnson lays out four vehicles on a return-versus-passivity curve. DIY lending puts your name on the security instruments and earns interest plus origination fees, often without accreditation. A private debt fund pools capital, pays pro rata per the PPM, and secures you only by an equity stake in the fund entity [qCwj0Q01AJY @ 00:03:42]. Kai Lu's starter answer for someone holding $10K is to skip direct loans and park the money in a fund returning 5-7% [pqyNMc1tJj4 @ 00:02:51]. Pace Morby flips that script for Gators, calling it the biggest rookie mistake to deploy your own money \"cuz they're greedy\" instead of riding along on Morby's deals for the first 5-10 [pWyy8qqZobI @ 00:00:52]. Repayment expectations split by bucket. Morby's A lenders want 5 years at 8-10%. B professionals with $50K-$250K want 1-2 years. C lenders, 80% of the roster, stay anywhere from 3 months to 2 years while they watch the transactions. Ryan Dossey's lender takes the borrower-side counter-move and asks for 12 months whenever a project needs 3 [UlOFHwYtg7E @ 00:05:09]. That buys runway the A-B-C bucket system has to manage with 90-day notice clauses and refinances. [Pace Morby — UtlUmrdNU8Y @ 00:05:30]"
           ],
@@ -6024,7 +6024,7 @@
           "paragraphs": [
             "Lien position is where real money has already been lost. Harley Green says the early Invest Away book took 20-25% second-position loans: \"we're still waiting for that money to come back.\" The shop now lends in first position only [1UWrNExO1Ak @ 00:17:54]. Vertical Capital spells out why second-lien gap funding bites. The gap lender covers the 20% on top of an 80% first, has no control of the asset, and sits exposed to mechanics' liens. That exposure is the only justification for charging the higher rate [5a6OhvT6Dcw @ 00:18:06]. Venus Venture's checklist for staying senior is mechanical and unforgiving: promissory note, recorded mortgage or deed of trust, title search with lender's title insurance, and a lien recorded at or before closing to lock priority. After that come staged escrows and ongoing monitoring of reporting, insurance and milestones [qHujP7kjj4Y @ 00:01:38]. Paperwork is also a cost line. Pace Morby's JV agreement ran $7K up front at $450 an hour and landed around $12-13K all in. Every transaction since has still needed an addendum. That is why Morby keeps a dozen investor-friendly title companies per state, treats finding professionals as a skill, and cuts bad title companies from the bench [9-Vzu27aIq0 @ 00:01:20].",
             "Term mismatch is the slow-motion trap. Ryan Dossey holds about 12% of a partnership sitting in month 10 of a 12-month note with 45-60 days of runway left. The lender's blunt read is \"fire sale it or refinance it,\" and in hindsight the price should have been cut months ago [UlOFHwYtg7E @ 00:04:31]. Fuel My Deal lists the same killers for any hard money or DSCR exit: points, slipping timelines, and appraisals that come in short [cqT1jSeQWKo @ 00:01:53]. Vertical Capital warns that once a flip leans on a takeout loan, \"all the control lies in the hands of the refinance company.\" A short note squeezes exactly that pressure point [5a6OhvT6Dcw @ 00:05:09]. Pace Morby runs into the other side of term risk. Lenders at $25K or less want their money back inside 6 months. That pushed Morby to spend the first 30-40 sub-to deals building enough credibility to replace family money. On one deal it meant borrowing $160K two days before Christmas and refinancing it out by January 10 [UtlUmrdNU8Y @ 00:00:52]. The economics check from Dossey's lender never changes: can the property cash flow as a rental, or at least cover its costs, if the sale never comes?",
-            "Scaling breaks operators faster than bad deals do. Tiffany High ran 40 flips, then 165, then 300 across three years. High then watched the closing team shrink from 12 to 1, shut down for 90 days to rebuild, and separately lost $300K on a syndicate deal [9g6lYN-Aei0 @ 00:25:16]. High also reports that 8 of 10 submitted deals are bad, so volume without screening is just exposure. Ryan Dossey flags the compensation trap. Paying 10-15% of gross on a $10K wholesale leaves $8,500-9,000, and if acquisition cost runs near $8,500 the owner is underwater. Comp plans have to load in cost of goods sold, marketing included [UlOFHwYtg7E @ 00:03:09]. Daniel Paloscio at SEP Capital admits the founder-as-bottleneck problem: talent rises to the top, \"but the problem with that is that I don't have much time to teach everybody.\" Meanwhile, paid PPC has underperformed badly enough that it will probably stop [9ISIUnJvomU @ 00:33:14]. On the capital side, the Real Estate Explainer host warns that lenders who brag about lending their \"own money\" often run on credit lines. Beth Pinkley Johnson adds that with direct-lender placements, you have to underwrite the lender directly, not just the deal [1UWrNExO1Ak @ 00:03:12]. [UlOFHwYtg7E @ 00:05:09]"
+            "Scaling breaks operators faster than bad deals do. Tiffany High ran 40 flips, then 165, then 300 across three years. High then watched the closing team shrink from 12 to 1, shut down for 90 days to rebuild, and separately lost $300K on a syndicate deal [9g6lYN-Aei0 @ 00:25:16]. High also reports that 8 of 10 submitted deals are bad, so volume without screening is just exposure. Ryan Dossey flags the compensation trap. Paying 10-15% of gross on a $10K wholesale leaves $8,500-9,000, and if acquisition cost runs near $8,500 the owner is underwater. Comp plans have to load in cost of goods sold, marketing included [UlOFHwYtg7E @ 00:03:09]. Daniel Paloscio at SEP Capital admits the founder-as-bottleneck problem: talent rises to the top, \"but the problem with that is that I don't have much time to teach everybody.\" Meanwhile, paid PPC has underperformed badly enough that it will probably stop [9ISIUnJvomU @ 00:33:14]. On the capital side, the Real Estate Explainer host warns that lenders who brag about lending their \"own money\" often run on credit lines. Beth Pinkley Johnson adds that with direct-lender placements, you have to underwrite the lender directly, not just the deal [1UWrNExO1Ak @ 00:03:12]. [UlOFHwYtg7E @ 00:05:09] [UtlUmrdNU8Y @ 00:03:32] [Hard Money Mastermind — 9g6lYN-Aei0 @ 00:05:49]"
           ],
           "table": {
             "caption": "Firsthand losses, traps and the economics check each practitioner now runs",
@@ -6082,7 +6082,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Gates Before Any Wire Leaves the Account",
-            "body": "Every gate below comes from a loss, a near-miss, or a hard rule a named practitioner now enforces after getting burned or watching others get burned.",
+            "body": "Every gate below comes from a loss, a near-miss, or a hard rule a named practitioner now enforces after getting burned or watching others get burned. [Vertical Capital — 5a6OhvT6Dcw @ 00:05:09]",
             "items": [
               "Wire only after a recorded mortgage or deed of trust, a title search and lender's title insurance are in place, with the lien recorded at or before closing [Venus Venture — qHujP7kjj4Y @ 00:01:38].",
               "Refuse 20-25% second-position flip loans; Invest Away is still waiting on early junior-lien money and now lends first position only [Real Estate Explainer — 1UWrNExO1Ak @ 00:17:54].",
@@ -6414,7 +6414,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "91678d72ec5fd4c5"
+      "revision": "e15f626542e706b8"
     },
     {
       "id": "Q10",
@@ -6588,7 +6588,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Closing-Table Moves the Lenders Actually Use",
-            "body": "These are the small execution details the practitioners lean on to keep a lien enforceable, a JV funded on time, and collateral reachable when a deal goes sideways.",
+            "body": "These are the small execution details the practitioners lean on to keep a lien enforceable, a JV funded on time, and collateral reachable when a deal goes sideways. [Clint Coons Esq. | Real Estate Asset Protection — 6bibMzU1L3U @ 00:01:36]",
             "items": [
               "Never release a wire until the HUD-1 is reviewed and the title company has signed the closing instruction letter, because the title company does not represent the lender [Hard Money Mastermind — bNJYDcDSFxU @ 00:17:38]",
               "Keep Wyoming LLCs pre-formed: a Florida LLC was still incomplete on day 6 of a 10-day close, so a Wyoming entity was formed the same day to save the deal [Clint Coons Esq. | Real Estate Asset Protection — 6bibMzU1L3U @ 00:10:22]",
@@ -6747,7 +6747,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Stop Signals Before a Dollar Leaves the Account",
-            "body": "These four checks come straight from the losses, lawsuits and blown exemptions the practitioners lived through. If any one fails, the wire stays home.",
+            "body": "These four checks come straight from the losses, lawsuits and blown exemptions the practitioners lived through. If any one fails, the wire stays home. [Scott Horne's Owner Finance Network — XdrwPF-D1FI @ 00:08:08]",
             "items": [
               "Wire nothing until the HUD-1 and the signed closing instruction letter are back from title, and reject powers of attorney and remote online notaries [Hard Money Mastermind — bNJYDcDSFxU @ 00:17:38].",
               "Recalculate the all-in APR with points, origination, processing, appraisal and lender-required surveys over the actual loan term before quoting a rate [Scott Horne's Owner Finance Network — XdrwPF-D1FI @ 00:03:10].",
@@ -7095,7 +7095,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "6e137d83433fea34"
+      "revision": "bac49ec33961d905"
     },
     {
       "id": "Q11",
@@ -7269,10 +7269,10 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Moves the operators use to cut cost and tighten the file",
-            "body": "These are small execution details the lenders and loan officers flag. Each one changes the size of the advance, the all-in cost, or how fast the lender says yes.",
+            "body": "These are small execution details the lenders and loan officers flag. Each one changes the size of the advance, the all-in cost, or how fast the lender says yes. [Aravision Funding — 4jdvXuchjXo @ 00:01:01]",
             "items": [
               "Keep every receipt on properties owned under 12 months, because the bridge sizes off cost basis instead of appraised value until the asset is seasoned [Easy Lending USA — GcefOZxHIAg @ 00:04:35]",
-              "Before signing, ask the lender four things: what an extension costs, whether there is a prepayment penalty, how draws are staged, and what exit they expect [Michael Daniel Investments — 0EcBhBq5U08 @ 00:03:02]",
+              "Before signing, ask the lender four things: what an extension costs, whether there is a prepayment penalty, how draws are staged, and what exit they expect [Michael Daniel Investments — 0EcBhBq5U08 @ 00:03:02] [Easy Lending USA — GcefOZxHIAg @ 00:03:53]",
               "Budget unit turns at $25K to $30K each, not the $5K to $10K that sponsors assume when building rehab budgets [Rene Nelson — VIt86OFRY3Y @ 00:21:33] [Fast Business Lending — -EPbq7NKBZY @ 00:04:00] [UkLPuHL4krM @ 00:06:12]",
               "Ask \"What would this cost me?\" on every bridge quote; Tim claims a cheaper option emerges nine times out of 10 [Tim Talks Real Estate — AkHsQo6uSuU @ 00:04:36]"
             ]
@@ -7428,7 +7428,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Do Not Fund Until These Clear",
-            "body": "Every item below comes from a deal the speakers watched go sideways or a term they flag as a trap. Clear all four before the money moves.",
+            "body": "Every item below comes from a deal the speakers watched go sideways or a term they flag as a trap. Clear all four before the money moves. [Michael Daniel Investments — 0EcBhBq5U08 @ 00:01:28] [GcefOZxHIAg @ 00:05:18]",
             "items": [
               "Write down a primary exit and a second exit matched to slow or hot market conditions before applying [Michael Daniel Investments — 0EcBhBq5U08 @ 00:02:05].",
               "Price turns at $25-30K per unit and keep reserves inside the deal; diverted reserves forced a cross-collateralization [Rene Nelson — VIt86OFRY3Y @ 00:37:31]. [Fast Business Lending — -EPbq7NKBZY @ 00:04:00] [UkLPuHL4krM @ 00:07:21]",
@@ -7744,7 +7744,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "fca95b5288d46d5a"
+      "revision": "e0c08ae65d431aaf"
     },
     {
       "id": "Q12",
@@ -7902,7 +7902,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small Moves That Separate $5K Approvals From $50K Approvals",
-            "body": "These are the quieter edges operators use to squeeze extra limit out of the same file without burning extra inquiries or losing promo days.",
+            "body": "These are the quieter edges operators use to squeeze extra limit out of the same file without burning extra inquiries or losing promo days. [Cal Barton — Eh5z4F-toEI @ 00:09:05]",
             "items": [
               "Existing Amex customers can land a business line of credit for $10,000-plus with no hard pull, which Cal Barton calls zero risk to the score [Cal Barton — Eh5z4F-toEI @ 00:13:35]",
               "Ask whether multiple cards can ride on one hard pull; Navy Federal and PNC will do it but only if you ask [Cal Barton — Eh5z4F-toEI @ 00:10:20]",
@@ -8061,7 +8061,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Swiping the Stack",
-            "body": "Every one of these gates comes from a loss, denial or reversal practitioners reported firsthand. Clear all four before the first application goes in.",
+            "body": "Every one of these gates comes from a loss, denial or reversal practitioners reported firsthand. Clear all four before the first application goes in. [Colin Matthew — WAqBw-d5K44 @ 00:01:42]",
             "items": [
               "Confirm whether each card's 0% covers purchases, balance transfers or both before moving a single dollar [HowToCredit — 0jZD4_NoCTs @ 00:01:43].",
               "Write the exit first: sale, refinance or a set repayment date that clears balances before the promo ends [Gap Funding | 100% Real Estate Financing — ItOMPgJwT_4 @ 00:05:21].",
@@ -8361,11 +8361,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "52bd0674547cbc6a"
+      "revision": "dfc549a2dc191819"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 74572,
+  "total_word_count": 74798,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol030_lending_and_flash_funding_arbitrage_corpus.json.",
-  "updated_at": "2026-11-27T02:24:31Z"
+  "updated_at": "2026-11-27T06:24:06Z"
 }

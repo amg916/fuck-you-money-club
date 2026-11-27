@@ -74,7 +74,7 @@ How the price reaches the customer matters as much as the number. McKenzie charg
 
 > **INSIDER PRO-TIPS — Moves Operators Use to Squeeze More Out of Each Vehicle**
 > 
-> These are field tactics practitioners credit with raising revenue per van without simply adding more trips.
+> These are field tactics practitioners credit with raising revenue per van without simply adding more trips. [ThatNEMTGirl — govQRXzu6Rg @ 00:01:22]
 > - Buy a van that can carry two wheelchair clients at once, then multi-load riders going to nearby destinations, such as two dialysis patients around the corner from each other, instead of sending two vans [ThatNEMTGirl — govQRXzu6Rg @ 00:01:40].
 > - Match operating hours to when brokers actually request trips. ThatNEMTGirl runs 6:00 a.m. to 6:00 p.m. Monday through Friday and 6:00 a.m. to 4:00 p.m. on Saturday [ThatNEMTGirl — govQRXzu6Rg @ 00:04:12].
 > - Charge a premium for off-peak runs like a 4 a.m. dialysis transport, and frame it as a benefit: we are happy to accommodate those early morning hours [Nemt University — DoH4BLPOrvI @ 00:09:42].
@@ -122,7 +122,7 @@ The last set of traps are operational leaks. RouteGenie cites a study where 46 p
 
 > **OPERATOR GATE — Four Checks Before You Commit a Van, a Contract, or a Quote**
 > 
-> Every item below comes from a loss, leak, or reversal the practitioners hit themselves. Clear all four before taking on new volume.
+> Every item below comes from a loss, leak, or reversal the practitioners hit themselves. Clear all four before taking on new volume. [MJ Business Academy — aA7hgZoPF_Q @ 00:10:21] [Nemt University — DoH4BLPOrvI @ 00:09:42]
 > - Before accepting a long-distance broker trip an hour or more from home base, confirm the broker pays dead miles; if it does, run it up [ThatNEMTGirl — govQRXzu6Rg @ 00:04:44].
 > - Do not buy another vehicle until extra unclaimed trips are visible in the broker portal or dispatch software [Shantasia_RN — 3tRytphhdUU @ 00:02:08].
 > - Run the operating cost per mile formula, total monthly expenses divided by monthly miles, and reprice when rates stop covering it [Nemt University — DoH4BLPOrvI @ 00:05:12].

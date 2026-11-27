@@ -74,7 +74,7 @@ Daily execution starts before dawn. RouteGenie's driver routine begins as early 
 
 > **INSIDER PRO-TIPS — Street-Level Moves From Operators Running Vans Daily**
 > 
-> Small purchasing and operating habits that keep trips on the board, keep the van flexible, and keep wasted miles on the record.
+> Small purchasing and operating habits that keep trips on the board, keep the van flexible, and keep wasted miles on the record. [RouteGenie — Lh999r_-mi0 @ 00:05:17]
 > - Lean on a sharp dealership rep: Jasmine and Monica were set on a smaller van with a bench seat until a Mobility Works rep showed them the extended cut and warned they would limit themselves [MJ Business Academy — P_pN6quM3G4 @ 00:10:25].
 > - Treat a suspiciously cheap Grand Caravan as a red flag, because it was sold exclusively as a fleet vehicle in its final years and extremely low prices might signal poor condition [RouteGenie — uJV2f3MOJbI @ 00:03:21].
 > - Keep the stretcher setup removable: the AMS Vans floor mount sits on two threaded inserts, so a 9/16 ratchet pulls it out and the van runs as a wheelchair accessible unit [AMS Vans — -DCWDiGaTn0 @ 00:01:20].
@@ -122,7 +122,7 @@ The third trap is buying a van that turns trips away or fails mid-run. MJ Busine
 
 > **OPERATOR GATE — Four Checks Before the Van Rolls**
 > 
-> Clear these four practitioner-tested checks before committing capital to a vehicle or dispatching the first trip of the day.
+> Clear these four practitioner-tested checks before committing capital to a vehicle or dispatching the first trip of the day. [RouteGenie — qiZqLls0G-E @ 00:03:23]
 > - Price the full monthly burn, a payment near $1,600 plus insurance near $1,440, before signing the note [NEMT Growth Machine — nSB43YYfRs0 @ 00:00:20].
 > - Confirm your state accepts the entry style, since California denied a rear entry van without an emergency exit for Medicaid wheelchair work [MJ Business Academy — P_pN6quM3G4 @ 00:11:02].
 > - Measure the van against your actual client base, including leg extenders, reclining wheelchairs, and couples who both ride in wheelchairs [MJ Business Academy — ohTDpW0zUS8 @ 00:06:54].

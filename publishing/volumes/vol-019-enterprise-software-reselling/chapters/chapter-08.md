@@ -74,7 +74,7 @@ Once the math is right, practitioners push it into a system. CFO AI's NetSuite A
 
 > **INSIDER PRO-TIPS — Lock the deal desk before the auditor opens the contract**
 > 
-> The sharpest operators stop revenue problems upstream - at the order form, the side email, and the item configuration - instead of fixing them at quarter close.
+> The sharpest operators stop revenue problems upstream - at the order form, the side email, and the item configuration - instead of fixing them at quarter close. [Jobank CPA — WeV8GbQwaPE @ 00:04:51]
 > - Wire a hard-stop controller review into Salesforce CPQ or your RevOps platform for any non-standard discount, performance guarantee, or cancellation clause before the deal goes out for signature [Jobank CPA — WeV8GbQwaPE @ 00:06:15]
 > - Run quarterly or annual side letter confirmations with top enterprise customers so a rogue Slack message or late-night AE email cannot rewrite the master services agreement [Jobank CPA — WeV8GbQwaPE @ 00:06:29]
 > - Use NetSuite dimensions to run channel and direct-to-end-user sales off one item with one-to-many fair value calculations instead of bloating the item catalog [RSM US LLP — Qxj-ooX7WrE @ 00:11:10]
@@ -122,7 +122,7 @@ Spreadsheet-run revenue is where the economics bleed. Ledger & Logic puts weak c
 
 > **OPERATOR GATE — Pre-Booking Gate for Resold and Bundled Software**
 > 
-> Clear every gate before a reseller or bundled deal touches the top line or the ARR deck.
+> Clear every gate before a reseller or bundled deal touches the top line or the ARR deck. [Ledger & Logic — lYs19gfynCE @ 00:03:51]
 > - Run the three-step control test (integration into a combined solution, control of the hosted software before transfer, or a pure arrange-for-the-vendor promise) before booking gross; vendor-billed direct deals drop to net commission [Jobank CPA — KjWijHo8iMI @ 00:05:13].
 > - Force a hard-stop controller review in Salesforce CPQ or RevOps tooling for any non-standard discount, performance guarantee, or cancellation clause, and collect side letter confirmations from top enterprise customers [Jobank CPA — WeV8GbQwaPE @ 00:06:15].
 > - Reallocate every bundle on standalone selling price instead of invoice prices and fold non-distinct setup fees into the subscription allocation [Accounting and Auditing Hub — -5y55BOFAKA @ 00:05:48].

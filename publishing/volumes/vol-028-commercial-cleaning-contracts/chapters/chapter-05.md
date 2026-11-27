@@ -12,8 +12,8 @@ Every operator here prices commercial cleaning from labor hours, not square foot
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| True Hourly Cost of a $15 Cleaner | $17.71 per hour | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Cleaning CEO — IMbK5m7qbY0 @ 00:04:42] [IMbK5m7qbY0 @ 00:18:52] |
-| Margin Collapse From One Extra Worker Hour | 25% falls to about 13.4% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bid & Profit Lab — T-l3Df3Iino @ 00:04:10] |
+| True Hourly Cost of a $15 Cleaner | $17.71 per hour | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Cleaning CEO — IMbK5m7qbY0 @ 00:04:42] |
+| Margin Collapse From One Extra Worker Hour | 25% falls to about 13.4% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bid & Profit Lab — T-l3Df3Iino @ 00:04:10] [T-l3Df3Iino @ 00:02:54] |
 | Annual Revenue Lost Using 4 Weeks Instead of 4.33 | About $516 per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Channel Zero Marketing — Ey7iPjW1uZQ @ 00:13:44] |
 | 10,000 Sq Ft Five-Night Office Bid | $2,650 cost / 0.75 = about $3,530, rounded to roughly $3,600 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Janitorial Empire — PmZvMyhPjCM @ 00:03:49] |
 
@@ -74,7 +74,7 @@ The cheapest tools on the street are free and fast. Janibid's janitorial calcula
 
 > **INSIDER PRO-TIPS — Small moves the bid-builders use to stay accurate and win**
 > 
-> These are the field habits the operators rely on when turning a walkthrough into a number that wins and still pays.
+> These are the field habits the operators rely on when turning a walkthrough into a number that wins and still pays. [Solo Business Systems — hf0U17FyA58 @ 00:07:28]
 > - Count toilets and urinals as units, never bathrooms; one restroom can hold one stall or twenty, and the units are what take time [Commercial Cleaning CEO — IMbK5m7qbY0 @ 00:07:02].
 > - When you lose a bid, call and ask why as a new owner seeking feedback. Landing 40% below two closer bids scares buyers as much as pricing three times higher [Channel Zero Marketing — Ey7iPjW1uZQ @ 00:20:31].
 > - Price the initial deep clean as a separate one-off line, and write in a clause that reopens the price when the client adds space or staff, because scope creep is the silent margin killer [Solo Business Systems — hf0U17FyA58 @ 00:08:15].
@@ -122,7 +122,7 @@ The last cluster of traps hits new owners hardest. Channel Zero Marketing warns 
 
 > **OPERATOR GATE — Four Checks Before Any Bid Leaves Your Hands**
 > 
-> Every one of these gates comes from a practitioner who watched a bid bleed margin, overprice itself out, or starve cash flow. Clear all four before the number goes to the client.
+> Every one of these gates comes from a practitioner who watched a bid bleed margin, overprice itself out, or starve cash flow. Clear all four before the number goes to the client. [BizAlmighty — f0CmEkWm_a0 @ 00:01:56] [Ey7iPjW1uZQ @ 00:15:04]
 > - Stress-test the bid at one extra worker hour per visit; scope, labor, full cost, target margin, then a stress test is the repeatable workflow [Bid & Profit Lab — T-l3Df3Iino @ 00:04:26].
 > - Subtract 10 to 20 percent of measured square footage for walls and fixed furniture before applying production rates, or you will keep over-bidding [Commercial Cleaning CEO — IMbK5m7qbY0 @ 00:10:01].
 > - Price every forgotten site task, including keys, alarm codes, lock-up, restock checks and quality inspections, before the quote goes out [True Trade Cost — 8lFhFbsEuDc @ 00:01:49].

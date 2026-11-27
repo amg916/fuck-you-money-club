@@ -74,7 +74,7 @@ Closing-table math follows the same calendar logic every time. Matthew Halliday'
 
 > **INSIDER PRO-TIPS — Small Details That Keep Letters Accepted and Closing Math Clean**
 > 
-> Execution details the practitioners use to stop agents, banks and closing statements from tripping up a funded deal.
+> Execution details the practitioners use to stop agents, banks and closing statements from tripping up a funded deal. [Flipping Mastery TV — 9NXVYf_SZCA @ 00:03:34]
 > - Match the name on the proof to the name on the offer; agents tie bank statements to the buyer and will challenge a Jerry Norton statement attached to a John Doe offer [Flipping Mastery TV — 9NXVYf_SZCA @ 00:03:21].
 > - Pull transactional lender letters without borrowing from them; enter the contract name, property address and loan amount online and the letter is emailed back [FlipThisWholesaler — FOfp5iWKVkc @ 00:03:50].
 > - Confirm the closing agent or attorney knows the back-to-back process before funding; if not, replace them or have the funder walk them through it [Foreclosure University — 38RXOgdabuQ @ 00:02:40].
@@ -122,7 +122,7 @@ The closing math hides its own traps, and they hit cash to close directly. Matth
 
 > **OPERATOR GATE — No Money Moves Until These Four Checks Clear**
 > 
-> Every gate below comes from a loss, a near-miss, or a surprise line item practitioners hit firsthand. Clear all four before funds leave the account or a pen touches the closing statement.
+> Every gate below comes from a loss, a near-miss, or a surprise line item practitioners hit firsthand. Clear all four before funds leave the account or a pen touches the closing statement. [Julee Felsman | Workshop Team | Guaranteed Rate — faIlHE0Vtco @ 00:11:22]
 > - Verify every wire, not just changed ones, by calling escrow on a number established early and independently; never reply to the email or use a phone number printed in the message being verified [Katherine Brough — h1TnczbK_bE @ 00:02:06].
 > - Treat any request to wire to a new bank account as a red flag, because title companies rarely change banking relationships and their information never changes [PropLogix — k03c-6thJPg @ 00:03:52].
 > - If a wire looks compromised, call the bank immediately to recall it, notify escrow and the agent, and report to FBI IC3; international wires over 50,000 need a SWIFT recall within 72 hours [Think Escrow! — f-7Rw_JAZOA @ 00:08:49].

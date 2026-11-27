@@ -74,7 +74,7 @@ Expansion economics come next: land small, then expand. Sophia's case is a five-
 
 > **INSIDER PRO-TIPS — Insider Pro-Tips From the Distribution Floor**
 > 
-> Moves the distributor and marketplace operators use to cut admin time and widen the deal.
+> Moves the distributor and marketplace operators use to cut admin time and widen the deal. [Ingram Micro Cloud — ynfBBQclUKU @ 00:03:38]
 > - Complete the one-time ConnectWise agreement linking in ID Sync first, then press force update after every provisioning change so agreement adjustments land without a spreadsheet [Ingram Micro Cloud — ynfBBQclUKU @ 00:03:03].
 > - Activate only the Digital Bridge connectors you actually need, such as order status or invoice details, instead of wiring every sync function at once [TD SYNNEX — 1Rg0jWCs65Y @ 00:05:34].
 > - Start a distributor services relationship small: the five-person reseller tested capability with a five-day Microsoft migration before adding managed and security managed services [TD SYNNEX — 2qmTwyQCa_o @ 00:06:47].
@@ -122,7 +122,7 @@ The non-fraud failures are operational. Steven Andis says the constraint is not 
 
 > **OPERATOR GATE — Consumption Fraud and Delivery-Load Checkpoint**
 > 
-> Drew Simones is explicit that the hyperscaler will not absorb fraud losses, so these four checks sit between a signed customer and a live consumption subscription or a 24/7 service promise.
+> Drew Simones is explicit that the hyperscaler will not absorb fraud losses, so these four checks sit between a signed customer and a live consumption subscription or a 24/7 service promise. [TD SYNNEX — 8xAn9TMt7Ew @ 00:03:23] [Channel Partners Events — SwebwmaZR2I @ 00:02:55]
 > - Confirm strong MFA is enforced on every cloud, administrator and console account before provisioning, because hijacked accounts almost always lacked it [TD SYNNEX — 8xAn9TMt7Ew @ 00:05:54].
 > - Set budgets with alerts at 50, 90 and 100%, enable anomaly detection, review consumption daily and call the customer on any spike [TD SYNNEX — 8xAn9TMt7Ew @ 00:11:49].
 > - Verify the business exists before granting access, since a fake company onboarded with AI-forged IDs leaves nobody to pursue but the reseller [TD SYNNEX — 8xAn9TMt7Ew @ 00:08:28].

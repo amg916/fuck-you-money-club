@@ -15,7 +15,7 @@ Across Matt Sands, Justin Williams, guest CEO Tim Rynott, Minerals & Royalties A
 | Shale Recovery Factor | 8% to 15% of oil in place | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — yFLZSA3QGGI @ 00:08:21] |
 | Pipeline Easement Jury Multiple | About $7M awarded vs. about $21,000 final offer (roughly 330x) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — FDXztudBSFk @ 00:08:21] |
 | Operator Micro-Deal Ground Game | About $1.05B across about 190 deals; 54k net leasehold acres and 20k royalty acres | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Byte-Size Brief — fqGTqf-VpBc @ 00:06:14] |
-| Helium Prospect Target | 0.5% to 1.5% helium, 3 to 6 MMcf/d, 10 to 20 locations | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — ptrz57qzl54 @ 00:20:57] |
+| Helium Prospect Target | 0.5% to 1.5% helium, 3 to 6 MMcf/d, 10 to 20 locations | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — ptrz57qzl54 @ 00:20:57] [ptrz57qzl54 @ 00:24:15] |
 
 ## The Practitioner Consensus
 
@@ -43,7 +43,7 @@ Deductions are where royalty owners bleed quietly. Matt Sands reports North Dako
 
 Pipeline easements are a one-shot negotiation. Sands lays out the standard terms: a right-of-way about 40 feet wide, paid once by the foot, with the owner able to demand burial below plow depth, and common-carrier lines able to use eminent domain [FDXztudBSFk @ 00:06:13]. The outlier case: Artemis Ranch, a 4,000-acre Lampasas County property crossed for half a mile by Matterhorn Express, turned down a final offer of about $21,000, litigated about four years, and won a jury award near $7M, roughly 330 times the offer; Matterhorn had offered $3M plus a second line to settle, was refused, and is appealing [FDXztudBSFk @ 00:08:21]. Sands is blunt that the typical protester wins only 10% to 20% above the final offer and says to hire a landman or attorney; easements are perpetual, and on corridors like one McCulloch County ranch now carrying four lines, each added line pays less [FDXztudBSFk @ 00:10:24]. Midstream bottlenecks hit the royalty side too. The Byte-Size Brief notes producers literally paying midstream operators to take gas away at Waha, which went as low as negative $9.52 per MCF, while Sands counts six pipeline projects due by 2029 to relieve West Texas gas [fqGTqf-VpBc @ 00:01:18].
 
-The emerging plays come with specific screens. Tim Rynott, the helium CEO on Sands' show, says the market is in its fifth shortage in 22 years, with shortages lasting two to two and a half years, after shocks like the 2022 Amur fire that cut 12% of global supply [ptrz57qzl54 @ 00:06:42]. Prices ran from $80 to $90 per MCF in 2018-19 to $500 to $700 on contract, with spot at $1,000 to $2,000. Rynott's prospect target is 0.5% to 1.5% helium, 3 to 6 MMcf/d and 10 to 20 locations, against big fields running 0.4% to 0.65% [ptrz57qzl54 @ 00:20:57]. For owners, Rynott's leasing playbook is to insist on “all gases” royalty language, secure 3D seismic options, and start with a low bonus paired with an escalating royalty [ptrz57qzl54 @ 00:46:59]. CO2 is the parallel bet. Sands explains that after primary production and waterflood, CO2 injection lowers oil viscosity and restores reservoir pressure, producing a flat production curve that benefits royalty owners on mature wells, especially in West Texas, and cites a University of Houston study finding 137B barrels technically recoverable via EOR [FDXztudBSFk @ 00:03:08]. Rynott also points out that CO2 found alongside helium can earn through EOR or 45Q credits.
+The emerging plays come with specific screens. Tim Rynott, the helium CEO on Sands' show, says the market is in its fifth shortage in 22 years, with shortages lasting two to two and a half years, after shocks like the 2022 Amur fire that cut 12% of global supply [ptrz57qzl54 @ 00:06:42]. Prices ran from $80 to $90 per MCF in 2018-19 to $500 to $700 on contract, with spot at $1,000 to $2,000. Rynott's prospect target is 0.5% to 1.5% helium, 3 to 6 MMcf/d and 10 to 20 locations, against big fields running 0.4% to 0.65% [ptrz57qzl54 @ 00:20:57]. For owners, Rynott's leasing playbook is to insist on “all gases” royalty language, secure 3D seismic options, and start with a low bonus paired with an escalating royalty [ptrz57qzl54 @ 00:46:59]. CO2 is the parallel bet. Sands explains that after primary production and waterflood, CO2 injection lowers oil viscosity and restores reservoir pressure, producing a flat production curve that benefits royalty owners on mature wells, especially in West Texas, and cites a University of Houston study finding 137B barrels technically recoverable via EOR [FDXztudBSFk @ 00:03:08]. Rynott also points out that CO2 found alongside helium can earn through EOR or 45Q credits. [FDXztudBSFk @ 00:06:13]
 
 **Street mechanics, thresholds and numbers the practitioners actually use**
 
@@ -74,7 +74,7 @@ The emerging plays come with specific screens. Tim Rynott, the helium CEO on San
 
 > **INSIDER PRO-TIPS — Field-Level Moves From the Practitioners**
 > 
-> Small, repeatable habits the speakers use to spot opportunity, protect production and time acquisitions while capital chases the same assets.
+> Small, repeatable habits the speakers use to spot opportunity, protect production and time acquisitions while capital chases the same assets. [Minerals & Royalties Authority LLC — 9p4KYSjq9r0 @ 00:01:08]
 > - Scan scout cards for “non-flammable gas” entries to find overlooked helium and CO2 potential on your acreage [Matt Sands — ptrz57qzl54 @ 00:35:35]
 > - If you see anomalies on a well pad, call the operator number posted on the well-pad sign; a Texas/Oklahoma theft ring saw 6 arrests and $12M+ in assets seized [Matt Sands — yFLZSA3QGGI @ 00:15:21] [Matt Sands — yFLZSA3QGGI @ 00:13:41]
 > - Read your operator's investor presentation instead of headlines to see where cash flow and rigs are actually going [Matt Sands — n2MrqKJ_h80 @ 00:18:14]
@@ -122,7 +122,7 @@ The last cluster is about who you trust and when you act. Rynott warns that "roy
 
 > **OPERATOR GATE — Four Hard Stops Before Cash, Acreage or Signatures Move**
 > 
-> Each stop below comes straight from a loss, lawsuit or near-miss the practitioners reported. Clear all four before you sign a lease, an easement or a deal with a promoter.
+> Each stop below comes straight from a loss, lawsuit or near-miss the practitioners reported. Clear all four before you sign a lease, an easement or a deal with a promoter. [Matt Sands — FDXztudBSFk @ 00:10:24]
 > - Check deduction language before signing: Flywheel deducted post-production costs since 2019 under the net-proceeds statute despite gross proceeds leases, and only a court ruling stopped it [Matt Sands — n2MrqKJ_h80 @ 00:07:01].
 > - Never accept a pipeline final offer blind: Matterhorn's $21,000 offer became a $7M jury award, yet typical protesters win only 10% to 20% above the final offer, so bring a landman or attorney [Matt Sands — FDXztudBSFk @ 00:10:24].
 > - Do not lease helium or all-gas rights to a re-promoter: demand drillers, a proven track record and skin in the game [Matt Sands — ptrz57qzl54 @ 01:04:23].
@@ -138,7 +138,7 @@ The last cluster is about who you trust and when you act. Rynott warns that "roy
 - [ ] Read your operator's investor presentation to see whether free cash flow is headed to buybacks, dividends or drilling [Matt Sands — n2MrqKJ_h80 @ 00:18:14].
 - [ ] Pay an attorney for 1 to 2 hours of lease review on deductions, then claim reimbursement plus interest or join a class action [Matt Sands — IrkmOVOU8E8 @ 00:04:51].
 - [ ] Negotiate a cost-free lease even if it means accepting a slightly lower royalty rate [Matt Sands — IrkmOVOU8E8 @ 00:06:07].
-- [ ] Insist on all gases royalty language and secure 3D seismic options when leasing in helium country [Matt Sands — ptrz57qzl54 @ 00:46:59].
+- [ ] Insist on all gases royalty language and secure 3D seismic options when leasing in helium country [Matt Sands — ptrz57qzl54 @ 00:46:59]. [ptrz57qzl54 @ 00:06:42]
 - [ ] Scan scout cards for non-flammable gas to flag helium and CO2 potential on your acreage [Matt Sands — ptrz57qzl54 @ 00:35:35].
 
 ## Statutory & Primary Authorities

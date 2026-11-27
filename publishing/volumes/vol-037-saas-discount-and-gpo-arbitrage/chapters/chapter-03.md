@@ -74,7 +74,7 @@ The packaging mechanic that turns a thin licence into a service is the opt-out b
 
 > **INSIDER PRO-TIPS — Margin Leaks Operators Plug Before Chasing New Logos**
 > 
-> These are the small operational moves practitioners use to make distributor data, cloud spend and AI tooling pay off inside existing accounts.
+> These are the small operational moves practitioners use to make distributor data, cloud spend and AI tooling pay off inside existing accounts. [Ingram Micro USA — ADZwWSQGFFI @ 00:04:33]
 > - Never mark agreement-covered work as non-billable, and log 100% of hours against at least an eight-hour day so the delta report reflects real client cost [Pax8 — TxvzhnvDnxA @ 00:17:30].
 > - Fix the client before firing them: the law-firm case had normal revenue per endpoint but high ticket counts, solved with lunch-and-learns instead of a price increase [Pax8 — TxvzhnvDnxA @ 00:25:05].
 > - Give committed AWS spend a home in IBM products like Maximo and Apptio when customer projects ebb, and push Q4 deals where AWS credits a percentage of deal size to the customer [Ingram Micro Canada — ZoUkvQ-5m3c @ 00:03:30].
@@ -122,7 +122,7 @@ Commercial traps sit in the fine print and the comp plan. Josh at usecure saw UK
 
 > **OPERATOR GATE — Four checks before any offer, price, tool, or VAR order goes live**
 > 
-> Each gate comes straight from a failure a practitioner hit or watched partners hit. Do not move to the next step until every gate below is cleared.
+> Each gate comes straight from a failure a practitioner hit or watched partners hit. Do not move to the next step until every gate below is cleared. [Channel Talk — hsCUDuKzpaw @ 00:06:16]
 > - Answer yes to all three questions (where do we create value, where and how do we make money, and do we have the execution muscle to support this) or do not launch the offer [Pax8 — _98wIAhek0M @ 00:08:58].
 > - Confirm at least 30% margin, not markup, on security, RMM, and non-Microsoft licensing before quoting [Pax8 — KcmWalqZBzk @ 00:01:54].
 > - Check the integration and run proper comparisons before writing off or switching a tool [usecure — oQIMe7F_kaw @ 00:11:57].
@@ -135,7 +135,7 @@ Commercial traps sit in the fine print and the comp plan. Josh at usecure saw UK
 ## Action Checklist
 
 - [ ] Pick one solution focus for the next 90 days, standardize the message across teams, and run the same motion repeatedly [Pax8 — _98wIAhek0M @ 00:25:09].
-- [ ] Pull the free top and bottom five insights report and compare 3-month delta windows to find overserved or underpriced clients [Pax8 — TxvzhnvDnxA @ 00:15:30].
+- [ ] Pull the free top and bottom five insights report and compare 3-month delta windows to find overserved or underpriced clients [Pax8 — TxvzhnvDnxA @ 00:15:30]. [TxvzhnvDnxA @ 00:09:33]
 - [ ] Connect the PSA to Pax8 with an API user and public/private key in 5 to 10 minutes, then bind companies and products one-to-one [Tubblog - The Hub for MSPs — NVSw5ZYgQzw @ 00:16:35].
 - [ ] Launch an opt-out MDR and SOC campaign in which the customer must sign a waiver to decline cover [Magic Chats — fM8cQVJ3oh8 @ 00:08:22].
 - [ ] Build an OEM by country matrix for VAR bidders to complete, and get multiple quotes per transaction [Staying Connected — 6YNd6Xcyekw @ 00:07:04].

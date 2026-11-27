@@ -74,7 +74,7 @@ Financing and labor are where the scaled operators squeeze the most. Zafar funde
 
 > **INSIDER PRO-TIPS — Acquisition and Revenue Edges Scaled Operators Actually Use**
 > 
-> Four moves the operators credit for landing doors and squeezing more revenue out of each one, pulled from their own deal flow and booking data.
+> Four moves the operators credit for landing doors and squeezing more revenue out of each one, pulled from their own deal flow and booking data. [Richie Matthews — VtVf0h80q0w @ 00:06:44]
 > - Drive your neighborhood for buildings under construction and ask the contractors on site to connect you directly with the owner [Alex Sabio — 52k99Zbi6fk @ 00:07:06]
 > - Only accept VRBO or Booking.com reservations when they catch a premium over Airbnb, since Airbnb's host fee jumped from 3% to 15% [Official Success Formula — NSyEBVGX02o @ 00:38:14]
 > - Offer your units to the complex as guest suites and overnight model units for prospective long-term tenants to bond with the leasing office [Short Term Rental Secrets — D63ppvOFpvk @ 00:11:13]
@@ -122,7 +122,7 @@ The operational failures are personal, expensive, and usually discovered by the 
 
 > **OPERATOR GATE — Kill Checks Before the Next Lease**
 > 
-> Run these checks before signing or adding another unit; each one comes from an operator who paid for skipping it.
+> Run these checks before signing or adding another unit; each one comes from an operator who paid for skipping it. [Short Term Rental Secrets — D63ppvOFpvk @ 00:13:28]
 > - Walk away or renegotiate any deal that is not spitting out at least $2,000 to $2,500 net per month per property [Richie Matthews — VtVf0h80q0w @ 00:06:44].
 > - Hold each new house at break-even for 90 days and put it in its own LLC before opening the next one [The CoLiving Insider — zj0PhRK1anA @ 00:07:57].
 > - Do not stack units in one building or across the street outside Dubai or New York-type demand; Detroit cannibalization cost about $100K [Humza Zafar — 1D3J3ID1ZZM @ 00:53:42].

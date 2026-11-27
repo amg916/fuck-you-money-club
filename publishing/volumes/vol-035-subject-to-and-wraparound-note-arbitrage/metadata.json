@@ -61,7 +61,7 @@
   "title": "SUBJECT-TO & WRAPAROUND NOTE ARBITRAGE",
   "subtitle": "Buy on a Mirror Wrap, Sell on an Equity Wrap: Subject-To Takeovers, Hybrid Seller Notes, Due-on-Sale Defense, Servicer-Run Back Offices, and Note Partials That Recycle Capital",
   "chapter_count": 12,
-  "total_word_count": 76843,
+  "total_word_count": 77123,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:32Z",
+  "updated_at": "2026-11-27T06:24:07Z",
   "provenance_verification": {
     "volume_id": "vol-035-subject-to-and-wraparound-note-arbitrage",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "ca244c6008477316065dc57ffcfe97e431bdaeb3cb1ab8e3a74527974c4fd911",
-    "content_sha256": "d75e83a82038c2d3da8787167049c16ad39691cf35de635719a1cfa4bb40dd9b",
+    "content_sha256": "f54092d74f8ef7c47b04af50e5aac5b8e95a0f540751b74d95f42c43f1d47c4a",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 698,
+    "total_verified_elements": 722,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "13c027b936dee60499f48d9b82bc8b431bf72ed18a841c2a04ec2e2592c1e78f",
+    "claim_ledger_sha256": "f3d90941c110df814874c85e19655e3639baa10ba9d43034a153d7cfba7b96ac",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -226,6 +226,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "dbc230f9a71502e4f7a06cee"
+    "builder_source_sha256": "dd0d418a591f3dd701813572"
   }
 }

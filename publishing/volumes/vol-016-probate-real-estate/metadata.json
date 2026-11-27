@@ -61,7 +61,7 @@
   "title": "PROBATE REAL ESTATE",
   "subtitle": "Letters before listings, overbid-ready court confirmations, step-up appraisals, Medicaid claim checks, call-first probate pipelines, attorney referral runways, and pre-completion wholesale contracts",
   "chapter_count": 12,
-  "total_word_count": 75958,
+  "total_word_count": 76247,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:29Z",
+  "updated_at": "2026-11-27T06:24:02Z",
   "provenance_verification": {
     "volume_id": "vol-016-probate-real-estate",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "ff5ea6d1e972fb9ae54cb6b8ad7b0ef7db7f95586175b0a3b05a90b74003347a",
-    "content_sha256": "727455eb2fbedfa5a799b07a0e97f990270259eaad210ae009430fdb3ad03426",
+    "content_sha256": "f0eda39441f4f44763c206c39979e3b3f167f13352ef5382dfb87181dedabf45",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 678,
+    "total_verified_elements": 702,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "525adf28729ceecde932b8d975269876d828f56b2bad8341bf2ffd0c9fbddb2e",
+    "claim_ledger_sha256": "7faa543a14ce0b7d44bb284b9da33fd7ff87ca2a58f4d71fb263ebc63b603aa6",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "83383326f237c42cf4036cb4"
+    "builder_source_sha256": "aa06937764b65ca73ae325c5"
   }
 }

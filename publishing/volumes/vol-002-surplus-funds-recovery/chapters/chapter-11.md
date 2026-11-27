@@ -72,7 +72,7 @@ Richardson's paid-tool route is Bankruptcy Surplus: weekly skip-traced leads, co
 
 > **INSIDER PRO-TIPS — Small execution details the operators actually use**
 > 
-> These are specific working practices, not interchangeable instructions for every fund holder.
+> These are specific working practices, not interchangeable instructions for every fund holder. [Surplus Funds 101 — QbqHu-FTlPY @ 00:05:36]
 > - Run the claimant's name again for additional California accounts; Wilkerson prints extra continuation pages when the account list exceeds the available spaces. [Surplus Funds 101 — QbqHu-FTlPY @ 00:08:55]
 > - Use the reporting company, year, amount, registered-finder status, and fee in the state-funds conversation; Richardson's example identifies a dormant Wells Fargo account. [Money Making Juggernaut — kuCEYN64vtQ @ 00:04:17]
 > - Retrieve the bankruptcy notice of deposit and use it as concrete proof when explaining why a closed case still has money available. [Money Making Juggernaut — NxCoaATrtq4 @ 00:12:04]
@@ -118,7 +118,7 @@ Bad records and incomplete paperwork create their own stops. Richardson says the
 
 > **OPERATOR GATE — Checks drawn from the operators' actual friction points**
 > 
-> Use the reported outcome, the actual court record, and the agreement process rather than the headline balance.
+> Use the reported outcome, the actual court record, and the agreement process rather than the headline balance. [Money Making Juggernaut — NxCoaATrtq4 @ 00:10:05]
 > - Separate paid, filed, and accepted cases: the guest had four filings but only one payout, with Texas delays and an Illinois claim still awaiting the anticipated money. [Money Making Juggernaut — waps0YmW8BI @ 00:02:30]
 > - Read existing bankruptcy claims before discarding or pursuing the lead; Richardson and Whitman encountered a false claim and describe checking payment and partial recovery. [Money Making Juggernaut — NxCoaATrtq4 @ 00:15:32]
 > - For the North Carolina finder agreement Pierce describes, check timing, fee, disclosures, and notarized signatures; those defects can make the agreement void and unenforceable. [Pierce Law Group — Uxc6KOSzdLc @ 00:00:00]

@@ -74,7 +74,7 @@ The service layer is engineered, not improvised. The Minnesota Vikings' suite se
 
 > **INSIDER PRO-TIPS — Desk-level moves the practitioners actually use**
 > 
-> Timing, resale channel, seat selection and client intelligence separate profitable premium operators from fans who overpay.
+> Timing, resale channel, seat selection and client intelligence separate profitable premium operators from fans who overpay. [Sportico — uhgdo0oPQ0E @ 00:00:14]
 > - Do not dump premium inventory midweek: Caine reads early game-week softness as too much choice and expects demand to climb into the weekend when people want to go to the game [Front Office Sports News — 6ufb5u4PcIQ @ 00:06:06].
 > - Resell PSL-backed seats through Ticketmaster even though it charges more, because Ticketmaster holds the liability if a buyer misbehaves, while other sites can leave the PSL exposed to revocation [Power Raider — o_WpoJl9phM @ 00:20:53].
 > - Buy the last row of the 100 level: casual buyers see 100 and assume they are closer to the court, while the pricier 200 club level makes 100-level listings look like a deal [Dave Chung — CpHB_gOGYSs @ 00:04:22].
@@ -122,7 +122,7 @@ The on-the-ground failures start before the gates. Bloomberg's Rhonda Williams w
 
 > **OPERATOR GATE — Clear These Four Traps Before Committing Capital**
 > 
-> Each gate comes from a loss, reversal or penalty a practitioner hit or warned about firsthand.
+> Each gate comes from a loss, reversal or penalty a practitioner hit or warned about firsthand. [David Fiene — QPC4K8A6GJg @ 00:05:16]
 > - Split every client suite outing into ticket and food lines; an all-inclusive suite with meals not separately stated kills the meal deduction [David Fiene — QPC4K8A6GJg @ 00:05:16].
 > - Never skip the annual season-ticket purchase on a PSL; the team can sell the tickets and possibly take the license [Power Raider — o_WpoJl9phM @ 00:16:36].
 > - Route PSL-seat resales through Ticketmaster; a bad buyer from a cheaper site can get the PSL revoked [Power Raider — o_WpoJl9phM @ 00:20:53].

@@ -12,7 +12,7 @@ Probate wholesalers converge on one play: reach the personal representative with
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Average Probate Wholesale Profit | About $47,000 per probate deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flip With Rick — 4-UlN2iP-_c @ 00:19:48] |
+| Average Probate Wholesale Profit | About $47,000 per probate deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flip With Rick — 4-UlN2iP-_c @ 00:19:48] [Flip With Rick — 4-UlN2iP-_c @ 00:05:14] |
 | Probate Spread vs. Normal Assignment | 3 to 3.5 times a normal assignment; about $36k average on small homes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rick Ginn — WU_DwL7k5ZE @ 00:57:30] |
 | Direct-Mail Response Rate | 1 to 2 calls per 100 pieces mailed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rick Ginn — WU_DwL7k5ZE @ 00:38:32] |
 | Pre-Completion Probate Sales Executed | 300-plus sales before probate completed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flip With Rick — e3YN7RJaj6U @ 02:05:09] |
@@ -39,7 +39,7 @@ The deal itself rests on a shared legal premise: contract with the personal repr
 
 ## Section 2: Exact Street Mechanics, Tools & Numbers
 
-Lead generation starts at the county courthouse and gets automated from there. Rick Ginn ranks the clerk of court in person as the top source: walk in, ask for help, build rapport with the staff, and if anyone asks what the records are for, the cover line is statistical information [WU_DwL7k5ZE @ 00:11:10]. Maximilian Dier rejects one-record-at-a-time search sites and runs wildcard queries instead, typing PR-26* to pull every 2026 Dallas probate in one sweep, then using the Claude browser extension to parse each filing for the property address and the named heirs [LeQ9QiM4CLo @ 00:10:26]. For operators who cannot reach a courthouse, Flip With Rick runs XLeads through filters, then lien information, then deceased and probates, available on a basic account and running roughly 30 days behind the court, which is what makes probate scalable for virtual wholesalers [4-UlN2iP-_c @ 00:02:36]. Every pull gets scrubbed before a dollar of postage goes out. Flip With Rick says about half of decedents own no real estate at all, so each name is verified against the parcel ID or property appraiser site, condos are skipped, and a spouse serving as PR is treated as a 50/50 chance of keeping the house [e3YN7RJaj6U @ 00:45:08].
+Lead generation starts at the county courthouse and gets automated from there. Rick Ginn ranks the clerk of court in person as the top source: walk in, ask for help, build rapport with the staff, and if anyone asks what the records are for, the cover line is statistical information [WU_DwL7k5ZE @ 00:11:10]. Maximilian Dier rejects one-record-at-a-time search sites and runs wildcard queries instead, typing PR-26* to pull every 2026 Dallas probate in one sweep, then using the Claude browser extension to parse each filing for the property address and the named heirs [LeQ9QiM4CLo @ 00:10:26]. For operators who cannot reach a courthouse, Flip With Rick runs XLeads through filters, then lien information, then deceased and probates, available on a basic account and running roughly 30 days behind the court, which is what makes probate scalable for virtual wholesalers [4-UlN2iP-_c @ 00:02:36]. Every pull gets scrubbed before a dollar of postage goes out. Flip With Rick says about half of decedents own no real estate at all, so each name is verified against the parcel ID or property appraiser site, condos are skipped, and a spouse serving as PR is treated as a 50/50 chance of keeping the house [e3YN7RJaj6U @ 00:45:08]. [e3YN7RJaj6U @ 00:59:35]
 
 Outreach is a letter followed by a warm call, never a blast. Flip With Rick prices direct mail at about a dollar a letter and builds it to look personal: hand-addressed envelope, signature in blue ink, 14-point font, one letter plus an optional rewritten second letter 30 days later, with the hook that the house can be sold before probate completes [e3YN7RJaj6U @ 01:22:18]. When the PR is unknown, Rick Ginn mails 'Estate of John Doe' at the property address, hand-addressed with a return address [WU_DwL7k5ZE @ 00:52:06]. Stanley, working roughly 300 probate leads a month on Probate Mastery, tracked the first 12,000 pieces of mail and found no measurable difference between a letter sequence and the same options letter sent three times, so all three get sent on day one without scrubbing [AAF69oF79DU @ 00:14:32]. The phone work is slow by design. Rick Ginn says the biggest mistake is qualifying a probate caller like a FSBO cold call, when only three to four probate calls arrive a month and each one is gold; let them talk on the 80/20 rule, expect 30 to 40 minutes, give condolences without overdoing it, and deflect early price questions with 'I want to do the best thing I can for you' [OMiXHCnv8tU @ 00:02:41].
 
@@ -74,7 +74,7 @@ Contracting runs on what Flip With Rick calls the Anchor Technique. Before any l
 
 > **INSIDER PRO-TIPS — Small moves that separate closers from mailers**
 > 
-> Field-tested edges the practitioners use to control access, timing, and contract terms on probate deals.
+> Field-tested edges the practitioners use to control access, timing, and contract terms on probate deals. [Real Estate Skills — M9iyZc2j_uQ @ 01:19:00]
 > - Rekey the vacant house through a locksmith for $50 to $75, then install a lockbox so cash buyers can tour without coordinating with an out-of-state PR [Flip With Rick — e3YN7RJaj6U @ 02:40:26].
 > - Sell speed to the buyer: a buyer may pay $10,000 more for a faster close, with proceeds going to the estate account [Rick Ginn — LqNx0dBk2f8 @ 00:51:04].
 > - Write the long timeline into the paper: 6-month validity, a 10-day inspection once the property is through probate and 30 days before clear-to-close, with EMD due only at clear-to-close [Flipping Mastery TV — K_L_G6jbyAE @ 00:12:08].
@@ -122,7 +122,7 @@ Economics checks separate a real probate spread from a slow loss. Rick Ginn's ca
 
 > **OPERATOR GATE — Four checks before a probate deal gets a dollar of marketing or a signature**
 > 
-> Each gate comes straight from a loss, delay, or blown deal the practitioners lived through. Clear all four before mailing, offering, or assigning.
+> Each gate comes straight from a loss, delay, or blown deal the practitioners lived through. Clear all four before mailing, offering, or assigning. [Flipping Mastery TV — K_L_G6jbyAE @ 00:11:25]
 > - Pull only probate filings from the last 30 days and never go back more than 90; inheritance lists cost thousands and are picked to death [Flip With Rick — e3YN7RJaj6U @ 00:59:35]. [Rick Ginn — C9alsmfSoC4 @ 00:12:01]
 > - Confirm the PR holds letters of administration and re-paper the contract with a new date after they issue before treating it as enforceable [Michael Franke — iJVCVwX-rmA @ 00:12:47].
 > - Anchor price, an EMD of at least $500, and the sell-before-probate-completes terms with the PR before any lawyer reviews it, and keep the assignability box ticked [Flip With Rick — e3YN7RJaj6U @ 02:21:35].

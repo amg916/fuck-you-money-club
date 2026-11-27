@@ -74,7 +74,7 @@ Clearing whatever survives the sale is its own playbook. Alex Goldovsky's rule i
 
 > **INSIDER PRO-TIPS — Field Edges the Practitioners Actually Use**
 > 
-> Small operational habits that separate a clean acquisition from a title mess, straight from the people running the auctions and the curative desks.
+> Small operational habits that separate a clean acquisition from a title mess, straight from the people running the auctions and the curative desks. [Ted Thomas — sXKw09ndbYg @ 00:20:32]
 > - Over-the-counter deeds can be bought "as fast as today" with a buy-in from $50 to a few thousand, but the rule is absolute: "if you can't have somebody go see the property or see it yourself, don't get into tax deeds" [Dustin Hahn — cI-GhiUY6pg @ 00:00:42]
 > - Online bidders push prices higher than live rooms, which is why Bill Williams prefers live auctions, and deposits must be "received on time," not just sent on time [Ted Thomas — sXKw09ndbYg @ 00:14:54]
 > - Kill landlocked parcels and mismatched addresses before bidding, since a parcel number that does not match the street address is a different asset than the one you scouted [Dustin Hahn — vA4ImBMyenY @ 00:00:56]
@@ -122,8 +122,8 @@ The trap that survives every auction is the lien nobody recorded. Alex Goldovsky
 
 > **OPERATOR GATE — Four Kill Switches Before Any Bid Goes In**
 > 
-> Every item below comes from a loss, reversal, or near-miss a named practitioner reported firsthand. If any gate fails, the parcel comes off the bid list.
-> - Physical eyes on the property: drive it or send someone, because Google Earth misses fires, floods, and demolitions, and a burned-down house has sold four times at auction [Dustin Hahn — vA4ImBMyenY @ 00:06:09].
+> Every item below comes from a loss, reversal, or near-miss a named practitioner reported firsthand. If any gate fails, the parcel comes off the bid list. [Dustin Hahn — vA4ImBMyenY @ 00:02:08]
+> - Physical eyes on the property: drive it or send someone, because Google Earth misses fires, floods, and demolitions, and a burned-down house has sold four times at auction [Dustin Hahn — vA4ImBMyenY @ 00:06:09]. [Ted Thomas — sXKw09ndbYg @ 00:14:54]
 > - Title pulled before bidding at $20–30 per report, about $2–3k for 100 deeds, with IRS and government liens flagged and sized against value [Dustin Hahn — vA4ImBMyenY @ 00:07:24].
 > - Human search for unrecorded municipal and utility liens, since 25% of title issues sit off the record, including $100-per-day Arizona code fines [Alex Goldovsky — O6HhpnnQADM @ 00:16:00].
 > - Hard maximum bid that already includes repairs like a $30K popped pool and stops before $1K–5K increments erase the profit [Ted Thomas — sXKw09ndbYg @ 00:19:17]. [sXKw09ndbYg @ 00:33:48]

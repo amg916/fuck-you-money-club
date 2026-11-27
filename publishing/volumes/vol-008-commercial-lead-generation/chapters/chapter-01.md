@@ -74,7 +74,7 @@ Buyers are acquired with the same ad machine that generates the leads. Billy Rob
 
 > **INSIDER PRO-TIPS — What the top books do that beginners skip**
 > 
-> The highest-earning operators sell with the product, track with server-side events, produce creative in volume, and keep a paid software line alive when the ads stop.
+> The highest-earning operators sell with the product, track with server-side events, produce creative in volume, and keep a paid software line alive when the ads stop. [Kelly Joseph — muQkzU3fXJY @ 00:40:30]
 > - Let the bot sell the deal. Robinson's prospects get the AI agent's SMS before the sales call, then see a live bot demo on it, and he reports closing one in three against a $3,750 minimum order [Billy Robinson — -_uHG2CwBjA @ 00:07:18].
 > - Run Conversions API server-side through Stape.io and post sold leads and billable calls back to the ad platforms. Joseph calls this "really the moat" [Kelly Joseph — muQkzU3fXJY @ 00:26:39].
 > - Build creative in volume. Five hooks times five bodies makes 25 ads, and three voice actors through ElevenLabs takes that to 75. Jablonsky says the whispering voice works especially well [Jakub Jablonsky — SygbkYDB3iM @ 00:12:03].
@@ -122,7 +122,7 @@ Rising media costs and premature builds are the third trap. Billy Robinson's Dec
 
 > **OPERATOR GATE — Four Checks Before Adding Spend or Clients**
 > 
-> Each check maps to a loss, dispute or margin squeeze a practitioner hit firsthand. Clear all four before scaling the lead book.
+> Each check maps to a loss, dispute or margin squeeze a practitioner hit firsthand. Clear all four before scaling the lead book. [Billy Robinson — NStq42nosUk @ 00:00:55]
 > - Cap credits at 10% or less of delivery, because one credited appointment wipes the margin on a $250 appointment that costs $125 [Ruben Frederic — B6M6968u10c @ 00:15:31]. [Ruben Frederic — B6M6968u10c @ 00:12:52]
 > - Make new buyers prepay, run a prepaid pilot before net 7 terms, and pause delivery when payment is 7 days late [Kelly Joseph — muQkzU3fXJY @ 00:40:30].
 > - Confirm each lead is worth $100 or more before copying a blueprint, since operators below that line struggle [My First Million — Poc5H6aVTlw @ 00:03:24].

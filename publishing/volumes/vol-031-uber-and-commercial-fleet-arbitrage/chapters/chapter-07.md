@@ -74,7 +74,7 @@ Collections run weekly and up front. Mo's fleet bills weekly only, no dailies, t
 
 > **INSIDER PRO-TIPS — Small edges the operators actually use**
 > 
-> Four moves the fleet owners repeat that rarely make it into the headline pitch.
+> Four moves the fleet owners repeat that rarely make it into the headline pitch. [Etienne Elsaesser — ILKICEKUl_A @ 00:19:04] [d5fglf-rFOc @ 00:03:53]
 > - Title the free Marketplace post 'cars for rideshare' and put unlimited miles, insurance included and maintenance included in the body with a walkaround video; do not remix the wording [Kel King — UCJIebqFEj0 @ 00:13:53]
 > - Walk away from any Fusion with creamy oil, since it means a blown head gasket, and itemize every needed repair to the seller to drive the price down [Demario Mccowan — -HtlfCgxxtg @ 01:27:39]
 > - Take the first payment by Zelle or ACH and put a $1 hold on a card kept on file, because card disputes are a 50/50 [Car Rental Coach — sP0LfwE7elc @ 00:27:50]
@@ -122,7 +122,7 @@ The economics checks are where cheap mistakes compound. King of Rentals list the
 
 > **OPERATOR GATE — Four gates before a car leaves the lot**
 > 
-> Each gate comes from a car, a payout or a policy that a named operator actually lost. Clear all four before handing over keys.
+> Each gate comes from a car, a payout or a policy that a named operator actually lost. Clear all four before handing over keys. [Demario Mccowan — -HtlfCgxxtg @ 01:37:06]
 > - Hardwire GPS with a kill switch and add an OBD backup through a splitter before the first handoff, because "kill switch is main priority" [Arthur Fandunyan — d5fglf-rFOc @ 00:12:03].
 > - Put commercial or off-trip coverage that explicitly allows private rentals in place first; Mo says to get commercial insurance right off rip after a personal-policy rental totaled his car [Demario Mccowan — -HtlfCgxxtg @ 01:34:49].
 > - Collect a flat $300 deposit plus the first week up front and enforce the 23-plus age floor, which Mo raised from 19 to 21 to 23 [Demario Mccowan — taXFg2qEMew @ 00:35:57].

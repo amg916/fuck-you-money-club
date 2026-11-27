@@ -71,7 +71,7 @@ Sixteen operators give competing accounts of manufactured clicks and user signal
 
 > **INSIDER PRO-TIPS — Keep each setting attached to the business data behind it**
 > 
-> The speakers' most specific setup advice concerns existing visibility, recent performance, device mix, and the limits of copied example values.
+> The speakers' most specific setup advice concerns existing visibility, recent performance, device mix, and the limits of copied example values. [William Jones — qEmm1oiXm5U @ 00:03:46]
 > - Do not expand a small green geogrid into a wider radius as though the underlying visibility were unchanged. [William Jones — qEmm1oiXm5U @ 00:01:48]
 > - Exclude a one-impression, one-click page from the better-page average rather than letting its hundred percent CTR dominate the calculation. [Chris Palmer SEO — mg7C81Ti3DY @ 00:13:40]
 > - Treat the entered 35/55/10 device distribution as an example and use the website or profile's existing data to choose the actual split. [Yash Singh — YwzyoEqNVN4 @ 00:02:33]
@@ -118,7 +118,7 @@ Sixteen operators give competing accounts of manufactured clicks and user signal
 
 > **OPERATOR GATE — Four checks drawn from the speakers' own pitfalls**
 > 
-> These checks preserve the warnings in the supplied accounts without replacing their disagreements with a single risk verdict.
+> These checks preserve the warnings in the supplied accounts without replacing their disagreements with a single risk verdict. [Map Labs — slTweyz4OSs @ 00:00:43]
 > - Check that the profile already has visibility and engagement; a brand-new business with no reviews and no ranking has nothing useful to click in the readiness account. [Osborne Digital Marketing — YGk2zHgGoss @ 00:02:23]
 > - Do not continue increasing aggressively merely because the first movement looked encouraging; Palmer names going too big too fast and neglecting impressions among their own mistakes. [Chris Palmer SEO — mg7C81Ti3DY @ 00:47:52]
 > - Inspect what happens after a campaign stops rather than assuming that the earlier ranking gain persists; Sterling Sky observed rankings returning toward their previous level. [Sterling Sky Inc — krFtrxJsFok @ 00:01:57]

@@ -72,7 +72,7 @@ Sohaib's DM Champ agency build places each client in a separate account under th
 
 > **INSIDER PRO-TIPS — Build the smallest working service, then make delivery repeatable**
 > 
-> These moves come directly from the operators' setup, testing, and client-delivery routines.
+> These moves come directly from the operators' setup, testing, and client-delivery routines. [Ventra Technologies — b5pi4BcdrKk @ 00:03:12]
 > - Keep the local business's existing public phone number; forward unanswered calls to the new AI backup number instead. [Travis Wardrop — CDVbVmBQVyc @ 00:07:12]
 > - Use five fixed-answer questions first, test them in customer wording, and expand only after those answers work correctly. [AIWealthPath — JKmSoDIpfdI @ 00:02:09]
 > - Save the perfected niche agent as a default snapshot; new client accounts receive it paused until their channels are connected. [Sohaib — lvzJJWDX0ec @ 00:06:05]
@@ -118,7 +118,7 @@ Sohaib identifies four agency-specific money leaks. Trial credits leave the agen
 
 > **OPERATOR GATE — Check the escape route, the meter, and the agency pool**
 > 
-> Use the speakers' specific operating checks before treating the service as ready to keep running.
+> Use the speakers' specific operating checks before treating the service as ready to keep running. [AI Tools for Business — T6Ij8zqR4Bo @ 00:06:10]
 > - Confirm that customers can request a person and that two unsuccessful AI attempts trigger a transfer with the conversation attached. [AIWealthPath — JKmSoDIpfdI @ 00:03:16]
 > - Separate recurring free-plan conversations from the one-time fifty-conversation Lyro grant before budgeting continued AI use. [AI Tools for Business — T6Ij8zqR4Bo @ 00:04:13]
 > - Keep trial credit allocations low and the agency pool funded so trials do not consume excessive credits and new buyers are not blocked. [Sohaib — lvzJJWDX0ec @ 00:07:48]

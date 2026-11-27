@@ -75,7 +75,7 @@ The exposure math is what turns a sloppy lead buy into a company-ending event. T
 
 > **INSIDER PRO-TIPS — What the operators actually do to keep tort and injury inventory clean and converting**
 > 
-> Four moves the practitioners use to avoid buying liability and to surface more signable claims.
+> Four moves the practitioners use to avoid buying liability and to surface more signable claims. [The Lovely Law Firm — Uh9pQb_1l_I @ 00:00:32] [MR5_DoylzPY @ 00:03:11]
 > - Never buy an aged lead: Troutman lists heavy fraud, opt-outs the vendor never tracked, and numbers that changed hands in the interim, calling it buying nothing but liability [Channel Automation — NlU2OB8OEBI @ 00:34:59].
 > - Run every purchased lead against your internal DNC before outbound; a consumer who opted out and resurfaces through a third-party form does not reopen permission to call [Channel Automation — NlU2OB8OEBI @ 00:39:49].
 > - Use email to refresh unconverted inquiries and push them back through your own web form; Puja Amin calls email the safest channel when you cannot text or call [Channel Automation — NlU2OB8OEBI @ 00:40:18].
@@ -123,7 +123,7 @@ On the litigation side, the claim itself can evaporate. Attorney Joseph Lyon exp
 
 > **OPERATOR GATE — Pre-Dial Kill Switches Pulled From Real Lawsuit Patterns**
 > 
-> Four checks the litigators tied directly to losses, certifications, and enforcement actions they handled firsthand. Any lead or campaign that fails one of these does not get dialed.
+> Four checks the litigators tied directly to losses, certifications, and enforcement actions they handled firsthand. Any lead or campaign that fails one of these does not get dialed. [Troutman Amin, LLP — AyhsduniOPA @ 00:05:46] [Peak ROI — MR5_DoylzPY @ 00:04:04]
 > - Reject any purchased lead whose consent form does not name your company; generic category consent like agreeing to calls about solar cannot be relied on [Channel Automation — NlU2OB8OEBI @ 00:15:13].
 > - Scrub every aged record against the reassigned number database before dialing, because 100,000 wrong-number messages at $500 each is $50 million in exposure [Channel Automation — NlU2OB8OEBI @ 00:34:45].
 > - Map every downstream sub-vendor and confirm a DNC can percolate back out to the full web of callers inside the revocation window [Troutman Amin, LLP — RtsC_jp9Y_U @ 00:14:04].

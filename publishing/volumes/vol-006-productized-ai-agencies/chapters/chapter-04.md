@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Nick Saraev, Automate AI Consulting, and Liam Ottley connect recurring revenue to successful delivery, existing trust, and work that continues after installation. Their packages range from maintenance and prepaid build time to ongoing automation partnerships. Jeff Sauer sells accountability through a 90-day relationship; Sean Malone sells the client's problem disappearing rather than the underlying AI. Execution varies sharply: Sean Standberry proposes $500 setup plus $1,000 monthly for avatar content and lead conversion, while Agency Stack Guide illustrates a $297 managed newsletter. Wayfront and Brett Malinowski distinguish fixed deliverables from request queues. Practitioners disagree about beginner retainers, pitch timing, communication access, and account ownership. Their economics checks expose developer hours, client revisions, underused capacity, and voice-platform access fees as decisive parts of the monthly offer. [Liam Ottley — kgE01J875dY @ 00:18:22] [ArriSse Corp — XKoGenFWVHs @ 00:05:30] [Liam Ottley — kgE01J875dY @ 00:22:21]
+Nick Saraev, Automate AI Consulting, and Liam Ottley connect recurring revenue to successful delivery, existing trust, and work that continues after installation. Their packages range from maintenance and prepaid build time to ongoing automation partnerships. Jeff Sauer sells accountability through a 90-day relationship; Sean Malone sells the client's problem disappearing rather than the underlying AI. Execution varies sharply: Sean Standberry proposes $500 setup plus $1,000 monthly for avatar content and lead conversion, while Agency Stack Guide illustrates a $297 managed newsletter. Wayfront and Brett Malinowski distinguish fixed deliverables from request queues. Practitioners disagree about beginner retainers, pitch timing, communication access, and account ownership. Their economics checks expose developer hours, client revisions, underused capacity, and voice-platform access fees as decisive parts of the monthly offer. [Liam Ottley — kgE01J875dY @ 00:18:22] [ArriSse Corp — XKoGenFWVHs @ 00:04:40] [Liam Ottley — kgE01J875dY @ 00:22:21]
 
 ### Key Metrics
 
@@ -72,7 +72,7 @@ Standberry's avatar package starts with Sora 2 characters. Their demonstration r
 
 > **INSIDER PRO-TIPS — Make the recurring value tangible**
 > 
-> Practitioners attach the monthly conversation to documentation, visible improvements, controlled access, and reviewed deliverables.
+> Practitioners attach the monthly conversation to documentation, visible improvements, controlled access, and reviewed deliverables. [ArriSse Corp — XKoGenFWVHs @ 00:04:40]
 > - Use Saraev's 70/30 delivery split: celebrate completed work for most of the handoff, then introduce the next opportunities. [Nick Saraev — RmYTguzXrVM @ 00:19:01]
 > - Offer one new feature monthly rather than letting a maintenance and improvement package imply infinite additions. [Liam Ottley — kgE01J875dY @ 00:13:59]
 > - Bundle CRM build time with maintenance and defined Slack availability; Saraev illustrates 40 new-build hours and noon-to-2 p.m. access Monday through Friday. [Nick Saraev Daily — LjJGh4J1eqM @ 00:13:44]
@@ -118,7 +118,7 @@ Keep the financial examples attached to their actual cost boundaries. Saraev's d
 
 > **OPERATOR GATE — Check the obligation behind the monthly payment**
 > 
-> Ottley stresses client fit, sufficient margin, and an exit route; the other practitioners make workload and supplier costs explicit.
+> Ottley stresses client fit, sufficient margin, and an exit route; the other practitioners make workload and supplier costs explicit. [Liam Ottley — kgE01J875dY @ 00:18:22]
 > - Before accepting a long relationship, consider whether the client is workable, especially when chatbot outputs invite subjective criticism. [Liam Ottley — kgE01J875dY @ 00:22:21]
 > - Make the sign-off lead explicit and route extra work either to the phase-two backlog or to a priced change with a schedule adjustment. [ArriSse Corp — XKoGenFWVHs @ 00:02:47] [ArriSse Corp — XKoGenFWVHs @ 00:04:40]
 > - Prefer a month-to-month exit over a small six-month maintenance commitment that can become dead weight as the agency's main product grows. [Liam Ottley — kgE01J875dY @ 00:24:25]

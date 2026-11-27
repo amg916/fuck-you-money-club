@@ -71,7 +71,7 @@ These practitioners approach GEO through answer inclusion, source selection, ent
 
 > **INSIDER PRO-TIPS — Make the visibility report produce a specific next task**
 > 
-> The following tips preserve the speakers' distinctions between topic selection, page improvement, cited-source outreach, and repeated measurement.
+> The following tips preserve the speakers' distinctions between topic selection, page improvement, cited-source outreach, and repeated measurement. [The Answer Lab | GEO & AEO — yeLHXIInymI @ 00:06:44]
 > - Choose the commercial topics yourself; do not let unrelated generated prompts define success. [The Grow and Convert Marketing Show — hEPMrse9c_g @ 00:41:41]
 > - When the page lacks a useful opening answer, add the business's own supporting numbers rather than another generic introduction. [Alex Moreau | AI for Ads & SEO-GEO — Oq7qV4_5W-A @ 00:02:44]
 > - Inspect citations from recurring prompt captures and contact the blogs already appearing in those answers. [CrowdReply | Rank in AI Answers — v2nAe-a8JrQ @ 00:09:44]
@@ -117,7 +117,7 @@ These practitioners approach GEO through answer inclusion, source selection, ent
 
 > **OPERATOR GATE — Check the failure modes the speakers actually identify**
 > 
-> Use these practitioner checks when interpreting results or reviewing the next implementation task.
+> Use these practitioner checks when interpreting results or reviewing the next implementation task. [James Dooley — 4Ln6U3hYfwQ @ 00:14:00]
 > - Do not present an isolated screenshot or a small percentage movement as a stable trend; compare the same questions, engine, and market. [The Answer Lab | GEO & AEO — yeLHXIInymI @ 00:07:25]
 > - Check whether the relevant search crawler is blocked, and do not confuse OpenAI's training-bot setting with its search-bot setting. [Alex Moreau | AI for Ads & SEO-GEO — Oq7qV4_5W-A @ 00:04:24]
 > - Inspect orphan pages, competing answers, and the technical limits of the current platform before prescribing a structural overhaul. [Brandon Aday — CWvcb0rGN0g @ 00:01:13]

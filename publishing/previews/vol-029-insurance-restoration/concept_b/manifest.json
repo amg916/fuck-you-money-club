@@ -5,35 +5,35 @@
   "edition_status": "approved_master",
   "preview_only": true,
   "renderer_revision": "d1b19de3702076d7",
-  "source_inputs_sha256": "48412075c94bd7a761b8647c6fd70c5eb097fc627086fe372bbe86ab9b7a56e6",
+  "source_inputs_sha256": "c640c4c915daad88ba788c1f186bae920ad1bf3abaae7eb21c23835e5832ad2a",
   "files": {
     "digital_pdf.pdf": {
-      "bytes": 1622546,
-      "sha256": "af4f4c3f72b4944fdb8cb71ffe3201ab84ab8c70955bbb10a1b1090890c64835"
+      "bytes": 1625881,
+      "sha256": "ebd3126d09ddd5893dea528904848ea837862e7d67829f4fccfa16312cfaac7c"
     },
     "print_6x9_pdf.pdf": {
-      "bytes": 2056688,
-      "sha256": "99bb744d898c559961c89acfe19a66ceb5d3b37d04355f5ebdfcf5f51955f462"
+      "bytes": 2061013,
+      "sha256": "af27769a350d3f04f189788076e948d7edab819ed77722e20fc7a92d8f252e4c"
     },
     "workbook_pdf.pdf": {
       "bytes": 494421,
       "sha256": "545adcfcdab74a8638de7506b1e4621d498aebf763f03649c99a9238c096d55b"
     },
     "book.epub": {
-      "bytes": 209862,
-      "sha256": "fb43e7a0b43f99290a18ae0750b2d08ba17d60af69c1419fee4e1d151b0e82ca"
+      "bytes": 210283,
+      "sha256": "f619788eb313ea7eb38a5582e908690372d9b28349f8a273d7dceb179405e6f7"
     },
     "art/cover.svg": {
       "bytes": 4238,
       "sha256": "8409e68af71c069b1eebf20f2847e7b33af0027869c8182191350de55e2d3138"
     },
     "art/scorecard.svg": {
-      "bytes": 56384,
-      "sha256": "790311f6955c7c319a6e10a1a112fa7508c537b25f0c076d4662bcacf0ad0ede"
+      "bytes": 56504,
+      "sha256": "e7684a34fd33748dcc3a1c4f727f1ae67379877224e4f5f35dd66e81ce17da30"
     },
     "art/diag_01.svg": {
-      "bytes": 10416,
-      "sha256": "511586c3f3d7520331e6f8f60f76184081d190c6fef7310069d4e69b559cd5c2"
+      "bytes": 10471,
+      "sha256": "769dd04a677014b53b920b857a7429ed7a76381866894a312fe794f3d6b66bfe"
     },
     "art/diag_02.svg": {
       "bytes": 7808,
@@ -61,7 +61,7 @@
     },
     "art/diag_08.svg": {
       "bytes": 4283,
-      "sha256": "f419b7a99f28ab9df1997e2e0fbf03cdc89c8ba9660a9b539848ffbd4291cb7a"
+      "sha256": "3de598a5e0defc5c6d5a24c3de80acd0fb13fffa64e55c715242ea8422deb80c"
     }
   }
 }

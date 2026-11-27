@@ -61,7 +61,7 @@
   "title": "NO SURPRISES ACT (IDR) MEDICAL ARBITRATION & OUT-OF-NETWORK RECOVERY",
   "subtitle": "Screen eligibility before filing, hard-calendar the 30-business-day negotiation and 4-business-day IDR windows, price every final offer against the QPA and the fee load, collect the award before booking it, and reconcile every remittance to the deposit",
   "chapter_count": 12,
-  "total_word_count": 74586,
+  "total_word_count": 74879,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:34Z",
+  "updated_at": "2026-11-27T06:24:09Z",
   "provenance_verification": {
     "volume_id": "vol-045-no-surprises-act-idr-and-medical-arbitration",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "3b3919c9c98db65c921f2043e3b9c4b1cf025b42a8138d12396e7af169675558",
-    "content_sha256": "8c00e95706fc09fa650eee1f35a8fa3004fc4ea1ee0f8060c6b3dceaf10dbb68",
+    "content_sha256": "8386d5207e9c4ad79b6a682c18c3e5dd45e29df7a806ec0f5927abf325521482",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 680,
+    "total_verified_elements": 704,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "4776f970926b194f3093e8a7d3e1dd59fc643f37a9f12b8108b2a2221add8ba0",
+    "claim_ledger_sha256": "61d78e658847049d16a507e3c9c37f3953a98fe7489b6e2f3436422d02a0937f",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -222,6 +222,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "0410e9811e3fe94636ab7214"
+    "builder_source_sha256": "c73ce0e5d04bf75710219bb9"
   }
 }

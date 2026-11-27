@@ -74,7 +74,7 @@ For outbound prospecting, Caffeinated Blogger demonstrates collecting publicly l
 
 > **INSIDER PRO-TIPS — Small settings and relationship moves that change the workflow**
 > 
-> The practitioners' useful details sit inside the commercial conversation, the return-price settings, and the content-production handoff.
+> The practitioners' useful details sit inside the commercial conversation, the return-price settings, and the content-production handoff. [Rafael Hernandez ⚡️ — A_xXkLg_0xI @ 00:04:40]
 > - Recruit with the publisher's measurement language. Beer uses EPC, RPM, and revenue per impression rather than assuming every publisher evaluates an offer the same way. [Eric Beer — Sn8_PckoYoI @ 00:03:41]
 > - Use the best-price return setting deliberately. boberdoo shows that changing the option from no to yes returns the best bid from the ping tree to the seller, alongside margin and maximum-offer settings. [boberdoo.com — SZ3UyKpdEjg @ 00:04:50]
 > - Ask ChatGPT to place the rewritten tip list in a code box before moving it into Manus AI; Marcus uses this to copy the complete numbered batch cleanly. [affiliatemarketingmc — iPXqbbPxjHQ @ 00:27:11]
@@ -122,7 +122,7 @@ The business checks continue after the lead arrives. Luke Pisacane reports rough
 
 > **OPERATOR GATE — Check the transaction, the traffic, and the work behind the result**
 > 
-> Use the practitioners' own operating checks before treating a configured campaign, a content batch, or a dashboard number as a working business.
+> Use the practitioners' own operating checks before treating a configured campaign, a content batch, or a dashboard number as a working business. [Nuvela — oumcg9JUhzE @ 00:10:08]
 > - Check the buyer network, not just the integrations. Hernandez says one or two buyers do not create a real auction and recommends four to six-plus active buyers. [Rafael Hernandez ⚡️ — A_xXkLg_0xI @ 00:04:40]
 > - Open the individual lead log when delivery is uncertain. boberdoo shows first and second attempts failing before the third matches with a returned twenty-five-dollar price. [boberdoo.com — SZ3UyKpdEjg @ 00:11:35]
 > - Review Pinterest impressions, clicks, and engagement, then create more of what works instead of repeating material that clearly does not. [Nuvela — oumcg9JUhzE @ 00:10:08]

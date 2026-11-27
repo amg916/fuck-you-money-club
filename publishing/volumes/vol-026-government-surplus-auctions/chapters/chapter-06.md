@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Operators buying government surplus agree that paperwork decides value. Kevin24Seven and Dirt Legal treat the SF-97 as the key to a clean title on GovPlanet Humvees. End-user approval runs 3-5 months and the SF-97 another 4-5. Zero Tax Tags and Wisdom & Authority Title Solutions warn that a bill of sale alone transfers nothing, and that a missing MCO usually means no title record. The street numbers are blunt. A $12,500 Humvee hit $14,800 after shipping and tax, $17,777 bare-bones, and $35,547 fully built. A basic four-man build pencils out at $21,335. Fees run 7-12% on GovDeals, 8% at Flying Wheels' New Hampshire auction, and 0% on GSA fleet sales. The disagreements are about three things: Missouri plate-versus-title sequencing, paid title services versus DIY, and whether New Hampshire's bill-of-sale registration travels to other states. [Dirt Legal — 9EAPaeoXhFs @ 00:01:46] [tBIT1SUqIz8 @ 00:18:14] [Kevin24Seven — Vl0TRUioSn0 @ 00:08:43] [Vl0TRUioSn0 @ 00:01:15] [Kevin24Seven — d2qrhLbKEbI @ 00:19:39]
+Operators buying government surplus agree that paperwork decides value. Kevin24Seven and Dirt Legal treat the SF-97 as the key to a clean title on GovPlanet Humvees. End-user approval runs 3-5 months and the SF-97 another 4-5. Zero Tax Tags and Wisdom & Authority Title Solutions warn that a bill of sale alone transfers nothing, and that a missing MCO usually means no title record. The street numbers are blunt. A $12,500 Humvee hit $14,800 after shipping and tax, $17,777 bare-bones, and $35,547 fully built. A basic four-man build pencils out at $21,335. Fees run 7-12% on GovDeals, 8% at Flying Wheels' New Hampshire auction, and 0% on GSA fleet sales. The disagreements are about three things: Missouri plate-versus-title sequencing, paid title services versus DIY, and whether New Hampshire's bill-of-sale registration travels to other states. [Dirt Legal — 9EAPaeoXhFs @ 00:01:46] [tBIT1SUqIz8 @ 00:18:14] [Kevin24Seven — Vl0TRUioSn0 @ 00:08:43] [Vl0TRUioSn0 @ 00:01:15] [SEESfrbGoLY @ 00:08:26] [Kevin24Seven — d2qrhLbKEbI @ 00:19:39]
 
 ### Key Metrics
 
@@ -84,7 +84,7 @@ The total comes to $21,335 [d2qrhLbKEbI @ 00:19:39]. The earlier hardtop truck r
 
 > **INSIDER PRO-TIPS — Screening tricks operators use before the bid**
 > 
-> These are the filters and diagnostics practitioners run to separate a cheap truck from an expensive one before money moves.
+> These are the filters and diagnostics practitioners run to separate a cheap truck from an expensive one before money moves. [Vantor Insider — tBIT1SUqIz8 @ 00:08:24]
 > - Filter GovPlanet sold listings for two-door units with soft top and truck body, because two-doors go for far less, and target M1123s; newer units cost more [Kevin24Seven — d2qrhLbKEbI @ 00:02:24]
 > - Run the idle-hour math: one idle hour equals about 33 miles of wear, so 55,000 miles with 6,500 hours reads like about 214,000 miles, while 1,700 hours means an engine barely broken in [Vantor Insider — tBIT1SUqIz8 @ 00:08:24]
 > - A healthy Humvee fires on the first crank. Hard starting points to glow plugs first, then the injection or lift pump, then a worn motor. Stay away from visible blow-by unless you are prepared to rebuild a motor [Kevin24Seven — k5WD_GKlQhs @ 00:14:47]
@@ -132,7 +132,7 @@ Paperwork is where surplus buyers get stranded after paying. Kevin24Seven got pl
 
 > **OPERATOR GATE — Four kill switches before you bid**
 > 
-> Each gate comes straight from money the builders lost or nearly lost on surplus and salvage lots.
+> Each gate comes straight from money the builders lost or nearly lost on surplus and salvage lots. [Vantor Insider — tBIT1SUqIz8 @ 00:10:33]
 > - Price a $2,500 repair reserve into every Humvee bid, because start boxes and TCMs fail even on trucks listed as perfect [Kevin24Seven — d2qrhLbKEbI @ 00:16:39].
 > - Walk away from Humvees with visible blow-by at the oil filler unless you are ready to rebuild a motor [Kevin24Seven — k5WD_GKlQhs @ 00:14:47].
 > - Confirm a DLA lot ships with an SF97 option rather than a scrap bill of sale, which means no plates [Vantor Insider — tBIT1SUqIz8 @ 00:16:24].

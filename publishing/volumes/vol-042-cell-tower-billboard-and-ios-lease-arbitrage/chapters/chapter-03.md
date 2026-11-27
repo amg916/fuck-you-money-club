@@ -74,7 +74,7 @@ Before any number moves, Odum makes reps answer two questions: do you have a com
 
 > **INSIDER PRO-TIPS — Sequencing Plays the Site Acquisition Reps Do Not Expect**
 > 
-> These are the timing and information plays the practitioners use to keep the tower side spending money and guessing while the owner holds the leverage.
+> These are the timing and information plays the practitioners use to keep the tower side spending money and guessing while the owner holds the leverage. [Tower Genius — Eo568DFPXFk @ 00:01:06]
 > - Keep the words co-location, sub-leasing, and revenue share out of early calls; let the carrier or developer spend money first, like letting a bass swallow the lure and run before you set the hook [Tower Genius — Eo568DFPXFk @ 00:01:40].
 > - When a blank lease template arrives, politely bounce it back and demand the proposed rent, term length, and escalation in writing so you never negotiate against yourself [Tower Genius — DJfkRMlj2fg @ 00:00:59].
 > - Reconcile your existing lease against what is actually on the site; tower companies painting outside the lines with extra space or unconsented work hand you a renegotiation opening [Vertical Consultants — F1m9euwLJAQ @ 00:12:42].
@@ -122,7 +122,7 @@ The deepest losses are control losses that never show up on the rent check. Odum
 
 > **OPERATOR GATE — Four Checks Before Any Signature, Extension, Modification or Buyout**
 > 
-> Every one of these gates comes from a trap a practitioner watched owners walk into. Clear all four before the pen touches paper.
+> Every one of these gates comes from a trap a practitioner watched owners walk into. Clear all four before the pen touches paper. [Vertical Consultants — 7qwoLJg7Ya8 @ 00:03:33]
 > - No option gets signed until the developer names a committed carrier and a construction start date; without quick, solid answers, treat them as speculators whose lease encumbers the property from day one [Vertical Consultants — 7qwoLJg7Ya8 @ 00:03:33].
 > - Strike every right of first refusal; if a carrier wants an option on your lease, the Gazella rule is that they should pay for it like any option on Wall Street [Tower Genius — xv8TdIdnmRQ @ 00:06:27].
 > - Reconcile the existing lease against the site for space used outside the lease lines and consents never obtained, before signing anything that works as a get-out-of-jail-free card [Vertical Consultants — F1m9euwLJAQ @ 00:12:42].

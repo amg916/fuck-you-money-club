@@ -122,7 +122,7 @@ The third trap is giving away or polluting the asset itself. Dr. Lauryn B says e
 
 > **OPERATOR GATE — Kill-Switch Checks Before Any License Goes Out**
 > 
-> Four checks pulled straight from the losses, refusals and near-misses the practitioners reported in their own deals.
+> Four checks pulled straight from the losses, refusals and near-misses the practitioners reported in their own deals. [Majeston — 7t871xx-ysc @ 00:03:23] [D6XhETdysBM @ 00:04:05]
 > - Before signing any library deal, confirm the composer receives a share of sync fees; McGravey walked away from a KPM library that would not split them [Randy McGravey Music — iF_Z6ikfzMo @ 00:09:06].
 > - Before taking an advance, demand a buyout right at 110 to 125 percent of the unrecouped balance so a three-years-or-recoupment term cannot hold you indefinitely [Producer Royalty — gN8CTjqp8lA @ 00:14:32].
 > - Before pitching sync, strip any uncleared samples and export 48 kHz, 24-bit WAV files with instrumental versions and stems [Majeston — 7t871xx-ysc @ 00:03:23].

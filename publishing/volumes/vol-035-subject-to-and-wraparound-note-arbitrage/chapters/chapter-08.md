@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Creative-finance closers agree the wrap and subject-to deal lives or dies at the closing table and on Form 6252. Attorney Hamilton Rucker and Scott Horne push files to attorney-run closing offices because escrow officers cannot draft notes or deeds and Texas demands a 7-day underlying-lien disclosure, while Caleb Christopher got turned away cold by a Wisconsin title office. Hans Goldstein shows Professional Equities lets a wrap seller keep the wrapped loan inside the contract price, taxing only cash received, and walks a $1,200,000 sale to a 0.6067 gross profit percentage. Mark J Kohler bars dealers from installment treatment, Patrick Moore models an 8% note netting $10.9 million versus $7.652 million lump sum, and practitioners split over intermediary structures, 1031 note handling, and monetized installment sales flagged on the IRS dirty dozen list. [Hans Goldstein: Tax & Exit Planning — v8iQSeRjmR8 @ 00:00:38] [48sBi3Y9sgE @ 00:06:34] [Attorney Hamilton Rucker — 4coBBRVrtIA @ 00:05:06]
+Creative-finance closers agree the wrap and subject-to deal lives or dies at the closing table and on Form 6252. Attorney Hamilton Rucker and Scott Horne push files to attorney-run closing offices because escrow officers cannot draft notes or deeds and Texas demands a 7-day underlying-lien disclosure, while Caleb Christopher got turned away cold by a Wisconsin title office. Hans Goldstein shows Professional Equities lets a wrap seller keep the wrapped loan inside the contract price, taxing only cash received, and walks a $1,200,000 sale to a 0.6067 gross profit percentage. Mark J Kohler bars dealers from installment treatment, Patrick Moore models an 8% note netting $10.9 million versus $7.652 million lump sum, and practitioners split over intermediary structures, 1031 note handling, and monetized installment sales flagged on the IRS dirty dozen list. [Hans Goldstein: Tax & Exit Planning — v8iQSeRjmR8 @ 00:00:38] [48sBi3Y9sgE @ 00:06:34] [Attorney Hamilton Rucker — 4coBBRVrtIA @ 00:05:06] [Hans Goldstein: Tax & Exit Planning — mIvRRP_DEd0 @ 00:01:46]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ Stephanie at Music City TC scripts the title intake. To open the file, get the f
 
 > **INSIDER PRO-TIPS — Closer and Tax-Desk Moves the Pros Actually Run**
 > 
-> Field-tested moves from the closing table and the Form 6252 desk that keep creative files funded and the tax bill tied to cash actually received.
+> Field-tested moves from the closing table and the Form 6252 desk that keep creative files funded and the tax bill tied to cash actually received. [Music City TC — -AAdJ4WwUuM @ 00:05:37]
 > - Flippers who cannot use installment treatment should still carry paper, but back into a down payment big enough to net the full tax on the gain at closing, so every later payment is after-tax money taxed only on interest [Mark J Kohler — jThMHTcyEdY @ 00:01:40].
 > - Put the carryback note in the qualified intermediary's name: if the seller of the replacement property will not take it, the note is not paid within 180 days, and nobody buys it, the intermediary simply assigns it back and the seller falls back to installment treatment [Asset Preservation, Inc. — uBB6B7Fz6Xc @ 00:09:27]. [Asset Preservation, Inc. — uBB6B7Fz6Xc @ 00:07:59]
 > - On wiring, the good answer from a title company is that it will never change wiring instructions by email and you should always call back at a number you already know to confirm [Music City TC — -AAdJ4WwUuM @ 00:05:06].

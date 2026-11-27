@@ -74,7 +74,7 @@ Supply also reaches the market through the players, and The Pat McAfee Show laid
 
 > **INSIDER PRO-TIPS — How the Desks Actually Read and Work the Super Bowl Board**
 > 
-> Four moves pulled straight from the brokers, marketplace officials and fan-desk analysts tracking the curve.
+> Four moves pulled straight from the brokers, marketplace officials and fan-desk analysts tracking the curve. [CBS Boston — hhJFZEqMUpQ @ 00:00:40] [uK2f6TsToVA @ 00:03:30]
 > - Let the conference-championship spike burn off. Watch prices early, wait a few days to a week for the dip, and stay out of the final rush, when desperation pushes prices back up [N.F.L Podcast — Aj09Nv4kg04 @ 00:03:31]
 > - Read the buyer-geography split. A single traveling fan base, like the Philadelphia market, kept StubHub sales 30 to 40% ahead of the prior year even after the hometown team was knocked out [AP Archive — NwYrOSq9-5Q @ 00:00:15]
 > - Game day is when holders who cannot attend and resellers afraid of being stuck cut hardest. Some pairs cleared at just over $3,000 total against $5,000-plus early singles [Snazzy Trendz — 5ggSZvvL_vo @ 00:04:28]
@@ -122,7 +122,7 @@ The economics checks start with who actually holds face value. Overtime Economic
 
 > **OPERATOR GATE — Four Checks Before You Hold or Buy Super Bowl Inventory**
 > 
-> Every item below is a pitfall a practitioner hit or flagged directly. Clear all four before committing capital to a seat.
+> Every item below is a pitfall a practitioner hit or flagged directly. Clear all four before committing capital to a seat. [The Pat McAfee Show — uK2f6TsToVA @ 00:03:08]
 > - Do not carry unsold inventory into a soft-matchup week without an exit plan; one broker sat on a backpack of tickets as the average slid to just over $4,400 and the low hit $1,900 [CBS Boston — hhJFZEqMUpQ @ 00:01:16].
 > - Before betting on a game-day collapse, gauge leftover supply, since StubHub said downward movement depends on how much inventory is left on game day [AP Archive — NxbqrXeuWTI @ 00:00:38].
 > - Reject any physical ticket offered for a mobile-only Super Bowl and buy only from verified marketplaces [N.F.L Podcast — Aj09Nv4kg04 @ 00:04:00].

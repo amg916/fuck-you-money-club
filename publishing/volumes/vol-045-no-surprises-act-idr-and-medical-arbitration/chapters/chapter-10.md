@@ -74,7 +74,7 @@ The back end is a disciplined sequence, and Inlera University gives the most gra
 
 > **INSIDER PRO-TIPS — Field moves the billers actually run**
 > 
-> Small workflow habits from working billers and denial researchers. Each one cuts repeat calls, speeds up appeals, or stops a payer from hiding in the wrong bucket.
+> Small workflow habits from working billers and denial researchers. Each one cuts repeat calls, speeds up appeals, or stops a payer from hiding in the wrong bucket. [PayerWatch — cePrn8Rhav8 @ 00:45:29]
 > - Leave breadcrumbs: note every denial action in the account so the next follow-up caller picks up without re-researching, and push unclear denials to the top of the same-payer AR list [Inlera University — RvLjKE1S1eU @ 00:14:20]
 > - Save any payer request that took more than 10 minutes as a reusable template in Google Docs or OneNote, so the second one takes seconds [Inlera University — RvLjKE1S1eU @ 00:34:32]
 > - Give Medicare Advantage its own payer bucket. Traditional Medicare pays in about 14 days, but MA behaves like commercial, and its share of AR over 90 days rose from 19% to 36% [PayerWatch — cePrn8Rhav8 @ 00:49:55] [cePrn8Rhav8 @ 00:42:07]
@@ -122,7 +122,7 @@ The economics checks start with three numbers that PayerWatch keeps apart. Ryan 
 
 > **OPERATOR GATE — Four Checks Before You Trust the Cash Line**
 > 
-> Each gate below comes from a loss, clawback, or blind spot the practitioners reported firsthand. Clear all four before scaling volume or signing a vendor.
+> Each gate below comes from a loss, clawback, or blind spot the practitioners reported firsthand. Clear all four before scaling volume or signing a vendor. [Contempo Coding — pG2R1NwUlro @ 00:02:29] [YlcvgGZT9eQ @ 00:16:46]
 > - Read the AR report monthly against expected volume, because Chen's office lost many thousands of dollars before the AR lag exposed the payer-matrix shortcut and silent charge-offs [American Medical Association (AMA) — Ie5ARcGEY1g @ 00:06:11] [American Medical Association (AMA) — Ie5ARcGEY1g @ 00:16:51].
 > - Block all AR follow-up calls until payment posting is current to the EFT or bank-deposit date and reconciled with the bookkeeper [Inlera University — RvLjKE1S1eU @ 00:25:58].
 > - Never treat a paid claim as compliant; review modifier 25, high-volume, and high-dollar patterns because payers can audit and take the money back [Contempo Coding — pG2R1NwUlro @ 00:09:31].
@@ -137,7 +137,7 @@ The economics checks start with three numbers that PayerWatch keeps apart. Ryan 
 - [ ] Verify insurance right after scheduling, get pre-certification, then re-verify at the point of service and collect co-pays before the patient leaves [MedConsults — YlcvgGZT9eQ @ 00:03:25].
 - [ ] Set per-payer required-field edits with the software vendor and fix every error before batch submission so each claim goes out clean [American Medical Association (AMA) — Ie5ARcGEY1g @ 00:19:04].
 - [ ] Work claim monitoring in strict order: unsubmitted claims first, then denied or rejected, then claims accepted more than 30 days ago, oldest first [American Medical Association (AMA) — Ie5ARcGEY1g @ 00:12:24].
-- [ ] Pivot AR by payer, work the highest-volume payer first, exclude claims under 3 weeks old, and scan for odd amounts or codes before calling [Inlera University — RvLjKE1S1eU @ 00:18:58].
+- [ ] Pivot AR by payer, work the highest-volume payer first, exclude claims under 3 weeks old, and scan for odd amounts or codes before calling [Inlera University — RvLjKE1S1eU @ 00:18:58]. [RvLjKE1S1eU @ 00:22:06]
 - [ ] Save any payer request that took over 10 minutes as a reusable template in Google Docs or OneNote [Inlera University — RvLjKE1S1eU @ 00:34:32].
 - [ ] Work zero-pays by reason code (deductible, out-of-network, maxed benefits, termed policy), and on a termed policy call the patient and update both PM and EHR [Amazing Charts — eKRUeJa5ZzQ @ 00:25:53].
 

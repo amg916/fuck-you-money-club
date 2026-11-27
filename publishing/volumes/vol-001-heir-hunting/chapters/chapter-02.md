@@ -74,7 +74,7 @@ Cowan’s post-1940 method begins by checking the Ancestry card catalog for the 
 
 > **INSIDER PRO-TIPS — Small record details that open another branch**
 > 
-> Use the fields, pages, and household connections the practitioners actually follow.
+> Use the fields, pages, and household connections the practitioners actually follow. [Heir Hunters — E36sRJaPZRg @ 00:42:03]
 > - Read every version of an obituary: Cowan finds short death notices, fuller notices, corrections, and newspaper-specific cuts among repeated entries. [Ancestry — _q7yAh8Anok @ 00:12:35]
 > - Inspect photograph backs for names, dates, and places; Fraser and Fraser say these can greatly reduce later death searches. [Fraser and Fraser — MdFDiQQXD3M @ 00:01:22]
 > - Read sources already attached before searching again: Tanner corrected Mary V to Mary A from existing census sources, after which a death-record hint appeared. [BYU Library Family History Center — TVIHQUFpkjk @ 00:45:24]
@@ -120,7 +120,7 @@ Victor’s case shows the economic exposure behind an expanding tree. Ryan Grego
 
 > **OPERATOR GATE — Checks drawn from failures the practitioners actually encountered**
 > 
-> Use these checks before treating a branch, record, or commercial case as settled.
+> Use these checks before treating a branch, record, or commercial case as settled. [BYU Library Family History Center — 9Q4qYeK5DTg @ 00:06:44]
 > - Check whether matching names conceal separate households; Tanner’s same-named people lived next door and had similarly named spouses and children. [BYU Library Family History Center — 9Q4qYeK5DTg @ 00:44:25]
 > - Separate biological, foster, step, and half relationships instead of converting an obituary’s family wording directly into parentage. [Ancestry — rKKDh07PmVc @ 00:25:38]
 > - Distinguish death, burial, and memorial evidence; Smith’s examples include an unnamed person in a plot and a named person buried elsewhere. [FamilySearch — 5sxGnXLZO6A @ 00:07:02]

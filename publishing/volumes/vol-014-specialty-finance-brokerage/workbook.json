@@ -182,7 +182,7 @@
           "name": "credit_profile_screen",
           "type": "textarea",
           "prompt": "Screen the applicant's credit profile against small-ticket equipment standards. Record the personal score, revolving utilization, payment history, collections, comparable past debt as a percentage of the request, and whether the purchase is from a real vendor or an auction house.",
-          "example": "Startup owner: 724 score, 38% utilization, no collections, prior auto and equipment debt about 65% of the $140,000 request, buying from a real dealer. That fits ROK's startup ceiling of up to $150,000 with 700-plus credit and comparable debt at 60 to 70 percent [ROK Financial — EelcRfosnt8 @ 00:19:21]. An auction-house purchase would have been screened out."
+          "example": "Startup owner: 700-plus score, 38% utilization, no collections, prior auto and equipment debt about 65% of the $140,000 request, buying from a real dealer. That fits ROK's startup ceiling of up to $150,000 with 700-plus credit and comparable debt at 60 to 70 percent [ROK Financial — EelcRfosnt8 @ 00:19:21]. An auction-house purchase would have been screened out."
         },
         {
           "name": "product_fit_selection",

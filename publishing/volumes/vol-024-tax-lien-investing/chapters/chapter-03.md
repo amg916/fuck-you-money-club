@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Operators working Florida, New Jersey, Illinois, Arizona, Indiana, Maryland and Georgia converge on one rule: there is no national lien playbook, only state and even municipal rulebooks. Bob Diamond, Dustin Hahn and Ted Thomas agree liens are an interest play where 90 to 97 percent redeem, with Chicago's south and west sides dropping to about 70 percent. Street mechanics vary sharply: Florida and New Jersey bid down from 18 percent, Arizona from 16 with no penalty floor, Illinois offers 12 percent subsequent taxes, Indiana pays flat 10 and 15 percent penalties, Maryland stacks interest-free premiums, and Georgia's redeemable deeds escalate from 20 to 50 percent. Paperwork such as New Jersey recording and the Illinois 22-5 notice decides whether a lien holds. The fights center on zero-percent bidding, Florida's foreclosure path, and whether the Texas 25 percent redemption penalty is ever actually collected. [Bob Diamond - America's Tax Sale Attorney — B0WBR5swuac @ 00:03:17] [VK7ChKB-gNU @ 00:02:14] [Tax Sale Academy — K4wAHGQcqzQ @ 00:02:20] [Dustin Hahn — rYcTmrny9JQ @ 00:04:03]
+Operators working Florida, New Jersey, Illinois, Arizona, Indiana, Maryland and Georgia converge on one rule: there is no national lien playbook, only state and even municipal rulebooks. Bob Diamond, Dustin Hahn and Ted Thomas agree liens are an interest play where 90 to 97 percent redeem, with Chicago's south and west sides dropping to about 70 percent. Street mechanics vary sharply: Florida and New Jersey bid down from 18 percent, Arizona from 16 with no penalty floor, Illinois offers 12 percent subsequent taxes, Indiana pays flat 10 and 15 percent penalties, Maryland stacks interest-free premiums, and Georgia's redeemable deeds escalate from 20 to 50 percent. Paperwork such as New Jersey recording and the Illinois 22-5 notice decides whether a lien holds. The fights center on zero-percent bidding, Florida's foreclosure path, and whether the Texas 25 percent redemption penalty is ever actually collected. [Bob Diamond - America's Tax Sale Attorney — B0WBR5swuac @ 00:03:17] [VK7ChKB-gNU @ 00:02:14] [Tax Sale Academy — K4wAHGQcqzQ @ 00:02:20] [Dustin Hahn — rYcTmrny9JQ @ 00:04:03] [Bob Diamond - America's Tax Sale Attorney — bFO7QIn_w3U @ 00:02:28]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ Winning the lien is only half the job; the paperwork decides whether it holds. S
 
 > **INSIDER PRO-TIPS — Edges the Lien Operators Actually Use**
 > 
-> Four plays the practitioners run to squeeze yield out of crowded bid-down auctions and post-sale lists.
+> Four plays the practitioners run to squeeze yield out of crowded bid-down auctions and post-sale lists. [Tax Sale Resources — 46pI-T2mHZs @ 00:11:37] [46pI-T2mHZs @ 00:04:31]
 > - Pull Arizona's over-the-counter list as soon as it posts after the auction, timing it with the county so it includes liens that sold but never funded, and collect the full statutory 16 percent [Tax Sale Resources — 46pI-T2mHZs @ 00:04:50].
 > - In Illinois, hold the first lien and pay each following year's unpaid taxes at 12 percent with no competing bidders, which can make up for a near-zero first-year rate [Bob Diamond - America's Tax Sale Attorney — bFO7QIn_w3U @ 00:02:28].
 > - Write your minimum rate on the list before the auction starts, such as 8.5 percent, and walk the moment bidding hits 8.49 percent instead of catching ego-based auction fever [Bob Diamond - America's Tax Sale Attorney — B0WBR5swuac @ 00:05:05].
@@ -122,7 +122,7 @@ The economics checks are state-specific, and several practitioners report the ma
 
 > **OPERATOR GATE — Four checks before any bid gets funded**
 > 
-> Every item below comes from a loss or near-miss the practitioners describe on the auction floor or in the post-sale paperwork. Clear all four before committing capital to a lien.
+> Every item below comes from a loss or near-miss the practitioners describe on the auction floor or in the post-sale paperwork. Clear all four before committing capital to a lien. [Ted Thomas — LsEFs7uqzbA @ 00:12:05] [G8iotxNSgRg @ 00:06:26]
 > - Write down your minimum acceptable rate before the auction starts and walk the second the bidding drops below it, because ego-driven auction fever is where bidders hand away their profit [Bob Diamond - America's Tax Sale Attorney — B0WBR5swuac @ 00:04:36].
 > - Physically inspect the parcel or send someone to look, and know what you would sell it for before raising your hand [Ted Thomas — LsEFs7uqzbA @ 00:12:32].
 > - Calendar the Illinois 22-5 notice deadline of four months and 15 days from the sale and have experienced tax sale counsel prepare and serve it [Bob Diamond - America's Tax Sale Attorney — bFO7QIn_w3U @ 00:03:36].

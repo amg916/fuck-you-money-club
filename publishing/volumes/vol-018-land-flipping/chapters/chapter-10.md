@@ -74,7 +74,7 @@ Sumner Advanced sets the floor at a $15,000 minimum spread and starts every cont
 
 > **INSIDER PRO-TIPS — Title, Realtor, and Buyer Plays the Operators Actually Run**
 > 
-> These are tactical edges the double-closing operators use to keep spreads alive when title companies, cooling-off rules, or difficult buyers get in the way.
+> These are tactical edges the double-closing operators use to keep spreads alive when title companies, cooling-off rules, or difficult buyers get in the way. [Flip With Rick — 4Ueirfxr5Ww @ 00:04:21]
 > - When a state rule like Georgia's seven-day cooling-off period blocks the back close, keep dialing title companies. Hepler's ninth call out of eleven saved a $28K spread on a 38-acre deal [Clay Hepler — IRJeZQijnxU @ 00:08:08].
 > - Build a land-agent bench: search land listings sitting 60+ days on market, call 5 to 7 agents, test each with a small deal, and keep 8 to 10 who perform [Clay Hepler — IRJeZQijnxU @ 00:09:00].
 > - On resales inside about a year, buy an open title insurance policy so the deal does not pay for two new policies [Sumner Advanced — zyoO3FxrTDQ @ 00:01:06].
@@ -122,7 +122,7 @@ The economics check is where thin double closes die. Rick's math shows doubled c
 
 > **OPERATOR GATE — Four Checks Before Signing a Double Close**
 > 
-> Every gate below comes from a practitioner who lost margin, lost a deal, or watched others fold. Clear all four before the seller signs.
+> Every gate below comes from a practitioner who lost margin, lost a deal, or watched others fold. Clear all four before the seller signs. [Clay Hepler — IRJeZQijnxU @ 00:15:28]
 > - Spread floor: no double close under a $15,000 spread, because doubled closing costs and agent fees compress everything below it [Sumner Advanced — zyoO3FxrTDQ @ 00:00:49].
 > - Title company first: call title companies before contracting until one confirms it will close both sides, as Clay did when the ninth of eleven calls saved a $28K Georgia spread [Clay Hepler — IRJeZQijnxU @ 00:08:08].
 > - Buyer skin in the game: collect non-refundable buyer earnest money of at least $500, typically about $1,000, because legitimate buyers will pay it [Sumner Advanced — zyoO3FxrTDQ @ 00:02:25].

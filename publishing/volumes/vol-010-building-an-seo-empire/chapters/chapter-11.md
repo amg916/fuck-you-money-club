@@ -71,7 +71,7 @@ These accounts compare eligibility, earnings, controls, and traffic dependence r
 
 > **INSIDER PRO-TIPS — Improve What Readers See and What the Dashboard Explains**
 > 
-> Apply the speakers' content, formatting, reporting, and placement suggestions to the specific pages and formats they describe.
+> Apply the speakers' content, formatting, reporting, and placement suggestions to the specific pages and formats they describe. [Vitaliy Gershfeld — Gb-4YRsXxSk @ 00:04:13]
 > - Use numbered listicle ideas around searched topics; Vitaliy suggests generating ideas with ChatGPT and cross-referencing popular keywords. [Vitaliy Gershfeld — Gb-4YRsXxSk @ 00:02:44]
 > - Shorten paragraphs and adjust line height rather than leaving the article in large blocks of text. [HeyRahat — 2oU82BZ6KOU @ 00:02:08]
 > - Inspect the page-level visibility score; the walkthrough flags a score below 50% for attention to loading, departures, or scrolling. [She Knows SEO — xRuzXK8HIFo @ 00:08:48]
@@ -119,7 +119,7 @@ These accounts compare eligibility, earnings, controls, and traffic dependence r
 
 > **OPERATOR GATE — Speaker-Reported Checks Before Switching or Expanding**
 > 
-> These checks preserve the operational pitfalls and spending cautions described in the recordings.
+> These checks preserve the operational pitfalls and spending cautions described in the recordings. [Max Kuch — qQrj8xEf1Vk @ 00:02:32]
 > - Check the consequences of interrupting an existing Ezoic integration: David says removal for more than seven days loses grandfathered status under the requirements they describe. [David Kowalski — OzPRqoG7brI @ 00:03:36]
 > - Account for loss of historical dashboard access when leaving a provider; She Knows SEO had to request a spreadsheet after leaving Mediavine. [She Knows SEO — dL9VBY-Gj0Y @ 00:15:10]
 > - Inspect the actual alternative-network formats: CanEye's all-format Monetag test included interrupted scrolling, new tabs, and large overlays that they did not want on their site. [CanEye — kZ7NX7BR1X8 @ 00:07:27]

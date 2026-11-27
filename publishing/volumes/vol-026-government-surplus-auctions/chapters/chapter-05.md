@@ -74,8 +74,8 @@ The invoice is where the bid becomes real. Kevin24Seven's $10,200 win printed at
 
 > **INSIDER PRO-TIPS — Screening and wake-up tricks from buyers who have done it**
 > 
-> These are the field moves practitioners lean on to separate a good truck from a money pit and to get a dead one breathing.
-> - Listen to the start clip: a healthy 6.5 fires on the first crank with a smooth idle; a hard start can be glow plugs or a start control box that runs almost $1,000 [Kevin24Seven — gtS8l93r5cw @ 00:09:53].
+> These are the field moves practitioners lean on to separate a good truck from a money pit and to get a dead one breathing. [Rasmussen Equipment — zqnmA4kt0RU @ 00:05:14]
+> - Listen to the start clip: a healthy 6.5 fires on the first crank with a smooth idle; a hard start can be glow plugs or a start control box that runs almost $1,000 [Kevin24Seven — gtS8l93r5cw @ 00:09:53]. [gtS8l93r5cw @ 00:02:34]
 > - Buy topless: soft tops are usually junk, topless trucks go for a lot less once the auction starts, and brand-new tops in camo, black, white, or tan are on eBay [Kevin24Seven — F0AkAibFp2g @ 00:02:37].
 > - Jump a listed non-runner with a slave cable from another 24-volt truck before tearing into it; Rasmussen Equipment fired a 'non-runner' M1097 R1 that only needed batteries [Rasmussen Equipment — zqnmA4kt0RU @ 00:21:01].
 > - Diagnose hard steering without a lift: if the brake pedal is equally hard running or off, it is a power steering issue because the pump also feeds the hydro-boost brakes [The Midnight Mechanic — _tJQ6S_OaBc @ 00:07:42].
@@ -122,7 +122,7 @@ The paperwork and the yard bleed time and money even on clean trucks. Split Buil
 
 > **OPERATOR GATE — Clear These Four Traps Before Any Bid Goes Live**
 > 
-> Every item below was hit firsthand by a practitioner who bought, hauled, or wrenched on a GovPlanet Humvee. Run the list before the five-minute window opens.
+> Every item below was hit firsthand by a practitioner who bought, hauled, or wrenched on a GovPlanet Humvee. Run the list before the five-minute window opens. [Kevin24Seven — F0AkAibFp2g @ 00:09:46] [F0AkAibFp2g @ 00:03:53]
 > - Kill any listing showing blow-by mist from the radiator cap at idle; a healthy truck costs no more at auction [Kevin24Seven — gtS8l93r5cw @ 00:04:18]
 > - Write the walk-away number down before bidding, because 30-second overtime extensions keep firing after you think you have won [Kevin24Seven — F0AkAibFp2g @ 00:09:46]
 > - Plan for up to 12 weeks of end-use clearance and a seven-day pickup window before daily storage charges start [Split Builds — CkfJvTDwa2w @ 00:02:08]

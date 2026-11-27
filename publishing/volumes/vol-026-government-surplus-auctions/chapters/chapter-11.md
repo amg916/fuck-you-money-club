@@ -14,7 +14,7 @@ Practitioners agree the seller's permit and the resale certificate are separate 
 | --- | --- | --- | --- |
 | Sales Tax Overpaid Without a Certificate | $70,000 on $1,000,000 of inventory at 7% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [James Baker CPA — CiHy9lcx3x4 @ 00:01:26] |
 | Florida Effective Rate on Wholesale Buys | 6% state + 1% Miami-Dade surtax, up to 1.5% in Hillsborough (7% to 7.5%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Santiago Cueto \| Miami Business Litigation Lawyer — K5oBesJVonE @ 00:01:39] |
-| Multistate Form Coverage | 35 of 45 sales-tax states via SST or MTC; about 10 states require registration | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LedgerGurus: Ecommerce Accounting Experts — It-VnUi3x58 @ 00:01:49] |
+| Multistate Form Coverage | 35 of 45 sales-tax states via SST or MTC; about 10 states require registration | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LedgerGurus: Ecommerce Accounting Experts — It-VnUi3x58 @ 00:01:49] [Cn-vsd4HlTE @ 00:10:01] |
 | California Certificate Misuse Penalty | Tax due plus a penalty of 10% of the tax or $500, whichever is more, per purchase | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sokol Business — vwdB1U0_hGs @ 00:04:28] |
 
 ## Section 1: The Practitioner Consensus
@@ -74,7 +74,7 @@ Once the certificate exists, the savings come from deploying it everywhere you b
 
 > **INSIDER PRO-TIPS — Moves the practitioners use that most sellers miss**
 > 
-> Small procedural moves that decide whether an application gets processed, a vendor accepts the form, or a register purchase goes through tax-free.
+> Small procedural moves that decide whether an application gets processed, a vendor accepts the form, or a register purchase goes through tax-free. [Santiago Cueto | Miami Business Litigation Lawyer — K5oBesJVonE @ 00:08:00]
 > - No SSN or visa number in Florida? Enter all ones in the SSN field, then forward the DR-1 confirmation email with a passport or ID photo to the account-creation mailbox, or the application is never processed [James Baker CPA — L4NQWUrzH6A @ 00:08:30].
 > - When a dropshipper rejects the SST form, send them the second page of the instructions with the accepted-ID section circled; LedgerGurus reports vendors often just need that push [LedgerGurus: Ecommerce Accounting Experts — It-VnUi3x58 @ 00:02:20].
 > - Use online chat instead of the phone for cart-level exemptions so you are less likely to be questioned about why you are buying so many units [Jack Hagwell — iNfW7YXuTOA @ 00:09:14].
@@ -122,7 +122,7 @@ Account-level reversals hit arbitrage operators hardest. Jack Hagwell has been b
 
 > **OPERATOR GATE — Four checks before you claim a single tax-free purchase**
 > 
-> Every gate below maps to a loss, ban, or penalty a practitioner hit or watched clients hit. Clear all four before the next inventory order goes out.
+> Every gate below maps to a loss, ban, or penalty a practitioner hit or watched clients hit. Clear all four before the next inventory order goes out. [LedgerGurus: Ecommerce Accounting Experts — It-VnUi3x58 @ 00:02:50] [K5oBesJVonE @ 00:11:16]
 > - Confirm the vendor's ship-to state is on the SST list; if not, move to the MTC form and read its footnotes, or register in one of the roughly 10 uncovered states such as California and Illinois [LedgerGurus: Ecommerce Accounting Experts — It-VnUi3x58 @ 00:01:49].
 > - Verify a return is on the calendar for every registered state, including zero-sales periods, because Florida expects a quarterly filing even if you sell zero inside the state [James Baker CPA — L4NQWUrzH6A @ 00:09:25].
 > - Check the certificate date against December 31st and push the new DR-13 to every vendor before the January buying cycle [Santiago Cueto | Miami Business Litigation Lawyer — K5oBesJVonE @ 00:07:40].

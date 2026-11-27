@@ -15,7 +15,7 @@ Medical courier operators agree the specialized lanes, STAT, cold chain, specime
 | Direct Facility Contract Hourly Rate | $28 to $65 an hour or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MONEY CENTRAL — GN6voRihdrc @ 00:03:18] |
 | Monthly Income With Three-Plus Direct Contracts | $5,000 to $9,000 a month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MONEY CENTRAL — GN6voRihdrc @ 00:03:34] |
 | Independent Setup Cost | $300 to $600 total | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MONEY CENTRAL — GN6voRihdrc @ 00:03:34] |
-| Medical Courier Certification Pack Price | $90 for seven self-paced courses | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [HIPAA Training — zLJq8PlUMDQ @ 00:01:10] |
+| Medical Courier Certification Pack Price | $90 for seven self-paced courses | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [HIPAA Training — zLJq8PlUMDQ @ 00:01:10] [zLJq8PlUMDQ @ 00:06:25] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -70,11 +70,11 @@ MONEY CENTRAL lays out the organ-and-specialty pay ladder in hard numbers. Emplo
    - Put some dry ice under the specimens and the majority on top of the baggies so cold air draws down and freezes them solid, while limiting dry ice volume and venting the vehicle [Medical Courier Connection — oF-_Ka8kNzk @ 00:03:04].
 4. Screen every STAT against the route
    - Before accepting a STAT on a scheduled route, check location, drop point, added time, deadhead miles, and conflicts with committed stops.
-   - Ask where it takes you, how far it is from where you are already going, how much time and deadhead it adds, and whether you can finish it without compromising existing commitments [Medical Courier Connection — qLWRmpKkEP0 @ 00:05:10].
+   - Ask where it takes you, how far it is from where you are already going, how much time and deadhead it adds, and whether you can finish it without compromising existing commitments [Medical Courier Connection — qLWRmpKkEP0 @ 00:05:10]. [MONEY CENTRAL — GN6voRihdrc @ 00:03:18]
 
 > **INSIDER PRO-TIPS — Moves the working couriers actually use**
 > 
-> These are the small decisions practitioners say separate drivers who get paid for miles from operators who build margin and reputation.
+> These are the small decisions practitioners say separate drivers who get paid for miles from operators who build margin and reputation. [Medical Courier Connection — qLWRmpKkEP0 @ 00:05:58]
 > - Ask every new lab or hospital client about daily specimen volume and frozen specimens before you buy coolers; volume dictates cooler count, and some routes run as many as 50 coolers [Medical Courier Connection — oF-_Ka8kNzk @ 00:02:51].
 > - When two STATs collide, run the patient-care one first: a dispatcher once pushed a title commitment for a larger client ahead of a STAT specimen, and the specimen was clearly more important [Medical Courier Connection — qLWRmpKkEP0 @ 00:06:15].
 > - Chase pharmacy-to-facility contracts, such as a pharmacy supplying a senior center, because one run moves higher volume to multiple clients and can be locked in on a weekly basis [LearnCargo — 703O5MjUp9A @ 00:01:01].
@@ -122,7 +122,7 @@ Couriers stepping into DOT-regulated driving face a testing regime with hard tri
 
 > **OPERATOR GATE — Kill-Switch Checks Before Accepting Any Specialized Run**
 > 
-> Run these four checks before you say yes to a STAT stack, a dry ice load, a cold chain contract, or a DOT-regulated seat. Each one comes from a loss, a death, or a refusal practitioners reported directly [Medical Courier Connection — qLWRmpKkEP0 @ 00:05:10].
+> Run these four checks before you say yes to a STAT stack, a dry ice load, a cold chain contract, or a DOT-regulated seat. Each one comes from a loss, a death, or a refusal practitioners reported directly [Medical Courier Connection — qLWRmpKkEP0 @ 00:05:10]. [MONEY CENTRAL — GN6voRihdrc @ 00:03:18]
 > - Before any STAT stack, answer where it takes you, the added miles, the added time, and whether it breaks an existing commitment; if it makes you late, decline it [Medical Courier Connection — qLWRmpKkEP0 @ 00:05:10].
 > - Cap the dry ice volume in your vehicle and keep fresh air moving, because someone died transporting too much dry ice [Medical Courier Connection — oF-_Ka8kNzk @ 00:03:19].
 > - Do not chase cold chain or organ contracts without insurance to cover damages and the certifications already in hand [LearnCargo — 703O5MjUp9A @ 00:04:16].

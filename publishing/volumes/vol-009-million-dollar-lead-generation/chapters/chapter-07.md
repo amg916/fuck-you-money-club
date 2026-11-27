@@ -74,7 +74,7 @@ Advisor economics hinge on the fee base, not the headline rate. Michael Wildevel
 
 > **INSIDER PRO-TIPS — Leverage moves the bankers and PE operators actually use**
 > 
-> These are the small procedural edges that separate a run process from a shopped deal, as taught by the operators running them.
+> These are the small procedural edges that separate a run process from a shopped deal, as taught by the operators running them. [POTOMAC M&A — RLr8PdCZ6U0 @ 00:29:11]
 > - Run a one-buyer process exactly as you would with five or ten buyers, using the same bid instructions and iterative stages. Sophisticated buyers read the field from how you act, not from what you say [POTOMAC M&A — f7d2hP31YB8 @ 00:06:09]
 > - Gather leverage factors such as necessity, desire, and time pressure indirectly, over dinners and drinks before formal meetings. Questioning a key employee directly mid-negotiation invites extortion [POTOMAC M&A — f7d2hP31YB8 @ 00:12:43]
 > - Turn around diligence questions by 9:00 a.m. so management stays focused on running the business. If the process slows, time does weird things to deals [Pietro Conte — 1PBrwvp_6us @ 00:14:16]
@@ -122,10 +122,10 @@ The economics checks start with the adviser's bill. Saverio Canepa runs two prop
 
 > **OPERATOR GATE — Do Not Advance Until These Four Checks Clear**
 > 
-> Each gate below is a trap that a named practitioner watched cost real money or kill a deal.
+> Each gate below is a trap that a named practitioner watched cost real money or kill a deal. [Money Sutra — aBB5nV2vr2Q @ 00:06:21]
 > - Do not sign or countersign an LOI until escrow, R&W insurance, caps and baskets are written into it. Exclusivity, a no-shop clause and a notice duty end the competition that was your leverage [POTOMAC M&A — 8jBQ3jZnNvY @ 01:01:56].
 > - Do not let seller emotion drive the negotiation. Practice emotional reappraisal, keep the decision maker in the background and listen more than you talk [POTOMAC M&A — f7d2hP31YB8 @ 00:16:52].
-> - Do not accept an earnout until four questions are answered in writing: what is measured, who influences performance, how it is verified and when it is paid. Value the conditional amount separately from cash today [Saverio Canepa — ZlseQf6dS1g @ 00:02:43].
+> - Do not accept an earnout until four questions are answered in writing: what is measured, who influences performance, how it is verified and when it is paid. Value the conditional amount separately from cash today [Saverio Canepa — ZlseQf6dS1g @ 00:02:43]. [J1GpLqugFeM @ 00:06:01]
 > - Do not engage an adviser until you have a worked fee calculation for each relevant outcome. Cover the triggering event, the fee base, fees due on a failed deal, and the tail period [Saverio Canepa — kIcxjlHfa74 @ 00:02:47].
 
 ---

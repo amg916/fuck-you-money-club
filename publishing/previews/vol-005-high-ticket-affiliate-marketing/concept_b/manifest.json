@@ -5,31 +5,31 @@
   "edition_status": "approved_master",
   "preview_only": true,
   "renderer_revision": "d1b19de3702076d7",
-  "source_inputs_sha256": "ffd4522d08c9e1f70a7eace4ff81500198d7bf38d6c9c6fb8cab846db9c446af",
+  "source_inputs_sha256": "eebc55295b128c4a27662b3185c2a9a266e38e2dbaac7b7915b6c0ffbb3344f0",
   "files": {
     "digital_pdf.pdf": {
-      "bytes": 1395040,
-      "sha256": "ec054ac251adcb8ef3a7c8777b769dd34573fb860184201f4d7b8a77bcc12a63"
+      "bytes": 1397567,
+      "sha256": "72c5741d8bc6260887ec21e6071bfa175d1827098f8634c9724ee44a69c35ad3"
     },
     "print_6x9_pdf.pdf": {
-      "bytes": 1707586,
-      "sha256": "f499840e02cdbfeff5c4486f1f496fee7c2481319287d54d0b7fed7d9b293266"
+      "bytes": 1709726,
+      "sha256": "f0dfee39d01b9a885dbf2a54bf64b789d8b89825ff6e1b731fd93f72abd67e1a"
     },
     "workbook_pdf.pdf": {
       "bytes": 471718,
       "sha256": "f27cc9bdac510c7d84c26f47d4aa04e04b9bc08a8b2f40a94584ca289e536388"
     },
     "book.epub": {
-      "bytes": 242261,
-      "sha256": "86540eb4cf82b1983e52c09911de173d8c13afb4834ce2dd89ced6704ba53da6"
+      "bytes": 242414,
+      "sha256": "26e0a139bb66d9fbed50506c93eabcc6413cde23dd75b338cdc672b5dea70856"
     },
     "art/cover.svg": {
       "bytes": 4248,
       "sha256": "652977505e20f01a49330557433680bcaca9340ffc3cc6116212e7d794c7525f"
     },
     "art/scorecard.svg": {
-      "bytes": 141979,
-      "sha256": "546cf3923361741b1b58d74ef7f0e847e751b80832618c6b608b5f0f76aa4e91"
+      "bytes": 141946,
+      "sha256": "f559ef214add776a3d14237cd7f015d6f28c7ceb99079cd906ead6e0b607bed0"
     },
     "art/diag_01.svg": {
       "bytes": 9253,
@@ -56,8 +56,8 @@
       "sha256": "1c8b94e07cf58c78d732f0f50f20110eb4c711f38186c160cd934f01de819062"
     },
     "art/diag_07.svg": {
-      "bytes": 4732,
-      "sha256": "c119f98d7098dbbf6157480212a0f5253956d78c876cdaa0cc654aedb6051846"
+      "bytes": 4773,
+      "sha256": "a94458d6534b4bf2f228e34f6e7e10b935bf7780c0092c1132118c51d7c567f7"
     },
     "art/diag_08.svg": {
       "bytes": 5135,

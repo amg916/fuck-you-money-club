@@ -73,7 +73,7 @@ Eric Andrews' Black Friday case shows the mechanics of promo math. Baseline: 1.7
 
 > **INSIDER PRO-TIPS — Margin Leaks the Operators Plug First**
 > 
-> Small per-order line items decide whether a brand profits at scale. These are the tactical adjustments the speakers apply directly in their models and dashboards.
+> Small per-order line items decide whether a brand profits at scale. These are the tactical adjustments the speakers apply directly in their models and dashboards. [Common Thread Collective — b4ddPmPdQcY @ 00:05:44]
 > - Give marketing its own line: use ad spend alone when you calculate ROAS, but use full marketing costs, including influencer and affiliate payouts, agency fees and email and SMS tools, for contribution margin [Bloom Analytics — mWL3C_COYk8 @ 00:01:53].
 > - Audit total processing cost, not the headline rate: running another merchant on top of Shopify means paying both sets of fees, which can add up to 5 or 6 percent for smaller retailers [Matt Byrne — sR1NjOCbwOA @ 00:11:22].
 > - During any promo, do not offer refunds or returns, so the net order value holds above a straight 50 percent haircut, landing near 55 percent of normal net AOV [Eric Andrews — t2H3gJHuw6k @ 00:04:37].
@@ -121,7 +121,7 @@ The quietest losses come from bad data. Matt Byrne has seen businesses keep sell
 
 > **OPERATOR GATE — Stop-Checks Before Spend Goes Up or a Promo Ships**
 > 
-> Four stop-checks drawn from losses these operators took or modeled. Run every one before raising budget, launching a discount, or cutting spend.
+> Four stop-checks drawn from losses these operators took or modeled. Run every one before raising budget, launching a discount, or cutting spend. [Eric Andrews — gG33a-ErNRQ @ 00:15:10]
 > - Do not scale while the first-order contribution margin to CAC ratio is below one on a product people buy once. Andrews says that business should not be scaling until it fixes its unit economics [Eric Andrews — gG33a-ErNRQ @ 00:15:10].
 > - Before launch, model every Black Friday promo both as percent-off and as two-for-one. Kill any version where contribution margin minus CAC goes negative [Eric Andrews — t2H3gJHuw6k @ 00:05:34].
 > - If contribution margin is 0% or less, stop and fix pricing, COGS, or cost of sales right away, because the business is broken [LedgerGurus: Ecommerce Accounting Experts — e5r7-KT6mQ0 @ 00:02:14].

@@ -74,7 +74,7 @@ The unit economics are simple percentages. Refund Retriever starts at 50 percent
 
 > **INSIDER PRO-TIPS — Where the extra refunds and honest billing actually come from**
 > 
-> These are the edge moves practitioners use to squeeze more credits out of the carriers and to catch auditors billing for work they never did.
+> These are the edge moves practitioners use to squeeze more credits out of the carriers and to catch auditors billing for work they never did. [Compete Consulting Group — RCPFFZVF7qs @ 00:00:17]
 > - Check the original reason column in FedEx online billing invoice history: 'systematic SVC fail' means FedEx refunded automatically, and an auditor billing you for it may be dishonest [Refund Retriever — 8Bw_30ivpb4 @ 00:00:48]
 > - Read the refund method as an audit-speed meter: credits on unpaid invoices signal a fast audit, while credit-card refunds or mailed checks signal late filing [Share a Refund — PheSsrwvW9c @ 00:01:23]
 > - Paying a FedEx invoice the moment it posts triggers automatic GSR denials for an existing payment on file; phone agents reversed all 5 denials inside the 15-day window [Refund Retriever — JeLyjRF9HEk @ 00:01:25]
@@ -122,7 +122,7 @@ The in-house math is where DIY auditors bleed. Cerasis calculates that if a sing
 
 > **OPERATOR GATE — Pre-Signature Recovery Checks**
 > 
-> Four practitioner-reported leaks that zero out parcel refunds before any contingency split even matters.
+> Four practitioner-reported leaks that zero out parcel refunds before any contingency split even matters. [Share a Refund — eTB0fyueR5A @ 00:07:18] [Refund Retriever — vOX4irOA_Tk @ 00:05:11]
 > - Hold FedEx invoice payment until GSR disputes are filed inside the 15-day window, because an existing payment on file triggered automatic denial of every late-package claim [Refund Retriever — JeLyjRF9HEk @ 00:01:06].
 > - Scan the FedEx online billing original reason column for systematic SVC fail credits before paying any auditor fee on those refunds [Refund Retriever — 8Bw_30ivpb4 @ 00:00:48].
 > - Require a denied-claim escalation path of repeated resubmission plus live phone follow-up, since carriers deny requests for no reason [Scarbrough Global — NKDaSW7CKiQ @ 00:02:25].

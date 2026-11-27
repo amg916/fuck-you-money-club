@@ -74,7 +74,7 @@ Unit economics separate the dockets worth buying from the ones worth only accept
 
 > **INSIDER PRO-TIPS — Liability angles and screening edges the trial lawyers actually use**
 > 
-> These are the specific liability theories, exhibits and screening criteria named by lead counsel and docket trackers working Covidien, PowerPort and new pharma dockets.
+> These are the specific liability theories, exhibits and screening criteria named by lead counsel and docket trackers working Covidien, PowerPort and new pharma dockets. [Jon and Marc — IPkB5-wL-oY @ 00:04:37]
 > - Bucket Covidien files by product: resorbable collagen-barrier ventral products, the ProGrip inguinal line whose microgrips persist about 18 months, and bare polyester; surgeons expect barrier coating to last at least 30 days, but discovery showed 7 days or less [Jon and Marc — IPkB5-wL-oY @ 00:10:41]
 > - Build the opening around the defendant's own words: sales staff quotes saying the barrier lasts 30 days set against R&D quotes saying it is no longer functional after 7 days, anchored by a 2003 bovine-to-porcine collagen test [Cut to the Chase Network — JlBWnsNpbyc @ 00:06:12]
 > - Bard ports were cleared under the 510(k) process rather than premarket approval, so Berger Montague expects no significant preemption issues limiting claims against Bard [Case Works — flwkUvC50CU @ 00:13:03]
@@ -122,7 +122,7 @@ The economics checks are blunt. On NEC, Fantini runs the Abbott inventory math: 
 
 > **OPERATOR GATE — Four Hard Stops Before Funding Device Inventory**
 > 
-> Each stop below traces to a loss, reversal, or bottleneck practitioners reported on hernia mesh, PowerPort, and NEC dockets.
+> Each stop below traces to a loss, reversal, or bottleneck practitioners reported on hernia mesh, PowerPort, and NEC dockets. [Lawsuit Tracker — orLyLTC8fiA @ 00:01:52]
 > - Reject any Bard hernia mesh file lacking immediate proof of use and specific injury evidence, because Lone Pine style docket control now dismisses padded inventory with prejudice [Mohr Marketing — agO8HeUx95E @ 00:00:40].
 > - Secure the original implant surgical report naming the mesh product before records hit the typical 7-to-10-year purge window [Lawsuit Tracker — orLyLTC8fiA @ 00:01:52].
 > - Never treat a defendant tolling agreement as a settled outcome; Medtronic pulled its agreement after a general counsel change and forced the Covidien MDL into litigation [Cut to the Chase Network — JlBWnsNpbyc @ 00:10:30].

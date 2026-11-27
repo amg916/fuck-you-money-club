@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners agree the QSR is dead as of February 2, 2026: the QMSR incorporates ISO 13485:2016 by reference, keeps FDA add-ons for UDI, tracking, MDR and corrections, and makes risk the thread investigators pull. Certification buys no inspection exemption, and management review, internal audit and supplier audit records are now reviewable. Coverage follows activity, reaching relabelers, repackagers and sterilizers. Street mechanics: QSIT is replaced by CP 7382.850 with Model 1 and Model 2 inspections; the DMR, DHF and DHR collapse into the medical device file; standards cost a few hundred dollars, cheaper via Estonia; Matrix Quality starts at 10,000 euros a year; Kellerman budgets a 21-day habit window. Disagreements: Medical Device Academy rejects FDA's projected savings, Henry opposes dropping 'establish,' and Kellerman still sells certification as a marketing calling card while Henry says it means nothing to FDA. [Matrix One — b_a74PE0Cn0 @ 00:03:23]
+Practitioners agree the QSR is dead as of February 2, 2026: the QMSR incorporates ISO 13485:2016 by reference, keeps FDA add-ons for UDI, tracking, MDR and corrections, and makes risk the thread investigators pull. Certification buys no inspection exemption, and management review, internal audit and supplier audit records are now reviewable. Coverage follows activity, reaching relabelers, repackagers and sterilizers. Street mechanics: QSIT is replaced by CP 7382.850 with Model 1 and Model 2 inspections; the DMR, DHF and DHR collapse into the medical device file; standards cost a few hundred dollars, cheaper via Estonia; Matrix Quality starts at 10,000 euros a year; Kellerman budgets a 21-day habit window. Disagreements: Medical Device Academy rejects FDA's projected savings, Henry opposes dropping 'establish,' and Kellerman still sells certification as a marketing calling card while Henry says it means nothing to FDA. [Matrix One — b_a74PE0Cn0 @ 00:03:23] [b_a74PE0Cn0 @ 00:01:44]
 
 ### Key Metrics
 
@@ -14,7 +14,7 @@ Practitioners agree the QSR is dead as of February 2, 2026: the QMSR incorporate
 | --- | --- | --- | --- |
 | QMSR Hard-Switch Effective Date | February 2, 2026 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AMORIT EDUCATION — PhHUunSO_iQ @ 00:01:02] |
 | Software Mentions in the Legacy QSR | 7 mentions (2 definitions, 2 design, 2 process validation, 1 DMR) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Medical Device Academy — jUg2UuY-OlQ @ 00:03:08] |
-| Matrix Quality eQMS Entry Price | From 10,000 euros per year; live in 2 to 6 weeks; teams of 20 to 1,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matrix One — b_a74PE0Cn0 @ 00:04:06] |
+| Matrix Quality eQMS Entry Price | From 10,000 euros per year; live in 2 to 6 weeks; teams of 20 to 1,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matrix One — b_a74PE0Cn0 @ 00:04:06] [b_a74PE0Cn0 @ 00:01:28] |
 | Post-Rollout Habit Monitoring Window | About 21 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kellerman Consulting — jUOtQFk5I3Q @ 00:30:08] |
 
 ## Section 1: The Practitioner Consensus: Hard Switch, ISO 13485 Spine, Risk Everywhere
@@ -74,9 +74,9 @@ The cost and tooling numbers are concrete. Henry puts purchased copies of the in
 
 > **INSIDER PRO-TIPS — Four moves that tighten a QMSR file fast**
 > 
-> Field moves the speakers hand out for buying standards cheaply, reading the rule the way investigators will, and closing the gaps that show up on 483s.
+> Field moves the speakers hand out for buying standards cheaply, reading the rule the way investigators will, and closing the gaps that show up on 483s. [Regulatory Compliance Associates — cNSAixRUu9Q @ 00:04:06] [Cv26iLHCawk @ 00:46:10]
 > - Buy the standards from Estonia: Henry flags that the free ANSI portal is view-only and that Estonia's standards are cheaper [Greenlight Guru — yW4-Hn0IXI8 @ 00:44:59]
-> - Read the preamble, not just the regulation: Henry warns its language will be copied straight into 483s and PMA deficiency letters [Greenlight Guru — yW4-Hn0IXI8 @ 00:25:20]
+> - Read the preamble, not just the regulation: Henry warns its language will be copied straight into 483s and PMA deficiency letters [Greenlight Guru — yW4-Hn0IXI8 @ 00:25:20] [Cv26iLHCawk @ 00:48:58]
 > - Keep a human in the loop on automated label checks: Henry says they still need a statistically significant human sample [Greenlight Guru — yW4-Hn0IXI8 @ 01:00:32]
 > - Justify every blank or 'N/A' field in complaint records instead of leaving it unexplained [Medmarc — L11OFtMOx3E @ 00:25:44]
 
@@ -122,7 +122,7 @@ The third cluster of traps sits at the edges of the operation, where suppliers a
 
 > **OPERATOR GATE — Four Checks Before the Investigator Pulls the First Thread**
 > 
-> Practitioners report the same pressure points again and again: records FDA can now read, a risk file that steers the visit, automation without human eyes, and suppliers whose work you still own. Clear each one before the next inspection.
+> Practitioners report the same pressure points again and again: records FDA can now read, a risk file that steers the visit, automation without human eyes, and suppliers whose work you still own. Clear each one before the next inspection. [Matrix One — b_a74PE0Cn0 @ 00:03:23]
 > - Sweep procedures for 'do not show to FDA' language and kill any fewer-CAPA objective, because management review and audit records are now open to inspection [Medmarc — L11OFtMOx3E @ 00:21:58].
 > - Confirm the risk management file is current and reflects the latest complaint trends, because it steers the visit [Matrix One — b_a74PE0Cn0 @ 00:03:23].
 > - Verify every automated label check is backed by a statistically significant human sample [Greenlight Guru — yW4-Hn0IXI8 @ 01:00:32].

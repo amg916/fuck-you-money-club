@@ -74,7 +74,7 @@ For sourcing and pricing the largest accounts, Commercial Cleaning CEO lays out 
 
 > **INSIDER PRO-TIPS — Small edges that close and keep big accounts**
 > 
-> Walk-through questions and relationship moves practitioners credit with landing and holding large contracts.
+> Walk-through questions and relationship moves practitioners credit with landing and holding large contracts. [Mike Mak — 92cY7nLDqTI @ 00:01:34]
 > - Ask every prospect what one thing their current cleaners always miss, then build the custom never-miss checklist around that answer [Mike Mak — 92cY7nLDqTI @ 00:04:11].
 > - Before quoting a plant, ask for the training calendar and the schedule of special person visits; those visits can earn substantial extra pay [Commercial Cleaning CEO — 8jCIs_UmQ1Q @ 00:08:16].
 > - Shift weekly and monthly evening tasks onto the porter without overloading them, and run overlapping 7-3 and 10-6 shifts with the evening crew starting at 6 [Commercial Cleaning CEO — HahI_OcnGVA @ 00:12:57].
@@ -122,7 +122,7 @@ Big contracts die from complacency and silence more than from dirty floors. Comm
 
 > **OPERATOR GATE — Do Not Sign the Big Account Until These Clear**
 > 
-> Each gate below comes from a loss or near-miss that practitioners reported firsthand on big, medical, banking, industrial, and porter accounts.
+> Each gate below comes from a loss or near-miss that practitioners reported firsthand on big, medical, banking, industrial, and porter accounts. [victoria menifee — JJ1zFR0l3vE @ 00:00:35]
 > - Bill rate clears wage plus load before any porter bid goes out; bidding $16 on a $15 wage loses money on every hour [OctoClean Media — 52I2LNERY3E @ 00:20:41].
 > - Walkthrough notes capture the workload chart, wastewater dump sites, the MSDS list, and equipment condition before pricing [Commercial Cleaning CEO — 8jCIs_UmQ1Q @ 00:13:23].
 > - Every employee on bank and credit union accounts is background-checked before the subcontract call is made [victoria menifee — JJ1zFR0l3vE @ 00:03:40].

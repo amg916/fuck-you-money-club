@@ -73,7 +73,7 @@ Optimization runs on a fixed weekly cadence rather than gut feel. TrackDrive rev
 
 > **INSIDER PRO-TIPS — Street-Level Edges That Widen the Spread**
 > 
-> These are the small operator moves practitioners credit with finding buyers, closing deals and squeezing extra revenue out of traffic already paid for.
+> These are the small operator moves practitioners credit with finding buyers, closing deals and squeezing extra revenue out of traffic already paid for. [John Ventura — KeC4mKXnzs4 @ 00:09:02]
 > - Listen to call greetings to identify who the real end buyer is, then pitch that buyer directly [John Ventura — x3UYaJjRdx0 @ 00:05:57].
 > - Sell buyers a $2-5k test that reads out within 24-48 hours, set against a $15k/month agency retainer locked for 90 days [John Ventura — x3UYaJjRdx0 @ 00:01:26].
 > - Build exit pages for disqualified traffic, which add 5-10% revenue on clicks you already paid for [Marketcall — Dq9KUpYUWsE @ 00:14:48].
@@ -121,7 +121,7 @@ Scaling breaks operators who skip infrastructure. John Ventura says most beginne
 
 > **OPERATOR GATE — Do Not Scale Until These Four Clear**
 > 
-> Each gate below traces back to a loss, a dispute, or a fraud pattern a practitioner reported firsthand. Clear all four before raising caps or onboarding more affiliates.
+> Each gate below traces back to a loss, a dispute, or a fraud pattern a practitioner reported firsthand. Clear all four before raising caps or onboarding more affiliates. [Ringba — JxU9bgFTUUs @ 00:21:28]
 > - Billable rate at or above 50%, positive post-reconciliation margins, and clean QA before adding affiliates, and never 10 at once [John Ventura — KeC4mKXnzs4 @ 00:11:09].
 > - Buyer payment collected upfront with a $500 to $1,000 minimum deposit, with invoice insurance reserved for massive deals [ceohec — SkS03nygdoY @ 00:08:10].
 > - QA addendum signed with a 50% penalty per CPA for callback fraud, plus a signed affiliate one-pager [Ringba — JxU9bgFTUUs @ 00:20:34].

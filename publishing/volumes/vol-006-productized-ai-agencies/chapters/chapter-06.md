@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-LinkedIn acquisition starts with a recognizable offer, relevant prospects, and a profile that makes the next step obvious. Content-led practitioners build familiarity before messaging; outbound operators segment lists and start conversations around observed business activity. Adam Holmgren separates cold advertising from retargeting rather than expecting an immediate signup. Tommy Clark recommends five weekly posts in a 1:3:1 content mix, while Lead Gen Jay favors three weekly case studies. Automation divides the field: Patrick Dang prefers manual conversations, Alex Berman uses Expandi, and Ben Greening-James automates preparation before human replies. CRM specialists address missing fields, stale employment records, duplicate contacts, and expensive repeated research. Their implementations range from Claude Code enrichment with MoltSets to scheduled Clay job-change checks, HubSpot prospecting cards, and custom enrichment rules. [Expandi — IqCv6BL9r6o @ 00:04:42]
+LinkedIn acquisition starts with a recognizable offer, relevant prospects, and a profile that makes the next step obvious. Content-led practitioners build familiarity before messaging; outbound operators segment lists and start conversations around observed business activity. Adam Holmgren separates cold advertising from retargeting rather than expecting an immediate signup. Tommy Clark recommends five weekly posts in a 1:3:1 content mix, while Lead Gen Jay favors three weekly case studies. Automation divides the field: Patrick Dang prefers manual conversations, Alex Berman uses Expandi, and Ben Greening-James automates preparation before human replies. CRM specialists address missing fields, stale employment records, duplicate contacts, and expensive repeated research. Their implementations range from Claude Code enrichment with MoltSets to scheduled Clay job-change checks, HubSpot prospecting cards, and custom enrichment rules. [Expandi — IqCv6BL9r6o @ 00:04:42] [Lead Gen Jay — R32IyS7IErQ @ 00:02:35]
 
 ### Key Metrics
 
@@ -72,7 +72,7 @@ AIMS Consulting Services connects HubSpot, installs the MoltSets skill in Claude
 
 > **INSIDER PRO-TIPS — Small details inside the working playbooks**
 > 
-> These are specific adjustments the practitioners make inside their own acquisition and enrichment routines.
+> These are specific adjustments the practitioners make inside their own acquisition and enrichment routines. [Lead Gen Jay — R32IyS7IErQ @ 00:05:36]
 > - Separate social engagement from product curiosity: Holmgren edits thought-leader posts before sponsorship to add a site link, then looks for landing-page clicks above 10% of total social actions. [Adam Holmgren — qy4FW_qglNo @ 00:06:42] [Adam Holmgren — qy4FW_qglNo @ 00:07:00]
 > - Put the segment's reason for relevance in the first six words of the connection request; Cleverly uses this to make persona-based copy look personal rather than generic. [Cleverly | #1 B2B Lead Generation Agency — h66nRoG6w0E @ 00:10:30]
 > - Change the follow-up medium: Will Aitken favors a casual video or voice note around 30 seconds, often recorded while walking outside, and adds context to the original question. [Sales Feed — 3_RnVI6UFkA @ 00:13:35]
@@ -118,7 +118,7 @@ Read the reported numbers in the terms the operator actually uses. Adam Holmgren
 
 > **OPERATOR GATE — Checks drawn from the practitioners' own breakdowns**
 > 
-> Use the specific checks the operators attach to bad lists, incomplete enrichment, stale jobs, and misleading response signals.
+> Use the specific checks the operators attach to bad lists, incomplete enrichment, stale jobs, and misleading response signals. [Ben Greening-James — Lw2iBa2oM44 @ 00:10:16]
 > - Inspect what the job-title filter actually returns. Greening-James's buyers-agent campaign reached a sports-car agent because the qualification was too loose for the property offer. [Ben Greening-James — Lw2iBa2oM44 @ 00:06:34]
 > - Check the enrichment budget and proposed changes before updating the CRM. AIMS's run exposed missing phone tokens, excluded sample contacts, and requested confirmation after producing the report. [AIMS Consulting Services — fk7OXnsQu-o @ 00:04:27] [AIMS Consulting Services — fk7OXnsQu-o @ 00:05:10]
 > - Reconcile the old and new employment records. Saruggia marks the old contact as left company, checks both contacts and leads for an existing new record, and checks whether the new account exists. [Michael Saruggia - GTM Engineering — DHX8uoA53OI @ 00:06:32]

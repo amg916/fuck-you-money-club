@@ -74,7 +74,7 @@ Comp plans and CRM plumbing get the same no-guesswork treatment. QuotaPath's rul
 
 > **INSIDER PRO-TIPS — Moves the operators swear by**
 > 
-> Small, specific plays the practitioners use to protect price and book more meetings.
+> Small, specific plays the practitioners use to protect price and book more meetings. [Sell Better — aW8jAYnvqyI @ 00:33:25]
 > - After walking procurement through the CRO's numbers, ask the CRO "how believable" the case is; "very believable" turned a $200k budget into a $385k signature [Caliber (Formerly pclub.io) — lmaQjDuWaSY @ 00:03:36]
 > - If cash is the blocker, confirm it is the last objection before conceding quarterly billing, net 60/90, or delayed payments: "do not offer that until you know that this is the last thing" [Caliber (Formerly pclub.io) — lmaQjDuWaSY @ 00:08:39]
 > - Get something back for every concession, because "Dragons only get hungrier when they're fed" [Caliber (Formerly pclub.io) — B5SsF-kHahw @ 00:09:19]
@@ -122,7 +122,7 @@ The comp plan itself is the third failure surface. QuotaPath reports 91 percent 
 
 > **OPERATOR GATE — Kill-Switch Checks Before Scaling Dials, Deals, or Comp**
 > 
-> Hard stops drawn from dials, deals, and comp plans that already failed on the floor. Clear all four before adding reps, raising quotas, or walking into procurement.
+> Hard stops drawn from dials, deals, and comp plans that already failed on the floor. Clear all four before adding reps, raising quotas, or walking into procurement. [Money Machine — cjmKIrc6hgE @ 00:09:13] [cjmKIrc6hgE @ 00:02:08]
 > - No opener stays in rotation past a dial block that books nothing; Armand's 800 dials over four weeks booked zero meetings [Sell Better — aW8jAYnvqyI @ 00:08:01].
 > - No payment-term concession goes on the table until cash is confirmed as the last objection [Caliber (Formerly pclub.io) — lmaQjDuWaSY @ 00:08:39].
 > - No headcount plan built on 80 percent attainment with doubled reps; 91 percent of companies missed quota [The SaaS CFO — uBngVWkX0K4 @ 00:27:09]. [uBngVWkX0K4 @ 00:28:39]

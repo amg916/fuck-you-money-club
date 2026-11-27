@@ -74,7 +74,7 @@ The payroll side of the equation gets its own street mechanics. Coyle says the b
 
 > **INSIDER PRO-TIPS — Keeping Claim Dollars Out of the Formula**
 > 
-> The working brokers lean on a handful of desk-level moves that shrink what the rating bureau ever sees and how the mod gets read by buyers.
+> The working brokers lean on a handful of desk-level moves that shrink what the rating bureau ever sees and how the mod gets read by buyers. [The Coyle Group - Business Insurance — V5MJi6gMjSg @ 00:04:19]
 > - In many states the claims impact on the mod drops dramatically without lost time, so it may make sense to pay an injured employee who cannot work for several days to avoid getting hammered by the mod, though Coyle says this takes finesse [The Coyle Group - Business Insurance — Nfw1Tq_wDio @ 00:05:27].
 > - Offer doctor-approved light duty: once approved the worker cannot refuse it, many dislike desk or nonprofit placements and heal faster, and some carriers partner with nonprofits so those indemnity dollars stay off loss runs and out of the mod [JJ Doorhy & Associates — cgxTiDoClOs @ 00:18:28].
 > - When a mod above 1.0 threatens bid eligibility with a general contractor, brokers can run tools showing what the mod would be without one shock loss and advocate on the contractor's behalf [JJ Doorhy & Associates — cgxTiDoClOs @ 00:05:26].
@@ -122,7 +122,7 @@ The economics trap that fools strong performers is complacency below 1.0. Michae
 
 > **OPERATOR GATE — Operator Gate: Clear These Before Renewal and Audit**
 > 
-> Each gate maps to a loss practitioners watched clients absorb firsthand: blind claims files, locked-in reserves, audit rebills on bad codes, and self-paid claims that backfired.
+> Each gate maps to a loss practitioners watched clients absorb firsthand: blind claims files, locked-in reserves, audit rebills on bad codes, and self-paid claims that backfired. [The Coyle Group - Business Insurance — Nfw1Tq_wDio @ 00:07:03]
 > - Confirm someone owns claims monitoring and has the last five years of loss runs explained line by line by the broker [The Coyle Group - Business Insurance — Nfw1Tq_wDio @ 00:07:36].
 > - Before loss data goes to NCCI, verify every open reserve is appropriate and not inflated, since reserves count the same as paid dollars [JJ Doorhy & Associates — cgxTiDoClOs @ 00:12:21].
 > - Run a class code review and check every subcontractor certificate for excluded owners and clerical-only coverage before the auditor does [WorkCompConsultants — tkOuTso-3RA @ 00:01:52]; [The Coyle Group - Business Insurance — 7sfUUlxeHHk @ 00:08:42].

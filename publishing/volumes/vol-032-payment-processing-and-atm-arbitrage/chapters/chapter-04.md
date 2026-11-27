@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Dual pricing and cash discounting sellers converge on one promise: post a cash price and a card price, let the customer choose, and push processing cost off the merchant's statement. The gas pump is the universal proof point, used by Joe Wagner, James Shepherd, FTx POS and Titan to normalize the spread, typically three to four percent. On the register, a Valor terminal turns a $100 cash price into a $104 card price; PaymentCloud prices a $17.66 cheeseburger at $18.37 on card. Shepherd warns that residuals live or die on average ticket: $25 to $70 is the sweet spot, a $10 ticket goes negative 20 basis points at 3 percent, and high-ticket corporate reward cards near 2.5 percent interchange squeeze margin. They split on whether shelves must carry both prices and on trial length, from 30 to 60 days. [Joe Wagner | Merchant Services & Passive Income — 9ImWZ__BWMs @ 00:00:49] [CCSalesPro — AnhJYbY3ptw @ 00:03:21] [xRGCXR9kPug @ 00:01:54] [3bPRCy508Lc @ 00:03:30]
+Dual pricing and cash discounting sellers converge on one promise: post a cash price and a card price, let the customer choose, and push processing cost off the merchant's statement. The gas pump is the universal proof point, used by Joe Wagner, James Shepherd, FTx POS and Titan to normalize the spread, typically three to four percent. On the register, a Valor terminal turns a $100 cash price into a $104 card price; PaymentCloud prices a $17.66 cheeseburger at $18.37 on card. Shepherd warns that residuals live or die on average ticket: $25 to $70 is the sweet spot, a $10 ticket goes negative 20 basis points at 3 percent, and high-ticket corporate reward cards near 2.5 percent interchange squeeze margin. They split on whether shelves must carry both prices and on trial length, from 30 to 60 days. [Joe Wagner | Merchant Services & Passive Income — 9ImWZ__BWMs @ 00:00:49] [CCSalesPro — AnhJYbY3ptw @ 00:03:21] [xRGCXR9kPug @ 00:01:54] [3bPRCy508Lc @ 00:03:30] [Joe Wagner | Merchant Services & Passive Income — 81tAw0Al6N0 @ 00:01:38]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ The sales sequence is equally scripted. Joe Wagner's four-step soft-blow method 
 
 > **INSIDER PRO-TIPS — Closing Lines and Pricing Tweaks the Pros Actually Use**
 > 
-> Field-tested moves from reps who have closed dual pricing and cash discount deals door to door and priced them for residuals.
+> Field-tested moves from reps who have closed dual pricing and cash discount deals door to door and priced them for residuals. [CCSalesPro — AnhJYbY3ptw @ 00:02:44]
 > - Always annualize the savings: a merchant saving $500 a month hears 'six thousand dollars a year,' then gets asked whether it goes back into the business or toward a vacation [Joe Wagner | Merchant Services & Passive Income — KRZuPsngOLw @ 00:01:14].
 > - Never ask for the statement; say 'I don't even need your bill' because the fees are going away, and let the merchant ballpark with an either-or question [Joe Wagner | Merchant Services & Passive Income — tgxPcd70hpA @ 00:09:10].
 > - On very low tickets, swap the 3.99 percent service fee for a per-item fee such as 59 cents, and on high-ticket corporate card merchants push the percentage up [CCSalesPro — AnhJYbY3ptw @ 00:03:45].
@@ -122,7 +122,7 @@ Structural traps sit underneath the pitch. Shepherd moved reps off the non-cash 
 
 > **OPERATOR GATE — Four Checks Before Boarding A Cash Discount Or Dual Pricing Merchant**
 > 
-> Every item below is a trap a practitioner reported hitting or warned reps about directly; clear all four before the terminal ships.
+> Every item below is a trap a practitioner reported hitting or warned reps about directly; clear all four before the terminal ships. [CCSalesPro — 3bPRCy508Lc @ 00:02:08]
 > - Model the average ticket first: below $25 the fixed 30 to 32 cent cost can push a 3% or even 3.99% fee underwater, so quote a per-item fee such as 59 cents instead [CCSalesPro — AnhJYbY3ptw @ 00:03:21].
 > - Pull the card mix on high-ticket and B2B accounts: corporate reward cards at 2.5% interchange wipe out a 3% service fee, so raise the percentage before boarding [CCSalesPro — AnhJYbY3ptw @ 00:04:42].
 > - Confirm the point of sale can pass the fee at all: Toast and Square cannot, which leaves the merchant paying about $900 a month on $30,000 in sales [Chad The POS Guy — pNxf7ZuEt5w @ 00:00:48].

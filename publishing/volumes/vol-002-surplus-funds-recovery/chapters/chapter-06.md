@@ -72,7 +72,7 @@ Danielle's overseas recovery uses company information as a locating clue even th
 
 > **INSIDER PRO-TIPS — Extra moves that opened otherwise stalled files**
 > 
-> These are the additional searches and delivery changes the practitioners describe using when the first contact path failed.
+> These are the additional searches and delivery changes the practitioners describe using when the first contact path failed. [People Locator Skip Tracing — mZfLBxhYGpw @ 00:01:00]
 > - Try the deceased person's existing mobile numbers: Church has reached family members who kept those numbers after a death. [Surplus Institute / David Church / Unclaimed Funds — hA6VJ_GqGyc @ 00:00:39]
 > - Use a funeral provider or care home as a callback path. Church reports family callbacks and deals after making detailed calls to those organizations. [Surplus Institute / David Church / Unclaimed Funds — hA6VJ_GqGyc @ 00:05:14]
 > - When email stalls, ask about the delivery problem. Church discovered that a claimant preferred paper and switched to mailed documents. [Surplus Institute / David Church / Unclaimed Funds — V_ycS3i_CMY @ 00:03:59]
@@ -118,10 +118,10 @@ The economics checks start before anybody celebrates the headline amount. Daniel
 
 > **OPERATOR GATE — Checks drawn from files that actually stalled or changed**
 > 
-> Use the practitioners' own stopping points: contact identity, release documents, actual signing progress, and a changed claimant situation.
+> Use the practitioners' own stopping points: contact identity, release documents, actual signing progress, and a changed claimant situation. [Money Making Juggernaut — WEohyFOyk2M @ 00:02:19]
 > - Do not equate a reachable relative with an established claim. Surplus Systems returns to original records to verify the person, property, potential claim, and continuing availability of funds. [Surplus Systems — RPpdYzSL6jE @ 00:02:28]
 > - Ask the holding office what an heir must submit before filing. Overages Overflow says a death certificate alone often falls short and that offices may require probate papers or a court order. [Overages Overflow — XTbc1Dz6dxY @ 00:01:32]
-> - Keep Church's five-grand projection separate from collected cash: the documents were being mailed, the signature was still hoped for, and lawyer fees remained part of the expected economics. [Surplus Institute / David Church / Unclaimed Funds — V_ycS3i_CMY @ 00:04:12]
+> - Keep Church's five-grand projection separate from collected cash: the documents were being mailed, the signature was still hoped for, and lawyer fees remained part of the expected economics. [Surplus Institute / David Church / Unclaimed Funds — V_ycS3i_CMY @ 00:04:12] [RPpdYzSL6jE @ 00:02:13]
 > - When a claimant dies at the final-document stage, do not treat Bucci's file as unchanged. They stopped the hospital signing, revisited the estate issue, and obtained specific check instructions. [SurplusFundsRiches — EPNAIRsvIHQ @ 00:01:39] [SurplusFundsRiches — EPNAIRsvIHQ @ 00:04:04]
 
 ---

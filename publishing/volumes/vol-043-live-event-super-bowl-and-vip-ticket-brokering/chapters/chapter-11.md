@@ -74,7 +74,7 @@ For brokers, the resale lane is where the spread lives, and where the platform t
 
 > **INSIDER PRO-TIPS — Beat the Repricing Window and Read the Real Number**
 > 
-> Practitioners repeat four tactics for buying ahead of conversion, catching last-screen jumps and spotting tours where the flip is dead.
+> Practitioners repeat four tactics for buying ahead of conversion, catching last-screen jumps and spotting tours where the flip is dead. [Scott Cramer — kFsH01UthzA @ 00:11:23]
 > - Hit the very first pre-sale wave. Ticketmaster still needs demand data before it converts seats to Official Platinum or raises face values, so early entrants see true face value [thumbsuprun — TpXJCfuFf4o @ 00:06:35]
 > - Re-verify the price at the payment screen. On a Rolling Stones general admission sale, the price jumped $50, $70 or $90 between cart and checkout, and buyers who assumed the cart price held got caught [thumbsuprun — TpXJCfuFf4o @ 00:09:44] [thumbsuprun — TpXJCfuFf4o @ 00:09:06] [p8peX6mgbrw @ 00:05:24]
 > - Run every deal on the all-in number. Add every line, divide by face value, and compare all-in totals across sites, because that single number is the only one that leaves your account [Business Made Simple — VBp4zpS7F3o @ 00:09:17]
@@ -122,7 +122,7 @@ The third failure cluster is the on-sale itself. Follow The Why logs the Eras To
 
 > **OPERATOR GATE — Four Checks Before Capital Moves**
 > 
-> Clear each gate before committing money to a primary buy or posting a resale listing; every one maps to a loss or reversal practitioners hit firsthand.
+> Clear each gate before committing money to a primary buy or posting a resale listing; every one maps to a loss or reversal practitioners hit firsthand. [Why It Costs — tH7bLaJI6ZE @ 00:08:16]
 > - Enter the waiting room for the very first presale: early buyers see true face value before the platform gathers data to convert seats to official platinum or raise face values [thumbsuprun — TpXJCfuFf4o @ 00:06:35].
 > - Re-verify the price on the final payment screen: a Shania Twain order listed at $227 each turned into $291 apiece, a 30% bump on the last step [Scott Cramer — kFsH01UthzA @ 00:11:23].
 > - Underwrite resale against the fee drag and weak demand: secondary fees averaged 31% of listed price in the GAO sample, and weak demand can leave resellers with losses [Why It Costs — tH7bLaJI6ZE @ 00:08:16].

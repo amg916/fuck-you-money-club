@@ -60,7 +60,7 @@
   "title": "HEIR HUNTING",
   "subtitle": "Trace the Family, Prove the Heir, Verify the Assets — Documented Kinship, Probate Discovery, Recovery Claims, and Curative Title",
   "chapter_count": 12,
-  "total_word_count": 67759,
+  "total_word_count": 68053,
   "expert_youtube_link_count": 192,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,25 +76,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:27Z",
+  "updated_at": "2026-11-27T06:23:59Z",
   "provenance_verification": {
     "volume_id": "vol-001-heir-hunting",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "ae8b1c5d85d7117d65a565ed7bde438ffa5374c884bd9017554f897b0ef71455",
-    "content_sha256": "b3556c4ea9bf175adc3a5a96a34f52623a2ee23779cdf9b5f572510fb50fe9f0",
+    "content_sha256": "9bcaeadc1d8f527e71ab719e049cea88cb00333147d0bd216982bc77cc938b0f",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 659,
+    "total_verified_elements": 683,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 145,
       "bullets": 0,
       "tables": 48,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "767024deb19c7e053dcf7fef3fdf859e7e9026a122a92e2c7cd8b7b61f13ae4d",
+    "claim_ledger_sha256": "c61714302192d0512194ae314177996a03e020b8f07b5c6148800aa89a6d4918",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -228,6 +228,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "535b7bb3b24850d1310322f0"
+    "builder_source_sha256": "3b3c575b73e012eca68b03f3"
   }
 }

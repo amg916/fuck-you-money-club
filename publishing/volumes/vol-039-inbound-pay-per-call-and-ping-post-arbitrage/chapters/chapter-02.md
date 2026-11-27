@@ -74,7 +74,7 @@ ceohec runs the same machine on Retreaver, which they describe as free to open a
 
 > **INSIDER PRO-TIPS — Small settings that protect the spread**
 > 
-> Four settings that keep billing clean, conversions in sync, supply private, and connect rates high.
+> Four settings that keep billing clean, conversions in sync, supply private, and connect rates high. [Ringba — 2p-PtocR9pE @ 00:01:56] [RWVdTqjVYE8 @ 00:04:42]
 > - Pitch publishers an extra 8 seconds on the buffer, so 120 seconds becomes 128. That way, connect and ring time never leave you paying for a call your buyer did not pay for [ceohec — RWVdTqjVYE8 @ 00:09:59]
 > - Turn on conversion propagation when routing Retreaver to Retreaver. The 3 to 5 seconds it takes to connect on a 90-second buffer otherwise makes your conversions and the buyer's disagree [ceohec — RWVdTqjVYE8 @ 00:06:05]
 > - Keep publisher names and IDs out of fields that buyer collaborators can see, because that is sensitive info you do not want to release [ceohec — RWVdTqjVYE8 @ 00:07:05]
@@ -121,7 +121,7 @@ Unit economics break hardest on calls that look good and still go wrong. ceohec 
 
 > **OPERATOR GATE — Pre-Launch Kill Switches**
 > 
-> Four practitioner-reported pitfalls that must be cleared before paid traffic touches the routing plan.
+> Four practitioner-reported pitfalls that must be cleared before paid traffic touches the routing plan. [TrackDrive — ncatAE6wf_0 @ 00:03:34]
 > - Do not send paid traffic until real test calls confirm tracking, buyer routing, an answer, correct timing, and recording end to end [TrackDrive — ncatAE6wf_0 @ 00:02:38].
 > - Do not accept a publisher's billable duration until it carries the 8-second latency pad over your buyer's buffer [ceohec — RWVdTqjVYE8 @ 00:09:59].
 > - Do not add a call buyer to a campaign before they are ready; they go live immediately, so hit pause buyer first [ceohec — RWVdTqjVYE8 @ 00:15:37].

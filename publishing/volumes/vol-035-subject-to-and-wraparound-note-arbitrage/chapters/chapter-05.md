@@ -74,7 +74,7 @@ Pace's straight seller-finance rental shows how to defer the down payment entire
 
 > **INSIDER PRO-TIPS — Street-level moves for structuring the hybrid stack**
 > 
-> Four moves the operators use to keep the acquisition clean, get past seller-side resistance, and find the deals in the first place.
+> Four moves the operators use to keep the acquisition clean, get past seller-side resistance, and find the deals in the first place. [Flipping Mastery TV — 6Bdxz-HKeFI @ 00:17:20] [Flipping Mastery TV — 6Bdxz-HKeFI @ 00:02:31]
 > - Don't buy on a wrap and keep the sub-to note clean; acquire on hybrid and dispo on wrap, where a 6% wrap over a 3% loan is the arbitrage [Flipping Mastery TV — 6Bdxz-HKeFI @ 00:05:33].
 > - When a seller's attorney kills a straight sub-to over the deed-and-mortgage split, switch to an agreement for sale: the seller keeps the deed and mortgage, seller-finances for about 5 years, and you refinance once there is enough equity [Pace Morby — 11lUs1njQMw @ 00:01:22].
 > - The title company is not the bank: expect the arrears figure to be off by about $5,000 in legal fees and build that into the entry fee [Pace Morby — t7aFESM6V_k @ 00:05:54].
@@ -122,7 +122,7 @@ Closing and exit risk kills deals after the numbers already work. Pace Morby lis
 
 > **OPERATOR GATE — Four go/no-go checks pulled from reported losses**
 > 
-> Every check below comes from a deal that went sideways, stalled, or bled cash for a named practitioner. Clear all four before signing a hybrid, wrap, or Morby Method structure.
+> Every check below comes from a deal that went sideways, stalled, or bled cash for a named practitioner. Clear all four before signing a hybrid, wrap, or Morby Method structure. [The Landlord Dropout — hIflx_8aWVI @ 00:04:26] [Pace Morby — IHTKcj3dVN0 @ 02:31:35]
 > - Confirm the wrap balance is at least equal to every underlying lien, including modification liens, down-payment assistance and 0% no-payment HUD liens, so the position cannot drift upside down [Scott Horne's Owner Finance Network — it6vSh38OhY @ 00:05:25].
 > - Get the real payoff and arrears from the lender, and add about $5,000 for legal fees, because the title company is not the bank [Pace Morby — t7aFESM6V_k @ 00:05:54].
 > - Kill any Morby Method structure on a property with no active income coming in, because people take the cash out and bail on the payments [Pace Morby — rQCg4GFRLAI @ 00:05:44].

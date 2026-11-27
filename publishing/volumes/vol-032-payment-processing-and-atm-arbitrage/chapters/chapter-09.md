@@ -74,7 +74,7 @@ Execution detail is where operators separate. RDR runs on rules you configure on
 
 > **INSIDER PRO-TIPS — Small moves that keep the account alive**
 > 
-> Four operator-level habits pulled straight from the people running high-risk books and alert programs.
+> Four operator-level habits pulled straight from the people running high-risk books and alert programs. [Scott E. Adams | Chargeback Expert — gJ_2exzq6FA @ 00:01:17] [NdTgGwtE_N4 @ 00:01:12]
 > - Spend five minutes reading your processor's restricted businesses list before you scale; it is almost certainly on their site and can save a shutdown [Funnelish — -G2UpQAf8L0 @ 00:03:22]
 > - Kill fraud before you ship: once an issuer logs a fraud report it counts toward Visa's ratio even if you refund the order later [High-Risk Merchant Accounts | Adaptiv Payments — NdTgGwtE_N4 @ 00:02:37]
 > - Test Ethoca's former safe feed of cancelled-card fraud data; lower-ticket or higher-risk merchants tend to just refund all of them, higher-ticket merchants may not [Scott E. Adams | Chargeback Expert — Ghanuu5dNMk @ 00:02:32]
@@ -122,7 +122,7 @@ The last set of traps is operational and shows up directly in the margin. Charge
 
 > **OPERATOR GATE — Kill-Switch Checks Before You Scale Volume**
 > 
-> Every item below is a loss or reversal practitioners reported firsthand. Clear all four before pushing ad spend or adding a new product line.
+> Every item below is a loss or reversal practitioners reported firsthand. Clear all four before pushing ad spend or adding a new product line. [Funnelish — -G2UpQAf8L0 @ 00:01:18]
 > - Confirm a backup merchant account and routing rule are live before scaling; jumping 10 times your volume overnight gets you noticed and one bundled provider can shut everything down [Funnelish — -G2UpQAf8L0 @ 00:06:03].
 > - Do not treat a refund as a fraud fix: once the issuer logs a fraud report it counts toward Visa's ratio, so block suspect orders before shipment [High-Risk Merchant Accounts | Adaptiv Payments — NdTgGwtE_N4 @ 00:02:37].
 > - Reconcile every RDR case against processor chargeback reports because downstream ISOs and gateways often miss the M flag and see a chargeback [Scott E. Adams | Chargeback Expert — 5mi35dvcRrA @ 00:04:08].

@@ -12,7 +12,7 @@ Aged-domain operators agree on one gate: domain scores mislead, and page-level a
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Free Backlink List Live Pass Rate | 31% (15 of 49 entries passed all six checks; 44 of 49 passed DR) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SearchGAPMethod — UXycltw74Bw @ 00:05:05] |
+| Free Backlink List Live Pass Rate | 31% (15 of 49 entries passed all six checks; 44 of 49 passed DR) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SearchGAPMethod — UXycltw74Bw @ 00:05:05] [UXycltw74Bw @ 00:03:39] |
 | Referring Domain Spike Red Flag | 1,900 to 4,000 referring domains in roughly 9-10 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Frey Chu — mHkLfhpVYqc @ 00:09:08] |
 | Cross-Tool Backlink Count Spread | 14.9K (SE Ranking) to 65.62K (SEO Review Tools), roughly a 4x multiplier | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Edvido — XjoQwN4FcDU @ 00:01:32] |
 | Purchased Backlinks Still Live | 54% of 650 rechecked backlinks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ajit Sahane \| AI SEO, Backlinks & Websites — 4HSXReKgl4o @ 00:00:40] |
@@ -74,7 +74,7 @@ For link-level proof, SearchGAPMethod's run is the most granular script. Claude 
 
 > **INSIDER PRO-TIPS — Small checks that flip a verdict**
 > 
-> Operator-level habits the practitioners use to avoid false passes and false kills when vetting aged domains and their links.
+> Operator-level habits the practitioners use to avoid false passes and false kills when vetting aged domains and their links. [SearchGAPMethod — UXycltw74Bw @ 00:01:33]
 > - Sample three user pages before calling a platform followed or nofollow; on Zomato two profiles had followed website links and one was nofollow, so write down which three you read [SearchGAPMethod — UXycltw74Bw @ 00:07:31].
 > - Run one search pattern per query; a single long OR chain across all 49 domains came back empty and briefly looked like the whole list had been dropped from Google [SearchGAPMethod — UXycltw74Bw @ 00:07:47].
 > - Ignore 302 redirects in the archive history because they are temporary and do not move link juice, but treat a 301 held during the domain's last year as a reason to skip [Affiliate Credo — S8e33kDoWhQ @ 00:04:00].
@@ -122,7 +122,7 @@ Economics checks kill most deals before the bid. Frey Chu took magpress.com, bid
 
 > **OPERATOR GATE — Kill Rules Before You Bid**
 > 
-> Run these four checks on every aged domain before money moves; any single failure is a walk-away signal the practitioners act on.
+> Run these four checks on every aged domain before money moves; any single failure is a walk-away signal the practitioners act on. [SearchGAPMethod — UXycltw74Bw @ 00:01:33]
 > - Open every 403 in a real browser and log unreachable sites as unverified, never as dead and never as a pass [SearchGAPMethod — UXycltw74Bw @ 00:06:56].
 > - Walk away from any aged domain whose Wayback calendar shows green redirect days inside a scan gap pointing to a third-party or spammy site [Shawna Newman (Skipblast) — wkwOl5VePMM @ 00:02:11].
 > - Pass on profiles that doubled referring domains in under a year and then spiked and crashed in traffic, regardless of DR [Frey Chu — mHkLfhpVYqc @ 00:09:24].

@@ -72,7 +72,7 @@ The sales conversation can stay as concrete as the build. Kenzi Touadi's contrac
 
 > **INSIDER PRO-TIPS — Make the next action obvious**
 > 
-> Use the practitioner-specific packaging moves below without turning every offer into a giant custom build.
+> Use the practitioner-specific packaging moves below without turning every offer into a giant custom build. [Mikey No Code — i4z0kCcByY8 @ 00:29:31]
 > - Use the business owner's subject-matter expertise to customize a strong reusable base; Nate says a template bundle alone is not the service. [Nate Herk | AI Automation — SAerRtQLD0I @ 00:04:08]
 > - Show the arriving lead, response, routing decision, and final report in a short Loom walkthrough; Mikey recommends two or three minutes, not a tour of platform settings. [Mikey No Code — i4z0kCcByY8 @ 00:33:46]
 > - Ask AI to use the actual sales-call and onboarding-call context when building the marketing strategy; Jordan says that context helps prioritize the client's stated goals. [Jordan Platten — 503m0iczN0Q @ 00:06:18]
@@ -118,7 +118,7 @@ Alex Andreessen supplies a concrete platform-cost reversal: after a subscription
 
 > **OPERATOR GATE — Checks the practitioners put between a pitch and repeatable delivery**
 > 
-> Keep the offer attached to buyer demand, a bounded installation, working outputs, and the revenue actually being reported.
+> Keep the offer attached to buyer demand, a bounded installation, working outputs, and the revenue actually being reported. [Hyperautomation Labs — Bm9fbVEZvHc @ 00:02:52]
 > - Identify a business willing to pay before committing to the build. Noah changed their sequence after creating workflows nobody wanted. [Noah Epstein — fMdUS6amki0 @ 00:02:14]
 > - Write the connected tools, three-agent initial limit, and setup-payment terms into the scope before client-specific configuration. [Mikey No Code — i4z0kCcByY8 @ 00:38:08]
 > - Stop dispatch automation on overloaded scheduling or conflicting service-location information and send the exception to a human dispatcher. [Jake One Page — 1SLNpczzxaA @ 00:24:25]

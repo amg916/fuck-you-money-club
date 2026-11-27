@@ -74,7 +74,7 @@ On the phone, the scripts are tight. Krause's gatekeeper line is “Hey, is Mike
 
 > **INSIDER PRO-TIPS — Prospecting and posting edges new brokers skip**
 > 
-> These are the low-cost tactics operators use to find heavy-margin shippers and pull carrier calls without buying lead lists or chasing giant accounts.
+> These are the low-cost tactics operators use to find heavy-margin shippers and pull carrier calls without buying lead lists or chasing giant accounts. [Matt Krause — bP4Dnpd58PE @ 00:06:30]
 > - Satellite recon: on Google Maps, white rectangles mean lumber, gray cylinders mean steel coils, and yellow shapes mean machinery. Confirm signage and flatbeds or step decks with Street View [Matt Krause — bP4Dnpd58PE @ 00:07:11].
 > - Help-wanted hustle: look for 3+ dock doors with trailers, then a careers page posting logistics openings, and star 50 rows before dialing [Matt Krause — afV63okbAMs @ 00:11:21].
 > - Load-board posts need “driver candy”: light, no tarp, quick pay, and price shown. Leave the price blank when the rate is bad [Matt Krause — bP4Dnpd58PE @ 00:25:04].
@@ -122,7 +122,7 @@ The quieter failures are about effort aimed at the wrong target. Matt Krause adm
 
 > **OPERATOR GATE — Four Checks Before Booking Load One**
 > 
-> Each check below maps to a loss, near-miss, or measured trap that practitioners reported firsthand. Clear all four before a rate confirmation goes out.
+> Each check below maps to a loss, near-miss, or measured trap that practitioners reported firsthand. Clear all four before a rate confirmation goes out. [Matt Krause — bP4Dnpd58PE @ 00:06:30]
 > - Bond fully funded at $75,000, because a shortfall now gets 7 business days to top up before authority is suspended [Matt Krause — afV63okbAMs @ 00:05:35].
 > - Funding for the float lined up in advance, because 10 loads a week puts a new desk $40,000 out of pocket by week four [Matt Krause — bP4Dnpd58PE @ 00:31:39].
 > - Carrier passes the SAFER snapshot: authorized status, matching phone, more than zero trucks, and a known authority grant date [Matt Krause — afV63okbAMs @ 00:29:48].

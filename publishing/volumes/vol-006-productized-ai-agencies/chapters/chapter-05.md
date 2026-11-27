@@ -72,7 +72,7 @@ The call sequence changes once interest exists. Pavlo wants the appointment book
 
 > **INSIDER PRO-TIPS — Small moves that change the sales conversation**
 > 
-> These are specific practitioner moves, with their original operating context retained.
+> These are specific practitioner moves, with their original operating context retained. [Johnny — MlJ3XSy3k7A @ 00:17:58]
 > - Reuse the same five-minute niche demo when the workflow problem is shared; keep company-specific research in the email or LinkedIn message instead of re-recording every demonstration. [Lily Latzo | AI Automation — NjvNF17_97w @ 00:07:55]
 > - Call a positive local-service reply instead of sending a polished email flyer. Cushing opens by referencing the email exchange and asks when they can visit for a walkthrough. [The Workbench — NT0JXm1lCyE @ 00:13:36]
 > - Gaddis used a missing analytics or advertising pixel as a foot-in-the-door offer: install it at no charge to start the business relationship. [Tom Gaddis | Smart AI Operators — A_LppzjgUi0 @ 00:18:43]
@@ -118,7 +118,7 @@ Johnny's appointment-setting purchase is a direct reversal of the fully automate
 
 > **OPERATOR GATE — Checks before counting the next win**
 > 
-> Use the checks practitioners attached to their own delivery and sales problems.
+> Use the checks practitioners attached to their own delivery and sales problems. [Aletto — IfS3QohXxG8 @ 00:21:55]
 > - Open the actual business profile before presenting an audit gap. Gaddis found real review responses where Claude had reported none. [Tom Gaddis | Smart AI Operators — Z3ZaxxexqYE @ 00:16:04]
 > - Keep interested replies, booked meetings, attended calls, and projected deals separate. Shepherd counted about 20 bookings, then described later outcomes through show-rate and close-rate assumptions. [Aaron Shepherd | GrowthFlare — RQg5jgraVg8 @ 00:19:17]
 > - Prove the DM process before handing it to a virtual assistant. Marcus sets a personal baseline of two or three appointments weekly and says delegation otherwise duplicates failure. [Carson Reed — L1LsEN_iuIc @ 00:38:12]

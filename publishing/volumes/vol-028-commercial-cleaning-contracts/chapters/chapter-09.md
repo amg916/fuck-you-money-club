@@ -74,7 +74,7 @@ The numbers side runs through Brown's free bidding tool. Spend quality time with
 
 > **INSIDER PRO-TIPS — Small settings that change what the client sees**
 > 
-> Field-level habits the operators and vendors swear by once the software is live on real accounts.
+> Field-level habits the operators and vendors swear by once the software is live on real accounts. [Swept — O45aBb4kNlA @ 00:22:09]
 > - Make cleaners clock in from the schedule tab, not the locations menu, because only the schedule shows reminder labels like the every-other-Tuesday boardroom clean [iCleaners Commercial Cleaning Services — iigVbHUUCBE @ 00:08:57]
 > - Text-message clock-in is convenient, but a cleaner signing in by SMS gives you no idea where they physically are, so you lose site verification [Swept — W0BOiP7F_64 @ 00:26:03]
 > - Put your business logo on every QR code placed in client facilities so the public can scan, see if an area is clean, and rate it, marketing you for free [Janitorial Manager — NDvJAHP1GQo @ 00:02:11]
@@ -122,7 +122,7 @@ The floor-level traps are smaller but they bleed payroll and goodwill. Under the
 
 > **OPERATOR GATE — Stop-Ship Checks Before You Sign or Roll Out**
 > 
-> Hold the purchase and the crew rollout until each of these practitioner-tested checks is cleared.
+> Hold the purchase and the crew rollout until each of these practitioner-tested checks is cleared. [Contractor Plus — 9IJ1pi5IQ_E @ 00:01:36]
 > - Write your top three growth blockers, then ask your team the same question and sit through the awkward silence before booking any software demo [Swept — lPuBkaocWL8 @ 00:04:22].
 > - Never pitch the geofence to crews as anti-theft tracking; lead the all-hands meeting with more shifts, more hours, and what is in it for them [Swept — lPuBkaocWL8 @ 00:20:30].
 > - Run the 60-minute variance report before payroll and correct outliers like the 96-hour shift before anything pays out [Swept — W0BOiP7F_64 @ 00:19:43].

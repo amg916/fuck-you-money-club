@@ -72,7 +72,7 @@ Product Hunt execution starts with the small pieces strangers actually see. Marc
 
 > **INSIDER PRO-TIPS — Moves the operators actually used**
 > 
-> Keep the acquisition move connected to the product behavior or sales bottleneck it was meant to change.
+> Keep the acquisition move connected to the product behavior or sales bottleneck it was meant to change. [Unabyss — -gQUDt2LyPo @ 00:10:06]
 > - Route the support link into your own Twitter DMs until the product reaches $10K monthly revenue; Tibo used that direct channel to maintain daily contact and repair problems quickly. [Starter Story — xeUhKuJbeWQ @ 00:08:23]
 > - Test pricing-page presentation, not only the price: Spencer ran four pricing pages and eliminated one every two weeks to find the strongest converter. [MicroConf — C-e54fVQUlg @ 00:14:48]
 > - Use launch comments as product research: Konstantin added public API access and more data sources after an initial number-five launch, then relaunched. [Unabyss — -gQUDt2LyPo @ 00:09:51]
@@ -118,7 +118,7 @@ Acquisition economics also require separating the displayed number from the busi
 
 > **OPERATOR GATE — Checks grounded in the founders' actual reversals**
 > 
-> Use the reported failure and response together, rather than copying only the growth claim.
+> Use the reported failure and response together, rather than copying only the growth claim. [Starter Story — Ce_wXQ1BJjE @ 00:08:19]
 > - Check operating capacity before opening the floodgates: Philip paused signups when account capacity, comment removals, and churn deteriorated, then used small weekly onboarding batches. [Starter Story — Ce_wXQ1BJjE @ 00:11:10]
 > - Check whether paid acquisition depends on occasional whales: Adam stopped the GetEmails ads after eight weeks without a large customer and roughly $100K of spend. [SaaS Club — 2zqbvgoQRsk @ 00:21:55]
 > - Check launch coverage through the closing hours: Lihong lost the first daily race after falling asleep and later organized global team shifts. [Lihong Hicken — g1sBB5xzmTI @ 00:07:31] [Lihong Hicken — g1sBB5xzmTI @ 00:08:46]

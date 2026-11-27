@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Sixteen GovCon practitioners converge on one rule: the prime is whoever the contracting officer signs with, it carries full liability, and subs only get paid what is locked in writing. Operators report teaming lifts win probability when it fills a named gap, while handshake deals end in ghosting, six-month removals and a $20,000 loss. Street mechanics include pulling price history from FPDS, mining SAM.gov contract awards (2,000 help-desk hits filtered to 87 woman-owned targets), setting 51-52% prime workshare, enforcing the 50% services limitation on subcontracting, and funding roughly 14% of contract value upfront as prime versus 20% as sub. Practitioners split on whether rushing to team helps or damages small firms, how much exclusivity matters, and whether written teaming agreements are actually enforceable in court. [GovCon TechLab — JYbjE63rG-Y @ 00:04:26] [iLuva0z2cMA @ 01:57:24] [EpUc9OVjb4g @ 00:18:29] [GovCon TechLab — JYbjE63rG-Y @ 00:19:53]
+Sixteen GovCon practitioners converge on one rule: the prime is whoever the contracting officer signs with, it carries full liability, and subs only get paid what is locked in writing. Operators report teaming lifts win probability when it fills a named gap, while handshake deals end in ghosting, six-month removals and a $20,000 loss. Street mechanics include pulling price history from FPDS, mining SAM.gov contract awards (2,000 help-desk hits filtered to 87 woman-owned targets), setting 51-52% prime workshare, enforcing the 50% services limitation on subcontracting, and funding roughly 14% of contract value upfront as prime versus 20% as sub. Practitioners split on whether rushing to team helps or damages small firms, how much exclusivity matters, and whether written teaming agreements are actually enforceable in court. [GovCon TechLab — JYbjE63rG-Y @ 00:04:26] [iLuva0z2cMA @ 01:57:24] [EpUc9OVjb4g @ 00:18:29] [GovCon TechLab — JYbjE63rG-Y @ 00:19:53] [Neil McDonnell — zqg5q_pZvdc @ 00:24:05]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ The money mechanics are just as specific. ELINT Capital's worked example: a $2M-
 
 > **INSIDER PRO-TIPS — Moves the operators actually run**
 > 
-> Small clause choices and vetting habits that practitioners say decide whether a teaming slot turns into paid work.
+> Small clause choices and vetting habits that practitioners say decide whether a teaming slot turns into paid work. [VA OSDBU (On Demand) — iLuva0z2cMA @ 00:26:33]
 > - Make exclusivity task-order-level, not IDIQ-level, and make sure exclusivity does not survive termination while confidentiality and employee non-solicitation do [Streamline Government Contracts, LLC — W-f5dCQEEkE @ 00:09:32].
 > - Get sub pricing in writing even by text or WhatsApp; one winner had to give a contract back because the sub contact had left the company [Kizzy Parks — F6Hwh89ornQ @ 00:07:00].
 > - Vet a partner's core values by checking the CEO's LinkedIn connections and calling trusted mutual contacts, then run FPDS EZ Search, USAspending, SBA Dynamic Small Business Search and SAM.gov [VA OSDBU (On Demand) — iLuva0z2cMA @ 00:24:25].
@@ -122,7 +122,7 @@ Compliance landmines turn wins into forfeits. Theodore Watson says 31% of firms 
 
 > **OPERATOR GATE — Four checks before you sign onto any team**
 > 
-> Every gate below comes from a loss, lockout or forfeit a named practitioner reported. Clear all four before the proposal goes in.
+> Every gate below comes from a loss, lockout or forfeit a named practitioner reported. Clear all four before the proposal goes in. [VA OSDBU (On Demand) — iLuva0z2cMA @ 00:43:38] [VA OSDBU (On Demand) — iLuva0z2cMA @ 01:09:29]
 > - Workshare is written as a floor, not a hope: “no less than 30%” beats “approximately,” and a 49% promise nobody will put in writing is a red flag [GovCon TechLab — JYbjE63rG-Y @ 00:14:55]. [iLuva0z2cMA @ 00:26:33]
 > - Duration and survival are nailed down: the agreement has an end date, exclusivity does not survive, and it cannot terminate while the proposal is in source selection [Streamline Government Contracts, LLC — W-f5dCQEEkE @ 00:18:33].
 > - Limitation-on-subcontracting math is run per period: services 50%, general construction 15%/85%, specialty trade 25%/75%, measured per base and option period with no averaging [VA OSDBU (On Demand) — iLuva0z2cMA @ 01:09:29].

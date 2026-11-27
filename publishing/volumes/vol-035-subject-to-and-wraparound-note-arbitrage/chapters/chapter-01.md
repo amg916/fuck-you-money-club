@@ -73,7 +73,7 @@ The paper stack is specific. Brunchick attaches a wraparound addendum to whateve
 
 > **INSIDER PRO-TIPS — Wrap Spread Plays Operators Actually Run**
 > 
-> Four field moves from operators who structure, buy, and resell wraps on live underlying loans.
+> Four field moves from operators who structure, buy, and resell wraps on live underlying loans. [kris haskins — kM__5b36grI @ 00:10:56]
 > - Buy on a mirror wrap when there is little or no equity, then sell on an equity wrap that marks up both price and interest rate so the spread runs on the full balance [kris haskins — kM__5b36grI @ 00:13:02].
 > - Before paying off or selling a property bought on a balloon wrap, ask the seller to renew and extend for another three or five years; if you don't ask, you don't get [Scott Horne's Owner Finance Network — VDXOvtqzbZk @ 00:03:10].
 > - Target absentee owners with property values above $300,000, at least 20% equity, and two-plus years of ownership; Goff's nationwide query returned 7,284,401 properties, and low-equity owners are more likely to deal [Chris Goff — X_UODDIMvFs @ 00:00:17].
@@ -121,7 +121,7 @@ Then come the economics checks. Maximilian Dier says the place people get in tro
 
 > **OPERATOR GATE — Four checks before a wrap closes**
 > 
-> Each check below comes from a trap a practitioner named or hit directly. Fail any one and the wrap does not close as structured.
+> Each check below comes from a trap a practitioner named or hit directly. Fail any one and the wrap does not close as structured. [Pace Morby — hTxjhDN2Cyo @ 00:05:25]
 > - Name the exact plan if the underlying lender calls the loan due: refinance path, reserves, and a timeline [Tim Talks Real Estate — Dklhw3jMfVo @ 00:05:31].
 > - Route every buyer payment through a loan servicer that pays the underlying lender first and the seller last [Scott Horne's Owner Finance Network — VDXOvtqzbZk @ 00:07:47].
 > - Never record the note itself; record the deed of trust or mortgage with the wraparound rider as the security instrument [kris haskins — kM__5b36grI @ 00:17:07].

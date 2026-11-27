@@ -74,7 +74,7 @@ On CAM, the Commercial Real Estate Escalations Made Simple database case runs a 
 
 > **INSIDER PRO-TIPS — Small Moves That Get Claims Read, Paid and Kept**
 > 
-> Four field tactics the operators use to get the counterparty to read their numbers, pay the claim and stop the overpayments from coming back.
+> Four field tactics the operators use to get the counterparty to read their numbers, pay the claim and stop the overpayments from coming back. [PM Business Advisors — ePf76grjr8U @ 00:00:30]
 > - Submit unique characteristics as a Google link so you can see who opens them and when; if nobody has clicked in three weeks, nudge your SPS and the whole group [Route Consultant — 39UxCZgtvHU @ 00:24:34]
 > - Before chasing refunds, run the CBP smell test on your own files: the 7501 value should match the commercial invoice and payments, and weight, quantity and dates should all line up [Flexport — xtorVFI9g4c @ 00:18:56]
 > - When a true-up spikes, like an extra $30,000 water main break, negotiate repayment over a number of months instead of billing it all in one month [Coastline Equity — u1Y-WxOKXpc @ 00:09:18]
@@ -122,7 +122,7 @@ Economics checks cut against easy recovery stories. Cherry Bekaert's client aske
 
 > **OPERATOR GATE — Pre-Filing Gate Before Any Recovery or Renegotiation Claim Goes Out**
 > 
-> Every item below comes from a loss, delay, or rejection a practitioner hit firsthand. Clear all four before submitting a refund claim, a CAPE upload, a CAM payment, or a FedEx renegotiation request.
+> Every item below comes from a loss, delay, or rejection a practitioner hit firsthand. Clear all four before submitting a refund claim, a CAPE upload, a CAM payment, or a FedEx renegotiation request. [Route Consultant — -AnzYDP3LQw @ 00:08:37] [39UxCZgtvHU @ 00:10:06]
 > - Submit unique characteristics four to six months ahead through a Google link that shows who opened it and when, and resubmit every year because last year's file may not be saved [Route Consultant — 39UxCZgtvHU @ 00:24:34]. [39UxCZgtvHU @ 00:34:56]
 > - Before a CAPE upload, add 80 days to each liquidation date, confirm a US ACH account is linked in ACE, and confirm no drawback was claimed on any line of the entry [Flexport — xtorVFI9g4c @ 00:47:05].
 > - Before paying a CAM reconciliation invoice, demand the landlord's general ledger, big-ticket invoices, and controllable-expense definitions, and check caps, exclusions, and gross-up [Commercial Real Estate Escalations Made Simple — CWHu33HRBVY @ 00:01:42].

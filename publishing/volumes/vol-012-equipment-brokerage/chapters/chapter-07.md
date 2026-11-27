@@ -74,7 +74,7 @@ Fleet owners run on financial utilization, which Mr. Margins defines as revenue 
 
 > **INSIDER PRO-TIPS — Pricing and fleet levers the operators actually pull**
 > 
-> Four moves the practitioners use to protect margin on every machine, whether it sits in a rental yard or on a contractor's own job.
+> Four moves the practitioners use to protect margin on every machine, whether it sits in a rental yard or on a contractor's own job. [Wealth Pilot — yQ90kncuf9w @ 00:04:16] [Lx3Lqgr9q3w @ 00:07:04]
 > - Price working days against all 365 days of the year, because the industry only runs 50 to 65 percent annual utilization [A Finance Insider — pgvX9soJ0Kk @ 00:06:00]
 > - Put equipment on timecards so it is job-costed instead of buried in overhead by bookkeepers, and price under the rental yard to keep a competitive edge [George Hedley | HardHat BIZCOACH — 60uc8gnDCiY @ 00:05:48]
 > - Target 65 to 70 percent time utilization; 100 percent is a red flag and price-slashing to reach 80 percent is a trap [Mr. Margins — YzDJ7sPjIt0 @ 00:13:21]
@@ -122,7 +122,7 @@ For contractors, the classic trap is underpricing owned equipment. George Hedley
 
 > **OPERATOR GATE — Before You Sign the Note on Another Machine**
 > 
-> Every loss in this chapter traces back to debt and idle time outrunning rental days. Clear these four checks before adding a unit to the fleet.
+> Every loss in this chapter traces back to debt and idle time outrunning rental days. Clear these four checks before adding a unit to the fleet. [MONEY IQ — RAnImnWafHA @ 00:07:57] [Lx3Lqgr9q3w @ 00:07:04]
 > - Run a Monday days-out check, sell any machine that sits idle for a full quarter, and bank a $4K monthly wear reserve [Marginomics — Lx3Lqgr9q3w @ 00:07:04].
 > - Price every working day against all 365 days of the year so the rented days carry the idle ones [A Finance Insider — pgvX9soJ0Kk @ 00:06:00].
 > - Check engine hours before age on any used buy; auction results ran $167,200 at 89 hours versus $113,300 at about 5,000 hours [Millionaires Fast Track — V7R5ptjXKjI @ 00:03:02].

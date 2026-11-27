@@ -74,7 +74,7 @@ On reverse mortgages, Tim Oddo runs the heir math plainly: parents stay on title
 
 > **INSIDER PRO-TIPS — Paper Beats Panic**
 > 
-> The practitioners repeat one edge: the family or operator who gets terms, vesting, and proof in writing before the deadline keeps the equity.
+> The practitioners repeat one edge: the family or operator who gets terms, vesting, and proof in writing before the deadline keeps the equity. [MarcCormier — t0-A8dVrr1o @ 00:04:01]
 > - Request the spousal deferral and the current lien status on paper with a date, never over the phone; a promise nobody wrote down is a promise nobody has to keep [นพดล เกิดยิ้ม — X-vkv-PR3pY @ 00:04:28].
 > - Read the deed vesting first: tenancy by the entireties or joint tenancy with right of survivorship keeps the home out of the probate estate, and if the recipient's name is not on the deed at all, DPW has no claim [Community Legal Services of Philadelphia — 306n65tYnxQ @ 00:05:16].
 > - Long-term care partnership protection is capped at what was actually paid into an eligible policy, so keep a record of every premium dollar and confirm the state participates [Carol Benning — ZUxMEt0kKoU @ 00:16:43].
@@ -122,7 +122,7 @@ Heirs' property breaks families through years of silence on title. The Accidenta
 
 > **OPERATOR GATE — Stop-Ship Checks Before Pricing, Deeding, or Closing**
 > 
-> Each gate below comes from a loss or near-loss the practitioners reported firsthand; clear all four before an inherited or at-risk house moves.
+> Each gate below comes from a loss or near-loss the practitioners reported firsthand; clear all four before an inherited or at-risk house moves. [MarcCormier — t0-A8dVrr1o @ 00:04:01]
 > - Claim number on paper before list price: get the itemized Medicaid statement and the claim amount before pricing the house or accepting an offer, because the claim is paid from the sale [MarcCormier — t0-A8dVrr1o @ 00:04:01].
 > - Waiver clock logged: request the undue hardship waiver application by name and write down the exact number of days, since silence inside a 30-to-60-day window counts as consent [นพดล เกิดยิ้ม — X-vkv-PR3pY @ 00:15:15].
 > - No deed edits without counsel: removing or adding a name or transferring below fair market value triggers an ineligibility penalty, and only transfers to a spouse, a child under 21 or a disabled adult child escape it [Community Legal Services of Philadelphia — 306n65tYnxQ @ 00:09:49].

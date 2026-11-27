@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-SERPSUPPORT, James Oliver, and Chris Tzitzis describe the same shortcut: publish on an established domain, rank the hosted page, and send visitors toward an offer. Their disagreement concerns durability, enforcement, and which platforms deserve investment. Jesper Nissen demonstrates 20-platform distribution and posts indexed after 19 minutes; CrowdReply reports 230 citations across five prompts and six AI models. Glenn Gabe tracks collapsing publisher sections, while Edward Sturm separates European manual-action relief from continuing section-level authority separation. Rankso distinguishes a ranking Reddit thread from a visible comment, referral, or customer. Oliver accepts short-lived rankings where recurring commissions justify the work; Alek Borisov calls that cycle a treadmill. Ahrefs presents Brian Powell's contrasting playbook: maintain fewer affiliate guides, test products, and monitor decay. [Rankso SEO — gGfsCEiyizs @ 00:23:17] [Lw3Y8hF75U8 @ 00:03:28]
+SERPSUPPORT, James Oliver, and Chris Tzitzis describe the same shortcut: publish on an established domain, rank the hosted page, and send visitors toward an offer. Their disagreement concerns durability, enforcement, and which platforms deserve investment. Jesper Nissen demonstrates 20-platform distribution and posts indexed after 19 minutes; CrowdReply reports 230 citations across five prompts and six AI models. Glenn Gabe tracks collapsing publisher sections, while Edward Sturm separates European manual-action relief from continuing section-level authority separation. Rankso distinguishes a ranking Reddit thread from a visible comment, referral, or customer. Oliver accepts short-lived rankings where recurring commissions justify the work; Alek Borisov calls that cycle a treadmill. Ahrefs presents Brian Powell's contrasting playbook: maintain fewer affiliate guides, test products, and monitor decay. [Rankso SEO — gGfsCEiyizs @ 00:23:17] [Lw3Y8hF75U8 @ 00:03:28] [GCT2Tp-7xys @ 00:05:38]
 
 ### Key Metrics
 
@@ -72,7 +72,7 @@ CrowdReply moves prospecting from Google's rankings to the pages AI models actua
 
 > **INSIDER PRO-TIPS — Small mechanics the practitioners explicitly call out**
 > 
-> Nissen, Rankso, CrowdReply, and Oliver each identify a different lever in their publishing or research process.
+> Nissen, Rankso, CrowdReply, and Oliver each identify a different lever in their publishing or research process. [Rankso SEO — gGfsCEiyizs @ 00:23:17]
 > - Nissen puts the outgoing link in a nested comment rather than the main X post because they report that links in the body can throttle reach. [Jesper Nissen SEO — Lw3Y8hF75U8 @ 00:00:20]
 > - Record unrestricted Google visibility separately from a Reddit-restricted discovery search; Rankso says the restricted result does not establish normal-query prominence. [Rankso SEO — gGfsCEiyizs @ 00:06:41]
 > - Prioritize pages already appearing in tracked AI citations; CrowdReply contrasts a $5,000 Forbes article with thirty smaller editorial websites repeatedly cited for relevant prompts. [CrowdReply | Rank in AI Answers — GCT2Tp-7xys @ 00:06:49]
@@ -118,7 +118,7 @@ Economics checks begin with what the operator actually observed. Rankso tracks f
 
 > **OPERATOR GATE — Checks drawn from observed losses and blocked publishing routes**
 > 
-> These checks follow the practitioners' own failure cases and measurement distinctions.
+> These checks follow the practitioners' own failure cases and measurement distinctions. [Rankso SEO — gGfsCEiyizs @ 00:23:17]
 > - Open the native Reddit page before drafting: Rankso's Google-visible comparison thread was archived, and its search visibility did not make commenting possible. [Rankso SEO — gGfsCEiyizs @ 00:11:29]
 > - Check whether the community permits the intended link or promotion; Spencer reports banned accounts and weeks spent finding communities where the approach could work. [Niche Pursuits Podcast — 846MuN1-tJw @ 00:26:41]
 > - Separate regional manual-action relief from algorithmic ranking behavior, and include placement, supporting-link, and traffic-push expenses when researching a paid opportunity. [SEO Boardroom — L6ZLGvFvaT8 @ 00:05:08] [SEO Boardroom — L6ZLGvFvaT8 @ 00:06:16]

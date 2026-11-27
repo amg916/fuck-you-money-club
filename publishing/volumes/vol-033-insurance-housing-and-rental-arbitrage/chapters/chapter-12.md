@@ -74,7 +74,7 @@ Scaling operators change the policy architecture entirely. The Phoenix Insurance
 
 > **INSIDER PRO-TIPS — Small Moves That Keep the Claim Payable**
 > 
-> Low-cost habits the practitioners use to keep coverage aligned with how the property actually runs.
+> Low-cost habits the practitioners use to keep coverage aligned with how the property actually runs. [CID Insurance — OEkTTQjwjDw @ 00:16:11]
 > - Make the conversion call before the tenant moves in: tell the agent the address is becoming a rental and ask what to carry, a 15-minute call [Real Property Management Palisade — aUKpl6xobwU @ 00:02:05].
 > - Start from the coverage you need, not the price, and skip 'investor friendly' cheap policies unless you run a portfolio big enough to absorb your own losses [The Phoenix Insurance — S15pjuTJ618 @ 00:06:52].
 > - Have the cleaning team photograph the unit before every check-in and after every checkout so damage disputes never turn into hearsay [Jacob and Elissa — ZoPbBZvfW94 @ 00:03:34].
@@ -122,7 +122,7 @@ On commercial and lessor's risk buildings, the traps are underwriting math. CID 
 
 > **OPERATOR GATE — Clear These Four Gates Before a Tenant or Guest Gets the Keys**
 > 
-> Every denial story in this chapter traces back to a mismatch between how the property is actually used and what the carrier was told, or to a basic item the inspector or adjuster found missing. Clear each gate before occupancy, not after the loss.
+> Every denial story in this chapter traces back to a mismatch between how the property is actually used and what the carrier was told, or to a basic item the inspector or adjuster found missing. Clear each gate before occupancy, not after the loss. [The CoLiving Insider — RyLyOzBiWEs @ 00:02:42]
 > - Make the 15-minute call before move-in and tell the agent the address is becoming a rental so the policy is rewritten for tenant occupancy [Real Property Management Palisade — aUKpl6xobwU @ 00:02:05].
 > - Disclose the exact use in writing, including rent-by-the-room to unrelated adults on separate agreements, and report every change in rooms or guest type before renewal [The CoLiving Insider — RyLyOzBiWEs @ 00:10:10].
 > - Install working smoke alarms, remove dual cylinder deadbolts, and put screens on all operable windows before any claim can be filed [Blue Fox Properties — 7sscnFcWkp4 @ 00:04:30].

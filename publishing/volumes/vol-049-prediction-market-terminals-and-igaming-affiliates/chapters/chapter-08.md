@@ -74,7 +74,7 @@ Execution on the page and inside the ad account is where the margin is protected
 
 > **INSIDER PRO-TIPS — Small Moves Practitioners Use to Protect Partnerships and Margin**
 > 
-> Four field-level habits named by the speakers that sit outside the headline deal terms but decide whether a partnership holds.
+> Four field-level habits named by the speakers that sit outside the headline deal terms but decide whether a partnership holds. [Ace Alliance — GM2_yRmV_Bw @ 00:03:32] [JCr5X66vWg4 @ 00:08:51]
 > - Treat free-spin keywords on an affiliate's site as a red flag, and watch a couple of hours of any streamer's content before signing, since influencers must not reach minors [Ace Alliance — R-_FHgwDEFQ @ 00:17:28].
 > - Never sell star ratings: Paul refuses operator requests for a five-star score, keeps negative reviews visible, and bases the stars on user reviews [Ace Alliance — R-_FHgwDEFQ @ 00:23:35].
 > - Keep multiple traffic sources live and stay in constant contact with your affiliate manager, because that is where forward-looking information on offers comes from [Revpanda Group — qOL8mMQPJyI @ 00:12:42].
@@ -122,7 +122,7 @@ Regulatory reversals wipe out whole books overnight. Levon Nikoghosyan calls the
 
 > **OPERATOR GATE — Four Partnership Kill-Switches Practitioners Learned the Hard Way**
 > 
-> Run every new operator or affiliate partnership through these four checks before traffic or listing fees move; each one comes from a loss or warning reported firsthand by a named practitioner.
+> Run every new operator or affiliate partnership through these four checks before traffic or listing fees move; each one comes from a loss or warning reported firsthand by a named practitioner. [Odys Podcast: The High Stakes Growth Show — ohEZ5-gHckQ @ 00:07:57] [JCr5X66vWg4 @ 00:15:02]
 > - Block any operator that has been live only a couple of months until other affiliates confirm it pays, because these brands can vanish [Odys Podcast: The High Stakes Growth Show — ohEZ5-gHckQ @ 00:12:00].
 > - Reject operators who pitch 'we work worldwide' with no defined GEO, since they pay listing fees, fail to convert, and get delisted [Peaky Ads – Marketing Podcasts & Interviews — JCr5X66vWg4 @ 00:15:02].
 > - Refuse to list a casino without localized payments, treating Canada without Interac as a no-go, and test deposits as a player first [Ace Alliance — R-_FHgwDEFQ @ 00:12:03].

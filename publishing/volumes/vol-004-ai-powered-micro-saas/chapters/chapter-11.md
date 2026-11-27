@@ -72,7 +72,7 @@ For Reddit visibility, Sabyr Nurgaliyev starts with the questions prospects ask 
 
 > **INSIDER PRO-TIPS — Distribution moves beyond publishing another page**
 > 
-> These practitioners put comparison assets in front of existing visitors, borrow distribution from established platforms, and turn buyer questions into additional discovery surfaces.
+> These practitioners put comparison assets in front of existing visitors, borrow distribution from established platforms, and turn buyer questions into additional discovery surfaces. [Rob Hoffman — mPeQxVCunPU @ 00:32:55]
 > - Rotate a homepage hello bar that asks whether visitors are coming from a competitor and links to the relevant comparison. Federico Jorge describes a client using this across visitors while the pages were still building search traction. [UserActive - SaaS Design Agency — JVpDfAIFgYk @ 00:11:25]
 > - Publish a rewritten companion LinkedIn Pulse article from the company account, then repost it personally. Hoffman says the LinkedIn version should not be an exact copy of the website article. [Rob Hoffman — mPeQxVCunPU @ 00:26:27]
 > - Use Google Alerts to spot competitor mentions on LinkedIn, then spend five to ten minutes daily responding to relevant developments such as shutdowns or price increases. [MicroConf — oYRzvehnC64 @ 00:38:31]
@@ -93,9 +93,9 @@ The agency rankings offer competing buying maps rather than a shared winner. Loo
 | Minuttia recommends building comparisons after product-market fit and some brand awareness. | The concern is an immature product or a later pivot changing the basis of the comparison. | [Minuttia — SBSEbXntw7c @ 00:14:18] |
 | Rock The Rankings supports comparison pages even with minimal existing brand awareness. | Its argument allows earlier entry despite limited authority and an initially small backlink profile. | [Rock The Rankings: B2B SaaS GEO & SEO Agency — DXrqf5Xqpd4 @ 00:04:30] |
 | Paul says schema markup showed no significant difference in the tests cited. | Agency Review Insider instead includes schema on every page within its description of 95 Projects. | [Paul Ogonowski — smAcRrXdcgw @ 00:09:40]; [Agency Review Insider — 7smrgVmHACQ @ 00:01:39] |
-| Loopex ranks itself first and quotes pricing from $1,500 per month. | The ranking describes month-to-month terms and names missing Fortune 500 references as a trade-off. | [Loopex  Digital — shXLenFsH2E @ 00:00:18] |
+| Loopex ranks itself first and quotes pricing from $1,500 per month. | The ranking describes month-to-month terms and names missing Fortune 500 references as a trade-off. | [Loopex Digital — shXLenFsH2E @ 00:00:18] |
 | Agency Review Insider ranks 95 Projects first at $5,000 monthly to start. | Its described package combines SEO and GEO and begins by testing buyers' questions across AI platforms. | [Agency Review Insider — 7smrgVmHACQ @ 00:03:11] |
-| The two rankings quote different starting terms for Rock The Rankings. | Loopex gives $4,500 and 120 days; Agency Review Insider describes ninety days and $5,000 strategy. | [Loopex  Digital — shXLenFsH2E @ 00:02:53]; [Agency Review Insider — 7smrgVmHACQ @ 00:04:23] |
+| The two rankings quote different starting terms for Rock The Rankings. | Loopex gives $4,500 and 120 days; Agency Review Insider describes ninety days and $5,000 strategy. | [Loopex Digital — shXLenFsH2E @ 00:02:53]; [Agency Review Insider — 7smrgVmHACQ @ 00:04:23] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
@@ -118,7 +118,7 @@ Comparison content also creates maintenance and competitor-response work. Gallan
 
 > **OPERATOR GATE — Checks before calling discovery a working revenue channel**
 > 
-> Use the checks these practitioners attach to indexing, attribution, competitor response, and continued visibility.
+> Use the checks these practitioners attach to indexing, attribution, competitor response, and continued visibility. [Micael Coutinho — KYpd0fJp3Qw @ 00:05:09]
 > - Check indexing in both Google Search Console and Bing weekly; when a page is missing, inspect the report, improve the page, and request indexing again. Coutinho's Bing experience makes unattended indexing a concrete operating failure. [Micael Coutinho — KYpd0fJp3Qw @ 00:05:09]
 > - Ask every new signup how they first heard about the company and capture the question they asked an AI assistant. Do not treat the referral report as the whole discovery story. [Paul Ogonowski — smAcRrXdcgw @ 00:01:38]
 > - Keep competitor-response work in the operating picture: Gallant's campaign removed one disputed page and corrected another rather than leaving every published page untouched. [Josh Gallant — gDJkMfIyJJg @ 00:07:10]

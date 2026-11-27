@@ -74,7 +74,7 @@ Usury compliance is engineered, not hoped for. In California, Daghbandan identif
 
 > **INSIDER PRO-TIPS — Closing-Table Moves the Lenders Actually Use**
 > 
-> These are the small execution details the practitioners lean on to keep a lien enforceable, a JV funded on time, and collateral reachable when a deal goes sideways.
+> These are the small execution details the practitioners lean on to keep a lien enforceable, a JV funded on time, and collateral reachable when a deal goes sideways. [Clint Coons Esq. | Real Estate Asset Protection — 6bibMzU1L3U @ 00:01:36]
 > - Never release a wire until the HUD-1 is reviewed and the title company has signed the closing instruction letter, because the title company does not represent the lender [Hard Money Mastermind — bNJYDcDSFxU @ 00:17:38]
 > - Keep Wyoming LLCs pre-formed: a Florida LLC was still incomplete on day 6 of a 10-day close, so a Wyoming entity was formed the same day to save the deal [Clint Coons Esq. | Real Estate Asset Protection — 6bibMzU1L3U @ 00:10:22]
 > - Cap any refinance debt the investor can add at around 10% of FMV and take a pledge of the investor's LLC interests as extra collateral [Toby Mathis Esq | Tax Planning & Asset Protection — FiBdpAVfzMo @ 00:09:30]
@@ -122,7 +122,7 @@ Rate and default math is the third trap, and it cuts both ways. Ayala Law's live
 
 > **OPERATOR GATE — Stop Signals Before a Dollar Leaves the Account**
 > 
-> These four checks come straight from the losses, lawsuits and blown exemptions the practitioners lived through. If any one fails, the wire stays home.
+> These four checks come straight from the losses, lawsuits and blown exemptions the practitioners lived through. If any one fails, the wire stays home. [Scott Horne's Owner Finance Network — XdrwPF-D1FI @ 00:08:08]
 > - Wire nothing until the HUD-1 and the signed closing instruction letter are back from title, and reject powers of attorney and remote online notaries [Hard Money Mastermind — bNJYDcDSFxU @ 00:17:38].
 > - Recalculate the all-in APR with points, origination, processing, appraisal and lender-required surveys over the actual loan term before quoting a rate [Scott Horne's Owner Finance Network — XdrwPF-D1FI @ 00:03:10].
 > - On California paper, never add rate, points or new advances through an unlicensed modification; a pure time extension is the only safe change [Lender Link — W1fiiFnsFhE @ 00:06:32].

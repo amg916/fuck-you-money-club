@@ -56,7 +56,7 @@ S3 Stores runs a different domestic US model [q9kvSNRcgfs @ 00:16:11]:
 - Domestic ground: volume is divided by 194. DIM only overrides actual weight when volume exceeds 5,184 cubic inches, which works out to a DIM weight of 27 pounds or more.
 - Air: the 27-pound floor disappears.
 - International, including Canada: the divisor is 166.
-The result is that the same box can bill at actual weight on domestic ground but at DIM on air or export.
+The result is that the same box can bill at actual weight on domestic ground but at DIM on air or export. [TzPaNZCC4js @ 00:02:06] [q9kvSNRcgfs @ 00:09:29]
 
 Once a box crosses the oversize line, the math changes category. Refund Retriever's 2025 UPS breakdown covers the large package surcharge [v9AT9Omrd5c @ 00:00:15]:
 - Trigger: the longest side exceeds 96 inches, or length plus girth exceeds 130 inches. Girth is two times width plus two times height.
@@ -113,7 +113,7 @@ On detection, Experidium's agent rerated 90 days from one carrier: 402 invoices 
 
 > **INSIDER PRO-TIPS — Bend the definition, not just the price**
 > 
-> The highest-leverage plays change which bucket a parcel falls into, or attack spend the carrier never negotiates on.
+> The highest-leverage plays change which bucket a parcel falls into, or attack spend the carrier never negotiates on. [Refund Retriever — TzPaNZCC4js @ 00:02:57]
 > - Request a size variance instead of only a discount. A 97-inch product against FedEx's 96-inch limit carries a massive fee; ask FedEx to raise your limit to 98 inches, which can eliminate the charge entirely [Refund Retriever — iizNycveRfc @ 00:02:04].
 > - Negotiate the additional handling definition itself. Push the actual weight trigger to 53 or 55 pounds when a product sits just over 50, rather than settling for a 25 to 75 percent fee reduction [Refund Retriever — TzPaNZCC4js @ 00:02:57].
 > - Never accept a high-level parcel analysis. Rerate package by package, with no average weights or zones, because discounts, minimums, DIM factors, DIM thresholds and fuel can each swing the numbers five million dollars [Amware Fulfillment — d3jQIelSHJM @ 00:19:26].
@@ -161,7 +161,7 @@ The third trap is assuming the invoice matches the contract. Experidium's 90-day
 
 > **OPERATOR GATE — Four checks before you pay, rerate, or dispute a parcel invoice**
 > 
-> Each check comes straight from a loss or trap a practitioner reported. Run all four before an invoice is paid or a dispute leaves the building.
+> Each check comes straight from a loss or trap a practitioner reported. Run all four before an invoice is paid or a dispute leaves the building. [Experidium — 8-Sguow2LDM @ 00:01:31] [WvGPHvucRD0 @ 00:00:51]
 > - Measure every oversize-adjacent SKU sealed, at its widest points including bulges, because FedEx can remeasure in transit and hit a compliant-looking carton with a $300 oversize charge [Refund Retriever — iizNycveRfc @ 00:01:08].
 > - Build your own SKU dimension file before modeling the 5-cubic-foot rule, since most UPS billing detail carries no package dimensions and any estimate without them is a swag at best [iDrive Logistics — H64bWcLI0O8 @ 00:10:19].
 > - Reject any high-level parcel analysis and re-rate package by package across discounts, minimum package charges, dim factors, dim thresholds, and fuel [Amware Fulfillment — d3jQIelSHJM @ 00:19:26].

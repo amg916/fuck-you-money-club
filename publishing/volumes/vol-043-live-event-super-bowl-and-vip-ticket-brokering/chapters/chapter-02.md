@@ -70,11 +70,11 @@ Packages are the other sourcing lane, and the numbers are steep. For the Patriot
    - Goldberg says a broker with a front-door deal buying 500 regular-season season tickets can reasonably expect Super Bowl seats from that team [24H SPORT — pAU7eEVgp1A @ 00:05:35]
 4. Settle only on verified digital rails
    - Transfer seats through NFL Ticket Exchange on Ticketmaster and refuse unverified private internet sellers.
-   - Digital tickets on the exchange cannot be copied or screenshotted, which cuts out the fraud common in private transactions [Arizona’s Family (3TV / CBS 5) — 3kV_14yzGfk @ 00:01:53]
+   - Digital tickets on the exchange cannot be copied or screenshotted, which cuts out the fraud common in private transactions [Arizona’s Family (3TV / CBS 5) — 3kV_14yzGfk @ 00:01:53] [cd508uGHJxU @ 00:01:06]
 
 > **INSIDER PRO-TIPS — How the Super Bowl ticket pros actually work the board**
 > 
-> These are the angles brokers, marketplace operators and resale veterans describe for pulling inventory and timing buys.
+> These are the angles brokers, marketplace operators and resale veterans describe for pulling inventory and timing buys. [24H SPORT — pAU7eEVgp1A @ 00:03:42]
 > - Brokers report that players 35 through 53 on the roster, not the multimillion-dollar names, are the most likely to resell their Super Bowl seats [24H SPORT — pAU7eEVgp1A @ 00:02:14]
 > - Brokers in town prefer selling directly to fans to dodge secondary-site fees, but they still list the same seats on multiple sites at once; TickPick saw about 900 tickets land in 24 hours [24H SPORT — pAU7eEVgp1A @ 00:03:09]
 > - Set a price alert under the current listed floor and pick your seating level so the app pings you the moment seats drop below target [TickPick — tY7hYkxsK3k @ 00:00:41]
@@ -122,7 +122,7 @@ Economics checks come from people who actually paid. Ray Pena's early rights pur
 
 > **OPERATOR GATE — Four Checks Before Any Super Bowl Money Moves**
 > 
-> Every check below comes from a loss, a near-miss or a direct warning reported by the practitioners. Do not release cash or inventory until each one clears.
+> Every check below comes from a loss, a near-miss or a direct warning reported by the practitioners. Do not release cash or inventory until each one clears. [Yea Baby — 0a9pLnuCUAk @ 00:01:13]
 > - Reject any private internet seller whose tickets you cannot verify, and route the buy through NFL Ticket Exchange operated by Ticketmaster [Arizona’s Family (3TV / CBS 5) — 3kV_14yzGfk @ 00:01:46].
 > - Kill any listing sitting $1,000 to $2,000 under the going resale market, because a set market price exists for Super Bowl seats [thumbsuprun — O-Sq4DDGKAY @ 00:06:51].
 > - On game day in Glendale, transact only inside the designated resale corral, since selling outside it is illegal and heavy cash moves [Yea Baby — 0a9pLnuCUAk @ 00:00:59].

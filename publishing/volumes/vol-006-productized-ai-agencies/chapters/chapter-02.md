@@ -72,7 +72,7 @@ Price and utilization explain more than the headline client count. Williams repo
 
 > **INSIDER PRO-TIPS — Small operating choices Williams and Roper actually use**
 > 
-> Williams favors manual visibility and decisive design; Roper adds explicit update tracking and playful delivery.
+> Williams favors manual visibility and decisive design; Roper adds explicit update tracking and playful delivery. [Harry Roper — rO0i7sGwhCU @ 00:04:40]
 > - Spend more effort on the first project. Williams uses it to establish the client's aesthetic foundation, then reuses that foundation rather than restarting exploration on each request. [Creative Crew with Brad Hussey — o-UR3rkPgJ4 @ 00:14:21]
 > - Keep the daily board inspection. Williams manually updates Airtable because reviewing client cards catches changed requests, approvals, and unresolved issues that automation would remove from their routine inspection. [Brett Malinowski — IvZxfvECZnA @ 00:37:20]
 > - Turn a vague brief into something the client can react to. Williams quickly mocks up a direction in Figma and uses the response to make the conversation more useful, drawing on accumulated product-design experience. [The Creative Brief Podcast — Xn_pruXtu0s @ 00:23:51]
@@ -118,7 +118,7 @@ The economics accounts separate cheap software from the other costs and fluctuat
 
 > **OPERATOR GATE — Controls drawn from breakdowns, not the revenue headline**
 > 
-> Williams's reversals center on volume and boundaries; Roper's delivery control centers on remembering the next customer update.
+> Williams's reversals center on volume and boundaries; Roper's delivery control centers on remembering the next customer update. [Harry Roper — rO0i7sGwhCU @ 00:04:40]
 > - Guard client volume and select projects deliberately: Williams's earlier inability to refuse money eliminated breaks, vacation flexibility, and room for sickness. [Creative Crew with Brad Hussey — o-UR3rkPgJ4 @ 00:06:09]
 > - Keep customers in the published communication and request process: Williams says accommodating email and client-specific tools caused mistakes before they stopped accepting deviations. [The Futur — 8vwgUwgH2Js @ 00:29:33]
 > - Record each client's last update and use elapsed-time color warnings to prioritize the next delivery rather than rely on memory across multiple accounts. [Harry Roper — rO0i7sGwhCU @ 00:03:31]

@@ -74,7 +74,7 @@ Lien and clawback defense follows equally specific scripts. Kenyon sends a 1024(
 
 > **INSIDER PRO-TIPS — Small moves that swing premium and recoveries**
 > 
-> Low-cost tactics practitioners use to keep claims off the mod and money off the table.
+> Low-cost tactics practitioners use to keep claims off the mod and money off the table. [RapidSync — pzqZsKtSynY @ 00:03:31]
 > - Have the clinic dispense 600 mg of ibuprofen instead of 800 mg. The 800 mg dose turns a first aid into a recordable claim, and the 600 mg dose keeps it a first aid [Employers Group — XYYaHz216lk @ 00:45:27].
 > - Send the 1024(b)(4) request to the plan administrator, never the vendor, and hold the $110-per-day non-production penalty as leverage [synergy. — 6-UxSZMCtMg @ 00:21:17].
 > - Never refund a bulk clawback voluntarily. The voluntary payment doctrine waives your objections, and silence plus payment can equal acceptance [Medical Lien Management, Inc. — k60NAIUrnWA @ 00:08:19].
@@ -122,7 +122,7 @@ Recovery and lien work have their own traps. Kenyon insists on auditing lien ite
 
 > **OPERATOR GATE — Stop Before You Pay, Settle, or Sit for the Audit**
 > 
-> Each gate below is a point where practitioners watched money leak for good. Clear all four before cutting a check, signing a release, or handing payroll to the auditor.
+> Each gate below is a point where practitioners watched money leak for good. Clear all four before cutting a check, signing a release, or handing payroll to the auditor. [Medical Lien Management, Inc. — k60NAIUrnWA @ 00:14:32]
 > - Do not refund a bulk overpayment demand until the timeline, the auditor's authority and the 12- or 24-month look-back are verified, then preserve rights through a lien or administrative review request [Medical Lien Management, Inc. — k60NAIUrnWA @ 00:12:56]. [k60NAIUrnWA @ 00:09:41]
 > - Do not settle a third-party case without the comp carrier's proper Section 29 consent, or the comp case is essentially done [Workers Comp New York — HEoc6bRfx9U @ 00:24:17].
 > - Do not present split payroll at audit without actual time records, because without them the whole payroll goes to the highest-rated code [Nia Brooks — POU9QtCmQZk @ 00:06:07].

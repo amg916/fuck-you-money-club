@@ -80,10 +80,10 @@
         "Onboard high-volume DTC, subscription, telehealth, and gaming merchants rejected or frozen by mainstream aggregators",
         "Underwrite and provision each merchant with a diversified cluster of 3–8 dedicated Merchant IDs (MIDs) across distinct acquiring banks",
         "Route live checkout transactions through the orchestration vault—matching card BINs to the highest-approval acquirer and automatically re-trying soft declines on secondary MIDs",
-        "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting 300–550 bps in recurring net processing residuals"
+        "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting recurring net processing residuals"
       ],
       "metrics": [
-        "Monthly Gross Processing Volume (GPV) and net retained residual spread (300–550 bps)",
+        "Monthly Gross Processing Volume (GPV) and net retained residual spread",
         "Post-RDR net chargeback ratio",
         "Cross-MID authorization approval lift"
       ],
@@ -96,13 +96,13 @@
           "fallback": "Enforce mandatory contractual rolling reserves, automated Verifi RDR pre-dispute refunds, 3DS2 step-up authentication on high-risk BINs, and strict merchant descriptor transparency"
         }
       ],
-      "practitioner_reference": "[Finance Blueprint — _wQk1Avcku8 @ 00:06:22]"
+      "practitioner_reference": "[Finance Blueprint — _wQk1Avcku8 @ 00:06:22] [BestCardProcessing — UMy8ceQ1bm4 @ 00:04:38]"
     },
     {
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
       "track_id": "track_1",
       "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
       "inputs": [
         "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
         "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -116,7 +116,7 @@
       ],
       "metrics": [
         "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-        "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+        "Net retained interchange spread in basis points after bank processor fees and client revenue share",
         "Vendor card-acceptance retention rate across repeat monthly invoices"
       ],
       "platform_risks": [
@@ -128,7 +128,7 @@
           "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts for card-averse vendors, and focus on fragmented long-tail vendor bases"
         }
       ],
-      "practitioner_reference": "[Merchant Maverick — 2E0M95jxJpU @ 00:04:01] [BestCardProcessing — UMy8ceQ1bm4 @ 00:11:55]"
+      "practitioner_reference": "[KULTURRA — QS1RtajZ0Yc @ 00:00:56]"
     },
     {
       "id": "newly_registered_domain_trigger_arbitrage",
@@ -253,7 +253,7 @@
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
       ],
-      "practitioner_reference": "[Scott Shaw — hdPpKRl1Bhk @ 00:03:03] [Payment Talks — 6aCyowxoMCk @ 00:10:05] [Residual Builders — 4z4EyZ1Rkbk @ 00:04:50]"
+      "practitioner_reference": "[Scott Shaw — hdPpKRl1Bhk @ 00:03:03] [durbinamendment — _5A2a4Vu7A8 @ 00:01:56] [Residual Builders — lubvPaxm55o @ 00:14:49]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -473,7 +473,7 @@
       "subtitle": "Banks, ISOs, ISVs, and agents; authorization and settlement flow; ISO 20022 straight-through processing; merchant account statuses; day-to-day merchant support; and the Durbin Amendment's debit interchange cap, repeal campaigns, and rule changes",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Merchant-services operators describe card acceptance as a fee-splitting machine: issuing banks collect interchange, Visa and Mastercard charge dues and assessments, processors and sponsoring banks move and settle funds, and ISOs hand agents the terminals, onboarding, and support so the agent only has to sell. Mario of Residual Builders runs the math: a $20,000-per-month cafe at 2.80% throws off $560 in fees, $280 goes to card costs, and an 80/20 split pays the agent $224 every month. Interchange-plus is the transparent default, while cash discounting and dual pricing reshaped the pitch after roughly 2016. On debit regulation, the Durbin cap of 21 cents plus 0.05% for banks over $10 billion split the room: James Shepherd and Transaction Expert say processors pocketed the windfall and small-ticket merchants got squeezed, while Cornerstone Advisors flags a further cut toward 14.4 cents. [Joe Wagner | Merchant Services & Passive Income — N58l9UMrKHY @ 00:00:33] [lubvPaxm55o @ 00:03:06] [All Things Money — F87ku5Df-mA @ 00:01:01]",
+      "executive_summary": "Merchant-services operators describe card acceptance as a fee-splitting machine: issuing banks collect interchange, Visa and Mastercard charge dues and assessments, processors and sponsoring banks move and settle funds, and ISOs hand agents the terminals, onboarding, and support so the agent only has to sell. Mario of Residual Builders runs the math: a $20,000-per-month cafe at 2.80% throws off $560 in fees, $280 goes to card costs, and an 80/20 split pays the agent $224 every month. Interchange-plus is the transparent default, while cash discounting and dual pricing reshaped the pitch after roughly 2016. On debit regulation, the Durbin cap of 21 cents plus 0.05% for banks over $10 billion split the room: James Shepherd and Transaction Expert say processors pocketed the windfall and small-ticket merchants got squeezed, while Cornerstone Advisors flags a further cut toward 14.4 cents. [Joe Wagner | Merchant Services & Passive Income — N58l9UMrKHY @ 00:00:33] [lubvPaxm55o @ 00:03:06] [All Things Money — F87ku5Df-mA @ 00:01:01] [Cornerstone Advisors — FwB1KshUr5A @ 00:01:15]",
       "key_metrics": [
         {
           "label": "Agent Residual on a $20,000-per-Month Merchant",
@@ -489,7 +489,7 @@
           "value": "0.05% of the transaction plus 21 cents plus 1 cent for fraud protection",
           "confidence": "attributed_practitioner_claim",
           "context": "Cap applies to issuing banks with $10 billion or more in assets; smaller banks were not subject to it.",
-          "source": "[All Things Money — F87ku5Df-mA @ 00:01:01]"
+          "source": "[All Things Money — F87ku5Df-mA @ 00:01:01] [UMy8ceQ1bm4 @ 00:04:48]"
         },
         {
           "label": "Proposed Fed Cut to the Debit Cap",
@@ -517,7 +517,7 @@
             "On debit regulation, the speakers line up on the baseline numbers even when they fight over the politics. All Things Money says the Durbin Amendment, passed in 2010 inside Dodd-Frank, capped debit interchange at 0.05% of the transaction plus 21 cents and an extra penny for fraud protection, applied only to banks with $10 billion or more in assets, and required issuing banks to use at least two unaffiliated networks so merchants can choose the most cost-effective path [F87ku5Df-mA @ 00:01:01]. CenturyPayments puts the before-and-after in plain terms: banks were charging retailers an average of 44 cents per debit transaction, collecting nearly $16 billion a year, and the cap that hit in October 2011 cut that to 21 cents [Jn1CXq7YPYs @ 00:00:50]. Kevin Von Holten at Cornerstone Advisors confirms the cliff from the issuer side, saying a bank crossing $10 billion watches blended debit interchange drop from roughly 38 or 39 cents to 21 cents [FwB1KshUr5A @ 00:00:19]. James Shepherd, an agent of North American Bank Card, frames the same math from the processor's ledger: the bank used to bill the processor about 1% plus 15 to 20 cents on a check card, and Durbin forced that down to 0.05% plus 21 cents [_5A2a4Vu7A8 @ 00:06:21]."
           ],
           "table": {
-            "caption": "The card-acceptance roster: who does what and where the money goes",
+            "caption": "The card-acceptance roster: who does what and where the money goes [Residual Builders — lubvPaxm55o @ 00:04:25]",
             "headers": [
               "Player or Principle",
               "Role Practitioners Describe",
@@ -633,7 +633,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Where the margin hides and how operators grab it",
-            "body": "Four moves practitioners lean on to win accounts, protect residuals, and keep merchants out of trouble.",
+            "body": "Four moves practitioners lean on to win accounts, protect residuals, and keep merchants out of trouble. [NMI — WxBDVPgeUYI @ 00:01:43]",
             "items": [
               "Convert flat-rate and tiered debit-heavy merchants to interchange-plus; Shepherd boards every new client at interchange plus 0.25% so Durbin cost drops pass through automatically [durbinamendment — _5A2a4Vu7A8 @ 00:09:27]",
               "Open with a free cost analysis; Transaction Expert says any merchant without one in the last 12 months may still be funding a processor's Durbin windfall [Transaction Expert — cL-wn0WX_PA @ 00:04:53]",
@@ -808,7 +808,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before You Promise a Merchant Debit Savings",
-            "body": "Every item below comes from a loss, lockout, or overcharge a practitioner saw firsthand. Clear all four before quoting savings or boarding the account.",
+            "body": "Every item below comes from a loss, lockout, or overcharge a practitioner saw firsthand. Clear all four before quoting savings or boarding the account. [BestCardProcessing — UMy8ceQ1bm4 @ 00:11:55] [cL-wn0WX_PA @ 00:04:13]",
             "items": [
               "Confirm the merchant is on interchange plus, because a processor holding a flat-rate contract is not going to hand over the Durbin windfall on its own [durbinamendment — _5A2a4Vu7A8 @ 00:10:36].",
               "Pull the average ticket first: under $10 the 22-cent per-item fee raises costs, while around $30 and above the cap actually saves money [Transaction Expert — cL-wn0WX_PA @ 00:02:41].",
@@ -1124,7 +1124,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "9845ed6fa5175ed5"
+      "revision": "a37cb42ce293f758"
     },
     {
       "id": "Q2",
@@ -1300,7 +1300,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Street-Level Pricing Edges From the Field",
-            "body": "These are the moves practitioners use to protect margin on their own book and to find switch targets fast on someone else's statement.",
+            "body": "These are the moves practitioners use to protect margin on their own book and to find switch targets fast on someone else's statement. [CCSalesPro — fb0PHmE8aCc @ 00:04:22]",
             "items": [
               "Never price an average ticket under about 15 dollars on flat or tiered without a per-item fee; agents who sold a coffee shop at 3.5 percent flat owed the processor money on the first residual [CCSalesPro — fb0PHmE8aCc @ 00:05:24]",
               "A merchant still on tiered pricing likely has not had fees reviewed in years and is almost always overpaying, which makes the account a prime switch target [Joe Wagner | Merchant Services & Passive Income — XXH81AbZQcg @ 00:01:11]",
@@ -1511,7 +1511,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Pre-Quote Kill Checks",
-            "body": "Run these four checks on every statement before you put a number in front of a merchant. Each one comes from a practitioner who watched an account or a margin blow up.",
+            "body": "Run these four checks on every statement before you put a number in front of a merchant. Each one comes from a practitioner who watched an account or a margin blow up. [BancardSales — AseZioaNb5s @ 00:05:47]",
             "items": [
               "Never quote flat or tier pricing on an average ticket under 15 dollars without per-item fees that cover the 22-cent regulated debit cost [CCSalesPro — fb0PHmE8aCc @ 00:05:24].",
               "Check card mix before rates: a physical-location statement running well under 60% to 70% qualified means the buckets are stacked against the merchant [CCSalesPro — RxgrRsVThx4 @ 00:02:54].",
@@ -1811,7 +1811,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "bccb71c8f058a8fe"
+      "revision": "f26b9509b93f9a8f"
     },
     {
       "id": "Q3",
@@ -1825,7 +1825,7 @@
       "subtitle": "Level 2 and Level 3 card data; interchange audits; PayTrace optimization and Visa CEDP since April 2026; auto-filled data risk; a $35,000/month case study; gateway feature settings; the truck stop ruling against the Fed's debit cap; and whether processors pass Durbin savings through",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree interchange, not processor markup, is the margin pool: Sean Jones puts it at 75 to 90 percent of card fees, and VeraSave's Jeremy Layton says interchange drives 80 to 90 percent of delivered savings. Only business, corporate, purchasing and government cards benefit, via a Level 3-capable gateway. The street mechanics are statement-driven: flag standard and EIRF downgrades, fix batch timing, and pass real line items. Quoted Visa spreads run 75 to 120 basis points, and Jones reports one client saving $35,000 per month. Visa CEDP changed the rules: Level 2 programs retired in April 2026, a 0.05 percent fee now applies to enhanced-data transactions, and unverified merchants get no Level 3 rate. Practitioners split on whether Level 3 can be automatic, and the 8th Circuit's October 2026 debit ruling has not yet moved the 21 cent cap. [TouchSuite — mFDxx7C-_EA @ 00:00:02] [AKvayIEwefA @ 00:48:15] [AKvayIEwefA @ 00:18:34]",
+      "executive_summary": "Practitioners agree interchange, not processor markup, is the margin pool: Sean Jones puts it at 75 to 90 percent of card fees, and VeraSave's Jeremy Layton says interchange drives 80 to 90 percent of delivered savings. Only business, corporate, purchasing and government cards benefit, via a Level 3-capable gateway. The street mechanics are statement-driven: flag standard and EIRF downgrades, fix batch timing, and pass real line items. Quoted Visa spreads run 75 to 120 basis points, and Jones reports one client saving $35,000 per month. Visa CEDP changed the rules: Level 2 programs retired in April 2026, a 0.05 percent fee now applies to enhanced-data transactions, and unverified merchants get no Level 3 rate. Practitioners split on whether Level 3 can be automatic, and the 8th Circuit's October 2026 debit ruling has not yet moved the 21 cent cap. [TouchSuite — mFDxx7C-_EA @ 00:00:02] [AKvayIEwefA @ 00:48:15] [AKvayIEwefA @ 00:18:34] [PayTrace — 5z1bCzU6Luw @ 00:20:53]",
       "key_metrics": [
         {
           "label": "Interchange Share of Card Fees",
@@ -1987,7 +1987,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "How Top Reps Open, Close and Keep Commercial Card Deals",
-            "body": "Field moves the speakers use to get statements, justify integration work and lift residuals without cutting margin.",
+            "body": "Field moves the speakers use to get statements, justify integration work and lift residuals without cutting margin. [CCSalesPro — AKvayIEwefA @ 00:33:36]",
             "items": [
               "Lead with ISO Amp's quick estimate to flash a number like 'over $1,000 a year' before asking for the statement [CCSalesPro — AKvayIEwefA @ 00:12:06].",
               "Sell the integration as payroll math: three weeks of a developer's time, about $8,000 in payroll, yields $70,000 a year in savings [CCSalesPro — tG2nIK3Th4Q @ 00:18:33].",
@@ -2146,7 +2146,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before quoting any Level 2/3 or CEDP savings",
-            "body": "Every item below comes from a loss, downgrade or reversal a practitioner reported firsthand. Clear all four before a savings number goes in front of a merchant.",
+            "body": "Every item below comes from a loss, downgrade or reversal a practitioner reported firsthand. Clear all four before a savings number goes in front of a merchant. [CCSalesPro — mqEQN-xgAAk @ 00:04:03] [Sean Jones Revolution Payments — EQEdEkxVIXU @ 00:01:14]",
             "items": [
               "Force daily auto-batching on the account before modeling savings; weekly batching to dodge a 25-cent fee downgraded 80% of an auto shop's tickets and cost about $1,000 a month [CCSalesPro — mqEQN-xgAAk @ 00:04:03].",
               "Confirm CEDP Verified status before pricing Product 3 rates, because an unverified merchant does not get Level 3 regardless of what it sends [PayTrace — 5z1bCzU6Luw @ 00:26:40].",
@@ -2478,7 +2478,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "698adea4bcbda503"
+      "revision": "578b7bab65333747"
     },
     {
       "id": "Q4",
@@ -2492,7 +2492,7 @@
       "subtitle": "How cash discount and dual pricing work on POS systems; free-POS packages; 3% and 4% Edge programs; pros, cons, and worked examples; presenting cash discounting without confusing the merchant; field closing tactics; and cash discount residuals as the key variable",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Dual pricing and cash discounting sellers converge on one promise: post a cash price and a card price, let the customer choose, and push processing cost off the merchant's statement. The gas pump is the universal proof point, used by Joe Wagner, James Shepherd, FTx POS and Titan to normalize the spread, typically three to four percent. On the register, a Valor terminal turns a $100 cash price into a $104 card price; PaymentCloud prices a $17.66 cheeseburger at $18.37 on card. Shepherd warns that residuals live or die on average ticket: $25 to $70 is the sweet spot, a $10 ticket goes negative 20 basis points at 3 percent, and high-ticket corporate reward cards near 2.5 percent interchange squeeze margin. They split on whether shelves must carry both prices and on trial length, from 30 to 60 days. [Joe Wagner | Merchant Services & Passive Income — 9ImWZ__BWMs @ 00:00:49] [CCSalesPro — AnhJYbY3ptw @ 00:03:21] [xRGCXR9kPug @ 00:01:54] [3bPRCy508Lc @ 00:03:30]",
+      "executive_summary": "Dual pricing and cash discounting sellers converge on one promise: post a cash price and a card price, let the customer choose, and push processing cost off the merchant's statement. The gas pump is the universal proof point, used by Joe Wagner, James Shepherd, FTx POS and Titan to normalize the spread, typically three to four percent. On the register, a Valor terminal turns a $100 cash price into a $104 card price; PaymentCloud prices a $17.66 cheeseburger at $18.37 on card. Shepherd warns that residuals live or die on average ticket: $25 to $70 is the sweet spot, a $10 ticket goes negative 20 basis points at 3 percent, and high-ticket corporate reward cards near 2.5 percent interchange squeeze margin. They split on whether shelves must carry both prices and on trial length, from 30 to 60 days. [Joe Wagner | Merchant Services & Passive Income — 9ImWZ__BWMs @ 00:00:49] [CCSalesPro — AnhJYbY3ptw @ 00:03:21] [xRGCXR9kPug @ 00:01:54] [3bPRCy508Lc @ 00:03:30] [Joe Wagner | Merchant Services & Passive Income — 81tAw0Al6N0 @ 00:01:38]",
       "key_metrics": [
         {
           "label": "Cash Discount Residual Sweet Spot",
@@ -2652,7 +2652,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Closing Lines and Pricing Tweaks the Pros Actually Use",
-            "body": "Field-tested moves from reps who have closed dual pricing and cash discount deals door to door and priced them for residuals.",
+            "body": "Field-tested moves from reps who have closed dual pricing and cash discount deals door to door and priced them for residuals. [CCSalesPro — AnhJYbY3ptw @ 00:02:44]",
             "items": [
               "Always annualize the savings: a merchant saving $500 a month hears 'six thousand dollars a year,' then gets asked whether it goes back into the business or toward a vacation [Joe Wagner | Merchant Services & Passive Income — KRZuPsngOLw @ 00:01:14].",
               "Never ask for the statement; say 'I don't even need your bill' because the fees are going away, and let the merchant ballpark with an either-or question [Joe Wagner | Merchant Services & Passive Income — tgxPcd70hpA @ 00:09:10].",
@@ -2811,7 +2811,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Boarding A Cash Discount Or Dual Pricing Merchant",
-            "body": "Every item below is a trap a practitioner reported hitting or warned reps about directly; clear all four before the terminal ships.",
+            "body": "Every item below is a trap a practitioner reported hitting or warned reps about directly; clear all four before the terminal ships. [CCSalesPro — 3bPRCy508Lc @ 00:02:08]",
             "items": [
               "Model the average ticket first: below $25 the fixed 30 to 32 cent cost can push a 3% or even 3.99% fee underwater, so quote a per-item fee such as 59 cents instead [CCSalesPro — AnhJYbY3ptw @ 00:03:21].",
               "Pull the card mix on high-ticket and B2B accounts: corporate reward cards at 2.5% interchange wipe out a 3% service fee, so raise the percentage before boarding [CCSalesPro — AnhJYbY3ptw @ 00:04:42].",
@@ -3127,7 +3127,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "e414a39ea2e85cb0"
+      "revision": "05de3ade3a0bfefc"
     },
     {
       "id": "Q5",
@@ -3301,7 +3301,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "How Field Operators Close and Protect Pass-Through Deals",
-            "body": "Tactics practitioners use to win the objection, read the competition, and keep the merchant clear of secret-shopper fines.",
+            "body": "Tactics practitioners use to win the objection, read the competition, and keep the merchant clear of secret-shopper fines. [Global Legal Law Firm — rj9tjHr1nNo @ 00:10:39]",
             "items": [
               "Open with the fuel-station question: ask the owner whether a cash price and a card price at the pump is dishonest. Once they say no and explain it is about avoiding processing fees, they have defended dual pricing before you pitch it [CCSalesPro — gBwNpKmRuWY @ 00:38:58]",
               "For restaurants, offer to pay for the menu redesign and reprint yourself so the merchant gets compliant fast, because secret shoppers are still out handing down fines [Global Legal Law Firm — rj9tjHr1nNo @ 00:10:55]",
@@ -3464,7 +3464,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Pitfalls Practitioners Say to Fix Before Turning On Any Pass-Through Program",
-            "body": "Practitioners report that each of these mistakes has led to card-brand fines, frozen accounts, or programs that do not actually offset the merchant's fees.",
+            "body": "Practitioners report that each of these mistakes has led to card-brand fines, frozen accounts, or programs that do not actually offset the merchant's fees. [Ryan Anthony — KsqD8Ch93YI @ 00:12:13]",
             "items": [
               "Make sure the terminal or POS software stops any surcharge on a debit card, whether the customer enters a PIN or the card is run as credit; a debit card is a debit card [Ryan Anthony — KsqD8Ch93YI @ 00:07:07].",
               "Make every price exist twice — on shelf labels, menus, the website, and even quotes — and make sure the POS stores two real prices rather than adding a percentage at the till [POS Nexus — ZAtYPaS2xkA @ 00:01:04].",
@@ -3796,7 +3796,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "64f4dda1a8f9bb18"
+      "revision": "4ee0e0ed16d35a7a"
     },
     {
       "id": "Q6",
@@ -3970,7 +3970,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Moves practitioners use to price and protect the book",
-            "body": "These are the field-level habits the speakers lean on to forecast residuals accurately and keep accounts from leaking.",
+            "body": "These are the field-level habits the speakers lean on to forecast residuals accurately and keep accounts from leaking. [CCSalesPro — VNId5AUIElE @ 00:07:19]",
             "items": [
               "Email your processor's Schedule A to support@instantquotetool.com so it can be loaded into the instant quote tool, then compare competing processors apples to apples by projected residual per month [CCSalesPro — ruAqtp4NcPA @ 00:02:04]",
               "Once the raw math gives you a merchant count, add another 15 to 20 clients on top, so a 35-client target becomes 50 [Residual Builders — 4z4EyZ1Rkbk @ 00:04:50]",
@@ -4129,7 +4129,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill The Deal Before It Kills The Book",
-            "body": "Each item below is a trap the practitioners watched wipe out residual books or drive merchants away. Clear all four before you sign with a processor or submit a single application.",
+            "body": "Each item below is a trap the practitioners watched wipe out residual books or drive merchants away. Clear all four before you sign with a processor or submit a single application. [Electronic Money Company — AdPAOJ52cvk @ 00:03:19] [ruAqtp4NcPA @ 00:01:12]",
             "items": [
               "Get vesting, residual rights after you stop selling, and what happens on sale or termination of the company in writing before signing a single merchant [Joe Wagner | Merchant Services & Passive Income — Em1hM53SuTA @ 00:00:48].",
               "Obtain the Schedule A and run different merchant sizes through the instant quote tool; a processor that will not share your costs is a huge red flag [CCSalesPro — ruAqtp4NcPA @ 00:02:04].",
@@ -4445,7 +4445,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "a08ff058d09664ba"
+      "revision": "57fa893bf3c71cfe"
     },
     {
       "id": "Q7",
@@ -4619,7 +4619,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Moves the residual veterans actually use",
-            "body": "Small procedural edges that protect the book's value at signup, during servicing, and at the sale table.",
+            "body": "Small procedural edges that protect the book's value at signup, during servicing, and at the sale table. [Residual Builders — nqxmsddQ2LU @ 00:04:45]",
             "items": [
               "Get at least one independent third-party bid before accepting an ISO buyback; some ISOs hold right of first refusal and may match it [CCSalesPro — qaQA_RMy-_c @ 00:01:57]",
               "Take an extra week on any buyout offer and walk away if the upfront payment alone is unsatisfying [CCSalesPro — Aqf6gQvEgnw @ 00:04:04]",
@@ -4778,7 +4778,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Signing, Activating, or Selling the Book",
-            "body": "Each gate below comes from a loss, reversal, or bottleneck a named practitioner reported firsthand.",
+            "body": "Each gate below comes from a loss, reversal, or bottleneck a named practitioner reported firsthand. [Joe Wagner | Merchant Services & Passive Income — 6fKRmYMx0m8 @ 00:01:51]",
             "items": [
               "Do not sign a single merchant until the ISO agreement confirms the agent owns the residual; Joe Wagner lost residuals for four years with the wrong ISO, and CCSalesPro says most agreements deny agents the asset [Joe Wagner | Merchant Services & Passive Income — 6fKRmYMx0m8 @ 00:04:00] [CCSalesPro — RMbvSJJrPMQ @ 00:01:43].",
               "Reject any all-or-nothing earn-out and walk if the upfront check is unsatisfying, because nine of ten long-term earn-outs never pay [CCSalesPro — Aqf6gQvEgnw @ 00:01:43].",
@@ -5110,7 +5110,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "ba3f9d0d6030b833"
+      "revision": "2025b001dd4bbfbe"
     },
     {
       "id": "Q8",
@@ -5286,7 +5286,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Insider Pro-Tips from the Desk",
-            "body": "Small structural choices that change what an ISO owns, earns, and carries.",
+            "body": "Small structural choices that change what an ISO owns, earns, and carries. [Finance Blueprint — _wQk1Avcku8 @ 00:06:22]",
             "items": [
               "Sign the agent agreement in your LLC or corporation's name from day one so the entity, not you personally, is the agent [CCSalesPro — KFKUpD0sDxk @ 00:02:25].",
               "Ask partners whether branded statements, applications, dashboards and support come bundled into the residual split instead of per-seat or per-agent fees [CCSalesPro — -sMJDgFoiSM @ 00:02:26].",
@@ -5445,7 +5445,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Clear These Four Checks Before Scaling the ISO",
-            "body": "Each check is drawn from losses, bottlenecks and reversals practitioners reported while converting agent books into branded or registered ISOs.",
+            "body": "Each check is drawn from losses, bottlenecks and reversals practitioners reported while converting agent books into branded or registered ISOs. [Scott Shaw — wOJ4s_5GRDY @ 00:02:20]",
             "items": [
               "Do not file for a registered brand until the logo on the merchant agreement is worth roughly six months and $30,000 to $40,000, because registration alone does not lift sales [CCSalesPro — KFKUpD0sDxk @ 00:04:55].",
               "Before signing, confirm who owns the residuals and whether the portfolio leaves with you, then test how the processor handles high-risk or niche files [The Digital Merchant — kpo2g7o_Ylg @ 00:02:08].",
@@ -5777,7 +5777,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "b34dacee8bd8a58c"
+      "revision": "d293a98f8fa0ee9e"
     },
     {
       "id": "Q9",
@@ -5953,7 +5953,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small moves that keep the account alive",
-            "body": "Four operator-level habits pulled straight from the people running high-risk books and alert programs.",
+            "body": "Four operator-level habits pulled straight from the people running high-risk books and alert programs. [Scott E. Adams | Chargeback Expert — gJ_2exzq6FA @ 00:01:17] [NdTgGwtE_N4 @ 00:01:12]",
             "items": [
               "Spend five minutes reading your processor's restricted businesses list before you scale; it is almost certainly on their site and can save a shutdown [Funnelish — -G2UpQAf8L0 @ 00:03:22]",
               "Kill fraud before you ship: once an issuer logs a fraud report it counts toward Visa's ratio even if you refund the order later [High-Risk Merchant Accounts | Adaptiv Payments — NdTgGwtE_N4 @ 00:02:37]",
@@ -6112,7 +6112,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill-Switch Checks Before You Scale Volume",
-            "body": "Every item below is a loss or reversal practitioners reported firsthand. Clear all four before pushing ad spend or adding a new product line.",
+            "body": "Every item below is a loss or reversal practitioners reported firsthand. Clear all four before pushing ad spend or adding a new product line. [Funnelish — -G2UpQAf8L0 @ 00:01:18]",
             "items": [
               "Confirm a backup merchant account and routing rule are live before scaling; jumping 10 times your volume overnight gets you noticed and one bundled provider can shut everything down [Funnelish — -G2UpQAf8L0 @ 00:06:03].",
               "Do not treat a refund as a fraud fix: once the issuer logs a fraud report it counts toward Visa's ratio, so block suspect orders before shipment [High-Risk Merchant Accounts | Adaptiv Payments — NdTgGwtE_N4 @ 00:02:37].",
@@ -6428,7 +6428,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "8dcce37529d4ba68"
+      "revision": "9de87a4451bed190"
     },
     {
       "id": "Q10",
@@ -6604,7 +6604,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small Moves Operators Use to Protect Margin and Close Placements",
-            "body": "These are tactical edges that working operators use while setting up and pitching their machines.",
+            "body": "These are tactical edges that working operators use while setting up and pitching their machines. [Lines & Gains — -6VRYcYBnSA @ 00:07:45]",
             "items": [
               "Keep the word 'ATM' out of your LLC name when forming the entity, because ATMs are treated as high-risk by major banks [Juan Jeronimo — eSIQwH_sArI @ 00:02:16]",
               "Pitch merchants around the Square fees they already pay on card sales, so the ATM reads as a cost-saver rather than a favor [Juan Jeronimo — eSIQwH_sArI @ 00:21:16]",
@@ -6763,7 +6763,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Do Not Ship a Machine Until These Clear",
-            "body": "Every gate below comes from a loss, freeze or empty-machine cycle a practitioner reported firsthand.",
+            "body": "Every gate below comes from a loss, freeze or empty-machine cycle a practitioner reported firsthand. [MASTER FINANCE TV — pxfdlwdIz2E @ 00:01:28]",
             "items": [
               "Order hardware only after a signed location contract is in hand [The Business Guy | Asset Protection Planners — gaNeKJoK-74 @ 00:07:20].",
               "Never park vault cash in a retail checking account; move it to an ATM-friendly bank before the route scales [Lines & Gains — -6VRYcYBnSA @ 00:07:45].",
@@ -7079,7 +7079,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "9ebcf69c56eedbf9"
+      "revision": "d0dc2ee0b3e672b8"
     },
     {
       "id": "Q11",
@@ -7255,10 +7255,10 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Street Leverage Moves",
-            "body": "Small wording, timing and incumbent-displacement plays the operators use to close sites and protect margin.",
+            "body": "Small wording, timing and incumbent-displacement plays the operators use to close sites and protect margin. [Austin Zaback — gvvB3u1AMMI @ 00:18:24]",
             "items": [
               "Never say 'contract' or 'sign' to an owner; ask them to 'verify the agreement' instead, which Webb says works like a charm [Philip Webb — OHndNgTdq3Y @ 00:01:17]",
-              "Announce surcharge raises on the monthly statement with 30 to 60 days notice; across 100 machines only about five push back, and an owner who wants a slice of the raise (say 50 cents to 55) signs a fresh five-year agreement [Philip Webb — FhOgcbeefS0 @ 00:01:33]",
+              "Announce surcharge raises on the monthly statement with 30 to 60 days notice; across 100 machines only about five push back, and an owner who wants a slice of the raise (say 50 cents to 55) signs a fresh five-year agreement [Philip Webb — FhOgcbeefS0 @ 00:01:33] [Practical Ecommerce — LjfmC9EATic @ 00:07:15]",
               "Spot an existing machine marked out of service; Otsuji used that non-service sticker as the main selling point to swap in their own box [Chad Otsuji ATM Business — pxCV1SkPnK4 @ 00:04:09]",
               "When a strong site already has a machine, ask what the owner gets per transaction, offer two dollars against their one, then call the incumbent and pay five to ten grand for them to walk before signing a five-year deal [Austin Zaback — gvvB3u1AMMI @ 00:18:24]"
             ]
@@ -7414,7 +7414,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill-Switch Checks Before Any Placement",
-            "body": "Every item below comes from a deal that went sideways for a working operator. Clear all four before a machine leaves the warehouse.",
+            "body": "Every item below comes from a deal that went sideways for a working operator. Clear all four before a machine leaves the warehouse. [Chad Otsuji ATM Business — pxCV1SkPnK4 @ 00:05:22] [Philip Webb — cH26OWh_YDI @ 00:04:26]",
             "items": [
               "No signed location agreement, no machine: handshake deals leave zero leverage when an owner changes the terms or tells you to get out [Philip Webb — c9guz0-WUZQ @ 00:05:25].",
               "Confirm the real decision maker face to face before pitching terms; an employee or family member relaying messages forces a full restart [Philip Webb — cH26OWh_YDI @ 00:01:40].",
@@ -7746,7 +7746,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "31881e867fd598c1"
+      "revision": "957466b464e7f697"
     },
     {
       "id": "Q12",
@@ -7920,7 +7920,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Bench-Tested Moves From the Operators",
-            "body": "Small checks that separate a machine that earns from one that becomes a paperweight or a lost location.",
+            "body": "Small checks that separate a machine that earns from one that becomes a paperweight or a lost location. [ATMDepot - Make Money with ATM Machines — ETBd5FI2JHY @ 00:02:28]",
             "items": [
               "Before buying any used machine, get the model number, manufacture date and software version, confirm the seller has both passwords and the combo, then run it past your processing company before paying [ATMDepot - Make Money with ATM Machines — ETBd5FI2JHY @ 00:02:28].",
               "Check the tip indicator before signing for delivery; metallic silver means it was not tipped, and transport the ATM with its back on the truck bed and the front facing the sky [ATM Connect — ujDLOkqXvfg @ 00:00:13].",
@@ -8020,7 +8020,7 @@
           "heading": "Section 4: Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
             "The most expensive failures on the route are empty machines and missed service. Philip Webb hired a vaulter who loaded $500 on Monday, ran dry Monday night, and did not return until Friday, leaving the ATM down two or three days at a stretch; when confronted, the vaulter insisted they loaded thousands, but the journals showed $500 in and $500 out [6k0qIHsvs0M @ 00:03:06]. Webb's fix is written into the agreement: a minimum load of $2,000, really $3,000, and an immediate refill when the balance hits the $200 or $100 threshold, plus defined response windows from one hour out to two days, with penalties when the vaulter misses them [6k0qIHsvs0M @ 00:03:50]. Distance compounds every failure: Chad Otsuji's Hyosung sat an hour and a half away, worked for a day or two after each fix, and burned three or four round trips before being sold off and replaced [6zaxeyp07Zg @ 00:01:41]. Webb's dispensary advice reads like a scar from the same problem: place a new unit with a 2K cassette, or two for 4K because the location needs a lot of money, and consider a second ATM so one going down does not leave the owner blowing up your phone [ZN0dj7u6nmo @ 00:07:10].",
-            "The economics trap is underfunding and overpaying. Anthony of ATM Connect pulls three of their own locations: 327 transactions dispensing $22,000 for $1,100 profit needs at least $5,500 a week, 283 transactions dispensing $17,000 for $990 needs $4,200, and 350 transactions dispensing $25,000 for $700 needs $6,200, so the three together need a minimum of $16,000 in vault cash [kXEFZM-F90k @ 00:10:13]. That shreds the guru line of filling each machine with $1,000, since at an $80 to $100 average withdrawal the box empties fast. Anthony also flags a $40,000 ten-machine automation package promising 24,000 to 48,000 in year one; at a $3 average surcharge it takes 13,333 transactions just to recover the buy-in, and one buyer posted 77 approved withdrawals in three months, about $144, on a barbershop placement with $1 going to the merchant and no contract [kXEFZM-F90k @ 00:14:11]. Philip Webb lived the small-scale version: a hotel vault deal on a $4 surcharge paying $1.50 per transaction produced 40 to 50 transactions a month, about $40 to $60, for two or three trips, and the location could not be sold, so it carried no intrinsic value [YgQxm2IWnKw @ 00:02:06]. [kXEFZM-F90k @ 00:11:05]",
+            "The economics trap is underfunding and overpaying. Anthony of ATM Connect pulls three of their own locations: 327 transactions dispensing $22,000 for $1,100 profit needs at least $5,500 a week, 283 transactions dispensing $17,000 for $990 needs $4,200, and 350 transactions dispensing $25,000 for $700 needs $6,200, so the three together need a minimum of $16,000 in vault cash [kXEFZM-F90k @ 00:10:13]. That shreds the guru line of filling each machine with $1,000, since at an $80 to $100 average withdrawal the box empties fast. Anthony also flags a $40,000 ten-machine automation package promising 24,000 to 48,000 in year one; at a $3 average surcharge it takes 13,333 transactions just to recover the buy-in, and one buyer posted 77 approved withdrawals in three months, about $144, on a barbershop placement with $1 going to the merchant and no contract [kXEFZM-F90k @ 00:14:11]. Philip Webb lived the small-scale version: a hotel vault deal on a $4 surcharge paying $1.50 per transaction produced 40 to 50 transactions a month, about $40 to $60, for two or three trips, and the location could not be sold, so it carried no intrinsic value [YgQxm2IWnKw @ 00:02:06].",
             "Security and banking relationships are the tail risks. WKRN News 2 filmed a four-man crew at a Reliant Bank parking lot at 2:15 in the morning pry the outer layer with heavy crowbars in 30 seconds, hook tow chains from a stolen Ford F-250 to the half-inch safe door, rip the unit off its pedestal, and leave with more than $20,000 in under two minutes [DzLysrdcerg @ 00:00:45]. On the dispensary side, Philip Webb describes years of operators running ATMs under fictitious names like a plant shop or an auto body store, paying commissions in cash or by check; when caught, the sponsor bank shut it down, the ATM came out, and it went right back in under a new name [ZN0dj7u6nmo @ 00:05:06]. The above-board path now means reporting locations, cash and commissions to the ISO and possibly the local bank, which puts your whole banking relationship at stake. Webb also warns that a vaulter servicing a location for years can take the owner's referrals and cut you out of the next deal, so lead ownership belongs in the agreement [6k0qIHsvs0M @ 00:06:21]. ATMDepot closes the gate: a felony or financial crime on your record means you cannot legally run an ATM business [Cb9qwLOH7y0 @ 00:02:08]."
           ],
           "table": {
@@ -8079,7 +8079,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Lock These Down Before Cash Goes In The Box",
-            "body": "Every gate below comes from a loss, a fired vaulter, or a dead machine that a named operator lived through on their own route.",
+            "body": "Every gate below comes from a loss, a fired vaulter, or a dead machine that a named operator lived through on their own route. [Philip Webb — zHPWp60QbG4 @ 00:05:29]",
             "items": [
               "Put the vaulter's minimum fill level, refill threshold, service response time, and penalties in a signed agreement before they touch your machine [Philip Webb — 6k0qIHsvs0M @ 00:04:05].",
               "Add a clause that any location leads the vaulter picks up from your merchant belong to you, with a paid referral if you want, so they cannot cut you out [Philip Webb — 6k0qIHsvs0M @ 00:06:54].",
@@ -8395,11 +8395,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "bb69c7d5e2bec131"
+      "revision": "6b896197f35c92ce"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 77802,
+  "total_word_count": 78012,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol032_payment_processing_and_atm_arbitrage_corpus.json.",
-  "updated_at": "2026-11-27T02:24:32Z"
+  "updated_at": "2026-11-27T06:24:06Z"
 }

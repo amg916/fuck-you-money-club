@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners converge on one map: since January 1, 2022, the No Surprises Act caps patients at in-network cost sharing for emergency care, out-of-network doctors at in-network facilities, and air ambulance, while ground ambulance, urgent care, and non-hospital facilities sit outside it. Street mechanics start with refusing to pay, pulling an itemized bill with CPT codes, and auditing for the errors auditors find in up to 80% of bills. Escalation runs from an insurer reprocessing call to the 1-800-985-3059 Help Desk complaint, with the uninsured using a $25 dispute when a bill beats the good faith estimate by $400. The friction: FOX 26 says out-of-network labs can still balance bill while Insured and Informed argues labs are protected ancillary services, and AS DESIGNED shows a self-funded plan leaving a family paying a $3,180 ground ambulance ride. [Covered USA — zDmKmfxl84c @ 00:02:39] [ofqIwNzp8lA @ 00:04:21] [ofqIwNzp8lA @ 00:01:49] [w_lpas-cNkc @ 00:07:05]
+Practitioners converge on one map: since January 1, 2022, the No Surprises Act caps patients at in-network cost sharing for emergency care, out-of-network doctors at in-network facilities, and air ambulance, while ground ambulance, urgent care, and non-hospital facilities sit outside it. Street mechanics start with refusing to pay, pulling an itemized bill with CPT codes, and auditing for the errors auditors find in up to 80% of bills. Escalation runs from an insurer reprocessing call to the 1-800-985-3059 Help Desk complaint, with the uninsured using a $25 dispute when a bill beats the good faith estimate by $400. The friction: FOX 26 says out-of-network labs can still balance bill while Insured and Informed argues labs are protected ancillary services, and AS DESIGNED shows a self-funded plan leaving a family paying a $3,180 ground ambulance ride. [Covered USA — zDmKmfxl84c @ 00:02:39] [ofqIwNzp8lA @ 00:04:21] [ofqIwNzp8lA @ 00:01:49] [w_lpas-cNkc @ 00:07:05] [9dOW3txIHG0 @ 00:01:30]
 
 ### Key Metrics
 
@@ -73,7 +73,7 @@ When the bill falls outside the protected zone, practitioners switch to price le
 
 > **INSIDER PRO-TIPS — Front-Desk and Back-Office Moves That Kill Surprise Bills Early**
 > 
-> The cheapest surprise bill to fight is the one that never gets created. These four moves happen before or during care, or before the first collections letter lands.
+> The cheapest surprise bill to fight is the one that never gets created. These four moves happen before or during care, or before the first collections letter lands. [Evolutio Labs — HwCCcS3hQls @ 00:01:03]
 > - Decline a waiver at check-in with one line: 'No, thank you. I'd like to be billed at my in-network rate.' Providers often treat anyway because they still get paid the in-network rate [Bill Fighter — 1VtIU2oIxEY @ 00:05:01].
 > - Before blood work, ask checkout staff which lab gets the samples and whether it is in network; if they cannot confirm, ask for the lab prescription and go to an in-network lab yourself [Insured and Informed — wySlaLru-l4 @ 00:03:36].
 > - Never ask whether a provider 'accepts' or 'takes' your insurance; ask whether you are in network, the question that actually controls the bill [FOX 26 Houston — 9dOW3txIHG0 @ 00:02:07].
@@ -121,7 +121,7 @@ The third failure layer is structural: loopholes and counterparties that outlast
 
 > **OPERATOR GATE — Clear These Four Checks Before Paying Any Surprise Bill**
 > 
-> Every loss in this chapter traces to a payment, a signature, a missed deadline, or an unasked plan question that happened before the record was built. Run these four checks before a dollar moves.
+> Every loss in this chapter traces to a payment, a signature, a missed deadline, or an unasked plan question that happened before the record was built. Run these four checks before a dollar moves. [Problem Solved Lab — ofqIwNzp8lA @ 00:03:46] [ofqIwNzp8lA @ 00:05:50]
 > - Get HR to state in writing whether the plan is fully insured or self-funded, because state ground ambulance protections stopped at the door of the Whitaker family's self-funded plan [AS DESIGNED | Risk & Insurance Stories — w_lpas-cNkc @ 00:15:10].
 > - Freeze every payment, payment plan, and credit card charge until the itemized bill is reviewed and each disputed line is written down with its reason [Problem Solved Lab — ofqIwNzp8lA @ 00:03:31].
 > - Calendar the 120-day appeal clock from the date of the denial the day the denial arrives, because the process only works if it starts before the deadline [Evolutio Labs — HwCCcS3hQls @ 00:02:12].

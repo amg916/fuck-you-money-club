@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Recovery agents in this niche sell into a trust deficit: state treasuries, the BBB, and consumer-safety channels all tell prospects that claiming is free and that any fee, urgency, or out-of-the-blue contact signals a scam. Practitioners answer with contingency-only terms (David Church pitches 10% with no upfront cost), data-loaded openings that name the payer, address, and dormant date, and legitimacy assets such as websites, QR-coded mailers, and premium business cards. Street mechanics range from Church's phone script and David Wilkerson's slow-intro, KPI-tracked dialing to Eric Richardson's 85-cent Stamp letters and Joe Green's greeting cards, dollar-stuffed mailers, and doorstep envelopes. The sharpest split is cold calling: Wilkerson and Church treat follow-up dials as the job, Green refuses to cold call at all, and Richardson warns that unscrubbed DNC calls drew a federal class action. [Unclaimed CEO — WlbnzGtdoSY @ 00:04:39] [wp5vC44yQQg @ 00:02:30]
+Recovery agents in this niche sell into a trust deficit: state treasuries, the BBB, and consumer-safety channels all tell prospects that claiming is free and that any fee, urgency, or out-of-the-blue contact signals a scam. Practitioners answer with contingency-only terms (David Church pitches 10% with no upfront cost), data-loaded openings that name the payer, address, and dormant date, and legitimacy assets such as websites, QR-coded mailers, and premium business cards. Street mechanics range from Church's phone script and David Wilkerson's slow-intro, KPI-tracked dialing to Eric Richardson's 85-cent Stamp letters and Joe Green's greeting cards, dollar-stuffed mailers, and doorstep envelopes. The sharpest split is cold calling: Wilkerson and Church treat follow-up dials as the job, Green refuses to cold call at all, and Richardson warns that unscrubbed DNC calls drew a federal class action. [Unclaimed CEO — WlbnzGtdoSY @ 00:04:39] [wp5vC44yQQg @ 00:02:30] [8hCl2lLNDrk @ 00:03:18]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ Off the phone, the mechanics get cheap and physical. Eric Richardson sends mail 
 
 > **INSIDER PRO-TIPS — Field-Tested Edges From the Phone, the Inbox, and the Doorstep**
 > 
-> Small moves the operators credit with turning suspicious pickups and silent leads into signed agreements.
+> Small moves the operators credit with turning suspicious pickups and silent leads into signed agreements. [KPRC 2 Click2Houston — a0Bv2mtHL_Y @ 00:01:51]
 > - When a pickup denies being the owner but probably is, keep feeding the record, including the address, payer, dormant date, and an amount like $1,158, and say the file was assigned; Church reports one heated prospect called back the next day and signed [Surplus Institute / David Church / Unclaimed Funds — wp5vC44yQQg @ 00:06:11].
 > - Keep the data sheet in front of you on every dial; Church warns that landing on the wrong name forces a call back to redeem yourself, 'and that just never works' [Surplus Institute / David Church / Unclaimed Funds — wp5vC44yQQg @ 00:05:45].
 > - Green says prospects will not answer a number whose area code differs from theirs, because scammers buy fresh numbers for a dollar and have trained people to ignore strangers [Unclaimed CEO — 97wh_A16P2s @ 00:04:33].
@@ -122,7 +122,7 @@ Credibility can also die on contract terms and letter design. Larry K of ShadowA
 
 > **OPERATOR GATE — Kill-Switch Checks Before Any Outreach Run Goes Live**
 > 
-> Four checks pulled from losses the practitioners absorbed firsthand. Any outreach run that cannot clear all four stays parked.
+> Four checks pulled from losses the practitioners absorbed firsthand. Any outreach run that cannot clear all four stays parked. [AskJimmySmith — JT_EgidLdF8 @ 00:12:52]
 > - Scrub every skip-traced number against the DNC list before a single dial, call one number at a time on a power dialer, and run no voicemail drops or auto-blast dialing; one unscrubbed contact turned into a federal class action [Money Making Juggernaut — Zh5fus4SGzc @ 00:02:21].
 > - Check the contingency percentage against the state cap before an agreement goes out, and strip any clause barring the claimant from using another firm; a 15% letter was flagged in a state with a 10% maximum [ShadowAnyone — VxHOdlFXKdQ @ 00:03:32].
 > - Have a live, professional website before asking for a Social Security card or ID documents, because prospects who cannot verify the investigator ghost after the notary and shipping money is already spent [Unclaimed CEO — 97wh_A16P2s @ 00:14:01].

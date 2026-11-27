@@ -72,7 +72,7 @@ Convert the contact map into a closing path with facts rather than a loose reque
 
 > **INSIDER PRO-TIPS — Search the relationships, then pay for the missing capability**
 > 
-> The practitioners use address history, source attribution, local knowledge, and changing participants to get beyond a stalled name-and-number search.
+> The practitioners use address history, source attribution, local knowledge, and changing participants to get beyond a stalled name-and-number search. [Logan Fullmer — zMW-iFWYX9w @ 00:04:13]
 > - Trace the separate mailing address when it differs from the property; Shepard finds useful historical occupants and associates by searching addresses rather than names alone. [Logan Fullmer — zMW-iFWYX9w @ 00:04:13]
 > - Tag each telephone number's provider in the CRM and distinguish verified wrong numbers from correct numbers that simply do not answer. [Logan Fullmer — dJ-LTFmMsTg @ 00:02:18]
 > - Ask a local library's genealogy and history department for otherwise inaccessible obituaries; the Bakers describe free assistance identifying families in Iowa and Oregon. [Logan Fullmer — GK-4kFznJlA @ 01:17:02]
@@ -118,7 +118,7 @@ A located owner, a recorded claim, and an apparent vacancy are three different p
 
 > **OPERATOR GATE — Checks that survived actual reversals**
 > 
-> These checks come from mistaken identities, missed interests, rejected economics, and investigations that could not turn contact into a willing sale.
+> These checks come from mistaken identities, missed interests, rejected economics, and investigations that could not turn contact into a willing sale. [Courtney Fricke — nYQaov_liDw @ 00:03:46]
 > - Match the person, not merely the name: verify exact identity and vesting before racing toward closing, following Fullmer's wrong-heir reversal. [Logan Fullmer — zMW-iFWYX9w @ 00:15:42]
 > - Rebuild the spouse-and-death timeline before assuming every interest has been acquired; Matt's title opening exposed four asserted life estates after the heir purchases. [Courtney Fricke — nYQaov_liDw @ 00:09:16]
 > - Reject the apparent spread when succession, co-owner negotiation, occupancy, liabilities, and delay leave inadequate compensation; Fricke walked away from the $7,000 fractional purchase. [Courtney Fricke — -QzABvCmtVc @ 00:05:48]

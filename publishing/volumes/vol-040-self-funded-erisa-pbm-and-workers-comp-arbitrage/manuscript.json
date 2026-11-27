@@ -102,14 +102,14 @@
       "id": "erisa_self_funded_specialty_drug_importation_arbitrage",
       "track_id": "track_1",
       "name": "Employer Self-Funded ERISA Plan International Specialty-Drug Importation Arbitrage",
-      "mechanism": "Contracting with mid-market US employers (100–5,000 employees) operating self-funded ERISA health plans to carve out high-cost specialty biologics and GLP-1s and source the identical manufacturer-sealed drugs from licensed Tier-1 pharmacies in Canada, the UK, Australia, and New Zealand at steep international wholesale discounts—waiving the employee's copay while taking a shared-savings percentage of the employer's verified per-patient savings.",
+      "mechanism": "Contracting with small and mid-market US employers operating self-funded ERISA health plans to carve out high-cost specialty biologics and GLP-1s and source the identical manufacturer-sealed drugs from licensed Tier-1 pharmacies in Canada, the UK, Australia, and New Zealand at steep international wholesale discounts—waiving the employee's copay while taking a shared-savings percentage of the employer's verified per-patient savings.",
       "inputs": [
         "Department of Labor (DOL) Form 5500 Schedule A/C database identifying self-funded ERISA employers by broker, TPA, and stop-loss carrier",
         "Licensed international pharmacy dispensation network across Tier-1 jurisdictions (Canada, UK, Australia, New Zealand) with cold-chain courier logistics",
         "Turnkey ERISA Summary Plan Description (SPD) 'Specialty Drug Carve-Out Amendment' and zero-copay patient concierge portal"
       ],
       "workflow": [
-        "Mine DOL Form 5500 filings to target CFOs and benefits directors of self-funded companies with 150–3,000 covered lives",
+        "Mine DOL Form 5500 filings to target CFOs and benefits directors of self-funded employer health plans",
         "Audit the employer's anonymized pharmacy claims file to flag the small fraction of members driving the majority of total drug spend (Humira, Stelara, Skyrizi, Dupixent, Enbrel, Ozempic)",
         "Plug in a voluntary zero-copay international personal-importation program alongside the existing TPA, fulfilling multi-month cold-chain prescriptions well below US PBM prices",
         "Bill the self-funded employer plan a shared-savings contingency fee equal to a contracted share of verified net claim reduction"
@@ -128,7 +128,7 @@
           "fallback": "Target independent TPAs and transparent pass-through PBMs first, combine international sourcing with US Manufacturer Patient Assistance Program (PAP) optimization, and maintain domestic bridge-fill coverage"
         }
       ],
-      "practitioner_reference": "[PeopleKeep — o5eOH2AXJAs @ 00:01:46]"
+      "practitioner_reference": "[Audio Articles — Cyz7QbHNjKc @ 00:02:47]"
     },
     {
       "id": "section_340b_contract_pharmacy_spread_arbitrage",
@@ -223,7 +223,7 @@
           "fallback": "Enforce token-bucket rate limiting at 5 req/sec and mirror SEC nightly bulk zip archives for historical lookbacks"
         }
       ],
-      "practitioner_reference": "[ELAP Services — UcjjCTQMOV4 @ 00:00:23] [Benefits Blake — m68BBrL5G18 @ 00:17:00]"
+      "practitioner_reference": "[ELAP Services — UcjjCTQMOV4 @ 00:00:23] [Benefits Blake — m68BBrL5G18 @ 00:17:00] [Benefits Blake — m68BBrL5G18 @ 00:03:22]"
     },
     {
       "id": "public_record_api_intelligence",
@@ -317,7 +317,7 @@
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
       ],
-      "practitioner_reference": "[American Trust Administrators | Level Funding — ise8qdroICE @ 00:05:50] [Security Health Plan — 8FR_2qIAL34 @ 00:21:52]"
+      "practitioner_reference": "[American Trust Administrators | Level Funding — ise8qdroICE @ 00:05:50] [Hint Health — 5ztwBEIpJjs @ 00:37:22]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -443,7 +443,7 @@
       "subtitle": "Premium mechanics, claims funds, fixed admin costs, surplus refunds, and why double-digit renewals push small and mid-size employers off fully insured plans",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners across benefits brokerages, stop-loss carriers and healthcare finance channels converge on one architecture map: fully insured is guaranteed cost where the carrier keeps every unspent claims dollar, self-funded is pay-as-you-go with stop-loss backstops, and level-funded is the hybrid that bills a fixed monthly amount split into admin, stop-loss and a claims fund with surplus refunds. Street numbers include 60-70% of self-funded spend landing in claims, carriers loading level-funded rates roughly 25% above expected cost, surplus splits of 50-80%, and level-funded penetration jumping from 10% to 45% of lives in 50-500 employee groups. Disagreements center on where the size cutoffs sit (25, 30, 45, 100 lives), whether carriers quietly keep level-funded surpluses, and how hard medical underwriting, lasers and renewal spikes bite after a bad claims year. [Tyler Dutchover — ExcUj28jzzc @ 00:03:47] [D23XjGg7o_g @ 00:04:09] [wshiRRBh4Gs @ 00:04:09] [Self-Funded — VPeObJ32l7M @ 00:03:36]",
+      "executive_summary": "Practitioners across benefits brokerages, stop-loss carriers and healthcare finance channels converge on one architecture map: fully insured is guaranteed cost where the carrier keeps every unspent claims dollar, self-funded is pay-as-you-go with stop-loss backstops, and level-funded is the hybrid that bills a fixed monthly amount split into admin, stop-loss and a claims fund with surplus refunds. Street numbers include 60-70% of self-funded spend landing in claims, carriers loading level-funded rates roughly 25% above expected cost, surplus splits of 50-80%, and level-funded penetration jumping from 10% to 45% of lives in 50-500 employee groups. Disagreements center on where the size cutoffs sit (25, 30, 45, 100 lives), whether carriers quietly keep level-funded surpluses, and how hard medical underwriting, lasers and renewal spikes bite after a bad claims year. [Tyler Dutchover — ExcUj28jzzc @ 00:03:47] [wshiRRBh4Gs @ 00:04:09] [Self-Funded — VPeObJ32l7M @ 00:03:36]",
       "key_metrics": [
         {
           "label": "Level-Funded Share of Lives in 50-500 Employee Groups",
@@ -603,7 +603,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Moves the Renewal Broker Will Not Volunteer",
-            "body": "These are the leverage plays the practitioners use to stop the carrier from quietly pocketing a healthy group's claims margin and to move up the funding ladder on their own terms.",
+            "body": "These are the leverage plays the practitioners use to stop the carrier from quietly pocketing a healthy group's claims margin and to move up the funding ladder on their own terms. [AHealthcareZ - Healthcare Finance Explained — wshiRRBh4Gs @ 00:01:32]",
             "items": [
               "Run the loss-ratio math on your own renewal: a 120-employee Dallas group at a 60% loss ratio got a flat renewal and no refund, leaving roughly $560,000 of about $1.4 million in premium with the carrier [AHealthcareZ - Healthcare Finance Explained — wshiRRBh4Gs @ 00:03:45]",
               "Use a level-funded year as a data harvest: Allstate will look at traditional self-funding for groups under 100 lives when they arrive with level-funded claims data proving they run well [Maximize Asset Protection — hqPZ5l67B4A @ 00:09:05]",
@@ -762,7 +762,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Kill Switches Before Moving a Group Off Fully Insured",
-            "body": "Every gate below comes from a loss, a laser, or a cash squeeze a practitioner described firsthand. Clear all four before signing a level-funded or self-funded contract.",
+            "body": "Every gate below comes from a loss, a laser, or a cash squeeze a practitioner described firsthand. Clear all four before signing a level-funded or self-funded contract. [Blue Ocean Benefits & Consulting — D23XjGg7o_g @ 00:05:15]",
             "items": [
               "Get the surplus-split and renewal language in writing before signing, because a 120-employee group with a 60 percent loss ratio still got no credit, no refund, and a flat renewal [AHealthcareZ - Healthcare Finance Explained — wshiRRBh4Gs @ 00:04:09].",
               "Model the year-two downside: a renewal laser that pushes one employee's specific attachment to $200,000, plus the 10 percent or higher fully insured fallback rate [Tyler Dutchover — m5BLhBDIZZ4 @ 00:06:25].",
@@ -1078,7 +1078,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "8506aa0c79ad2f6b"
+      "revision": "2562779af4e89cf5"
     },
     {
       "id": "Q2",
@@ -1252,7 +1252,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "How Level-Funding Operators Get Clean Quotes and Better Renewals",
-            "body": "The operators who close level-funded cases run the paperwork like a deadline-driven project, set expectations on speed early, and treat every fee layer as negotiable at each renewal.",
+            "body": "The operators who close level-funded cases run the paperwork like a deadline-driven project, set expectations on speed early, and treat every fee layer as negotiable at each renewal. [American Trust Administrators | Level Funding — E2z3UzEl2Ds @ 00:03:20]",
             "items": [
               "Have the owner set a hard Friday deadline for enrollment forms and IHQs so the packet goes out complete instead of trickling in [American Trust Administrators | Level Funding — E2z3UzEl2Ds @ 00:01:14]",
               "Share the bad news early and do not oversell speed; ATA warns level funding \"is not as fast as fully insured\" [American Trust Administrators | Level Funding — E2z3UzEl2Ds @ 00:03:20]",
@@ -1292,8 +1292,8 @@
           "heading": "Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
             "Surplus splits draw the sharpest line between carrier and TPA playbooks. Security Health Plan frames the refund as a dial: on $120,000 pre-funded with $95,000 used, the $25,000 left over returns $15,000 to $25,000 at a 60 to 100 percent refund rate, and SHP itself currently pays back 66 percent of unused claim dollars at the end of the run-out period [8FR_2qIAL34 @ 00:08:16] [8FR_2qIAL34 @ 00:15:46]. American Trust Administrators treats anything short of full retention as a negotiating target. Their broker script tells employers they are entitled to their claims data and should aim for 100 percent surplus retention over time, with stair-stepping toward that number acceptable [ise8qdroICE @ 00:05:09]. The same firm's farm analogy brands a 50 percent split as sharecropping, since unused crop should stay in your own granary, yet it concedes that a 50 percent surplus can fit an owner with a one-year to 18-month horizon, while two to three years or more should command the full 100 percent [8scqEaAolto @ 00:04:12]. The operator read is blunt: the refund percentage is a contract term to match against how long the owner expects to stay in business, and it belongs on the table at every quote and every renewal rather than accepted as a fixed feature of the product.",
-            "Practitioners split on how heavy the underwriting file should be. American Trust Administrators makes individual health questionnaires non-negotiable, budgeting five to ten minutes per employee and pairing them with quarterly wage and tax filings that validate who actually belongs on the plan [ise8qdroICE @ 00:02:28]. Their pitfalls video adds that IHQs are how the plan gets priced to the reality of that group. Rich at BeneSmart runs a lighter file built on the carrier invoice, renewals, MLRs and high-cost claimant reports, reserving IHQs for groups under 25 [UOjbo9Dprhw @ 00:16:20]. Security Health Plan sits between the two: it pulls Milliman curve pharmacy data off a full member census, uses 24 months of claims experience where it exists, and still requires medical applications that the team admits are a tough pill to swallow [8FR_2qIAL34 @ 00:14:19]. Carrier floors diverge as well. Rich lists Cigna at 25, UHC at 5 and BCBS or Anthem at 10, and says Aetna will level fund all the way down to two in certain markets, while SHP writes 10 to 100 enrolled employees, excluding family members [UOjbo9Dprhw @ 00:12:35]. The practical consequence: the same census can be quotable at one carrier and dead at another, which is why ATA routes submissions through a GA to carriers, TPAs, pricers and MGUs.",
-            "The ladder from fully insured to self-funded is contested too. Security Health Plan pitches level funding to healthy ACA, grandfathered or transitional groups, and to smaller large groups as a stepping stone to self-funding [8FR_2qIAL34 @ 00:03:58]. American Trust Administrators sizes level funding at 5 to 250 lives and self-funding at 125 lives and up depending on CFO sophistication, flags a $500,000 cash call on a 250-life self-funded group, and says flatly not to self-fund below 100 lives [QBs9tuVEIhw @ 00:08:36]. Other operators never lead with level funding at all. Benefit Experts lays four options side by side: a small group plan where the business sets its premium share, a level-funded plan for relatively healthy teams whose refund is possible, not promised, an HRA with a fixed monthly allowance, and payroll-deducted voluntary benefits that can cost the company nothing [-KHMJD6TdmM @ 00:00:37]. Gusto's self-serve flow recommends small-group, level-funded and health-allowance plans by location and headcount and claims small group prices are set by law and don't vary by broker, while on the level-funded side ATA warns that brokers dodge the product because it is more work and tells owners to find another broker if theirs refuses to look [z_Qpt9fQLWg @ 00:01:03]. Benefit Experts starts every engagement with budget and people before showing a single option."
+            "Practitioners split on how heavy the underwriting file should be. American Trust Administrators makes individual health questionnaires non-negotiable, budgeting five to ten minutes per employee and pairing them with quarterly wage and tax filings that validate who actually belongs on the plan [ise8qdroICE @ 00:02:28]. Their pitfalls video adds that IHQs are how the plan gets priced to the reality of that group. Rich at BeneSmart runs a lighter file built on the carrier invoice, renewals, MLRs and high-cost claimant reports, reserving IHQs for groups under 25 [UOjbo9Dprhw @ 00:16:20]. Security Health Plan sits between the two: it pulls Milliman curve pharmacy data off a full member census, uses 24 months of claims experience where it exists, and still requires medical applications that the team admits are a tough pill to swallow [8FR_2qIAL34 @ 00:14:19]. Carrier floors diverge as well. Rich lists Cigna at 25, UHC at 5 and BCBS or Anthem at 10, and says Aetna will level fund all the way down to two in certain markets, while SHP writes 10 to 100 enrolled employees, excluding family members [UOjbo9Dprhw @ 00:12:35]. The practical consequence: the same census can be quotable at one carrier and dead at another, which is why ATA routes submissions through a GA to carriers, TPAs, pricers and MGUs. [ise8qdroICE @ 00:04:18]",
+            "The ladder from fully insured to self-funded is contested too. Security Health Plan pitches level funding to healthy ACA, grandfathered or transitional groups, and to smaller large groups as a stepping stone to self-funding [8FR_2qIAL34 @ 00:03:58]. American Trust Administrators sizes level funding at 5 to 250 lives and self-funding at 125 lives and up depending on CFO sophistication, flags a $500,000 cash call on a 250-life self-funded group, and says flatly not to self-fund below 100 lives [QBs9tuVEIhw @ 00:08:36]. Other operators never lead with level funding at all. Benefit Experts lays four options side by side: a small group plan where the business sets its premium share, a level-funded plan for relatively healthy teams whose refund is possible, not promised, an HRA with a fixed monthly allowance, and payroll-deducted voluntary benefits that can cost the company nothing [-KHMJD6TdmM @ 00:00:37]. Gusto's self-serve flow recommends small-group, level-funded and health-allowance plans by location and headcount and claims small group prices are set by law and don't vary by broker, while on the level-funded side ATA warns that brokers dodge the product because it is more work and tells owners to find another broker if theirs refuses to look [z_Qpt9fQLWg @ 00:01:03]. Benefit Experts starts every engagement with budget and people before showing a single option. [American Trust Administrators | Level Funding — QBs9tuVEIhw @ 00:07:13]"
           ],
           "table": {
             "caption": "Side-by-side playbooks: where level-funding practitioners take opposite positions",
@@ -1413,10 +1413,10 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill-or-Proceed Checks Before Any Level-Funded Quote Goes Out",
-            "body": "These four gates come straight from the pitfalls ATA, BeneSmart and Security Health Plan report seeing on live cases. Fail one and the case either gets priced wrong, terminates off contract, or launches into provider confusion.",
+            "body": "These four gates come straight from the pitfalls ATA, BeneSmart and Security Health Plan report seeing on live cases. Fail one and the case either gets priced wrong, terminates off contract, or launches into provider confusion. [American Trust Administrators | Level Funding — TKRoJd6Glxw @ 00:02:39]",
             "items": [
               "Walk away if the group runs above-average claims, shows high ER use, or the owner plans to sell within one to two years [American Trust Administrators | Level Funding — dgpkKOJBv_s @ 00:01:22]. [dgpkKOJBv_s @ 00:03:35]",
-              "Do not bind until the client accepts the 12-month contract and the 12/18 or 12/24 runout that delays surplus [American Trust Administrators | Level Funding — TKRoJd6Glxw @ 00:05:52].",
+              "Do not bind until the client accepts the 12-month contract and the 12/18 or 12/24 runout that delays surplus [American Trust Administrators | Level Funding — TKRoJd6Glxw @ 00:05:52]. [8scqEaAolto @ 00:04:12]",
               "Hold submission until every IHQ and the quarterly wage and tax report are collected, with the boss setting a Friday deadline [American Trust Administrators | Level Funding — E2z3UzEl2Ds @ 00:01:14].",
               "Start enrollment 30 days before the effective date and brief providers on the new ID card logo [BeneSmart - A Modern Approach to Benefits — UOjbo9Dprhw @ 00:09:35]."
             ]
@@ -1745,7 +1745,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "67087eedd116c122"
+      "revision": "9bfcbc029421a8e4"
     },
     {
       "id": "Q3",
@@ -1919,7 +1919,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Stop-Loss Moves the Practitioners Actually Use",
-            "body": "These are the specific plays that separate a group that collects every reimbursement dollar from one that eats a laser or a missed filing.",
+            "body": "These are the specific plays that separate a group that collects every reimbursement dollar from one that eats a laser or a missed filing. [This STUFF is complicated — q36fieahkDs @ 00:02:25]",
             "items": [
               "If a BUCA is ASO only with a third-party stop-loss carrier, assume claims are not being sent; Spencer fielded broker calls at Sun Life about a $300,000 claim the carrier had never received [Self-Funded — AM2DB13I88c @ 00:02:56].",
               "Never accept a near-spec laser at face value: offer a $50,000 ag spec in exchange for dropping a $125,000 laser on a $100,000 spec, which carriers often accept when it is that close [Self-Funded — VatFfWseBbI @ 00:07:48].",
@@ -1957,7 +1957,7 @@
         {
           "heading": "Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
-            "Every practitioner agrees specific coverage absorbs most of the premium, but the split they quote differs. Spencer of Self-Funded puts roughly 80 to 85% of stop-loss premium on the spec side because the carrier is trying to predict the wildly unpredictable individual catastrophic claim [4cndcrJWUGg @ 00:03:19]. Pete Dorne of ParetoHealth answers 85 to 90% when asked the same question on the ParetoHealth channel, confirming spec is where the real dollars sit [4VhWXTCGo74 @ 00:01:52]. The corridor is where playbooks diverge most. Spencer calls a 25% buffer the most common self-funded corridor, yet reports 20% and 15% corridors in the market and 10% corridors on level funded contracts, which means the underwriter only has to miss by that smaller margin before aggregate pays [Dy4S9Ie5mEM @ 00:04:18]. Tyler Dutchover models the aggregate attachment at 125% of expected claims, sometimes slightly higher, so a 150-person group expecting 1.5 million in claims carries a $1.87 million aggregate cap, and a brutal $2.5 million year triggers a 630,000 aggregate payout [b2StkpG4yOY @ 00:03:37]. The operator takeaway: corridor width is a quoted variable, not a constant, and a tighter corridor moves the point where the cheap aggregate layer actually starts paying money back to the employer.",
+            "Every practitioner agrees specific coverage absorbs most of the premium, but the split they quote differs. Spencer of Self-Funded puts roughly 80 to 85% of stop-loss premium on the spec side because the carrier is trying to predict the wildly unpredictable individual catastrophic claim [4cndcrJWUGg @ 00:03:19]. Pete Dorne of ParetoHealth answers 85 to 90% when asked the same question on the ParetoHealth channel, confirming spec is where the real dollars sit [4VhWXTCGo74 @ 00:01:52]. The corridor is where playbooks diverge most. Spencer calls a 25% buffer the most common self-funded corridor, yet reports 20% and 15% corridors in the market and 10% corridors on level funded contracts, which means the underwriter only has to miss by that smaller margin before aggregate pays [Dy4S9Ie5mEM @ 00:04:18]. Tyler Dutchover models the aggregate attachment at 125% of expected claims, sometimes slightly higher, so a 150-person group expecting 1.5 million in claims carries a $1.87 million aggregate cap, and a brutal $2.5 million year triggers a 630,000 aggregate payout [b2StkpG4yOY @ 00:03:37]. The operator takeaway: corridor width is a quoted variable, not a constant, and a tighter corridor moves the point where the cheap aggregate layer actually starts paying money back to the employer. [b2StkpG4yOY @ 00:02:34]",
             "The cash-flow playbook splits between pure reimbursement and advance funding. Andrew Kikenbball of This STUFF is complicated calls the reimbursement structure the universal truth everything else flows from, since a claim has to be filed, adjudicated and paid, with claims lag running 30 to 45 days and sometimes multiple months [q36fieahkDs @ 00:01:33]. Lauren at Roundstone Insurance pitches the opposite experience: on a million-dollar claim against a 100,000 deductible, the employer pays the first 100,000 and does not have to pay and wait to be reimbursed, because the captive can advance it for groups that are not comfortable putting the cash out, which matters for the 50 to 300 employee sweet spot Roundstone targets [FPn0kt8qe6U @ 00:06:14]. The Benefits Group describes stop-loss the same way for level funded and self-funded plans, saying the carrier advances money into the claims account so a million-dollar claim never drains it past the 50,000 specific deductible [7-gc1zHvZbc @ 00:01:34]. PeopleKeep draws the hard line on who should skip the model: a mostly older or family-heavy workforce runs a higher claim frequency, and that employer may decide waiting for reimbursements is not worth the initial expensive claim payouts and look at alternatives to self-insured plans [87JIyLFot-o @ 00:03:19].",
             "On lasers, two Self-Funded playbooks compete. Spencer's baseline is straight negotiation: get the carrier to pull the laser back, or if they dig in, extract some premium to offset it, and treat it as part of the game, since anyone self-funded long enough has likely had a laser imposed or at least proposed on a quote [hiWm3Y4k6SI @ 00:04:54]. Spencer's preferred counter is the ag spec swap. With a 100k spec and a 125,000 laser, the move is to throw on a 50k ag spec, take the 50,000 premium cut, and drop the laser; when the numbers are that close the stop-loss carrier often accepts, though not every underwriter will agree [VatFfWseBbI @ 00:07:34]. Spencer then attacks the experience refund directly: a carrier offering a possible 10% dividend for good claims experience will charge around 5% for it, so why pay five percent to potentially get ten back when an ag spec lowers premium without charging for the privilege [VatFfWseBbI @ 00:08:18]. Roundstone runs a different reward model, redistributing unused premium at the captive layer, and Lauren describes the best part of account management as calling a group or broker to say a percentage of premium is coming back [FPn0kt8qe6U @ 00:09:29]. One camp banks the upside as a lower premium up front; the other pays it out after the year closes."
           ],
@@ -2078,7 +2078,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Stop-Loss Contract & Claims Filing Gate",
-            "body": "Clear these four practitioner-reported failure points before binding or renewing any stop-loss contract.",
+            "body": "Clear these four practitioner-reported failure points before binding or renewing any stop-loss contract. [Self-Funded — AM2DB13I88c @ 00:02:56]",
             "items": [
               "Search every renewal for a laser and price the named-claimant gap against the spec deductible; a 600k laser over a 150k spec meant up to 450k of extra exposure [Benefit Whisperer — 6E1eObzSNLc @ 00:01:05].",
               "Name one filer of stop-loss claims up front, whether TPA, GA or broker team, because a BUCA ASO paired with a third-party carrier overwhelmingly is not sending claims [Self-Funded — AM2DB13I88c @ 00:02:36].",
@@ -2394,7 +2394,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "78a1401d6fb90f60"
+      "revision": "38f61b3390786be2"
     },
     {
       "id": "Q4",
@@ -2568,7 +2568,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Timing, reserves and steerage moves operators actually use",
-            "body": "These are the execution details operators flag as the difference between a clean captive entry and a costly one: when to move, how to deploy surplus, and how to steer claims inside the retention layer.",
+            "body": "These are the execution details operators flag as the difference between a clean captive entry and a costly one: when to move, how to deploy surplus, and how to steer claims inside the retention layer. [Self-Funded — 8nD9sJwgMdE @ 00:07:27]",
             "items": [
               "Join on the captive's common anniversary using a short or long first contract. Do not move mid-year if claims are already accruing toward the deductible. [Christopher Martens — M8zhsS8szwY @ 01:06:08]",
               "Start building the captive solution 4 to 6 months before renewal so the stop-loss data and layer design are ready in time. [TheSpringGroup — L4bWq8jE_JE @ 00:01:45]",
@@ -2727,7 +2727,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Kill Switches Before Joining a Medical Stop-Loss Captive",
-            "body": "Each gate below comes from a trap a practitioner reported firsthand; clear all four before signing onto a captive layer [Self-Funded — 8nD9sJwgMdE @ 00:05:41].",
+            "body": "Each gate below comes from a trap a practitioner reported firsthand; clear all four before signing onto a captive layer [Self-Funded — 8nD9sJwgMdE @ 00:05:41]. [Self-Funded — 8nD9sJwgMdE @ 00:07:27]",
             "items": [
               "Timing gate: do not move mid-year while claims are accruing to the deductible; enter on the common anniversary with a short or long first contract [Christopher Martens — M8zhsS8szwY @ 01:06:08].",
               "Mindset gate: an employer who treats stop-loss as a commodity and buys over 12 months is not a fit for a member-owned captive [Self-Funded — 8nD9sJwgMdE @ 00:05:41].",
@@ -2743,7 +2743,7 @@
         "Map total health spend before shopping anything: stop loss is 15 to 20% of total spend and below-deductible claims are 75 to 80% [Captive Resources — BQVeLgnIx8A @ 00:09:40].",
         "Set the aggregate attachment point the Omega way: retain up to 120% of expected losses, so $500,000 expected becomes a $600,000 attachment [Captive Resources — c_F-WNrCoqk @ 00:03:37].",
         "Size the retention layer to the balance sheet: conservative organizations take small layers, cash-rich ones take larger layers, set via an actuarial study [TheSpringGroup — L4bWq8jE_JE @ 00:02:48].",
-        "Run the four self-assessment questions: volatility tolerance, claims data, who vendors report to, and willingness to unbundle [BeneSmart - A Modern Approach to Benefits — WXjUaMhMjcQ @ 00:05:11].",
+        "Run the four self-assessment questions: volatility tolerance, claims data, who vendors report to, and willingness to unbundle [BeneSmart - A Modern Approach to Benefits — WXjUaMhMjcQ @ 00:05:11]. [M8zhsS8szwY @ 00:54:42]",
         "Confirm the captive is TPA and PBM agnostic so the vendor lineup stays unbundled and swappable [Christopher Martens — M8zhsS8szwY @ 01:11:08].",
         "Steer claims with incentives rather than mandates, such as second opinions with the copay waived [American Ambulance Association — I33Yc7nNN_c @ 00:49:54]."
       ],
@@ -3043,7 +3043,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "378783b0e782e411"
+      "revision": "80c23f100d8541a7"
     },
     {
       "id": "Q5",
@@ -3213,7 +3213,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "How Practitioners Pry Open the PBM Black Box",
-            "body": "These are the specific questions, contract reads and structural moves the speakers use to find where the spread and retained rebates are hiding.",
+            "body": "These are the specific questions, contract reads and structural moves the speakers use to find where the spread and retained rebates are hiding. [American Health Law Association — bO0c-bD-CEA @ 00:13:15]",
             "items": [
               "Ask the transparency question that actually matters: does the PBM have another customer besides the health plan? Demand disclosure of market share and bonus payments, not just rebates [AHealthcareZ - Healthcare Finance Explained — vT0NNXYjQ_Y @ 00:04:07].",
               "Read how 'rebate' is defined in any pass-through clause; Desai warns the definition has been narrowed over the years to create other pockets of revenue that escape a pass-through requirement [American Health Law Association — bO0c-bD-CEA @ 00:14:31].",
@@ -3372,7 +3372,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Pre-Signature Kill Checks",
-            "body": "Run these before any PBM contract or renewal. Each one maps to a loss a practitioner documented on a real claim, rebate or contract clause.",
+            "body": "Run these before any PBM contract or renewal. Each one maps to a loss a practitioner documented on a real claim, rebate or contract clause. [American Health Law Association — bO0c-bD-CEA @ 00:16:42]",
             "items": [
               "Demand the actual pharmacy-paid amount next to the plan-billed amount on every claim; the $10 paid versus $100 billed case shows what an AWP-only invoice hides [RxPreferred — 15IQO_jTMUM @ 00:01:17].",
               "Ask whether the PBM has another customer besides the health plan, and get formulary, market share and bonus payments disclosed, not just rebates [AHealthcareZ - Healthcare Finance Explained — vT0NNXYjQ_Y @ 00:04:07].",
@@ -3704,7 +3704,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "67c696e7f1a7d879"
+      "revision": "4a2af26077f06496"
     },
     {
       "id": "Q6",
@@ -3718,7 +3718,7 @@
       "subtitle": "Generic spread pricing, rebate pass-through definitions, maximum allowable cost indexes, transparent and pass-through contract language, generic compliance ratios, continuous pricing improvement, specialty carve-outs, and PBM audit and network compliance",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one diagnosis: the PBM profits in the gap between what the plan is billed and what the pharmacy is paid, and percentage discounts off AWP hide that gap. Dr. Eric Bricker's amlodipine math shows a plan paying 48 cents for a drug acquired at 1.9 cents, roughly 25 times cost, while Jim Lodge cites an almost 500% markup in the Johnson & Johnson case. Rebate pass-through pledges leak through PBM-owned GPOs and rebate aggregators, and rebates fell from 48% to 13% of PBM profit. Operators fight back with absolute-price benchmarks, quarterly discount audits that recover 10 to 40%, five core contract clauses, and specialty carve-outs. Practitioners split on whether pass-through contracts fix the problem or simply move it: SmithRx and Cora Opsahl argue that fixed guarantees still trap sponsors inside pass-through deals. [PBM Insider — o57C9bK5ouI @ 00:00:59] [AHealthcareZ - Healthcare Finance Explained — yFJFnewKqw4 @ 00:08:25] [xHAyQelFkf8 @ 00:16:01]",
+      "executive_summary": "Practitioners converge on one diagnosis: the PBM profits in the gap between what the plan is billed and what the pharmacy is paid, and percentage discounts off AWP hide that gap. Dr. Eric Bricker's amlodipine math shows a plan paying 48 cents for a drug acquired at 1.9 cents, roughly 25 times cost, while Jim Lodge cites an almost 500% markup in the Johnson & Johnson case. Rebate pass-through pledges leak through PBM-owned GPOs and rebate aggregators, and rebates fell from 48% to 13% of PBM profit. Operators fight back with absolute-price benchmarks, quarterly discount audits that recover 10 to 40%, five core contract clauses, and specialty carve-outs. Practitioners split on whether pass-through contracts fix the problem or simply move it: SmithRx and Cora Opsahl argue that fixed guarantees still trap sponsors inside pass-through deals. [PBM Insider — o57C9bK5ouI @ 00:00:59] [AHealthcareZ - Healthcare Finance Explained — yFJFnewKqw4 @ 00:08:25] [Cxvmh46o824 @ 00:44:25] [xHAyQelFkf8 @ 00:16:01]",
       "key_metrics": [
         {
           "label": "Generic Spread Multiplier",
@@ -3750,7 +3750,7 @@
           "value": "30-40% overcharges",
           "confidence": "attributed_practitioner_claim",
           "context": "A jumbo plan sponsor reports that audits find 30 to 40% overcharges and that every audit the sponsor has run yielded money back; The Partners Group puts typical audit findings at 10 to 30%.",
-          "source": "[Relentless Health Value — xHAyQelFkf8 @ 00:16:37]"
+          "source": "[Relentless Health Value — xHAyQelFkf8 @ 00:16:37] [Cxvmh46o824 @ 00:43:34]"
         }
       ],
       "sections": [
@@ -4037,7 +4037,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Hard Stops Before You Sign, Renew, or Settle",
-            "body": "Four stops drawn straight from the money practitioners watched sponsors and pharmacies lose.",
+            "body": "Four stops drawn straight from the money practitioners watched sponsors and pharmacies lose. [PBM Insider — o57C9bK5ouI @ 00:00:59] [Frier Levitt — 67He43cmPRc @ 00:53:08]",
             "items": [
               "Do not accept a pass-through label until the plan's charge basis matches pharmacy reimbursement; Cora Opsahl reports AWP-discount billing against acquisition-cost-plus reimbursement [Relentless Health Value — xHAyQelFkf8 @ 00:12:47].",
               "Do not sign a multi-year deal without annual repricing; stale discounts and an exit penalty above $500K trapped one client [The Partners Group — Cxvmh46o824 @ 00:44:25].",
@@ -4369,7 +4369,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "c084784bdade8d1c"
+      "revision": "7ea6ab5821cc0d06"
     },
     {
       "id": "Q7",
@@ -4383,7 +4383,7 @@
       "subtitle": "RBP vs. PPO and commercial claims pricing, Medicare-plus pricing, chargemasters, negotiation best practices, surprise-billing interaction, member advocacy, RBP costs, and direct employer–provider contracts",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree reference-based pricing is just a different way to pay a claim inside a self-funded or level-funded plan: build up from Medicare instead of discounting down from a hospital chargemaster. Quoted savings run 20 to 40 percent, and ClaimDOC reports a 300-employee agricultural group cutting plan spend 41.4 percent, from $819 to $480 per employee per month, with zero known balance bills. The street mechanics: pay facilities the greater of Medicare plus 25 or cost plus 20, clinically audit every inpatient bill, pre-sign physicians through outreach that wins 95 percent acceptance, and cut single-case agreements on the rest. Operators split on posture, from Montana's arm-twisting that cut hospital pay to 200-220 percent of Medicare, to pay-and-defend versus negotiate-and-settle, while one producer reverted a client to PPO within months over balance-bill complaints. [The General Agency — FPcS3pupwwA @ 00:06:08] [Dysrupt Healthcare Podcast — mPaz9R2yMrs @ 00:45:10] [A__ZFq9k8Ds @ 00:38:40] [gpm3vtKEf5U @ 00:01:24]",
+      "executive_summary": "Practitioners agree reference-based pricing is just a different way to pay a claim inside a self-funded or level-funded plan: build up from Medicare instead of discounting down from a hospital chargemaster. Quoted savings run 20 to 40 percent, and ClaimDOC reports a 300-employee agricultural group cutting plan spend 41.4 percent, from $819 to $480 per employee per month, with zero known balance bills. The street mechanics: pay facilities the greater of Medicare plus 25 or cost plus 20, clinically audit every inpatient bill, pre-sign physicians through outreach that wins 95 percent acceptance, and cut single-case agreements on the rest. Operators split on posture, from Montana's arm-twisting that cut hospital pay to 200-220 percent of Medicare, to pay-and-defend versus negotiate-and-settle, while one producer reverted a client to PPO within months over balance-bill complaints. [The General Agency — FPcS3pupwwA @ 00:06:08] [Dysrupt Healthcare Podcast — mPaz9R2yMrs @ 00:45:10] [8begy-typh4 @ 00:01:24] [gpm3vtKEf5U @ 00:01:24] [A__ZFq9k8Ds @ 00:38:40]",
       "key_metrics": [
         {
           "label": "Year-One Plan Spend Reduction (300-Employee Agricultural Group)",
@@ -4543,7 +4543,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Leverage Plays the Operators Actually Use",
-            "body": "These are the specific pressure points practitioners pulled to get hospitals, physicians, and members to accept a Medicare-anchored price.",
+            "body": "These are the specific pressure points practitioners pulled to get hospitals, physicians, and members to accept a Medicare-anchored price. [AHealthcareZ - Healthcare Finance Explained — xcu6bvj22fc @ 00:01:02]",
             "items": [
               "Rational analysis alone did not close Montana; the deal closed after threats to publish commercial payment rates and the personal emails and cell numbers of hospital board members, CEOs and CFOs, plus union pressure and an offer to ship members out of state with free transportation [AHealthcareZ - Healthcare Finance Explained — gpm3vtKEf5U @ 00:03:19].",
               "Target reimbursement sandwiched between government and commercial payers so a nonprofit system cannot credibly call the payment unfair when it beats their biggest payer [Dysrupt Healthcare Podcast — mPaz9R2yMrs @ 00:27:32].",
@@ -4702,7 +4702,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill-Switch Checks Before Pulling the Network Off the ID Card",
-            "body": "Every one of these gates maps to a failure an operator lived through: a PPO unwind, a slam-in rollout that went sideways, a dominant system shutting the door, or fees quietly eating the spread. Clear all four before the effective date.",
+            "body": "Every one of these gates maps to a failure an operator lived through: a PPO unwind, a slam-in rollout that went sideways, a dominant system shutting the door, or fees quietly eating the spread. Clear all four before the effective date. [Partners MGU — YEFRBSmT3IE @ 00:00:29]",
             "items": [
               "Lock in access to HR and rank-and-file employees for education before go-live, because deals without that access went sideways [Dysrupt Healthcare Podcast — mPaz9R2yMrs @ 00:08:26].",
               "Map dominant-system and rural markets and contract freestanding ambulatory surgery centers as plan B before members need surgery [Self-Funded — A__ZFq9k8Ds @ 00:38:56].",
@@ -5034,7 +5034,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "0c7f158dd9f9a895"
+      "revision": "67e9e890ae52794b"
     },
     {
       "id": "Q8",
@@ -5210,9 +5210,9 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "How Practitioners Pressure-Test a Broker Before Firing One",
-            "body": "These are the moves brokers themselves use to expose what a broker earns and to keep a BOR from blowing up mid-switch.",
+            "body": "These are the moves brokers themselves use to expose what a broker earns and to keep a BOR from blowing up mid-switch. [Benefits Blake — m68BBrL5G18 @ 00:06:46]",
             "items": [
-              "Request the 408(b)(2) compensation statement in named dollar figures and watch the response: a confident broker sends it the same week, while stalling, defensiveness, or a summary instead of figures tells you something [Benefits Blake — m68BBrL5G18 @ 00:19:46].",
+              "Request the 408(b)(2) compensation statement in named dollar figures and watch the response: a confident broker sends it the same week, while stalling, defensiveness, or a summary instead of figures tells you something [Benefits Blake — m68BBrL5G18 @ 00:19:46]. [m68BBrL5G18 @ 00:12:51]",
               "Pull a few Form 5500 filings from companies your size in your area on EFAST2; every employer's Schedule A is public, so you can see what peers pay their brokers [Benefits Blake — m68BBrL5G18 @ 00:16:12].",
               "Never sign a BOR because an agent claims it is needed to get quotes; you do not need to sign anything but applications, and only sign to fire the incumbent or move market access [Beyond Business Insurance — rnj58CEkGiE @ 00:02:47].",
               "Expect the incumbent to call within the five-day hold window asking you to rescind, and be ready to either ignore the call or have the difficult conversation [Strategic Builders-Dev Insurance & Risk Solutions — 79EPdRvCp3A @ 00:01:50]."
@@ -5241,7 +5241,7 @@
               "step": 4,
               "title": "Execute the BOR With Eyes Open",
               "action": "Confirm the carrier's BOR rules, sign on letterhead, and plan for the transition period.",
-              "detail": "Some carriers refuse midterm BORs or any BOR at all [Rob Freeman | Insuring The Built Environment — C_YjzkmKog0 @ 00:01:17]; the outgoing agent keeps commission through the end of that year while the new agent effectively works for free until the new policy [Beyond Business Insurance — rnj58CEkGiE @ 00:03:34]."
+              "detail": "Some carriers refuse midterm BORs or any BOR at all [Rob Freeman | Insuring The Built Environment — C_YjzkmKog0 @ 00:01:17]; the outgoing agent keeps commission through the end of that year while the new agent effectively works for free until the new policy [Beyond Business Insurance — rnj58CEkGiE @ 00:03:34]. [m68BBrL5G18 @ 00:12:51]"
             }
           ]
         },
@@ -5371,7 +5371,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill Switches Before You Sign, Switch, or Self-Fund",
-            "body": "Every item below comes from a loss, reversal, or bottleneck practitioners reported firsthand. Clear all four before a renewal signature, a BOR, or a funding change.",
+            "body": "Every item below comes from a loss, reversal, or bottleneck practitioners reported firsthand. Clear all four before a renewal signature, a BOR, or a funding change. [rodneymattos — bmIls2hM4uk @ 00:06:27] [Benefits Blake — m68BBrL5G18 @ 00:02:31]",
             "items": [
               "Demand the written compensation disclosure with named dollar figures for direct and indirect pay; a broker who stalls, gets defensive, or sends a summary instead of figures has told you something [Benefits Blake — m68BBrL5G18 @ 00:20:01].",
               "Never sign a BOR just to get quotes; sign only to fire your current agent or to change who has access to a specific market [Beyond Business Insurance — rnj58CEkGiE @ 00:03:02].",
@@ -5384,7 +5384,7 @@
       "pull_quote": "'There's literally a line item in this industry that pays your advisor for you not to change carriers.' — Benefits Blake (m68BBrL5G18 @ 00:06:46).",
       "diagram_id": "diag-04-level-funding-economics-bars",
       "action_checklist": [
-        "Request the 408(b)(2) compensation statement from your broker with named dollar figures for direct and indirect pay, and ask for the last three years if you never received it [Benefits Blake — m68BBrL5G18 @ 00:19:09].",
+        "Request the 408(b)(2) compensation statement from your broker with named dollar figures for direct and indirect pay, and ask for the last three years if you never received it [Benefits Blake — m68BBrL5G18 @ 00:19:09]. [m68BBrL5G18 @ 00:12:51]",
         "Pull your own Form 5500 Schedule A on EFAST2, then pull filings from similar-sized employers in your area to benchmark broker commissions, treating the number as a floor [Benefits Blake — m68BBrL5G18 @ 00:16:12].",
         "Multiply your monthly premium by 5% and then by 12 to see roughly what a commission broker earns on your plan each year [Benefits On The Fly — 50kdf1lBaO8 @ 00:01:01].",
         "Ask your advisor exactly how their pay changes if you stay, cut, or switch, and request your own cost and claims information in writing [rodneymattos — bmIls2hM4uk @ 00:06:27].",
@@ -5719,7 +5719,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "3ba89d0db9924503"
+      "revision": "4a87ecd74c1f98f6"
     },
     {
       "id": "Q9",
@@ -5895,7 +5895,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small Moves That Change the Penalty and Fee Math",
-            "body": "Operators shared these practical edges for cutting exposure and spotting hidden compensation.",
+            "body": "Operators shared these practical edges for cutting exposure and spotting hidden compensation. [Self-Funded — I7g6idLkgrc @ 00:35:05]",
             "items": [
               "Wrap multiple welfare benefits into one plan with an SPD wrap so a single $4,000 DFVCP cap applies instead of one cap per plan [HR Service, Inc. — K_Kmaqdjrns @ 00:09:47]",
               "Penalties start accumulating the day after the original due date, not after the extension due date, so a late 5558 buys nothing [HR Service, Inc. — K_Kmaqdjrns @ 00:10:11]",
@@ -5933,7 +5933,7 @@
         {
           "heading": "3. Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
-            "The calendar itself is contested ground. Tony Sorrentino of HPFID, a CPA and attorney, dates the CAA to December 27, 2020 and tells brokers the gag-clause attestation covers every ERISA plan down to two lives, due December 27, 2022, with under 5% of brokers ready and the filing looking backward over 2020 to 2021 data [I7g6idLkgrc @ 00:28:09]. Chad Burdo at HUB Midwest East runs a different clock: review insurer and PBM contracts, then attest every single year by December 31st that those contracts comply [JY_hbh9Kxrc @ 00:01:42]. Clear Value Benefit Compliance pushes the first attestation out to December 31, 2023, reaching back to December 27, 2020, and pegs every later filing to December 31 of each year [wEKxSVkV2NA @ 00:01:03]. Even the size of the law splits the room. Sorrentino counts roughly 1,100 pages with 91 pages on fiduciary duties, while OneVision co-founder Jamie Greenleaf describes about 6,000 pages with 90 on healthcare [ks-F1VjDtk4 @ 00:00:22]. The operator play is to calendar the earliest date any practitioner names, run the contract review before it, and treat December 31 as the recurring annual drop-dead line rather than betting on a single figure, because an attestation filed late against any of these clocks is still a missed filing.",
+            "The calendar itself is contested ground. Tony Sorrentino of HPFID, a CPA and attorney, dates the CAA to December 27, 2020 and tells brokers the gag-clause attestation covers every ERISA plan down to two lives, due December 27, 2022, with under 5% of brokers ready and the filing looking backward over 2020 to 2021 data [I7g6idLkgrc @ 00:28:09]. Chad Burdo at HUB Midwest East runs a different clock: review insurer and PBM contracts, then attest every single year by December 31st that those contracts comply [JY_hbh9Kxrc @ 00:01:42]. Clear Value Benefit Compliance pushes the first attestation out to December 31, 2023, reaching back to December 27, 2020, and pegs every later filing to December 31 of each year [wEKxSVkV2NA @ 00:01:03]. Even the size of the law splits the room. Sorrentino counts roughly 1,100 pages with 91 pages on fiduciary duties, while OneVision co-founder Jamie Greenleaf describes about 6,000 pages with 90 on healthcare [ks-F1VjDtk4 @ 00:00:22]. The operator play is to calendar the earliest date any practitioner names, run the contract review before it, and treat December 31 as the recurring annual drop-dead line rather than betting on a single figure, because an attestation filed late against any of these clocks is still a missed filing. [Self-Funded — I7g6idLkgrc @ 00:21:33]",
             "Where the hammer falls is the second fault line. Sorrentino expects DOL may make an example of a Fortune 50 or 100 company but names participant lawsuits as the bigger fear, and when host Spencer Smith floated the 87,000 new IRS agents as the enforcement engine, Sorrentino's answer was \"I really don't know\" [I7g6idLkgrc @ 00:39:12]. Jason Andrade of The Mahoney Group concedes regulators from Washington certainly could be breathing down a sponsor's neck, yet ranks plaintiffs' suits as the likelier hit [sIp9x3Y9ePw @ 00:00:33]. On the Ameriflex panel, Andrade splits from Ameriflex counsel on who gets sued: Andrade is skeptical of employer-versus-carrier actions because carriers carry no fiduciary duty, while counsel reports suits surviving the 30- and 60-day marks and emerging within the last six months [l5tGs_zQ8xA @ 00:16:01]. Penalty math diverges too. Sorrentino runs $100 per day per employee, which turns a 1,000-employee group into $100,000 a day, while Greenleaf works the \"per belly button\" framing on covered lives, so a 300-employee plan with 450 covered members prices out on 450 heads, and still calls class actions the bigger fear [ks-F1VjDtk4 @ 00:23:52]. Model exposure on covered lives, not headcount, and build the paper trail for a plaintiffs' bar before worrying about an audit letter.",
             "When a vendor stonewalls, the playbooks fork. The Leapfrog Group's session lays out a statutory clock: if a broker or consultant does not deliver the disclosure within 30 days, notify the Department of Labor and terminate the contract within 90 days [QU7rxyEAEjQ @ 00:11:35]. Julie on the Berger Montague compensation panel runs a softer front end, requesting the missing disclosure in writing first and reporting to DOL only if the sponsor is still ignored, while assuming every covered service provider must disclose until guidance says otherwise [3ZIAPoIvjvc @ 00:04:14]. On gag-clause holdouts the same firm goes harder: Julia says never extend a contract with a holdout, document the refusal and tell DOL mid-contract, then sue for the data or terminate for breach and seek damages [WBl8smrz_3E @ 00:02:12]. The fee debate is just as split. Galpin at Leapfrog argued vendor payments might lower fees, Thompson shot back that there are no free lunches, yet the same session holds that paying more is not wrong if value is delivered, and Michael Flanagan at Walsh Insurance frames prudence as an evaluation based on value rather than lowest price [9hPiS9wv_F4 @ 00:38:24]. Pick one escalation ladder and write it into the vendor file before the renewal, not after the refusal."
           ],
@@ -5995,7 +5995,7 @@
           "heading": "4. Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
             "The Form 5500 is where groups bleed cash on technicalities. Foundation Benefits flags the classic gotcha: a 125 to 150 employee shop with only 75 to 80 on medical assumes it is under the line, but an employer-paid LTD or basic life plan with 110 enrolled still triggers the filing, and the government penalizes each line separately [R-MOuJrCG9Q @ 00:01:00]. HR Service, Inc. puts the unmitigated number at $2,739 per day per plan, versus $10 a day under DFVCP capped at $1,500 for small plans and $4,000 for large, with an SPD wrap collapsing several plans into one filing so one $4,000 cap applies instead of one per plan [K_Kmaqdjrns @ 00:09:00]. The same team warns that penalties start the day after the original due date, not the extension date, and lists the errors they see: plan-year confusion, counting dependents or COBRA wrong, assuming the broker or TPA files, and lumping health in with the 401k filing [K_Kmaqdjrns @ 00:10:11]. Emparion's retirement-side trap is a cash balance plan plus a solo 401k that together pass $250,000, such as $150,000 plus $110,000, and slip through the cracks when each plan needed its own 5500-EZ [yGr9BaJ2hJ4 @ 00:00:56]. Every one of these is a counting error, not a strategy error.",
-            "The money leak most sponsors never see is indirect compensation buried inside vendor contracts. Greenleaf cites a Florida school system that expected roughly $195,000 in service-provider pay; the actual figure ran about $4 million over four years [ks-F1VjDtk4 @ 00:17:25]. At Leapfrog, Galpin described an insurer advertising bonuses of up to $150,000 per employer group and brokers being offered Hawaii trips, and Fogerty found a 64-page Ameriprise disclosure that on page 22 shields representatives from knowing how they are paid [QU7rxyEAEjQ @ 00:29:17]. Mark Fisher at Alliant Idaho warns that brokers may earn a fee on every pharmacy script, that certain large brokerage coalitions hide these fees, and that even simple plans pay brokers thousands of dollars the employer never knew about [twKQWqVJ4zc @ 00:00:50]. Disclosures alone do not close the gap. Karen on the Berger Montague panel says claims data surfaces what paperwork will not: someone paid twice for an operation on the same day for the same person, cross-plan offsetting, and improper claim reductions, none of which a sponsor can monitor without the raw data [WBl8smrz_3E @ 00:03:01]. If the disclosure total looks clean but nobody has pulled claims, the economics check has not happened, and the sponsor is signing off blind.",
+            "The money leak most sponsors never see is indirect compensation buried inside vendor contracts. Greenleaf cites a Florida school system that expected roughly $195,000 in service-provider pay; the actual figure ran about $4 million over four years [ks-F1VjDtk4 @ 00:17:25]. At Leapfrog, Galpin described an insurer advertising bonuses of up to $150,000 per employer group and brokers being offered Hawaii trips, and Fogerty found a 64-page Ameriprise disclosure that on page 22 shields representatives from knowing how they are paid [QU7rxyEAEjQ @ 00:29:17]. Mark Fisher at Alliant Idaho warns that brokers may earn a fee on every pharmacy script, that certain large brokerage coalitions hide these fees, and that even simple plans pay brokers thousands of dollars the employer never knew about [twKQWqVJ4zc @ 00:00:50]. Disclosures alone do not close the gap. Karen on the Berger Montague panel says claims data surfaces what paperwork will not: someone paid twice for an operation on the same day for the same person, cross-plan offsetting, and improper claim reductions, none of which a sponsor can monitor without the raw data [WBl8smrz_3E @ 00:03:01]. If the disclosure total looks clean but nobody has pulled claims, the economics check has not happened, and the sponsor is signing off blind. [The Leapfrog Group — QU7rxyEAEjQ @ 00:46:16]",
             "The quietest trap is assuming someone else holds the liability. Michael Flanagan at Walsh Insurance warns that a person does not even need to know they are a fiduciary to be one, that personal liability attaches, and that a claims administrator is a fiduciary even when its contract disclaims the role [9hPiS9wv_F4 @ 00:07:55]. Sorrentino of HPFID puts it in one line for brokers: you can delegate responsibility but you can never delegate liability, and if the attestation is not done it is on you [I7g6idLkgrc @ 00:29:13]. Miller Johnson adds the contract reality for self-funded plans: the TPA administers, the plan sponsor stays ultimately liable, and the only way to legally shift the financial obligation when it is the TPA's fault is an indemnification clause [WVU2CeENchc @ 00:34:53]. Mel DeWeese reports the RxDC side is already reversing assumptions, with fully insured carriers mailing letters asking employers to file the D1 premium and life-years file themselves, and stresses that it is the employer's fiduciary responsibility to make sure every form gets done [k0FZkQKH4SQ @ 00:03:25]. Read every carrier letter, check every vendor contract for indemnification language, and stop treating the TPA as a liability sponge, because the bill lands on the sponsor."
           ],
           "table": {
@@ -6054,7 +6054,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Stop-Points Before You Sign, File, or Attest",
-            "body": "Each gate below comes from a trap practitioners hit or watched clients hit. Clear all four before renewing a vendor, filing a 5500, or signing the annual gag-clause attestation.",
+            "body": "Each gate below comes from a trap practitioners hit or watched clients hit. Clear all four before renewing a vendor, filing a 5500, or signing the annual gag-clause attestation. [Self-Funded — I7g6idLkgrc @ 00:29:13] [R-MOuJrCG9Q @ 00:01:00]",
             "items": [
               "Do not enter, extend, or renegotiate any broker or consultant contract until the compensation disclosure is in hand; if it never arrives, request it in writing and report to DOL [Berger Montague — 3ZIAPoIvjvc @ 00:03:59].",
               "Do not accept a broker's answer that the compensation is already on your 5500; Leapfrog's panel calls that being gaslit, so demand the dollar figures directly [The Leapfrog Group — QU7rxyEAEjQ @ 00:56:32].",
@@ -6386,7 +6386,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "cc213dd04f252850"
+      "revision": "c7ac91fc2bf86087"
     },
     {
       "id": "Q10",
@@ -6400,7 +6400,7 @@
       "subtitle": "The J&J lawsuit, prescription fiduciary rules, pleading standards, tobacco surcharge class actions, ERISA/CAA compliance, the TPA role in claims processing, self-insured reporting, and reading employer claims reports",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Litigators, benefits attorneys and PBM reformers agree that the 401(k) fee-suit playbook is being ported onto self-funded health plans. The Johnson & Johnson complaint is the template: loyalty and prudence claims built on PBM pricing data that CAA disclosures now expose. The street numbers are stark. Teriflunomide cost $81 to acquire, the plan paid $10,239, and Cost Plus sold it for $28.40. Generics are relabeled as specialty to move reimbursement from AWP minus 87 percent to AWP minus 12 percent. Settlements run $8-15M before fees. Operators answer with documented RFPs, liability caps, short lock-ins, item-level data and claimant-level analytics. Practitioners split on how rigid that process must be. Seyfarth's defense bench calls the steps options, says a committee is not required, and rejects pass-through pricing as the legal standard. Compliance advisors push committees, insurance, bonding and attestations. [Justin Burgess — Bq89alxy8qQ @ 00:02:13] [jpLEKhmPpLs @ 00:09:14] [Total Control Health Plans — FvXAV4cqPRg @ 00:02:29] [Multnomah Group, Inc. — _QhwEj0_Hrg @ 00:01:39] [jpLEKhmPpLs @ 00:24:16]",
+      "executive_summary": "Litigators, benefits attorneys and PBM reformers agree that the 401(k) fee-suit playbook is being ported onto self-funded health plans. The Johnson & Johnson complaint is the template: loyalty and prudence claims built on PBM pricing data that CAA disclosures now expose. The street numbers are stark. Teriflunomide cost $81 to acquire, the plan paid $10,239, and Cost Plus sold it for $28.40. Generics are relabeled as specialty to move reimbursement from AWP minus 87 percent to AWP minus 12 percent. Settlements run $8-15M before fees. Operators answer with documented RFPs, liability caps, short lock-ins, item-level data and claimant-level analytics. Practitioners split on how rigid that process must be. Seyfarth's defense bench calls the steps options, says a committee is not required, and rejects pass-through pricing as the legal standard. Compliance advisors push committees, insurance, bonding and attestations. [Justin Burgess — Bq89alxy8qQ @ 00:02:13] [jpLEKhmPpLs @ 00:09:14] [Total Control Health Plans — FvXAV4cqPRg @ 00:02:29] [Multnomah Group, Inc. — _QhwEj0_Hrg @ 00:01:39] [jpLEKhmPpLs @ 00:27:15]",
       "key_metrics": [
         {
           "label": "Teriflunomide Markup Paid by J&J Plan",
@@ -6560,7 +6560,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Leverage points the speakers actually use",
-            "body": "These four moves separate operators who control their vendors from sponsors who discover the pricing in a complaint.",
+            "body": "These four moves separate operators who control their vendors from sponsors who discover the pricing in a complaint. [Frier Levitt — jpLEKhmPpLs @ 00:18:50] [Frier Levitt — jpLEKhmPpLs @ 00:58:47]",
             "items": [
               "Read your PBM contract's definitions before you read its price guarantees: 'You should be looking at terms like generic drug or brand name drug and what the definitions are.' [Total Control Health Plans — FvXAV4cqPRg @ 00:03:16]",
               "Load every must-have term into the RFP itself, including limitation of liability, indemnification and data access. 'Once the vendor knows that it won the RFP, employers lose a lot of that leverage.' [theallianceorg — 2VQyGj0Z_oY @ 00:40:26]",
@@ -6719,7 +6719,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Pre-Renewal Kill Switches",
-            "body": "These four checks map directly to the spots where practitioners watched plans leak money or land in a complaint. Clear all four before signing or renewing a PBM or TPA contract.",
+            "body": "These four checks map directly to the spots where practitioners watched plans leak money or land in a complaint. Clear all four before signing or renewing a PBM or TPA contract. [theallianceorg — 2VQyGj0Z_oY @ 00:40:26]",
             "items": [
               "Audit every contract definition of generic, brand and specialty drug before renewal, because the J&J teriflunomide markup hid inside a definition [Total Control Health Plans — FvXAV4cqPRg @ 00:03:16].",
               "Lock liability caps, indemnification and data access into the RFP before vendors respond, since leverage drops once the vendor knows it won [theallianceorg — 2VQyGj0Z_oY @ 00:40:26].",
@@ -6734,7 +6734,7 @@
       "action_checklist": [
         "Send a CAA letter demanding disclosure of consultant compensation, then audit rebates, spread pricing, the formulary and MAC pricing [Frier Levitt — jpLEKhmPpLs @ 00:44:54].",
         "Map every ERISA duty to a named owner, including who prepares, files, fixes and monitors the Form 5500, SPDs, SARs and SMMs [theallianceorg — 2VQyGj0Z_oY @ 00:11:14].",
-        "Run the RFP to 3 to 6 vendors with about a month to respond, score finalists 1 to 10, and document why the winner was chosen [theallianceorg — 2VQyGj0Z_oY @ 00:37:33].",
+        "Run the RFP to 3 to 6 vendors with about a month to respond, score finalists 1 to 10, and document why the winner was chosen [theallianceorg — 2VQyGj0Z_oY @ 00:37:33]. [AHealthcareZ - Healthcare Finance Explained — UQkzQUPP8JE @ 00:02:00]",
         "Get item-level pricing, allow fills at Cost Plus and other pharmacies, hire a non-conflicted consultant and explore transparent models [Frier Levitt — jpLEKhmPpLs @ 00:48:19].",
         "Require that appeals and medical necessity reviews are done by a human, because AI can be inconsistent in deciding claims [theallianceorg — 2VQyGj0Z_oY @ 00:45:28].",
         "Pull claimant-level reports by quarter or year and aim intervention at the $20,000 to $100,000 claimant band [AHealthcareZ - Healthcare Finance Explained — UQkzQUPP8JE @ 00:02:33]."
@@ -7035,7 +7035,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "b4c765bf75bdc81b"
+      "revision": "964d097862db7e35"
     },
     {
       "id": "Q11",
@@ -7209,7 +7209,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Keeping Claim Dollars Out of the Formula",
-            "body": "The working brokers lean on a handful of desk-level moves that shrink what the rating bureau ever sees and how the mod gets read by buyers.",
+            "body": "The working brokers lean on a handful of desk-level moves that shrink what the rating bureau ever sees and how the mod gets read by buyers. [The Coyle Group - Business Insurance — V5MJi6gMjSg @ 00:04:19]",
             "items": [
               "In many states the claims impact on the mod drops dramatically without lost time, so it may make sense to pay an injured employee who cannot work for several days to avoid getting hammered by the mod, though Coyle says this takes finesse [The Coyle Group - Business Insurance — Nfw1Tq_wDio @ 00:05:27].",
               "Offer doctor-approved light duty: once approved the worker cannot refuse it, many dislike desk or nonprofit placements and heal faster, and some carriers partner with nonprofits so those indemnity dollars stay off loss runs and out of the mod [JJ Doorhy & Associates — cgxTiDoClOs @ 00:18:28].",
@@ -7368,7 +7368,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Operator Gate: Clear These Before Renewal and Audit",
-            "body": "Each gate maps to a loss practitioners watched clients absorb firsthand: blind claims files, locked-in reserves, audit rebills on bad codes, and self-paid claims that backfired.",
+            "body": "Each gate maps to a loss practitioners watched clients absorb firsthand: blind claims files, locked-in reserves, audit rebills on bad codes, and self-paid claims that backfired. [The Coyle Group - Business Insurance — Nfw1Tq_wDio @ 00:07:03]",
             "items": [
               "Confirm someone owns claims monitoring and has the last five years of loss runs explained line by line by the broker [The Coyle Group - Business Insurance — Nfw1Tq_wDio @ 00:07:36].",
               "Before loss data goes to NCCI, verify every open reserve is appropriate and not inflated, since reserves count the same as paid dollars [JJ Doorhy & Associates — cgxTiDoClOs @ 00:12:21].",
@@ -7716,7 +7716,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "7fc656145dba5c39"
+      "revision": "e667eec6de50e9fd"
     },
     {
       "id": "Q12",
@@ -7890,7 +7890,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small moves that swing premium and recoveries",
-            "body": "Low-cost tactics practitioners use to keep claims off the mod and money off the table.",
+            "body": "Low-cost tactics practitioners use to keep claims off the mod and money off the table. [RapidSync — pzqZsKtSynY @ 00:03:31]",
             "items": [
               "Have the clinic dispense 600 mg of ibuprofen instead of 800 mg. The 800 mg dose turns a first aid into a recordable claim, and the 600 mg dose keeps it a first aid [Employers Group — XYYaHz216lk @ 00:45:27].",
               "Send the 1024(b)(4) request to the plan administrator, never the vendor, and hold the $110-per-day non-production penalty as leverage [synergy. — 6-UxSZMCtMg @ 00:21:17].",
@@ -8049,7 +8049,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Stop Before You Pay, Settle, or Sit for the Audit",
-            "body": "Each gate below is a point where practitioners watched money leak for good. Clear all four before cutting a check, signing a release, or handing payroll to the auditor.",
+            "body": "Each gate below is a point where practitioners watched money leak for good. Clear all four before cutting a check, signing a release, or handing payroll to the auditor. [Medical Lien Management, Inc. — k60NAIUrnWA @ 00:14:32]",
             "items": [
               "Do not refund a bulk overpayment demand until the timeline, the auditor's authority and the 12- or 24-month look-back are verified, then preserve rights through a lien or administrative review request [Medical Lien Management, Inc. — k60NAIUrnWA @ 00:12:56]. [k60NAIUrnWA @ 00:09:41]",
               "Do not settle a third-party case without the comp carrier's proper Section 29 consent, or the comp case is essentially done [Workers Comp New York — HEoc6bRfx9U @ 00:24:17].",
@@ -8381,11 +8381,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "ddbca8db55aadcea"
+      "revision": "4e735b2e2abaace6"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 75422,
+  "total_word_count": 75665,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol040_self_funded_erisa_pbm_and_workers_comp_arbitrage_corpus.json.",
-  "updated_at": "2026-11-27T02:24:33Z"
+  "updated_at": "2026-11-27T06:24:08Z"
 }

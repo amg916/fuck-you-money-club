@@ -13,7 +13,7 @@ Neocloud operators and multi-cloud brokers converge on one law: idle or stalled 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Neocloud Break-Even Utilization | At or below ~55% utilization, broad stocks beat the neocloud | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Caleb Writes Code — 9u2hCf8FlW0 @ 00:01:22] |
-| Cross-Cloud GPU Price Spread | Up to 3x on-demand and up to 9x spot | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [USENIX — 3Edw88b1bRg @ 00:07:21] |
+| Cross-Cloud GPU Price Spread | Up to 3x on-demand and up to 9x spot | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [USENIX — 3Edw88b1bRg @ 00:07:21] [Rabid Mining — 1bwwstZFQ7Q @ 00:02:19] |
 | Scheduler Utilization Gap | ~45% default Kubernetes vs ~85% workload-aware, worth ~$150k per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Codemia — a_zou7QahAo @ 00:04:38] |
 | Optimal Spot Checkpoint Interval | ~34 minutes (square root of 2 x MTBI x save cost) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Code Notebook — IZtzUfhm8LU @ 00:10:20] |
 
@@ -23,7 +23,7 @@ Every operator in this chapter starts from the same brutal arithmetic: a GPU onl
 
 The second point of agreement is that neoclouds win on price and workload fit, not on breadth of services. Cloud Computing Insider defines a neocloud as an AI-first, GPU-centric provider and argues that hyperscalers were built for all IT, while neoclouds were built for the compute, networking and storage patterns modern AI needs, and hyperscalers charge more for AI because they run it less efficiently [mAgWtefgeP8 @ 00:01:02]. Romil Bhardwaj of SkyPilot, speaking at TMLS, lists the neocloud edge as instant self-serve capacity, 3.2TB/s InfiniBand, top SemiAnalysis ClusterMAX tiers, and pricing up to 30 to 50% cheaper depending on contract length, while warning that the long tail of neoclouds runs 2 to 3x cheaper but less reliable [_oWJ0t-RW7o @ 00:06:30]. The Code Notebook, working from vendor figures dated October 2026, pegs neocloud GPU list prices at roughly one-half to two-thirds of big-cloud rates [IZtzUfhm8LU @ 00:05:29]. Caleb Writes Code, whose own model assumes a market rate of $1 to $5 per hour across CoreWeave, Runpod, Vultr and Thunder Compute, adds the hard corollary: neoclouds are heavily commoditized, customers typically look for the cheapest pricing, and any operator who charges a premium watches utilization fall [9u2hCf8FlW0 @ 00:01:37].
 
-The third consensus is that no serious buyer stays on one provider. Zhanghao Wu and Kevin Mingtarja of SkyPilot open their frontier-capabilities talk by pointing to Meta signing multi-billion-dollar deals with CoreWeave and Nebius and give three reasons to run multi-provider: capacity, cost, and no single point of failure [uwLkrJb5pEA @ 00:01:47]. Romil Bhardwaj, presenting at CNCF, traces OpenAI's move from Microsoft exclusivity to Oracle, CoreWeave and GCP [-czZES1U_Us @ 00:00:49]. The USENIX NSDI '23 SkyPilot team makes the economic case for brokerage: silos reduce availability and leverage, a single-cloud business is more vulnerable to large-scale outages, and it has lower negotiation leverage to get a better deal because 'choice is power' [3Edw88b1bRg @ 00:01:22]. Their broker example routes SGX workloads to Azure, TPU training to GCP and Inferentia inference to AWS. Cloud Computing Insider expects the end state to be a hybrid, heterogeneous mix, telling buyers that a best-of-breed play is going to be complex and heterogeneous, and that if they shortlist two providers it is probably Nebius and CoreWeave, while disclaiming any single-provider recommendation [mAgWtefgeP8 @ 00:13:14]. The prerequisite all of them share is a portability layer that lets workloads move when prices, quotas or availability shift.
+The third consensus is that no serious buyer stays on one provider. Zhanghao Wu and Kevin Mingtarja of SkyPilot open their frontier-capabilities talk by pointing to Meta signing multi-billion-dollar deals with CoreWeave and Nebius and give three reasons to run multi-provider: capacity, cost, and no single point of failure [uwLkrJb5pEA @ 00:01:47]. Romil Bhardwaj, presenting at CNCF, traces OpenAI's move from Microsoft exclusivity to Oracle, CoreWeave and GCP [-czZES1U_Us @ 00:00:49]. The USENIX NSDI '23 SkyPilot team makes the economic case for brokerage: silos reduce availability and leverage, a single-cloud business is more vulnerable to large-scale outages, and it has lower negotiation leverage to get a better deal because 'choice is power' [3Edw88b1bRg @ 00:01:22]. Their broker example routes SGX workloads to Azure, TPU training to GCP and Inferentia inference to AWS. Cloud Computing Insider expects the end state to be a hybrid, heterogeneous mix, telling buyers that a best-of-breed play is going to be complex and heterogeneous, and that if they shortlist two providers it is probably Nebius and CoreWeave, while disclaiming any single-provider recommendation [mAgWtefgeP8 @ 00:13:14]. The prerequisite all of them share is a portability layer that lets workloads move when prices, quotas or availability shift. [Rabid Mining — 1bwwstZFQ7Q @ 00:02:19]
 
 **Where neocloud operators, brokers and buyers agree on the core economics**
 
@@ -74,7 +74,7 @@ The brokerage layer itself is mostly scheduling and provisioning plumbing. SkyPi
 
 > **INSIDER PRO-TIPS — What The Brokers Do Before Spending A Dollar**
 > 
-> The operators who win on GPU arbitrage test before they sign, request capabilities instead of clusters, and price work rather than sticker hours.
+> The operators who win on GPU arbitrage test before they sign, request capabilities instead of clusters, and price work rather than sticker hours. [The gpuMaster — _tV0Elv_jIk @ 00:04:47]
 > - Run your own end-to-end workload in a roughly week-long POC before signing, and use multicloud optionality as negotiating leverage [Toronto Machine Learning Society (TMLS) — _oWJ0t-RW7o @ 00:07:47].
 > - Never build a plan around a chip that is only announced, and always test your own workload before you sign anything [The Code Notebook — IZtzUfhm8LU @ 00:04:26].
 > - Request intent, not hardware: a `network_tier: best` field gets translated to EFA or GPUDirect per cloud, with raw pod specs kept as an escape hatch [CNCF [Cloud Native Computing Foundation] — -czZES1U_Us @ 00:12:15]. [CNCF (Cloud Native Computing Foundation) — -czZES1U_Us @ 00:13:11]
@@ -122,7 +122,7 @@ The third trap is the balance sheet. Tulipnomics walks through the telecom bust 
 
 > **OPERATOR GATE — Clear These Before Scaling GPU Spend**
 > 
-> Every item below maps to a loss or bottleneck a practitioner measured or debugged firsthand. Do not add nodes, sign commits, or flip jobs to spot until each one is checked.
+> Every item below maps to a loss or bottleneck a practitioner measured or debugged firsthand. Do not add nodes, sign commits, or flip jobs to spot until each one is checked. [The Code Notebook — IZtzUfhm8LU @ 00:07:52]
 > - Checkpoint interval set near the square-root optimum, about 34 minutes in the simulation, before any spot job runs [The Code Notebook — IZtzUfhm8LU @ 00:10:20].
 > - Commitment sized below peak and signed only where utilization clears one minus the discount [The Code Notebook — IZtzUfhm8LU @ 00:07:52].
 > - Own workload benchmarked end to end in a roughly week-long POC before any contract is signed [Toronto Machine Learning Society (TMLS) — _oWJ0t-RW7o @ 00:07:47].
@@ -136,7 +136,7 @@ The third trap is the balance sheet. Tulipnomics walks through the telecom bust 
 
 - [ ] Test your own workload before you sign anything, and never build a plan around a chip that is only announced [The Code Notebook — IZtzUfhm8LU @ 00:04:26].
 - [ ] Run a roughly week-long POC on each candidate neocloud and use the multicloud option as negotiating leverage on price [Toronto Machine Learning Society (TMLS) — _oWJ0t-RW7o @ 00:07:33].
-- [ ] Spin up a dev box with sky launch --gpus B200, scale out with num_nodes 16, and move long runs to sky jobs launch for automatic node-failure recovery [SkyPilot — uwLkrJb5pEA @ 00:05:36].
+- [ ] Spin up a dev box with sky launch --gpus B200, scale out with num_nodes 16, and move long runs to sky jobs launch for automatic node-failure recovery [SkyPilot — uwLkrJb5pEA @ 00:05:36]. [uwLkrJb5pEA @ 00:08:31]
 - [ ] Replace spreadsheets and node taints with an actual queuing setup using priority preemption, checkpoints, and real-time Slack alerts on preemption [SkyPilot — tb-Yg8PNXT4 @ 00:04:12].
 - [ ] Mount S3 checkpoints at /checkpoints and cache the container image on NFS so preempted Slurm jobs resume fast [SkyPilot — uwLkrJb5pEA @ 00:19:36].
 - [ ] Scale inference to zero when idle; the simulation dropped 24 GPU-hours to 4.04, an 83% cut, at 3.9 cold starts per day of 60 seconds each [The Code Notebook — IZtzUfhm8LU @ 00:12:59].

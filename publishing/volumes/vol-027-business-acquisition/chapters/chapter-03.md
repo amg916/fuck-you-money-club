@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners running and backing searches agree the job is a high-volume relationship grind: Pete Seligman's funnel ran 200 companies to 50 IMs to 20 conversations to 5 offers to 1 purchase, and Coley Andrews describes thousands of outreaches for one deal. Targets are healthy, cash-generative, recurring-revenue businesses priced around 4-6x cash flow, financed with roughly half bank debt plus seller notes and equity. Traditional funds raise about $400-700K of search capital for a two-year runway and hand the searcher 20-30% equity in thirds; self-funded searchers keep 60-73% but carry the runway themselves. The sharpest split is Robert Graham versus Greg Geronimus on whether traditional capital is a win-win or 'more expensive than a payday loan,' while Peter and Garrett reject mass broker spam in favor of authentic follow-ups every couple of weeks. [Acquiring Minds — 0lg8Gh_uAPU @ 00:18:28] [VCPete — i_Ownd9smbk @ 00:02:31] [i_Ownd9smbk @ 00:07:47] [0lg8Gh_uAPU @ 00:12:55]
+Practitioners running and backing searches agree the job is a high-volume relationship grind: Pete Seligman's funnel ran 200 companies to 50 IMs to 20 conversations to 5 offers to 1 purchase, and Coley Andrews describes thousands of outreaches for one deal. Targets are healthy, cash-generative, recurring-revenue businesses priced around 4-6x cash flow, financed with roughly half bank debt plus seller notes and equity. Traditional funds raise about $400-700K of search capital for a two-year runway and hand the searcher 20-30% equity in thirds; self-funded searchers keep 60-73% but carry the runway themselves. The sharpest split is Robert Graham versus Greg Geronimus on whether traditional capital is a win-win or 'more expensive than a payday loan,' while Peter and Garrett reject mass broker spam in favor of authentic follow-ups every couple of weeks. [Acquiring Minds — 0lg8Gh_uAPU @ 00:18:28] [Built to Sell — 004ptgWQ2TE @ 00:13:23] [VCPete — i_Ownd9smbk @ 00:02:31] [0lg8Gh_uAPU @ 00:12:55]
 
 ### Key Metrics
 
@@ -14,7 +14,7 @@ Practitioners running and backing searches agree the job is a high-volume relati
 | --- | --- | --- | --- |
 | Search-to-purchase funnel | About 200 companies to 50 IMs to 20 conversations to 5 offers to 1 purchase | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [David Nazeem Aboud — _exEOi-Wxuk @ 00:15:24] |
 | Median search capital raise | $500-550K median; $400-700K typical; $800-900K for two searchers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [VCPete — i_Ownd9smbk @ 00:02:31] |
-| LOIs per closed self-funded acquirer | 6.9 LOIs submitted, 2.4 executed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Acquiring Minds — KT5T3j2jVQ4 @ 00:45:01] |
+| LOIs per closed self-funded acquirer | 6.9 LOIs submitted, 2.4 executed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Acquiring Minds — KT5T3j2jVQ4 @ 00:45:01] [Acquiring Minds — KT5T3j2jVQ4 @ 00:12:25] |
 | Lender DSCR floor | At least 1.25; sample model shows 4.64 in year one | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ProjectionHub — uXEbfHnDSes @ 00:01:53] |
 
 ## Section 1: The Practitioner Consensus
@@ -74,7 +74,7 @@ After the LOI, the clock and the paperwork take over. The Harvard guest on Built
 
 > **INSIDER PRO-TIPS — What closers do that the Twitter playbooks skip**
 > 
-> Four moves operators credit for getting deals sourced, won and papered on their terms.
+> Four moves operators credit for getting deals sourced, won and papered on their terms. [Acquiring Minds — 0lg8Gh_uAPU @ 00:18:28]
 > - Skip the mass broker blast: follow up with every broker every couple of weeks in emails that sound authentic, and let the list snowball from 10 to 500 [Before You Buy or Sell a Business Podcast — Hh83Lc7sWf4 @ 00:23:59]
 > - Sell yourself as the succession plan: a portfolio of one, a promise to keep the company name, and 99.9% of your net worth tied to the outcome won founders who distrusted private equity [Built to Sell — GYvpRW21sSY @ 00:01:13]
 > - Take the power of the pen by drafting the purchase agreement yourself, and do not be afraid to blame your service providers to keep data requests moving [The University of Chicago Booth School of Business — kKwXdeUVNOw @ 00:26:05]
@@ -122,7 +122,7 @@ The third check is the first year after close, where practitioners report self-i
 
 > **OPERATOR GATE — Four Kill-or-Proceed Checks Before You Sign**
 > 
-> Every check below comes from a deal that blew up, nearly blew up, or got repriced on these operators. Clear all four before the LOI or walk.
+> Every check below comes from a deal that blew up, nearly blew up, or got repriced on these operators. Clear all four before the LOI or walk. [THE M&A DESK — MvN2Q7SWbgY @ 00:06:06] [Acquiring Minds — KT5T3j2jVQ4 @ 00:45:01]
 > - Run cash flow after deducting your own salary and kill the deal if coverage falls below the 1.25 DSCR lenders expect [Before You Buy or Sell a Business Podcast — pqmsev-3MPY @ 00:13:14] [ProjectionHub — uXEbfHnDSes @ 00:01:53].
 > - Ask the seller why they are selling, again and again, and walk on any gut red flag about honesty [Before You Buy or Sell a Business Podcast — pqmsev-3MPY @ 00:18:48] [POWERS Pod — AWJaRrNXru8 @ 00:03:03].
 > - Treat LOI exclusivity, confidentiality and deposits as binding, and negotiate exclusivity longer than the planned close [Dean Street Law — ScOjsEfBwZQ @ 00:22:50] [The University of Chicago Booth School of Business — kKwXdeUVNOw @ 00:45:15].

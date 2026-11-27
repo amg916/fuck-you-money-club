@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-AWS Marketplace practitioners agree the private offer is the enterprise closing tool: a custom contract pinned to a buyer's AWS account ID, with AWS invoicing, collecting, and disbursing the money. Setup is free and requires an eligible jurisdiction for paid listings, a paid listing, management portal access, and ideally a dedicated seller of record account. Mechanics: a five-step offer wizard, up to 23 buyers per SaaS contract offer, durations up to five years, installment schedules, and a worked example where an $80 discounted price nets the ISV $72 after a 10 percent listing fee. Renewals run through agreement-based offers that replace the live subscription. Speakers diverge on pace and packaging: AWS staff push standard contracts, CRM API integration, and future dated agreements, while PartnerCloud argues against bucketing everything under one company-name listing. [Clazar — h7liwzzA_-I @ 00:01:15] [qWl-wamuA-Q @ 00:11:43] [qWl-wamuA-Q @ 00:02:17]
+AWS Marketplace practitioners agree the private offer is the enterprise closing tool: a custom contract pinned to a buyer's AWS account ID, with AWS invoicing, collecting, and disbursing the money. Setup is free and requires an eligible jurisdiction for paid listings, a paid listing, management portal access, and ideally a dedicated seller of record account. Mechanics: a five-step offer wizard, up to 23 buyers per SaaS contract offer, durations up to five years, installment schedules, and a worked example where an $80 discounted price nets the ISV $72 after a 10 percent listing fee. Renewals run through agreement-based offers that replace the live subscription. Speakers diverge on pace and packaging: AWS staff push standard contracts, CRM API integration, and future dated agreements, while PartnerCloud argues against bucketing everything under one company-name listing. [Clazar — h7liwzzA_-I @ 00:01:15] [qWl-wamuA-Q @ 00:11:43] [qWl-wamuA-Q @ 00:02:17] [2qDBJ9lxIdQ @ 00:02:43]
 
 ### Key Metrics
 
@@ -70,11 +70,11 @@ After signature, the money and renewal mechanics take over. Customers receive AW
    - Fill pricing details, duration, terms, legal documents, and the buyer AWS ID in the five-step wizard [AWS Events — K-GonrtXvKA @ 00:05:38], attach the Standard Contract for AWS Marketplace, review, create, and monitor until status reads Active [Amazon Web Services — 2qDBJ9lxIdQ @ 00:04:15]
 4. Collect, then renew through agreement-based offers
    - Track invoicing and disbursement, then build renewals off the active agreement in the Agreements tab.
-   - Customers are invoiced on the third of the month and funds take one to two days to post before disbursement [Amazon Web Services — qWl-wamuA-Q @ 00:11:43]; renewals are created as agreement-based offers from the buyer's active subscription [Amazon Web Services — KzcE0ZWyjzk @ 00:01:15]
+   - Customers are invoiced on the third of the month and funds take one to two days to post before disbursement [Amazon Web Services — qWl-wamuA-Q @ 00:11:43]; renewals are created as agreement-based offers from the buyer's active subscription [Amazon Web Services — KzcE0ZWyjzk @ 00:01:15] [qXei9F9hLNU @ 00:02:35]
 
 > **INSIDER PRO-TIPS — Speed and Renewal Levers Practitioners Actually Use**
 > 
-> Once the first offer is live, the speakers point to four levers that cut build time, lift renewals, and make listings findable.
+> Once the first offer is live, the speakers point to four levers that cut build time, lift renewals, and make listings findable. [AWS Events — K-GonrtXvKA @ 00:14:28]
 > - Use clone to new to replicate configurations from past offers and adjust them for renewals or revisions, then export any extended offer to PDF with one click for stakeholders and offline collaboration [AWS Events — K-GonrtXvKA @ 00:09:10]
 > - At higher volume, integrate with the Marketplace API so private offers go out from the CRM instead of logging into the portal every single time; products and agreements can be read there too [AWS Events — K-GonrtXvKA @ 00:14:28]
 > - Push future dated agreements for renewals: an Ops Squad speaker reports partners implementing them at scale saw their renewal rate go up and ended the end-of-year scramble for unclosed deals [Amazon Web Services — gNv2wvhYkzA @ 00:03:43]
@@ -122,7 +122,7 @@ Run the economics check before granting the discount. The ISV overview walks the
 
 > **OPERATOR GATE — Four checks before any private offer URL leaves your hands**
 > 
-> Every item below maps to a failure the AWS Marketplace team or a working seller hit or warned about directly. Clear all four before the buyer clicks.
+> Every item below maps to a failure the AWS Marketplace team or a working seller hit or warned about directly. Clear all four before the buyer clicks. [Amazon Web Services — XvBBSBimMn4 @ 00:07:16] [KzcE0ZWyjzk @ 00:01:58]
 > - Confirm the offer status reads Active, meaning it is published and available for the buyer to accept, and allow up to 45 minutes for agreement-based offers to generate [Amazon Web Services — 2qDBJ9lxIdQ @ 00:04:15]. [Amazon Web Services — KzcE0ZWyjzk @ 00:02:52]
 > - Set the expiration date at least two weeks out and remember AWS systems run in UTC time [Amazon Web Services — MlboB3rLbvE @ 00:02:38].
 > - Verify the buyer's AWS account ID and, for any scheduled payments, that the buyer account is already on invoicing terms [Amazon Web Services — XvBBSBimMn4 @ 00:05:47].

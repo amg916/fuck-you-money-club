@@ -13,7 +13,7 @@ Operators running 15 to 300+ cars agree that scale only works once systems exist
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | 100-Car Modeled Operating Profit | $240K operating profit (12% margin) on about $2M revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Prism — tNUrWA8I5bI @ 00:19:23] [tNUrWA8I5bI @ 00:24:49] [tNUrWA8I5bI @ 00:01:40] [Money Prism — tNUrWA8I5bI @ 00:21:37] |
-| Direct Rideshare Utilization vs. Turo | 84% average, 93% peak vs. 65-70% on Turo | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [King of Rentals — NQzlTWjz8a0 @ 00:06:38] |
+| Direct Rideshare Utilization vs. Turo | 84% average, 93% peak vs. 65-70% on Turo | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [King of Rentals — NQzlTWjz8a0 @ 00:06:38] [King of Rentals — 706e4cdleYQ @ 00:00:22] |
 | Hands-Off Team Revenue and Margin | $150K per month at 30-35% margin | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Etienne Elsaesser — VUKM00PHEmI @ 00:13:18] |
 | Lot Overhead Per Car at Scale | $50/car/month at 20 cars vs. $35/car/month at 280 cars | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [King of Rentals — by_FGx_s0B0 @ 00:04:58] |
 
@@ -74,7 +74,7 @@ On the platform side, George Madden of Car Rental Coach, who has listed 104+ veh
 
 > **INSIDER PRO-TIPS — Small Moves the Big Fleets Use**
 > 
-> Low-cost operating edges the scaling operators rely on to save time, cash and claims.
+> Low-cost operating edges the scaling operators rely on to save time, cash and claims. [Rolls Henri — jhUFPSKXYyg @ 00:00:44]
 > - Pay auction invoices by cashier's check; the auction scans it and marks the car paid right away, while a wire can sit 24-48 hours [Russ Unlocked — y_X4A98Zuec @ 00:02:30]
 > - Plug the tracker into the OBD2 port behind a splitter so the device stays concealed from renters; Bouncie, Zubie and OneStep all work [King of Rentals — OBbGsDAi0xA @ 00:08:08]
 > - Never cancel a trip from the host side; two or three host cancellations can get you banned, so call Turo and have them cancel instead [Etienne Elsaesser — VUKM00PHEmI @ 00:07:36]

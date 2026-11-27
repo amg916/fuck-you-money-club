@@ -74,7 +74,7 @@ The data layer is what turns routing into a margin weapon. Mattias Mesters shows
 
 > **INSIDER PRO-TIPS — Routing Edges Most Affiliates Leave on the Table**
 > 
-> Small configuration and negotiation moves that the Ringba speakers say separate operators who keep their margin from those who quietly hand it to buyers and networks.
+> Small configuration and negotiation moves that the Ringba speakers say separate operators who keep their margin from those who quietly hand it to buyers and networks. [Ringba — ojcbZuG798w @ 00:41:53]
 > - Bill ringing buyers on duration measured from ring rather than from answer, because the buyer held the option to pick up the entire time callers sat waiting [Ringba — ojcbZuG798w @ 00:06:38].
 > - When a network refuses to remove its own IVR, have Ringba auto-dial the buyer's IVR selections so callers never hear the same qualifying questions twice [Ringba — ojcbZuG798w @ 00:47:46].
 > - Treat claims of unlimited concurrency as a red flag; ten extra CC from a network is reasonable, while 500 from one giant buyer is fishy [Ringba — ojcbZuG798w @ 00:55:36].
@@ -122,7 +122,7 @@ Capacity lies and loose caps are the final economics check. Adam's rule is blunt
 
 > **OPERATOR GATE — Four checks before you scale call flow to any buyer**
 > 
-> Each gate below comes straight from losses and buyer games the practitioners reported. Clear all four before raising volume or concurrency on a buyer, network or routing plan.
+> Each gate below comes straight from losses and buyer games the practitioners reported. Clear all four before raising volume or concurrency on a buyer, network or routing plan. [Ringba — ojcbZuG798w @ 00:41:53] [Ringba — ojcbZuG798w @ 00:16:51]
 > - Reject any buyer or network claiming unlimited concurrency, and treat 500 CC funneled into one giant buyer as fishy until they explain their buyer network [Ringba — ojcbZuG798w @ 00:55:36].
 > - Cap every new buyer at a hard dollar exposure, such as $2,000 for the first two weeks, until they pay [Ringba — yFkULiyenzk @ 00:01:44].
 > - Never run simultaneous dial when payouts diverge like $10, $22 and $6 or when buyers split East Coast and West Coast geographies [Ringba — ojcbZuG798w @ 00:11:41].

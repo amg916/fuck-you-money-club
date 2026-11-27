@@ -74,7 +74,7 @@ Batching is where fee savings and rejections collide. Meidell lists the four bat
 
 > **INSIDER PRO-TIPS — Filing-floor moves that protect the claim and the margin**
 > 
-> Four tactics practitioners use to keep offers alive, rank inventory, and sharpen submissions before the four-day window closes.
+> Four tactics practitioners use to keep offers alive, rank inventory, and sharpen submissions before the four-day window closes. [Vee Healthtek — s3194z7bdwY @ 00:00:54] [ASHyX7v13Eo @ 00:04:27]
 > - Pay the IDR entity fee and the administrative fee together with the offer. An offer is not considered received until both are paid, and an unreceived offer hands the other side its number as the final payment amount [CMSHHSgov — 7lzQt8aAlG0 @ 00:25:17]
 > - Rank inventory by net recoverable value, not balance size. Weigh the likely additional payment, filing expense, specialist effort, and time remaining, and keep evidence preparation upstream of the filing decision [Vee Healthtek — s3194z7bdwY @ 00:00:54]
 > - Aggregate small variances. A $200 recoverable gap across 5,000 claims equals $1 million before fees and collection costs, so per-claim thresholds should not hide recurring exposure [Vee Healthtek — GpHExH5dquQ @ 00:01:25]
@@ -122,7 +122,7 @@ Economics checks fail quietly upstream. Vee Healthtek warns that a paid out-of-n
 
 > **OPERATOR GATE — Pre-Filing Kill Switches**
 > 
-> Run every claim through these four checks before a dollar of fees or an hour of specialist time goes into an IDR filing.
+> Run every claim through these four checks before a dollar of fees or an hour of specialist time goes into an IDR filing. [Staffingly, Inc — ASHyX7v13Eo @ 00:02:33]
 > - Confirm plan funding and state route first, because a claim sent to the wrong process gets kicked out [Ryan Downs — 7lqb5ev54mA @ 00:01:25].
 > - Hold any initiation that lacks an uploaded proof of the open negotiation start date, and expect an extension justification if that date is more than 34 business days old [CMSHHSgov — cw4MI_h6Gns @ 00:04:22].
 > - Never let a posted remit close the account; one owner carries the claim position, deadline and unresolved barriers [Vee Healthtek — s3194z7bdwY @ 00:00:17].

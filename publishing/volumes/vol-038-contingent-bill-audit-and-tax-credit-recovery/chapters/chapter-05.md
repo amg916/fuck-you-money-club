@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Telecom, shipping, waste and workers' comp recovery operators sell the same deal: no savings, no fee, with the auditor carrying the dry-hole risk. Schooley Mitchell practitioners claim average savings of 28 to 30 percent, mostly inside existing vendor relationships, with 80 percent of recommendations requiring no supplier change. Street numbers include a 37 percent UPS cut on a $400K account by stripping the fuel surcharge, three years of credits clawed back on a $25-a-week waste overfill fee, roughly $370K in Auditel telecom credits, and workers' comp lookbacks of five to seven years across 40-plus error areas. The split is over who does the work: Rob Sullivan calls DIY a mistake without proprietary software, Macronet says analysts beat software, and Rich Bellow hands plant managers a three-step baseline, shop-the-haulers, implement playbook. [Watchdog Advisory — Joo1fuo4HkY @ 00:01:49] [u-o74Ze2VNs @ 00:04:20] [Auditel, Inc. Telecom Expense Management — gIcFGhjFIKI @ 00:02:05]
+Telecom, shipping, waste and workers' comp recovery operators sell the same deal: no savings, no fee, with the auditor carrying the dry-hole risk. Schooley Mitchell practitioners claim average savings of 28 to 30 percent, mostly inside existing vendor relationships, with 80 percent of recommendations requiring no supplier change. Street numbers include a 37 percent UPS cut on a $400K account by stripping the fuel surcharge, three years of credits clawed back on a $25-a-week waste overfill fee, roughly $370K in Auditel telecom credits, and workers' comp lookbacks of five to seven years across 40-plus error areas. The split is over who does the work: Rob Sullivan calls DIY a mistake without proprietary software, Macronet says analysts beat software, and Rich Bellow hands plant managers a three-step baseline, shop-the-haulers, implement playbook. [Watchdog Advisory — Joo1fuo4HkY @ 00:01:49] [u-o74Ze2VNs @ 00:04:20] [RiverForest Connections — VvAP-sQig0I @ 00:00:00] [Auditel, Inc. Telecom Expense Management — gIcFGhjFIKI @ 00:02:05]
 
 ### Key Metrics
 
@@ -74,11 +74,11 @@ Workers' comp recovery runs on a longer lookback. Watchdog Advisory claims three
 
 > **INSIDER PRO-TIPS — Levers the practitioners actually pull**
 > 
-> Four field tactics the speakers use to open doors, time negotiations and find hidden charges.
+> Four field tactics the speakers use to open doors, time negotiations and find hidden charges. [Macronet Services — QMubvpeApZk @ 00:03:13] [Watchdog Advisory — Joo1fuo4HkY @ 00:01:49]
 > - Open the CFO conversation with one question: 'What are you going to do with the money I save you?' Sullivan also flags prospects in financial stress and prospects who go dark as referral cues; one client held off layoffs [Zog Inc — u-o74Ze2VNs @ 00:08:15].
 > - Hit the hauler near renewal: talk to your current hauler and to competing haulers, because price jumps land at the end of a contract term with no inflation cap [Barracuda B2B — vnkFP_2Jzng @ 00:09:37].
 > - Hunt half-disconnected circuits where the modem or NID is still billing, and check USF taxes and exemptions line by line [Macronet Services — QMubvpeApZk @ 00:03:13].
-> - Ditch compactors or make them commodity-specific: 'They're a black hole. You don't know what's going in. It's really hard to audit and they can cost you a lot of money.' Compare weight vs. volume billing and a 6-yard weekly container vs. a 3-yard [Busch Systems — LoP7CFupHr8 @ 00:30:02].
+> - Ditch compactors or make them commodity-specific: 'They're a black hole. You don't know what's going in. It's really hard to audit and they can cost you a lot of money.' Compare weight vs. volume billing and a 6-yard weekly container vs. a 3-yard [Busch Systems — LoP7CFupHr8 @ 00:30:02]. [LoP7CFupHr8 @ 00:25:49]
 
 ## Section 3: Where Practitioners Disagree & Alternative Playbooks
 
@@ -122,7 +122,7 @@ Execution failures come from people, not math. Sullivan's agreement language is 
 
 > **OPERATOR GATE — Four Checks Before You Sign, Sort, or Close an Audit**
 > 
-> Every item below is a pitfall a named practitioner hit or priced out firsthand. Clear all four before you present savings to a client or renew a vendor.
+> Every item below is a pitfall a named practitioner hit or priced out firsthand. Clear all four before you present savings to a client or renew a vendor. [Zog Inc — u-o74Ze2VNs @ 00:09:52] [Zog Inc — u-o74Ze2VNs @ 00:08:15]
 > - Lock a ledger baseline and push for an inflation cap before the contract term ends, because rates have jumped as much as 25% at year end with no cap in place [Barracuda B2B — vnkFP_2Jzng @ 00:03:47].
 > - Demand proof for every overfill or overage fee and back-claim credits when drivers took no photos, as Paige did to recover three years of credits [Zog Inc — u-o74Ze2VNs @ 00:05:18].
 > - Confirm disconnected telecom circuits are fully dead, since half-disconnected circuits keep billing while the modem or NID stays live [Macronet Services — QMubvpeApZk @ 00:03:13].

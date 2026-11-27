@@ -183,7 +183,7 @@
       ],
       "caption": "Decode is memory-bound, so capacity and bandwidth, not headline teraflops, decide what a card is worth.",
       "assumptions_note": "Single-value bars use the reported figure for min, max and typical; the 27B ladder is reported on an H100 and sits in the inference-engine testimony.",
-      "note": "Sources: Hitesh C. (fKrvPg4P6KY), LOCKBREAK (k-M24u2WcZw), Gimel12 (gD-lTOjHc04), Design Guy (PnUJffgghas), AI WITH Rithesh (lasG5MsR-gE). [LOCKBREAK — k-M24u2WcZw @ 00:07:03]"
+      "note": "Sources: Hitesh C. (fKrvPg4P6KY), LOCKBREAK (k-M24u2WcZw), Gimel12 (gD-lTOjHc04), Design Guy (PnUJffgghas), AI WITH Rithesh (lasG5MsR-gE). [LOCKBREAK — k-M24u2WcZw @ 00:07:03] [opR3LozV3NM @ 00:04:27]"
     },
     {
       "diagram_id": "diag-05-finops-commitment-gates",
@@ -256,7 +256,7 @@
       ],
       "caption": "Registration lives or dies on the opt-in call to action, and throughput is set by the vetting score.",
       "assumptions_note": "Practitioners disagree on whether resubmissions cost money; Telgorithm reports $15 per DCA attempt while Austin Marland reports no repeat fee.",
-      "note": "Sources: Telgorithm (dgkKW0cbz1E), TwilioDevs (KWvbRToRnGg, 7pXYEARPIwU), RingLogix (gmCqaG2hBKQ), Paradigm Escape (wpj7_7cz4Kk), Signal House (sVsWkczKncU), Telecom Application Development Summit (SRizDef5BbE). [Telgorithm — dgkKW0cbz1E @ 00:48:36] [1q_WZwOjByQ @ 00:07:22]"
+      "note": "Sources: Telgorithm (dgkKW0cbz1E), TwilioDevs (KWvbRToRnGg, 7pXYEARPIwU), RingLogix (gmCqaG2hBKQ), Paradigm Escape (wpj7_7cz4Kk), Signal House (sVsWkczKncU), Telecom Application Development Summit (SRizDef5BbE). [Telgorithm — dgkKW0cbz1E @ 00:48:36] [1q_WZwOjByQ @ 00:07:22] [Telgorithm — dgkKW0cbz1E @ 00:23:54]"
     },
     {
       "diagram_id": "diag-07-colocation-quote-buckets",
@@ -329,7 +329,7 @@
       ],
       "caption": "Compliance now decides who survives in voice resale, against a margin of only 15 to 20 percent.",
       "assumptions_note": "Weekly sequencing is an editorial ordering of practitioner gates; Sangoma, ZCorum and Crosstalk disagree on reseller STIR/SHAKEN obligations.",
-      "note": "Sources: Crosstalk Solutions (ycGPHG_ANrE), ZCorum (ZLzeR3N0mpc), Sangoma (3XJ9OkK8aFw), The Boon of Wireless (Gye5g8KT7Oo), Public Service Commission of Wisconsin (vH9VQq2V9Qw). [Crosstalk Solutions — ycGPHG_ANrE @ 00:07:43] [Ez2jsa33jFY @ 00:06:13]"
+      "note": "Sources: Crosstalk Solutions (ycGPHG_ANrE), ZCorum (ZLzeR3N0mpc), Sangoma (3XJ9OkK8aFw), The Boon of Wireless (Gye5g8KT7Oo), Public Service Commission of Wisconsin (vH9VQq2V9Qw). [Crosstalk Solutions — ycGPHG_ANrE @ 00:07:43] [Ez2jsa33jFY @ 00:06:13] [Crosstalk Solutions — ycGPHG_ANrE @ 00:04:31]"
     }
   ]
 }

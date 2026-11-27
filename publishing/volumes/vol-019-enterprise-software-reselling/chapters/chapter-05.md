@@ -74,7 +74,7 @@ The tooling layer is what lets a small deal desk push volume. The AWS partner CR
 
 > **INSIDER PRO-TIPS — Moves the operators actually run**
 > 
-> Four plays pulled straight from the practitioners who build, price and push these offers every week.
+> Four plays pulled straight from the practitioners who build, price and push these offers every week. [Amazon Web Services — PkznZxwv3eg @ 00:01:43]
 > - Pitch the money before the product: WeTransact offers a reseller 20% for introducing customers or 30% for closing alone, recurring year over year, and only teaches the product after the reseller sees the revenue [WeTransact — jJAskh3xNOM @ 00:35:03].
 > - Push the ISV for a recurring authorization, not a one-time discount, so you can spin multiple private offers for multiple customers without renegotiating while the discount stays active [Amazon Web Services — PkznZxwv3eg @ 00:03:41].
 > - On Microsoft private offers, set future-dated agreements on renewals to avoid service gaps, and keep one-step purchasing on unless the customer wants acceptance before purchase for governance [Microsoft Cloud — REkZmdc2hYE @ 00:02:20].
@@ -122,7 +122,7 @@ Reseller programs fail for predictable reasons, and WeTransact's Juan lists them
 
 > **OPERATOR GATE — Pre-Send Channel Offer Gate**
 > 
-> Run every channel private offer through these four checks before the link goes to the buyer. Each one maps to a breakdown practitioners hit firsthand.
+> Run every channel private offer through these four checks before the link goes to the buyer. Each one maps to a breakdown practitioners hit firsthand. [Amazon Web Services — pOUxsKDRzvM @ 00:02:26] [Amazon Web Services — PkznZxwv3eg @ 00:11:04]
 > - Verify the ISV has a paid listing and that you are registered as an AWS Marketplace seller before quoting, because BYOL and free products are excluded from CPPO [Amazon Web Services — PkznZxwv3eg @ 00:01:43].
 > - Accept the seller's reseller contract and confirm the resale authorization is still within its validity window before building the offer [Amazon Web Services — pOUxsKDRzvM @ 00:02:26].
 > - Send the buyer both the private offer link and the targeted account ID so they accept from the correct logged-in account [Amazon Web Services — PkznZxwv3eg @ 00:08:13].

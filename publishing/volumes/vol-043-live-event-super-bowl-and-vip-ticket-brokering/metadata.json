@@ -61,7 +61,7 @@
   "title": "LIVE-EVENT, SUPER BOWL & VIP TICKET BROKERING",
   "subtitle": "Allotment Sourcing, 48-to-72-Hour Resale Timing, PSL Fee Math, Paddock Club and Suite Hospitality, Ticketmaster and AXS Transfer Custody, BOTS Act Limits and the 25% Margin Flipping Playbook",
   "chapter_count": 12,
-  "total_word_count": 75366,
+  "total_word_count": 75573,
   "expert_youtube_link_count": 212,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:34Z",
+  "updated_at": "2026-11-27T06:24:09Z",
   "provenance_verification": {
     "volume_id": "vol-043-live-event-super-bowl-and-vip-ticket-brokering",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "1553f44254fbd7ee7dd7fc4cf1ecf89cd0d5d81e33f72c433258a9826093d008",
-    "content_sha256": "37646cb4a46244bba1b0edb2681f7aa6de655d3c41bd195637b8ffe5ce45a26a",
+    "content_sha256": "0d1bde6c43e07bc2c8f419fb7fe4d92bbda2214412968c843a64c549595b95ad",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 683,
+    "total_verified_elements": 707,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "77548d8396690618bf3cc07e9f6493db5b39c68644d542e0a319a0e20820e16d",
+    "claim_ledger_sha256": "6a3273762810c082de33112e6cc3e4236ddcb04152af91d5f0dda00cdbf0518d",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "e108d447b15dca274c6d5dca"
+    "builder_source_sha256": "bc791eaf5a86e1c9e7f112d5"
   }
 }

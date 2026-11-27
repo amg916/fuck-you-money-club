@@ -72,7 +72,7 @@ Stacy La's fast-design route starts in Genspark's Design Agent with a planner pr
 
 > **INSIDER PRO-TIPS — Small workflow details the demonstrations make explicit**
 > 
-> These are specific moves from the operators' own drafting, layout, iteration, and packaging routines.
+> These are specific moves from the operators' own drafting, layout, iteration, and packaging routines. [Richard Yu — rYUS7ibZhYo @ 00:08:06]
 > - Search Canva for 'ebook pages template,' not merely a cover; hover to inspect page counts, then customize the selected template. [Monica Lee — VoaJoVQaSig @ 00:07:49]
 > - For app cleanup, request one small change per prompt instead of stacking a large batch of revisions. [Nathan Nazareth — 6cm2o8zzuNw @ 00:18:16]
 > - Return to the original Genspark Design Agent conversation to generate realistic lifestyle and product mockups for the finished product. [Make Money with Stacy La — gGW2IMNOz68 @ 00:11:40]
@@ -118,7 +118,7 @@ Keep each money statement attached to what its speaker actually describes. Monic
 
 > **OPERATOR GATE — Checks the practitioners actually perform or insist on**
 > 
-> Use the concrete problems and tests these operators describe rather than treating generated output or an uploaded listing as the end of the work.
+> Use the concrete problems and tests these operators describe rather than treating generated output or an uploaded listing as the end of the work. [Richard Yu — rYUS7ibZhYo @ 00:08:06]
 > - Can the ebook be named as one problem for one person? Moran attributes their failed broad baseball book to missing that specificity. [Brian Moran — 3iU4a1yWGn0 @ 00:03:00]
 > - Have the generated pages, tabs, formulas, appearance, and functions been inspected before sale? Stacy calls for checking every line rather than relying on the speed of generation. [Make Money with Stacy La — gGW2IMNOz68 @ 00:10:59]
 > - Does the published app work through a real purchase? Nathan recommends connecting payments and testing with a real credit card after functional cleanup. [Nathan Nazareth — 6cm2o8zzuNw @ 00:18:02]

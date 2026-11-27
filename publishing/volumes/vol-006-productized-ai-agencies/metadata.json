@@ -61,7 +61,7 @@
   "title": "PRODUCTIZED AI AGENCIES",
   "subtitle": "Sell the Outcome, Charge for Diagnosis, Build Reliable Agents, and Earn Retainers with Clear Scope and Human Handoffs",
   "chapter_count": 12,
-  "total_word_count": 68559,
+  "total_word_count": 68750,
   "expert_youtube_link_count": 194,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:28Z",
+  "updated_at": "2026-11-27T06:24:00Z",
   "provenance_verification": {
     "volume_id": "vol-006-productized-ai-agencies",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "affc6964db5d6846d5e2dff1b99396e6d157631c78e127bb089848b2ca341a75",
-    "content_sha256": "d41a3307eee63e6170c584e598cce232c2320f6b02fc52fa33f2a551ad742f96",
+    "content_sha256": "0c73185b40ef68b607758232ec4cdcce40dffab727f72eb9aa1e1fff8b29f978",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 678,
+    "total_verified_elements": 702,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 145,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "58c11e7ea3d84f72c9c2b9e0a4c4acb33507e005cbfa19de2d3cd47b6f8e9f56",
+    "claim_ledger_sha256": "f0dc302ce7d2448c807bffd302d37184deec33848fb88caab9005cdd1c17fa4d",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "7308cb5fe4ccf09817127653"
+    "builder_source_sha256": "68cfa1747e9f025a7fdf5c5e"
   }
 }

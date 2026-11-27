@@ -74,7 +74,7 @@ Promotions, images and tooling round out the mechanics. KeyCommerce sets promoti
 
 > **INSIDER PRO-TIPS — Operator Edges From the Practitioners**
 > 
-> Four small moves the speakers lean on that most stores skip.
+> Four small moves the speakers lean on that most stores skip. [Max Crakanthorp — H4yH9xs030Q @ 00:13:20] [FZOo2bNTrzo @ 00:19:26]
 > - Retitle to the term that already converts: a winter jacket renamed to match its converting search term produced 20-30% more sales in about a week at the same ROAS [Ecom Chris — d9kULGtUBD4 @ 00:12:01]
 > - Always add a sale price, because the green sale price boosts clicks, but keep it identical to the website or the product gets suspended [Max Crakanthorp — H4yH9xs030Q @ 00:13:20]
 > - No GTIN? Create a unique MPN so Google keeps learning about the product instead of leaving the identifier blank [KeyCommerce — UcU7Ishu1lY @ 00:05:11]
@@ -126,7 +126,7 @@ The economics checks come down to data volume and waste. Ecom Chris tests one ch
 
 > **OPERATOR GATE — Four checks before you push a feed change live**
 > 
-> Each check maps to a suspension, a loss of product history, or wasted spend that practitioners hit firsthand.
+> Each check maps to a suspension, a loss of product history, or wasted spend that practitioners hit firsthand. [KeyCommerce — S1NhYxaPnic @ 00:06:21]
 > - Audit every sale price against the live site before it syncs, because a mismatch with the website gets the product suspended [Max Crakanthorp — H4yH9xs030Q @ 00:13:46].
 > - Lock product IDs before any cleanup or app migration, because a changed ID creates a new product for Google and performance drops [KeyCommerce — S1NhYxaPnic @ 00:06:21].
 > - Confirm the contact, refund, shipping, privacy and terms pages are live and business details are visible, because a perfect feed does not guarantee approval [Wixpa Google Shopping Feed — RHJvGN_6sf0 @ 00:04:47].

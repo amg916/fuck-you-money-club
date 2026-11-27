@@ -74,7 +74,7 @@ Groups also teach the workarounds that keep warehouse shipments alive. Pack Your
 
 > **INSIDER PRO-TIPS — Small moves that keep group orders from dying**
 > 
-> Four habits practitioners use to lock deals, dodge fraud filters and protect shipments.
+> Four habits practitioners use to lock deals, dodge fraud filters and protect shipments. [Geobreeze Travel — zay5oOKCEls @ 00:18:25] [zay5oOKCEls @ 00:06:09]
 > - Reserve before you research: commit to the deal first, because reservations hold only a 12 to 24 hour window [Lets Get To The Points — mEjNm8zKoQs @ 00:35:32]
 > - Check out through PayPal, Apple Pay or Shop Pay to mask billing, and set the card's billing address to the prep center [John Muscarello — ThO9ard-k8E @ 00:04:04]
 > - For in-store pickup, load the cart in-aisle and pay with a card not linked to the store account, since Target tracks it [John Muscarello — rpJHRiGfebQ @ 00:12:36]
@@ -122,7 +122,7 @@ Retailers are the other failure surface. Czech It Out: Money Hacks placed about 
 
 > **OPERATOR GATE — Clear these four checks before every reserve**
 > 
-> Each gate comes from a loss a practitioner took or watched happen. If any one fails, skip the deal.
+> Each gate comes from a loss a practitioner took or watched happen. If any one fails, skip the deal. [Geobreeze Travel — zay5oOKCEls @ 00:18:25]
 > - Float capped at cash on hand: never float more than your bank balance; Julie recalls an attendee who said "I lost $60,000" [Geobreeze Travel — zay5oOKCEls @ 00:18:11].
 > - Ship-to address verified: use only addresses posted by the group and ignore Discord DMs from "admins"; impersonators redirected about $20k of goods [Geobreeze Travel — zay5oOKCEls @ 00:18:25].
 > - Exact SKU match: wrong color or model means no reimbursement, and payout prices can change, so log every order in a spreadsheet [Lets Get To The Points — mEjNm8zKoQs @ 00:32:53].
@@ -138,7 +138,7 @@ Retailers are the other failure surface. Czech It Out: Money Hacks placed about 
 - [ ] Check stock and ship date at the retailer before subscribing to a deal, then ship to the group address and upload tracking [Pack Your Bag With Points — aJ7DjHaD-XU @ 00:01:27].
 - [ ] Reserve the spot first and research inside the 12-24 hour window, since spots fill fast [Lets Get To The Points — mEjNm8zKoQs @ 00:35:32].
 - [ ] Split checkouts at about 10 units each and keep most orders around $500 to stay under fraud flags [John Muscarello — rpJHRiGfebQ @ 00:02:05]. [John Muscarello — rpJHRiGfebQ @ 00:12:36]
-- [ ] Run the OA Buddy extension ($75/year or $150 lifetime) to check a site's reseller-friendliness across 190 sites before ordering [Christopher Grant — GFmuZ9Z3Drg @ 00:00:19]. [GFmuZ9Z3Drg @ 00:05:10]
+- [ ] Run the OA Buddy extension ($75/year or $150 lifetime) to check a site's reseller-friendliness across 190 sites before ordering [Christopher Grant — GFmuZ9Z3Drg @ 00:00:19]. [GFmuZ9Z3Drg @ 00:05:10] [GFmuZ9Z3Drg @ 00:01:57]
 - [ ] Upload resale certificates under Billing, Tax information, Resale certificates and allow a few business days for review [Hands Off Sales Tax (HOST) — w-siA5UEWLY @ 00:02:28].
 
 ## Statutory & Primary Authorities

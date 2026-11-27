@@ -13,7 +13,7 @@ Practitioners running Smartlead at 20,000 to 1M+ emails a month converge on the 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Per-inbox daily send cap | 25 messages per inbox per day, 2 inboxes per domain, 50 sends per domain per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Smartlead — C2lkX09G4h4 @ 00:02:20] |
-| Campaign health benchmarks | About 1% reply rate and under 3% bounce rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Lucero — _iGjRSCPXuA @ 02:10:45] |
+| Campaign health benchmarks | About 1% reply rate and under 3% bounce rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Lucero — _iGjRSCPXuA @ 02:10:45] [7Sq3Ger8D3A @ 00:13:34] |
 | Claude Code 30-day campaign result | ~15,000 sent, ~8,000 net-new leads, ~500 replies, ~250 interested, 57 calls | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Smartlead — NWEL3WNYDhg @ 00:09:43] |
 | High-volume Smartlead pricing | $800 per month for 1M emails, versus $3,000+ before the repricing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Lucero — _iGjRSCPXuA @ 00:14:19] |
 
@@ -74,9 +74,9 @@ Matt Lucero's campaign rule is that the most conservative number always wins. A 
 
 > **INSIDER PRO-TIPS — Settings And Copy Moves The Operators Swear By**
 > 
-> Small configuration and copy details that practitioners say keep sequences threaded, natural-looking and out of spam.
+> Small configuration and copy details that practitioners say keep sequences threaded, natural-looking and out of spam. [Vincent Robin — 7Sq3Ger8D3A @ 00:10:51]
 > - Leave the follow-up subject line blank so it stays in the same thread as email one, which looks more natural and is easier to read [Vincent Robin — 7Sq3Ger8D3A @ 00:11:09]
-> - Wrap first names in a liquid conditional so if 50 of 100 leads lack a name they get 'Hi there' instead of an awkward gap [Matt Lucero — _iGjRSCPXuA @ 01:58:52]
+> - Wrap first names in a liquid conditional so if 50 of 100 leads lack a name they get 'Hi there' instead of an awkward gap [Matt Lucero — _iGjRSCPXuA @ 01:58:52] [Smartlead — C2lkX09G4h4 @ 00:13:23]
 > - Ask for a reply keyword like 'report', then fire a Smartlead subsequence on a text-contains trigger with a 0-day delay that sends the resource and steers toward a 15-minute call [Smartlead — doR2rhof6CM @ 00:31:44] [doR2rhof6CM @ 01:25:33]
 > - Put links in the message as non-hyperlinked URLs in parentheses, because hyperlinks hurt deliverability [Michael Saruggia - GTM Engineering — qWuvWm5Zcz0 @ 00:09:25]
 
@@ -86,7 +86,7 @@ Per-inbox volume is the loudest split on the floor. The Smartlead agency operato
 
 The second fault line is whether domains are assets or consumables. Michael Saruggia re-hits one 10,000-lead ICP list, adding a new step whenever a sequence finishes, and treats reputation damage as a line item: 'If they block me, my deliverability goes down, I buy new addresses' [qWuvWm5Zcz0 @ 00:14:26]. The Smartlead 100,000-email operator runs the opposite playbook, sending a three-touch sequence across 35,000 fresh verified leads, splitting inboxes across Google, Outlook and SMTP, and halting the moment bounce rate crosses 2% to fix the list before another email leaves [C2lkX09G4h4 @ 00:13:23]. Matt Lucero sits between the two: settings stay disciplined, but when accounts still fail after copy and infrastructure check out, the move is to crash the car and get a new car by buying fresh accounts [J8lvEnIHcLk @ 01:34:27]. Sergio Perea of Boost Hero calls the slow-burn approach a trap, describing operators who raise per-inbox volume from 50 to 100 to 150 and find two months later that domains are burned, spam is up and replies are down, with no warning light along the way [lvp7ODzi7I8 @ 00:01:54]. Burn-and-replace runs on a standing budget for new addresses; the protect model runs on verification, secondary domains and a hard bounce kill switch.
 
-Sequence length and who writes the copy also split the room. Tim from the Smartlead copywriting course says sequences shrank from five emails in 2018 and 2019 to two or three, and sets a hard cap: never send more than three emails per sequence, with a fresh template for each touch and never a 'just checking in' [doR2rhof6CM @ 01:29:20]. Vincent Robin goes leaner, running one email and one follow-up because more touches trigger spam reports, yet defends a bare 'just quick follow-up' line, saying hundreds still go out daily and answers still come back every day despite LinkedIn claims that bare follow-ups fail [7Sq3Ger8D3A @ 00:10:51]. On copy production, Tim leans on AI personalization tools like Twain.ai, Octave and Autobound, while Wesley built an entire Claude Code send machine but wrote the copy manually, saying 'that's something that I didn't use AI to do' [NWEL3WNYDhg @ 00:09:08]. The Smartlead 200,000-email operator splits the difference, running deep research in Claude Code trained on five to ten manually written emails before pushing personalized lines into Smartlead through the MCP [CAJAVLQEQ88 @ 00:05:51]. The one point Tim and Vincent share: nobody here still runs the five-email sequences of 2018.
+Sequence length and who writes the copy also split the room. Tim from the Smartlead copywriting course says sequences shrank from five emails in 2018 and 2019 to two or three, and sets a hard cap: never send more than three emails per sequence, with a fresh template for each touch and never a 'just checking in' [doR2rhof6CM @ 01:29:20]. Vincent Robin goes leaner, running one email and one follow-up because more touches trigger spam reports, yet defends a bare 'just quick follow-up' line, saying hundreds still go out daily and answers still come back every day despite LinkedIn claims that bare follow-ups fail [7Sq3Ger8D3A @ 00:10:51]. On copy production, Tim leans on AI personalization tools like Twain.ai, Octave and Autobound, while Wesley built an entire Claude Code send machine but wrote the copy manually, saying 'that's something that I didn't use AI to do' [NWEL3WNYDhg @ 00:09:08]. The Smartlead 200,000-email operator splits the difference, running deep research in Claude Code trained on five to ten manually written emails before pushing personalized lines into Smartlead through the MCP [CAJAVLQEQ88 @ 00:05:51]. The one point Tim and Vincent share: nobody here still runs the five-email sequences of 2018. [Smartlead — C2lkX09G4h4 @ 00:13:23]
 
 **Competing Playbooks: Volume, Domain Risk, Sequences and Platform Choice [Lead Gen Jay — u6rzEjXQdmo @ 00:18:53]**
 
@@ -122,7 +122,7 @@ The last layer of traps lives inside settings and seat economics. Matt Lucero sa
 
 > **OPERATOR GATE — Pre-Scale Gate: Clear These Before Adding Inboxes**
 > 
-> Every item below is a pitfall a named practitioner hit or guarded against in live sending. Do not add the next batch of 50 inboxes until all four are confirmed.
+> Every item below is a pitfall a named practitioner hit or guarded against in live sending. Do not add the next batch of 50 inboxes until all four are confirmed. [Smartlead — C2lkX09G4h4 @ 00:13:23]
 > - Bounce protection armed at 5 in campaign settings, with a manual stop and list fix the moment bounce rate passes 2% [Vincent Robin — 7Sq3Ger8D3A @ 00:13:34].
 > - Inboxes split across Google, Outlook and SMTP so a single provider action cannot wipe the whole fleet overnight [Smartlead — C2lkX09G4h4 @ 00:08:16].
 > - Triggers per day, max new leads per day, mailbox daily limit and minimum time gap audited before blaming copy for low volume [Matt Lucero — _iGjRSCPXuA @ 02:56:27].

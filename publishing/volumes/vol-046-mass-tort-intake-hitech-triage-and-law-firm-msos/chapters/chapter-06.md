@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Mass-tort operators agree that the signed retainer is the wrong finish line. The number that matters is cost per retained, settlement-ready case, and timing, audience size, filter alignment and the call center set it more than raw lead price does. Blue Sky Legal reports signed cases ranging from $300 early to six grand or more on crowded torts like Camp Lejeune. Devin Downey warns that a fully vetted $3,000 case is not the reality and that attrition runs 20-40%. John Casto works 3-4% raw-lead-to-retainer conversion against payouts swinging from $1,000 to $2,500, and JP Diaz runs SMS at $3-4 EPC. The disagreements are about three things: broad funnels versus narrow inverted funnels, buying vendor leads versus owning the ad account, and how strict brand and diagnosis criteria should be before signing. [Blue Sky Legal — n9AQhSIMkNg @ 00:01:24] [Tt2FvNxVuCs @ 00:12:42] [My_I0OLHPXc @ 00:04:39]
+Mass-tort operators agree that the signed retainer is the wrong finish line. The number that matters is cost per retained, settlement-ready case, and timing, audience size, filter alignment and the call center set it more than raw lead price does. Blue Sky Legal reports signed cases ranging from $300 early to six grand or more on crowded torts like Camp Lejeune. Devin Downey warns that a fully vetted $3,000 case is not the reality and that attrition runs 20-40%. John Casto works 3-4% raw-lead-to-retainer conversion against payouts swinging from $1,000 to $2,500, and JP Diaz runs SMS at $3-4 EPC. The disagreements are about three things: broad funnels versus narrow inverted funnels, buying vendor leads versus owning the ad account, and how strict brand and diagnosis criteria should be before signing. [Blue Sky Legal — n9AQhSIMkNg @ 00:01:24] [FlPOncTNHp0 @ 00:00:54] [My_I0OLHPXc @ 00:04:39] [Tt2FvNxVuCs @ 00:12:42]
 
 ### Key Metrics
 
@@ -49,9 +49,9 @@ Before a dollar goes into media, Blue Sky Legal runs a pre-launch competition ch
 - **CTV and TV** buy reach at a premium.
 - **Google Search** delivers high intent but turns most expensive when crowded.
 
-Austin of Grow My Ads, who has managed over 60 million in spend, quantifies the search side. Lawyer terms run three, four, $500 per click, and anyone who doesn't know what they're doing can burn a credit card very quickly and end up with nothing [sehjNBEeVbw @ 00:04:49]. The fix Austin teaches is conversion hygiene: stop counting 30-second calls as conversions and upgrade the conversion signal toward signed-case quality. Whatever you train Google on and define as success, Google will end up getting you more of that [sehjNBEeVbw @ 00:21:42]. The media buyer's job is to feed intake signable people, not to manufacture dashboard conversions.
+Austin of Grow My Ads, who has managed over 60 million in spend, quantifies the search side. Lawyer terms run three, four, $500 per click, and anyone who doesn't know what they're doing can burn a credit card very quickly and end up with nothing [sehjNBEeVbw @ 00:04:49]. The fix Austin teaches is conversion hygiene: stop counting 30-second calls as conversions and upgrade the conversion signal toward signed-case quality. Whatever you train Google on and define as success, Google will end up getting you more of that [sehjNBEeVbw @ 00:21:42]. The media buyer's job is to feed intake signable people, not to manufacture dashboard conversions. [mr9VmqdCZ6M @ 00:03:29]
 
-**Street mechanics, tools and unit economics taught by mass-tort operators**
+**Street mechanics, tools and unit economics taught by mass-tort operators [Advanced Affiliate — Tt2FvNxVuCs @ 00:36:02]**
 
 | Mechanic | Exact Numbers Or Tool | How Operators Run It | Expert Source |
 | --- | --- | --- | --- |
@@ -80,7 +80,7 @@ Austin of Grow My Ads, who has managed over 60 million in spend, quantifies the 
 
 > **INSIDER PRO-TIPS — Margin Protection Moves From The Acquisition Floor**
 > 
-> Small operational habits that operators credit with keeping cost per retained case in line.
+> Small operational habits that operators credit with keeping cost per retained case in line. [Case Works — AVLtP9ONXaY @ 00:08:13]
 > - Run email/phone congruence checks and TrustedForm on every lead before it reaches workup. Workup is the largest cost in the chain, so bad leads should die before it [Case Works — My_I0OLHPXc @ 00:06:57].
 > - Control paid-social spend with bid caps and cost caps, and test across multiple ad accounts instead of trusting a single account's delivery [Advanced Affiliate — Tt2FvNxVuCs @ 00:35:02].
 > - Frame SMS lists as lawsuit club newsletters. JP Diaz reports low complaint rates on those, versus high complaint rates on subprime and sweepstakes clubs [OfferVault — dlxuHtoqmYw @ 00:11:23].
@@ -128,7 +128,7 @@ The third failure class is paying for activity that never becomes a case. Jimmy 
 
 > **OPERATOR GATE — Gate Every Source Before You Scale It**
 > 
-> Four checks built from losses practitioners took firsthand on fake claimants, attrition, retainer returns and solicitation exposure.
+> Four checks built from losses practitioners took firsthand on fake claimants, attrition, retainer returns and solicitation exposure. [The Leads Warehouse — FlPOncTNHp0 @ 00:02:43] [Tt2FvNxVuCs @ 00:13:15]
 > - Hold judgment on any new vendor until intake confirms clients are reachable and answer basic information requests; unreachable clients and refusals were the fraud tell a few months in [Tort Experts — AyY5OoT74DQ @ 00:21:03].
 > - Price every source on cost per retained case, not cost per sign, because one source fell out at twice the rate of another [Case Works — My_I0OLHPXc @ 00:04:39].
 > - Scale on today's CPL plus the trailing seven-to-14-day conversion rate and cost per retainer, and budget for returns landing past the 14-day window [Advanced Affiliate — Tt2FvNxVuCs @ 00:18:41].

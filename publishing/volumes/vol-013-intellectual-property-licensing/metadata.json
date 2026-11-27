@@ -61,7 +61,7 @@
   "title": "INTELLECTUAL PROPERTY LICENSING",
   "subtitle": "Keep Title, Rent the Rights: Perceived Ownership on a $65 Provisional, 5% Royalty Anchors, 20-30 Company Outreach, Half-Projection Minimum Guarantees, Claim-Charted Portfolios, Audit Clauses and AI-Data Deletion Terms",
   "chapter_count": 12,
-  "total_word_count": 72534,
+  "total_word_count": 72881,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:29Z",
+  "updated_at": "2026-11-27T06:24:02Z",
   "provenance_verification": {
     "volume_id": "vol-013-intellectual-property-licensing",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "aaf19a35d1fdab9cdb7c2a76d17f21357f350dc18a32427e75532a6cacf1f82d",
-    "content_sha256": "d5cf0caa6552e9e1edb71a4af16fd10b666fe5cc0bb31a60d009f9203a878a69",
+    "content_sha256": "a7f9b042e970b98ba010c6718b5109f2e7b73ce4c588f61a946bf974005b5e0a",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 674,
+    "total_verified_elements": 698,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "47f6d4ab9f3c0144bc905a2b561ae94023f71805ea035aab113b3c25263f713e",
+    "claim_ledger_sha256": "8f1c5d171e52c37ddabe7302695c4f5e151cec175584e6f8db804d61818410c1",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "8ea44131720efb114f4514ae"
+    "builder_source_sha256": "9f0f30e6be63c618d470e99e"
   }
 }

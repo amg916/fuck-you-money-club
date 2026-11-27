@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Jack Smith's Product Hunt launch finished with 17 upvotes after late social promotion and a bespoke video that received two views. Their next attempt would emphasize a clearer tagline, earlier outreach, and more engaging content. Across the database demonstrations, practitioners move row authorization into PostgreSQL rather than trusting every application query to remember its filter. The mechanics are enabling RLS, defining policies, supplying caller context, and testing through the actual application role. Milan Jovanović uses an EF Core connection interceptor; Alex Rusin builds transaction-scoped Prisma access with Claude Code. Supabase demonstrates dashboard templates, AI-generated policies, and relational authorization. Alternatives differ on policy granularity, session handling, and encryption architecture. Repeated traps include owner bypass, privileged views, unrestricted policies, missing write permissions, and misleadingly successful interfaces. [Past The Diagram — h1KAW_izGl8 @ 00:03:52]
+Jack Smith's Product Hunt launch finished with 17 upvotes after late social promotion and a bespoke video that received two views. Their next attempt would emphasize a clearer tagline, earlier outreach, and more engaging content. Across the database demonstrations, practitioners move row authorization into PostgreSQL rather than trusting every application query to remember its filter. The mechanics are enabling RLS, defining policies, supplying caller context, and testing through the actual application role. Milan Jovanović uses an EF Core connection interceptor; Alex Rusin builds transaction-scoped Prisma access with Claude Code. Supabase demonstrates dashboard templates, AI-generated policies, and relational authorization. Alternatives differ on policy granularity, session handling, and encryption architecture. Repeated traps include owner bypass, privileged views, unrestricted policies, missing write permissions, and misleadingly successful interfaces. [Past The Diagram — h1KAW_izGl8 @ 00:03:52] [Jack Smith — hJtOsLAfxxE @ 00:10:55]
 
 ### Key Metrics
 
@@ -72,7 +72,7 @@ Supabase's advanced email client starts with an identity mismatch: application u
 
 > **INSIDER PRO-TIPS — Small implementation choices with concrete practitioner payoffs**
 > 
-> Use the specific lever each practitioner demonstrated, including the conditions around it.
+> Use the specific lever each practitioner demonstrated, including the conditions around it. [updownx — MEkM0aC1JaI @ 00:02:46]
 > - Smith used Max Blade's live-updating Product Hunt stats and comments stream to remain at the top of followers' X feeds; their next idea was to alternate that stream with a live coding session and more interaction. [Jack Smith — hJtOsLAfxxE @ 00:10:55]
 > - Copplestone recommends wrapping an RLS function call in SELECT so the planner can obtain the value once instead of evaluating the function for every row. [Microsoft Developer — vZT1Qx2xUCo @ 00:13:04]
 > - Inspect pg_policies for the policy name, affected roles, command, USING, WITH CHECK, and whether the policy is permissive or restrictive. [updownx — MEkM0aC1JaI @ 00:02:46]
@@ -118,7 +118,7 @@ Test the denied action, not just the successful screen. Past The Diagram asks fo
 
 > **OPERATOR GATE — Checks grounded in the demonstrations and their reported reversals**
 > 
-> Check the actual outcome, execution role, access path, and denied operation.
+> Check the actual outcome, execution role, access path, and denied operation. [Past The Diagram — h1KAW_izGl8 @ 00:03:52]
 > - Compare launch effort with the observed response: Smith's bespoke video received two views after hours of work, and their preferred reallocation was more engaging outbound content. [Jack Smith — hJtOsLAfxxE @ 00:09:04]
 > - Run isolation checks as the actual application role; table owners, superusers, and BYPASSRLS roles can make an apparently configured policy ineffective. [Past The Diagram — h1KAW_izGl8 @ 00:02:48]
 > - Check views and related-table counts after enabling a base table: Supabase had to change view execution and address email_folders before the email client's visible data and counts followed the intended rules. [Supabase — PdEutzhsrws @ 00:10:37]

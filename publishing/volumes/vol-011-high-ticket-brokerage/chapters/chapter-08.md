@@ -74,7 +74,7 @@ On the deal side, the mechanics come down to follow-up cadence and response spee
 
 > **INSIDER PRO-TIPS — Small moves the builders swear by**
 > 
-> Recruiting theater, deal-saving gifts and accountability rituals that operators credit with holding agents and deals together.
+> Recruiting theater, deal-saving gifts and accountability rituals that operators credit with holding agents and deals together. [Business Broker Growth — 7jkOz9WXEh8 @ 00:11:41]
 > - Treat every recruiting appointment like a million-dollar listing, with a custom presentation and sales deck built for that one agent [Mike Sherrard — OFzI2gK-nps @ 00:14:03]
 > - Gift sellers a one-hour therapy session at signing and tell them to save it for late in the deal, because holding the whole deal together is the hard part [Business Broker Growth — 7jkOz9WXEh8 @ 00:10:25]
 > - Run cold-call nights starting at 5 PM, with 2+ hours of dialing and pizza, to build a culture where agents prospect together [Mike Sherrard — OFzI2gK-nps @ 00:27:56]
@@ -123,8 +123,8 @@ Deal-side failures cluster around time, ego and bad numbers. Christine McDannell
 
 > **OPERATOR GATE — Clear these four checks before scaling headcount**
 > 
-> Each gate comes from a loss or reversal a practitioner absorbed firsthand. Do not add space, staff or listings until every gate is cleared.
-> - Delay a long office lease until roughly 30 to 40 agents; Ward ran the first office from an 80 sq ft broom closet because leases are long and expensive [Mike Sherrard — OFzI2gK-nps @ 00:10:07].
+> Each gate comes from a loss or reversal a practitioner absorbed firsthand. Do not add space, staff or listings until every gate is cleared. [Mike Sherrard — OFzI2gK-nps @ 00:33:14]
+> - Delay a long office lease until roughly 30 to 40 agents; Ward ran the first office from an 80 sq ft broom closet because leases are long and expensive [Mike Sherrard — OFzI2gK-nps @ 00:10:07]. [OFzI2gK-nps @ 00:08:28]
 > - Put a manager in place early; Ward reports that re-routing agents to managers later hurt culture [Mike Sherrard — OFzI2gK-nps @ 00:29:15].
 > - Collect a $15K to $20K seller deposit credited toward the success fee to screen commitment before working the deal [Business Broker Growth — 7jkOz9WXEh8 @ 00:43:36]. [Business Broker Growth — 7jkOz9WXEh8 @ 00:10:25]
 > - Show the broker ID and license number on every ad, with no blind ads, including social media [Dee Kumar Real Estate — V5gUCAcegsY @ 00:04:15].

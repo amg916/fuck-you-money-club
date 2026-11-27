@@ -14,7 +14,7 @@ Operators who moved from crypto mining to AI rentals agree the money now sits in
 | --- | --- | --- | --- |
 | Marketplace cut on Vast, RunPod and ShadeForm | About 25% of rental revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alec Glover — iuLuDflfEE4 @ 00:15:18] |
 | Salad 4090 net daily profit | $2.92 per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Modern Mining — WJnsgbZsg0U @ 00:37:51] |
-| 10x 170HX server earnings over about 24 hours | $36.37 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Red Panda Mining — SJbOF9Ufm0Q @ 00:08:10] |
+| 10x 170HX server earnings over about 24 hours | $36.37 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Red Panda Mining — SJbOF9Ufm0Q @ 00:08:10] [SJbOF9Ufm0Q @ 00:05:28] |
 | Steady-state power load target | 80% of rated capacity | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alec Glover — CgsDEFaGLJ0 @ 00:27:22] |
 
 ## 1. The Practitioner Consensus: Rented VRAM Replaced Hashrate
@@ -74,10 +74,10 @@ At warehouse scale, Alec Glover's hardware rules come from weeks lost to unstabl
 
 > **INSIDER PRO-TIPS — Small moves the rental operators use to squeeze more out of each rig**
 > 
-> Four field-tested adjustments covering card selection, power draw, used-card buying and vendor quotes.
+> Four field-tested adjustments covering card selection, power draw, used-card buying and vendor quotes. [Alec Glover — CgsDEFaGLJ0 @ 00:04:55]
 > - SimplePod wants 30-series cards, not more 4090s or 5090s; 3090s and 3060s rent consistently at low power draw [Red Panda Mining — mfQE_CptyLA @ 00:08:39].
 > - Pin the CPU clock: locking a 7950X at 1600 MHz cut system draw from 600 W to 318 W, but never power-limit below 90% on Salad or the rig gets degraded [BearMarketMiner — egH5hKD913Y @ 00:21:18].
-> - Test used GPUs in person before paying, price-check on gpudeals.net, seat the 12V cable fully and run a 14-gauge power cable [Modern Mining — WJnsgbZsg0U @ 00:14:04].
+> - Test used GPUs in person before paying, price-check on gpudeals.net, seat the 12V cable fully and run a 14-gauge power cable [Modern Mining — WJnsgbZsg0U @ 00:14:04]. [1q_WZwOjByQ @ 00:07:22]
 > - Play OEMs against each other: Glover cites Dell at $1M versus Supermicro at $750K, with OEM margins around 10% and sometimes 8% [Alec Glover — CgsDEFaGLJ0 @ 00:54:07]. [TheAIGRID — vahdFdoK6y4 @ 00:06:16] [Alec Glover — CgsDEFaGLJ0 @ 00:57:52]
 
 ## Where Practitioners Disagree & Alternative Playbooks
@@ -102,13 +102,13 @@ Platform choice is where the playbooks fork hardest. Alec Glover calls the rough
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
-Risers and boards are where the firsthand losses cluster. Alec Glover's cheap slot-to-SlimSAS adapters threw AER errors and crashed drivers only after weeks in service, and the 10GTech Gen5 risers they tested were completely unusable, failing within 30 minutes, while C-Payne risers at over $100 per GPU and One Chassis assemblies at about $80 stayed stable [CgsDEFaGLJ0 @ 00:13:41]. Their blunt verdict was that they wasted time avoiding ASRock boards with native SlimSAS [iuLuDflfEE4 @ 00:02:25]. Crypto LLC sees the same pattern on Windows 11 farms: three freshly installed GPUs crashed the whole rig as soon as they mined, System interrupts sat at 7 to 13 percent, and BIOS still showed every PCIe port green, falsely signalling all was well. Their fix is to reseat the risers, rerun the miner, then swap one riser at a time, and from their experience it is risers most of the time [nHwXk9HCuYI @ 00:04:18]. Red Panda Mining's 600 CAD Octominer never booted at all: no VGA signal, a flashing LED, and an M1 error after a CMOS reset, RAM and CPU reseats, a swap to E5-2640 V3s, and pulling the NVMe, leaving a motherboard swap on the to-do list [X2uIX3DDPu0 @ 00:16:34].
+Risers and boards are where the firsthand losses cluster. Alec Glover's cheap slot-to-SlimSAS adapters threw AER errors and crashed drivers only after weeks in service, and the 10GTech Gen5 risers they tested were completely unusable, failing within 30 minutes, while C-Payne risers at over $100 per GPU and One Chassis assemblies at about $80 stayed stable [CgsDEFaGLJ0 @ 00:13:41]. Their blunt verdict was that they wasted time avoiding ASRock boards with native SlimSAS [iuLuDflfEE4 @ 00:02:25]. Crypto LLC sees the same pattern on Windows 11 farms: three freshly installed GPUs crashed the whole rig as soon as they mined, System interrupts sat at 7 to 13 percent, and BIOS still showed every PCIe port green, falsely signalling all was well. Their fix is to reseat the risers, rerun the miner, then swap one riser at a time, and from their experience it is risers most of the time [nHwXk9HCuYI @ 00:04:18]. Red Panda Mining's 600 CAD Octominer never booted at all: no VGA signal, a flashing LED, and an M1 error after a CMOS reset, RAM and CPU reseats, a swap to E5-2640 V3s, and pulling the NVMe, leaving a motherboard swap on the to-do list [X2uIX3DDPu0 @ 00:16:34]. [Red Panda Mining — X2uIX3DDPu0 @ 00:02:15]
 
 The second trap is gross-rate math. Alec Glover warns that newcomers simply divide hardware cost by online hourly rates, when a cloud is far more than hardware [iuLuDflfEE4 @ 00:00:18]. Red Panda Mining's own 170HX server shows the gap: the $60-a-day figure was shoot-for-the-moon pricing, while real rentals paid $30.42 for nine GPUs over 19 hours and about $36.37 over a full day, and SimplePod's 20 percent fee turns a 20-cent rate into roughly 16 cents [SJbOF9Ufm0Q @ 00:08:10]. Modern Mining walks the same erosion on Salad: a 4090 capped at 18 cents an hour grosses $4.32 a day, drops to $3.88 after the 10 percent fee and 40-cent deduction, then to $2.92 after power, and at 80 percent uptime lands near $854 a year and a 3.5-year breakeven, which they offset by counting on 80 to 90 percent resale value [WJnsgbZsg0U @ 00:39:50]. Mining-side operators face a faster squeeze: MysticOrb289's 3090 is barely covering power on Quantus at 22 cents per kWh, and a working FPGA bitstream for the Osprey E-300 now threatens the GPU miners, with daily coin output halving if difficulty doubles [w5vhWKlqN_k @ 00:01:21].
 
 Network and power shortcuts break under real load. Alec Glover's earlier network ran daisy-chained 1G links to single ports on each machine and caused outages, so they rebuilt around redundant routers, MC-LAG switch pairs, and Arista 10G 48-port switches at about $200 each [iuLuDflfEE4 @ 00:10:03]. Red Panda Mining hit the same wall at smaller scale when a renter pulled 400 GB in 20 minutes over 3 Gb fiber: throughput swung between 550 Mbps and 3 Gbps, packet loss hit 10 to 12 percent, and an X550 NIC firmware error surfaced, leaving a possible Ubiquiti upgrade on the table [SJbOF9Ufm0Q @ 00:12:23]. On power, Glover keeps every circuit, PSU, and PDU at a consistent 80 percent load and burns in new servers for 48 hours to a week, because a 4090 sliding from 450 W to 230 W can crash on overheating or throttle an entire multi-GPU server back [CgsDEFaGLJ0 @ 00:47:22]. BearMarketMiner flags two settings that quietly kill income: power-limiting below 90 percent on Salad gets the rig degraded, and thin RAM starves demand, with a 26 GB rig landing 7 rentals in about 30 days against 82 for a 63 GB rig [egH5hKD913Y @ 00:10:53]. [CgsDEFaGLJ0 @ 00:27:42]
 
-**Firsthand failures, their cost, and the fix practitioners applied [CgsDEFaGLJ0 @ 00:13:41]**
+**Firsthand failures, their cost, and the fix practitioners applied [CgsDEFaGLJ0 @ 00:13:41] [mfQE_CptyLA @ 00:12:51]**
 
 | Failure Mode | What Happened Firsthand | Fix or Economic Check | Expert Source |
 | --- | --- | --- | --- |
@@ -122,7 +122,7 @@ Network and power shortcuts break under real load. Alec Glover's earlier network
 
 > **OPERATOR GATE — Clear these four gates before a rig goes live**
 > 
-> Every item below is a loss or near-miss a practitioner reported firsthand; a rig that skips one tends to fail after renters are already on it.
+> Every item below is a loss or near-miss a practitioner reported firsthand; a rig that skips one tends to fail after renters are already on it. [Crypto Miners Rigs — 1q_WZwOjByQ @ 00:07:22]
 > - Run the C-Payne stress tool for 48 hours to a week and watch for throttling such as a 4090 dropping from 450 W to 230 W [Alec Glover — CgsDEFaGLJ0 @ 00:46:26].
 > - Test any used GPU in person before paying and price-check it on gpudeals.net to dodge used-card scams [Modern Mining — WJnsgbZsg0U @ 00:14:04].
 > - If System interrupts climb while mining or renting, reseat risers, rerun, then replace one riser at a time even when BIOS shows every port green [Crypto LLC — nHwXk9HCuYI @ 00:02:46].

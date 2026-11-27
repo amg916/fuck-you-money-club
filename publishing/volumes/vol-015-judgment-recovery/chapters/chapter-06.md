@@ -74,7 +74,7 @@ For assets other than land, the practitioners agree the judgment does nothing un
 
 > **INSIDER PRO-TIPS — Field Edges From the Collectors and Title Desks**
 > 
-> Small moves that collections attorneys and title searchers say decide whether a judgment lien gets found, attaches, and gets paid.
+> Small moves that collections attorneys and title searchers say decide whether a judgment lien gets found, attaches, and gets paid. [Bobby Benjy — hJmfkC9gu4c @ 00:04:43]
 > - Skip the record-everywhere approach and record in the major counties such as LA, Orange, and San Francisco plus every county where your research shows the debtor owns land; a recorded abstract waits and attaches retroactively when the debtor buys later [Bobby Benjy — hJmfkC9gu4c @ 00:05:35]
 > - Read every instrument type under the owner's name, not just deeds and mortgages; that is the difference between finding a judgment lien and missing it [Hidden Power Files — -HFzhDO6v-A @ 00:06:17]
 > - Do not let a stack of prior judgments scare you off personal property; the sheriff's levy sets lien priority, so the creditor who levies first wins [Five Minute Legal Master Series — V5NrY_biljg @ 00:04:42]
@@ -122,7 +122,7 @@ The third cluster is timing failures. Kralick says to disregard stories that a j
 
 > **OPERATOR GATE — Pre-Recording And Pre-Closing Kill Checks**
 > 
-> Run these four checks before recording an abstract, before relying on a clean chain, and before writing off a lien as dead.
+> Run these four checks before recording an abstract, before relying on a clean chain, and before writing off a lien as dead. [Hidden Power Files — -HFzhDO6v-A @ 00:02:02] [Bobby Benjy — hJmfkC9gu4c @ 00:03:15]
 > - Confirm the search read every instrument type under the current owner and every prior owner name, plus any separate judgment index or docket, before treating the chain as unencumbered [Hidden Power Files — -HFzhDO6v-A @ 00:04:56].
 > - Confirm the debtor's real estate is worth more than what is owed on it; with no equity the judgment lien has nothing to attach to and the play becomes waiting for a refinance [Five Minute Legal Master Series — V5NrY_biljg @ 00:02:02].
 > - Calendar the five-year revival deadline from entry of judgment, because a late revival survives but loses its place in line behind intervening liens [Five Minute Legal Master Series — V5NrY_biljg @ 00:02:56].

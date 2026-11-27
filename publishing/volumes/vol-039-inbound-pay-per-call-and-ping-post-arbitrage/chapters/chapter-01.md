@@ -74,9 +74,9 @@ Payout benchmarks vary by an order of magnitude, which is why niche selection dr
 
 > **INSIDER PRO-TIPS — Spread, Placement and Funnel Edges Operators Actually Use**
 > 
-> Small moves that operators credit with widening margins, finding cheap call sources, or squeezing extra calls out of traffic already paid for.
+> Small moves that operators credit with widening margins, finding cheap call sources, or squeezing extra calls out of traffic already paid for. [Ringba — 4kaOQgGnpJo @ 00:07:21]
 > - Hide the spread: once a campaign works, never let the buyer see your margin; a call sold at $25 might cost $2 to generate and the rest is ongoing profit [Ringba — 4kaOQgGnpJo @ 00:03:16]
-> - Zip-tie test: a movers company hung signs every 100 feet on chain-link fences in front of apartment complexes, each placement on a different tracked number, to see which spots produced moving calls [Adam Young — J58YYa45MF4 @ 00:04:31]
+> - Zip-tie test: a movers company hung signs every 100 feet on chain-link fences in front of apartment complexes, each placement on a different tracked number, to see which spots produced moving calls [Adam Young — J58YYa45MF4 @ 00:04:31] [KAXRt_1Gm_4 @ 00:07:41]
 > - Hybrid funnel: drive urgency on the lead form thank-you page; some Leadbase Pro members get a 40% call rate there, selling the lead and then the call [Leadbase — ewNftdwX784 @ 00:12:52]
 > - Grey-hat Google My Business listing: register the site's brand name at a home address, hide the address and show only a service area for a free call source, which may or may not break Google's terms [Matt Wacek — m-08JHhJeok @ 00:14:55]
 
@@ -122,7 +122,7 @@ Volume also carries legal and reputational exposure. John Casto says the TCPA de
 
 > **OPERATOR GATE — Four Checks Before a Single Call Routes at Scale**
 > 
-> Every item below comes from a loss, dispute, or near-miss the operators reported. Clear all four before you scale spend.
+> Every item below comes from a loss, dispute, or near-miss the operators reported. Clear all four before you scale spend. [WordsAtScale — DJFaYJ3O7aU @ 00:02:39]
 > - Put your own tracking number in front of the network's number so you can verify every call and catch skimming. [Ringba — 4kaOQgGnpJo @ 00:13:58]
 > - Read every line of the offer page first: minimum call length, buyer hours, hold period, and who owns the buyer. [WordsAtScale — DJFaYJ3O7aU @ 00:01:59]
 > - Model the worst-case paid ratio, because a buyer paying for three of ten turns a $50 cost into $150. [Leadbase — ewNftdwX784 @ 00:06:55]

@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners across licensing, payments, platforms and tipster commerce converge on one rule: the license holder owns every partner's behavior. Bulgaria now licenses performance affiliates at roughly €6,000 a year plus 10% withholding, and Brazil makes operators liable for partner ads. KYC is the universal core, from passport-and-criminal-record license files to Pennsylvania's selfie face-match, after which chargebacks fell 50%. Street mechanics are concrete: white labels launch in 2-6 weeks for a 10-15% NGR share, card processing runs on MCC 7995 or 7801 with no 3-D Secure liability shift, and a €30 CPA on a €5 deposit can bleed €30,000 to fake accounts. Cappers chase $10K a month through $14.99 weekly and $39.99 monthly plans. Metablock's own pricing conflicts: zero GGR share versus a 10-15% NGR cut. [Metablock iGaming — 3O-jguNKEvw @ 00:20:56] [3O-jguNKEvw @ 00:15:08] [bvKrNXvCO3I @ 00:03:20]
+Practitioners across licensing, payments, platforms and tipster commerce converge on one rule: the license holder owns every partner's behavior. Bulgaria now licenses performance affiliates at roughly €6,000 a year plus 10% withholding, and Brazil makes operators liable for partner ads. KYC is the universal core, from passport-and-criminal-record license files to Pennsylvania's selfie face-match, after which chargebacks fell 50%. Street mechanics are concrete: white labels launch in 2-6 weeks for a 10-15% NGR share, card processing runs on MCC 7995 or 7801 with no 3-D Secure liability shift, and a €30 CPA on a €5 deposit can bleed €30,000 to fake accounts. Cappers chase $10K a month through $14.99 weekly and $39.99 monthly plans. Metablock's own pricing conflicts: zero GGR share versus a 10-15% NGR cut. [Metablock iGaming — 3O-jguNKEvw @ 00:20:56] [3O-jguNKEvw @ 00:15:08] [CmKMSqyx4r0 @ 00:04:58] [bvKrNXvCO3I @ 00:03:20] [XUPjmWHBPq4 @ 00:03:26] [jerDG4rTmK8 @ 00:02:26]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ On the affiliate-buying side, License Gentlemen's numbers are the warning shot: 
 
 > **INSIDER PRO-TIPS — Moves practitioners use to protect deposits, margin and reach**
 > 
-> Four field-tested moves pulled from payments, risk, affiliate vetting and live-stream distribution.
+> Four field-tested moves pulled from payments, risk, affiliate vetting and live-stream distribution. [Metablock iGaming — 3O-jguNKEvw @ 00:20:56]
 > - Show players another way to pay right at the decline so the deposit is not lost, and pay out only to verified players via Visa OCT or ACH [High-Risk Merchant Accounts | Adaptiv Payments — jerDG4rTmK8 @ 00:02:26]
 > - Demand live screen-shares of affiliate dashboards instead of blurry screenshots, and check Telegram scammer lists before paying any partner [License Gentlemen — CmKMSqyx4r0 @ 00:09:00]
 > - Let the machines fight the sharps: the managed trading service checks velocity, device IDs and stakes and cuts sharp bettors' limits to pennies [Metablock iGaming — 3O-jguNKEvw @ 00:20:43]
@@ -122,7 +122,7 @@ Shared infrastructure and sloppy records create failures nobody sees coming. Met
 
 > **OPERATOR GATE — Four Gates Practitioners Learned the Hard Way**
 > 
-> Each gate below comes from a loss, ban, complaint or processor squeeze reported firsthand by the speakers. Clear all four before scaling spend.
+> Each gate below comes from a loss, ban, complaint or processor squeeze reported firsthand by the speakers. Clear all four before scaling spend. [Metablock iGaming — TSktawP5zG4 @ 00:04:13]
 > - Geofence every creative to the region where the license is active and check location settings on YouTube, Instagram and TV. Ontario, Kahnawake and Alberta are the riskiest markets, and "sneaky" players who "know the law" file complaints [Ace Alliance — ebby4L0y_P0 @ 00:02:28].
 > - Treat aggressive chasing as a red flag, because "good affiliates do not chase you". Check Telegram scammer lists before any CPA goes live [License Gentlemen — CmKMSqyx4r0 @ 00:03:04].
 > - Budget for higher rates, reserves and volume caps, keep a backup processor, and expect approval to take several weeks [High-Risk Merchant Accounts | Adaptiv Payments — jerDG4rTmK8 @ 00:03:15].

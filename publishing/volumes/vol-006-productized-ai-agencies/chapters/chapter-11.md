@@ -72,7 +72,7 @@ Chat Dash's white-label setup begins with an agency account and profile. Add an 
 
 > **INSIDER PRO-TIPS — Small implementation details the practitioners emphasize**
 > 
-> Herk tracks migration status externally; Reed simplifies repeated key changes; Quiet Client leaves missing facts visible; Chen reviews classifications weekly.
+> Herk tracks migration status externally; Reed simplifies repeated key changes; Quiet Client leaves missing facts visible; Chen reviews classifications weekly. [Quiet Client — csELc0aBrp4 @ 00:03:04]
 > - Filter the migration sheet to 'to process' and mark each created workflow 'processed' rather than repeatedly importing the same inventory. [Nate Herk | AI Automation — t1PTmpas0bg @ 00:03:55]
 > - For multiple HTTP nodes calling the same service, Reed places an edit node at the beginning so changing one API key updates their shared source. [Austin Reed — mw1V2GoYHsk @ 00:05:01]
 > - Ask Claude to leave brackets when a fact or price is missing and finish with a clear choice: option A, option B, or pause the add-on. [Quiet Client — csELc0aBrp4 @ 00:03:42]
@@ -118,7 +118,7 @@ Keep each practitioner's money claim attached to the thing being counted. Kelsey
 
 > **OPERATOR GATE — Check the missing handoff, the stalled request, and the unpaid extra**
 > 
-> Use the practitioners' stated checks before calling the delivery complete.
+> Use the practitioners' stated checks before calling the delivery complete. [Kelsey Hastie — cqaukVEOmJ4 @ 00:03:14]
 > - After workflow migration, manually reset credentials and account for users and executions that Herk says do not transfer through this method. [Nate Herk | AI Automation — t1PTmpas0bg @ 00:08:56]
 > - Investigate pending intake rows after model failure, test simultaneous requests, and inspect failed executions before retrying because a timeout may already have created a draft. [Kelsey Hastie — cqaukVEOmJ4 @ 00:03:14] [Kelsey Hastie — cqaukVEOmJ4 @ 00:05:43]
 > - Do not leave all change orders for the final invoice; Contractor AI describes the relationship damage when the final number is 30% higher than the client expected. [The Contractor AI | AI Systems for Contractors — J5BBjGKyoUE @ 00:26:06]

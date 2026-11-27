@@ -72,7 +72,7 @@ The contact-to-claim handoff begins with a clear compensation proposal. Diamond'
 
 > **INSIDER PRO-TIPS — Small moves that change the next contact**
 > 
-> Use the practitioners' research and follow-up details rather than stopping at a downloaded list.
+> Use the practitioners' research and follow-up details rather than stopping at a downloaded list. [SurplusFundsRiches — 4W8c0I28pxQ @ 00:18:37]
 > - When county staff do not recognize your request, email a sample list obtained elsewhere so they can see exactly what you mean; this is the one-and-done method. [SurplusFundsRiches — 4W8c0I28pxQ @ 00:13:09]
 > - Inspect returned mail for an expired forwarding order and the forwarding address printed with it; SurplusFundsRiches treats that as useful locating information. [SurplusFundsRiches — 4W8c0I28pxQ @ 00:36:03]
 > - Practice the conversation on small claims. Diamond suggests giving the owner the office contact and recovery information afterward when the claim is too small for the business to handle. [Bob Diamond - America's Tax Sale Attorney — 3GWaY7tvULM @ 00:21:21]
@@ -118,7 +118,7 @@ Timing and economics need the same attention as the headline balance. Richardson
 
 > **OPERATOR GATE — Check the file before treating the balance as a fee**
 > 
-> These checks come from the operators' reported mistakes, contested balances, and collection bottlenecks.
+> These checks come from the operators' reported mistakes, contested balances, and collection bottlenecks. [SurplusFundsRiches — 4W8c0I28pxQ @ 00:42:21]
 > - Confirm that the person being signed is the intended claimant, not junior instead of senior or another person with the same name; Diamond identifies this as the team's most common failure. [Bob Diamond - America's Tax Sale Attorney — 1Pp-cjYnY2k @ 00:06:19]
 > - Check the age of the list and whether the funds remain before working the entry; SurplusFundsRiches warns that the owner or another recovery operator may already have claimed an old balance. [SurplusFundsRiches — 4W8c0I28pxQ @ 00:18:26]
 > - Research ownership and debt as they stood at the sale, and in the SurplusFundsRiches buyout model complete the title recheck before advancing good-faith money. [SurplusFundsRiches — 4W8c0I28pxQ @ 00:18:37] [SurplusFundsRiches — 4W8c0I28pxQ @ 00:55:33]

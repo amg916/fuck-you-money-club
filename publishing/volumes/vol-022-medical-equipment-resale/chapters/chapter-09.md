@@ -74,9 +74,9 @@ Site work is where a used-scanner deal either pencils out or blows up. Gilk's ex
 
 > **INSIDER PRO-TIPS — Street-Level Moves From Dealers, Safety Experts, and Site Designers**
 > 
-> Small operator habits that protect magnet value, close buyers, and keep installs from going sideways.
+> Small operator habits that protect magnet value, close buyers, and keep installs from going sideways. [Boundary Bay Veterinary Specialty Hospital — xr3Vfmkli0Q @ 00:01:33]
 > - When pulling MRI accident history from the MAUDE database, enter product code LNH, not MRI, then filter by date range; Toby Gilk says hundreds of MR events get reported annually and searching 'MRI' returns nothing [Metrasens — DdLolB1kuRY @ 00:47:20].
-> - Spec a whole-body ferrous-only detection system for the buyer's Zone 3 entry; John Posh says metal detectors are specifically not approved for MRI use and hand wands have smaller sensitivity areas and large user-to-user variability [Metrasens — DdLolB1kuRY @ 00:57:27].
+> - Spec a whole-body ferrous-only detection system for the buyer's Zone 3 entry; John Posh says metal detectors are specifically not approved for MRI use and hand wands have smaller sensitivity areas and large user-to-user variability [Metrasens — DdLolB1kuRY @ 00:57:27]. [DdLolB1kuRY @ 00:37:05]
 > - Never let the installing engineer copy and paste a quench-pipe discharge detail from a prior GE job onto a Philips scanner; Gilk has seen it done even when the engineering criteria do not match [FGI — HPAddrORIJU @ 00:13:58].
 > - Target owners holding the OEM end-of-support letter that cuts engineering and parts availability; Block Imaging builds customized extended service agreements specifically for those systems [Block Imaging — 3203LTd64a8 @ 00:01:33].
 
@@ -122,7 +122,7 @@ The economics traps hit after the purchase order, not at the listing. Reclaim At
 
 > **OPERATOR GATE — Stop-Ship Checks Before Any Magnet Moves**
 > 
-> Four firsthand pitfalls that grounded scanners, cleared rooms, or hurt people. Clear each one before money or iron moves.
+> Four firsthand pitfalls that grounded scanners, cleared rooms, or hurt people. Clear each one before money or iron moves. [FGI — HPAddrORIJU @ 00:34:49]
 > - Do not quench a magnet you intend to resell on the secondhand market; quenching creates thermal shocks that can wind up damaging the system [FGI — HPAddrORIJU @ 00:34:49].
 > - Confirm liquid helium supply with the service contractor before betting uptime on a refill; facilities that quenched sat down for a protracted period when contractors could not get sufficient helium [FGI — HPAddrORIJU @ 00:32:11].
 > - Survey the five gauss line with a meter, including the floors above and below, and mark it on the floor before defining zone three; it bulges and passes through floors and ceilings [Imaging Notes — fRqZHq_Gruc @ 00:06:22].

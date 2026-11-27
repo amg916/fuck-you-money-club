@@ -74,7 +74,7 @@ Exam prep is a tooling game, not a memory game. Imports Academy pegs the test at
 
 > **INSIDER PRO-TIPS — Where the Float, the Savings and the Exam Points Hide**
 > 
-> Small structural moves taught by working brokers and exam coaches that cut cost, buy cash float, or recover lost exam points.
+> Small structural moves taught by working brokers and exam coaches that cut cost, buy cash float, or recover lost exam points. [CONECT Recorded Webinars — jMlTHY21lng @ 00:57:18]
 > - Buy the continuous bond direct from a surety rather than through the broker; it runs around $400–500 a year and direct purchase saves money [Ask The Customs Manager — DHSVYPVM3bA @ 00:01:43]
 > - Apply for periodic monthly statements so duty payment slides to the 15th business day of the following month, buying free float time on your money [Steve Fodor — NXnGUZwargM @ 00:07:31]
 > - Mine CBP Informed Compliance Publications, the “best-kept secret,” for the 15–20 classification questions that form the largest exam section [Imports Academy — lrbVg-_LnTI @ 00:02:31]
@@ -122,7 +122,7 @@ The economics check runs in both directions. Factory Floor Economics prices the 
 
 > **OPERATOR GATE — Four POA and Records Checks Before Any Entry Moves**
 > 
-> Every item below is a failure point reported by a practitioner who handles customs POAs, ISF filings, or broker recordkeeping on the floor. Clear all four before the first entry is filed.
+> Every item below is a failure point reported by a practitioner who handles customs POAs, ISF filings, or broker recordkeeping on the floor. Clear all four before the first entry is filed. [ISF Solution — KnedznhIyEs @ 00:03:13] [YhiuYAa1Byw @ 00:04:00]
 > - Confirm the POA scope covers every commodity being cleared; monitors under an “electronic components” POA need a new or amended POA [VoraPrep — 8NkJbs7UVvY @ 00:06:45].
 > - Have the signed POA in hand before the shipment sails from origin, because even a basic ISF filing needs it [Scarbrough Global — m-RN8tPLnPk @ 00:01:25].
 > - Keep broker records in the US for 5 years, and keep each POA until revoked plus 5 years [CONECT Recorded Webinars — jMlTHY21lng @ 00:12:03].
@@ -134,7 +134,7 @@ The economics check runs in both directions. Factory Floor Economics prices the 
 
 ## Action Checklist
 
-- [ ] Tab the key 19 CFR parts (111, 134, 136) plus the HTS GRIs, each General Note, Schedule B, Sections 1-22, Chapters 1-97 and the indexes before the first practice exam [Nadeem Virk — HpYKRw5D1YQ @ 00:22:15].
+- [ ] Tab the key 19 CFR parts (111, 134, 136) plus the HTS GRIs, each General Note, Schedule B, Sections 1-22, Chapters 1-97 and the indexes before the first practice exam [Nadeem Virk — HpYKRw5D1YQ @ 00:22:15]. [HpYKRw5D1YQ @ 00:27:47]
 - [ ] Buy the paper HTS and the April 2021 paper 19 CFR, and print the ACE Entry Summary Instructions at a copy shop instead of relying on slow digital versions [Kenvic Pathways — fv-WEXg5TJQ @ 00:05:12].
 - [ ] Fill the POA so the entity type in the “In witness whereof” block matches the top of the form, signed by an authorized officer, owner or general partner with the actual signing date [Steve Fodor — NXnGUZwargM @ 00:03:23].
 - [ ] Audit every broker invoice line for ISF, exam and compliance add-ons, demand the broker explain each one, and if they can't, find a new broker [Ask The Customs Manager — DHSVYPVM3bA @ 00:04:15].

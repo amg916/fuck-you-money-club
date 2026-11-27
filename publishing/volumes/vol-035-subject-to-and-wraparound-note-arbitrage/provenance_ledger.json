@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "volume_id": "vol-035-subject-to-and-wraparound-note-arbitrage",
-  "verifier_revision": "55f7793977880c52",
+  "verifier_revision": "32e1f3b225047757",
   "corpus_sha256": "ca244c6008477316065dc57ffcfe97e431bdaeb3cb1ab8e3a74527974c4fd911",
-  "content_sha256": "d75e83a82038c2d3da8787167049c16ad39691cf35de635719a1cfa4bb40dd9b",
-  "claim_ledger_sha256": "13c027b936dee60499f48d9b82bc8b431bf72ed18a841c2a04ec2e2592c1e78f",
+  "content_sha256": "f54092d74f8ef7c47b04af50e5aac5b8e95a0f540751b74d95f42c43f1d47c4a",
+  "claim_ledger_sha256": "f3d90941c110df814874c85e19655e3639baa10ba9d43034a153d7cfba7b96ac",
   "passed": true,
-  "total_verified_elements": 698,
+  "total_verified_elements": 722,
   "verified_counts": {
     "executive_summary": 12,
     "pull_quotes": 12,
     "key_metrics": 48,
     "action_checklist": 72,
-    "callouts": 96,
+    "callouts": 120,
     "paragraphs": 144,
     "bullets": 0,
     "tables": 48,
@@ -2690,6 +2690,38 @@
     },
     {
       "index": 50,
+      "category": "callouts",
+      "chapter_number": 1,
+      "claim_sha256": "5cb478ff90e1b2a4",
+      "claim_excerpt": "Four field moves from operators who structure, buy, and resell wraps on live underlying loans.",
+      "claim_token_count": 20,
+      "max_lexical_overlap": 9,
+      "distinct_lexical_overlap": 9,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "kris haskins",
+          "video_id": "kM__5b36grI",
+          "cited_sec": 656,
+          "ceil_bound": 1293,
+          "lexical_overlap": 9,
+          "supported_tokens": [
+            "buy",
+            "four",
+            "loan",
+            "underly",
+            "underlye",
+            "underlying",
+            "wrap",
+            "wrape"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 51,
       "category": "tables",
       "chapter_number": 1,
       "claim_sha256": "b0e1089484d15e1a",
@@ -2948,7 +2980,7 @@
       ]
     },
     {
-      "index": 51,
+      "index": 52,
       "category": "tables",
       "chapter_number": 1,
       "claim_sha256": "7b3647df73a25472",
@@ -3082,7 +3114,7 @@
       ]
     },
     {
-      "index": 52,
+      "index": 53,
       "category": "callouts",
       "chapter_number": 1,
       "claim_sha256": "e3fb79d017c531e1",
@@ -3114,7 +3146,7 @@
       ]
     },
     {
-      "index": 53,
+      "index": 54,
       "category": "callouts",
       "chapter_number": 1,
       "claim_sha256": "a2615758c4804d5a",
@@ -3146,7 +3178,7 @@
       ]
     },
     {
-      "index": 54,
+      "index": 55,
       "category": "callouts",
       "chapter_number": 1,
       "claim_sha256": "5b738a978e8c3b4e",
@@ -3178,7 +3210,7 @@
       ]
     },
     {
-      "index": 55,
+      "index": 56,
       "category": "callouts",
       "chapter_number": 1,
       "claim_sha256": "7850f6b55db60933",
@@ -3210,7 +3242,38 @@
       ]
     },
     {
-      "index": 56,
+      "index": 57,
+      "category": "callouts",
+      "chapter_number": 1,
+      "claim_sha256": "29780e5a767f7cf5",
+      "claim_excerpt": "Each check below comes from a trap a practitioner named or hit directly. Fail any one and the wrap does not close as structured.",
+      "claim_token_count": 18,
+      "max_lexical_overlap": 7,
+      "distinct_lexical_overlap": 7,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Pace Morby",
+          "video_id": "hTxjhDN2Cyo",
+          "cited_sec": 325,
+          "ceil_bound": 453,
+          "lexical_overlap": 7,
+          "supported_tokens": [
+            "com",
+            "comes",
+            "does",
+            "nam",
+            "not",
+            "structure",
+            "wrap"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 58,
       "category": "source_citations",
       "chapter_number": 2,
       "claim_sha256": "f00e7e15d580558a",
@@ -3240,7 +3303,7 @@
       ]
     },
     {
-      "index": 57,
+      "index": 59,
       "category": "source_citations",
       "chapter_number": 2,
       "claim_sha256": "9e76337becd0acf0",
@@ -3272,7 +3335,7 @@
       ]
     },
     {
-      "index": 58,
+      "index": 60,
       "category": "source_citations",
       "chapter_number": 2,
       "claim_sha256": "a29763bde5eb4247",
@@ -3304,7 +3367,7 @@
       ]
     },
     {
-      "index": 59,
+      "index": 61,
       "category": "source_citations",
       "chapter_number": 2,
       "claim_sha256": "8c3bf4dbbb90d301",
@@ -3336,7 +3399,7 @@
       ]
     },
     {
-      "index": 60,
+      "index": 62,
       "category": "source_citations",
       "chapter_number": 2,
       "claim_sha256": "fe501fb1065d8873",
@@ -3368,7 +3431,7 @@
       ]
     },
     {
-      "index": 61,
+      "index": 63,
       "category": "source_citations",
       "chapter_number": 2,
       "claim_sha256": "64316707182784ae",
@@ -3400,7 +3463,7 @@
       ]
     },
     {
-      "index": 62,
+      "index": 64,
       "category": "source_citations",
       "chapter_number": 2,
       "claim_sha256": "fba8c2ac4f36ad49",
@@ -3431,7 +3494,7 @@
       ]
     },
     {
-      "index": 63,
+      "index": 65,
       "category": "source_citations",
       "chapter_number": 2,
       "claim_sha256": "80ce3a38413e8205",
@@ -3462,7 +3525,7 @@
       ]
     },
     {
-      "index": 64,
+      "index": 66,
       "category": "source_citations",
       "chapter_number": 2,
       "claim_sha256": "4d2daa54d3dddaf0",
@@ -3494,7 +3557,7 @@
       ]
     },
     {
-      "index": 65,
+      "index": 67,
       "category": "source_citations",
       "chapter_number": 2,
       "claim_sha256": "ac16ca7b7a0008ff",
@@ -3526,7 +3589,7 @@
       ]
     },
     {
-      "index": 66,
+      "index": 68,
       "category": "source_citations",
       "chapter_number": 2,
       "claim_sha256": "53871f21f24e74d1",
@@ -3558,7 +3621,7 @@
       ]
     },
     {
-      "index": 67,
+      "index": 69,
       "category": "source_citations",
       "chapter_number": 2,
       "claim_sha256": "7d663a343b1891e0",
@@ -3589,7 +3652,7 @@
       ]
     },
     {
-      "index": 68,
+      "index": 70,
       "category": "source_citations",
       "chapter_number": 2,
       "claim_sha256": "299908d3ce8dba06",
@@ -3621,7 +3684,7 @@
       ]
     },
     {
-      "index": 69,
+      "index": 71,
       "category": "source_citations",
       "chapter_number": 2,
       "claim_sha256": "7c024bb7c8fe54c0",
@@ -3653,7 +3716,7 @@
       ]
     },
     {
-      "index": 70,
+      "index": 72,
       "category": "source_citations",
       "chapter_number": 2,
       "claim_sha256": "cd5e36401b3486ba",
@@ -3685,7 +3748,7 @@
       ]
     },
     {
-      "index": 71,
+      "index": 73,
       "category": "source_citations",
       "chapter_number": 2,
       "claim_sha256": "6156e662f7bcd411",
@@ -3717,7 +3780,7 @@
       ]
     },
     {
-      "index": 72,
+      "index": 74,
       "category": "source_citations",
       "chapter_number": 2,
       "claim_sha256": "bee607dd80cf7ad2",
@@ -3749,7 +3812,7 @@
       ]
     },
     {
-      "index": 73,
+      "index": 75,
       "category": "source_citations",
       "chapter_number": 2,
       "claim_sha256": "b9345c7b7aebeca5",
@@ -3781,7 +3844,7 @@
       ]
     },
     {
-      "index": 74,
+      "index": 76,
       "category": "pull_quotes",
       "chapter_number": 2,
       "claim_sha256": "1ccc294e21da5872",
@@ -3813,7 +3876,7 @@
       ]
     },
     {
-      "index": 75,
+      "index": 77,
       "category": "key_metrics",
       "chapter_number": 2,
       "claim_sha256": "6543ccc3b9253b1c",
@@ -3853,7 +3916,7 @@
       ]
     },
     {
-      "index": 76,
+      "index": 78,
       "category": "key_metrics",
       "chapter_number": 2,
       "claim_sha256": "7c3a28624db1082b",
@@ -3914,7 +3977,7 @@
       ]
     },
     {
-      "index": 77,
+      "index": 79,
       "category": "key_metrics",
       "chapter_number": 2,
       "claim_sha256": "0861736eb863c41d",
@@ -3953,7 +4016,7 @@
       ]
     },
     {
-      "index": 78,
+      "index": 80,
       "category": "key_metrics",
       "chapter_number": 2,
       "claim_sha256": "e0f6abb0f67f2921",
@@ -4008,7 +4071,7 @@
       ]
     },
     {
-      "index": 79,
+      "index": 81,
       "category": "paragraphs",
       "chapter_number": 2,
       "claim_sha256": "f93e64dce6037172",
@@ -4093,7 +4156,7 @@
       ]
     },
     {
-      "index": 80,
+      "index": 82,
       "category": "paragraphs",
       "chapter_number": 2,
       "claim_sha256": "e7e546cfd148256a",
@@ -4187,7 +4250,7 @@
       ]
     },
     {
-      "index": 81,
+      "index": 83,
       "category": "paragraphs",
       "chapter_number": 2,
       "claim_sha256": "fc75b46f4817c7e5",
@@ -4303,7 +4366,7 @@
       ]
     },
     {
-      "index": 82,
+      "index": 84,
       "category": "paragraphs",
       "chapter_number": 2,
       "claim_sha256": "2c362850fdd3ceae",
@@ -4469,7 +4532,7 @@
       ]
     },
     {
-      "index": 83,
+      "index": 85,
       "category": "paragraphs",
       "chapter_number": 2,
       "claim_sha256": "926f4361ee12c4cd",
@@ -4587,14 +4650,14 @@
       ]
     },
     {
-      "index": 84,
+      "index": 86,
       "category": "paragraphs",
       "chapter_number": 2,
       "claim_sha256": "d472f9916fb9a38d",
       "claim_excerpt": "Once a seller says yes, the work moves to escrow and the lender. Morby's TC Molly sends the agreement, he opens escrow with a $5K EMD from a gator, runs each de",
       "claim_token_count": 128,
       "max_lexical_overlap": 39,
-      "distinct_lexical_overlap": 92,
+      "distinct_lexical_overlap": 97,
       "claim_dollars": [
         "10000",
         "15000",
@@ -4693,11 +4756,28 @@
             "hous",
             "house"
           ]
+        },
+        {
+          "channel": "Pace Morby",
+          "video_id": "X94W660WDh8",
+          "cited_sec": 110,
+          "ceil_bound": 2015,
+          "lexical_overlap": 21,
+          "supported_tokens": [
+            "000",
+            "3932",
+            "company",
+            "contract",
+            "deal",
+            "document",
+            "documente",
+            "four"
+          ]
         }
       ]
     },
     {
-      "index": 85,
+      "index": 87,
       "category": "paragraphs",
       "chapter_number": 2,
       "claim_sha256": "8fb1a7f00722774a",
@@ -4812,7 +4892,7 @@
       ]
     },
     {
-      "index": 86,
+      "index": 88,
       "category": "paragraphs",
       "chapter_number": 2,
       "claim_sha256": "b6012065b5ed16f9",
@@ -4918,7 +4998,7 @@
       ]
     },
     {
-      "index": 87,
+      "index": 89,
       "category": "paragraphs",
       "chapter_number": 2,
       "claim_sha256": "d2bc5f8a0ef1d43e",
@@ -5072,7 +5152,7 @@
       ]
     },
     {
-      "index": 88,
+      "index": 90,
       "category": "paragraphs",
       "chapter_number": 2,
       "claim_sha256": "28a1d4d45a5d7fd4",
@@ -5164,7 +5244,7 @@
       ]
     },
     {
-      "index": 89,
+      "index": 91,
       "category": "paragraphs",
       "chapter_number": 2,
       "claim_sha256": "5ed016440c4056cf",
@@ -5289,7 +5369,7 @@
       ]
     },
     {
-      "index": 90,
+      "index": 92,
       "category": "paragraphs",
       "chapter_number": 2,
       "claim_sha256": "c965497a01ae1506",
@@ -5420,7 +5500,7 @@
       ]
     },
     {
-      "index": 91,
+      "index": 93,
       "category": "executive_summary",
       "chapter_number": 2,
       "claim_sha256": "31e554e983f87e97",
@@ -5512,7 +5592,7 @@
       ]
     },
     {
-      "index": 92,
+      "index": 94,
       "category": "action_checklist",
       "chapter_number": 2,
       "claim_sha256": "d50830bc8f0b3410",
@@ -5544,7 +5624,7 @@
       ]
     },
     {
-      "index": 93,
+      "index": 95,
       "category": "action_checklist",
       "chapter_number": 2,
       "claim_sha256": "430a038030e834e7",
@@ -5584,7 +5664,7 @@
       ]
     },
     {
-      "index": 94,
+      "index": 96,
       "category": "action_checklist",
       "chapter_number": 2,
       "claim_sha256": "38179d0984065edb",
@@ -5616,7 +5696,7 @@
       ]
     },
     {
-      "index": 95,
+      "index": 97,
       "category": "action_checklist",
       "chapter_number": 2,
       "claim_sha256": "6cdb5e3eb7e5dffd",
@@ -5651,7 +5731,7 @@
       ]
     },
     {
-      "index": 96,
+      "index": 98,
       "category": "action_checklist",
       "chapter_number": 2,
       "claim_sha256": "87bb1d0bbc65d389",
@@ -5683,7 +5763,7 @@
       ]
     },
     {
-      "index": 97,
+      "index": 99,
       "category": "action_checklist",
       "chapter_number": 2,
       "claim_sha256": "d68a17dad9f0e718",
@@ -5715,7 +5795,7 @@
       ]
     },
     {
-      "index": 98,
+      "index": 100,
       "category": "tables",
       "chapter_number": 2,
       "claim_sha256": "6f6d80b9ddae9999",
@@ -5868,7 +5948,7 @@
       ]
     },
     {
-      "index": 99,
+      "index": 101,
       "category": "tables",
       "chapter_number": 2,
       "claim_sha256": "5c4a6f5f59826bf6",
@@ -6038,7 +6118,7 @@
       ]
     },
     {
-      "index": 100,
+      "index": 102,
       "category": "sops",
       "chapter_number": 2,
       "claim_sha256": "091c94ee57fc5389",
@@ -6164,7 +6244,7 @@
       ]
     },
     {
-      "index": 101,
+      "index": 103,
       "category": "callouts",
       "chapter_number": 2,
       "claim_sha256": "8e0047ab0c07f141",
@@ -6198,7 +6278,7 @@
       ]
     },
     {
-      "index": 102,
+      "index": 104,
       "category": "callouts",
       "chapter_number": 2,
       "claim_sha256": "7720cd4d75b2e147",
@@ -6228,7 +6308,7 @@
       ]
     },
     {
-      "index": 103,
+      "index": 105,
       "category": "callouts",
       "chapter_number": 2,
       "claim_sha256": "b2dd90cbcb89ceba",
@@ -6260,7 +6340,7 @@
       ]
     },
     {
-      "index": 104,
+      "index": 106,
       "category": "callouts",
       "chapter_number": 2,
       "claim_sha256": "8fd25d923867ebf0",
@@ -6292,7 +6372,36 @@
       ]
     },
     {
-      "index": 105,
+      "index": 107,
+      "category": "callouts",
+      "chapter_number": 2,
+      "claim_sha256": "f0837e4a6c8a485a",
+      "claim_excerpt": "Small framing moves the practitioners use to keep the seller on terms and off price.",
+      "claim_token_count": 17,
+      "max_lexical_overlap": 5,
+      "distinct_lexical_overlap": 5,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Ben Jensen | Preforeclosure Real Estate",
+          "video_id": "t96wzMUDN58",
+          "cited_sec": 1131,
+          "ceil_bound": 1697,
+          "lexical_overlap": 5,
+          "supported_tokens": [
+            "keep",
+            "mov",
+            "off",
+            "price",
+            "seller"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 108,
       "category": "tables",
       "chapter_number": 2,
       "claim_sha256": "e61119fd5b4ea101",
@@ -6508,7 +6617,7 @@
       ]
     },
     {
-      "index": 106,
+      "index": 109,
       "category": "tables",
       "chapter_number": 2,
       "claim_sha256": "a59485c83e116ca4",
@@ -6691,7 +6800,7 @@
       ]
     },
     {
-      "index": 107,
+      "index": 110,
       "category": "callouts",
       "chapter_number": 2,
       "claim_sha256": "b4a5c3f31f56dbab",
@@ -6725,7 +6834,7 @@
       ]
     },
     {
-      "index": 108,
+      "index": 111,
       "category": "callouts",
       "chapter_number": 2,
       "claim_sha256": "b686a69b1bff2395",
@@ -6757,7 +6866,7 @@
       ]
     },
     {
-      "index": 109,
+      "index": 112,
       "category": "callouts",
       "chapter_number": 2,
       "claim_sha256": "ef17f2941677b9fc",
@@ -6789,7 +6898,7 @@
       ]
     },
     {
-      "index": 110,
+      "index": 113,
       "category": "callouts",
       "chapter_number": 2,
       "claim_sha256": "bd0431209fb11298",
@@ -6823,7 +6932,37 @@
       ]
     },
     {
-      "index": 111,
+      "index": 114,
+      "category": "callouts",
+      "chapter_number": 2,
+      "claim_sha256": "9660befb76dbdee5",
+      "claim_excerpt": "These checks come straight from files where practitioners lost weeks, cash, or spread after the seller had already said yes.",
+      "claim_token_count": 22,
+      "max_lexical_overlap": 6,
+      "distinct_lexical_overlap": 6,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "kris haskins",
+          "video_id": "FybFcuS9T7s",
+          "cited_sec": 1003,
+          "ceil_bound": 1324,
+          "lexical_overlap": 6,
+          "supported_tokens": [
+            "check",
+            "checke",
+            "checks",
+            "come",
+            "these",
+            "yes"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 115,
       "category": "source_citations",
       "chapter_number": 3,
       "claim_sha256": "0f00da8c72010dbc",
@@ -6855,7 +6994,7 @@
       ]
     },
     {
-      "index": 112,
+      "index": 116,
       "category": "source_citations",
       "chapter_number": 3,
       "claim_sha256": "f6efa6305fc67bf0",
@@ -6887,7 +7026,7 @@
       ]
     },
     {
-      "index": 113,
+      "index": 117,
       "category": "source_citations",
       "chapter_number": 3,
       "claim_sha256": "58f73325e3cbacc8",
@@ -6919,7 +7058,7 @@
       ]
     },
     {
-      "index": 114,
+      "index": 118,
       "category": "source_citations",
       "chapter_number": 3,
       "claim_sha256": "e90201717af2bf47",
@@ -6948,7 +7087,7 @@
       ]
     },
     {
-      "index": 115,
+      "index": 119,
       "category": "source_citations",
       "chapter_number": 3,
       "claim_sha256": "92e6fa5a572455d4",
@@ -6980,7 +7119,7 @@
       ]
     },
     {
-      "index": 116,
+      "index": 120,
       "category": "source_citations",
       "chapter_number": 3,
       "claim_sha256": "1683d5a22acab870",
@@ -7010,7 +7149,7 @@
       ]
     },
     {
-      "index": 117,
+      "index": 121,
       "category": "source_citations",
       "chapter_number": 3,
       "claim_sha256": "ffe5b7fe6abb6d90",
@@ -7040,7 +7179,7 @@
       ]
     },
     {
-      "index": 118,
+      "index": 122,
       "category": "source_citations",
       "chapter_number": 3,
       "claim_sha256": "1b3f673d8f5dd089",
@@ -7071,7 +7210,7 @@
       ]
     },
     {
-      "index": 119,
+      "index": 123,
       "category": "source_citations",
       "chapter_number": 3,
       "claim_sha256": "af5a525fb05f1cc5",
@@ -7103,7 +7242,7 @@
       ]
     },
     {
-      "index": 120,
+      "index": 124,
       "category": "source_citations",
       "chapter_number": 3,
       "claim_sha256": "22e07df67c7b647f",
@@ -7135,7 +7274,7 @@
       ]
     },
     {
-      "index": 121,
+      "index": 125,
       "category": "source_citations",
       "chapter_number": 3,
       "claim_sha256": "560fab3559cacd70",
@@ -7167,7 +7306,7 @@
       ]
     },
     {
-      "index": 122,
+      "index": 126,
       "category": "source_citations",
       "chapter_number": 3,
       "claim_sha256": "174dd4c33749ef86",
@@ -7199,7 +7338,7 @@
       ]
     },
     {
-      "index": 123,
+      "index": 127,
       "category": "source_citations",
       "chapter_number": 3,
       "claim_sha256": "ff1224f1d2f0c7f4",
@@ -7231,7 +7370,7 @@
       ]
     },
     {
-      "index": 124,
+      "index": 128,
       "category": "source_citations",
       "chapter_number": 3,
       "claim_sha256": "2c583a90d8fb6864",
@@ -7263,7 +7402,7 @@
       ]
     },
     {
-      "index": 125,
+      "index": 129,
       "category": "source_citations",
       "chapter_number": 3,
       "claim_sha256": "e503bc977b863d22",
@@ -7295,7 +7434,7 @@
       ]
     },
     {
-      "index": 126,
+      "index": 130,
       "category": "source_citations",
       "chapter_number": 3,
       "claim_sha256": "e76feae540c4cfbc",
@@ -7327,7 +7466,7 @@
       ]
     },
     {
-      "index": 127,
+      "index": 131,
       "category": "source_citations",
       "chapter_number": 3,
       "claim_sha256": "0f24c00d4789d5a7",
@@ -7359,7 +7498,7 @@
       ]
     },
     {
-      "index": 128,
+      "index": 132,
       "category": "source_citations",
       "chapter_number": 3,
       "claim_sha256": "d2cf4dd13ad1238d",
@@ -7391,7 +7530,7 @@
       ]
     },
     {
-      "index": 129,
+      "index": 133,
       "category": "pull_quotes",
       "chapter_number": 3,
       "claim_sha256": "9cf6ea2ea68abda6",
@@ -7423,7 +7562,7 @@
       ]
     },
     {
-      "index": 130,
+      "index": 134,
       "category": "key_metrics",
       "chapter_number": 3,
       "claim_sha256": "483a8f6c278cd86b",
@@ -7465,7 +7604,7 @@
       ]
     },
     {
-      "index": 131,
+      "index": 135,
       "category": "key_metrics",
       "chapter_number": 3,
       "claim_sha256": "0cc186614aa84570",
@@ -7507,7 +7646,7 @@
       ]
     },
     {
-      "index": 132,
+      "index": 136,
       "category": "key_metrics",
       "chapter_number": 3,
       "claim_sha256": "a79a7d69dae1259f",
@@ -7564,7 +7703,7 @@
       ]
     },
     {
-      "index": 133,
+      "index": 137,
       "category": "key_metrics",
       "chapter_number": 3,
       "claim_sha256": "d0c6f2963ddcc952",
@@ -7596,7 +7735,7 @@
       ]
     },
     {
-      "index": 134,
+      "index": 138,
       "category": "paragraphs",
       "chapter_number": 3,
       "claim_sha256": "5eb0573e6386e05a",
@@ -7704,7 +7843,7 @@
       ]
     },
     {
-      "index": 135,
+      "index": 139,
       "category": "paragraphs",
       "chapter_number": 3,
       "claim_sha256": "91c0a1b817704507",
@@ -7810,7 +7949,7 @@
       ]
     },
     {
-      "index": 136,
+      "index": 140,
       "category": "paragraphs",
       "chapter_number": 3,
       "claim_sha256": "c06282a9f6e9e062",
@@ -7916,7 +8055,7 @@
       ]
     },
     {
-      "index": 137,
+      "index": 141,
       "category": "paragraphs",
       "chapter_number": 3,
       "claim_sha256": "89e5022e146200b6",
@@ -8026,14 +8165,14 @@
       ]
     },
     {
-      "index": 138,
+      "index": 142,
       "category": "paragraphs",
       "chapter_number": 3,
       "claim_sha256": "21b18aeb0908d72a",
       "claim_excerpt": "Payment design is where the operators control the spread. Ron LeGrand sets the outgoing wrap payment first, $2,700 in his example and as high as you want it, st",
       "claim_token_count": 110,
-      "max_lexical_overlap": 38,
-      "distinct_lexical_overlap": 64,
+      "max_lexical_overlap": 44,
+      "distinct_lexical_overlap": 69,
       "claim_dollars": [
         "155000",
         "2300",
@@ -8125,11 +8264,28 @@
             "insurance",
             "interest"
           ]
+        },
+        {
+          "channel": "Ron LeGrand",
+          "video_id": "qGlXYUEjyr8",
+          "cited_sec": 173,
+          "ceil_bound": 222,
+          "lexical_overlap": 44,
+          "supported_tokens": [
+            "000",
+            "300",
+            "400",
+            "450",
+            "700",
+            "amortization",
+            "another",
+            "carryback"
+          ]
         }
       ]
     },
     {
-      "index": 139,
+      "index": 143,
       "category": "paragraphs",
       "chapter_number": 3,
       "claim_sha256": "7a7af6745b75da54",
@@ -8244,7 +8400,7 @@
       ]
     },
     {
-      "index": 140,
+      "index": 144,
       "category": "paragraphs",
       "chapter_number": 3,
       "claim_sha256": "7d3285ebd1bc1c50",
@@ -8336,7 +8492,7 @@
       ]
     },
     {
-      "index": 141,
+      "index": 145,
       "category": "paragraphs",
       "chapter_number": 3,
       "claim_sha256": "02620f98d7cc0a49",
@@ -8419,7 +8575,7 @@
       ]
     },
     {
-      "index": 142,
+      "index": 146,
       "category": "paragraphs",
       "chapter_number": 3,
       "claim_sha256": "5ef2cf2049a7ba7f",
@@ -8518,7 +8674,7 @@
       ]
     },
     {
-      "index": 143,
+      "index": 147,
       "category": "paragraphs",
       "chapter_number": 3,
       "claim_sha256": "8dd79c6445512c55",
@@ -8623,7 +8779,7 @@
       ]
     },
     {
-      "index": 144,
+      "index": 148,
       "category": "paragraphs",
       "chapter_number": 3,
       "claim_sha256": "b276b27cc0954537",
@@ -8714,7 +8870,7 @@
       ]
     },
     {
-      "index": 145,
+      "index": 149,
       "category": "paragraphs",
       "chapter_number": 3,
       "claim_sha256": "a4325c0addedf28c",
@@ -8800,7 +8956,7 @@
       ]
     },
     {
-      "index": 146,
+      "index": 150,
       "category": "executive_summary",
       "chapter_number": 3,
       "claim_sha256": "d8993d2b11ebf486",
@@ -8876,7 +9032,7 @@
       ]
     },
     {
-      "index": 147,
+      "index": 151,
       "category": "action_checklist",
       "chapter_number": 3,
       "claim_sha256": "fd254e1d99b2e99c",
@@ -8912,7 +9068,7 @@
       ]
     },
     {
-      "index": 148,
+      "index": 152,
       "category": "action_checklist",
       "chapter_number": 3,
       "claim_sha256": "aec87022c27ad068",
@@ -8964,7 +9120,7 @@
       ]
     },
     {
-      "index": 149,
+      "index": 153,
       "category": "action_checklist",
       "chapter_number": 3,
       "claim_sha256": "ba1ef6eb8067f051",
@@ -8996,7 +9152,7 @@
       ]
     },
     {
-      "index": 150,
+      "index": 154,
       "category": "action_checklist",
       "chapter_number": 3,
       "claim_sha256": "0f187c4401bc5a84",
@@ -9028,7 +9184,7 @@
       ]
     },
     {
-      "index": 151,
+      "index": 155,
       "category": "action_checklist",
       "chapter_number": 3,
       "claim_sha256": "6e807b228b139f0a",
@@ -9060,7 +9216,7 @@
       ]
     },
     {
-      "index": 152,
+      "index": 156,
       "category": "action_checklist",
       "chapter_number": 3,
       "claim_sha256": "79bacc175eb9bb01",
@@ -9092,7 +9248,7 @@
       ]
     },
     {
-      "index": 153,
+      "index": 157,
       "category": "tables",
       "chapter_number": 3,
       "claim_sha256": "908e64d80409f1da",
@@ -9233,7 +9389,7 @@
       ]
     },
     {
-      "index": 154,
+      "index": 158,
       "category": "tables",
       "chapter_number": 3,
       "claim_sha256": "337b07b5ae40693f",
@@ -9403,7 +9559,7 @@
       ]
     },
     {
-      "index": 155,
+      "index": 159,
       "category": "sops",
       "chapter_number": 3,
       "claim_sha256": "2070bd78feda5133",
@@ -9498,7 +9654,7 @@
       ]
     },
     {
-      "index": 156,
+      "index": 160,
       "category": "callouts",
       "chapter_number": 3,
       "claim_sha256": "44e57837ad79ce27",
@@ -9530,7 +9686,7 @@
       ]
     },
     {
-      "index": 157,
+      "index": 161,
       "category": "callouts",
       "chapter_number": 3,
       "claim_sha256": "e7d5d4a6547b2546",
@@ -9563,7 +9719,7 @@
       ]
     },
     {
-      "index": 158,
+      "index": 162,
       "category": "callouts",
       "chapter_number": 3,
       "claim_sha256": "952004e7b4cecdcc",
@@ -9603,7 +9759,7 @@
       ]
     },
     {
-      "index": 159,
+      "index": 163,
       "category": "callouts",
       "chapter_number": 3,
       "claim_sha256": "fdd96d3e912ff8f2",
@@ -9637,7 +9793,34 @@
       ]
     },
     {
-      "index": 160,
+      "index": 164,
+      "category": "callouts",
+      "chapter_number": 3,
+      "claim_sha256": "2a9249f076312940",
+      "claim_excerpt": "Four tactics the operators use to price, pitch and protect a wrap resale.",
+      "claim_token_count": 13,
+      "max_lexical_overlap": 3,
+      "distinct_lexical_overlap": 3,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Propelio TV",
+          "video_id": "pCK7ihJF_-Q",
+          "cited_sec": 246,
+          "ceil_bound": 1436,
+          "lexical_overlap": 3,
+          "supported_tokens": [
+            "four",
+            "price",
+            "wrap"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 165,
       "category": "tables",
       "chapter_number": 3,
       "claim_sha256": "af022e9bcd9ece0b",
@@ -9874,7 +10057,7 @@
       ]
     },
     {
-      "index": 161,
+      "index": 166,
       "category": "tables",
       "chapter_number": 3,
       "claim_sha256": "cf279613c73ceba9",
@@ -10089,7 +10272,7 @@
       ]
     },
     {
-      "index": 162,
+      "index": 167,
       "category": "callouts",
       "chapter_number": 3,
       "claim_sha256": "092f1475c2caf3b5",
@@ -10124,7 +10307,7 @@
       ]
     },
     {
-      "index": 163,
+      "index": 168,
       "category": "callouts",
       "chapter_number": 3,
       "claim_sha256": "7f3f1db1479a8433",
@@ -10156,7 +10339,7 @@
       ]
     },
     {
-      "index": 164,
+      "index": 169,
       "category": "callouts",
       "chapter_number": 3,
       "claim_sha256": "614a579d4e2c5119",
@@ -10188,7 +10371,7 @@
       ]
     },
     {
-      "index": 165,
+      "index": 170,
       "category": "callouts",
       "chapter_number": 3,
       "claim_sha256": "c71d289aa8800d7b",
@@ -10222,7 +10405,38 @@
       ]
     },
     {
-      "index": 166,
+      "index": 171,
+      "category": "callouts",
+      "chapter_number": 3,
+      "claim_sha256": "83666c2d3838bb0b",
+      "claim_excerpt": "Run every wrap sale through these four checks before the buyer signs, built from the failures and fixes the practitioners reported on live deals.",
+      "claim_token_count": 29,
+      "max_lexical_overlap": 7,
+      "distinct_lexical_overlap": 7,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Caleb Christopher",
+          "video_id": "UBngwrCrCxM",
+          "cited_sec": 158,
+          "ceil_bound": 695,
+          "lexical_overlap": 7,
+          "supported_tokens": [
+            "before",
+            "buyer",
+            "sale",
+            "sign",
+            "signe",
+            "these",
+            "wrap"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 172,
       "category": "source_citations",
       "chapter_number": 4,
       "claim_sha256": "24326fc3ff27c753",
@@ -10254,7 +10468,7 @@
       ]
     },
     {
-      "index": 167,
+      "index": 173,
       "category": "source_citations",
       "chapter_number": 4,
       "claim_sha256": "0c77d6d53d5fad15",
@@ -10286,7 +10500,7 @@
       ]
     },
     {
-      "index": 168,
+      "index": 174,
       "category": "source_citations",
       "chapter_number": 4,
       "claim_sha256": "c6ecee5c2f014180",
@@ -10315,7 +10529,7 @@
       ]
     },
     {
-      "index": 169,
+      "index": 175,
       "category": "source_citations",
       "chapter_number": 4,
       "claim_sha256": "250f8a8a59aacdce",
@@ -10347,7 +10561,7 @@
       ]
     },
     {
-      "index": 170,
+      "index": 176,
       "category": "source_citations",
       "chapter_number": 4,
       "claim_sha256": "808355a8d8a2f741",
@@ -10379,7 +10593,7 @@
       ]
     },
     {
-      "index": 171,
+      "index": 177,
       "category": "source_citations",
       "chapter_number": 4,
       "claim_sha256": "25e7d14abb275696",
@@ -10408,7 +10622,7 @@
       ]
     },
     {
-      "index": 172,
+      "index": 178,
       "category": "source_citations",
       "chapter_number": 4,
       "claim_sha256": "7cdc8d3701ebb539",
@@ -10440,7 +10654,7 @@
       ]
     },
     {
-      "index": 173,
+      "index": 179,
       "category": "source_citations",
       "chapter_number": 4,
       "claim_sha256": "db68904d30da9e59",
@@ -10468,7 +10682,7 @@
       ]
     },
     {
-      "index": 174,
+      "index": 180,
       "category": "source_citations",
       "chapter_number": 4,
       "claim_sha256": "8390e25c0f0a939f",
@@ -10500,7 +10714,7 @@
       ]
     },
     {
-      "index": 175,
+      "index": 181,
       "category": "source_citations",
       "chapter_number": 4,
       "claim_sha256": "f4acb6aec58c44c2",
@@ -10532,7 +10746,7 @@
       ]
     },
     {
-      "index": 176,
+      "index": 182,
       "category": "source_citations",
       "chapter_number": 4,
       "claim_sha256": "0cdd8cd5743c5945",
@@ -10564,7 +10778,7 @@
       ]
     },
     {
-      "index": 177,
+      "index": 183,
       "category": "source_citations",
       "chapter_number": 4,
       "claim_sha256": "8d4cd61ba49b32e2",
@@ -10596,7 +10810,7 @@
       ]
     },
     {
-      "index": 178,
+      "index": 184,
       "category": "source_citations",
       "chapter_number": 4,
       "claim_sha256": "8fb28e52c12a9594",
@@ -10624,7 +10838,7 @@
       ]
     },
     {
-      "index": 179,
+      "index": 185,
       "category": "source_citations",
       "chapter_number": 4,
       "claim_sha256": "8505469953cb4330",
@@ -10656,7 +10870,7 @@
       ]
     },
     {
-      "index": 180,
+      "index": 186,
       "category": "source_citations",
       "chapter_number": 4,
       "claim_sha256": "3f383f4c943e4cc7",
@@ -10683,7 +10897,7 @@
       ]
     },
     {
-      "index": 181,
+      "index": 187,
       "category": "source_citations",
       "chapter_number": 4,
       "claim_sha256": "53aa1dec6ebff672",
@@ -10715,7 +10929,7 @@
       ]
     },
     {
-      "index": 182,
+      "index": 188,
       "category": "source_citations",
       "chapter_number": 4,
       "claim_sha256": "6975dedf261dc1b7",
@@ -10747,7 +10961,7 @@
       ]
     },
     {
-      "index": 183,
+      "index": 189,
       "category": "source_citations",
       "chapter_number": 4,
       "claim_sha256": "2de1e1340ba374b8",
@@ -10779,7 +10993,7 @@
       ]
     },
     {
-      "index": 184,
+      "index": 190,
       "category": "pull_quotes",
       "chapter_number": 4,
       "claim_sha256": "2ffe9731f094f886",
@@ -10811,7 +11025,7 @@
       ]
     },
     {
-      "index": 185,
+      "index": 191,
       "category": "key_metrics",
       "chapter_number": 4,
       "claim_sha256": "d94b4cd18ac1f3d0",
@@ -10851,7 +11065,7 @@
       ]
     },
     {
-      "index": 186,
+      "index": 192,
       "category": "key_metrics",
       "chapter_number": 4,
       "claim_sha256": "df8d19bedf93a39c",
@@ -10890,7 +11104,7 @@
       ]
     },
     {
-      "index": 187,
+      "index": 193,
       "category": "key_metrics",
       "chapter_number": 4,
       "claim_sha256": "0a4b4dacd6c2d841",
@@ -10954,7 +11168,7 @@
       ]
     },
     {
-      "index": 188,
+      "index": 194,
       "category": "key_metrics",
       "chapter_number": 4,
       "claim_sha256": "fbc49bfc3a1771f0",
@@ -10988,7 +11202,7 @@
       ]
     },
     {
-      "index": 189,
+      "index": 195,
       "category": "paragraphs",
       "chapter_number": 4,
       "claim_sha256": "1c86dcedd2b29d0f",
@@ -11102,7 +11316,7 @@
       ]
     },
     {
-      "index": 190,
+      "index": 196,
       "category": "paragraphs",
       "chapter_number": 4,
       "claim_sha256": "06c2021ad62024a0",
@@ -11202,7 +11416,7 @@
       ]
     },
     {
-      "index": 191,
+      "index": 197,
       "category": "paragraphs",
       "chapter_number": 4,
       "claim_sha256": "bbc41289f3aa79a0",
@@ -11308,7 +11522,7 @@
       ]
     },
     {
-      "index": 192,
+      "index": 198,
       "category": "paragraphs",
       "chapter_number": 4,
       "claim_sha256": "f01d0f6de3cd3da6",
@@ -11460,7 +11674,7 @@
       ]
     },
     {
-      "index": 193,
+      "index": 199,
       "category": "paragraphs",
       "chapter_number": 4,
       "claim_sha256": "f1cb70eff571902b",
@@ -11585,7 +11799,7 @@
       ]
     },
     {
-      "index": 194,
+      "index": 200,
       "category": "paragraphs",
       "chapter_number": 4,
       "claim_sha256": "2cbe80df841486e5",
@@ -11723,7 +11937,7 @@
       ]
     },
     {
-      "index": 195,
+      "index": 201,
       "category": "paragraphs",
       "chapter_number": 4,
       "claim_sha256": "c776f110d5c88682",
@@ -11836,7 +12050,7 @@
       ]
     },
     {
-      "index": 196,
+      "index": 202,
       "category": "paragraphs",
       "chapter_number": 4,
       "claim_sha256": "8acf41e437536501",
@@ -11932,7 +12146,7 @@
       ]
     },
     {
-      "index": 197,
+      "index": 203,
       "category": "paragraphs",
       "chapter_number": 4,
       "claim_sha256": "8a2b4940bea6b047",
@@ -12019,7 +12233,7 @@
       ]
     },
     {
-      "index": 198,
+      "index": 204,
       "category": "paragraphs",
       "chapter_number": 4,
       "claim_sha256": "b98d925456b6d78d",
@@ -12132,7 +12346,7 @@
       ]
     },
     {
-      "index": 199,
+      "index": 205,
       "category": "paragraphs",
       "chapter_number": 4,
       "claim_sha256": "cc0833fa6ae06ed7",
@@ -12239,7 +12453,7 @@
       ]
     },
     {
-      "index": 200,
+      "index": 206,
       "category": "paragraphs",
       "chapter_number": 4,
       "claim_sha256": "3f5e26a57b41b0e4",
@@ -12345,7 +12559,7 @@
       ]
     },
     {
-      "index": 201,
+      "index": 207,
       "category": "executive_summary",
       "chapter_number": 4,
       "claim_sha256": "df5a7727a86d5fd8",
@@ -12482,7 +12696,7 @@
       ]
     },
     {
-      "index": 202,
+      "index": 208,
       "category": "action_checklist",
       "chapter_number": 4,
       "claim_sha256": "5bc53d129d4ae162",
@@ -12514,7 +12728,7 @@
       ]
     },
     {
-      "index": 203,
+      "index": 209,
       "category": "action_checklist",
       "chapter_number": 4,
       "claim_sha256": "8ed3f418709ecd11",
@@ -12546,7 +12760,7 @@
       ]
     },
     {
-      "index": 204,
+      "index": 210,
       "category": "action_checklist",
       "chapter_number": 4,
       "claim_sha256": "3d252394b319229b",
@@ -12580,7 +12794,7 @@
       ]
     },
     {
-      "index": 205,
+      "index": 211,
       "category": "action_checklist",
       "chapter_number": 4,
       "claim_sha256": "71f1589f5e427e74",
@@ -12607,7 +12821,7 @@
       ]
     },
     {
-      "index": 206,
+      "index": 212,
       "category": "action_checklist",
       "chapter_number": 4,
       "claim_sha256": "f77294da1e7af5eb",
@@ -12645,7 +12859,7 @@
       ]
     },
     {
-      "index": 207,
+      "index": 213,
       "category": "action_checklist",
       "chapter_number": 4,
       "claim_sha256": "cbf4092473614fbd",
@@ -12679,7 +12893,7 @@
       ]
     },
     {
-      "index": 208,
+      "index": 214,
       "category": "tables",
       "chapter_number": 4,
       "claim_sha256": "3065f5e95328e50b",
@@ -12840,7 +13054,7 @@
       ]
     },
     {
-      "index": 209,
+      "index": 215,
       "category": "tables",
       "chapter_number": 4,
       "claim_sha256": "908065f89f21b513",
@@ -13032,7 +13246,7 @@
       ]
     },
     {
-      "index": 210,
+      "index": 216,
       "category": "sops",
       "chapter_number": 4,
       "claim_sha256": "7c610039053073d9",
@@ -13195,7 +13409,7 @@
       ]
     },
     {
-      "index": 211,
+      "index": 217,
       "category": "callouts",
       "chapter_number": 4,
       "claim_sha256": "3b5fb27a0c24fda2",
@@ -13229,7 +13443,7 @@
       ]
     },
     {
-      "index": 212,
+      "index": 218,
       "category": "callouts",
       "chapter_number": 4,
       "claim_sha256": "2e303ea888766cef",
@@ -13261,7 +13475,7 @@
       ]
     },
     {
-      "index": 213,
+      "index": 219,
       "category": "callouts",
       "chapter_number": 4,
       "claim_sha256": "31f53a2fc2a22ee8",
@@ -13297,7 +13511,7 @@
       ]
     },
     {
-      "index": 214,
+      "index": 220,
       "category": "callouts",
       "chapter_number": 4,
       "claim_sha256": "c428fa2f02fe1277",
@@ -13331,7 +13545,39 @@
       ]
     },
     {
-      "index": 215,
+      "index": 221,
+      "category": "callouts",
+      "chapter_number": 4,
+      "claim_sha256": "61331b68bea71619",
+      "claim_excerpt": "The small word choices and sequencing moves the practitioners use to get sellers to carry paper on their terms.",
+      "claim_token_count": 23,
+      "max_lexical_overlap": 9,
+      "distinct_lexical_overlap": 9,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Flipping Mastery TV",
+          "video_id": "MeNrueZIYeE",
+          "cited_sec": 752,
+          "ceil_bound": 2858,
+          "lexical_overlap": 9,
+          "supported_tokens": [
+            "get",
+            "seller",
+            "sellere",
+            "sellers",
+            "term",
+            "terme",
+            "terms",
+            "use"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 222,
       "category": "tables",
       "chapter_number": 4,
       "claim_sha256": "51b2fc912c29c6f6",
@@ -13602,7 +13848,7 @@
       ]
     },
     {
-      "index": 216,
+      "index": 223,
       "category": "tables",
       "chapter_number": 4,
       "claim_sha256": "9f3e15dbb4ab4bab",
@@ -13753,7 +13999,7 @@
       ]
     },
     {
-      "index": 217,
+      "index": 224,
       "category": "callouts",
       "chapter_number": 4,
       "claim_sha256": "e36b05eb596bd205",
@@ -13785,7 +14031,7 @@
       ]
     },
     {
-      "index": 218,
+      "index": 225,
       "category": "callouts",
       "chapter_number": 4,
       "claim_sha256": "47200b8f7706b154",
@@ -13817,7 +14063,7 @@
       ]
     },
     {
-      "index": 219,
+      "index": 226,
       "category": "callouts",
       "chapter_number": 4,
       "claim_sha256": "9b51d12fd8edbded",
@@ -13851,7 +14097,7 @@
       ]
     },
     {
-      "index": 220,
+      "index": 227,
       "category": "callouts",
       "chapter_number": 4,
       "claim_sha256": "71a519b994d274e5",
@@ -13885,7 +14131,51 @@
       ]
     },
     {
-      "index": 221,
+      "index": 228,
+      "category": "callouts",
+      "chapter_number": 4,
+      "claim_sha256": "749109bb652f2b7e",
+      "claim_excerpt": "Four hard stops pulled from losses and near-misses the practitioners reported firsthand. Clear every one before signing.",
+      "claim_token_count": 27,
+      "max_lexical_overlap": 6,
+      "distinct_lexical_overlap": 8,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Pace Morby",
+          "video_id": "p0ukMOdzoAc",
+          "cited_sec": 694,
+          "ceil_bound": 1054,
+          "lexical_overlap": 5,
+          "supported_tokens": [
+            "hard",
+            "report",
+            "reporte",
+            "sign",
+            "signe"
+          ]
+        },
+        {
+          "channel": "Key & Capital",
+          "video_id": "dzuLMB2Szxc",
+          "cited_sec": 264,
+          "ceil_bound": 1084,
+          "lexical_overlap": 6,
+          "supported_tokens": [
+            "before",
+            "clear",
+            "report",
+            "reporte",
+            "reported",
+            "sign"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 229,
       "category": "source_citations",
       "chapter_number": 5,
       "claim_sha256": "29d14828ba3c9748",
@@ -13916,7 +14206,7 @@
       ]
     },
     {
-      "index": 222,
+      "index": 230,
       "category": "source_citations",
       "chapter_number": 5,
       "claim_sha256": "cacf95bf18606404",
@@ -13948,7 +14238,7 @@
       ]
     },
     {
-      "index": 223,
+      "index": 231,
       "category": "source_citations",
       "chapter_number": 5,
       "claim_sha256": "f520a256c40c8a4e",
@@ -13978,7 +14268,7 @@
       ]
     },
     {
-      "index": 224,
+      "index": 232,
       "category": "source_citations",
       "chapter_number": 5,
       "claim_sha256": "9aa0b01410ec8708",
@@ -14010,7 +14300,7 @@
       ]
     },
     {
-      "index": 225,
+      "index": 233,
       "category": "source_citations",
       "chapter_number": 5,
       "claim_sha256": "dfda204715ed9886",
@@ -14042,7 +14332,7 @@
       ]
     },
     {
-      "index": 226,
+      "index": 234,
       "category": "source_citations",
       "chapter_number": 5,
       "claim_sha256": "59b50285ecc5de93",
@@ -14070,7 +14360,7 @@
       ]
     },
     {
-      "index": 227,
+      "index": 235,
       "category": "source_citations",
       "chapter_number": 5,
       "claim_sha256": "6622cdf6e8c6ffba",
@@ -14097,7 +14387,7 @@
       ]
     },
     {
-      "index": 228,
+      "index": 236,
       "category": "source_citations",
       "chapter_number": 5,
       "claim_sha256": "ac2b75499e63b255",
@@ -14124,7 +14414,7 @@
       ]
     },
     {
-      "index": 229,
+      "index": 237,
       "category": "source_citations",
       "chapter_number": 5,
       "claim_sha256": "5859d3dbcf35a4ab",
@@ -14156,7 +14446,7 @@
       ]
     },
     {
-      "index": 230,
+      "index": 238,
       "category": "source_citations",
       "chapter_number": 5,
       "claim_sha256": "a77098ca7cad5a44",
@@ -14186,7 +14476,7 @@
       ]
     },
     {
-      "index": 231,
+      "index": 239,
       "category": "source_citations",
       "chapter_number": 5,
       "claim_sha256": "6b8f280afcf37b61",
@@ -14218,7 +14508,7 @@
       ]
     },
     {
-      "index": 232,
+      "index": 240,
       "category": "source_citations",
       "chapter_number": 5,
       "claim_sha256": "32c95c048f3dba2f",
@@ -14250,7 +14540,7 @@
       ]
     },
     {
-      "index": 233,
+      "index": 241,
       "category": "source_citations",
       "chapter_number": 5,
       "claim_sha256": "df4747ac767c595f",
@@ -14282,7 +14572,7 @@
       ]
     },
     {
-      "index": 234,
+      "index": 242,
       "category": "source_citations",
       "chapter_number": 5,
       "claim_sha256": "d3ef9ea515f92050",
@@ -14311,7 +14601,7 @@
       ]
     },
     {
-      "index": 235,
+      "index": 243,
       "category": "source_citations",
       "chapter_number": 5,
       "claim_sha256": "cd1f516c1d961e5b",
@@ -14343,7 +14633,7 @@
       ]
     },
     {
-      "index": 236,
+      "index": 244,
       "category": "source_citations",
       "chapter_number": 5,
       "claim_sha256": "e57e85a11b52bdb9",
@@ -14375,7 +14665,7 @@
       ]
     },
     {
-      "index": 237,
+      "index": 245,
       "category": "source_citations",
       "chapter_number": 5,
       "claim_sha256": "13b5a19860d095b8",
@@ -14407,7 +14697,7 @@
       ]
     },
     {
-      "index": 238,
+      "index": 246,
       "category": "source_citations",
       "chapter_number": 5,
       "claim_sha256": "6861c900848a32a1",
@@ -14439,7 +14729,7 @@
       ]
     },
     {
-      "index": 239,
+      "index": 247,
       "category": "pull_quotes",
       "chapter_number": 5,
       "claim_sha256": "c0f62328405e2d9c",
@@ -14471,7 +14761,7 @@
       ]
     },
     {
-      "index": 240,
+      "index": 248,
       "category": "key_metrics",
       "chapter_number": 5,
       "claim_sha256": "d86840786fe498a8",
@@ -14505,7 +14795,7 @@
       ]
     },
     {
-      "index": 241,
+      "index": 249,
       "category": "key_metrics",
       "chapter_number": 5,
       "claim_sha256": "b331aa17926ade55",
@@ -14561,7 +14851,7 @@
       ]
     },
     {
-      "index": 242,
+      "index": 250,
       "category": "key_metrics",
       "chapter_number": 5,
       "claim_sha256": "d867fdad0d585541",
@@ -14602,7 +14892,7 @@
       ]
     },
     {
-      "index": 243,
+      "index": 251,
       "category": "key_metrics",
       "chapter_number": 5,
       "claim_sha256": "60a4f0350d7919de",
@@ -14637,7 +14927,7 @@
       ]
     },
     {
-      "index": 244,
+      "index": 252,
       "category": "paragraphs",
       "chapter_number": 5,
       "claim_sha256": "19d7cb7070f761d9",
@@ -14746,7 +15036,7 @@
       ]
     },
     {
-      "index": 245,
+      "index": 253,
       "category": "paragraphs",
       "chapter_number": 5,
       "claim_sha256": "8306457a4c9af9db",
@@ -14835,7 +15125,7 @@
       ]
     },
     {
-      "index": 246,
+      "index": 254,
       "category": "paragraphs",
       "chapter_number": 5,
       "claim_sha256": "21970a310fa62125",
@@ -14918,7 +15208,7 @@
       ]
     },
     {
-      "index": 247,
+      "index": 255,
       "category": "paragraphs",
       "chapter_number": 5,
       "claim_sha256": "0eacd9a49d2ce7af",
@@ -15014,7 +15304,7 @@
       ]
     },
     {
-      "index": 248,
+      "index": 256,
       "category": "paragraphs",
       "chapter_number": 5,
       "claim_sha256": "1750df1dbcc575ed",
@@ -15111,7 +15401,7 @@
       ]
     },
     {
-      "index": 249,
+      "index": 257,
       "category": "paragraphs",
       "chapter_number": 5,
       "claim_sha256": "f33cf0b93752be12",
@@ -15213,7 +15503,7 @@
       ]
     },
     {
-      "index": 250,
+      "index": 258,
       "category": "paragraphs",
       "chapter_number": 5,
       "claim_sha256": "b6bbd3026636ee79",
@@ -15326,7 +15616,7 @@
       ]
     },
     {
-      "index": 251,
+      "index": 259,
       "category": "paragraphs",
       "chapter_number": 5,
       "claim_sha256": "d78880279c2e6f64",
@@ -15425,7 +15715,7 @@
       ]
     },
     {
-      "index": 252,
+      "index": 260,
       "category": "paragraphs",
       "chapter_number": 5,
       "claim_sha256": "501375d718a50c08",
@@ -15518,7 +15808,7 @@
       ]
     },
     {
-      "index": 253,
+      "index": 261,
       "category": "paragraphs",
       "chapter_number": 5,
       "claim_sha256": "72bf71738ee8f898",
@@ -15628,7 +15918,7 @@
       ]
     },
     {
-      "index": 254,
+      "index": 262,
       "category": "paragraphs",
       "chapter_number": 5,
       "claim_sha256": "9598d7fc0471e5ec",
@@ -15731,7 +16021,7 @@
       ]
     },
     {
-      "index": 255,
+      "index": 263,
       "category": "paragraphs",
       "chapter_number": 5,
       "claim_sha256": "9507038dc6ccb3f8",
@@ -15819,7 +16109,7 @@
       ]
     },
     {
-      "index": 256,
+      "index": 264,
       "category": "executive_summary",
       "chapter_number": 5,
       "claim_sha256": "e39a62b801ee3458",
@@ -15914,7 +16204,7 @@
       ]
     },
     {
-      "index": 257,
+      "index": 265,
       "category": "action_checklist",
       "chapter_number": 5,
       "claim_sha256": "27413234d43fa70f",
@@ -15946,7 +16236,7 @@
       ]
     },
     {
-      "index": 258,
+      "index": 266,
       "category": "action_checklist",
       "chapter_number": 5,
       "claim_sha256": "667416682a32b37f",
@@ -15978,7 +16268,7 @@
       ]
     },
     {
-      "index": 259,
+      "index": 267,
       "category": "action_checklist",
       "chapter_number": 5,
       "claim_sha256": "c7b63d0a4051d4c5",
@@ -16012,7 +16302,7 @@
       ]
     },
     {
-      "index": 260,
+      "index": 268,
       "category": "action_checklist",
       "chapter_number": 5,
       "claim_sha256": "f53500be88391c3c",
@@ -16046,7 +16336,7 @@
       ]
     },
     {
-      "index": 261,
+      "index": 269,
       "category": "action_checklist",
       "chapter_number": 5,
       "claim_sha256": "44dad76144542b2e",
@@ -16078,7 +16368,7 @@
       ]
     },
     {
-      "index": 262,
+      "index": 270,
       "category": "action_checklist",
       "chapter_number": 5,
       "claim_sha256": "a98892d8c19cb6aa",
@@ -16110,7 +16400,7 @@
       ]
     },
     {
-      "index": 263,
+      "index": 271,
       "category": "tables",
       "chapter_number": 5,
       "claim_sha256": "3997fc4e4a23cb5c",
@@ -16250,7 +16540,7 @@
       ]
     },
     {
-      "index": 264,
+      "index": 272,
       "category": "tables",
       "chapter_number": 5,
       "claim_sha256": "0e7fd904d8a34f4d",
@@ -16432,7 +16722,7 @@
       ]
     },
     {
-      "index": 265,
+      "index": 273,
       "category": "sops",
       "chapter_number": 5,
       "claim_sha256": "87ba53058e8c9d35",
@@ -16539,7 +16829,7 @@
       ]
     },
     {
-      "index": 266,
+      "index": 274,
       "category": "callouts",
       "chapter_number": 5,
       "claim_sha256": "f4abcc3b4605954a",
@@ -16574,7 +16864,7 @@
       ]
     },
     {
-      "index": 267,
+      "index": 275,
       "category": "callouts",
       "chapter_number": 5,
       "claim_sha256": "fe1632f472b8be17",
@@ -16608,7 +16898,7 @@
       ]
     },
     {
-      "index": 268,
+      "index": 276,
       "category": "callouts",
       "chapter_number": 5,
       "claim_sha256": "9939e5fafc036b86",
@@ -16642,7 +16932,7 @@
       ]
     },
     {
-      "index": 269,
+      "index": 277,
       "category": "callouts",
       "chapter_number": 5,
       "claim_sha256": "95e970a05448ac91",
@@ -16693,7 +16983,56 @@
       ]
     },
     {
-      "index": 270,
+      "index": 278,
+      "category": "callouts",
+      "chapter_number": 5,
+      "claim_sha256": "0923dbc1214e25d4",
+      "claim_excerpt": "Four moves the operators use to keep the acquisition clean, get past seller-side resistance, and find the deals in the first place.",
+      "claim_token_count": 21,
+      "max_lexical_overlap": 9,
+      "distinct_lexical_overlap": 12,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Flipping Mastery TV",
+          "video_id": "6Bdxz-HKeFI",
+          "cited_sec": 1040,
+          "ceil_bound": 1127,
+          "lexical_overlap": 8,
+          "supported_tokens": [
+            "deal",
+            "deale",
+            "deals",
+            "find",
+            "get",
+            "mov",
+            "place",
+            "seller"
+          ]
+        },
+        {
+          "channel": "Flipping Mastery TV",
+          "video_id": "6Bdxz-HKeFI",
+          "cited_sec": 151,
+          "ceil_bound": 1127,
+          "lexical_overlap": 9,
+          "supported_tokens": [
+            "clean",
+            "deal",
+            "deale",
+            "deals",
+            "first",
+            "four",
+            "get",
+            "seller"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 279,
       "category": "tables",
       "chapter_number": 5,
       "claim_sha256": "69396e5c3408fe20",
@@ -16942,7 +17281,7 @@
       ]
     },
     {
-      "index": 271,
+      "index": 280,
       "category": "tables",
       "chapter_number": 5,
       "claim_sha256": "0f19b2ed68d43668",
@@ -17087,7 +17426,7 @@
       ]
     },
     {
-      "index": 272,
+      "index": 281,
       "category": "callouts",
       "chapter_number": 5,
       "claim_sha256": "3775a9c2f4bd894a",
@@ -17121,7 +17460,7 @@
       ]
     },
     {
-      "index": 273,
+      "index": 282,
       "category": "callouts",
       "chapter_number": 5,
       "claim_sha256": "af21418caf644110",
@@ -17155,7 +17494,7 @@
       ]
     },
     {
-      "index": 274,
+      "index": 283,
       "category": "callouts",
       "chapter_number": 5,
       "claim_sha256": "fb53d33d706e4983",
@@ -17187,7 +17526,7 @@
       ]
     },
     {
-      "index": 275,
+      "index": 284,
       "category": "callouts",
       "chapter_number": 5,
       "claim_sha256": "90c74b3631fb2aa8",
@@ -17222,7 +17561,56 @@
       ]
     },
     {
-      "index": 276,
+      "index": 285,
+      "category": "callouts",
+      "chapter_number": 5,
+      "claim_sha256": "60232018135c78fd",
+      "claim_excerpt": "Every check below comes from a deal that went sideways, stalled, or bled cash for a named practitioner. Clear all four before signing a hybrid, wrap, or Morby M",
+      "claim_token_count": 27,
+      "max_lexical_overlap": 8,
+      "distinct_lexical_overlap": 13,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "The Landlord Dropout",
+          "video_id": "hIflx_8aWVI",
+          "cited_sec": 266,
+          "ceil_bound": 374,
+          "lexical_overlap": 8,
+          "supported_tokens": [
+            "before",
+            "cash",
+            "clear",
+            "com",
+            "comes",
+            "deal",
+            "structure",
+            "wrap"
+          ]
+        },
+        {
+          "channel": "Pace Morby",
+          "video_id": "IHTKcj3dVN0",
+          "cited_sec": 9095,
+          "ceil_bound": 10460,
+          "lexical_overlap": 8,
+          "supported_tokens": [
+            "check",
+            "clear",
+            "com",
+            "deal",
+            "four",
+            "sign",
+            "signe",
+            "signing"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 286,
       "category": "source_citations",
       "chapter_number": 6,
       "claim_sha256": "5c1409449f445529",
@@ -17254,7 +17642,7 @@
       ]
     },
     {
-      "index": 277,
+      "index": 287,
       "category": "source_citations",
       "chapter_number": 6,
       "claim_sha256": "748fa5107b9a1afb",
@@ -17286,7 +17674,7 @@
       ]
     },
     {
-      "index": 278,
+      "index": 288,
       "category": "source_citations",
       "chapter_number": 6,
       "claim_sha256": "4acd203944227541",
@@ -17318,7 +17706,7 @@
       ]
     },
     {
-      "index": 279,
+      "index": 289,
       "category": "source_citations",
       "chapter_number": 6,
       "claim_sha256": "f16d1158c124dd97",
@@ -17350,7 +17738,7 @@
       ]
     },
     {
-      "index": 280,
+      "index": 290,
       "category": "source_citations",
       "chapter_number": 6,
       "claim_sha256": "704367de6dc498a5",
@@ -17382,7 +17770,7 @@
       ]
     },
     {
-      "index": 281,
+      "index": 291,
       "category": "source_citations",
       "chapter_number": 6,
       "claim_sha256": "fcf36704204f61c3",
@@ -17413,7 +17801,7 @@
       ]
     },
     {
-      "index": 282,
+      "index": 292,
       "category": "source_citations",
       "chapter_number": 6,
       "claim_sha256": "159c0fbb5027049d",
@@ -17445,7 +17833,7 @@
       ]
     },
     {
-      "index": 283,
+      "index": 293,
       "category": "source_citations",
       "chapter_number": 6,
       "claim_sha256": "ae50b8baac7990a0",
@@ -17476,7 +17864,7 @@
       ]
     },
     {
-      "index": 284,
+      "index": 294,
       "category": "source_citations",
       "chapter_number": 6,
       "claim_sha256": "9d904142dbba283c",
@@ -17508,7 +17896,7 @@
       ]
     },
     {
-      "index": 285,
+      "index": 295,
       "category": "source_citations",
       "chapter_number": 6,
       "claim_sha256": "4357fcef78c29f4b",
@@ -17540,7 +17928,7 @@
       ]
     },
     {
-      "index": 286,
+      "index": 296,
       "category": "source_citations",
       "chapter_number": 6,
       "claim_sha256": "ce7b984bdde879b7",
@@ -17572,7 +17960,7 @@
       ]
     },
     {
-      "index": 287,
+      "index": 297,
       "category": "source_citations",
       "chapter_number": 6,
       "claim_sha256": "b1d9d0947945a169",
@@ -17604,7 +17992,7 @@
       ]
     },
     {
-      "index": 288,
+      "index": 298,
       "category": "source_citations",
       "chapter_number": 6,
       "claim_sha256": "276b30787132dd17",
@@ -17636,7 +18024,7 @@
       ]
     },
     {
-      "index": 289,
+      "index": 299,
       "category": "source_citations",
       "chapter_number": 6,
       "claim_sha256": "fd2979050ef39d90",
@@ -17668,7 +18056,7 @@
       ]
     },
     {
-      "index": 290,
+      "index": 300,
       "category": "source_citations",
       "chapter_number": 6,
       "claim_sha256": "8eae0f40e9a317a2",
@@ -17700,7 +18088,7 @@
       ]
     },
     {
-      "index": 291,
+      "index": 301,
       "category": "source_citations",
       "chapter_number": 6,
       "claim_sha256": "3905fd1f97982fd0",
@@ -17732,7 +18120,7 @@
       ]
     },
     {
-      "index": 292,
+      "index": 302,
       "category": "source_citations",
       "chapter_number": 6,
       "claim_sha256": "c9ae9570c33ae3fa",
@@ -17764,7 +18152,7 @@
       ]
     },
     {
-      "index": 293,
+      "index": 303,
       "category": "pull_quotes",
       "chapter_number": 6,
       "claim_sha256": "df668240970c118d",
@@ -17799,7 +18187,7 @@
       ]
     },
     {
-      "index": 294,
+      "index": 304,
       "category": "key_metrics",
       "chapter_number": 6,
       "claim_sha256": "7c2b32f3ee885a44",
@@ -17831,7 +18219,7 @@
       ]
     },
     {
-      "index": 295,
+      "index": 305,
       "category": "key_metrics",
       "chapter_number": 6,
       "claim_sha256": "d125ad511b6589ce",
@@ -17868,7 +18256,7 @@
       ]
     },
     {
-      "index": 296,
+      "index": 306,
       "category": "key_metrics",
       "chapter_number": 6,
       "claim_sha256": "2bcec89aef15376e",
@@ -17904,7 +18292,7 @@
       ]
     },
     {
-      "index": 297,
+      "index": 307,
       "category": "key_metrics",
       "chapter_number": 6,
       "claim_sha256": "b08b5727d9b5f761",
@@ -17938,7 +18326,7 @@
       ]
     },
     {
-      "index": 298,
+      "index": 308,
       "category": "paragraphs",
       "chapter_number": 6,
       "claim_sha256": "a56b5ef6151816fb",
@@ -18025,7 +18413,7 @@
       ]
     },
     {
-      "index": 299,
+      "index": 309,
       "category": "paragraphs",
       "chapter_number": 6,
       "claim_sha256": "6918b39ab99361d4",
@@ -18108,7 +18496,7 @@
       ]
     },
     {
-      "index": 300,
+      "index": 310,
       "category": "paragraphs",
       "chapter_number": 6,
       "claim_sha256": "03b8b3738af5106b",
@@ -18218,7 +18606,7 @@
       ]
     },
     {
-      "index": 301,
+      "index": 311,
       "category": "paragraphs",
       "chapter_number": 6,
       "claim_sha256": "d48b6ded5655dc3f",
@@ -18307,7 +18695,7 @@
       ]
     },
     {
-      "index": 302,
+      "index": 312,
       "category": "paragraphs",
       "chapter_number": 6,
       "claim_sha256": "82f2346c97576f94",
@@ -18421,7 +18809,7 @@
       ]
     },
     {
-      "index": 303,
+      "index": 313,
       "category": "paragraphs",
       "chapter_number": 6,
       "claim_sha256": "e8bb4a3444865fac",
@@ -18510,7 +18898,7 @@
       ]
     },
     {
-      "index": 304,
+      "index": 314,
       "category": "paragraphs",
       "chapter_number": 6,
       "claim_sha256": "888e80feaa051df8",
@@ -18593,14 +18981,14 @@
       ]
     },
     {
-      "index": 305,
+      "index": 315,
       "category": "paragraphs",
       "chapter_number": 6,
       "claim_sha256": "7f5550b34de5690a",
       "claim_excerpt": "Practitioners also split on how often the clause actually fires and how hard it bites. Pace Morby's own numbers drift across appearances, from roughly one in 50",
       "claim_token_count": 142,
       "max_lexical_overlap": 33,
-      "distinct_lexical_overlap": 60,
+      "distinct_lexical_overlap": 66,
       "claim_dollars": [],
       "claim_pcts": [
         "3",
@@ -18678,11 +19066,28 @@
             "deals",
             "depend"
           ]
+        },
+        {
+          "channel": "Pace Morby",
+          "video_id": "RZpKVqqUZPQ",
+          "cited_sec": 20,
+          "ceil_bound": 150,
+          "lexical_overlap": 22,
+          "supported_tokens": [
+            "700",
+            "actually",
+            "answer",
+            "call",
+            "calle",
+            "called",
+            "clause",
+            "deal"
+          ]
         }
       ]
     },
     {
-      "index": 306,
+      "index": 316,
       "category": "paragraphs",
       "chapter_number": 6,
       "claim_sha256": "71f76c63a95586bf",
@@ -18784,7 +19189,7 @@
       ]
     },
     {
-      "index": 307,
+      "index": 317,
       "category": "paragraphs",
       "chapter_number": 6,
       "claim_sha256": "4649443a522fa5f1",
@@ -18873,7 +19278,7 @@
       ]
     },
     {
-      "index": 308,
+      "index": 318,
       "category": "paragraphs",
       "chapter_number": 6,
       "claim_sha256": "594a341c523c0eab",
@@ -18960,7 +19365,7 @@
       ]
     },
     {
-      "index": 309,
+      "index": 319,
       "category": "paragraphs",
       "chapter_number": 6,
       "claim_sha256": "c2a1214c550de424",
@@ -19084,14 +19489,14 @@
       ]
     },
     {
-      "index": 310,
+      "index": 320,
       "category": "executive_summary",
       "chapter_number": 6,
       "claim_sha256": "ddb769bdb60d1d21",
       "claim_excerpt": "Practitioners agree the due-on-sale clause is a lender right that is rarely exercised. Pace Morby puts calls at roughly one in 500 houses, the Investor Army Pod",
       "claim_token_count": 127,
       "max_lexical_overlap": 44,
-      "distinct_lexical_overlap": 68,
+      "distinct_lexical_overlap": 70,
       "claim_dollars": [
         "27"
       ],
@@ -19155,11 +19560,28 @@
             "call",
             "calle"
           ]
+        },
+        {
+          "channel": "Pace Morby",
+          "video_id": "dMDfltvY39k",
+          "cited_sec": 1889,
+          "ceil_bound": 8113,
+          "lexical_overlap": 35,
+          "supported_tokens": [
+            "500",
+            "bank",
+            "call",
+            "calle",
+            "clause",
+            "deal",
+            "deed",
+            "does"
+          ]
         }
       ]
     },
     {
-      "index": 311,
+      "index": 321,
       "category": "action_checklist",
       "chapter_number": 6,
       "claim_sha256": "1a401e85fd407a20",
@@ -19194,7 +19616,7 @@
       ]
     },
     {
-      "index": 312,
+      "index": 322,
       "category": "action_checklist",
       "chapter_number": 6,
       "claim_sha256": "984eaa7845746af9",
@@ -19226,7 +19648,7 @@
       ]
     },
     {
-      "index": 313,
+      "index": 323,
       "category": "action_checklist",
       "chapter_number": 6,
       "claim_sha256": "306cb2cdbcd74cff",
@@ -19260,7 +19682,7 @@
       ]
     },
     {
-      "index": 314,
+      "index": 324,
       "category": "action_checklist",
       "chapter_number": 6,
       "claim_sha256": "cccdf3046a167a8d",
@@ -19292,7 +19714,7 @@
       ]
     },
     {
-      "index": 315,
+      "index": 325,
       "category": "action_checklist",
       "chapter_number": 6,
       "claim_sha256": "6d115887bb345094",
@@ -19324,7 +19746,7 @@
       ]
     },
     {
-      "index": 316,
+      "index": 326,
       "category": "action_checklist",
       "chapter_number": 6,
       "claim_sha256": "7d33260f245163e5",
@@ -19354,7 +19776,7 @@
       ]
     },
     {
-      "index": 317,
+      "index": 327,
       "category": "tables",
       "chapter_number": 6,
       "claim_sha256": "e5946342ba8f74a1",
@@ -19493,7 +19915,7 @@
       ]
     },
     {
-      "index": 318,
+      "index": 328,
       "category": "tables",
       "chapter_number": 6,
       "claim_sha256": "7b3ea61741808c25",
@@ -19629,7 +20051,7 @@
       ]
     },
     {
-      "index": 319,
+      "index": 329,
       "category": "sops",
       "chapter_number": 6,
       "claim_sha256": "7d9fe96f5331b4ab",
@@ -19736,7 +20158,7 @@
       ]
     },
     {
-      "index": 320,
+      "index": 330,
       "category": "callouts",
       "chapter_number": 6,
       "claim_sha256": "189cfebf3322824d",
@@ -19787,7 +20209,7 @@
       ]
     },
     {
-      "index": 321,
+      "index": 331,
       "category": "callouts",
       "chapter_number": 6,
       "claim_sha256": "c0c1000a75ae8f63",
@@ -19819,7 +20241,7 @@
       ]
     },
     {
-      "index": 322,
+      "index": 332,
       "category": "callouts",
       "chapter_number": 6,
       "claim_sha256": "20495daf3cc1ee00",
@@ -19851,7 +20273,7 @@
       ]
     },
     {
-      "index": 323,
+      "index": 333,
       "category": "callouts",
       "chapter_number": 6,
       "claim_sha256": "cec0cc880a2ae83f",
@@ -19883,7 +20305,50 @@
       ]
     },
     {
-      "index": 324,
+      "index": 334,
+      "category": "callouts",
+      "chapter_number": 6,
+      "claim_sha256": "24d65788c72f33ba",
+      "claim_excerpt": "Four moves that keep the lender asleep or turn a called clause into a routine paperwork swap.",
+      "claim_token_count": 14,
+      "max_lexical_overlap": 6,
+      "distinct_lexical_overlap": 6,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Pace Morby",
+          "video_id": "dMDfltvY39k",
+          "cited_sec": 902,
+          "ceil_bound": 8113,
+          "lexical_overlap": 4,
+          "supported_tokens": [
+            "call",
+            "calle",
+            "called",
+            "clause"
+          ]
+        },
+        {
+          "channel": "Pace Morby",
+          "video_id": "dMDfltvY39k",
+          "cited_sec": 1889,
+          "ceil_bound": 8113,
+          "lexical_overlap": 6,
+          "supported_tokens": [
+            "call",
+            "calle",
+            "called",
+            "clause",
+            "four",
+            "paperwork"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 335,
       "category": "tables",
       "chapter_number": 6,
       "claim_sha256": "e86bac71b2393a63",
@@ -20159,7 +20624,7 @@
       ]
     },
     {
-      "index": 325,
+      "index": 336,
       "category": "tables",
       "chapter_number": 6,
       "claim_sha256": "f5dbf9d84caa751a",
@@ -20406,7 +20871,7 @@
       ]
     },
     {
-      "index": 326,
+      "index": 337,
       "category": "callouts",
       "chapter_number": 6,
       "claim_sha256": "7845641f22441c8c",
@@ -20459,7 +20924,7 @@
       ]
     },
     {
-      "index": 327,
+      "index": 338,
       "category": "callouts",
       "chapter_number": 6,
       "claim_sha256": "39e79719e48fa3f0",
@@ -20491,7 +20956,7 @@
       ]
     },
     {
-      "index": 328,
+      "index": 339,
       "category": "callouts",
       "chapter_number": 6,
       "claim_sha256": "30f621c2f7038a30",
@@ -20523,14 +20988,14 @@
       ]
     },
     {
-      "index": 329,
+      "index": 340,
       "category": "callouts",
       "chapter_number": 6,
       "claim_sha256": "ae80671469741b1b",
       "claim_excerpt": "Seller and ex-spouse risk mapped: confirm who is on the mortgage versus the deed, because an angry ex-spouse on the loan is a top-five trigger  .",
       "claim_token_count": 17,
-      "max_lexical_overlap": 6,
-      "distinct_lexical_overlap": 6,
+      "max_lexical_overlap": 7,
+      "distinct_lexical_overlap": 7,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -20549,11 +21014,72 @@
             "seller",
             "top"
           ]
+        },
+        {
+          "channel": "Pace Morby",
+          "video_id": "KXUHeABJyeY",
+          "cited_sec": 3300,
+          "ceil_bound": 3694,
+          "lexical_overlap": 7,
+          "supported_tokens": [
+            "angry",
+            "deed",
+            "five",
+            "loan",
+            "mortgage",
+            "seller",
+            "top"
+          ]
         }
       ]
     },
     {
-      "index": 330,
+      "index": 341,
+      "category": "callouts",
+      "chapter_number": 6,
+      "claim_sha256": "41b43a02159d4ce5",
+      "claim_excerpt": "Every item below is a trigger that practitioners watched fire on live deals. Clear all four before the deed moves.",
+      "claim_token_count": 20,
+      "max_lexical_overlap": 7,
+      "distinct_lexical_overlap": 9,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Pace Morby",
+          "video_id": "cOTyo3LTDPk",
+          "cited_sec": 207,
+          "ceil_bound": 357,
+          "lexical_overlap": 5,
+          "supported_tokens": [
+            "deal",
+            "deale",
+            "deals",
+            "deed",
+            "four"
+          ]
+        },
+        {
+          "channel": "Pace Morby",
+          "video_id": "dMDfltvY39k",
+          "cited_sec": 6963,
+          "ceil_bound": 8113,
+          "lexical_overlap": 7,
+          "supported_tokens": [
+            "deal",
+            "deed",
+            "four",
+            "live",
+            "trigger",
+            "watch",
+            "watche"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 342,
       "category": "source_citations",
       "chapter_number": 7,
       "claim_sha256": "3df938a905de8f5d",
@@ -20585,7 +21111,7 @@
       ]
     },
     {
-      "index": 331,
+      "index": 343,
       "category": "source_citations",
       "chapter_number": 7,
       "claim_sha256": "44d4310872c57f3b",
@@ -20617,7 +21143,7 @@
       ]
     },
     {
-      "index": 332,
+      "index": 344,
       "category": "source_citations",
       "chapter_number": 7,
       "claim_sha256": "ca95a1e85172f4f8",
@@ -20649,7 +21175,7 @@
       ]
     },
     {
-      "index": 333,
+      "index": 345,
       "category": "source_citations",
       "chapter_number": 7,
       "claim_sha256": "ef242e546c5fab55",
@@ -20681,7 +21207,7 @@
       ]
     },
     {
-      "index": 334,
+      "index": 346,
       "category": "source_citations",
       "chapter_number": 7,
       "claim_sha256": "c061e233ca5922d6",
@@ -20713,7 +21239,7 @@
       ]
     },
     {
-      "index": 335,
+      "index": 347,
       "category": "source_citations",
       "chapter_number": 7,
       "claim_sha256": "b6702e900c1a18c1",
@@ -20745,7 +21271,7 @@
       ]
     },
     {
-      "index": 336,
+      "index": 348,
       "category": "source_citations",
       "chapter_number": 7,
       "claim_sha256": "7cace45c5ebc6b06",
@@ -20777,7 +21303,7 @@
       ]
     },
     {
-      "index": 337,
+      "index": 349,
       "category": "source_citations",
       "chapter_number": 7,
       "claim_sha256": "28156d44688f70bd",
@@ -20809,7 +21335,7 @@
       ]
     },
     {
-      "index": 338,
+      "index": 350,
       "category": "source_citations",
       "chapter_number": 7,
       "claim_sha256": "c0553b469935d595",
@@ -20841,7 +21367,7 @@
       ]
     },
     {
-      "index": 339,
+      "index": 351,
       "category": "source_citations",
       "chapter_number": 7,
       "claim_sha256": "79ad317c411316c1",
@@ -20873,7 +21399,7 @@
       ]
     },
     {
-      "index": 340,
+      "index": 352,
       "category": "source_citations",
       "chapter_number": 7,
       "claim_sha256": "f05f1f5d63a0c87c",
@@ -20905,7 +21431,7 @@
       ]
     },
     {
-      "index": 341,
+      "index": 353,
       "category": "source_citations",
       "chapter_number": 7,
       "claim_sha256": "0e9f9a85f0041249",
@@ -20937,7 +21463,7 @@
       ]
     },
     {
-      "index": 342,
+      "index": 354,
       "category": "source_citations",
       "chapter_number": 7,
       "claim_sha256": "cd14a3da25e593c0",
@@ -20969,7 +21495,7 @@
       ]
     },
     {
-      "index": 343,
+      "index": 355,
       "category": "source_citations",
       "chapter_number": 7,
       "claim_sha256": "d93453efe445fd36",
@@ -21000,7 +21526,7 @@
       ]
     },
     {
-      "index": 344,
+      "index": 356,
       "category": "source_citations",
       "chapter_number": 7,
       "claim_sha256": "22be75b68111b150",
@@ -21032,7 +21558,7 @@
       ]
     },
     {
-      "index": 345,
+      "index": 357,
       "category": "source_citations",
       "chapter_number": 7,
       "claim_sha256": "9d6b4c4cf478cca4",
@@ -21059,7 +21585,7 @@
       ]
     },
     {
-      "index": 346,
+      "index": 358,
       "category": "source_citations",
       "chapter_number": 7,
       "claim_sha256": "e3f5994b55b34259",
@@ -21091,7 +21617,7 @@
       ]
     },
     {
-      "index": 347,
+      "index": 359,
       "category": "pull_quotes",
       "chapter_number": 7,
       "claim_sha256": "e4a6eb94ca016f40",
@@ -21123,7 +21649,7 @@
       ]
     },
     {
-      "index": 348,
+      "index": 360,
       "category": "key_metrics",
       "chapter_number": 7,
       "claim_sha256": "ce8cc845386263cc",
@@ -21157,7 +21683,7 @@
       ]
     },
     {
-      "index": 349,
+      "index": 361,
       "category": "key_metrics",
       "chapter_number": 7,
       "claim_sha256": "a199671847aa814a",
@@ -21191,7 +21717,7 @@
       ]
     },
     {
-      "index": 350,
+      "index": 362,
       "category": "key_metrics",
       "chapter_number": 7,
       "claim_sha256": "a4c9ae40165cc5d7",
@@ -21225,7 +21751,7 @@
       ]
     },
     {
-      "index": 351,
+      "index": 363,
       "category": "key_metrics",
       "chapter_number": 7,
       "claim_sha256": "807afc7b36d29a4c",
@@ -21261,7 +21787,7 @@
       ]
     },
     {
-      "index": 352,
+      "index": 364,
       "category": "paragraphs",
       "chapter_number": 7,
       "claim_sha256": "5396a20da7068faa",
@@ -21344,7 +21870,7 @@
       ]
     },
     {
-      "index": 353,
+      "index": 365,
       "category": "paragraphs",
       "chapter_number": 7,
       "claim_sha256": "1621fa0a00bec871",
@@ -21432,7 +21958,7 @@
       ]
     },
     {
-      "index": 354,
+      "index": 366,
       "category": "paragraphs",
       "chapter_number": 7,
       "claim_sha256": "f14d5e969ff52b59",
@@ -21519,7 +22045,7 @@
       ]
     },
     {
-      "index": 355,
+      "index": 367,
       "category": "paragraphs",
       "chapter_number": 7,
       "claim_sha256": "8190c9e8b780bb63",
@@ -21612,7 +22138,7 @@
       ]
     },
     {
-      "index": 356,
+      "index": 368,
       "category": "paragraphs",
       "chapter_number": 7,
       "claim_sha256": "4947e4ab2f9a0faa",
@@ -21714,7 +22240,7 @@
       ]
     },
     {
-      "index": 357,
+      "index": 369,
       "category": "paragraphs",
       "chapter_number": 7,
       "claim_sha256": "a6e919b9b728bccb",
@@ -21802,7 +22328,7 @@
       ]
     },
     {
-      "index": 358,
+      "index": 370,
       "category": "paragraphs",
       "chapter_number": 7,
       "claim_sha256": "e454d6fd9032b52c",
@@ -21885,7 +22411,7 @@
       ]
     },
     {
-      "index": 359,
+      "index": 371,
       "category": "paragraphs",
       "chapter_number": 7,
       "claim_sha256": "87ebad71e060455e",
@@ -21968,7 +22494,7 @@
       ]
     },
     {
-      "index": 360,
+      "index": 372,
       "category": "paragraphs",
       "chapter_number": 7,
       "claim_sha256": "ee3b0646ae6782c8",
@@ -22072,7 +22598,7 @@
       ]
     },
     {
-      "index": 361,
+      "index": 373,
       "category": "paragraphs",
       "chapter_number": 7,
       "claim_sha256": "61868a2aae78cffe",
@@ -22164,7 +22690,7 @@
       ]
     },
     {
-      "index": 362,
+      "index": 374,
       "category": "paragraphs",
       "chapter_number": 7,
       "claim_sha256": "07fe5de76b4b520d",
@@ -22252,7 +22778,7 @@
       ]
     },
     {
-      "index": 363,
+      "index": 375,
       "category": "paragraphs",
       "chapter_number": 7,
       "claim_sha256": "148b15bc15f7f4cb",
@@ -22362,7 +22888,7 @@
       ]
     },
     {
-      "index": 364,
+      "index": 376,
       "category": "executive_summary",
       "chapter_number": 7,
       "claim_sha256": "6557ee373b8a130e",
@@ -22452,7 +22978,7 @@
       ]
     },
     {
-      "index": 365,
+      "index": 377,
       "category": "action_checklist",
       "chapter_number": 7,
       "claim_sha256": "50c437d0fd0f9e47",
@@ -22484,7 +23010,7 @@
       ]
     },
     {
-      "index": 366,
+      "index": 378,
       "category": "action_checklist",
       "chapter_number": 7,
       "claim_sha256": "12807a4c8bf29149",
@@ -22516,7 +23042,7 @@
       ]
     },
     {
-      "index": 367,
+      "index": 379,
       "category": "action_checklist",
       "chapter_number": 7,
       "claim_sha256": "b1562f624f8a821e",
@@ -22548,7 +23074,7 @@
       ]
     },
     {
-      "index": 368,
+      "index": 380,
       "category": "action_checklist",
       "chapter_number": 7,
       "claim_sha256": "6175d9bfd8a4ebb2",
@@ -22580,7 +23106,7 @@
       ]
     },
     {
-      "index": 369,
+      "index": 381,
       "category": "action_checklist",
       "chapter_number": 7,
       "claim_sha256": "1e5be2b01a749e72",
@@ -22612,7 +23138,7 @@
       ]
     },
     {
-      "index": 370,
+      "index": 382,
       "category": "action_checklist",
       "chapter_number": 7,
       "claim_sha256": "d4b3b4bad940b711",
@@ -22644,20 +23170,37 @@
       ]
     },
     {
-      "index": 371,
+      "index": 383,
       "category": "tables",
       "chapter_number": 7,
-      "claim_sha256": "3a7185be927a1e34",
-      "claim_excerpt": "Where Sub-To and Wrap Practitioners Agree on Structure and Breakpoints; Consensus Point; What Practitioners Report; Operator Implication; Expert Source; Sub-to ",
+      "claim_sha256": "d0a2f4e19f6f84cf",
+      "claim_excerpt": "Where Sub-To and Wrap Practitioners Agree on Structure and Breakpoints  ; Consensus Point; What Practitioners Report; Operator Implication; Expert Source; Sub-t",
       "claim_token_count": 191,
       "max_lexical_overlap": 41,
-      "distinct_lexical_overlap": 110,
+      "distinct_lexical_overlap": 114,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [
         "90 day"
       ],
       "references": [
+        {
+          "channel": "Real Estate Law Guys I Asset Protection",
+          "video_id": "nAfkFrw2mTU",
+          "cited_sec": 344,
+          "ceil_bound": 469,
+          "lexical_overlap": 41,
+          "supported_tokens": [
+            "after",
+            "bankruptcy",
+            "buyer",
+            "call",
+            "calle",
+            "check",
+            "clause",
+            "close"
+          ]
+        },
         {
           "channel": "KELLY ZITLOW",
           "video_id": "pYujIjfIOkE",
@@ -22780,7 +23323,7 @@
       ]
     },
     {
-      "index": 372,
+      "index": 384,
       "category": "tables",
       "chapter_number": 7,
       "claim_sha256": "9a805ea8e55e5353",
@@ -22928,7 +23471,7 @@
       ]
     },
     {
-      "index": 373,
+      "index": 385,
       "category": "sops",
       "chapter_number": 7,
       "claim_sha256": "98b7fcf2e3d42817",
@@ -23079,7 +23622,7 @@
       ]
     },
     {
-      "index": 374,
+      "index": 386,
       "category": "callouts",
       "chapter_number": 7,
       "claim_sha256": "9bf7395181153f70",
@@ -23111,7 +23654,7 @@
       ]
     },
     {
-      "index": 375,
+      "index": 387,
       "category": "callouts",
       "chapter_number": 7,
       "claim_sha256": "b6ec9545b1fc3692",
@@ -23143,7 +23686,7 @@
       ]
     },
     {
-      "index": 376,
+      "index": 388,
       "category": "callouts",
       "chapter_number": 7,
       "claim_sha256": "e9e73f50c0028fd6",
@@ -23175,7 +23718,7 @@
       ]
     },
     {
-      "index": 377,
+      "index": 389,
       "category": "callouts",
       "chapter_number": 7,
       "claim_sha256": "68cff906a5b79162",
@@ -23207,7 +23750,38 @@
       ]
     },
     {
-      "index": 378,
+      "index": 390,
+      "category": "callouts",
+      "chapter_number": 7,
+      "claim_sha256": "41abf11b297b811b",
+      "claim_excerpt": "These are field-tested moves from operators who had a due-on-sale scare, insurance confusion, or trust-structure questions land on their desk.",
+      "claim_token_count": 22,
+      "max_lexical_overlap": 7,
+      "distinct_lexical_overlap": 7,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Evan Ragsdale",
+          "video_id": "m8scT0nPuzY",
+          "cited_sec": 76,
+          "ceil_bound": 222,
+          "lexical_overlap": 7,
+          "supported_tokens": [
+            "confusion",
+            "due",
+            "insurance",
+            "question",
+            "sale",
+            "structure",
+            "trust"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 391,
       "category": "tables",
       "chapter_number": 7,
       "claim_sha256": "e560d90757b5feb5",
@@ -23481,7 +24055,7 @@
       ]
     },
     {
-      "index": 379,
+      "index": 392,
       "category": "tables",
       "chapter_number": 7,
       "claim_sha256": "fff2488ab906df95",
@@ -23623,7 +24197,7 @@
       ]
     },
     {
-      "index": 380,
+      "index": 393,
       "category": "callouts",
       "chapter_number": 7,
       "claim_sha256": "8e7990d653f374b7",
@@ -23655,7 +24229,7 @@
       ]
     },
     {
-      "index": 381,
+      "index": 394,
       "category": "callouts",
       "chapter_number": 7,
       "claim_sha256": "25527ad04fafe49f",
@@ -23706,7 +24280,7 @@
       ]
     },
     {
-      "index": 382,
+      "index": 395,
       "category": "callouts",
       "chapter_number": 7,
       "claim_sha256": "cd162605c4b91fa7",
@@ -23738,7 +24312,7 @@
       ]
     },
     {
-      "index": 383,
+      "index": 396,
       "category": "callouts",
       "chapter_number": 7,
       "claim_sha256": "22660c7fb9045709",
@@ -23772,7 +24346,39 @@
       ]
     },
     {
-      "index": 384,
+      "index": 397,
+      "category": "callouts",
+      "chapter_number": 7,
+      "claim_sha256": "03d1743229aeaf97",
+      "claim_excerpt": "Each gate below comes from a loss, a scare, or a called loan the practitioners lived through. If any gate fails, the deal does not fund until it is fixed.",
+      "claim_token_count": 25,
+      "max_lexical_overlap": 8,
+      "distinct_lexical_overlap": 8,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Sub2Investor",
+          "video_id": "WxPHAXmQ-j4",
+          "cited_sec": 534,
+          "ceil_bound": 891,
+          "lexical_overlap": 8,
+          "supported_tokens": [
+            "call",
+            "deal",
+            "fail",
+            "faile",
+            "loan",
+            "loss",
+            "not",
+            "until"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 398,
       "category": "source_citations",
       "chapter_number": 8,
       "claim_sha256": "58146a2618c53ae3",
@@ -23804,7 +24410,7 @@
       ]
     },
     {
-      "index": 385,
+      "index": 399,
       "category": "source_citations",
       "chapter_number": 8,
       "claim_sha256": "49178a8fc556ca0c",
@@ -23836,7 +24442,7 @@
       ]
     },
     {
-      "index": 386,
+      "index": 400,
       "category": "source_citations",
       "chapter_number": 8,
       "claim_sha256": "94ddecf08f5647f6",
@@ -23868,7 +24474,7 @@
       ]
     },
     {
-      "index": 387,
+      "index": 401,
       "category": "source_citations",
       "chapter_number": 8,
       "claim_sha256": "8a8e481802107405",
@@ -23900,7 +24506,7 @@
       ]
     },
     {
-      "index": 388,
+      "index": 402,
       "category": "source_citations",
       "chapter_number": 8,
       "claim_sha256": "acfa473dfbcdb873",
@@ -23932,7 +24538,7 @@
       ]
     },
     {
-      "index": 389,
+      "index": 403,
       "category": "source_citations",
       "chapter_number": 8,
       "claim_sha256": "5eca850c6cf53fb5",
@@ -23964,7 +24570,7 @@
       ]
     },
     {
-      "index": 390,
+      "index": 404,
       "category": "source_citations",
       "chapter_number": 8,
       "claim_sha256": "b276e4ba43383d98",
@@ -23996,7 +24602,7 @@
       ]
     },
     {
-      "index": 391,
+      "index": 405,
       "category": "source_citations",
       "chapter_number": 8,
       "claim_sha256": "76d4d7c6e4fd4d02",
@@ -24028,7 +24634,7 @@
       ]
     },
     {
-      "index": 392,
+      "index": 406,
       "category": "source_citations",
       "chapter_number": 8,
       "claim_sha256": "f3aa6f728930ce1e",
@@ -24060,7 +24666,7 @@
       ]
     },
     {
-      "index": 393,
+      "index": 407,
       "category": "source_citations",
       "chapter_number": 8,
       "claim_sha256": "9597ec358eb7bb01",
@@ -24092,7 +24698,7 @@
       ]
     },
     {
-      "index": 394,
+      "index": 408,
       "category": "source_citations",
       "chapter_number": 8,
       "claim_sha256": "b935026c7b3b22c1",
@@ -24124,7 +24730,7 @@
       ]
     },
     {
-      "index": 395,
+      "index": 409,
       "category": "source_citations",
       "chapter_number": 8,
       "claim_sha256": "9109532ceb4e67a1",
@@ -24156,7 +24762,7 @@
       ]
     },
     {
-      "index": 396,
+      "index": 410,
       "category": "source_citations",
       "chapter_number": 8,
       "claim_sha256": "c8d7fba0fc714433",
@@ -24188,7 +24794,7 @@
       ]
     },
     {
-      "index": 397,
+      "index": 411,
       "category": "source_citations",
       "chapter_number": 8,
       "claim_sha256": "76c2c7499d513420",
@@ -24220,7 +24826,7 @@
       ]
     },
     {
-      "index": 398,
+      "index": 412,
       "category": "source_citations",
       "chapter_number": 8,
       "claim_sha256": "436f04200593156d",
@@ -24252,7 +24858,7 @@
       ]
     },
     {
-      "index": 399,
+      "index": 413,
       "category": "source_citations",
       "chapter_number": 8,
       "claim_sha256": "6fb85a32c63ddfe8",
@@ -24284,7 +24890,7 @@
       ]
     },
     {
-      "index": 400,
+      "index": 414,
       "category": "source_citations",
       "chapter_number": 8,
       "claim_sha256": "79c2feec114b3ce4",
@@ -24316,7 +24922,7 @@
       ]
     },
     {
-      "index": 401,
+      "index": 415,
       "category": "source_citations",
       "chapter_number": 8,
       "claim_sha256": "5371ab714933486e",
@@ -24348,7 +24954,7 @@
       ]
     },
     {
-      "index": 402,
+      "index": 416,
       "category": "pull_quotes",
       "chapter_number": 8,
       "claim_sha256": "8efca97a8878c502",
@@ -24382,7 +24988,7 @@
       ]
     },
     {
-      "index": 403,
+      "index": 417,
       "category": "key_metrics",
       "chapter_number": 8,
       "claim_sha256": "93c48a446f99e199",
@@ -24416,7 +25022,7 @@
       ]
     },
     {
-      "index": 404,
+      "index": 418,
       "category": "key_metrics",
       "chapter_number": 8,
       "claim_sha256": "50cc4af7003305c2",
@@ -24457,7 +25063,7 @@
       ]
     },
     {
-      "index": 405,
+      "index": 419,
       "category": "key_metrics",
       "chapter_number": 8,
       "claim_sha256": "f587af78b59fdfcf",
@@ -24495,7 +25101,7 @@
       ]
     },
     {
-      "index": 406,
+      "index": 420,
       "category": "key_metrics",
       "chapter_number": 8,
       "claim_sha256": "90e6dffff36ec595",
@@ -24527,7 +25133,7 @@
       ]
     },
     {
-      "index": 407,
+      "index": 421,
       "category": "paragraphs",
       "chapter_number": 8,
       "claim_sha256": "11bc0f517d265651",
@@ -24616,7 +25222,7 @@
       ]
     },
     {
-      "index": 408,
+      "index": 422,
       "category": "paragraphs",
       "chapter_number": 8,
       "claim_sha256": "ff7d772fbf4febc5",
@@ -24699,7 +25305,7 @@
       ]
     },
     {
-      "index": 409,
+      "index": 423,
       "category": "paragraphs",
       "chapter_number": 8,
       "claim_sha256": "9b6a995b0c035637",
@@ -24798,7 +25404,7 @@
       ]
     },
     {
-      "index": 410,
+      "index": 424,
       "category": "paragraphs",
       "chapter_number": 8,
       "claim_sha256": "8ca7374fd3e3789e",
@@ -24898,7 +25504,7 @@
       ]
     },
     {
-      "index": 411,
+      "index": 425,
       "category": "paragraphs",
       "chapter_number": 8,
       "claim_sha256": "d8b19d61112eaa66",
@@ -25003,7 +25609,7 @@
       ]
     },
     {
-      "index": 412,
+      "index": 426,
       "category": "paragraphs",
       "chapter_number": 8,
       "claim_sha256": "4bc04ad84e664c10",
@@ -25086,7 +25692,7 @@
       ]
     },
     {
-      "index": 413,
+      "index": 427,
       "category": "paragraphs",
       "chapter_number": 8,
       "claim_sha256": "f670095fc3b85023",
@@ -25169,7 +25775,7 @@
       ]
     },
     {
-      "index": 414,
+      "index": 428,
       "category": "paragraphs",
       "chapter_number": 8,
       "claim_sha256": "491fdfda7d2f0a64",
@@ -25252,7 +25858,7 @@
       ]
     },
     {
-      "index": 415,
+      "index": 429,
       "category": "paragraphs",
       "chapter_number": 8,
       "claim_sha256": "3f7fd79cae68e97a",
@@ -25348,7 +25954,7 @@
       ]
     },
     {
-      "index": 416,
+      "index": 430,
       "category": "paragraphs",
       "chapter_number": 8,
       "claim_sha256": "4e49bd7584e57e38",
@@ -25431,7 +26037,7 @@
       ]
     },
     {
-      "index": 417,
+      "index": 431,
       "category": "paragraphs",
       "chapter_number": 8,
       "claim_sha256": "c653b9dfe18b7fce",
@@ -25516,7 +26122,7 @@
       ]
     },
     {
-      "index": 418,
+      "index": 432,
       "category": "paragraphs",
       "chapter_number": 8,
       "claim_sha256": "95302f7a59d9bebd",
@@ -25622,14 +26228,14 @@
       ]
     },
     {
-      "index": 419,
+      "index": 433,
       "category": "executive_summary",
       "chapter_number": 8,
       "claim_sha256": "e653363d0c039ee1",
       "claim_excerpt": "Creative-finance closers agree the wrap and subject-to deal lives or dies at the closing table and on Form 6252. Attorney Hamilton Rucker and Scott Horne push f",
       "claim_token_count": 142,
       "max_lexical_overlap": 36,
-      "distinct_lexical_overlap": 68,
+      "distinct_lexical_overlap": 71,
       "claim_dollars": [
         "10900000",
         "1200000",
@@ -25692,11 +26298,28 @@
             "closing",
             "contract"
           ]
+        },
+        {
+          "channel": "Hans Goldstein: Tax & Exit Planning",
+          "video_id": "mIvRRP_DEd0",
+          "cited_sec": 106,
+          "ceil_bound": 241,
+          "lexical_overlap": 22,
+          "supported_tokens": [
+            "000",
+            "200",
+            "6067",
+            "6252",
+            "cash",
+            "contract",
+            "form",
+            "got"
+          ]
         }
       ]
     },
     {
-      "index": 420,
+      "index": 434,
       "category": "action_checklist",
       "chapter_number": 8,
       "claim_sha256": "032174c5a37200db",
@@ -25728,7 +26351,7 @@
       ]
     },
     {
-      "index": 421,
+      "index": 435,
       "category": "action_checklist",
       "chapter_number": 8,
       "claim_sha256": "f6280316f78da9b0",
@@ -25760,7 +26383,7 @@
       ]
     },
     {
-      "index": 422,
+      "index": 436,
       "category": "action_checklist",
       "chapter_number": 8,
       "claim_sha256": "f989ea843fdeb815",
@@ -25792,7 +26415,7 @@
       ]
     },
     {
-      "index": 423,
+      "index": 437,
       "category": "action_checklist",
       "chapter_number": 8,
       "claim_sha256": "c26303f978e40b89",
@@ -25824,7 +26447,7 @@
       ]
     },
     {
-      "index": 424,
+      "index": 438,
       "category": "action_checklist",
       "chapter_number": 8,
       "claim_sha256": "0dbf31ce61714bbf",
@@ -25858,7 +26481,7 @@
       ]
     },
     {
-      "index": 425,
+      "index": 439,
       "category": "action_checklist",
       "chapter_number": 8,
       "claim_sha256": "fe69245ac0268f2b",
@@ -25890,7 +26513,7 @@
       ]
     },
     {
-      "index": 426,
+      "index": 440,
       "category": "tables",
       "chapter_number": 8,
       "claim_sha256": "097abdf775b3c02f",
@@ -26033,7 +26656,7 @@
       ]
     },
     {
-      "index": 427,
+      "index": 441,
       "category": "tables",
       "chapter_number": 8,
       "claim_sha256": "899ca7e524494384",
@@ -26190,7 +26813,7 @@
       ]
     },
     {
-      "index": 428,
+      "index": 442,
       "category": "sops",
       "chapter_number": 8,
       "claim_sha256": "9733dee7b8dba8cb",
@@ -26328,7 +26951,7 @@
       ]
     },
     {
-      "index": 429,
+      "index": 443,
       "category": "callouts",
       "chapter_number": 8,
       "claim_sha256": "a5d0d79a1e6f7b9e",
@@ -26360,7 +26983,7 @@
       ]
     },
     {
-      "index": 430,
+      "index": 444,
       "category": "callouts",
       "chapter_number": 8,
       "claim_sha256": "c365706f3f5e4ab7",
@@ -26411,7 +27034,7 @@
       ]
     },
     {
-      "index": 431,
+      "index": 445,
       "category": "callouts",
       "chapter_number": 8,
       "claim_sha256": "0f70da9aedbc7581",
@@ -26443,7 +27066,7 @@
       ]
     },
     {
-      "index": 432,
+      "index": 446,
       "category": "callouts",
       "chapter_number": 8,
       "claim_sha256": "f1c0dbfbb2dfe6cb",
@@ -26475,7 +27098,39 @@
       ]
     },
     {
-      "index": 433,
+      "index": 447,
+      "category": "callouts",
+      "chapter_number": 8,
+      "claim_sha256": "412556c919392f0b",
+      "claim_excerpt": "Field-tested moves from the closing table and the Form 6252 desk that keep creative files funded and the tax bill tied to cash actually received.",
+      "claim_token_count": 28,
+      "max_lexical_overlap": 11,
+      "distinct_lexical_overlap": 11,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Music City TC",
+          "video_id": "-AAdJ4WwUuM",
+          "cited_sec": 337,
+          "ceil_bound": 428,
+          "lexical_overlap": 11,
+          "supported_tokens": [
+            "actually",
+            "bill",
+            "clos",
+            "close",
+            "closing",
+            "creative",
+            "fil",
+            "files"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 448,
       "category": "tables",
       "chapter_number": 8,
       "claim_sha256": "fda789e4c16b07d9",
@@ -26700,7 +27355,7 @@
       ]
     },
     {
-      "index": 434,
+      "index": 449,
       "category": "tables",
       "chapter_number": 8,
       "claim_sha256": "afd00b11d32c1b65",
@@ -26874,7 +27529,7 @@
       ]
     },
     {
-      "index": 435,
+      "index": 450,
       "category": "callouts",
       "chapter_number": 8,
       "claim_sha256": "0f5022fdf3672ec5",
@@ -26906,7 +27561,7 @@
       ]
     },
     {
-      "index": 436,
+      "index": 451,
       "category": "callouts",
       "chapter_number": 8,
       "claim_sha256": "d476a3cbe847413f",
@@ -26940,7 +27595,7 @@
       ]
     },
     {
-      "index": 437,
+      "index": 452,
       "category": "callouts",
       "chapter_number": 8,
       "claim_sha256": "29dcd5d0863be4d3",
@@ -26972,7 +27627,7 @@
       ]
     },
     {
-      "index": 438,
+      "index": 453,
       "category": "callouts",
       "chapter_number": 8,
       "claim_sha256": "9dadac0749f9a9a7",
@@ -27004,7 +27659,39 @@
       ]
     },
     {
-      "index": 439,
+      "index": 454,
+      "category": "callouts",
+      "chapter_number": 8,
+      "claim_sha256": "19aa2ffd6566b185",
+      "claim_excerpt": "Run these four checks before a creative file goes to title, because each one maps to a deal that practitioners watched stall, cancel, or produce a tax bill with",
+      "claim_token_count": 27,
+      "max_lexical_overlap": 11,
+      "distinct_lexical_overlap": 11,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Music City TC",
+          "video_id": "-AAdJ4WwUuM",
+          "cited_sec": 337,
+          "ceil_bound": 428,
+          "lexical_overlap": 11,
+          "supported_tokens": [
+            "before",
+            "behind",
+            "bill",
+            "creative",
+            "deal",
+            "file",
+            "four",
+            "no"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 455,
       "category": "source_citations",
       "chapter_number": 9,
       "claim_sha256": "80f1c48de0c2db37",
@@ -27036,7 +27723,7 @@
       ]
     },
     {
-      "index": 440,
+      "index": 456,
       "category": "source_citations",
       "chapter_number": 9,
       "claim_sha256": "179f103abbe0ce84",
@@ -27068,7 +27755,7 @@
       ]
     },
     {
-      "index": 441,
+      "index": 457,
       "category": "source_citations",
       "chapter_number": 9,
       "claim_sha256": "f438bf526ab7900a",
@@ -27100,7 +27787,7 @@
       ]
     },
     {
-      "index": 442,
+      "index": 458,
       "category": "source_citations",
       "chapter_number": 9,
       "claim_sha256": "f906f99de14fce49",
@@ -27132,7 +27819,7 @@
       ]
     },
     {
-      "index": 443,
+      "index": 459,
       "category": "source_citations",
       "chapter_number": 9,
       "claim_sha256": "e3e2b4e90f5b61fc",
@@ -27164,7 +27851,7 @@
       ]
     },
     {
-      "index": 444,
+      "index": 460,
       "category": "source_citations",
       "chapter_number": 9,
       "claim_sha256": "cc76180bd5adad4c",
@@ -27196,7 +27883,7 @@
       ]
     },
     {
-      "index": 445,
+      "index": 461,
       "category": "source_citations",
       "chapter_number": 9,
       "claim_sha256": "6a902d685d371e4e",
@@ -27228,7 +27915,7 @@
       ]
     },
     {
-      "index": 446,
+      "index": 462,
       "category": "source_citations",
       "chapter_number": 9,
       "claim_sha256": "a35f1d375c4439bb",
@@ -27260,7 +27947,7 @@
       ]
     },
     {
-      "index": 447,
+      "index": 463,
       "category": "source_citations",
       "chapter_number": 9,
       "claim_sha256": "d95dd87887a54a42",
@@ -27292,7 +27979,7 @@
       ]
     },
     {
-      "index": 448,
+      "index": 464,
       "category": "source_citations",
       "chapter_number": 9,
       "claim_sha256": "7ccfea5a0d40a7a3",
@@ -27324,7 +28011,7 @@
       ]
     },
     {
-      "index": 449,
+      "index": 465,
       "category": "source_citations",
       "chapter_number": 9,
       "claim_sha256": "4b0e9e3daec824b9",
@@ -27356,7 +28043,7 @@
       ]
     },
     {
-      "index": 450,
+      "index": 466,
       "category": "source_citations",
       "chapter_number": 9,
       "claim_sha256": "ec3fdfe4fdff58f3",
@@ -27388,7 +28075,7 @@
       ]
     },
     {
-      "index": 451,
+      "index": 467,
       "category": "source_citations",
       "chapter_number": 9,
       "claim_sha256": "f761331900c2a3db",
@@ -27420,7 +28107,7 @@
       ]
     },
     {
-      "index": 452,
+      "index": 468,
       "category": "source_citations",
       "chapter_number": 9,
       "claim_sha256": "2bce13915288b00a",
@@ -27452,7 +28139,7 @@
       ]
     },
     {
-      "index": 453,
+      "index": 469,
       "category": "source_citations",
       "chapter_number": 9,
       "claim_sha256": "211ad9a8d0b17ea9",
@@ -27484,7 +28171,7 @@
       ]
     },
     {
-      "index": 454,
+      "index": 470,
       "category": "source_citations",
       "chapter_number": 9,
       "claim_sha256": "2f428f0ae99c69ed",
@@ -27516,7 +28203,7 @@
       ]
     },
     {
-      "index": 455,
+      "index": 471,
       "category": "source_citations",
       "chapter_number": 9,
       "claim_sha256": "34b12f304f122b2e",
@@ -27548,7 +28235,7 @@
       ]
     },
     {
-      "index": 456,
+      "index": 472,
       "category": "pull_quotes",
       "chapter_number": 9,
       "claim_sha256": "41622623c03cb968",
@@ -27577,14 +28264,14 @@
       ]
     },
     {
-      "index": 457,
+      "index": 473,
       "category": "key_metrics",
       "chapter_number": 9,
       "claim_sha256": "054a885b29063f48",
       "claim_excerpt": "Originator Fee Per Seller-Carry File $500 for roughly 40 minutes of originator work Bronchick paid an originator down the hall $500 to take the application, doc",
       "claim_token_count": 29,
       "max_lexical_overlap": 16,
-      "distinct_lexical_overlap": 16,
+      "distinct_lexical_overlap": 25,
       "claim_dollars": [
         "500"
       ],
@@ -27609,11 +28296,28 @@
             "fee",
             "hall"
           ]
+        },
+        {
+          "channel": "William Bronchick",
+          "video_id": "MNznbFmtOwI",
+          "cited_sec": 1541,
+          "ceil_bound": 1899,
+          "lexical_overlap": 16,
+          "supported_tokens": [
+            "500",
+            "briefly",
+            "carry",
+            "disclosure",
+            "document",
+            "down",
+            "eight",
+            "exemption"
+          ]
         }
       ]
     },
     {
-      "index": 458,
+      "index": 474,
       "category": "key_metrics",
       "chapter_number": 9,
       "claim_sha256": "b679df3e9c17c0ac",
@@ -27648,7 +28352,7 @@
       ]
     },
     {
-      "index": 459,
+      "index": 475,
       "category": "key_metrics",
       "chapter_number": 9,
       "claim_sha256": "e618b4b1bb7bb5db",
@@ -27683,7 +28387,7 @@
       ]
     },
     {
-      "index": 460,
+      "index": 476,
       "category": "key_metrics",
       "chapter_number": 9,
       "claim_sha256": "c3e4724b78d01636",
@@ -27717,7 +28421,7 @@
       ]
     },
     {
-      "index": 461,
+      "index": 477,
       "category": "paragraphs",
       "chapter_number": 9,
       "claim_sha256": "ca995acc53484556",
@@ -27800,7 +28504,7 @@
       ]
     },
     {
-      "index": 462,
+      "index": 478,
       "category": "paragraphs",
       "chapter_number": 9,
       "claim_sha256": "f3d7cd4b43582db7",
@@ -27883,7 +28587,7 @@
       ]
     },
     {
-      "index": 463,
+      "index": 479,
       "category": "paragraphs",
       "chapter_number": 9,
       "claim_sha256": "b65e9d3d011556a1",
@@ -27972,7 +28676,7 @@
       ]
     },
     {
-      "index": 464,
+      "index": 480,
       "category": "paragraphs",
       "chapter_number": 9,
       "claim_sha256": "99a8e4b9e4b7a3ea",
@@ -28057,7 +28761,7 @@
       ]
     },
     {
-      "index": 465,
+      "index": 481,
       "category": "paragraphs",
       "chapter_number": 9,
       "claim_sha256": "e879a5cba9c3ca3f",
@@ -28151,7 +28855,7 @@
       ]
     },
     {
-      "index": 466,
+      "index": 482,
       "category": "paragraphs",
       "chapter_number": 9,
       "claim_sha256": "98b20ba206712823",
@@ -28241,7 +28945,7 @@
       ]
     },
     {
-      "index": 467,
+      "index": 483,
       "category": "paragraphs",
       "chapter_number": 9,
       "claim_sha256": "a68aa9231ccf7d3e",
@@ -28326,7 +29030,7 @@
       ]
     },
     {
-      "index": 468,
+      "index": 484,
       "category": "paragraphs",
       "chapter_number": 9,
       "claim_sha256": "c2cfc8ad754d34c6",
@@ -28409,7 +29113,7 @@
       ]
     },
     {
-      "index": 469,
+      "index": 485,
       "category": "paragraphs",
       "chapter_number": 9,
       "claim_sha256": "46e11a0504487e22",
@@ -28497,7 +29201,7 @@
       ]
     },
     {
-      "index": 470,
+      "index": 486,
       "category": "paragraphs",
       "chapter_number": 9,
       "claim_sha256": "e85e268149df6620",
@@ -28583,7 +29287,7 @@
       ]
     },
     {
-      "index": 471,
+      "index": 487,
       "category": "paragraphs",
       "chapter_number": 9,
       "claim_sha256": "fd909a5bd21999c9",
@@ -28673,7 +29377,7 @@
       ]
     },
     {
-      "index": 472,
+      "index": 488,
       "category": "paragraphs",
       "chapter_number": 9,
       "claim_sha256": "dec89c9b23d22740",
@@ -28765,7 +29469,7 @@
       ]
     },
     {
-      "index": 473,
+      "index": 489,
       "category": "executive_summary",
       "chapter_number": 9,
       "claim_sha256": "d2f5aa6c2449cf36",
@@ -28843,7 +29547,7 @@
       ]
     },
     {
-      "index": 474,
+      "index": 490,
       "category": "action_checklist",
       "chapter_number": 9,
       "claim_sha256": "95a59dfba814a09e",
@@ -28875,7 +29579,7 @@
       ]
     },
     {
-      "index": 475,
+      "index": 491,
       "category": "action_checklist",
       "chapter_number": 9,
       "claim_sha256": "4e0cdc78f4052839",
@@ -28909,7 +29613,7 @@
       ]
     },
     {
-      "index": 476,
+      "index": 492,
       "category": "action_checklist",
       "chapter_number": 9,
       "claim_sha256": "f035badf9e130ab6",
@@ -28941,7 +29645,7 @@
       ]
     },
     {
-      "index": 477,
+      "index": 493,
       "category": "action_checklist",
       "chapter_number": 9,
       "claim_sha256": "30a8b08c4621359c",
@@ -28975,7 +29679,7 @@
       ]
     },
     {
-      "index": 478,
+      "index": 494,
       "category": "action_checklist",
       "chapter_number": 9,
       "claim_sha256": "16dae06dd56acd6e",
@@ -29010,7 +29714,7 @@
       ]
     },
     {
-      "index": 479,
+      "index": 495,
       "category": "action_checklist",
       "chapter_number": 9,
       "claim_sha256": "653e8377bd231546",
@@ -29042,7 +29746,7 @@
       ]
     },
     {
-      "index": 480,
+      "index": 496,
       "category": "tables",
       "chapter_number": 9,
       "claim_sha256": "db0e8ff00ef74542",
@@ -29182,7 +29886,7 @@
       ]
     },
     {
-      "index": 481,
+      "index": 497,
       "category": "tables",
       "chapter_number": 9,
       "claim_sha256": "2c00a9e8631b6fe4",
@@ -29331,7 +30035,7 @@
       ]
     },
     {
-      "index": 482,
+      "index": 498,
       "category": "sops",
       "chapter_number": 9,
       "claim_sha256": "c3e580b2618ee499",
@@ -29511,7 +30215,7 @@
       ]
     },
     {
-      "index": 483,
+      "index": 499,
       "category": "callouts",
       "chapter_number": 9,
       "claim_sha256": "65b5c3682db1f290",
@@ -29543,7 +30247,7 @@
       ]
     },
     {
-      "index": 484,
+      "index": 500,
       "category": "callouts",
       "chapter_number": 9,
       "claim_sha256": "d851acbc1abb4d50",
@@ -29580,7 +30284,7 @@
       ]
     },
     {
-      "index": 485,
+      "index": 501,
       "category": "callouts",
       "chapter_number": 9,
       "claim_sha256": "5dc8bfb471276ebd",
@@ -29612,7 +30316,7 @@
       ]
     },
     {
-      "index": 486,
+      "index": 502,
       "category": "callouts",
       "chapter_number": 9,
       "claim_sha256": "0906090dc3046f2e",
@@ -29644,7 +30348,38 @@
       ]
     },
     {
-      "index": 487,
+      "index": 503,
+      "category": "callouts",
+      "chapter_number": 9,
+      "claim_sha256": "7eac92c65432231c",
+      "claim_excerpt": "Levers the practitioners use to protect yield, qualify thin-file buyers, and keep lease-option exits clean while staying inside the owner-occupant rules.",
+      "claim_token_count": 30,
+      "max_lexical_overlap": 7,
+      "distinct_lexical_overlap": 7,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Tax Sale Academy",
+          "video_id": "o4SYyovrZw4",
+          "cited_sec": 84,
+          "ceil_bound": 172,
+          "lexical_overlap": 7,
+          "supported_tokens": [
+            "buyer",
+            "buyere",
+            "buyers",
+            "lease",
+            "option",
+            "owner",
+            "qualify"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 504,
       "category": "tables",
       "chapter_number": 9,
       "claim_sha256": "226f9f4c5465d5d2",
@@ -29921,7 +30656,7 @@
       ]
     },
     {
-      "index": 488,
+      "index": 505,
       "category": "tables",
       "chapter_number": 9,
       "claim_sha256": "eb28a820a4aff4eb",
@@ -30098,7 +30833,7 @@
       ]
     },
     {
-      "index": 489,
+      "index": 506,
       "category": "callouts",
       "chapter_number": 9,
       "claim_sha256": "aa64a435e1e83bb4",
@@ -30130,7 +30865,7 @@
       ]
     },
     {
-      "index": 490,
+      "index": 507,
       "category": "callouts",
       "chapter_number": 9,
       "claim_sha256": "2e98b8cc8e65cce9",
@@ -30162,7 +30897,7 @@
       ]
     },
     {
-      "index": 491,
+      "index": 508,
       "category": "callouts",
       "chapter_number": 9,
       "claim_sha256": "998a1d24600bd446",
@@ -30194,7 +30929,7 @@
       ]
     },
     {
-      "index": 492,
+      "index": 509,
       "category": "callouts",
       "chapter_number": 9,
       "claim_sha256": "0b96dd5c6aee3ba4",
@@ -30228,7 +30963,38 @@
       ]
     },
     {
-      "index": 493,
+      "index": 510,
+      "category": "callouts",
+      "chapter_number": 9,
+      "claim_sha256": "2666049e5266dda6",
+      "claim_excerpt": "Each gate below comes straight from a trap a practitioner walked into, watched a client hit, or flagged from closing files. Clear all four before the buyer sign",
+      "claim_token_count": 30,
+      "max_lexical_overlap": 7,
+      "distinct_lexical_overlap": 7,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "William Bronchick",
+          "video_id": "MNznbFmtOwI",
+          "cited_sec": 1541,
+          "ceil_bound": 1899,
+          "lexical_overlap": 7,
+          "supported_tokens": [
+            "buyer",
+            "clos",
+            "close",
+            "closing",
+            "walk",
+            "walke",
+            "walked"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 511,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "b018b88e02b41d1e",
@@ -30260,7 +31026,7 @@
       ]
     },
     {
-      "index": 494,
+      "index": 512,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "f2a7c9189308bc50",
@@ -30292,7 +31058,7 @@
       ]
     },
     {
-      "index": 495,
+      "index": 513,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "695625c39bace749",
@@ -30324,7 +31090,7 @@
       ]
     },
     {
-      "index": 496,
+      "index": 514,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "38c0f36ec3763ab5",
@@ -30356,7 +31122,7 @@
       ]
     },
     {
-      "index": 497,
+      "index": 515,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "57d5d1062adb51fb",
@@ -30388,7 +31154,7 @@
       ]
     },
     {
-      "index": 498,
+      "index": 516,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "f06efddddd7a5f65",
@@ -30420,7 +31186,7 @@
       ]
     },
     {
-      "index": 499,
+      "index": 517,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "99cfee41c0e46bbb",
@@ -30452,7 +31218,7 @@
       ]
     },
     {
-      "index": 500,
+      "index": 518,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "873905b6727da3c3",
@@ -30484,7 +31250,7 @@
       ]
     },
     {
-      "index": 501,
+      "index": 519,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "51fd1d75e2afc109",
@@ -30516,7 +31282,7 @@
       ]
     },
     {
-      "index": 502,
+      "index": 520,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "32c05391d3446d39",
@@ -30548,7 +31314,7 @@
       ]
     },
     {
-      "index": 503,
+      "index": 521,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "9e6032ca60b256e6",
@@ -30580,7 +31346,7 @@
       ]
     },
     {
-      "index": 504,
+      "index": 522,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "0f831e860428f154",
@@ -30612,7 +31378,7 @@
       ]
     },
     {
-      "index": 505,
+      "index": 523,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "805eed1ae159a58c",
@@ -30644,7 +31410,7 @@
       ]
     },
     {
-      "index": 506,
+      "index": 524,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "0b32941cfb6b34e0",
@@ -30676,7 +31442,7 @@
       ]
     },
     {
-      "index": 507,
+      "index": 525,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "7c4e78c09373f848",
@@ -30708,7 +31474,7 @@
       ]
     },
     {
-      "index": 508,
+      "index": 526,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "d48bc061587b9ebe",
@@ -30739,7 +31505,7 @@
       ]
     },
     {
-      "index": 509,
+      "index": 527,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "2b6aee72ec8a4cb9",
@@ -30771,7 +31537,7 @@
       ]
     },
     {
-      "index": 510,
+      "index": 528,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "06b50852c3693eff",
@@ -30803,7 +31569,7 @@
       ]
     },
     {
-      "index": 511,
+      "index": 529,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "aa68832b91f96618",
@@ -30835,7 +31601,7 @@
       ]
     },
     {
-      "index": 512,
+      "index": 530,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "df1a79c6f01c82c0",
@@ -30863,7 +31629,7 @@
       ]
     },
     {
-      "index": 513,
+      "index": 531,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "1b02d7d7b537a61a",
@@ -30895,7 +31661,7 @@
       ]
     },
     {
-      "index": 514,
+      "index": 532,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "58b38fbb3436aa90",
@@ -30927,7 +31693,7 @@
       ]
     },
     {
-      "index": 515,
+      "index": 533,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "2d68a2c36f3f294b",
@@ -30959,7 +31725,7 @@
       ]
     },
     {
-      "index": 516,
+      "index": 534,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "a2b44f54be01d292",
@@ -30991,7 +31757,7 @@
       ]
     },
     {
-      "index": 517,
+      "index": 535,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "07c1bf3106a0500a",
@@ -31023,7 +31789,7 @@
       ]
     },
     {
-      "index": 518,
+      "index": 536,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "5c7c6ff88a21c32e",
@@ -31055,7 +31821,7 @@
       ]
     },
     {
-      "index": 519,
+      "index": 537,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "c3fd6b3aeb384fa3",
@@ -31087,7 +31853,7 @@
       ]
     },
     {
-      "index": 520,
+      "index": 538,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "baa620493f42adba",
@@ -31119,7 +31885,7 @@
       ]
     },
     {
-      "index": 521,
+      "index": 539,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "e9bc51bca9aedf78",
@@ -31151,7 +31917,7 @@
       ]
     },
     {
-      "index": 522,
+      "index": 540,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "cb40849dad64a748",
@@ -31183,7 +31949,7 @@
       ]
     },
     {
-      "index": 523,
+      "index": 541,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "efa13d726dd75666",
@@ -31215,7 +31981,7 @@
       ]
     },
     {
-      "index": 524,
+      "index": 542,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "61a6d46249ffee18",
@@ -31247,7 +32013,7 @@
       ]
     },
     {
-      "index": 525,
+      "index": 543,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "fa708079a12c9f72",
@@ -31279,7 +32045,7 @@
       ]
     },
     {
-      "index": 526,
+      "index": 544,
       "category": "source_citations",
       "chapter_number": 10,
       "claim_sha256": "52a60eb664cbefde",
@@ -31311,7 +32077,7 @@
       ]
     },
     {
-      "index": 527,
+      "index": 545,
       "category": "pull_quotes",
       "chapter_number": 10,
       "claim_sha256": "25d0f67ca54ca33a",
@@ -31339,11 +32105,22 @@
             "hold",
             "job"
           ]
+        },
+        {
+          "channel": "Affinity Real Estate & Mortgage Training",
+          "video_id": "5IxbTVhJdr8",
+          "cited_sec": 203,
+          "ceil_bound": 601,
+          "lexical_overlap": 2,
+          "supported_tokens": [
+            "did",
+            "kind"
+          ]
         }
       ]
     },
     {
-      "index": 528,
+      "index": 546,
       "category": "key_metrics",
       "chapter_number": 10,
       "claim_sha256": "28753f7bc46f3103",
@@ -31377,7 +32154,7 @@
       ]
     },
     {
-      "index": 529,
+      "index": 547,
       "category": "key_metrics",
       "chapter_number": 10,
       "claim_sha256": "9f9ef77d5a1b9253",
@@ -31412,7 +32189,7 @@
       ]
     },
     {
-      "index": 530,
+      "index": 548,
       "category": "key_metrics",
       "chapter_number": 10,
       "claim_sha256": "989ea37eb4797d8e",
@@ -31449,7 +32226,7 @@
       ]
     },
     {
-      "index": 531,
+      "index": 549,
       "category": "key_metrics",
       "chapter_number": 10,
       "claim_sha256": "7e3985e8213aea55",
@@ -31483,7 +32260,7 @@
       ]
     },
     {
-      "index": 532,
+      "index": 550,
       "category": "paragraphs",
       "chapter_number": 10,
       "claim_sha256": "70dfa3f54f8e113d",
@@ -31569,14 +32346,14 @@
       ]
     },
     {
-      "index": 533,
+      "index": 551,
       "category": "paragraphs",
       "chapter_number": 10,
       "claim_sha256": "4a9da939e8e9fc2d",
       "claim_excerpt": "The second point of agreement is that the paperwork and the escrow money have to be clean before a servicer will touch them. Sohail reports that Provident Loan ",
-      "claim_token_count": 148,
-      "max_lexical_overlap": 41,
-      "distinct_lexical_overlap": 86,
+      "claim_token_count": 147,
+      "max_lexical_overlap": 40,
+      "distinct_lexical_overlap": 96,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -31586,7 +32363,7 @@
           "video_id": "uKK5_EVlvus",
           "cited_sec": 464,
           "ceil_bound": 3966,
-          "lexical_overlap": 39,
+          "lexical_overlap": 38,
           "supported_tokens": [
             "agreement",
             "another",
@@ -31603,7 +32380,7 @@
           "video_id": "uKK5_EVlvus",
           "cited_sec": 1237,
           "ceil_bound": 3966,
-          "lexical_overlap": 41,
+          "lexical_overlap": 40,
           "supported_tokens": [
             "another",
             "back",
@@ -31620,7 +32397,7 @@
           "video_id": "adTW0EyLeRk",
           "cited_sec": 719,
           "ceil_bound": 1331,
-          "lexical_overlap": 34,
+          "lexical_overlap": 33,
           "supported_tokens": [
             "account",
             "borrower",
@@ -31637,7 +32414,7 @@
           "video_id": "SZhJFIusBp4",
           "cited_sec": 96,
           "ceil_bound": 331,
-          "lexical_overlap": 37,
+          "lexical_overlap": 36,
           "supported_tokens": [
             "agreement",
             "back",
@@ -31648,11 +32425,28 @@
             "collect",
             "collecte"
           ]
+        },
+        {
+          "channel": "Loan Note Exchange",
+          "video_id": "epnA26NInuc",
+          "cited_sec": 119,
+          "ceil_bound": 320,
+          "lexical_overlap": 37,
+          "supported_tokens": [
+            "back",
+            "call",
+            "calle",
+            "clean",
+            "collect",
+            "collecte",
+            "collecting",
+            "four"
+          ]
         }
       ]
     },
     {
-      "index": 534,
+      "index": 552,
       "category": "paragraphs",
       "chapter_number": 10,
       "claim_sha256": "4675c1c9eed0416e",
@@ -31759,7 +32553,7 @@
       ]
     },
     {
-      "index": 535,
+      "index": 553,
       "category": "paragraphs",
       "chapter_number": 10,
       "claim_sha256": "8133c9b02b284c01",
@@ -31850,7 +32644,7 @@
       ]
     },
     {
-      "index": 536,
+      "index": 554,
       "category": "paragraphs",
       "chapter_number": 10,
       "claim_sha256": "a1d4828616c4e402",
@@ -31937,7 +32731,7 @@
       ]
     },
     {
-      "index": 537,
+      "index": 555,
       "category": "paragraphs",
       "chapter_number": 10,
       "claim_sha256": "ff5749f66af24ccd",
@@ -32053,7 +32847,7 @@
       ]
     },
     {
-      "index": 538,
+      "index": 556,
       "category": "paragraphs",
       "chapter_number": 10,
       "claim_sha256": "822ece701de5eec3",
@@ -32140,7 +32934,7 @@
       ]
     },
     {
-      "index": 539,
+      "index": 557,
       "category": "paragraphs",
       "chapter_number": 10,
       "claim_sha256": "bfcb3371e4fd1939",
@@ -32230,7 +33024,7 @@
       ]
     },
     {
-      "index": 540,
+      "index": 558,
       "category": "paragraphs",
       "chapter_number": 10,
       "claim_sha256": "e94bc384d53bd268",
@@ -32321,7 +33115,7 @@
       ]
     },
     {
-      "index": 541,
+      "index": 559,
       "category": "paragraphs",
       "chapter_number": 10,
       "claim_sha256": "21439ffe64cda875",
@@ -32413,7 +33207,7 @@
       ]
     },
     {
-      "index": 542,
+      "index": 560,
       "category": "paragraphs",
       "chapter_number": 10,
       "claim_sha256": "e3d0d9c17da1ceec",
@@ -32500,7 +33294,7 @@
       ]
     },
     {
-      "index": 543,
+      "index": 561,
       "category": "paragraphs",
       "chapter_number": 10,
       "claim_sha256": "d04ee81fccb84faf",
@@ -32585,7 +33379,7 @@
       ]
     },
     {
-      "index": 544,
+      "index": 562,
       "category": "executive_summary",
       "chapter_number": 10,
       "claim_sha256": "2371a493b90cb4cb",
@@ -32676,7 +33470,7 @@
       ]
     },
     {
-      "index": 545,
+      "index": 563,
       "category": "action_checklist",
       "chapter_number": 10,
       "claim_sha256": "e70e15cde51e0904",
@@ -32708,7 +33502,7 @@
       ]
     },
     {
-      "index": 546,
+      "index": 564,
       "category": "action_checklist",
       "chapter_number": 10,
       "claim_sha256": "709b2733d35e53dd",
@@ -32745,7 +33539,7 @@
       ]
     },
     {
-      "index": 547,
+      "index": 565,
       "category": "action_checklist",
       "chapter_number": 10,
       "claim_sha256": "8e0d392715adde84",
@@ -32777,7 +33571,7 @@
       ]
     },
     {
-      "index": 548,
+      "index": 566,
       "category": "action_checklist",
       "chapter_number": 10,
       "claim_sha256": "5e963a448769bab8",
@@ -32809,7 +33603,7 @@
       ]
     },
     {
-      "index": 549,
+      "index": 567,
       "category": "action_checklist",
       "chapter_number": 10,
       "claim_sha256": "1e16af1bed39cb19",
@@ -32843,7 +33637,7 @@
       ]
     },
     {
-      "index": 550,
+      "index": 568,
       "category": "action_checklist",
       "chapter_number": 10,
       "claim_sha256": "ea2698235e350b21",
@@ -32875,7 +33669,7 @@
       ]
     },
     {
-      "index": 551,
+      "index": 569,
       "category": "tables",
       "chapter_number": 10,
       "claim_sha256": "65ea8f3baa5d787c",
@@ -33011,7 +33805,7 @@
       ]
     },
     {
-      "index": 552,
+      "index": 570,
       "category": "tables",
       "chapter_number": 10,
       "claim_sha256": "a7ee557ce7f42e70",
@@ -33150,7 +33944,7 @@
       ]
     },
     {
-      "index": 553,
+      "index": 571,
       "category": "sops",
       "chapter_number": 10,
       "claim_sha256": "3b6ecd227ffc076a",
@@ -33271,7 +34065,7 @@
       ]
     },
     {
-      "index": 554,
+      "index": 572,
       "category": "callouts",
       "chapter_number": 10,
       "claim_sha256": "935f7362d80cbab3",
@@ -33308,7 +34102,7 @@
       ]
     },
     {
-      "index": 555,
+      "index": 573,
       "category": "callouts",
       "chapter_number": 10,
       "claim_sha256": "89791d008c8fc963",
@@ -33342,7 +34136,7 @@
       ]
     },
     {
-      "index": 556,
+      "index": 574,
       "category": "callouts",
       "chapter_number": 10,
       "claim_sha256": "7c8087d7d6f256a2",
@@ -33374,7 +34168,7 @@
       ]
     },
     {
-      "index": 557,
+      "index": 575,
       "category": "callouts",
       "chapter_number": 10,
       "claim_sha256": "f7905ca4eead599d",
@@ -33406,7 +34200,38 @@
       ]
     },
     {
-      "index": 558,
+      "index": 576,
+      "category": "callouts",
+      "chapter_number": 10,
+      "claim_sha256": "d67ae8960a4955a0",
+      "claim_excerpt": "These are the moves operators run on top of the standard servicing stack to find hidden exits, speed up workouts, and keep paper boardable.",
+      "claim_token_count": 26,
+      "max_lexical_overlap": 7,
+      "distinct_lexical_overlap": 7,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Paperstac",
+          "video_id": "kXMfkHu1Tu0",
+          "cited_sec": 197,
+          "ceil_bound": 355,
+          "lexical_overlap": 7,
+          "supported_tokens": [
+            "paper",
+            "run",
+            "servic",
+            "service",
+            "servicing",
+            "stack",
+            "these"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 577,
       "category": "tables",
       "chapter_number": 10,
       "claim_sha256": "1094005abcd56273",
@@ -33634,7 +34459,7 @@
       ]
     },
     {
-      "index": 559,
+      "index": 578,
       "category": "tables",
       "chapter_number": 10,
       "claim_sha256": "cb41846b47742201",
@@ -33876,7 +34701,7 @@
       ]
     },
     {
-      "index": 560,
+      "index": 579,
       "category": "callouts",
       "chapter_number": 10,
       "claim_sha256": "54331cfc64ee3463",
@@ -33908,7 +34733,7 @@
       ]
     },
     {
-      "index": 561,
+      "index": 580,
       "category": "callouts",
       "chapter_number": 10,
       "claim_sha256": "f0e55e3ebd497361",
@@ -33943,7 +34768,7 @@
       ]
     },
     {
-      "index": 562,
+      "index": 581,
       "category": "callouts",
       "chapter_number": 10,
       "claim_sha256": "27a790869b541e63",
@@ -33975,7 +34800,7 @@
       ]
     },
     {
-      "index": 563,
+      "index": 582,
       "category": "callouts",
       "chapter_number": 10,
       "claim_sha256": "da90f932857d285b",
@@ -34009,7 +34834,39 @@
       ]
     },
     {
-      "index": 564,
+      "index": 583,
+      "category": "callouts",
+      "chapter_number": 10,
+      "claim_sha256": "c0924834822ef588",
+      "claim_excerpt": "Every item below comes from a file a practitioner either walked away from, got rejected on, or had to clean up after. Run all four before money moves.",
+      "claim_token_count": 23,
+      "max_lexical_overlap": 8,
+      "distinct_lexical_overlap": 8,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Scott Horne's Owner Finance Network",
+          "video_id": "adTW0EyLeRk",
+          "cited_sec": 596,
+          "ceil_bound": 1331,
+          "lexical_overlap": 8,
+          "supported_tokens": [
+            "before",
+            "com",
+            "comes",
+            "either",
+            "four",
+            "got",
+            "money",
+            "walk"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 584,
       "category": "source_citations",
       "chapter_number": 11,
       "claim_sha256": "f646644c6042a4d8",
@@ -34035,7 +34892,7 @@
       ]
     },
     {
-      "index": 565,
+      "index": 585,
       "category": "source_citations",
       "chapter_number": 11,
       "claim_sha256": "17084b2dbb67630b",
@@ -34067,7 +34924,7 @@
       ]
     },
     {
-      "index": 566,
+      "index": 586,
       "category": "source_citations",
       "chapter_number": 11,
       "claim_sha256": "d914994ed0990ec8",
@@ -34099,7 +34956,7 @@
       ]
     },
     {
-      "index": 567,
+      "index": 587,
       "category": "source_citations",
       "chapter_number": 11,
       "claim_sha256": "a98e1418a3b71a9c",
@@ -34131,7 +34988,7 @@
       ]
     },
     {
-      "index": 568,
+      "index": 588,
       "category": "source_citations",
       "chapter_number": 11,
       "claim_sha256": "742c4e3d9b5a9e7a",
@@ -34163,7 +35020,7 @@
       ]
     },
     {
-      "index": 569,
+      "index": 589,
       "category": "source_citations",
       "chapter_number": 11,
       "claim_sha256": "db2c60388b88d239",
@@ -34195,7 +35052,7 @@
       ]
     },
     {
-      "index": 570,
+      "index": 590,
       "category": "source_citations",
       "chapter_number": 11,
       "claim_sha256": "285ce4e55c69eb30",
@@ -34225,7 +35082,7 @@
       ]
     },
     {
-      "index": 571,
+      "index": 591,
       "category": "source_citations",
       "chapter_number": 11,
       "claim_sha256": "7a9bb51b25d8f6ff",
@@ -34257,7 +35114,7 @@
       ]
     },
     {
-      "index": 572,
+      "index": 592,
       "category": "source_citations",
       "chapter_number": 11,
       "claim_sha256": "78f81ce9edd41f5d",
@@ -34288,7 +35145,7 @@
       ]
     },
     {
-      "index": 573,
+      "index": 593,
       "category": "source_citations",
       "chapter_number": 11,
       "claim_sha256": "52ba94ade5cc8dad",
@@ -34320,7 +35177,7 @@
       ]
     },
     {
-      "index": 574,
+      "index": 594,
       "category": "source_citations",
       "chapter_number": 11,
       "claim_sha256": "5758935d84196850",
@@ -34350,7 +35207,7 @@
       ]
     },
     {
-      "index": 575,
+      "index": 595,
       "category": "source_citations",
       "chapter_number": 11,
       "claim_sha256": "9f50492a0561c29e",
@@ -34376,7 +35233,7 @@
       ]
     },
     {
-      "index": 576,
+      "index": 596,
       "category": "source_citations",
       "chapter_number": 11,
       "claim_sha256": "1f8c0773f1e016b2",
@@ -34408,7 +35265,7 @@
       ]
     },
     {
-      "index": 577,
+      "index": 597,
       "category": "source_citations",
       "chapter_number": 11,
       "claim_sha256": "b03ad42d208523c1",
@@ -34440,7 +35297,7 @@
       ]
     },
     {
-      "index": 578,
+      "index": 598,
       "category": "source_citations",
       "chapter_number": 11,
       "claim_sha256": "acd30e2093e8aeff",
@@ -34466,7 +35323,7 @@
       ]
     },
     {
-      "index": 579,
+      "index": 599,
       "category": "source_citations",
       "chapter_number": 11,
       "claim_sha256": "80d6797fd0806014",
@@ -34494,7 +35351,7 @@
       ]
     },
     {
-      "index": 580,
+      "index": 600,
       "category": "source_citations",
       "chapter_number": 11,
       "claim_sha256": "1e32ee971d3b8419",
@@ -34526,7 +35383,7 @@
       ]
     },
     {
-      "index": 581,
+      "index": 601,
       "category": "source_citations",
       "chapter_number": 11,
       "claim_sha256": "7a5bbe53239ffac6",
@@ -34558,7 +35415,7 @@
       ]
     },
     {
-      "index": 582,
+      "index": 602,
       "category": "pull_quotes",
       "chapter_number": 11,
       "claim_sha256": "c5b818d556aba7a8",
@@ -34590,14 +35447,14 @@
       ]
     },
     {
-      "index": 583,
+      "index": 603,
       "category": "key_metrics",
       "chapter_number": 11,
       "claim_sha256": "71c6a708cc84e18c",
       "claim_excerpt": "NPL Reperformance Rate About 90% reperform; under 5% liquidated Lauren Wells of 7e Investments reports that about 90% of the non-performing notes the firm buys ",
-      "claim_token_count": 40,
-      "max_lexical_overlap": 16,
-      "distinct_lexical_overlap": 16,
+      "claim_token_count": 37,
+      "max_lexical_overlap": 15,
+      "distinct_lexical_overlap": 19,
       "claim_dollars": [],
       "claim_pcts": [
         "5",
@@ -34610,22 +35467,39 @@
           "video_id": "nauUgmh1YZg",
           "cited_sec": 507,
           "ceil_bound": 1580,
-          "lexical_overlap": 16,
+          "lexical_overlap": 15,
           "supported_tokens": [
             "against",
             "benchmark",
             "benchmarke",
             "benchmarks",
-            "investment",
             "liquidat",
             "liquidate",
-            "non"
+            "non",
+            "not"
+          ]
+        },
+        {
+          "channel": "7e Investments",
+          "video_id": "El1w73FgjM0",
+          "cited_sec": 444,
+          "ceil_bound": 785,
+          "lexical_overlap": 11,
+          "supported_tokens": [
+            "non",
+            "not",
+            "notes",
+            "pay",
+            "paying",
+            "perform",
+            "performe",
+            "performing"
           ]
         }
       ]
     },
     {
-      "index": 584,
+      "index": 604,
       "category": "key_metrics",
       "chapter_number": 11,
       "claim_sha256": "fda7b157b0ff1e34",
@@ -34661,7 +35535,7 @@
       ]
     },
     {
-      "index": 585,
+      "index": 605,
       "category": "key_metrics",
       "chapter_number": 11,
       "claim_sha256": "e16a769ec1590a89",
@@ -34704,7 +35578,7 @@
       ]
     },
     {
-      "index": 586,
+      "index": 606,
       "category": "key_metrics",
       "chapter_number": 11,
       "claim_sha256": "8e9ba3940f40a4e6",
@@ -34740,7 +35614,7 @@
       ]
     },
     {
-      "index": 587,
+      "index": 607,
       "category": "paragraphs",
       "chapter_number": 11,
       "claim_sha256": "a5bd9bc3350bb0cc",
@@ -34829,7 +35703,7 @@
       ]
     },
     {
-      "index": 588,
+      "index": 608,
       "category": "paragraphs",
       "chapter_number": 11,
       "claim_sha256": "46b9028ecb900df1",
@@ -34917,7 +35791,7 @@
       ]
     },
     {
-      "index": 589,
+      "index": 609,
       "category": "paragraphs",
       "chapter_number": 11,
       "claim_sha256": "b3d0f31ac40e307c",
@@ -35021,7 +35895,7 @@
       ]
     },
     {
-      "index": 590,
+      "index": 610,
       "category": "paragraphs",
       "chapter_number": 11,
       "claim_sha256": "5391885e5fd6aef5",
@@ -35137,7 +36011,7 @@
       ]
     },
     {
-      "index": 591,
+      "index": 611,
       "category": "paragraphs",
       "chapter_number": 11,
       "claim_sha256": "a6b1d56e3d1affb5",
@@ -35264,7 +36138,7 @@
       ]
     },
     {
-      "index": 592,
+      "index": 612,
       "category": "paragraphs",
       "chapter_number": 11,
       "claim_sha256": "f291fa4219d1c2ad",
@@ -35388,7 +36262,7 @@
       ]
     },
     {
-      "index": 593,
+      "index": 613,
       "category": "paragraphs",
       "chapter_number": 11,
       "claim_sha256": "a37ff999849c48fb",
@@ -35490,14 +36364,14 @@
       ]
     },
     {
-      "index": 594,
+      "index": 614,
       "category": "paragraphs",
       "chapter_number": 11,
       "claim_sha256": "10e96d72f1b7f8b1",
       "claim_excerpt": "Practitioners split hard on whether non-performing paper is a beginner play. Stealth Wealth pitches buying non-performing notes, foreclosing, and flipping as lo",
       "claim_token_count": 148,
       "max_lexical_overlap": 41,
-      "distinct_lexical_overlap": 72,
+      "distinct_lexical_overlap": 81,
       "claim_dollars": [],
       "claim_pcts": [
         "99"
@@ -35571,11 +36445,28 @@
             "investore",
             "investors"
           ]
+        },
+        {
+          "channel": "PPR Capital Management",
+          "video_id": "DEk2gIFHJiM",
+          "cited_sec": 1159,
+          "ceil_bound": 1544,
+          "lexical_overlap": 35,
+          "supported_tokens": [
+            "buy",
+            "buying",
+            "cent",
+            "cente",
+            "cents",
+            "even",
+            "exit",
+            "exite"
+          ]
         }
       ]
     },
     {
-      "index": 595,
+      "index": 615,
       "category": "paragraphs",
       "chapter_number": 11,
       "claim_sha256": "01f1950c69629387",
@@ -35681,7 +36572,7 @@
       ]
     },
     {
-      "index": 596,
+      "index": 616,
       "category": "paragraphs",
       "chapter_number": 11,
       "claim_sha256": "ce39f6d430bf9b61",
@@ -35777,7 +36668,7 @@
       ]
     },
     {
-      "index": 597,
+      "index": 617,
       "category": "paragraphs",
       "chapter_number": 11,
       "claim_sha256": "e976437379323f76",
@@ -35890,7 +36781,7 @@
       ]
     },
     {
-      "index": 598,
+      "index": 618,
       "category": "paragraphs",
       "chapter_number": 11,
       "claim_sha256": "8080f12de0e0f81f",
@@ -35994,14 +36885,14 @@
       ]
     },
     {
-      "index": 599,
+      "index": 619,
       "category": "executive_summary",
       "chapter_number": 11,
       "claim_sha256": "0aa659ec73737e7e",
       "claim_excerpt": "Note buyers, from boutique shops to a $600-700M NPL desk, agree that non-performing mortgage paper trades cheap because banks refuse partial payments and dump d",
       "claim_token_count": 124,
       "max_lexical_overlap": 40,
-      "distinct_lexical_overlap": 64,
+      "distinct_lexical_overlap": 77,
       "claim_dollars": [
         "600000000",
         "700000000"
@@ -36032,6 +36923,23 @@
           ]
         },
         {
+          "channel": "Larry Hoffman",
+          "video_id": "R_jwbBWh1LA",
+          "cited_sec": 283,
+          "ceil_bound": 400,
+          "lexical_overlap": 37,
+          "supported_tokens": [
+            "average",
+            "back",
+            "bank",
+            "banke",
+            "banks",
+            "borrower",
+            "buy",
+            "collateral"
+          ]
+        },
+        {
           "channel": "PPR Capital Management",
           "video_id": "DEk2gIFHJiM",
           "cited_sec": 131,
@@ -36049,20 +36957,20 @@
           ]
         },
         {
-          "channel": "Sierra Davis",
-          "video_id": "UimgP_cJydU",
-          "cited_sec": 935,
-          "ceil_bound": 2815,
-          "lexical_overlap": 30,
+          "channel": "The Lee Arnold System of Real Estate Investing",
+          "video_id": "tszcHb-Spo4",
+          "cited_sec": 145,
+          "ceil_bound": 305,
+          "lexical_overlap": 37,
           "supported_tokens": [
             "back",
             "borrower",
             "buy",
             "buyer",
-            "event",
-            "first",
-            "forbearance",
-            "foreclose"
+            "cent",
+            "cente",
+            "cents",
+            "default"
           ]
         },
         {
@@ -36098,11 +37006,28 @@
             "default",
             "equity"
           ]
+        },
+        {
+          "channel": "PPR Capital Management",
+          "video_id": "DEk2gIFHJiM",
+          "cited_sec": 1218,
+          "ceil_bound": 1544,
+          "lexical_overlap": 35,
+          "supported_tokens": [
+            "189",
+            "back",
+            "buy",
+            "cent",
+            "cente",
+            "cents",
+            "equity",
+            "exit"
+          ]
         }
       ]
     },
     {
-      "index": 600,
+      "index": 620,
       "category": "action_checklist",
       "chapter_number": 11,
       "claim_sha256": "5de2a17f1d98f373",
@@ -36134,7 +37059,7 @@
       ]
     },
     {
-      "index": 601,
+      "index": 621,
       "category": "action_checklist",
       "chapter_number": 11,
       "claim_sha256": "93c8ed7cd79701c6",
@@ -36166,7 +37091,7 @@
       ]
     },
     {
-      "index": 602,
+      "index": 622,
       "category": "action_checklist",
       "chapter_number": 11,
       "claim_sha256": "b209019924f4cfa3",
@@ -36198,7 +37123,7 @@
       ]
     },
     {
-      "index": 603,
+      "index": 623,
       "category": "action_checklist",
       "chapter_number": 11,
       "claim_sha256": "d140083bf6378886",
@@ -36225,7 +37150,7 @@
       ]
     },
     {
-      "index": 604,
+      "index": 624,
       "category": "action_checklist",
       "chapter_number": 11,
       "claim_sha256": "d5ccf235e6128554",
@@ -36257,7 +37182,7 @@
       ]
     },
     {
-      "index": 605,
+      "index": 625,
       "category": "action_checklist",
       "chapter_number": 11,
       "claim_sha256": "9a61e64e1b43f6de",
@@ -36291,14 +37216,14 @@
       ]
     },
     {
-      "index": 606,
+      "index": 626,
       "category": "tables",
       "chapter_number": 11,
-      "claim_sha256": "73f8756de44a08df",
-      "claim_excerpt": "Core Operating Principles Shared Across Note Buyers; Consensus Principle; What Practitioners Say; Operator Implication; Expert Source; Defaults stem mostly from",
+      "claim_sha256": "5af31b7b3fca9bb0",
+      "claim_excerpt": "Core Operating Principles Shared Across Note Buyers  ; Consensus Principle; What Practitioners Say; Operator Implication; Expert Source; Defaults stem mostly fr",
       "claim_token_count": 225,
       "max_lexical_overlap": 61,
-      "distinct_lexical_overlap": 162,
+      "distinct_lexical_overlap": 167,
       "claim_dollars": [
         "25"
       ],
@@ -36309,6 +37234,23 @@
       ],
       "claim_durations": [],
       "references": [
+        {
+          "channel": "FIXnotes | Non-Performing Note Investing",
+          "video_id": "lxjMbDIOEGw",
+          "cited_sec": 571,
+          "ceil_bound": 675,
+          "lexical_overlap": 38,
+          "supported_tokens": [
+            "amount",
+            "best",
+            "bid",
+            "borrower",
+            "buy",
+            "buyer",
+            "buyere",
+            "buyers"
+          ]
+        },
         {
           "channel": "Preferred Trust",
           "video_id": "nauUgmh1YZg",
@@ -36431,7 +37373,7 @@
       ]
     },
     {
-      "index": 607,
+      "index": 627,
       "category": "tables",
       "chapter_number": 11,
       "claim_sha256": "62f18b23a3de8831",
@@ -36579,14 +37521,14 @@
       ]
     },
     {
-      "index": 608,
+      "index": 628,
       "category": "sops",
       "chapter_number": 11,
       "claim_sha256": "3fd30c8f68e3eea2",
       "claim_excerpt": "1; Get on the Tape Lists; Build inbound deal flow from exchanges, groups, conferences and direct relationships.; Get on the lists that send note tapes from smal",
-      "claim_token_count": 118,
-      "max_lexical_overlap": 42,
-      "distinct_lexical_overlap": 82,
+      "claim_token_count": 117,
+      "max_lexical_overlap": 41,
+      "distinct_lexical_overlap": 87,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [
@@ -36602,7 +37544,7 @@
           "video_id": "gxiK62dzE34",
           "cited_sec": 0,
           "ceil_bound": 95,
-          "lexical_overlap": 29,
+          "lexical_overlap": 28,
           "supported_tokens": [
             "bank",
             "borrower",
@@ -36619,7 +37561,7 @@
           "video_id": "DEk2gIFHJiM",
           "cited_sec": 836,
           "ceil_bound": 1544,
-          "lexical_overlap": 34,
+          "lexical_overlap": 33,
           "supported_tokens": [
             "amount",
             "bid",
@@ -36636,7 +37578,7 @@
           "video_id": "UimgP_cJydU",
           "cited_sec": 2020,
           "ceil_bound": 2815,
-          "lexical_overlap": 34,
+          "lexical_overlap": 33,
           "supported_tokens": [
             "bid",
             "borrower",
@@ -36653,7 +37595,7 @@
           "video_id": "nauUgmh1YZg",
           "cited_sec": 315,
           "ceil_bound": 1580,
-          "lexical_overlap": 42,
+          "lexical_overlap": 41,
           "supported_tokens": [
             "arrear",
             "arreare",
@@ -36670,7 +37612,7 @@
           "video_id": "UimgP_cJydU",
           "cited_sec": 2233,
           "ceil_bound": 2815,
-          "lexical_overlap": 32,
+          "lexical_overlap": 31,
           "supported_tokens": [
             "assignment",
             "board",
@@ -36681,11 +37623,45 @@
             "flow",
             "fund"
           ]
+        },
+        {
+          "channel": "PPR Capital Management",
+          "video_id": "DEk2gIFHJiM",
+          "cited_sec": 1218,
+          "ceil_bound": 1544,
+          "lexical_overlap": 35,
+          "supported_tokens": [
+            "amount",
+            "bid",
+            "buy",
+            "cent",
+            "cente",
+            "cents",
+            "close",
+            "deal"
+          ]
+        },
+        {
+          "channel": "FIXnotes | Non-Performing Note Investing",
+          "video_id": "lxjMbDIOEGw",
+          "cited_sec": 530,
+          "ceil_bound": 675,
+          "lexical_overlap": 34,
+          "supported_tokens": [
+            "amount",
+            "bid",
+            "borrower",
+            "buy",
+            "days",
+            "deal",
+            "diligence",
+            "end"
+          ]
         }
       ]
     },
     {
-      "index": 609,
+      "index": 629,
       "category": "callouts",
       "chapter_number": 11,
       "claim_sha256": "74e420d7b128bdf4",
@@ -36720,7 +37696,7 @@
       ]
     },
     {
-      "index": 610,
+      "index": 630,
       "category": "callouts",
       "chapter_number": 11,
       "claim_sha256": "52e0e0e8d29eb96a",
@@ -36752,7 +37728,7 @@
       ]
     },
     {
-      "index": 611,
+      "index": 631,
       "category": "callouts",
       "chapter_number": 11,
       "claim_sha256": "80b06fcfa30beafb",
@@ -36791,7 +37767,7 @@
       ]
     },
     {
-      "index": 612,
+      "index": 632,
       "category": "callouts",
       "chapter_number": 11,
       "claim_sha256": "a5f16c918d1ff903",
@@ -36823,7 +37799,39 @@
       ]
     },
     {
-      "index": 613,
+      "index": 633,
+      "category": "callouts",
+      "chapter_number": 11,
+      "claim_sha256": "993eb84ad8b01622",
+      "claim_excerpt": "These are the moves practitioners say widen the spread between purchase basis and realized exit, from bidding to deal structure to off-market sourcing.",
+      "claim_token_count": 27,
+      "max_lexical_overlap": 9,
+      "distinct_lexical_overlap": 9,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Investor Fuel - Real Estate Mastermind",
+          "video_id": "VrGeElvxk5E",
+          "cited_sec": 1022,
+          "ceil_bound": 1995,
+          "lexical_overlap": 9,
+          "supported_tokens": [
+            "basi",
+            "basie",
+            "basis",
+            "deal",
+            "market",
+            "off",
+            "purchase",
+            "say"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 634,
       "category": "tables",
       "chapter_number": 11,
       "claim_sha256": "67d50a36b0a3c337",
@@ -37091,7 +38099,7 @@
       ]
     },
     {
-      "index": 614,
+      "index": 635,
       "category": "tables",
       "chapter_number": 11,
       "claim_sha256": "b1a7e5106fa1d7ea",
@@ -37313,7 +38321,7 @@
       ]
     },
     {
-      "index": 615,
+      "index": 636,
       "category": "callouts",
       "chapter_number": 11,
       "claim_sha256": "d8ba19a76990b8ef",
@@ -37379,7 +38387,7 @@
       ]
     },
     {
-      "index": 616,
+      "index": 637,
       "category": "callouts",
       "chapter_number": 11,
       "claim_sha256": "9f33efb29b334d0b",
@@ -37411,7 +38419,7 @@
       ]
     },
     {
-      "index": 617,
+      "index": 638,
       "category": "callouts",
       "chapter_number": 11,
       "claim_sha256": "8097c2a93c087e3b",
@@ -37453,7 +38461,7 @@
       ]
     },
     {
-      "index": 618,
+      "index": 639,
       "category": "callouts",
       "chapter_number": 11,
       "claim_sha256": "751591e61793b85b",
@@ -37498,7 +38506,37 @@
       ]
     },
     {
-      "index": 619,
+      "index": 640,
+      "category": "callouts",
+      "chapter_number": 11,
+      "claim_sha256": "630f5c8199e9b565",
+      "claim_excerpt": "Each gate comes from a loss, delay, or pricing mistake the practitioners hit or watched others hit. If a file fails any one of them, the bid dies or the price d",
+      "claim_token_count": 28,
+      "max_lexical_overlap": 6,
+      "distinct_lexical_overlap": 6,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "PPR Capital Management",
+          "video_id": "DEk2gIFHJiM",
+          "cited_sec": 854,
+          "ceil_bound": 1544,
+          "lexical_overlap": 6,
+          "supported_tokens": [
+            "bid",
+            "com",
+            "comes",
+            "pric",
+            "price",
+            "pricing"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 641,
       "category": "source_citations",
       "chapter_number": 12,
       "claim_sha256": "071fc04a28a5137f",
@@ -37528,7 +38566,7 @@
       ]
     },
     {
-      "index": 620,
+      "index": 642,
       "category": "source_citations",
       "chapter_number": 12,
       "claim_sha256": "3a3da1685b86903c",
@@ -37560,7 +38598,7 @@
       ]
     },
     {
-      "index": 621,
+      "index": 643,
       "category": "source_citations",
       "chapter_number": 12,
       "claim_sha256": "d1d20acf8788ef53",
@@ -37591,7 +38629,7 @@
       ]
     },
     {
-      "index": 622,
+      "index": 644,
       "category": "source_citations",
       "chapter_number": 12,
       "claim_sha256": "d7a517713c0912c9",
@@ -37623,7 +38661,7 @@
       ]
     },
     {
-      "index": 623,
+      "index": 645,
       "category": "source_citations",
       "chapter_number": 12,
       "claim_sha256": "33223fd82c1ff144",
@@ -37655,7 +38693,7 @@
       ]
     },
     {
-      "index": 624,
+      "index": 646,
       "category": "source_citations",
       "chapter_number": 12,
       "claim_sha256": "6bcc50d24477ce0e",
@@ -37687,7 +38725,7 @@
       ]
     },
     {
-      "index": 625,
+      "index": 647,
       "category": "source_citations",
       "chapter_number": 12,
       "claim_sha256": "ff5ec759ec99c9ba",
@@ -37719,7 +38757,7 @@
       ]
     },
     {
-      "index": 626,
+      "index": 648,
       "category": "source_citations",
       "chapter_number": 12,
       "claim_sha256": "d56e62f3f2b313a5",
@@ -37750,7 +38788,7 @@
       ]
     },
     {
-      "index": 627,
+      "index": 649,
       "category": "source_citations",
       "chapter_number": 12,
       "claim_sha256": "8b06ca15c3b64ca7",
@@ -37782,7 +38820,7 @@
       ]
     },
     {
-      "index": 628,
+      "index": 650,
       "category": "source_citations",
       "chapter_number": 12,
       "claim_sha256": "9c9316e84017d41a",
@@ -37812,7 +38850,7 @@
       ]
     },
     {
-      "index": 629,
+      "index": 651,
       "category": "source_citations",
       "chapter_number": 12,
       "claim_sha256": "99b4aa32b0c32198",
@@ -37844,7 +38882,7 @@
       ]
     },
     {
-      "index": 630,
+      "index": 652,
       "category": "source_citations",
       "chapter_number": 12,
       "claim_sha256": "9294ca831cea1f78",
@@ -37876,7 +38914,7 @@
       ]
     },
     {
-      "index": 631,
+      "index": 653,
       "category": "source_citations",
       "chapter_number": 12,
       "claim_sha256": "75e2432c7ebbb27a",
@@ -37904,7 +38942,7 @@
       ]
     },
     {
-      "index": 632,
+      "index": 654,
       "category": "source_citations",
       "chapter_number": 12,
       "claim_sha256": "fa5c96f369d2840e",
@@ -37933,7 +38971,7 @@
       ]
     },
     {
-      "index": 633,
+      "index": 655,
       "category": "source_citations",
       "chapter_number": 12,
       "claim_sha256": "de79d76e23e00194",
@@ -37965,7 +39003,7 @@
       ]
     },
     {
-      "index": 634,
+      "index": 656,
       "category": "source_citations",
       "chapter_number": 12,
       "claim_sha256": "c0c19b73b3cc99e1",
@@ -37997,7 +39035,7 @@
       ]
     },
     {
-      "index": 635,
+      "index": 657,
       "category": "source_citations",
       "chapter_number": 12,
       "claim_sha256": "d9f377101cfe993c",
@@ -38029,7 +39067,7 @@
       ]
     },
     {
-      "index": 636,
+      "index": 658,
       "category": "pull_quotes",
       "chapter_number": 12,
       "claim_sha256": "8fd122b2a585ab57",
@@ -38060,7 +39098,7 @@
       ]
     },
     {
-      "index": 637,
+      "index": 659,
       "category": "key_metrics",
       "chapter_number": 12,
       "claim_sha256": "bf0171a035dbd11e",
@@ -38132,7 +39170,7 @@
       ]
     },
     {
-      "index": 638,
+      "index": 660,
       "category": "key_metrics",
       "chapter_number": 12,
       "claim_sha256": "cadd5015b9590f2d",
@@ -38166,7 +39204,7 @@
       ]
     },
     {
-      "index": 639,
+      "index": 661,
       "category": "key_metrics",
       "chapter_number": 12,
       "claim_sha256": "9ab5b1111bac438b",
@@ -38202,7 +39240,7 @@
       ]
     },
     {
-      "index": 640,
+      "index": 662,
       "category": "key_metrics",
       "chapter_number": 12,
       "claim_sha256": "ef0374265c865c46",
@@ -38241,7 +39279,7 @@
       ]
     },
     {
-      "index": 641,
+      "index": 663,
       "category": "paragraphs",
       "chapter_number": 12,
       "claim_sha256": "8d56312b470318ae",
@@ -38364,7 +39402,7 @@
       ]
     },
     {
-      "index": 642,
+      "index": 664,
       "category": "paragraphs",
       "chapter_number": 12,
       "claim_sha256": "ea512f8f59183a2b",
@@ -38455,7 +39493,7 @@
       ]
     },
     {
-      "index": 643,
+      "index": 665,
       "category": "paragraphs",
       "chapter_number": 12,
       "claim_sha256": "59a8fafe96a5dd52",
@@ -38542,7 +39580,7 @@
       ]
     },
     {
-      "index": 644,
+      "index": 666,
       "category": "paragraphs",
       "chapter_number": 12,
       "claim_sha256": "1d1ea298063e1d0d",
@@ -38643,7 +39681,7 @@
       ]
     },
     {
-      "index": 645,
+      "index": 667,
       "category": "paragraphs",
       "chapter_number": 12,
       "claim_sha256": "b5bde4d81adaf5a9",
@@ -38730,14 +39768,14 @@
       ]
     },
     {
-      "index": 646,
+      "index": 668,
       "category": "paragraphs",
       "chapter_number": 12,
       "claim_sha256": "9d90c570eb7ba180",
       "claim_excerpt": "When the holder wants cash without giving up ownership at all, Justin Roberts borrows against the paper instead. Roberts got about $80,000 against a roughly $10",
       "claim_token_count": 146,
       "max_lexical_overlap": 44,
-      "distinct_lexical_overlap": 103,
+      "distinct_lexical_overlap": 104,
       "claim_dollars": [
         "100000",
         "180000",
@@ -38849,11 +39887,28 @@
             "buyer",
             "clos"
           ]
+        },
+        {
+          "channel": "Note Investing & Seller Financing - JKP Holdings",
+          "video_id": "b-4NVMQ1GZ8",
+          "cited_sec": 2510,
+          "ceil_bound": 3122,
+          "lexical_overlap": 31,
+          "supported_tokens": [
+            "000",
+            "100",
+            "against",
+            "asset",
+            "bank",
+            "before",
+            "borrow",
+            "collateral"
+          ]
         }
       ]
     },
     {
-      "index": 647,
+      "index": 669,
       "category": "paragraphs",
       "chapter_number": 12,
       "claim_sha256": "16204c52ee54a2f0",
@@ -39001,7 +40056,7 @@
       ]
     },
     {
-      "index": 648,
+      "index": 670,
       "category": "paragraphs",
       "chapter_number": 12,
       "claim_sha256": "1f871ed2b0fd1897",
@@ -39114,14 +40169,14 @@
       ]
     },
     {
-      "index": 649,
+      "index": 671,
       "category": "paragraphs",
       "chapter_number": 12,
       "claim_sha256": "dfe59f7707aeb164",
       "claim_excerpt": "Leverage is where the playbooks split widest. JKP's hosts draw the line cleanly: a partial buyer owns the note for a period, while hypothecation lets the creato",
       "claim_token_count": 155,
       "max_lexical_overlap": 44,
-      "distinct_lexical_overlap": 82,
+      "distinct_lexical_overlap": 83,
       "claim_dollars": [
         "1000",
         "100000",
@@ -39223,11 +40278,28 @@
             "borrowers",
             "cash"
           ]
+        },
+        {
+          "channel": "Cal Ewing",
+          "video_id": "LCY-eZOK6gw",
+          "cited_sec": 499,
+          "ceil_bound": 1304,
+          "lexical_overlap": 22,
+          "supported_tokens": [
+            "000",
+            "after",
+            "another",
+            "borrower",
+            "cash",
+            "equity",
+            "even",
+            "home"
+          ]
         }
       ]
     },
     {
-      "index": 650,
+      "index": 672,
       "category": "paragraphs",
       "chapter_number": 12,
       "claim_sha256": "ce586886c939bf97",
@@ -39321,7 +40393,7 @@
       ]
     },
     {
-      "index": 651,
+      "index": 673,
       "category": "paragraphs",
       "chapter_number": 12,
       "claim_sha256": "e6c7dd795d8ecd78",
@@ -39411,7 +40483,7 @@
       ]
     },
     {
-      "index": 652,
+      "index": 674,
       "category": "paragraphs",
       "chapter_number": 12,
       "claim_sha256": "35b18af131becbc0",
@@ -39520,7 +40592,7 @@
       ]
     },
     {
-      "index": 653,
+      "index": 675,
       "category": "executive_summary",
       "chapter_number": 12,
       "claim_sha256": "e3a630d065df6652",
@@ -39577,23 +40649,6 @@
         },
         {
           "channel": "Paperstac",
-          "video_id": "5bOm5hdSRXc",
-          "cited_sec": 538,
-          "ceil_bound": 1254,
-          "lexical_overlap": 30,
-          "supported_tokens": [
-            "bank",
-            "buy",
-            "holder",
-            "keep",
-            "like",
-            "month",
-            "monthe",
-            "months"
-          ]
-        },
-        {
-          "channel": "Paperstac",
           "video_id": "XRyBErGyKgQ",
           "cited_sec": 590,
           "ceil_bound": 1335,
@@ -39608,11 +40663,28 @@
             "liste",
             "month"
           ]
+        },
+        {
+          "channel": "Paperstac",
+          "video_id": "5bOm5hdSRXc",
+          "cited_sec": 538,
+          "ceil_bound": 1254,
+          "lexical_overlap": 30,
+          "supported_tokens": [
+            "bank",
+            "buy",
+            "holder",
+            "keep",
+            "like",
+            "month",
+            "monthe",
+            "months"
+          ]
         }
       ]
     },
     {
-      "index": 654,
+      "index": 676,
       "category": "action_checklist",
       "chapter_number": 12,
       "claim_sha256": "b63ec3bfdce866f1",
@@ -39644,7 +40716,7 @@
       ]
     },
     {
-      "index": 655,
+      "index": 677,
       "category": "action_checklist",
       "chapter_number": 12,
       "claim_sha256": "c5c46c6ed324abc4",
@@ -39676,7 +40748,7 @@
       ]
     },
     {
-      "index": 656,
+      "index": 678,
       "category": "action_checklist",
       "chapter_number": 12,
       "claim_sha256": "ab85902c65a0e6fa",
@@ -39708,7 +40780,7 @@
       ]
     },
     {
-      "index": 657,
+      "index": 679,
       "category": "action_checklist",
       "chapter_number": 12,
       "claim_sha256": "18cfb67727bf1dfd",
@@ -39736,7 +40808,7 @@
       ]
     },
     {
-      "index": 658,
+      "index": 680,
       "category": "action_checklist",
       "chapter_number": 12,
       "claim_sha256": "6c89716a9c898c0f",
@@ -39768,7 +40840,7 @@
       ]
     },
     {
-      "index": 659,
+      "index": 681,
       "category": "action_checklist",
       "chapter_number": 12,
       "claim_sha256": "64855ca8ac2cd519",
@@ -39798,7 +40870,7 @@
       ]
     },
     {
-      "index": 660,
+      "index": 682,
       "category": "tables",
       "chapter_number": 12,
       "claim_sha256": "6468f7d9fbf2c859",
@@ -39942,14 +41014,14 @@
       ]
     },
     {
-      "index": 661,
+      "index": 683,
       "category": "tables",
       "chapter_number": 12,
-      "claim_sha256": "00eb0efbc4e13eac",
-      "claim_excerpt": "Exit mechanics with the exact numbers practitioners stated  ; Mechanic; Exact Numbers Stated; Execution Detail; Expert Source; Buy the full note, then sell a fr",
+      "claim_sha256": "217b468c5a098e96",
+      "claim_excerpt": "Exit mechanics with the exact numbers practitioners stated    ; Mechanic; Exact Numbers Stated; Execution Detail; Expert Source; Buy the full note, then sell a ",
       "claim_token_count": 181,
       "max_lexical_overlap": 46,
-      "distinct_lexical_overlap": 115,
+      "distinct_lexical_overlap": 117,
       "claim_dollars": [
         "100",
         "1000",
@@ -39999,6 +41071,23 @@
             "buy",
             "buyer",
             "front"
+          ]
+        },
+        {
+          "channel": "Cal Ewing",
+          "video_id": "LCY-eZOK6gw",
+          "cited_sec": 499,
+          "ceil_bound": 1304,
+          "lexical_overlap": 37,
+          "supported_tokens": [
+            "000",
+            "120",
+            "after",
+            "agreement",
+            "back",
+            "bought",
+            "buy",
+            "deal"
           ]
         },
         {
@@ -40123,7 +41212,7 @@
       ]
     },
     {
-      "index": 662,
+      "index": 684,
       "category": "sops",
       "chapter_number": 12,
       "claim_sha256": "a27670c7723f2303",
@@ -40240,7 +41329,7 @@
       ]
     },
     {
-      "index": 663,
+      "index": 685,
       "category": "callouts",
       "chapter_number": 12,
       "claim_sha256": "36096db42edac265",
@@ -40274,7 +41363,7 @@
       ]
     },
     {
-      "index": 664,
+      "index": 686,
       "category": "callouts",
       "chapter_number": 12,
       "claim_sha256": "f0a2283a07dc522f",
@@ -40315,7 +41404,7 @@
       ]
     },
     {
-      "index": 665,
+      "index": 687,
       "category": "callouts",
       "chapter_number": 12,
       "claim_sha256": "52bd92f977ed88c3",
@@ -40349,7 +41438,7 @@
       ]
     },
     {
-      "index": 666,
+      "index": 688,
       "category": "callouts",
       "chapter_number": 12,
       "claim_sha256": "57455456a0eef570",
@@ -40381,7 +41470,36 @@
       ]
     },
     {
-      "index": 667,
+      "index": 689,
+      "category": "callouts",
+      "chapter_number": 12,
+      "claim_sha256": "0a6642a9f1cfb35e",
+      "claim_excerpt": "Small structuring moves the practitioners use to squeeze yield, protect the tail, and time the market.",
+      "claim_token_count": 16,
+      "max_lexical_overlap": 5,
+      "distinct_lexical_overlap": 5,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Paperstac",
+          "video_id": "XRyBErGyKgQ",
+          "cited_sec": 805,
+          "ceil_bound": 1335,
+          "lexical_overlap": 5,
+          "supported_tokens": [
+            "market",
+            "structur",
+            "structure",
+            "time",
+            "use"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 690,
       "category": "tables",
       "chapter_number": 12,
       "claim_sha256": "8e84ba44f160e04e",
@@ -40661,7 +41779,7 @@
       ]
     },
     {
-      "index": 668,
+      "index": 691,
       "category": "tables",
       "chapter_number": 12,
       "claim_sha256": "e43c2add746a2a72",
@@ -40803,7 +41921,7 @@
       ]
     },
     {
-      "index": 669,
+      "index": 692,
       "category": "callouts",
       "chapter_number": 12,
       "claim_sha256": "8f358afa6ff08ec4",
@@ -40854,7 +41972,7 @@
       ]
     },
     {
-      "index": 670,
+      "index": 693,
       "category": "callouts",
       "chapter_number": 12,
       "claim_sha256": "d555db6eb0c23ece",
@@ -40886,7 +42004,7 @@
       ]
     },
     {
-      "index": 671,
+      "index": 694,
       "category": "callouts",
       "chapter_number": 12,
       "claim_sha256": "12a14a1959d4a674",
@@ -40918,7 +42036,7 @@
       ]
     },
     {
-      "index": 672,
+      "index": 695,
       "category": "callouts",
       "chapter_number": 12,
       "claim_sha256": "f8c5a24f59384e32",
@@ -40948,7 +42066,39 @@
       ]
     },
     {
-      "index": 673,
+      "index": 696,
+      "category": "callouts",
+      "chapter_number": 12,
+      "claim_sha256": "29bb0e5ebde4603c",
+      "claim_excerpt": "Every gate below comes from a deal that stalled, unraveled, or lost money for a named practitioner. Clear all four before signing a purchase, a partial sale, or",
+      "claim_token_count": 27,
+      "max_lexical_overlap": 8,
+      "distinct_lexical_overlap": 8,
+      "claim_dollars": [],
+      "claim_pcts": [],
+      "claim_durations": [],
+      "references": [
+        {
+          "channel": "Paperstac",
+          "video_id": "MkofIE1Xq0o",
+          "cited_sec": 790,
+          "ceil_bound": 1021,
+          "lexical_overlap": 8,
+          "supported_tokens": [
+            "before",
+            "four",
+            "money",
+            "note",
+            "sign",
+            "signe",
+            "signing",
+            "unravel"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 697,
       "category": "diagrams",
       "chapter_number": 1,
       "claim_sha256": "97226bffec9c4e18",
@@ -41006,7 +42156,7 @@
       ]
     },
     {
-      "index": 674,
+      "index": 698,
       "category": "diagrams",
       "chapter_number": 6,
       "claim_sha256": "4584f2546e792199",
@@ -41060,7 +42210,7 @@
       ]
     },
     {
-      "index": 675,
+      "index": 699,
       "category": "diagrams",
       "chapter_number": 3,
       "claim_sha256": "682ad05e94f6177c",
@@ -41119,7 +42269,7 @@
       ]
     },
     {
-      "index": 676,
+      "index": 700,
       "category": "diagrams",
       "chapter_number": 2,
       "claim_sha256": "98e7603a13732e98",
@@ -41214,7 +42364,7 @@
       ]
     },
     {
-      "index": 677,
+      "index": 701,
       "category": "diagrams",
       "chapter_number": 5,
       "claim_sha256": "ccbf098403a9cc35",
@@ -41287,7 +42437,7 @@
       ]
     },
     {
-      "index": 678,
+      "index": 702,
       "category": "diagrams",
       "chapter_number": 11,
       "claim_sha256": "c6438054bd78b5c9",
@@ -41379,7 +42529,7 @@
       ]
     },
     {
-      "index": 679,
+      "index": 703,
       "category": "diagrams",
       "chapter_number": 4,
       "claim_sha256": "258e850fd8519b8e",
@@ -41457,7 +42607,7 @@
       ]
     },
     {
-      "index": 680,
+      "index": 704,
       "category": "diagrams",
       "chapter_number": 12,
       "claim_sha256": "83c148b61b8d4188",
@@ -41534,7 +42684,7 @@
       ]
     },
     {
-      "index": 681,
+      "index": 705,
       "category": "operator_plays",
       "chapter_number": 1,
       "claim_sha256": "229f4d597f8130f6",
@@ -41566,7 +42716,7 @@
       ]
     },
     {
-      "index": 682,
+      "index": 706,
       "category": "operator_plays",
       "chapter_number": 2,
       "claim_sha256": "21eeb30a8812963a",
@@ -41631,7 +42781,7 @@
       ]
     },
     {
-      "index": 683,
+      "index": 707,
       "category": "operator_plays",
       "chapter_number": 3,
       "claim_sha256": "56f02c125ac20a1b",
@@ -41663,7 +42813,7 @@
       ]
     },
     {
-      "index": 684,
+      "index": 708,
       "category": "operator_plays",
       "chapter_number": 4,
       "claim_sha256": "4f9c1924ccbd000e",
@@ -41729,7 +42879,7 @@
       ]
     },
     {
-      "index": 685,
+      "index": 709,
       "category": "operator_plays",
       "chapter_number": 5,
       "claim_sha256": "4b3c15aacc91d4aa",
@@ -41778,7 +42928,7 @@
       ]
     },
     {
-      "index": 686,
+      "index": 710,
       "category": "operator_plays",
       "chapter_number": 6,
       "claim_sha256": "20d409895bbdd408",
@@ -41827,7 +42977,7 @@
       ]
     },
     {
-      "index": 687,
+      "index": 711,
       "category": "operator_plays",
       "chapter_number": 7,
       "claim_sha256": "cdbdd11546fc588e",
@@ -41876,7 +43026,7 @@
       ]
     },
     {
-      "index": 688,
+      "index": 712,
       "category": "operator_plays",
       "chapter_number": 8,
       "claim_sha256": "5a8c802ecd3c4517",
@@ -41908,7 +43058,7 @@
       ]
     },
     {
-      "index": 689,
+      "index": 713,
       "category": "operator_plays",
       "chapter_number": 9,
       "claim_sha256": "e21bed7a8cdb7426",
@@ -41957,7 +43107,7 @@
       ]
     },
     {
-      "index": 690,
+      "index": 714,
       "category": "operator_plays",
       "chapter_number": 10,
       "claim_sha256": "e19ff43f55dea2e0",
@@ -41989,7 +43139,7 @@
       ]
     },
     {
-      "index": 691,
+      "index": 715,
       "category": "operator_plays",
       "chapter_number": 11,
       "claim_sha256": "7d845ab1f0abc67f",
@@ -42055,7 +43205,7 @@
       ]
     },
     {
-      "index": 692,
+      "index": 716,
       "category": "workbook_worksheets",
       "chapter_number": 1,
       "claim_sha256": "a324840ecb626b11",
@@ -42333,7 +43483,7 @@
       ]
     },
     {
-      "index": 693,
+      "index": 717,
       "category": "workbook_worksheets",
       "chapter_number": 2,
       "claim_sha256": "f83d521a4739ee98",
@@ -42653,7 +43803,7 @@
       ]
     },
     {
-      "index": 694,
+      "index": 718,
       "category": "workbook_worksheets",
       "chapter_number": 3,
       "claim_sha256": "ec6d92996fa3822e",
@@ -42881,7 +44031,7 @@
       ]
     },
     {
-      "index": 695,
+      "index": 719,
       "category": "workbook_worksheets",
       "chapter_number": 4,
       "claim_sha256": "a00db8f8e1542fc6",
@@ -43101,7 +44251,7 @@
       ]
     },
     {
-      "index": 696,
+      "index": 720,
       "category": "workbook_worksheets",
       "chapter_number": 5,
       "claim_sha256": "673a84f3645d8f53",
@@ -43339,7 +44489,7 @@
       ]
     },
     {
-      "index": 697,
+      "index": 721,
       "category": "workbook_worksheets",
       "chapter_number": 6,
       "claim_sha256": "cfaa879a2cf85b1a",
@@ -43634,14 +44784,14 @@
       ]
     },
     {
-      "index": 698,
+      "index": 722,
       "category": "scorecard",
       "chapter_number": 0,
-      "claim_sha256": "c9890da7fe6b5420",
+      "claim_sha256": "848c03e9fd5db4b3",
       "claim_excerpt": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus  . ",
       "claim_token_count": 68,
       "max_lexical_overlap": 16,
-      "distinct_lexical_overlap": 26,
+      "distinct_lexical_overlap": 24,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -43681,6 +44831,23 @@
           ]
         },
         {
+          "channel": "Vena Jones Cox",
+          "video_id": "jeHouEguhhE",
+          "cited_sec": 3892,
+          "ceil_bound": 6374,
+          "lexical_overlap": 11,
+          "supported_tokens": [
+            "000",
+            "deal",
+            "fee",
+            "first",
+            "month",
+            "monthe",
+            "months",
+            "point"
+          ]
+        },
+        {
           "channel": "Creative Finance Playbook",
           "video_id": "u3lV-kVx-LU",
           "cited_sec": 1365,
@@ -43698,19 +44865,19 @@
           ]
         },
         {
-          "channel": "7e Investments",
-          "video_id": "El1w73FgjM0",
-          "cited_sec": 430,
-          "ceil_bound": 785,
-          "lexical_overlap": 10,
+          "channel": "Chris Goff",
+          "video_id": "X_UODDIMvFs",
+          "cited_sec": 270,
+          "ceil_bound": 552,
+          "lexical_overlap": 11,
           "supported_tokens": [
+            "000",
             "around",
-            "capital",
             "deal",
             "first",
-            "operat",
-            "operate",
-            "operating",
+            "month",
+            "monthe",
+            "months",
             "point"
           ]
         },

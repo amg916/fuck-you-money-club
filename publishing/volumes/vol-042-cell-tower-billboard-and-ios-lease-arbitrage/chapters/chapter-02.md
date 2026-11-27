@@ -74,7 +74,7 @@ On the lease side, the numbers practitioners quote set the floor for any negotia
 
 > **INSIDER PRO-TIPS — Fine-Print Levers the Landlord Advocates Pull**
 > 
-> Small drafting moves that decide whether the landlord or the next buyer of the stream keeps the leverage.
+> Small drafting moves that decide whether the landlord or the next buyer of the stream keeps the leverage. [SiteBid Infrastructure — EsfznycDU6I @ 00:01:15]
 > - Define the rooftop lease premises in writing so every added antenna or wall-mounted RRU becomes a billable expansion; a West Coast T-Mobile rooftop had no dimensions recorded after roughly 20 years [Tower Genius — WlOtjvRO-jU @ 00:01:23]
 > - Keep rooftop renewals short: a 30, 40 or 50 year extension strips a future buyer of the chance to renegotiate, so shorter terms raise what the stream sells for [Tower Genius — WlOtjvRO-jU @ 00:02:09]
 > - When Dish sends a decommissioning notice and offers money to leave its gear, refuse it and make them remove the equipment and restore the premises to original condition [Tower Genius — RMRSHif8WD0 @ 00:01:36]
@@ -122,7 +122,7 @@ Control is the slow-burn loss. Self Storage Income runs three or four towers, on
 
 > **OPERATOR GATE — Kill-Switch Checks Before Signing or Selling**
 > 
-> Every item below is a loss practitioners watched land on a real landlord or buyer; clear all four before money or signatures move.
+> Every item below is a loss practitioners watched land on a real landlord or buyer; clear all four before money or signatures move. [SiteBid Infrastructure — EsfznycDU6I @ 00:01:15] [bJCG2BdPq48 @ 00:02:10]
 > - Pull title and confirm rent is still flowing before buying any tower parcel, because a $5,000 attorney-title review still missed a sold easement [Tower Genius — Z2FKmFdZgvA @ 00:02:56].
 > - Treat any lease optimization letter as a bluff to call: reply asking when the equipment will be removed and copy the carrier named on the letter [Tower Genius — Z2FKmFdZgvA @ 00:10:10].
 > - Get written letters of intent and sample easement documents from every buyer before trusting sales calls, since the four-month clawback surfaced only on paper [James Furlo | Furlo Capital — bk4EnTlbPdA @ 00:18:34].

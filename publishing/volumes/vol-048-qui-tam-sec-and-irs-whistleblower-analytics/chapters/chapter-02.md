@@ -74,7 +74,7 @@ Once filed, the clock is slow and the seal is the operating environment. Teller 
 
 > **INSIDER PRO-TIPS — Intake Moves the Practitioners Actually Teach**
 > 
-> Four field-level moves that protect the claim and sharpen the pitch before counsel files under seal.
+> Four field-level moves that protect the claim and sharpen the pitch before counsel files under seal. [Brown, LLC - A Premier Whistleblower Law Firm — Hb6Ogl9Fm8I @ 00:04:41] [CZeUV80NaAA @ 00:07:40]
 > - Do not run your documents through AI or write your own summary before calling counsel; it raises confidentiality concerns and can create discovery problems [Stephen Teller - Teller Law — SiATzxJHy2Y @ 00:06:42]
 > - Do not self-reject because the number feels small: tell the firm the number, how you got there, and show the proof, and let counsel do the math [Brown, LLC - A Premier Whistleblower Law Firm — Hb6Ogl9Fm8I @ 00:04:01]
 > - If you are also being retaliated against, do not settle that case carelessly, because it can accidentally settle the False Claims Act case out from under the government [Stephen Teller - Teller Law — SiATzxJHy2Y @ 00:06:26]
@@ -122,7 +122,7 @@ Past the publicity trap, cases fail on proof and on the relator. Brown says the 
 
 > **OPERATOR GATE — Four Kill Switches To Clear Before Any Qui Tam Filing**
 > 
-> Every item below is a pitfall practitioners report sinking relators before the government ever reads the complaint. Clear all four before moving records, talking to anyone at work, or contacting a regulator.
+> Every item below is a pitfall practitioners report sinking relators before the government ever reads the complaint. Clear all four before moving records, talking to anyone at work, or contacting a regulator. [Brown, LLC - A Premier Whistleblower Law Firm — CZeUV80NaAA @ 00:05:24]
 > - Silence check: no newspaper, no press, no public posts, no case-specific questions in comment sections; going public kills original-source status and invites a first-to-file block [Levin Papantonio — xH5IpDAiP5c @ 00:00:36].
 > - Exposure check: answer what you actually did, what you knew, when you knew it, and which program applies, then follow the dough on any money you received [Brown, LLC - A Premier Whistleblower Law Firm — CZeUV80NaAA @ 00:01:14].
 > - Lawful access check: the government will ask how you knew and whether you lawfully accessed the information; you cannot illegally access information you were not entitled to [Brown, LLC - A Premier Whistleblower Law Firm — 39Q-yYGWPVg @ 00:03:55].

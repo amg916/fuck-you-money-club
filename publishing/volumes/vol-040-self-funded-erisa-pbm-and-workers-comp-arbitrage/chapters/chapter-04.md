@@ -74,7 +74,7 @@ Pricing mechanics decide who subsidizes whom inside the pool, and by how much. P
 
 > **INSIDER PRO-TIPS — Timing, reserves and steerage moves operators actually use**
 > 
-> These are the execution details operators flag as the difference between a clean captive entry and a costly one: when to move, how to deploy surplus, and how to steer claims inside the retention layer.
+> These are the execution details operators flag as the difference between a clean captive entry and a costly one: when to move, how to deploy surplus, and how to steer claims inside the retention layer. [Self-Funded — 8nD9sJwgMdE @ 00:07:27]
 > - Join on the captive's common anniversary using a short or long first contract. Do not move mid-year if claims are already accruing toward the deductible. [Christopher Martens — M8zhsS8szwY @ 01:06:08]
 > - Start building the captive solution 4 to 6 months before renewal so the stop-loss data and layer design are ready in time. [TheSpringGroup — L4bWq8jE_JE @ 00:01:45]
 > - Deploy accumulated reserves in one of three ways: lower deductibles, raise contributions, or grant premium holidays. [Self-Funded — 8nD9sJwgMdE @ 00:06:20]
@@ -122,7 +122,7 @@ The rest of the failure list is operational. On the Martens panel, the joining w
 
 > **OPERATOR GATE — Four Kill Switches Before Joining a Medical Stop-Loss Captive**
 > 
-> Each gate below comes from a trap a practitioner reported firsthand; clear all four before signing onto a captive layer [Self-Funded — 8nD9sJwgMdE @ 00:05:41].
+> Each gate below comes from a trap a practitioner reported firsthand; clear all four before signing onto a captive layer [Self-Funded — 8nD9sJwgMdE @ 00:05:41]. [Self-Funded — 8nD9sJwgMdE @ 00:07:27]
 > - Timing gate: do not move mid-year while claims are accruing to the deductible; enter on the common anniversary with a short or long first contract [Christopher Martens — M8zhsS8szwY @ 01:06:08].
 > - Mindset gate: an employer who treats stop-loss as a commodity and buys over 12 months is not a fit for a member-owned captive [Self-Funded — 8nD9sJwgMdE @ 00:05:41].
 > - Downside gate: run the look-back analysis of historical large claims against the member bucket to see whether an assessment year is coming [Captive Resources — BQVeLgnIx8A @ 00:15:20].
@@ -137,7 +137,7 @@ The rest of the failure list is operational. On the Martens panel, the joining w
 - [ ] Map total health spend before shopping anything: stop loss is 15 to 20% of total spend and below-deductible claims are 75 to 80% [Captive Resources — BQVeLgnIx8A @ 00:09:40].
 - [ ] Set the aggregate attachment point the Omega way: retain up to 120% of expected losses, so $500,000 expected becomes a $600,000 attachment [Captive Resources — c_F-WNrCoqk @ 00:03:37].
 - [ ] Size the retention layer to the balance sheet: conservative organizations take small layers, cash-rich ones take larger layers, set via an actuarial study [TheSpringGroup — L4bWq8jE_JE @ 00:02:48].
-- [ ] Run the four self-assessment questions: volatility tolerance, claims data, who vendors report to, and willingness to unbundle [BeneSmart - A Modern Approach to Benefits — WXjUaMhMjcQ @ 00:05:11].
+- [ ] Run the four self-assessment questions: volatility tolerance, claims data, who vendors report to, and willingness to unbundle [BeneSmart - A Modern Approach to Benefits — WXjUaMhMjcQ @ 00:05:11]. [M8zhsS8szwY @ 00:54:42]
 - [ ] Confirm the captive is TPA and PBM agnostic so the vendor lineup stays unbundled and swappable [Christopher Martens — M8zhsS8szwY @ 01:11:08].
 - [ ] Steer claims with incentives rather than mandates, such as second opinions with the copay waived [American Ambulance Association — I33Yc7nNN_c @ 00:49:54].
 

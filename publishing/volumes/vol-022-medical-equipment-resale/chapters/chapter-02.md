@@ -122,11 +122,11 @@ The rest of the losses come from people, paperwork and process, not hardware. Be
 
 > **OPERATOR GATE — Clear These Four Checks Before a Unit Crosses a Border**
 > 
-> Each check maps to a loss, stall or fine a practitioner reported firsthand: damaged freight, blocked purchasing, leftover patient data, and missed licensing windows.
+> Each check maps to a loss, stall or fine a practitioner reported firsthand: damaged freight, blocked purchasing, leftover patient data, and missed licensing windows. [Cloud Accounting World — ll03lU-_2LM @ 00:02:05]
 > - Confirm the carrier has moved medical loads before and that its insurance lines up with the freight value before the wheels start turning [Ntwdequiptrans — LXOka69hkxs @ 00:01:55].
 > - Clear purchasing's stance on used units for parts and route the buy through an ISO-certified vendor such as FOBI before promising savings [Better Biomed Channel — sgJKIx288kY @ 00:02:54].
 > - Get the HIPAA data-removal step, internal decontamination and pre-ship QA results confirmed by the refurbisher before payment [Block Imaging — xvO7-DA6X2w @ 00:01:37].
-> - For an FDA-licensed 3PL, file the new-location application no later than 90 calendar days before operations and complete annual reporting between January 1 and March 31 [U.S. Food and Drug Administration — an4G9gKy9wE @ 00:31:50].
+> - For an FDA-licensed 3PL, file the new-location application no later than 90 calendar days before operations and complete annual reporting between January 1 and March 31 [U.S. Food and Drug Administration — an4G9gKy9wE @ 00:31:50]. [U.S. Food and Drug Administration — an4G9gKy9wE @ 01:25:38]
 
 ---
 

@@ -74,7 +74,7 @@ After letters, the clock runs on statutory windows. DeGrazia sets a 120-day post
 
 > **INSIDER PRO-TIPS — Filing Moves That Save Months**
 > 
-> Four practitioner moves that cut continuances, extra hearings and repeat court trips on the road to letters.
+> Four practitioner moves that cut continuances, extra hearings and repeat court trips on the road to letters. [SwiftProbate — lAC-1ovhHAo @ 00:03:29]
 > - List every heir and relative in the California petition and notice, even ones disinherited by the will; DeGrazia calls the omission the most common avoidable mistake and says the judge will continue the hearing [California Probate Real Estate Made Simple — lrpGu0nZK1E @ 00:05:06].
 > - Request full IAEA authority at filing; with it the representative can manage and sell real property with far fewer court hearings, without it the estate goes back to court for approval every time it needs to act [California Probate Real Estate Made Simple — lrpGu0nZK1E @ 00:04:14].
 > - When a Louisiana will does not authorize an independent executor, Rabelais has the co-heirs sign agreements allowing it, so the executor can pay estate bills without a judge approving each one [American Estate Planning Series — Hi5epLariAQ @ 00:04:47].
@@ -122,7 +122,7 @@ The economics checks run on clocks and liability. Dwight Morris says Virginia pa
 
 > **OPERATOR GATE — Clear these four gates before any estate house goes to market**
 > 
-> Each gate maps to a failure practitioners watched stall a probate file or kill a closing.
+> Each gate maps to a failure practitioners watched stall a probate file or kill a closing. [RLS Law Corporation — lNaVAVnUZTE @ 00:08:33]
 > - No listing, offer, or contract until certified letters are in hand; the letters date is the date the property can be listed [RLS Law Corporation — lNaVAVnUZTE @ 00:13:25].
 > - Every heir and every heir's spouse is identified and able to sign, living, over 18, and competent, before anyone goes under contract [The Real Estate Lawyer — ASuTQp-hvNU @ 00:02:07].
 > - The petition lists every heir and relative, including disinherited ones, and the DE121 notice is mailed by a non-party with proof filed [California Probate Real Estate Made Simple — lrpGu0nZK1E @ 00:06:25].

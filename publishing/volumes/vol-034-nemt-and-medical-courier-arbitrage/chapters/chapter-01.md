@@ -74,7 +74,7 @@ Cash flow and scaling run on their own mechanics. Medical Courier Connection's K
 
 > **INSIDER PRO-TIPS — Moves the operators use to win and protect contracts**
 > 
-> Small contracting and outreach habits that the practitioners credit with landing routes and getting paid.
+> Small contracting and outreach habits that the practitioners credit with landing routes and getting paid. [JT Automations — gpeFpvbyWg4 @ 00:27:35]
 > - When inquiring on postings, list every vehicle type you can run, because listings go stale, such as a $2,500-per-week van route still sitting on a board [JT Automations — gpeFpvbyWg4 @ 00:29:09].
 > - Write the client's stated assumptions directly into the bid so misrepresented volume is on paper when the work changes [Medical Courier Connection — o1VRiVMJTpY @ 00:36:30].
 > - Put pay-the-remainder cancellation language in your contracts; it forced a bank client to pay out about 8 months when they cancelled [Medical Courier Connection — o1VRiVMJTpY @ 00:27:30].
@@ -122,7 +122,7 @@ Scaling is where firsthand damage stories pile up. Giganomic Era has had drivers
 
 > **OPERATOR GATE — Four checks before spending money or adding capacity**
 > 
-> Each gate below comes straight from a loss, reversal or near-miss the practitioners lived through. Clear all four before buying a vehicle, signing a direct client or putting a second driver on a route.
+> Each gate below comes straight from a loss, reversal or near-miss the practitioners lived through. Clear all four before buying a vehicle, signing a direct client or putting a second driver on a route. [Medical Courier Connection — o1VRiVMJTpY @ 00:24:07] [Medical Courier Connection — o1VRiVMJTpY @ 00:14:00]
 > - No van or Sprinter purchase until a signed contract covers the payment; the car already owned is the launch vehicle [Medical Courier Connection — o1VRiVMJTpY @ 00:24:07].
 > - Bank three months of operating expenses before taking invoice-paid direct clients, since first checks can take 90 days to arrive [Medical Courier Connection — o1VRiVMJTpY @ 00:14:00].
 > - Hire a driver only when the math leaves $300-$500 a week after driver pay, and check the client contract for subcontractor and approval clauses first [Giganomic Era — 2w9s8G4Gx9Q @ 00:00:41].

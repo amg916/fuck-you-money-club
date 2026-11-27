@@ -26,7 +26,7 @@
     "low": 92,
     "high": 98
   },
-  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Matt Wacek — uxYMcIUwpLA @ 00:06:30]. [Matt Wacek — m-08JHhJeok @ 00:33:10] [Matt Wacek — UCv624BvpV4 @ 00:05:50] [Nate Ancelet — q4tpqSo7KCE @ 00:01:54] [Yoder — -GEw-hz8tiY @ 00:14:52] [Peter Roberts — 6NKrG957hww @ 00:06:06] [Channel Automation — NlU2OB8OEBI @ 00:29:15]",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Matt Wacek — uxYMcIUwpLA @ 00:06:30]. [Matt Wacek — m-08JHhJeok @ 00:33:10] [Matt Wacek — UCv624BvpV4 @ 00:05:50] [Nate Ancelet — q4tpqSo7KCE @ 00:01:54] [Yoder — -GEw-hz8tiY @ 00:14:52] [Peter Roberts — 6NKrG957hww @ 00:06:06] [Seasalt AI — KBFaRW7QmVQ @ 00:51:52] [Channel Automation — NlU2OB8OEBI @ 00:29:15]",
   "score_rationale": {
     "revenue_potential": "Revenue Potential: 24/25. Retained fee band $110,000–$825,000 USD/yr (gross $200,000–$1,500,000 USD/yr at 55% retained share).",
     "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 15–32% (27.27–58.18% on retained revenue).",

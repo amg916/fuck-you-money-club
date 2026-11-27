@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Commercial loan brokers still operate unlicensed in most states, but practitioners agree the gap is closing. Jonathan Mills Patrick brokered from Tennessee unlicensed and routes licensing-state deals through a licensed associate for a referral fee. Funder Intel tracks a California bill requiring a $500 to $1,000 license and $25,000 net worth by July 2028, and the Texas OCCC sets NMLS registration for sales-based financing by December 31, 2026. Securities lawyers draw a hard line at selling someone else's security, where a $25,000 fee on a $1 million raise can become a $1 million rescission judgment. Commercial Loan Broker Institute frames positioning as lender trust: build the network first, add two new lenders a month, and pass five lender screens. Practitioners split on which Texas auto-debit rule version to adopt and on whether a 50-state patchwork stifles innovation. [Funder Intel — jCWdtQmKTiU @ 00:00:14] [Texas Office of Consumer Credit Commissioner — rhDEWGC8KqM @ 00:05:26]
+Commercial loan brokers still operate unlicensed in most states, but practitioners agree the gap is closing. Jonathan Mills Patrick brokered from Tennessee unlicensed and routes licensing-state deals through a licensed associate for a referral fee. Funder Intel tracks a California bill requiring a $500 to $1,000 license and $25,000 net worth by July 2028, and the Texas OCCC sets NMLS registration for sales-based financing by December 31, 2026. Securities lawyers draw a hard line at selling someone else's security, where a $25,000 fee on a $1 million raise can become a $1 million rescission judgment. Commercial Loan Broker Institute frames positioning as lender trust: build the network first, add two new lenders a month, and pass five lender screens. Practitioners split on which Texas auto-debit rule version to adopt and on whether a 50-state patchwork stifles innovation. [Funder Intel — jCWdtQmKTiU @ 00:00:14] [Texas Office of Consumer Credit Commissioner — rhDEWGC8KqM @ 00:05:26] [jCWdtQmKTiU @ 00:02:54]
 
 ### Key Metrics
 
@@ -73,7 +73,7 @@ Lender acquisition runs on a script. Commercial Loan Broker Institute sorts capi
 
 > **INSIDER PRO-TIPS — Street-Level Moves From Brokers, Lawyers and Lender-Network Operators**
 > 
-> Four plays practitioners use to stay positioned with lenders and clear of the licensing tripwires that end careers.
+> Four plays practitioners use to stay positioned with lenders and clear of the licensing tripwires that end careers. [Jonathan Mills Patrick — gfK-oOi-TuI @ 00:00:16] [tgEHrpyZE9U @ 00:08:28]
 > - In a licensing state, run the associate play: partner with a licensed local, refer the deal and collect a referral fee instead of brokering it yourself [Jonathan Mills Patrick — gfK-oOi-TuI @ 00:05:56]
 > - Book the next step before you leave an event room, because follow-up jumps 80 percent when it is scheduled on the spot [Commercial Loan Broker Institute — tgEHrpyZE9U @ 00:05:26]
 > - To bring money into someone else's syndication without a securities license, form your own syndication and have it invest as a single investor [Trowbridge Law Group — 8p8VFFvdliQ @ 00:10:09]
@@ -121,7 +121,7 @@ The compliance file is where quiet violations pile up. The Texas OCCC lists misl
 
 > **OPERATOR GATE — Four Checks Before You Take a Fee**
 > 
-> Run every deal through these practitioner-reported trip wires before money changes hands.
+> Run every deal through these practitioner-reported trip wires before money changes hands. [Josh Olfert, CFP — skWLJwzq_fc @ 00:09:15]
 > - Confirm whether the borrower's state licenses or registers commercial financing by calling the state department; most people treat borrower location as controlling [Jonathan Mills Patrick — gfK-oOi-TuI @ 00:04:44].
 > - If the product is a security, do not take a fee for selling it; rescission turns a $25,000 fee into $1M judgment exposure [Trowbridge Law Group — 8p8VFFvdliQ @ 00:07:22].
 > - Strip confessions of judgment and pre-default power of attorney out of California paper [Funder Intel — jCWdtQmKTiU @ 00:00:50].
@@ -138,7 +138,7 @@ The compliance file is where quiet violations pile up. The Texas OCCC lists misl
 - [ ] Line up California entry items ahead of the July 2028 deadline: $500 to $1,000, fingerprint background check, $25,000 net worth and proper insurance [Funder Intel — jCWdtQmKTiU @ 00:00:34].
 - [ ] Collect beneficial-ownership certification on every corporation and LLC covering all 25 percent equity owners plus one controller [Compliance Connection — gnx32nNbVfU @ 00:05:01].
 - [ ] Build lender submissions with the AAA framework: anticipate DSCR and LTV, arrange the package, advocate with a cover letter [Commercial Loan Broker Institute — tgEHrpyZE9U @ 00:09:49].
-- [ ] Add about two new lenders a month by targeting the BDO with a specific subject line such as '7A program for car washes' and locking next steps [Commercial Loan Broker Institute — tgEHrpyZE9U @ 00:12:02].
+- [ ] Add about two new lenders a month by targeting the BDO with a specific subject line such as '7A program for car washes' and locking next steps [Commercial Loan Broker Institute — tgEHrpyZE9U @ 00:12:02]. [tgEHrpyZE9U @ 00:08:28]
 
 ## Statutory & Primary Authorities
 

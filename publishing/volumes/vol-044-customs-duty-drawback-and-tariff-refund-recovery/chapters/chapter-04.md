@@ -74,7 +74,7 @@ On AD/CVD, the NCBFAA panel treats ACE as the system of record and the ES-15 Act
 
 > **INSIDER PRO-TIPS — Moves the Bond, Drawback and Protest Specialists Actually Use**
 > 
-> These are the tactical edges practitioners teach for sizing bonds, stacking drawback claims, bundling protests and catching hidden AD/CVD flags.
+> These are the tactical edges practitioners teach for sizing bonds, stacking drawback claims, bundling protests and catching hidden AD/CVD flags. [USA Customs Clearance — khfmXSwD3DE @ 00:04:20]
 > - Skip the one-size bump. Going up only one bond size fails within 12 months nine times out of 10, and a $5M-to-$7M-to-$10M mid-term path stacks $22M of exposure, so start at $10M or skip $7M [Trade Risk Guaranty — M68ZVWdgp9I @ 00:07:11] [M68ZVWdgp9I @ 00:27:52]
 > - Lean on substitution drawback for mixed inventory. Commercially interchangeable goods under the same HTS qualify, and the speaker calls this route especially powerful [USA Customs Clearance — khfmXSwD3DE @ 00:02:48]
 > - Bundle multiple entries into one protest to save filing effort, but remember each entry still needs its own proof because there is no blanket claim [Great Lakes Customs Law — kBvWPMXLLgs @ 00:03:29]
@@ -122,7 +122,7 @@ Refund cash is slower and narrower than the headline numbers suggest, and every 
 
 > **OPERATOR GATE — Hold the Entry Until These Four Checks Clear**
 > 
-> No AD/CVD-exposed or 301-stacked entry moves, and no refund dollar is written off, until each of these practitioner-tested checks is cleared.
+> No AD/CVD-exposed or 301-stacked entry moves, and no refund dollar is written off, until each of these practitioner-tested checks is cleared. [USA Customs Clearance — khfmXSwD3DE @ 00:04:20]
 > - Run AD/CVD exposure against the written scope and the AD registers for metal, wood, paper, plastics and chemicals, and get a binding scope ruling before shipping anything ambiguous [Ask The Customs Manager — Ze1pOvT4KsI @ 00:03:27].
 > - Query ABI at the 8-digit level as well as 10 digits, because 10-digit queries miss 8-digit AD/CVD flags [NCBFAA Educational Institute — CGsvr1SDN8s @ 01:19:50].
 > - Size the bond from rolling 365-day DTF forecast at the higher tariff rate plus a 5% buffer, and skip intermediate sizes instead of stepping up one at a time [Trade Risk Guaranty — M68ZVWdgp9I @ 00:15:06].

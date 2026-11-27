@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Relator counsel, a former EDVA U.S. Attorney, a DOJ fraud-section alumna and contractor-side defense firms converge on one point: since DOJ's October 2021 Civil Cyber-Fraud Initiative, a cybersecurity gap stops being a fixable contract defect and becomes a knowing false claim the moment an invoice goes out. Three theories drive the cases: deficient cyber products or services, misrepresented controls such as NIST 800-171 and SPRS certifications, and late incident reporting. The economics are brutal: treble damages, per-claim penalties quoted from about $11,665 to $28,619, relator shares of 15-30%, and settlements ranging from Georgia Tech's roughly $1M to Aerojet Rocketdyne's $9M. The pipeline is insider-fed, led by overworked security officers who say nobody listened. Practitioners split on whether a misrepresented security posture is automatically material, whether a breach is needed to prove materiality, and how hard relator counsel should push the government during the seal period. [Jones Day — ah8GhXnbe-8 @ 00:02:39] [4mXSodsYqr4 @ 00:03:00] [Y9DOny35SW0 @ 00:13:09] [UAP Legion — Y9DOny35SW0 @ 00:03:15] [ZyG_Zu7OvIg @ 00:46:22]
+Relator counsel, a former EDVA U.S. Attorney, a DOJ fraud-section alumna and contractor-side defense firms converge on one point: since DOJ's October 2021 Civil Cyber-Fraud Initiative, a cybersecurity gap stops being a fixable contract defect and becomes a knowing false claim the moment an invoice goes out. Three theories drive the cases: deficient cyber products or services, misrepresented controls such as NIST 800-171 and SPRS certifications, and late incident reporting. The economics are brutal: treble damages, per-claim penalties quoted from about $11,665 to $28,619, relator shares of 15-30%, and settlements ranging from Georgia Tech's roughly $1M to Aerojet Rocketdyne's $9M. The pipeline is insider-fed, led by overworked security officers who say nobody listened. Practitioners split on whether a misrepresented security posture is automatically material, whether a breach is needed to prove materiality, and how hard relator counsel should push the government during the seal period. [Jones Day — ah8GhXnbe-8 @ 00:02:39] [Y9DOny35SW0 @ 00:13:09] [4mXSodsYqr4 @ 00:03:00] [UAP Legion — Y9DOny35SW0 @ 00:03:15] [ZyG_Zu7OvIg @ 00:46:22] [-2BTi30xXrA @ 00:34:02]
 
 ### Key Metrics
 
@@ -70,11 +70,11 @@ The live-fire mechanics center on SPRS scores, notification windows and self-dis
    - Identify whether the contract says 'reasonable time,' 'without undue delay' or a hard 72-hour deadline [Jones Day — ah8GhXnbe-8 @ 00:02:05], and preserve everything tied to the incident for at least 90 days [Thompson Coburn LLP — CNlX3Qfdluw @ 00:22:47].
 4. Run the CID and subpoena playbook
    - Freeze destruction, engage outside counsel and open a channel with DOJ early.
-   - On a subpoena or CID, don't panic, call counsel and halt document destruction [PilieroMazza PLLC — ZyG_Zu7OvIg @ 00:44:22]; designate a point of contact, issue a litigation hold and line up IT resources [WilliamsMullen — NdqYGSN5BYc @ 00:54:27]; then stop any ongoing problem, investigate internally and engage DOJ early [Cape Endeavors, Inc. — -2BTi30xXrA @ 00:29:21].
+   - On a subpoena or CID, don't panic, call counsel and halt document destruction [PilieroMazza PLLC — ZyG_Zu7OvIg @ 00:44:22]; designate a point of contact, issue a litigation hold and line up IT resources [WilliamsMullen — NdqYGSN5BYc @ 00:54:27]; then stop any ongoing problem, investigate internally and engage DOJ early [Cape Endeavors, Inc. — -2BTi30xXrA @ 00:29:21]. [GkIQylusGaw @ 00:55:12]
 
 > **INSIDER PRO-TIPS — Moves the defense and relator bar actually make**
 > 
-> These are the small, specific habits practitioners say separate a contract dispute from a sealed qui tam: who gets notified, how contracts get read, how subpoenas get narrowed, and what the insurance policy actually says.
+> These are the small, specific habits practitioners say separate a contract dispute from a sealed qui tam: who gets notified, how contracts get read, how subpoenas get narrowed, and what the insurance policy actually says. [PilieroMazza PLLC — OqheRWaihEo @ 00:54:52]
 > - Route every material change to the contracting officer, not just the project manager: an email for minor changes, a formal letter for an organizational conflict of interest [CMMC LaunchPad — GkIQylusGaw @ 00:09:44]
 > - On award, 'read that thing front to back and highlight the actual requirements that you're responsible for' so no certification is made blind [PilieroMazza PLLC — OqheRWaihEo @ 00:46:52]
 > - Negotiate subpoena date ranges down hard; one demand reaching back to 2006 was narrowed to 2009-2013 [WilliamsMullen — NdqYGSN5BYc @ 00:57:16]
@@ -122,7 +122,7 @@ The third failure mode is the ignored insider. Jones Day flags the overworked, u
 
 > **OPERATOR GATE — Stop-Work Checks Before the Next Invoice, CID Response, or SPRS Filing**
 > 
-> Each check below maps to a loss, reversal, or bottleneck practitioners hit firsthand; clear all four before the next invoice goes out the door.
+> Each check below maps to a loss, reversal, or bottleneck practitioners hit firsthand; clear all four before the next invoice goes out the door. [WilliamsMullen — NdqYGSN5BYc @ 01:00:31]
 > - Halt document destruction the moment a subpoena or CID lands, call counsel, and do not panic [PilieroMazza PLLC — ZyG_Zu7OvIg @ 00:44:22].
 > - Calendar the CID return date on its 30- or 14-day clock; ignoring it triggers a public motion to compel [Cape Endeavors, Inc. — -2BTi30xXrA @ 00:14:47].
 > - Route every SPRS score change and material change to the contracting officer, not only the project manager [CMMC LaunchPad — GkIQylusGaw @ 00:09:44].
@@ -139,7 +139,7 @@ The third failure mode is the ignored insider. Jones Day flags the overworked, u
 - [ ] Pull the incident notification timeframe from each contract and flag vague terms like “reasonable time” versus hard windows like the GDPR's 72 hours [Jones Day — ah8GhXnbe-8 @ 00:02:05].
 - [ ] Retain all data tied to a cyber incident for at least 90 days under the DFARS reporting clause [Thompson Coburn LLP — CNlX3Qfdluw @ 00:22:47].
 - [ ] Pre-build a search warrant and subpoena plan: one point of contact, employee training on agent interviews, outside counsel, a litigation hold, and IT resources [WilliamsMullen — NdqYGSN5BYc @ 00:54:27].
-- [ ] Commission an outside 360-degree compliance review, stop chasing contracts you cannot perform, and build a speak-up culture [Cape Endeavors, Inc. — -2BTi30xXrA @ 00:29:21].
+- [ ] Commission an outside 360-degree compliance review, stop chasing contracts you cannot perform, and build a speak-up culture [Cape Endeavors, Inc. — -2BTi30xXrA @ 00:29:21]. [-2BTi30xXrA @ 00:29:06]
 
 ## Statutory & Primary Authorities
 

@@ -74,7 +74,7 @@ Revenue modeling is where a developer decides what a site is worth. eFinancial M
 
 > **INSIDER PRO-TIPS — What the operators do before anyone signs**
 > 
-> Four moves the practitioners use to protect price and position on a battery or tower site.
+> Four moves the practitioners use to protect price and position on a battery or tower site. [IndiGrid Infrastructure Trust — x9hN7fa_OOI @ 00:10:14] [kHmq6jr22Ms @ 00:15:43]
 > - Trust the map over the listing: the listing tells you what you want to hear and the map shows you what you need to see, so confirm substation capacity with the utility and zoning with the county [Land Owl — yVhfvSQwGRQ @ 00:02:53].
 > - Learn your state's renewable energy incentives before talking to a developer; few owners know them and understanding them gives a leg up during negotiations [LandApp by LandGate — Yes7DTfUfJs @ 00:00:51].
 > - Start small and learn the curve: IndiGrid ran a 250 kWh pilot at one of its existing substations before bidding standalone utility-scale projects and grew to 2.5 GW [IndiGrid Infrastructure Trust — x9hN7fa_OOI @ 00:06:50].
@@ -122,7 +122,7 @@ The economics check starts with fade. eFinancial Models cites battery capacity d
 
 > **OPERATOR GATE — Four checks before you sign, buy or climb**
 > 
-> Every item below comes from a trap practitioners hit or flagged on live land listings, battery sites and tower upgrades. Clear all four before money moves.
+> Every item below comes from a trap practitioners hit or flagged on live land listings, battery sites and tower upgrades. Clear all four before money moves. [LandApp by LandGate — Yes7DTfUfJs @ 00:01:44] [kHmq6jr22Ms @ 00:15:43]
 > - Get substation capacity from the utility, not the listing: the substation can be real and in service yet still have no room for you [Land Owl — yVhfvSQwGRQ @ 00:02:53].
 > - Turn on contour lines and the soil survey before trusting 'cleared': 50 feet of fall on 6 to 10% slopes turns into grading, cut and fill costs [Land Owl — yVhfvSQwGRQ @ 00:01:23].
 > - Confirm EMS data cabling and integration are on schedule, not just power gear, before setting a commissioning date [IndiGrid Infrastructure Trust — x9hN7fa_OOI @ 00:16:07].

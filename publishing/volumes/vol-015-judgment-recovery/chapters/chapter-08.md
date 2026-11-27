@@ -74,7 +74,7 @@ For foreign-country judgments landing in the US, John at OffshoreAlert supplies 
 
 > **INSIDER PRO-TIPS — Moves the collectors actually run**
 > 
-> Four field tactics the practitioners describe for turning a domesticated or recognized judgment into recovered money faster.
+> Four field tactics the practitioners describe for turning a domesticated or recognized judgment into recovered money faster. [LTS Law Firm Channel — cv-rg7aHsRE @ 00:01:27]
 > - Fire garnishment writs at about 10 banks at once instead of guessing one account; each writ costs roughly $50 to $100 to serve [Haber Law — ZdVZvPMh4qM @ 00:19:17]
 > - If the debtor and the assets are already in Florida, sue there directly rather than domesticating a judgment with service defects that invite a 'do-over' [Haber Law — ZdVZvPMh4qM @ 00:10:13]
 > - For post-judgment discovery on a foreign judgment, domesticate in New York first; using Section 1782 for this purpose is a '50/50' proposition [OffshoreAlert — ruQAKGpCYE8 @ 00:54:49]
@@ -122,7 +122,7 @@ The final check is pure economics. Haber Law says $15,000 to $20,000 judgments m
 
 > **OPERATOR GATE — Kill-Switch Checks Before Spending a Dollar on Enforcement**
 > 
-> Each check traces to a loss, reversal or bottleneck a practitioner reported firsthand; clear all four before filing.
+> Each check traces to a loss, reversal or bottleneck a practitioner reported firsthand; clear all four before filing. [LTS Law Firm Channel — cv-rg7aHsRE @ 00:06:50]
 > - Pull the originating state's limitation period and renewal history first; the 2003 Arizona judgment registered in Florida in 2006 lapsed unrenewed in 2008 and execution was not sought until 2012 [Florida Trust, Real Estate, Probate, & Foreclosure — 9x7_I2ygY9E @ 00:25:40].
 > - If the defendant sits overseas, answer the three questions first (membership, objections and declarations, language and format), because skipping the Hague route gets service quashed and defaults vacated [The Global Process Server — SUlnLzzcvIk @ 00:00:47].
 > - Map assets before filing: bank accounts, real estate, business locations and receivables decide how fast enforcement moves, and a creditor without actionable asset information waits [LTS Law Firm Channel — cv-rg7aHsRE @ 00:03:27].

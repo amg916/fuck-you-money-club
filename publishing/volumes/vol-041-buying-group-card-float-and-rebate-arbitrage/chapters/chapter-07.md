@@ -74,7 +74,7 @@ For volume operators who want cash back rather than float, the Chase Ink Busines
 
 > **INSIDER PRO-TIPS — Float-Stacking Moves From the Field**
 > 
-> Four execution edges the operators use to stretch the window, unlock capacity and protect approval slots.
+> Four execution edges the operators use to stretch the window, unlock capacity and protect approval slots. [u2 credit consulting — UYH3UwJ9oOM @ 00:01:38] [u2 credit consulting — UYH3UwJ9oOM @ 00:03:53]
 > - Buy on the day the statement cycle closes: Stephen Smith reads the Plum as a full cycle plus 60 days, roughly 90 days of 0% on inventory [Stephen Smith — zOrHXaEEgxk @ 00:10:51] [Stephen Smith — zOrHXaEEgxk @ 00:03:50]
 > - Call Amex before a big charge: with a good relationship on a charge card, a phone call ahead of a large purchase can get it authorized [Jake Broe — UdDb_X5YHDI @ 00:04:37]
 > - Apply after you already hold an Amex: u2 credit consulting landed the Plum with no hard inquiry, soft pull only, off the existing relationship [u2 credit consulting — UYH3UwJ9oOM @ 00:00:22]
@@ -122,7 +122,7 @@ The third check is the break-even math on the early-pay discount. Daniel Shepher
 
 > **OPERATOR GATE — Clear These Four Before Running Inventory on the Float**
 > 
-> Every item below comes from a cost, penalty or capacity failure the practitioners measured or warned about directly. If any one fails, the Net-60 float turns into expensive debt [Jake Broe — UdDb_X5YHDI @ 00:06:47].
+> Every item below comes from a cost, penalty or capacity failure the practitioners measured or warned about directly. If any one fails, the Net-60 float turns into expensive debt . [StartupWise — q2u8OT37r4s @ 00:02:49]
 > - Never carry past day 60: Stephen Smith warns the interest rate can be a killer if it goes over the 60 days, and they only buy what they already have the cash on hand to pay [Stephen Smith — zOrHXaEEgxk @ 00:10:35].
 > - Pick one mode per dollar: taking the full 60 days forfeits the 1.5 percent early-pay cash back, which Jake Broe equates to roughly an 18 percent APR on top of the 250 dollar fee [Jake Broe — UdDb_X5YHDI @ 00:06:47].
 > - Confirm capacity before a big buy: CREDNCARD says individual transactions may still be declined, and Jake Broe calls Amex to authorize large purchases in advance [CREDNCARD — 9HLY-5lw8uA @ 00:01:21] [Jake Broe — UdDb_X5YHDI @ 00:04:37].

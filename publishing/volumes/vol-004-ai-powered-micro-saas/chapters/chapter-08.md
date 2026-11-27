@@ -72,7 +72,7 @@ Use cohorts to see whether retention is improving rather than letting new arriva
 
 > **INSIDER PRO-TIPS — Small measurement choices that change the reading**
 > 
-> The practitioners' useful shortcuts concern consistent dates, honest costs, plan-level exposure, and verifiable spreadsheet changes.
+> The practitioners' useful shortcuts concern consistent dates, honest costs, plan-level exposure, and verifiable spreadsheet changes. [The Startup Club by Slidebean — s8_Vax8VUmM @ 00:10:41]
 > - Use the last day of the month for the MRR snapshot. The Startup CFO does this to avoid showing a false upsell when a midmonth start becomes a full month. [The Startup CFO — Y6tSBvQhyak @ 00:25:12]
 > - Keep gross revenue retention visible beside net retention. ChartMogul prefers its refusal to offset churn and contraction with upgrades. [ChartMogul — zo3QHrXiprs @ 00:06:20]
 > - Track churn by plan: Vickery's Scale cancellation removes roughly seven Starter cancellations' worth of base revenue. [Vickery Finance — mt0peG4dE4w @ 00:01:43]
@@ -118,7 +118,7 @@ The passive-MRR pitch also leaves out distribution and the suppliers standing ah
 
 > **OPERATOR GATE — Checks before treating recurring revenue as a healthy engine**
 > 
-> Use the practitioners' own stopping points and reconciliation tests: balanced movements, bounded lifetime assumptions, customer-level profitability, and observable cash recovery.
+> Use the practitioners' own stopping points and reconciliation tests: balanced movements, bounded lifetime assumptions, customer-level profitability, and observable cash recovery. [Web Summit — 5RR6M_d6eKc @ 00:19:11]
 > - Reconcile the walk every month: gains minus contraction and churn produce net new MRR, and ending MRR becomes the next month's start. [Vickery Finance — -XgJLhATOGI @ 00:01:56]
 > - Do not turn one zero-churn month into an unlimited customer lifetime. The Startup CFO caps modeled lifetime, using five years in its example depending on the product. [The Startup CFO — Y6tSBvQhyak @ 00:42:46]
 > - If LTV to CAC falls below one, Andrews says to pause marketing and figure out the business because each customer relationship loses money. [Eric Andrews — 8eHInIdNfa0 @ 00:13:46]

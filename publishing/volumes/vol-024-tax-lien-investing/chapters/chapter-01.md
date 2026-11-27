@@ -74,7 +74,7 @@ The leftover pile is where several operators hunt. Bill Miller says liens that f
 
 > **INSIDER PRO-TIPS — Edges the practitioners actually use**
 > 
-> These are the moves speakers say separate working investors from people who just read the auction list.
+> These are the moves speakers say separate working investors from people who just read the auction list. [Ted Thomas — JcAwqIfK0vo @ 00:11:45]
 > - In Florida, a near-zero bid still collects the 5 percent floor if the owner redeems fast, but a 0 percent bid gets no minimum at all [Lien Ledger — H9fPhqUYPfc @ 00:04:40]
 > - Ask the county how many liens sold last year and how many people attended; 200 to 500 liens with 20 bidders beats 30 liens with 50 [Dustin Hahn — eNKIUQC6io0 @ 00:05:44]
 > - Work the unsold inventory list that appears about 30 days after the sale and target aged liens you can foreclose on immediately [Saen Higgins — G44d74hIS_0 @ 00:09:40]
@@ -122,7 +122,7 @@ The third failure mode is dead capital. Lien Ledger warns that your money is loc
 
 > **OPERATOR GATE — Four Checks Before Capital Leaves the Account**
 > 
-> Every item below comes from a loss, reversal or bottleneck these practitioners described from the auction floor and the foreclosure file.
+> Every item below comes from a loss, reversal or bottleneck these practitioners described from the auction floor and the foreclosure file. [Tax Sale Secrets — fIPCLCdZlAU @ 00:10:02]
 > - No bid on any parcel you have not looked at and have no exit strategy for, because bidding high just to win leaves you owning at a price you cannot sell [Ted Thomas — JcAwqIfK0vo @ 00:12:26].
 > - Log every redemption and expiration date on the day you buy; in Florida, no deed application within seven years means the certificate expires [Lien Ledger — H9fPhqUYPfc @ 00:05:50].
 > - Pass on demolition-grade structures where gas, water shutoffs, authority notices and permits stand between you and any profit [Julia M. Spencer — q7Fb-u0lpiY @ 00:06:05].

@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-NEMT software vendors, operators, and enforcement reporting converge on one rule: a trip that cannot be proven will not get paid and may get prosecuted. RouteGenie tracks HR 10618's proposed six-point electronic verification and a DOJ case over $12 million in allegedly fraudulent rides built on GPS-spoofed coordinates, while WTEN shows an operator charged after already settling for $1.1 million. Street mechanics center on bulk auto-dispatch (Bambi solving 41 trips in about 10 seconds, MediRoutes assigning 100 daily trips in under 60 seconds), in-app timestamps, signatures, breadcrumbs, geofences, dash cams, and claim scrubbing that SwiftAid credits with cutting denials from 23% to 6%. Disagreement centers on pricing and usability: Bambi's flat per-car pricing versus RouteGenie's $50 base plus setup, messaging, and $250 training fees, and ZeitRide's $50 small-fleet play. [SwiftAid Transport — YGC_f04Hg3g @ 00:37:06] [CbCgWxHPCxU @ 00:09:57] [RouteGenie — GWBpqyUYyjE @ 00:01:27] [nLjDVheWODU @ 00:04:21]
+NEMT software vendors, operators, and enforcement reporting converge on one rule: a trip that cannot be proven will not get paid and may get prosecuted. RouteGenie tracks HR 10618's proposed six-point electronic verification and a DOJ case over $12 million in allegedly fraudulent rides built on GPS-spoofed coordinates, while WTEN shows an operator charged after already settling for $1.1 million. Street mechanics center on bulk auto-dispatch (Bambi solving 41 trips in about 10 seconds, MediRoutes assigning 100 daily trips in under 60 seconds), in-app timestamps, signatures, breadcrumbs, geofences, dash cams, and claim scrubbing that SwiftAid credits with cutting denials from 23% to 6%. Disagreement centers on pricing and usability: Bambi's flat per-car pricing versus RouteGenie's $50 base plus setup, messaging, and $250 training fees, and ZeitRide's $50 small-fleet play. [SwiftAid Transport — YGC_f04Hg3g @ 00:37:06] [CbCgWxHPCxU @ 00:09:57] [RouteGenie — GWBpqyUYyjE @ 00:01:27] [nLjDVheWODU @ 00:04:21] [_mEgB7bAsFE @ 00:01:00]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ Software pricing is where operators get the sharpest numbers. A buyer on the Bam
 
 > **INSIDER PRO-TIPS — Dispatch-Floor Edges Operators Are Already Using**
 > 
-> These are the specific moves practitioners call out for capturing more trips, filling capacity gaps, and walking into rate conversations with numbers.
+> These are the specific moves practitioners call out for capturing more trips, filling capacity gaps, and walking into rate conversations with numbers. [SwiftAid Transport — YGC_f04Hg3g @ 00:03:28]
 > - Turn facilities into a captive order channel: give a nurse or transport coordinator a facility-user login so they add trips and track only their own patients; one customer's facilities stopped ordering from the competing NEMT business and sent more trips than the fleet could cover [Nemt University — mgK4ir9UXtc @ 00:07:27].
 > - Enable multi-loading payer by payer before trying to build a manual multi-load, then set pickup and drop-off order explicitly so the driver app shows the right sequence [Bambi — dxaejS8Bpis @ 00:00:15].
 > - Push ambulatory overflow to rideshare from inside dispatch: RouteGenie now assigns appropriate trips to Uber Health in the existing workflow, with Uber statuses and trip IDs mapping back into trip details [RouteGenie — GWBpqyUYyjE @ 00:08:20].
@@ -122,7 +122,7 @@ The daily traps are smaller but they compound fast. ZeitRide's Amanda and the ep
 
 > **OPERATOR GATE — Trip-Proof Gate Before Any Claim or Contract Moves**
 > 
-> Four pass/fail checks built from losses, denials, and enforcement cases practitioners reported firsthand. Fail any one and the trip does not bill or the contract does not start.
+> Four pass/fail checks built from losses, denials, and enforcement cases practitioners reported firsthand. Fail any one and the trip does not bill or the contract does not start. [RouteGenie — GWBpqyUYyjE @ 00:02:34]
 > - Enroll and credential with any incoming broker before the transition date; Montana Medicaid trips require Modivcare enrollment, and late enrollees wait on paperwork while others carry day-one trips [RouteGenie — GWBpqyUYyjE @ 00:06:24].
 > - Hold any trip that does not carry all six verification points: service, recipient, provider, date, location, and start and end time [RouteGenie — _mEgB7bAsFE @ 00:01:00].
 > - Block any claim where GPS breadcrumb mileage does not match the invoiced mileage; one jagged key in the triple match keeps the claim denied [SwiftAid Transport — YGC_f04Hg3g @ 00:08:34].

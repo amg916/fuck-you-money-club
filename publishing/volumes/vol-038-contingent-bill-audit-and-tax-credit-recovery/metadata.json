@@ -61,7 +61,7 @@
   "title": "CONTINGENT CORPORATE BILL-AUDIT & TAX-CREDIT RECOVERY",
   "subtitle": "No Savings, No Fee: GSR Late-Package Refunds, Surcharge Rerating, Carrier Contract Engineering, Utility and Expense Audits, Property Tax Appeals, Cost Segregation and 179D, WOTC Capture, Shared-Savings Deals, and Reverse Audits",
   "chapter_count": 12,
-  "total_word_count": 75618,
+  "total_word_count": 75918,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:33Z",
+  "updated_at": "2026-11-27T06:24:08Z",
   "provenance_verification": {
     "volume_id": "vol-038-contingent-bill-audit-and-tax-credit-recovery",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "73f4f3dfcaea91af5fb5a766a4703d7f9630f4dd3f0ba4e0367ccb52c6390e4e",
-    "content_sha256": "56ac0209ac51e05ce29e0531796bc39ba8c6bd93c147e85727ba6c0099f53d65",
+    "content_sha256": "962edb6ae2407a0a504d1fea61fcb61df89d56ae78cc89d36d3c42e9df6bec4e",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 680,
+    "total_verified_elements": 704,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "137034568e89c34d93635362ee8efb2e6b3fbb466cf13e707677bc671260906d",
+    "claim_ledger_sha256": "5d709f47fe6f0137b42734007e80494a0a852effc641e072dbed7b44d9dd19f6",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "d3b9a3642b58b0db755e7123"
+    "builder_source_sha256": "6e67347c7c82bbd5701978b0"
   }
 }

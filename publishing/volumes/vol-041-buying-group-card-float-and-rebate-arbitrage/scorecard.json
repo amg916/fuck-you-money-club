@@ -179,7 +179,7 @@
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
       "track_id": "track_1",
       "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
       "inputs": [
         "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
         "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -193,7 +193,7 @@
       ],
       "metrics": [
         "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-        "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+        "Net retained interchange spread in basis points after bank processor fees and client revenue share",
         "Vendor card-acceptance retention rate across repeat monthly invoices"
       ],
       "platform_risks": [

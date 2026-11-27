@@ -72,7 +72,7 @@ Launch work begins with paid demand, then turns delivery into evidence. Nomad Li
 
 > **INSIDER PRO-TIPS — Small application and launch details with outsized consequences**
 > 
-> Use the specific preparation and sequencing these practitioners describe.
+> Use the specific preparation and sequencing these practitioners describe. [InnMind — a3Sjk-St_ng @ 00:01:46]
 > - Ask your accelerator, angel, or VC: 'Are you an AWS Activate provider, and can you send me your org ID or an invite?' [XRaise — 8WJ85SV0c0U @ 00:01:45]
 > - Check the partner route before taking a smaller public promotion. InnMind says prior Notion promotions can close the startup offer and describes GitHub's offer as one-time. [InnMind — a3Sjk-St_ng @ 00:04:59]
 > - For another credit discussion, bring current spend, why it will rise, and dated growth events such as a product launch or enterprise rollout. [Neta Arbel | Growthgrid — UEllU5g4QdQ @ 00:05:30]
@@ -118,7 +118,7 @@ Low maintenance requires deliberate support design, and the speakers do not all 
 
 > **OPERATOR GATE — Practitioner checks before expanding workload or customer acquisition**
 > 
-> Use these checks against the specific failure modes the speakers describe.
+> Use these checks against the specific failure modes the speakers describe. [Trapture Explains — VmuCPx8GGTU @ 00:00:42]
 > - Check the credit expiration date in the AWS billing console on day one and set a budget alert before normal billing resumes. [XRaise — 8WJ85SV0c0U @ 00:02:55]
 > - Check whether a prior promotion or paying account closes a startup offer. InnMind names Notion promotions and paid Linear, Notion, and Miro accounts. [InnMind — a3Sjk-St_ng @ 00:05:19]
 > - Before switching clouds, examine discounts and a provider-funded cost optimization audit through a reseller; Growthgrid warns migration can delay the product and shorten runway. [Neta Arbel | Growthgrid — UEllU5g4QdQ @ 00:06:18]
@@ -134,7 +134,7 @@ Low maintenance requires deliberate support design, and the speakers do not all 
 - [ ] Prepare a company-domain email and working website, create the Builder ID, select the package, and link the AWS account for the application. [Madhukar Reddy — pX2JNv1VPsQ @ 00:03:12] [XRaise — 8WJ85SV0c0U @ 00:02:00]
 - [ ] Check partner offers before taking public promotions, and apply when the product is ready to consume credits rather than leaving them to expire. [InnMind — a3Sjk-St_ng @ 00:04:59] [InnMind — a3Sjk-St_ng @ 00:06:04]
 - [ ] Choose Google's trial, start tier, or funded tier according to product and funding stage; inspect the billing ID and plan for partial year-two coverage. [XRaise — vLchERSjKS8 @ 00:01:39] [XRaise — vLchERSjKS8 @ 00:02:30]
-- [ ] Assemble five to ten trusted ideal customers, sell the outcome, record success stories, improve the product, and publish useful organic content before scaling successful posts with ads. [TK Kader — mCGQWsPUilw @ 00:10:40]
+- [ ] Assemble five to ten trusted ideal customers, sell the outcome, record success stories, improve the product, and publish useful organic content before scaling successful posts with ads. [TK Kader — mCGQWsPUilw @ 00:10:40] [TK Kader — mCGQWsPUilw @ 00:03:38]
 - [ ] Automate onboarding and repeatable delivery, use async support, and cap weekly product work; when cloud spend grows, bring usage and growth evidence to a reseller discussion. [Nomad Life Success — n4dQygORrz0 @ 00:06:03] [Neta Arbel | Growthgrid — UEllU5g4QdQ @ 00:02:43]
 
 ## Statutory & Primary Authorities

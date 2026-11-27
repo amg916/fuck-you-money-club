@@ -8,7 +8,7 @@
       "subtitle": "The five-step pay-per-call lane check practitioners run before buying traffic",
       "caption": "A buyer pays a fixed price for a live inbound call that clears pre-agreed rules on duration, geography and hours; the operator keeps the spread between traffic cost and call price.",
       "assumptions_note": "Figures are attributed practitioner claims: TrackDrive's $50 revenue, $35 payout, $15 margin split; Ringba's $25 call costing $2 to generate; Leadbase's three-of-ten paid ratio turning a $50 cost into $150. Results vary by vertical and buyer.",
-      "note": "Sources: WordsAtScale (DJFaYJ3O7aU), Ringba (4kaOQgGnpJo), Leadbase (ewNftdwX784), TrackDrive (V1FTIO7peWA, _h1_mcKPGjY), Start & Grow Your Business (8qGNYXEyrqI). [TrackDrive — _h1_mcKPGjY @ 00:08:23] [TrackDrive — V1FTIO7peWA @ 00:02:27] [John Ventura — KAXRt_1Gm_4 @ 00:02:00]",
+      "note": "Sources: WordsAtScale (DJFaYJ3O7aU), Ringba (4kaOQgGnpJo), Leadbase (ewNftdwX784), TrackDrive (V1FTIO7peWA, _h1_mcKPGjY), Start & Grow Your Business (8qGNYXEyrqI). [TrackDrive — _h1_mcKPGjY @ 00:08:23] [TrackDrive — V1FTIO7peWA @ 00:02:27] [KAXRt_1Gm_4 @ 00:06:09]",
       "stages": [
         {
           "step": "01",
@@ -146,7 +146,7 @@
       "unit": "seconds",
       "caption": "Call RTB is ping-post for live phone calls: bids return and the call routes to the best expected payout before the phone rings, with failover so an unanswered winner never kills a paid call.",
       "assumptions_note": "Ping-to-route is 'a couple hundred milliseconds, always under one second' (Ringba), plotted as 0.2 s typical. RingbaX values come from Ringba's seller ring tree recipe; the 5-second timeout and 8-second pad come from ceohec's Retreaver build. Platform defaults differ.",
-      "note": "Sources: Ringba (yat7hRHHsKY, uDzWrD17wqg), ceohec (RWVdTqjVYE8). [ExclusiveLiveCall — Hnh5huLjUoE @ 00:08:34] [ceohec — RWVdTqjVYE8 @ 00:09:59]",
+      "note": "Sources: Ringba (yat7hRHHsKY, uDzWrD17wqg), ceohec (RWVdTqjVYE8). [ExclusiveLiveCall — Hnh5huLjUoE @ 00:08:34] [ceohec — RWVdTqjVYE8 @ 00:09:59] [yat7hRHHsKY @ 00:04:41] [Ringba — ojcbZuG798w @ 00:55:44]",
       "bars": [
         {
           "label": "Ping-to-route decision",
@@ -229,7 +229,7 @@
       "subtitle": "Buyer coverage attracts publishers; owned tracking holds the margin",
       "caption": "Start as an affiliate sending calls into networks, load-balance across several, then go direct to buyers, because a network-to-direct jump is worth 100 to 300 points.",
       "assumptions_note": "Network margins of 35-100% on average and 100-400% observed are Ringba masterclass figures; 8-12 applications for 4-6 acceptances is Ryan Moran's estimate. Team size is not quoted by practitioners.",
-      "note": "Sources: Ringba (20s5iGyl_MY, RhODbxB4ylU, AMwEMCOuhA0, Jvd7AeYwbns), ExclusiveLiveCall (Cu3vdN7Cn84), Ryan Moran (NC4s18S7p00). [Ringba — AMwEMCOuhA0 @ 00:56:56] [Ringba — RhODbxB4ylU @ 00:01:36] [AMwEMCOuhA0 @ 00:53:49]",
+      "note": "Sources: Ringba (20s5iGyl_MY, RhODbxB4ylU, AMwEMCOuhA0, Jvd7AeYwbns), ExclusiveLiveCall (Cu3vdN7Cn84), Ryan Moran (NC4s18S7p00). [Ringba — AMwEMCOuhA0 @ 00:56:56] [Ringba — RhODbxB4ylU @ 00:01:36] [Ringba — 20s5iGyl_MY @ 00:24:29]",
       "center": {
         "role": "Call broker owning tracking and routing",
         "headcount": "Not quoted by practitioners",

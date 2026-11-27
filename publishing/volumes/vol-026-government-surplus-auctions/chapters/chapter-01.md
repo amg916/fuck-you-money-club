@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners agree the inventory is real, public, and fragmented: East Coast Classics found Delaware, New Castle County, and Wilmington each selling through a different platform, while UX Auctions and GovAuctions name GSA Auctions, GovDeals, Public Surplus, and Municibid as the core channels, no dealer license required. The street math is fee-driven: GovDeals buyer's premiums run 5% to 12.5%, US Gov Bid charges a $100 one-time registration plus a $60 wire fee, and Public Surplus caps card purchases at $4,000. UX Auctions logged 310 Florida running vehicles under $3,000 and Norfolk keyed vehicles at a $1,300 middle price versus $550 without keys. Winning hinges on proxy bids, soft-close extensions, reserves, and short pickup windows. The split is over condition risk: Greg Berry sells $70-battery upside on non-runners, while East Coast Classics passed on Crown Vics too rough to export. [East Coast Classics — q09PUtJPIxs @ 00:02:39] [UX Auctions — Z87d62pWVEk @ 00:08:33] [pRzKRg71z4s @ 00:15:50]
+Practitioners agree the inventory is real, public, and fragmented: East Coast Classics found Delaware, New Castle County, and Wilmington each selling through a different platform, while UX Auctions and GovAuctions name GSA Auctions, GovDeals, Public Surplus, and Municibid as the core channels, no dealer license required. The street math is fee-driven: GovDeals buyer's premiums run 5% to 12.5%, US Gov Bid charges a $100 one-time registration plus a $60 wire fee, and Public Surplus caps card purchases at $4,000. UX Auctions logged 310 Florida running vehicles under $3,000 and Norfolk keyed vehicles at a $1,300 middle price versus $550 without keys. Winning hinges on proxy bids, soft-close extensions, reserves, and short pickup windows. The split is over condition risk: Greg Berry sells $70-battery upside on non-runners, while East Coast Classics passed on Crown Vics too rough to export. [East Coast Classics — q09PUtJPIxs @ 00:02:39] [UX Auctions — Z87d62pWVEk @ 00:08:33] [pRzKRg71z4s @ 00:15:50] [Z87d62pWVEk @ 00:02:42]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ Pricing your number comes from sold data, not dealer stickers. UX Auctions says 
 
 > **INSIDER PRO-TIPS — Edges the Regulars Use**
 > 
-> Small habits that separate repeat buyers from first-timers chasing listing photos.
+> Small habits that separate repeat buyers from first-timers chasing listing photos. [GovDeals Media — Q4B13yVVzZQ @ 00:01:11]
 > - Search US Gov Bid past auctions going back years to pull historical selling prices on everything sold before you set a max [East Coast Classics — q09PUtJPIxs @ 00:03:24].
 > - Work the yard: a maintenance supervisor who openly shared what they knew about the fleet turned one county lot into a potential honey hole, with every car there slated for upcoming auctions [East Coast Classics — q09PUtJPIxs @ 00:11:03].
 > - Read the seller playbook: GovDeals tells agencies to run 7 to 10 days, end Monday through Thursday in the afternoon or evening, avoid weekends and holidays, and stagger end times at least 10 minutes apart, so watch those closing windows [GovDeals Media — Q4B13yVVzZQ @ 00:01:11].
@@ -122,7 +122,7 @@ The last check is the bidder's own head. UX Auctions calls getting caught up in 
 
 > **OPERATOR GATE — Four Kill Switches Before You Place a Bid**
 > 
-> Every item below comes from a loss, forfeiture or bad buy the practitioners reported. If any one fails, pass on the lot and wait for the next sale.
+> Every item below comes from a loss, forfeiture or bad buy the practitioners reported. If any one fails, pass on the lot and wait for the next sale. [East Coast Classics — q09PUtJPIxs @ 00:04:12]
 > - Read the terms of sale for payment method and deadline, buyer's premium, pickup window, and whether you get a title or a bill of sale, because this is where people get burned [UX Auctions — Z87d62pWVEk @ 00:06:20].
 > - Walk away from frame rust you can poke through, any flood sign such as a musty smell, damp carpet or water line, or a VIN that does not match the listing [UX Auctions — Z87d62pWVEk @ 00:11:50].
 > - Confirm the removal window, which ran from seven days down to two, and how the vehicle legally leaves the lot, temporary tag or tow, before bidding [East Coast Classics — q09PUtJPIxs @ 00:06:23].

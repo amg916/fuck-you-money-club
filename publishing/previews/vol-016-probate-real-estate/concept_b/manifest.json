@@ -5,31 +5,31 @@
   "edition_status": "approved_master",
   "preview_only": true,
   "renderer_revision": "d1b19de3702076d7",
-  "source_inputs_sha256": "d625a6cbdb100b9957f54bb2686d6ae057ebb1662123dc4b24c9a547800768d6",
+  "source_inputs_sha256": "bd0b6704c7d763171f165e6be1a5093d0b8f24300020c170be86779abaf0b187",
   "files": {
     "digital_pdf.pdf": {
-      "bytes": 1618101,
-      "sha256": "54871b5656370f66193383e60f7301a8a1bdd535706845b744297f193554fcc9"
+      "bytes": 1621139,
+      "sha256": "f9ca24376ef0295c64b7b13d5bca06aa3a1783cfac46dba6c49067a28def2c48"
     },
     "print_6x9_pdf.pdf": {
-      "bytes": 2047953,
-      "sha256": "0e4ddf2e6178b3f4ef80b026a864e6731c104133ade4d295269d180f2c3edb9b"
+      "bytes": 2052440,
+      "sha256": "8e431a2255d362982ac7e77824e8b51b6dc0823a7759e17039399a7ad9d6fe0d"
     },
     "workbook_pdf.pdf": {
       "bytes": 499382,
       "sha256": "0798e3427b0c3069a2f313419d98938f5826dec2bf86c80f786ef2346322b57d"
     },
     "book.epub": {
-      "bytes": 214107,
-      "sha256": "31be3d29b235d2ac870b476372b1e7dad9d5a4738849a9a47d31c327ffe6f107"
+      "bytes": 214478,
+      "sha256": "509b60401c24d37fb99ab74e22dd7698b4d7c60e0635c09c498ffc3ff96a96a0"
     },
     "art/cover.svg": {
       "bytes": 4229,
       "sha256": "6272cd7cb335be010b45f0610f28d764246d825be6ec9489e536c6247ab9d903"
     },
     "art/scorecard.svg": {
-      "bytes": 71044,
-      "sha256": "c4f29707f899d12dbf7fd16bb5c3838c79f765eafb490c6daa0956a73717118e"
+      "bytes": 71134,
+      "sha256": "8f4f28a0a35e1f64bc8ccdd02d28bb5e1dbaff31ee794f8f02f83432af5edec8"
     },
     "art/diag_01.svg": {
       "bytes": 9351,
@@ -48,8 +48,8 @@
       "sha256": "9ffe74a888fcec0f433a38cdb10f5470df4e1ec4da08a03fb7ea9891f00fd675"
     },
     "art/diag_05.svg": {
-      "bytes": 7350,
-      "sha256": "c98e8bba27ee21abcd210beee430c098a21a9d5165005a3f29a9bd3c2e6b004e"
+      "bytes": 7406,
+      "sha256": "5134bd7fcb4b6633f063aa81cf3599d031e00a4cfdc794d7f4bf74649379f818"
     },
     "art/diag_06.svg": {
       "bytes": 4061,

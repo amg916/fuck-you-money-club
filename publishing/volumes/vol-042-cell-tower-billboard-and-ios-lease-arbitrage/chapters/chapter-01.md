@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners agree a cell tower lease buyout sells the landlord's rent stream through a lease assignment and easement, not the land, and that it is priced as a multiple of annual rent. Tower Genius pegs average deals at 16 to 17.5 times, rising to 19 times for clean leases with 3% annual escalators, revenue share, and no right of first refusal; Acquisition Insider sees aggregator offers between 8 and 15 times and 18 times for competitively shopped multi-carrier leases. Tower Genius warns that ROFR, confidentiality, and consent language crush bidding, and that a handful of money sources sit behind roughly 20 buyout brands. Buyers discount at 8 to 12% and model termination risk, highlighted by Dish halting rent on about 25,000 sites. Practitioners split on timing: sell now and transfer obsolescence risk, or wait to renegotiate at renewal. [Acquisition Insider — MtWLazzJb9Y @ 00:02:09]
+Practitioners agree a cell tower lease buyout sells the landlord's rent stream through a lease assignment and easement, not the land, and that it is priced as a multiple of annual rent. Tower Genius pegs average deals at 16 to 17.5 times, rising to 19 times for clean leases with 3% annual escalators, revenue share, and no right of first refusal; Acquisition Insider sees aggregator offers between 8 and 15 times and 18 times for competitively shopped multi-carrier leases. Tower Genius warns that ROFR, confidentiality, and consent language crush bidding, and that a handful of money sources sit behind roughly 20 buyout brands. Buyers discount at 8 to 12% and model termination risk, highlighted by Dish halting rent on about 25,000 sites. Practitioners split on timing: sell now and transfer obsolescence risk, or wait to renegotiate at renewal. [Acquisition Insider — MtWLazzJb9Y @ 00:02:09] [pSGbaA0AbTo @ 00:02:07]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ On the sell side, the street work starts with knowing exactly who is paying. Cas
 
 > **INSIDER PRO-TIPS — Moves that push the multiple from average to top dollar**
 > 
-> The practitioners keep returning to a short list of levers: name every paying carrier, clean the lease before you shop it, watch the renewal calendar, and engineer the payout timing.
+> The practitioners keep returning to a short list of levers: name every paying carrier, clean the lease before you shop it, watch the renewal calendar, and engineer the payout timing. [Acquisition Insider — MtWLazzJb9Y @ 00:02:09]
 > - Do not hand buyers pay stubs that only say collocator A, B, C; identify each sub-tenant by name because buyout companies want to rule out risky carriers like Dish before wiring money [Tower Genius — X75LHgvP1U8 @ 00:01:36]
 > - Negotiate collocation revenue share, demand an annual escalator of at least 3%, get the ROFR eliminated, and watch the confidentiality language, since those terms moved the example from $315,000 to $741,000 [Tower Genius — pSGbaA0AbTo @ 00:04:34] [pSGbaA0AbTo @ 00:03:19]
 > - Be wary of offers that land right before a lease renewal; buyers love an undervalued lease on the eve of renewal because the bigger spread is their arbitrage play [Tower Genius — wpxdOZZukBY @ 00:03:34]
@@ -122,7 +122,7 @@ The third failure mode is process, not price, and it bites before any multiple i
 
 > **OPERATOR GATE — Four checks before any buyout lump sum is signed or wired**
 > 
-> These are the exact pitfalls practitioners watched blow up real deals; a site that fails any one of them gets repriced or passed.
+> These are the exact pitfalls practitioners watched blow up real deals; a site that fails any one of them gets repriced or passed. [Tower Genius — wpxdOZZukBY @ 00:04:41]
 > - Identify every carrier physically on the tower and walk away from single-tenant sites [Acquisition Insider — MtWLazzJb9Y @ 00:06:24].
 > - Confirm sub-tenant names from electrical meter labels, equipment cabinets and building department permits before pricing, because Dish exposure is toxic to buyers [Tower Genius — X75LHgvP1U8 @ 00:02:04].
 > - Read the lease for right of first refusal, confidentiality and consent-to-assign language before soliciting offers, or a signed letter of intent can put the landlord in default [Tower Genius — wpxdOZZukBY @ 00:05:12].

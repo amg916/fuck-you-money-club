@@ -74,7 +74,7 @@ Getting filed is a sequence, not a single purchase. Dennis Brown's order is: app
 
 > **INSIDER PRO-TIPS — How Operators Cut the Bond Bill**
 > 
-> Moves practitioners say lowered their premium or protected their cash before the first load moved.
+> Moves practitioners say lowered their premium or protected their cash before the first load moved. [Truckadium — 1YErjMy4aFQ @ 00:02:02]
 > - Never accept the first number: Brandon Scott took a $3,000 quote at face value despite great credit, then reapplied at the end of the term and paid $1,500 [Brandon Scott — lzC0i5OReRU @ 00:05:03].
 > - Unbundle the startup package. Mike warns that training outfits charging $5,000 to $7,000 to file everything may be billing you for a bond that costs under $1,000, and says a couple of phone calls can get your own authority for less than $2,000 [Freight Broker TV — wSNSmdThc6A @ 00:11:07]. [wSNSmdThc6A @ 00:06:18]
 > - Use a specialty surety agent that works with multiple A-rated sureties, since each surety applies its own assessment to the same credit file [Surety Bonds Direct — tkM7CbVBoC0 @ 00:02:07].
@@ -122,7 +122,7 @@ The third failure cluster is getting stuck at approval and filing. Thee Freight 
 
 > **OPERATOR GATE — Clear These Four Bond Traps Before Moving Freight**
 > 
-> Each gate below comes from a practitioner who paid for the lesson in denied applications, overpriced premiums, reimbursed claims, or suspension exposure.
+> Each gate below comes from a practitioner who paid for the lesson in denied applications, overpriced premiums, reimbursed claims, or suspension exposure. [Freight Broker TV — wSNSmdThc6A @ 00:03:10]
 > - Quote the BMC-84 before filing authority, because the quote may prove the bond is not realistic for your credit [Freight Broker TV — wSNSmdThc6A @ 00:06:18].
 > - Never accept the first premium; renegotiate at every term end the way a $3,000 bond was cut to $1,500 [Brandon Scott — lzC0i5OReRU @ 00:05:47].
 > - Hold cash to replenish any paid claim within seven calendar days or the brokerage authority gets suspended [Truckadium — 1YErjMy4aFQ @ 00:02:02].

@@ -440,7 +440,7 @@
       "subtitle": "Lump-sum offers for rent streams, average buyout values and calculators, ranking buyout companies (TowerPoint, Airwave, Nexus), Dish lease rejections, Starlink risk, and landowner testimonials",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree a cell tower lease buyout sells the landlord's rent stream through a lease assignment and easement, not the land, and that it is priced as a multiple of annual rent. Tower Genius pegs average deals at 16 to 17.5 times, rising to 19 times for clean leases with 3% annual escalators, revenue share, and no right of first refusal; Acquisition Insider sees aggregator offers between 8 and 15 times and 18 times for competitively shopped multi-carrier leases. Tower Genius warns that ROFR, confidentiality, and consent language crush bidding, and that a handful of money sources sit behind roughly 20 buyout brands. Buyers discount at 8 to 12% and model termination risk, highlighted by Dish halting rent on about 25,000 sites. Practitioners split on timing: sell now and transfer obsolescence risk, or wait to renegotiate at renewal. [Acquisition Insider — MtWLazzJb9Y @ 00:02:09]",
+      "executive_summary": "Practitioners agree a cell tower lease buyout sells the landlord's rent stream through a lease assignment and easement, not the land, and that it is priced as a multiple of annual rent. Tower Genius pegs average deals at 16 to 17.5 times, rising to 19 times for clean leases with 3% annual escalators, revenue share, and no right of first refusal; Acquisition Insider sees aggregator offers between 8 and 15 times and 18 times for competitively shopped multi-carrier leases. Tower Genius warns that ROFR, confidentiality, and consent language crush bidding, and that a handful of money sources sit behind roughly 20 buyout brands. Buyers discount at 8 to 12% and model termination risk, highlighted by Dish halting rent on about 25,000 sites. Practitioners split on timing: sell now and transfer obsolescence risk, or wait to renegotiate at renewal. [Acquisition Insider — MtWLazzJb9Y @ 00:02:09] [pSGbaA0AbTo @ 00:02:07]",
       "key_metrics": [
         {
           "label": "Average Buyout Multiple of Annual Rent",
@@ -600,7 +600,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Moves that push the multiple from average to top dollar",
-            "body": "The practitioners keep returning to a short list of levers: name every paying carrier, clean the lease before you shop it, watch the renewal calendar, and engineer the payout timing.",
+            "body": "The practitioners keep returning to a short list of levers: name every paying carrier, clean the lease before you shop it, watch the renewal calendar, and engineer the payout timing. [Acquisition Insider — MtWLazzJb9Y @ 00:02:09]",
             "items": [
               "Do not hand buyers pay stubs that only say collocator A, B, C; identify each sub-tenant by name because buyout companies want to rule out risky carriers like Dish before wiring money [Tower Genius — X75LHgvP1U8 @ 00:01:36]",
               "Negotiate collocation revenue share, demand an annual escalator of at least 3%, get the ROFR eliminated, and watch the confidentiality language, since those terms moved the example from $315,000 to $741,000 [Tower Genius — pSGbaA0AbTo @ 00:04:34] [pSGbaA0AbTo @ 00:03:19]",
@@ -759,7 +759,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before any buyout lump sum is signed or wired",
-            "body": "These are the exact pitfalls practitioners watched blow up real deals; a site that fails any one of them gets repriced or passed.",
+            "body": "These are the exact pitfalls practitioners watched blow up real deals; a site that fails any one of them gets repriced or passed. [Tower Genius — wpxdOZZukBY @ 00:04:41]",
             "items": [
               "Identify every carrier physically on the tower and walk away from single-tenant sites [Acquisition Insider — MtWLazzJb9Y @ 00:06:24].",
               "Confirm sub-tenant names from electrical meter labels, equipment cabinets and building department permits before pricing, because Dish exposure is toxic to buyers [Tower Genius — X75LHgvP1U8 @ 00:02:04].",
@@ -1059,7 +1059,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "d933efa84ee0427a"
+      "revision": "7feaa39396f8ebc3"
     },
     {
       "id": "Q2",
@@ -1233,7 +1233,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Fine-Print Levers the Landlord Advocates Pull",
-            "body": "Small drafting moves that decide whether the landlord or the next buyer of the stream keeps the leverage.",
+            "body": "Small drafting moves that decide whether the landlord or the next buyer of the stream keeps the leverage. [SiteBid Infrastructure — EsfznycDU6I @ 00:01:15]",
             "items": [
               "Define the rooftop lease premises in writing so every added antenna or wall-mounted RRU becomes a billable expansion; a West Coast T-Mobile rooftop had no dimensions recorded after roughly 20 years [Tower Genius — WlOtjvRO-jU @ 00:01:23]",
               "Keep rooftop renewals short: a 30, 40 or 50 year extension strips a future buyer of the chance to renegotiate, so shorter terms raise what the stream sells for [Tower Genius — WlOtjvRO-jU @ 00:02:09]",
@@ -1392,7 +1392,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill-Switch Checks Before Signing or Selling",
-            "body": "Every item below is a loss practitioners watched land on a real landlord or buyer; clear all four before money or signatures move.",
+            "body": "Every item below is a loss practitioners watched land on a real landlord or buyer; clear all four before money or signatures move. [SiteBid Infrastructure — EsfznycDU6I @ 00:01:15] [bJCG2BdPq48 @ 00:02:10]",
             "items": [
               "Pull title and confirm rent is still flowing before buying any tower parcel, because a $5,000 attorney-title review still missed a sold easement [Tower Genius — Z2FKmFdZgvA @ 00:02:56].",
               "Treat any lease optimization letter as a bluff to call: reply asking when the equipment will be removed and copy the carrier named on the letter [Tower Genius — Z2FKmFdZgvA @ 00:10:10].",
@@ -1724,7 +1724,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "2c01249d28e2512d"
+      "revision": "59274a0a03eb3439"
     },
     {
       "id": "Q3",
@@ -1898,7 +1898,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Sequencing Plays the Site Acquisition Reps Do Not Expect",
-            "body": "These are the timing and information plays the practitioners use to keep the tower side spending money and guessing while the owner holds the leverage.",
+            "body": "These are the timing and information plays the practitioners use to keep the tower side spending money and guessing while the owner holds the leverage. [Tower Genius — Eo568DFPXFk @ 00:01:06]",
             "items": [
               "Keep the words co-location, sub-leasing, and revenue share out of early calls; let the carrier or developer spend money first, like letting a bass swallow the lure and run before you set the hook [Tower Genius — Eo568DFPXFk @ 00:01:40].",
               "When a blank lease template arrives, politely bounce it back and demand the proposed rent, term length, and escalation in writing so you never negotiate against yourself [Tower Genius — DJfkRMlj2fg @ 00:00:59].",
@@ -2059,7 +2059,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Any Signature, Extension, Modification or Buyout",
-            "body": "Every one of these gates comes from a trap a practitioner watched owners walk into. Clear all four before the pen touches paper.",
+            "body": "Every one of these gates comes from a trap a practitioner watched owners walk into. Clear all four before the pen touches paper. [Vertical Consultants — 7qwoLJg7Ya8 @ 00:03:33]",
             "items": [
               "No option gets signed until the developer names a committed carrier and a construction start date; without quick, solid answers, treat them as speculators whose lease encumbers the property from day one [Vertical Consultants — 7qwoLJg7Ya8 @ 00:03:33].",
               "Strike every right of first refusal; if a carrier wants an option on your lease, the Gazella rule is that they should pay for it like any option on Wall Street [Tower Genius — xv8TdIdnmRQ @ 00:06:27].",
@@ -2375,7 +2375,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "a7ed08ecf5347b4c"
+      "revision": "b82eb69447a26f48"
     },
     {
       "id": "Q4",
@@ -2489,7 +2489,7 @@
         {
           "heading": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
-            "Industrial outdoor storage underwriting is kept deliberately simple. Realty Returns lays out the screen: markets within one to three miles of interstates, ports, rail spurs or job corridors; 2 to 20 flat, well-drained acres with wide gates and big turning radii; rents priced per acre per month and checked against LoopNet and Crexi comps plus calls to nearby yards; then community-bank debt at 60 to 70 percent LTV on 20- to 25-year amortization [6YQWIQERSYQ @ 00:01:49]. Tyler Cauble hands over the street numbers: aim to pay $300,000 to $500,000 an acre and collect roughly $175 to $225 per truck space, and plan on a little less than one 18-wheeler per 1,000 square feet, which puts 30 to 40 trucks on a 43,560-square-foot acre [IRDT0HnPpUc @ 00:14:46]. Ron's yard sits at 8 to 9 percent stabilized cash-on-cash, targeting 2 to 3 points over the debt cost, financed at 55 to 60 percent LTV with over a million dollars of partner equity [IRDT0HnPpUc @ 00:13:10]. Chris Long screens for 3-plus-acre gravel lots near airports and highway corridors, grades land from tier four (forest) to tier one (gravel premium), and budgets 8 to 16 months to cash flow on a development, including about three months of build [I_8AzWShUAU @ 00:16:22]. [Ask Flip Man — NIYpBpIvXTc @ 00:14:17]",
+            "Industrial outdoor storage underwriting is kept deliberately simple. Realty Returns lays out the screen: markets within one to three miles of interstates, ports, rail spurs or job corridors; 2 to 20 flat, well-drained acres with wide gates and big turning radii; rents priced per acre per month and checked against LoopNet and Crexi comps plus calls to nearby yards; then community-bank debt at 60 to 70 percent LTV on 20- to 25-year amortization [6YQWIQERSYQ @ 00:01:49]. Tyler Cauble hands over the street numbers: aim to pay $300,000 to $500,000 an acre and collect roughly $175 to $225 per truck space, and plan on a little less than one 18-wheeler per 1,000 square feet, which puts 30 to 40 trucks on a 43,560-square-foot acre [IRDT0HnPpUc @ 00:14:46]. Ron's yard sits at 8 to 9 percent stabilized cash-on-cash, targeting 2 to 3 points over the debt cost, financed at 55 to 60 percent LTV with over a million dollars of partner equity [IRDT0HnPpUc @ 00:13:10]. Chris Long screens for 3-plus-acre gravel lots near airports and highway corridors, grades land from tier four (forest) to tier one (gravel premium), and budgets 8 to 16 months to cash flow on a development, including about three months of build [I_8AzWShUAU @ 00:16:22]. [Ask Flip Man — NIYpBpIvXTc @ 00:14:17] [IRDT0HnPpUc @ 00:06:23]",
             "Truck parking arbitrage runs without owning the dirt. Evan Shealy of Truck Parking Club, on Ask Flip Man, describes the operator as an Airbnb-style manager: you sign the landowner under your own brand and terms, typically a cut of total income, then list the lot on the platform, which handles booking and prepayment [NIYpBpIvXTc @ 00:43:43]. Pricing runs $10 to $15 a day rural, $20 to $25 suburban and $30-plus in dense markets like LA-Long Beach, Dallas, Chicago, New York-Newark and Orlando, averaging about $20; plan 15 to 20 trucks an acre unstriped and roughly 30 when organized, do not stripe or add security until the lot books, and remember even a single space can produce hundreds of dollars a month [NIYpBpIvXTc @ 00:14:17]. The surface must be compacted gravel, asphalt millings or better, never grass, away from active retail, residential and foot traffic. On the IOS side, Ron squeezes extra revenue from dead corners with dumpsters and containers and runs a tire-removal service that costs $7 a tire and bills truckers $20 [IRDT0HnPpUc @ 00:09:35]. Realty Returns lists the matching upsells for owned yards: subdivide into smaller pads for more tenants, then sell power drops or storage containers, and price escalations annually on simple triple-net style leases [6YQWIQERSYQ @ 00:02:26].",
             "Tower ground rent follows the developer's math. Steve Casella of Tower Genius explains that a tower company spends roughly $200,000 to $250,000 in hard and soft costs to build a site, then collects about $2,000 a month from each carrier, historically escalating 3 to 4 percent a year, which is why a developer-owned new build will rarely offer more than $1,000 a month while a carrier-direct site might pay $1,000 to $5,000 depending on location [nUDRfQeqe7A @ 00:06:13]. That gap means the first question on any knock is who the actual lessee is, and Casella flags Tillman-style 90-year leases built from a 10-year initial term plus stacked five-year extensions as a $500-to-$600-a-month trap [QV7EDp7ej3A @ 00:03:46]. Time Ticket's landowner shows the clean version: a $2,100 monthly ground lease rising 3 percent annually, $25,200 in year one, about $2,700 a month by year ten, and roughly $1.2 million over 30 years from a $4,000 lot; the owner and a paid lawyer checked term length, escalator and who could walk away before signing [L2Ys_cCg_Ac @ 00:03:08]. County Portal reports billboard deals run 10, 15 or 20 years, paid either as a flat monthly or annual fee or as a percentage of ad revenue, with digital boards paying more because they rotate multiple ads [V9oP66yUklk @ 00:01:50]."
           ],
@@ -2549,7 +2549,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Leverage Moves the Dirt Operators Actually Use",
-            "body": "Small sequencing and negotiation moves that operators credit with getting deals signed, priced higher or funded without fresh capital.",
+            "body": "Small sequencing and negotiation moves that operators credit with getting deals signed, priced higher or funded without fresh capital. [Realty Returns — 6YQWIQERSYQ @ 00:01:49]",
             "items": [
               "Pitch listed lots as no-tie-up income: tell the owner and broker you are not tying the site up, and parked trucks show the next buyer the use already works [Ask Flip Man — NIYpBpIvXTc @ 00:27:28].",
               "Never ask a tower company for revenue share or co-location rights before they have done a site walk or spent money on engineering; don't set the hook before they swallow the bait [Tower Genius — QV7EDp7ej3A @ 00:04:54].",
@@ -2708,7 +2708,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Kill Switches Before Any Ground Lease Or Lot Goes Live",
-            "body": "Each gate comes from a practitioner who watched owners or operators get burned on that exact step.",
+            "body": "Each gate comes from a practitioner who watched owners or operators get burned on that exact step. [Realty Returns — 6YQWIQERSYQ @ 00:01:49]",
             "items": [
               "Do not sign anything, not even a term sheet, until you hold the full lease and know every term binding all of your property [Vertical Consultants — iRtPyU-Kh2o @ 00:02:14].",
               "Identify the lessee first: a carrier-owned site versus a tower developer decides whether a $2,000 or a $750 to $1,000 monthly offer is realistic [Tower Genius — nUDRfQeqe7A @ 00:05:56].",
@@ -3040,7 +3040,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "ec48d694577dbd83"
+      "revision": "b1a01f36085c3cde"
     },
     {
       "id": "Q5",
@@ -3216,7 +3216,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Moves the Operators Swear By",
-            "body": "Four field-tested moves from the people who price, build, and sell towers and the ground under them.",
+            "body": "Four field-tested moves from the people who price, build, and sell towers and the ground under them. [Orbital Ledger — G3zZhjoRDUg @ 00:14:41]",
             "items": [
               "Ask \"How many tenants?\" before anything else; returns run about 6.5% with one tenant, about 13% with two, and approach 20% with three [Mr. Money — jQ79QHMZWQE @ 00:07:36].",
               "Write capacity limits and amendment fee schedules into every lease; 4G-to-5G amendment revenue is a major growth source and cheap capital lets the giants outbid everyone else [GTA Spark — SnuS5ZZX2qA @ 00:12:48].",
@@ -3375,7 +3375,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Gates Before Steel, Signature, or Sale",
-            "body": "Clear every gate below before committing capital to a build, a tower purchase, or a ground-lease sale; each one comes straight from the losses and traps the operators measured.",
+            "body": "Clear every gate below before committing capital to a build, a tower purchase, or a ground-lease sale; each one comes straight from the losses and traps the operators measured. [Holly Lane Radio — RRrHddpY1pU @ 00:24:22]",
             "items": [
               "No signed anchor, no build: building before a signed tenant is trap number one, and a single-tenant tower is \"a coin flip with a lease\" [Economic Oddities — QdFbgvbJJ-M @ 00:09:49].",
               "Underwrite to two signed tenants, not three hoped-for ones: \"Two tenants is the line,\" and a price built on three future tenants is \"speculation dressed as infrastructure\" [Economic Oddities — QdFbgvbJJ-M @ 00:08:28] [Holly Lane Radio — RRrHddpY1pU @ 00:24:22].",
@@ -3391,7 +3391,7 @@
         "Before signing or selling, pin down the escalator and the tenant count and get an independent valuation; investors should open with \"How many tenants?\" [Mr. Money — jQ79QHMZWQE @ 00:08:45].",
         "Price the ground lease on the site's value to the tower company and its cost to relocate or build elsewhere, not on market rents [Vertical Consultants — l6LQZL7XYPk @ 00:00:21].",
         "Trade time, space, and use: give enough term but not too much, retain space beyond the 2,000 to 3,000 sq ft actually needed, and refuse unrestricted use [Vertical Consultants — l6LQZL7XYPk @ 00:01:38].",
-        "Write capacity limits and amendment fee schedules into every lease so 4G-to-5G upgrades generate amendment revenue [GTA Spark — SnuS5ZZX2qA @ 00:09:11].",
+        "Write capacity limits and amendment fee schedules into every lease so 4G-to-5G upgrades generate amendment revenue [GTA Spark — SnuS5ZZX2qA @ 00:09:11]. [GTA Spark — SnuS5ZZX2qA @ 00:12:48]",
         "Read the cancellation clauses before signing any carrier or ground lease running 25 to 50+ years [Selina Gonzales — x2ZfqDSKoOI @ 00:05:49].",
         "Market sites proactively to carriers instead of waiting on inbound demand, since the proactive operator sells at a premium [GTA Spark — SnuS5ZZX2qA @ 00:13:54]."
       ],
@@ -3707,7 +3707,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "ff35459cbe51ec0d"
+      "revision": "61390498a8740c9b"
     },
     {
       "id": "Q6",
@@ -3881,7 +3881,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "How the sharpest operators find, protect and upgrade boards",
-            "body": "Street-level moves practitioners use to source off-market boards, avoid buying a dead corridor, and keep a grandfathered permit alive.",
+            "body": "Street-level moves practitioners use to source off-market boards, avoid buying a dead corridor, and keep a grandfathered permit alive. [Acquisition Insider — 4PyMov-VjoE @ 00:03:55]",
             "items": [
               "Skip brokered listings and mine the public record: pull the state DOT outdoor advertising permit rolls name by name and write the mom-and-pop owners directly, the same channel Lamar uses for its tuck-in acquisitions [Acquisition Insider — 4PyMov-VjoE @ 00:05:06]",
               "Call the DOT about construction plans before closing: boards all over America stare at bypassed asphalt because buyers checked the revenue and never asked about reroutes [Acquisition Insider — 4PyMov-VjoE @ 00:04:30]",
@@ -4040,7 +4040,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill the Deal Before the Permit, Lease, or Road Kills You",
-            "body": "Four checks built from the losses practitioners reported firsthand: storm-killed permits, expiring ground leases, rerouted highways, and rezonings engineered to get a billboard erected.",
+            "body": "Four checks built from the losses practitioners reported firsthand: storm-killed permits, expiring ground leases, rerouted highways, and rezonings engineered to get a billboard erected. [Acquisition Insider — 4PyMov-VjoE @ 00:03:55]",
             "items": [
               "Classify the permit as conforming or nonconforming and confirm your state's position on re-erection before setting a price, because a nonconforming board can be maintained but not rebuilt [Cashflow Anatomy — GzFGSTXAVaI @ 00:06:46].",
               "Confirm the ground lease runs 10-plus years with renewals and that the permit actually transfers to you, alongside advertiser contracts and 12 months of real occupancy [Acquisition Insider — 4PyMov-VjoE @ 00:05:22].",
@@ -4340,7 +4340,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "a9807a14f3e38e3b"
+      "revision": "97912d3b655acfd7"
     },
     {
       "id": "Q7",
@@ -4393,7 +4393,7 @@
         {
           "heading": "Section 1: The Practitioner Consensus",
           "paragraphs": [
-            "Every serious operator here treats the permit, not the steel, as the thing being bought and sold. Mr. Money frames the whole business around one line: 'the permit is the asset' [t4mEx2qxaZ8 @ 00:01:37]. Business Breakdown traces the moat to the 1965 Highway Beautification Act. The Act froze supply and left grandfathered 'non-conforming' signs that new entrants cannot replicate, which gives whoever holds them pricing power over advertisers [exXUEqaAB2k @ 00:10:03]. Ken McElroy sees the same squeeze in Nevada. Clark County has stopped approving new boards, and only a few brokers work the niche. McElroy's group buys fixed two-sided boards sitting on 25-to-50-year leases without ever owning the land [bteMgQqmSCk @ 00:05:40]. REtipster, reviewing Frank Rolfe's bootcamp, points to Michigan's cap-and-replace law: a new billboard goes up only if another one comes down somewhere else. The same review lists Vermont, Hawaii, Maine and Alaska as outright bans [Yo8dSroHdMk @ 00:06:45]. All four speakers draw the same conclusion. Regulation manufactures the scarcity, so a legally permitted face is a hard-to-copy position, and the edge goes to whoever locks up the site and the paperwork before the rules close the door.",
+            "Every serious operator here treats the permit, not the steel, as the thing being bought and sold. Mr. Money frames the whole business around one line: 'the permit is the asset' [t4mEx2qxaZ8 @ 00:01:37]. Business Breakdown traces the moat to the 1965 Highway Beautification Act. The Act froze supply and left grandfathered 'non-conforming' signs that new entrants cannot replicate, which gives whoever holds them pricing power over advertisers [exXUEqaAB2k @ 00:10:03]. Ken McElroy sees the same squeeze in Nevada. Clark County has stopped approving new boards, and only a few brokers work the niche. McElroy's group buys fixed two-sided boards sitting on 25-to-50-year leases without ever owning the land [bteMgQqmSCk @ 00:05:40]. REtipster, reviewing Frank Rolfe's bootcamp, points to Michigan's cap-and-replace law: a new billboard goes up only if another one comes down somewhere else. The same review lists Vermont, Hawaii, Maine and Alaska as outright bans [Yo8dSroHdMk @ 00:06:45]. All four speakers draw the same conclusion. Regulation manufactures the scarcity, so a legally permitted face is a hard-to-copy position, and the edge goes to whoever locks up the site and the paperwork before the rules close the door. [bteMgQqmSCk @ 00:01:50]",
             "On site quality, the practitioners apply one filter before anything else: eyeballs. Bama Billboards screens for daily traffic above 10,000 vehicles and marks stoplight locations as preferable when building a target list [rxbKA112Tdc @ 00:02:03]. Franchise Inspectors works from Frank Rolfe's playbook. It sets a floor of 5,000 vehicles a day for off-highway locations and 20,000 on a highway, then checks whether advertisers exist nearby, the rent spread, and legality, confirmed with the state first and City Hall second [mNNTe8Yz_PI @ 00:04:28]. Codie Sanchez comes from the digital-platform side and lands in the same band of 10,000 to 20,000 cars a day. Sanchez adds two qualifiers: pick growing areas such as Miami's Brickell, and make sure the passing crowd matches the demographic the advertiser wants [DXWpZSGVI4w @ 00:09:44]. Clear Multifamily gives real estate investors the simplest mental model: think of the billboard as a 'mini mall,' because the more eyeballs a location gets, the more it is worth [LMD9ecO4o1M @ 00:02:51]. The working floor is therefore roughly 10,000 daily vehicles for local boards and 20,000 for highway boards. Growth trajectory and audience fit break ties between otherwise similar parcels, and visibility from the travel lane is part of every check.",
             "The third point of agreement is the ground deal: the landowner gets a minority cut and the operator gets a long runway. Mr. Money pegs the landowner's take at 15 to 20 percent of gross revenue [t4mEx2qxaZ8 @ 00:02:23]. Bama Billboards opens with a low flat rate or an 18 to 20 percent revenue split, whichever is higher. Bama argues this protects the landowner from inflation and keeps them happy, and lowers the split on expensive builds [rxbKA112Tdc @ 00:02:54]. Shaun Academy's instructor, Sarah, sets the same ceiling: ground rent should not exceed about 20 percent of revenue. Sarah benchmarks expected advertising rates at $800 to $5,000 a month, or $200 to $300 in a small town [dzIF5i2KhaA @ 00:01:10]. On term, Robert Wallace accepts nothing shorter than 20 years. The alternative is a 10-year term with two or three automatic renewals, which stretches control to 40 to 60 years [0Lv5_kKNNWg @ 00:03:42]. The baseline, then, is a ground lease that keeps land cost near one-fifth of revenue and holds the site long enough to justify the build. Revenue-split language should scale down as structure cost rises, so the landowner stays whole without eating the margin on a monopole or digital."
           ],
@@ -4514,7 +4514,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Street-Level Moves for Filling Faces and Protecting Structures",
-            "body": "These are the low-cost tactics practitioners use to fill vacant faces and keep structures portable without adding overhead.",
+            "body": "These are the low-cost tactics practitioners use to fill vacant faces and keep structures portable without adding overhead. [Mr. Money — t4mEx2qxaZ8 @ 00:04:49]",
             "items": [
               "Put a 'Rent this sign' face on every vacancy: white letters on a red background with a phone number. If that number gets no call within 30 days, it is not going to [CREUniversity — QDvEU9XEEA4 @ 00:00:48].",
               "Mail a flyer showing traffic count, price, a photo and a map at about $1 per piece. Five hundred pieces at a 1% response produce five calls, and one signed advertiser fills the face [CREUniversity — QDvEU9XEEA4 @ 00:02:14].",
@@ -4673,7 +4673,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Clear These Four Checks Before Steel Goes Up",
-            "body": "Pass/fail checks pulled from losses operators actually ate in the field.",
+            "body": "Pass/fail checks pulled from losses operators actually ate in the field. [The Bell Board Podcast — r6MxdTpj3sg @ 00:01:31]",
             "items": [
               "Record the ground lease with the county as an addendum before ordering steel; an unfiled 50-year lease left one operator with no reimbursement after the state took the property [The Bell Board Podcast — r6MxdTpj3sg @ 00:01:31].",
               "Tie rent commencement to permits, a finished structure and posted ads, so you never pay monthly land rent from the signing date [Robert_Wallace — hxwD9JLVZs8 @ 00:05:42].",
@@ -5005,7 +5005,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "7ff789e353f8bc85"
+      "revision": "c78899305f9dd01c"
     },
     {
       "id": "Q8",
@@ -5179,7 +5179,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Margin Levers the Operators Actually Pull",
-            "body": "These four moves came up repeatedly as the difference between a board that pays and a board that bleeds slowly.",
+            "body": "These four moves came up repeatedly as the difference between a board that pays and a board that bleeds slowly. [Profit Mechanics — chCNj5IEUZw @ 00:17:00]",
             "items": [
               "Watch the discount trap. A one-off $1,500 deal still contributes $1,350, but if discounting becomes the norm the board needs roughly 87% fill to hold its economics [Econometrics — q9ejuh31AvI @ 00:05:16].",
               "Cap lease escalators at 2-3% when negotiating ground leases of 10 to 25 years, and stagger lease expirations across the portfolio so they do not all reset at once [Felix Finance — Zfn3IARm5no @ 00:05:04].",
@@ -5338,12 +5338,12 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Any Billboard Deal Closes",
-            "body": "Every check below comes from a loss an operator actually reported: steel without a permit, rate-card fantasy, lease creep, and debt that outran the boards.",
+            "body": "Every check below comes from a loss an operator actually reported: steel without a permit, rate-card fantasy, lease creep, and debt that outran the boards. [ledgerandland — 6oamhwKj2wU @ 00:16:54]",
             "items": [
               "Confirm the permit before any steel goes up; building first is how beginners end up with 'a very expensive pole' [Global Finance Desk — AkX52_z30r4 @ 00:09:45].",
               "Underwrite occupancy at the 85% rule, roughly 44 sold weeks, never at full rate card [Walt Runs The Numbers — 9d5MJAQGDk8 @ 00:06:58].",
               "Read the ground lease for right-of-first-refusal and tear-down clauses before pricing the board [ledgerandland — 6oamhwKj2wU @ 00:10:33].",
-              "Stress-test interest at 6% versus 9% and refuse to enter undercapitalized at $20K [Money Mechanics — PIQPl5zhm5s @ 00:21:27]. [Follow the Fee — lQ0ni5KmJiE @ 00:09:42] [Money Mechanics — PIQPl5zhm5s @ 00:23:23]"
+              "Stress-test interest at 6% versus 9% and refuse to enter undercapitalized at $20K . [Follow the Fee — lQ0ni5KmJiE @ 00:09:42] [Money Mechanics — PIQPl5zhm5s @ 00:23:23]"
             ]
           }
         }
@@ -5670,7 +5670,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "37377e40c76c230c"
+      "revision": "1c36332727799caa"
     },
     {
       "id": "Q9",
@@ -5844,7 +5844,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Close faster, fill deeper",
-            "body": "Four moves the sellers use to win the contract, win the auction and keep every face sold.",
+            "body": "Four moves the sellers use to win the contract, win the auction and keep every face sold. [The Money Mindset HQ — JCnJw5eFyEE @ 00:09:44]",
             "items": [
               "Put a spec ad in front of every prospect and every renewal before the contract comes out; reps who arrive with only a contract, map and photos are selling a car nobody has seen [Tasty Ad — ivfNhpDax7I @ 00:00:53].",
               "On Blip, bid above the $0.35 default; Bart Bradshaw runs $0.50 per blip because \"our algorithm favors the higher\" bid [Local Marketing Institute — uoJvU0CyoBY @ 00:48:29].",
@@ -6003,7 +6003,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Hard Stops Before Signing Ground, Steel or Screens",
-            "body": "Each stop below maps to a loss or trap a named practitioner reported. If any one fails, the deal waits.",
+            "body": "Each stop below maps to a loss or trap a named practitioner reported. If any one fails, the deal waits. [How They Make Money — eVhqvVbf0rA @ 00:02:51]",
             "items": [
               "No long ground lease until approvals clear and permits are verified transferable; otherwise you pay rent where you are legally unable to build [The Mister Finance — g_IGLl-xq-I @ 00:03:41].",
               "No leveraged acquisition without modeling lease renewals at double rent, the exact scenario that bankrupted a 300-board, 75%-debt roll-up in 2021 [Behind The Billions — Bb-6A1zEJAc @ 00:07:54].",
@@ -6319,7 +6319,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "dc5c4bf9c552fbfe"
+      "revision": "6bba179424608f96"
     },
     {
       "id": "Q10",
@@ -6349,7 +6349,7 @@
           "value": "$75K-$125K light work; $175K-$300K heavy work",
           "confidence": "attributed_practitioner_claim",
           "context": "Ned of 9606 Capital's per-acre improvement ranges, with Jacksonville near $225K and Chicago near $125K per acre.",
-          "source": "[Industrial Real Estate Show — LftC_mcL69E @ 00:29:59]"
+          "source": "[Industrial Real Estate Show — LftC_mcL69E @ 00:29:59] [Industrial Real Estate Show — LftC_mcL69E @ 00:00:34]"
         },
         {
           "label": "Atlanta Acquisition Cap vs Stabilized Cap",
@@ -6435,7 +6435,7 @@
           "number": 2,
           "title": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
-            "The physical spec is tight and numeric. Edison Basquez says the perfect site for most users is under 5 acres, ideally 1 to 3, with a 10,000 to 20,000 SF building on 2 to 5 acres, multi-tenant divisibility, and real infrastructure, because gravel alone fails: municipalities require paving, drainage, fencing, and lighting before tenants or owners can get business licenses [-7jTPPttg2s @ 00:00:53]. Ned of 9606 Capital buys broader. Coverage under 10 percent always works and under 20 percent can work depending on layout, with buildings of 3,000 to 50,000 SF on 3 to 25 acres. The 9606 site-work numbers run $75,000 to $125,000 per acre for light work and $175,000 to $300,000 for heavy work, with Jacksonville near $225,000 and Chicago near $125,000 per acre [LftC_mcL69E @ 00:29:59]. Matt McGregor of Industrial Advisors pegs typical capex at 9 to 18 inches of crushed rock or paving, with near-zero cost between tenants [gvn8kH2TUE0 @ 00:01:35]. The usable-acre haircut is the number buyers forget. EdisonIndustrial shows a 2-acre site losing 0.5 acre to landscaping, retention, and setbacks, leaving 1.5 usable acres, and tenants may pay only on the usable area [Wu_IobArlaI @ 00:02:33]. Price the land you can actually rent, not the acreage on the deed. [LftC_mcL69E @ 00:22:04]",
+            "The physical spec is tight and numeric. Edison Basquez says the perfect site for most users is under 5 acres, ideally 1 to 3, with a 10,000 to 20,000 SF building on 2 to 5 acres, multi-tenant divisibility, and real infrastructure, because gravel alone fails: municipalities require paving, drainage, fencing, and lighting before tenants or owners can get business licenses [-7jTPPttg2s @ 00:00:53]. Ned of 9606 Capital buys broader. Coverage under 10 percent always works and under 20 percent can work depending on layout, with buildings of 3,000 to 50,000 SF on 3 to 25 acres. The 9606 site-work numbers run $75,000 to $125,000 per acre for light work and $175,000 to $300,000 for heavy work, with Jacksonville near $225,000 and Chicago near $125,000 per acre [LftC_mcL69E @ 00:29:59]. Matt McGregor of Industrial Advisors pegs typical capex at 9 to 18 inches of crushed rock or paving, with near-zero cost between tenants [gvn8kH2TUE0 @ 00:01:35]. The usable-acre haircut is the number buyers forget. EdisonIndustrial shows a 2-acre site losing 0.5 acre to landscaping, retention, and setbacks, leaving 1.5 usable acres, and tenants may pay only on the usable area [Wu_IobArlaI @ 00:02:33]. Price the land you can actually rent, not the acreage on the deed. [LftC_mcL69E @ 00:22:04] [Industrial Real Estate Show — LftC_mcL69E @ 00:42:27]",
             "Rent and pricing quotes vary by market, and the operators give them straight. Ryan Solberg offers Florida planning ranges, not quotes: cap rates of about 6.75 to 8 percent, with paved, secured I-4 corridor sites trading toward the tighter end, rents of $40,000 to $90,000 per acre per year, and roughly 150 to 200 basis points of compression [oYtLEutv1NQ @ 00:02:34]. Ned traces Atlanta rents from $1,200 to $1,500 to $1,800 and then $4,000 per acre per month, now about $5,000. Stabilized assets trade at a 7 cap, and Ned buys at 8.5 percent, a 150-basis-point discount, after modeling 6 to 8 months of vacancy [LftC_mcL69E @ 00:14:54]. Horowitz quotes New Jersey rents of $25,000 to $30,000 per acre per month in Newark and $15,000 to $20,000 in secondary markets, plus an entry play in Mobile at $2,000 per acre per month on a 15-year lease with 3 percent bumps [yb3YiKWxoFg @ 00:11:48]. Commercial Real Estate Now pegs primary-market caps at 6 to 6.75 percent and secondary at 6.75 to 7.75 percent. IOS leases run 2 to 5 years with 10 to 15 percent bumps at renewal, against 15-year net leases with 10 percent escalations every 5 years [dKQj8cpiqeE @ 00:03:54].",
             "Debt is where the mechanics get exact. Horowitz underwrites to a 10 percent debt yield and 1.25x DSCR. Managed truck parking needs a 12 to 13 percent debt yield and prices in the high-6s to low-7s, roughly a 50-basis-point premium; Horowitz calls it “like a hotel.” The Elkridge, Maryland United Rentals deal went 10-year fixed at 6.8 percent, roughly 6.5 percent today, and $25 million to $200 million portfolios price at high-1s to low-2s over Treasuries [yb3YiKWxoFg @ 00:21:12]. Ned reports banks now want global cash flow. Against the banks' 1.25 requirement, Ned's DSCR sits at 2.6, and leverage across everything 9606 Capital owns is under 35 percent [LftC_mcL69E @ 00:24:12]. Solberg points buyers to specialized lenders, life companies, or debt funds at about 60 to 70 percent LTV, with SBA 504 possible for owner-users [oYtLEutv1NQ @ 00:04:59]. Addimando puts IOS borrowing costs “about 50 basis points wide” and valuation spreads to traditional industrial at 25 to 50 basis points, narrowed from 150. Addimando also forecasts borrowing costs and cap rates converging with traditional industrial within five years [WL25Tl_e2Gs @ 00:12:36]. Rate locks swing fast: Horowitz saw a 6.29 percent lock that would have been 6.24 percent a week later and 6.40 percent two weeks later, and expects roughly 20-basis-point swings. [Industrial Real Estate Show — LftC_mcL69E @ 00:38:32]"
           ],
@@ -6489,7 +6489,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Street-Level Moves the Operators Actually Use",
-            "body": "Four tactics pulled straight from operators who entitle, build out, lease, and tour IOS yards for a living.",
+            "body": "Four tactics pulled straight from operators who entitle, build out, lease, and tour IOS yards for a living. [Chase MacLeod — m96MC6Qe9oM @ 00:02:16]",
             "items": [
               "Never pitch it as a truck terminal: Steve Sprenger calls it a “high throughput logistics freight facility,” because cities want employee counts on a site with only about 20 percent building coverage [Adding Value w/ Shy Assar | CRE & Industrial — tn1QmPINHeE @ 00:15:29].",
               "Watch the base-material math: Ned reports gravel at $800 per truck, while asphalt millings come in at $30 per truck versus a $50 dump fee [Industrial Real Estate Show — LftC_mcL69E @ 00:29:41].",
@@ -6527,7 +6527,7 @@
         {
           "heading": "Section 3: Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
-            "Demand is the sharpest split. CBRE's Will Pike says every major industrial allocator now runs an IOS strategy, and Leo Addimando of Alterra frames the sector as infrastructure real estate hiding in plain sight [WL25Tl_e2Gs @ 00:20:25]. The Industrial Advisors panel pushes back hard: Matt McGregor sees more fluff and talk than actual action, and Kyle Back sums it up, saying demand has been overstated a little bit [gvn8kH2TUE0 @ 00:03:18]. Kyle's read is size-specific. Yards of 1 to 3 acres lease, while 5 to 7 acre sites sit because institutions push rates that are hard to pencil for truck and equipment users [gvn8kH2TUE0 @ 00:03:05]. Edison Basquez lands on the same small-yard side, putting the perfect site under 5 acres with most users needing 1 to 3 [-7jTPPttg2s @ 00:00:53]. Ned of 9606 Capital plays the other end of the size curve, buying buildings of 3,000 to 50,000 square feet on 3 to 25 acres and recently closing a 78-acre Atlanta yard with 39 usable acres [LftC_mcL69E @ 00:22:04]. The operator read: small infill yards carry the deepest renter pool, while anything above 5 acres needs a rent that pencils for the user or a patient vacancy budget.",
+            "Demand is the sharpest split. CBRE's Will Pike says every major industrial allocator now runs an IOS strategy, and Leo Addimando of Alterra frames the sector as infrastructure real estate hiding in plain sight [WL25Tl_e2Gs @ 00:20:25]. The Industrial Advisors panel pushes back hard: Matt McGregor sees more fluff and talk than actual action, and Kyle Back sums it up, saying demand has been overstated a little bit [gvn8kH2TUE0 @ 00:03:18]. Kyle's read is size-specific. Yards of 1 to 3 acres lease, while 5 to 7 acre sites sit because institutions push rates that are hard to pencil for truck and equipment users [gvn8kH2TUE0 @ 00:03:05]. Edison Basquez lands on the same small-yard side, putting the perfect site under 5 acres with most users needing 1 to 3 [-7jTPPttg2s @ 00:00:53]. Ned of 9606 Capital plays the other end of the size curve, buying buildings of 3,000 to 50,000 square feet on 3 to 25 acres and recently closing a 78-acre Atlanta yard with 39 usable acres [LftC_mcL69E @ 00:22:04]. The operator read: small infill yards carry the deepest renter pool, while anything above 5 acres needs a rent that pencils for the user or a patient vacancy budget. [Industrial Real Estate Show — LftC_mcL69E @ 00:00:34]",
             "How far along the trade sits depends on who is talking. Ned of 9606 Capital calls the sector about 85% fully institutionalized, yet still mom-and-pop the way self-storage once was, with 5 to 6 years of runway left [LftC_mcL69E @ 00:06:42]. Addimando counters that under 10% of a $200 to $500 billion universe is institutionally owned [WL25Tl_e2Gs @ 00:15:15]. Meg Aubale argues operators are still early precisely because Aubale's deals run about $5 million each, too small for institutions and short on direct comps, which is how stabilized yields above 12% survive [-s1lJ8WxV9o @ 00:03:00]. Pricing method splits along the same line. Addimando values per usable acre, provided a functional building sits on the yard, and puts valuation spreads to traditional industrial at 25 to 50 basis points, narrowed from 150 [WL25Tl_e2Gs @ 00:12:53]. Jonathan Gonzalez of Capright says calling two 5-acre sites a few miles apart equal because both traded at X dollars per acre misses most of the story, since one may carry environmental constraints, unusable acreage or outdoor-use restrictions [p8t7CLKouHw @ 00:01:06]. Ned prices that risk directly: stabilized assets trade at a 7% cap, and Ned buys at 8.5% after modeling 6 to 8 months of vacancy [LftC_mcL69E @ 00:14:54].",
             "Lease term is the third fault line. Ryan Solberg treats short leases as a feature and a risk in the same sentence: 1-to-3-year terms mark rents to market fast, but many carry 30-day termination rights [oYtLEutv1NQ @ 00:03:38]. The Industrial Advisors panel sees 1-to-3-year and month-to-month deals as normal, and Matt McGregor even rents per-trailer stalls at about $250 with a 10-stall minimum, while admitting that is hard to manage [gvn8kH2TUE0 @ 00:05:23]. McGregor also notes that typical capex is 9 to 18 inches of crushed rock or paving with near-zero cost between tenants [gvn8kH2TUE0 @ 00:01:35]. Addimando runs the opposite book, managing Alterra to a rolling 5-year WALT and refusing months-long pop-up leases [WL25Tl_e2Gs @ 00:23:58]. Steve Azar of Ambient compares the setup to manufactured housing 20 years ago, underwrites 15-year holds, and notes that long 10-to-15-year leases leave many rents sitting below market [znP8wX2_k2w @ 00:36:38]. The exit story also splits inside one panel. Bill Condon says developers ride a roughly 5-year lease and then build, while McGregor counters that most such sites never got developed because IOS income is so lucrative [gvn8kH2TUE0 @ 00:04:02]. Pick the lane deliberately: short paper buys mark-to-market speed and turnover risk, long paper buys stickiness and below-market rent drag. [Adding Value w/ Shy Assar | CRE & Industrial — tn1QmPINHeE @ 00:21:53]"
           ],
@@ -6648,11 +6648,11 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Kill-Switches Before the Deposit Goes Hard",
-            "body": "Each item below is a pitfall practitioners watched cripple IOS deals. Clear all four before the deposit goes hard.",
+            "body": "Each item below is a pitfall practitioners watched cripple IOS deals. Clear all four before the deposit goes hard. [MaxLife Commercial RE MLR — oYtLEutv1NQ @ 00:05:41]",
             "items": [
               "Confirm outdoor storage is allowed by right, not conditional, and that it is not a grandfathered legal non-conforming use that disappears when the tenant leaves [MaxLife Commercial RE MLR — oYtLEutv1NQ @ 00:04:00].",
               "Hire local land use counsel on every acquisition and meet the municipality on allowed activities and future tenant types, because the top three challenges are zoning, zoning, and zoning [CREDA Global — cKtqug8KPPk @ 00:01:12].",
-              "Measure usable acres net of landscaping, retention and setbacks, since a 2-acre site can lease as 1.5 acres and tenants may pay only on usable area [EdisonIndustrial — Wu_IobArlaI @ 00:02:48].",
+              "Measure usable acres net of landscaping, retention and setbacks, since a 2-acre site can lease as 1.5 acres and tenants may pay only on usable area [EdisonIndustrial — Wu_IobArlaI @ 00:02:48]. [SAENTYS — 4dMhVDuB-hM @ 00:38:11]",
               "Order a Phase I, bind environmental insurance from day one, and negotiate holdbacks pending no-further-action letters, with PFAS flagged as an emerging issue [Industrial Real Estate Show — yb3YiKWxoFg @ 00:26:50]."
             ]
           }
@@ -6980,7 +6980,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "e4b68eae21c36a74"
+      "revision": "a86418c6a3ffe74e"
     },
     {
       "id": "Q11",
@@ -7018,7 +7018,7 @@
           "value": "70/30 owner/platform starting rate",
           "confidence": "attributed_practitioner_claim",
           "context": "Evan Shelley's Truck Parking Club split covers marketing, notifications, payment processing, 24/7/365 support, and payouts, with lower rates for operators running 5-10 lots.",
-          "source": "[REtipster — Ombo8TjihMk @ 00:12:41]"
+          "source": "[REtipster — Ombo8TjihMk @ 00:12:41] [ulBXkeE5I_8 @ 00:03:11]"
         },
         {
           "label": "Automatic Cantilever Gate Cost",
@@ -7154,12 +7154,12 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small Edges Yard Operators Actually Use",
-            "body": "Four moves practitioners use to squeeze more revenue and fewer headaches out of the same dirt.",
+            "body": "Four moves practitioners use to squeeze more revenue and fewer headaches out of the same dirt. [Truck Parking Media — ulBXkeE5I_8 @ 00:02:13]",
             "items": [
               "Answer first or lose the truck: inbound callers are dialing three yards at once, and a 20-minute callback lost bookings, so get the caller into the system immediately [Truck Parking Media — ulBXkeE5I_8 @ 00:02:30]",
               "Mark up vendor services on Class A yards: Rohde charges $225 for wash services the vendor prices at $200, alongside showers and a 24-hour golf-cart patrol at about $5K a month [Ronald Rohde Law — tonuCLfZrYE @ 00:14:14] [tonuCLfZrYE @ 00:10:32]",
               "Skip commercial Wi-Fi: carriers see the address and quote a $150 monthly commercial minimum while SIM cards run about $10 each, and never mix the two technologies across one site [Ronald Rohde Law — tonuCLfZrYE @ 00:21:27]",
-              "Work the underutilized-yard play: spot candidates on Google Earth, count dock trailers as a utilization proxy, have the tenant give back 1.5 acres to save $3,000 a month, and re-lease at $6,000 NNN to turn a 6.25 cap into an 8 [Jonathan Hayek — mPrS0VognEo @ 00:22:53]"
+              "Work the underutilized-yard play: spot candidates on Google Earth, count dock trailers as a utilization proxy, have the tenant give back 1.5 acres to save $3,000 a month, and re-lease at $6,000 NNN to turn a 6.25 cap into an 8 [Jonathan Hayek — mPrS0VognEo @ 00:22:53] [tonuCLfZrYE @ 00:27:03]"
             ]
           },
           "sop_steps": [
@@ -7315,7 +7315,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Kill Checks Before You Wire Money",
-            "body": "Each check below comes from an operator who paid for the lesson in lost tours, lost years, or leaked rent.",
+            "body": "Each check below comes from an operator who paid for the lesson in lost tours, lost years, or leaked rent. [Truck Parking Media — ulBXkeE5I_8 @ 00:02:13]",
             "items": [
               "Confirm the city is friendly before going under contract; Ron's 5.5-acre site drew 50 to 75+ tours and still could not lease without the city's green light [Ronald Rohde Law — gcg4K6xqYaU @ 00:06:51].",
               "Learn the certificate-of-occupancy process before buying, the one step Ron says they wish they had mastered first [Tyler Cauble — q7HQGiIiT_8 @ 00:32:22].",
@@ -7631,7 +7631,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "d1ab4b7ab72ca6dd"
+      "revision": "efbb18f57f05735f"
     },
     {
       "id": "Q12",
@@ -7805,7 +7805,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "What the operators do before anyone signs",
-            "body": "Four moves the practitioners use to protect price and position on a battery or tower site.",
+            "body": "Four moves the practitioners use to protect price and position on a battery or tower site. [IndiGrid Infrastructure Trust — x9hN7fa_OOI @ 00:10:14] [kHmq6jr22Ms @ 00:15:43]",
             "items": [
               "Trust the map over the listing: the listing tells you what you want to hear and the map shows you what you need to see, so confirm substation capacity with the utility and zoning with the county [Land Owl — yVhfvSQwGRQ @ 00:02:53].",
               "Learn your state's renewable energy incentives before talking to a developer; few owners know them and understanding them gives a leg up during negotiations [LandApp by LandGate — Yes7DTfUfJs @ 00:00:51].",
@@ -7964,7 +7964,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before you sign, buy or climb",
-            "body": "Every item below comes from a trap practitioners hit or flagged on live land listings, battery sites and tower upgrades. Clear all four before money moves.",
+            "body": "Every item below comes from a trap practitioners hit or flagged on live land listings, battery sites and tower upgrades. Clear all four before money moves. [LandApp by LandGate — Yes7DTfUfJs @ 00:01:44] [kHmq6jr22Ms @ 00:15:43]",
             "items": [
               "Get substation capacity from the utility, not the listing: the substation can be real and in service yet still have no room for you [Land Owl — yVhfvSQwGRQ @ 00:02:53].",
               "Turn on contour lines and the soil survey before trusting 'cleared': 50 feet of fall on 6 to 10% slopes turns into grading, cut and fill costs [Land Owl — yVhfvSQwGRQ @ 00:01:23].",
@@ -8296,11 +8296,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "3af6934fef9dca85"
+      "revision": "4136737646830af5"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 74148,
+  "total_word_count": 74365,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol042_cell_tower_billboard_and_ios_lease_arbitrage_corpus.json.",
-  "updated_at": "2026-11-27T02:24:33Z"
+  "updated_at": "2026-11-27T06:24:08Z"
 }

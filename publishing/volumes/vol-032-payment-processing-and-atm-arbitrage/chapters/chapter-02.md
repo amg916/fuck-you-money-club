@@ -74,7 +74,7 @@ On tiered statements, Shepherd's first move is card mix, not rates: a storefront
 
 > **INSIDER PRO-TIPS — Street-Level Pricing Edges From the Field**
 > 
-> These are the moves practitioners use to protect margin on their own book and to find switch targets fast on someone else's statement.
+> These are the moves practitioners use to protect margin on their own book and to find switch targets fast on someone else's statement. [CCSalesPro — fb0PHmE8aCc @ 00:04:22]
 > - Never price an average ticket under about 15 dollars on flat or tiered without a per-item fee; agents who sold a coffee shop at 3.5 percent flat owed the processor money on the first residual [CCSalesPro — fb0PHmE8aCc @ 00:05:24]
 > - A merchant still on tiered pricing likely has not had fees reviewed in years and is almost always overpaying, which makes the account a prime switch target [Joe Wagner | Merchant Services & Passive Income — XXH81AbZQcg @ 00:01:11]
 > - Before switching processors, ask the current one to move the account onto interchange plus, since the same processor may offer all three models and cut fees without a switch [Paygent AI — xTWy5shtdSk @ 00:09:53]
@@ -122,7 +122,7 @@ Merchant-side traps cluster in the flat-fee lines. Ahmad at Merchant Maverick ca
 
 > **OPERATOR GATE — Pre-Quote Kill Checks**
 > 
-> Run these four checks on every statement before you put a number in front of a merchant. Each one comes from a practitioner who watched an account or a margin blow up.
+> Run these four checks on every statement before you put a number in front of a merchant. Each one comes from a practitioner who watched an account or a margin blow up. [BancardSales — AseZioaNb5s @ 00:05:47]
 > - Never quote flat or tier pricing on an average ticket under 15 dollars without per-item fees that cover the 22-cent regulated debit cost [CCSalesPro — fb0PHmE8aCc @ 00:05:24].
 > - Check card mix before rates: a physical-location statement running well under 60% to 70% qualified means the buckets are stacked against the merchant [CCSalesPro — RxgrRsVThx4 @ 00:02:54].
 > - Treat any interchange plus statement without a total interchange figure as suspicious, then subtract interchange from total fees to expose the real markup [CCSalesPro — 2Sn4XMqpW4I @ 00:05:13].

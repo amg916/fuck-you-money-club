@@ -74,7 +74,7 @@ Finding and closing the partner is its own workflow. Fogarty's method is to stud
 
 > **INSIDER PRO-TIPS — Leverage Plays From The Field**
 > 
-> Four moves operators used to widen margins, open doors at major licensors, and protect launches from ambush.
+> Four moves operators used to widen margins, open doors at major licensors, and protect launches from ambush. [Davie Fogarty — 7U8vYps8fMk @ 00:07:09] [knoob7eUS6Y @ 00:08:15]
 > - Bundle a marketing levy: FUBU stacked an extra 2% on its 10% royalty across ladies, boots, bags and boys divisions to buy larger spreads in Source, Vibe and Rolling Stone instead of each licensee advertising alone [Daymond John — knoob7eUS6Y @ 00:10:53]
 > - Cold-call the licensing department directly: Stephen Key phoned Disney licensing as a manufacturer, learned no other guitar-pick maker held the category, became a Disney licensee, and later switched to lenticular picks showing 13 frames of a Disney movie [inventRightTV — WMcwXYcUD5c @ 00:02:52]
 > - Niche down to dodge guarantees: smaller licensors contacted in the initial stages often carry very low minimum guarantees or none at all, while Disney and Warner Brothers paperwork makes tiny brands unprofitable for them [Davie Fogarty — 7U8vYps8fMk @ 00:07:39]
@@ -122,7 +122,7 @@ Execution failures are often self-inflicted. Mayer Brown's Todd Davitz describes
 
 > **OPERATOR GATE — Pre-Signature Kill Switch**
 > 
-> Do not sign or launch until every check below clears, because each one maps to a loss a practitioner took or watched happen.
+> Do not sign or launch until every check below clears, because each one maps to a loss a practitioner took or watched happen. [Mayer Brown — yRNAVrfCNIE @ 00:12:33]
 > - Cap the minimum guarantee at half of your own year-one royalty projection and push back on licensor floors like a $40,000 hedge on a $50,000 projection [SeltzerLicensingGrp — MGH55iIT-A0 @ 00:03:25]. [7U8vYps8fMk @ 00:05:24]
 > - Prove the license lifts price or volume, using the $100-to-$115 jeans test, or the royalty is pure cost on the same units [Daymond John — knoob7eUS6Y @ 00:08:34].
 > - Secure domain names, socials, and NDAs before deal chatter leaks, or risk a launch held hostage over a weekend [Mayer Brown — yRNAVrfCNIE @ 00:12:33].

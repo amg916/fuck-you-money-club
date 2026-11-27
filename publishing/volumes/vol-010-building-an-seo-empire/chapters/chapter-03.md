@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Across the sixteen assigned videos, Koray Tuğberk GÜBÜR describes topical maps as contextual, prioritized content networks rather than keyword lists. Their exact-match-domain case connects layout and upload functionality to visual semantics; their finance case connects content activity, response time, and crawl processing. In Pavel Klimakov's interview, Koray explains publication order and resource allocation. Behzad Hussain outlines map-production phases, while Semrush, Rank Math SEO, Slickplan, and Brendan Hufford translate page relationships into hubs, categories, navigation, and contextual links. Ahrefs demonstrates donor-page discovery and ranking measurement. Steven Kang, on Entity Elevation, describes the motivation behind a systematic linking framework. David Quaid, on Edward Sturm's channel, argues for recurring link revisions that respond to rankings without withdrawing support from vulnerable pages. [Koray Tuğberk GÜBÜR — ww7yHUSX5Ak @ 00:05:41]
+Across the sixteen assigned videos, Koray Tuğberk GÜBÜR describes topical maps as contextual, prioritized content networks rather than keyword lists. Their exact-match-domain case connects layout and upload functionality to visual semantics; their finance case connects content activity, response time, and crawl processing. In Pavel Klimakov's interview, Koray explains publication order and resource allocation. Behzad Hussain outlines map-production phases, while Semrush, Rank Math SEO, Slickplan, and Brendan Hufford translate page relationships into hubs, categories, navigation, and contextual links. Ahrefs demonstrates donor-page discovery and ranking measurement. Steven Kang, on Entity Elevation, describes the motivation behind a systematic linking framework. David Quaid, on Edward Sturm's channel, argues for recurring link revisions that respond to rankings without withdrawing support from vulnerable pages. [Koray Tuğberk GÜBÜR — ww7yHUSX5Ak @ 00:05:41] [Behzad Hussain — NQCo-V1utn8 @ 00:01:45]
 
 ### Key Metrics
 
@@ -71,7 +71,7 @@ Publication order is part of the map in Koray's interview on [Pavel Klimakov —
 
 > **INSIDER PRO-TIPS — Practitioner details that change the map's implementation**
 > 
-> These details concern page grouping, functional layout, useful category pages, and contextual relationships rather than a larger keyword inventory.
+> These details concern page grouping, functional layout, useful category pages, and contextual relationships rather than a larger keyword inventory. [Koray Tuğberk GÜBÜR — WrU25krFCtk @ 00:05:31]
 > - Do not turn every attribute into a separate URL: Koray groups some casino attributes on the same page when their contexts fit together. [Koray Tuğberk GÜBÜR — bWjlnI4gXxo @ 00:01:06]
 > - Use the page component to communicate the task: the exact-match-domain example uses a direct upload component instead of an ordinary button. [Koray Tuğberk GÜBÜR — WrU25krFCtk @ 00:05:31]
 > - Treat category pages as potential search destinations: the fishing-boat reviews example shows a category page ranking for its commercial topic. [Rank Math SEO — 5EkSj0nrCpg @ 00:07:35]
@@ -117,7 +117,7 @@ The speakers also identify different limits on expansion and linking. [Koray Tu�
 
 > **OPERATOR GATE — Expert checks before expanding or reallocating the network**
 > 
-> Use these transcript-derived pitfalls to review the next architecture or internal-link revision.
+> Use these transcript-derived pitfalls to review the next architecture or internal-link revision. [Ahrefs — kpz9-QZRYn8 @ 00:01:29]
 > - Check whether the proposed URL answers a meaningful separate context instead of opening pages randomly for minor queries and diluting signals. [Koray Tuğberk GÜBÜR — qrDPul4eAYw @ 01:08:25]
 > - Check whether the destination matches searcher intent before attempting to repair its performance by sending more PageRank. [Ahrefs — kpz9-QZRYn8 @ 00:01:29]
 > - Check whether removing incoming support would weaken a page still competing in a difficult, rotating search environment. [Edward Sturm — mKy9_UCPEVM @ 00:08:55]

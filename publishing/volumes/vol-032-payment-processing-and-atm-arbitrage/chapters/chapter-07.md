@@ -74,7 +74,7 @@ When it is time to sell, residuals can go back to the processor or to third part
 
 > **INSIDER PRO-TIPS — Moves the residual veterans actually use**
 > 
-> Small procedural edges that protect the book's value at signup, during servicing, and at the sale table.
+> Small procedural edges that protect the book's value at signup, during servicing, and at the sale table. [Residual Builders — nqxmsddQ2LU @ 00:04:45]
 > - Get at least one independent third-party bid before accepting an ISO buyback; some ISOs hold right of first refusal and may match it [CCSalesPro — qaQA_RMy-_c @ 00:01:57]
 > - Take an extra week on any buyout offer and walk away if the upfront payment alone is unsatisfying [CCSalesPro — Aqf6gQvEgnw @ 00:04:04]
 > - Call the ISO's support line yourself before signing, and ask who merchants call, support hours, training, and escalation paths [Joe Wagner | Merchant Services & Passive Income — rStTwQf0M98 @ 00:03:42]
@@ -122,7 +122,7 @@ Service gaps are where competitors take the account. CCSalesPro describes reps c
 
 > **OPERATOR GATE — Four Checks Before Signing, Activating, or Selling the Book**
 > 
-> Each gate below comes from a loss, reversal, or bottleneck a named practitioner reported firsthand.
+> Each gate below comes from a loss, reversal, or bottleneck a named practitioner reported firsthand. [Joe Wagner | Merchant Services & Passive Income — 6fKRmYMx0m8 @ 00:01:51]
 > - Do not sign a single merchant until the ISO agreement confirms the agent owns the residual; Joe Wagner lost residuals for four years with the wrong ISO, and CCSalesPro says most agreements deny agents the asset [Joe Wagner | Merchant Services & Passive Income — 6fKRmYMx0m8 @ 00:04:00] [CCSalesPro — RMbvSJJrPMQ @ 00:01:43].
 > - Reject any all-or-nothing earn-out and walk if the upfront check is unsatisfying, because nine of ten long-term earn-outs never pay [CCSalesPro — Aqf6gQvEgnw @ 00:01:43].
 > - Never leave a free terminal sitting unactivated; call the merchant to plug it in, since inactive terminals cost the ISO money and can create negative cash flow [Joe Wagner | Merchant Services & Passive Income — j2tVhd1OiOw @ 00:02:08].

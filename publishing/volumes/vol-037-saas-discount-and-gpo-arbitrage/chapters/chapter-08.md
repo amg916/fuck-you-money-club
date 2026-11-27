@@ -74,7 +74,7 @@ Platform-driven TEM adds in-cycle optimization that a one-time audit cannot touc
 
 > **INSIDER PRO-TIPS — Where the hidden money sits**
 > 
-> Four plays practitioners use to find savings that earlier audits and internal staff walk past.
+> Four plays practitioners use to find savings that earlier audits and internal staff walk past. [kconole2011 — meAxKn8Td5k @ 00:01:52] [T9lHBjJeZVI @ 00:00:14]
 > - Run a go-behind audit on accounts other firms already combed: Auditel found multiple data-account billing errors on a client audited twice before and pulled a $165,000 credit on one account [Auditel, Inc. Telecom Expense Management — YAHf-FXxBCM @ 00:01:19].
 > - Hunt sales tax that vendors over-collect; DCI says it happens more than you think and it not only finds it but gets the money refunded back to the client [kconole2011 — meAxKn8Td5k @ 00:01:52].
 > - Hunt license stacking: heavy Zoom users often hold licenses for one, two, or even three similar products, but bake deliberate redundancy into policy for sales staff who need a backup tool for customer demos [UC Today News — bQwapQbcKSk @ 00:12:20].
@@ -122,7 +122,7 @@ In-house teams fail on bandwidth and memory. Single Source Telecom warns that st
 
 > **OPERATOR GATE — Do Not Book a Saving Until the Invoice Proves It**
 > 
-> Every reported loss traces back to a change that was requested but never verified on the bill, an audit treated as final, or a license nobody owned. Clear these four checks before reporting savings to a client.
+> Every reported loss traces back to a change that was requested but never verified on the bill, an audit treated as final, or a license nobody owned. Clear these four checks before reporting savings to a client. [RadiusPoint — mFoRTIncoOI @ 00:03:17] [Auditel, Inc. Telecom Expense Management — F00NVfaC6Tk @ 00:02:21]
 > - Track every disconnect and rate-change order until the next invoice confirms it, because providers place orders incorrectly or not at all while the account keeps billing [Auditel, Inc. Telecom Expense Management — F00NVfaC6Tk @ 00:01:33].
 > - On any closed site, work the vendor line by line for leftover equipment such as a still-activated modem generating charges after devices were moved or ported [Ancy Alphonse — RV9K4EXWxJs @ 00:04:19].
 > - Never accept a prior audit as the last word; run a go-behind audit on data accounts, where a twice-audited client still yielded a $165,000 credit [Auditel, Inc. Telecom Expense Management — YAHf-FXxBCM @ 00:01:19].

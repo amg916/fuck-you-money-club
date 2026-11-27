@@ -190,7 +190,7 @@
           "fallback": "Enforce token-bucket rate limiting at 5 req/sec and mirror SEC nightly bulk zip archives for historical lookbacks"
         }
       ],
-      "practitioner_reference": "[Marcus Harris Software & Tech Attorney — 2XJmAjfVmQw @ 00:01:17] [m365 Show | M365, Azure Cloud, Power Platform & AI — by9BiS2U7xo @ 00:14:31] [Pax8 APAC — Xywyds1IfvM @ 00:05:09] [m365 Show | M365, Azure Cloud, Power Platform & AI — uiVjifpxK38 @ 00:04:58]"
+      "practitioner_reference": "[Marcus Harris Software & Tech Attorney — 2XJmAjfVmQw @ 00:01:17] [m365 Show | M365, Azure Cloud, Power Platform & AI — by9BiS2U7xo @ 00:14:31] [m365 Show | M365, Azure Cloud, Power Platform & AI — by9BiS2U7xo @ 00:11:02] [Pax8 APAC — Xywyds1IfvM @ 00:05:09]"
     },
     {
       "id": "multi_inbox_free_workspace_outbound_clusters",
@@ -222,7 +222,7 @@
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
       ],
-      "practitioner_reference": "[InboxKit — 0Vk8NzIt_RM @ 00:00:29] [Oz SaaS Master — m505TQagq7g @ 00:01:01]"
+      "practitioner_reference": "[InboxKit — 0Vk8NzIt_RM @ 00:00:29] [Microsoft AI Cloud Partner Program — RQe8RvOAGRw @ 00:02:10] [Oz SaaS Master — m505TQagq7g @ 00:01:01]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -291,7 +291,7 @@
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
       "track_id": "track_1",
       "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
       "inputs": [
         "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
         "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -305,7 +305,7 @@
       ],
       "metrics": [
         "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-        "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+        "Net retained interchange spread in basis points after bank processor fees and client revenue share",
         "Vendor card-acceptance retention rate across repeat monthly invoices"
       ],
       "platform_risks": [
@@ -518,7 +518,7 @@
           "title": "Section 1: The Practitioner Consensus",
           "paragraphs": [
             "The channel runs as a wholesale chain, and every operator who walks through it describes the same ladder. Microsoft sells licenses at bulk prices, partners layer services on top and resell Microsoft 365, Azure, Dynamics 365 and EMS, and the partner owns billing, support and provisioning for the end customer [LGgw20GtaDQ @ 00:00:26]. The m365 Show breakdown draws the chain as Microsoft to indirect provider to reseller to customer, with three partner types sitting on it: direct bill, indirect provider and indirect reseller [uiVjifpxK38 @ 00:04:51]. Microsoft Helps engineers Halima and Sachin map the same structure to tiers, calling direct bill Tier 1 and the indirect provider plus indirect reseller pairing Tier 2, and they note that only providers and direct bill partners can create customer tenants, while resellers send a relationship link the customer's global admin must accept [9Q30FhN41LI @ 00:03:43]. Pax8 APAC's Kristen Farenbach and Chris Sharp report the direct threshold jumped from roughly $300,000 a year to $1 million, and they expect up to two-thirds of current direct partners to move under indirect providers [Xywyds1IfvM @ 00:04:31]. The same m365 Show breakdown puts more than 90% of partners in the indirect lane with no revenue minimum, which makes indirect reseller the default entry point. [LGgw20GtaDQ @ 00:01:47]",
-            "Enrollment prerequisites are identical across every walkthrough. Sub-Zero To Wealth lists a registered legal entity, a domain email with no Gmail or Yahoo, a verifiable address and phone number, and a live website before touching partner.microsoft.com, then runs a seven-step path from tenant creation through profile, validation, free MCPP enrollment, product selection and a CSP distributor [VP4hPTXkPIs @ 00:01:07]. Validation is where, in that speaker's words, most people get stuck. Technical Support Online walks the same signup, choosing Partner and Resell, building the account under a domain email, then clearing email, employment and business verification before a decision lands [tlmDeX5UBJs @ 00:06:42]. Their company-profile walkthrough adds two-step verification, shows a global and a location MPN ID under Legal Info, and clocks verification at two to three business days [wjgyQO9jIAM @ 00:05:22]. Mirko Peters at m365 Show insists the account be built under the primary Entra tenant, warning that the viral-user problem otherwise spawns duplicate or orphaned accounts [by9BiS2U7xo @ 00:05:03]. Sub-Zero To Wealth names the profile killers outright: personal email, inaccurate details, missing website, no niche and ignoring compliance. Get the legal entity, domain email and Entra tenant right first, and the rest of the reseller chain moves cleanly.",
+            "Enrollment prerequisites are identical across every walkthrough. Sub-Zero To Wealth lists a registered legal entity, a domain email with no Gmail or Yahoo, a verifiable address and phone number, and a live website before touching partner.microsoft.com, then runs a seven-step path from tenant creation through profile, validation, free MCPP enrollment, product selection and a CSP distributor [VP4hPTXkPIs @ 00:01:07]. Validation is where, in that speaker's words, most people get stuck. Technical Support Online walks the same signup, choosing Partner and Resell, building the account under a domain email, then clearing email, employment and business verification before a decision lands [tlmDeX5UBJs @ 00:06:42]. Their company-profile walkthrough adds two-step verification, shows a global and a location MPN ID under Legal Info, and clocks verification at two to three business days [wjgyQO9jIAM @ 00:05:22]. Mirko Peters at m365 Show insists the account be built under the primary Entra tenant, warning that the viral-user problem otherwise spawns duplicate or orphaned accounts [by9BiS2U7xo @ 00:05:03]. Sub-Zero To Wealth names the profile killers outright: personal email, inaccurate details, missing website, no niche and ignoring compliance. Get the legal entity, domain email and Entra tenant right first, and the rest of the reseller chain moves cleanly. [VP4hPTXkPIs @ 00:04:15]",
             "On economics, the consensus is that the license itself pays almost nothing. The m365 Show CSP breakdown puts license margin at 8 to 15% and argues the partner earns on the service layer, not the software, illustrating with Business Premium at $22 plus $8 of identity, device management and help desk to land a $30 seat [LGgw20GtaDQ @ 00:03:47]. The Crancer Group frames the distributor spread as a $20 MSRP license bought at $18, which the speaker dismisses as pennies on the dollar, and points operators toward a Solutions Partner Designation in Modern Work plus Azure or Security, then an advanced specialization, where the money reaches thousands and hundreds of thousands [-zF8JCzzp8w @ 00:00:43]. Ana Stranaghan of TD SYNNEX confirms the back end is where the stack lives, with M365 incentives running core 3.75%, Tier 1 at 5%, Tier 2 at 7%, PSTN at 20% and customer-add at 15% for twelve months, up to 25.75% stacked, and warns that holding a package or designation does not start the money until you enroll in Microsoft Commerce Incentives [jz1cE7UYBO4 @ 00:15:48]. Sub-Zero To Wealth closes the loop: do not just sell a license, sell a complete solution [VP4hPTXkPIs @ 00:05:49]."
           ],
           "table": {
@@ -638,7 +638,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Operator shortcuts from the channel floor",
-            "body": "Small habits practitioners use to protect margin, keep tickets moving and pick the right provider.",
+            "body": "Small habits practitioners use to protect margin, keep tickets moving and pick the right provider. [m365 Show | M365, Azure Cloud, Power Platform & AI — by9BiS2U7xo @ 00:14:31]",
             "items": [
               "Always check the benefits tab before buying another security license; internal-use rights may already cover it [m365 Show | M365, Azure Cloud, Power Platform & AI — by9BiS2U7xo @ 00:08:21]",
               "For API failures, send Microsoft the request and response logs plus the MS-CorrelationID, not your code; pull a SPOCK file with Ctrl+Alt+D for portal issues [Microsoft Helps — 9Q30FhN41LI @ 00:35:20]",
@@ -797,7 +797,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before you transact a single seat",
-            "body": "Each gate below maps to a loss, lockout or stalled payout the speakers reported firsthand. Clear all four before onboarding paying customers.",
+            "body": "Each gate below maps to a loss, lockout or stalled payout the speakers reported firsthand. Clear all four before onboarding paying customers. [m365 Show | M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:18]",
             "items": [
               "Enroll in Microsoft Commerce Incentives separately; a benefits package or solutions partner designation does not start incentive earnings on its own [Inside Microsoft AI Cloud Partner Program — jz1cE7UYBO4 @ 00:21:41].",
               "Make every API automation MFA-ready before the April 2026 cutoff, because non-compliant automation will break [m365 Show | M365, Azure Cloud, Power Platform & AI — by9BiS2U7xo @ 00:14:31].",
@@ -1129,7 +1129,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "44c7518093e8c8c1"
+      "revision": "6f23afc9bfb15fc5"
     },
     {
       "id": "Q2",
@@ -1184,7 +1184,7 @@
           "paragraphs": [
             "Every incentive operator on the Pax8 and Microsoft side agrees the gate into Microsoft Commerce Incentives is a stack, not a single checkbox. You need CSP indirect reseller enrollment, MCI enrollment itself, $25K of trailing 12-month revenue per location ID, and then either a Solutions Partner designation, a specialization, or 25 capability points, and Pax8 says 20 to 25 of those points are reachable from skilling alone [tsL0gg_Jy9U @ 00:11:07]. The Inside Microsoft AI Cloud Partner Program walkthrough confirms the same bar, adds that eligibility is checked monthly with a five-month lookback, and pushes operators to chase skilling points because scores refresh once a month rather than live [jcYTmMdEGPo @ 00:08:04]. Sherweb frames the drop from the old 70-point-plus-$5,000-fee route to the 25-point route as a net win, since the new path carries no fee and no internal-license requirement, while legacy Silver and Gold memberships die as a qualifier from October 1 [kD54qMCh58A @ 00:02:23]. Pax8's September update repeats the designation-or-25-points rule plus the $25K floor, which makes it the one number every speaker states identically [IXc8Kp4hrKo @ 00:11:49]. The shared instruction is blunt: enroll before you qualify so earnings start the month you cross the line instead of leaking for months.",
             "The second point of agreement is that the FY27 rate card killed easy money on renewals. Pax8 reports the core incentive is gone for Modern Work, Security and Business Apps, and the upside moved into Tier 2 at 7%, which now carries E7, Agent 365 and Copilot Studio [tsL0gg_Jy9U @ 00:13:05]. Vandit's October refresher states the CSP growth accelerator climbs from 7.5% to 12.5%, Copilot Business and the business bundles drop into Tier 1, and Azure keeps a 3% consumption core with a tiered growth accelerator of 12% for Fabric, 10% for Foundry, Studio credits and Defender for Cloud, and 7% for every other workload [1RKZdigqOf4 @ 00:12:20]. The Microsoft enrollment walkthrough prices Tier 1 Modern Work at 2.5%, Tier 2 at 7%, global calling at 20%, and flags Dragon Copilot as a 7% strategic, 12.5% growth line paid 100% as rebate with no points required [jcYTmMdEGPo @ 00:02:44]. The September update fills in that the removed core had been worth 3 to 4% on Modern Work, Security and Business Applications [IXc8Kp4hrKo @ 00:13:06]. Read together, the consensus is that a partner who simply renews Business Premium seats now earns thin strategic accelerators, while net-new, expansion and premium-SKU motion is where the percentage points live. [jcYTmMdEGPo @ 00:08:04]",
-            "On the managed intelligence side, the consensus sequence is security and governance first, then Copilot expands as each customer becomes ready, the same motion behind Sourcepass's single Copilot Studio agent for a logistics client spinning into three more engagements with the same customer [wMz3Phqj6cA @ 00:02:32]. Brittany Tremblay and Scott Fox frame the line in one sentence, managed service providers manage systems while managed intelligence providers manage outcomes, and stack Business Premium, Copilot Business, Purview and Defender for Business Premium, then Agent 365 as the control plane for agents [z4JbWkKJagI @ 00:06:26]. David Shaffron insists discover comes before build, because sometimes the answer is a process change, scripting or plain automation rather than AI [HLMRv3YJ-sI @ 00:17:57]. The Beyond EMEA panel lands in the same place from the field: VitSecure found roughly 400 automatable tickets inside its own shop, Gratopp IT stood up a dedicated data and AI department, and the panel's rule is that a process with no clear beginning and end should never be started [t4mdVMK1xl0 @ 00:20:35]. Across these operators, discovery work opens the account, the roadmap stays fixed when shiny tools appear, and recurring monthly management of outcomes is the revenue goal."
+            "On the managed intelligence side, the consensus sequence is security and governance first, then Copilot expands as each customer becomes ready, the same motion behind Sourcepass's single Copilot Studio agent for a logistics client spinning into three more engagements with the same customer [wMz3Phqj6cA @ 00:02:32]. Brittany Tremblay and Scott Fox frame the line in one sentence, managed service providers manage systems while managed intelligence providers manage outcomes, and stack Business Premium, Copilot Business, Purview and Defender for Business Premium, then Agent 365 as the control plane for agents [z4JbWkKJagI @ 00:06:26]. David Shaffron insists discover comes before build, because sometimes the answer is a process change, scripting or plain automation rather than AI [HLMRv3YJ-sI @ 00:17:57]. The Beyond EMEA panel lands in the same place from the field: VitSecure found roughly 400 automatable tickets inside its own shop, Gratopp IT stood up a dedicated data and AI department, and the panel's rule is that a process with no clear beginning and end should never be started [t4mdVMK1xl0 @ 00:20:35]. Across these operators, discovery work opens the account, the roadmap stays fixed when shiny tools appear, and recurring monthly management of outcomes is the revenue goal. [Microsoft Events — z4JbWkKJagI @ 00:29:04] [t4mdVMK1xl0 @ 00:04:08]"
           ],
           "table": {
             "caption": "Where Pax8, Microsoft and MSP operators agree on incentives and the managed intelligence pivot",
@@ -1303,10 +1303,10 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Where the incentive dollars actually land",
-            "body": "Small operational habits decide whether points, rebates and trial conversions show up on the scorecard or quietly leak.",
+            "body": "Small operational habits decide whether points, rebates and trial conversions show up on the scorecard or quietly leak. [Inside Microsoft AI Cloud Partner Program — uHFljjNXztI @ 00:07:16]",
             "items": [
               "Book skilling well before quarter end; Pax8 and Microsoft both flag partners who wait until the last day of the quarter to skill [Pax8 — eszZfSp1S1g @ 00:11:49].",
-              "Never copy the example CPOR workload descriptions; write original two-to-three sentence descriptions that prove you do more than sell licenses [Inside Microsoft AI Cloud Partner Program — uHFljjNXztI @ 00:15:06].",
+              "Never copy the example CPOR workload descriptions; write original two-to-three sentence descriptions that prove you do more than sell licenses [Inside Microsoft AI Cloud Partner Program — uHFljjNXztI @ 00:15:06]. [Inside Microsoft AI Cloud Partner Program — uHFljjNXztI @ 00:34:04]",
               "Set Copilot in 30 trials to convert to subscription after trial during checkout so 25-seat trials roll straight into paid seats [Pax8 — 1RKZdigqOf4 @ 00:37:13].",
               "Give every agent a named owner, least-privilege access, a registry entry and a credit limit, because an agent nobody owns is a liability with a login [Microsoft Events — z4JbWkKJagI @ 00:29:04]."
             ]
@@ -1341,7 +1341,7 @@
         {
           "heading": "Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
-            "The loudest split is over how hard to pivot. Rex frames managed intelligence as S-curve “curve jumping” toward digital labor, but David Shaffron pushes back: roughly 5% of MSPs will go lock, stock and barrel into a new business model, 5% will do nothing and pretend it is not happening, and the remaining 90% will bolt managed intelligence onto the business they already run [HLMRv3YJ-sI @ 00:06:10]. The Pax8 Beyond EMEA panel leans toward urgency with a blunt “Don't wait” [t4mdVMK1xl0 @ 00:24:03], while Gert Jan of VitSecure turns that urgency into a low-risk entry point: test with your top five clients first. The second fork is where to start. Pax8 runs the customer-zero play, with its entire dev team and Pax8 Labs building AI solutions on Microsoft tools [wMz3Phqj6cA @ 00:00:59], and Microsoft backs internal use with up to 10,000 Copilot Studio credits a month [tsL0gg_Jy9U @ 00:23:43]. Ian Glofs of StarTech skipped customer zero entirely and started outside the business with a care-sector customer, while VitSecure looked inward and surfaced roughly 400 automatable tickets on its own desk. Both paths produced proof; the real decision is whether the first reference account is internal or paying.",
+            "The loudest split is over how hard to pivot. Rex frames managed intelligence as S-curve “curve jumping” toward digital labor, but David Shaffron pushes back: roughly 5% of MSPs will go lock, stock and barrel into a new business model, 5% will do nothing and pretend it is not happening, and the remaining 90% will bolt managed intelligence onto the business they already run [HLMRv3YJ-sI @ 00:06:10]. The Pax8 Beyond EMEA panel leans toward urgency with a blunt “Don't wait” [t4mdVMK1xl0 @ 00:24:03], while Gert Jan of VitSecure turns that urgency into a low-risk entry point: test with your top five clients first. The second fork is where to start. Pax8 runs the customer-zero play, with its entire dev team and Pax8 Labs building AI solutions on Microsoft tools [wMz3Phqj6cA @ 00:00:59], and Microsoft backs internal use with up to 10,000 Copilot Studio credits a month [tsL0gg_Jy9U @ 00:23:43]. Ian Glofs of StarTech skipped customer zero entirely and started outside the business with a care-sector customer, while VitSecure looked inward and surfaced roughly 400 automatable tickets on its own desk. Both paths produced proof; the real decision is whether the first reference account is internal or paying. [t4mdVMK1xl0 @ 00:04:08]",
             "Practitioners also split on whether AI is even the right tool. David Shaffron insists the discover play comes first because “sometimes the answer is as simple as let's change that business process,” and scripting or plain automation can beat an agent [HLMRv3YJ-sI @ 00:18:19]. The EMEA panel delivered the proof: one client employee wasted roughly 1,600 hours a year finding parts, a problem solvable through the ERP rather than AI [t4mdVMK1xl0 @ 00:26:20]. Brittany Tremblay and Scott Fox of Pax8 push it further, warning that automating a messy process just moves the mess faster and that partners should build only when the customer's work actually justifies it [z4JbWkKJagI @ 00:23:00]. On the opposite side, Austin Hampton of PIA sells 100+ ticket types at L0/L1 as packaged automation on usage-based pricing, and reports Restec replacing four L1 technicians with two lower-skill staff while closing 98 more tickets per week [IXc8Kp4hrKo @ 01:23:39]. The broker-versus-builder fork runs along the same line. The MIP assessment sorts partners into brokers, who buy from the Agent Store or partner with others, and builders, who also buy. The panel's own low light argues against going solo on the builder path: an owner coding alone left the entire team behind.",
             "Monetization playbooks diverge just as sharply. Brittany Tremblay and Scott Fox price in layers: a fixed fee to assess, a scoped project to deliver, a monthly fee to manage that is priced on the workflow rather than hours, and usage credits or spend billed separately [z4JbWkKJagI @ 00:24:47]. The EMEA panel admitted it has no recurring model yet for its efficiency meetings, yet one member landed a “big number” proposal and now charges MRR after the first 12 months at a cost that is “almost nothing in token usage and hosting fees” [t4mdVMK1xl0 @ 00:27:32]. Rahul Bhavsar stays with classic services math: implementation at man-days times daily rate, migration as tooling plus effort, and managed support under an SLA [5WTYMwbF2fc @ 00:13:31]. Assessments divide the same panel, with one camp using them to “buy time” across about 50 customers and another logging over-focus on AI-readiness assessments as a low light. On incentive eligibility, Sherweb notes the 70-point designation route with a $5,000 USD enrollment fee still works, but the 25-point route carries no fee and no internal licenses [kD54qMCh58A @ 00:02:55]. Even payout terms conflict: Microsoft's walkthrough fixes a 60/40 rebate-to-co-op split, while TBSC's Madison says splits vary by partner."
           ],
@@ -1462,7 +1462,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Clear These Before Counting Microsoft Money",
-            "body": "Four practitioner-reported pitfalls that turn incentive, margin and agent revenue into zero if skipped.",
+            "body": "Four practitioner-reported pitfalls that turn incentive, margin and agent revenue into zero if skipped. [Inside Microsoft AI Cloud Partner Program — jcYTmMdEGPo @ 00:01:58]",
             "items": [
               "Confirm every MCI enrollment status is green, the Incentives Admin role is assigned, and payout profiles exist for co-op, fee, indirect and rebate before forecasting cash [Inside Microsoft AI Cloud Partner Program — jcYTmMdEGPo @ 00:21:04].",
               "Verify $25K trailing-12-month revenue per location ID plus a designation, 25 capability points or a specialization, knowing scores refresh only monthly [Pax8 — tsL0gg_Jy9U @ 00:11:07].",
@@ -1475,8 +1475,8 @@
       "pull_quote": "“An agent nobody owns is a liability with a login.” Attributed to Microsoft Events (z4JbWkKJagI @ 00:30:34).",
       "diagram_id": "diag-04-microsoft-incentive-rate-bands",
       "action_checklist": [
-        "Enroll in MCI now in the 20-30 minute five-step flow with the Incentives Admin role, a W-9 or W-8BEN-E, and bank transfer payout so earnings start the moment you qualify [Inside Microsoft AI Cloud Partner Program — jcYTmMdEGPo @ 00:11:57].",
-        "Chase the 25 capability points through the Partner Skilling Hub, Agent P and microskilling well before the last day of the quarter [Pax8 — eszZfSp1S1g @ 00:11:49].",
+        "Enroll in MCI now in the 20-30 minute five-step flow with the Incentives Admin role, a W-9 or W-8BEN-E, and bank transfer payout so earnings start the moment you qualify [Inside Microsoft AI Cloud Partner Program — jcYTmMdEGPo @ 00:11:57]. [Inside Microsoft AI Cloud Partner Program — jcYTmMdEGPo @ 00:21:04]",
+        "Chase the 25 capability points through the Partner Skilling Hub, Agent P and microskilling well before the last day of the quarter [Pax8 — eszZfSp1S1g @ 00:11:49]. [tsL0gg_Jy9U @ 00:13:05]",
         "Run Copilot in 30 as a 25-license trial and set it to convert to subscription after trial during checkout [Pax8 — 1RKZdigqOf4 @ 00:37:13].",
         "File CPOR on Modern Work workloads starting with 1 claim, then 3, then 5, since CPOR does not affect CSP or rebates [Inside Microsoft AI Cloud Partner Program — uHFljjNXztI @ 00:34:04].",
         "Test the managed intelligence offer with your top five clients using the assess, secure, build, adopt sequence [Pax8 — t4mdVMK1xl0 @ 00:31:43].",
@@ -1794,7 +1794,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "98b3b75800593df6"
+      "revision": "69c56b9f2eaa10d1"
     },
     {
       "id": "Q3",
@@ -1968,7 +1968,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Margin Leaks Operators Plug Before Chasing New Logos",
-            "body": "These are the small operational moves practitioners use to make distributor data, cloud spend and AI tooling pay off inside existing accounts.",
+            "body": "These are the small operational moves practitioners use to make distributor data, cloud spend and AI tooling pay off inside existing accounts. [Ingram Micro USA — ADZwWSQGFFI @ 00:04:33]",
             "items": [
               "Never mark agreement-covered work as non-billable, and log 100% of hours against at least an eight-hour day so the delta report reflects real client cost [Pax8 — TxvzhnvDnxA @ 00:17:30].",
               "Fix the client before firing them: the law-firm case had normal revenue per endpoint but high ticket counts, solved with lunch-and-learns instead of a price increase [Pax8 — TxvzhnvDnxA @ 00:25:05].",
@@ -2127,7 +2127,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before any offer, price, tool, or VAR order goes live",
-            "body": "Each gate comes straight from a failure a practitioner hit or watched partners hit. Do not move to the next step until every gate below is cleared.",
+            "body": "Each gate comes straight from a failure a practitioner hit or watched partners hit. Do not move to the next step until every gate below is cleared. [Channel Talk — hsCUDuKzpaw @ 00:06:16]",
             "items": [
               "Answer yes to all three questions (where do we create value, where and how do we make money, and do we have the execution muscle to support this) or do not launch the offer [Pax8 — _98wIAhek0M @ 00:08:58].",
               "Confirm at least 30% margin, not markup, on security, RMM, and non-Microsoft licensing before quoting [Pax8 — KcmWalqZBzk @ 00:01:54].",
@@ -2141,7 +2141,7 @@
       "diagram_id": "diag-03-msp-margin-floor-waterfall",
       "action_checklist": [
         "Pick one solution focus for the next 90 days, standardize the message across teams, and run the same motion repeatedly [Pax8 — _98wIAhek0M @ 00:25:09].",
-        "Pull the free top and bottom five insights report and compare 3-month delta windows to find overserved or underpriced clients [Pax8 — TxvzhnvDnxA @ 00:15:30].",
+        "Pull the free top and bottom five insights report and compare 3-month delta windows to find overserved or underpriced clients [Pax8 — TxvzhnvDnxA @ 00:15:30]. [TxvzhnvDnxA @ 00:09:33]",
         "Connect the PSA to Pax8 with an API user and public/private key in 5 to 10 minutes, then bind companies and products one-to-one [Tubblog - The Hub for MSPs — NVSw5ZYgQzw @ 00:16:35].",
         "Launch an opt-out MDR and SOC campaign in which the customer must sign a waiver to decline cover [Magic Chats — fM8cQVJ3oh8 @ 00:08:22].",
         "Build an OEM by country matrix for VAR bidders to complete, and get multiple quotes per transaction [Staying Connected — 6YNd6Xcyekw @ 00:07:04].",
@@ -2459,7 +2459,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "88a9ad7185117e27"
+      "revision": "d60c4fd8d7736005"
     },
     {
       "id": "Q4",
@@ -2633,7 +2633,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "What the Adobe channel operators actually do",
-            "body": "Four moves the distributors and platform providers use to keep Adobe marketplace accounts clean and renewing.",
+            "body": "Four moves the distributors and platform providers use to keep Adobe marketplace accounts clean and renewing. [TD SYNNEX Spain — 824bcq4wI-Q @ 00:21:40] [GDHnAQ3r53A @ 00:01:15]",
             "items": [
               "Move set-and-forget accounts first: Villanueva advises putting long-standing VIP plans, such as a customer renewing the same seats since 2016, and single-unit customers onto auto-renewal so nobody chases expiry dates again [TD SYNNEX Spain — 824bcq4wI-Q @ 00:23:03].",
               "Register the admin under a corporate domain: AppXite says the VIPMP admin email can only be one per account and Gmail, Outlook and other private addresses sit on Adobe's blacklisted domain list [AppXite — GDHnAQ3r53A @ 00:05:08].",
@@ -2794,7 +2794,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before any VIP Marketplace order or migration goes out",
-            "body": "Every gate below maps to a loss, error, or lockout that a practitioner hit or warned about directly; clear all four before submitting.",
+            "body": "Every gate below maps to a loss, error, or lockout that a practitioner hit or warned about directly; clear all four before submitting. [Bechtle UK — v3ZCe1YINus @ 00:03:46]",
             "items": [
               "Block any new order for a customer who already holds a VIP plan until the inbound transfer has been run, or you spawn a second console and plan [TD SYNNEX Spain — 824bcq4wI-Q @ 00:18:14].",
               "Check the anniversary date first; inside 30 days either side, renew on the old VIP route and park the migration until the window closes [TD SYNNEX Spain — 824bcq4wI-Q @ 00:21:40].",
@@ -3110,7 +3110,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "77748daffbfac7bc"
+      "revision": "91f9929be128fc3f"
     },
     {
       "id": "Q5",
@@ -3284,7 +3284,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Checkout and Panel Edges Practitioners Actually Use",
-            "body": "Small moves at checkout and in the partner relationship that separate a real discount from a trap.",
+            "body": "Small moves at checkout and in the partner relationship that separate a real discount from a trap. [Tech Meets East — IIVbCmH7kHA @ 00:22:18]",
             "items": [
               "Skip the 7-day Adobe Stock trial pushed at Creative Cloud checkout and claim the extended 30-day Stock trial link instead, cancelling inside the window if unwanted [Daniel Studios — 4XzZib-kFMg @ 00:02:23]",
               "Enter a school email at the Adobe account step so student status verifies automatically and skips the manual document check [Daniel Studios — 4XzZib-kFMg @ 00:03:09]",
@@ -3443,7 +3443,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Kill-Switch Checks Before You Sign, Resell, or Switch",
-            "body": "Every one of these traps cost a named buyer real money or service access. Clear all four before committing seats, cash, or a client account.",
+            "body": "Every one of these traps cost a named buyer real money or service access. Clear all four before committing seats, cash, or a client account. [InboxKit — 0Vk8NzIt_RM @ 00:00:29] [kt871J4EiG4 @ 00:02:50]",
             "items": [
               "Before signing Adobe annual-paid-monthly, price the exit: half of every remaining payment is owed on early cancellation, and the fee was reportedly buried in fine print or behind hover icons [Tech Meets East — ZnXsR4iADwM @ 00:02:30].",
               "Never accept free months at the Adobe cancellation screen without confirming whether they restart a new one-year commitment [Tech Meets East — ZnXsR4iADwM @ 00:07:28].",
@@ -3759,7 +3759,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "fbbcfa02584b1bfc"
+      "revision": "2e102a4ebe6279fa"
     },
     {
       "id": "Q6",
@@ -3933,7 +3933,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Where the Channel Margin Actually Hides",
-            "body": "The practitioners make their money on the gap between list and street pricing, on fee stripping, and on stacking vendor incentives on top of add-on upsells.",
+            "body": "The practitioners make their money on the gap between list and street pricing, on fee stripping, and on stacking vendor incentives on top of add-on upsells. [AeroCom Inc — auYElw4sYi8 @ 00:22:49]",
             "items": [
               "Never let a 100-plus-user buyer go direct; the broker route promises better-than-direct pricing and the provider pays the fee [AeroCom Inc — auYElw4sYi8 @ 00:02:36].",
               "Negotiate idle DIDs from the $5 list toward $1 and push high-volume toll-free from 3.7 cents down to 1.5 to 2 cents per inbound minute [AeroCom Inc — viRtp8k9GAo @ 00:08:22].",
@@ -4092,7 +4092,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before a UCaaS or CCaaS quote goes out",
-            "body": "Each gate below comes straight from a pitfall a practitioner reported losing deals, money, or customers to.",
+            "body": "Each gate below comes straight from a pitfall a practitioner reported losing deals, money, or customers to. [WeAreVoxFlo — Zbk_QOoXQ_M @ 00:00:47]",
             "items": [
               "Confirm the CRM integration path before pricing, and run the free 14-day trial for five users on deals previously lost to integration gaps [WeAreVoxFlo — Zbk_QOoXQ_M @ 00:02:08].",
               "Check exit terms and headcount volatility, since Zoom rarely releases customers early and is not month-to-month [AeroCom Inc — auYElw4sYi8 @ 00:24:32].",
@@ -4440,7 +4440,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "62b908b617474ef5"
+      "revision": "92751d1ff77fd729"
     },
     {
       "id": "Q7",
@@ -4556,7 +4556,7 @@
           "paragraphs": [
             "The money flows on a percentage-of-sales rail, and the numbers line up across buyer and seller accounts. Bricker pegs the hospital GPO take at about 1.5 to 3 percent of manufacturer sales, and points out the structural tension: the GPO negotiates prices down while the same manufacturer pays it a cut of everything sold, and commission structures exist to incentivize sales [N0B0bUjLrUE @ 00:01:24]. Mark Copeland, who still sells medical devices and calls the fee the vig, runs the vendor-side math: sell a product to a hospital for $100 while on contract and you owe the GPO $3, and GPOs chase large spends because 3 percent of $100,000 is $3,000 [0F5PDJ2Sxds @ 00:04:55]. Copeland adds the hidden labor: vendors must keep track of sales tracings, submit them to the GPO, and manage the contract paperwork, a process Copeland calls a nightmare [0F5PDJ2Sxds @ 00:04:40]. Una describes the same rail from the member side, with suppliers funding double-digit member value and a very small share of the admin fee flowing back to the GPO [wRrnU1fw7P0 @ 00:01:10]. For an operator sizing a GPO play, the unit economics are blunt: revenue scales with throughput, which is why Copeland says GPOs are really good for gloves, cleaning supplies, and other commodities.",
             "On the member side, the pitch and the paperwork are where the discount actually gets locked in. Una CEO Anthony opens skeptical buyers with a spend comparison: Anthony asks a procurement officer, CFO, or controller how much they run through office supplies, then contrasts a buyer doing a million against Una doing 200 million in the category, and lets that gap set the stage [N9511Ln5CfE @ 00:08:26]. Angelique Beslic then breaks down the two activation instruments in healthcare. A letter of commitment is a signed, binding, system-level agreement committing 70, 80, or 90 percent of category spend to a supplier in exchange for top-tier pricing and rebates, with contract-dictated penalties if compliance slips [K2Slgt-y1wo @ 00:13:40]. A letter of participation is a click-to-activate option in the GPO dashboard that can run by department or affiliate, with the tier assigned from the monthly spend reports the member already sends [K2Slgt-y1wo @ 00:14:42]. Carve-outs are a separate lever: in Beslic's Ethicon illustration, an 80 percent suture and endomechanical commitment can slip to 78 percent because a clinically proven bariatric exception, tested and accepted by the vendor, accounts for the other 2 percent [K2Slgt-y1wo @ 00:17:45]. Beslic stresses carve-outs are documented exceptions, not the leftover non-commitment percentage.",
-            "The final mechanics cover the 10 to 20 percent left outside commitment and how buyers squeeze it. Beslic tells members to hold compliance at 80, 80.5, or 81 percent rather than hovering at 78 or 79 without a carve-out, then route the uncommitted slice into trials, secondary suppliers, and third-party overstock resellers such as Surgery Shop, Surgery Stuff, Palm Harbor, and Omni Channel, which sell surplus hospital allocation below GPO tier pricing [K2Slgt-y1wo @ 00:22:06]. Beslic also pushes members to stack Vizient-style impact standardization rebates on top of ordinary vendor rebates [K2Slgt-y1wo @ 00:24:25]. Una runs its own trial mechanic: no long-term commitment, a handful of categories, and a 3 to 6 month test where the GPO has to prove itself every day [N9511Ln5CfE @ 00:05:56]. On the higher-ed side, Gonzaga purchasing manager Madison Seipel describes the Opus e-procurement tool through OMNIA Partners, where staff search multiple suppliers at once and pay the contract price with a P-card, which Seipel says gets products to campus faster [fdEV8yBr5eM @ 00:02:16]. Seipel adds that Opus surfaces contracts the university is not yet connected to, so staff can flag a product and have purchasing connect the contract. The pattern across every model: the contract only pays if someone actively activates, tracks, and fills the available tiers."
+            "The final mechanics cover the 10 to 20 percent left outside commitment and how buyers squeeze it. Beslic tells members to hold compliance at 80, 80.5, or 81 percent rather than hovering at 78 or 79 without a carve-out, then route the uncommitted slice into trials, secondary suppliers, and third-party overstock resellers such as Surgery Shop, Surgery Stuff, Palm Harbor, and Omni Channel, which sell surplus hospital allocation below GPO tier pricing [K2Slgt-y1wo @ 00:22:06]. Beslic also pushes members to stack Vizient-style impact standardization rebates on top of ordinary vendor rebates [K2Slgt-y1wo @ 00:24:25]. Una runs its own trial mechanic: no long-term commitment, a handful of categories, and a 3 to 6 month test where the GPO has to prove itself every day [N9511Ln5CfE @ 00:05:56]. On the higher-ed side, Gonzaga purchasing manager Madison Seipel describes the Opus e-procurement tool through OMNIA Partners, where staff search multiple suppliers at once and pay the contract price with a P-card, which Seipel says gets products to campus faster [fdEV8yBr5eM @ 00:02:16]. Seipel adds that Opus surfaces contracts the university is not yet connected to, so staff can flag a product and have purchasing connect the contract. The pattern across every model: the contract only pays if someone actively activates, tracks, and fills the available tiers. [WeAreVoxFlo — Zbk_QOoXQ_M @ 00:00:39]"
           ],
           "table": {
             "caption": "GPO street mechanics, numbers, and tools as practitioners run them",
@@ -4614,10 +4614,10 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Where operators squeeze extra value out of a GPO",
-            "body": "The highest-leverage moves are verification and activation: confirm your tier, defend your compliance band, offload tail spend, and hunt contracts you are not yet connected to.",
+            "body": "The highest-leverage moves are verification and activation: confirm your tier, defend your compliance band, offload tail spend, and hunt contracts you are not yet connected to. [OMNIA Partners — fdEV8yBr5eM @ 00:02:16]",
             "items": [
               "Have your decision support or informatics analyst verify the spend reports you send the GPO so you are signed up for the tier you actually qualify for, then raise any gap with your GPO account executive [Healthcare Supply Chain Hub: Angelique W. Beslic — K2Slgt-y1wo @ 00:15:02].",
-              "Run committed categories at 80, 80.5, or 81 percent instead of hovering near 78 or 79 without a carve-out, to avoid compliance risk and rebate loss [Healthcare Supply Chain Hub: Angelique W. Beslic — K2Slgt-y1wo @ 00:21:44]. [Healthcare Supply Chain Hub: Angelique W. Beslic — K2Slgt-y1wo @ 00:25:25]",
+              "Run committed categories at 80, 80.5, or 81 percent instead of hovering near 78 or 79 without a carve-out, to avoid compliance risk and rebate loss [Healthcare Supply Chain Hub: Angelique W. Beslic — K2Slgt-y1wo @ 00:21:44]. [Healthcare Supply Chain Hub: Angelique W. Beslic — K2Slgt-y1wo @ 00:25:25] [WeAreVoxFlo — Zbk_QOoXQ_M @ 00:00:39]",
               "Hand the GPO your tail spend and the non-strategic categories that quietly add up, and keep your own time on strategic spend the GPO typically cannot help with [Una — pKhFVbBzkz4 @ 00:02:32].",
               "Use the Opus search to spot suppliers and contracts you are not yet connected to, then ping the OMNIA team or your purchasing team to get the contract connected [OMNIA Partners — fdEV8yBr5eM @ 00:02:47]."
             ]
@@ -4645,7 +4645,7 @@
               "step": 4,
               "title": "Track compliance, rebates, and admin fees monthly",
               "action": "Build compliance and rebate trackers in Power BI or Tableau and review them with suppliers and the GPO account executive.",
-              "detail": "Beslic and guest Heidi warn that volumes get misreported and that GPOs sometimes show a member not even participating in a contract, so check rebates and admin fees with the account executive on a regular cadence [Healthcare Supply Chain Hub: Angelique W. Beslic — K2Slgt-y1wo @ 00:30:31]."
+              "detail": "Beslic and guest Heidi warn that volumes get misreported and that GPOs sometimes show a member not even participating in a contract, so check rebates and admin fees with the account executive on a regular cadence [Healthcare Supply Chain Hub: Angelique W. Beslic — K2Slgt-y1wo @ 00:30:31]. [Healthcare Supply Chain Hub: Angelique W. Beslic — K2Slgt-y1wo @ 00:03:39]"
             }
           ]
         },
@@ -4773,7 +4773,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Do not book GPO savings until these four checks pass",
-            "body": "Every item below comes from a loss, leak, or frustration a named practitioner reported firsthand. Clear all four before counting a GPO contract as savings.",
+            "body": "Every item below comes from a loss, leak, or frustration a named practitioner reported firsthand. Clear all four before counting a GPO contract as savings. [Healthcare Supply Chain Hub: Angelique W. Beslic — K2Slgt-y1wo @ 00:23:27] [K2Slgt-y1wo @ 00:22:06]",
             "items": [
               "No committed contract goes live without a compliance and rebate tracker built in Power BI or Tableau and checked against the committed 70, 80, or 90 percent [Healthcare Supply Chain Hub: Angelique W. Beslic — K2Slgt-y1wo @ 00:26:28].",
               "Every carve-out carries written clinical justification inside the contract, such as an enhanced addendum to the GPO contract [Healthcare Supply Chain Hub: Angelique W. Beslic — K2Slgt-y1wo @ 00:23:09].",
@@ -5089,7 +5089,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "fd1dd73e3eab6ecf"
+      "revision": "a7789263e5ca76fa"
     },
     {
       "id": "Q8",
@@ -5265,7 +5265,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Where the hidden money sits",
-            "body": "Four plays practitioners use to find savings that earlier audits and internal staff walk past.",
+            "body": "Four plays practitioners use to find savings that earlier audits and internal staff walk past. [kconole2011 — meAxKn8Td5k @ 00:01:52] [T9lHBjJeZVI @ 00:00:14]",
             "items": [
               "Run a go-behind audit on accounts other firms already combed: Auditel found multiple data-account billing errors on a client audited twice before and pulled a $165,000 credit on one account [Auditel, Inc. Telecom Expense Management — YAHf-FXxBCM @ 00:01:19].",
               "Hunt sales tax that vendors over-collect; DCI says it happens more than you think and it not only finds it but gets the money refunded back to the client [kconole2011 — meAxKn8Td5k @ 00:01:52].",
@@ -5424,7 +5424,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Do Not Book a Saving Until the Invoice Proves It",
-            "body": "Every reported loss traces back to a change that was requested but never verified on the bill, an audit treated as final, or a license nobody owned. Clear these four checks before reporting savings to a client.",
+            "body": "Every reported loss traces back to a change that was requested but never verified on the bill, an audit treated as final, or a license nobody owned. Clear these four checks before reporting savings to a client. [RadiusPoint — mFoRTIncoOI @ 00:03:17] [Auditel, Inc. Telecom Expense Management — F00NVfaC6Tk @ 00:02:21]",
             "items": [
               "Track every disconnect and rate-change order until the next invoice confirms it, because providers place orders incorrectly or not at all while the account keeps billing [Auditel, Inc. Telecom Expense Management — F00NVfaC6Tk @ 00:01:33].",
               "On any closed site, work the vendor line by line for leftover equipment such as a still-activated modem generating charges after devices were moved or ported [Ancy Alphonse — RV9K4EXWxJs @ 00:04:19].",
@@ -5740,7 +5740,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "ebee072078db0beb"
+      "revision": "f90a53ad1d4a425c"
     },
     {
       "id": "Q9",
@@ -5794,9 +5794,9 @@
           "number": 1,
           "title": "The Practitioner Consensus",
           "paragraphs": [
-            "Every operator who has opened up a client's books reports the same blind spot: leadership undercounts its SaaS footprint by a wide margin. SaaS Procurement Insider says leaders guess 40 to 70 vendors and a proper audit lands two to four times higher, driven by shadow IT, departmental buys, and free trials quietly auto-renewing on a credit card [udHdwtjP7yM @ 00:00:00]. Zylo co-founder Ben, presenting with SAP Concur, gives the enterprise version: a financial services firm estimated $100M in spend and discovery surfaced $300M, while a high-growth tech company that believed it ran 70 apps actually had 223, with 118 arriving through expense reports [ARjBgExQ3oQ @ 00:16:23]. Zylo's index adds that 37% of apps are bought by employees and expensed, and IT now buys only about 18% of software, so the purchase trail sits with finance, business units and individual staff rather than one owner [ARjBgExQ3oQ @ 00:10:21]. Mike Austin of MetrixData 360 frames the same gap as an ownership failure: shadow IT thrives where nobody owns the category, illustrated by a manager approving a tool at '20 bucks a month' [lB5ThkY4hMA @ 00:34:04]. The baseline prerequisite is an honest master list of who pays for what, built before anyone argues about which tool to buy. [SAP Concur — ARjBgExQ3oQ @ 00:15:17]",
+            "Every operator who has opened up a client's books reports the same blind spot: leadership undercounts its SaaS footprint by a wide margin. SaaS Procurement Insider says leaders guess 40 to 70 vendors and a proper audit lands two to four times higher, driven by shadow IT, departmental buys, and free trials quietly auto-renewing on a credit card [udHdwtjP7yM @ 00:00:00]. Zylo co-founder Ben, presenting with SAP Concur, gives the enterprise version: a financial services firm estimated $100M in spend and discovery surfaced $300M, while a high-growth tech company that believed it ran 70 apps actually had 223, with 118 arriving through expense reports [ARjBgExQ3oQ @ 00:16:23]. Zylo's index adds that 37% of apps are bought by employees and expensed, and IT now buys only about 18% of software, so the purchase trail sits with finance, business units and individual staff rather than one owner [ARjBgExQ3oQ @ 00:10:21]. Mike Austin of MetrixData 360 frames the same gap as an ownership failure: shadow IT thrives where nobody owns the category, illustrated by a manager approving a tool at '20 bucks a month' [lB5ThkY4hMA @ 00:34:04]. The baseline prerequisite is an honest master list of who pays for what, built before anyone argues about which tool to buy. [SAP Concur — ARjBgExQ3oQ @ 00:15:17] [SAP Concur — ARjBgExQ3oQ @ 00:23:22]",
             "The consensus build order starts with money, then identity. SaaS Procurement Insider pulls every vendor payment from the last 12 months out of the ERP and invoices, starting from the SaaS cost category, then cross-references the SSO directory, calling authentication data a 'goldmine'; invoices plus SSO get an operator 80% of the way [udHdwtjP7yM @ 00:03:50]. CloudEagle teaches the identical sequence for smaller shops: start from accounting records, cross-check the IT admin list, and capture app, owner, license count and renewal date [M0ICfl_2HyY @ 00:01:48]. Zylo's 'follow the money' pillar runs across Concur and the ERP with AI normalization, and the Concur integration pulls a full year of history, scans every expense category because miscategorization is common, and tracks spend down to the individual employee [ARjBgExQ3oQ @ 00:22:55]. NinjaOne's review-cycle playbook then layers identity on top, integrating the SaaS management platform with Entra ID or Okta and tracking four metrics: inventory by department, active versus dormant users, allocation versus utilization, and security posture covering MFA, SSO and access controls [ORh7DquM3lY @ 00:01:31]. Across all four, the master list is the asset: vendor, annual cost, cost center, renewal date and contract owner are the fields that later drive every cut and every negotiation.",
-            "On the size of the prize, practitioners converge on roughly a third of spend. Mike Austin says Gartner's 30% SaaS waste figure is 'conservative,' that he routinely finds 30 to 40% waste in Microsoft 365, and that on a $10M SaaS budget that means $3M burned [lB5ThkY4hMA @ 00:15:17]. Zylo's SaaS Management Index puts license waste at 44% in any 30-day period, against average annual software spend of about $50M, making software the second-largest operating expense after people [ARjBgExQ3oQ @ 00:09:33]. SaaS Procurement Insider expects a first audit to surface 15 to 30% of spend to eliminate or right-size, and opens the right-size conversation with the vendor 90 days before renewal [udHdwtjP7yM @ 00:15:33]. NinjaOne sets the same clock, holding reviews 60 to 90 days ahead of major renewals so there is time to optimize, with quarterly cycles for high-change environments, semi-annual for stable clients, and an annual baseline before renewals, M&A, layoffs or audits [ORh7DquM3lY @ 00:01:07]. The shared logic is blunt: auto-renewal at last year's count is where the money leaks, so the audit has to finish while there is still leverage to cut seats, downgrade tiers, or walk away entirely. [Q3VZHAsymcg @ 00:02:15]"
+            "On the size of the prize, practitioners converge on roughly a third of spend. Mike Austin says Gartner's 30% SaaS waste figure is 'conservative,' that he routinely finds 30 to 40% waste in Microsoft 365, and that on a $10M SaaS budget that means $3M burned [lB5ThkY4hMA @ 00:15:17]. Zylo's SaaS Management Index puts license waste at 44% in any 30-day period, against average annual software spend of about $50M, making software the second-largest operating expense after people [ARjBgExQ3oQ @ 00:09:33]. SaaS Procurement Insider expects a first audit to surface 15 to 30% of spend to eliminate or right-size, and opens the right-size conversation with the vendor 90 days before renewal [udHdwtjP7yM @ 00:15:33]. NinjaOne sets the same clock, holding reviews 60 to 90 days ahead of major renewals so there is time to optimize, with quarterly cycles for high-change environments, semi-annual for stable clients, and an annual baseline before renewals, M&A, layoffs or audits [ORh7DquM3lY @ 00:01:07]. The shared logic is blunt: auto-renewal at last year's count is where the money leaks, so the audit has to finish while there is still leverage to cut seats, downgrade tiers, or walk away entirely. [Provision Networks — Q3VZHAsymcg @ 00:02:15]"
           ],
           "table": {
             "caption": "Where the practitioners agree before a single license is touched",
@@ -5916,7 +5916,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Shortcuts the operators use to find seats nobody else finds",
-            "body": "These are the small moves practitioners use to compress audit time, catch hidden seats, and stop new spend before it lands.",
+            "body": "These are the small moves practitioners use to compress audit time, catch hidden seats, and stop new spend before it lands. [Provision Networks — Q3VZHAsymcg @ 00:02:15]",
             "items": [
               "Upload the 12-month transaction CSV to AI for categorization; a job that takes two days drops to two hours [SaaS Procurement Insider — udHdwtjP7yM @ 00:01:50]",
               "Cross-match app user lists against HRIS every quarter to catch leavers and role-changers still holding paid seats [SaaS Procurement Insider — udHdwtjP7yM @ 00:07:57]",
@@ -6009,8 +6009,8 @@
         {
           "heading": "Section 4: Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
-            "The most expensive trap is cutting seats while the vendor still holds the only usage records. Mike Austin of MetrixData 360 watched a client cut 30% of its Adobe licenses, only for Adobe to use assignment history to demand more: the client was assessed at 250 licenses against 200 actually in use, because Adobe contracts require month-to-month usage records, which Austin calls an unofficial audit [lB5ThkY4hMA @ 00:16:32]. Bad information also comes from the sell side; one client was told by both its Microsoft rep and its reseller that it could not reduce licenses at the anniversary, and Austin says it can [lB5ThkY4hMA @ 00:18:14]. Flexera puts the downside in numbers: two-thirds of enterprises expect an audit within 12 months, and 25% of audited organizations pay over $1,000,000 in true-ups [XMooFDnRJEE @ 00:00:00]. ITAM Now shows how the paperwork itself bites inside ServiceNow SAM: entitlements must be imported with manufacturer part numbers rather than reseller numbers from CDW, SHI, SoftwareOne or SoftChoice, and the import failed until an agreement type was set, with an enterprise agreement allowing overage until true-up [JLEo4uQ_STM @ 00:05:01]. Clean entitlement and assignment records, kept in-house, are the only real defense when the vendor runs its own recount.",
-            "The second failure is trusting license data that cannot see real usage. MetrixData 360's Mike Austin says Snow's SaaS connector cannot judge whether a user needs E5 or F5, Adobe Pro versus Reader needs telemetry, and inventories alone never show usage [lB5ThkY4hMA @ 00:19:23]. Flexera's rightsizing demo shows what the telemetry surfaces once connected: 4,454 users with no activity in Apps for Enterprise who could drop from E5 to E1, non-Power BI users who could move from E5 to E3, and users holding both E3 and E5 at once, with savings priced at actual negotiated cost rather than MSRP [PNMNLFBOp7E @ 00:03:47]. YouAttest flags the quieter leak: default birthright licenses handed out automatically go unflagged and add up over time [NCcXkxFkX8k @ 00:05:05]. SaaS Procurement Insider adds that the data itself is gated; SSO sits behind the vendor's top tier because vendors know SSO access gives buyers the data to negotiate against them, so the play is to ask for SSO at no extra cost framed as security and compliance, and to treat any refusal to hand over user lists, last login, 90-day login counts and session duration as a signal [udHdwtjP7yM @ 00:07:20]. Session length matters too: 90-second averages mean view-only use.",
+            "The most expensive trap is cutting seats while the vendor still holds the only usage records. Mike Austin of MetrixData 360 watched a client cut 30% of its Adobe licenses, only for Adobe to use assignment history to demand more: the client was assessed at 250 licenses against 200 actually in use, because Adobe contracts require month-to-month usage records, which Austin calls an unofficial audit [lB5ThkY4hMA @ 00:16:32]. Bad information also comes from the sell side; one client was told by both its Microsoft rep and its reseller that it could not reduce licenses at the anniversary, and Austin says it can [lB5ThkY4hMA @ 00:18:14]. Flexera puts the downside in numbers: two-thirds of enterprises expect an audit within 12 months, and 25% of audited organizations pay over $1,000,000 in true-ups [XMooFDnRJEE @ 00:00:00]. ITAM Now shows how the paperwork itself bites inside ServiceNow SAM: entitlements must be imported with manufacturer part numbers rather than reseller numbers from CDW, SHI, SoftwareOne or SoftChoice, and the import failed until an agreement type was set, with an enterprise agreement allowing overage until true-up [JLEo4uQ_STM @ 00:05:01]. Clean entitlement and assignment records, kept in-house, are the only real defense when the vendor runs its own recount. [MetrixData 360 — lB5ThkY4hMA @ 00:03:17]",
+            "The second failure is trusting license data that cannot see real usage. MetrixData 360's Mike Austin says Snow's SaaS connector cannot judge whether a user needs E5 or F5, Adobe Pro versus Reader needs telemetry, and inventories alone never show usage [lB5ThkY4hMA @ 00:19:23]. Flexera's rightsizing demo shows what the telemetry surfaces once connected: 4,454 users with no activity in Apps for Enterprise who could drop from E5 to E1, non-Power BI users who could move from E5 to E3, and users holding both E3 and E5 at once, with savings priced at actual negotiated cost rather than MSRP [PNMNLFBOp7E @ 00:03:47]. YouAttest flags the quieter leak: default birthright licenses handed out automatically go unflagged and add up over time [NCcXkxFkX8k @ 00:05:05]. SaaS Procurement Insider adds that the data itself is gated; SSO sits behind the vendor's top tier because vendors know SSO access gives buyers the data to negotiate against them, so the play is to ask for SSO at no extra cost framed as security and compliance, and to treat any refusal to hand over user lists, last login, 90-day login counts and session duration as a signal [udHdwtjP7yM @ 00:07:20]. Session length matters too: 90-second averages mean view-only use. [MetrixData 360 — lB5ThkY4hMA @ 00:02:03]",
             "Shadow IT failures land as breach costs and legal exposure, not just wasted seats. IronEdge Group's panel cites IBM's 2025 Cost of a Data Breach figures: unsanctioned shadow AI adds an average of $670,000 per breach against a stated US average breach cost of about $3.3M [nsIixe4EZI0 @ 00:09:02]. The same panel warns that Copilot indexes SharePoint, so without correct permissions and sensitivity labels payroll data can surface to ordinary users [nsIixe4EZI0 @ 00:16:16]. The Tech Compliance Blueprint says over 60% of all breaches originate through third-party SaaS vendors while the enterprise stays legally accountable, and passive questionnaires are unenforceable without contract terms: right to audit, MFA and encryption warranties, 24-to-48-hour incident notice, and standalone cyber insurance for Tier 1 vendors [WiNczR6ugRY @ 00:01:32]. Mike Austin of MetrixData 360 traces the cost side to ownership: shadow IT thrives without an owner, one manager waved through a tool at 20 bucks a month, and help desk tickets showed mind-mapping software bought 150 times in 60 days [lB5ThkY4hMA @ 00:34:04]. Small approvals priced at $5 or $20 a month, often never purchased at all because free trials let tools spread, are exactly how waste and attack surface compound together inside the business, one card swipe at a time. [MetrixData 360 — lB5ThkY4hMA @ 00:26:16]"
           ],
           "table": {
@@ -6069,7 +6069,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before any seat is cut or any renewal is signed",
-            "body": "Every item below comes from a loss, a reversal, or a blind spot a practitioner hit firsthand. Clear all four before the reclaim script runs or the renewal paperwork moves.",
+            "body": "Every item below comes from a loss, a reversal, or a blind spot a practitioner hit firsthand. Clear all four before the reclaim script runs or the renewal paperwork moves. [SaaS Procurement Insider — udHdwtjP7yM @ 00:07:20]",
             "items": [
               "Hold your own month-to-month assignment records before cutting Adobe or Microsoft seats; Adobe assessed one client at 250 against 200 in use [MetrixData 360 — lB5ThkY4hMA @ 00:16:32].",
               "Demand the user list, last login, 90-day login count and session duration in writing before renewal, and read a refusal as a signal [SaaS Procurement Insider — udHdwtjP7yM @ 00:06:44].",
@@ -6401,7 +6401,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "f9293569ec595cbf"
+      "revision": "8e0bdb97abfee387"
     },
     {
       "id": "Q10",
@@ -6415,7 +6415,7 @@
       "subtitle": "Six-step software negotiation, key contract terms and attorney-flagged gotchas, renewal traps, price caps multiplied by term length, auto-renewal review, unused-seat renewal strategy, HubSpot downgrade windows, Salesforce renewal tips, Microsoft EA true-up flexibility, Oracle market-rate benchmarking, and the most underrated negotiation tactic",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Buy-side SaaS operators converge on one rule: renewals are won before the vendor's clock runs out. Tropic starts 60 to 90 days ahead, Marcus Harris sets a 60-day floor, and The Negotiator Guru plans Salesforce six months out with the real negotiation landing three months prior. The usage baseline is the weapon: 8 out of 10 Negotiator Guru clients are over-licensed, and fynk's case shows 40 seats renewed at €19,200 with only 12 actual users. Street mechanics include flat renewal quotes, scenario pricing, low anchors, 3 to 5% uplift caps, 40% benchmark discounts on Oracle ERP cloud, and Microsoft seat-reduction rights traded for new spend. The fights are in the fine print: UpperEdge exposes caps multiplied by term length, Harris dissects volume, spend, and term conditions on caps, and Zylo argues value concessions beat beating vendors up on price. [Tropic — veu6EUBTdBE @ 00:04:24] [fynk — QLqtDhk3PoI @ 00:03:27]",
+      "executive_summary": "Buy-side SaaS operators converge on one rule: renewals are won before the vendor's clock runs out. Tropic starts 60 to 90 days ahead, Marcus Harris sets a 60-day floor, and The Negotiator Guru plans Salesforce six months out with the real negotiation landing three months prior. The usage baseline is the weapon: 8 out of 10 Negotiator Guru clients are over-licensed, and fynk's case shows 40 seats renewed at €19,200 with only 12 actual users. Street mechanics include flat renewal quotes, scenario pricing, low anchors, 3 to 5% uplift caps, 40% benchmark discounts on Oracle ERP cloud, and Microsoft seat-reduction rights traded for new spend. The fights are in the fine print: UpperEdge exposes caps multiplied by term length, Harris dissects volume, spend, and term conditions on caps, and Zylo argues value concessions beat beating vendors up on price. [Tropic — veu6EUBTdBE @ 00:04:24] [fynk — QLqtDhk3PoI @ 00:03:27] [fynk — QLqtDhk3PoI @ 00:00:53]",
       "key_metrics": [
         {
           "label": "Renewal Kickoff Window",
@@ -6575,7 +6575,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Leverage Moves Reps Hope You Skip",
-            "body": "Small procedural moves that shift leverage back to the buyer before and during the renewal cycle.",
+            "body": "Small procedural moves that shift leverage back to the buyer before and during the renewal cycle. [Tropic — veu6EUBTdBE @ 00:04:24]",
             "items": [
               "Keep the final approver off discovery calls: vendors negotiate differently without the decision-maker in the room, and you keep the 'I need to run this by my team' buffer [Tropic — veu6EUBTdBE @ 00:02:57]",
               "Salesforce renewal dates are very easy to extend by 30, 60, or 90 days even when reps say they cannot [The Negotiator Guru — dOTg4A37x5g @ 00:03:37]",
@@ -6736,7 +6736,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before The Notice Date Passes",
-            "body": "Every renewal file clears these four checks before the opt-out window closes; each one traces to a loss a named practitioner watched happen.",
+            "body": "Every renewal file clears these four checks before the opt-out window closes; each one traces to a loss a named practitioner watched happen. [fynk — QLqtDhk3PoI @ 00:03:07]",
             "items": [
               "Calendar the notice deadline, not the renewal date, and route the reminder to both the owner and a backup so a departed buyer cannot orphan the tool [fynk — QLqtDhk3PoI @ 00:02:44].",
               "Send written notice to the address the contract specifies and keep proof it arrived, because a friendly chat with the account manager may not count and deleting accounts does not end the commitment [fynk — QLqtDhk3PoI @ 00:04:10].",
@@ -7068,7 +7068,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "a24b5d38070bed71"
+      "revision": "888eb35b534c6d7b"
     },
     {
       "id": "Q11",
@@ -7242,7 +7242,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Moves the operators swear by",
-            "body": "Small, specific plays the practitioners use to protect price and book more meetings.",
+            "body": "Small, specific plays the practitioners use to protect price and book more meetings. [Sell Better — aW8jAYnvqyI @ 00:33:25]",
             "items": [
               "After walking procurement through the CRO's numbers, ask the CRO \"how believable\" the case is; \"very believable\" turned a $200k budget into a $385k signature [Caliber (Formerly pclub.io) — lmaQjDuWaSY @ 00:03:36]",
               "If cash is the blocker, confirm it is the last objection before conceding quarterly billing, net 60/90, or delayed payments: \"do not offer that until you know that this is the last thing\" [Caliber (Formerly pclub.io) — lmaQjDuWaSY @ 00:08:39]",
@@ -7401,7 +7401,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill-Switch Checks Before Scaling Dials, Deals, or Comp",
-            "body": "Hard stops drawn from dials, deals, and comp plans that already failed on the floor. Clear all four before adding reps, raising quotas, or walking into procurement.",
+            "body": "Hard stops drawn from dials, deals, and comp plans that already failed on the floor. Clear all four before adding reps, raising quotas, or walking into procurement. [Money Machine — cjmKIrc6hgE @ 00:09:13] [cjmKIrc6hgE @ 00:02:08]",
             "items": [
               "No opener stays in rotation past a dial block that books nothing; Armand's 800 dials over four weeks booked zero meetings [Sell Better — aW8jAYnvqyI @ 00:08:01].",
               "No payment-term concession goes on the table until cash is confirmed as the last objection [Caliber (Formerly pclub.io) — lmaQjDuWaSY @ 00:08:39].",
@@ -7733,7 +7733,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "7ac2c609e4b472aa"
+      "revision": "18280279083d4a37"
     },
     {
       "id": "Q12",
@@ -7909,7 +7909,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Where the Money Hides in Uplifts, Fees, and Meters",
-            "body": "The operators who extract the most from SaaS pricing treat the renewal clause, the fee lines, and the overage meter as negotiable surfaces in their own right, not as fine print.",
+            "body": "The operators who extract the most from SaaS pricing treat the renewal clause, the fee lines, and the overage meter as negotiable surfaces in their own right, not as fine print. [Willingness to Pay — BGb6-WKMNN4 @ 00:08:54]",
             "items": [
               "Use the maximum uplift setting as a ceiling for negotiation or CPI instead of a fixed rate when the buyer is expected to haggle at renewal [MonetizeNow — x0K0bAATQIA @ 00:00:21].",
               "Open escalator talks at seven percent; procurement will take you down to four, so the high anchor is what protects the uplift [Champion Leadership — jOL79tUtq3o @ 00:31:08].",
@@ -8068,7 +8068,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Close the Leaks Before the New Price Ships",
-            "body": "Four gates to clear before launching a seat, usage or credit architecture, each pulled from a loss or blowup a practitioner reported.",
+            "body": "Four gates to clear before launching a seat, usage or credit architecture, each pulled from a loss or blowup a practitioner reported. [The Innovation Attorney — ubYfOw6FSPA @ 00:10:16]",
             "items": [
               "Cap AI losses with a fair-use policy and pilot with 5 to 20 customers before opening usage to the full base [Champion Leadership — jOL79tUtq3o @ 00:18:01].",
               "Store the renewal uplift as a fixed or maximum percentage on the quote so it is never missed at renewal [MonetizeNow — x0K0bAATQIA @ 00:00:21].",
@@ -8400,11 +8400,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "3c1ac134f0052fa5"
+      "revision": "b52c46c8630c3dbd"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 72444,
+  "total_word_count": 72734,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol037_saas_discount_and_gpo_arbitrage_corpus.json.",
-  "updated_at": "2026-11-27T02:24:33Z"
+  "updated_at": "2026-11-27T06:24:07Z"
 }

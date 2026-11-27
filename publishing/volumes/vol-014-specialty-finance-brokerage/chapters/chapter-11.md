@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Brokers and lenders across the field agree that DSCR is the gatekeeper metric: divide what the property earns by what the debt costs, and if the answer clears the lender's bar, personal income, W-2s and tax returns stop mattering. Small-balance DSCR lenders like Ryan Marks, Andrew Russell and Brandon Turner qualify on gross market rent against full PITI, with a 1.0 floor at SEI Mortgage and a 1.2 target at Turner's shop, while commercial underwriters such as Trevor Calton, Tactica RES and Chalkboard Real Estate size loans off NOI at 1.2 to 1.25x. Once a deal crosses five units, Marks reports 680 credit, 25% down and six months reserves. The sharpest split is debt yield: Academy For Commercial Lending argues it, not DSCR, separated CMBS loans that refinanced cleanly (13.3% to 14.4%) from sub-10% failures. [Eli the DSCR Pro — 6P1p0e_NBxs @ 00:04:29] [SExreBEJY5Q @ 00:02:56] [Academy For Commercial Lending — NHfs2vBPCys @ 00:03:06]
+Brokers and lenders across the field agree that DSCR is the gatekeeper metric: divide what the property earns by what the debt costs, and if the answer clears the lender's bar, personal income, W-2s and tax returns stop mattering. Small-balance DSCR lenders like Ryan Marks, Andrew Russell and Brandon Turner qualify on gross market rent against full PITI, with a 1.0 floor at SEI Mortgage and a 1.2 target at Turner's shop, while commercial underwriters such as Trevor Calton, Tactica RES and Chalkboard Real Estate size loans off NOI at 1.2 to 1.25x. Once a deal crosses five units, Marks reports 680 credit, 25% down and six months reserves. The sharpest split is debt yield: Academy For Commercial Lending argues it, not DSCR, separated CMBS loans that refinanced cleanly (13.3% to 14.4%) from sub-10% failures. [Eli the DSCR Pro — 6P1p0e_NBxs @ 00:04:29] [SExreBEJY5Q @ 00:02:56] [Academy For Commercial Lending — NHfs2vBPCys @ 00:03:06] [OOFsomPO_Mc @ 00:03:41]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ The program terms brokers quote vary by desk, and the numbers are worth memorizi
 
 > **INSIDER PRO-TIPS — What the closers do before the appraisal lands**
 > 
-> The operators who close DSCR deals cleanly front-load the rent number, the reserve proof, the concession structure and the debt yield check before the file ever reaches underwriting.
+> The operators who close DSCR deals cleanly front-load the rent number, the reserve proof, the concession structure and the debt yield check before the file ever reaches underwriting. [Eli the DSCR Pro — 6P1p0e_NBxs @ 00:04:29]
 > - Pull your own rent comps before going under contract and run the DSCR twice, once at your rent and once at market rent, because the lender uses the appraiser's rent schedule, not your lease or pro forma [Brandon Turner | Real Estate Investor — -W2ThDxeu-o @ 00:15:28].
 > - Reserves do not have to move: 401k, brokerage, business checking, personal checking and savings all count toward the six-month requirement, but tell the lender the asset type up front since not every account is credited at 100% of balance [SEI Mortgage - Ryan Marks — OOFsomPO_Mc @ 00:07:48].
 > - Underwrite debt yield alongside DSCR from day one and know the bar moves by asset class: multifamily often 8% to 9%, special purpose and owner-occupied 11% to 13% or more [Academy For Commercial Lending — NHfs2vBPCys @ 00:05:22].
@@ -122,7 +122,7 @@ Structure traps finish the list. Ryan Marks' six-unit client took the interest-o
 
 > **OPERATOR GATE — Four checks before a DSCR file goes under contract**
 > 
-> Every one of these checks comes from a deal a practitioner watched fail, shrink, or get repriced. Clear all four before earnest money goes out.
+> Every one of these checks comes from a deal a practitioner watched fail, shrink, or get repriced. Clear all four before earnest money goes out. [Brandon Turner | Real Estate Investor — -W2ThDxeu-o @ 00:14:00]
 > - Run DSCR twice, once at your rent and once at market rent; if it only works at your higher number you have a hope of a deal, not a deal [Brandon Turner | Real Estate Investor — -W2ThDxeu-o @ 00:15:28].
 > - Underwrite the deal, not just the loan: set aside about 3% vacancy, 5-10% repairs, 5-10% capex and 10% management, because a 1.2 approval leaves only 20% of buffer [Brandon Turner | Real Estate Investor — -W2ThDxeu-o @ 00:11:42].
 > - Check debt yield against the lender requirement next to DSCR; a deal that cleared 1.20 at 65% LTV still needed 60% LTV to reach 10.64% against a 10.5% bar [Tactica RES — ZgYmvPS5gJY @ 00:05:06]. [ZgYmvPS5gJY @ 00:02:48]
@@ -137,7 +137,7 @@ Structure traps finish the list. Ryan Marks' six-unit client took the interest-o
 - [ ] Pull your own rent comps before going under contract and run DSCR at both your rent and market rent, because the lender uses the appraiser's number [Brandon Turner | Real Estate Investor — -W2ThDxeu-o @ 00:15:28].
 - [ ] Size the maximum loan by dividing NOI by the lender minimum DSCR, then plug the capped payment into a loan calculator like bankrate.com until the payment matches [Chalkboard Real Estate — F8RMxGMNHtM @ 00:03:47].
 - [ ] Ask the loan officer whether there is a prepayment penalty and what the rate pricing or closing cost is for less than five years [I Am Andrew Russell — SExreBEJY5Q @ 00:14:44].
-- [ ] Document six months of PITI reserves for five-plus units from liquid accounts such as 401k, brokerage or checking, and tell the lender the asset types up front [SEI Mortgage - Ryan Marks — OOFsomPO_Mc @ 00:08:18].
+- [ ] Document six months of PITI reserves for five-plus units from liquid accounts such as 401k, brokerage or checking, and tell the lender the asset types up front [SEI Mortgage - Ryan Marks — OOFsomPO_Mc @ 00:08:18]. [OOFsomPO_Mc @ 00:07:05]
 - [ ] Structure up to 6% seller concessions before going under contract so they can cover closing costs or buy down the rate [SEI Mortgage - Ryan Marks — OOFsomPO_Mc @ 00:05:14].
 - [ ] Calculate debt yield and the loan constant against the cap rate, and pay less for the asset when the loan constant exceeds the cap rate [Tactica RES — ZgYmvPS5gJY @ 00:07:43].
 

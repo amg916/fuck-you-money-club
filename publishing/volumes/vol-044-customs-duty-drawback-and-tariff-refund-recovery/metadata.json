@@ -61,7 +61,7 @@
   "title": "CUSTOMS DUTY DRAWBACK, TARIFF REFUND & ANTITRUST CLAIM RECOVERY",
   "subtitle": "Claim the 99% drawback refund most importers leave unclaimed, file clean CAPE declarations for IEEPA refunds, protest inside 180 days, size bonds at 10% of duties, and file for antitrust settlement money that only 4% of eligible consumers claim",
   "chapter_count": 12,
-  "total_word_count": 73239,
+  "total_word_count": 73548,
   "expert_youtube_link_count": 210,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:34Z",
+  "updated_at": "2026-11-27T06:24:09Z",
   "provenance_verification": {
     "volume_id": "vol-044-customs-duty-drawback-and-tariff-refund-recovery",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "a508cbeba4cd0f15bbd2b9810e1a8c76bdcfaa0bab3613e7c9692aaedaa400d4",
-    "content_sha256": "63f4fe95db12e482af3f73f7147fe9d1836855f3cde4a33f80b457f178118486",
+    "content_sha256": "7195f307ac6c2a136c105db8466b3ec637cb6b6765dc09ee5aadbb799c5a76f1",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 697,
+    "total_verified_elements": 721,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "687e622a331d8f15973a5953dc23b0f3a0e3aece317652b6be3374c42dee67a2",
+    "claim_ledger_sha256": "967f6e8f9db2edfadce44428f8378cc6ee39d0f074a2e8e08042ae2d66ed1115",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -227,6 +227,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "548261607583fd5173973762"
+    "builder_source_sha256": "ebd2527c7a6616f66ab6c92a"
   }
 }

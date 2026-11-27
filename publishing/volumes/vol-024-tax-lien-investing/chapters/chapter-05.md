@@ -74,7 +74,7 @@ Bidding tactics center on reading competition and refusing to chase. Dustin Hahn
 
 > **INSIDER PRO-TIPS — Edges the operators use on sale day**
 > 
-> These are the small timing, funding and venue moves that separate the bidders who win at a fraction of value from the ones who overpay or miss the sale.
+> These are the small timing, funding and venue moves that separate the bidders who win at a fraction of value from the ones who overpay or miss the sale. [Tax Lien School Highlights - Dustin Hahn — M8AxkDXoffk @ 00:03:08]
 > - Run the heavy due diligence one to two weeks before the auction so the property is still likely to be available on sale day [Tax Sale Secrets — AO4ZqaMio7s @ 01:41:13].
 > - Put the RealAuction deposit in at the county counter by 4 pm the day prior and use ACH only for the final payment, because ACH needs four working days [Loren Brown - The 5am Reinvention Project — gamhQuWz38o @ 00:06:56].
 > - Hunt sales whose registration closes months in advance, which is very rare and thins the bidder pool before the auction opens [Tax Lien School Highlights - Dustin Hahn — M8AxkDXoffk @ 00:03:08].
@@ -122,7 +122,7 @@ The third failure mode is operational: money, timing and competition. Tax Sale S
 
 > **OPERATOR GATE — Do Not Bid Until All Four Clear**
 > 
-> Every item below maps to a loss, near-miss, or trap a named practitioner hit firsthand. A parcel that fails any one of them gets struck from the bid sheet, no matter how low the opening bid.
+> Every item below maps to a loss, near-miss, or trap a named practitioner hit firsthand. A parcel that fails any one of them gets struck from the bid sheet, no matter how low the opening bid. [The Jackie Jackson | Tax Deed & Real Estate Coach — Pz2ZCMuIox4 @ 00:12:04]
 > - Current photo or boots on the ground: no bid on a parcel without a current image, because county and Street View shots run years stale [Tax Sale Secrets — IMGzMnzQiZQ @ 01:29:27].
 > - Parcel verified on the property appraiser site for usage and description, not the vendor's assessed value or listing photo [The Jackie Jackson | Tax Deed & Real Estate Coach — Pz2ZCMuIox4 @ 00:12:04].
 > - Encumbrances cleared: title search for hidden, municipal and IRS liens, plus any surviving deed of trust on Texas redemption deeds [Ted Thomas — 41UuQtBLiBo @ 00:03:04].
@@ -135,7 +135,7 @@ The third failure mode is operational: money, timing and competition. Tax Sale S
 ## Action Checklist
 
 - [ ] Call the county, ask what happens to properties that do not sell at the tax deed auction, and request the over-the-counter list [Dustin Hahn — ES5ZPyHRFMM @ 00:08:09].
-- [ ] Screen online auctions by bidder-to-item ratio, skip sales like 48 bidders on 2 items, and register before cutoffs that can close months ahead [Tax Lien School Highlights - Dustin Hahn — M8AxkDXoffk @ 00:03:08].
+- [ ] Screen online auctions by bidder-to-item ratio, skip sales like 48 bidders on 2 items, and register before cutoffs that can close months ahead [Tax Lien School Highlights - Dustin Hahn — M8AxkDXoffk @ 00:03:08]. [M8AxkDXoffk @ 00:00:31]
 - [ ] Click every parcel ID through to the county site, then run the parcel number through Regrid to catch landlocked or irregular lots [Tax Lien School Highlights - Dustin Hahn — prp5x8F5I60 @ 00:01:32].
 - [ ] Pull a comparative market analysis, set a predetermined maximum bid, and hire someone off Craigslist for current photos before bidding [Tax Sale Secrets — IMGzMnzQiZQ @ 01:35:08].
 - [ ] Run the daily RealAuction practice auctions until the bidding process is familiar, then do major due diligence one to two weeks before the sale [Tax Sale Secrets — AO4ZqaMio7s @ 00:15:56]. [Tax Sale Secrets — AO4ZqaMio7s @ 01:41:13]

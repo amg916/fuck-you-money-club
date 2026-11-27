@@ -6,13 +6,13 @@
 
 ## Executive Summary
 
-Mineral-rights practitioners treat the division order as the operator's statement of your decimal interest, not a lease amendment, and agree that the decimal gets rebuilt before anything is signed: net mineral acres divided by unit acres times lease royalty rate. Matt Sands runs 160/1280 x 18.75% to 0.0234375; Royalty Clerk, NARO, Steven Hatcher and Mineral View run parallel checks and tell owners to demand the operator's working in writing when numbers diverge. The W-9 goes back no matter what to dodge roughly 28% backup withholding. The split is over the paper itself: Blue Mesa Minerals swaps in the NADOA model form, which nearly all of about 130 operators accept, while Oklahoma attorney Richard Winblad says never sign even that form, citing Hull v. Sun Refining, attorney fees, and 12% compounded interest on late pay. [Royalty Clerk — blbomhUd0sA @ 00:02:22] [UHD Continuing and Professional Education — QKj_eILAG2k @ 00:10:24] [W3POOsq6ka0 @ 00:01:31]
+Mineral-rights practitioners treat the division order as the operator's statement of your decimal interest, not a lease amendment, and agree that the decimal gets rebuilt before anything is signed: net mineral acres divided by unit acres times lease royalty rate. Matt Sands runs 160/1280 x 18.75% to 0.0234375; Royalty Clerk, NARO, Steven Hatcher and Mineral View run parallel checks and tell owners to demand the operator's working in writing when numbers diverge. The W-9 goes back no matter what to dodge roughly 28% backup withholding. The split is over the paper itself: Blue Mesa Minerals swaps in the NADOA model form, which nearly all of about 130 operators accept, while Oklahoma attorney Richard Winblad says never sign even that form, citing Hull v. Sun Refining, attorney fees, and 12% compounded interest on late pay. [Royalty Clerk — blbomhUd0sA @ 00:02:22] [UHD Continuing and Professional Education — QKj_eILAG2k @ 00:10:24] [W3POOsq6ka0 @ 00:01:31] [Land Training www.landtraining.net — wUqopw4hh2o @ 00:08:57]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Pooled-Unit Decimal Benchmark | 0.0234375 (160 net mineral acres / 1,280-acre unit x 18.75% royalty) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — tJr4jiz31fw @ 00:15:50] |
+| Pooled-Unit Decimal Benchmark | 0.0234375 (160 net mineral acres / 1,280-acre unit x 18.75% royalty) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — tJr4jiz31fw @ 00:15:50] [Royalty Clerk — blbomhUd0sA @ 00:02:22] |
 | Cost of a Half-Size Decimal | $781.25 per month, $9,375 per year, $187,500 over 20 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mineral View — KYu7M4t5LAk @ 00:02:08] |
 | NADOA Model Form Acceptance Rate | Problems with maybe 2 of about 130 operators | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Blue Mesa Minerals — SfX6ycoYg24 @ 00:06:26] |
 | Oklahoma Late-Payment Interest | 12 percent, compounded annually | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Richard Winblad — iD4uCjptCXM @ 00:09:58] |
@@ -45,7 +45,7 @@ The base formula breaks in predictable places, and practitioners name each one. 
 
 The dollar stakes justify the drill. Mineral View models a well grossing $100,000 a month: a correct 0.015625 decimal is worth $1,562.50 before taxes and deductions, while an order showing roughly half, 0.0078125, pays about $781.25, a gap of $9,375 a year and $187,500 over a simplified 20-year illustration [KYu7M4t5LAk @ 00:02:08]. Royalty Clerk shows how small errors compound: on 10,000 barrels at $70, the right 0.0097656 decimal pays $683.59, but a decimal 2.7 percent low pays $665, leaving the owner $18.59 short every month on oil alone [blbomhUd0sA @ 00:02:22]. Payment timing is the other negotiable lever. Sands says Oklahoma owners can elect a $25 minimum threshold so small or declining wells keep producing regular checks instead of one annual payment once a $100 threshold is hit [tJr4jiz31fw @ 00:03:59]. Richard Winblad goes further, saying Oklahoma owners with proceeds between $25 and $100 can request monthly payment. Royalty Clerk lays out the Texas clock: first payment from a new well within 120 days after the end of the month of first sale, then oil within 60 days and gas within 90, late-pay interest at two points above the New York Fed lending rate, and once-a-year payment allowed when $100 or less is owed [SAMqfyu0Ovo @ 00:05:23].
 
-**Formulas, conversions and checkpoints the practitioners run [Land Training www.landtraining.net — 6w9YvetItDc @ 00:08:46]**
+**Formulas, conversions and checkpoints the practitioners run**
 
 | Mechanic or Input | Exact Figure or Method | Where to Get It | Expert Source |
 | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ The dollar stakes justify the drill. Mineral View models a well grossing $100,00
 
 > **INSIDER PRO-TIPS — Shortcuts the Pros Use on the Decimal**
 > 
-> Fast moves that surface a wrong decimal or a bad clause before the order goes back in the mail.
+> Fast moves that surface a wrong decimal or a bad clause before the order goes back in the mail. [Steven Hatcher | Minerals Guy — Z_HlEDh8-rw @ 00:07:42]
 > - When your number misses, ask the operator for the one or two redacted title opinion pages that mention your interest; Sands says operators sometimes share them and they show exactly how the decimal was built [Matt Sands — tJr4jiz31fw @ 00:24:58].
 > - Run the math backward: if the reverse calculation credits you with 20 acres instead of 40, call the operator's land department and work it out before signing [Steven Hatcher | Minerals Guy — Z_HlEDh8-rw @ 00:08:30].
 > - On a Texas order, strike every clause beyond the statutory list, initial each strike with a line saying you do not agree, and return it by a method that gives proof of delivery [Royalty Clerk — DN-VIoSmyF0 @ 00:03:58].
@@ -122,7 +122,7 @@ The third cluster is plain clerical failure. Blue Mesa Minerals has seen decimal
 
 > **OPERATOR GATE — Four Hard Checks Before the Division Order Goes Back in the Mail**
 > 
-> Practitioners who have been burned by clawbacks, deduction clauses, withholding and pay deck errors run these four checks before any signature leaves the house.
+> Practitioners who have been burned by clawbacks, deduction clauses, withholding and pay deck errors run these four checks before any signature leaves the house. [Richard Winblad — iD4uCjptCXM @ 00:03:22] [DN-VIoSmyF0 @ 00:02:14]
 > - Do not sign until your rebuilt decimal matches; if it does not, call the division order department and tell them they made a mistake or convince you that you are wrong [NARO — W3POOsq6ka0 @ 00:02:47].
 > - Kill any clause that makes you liable for the operator's errors or its legal fees, and any cost-deduction language that contradicts a cost-free lease [Blue Mesa Minerals — SfX6ycoYg24 @ 00:03:12].
 > - Return the W-9 no matter what, even on Oklahoma wells where you refuse to sign, or the company withholds the maximum amount the tax code requires [Richard Winblad — iD4uCjptCXM @ 00:09:16].

@@ -239,7 +239,7 @@
       "worksheet_id": "ws-04",
       "number": 4,
       "title": "Multi-Tenant GPU Sharing and Inference Engine Tuning",
-      "purpose": "Turn each shared GPU node into a metered, isolated, multi-tenant asset, then pull the most tokens per GPU out of it. You choose a sharing layer by workload, enforce memory at runtime, align fractional requests with engine memory settings, and pick an inference engine from your prefix-sharing profile and real request sizes.",
+      "purpose": "Turn each shared GPU node into a metered, isolated, multi-tenant asset, then pull the most tokens per GPU out of it. You choose a sharing layer by workload, enforce memory at runtime, align fractional requests with engine memory settings, and pick an inference engine from your prefix-sharing profile and real request sizes. [lasG5MsR-gE @ 00:12:55]",
       "chapter_ref": "Q7-Q8",
       "instructions": [
         "Inventory every GPU node pool by card model and VRAM before you choose a sharing layer, because time-slicing, MIG, MPS and Ray fractions each trade throughput, latency and isolation differently.",
@@ -316,7 +316,7 @@
       "worksheet_id": "ws-05",
       "number": 5,
       "title": "Token Routing, Cheap Self-Hosting, and Voice-AI Telephony",
-      "purpose": "Decide when to rent tokens through a gateway and when to own the serving stack, then wire the telephony layer that voice agents ride on. You set spend bands, gateway budgets and routing modes, test cheap hardware honestly, and choose SIP trunks and CPaaS carriers without leaving an exposed trunk open to toll fraud. [o6WzuMA5VL8 @ 00:10:33]",
+      "purpose": "Decide when to rent tokens through a gateway and when to own the serving stack, then wire the telephony layer that voice agents ride on. You set spend bands, gateway budgets and routing modes, test cheap hardware honestly, and choose SIP trunks and CPaaS carriers without leaving an exposed trunk open to toll fraud. [o6WzuMA5VL8 @ 00:10:33] [Bruno Vega — KVXaHQu32Rw @ 00:03:07]",
       "chapter_ref": "Q9-Q10",
       "instructions": [
         "Place your monthly inference spend in a rent-versus-own band first, and price any managed gateway commission per month and per year against the staff time a self-hosted proxy would demand.",

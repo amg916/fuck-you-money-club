@@ -8,7 +8,7 @@
       "subtitle": "Spend on the phone first, buy insurance and supplies only when a deal closes",
       "caption": "AJ Simmons sequences a lean launch around a $99 CBN membership, a $200 LLC budget, a $25 domain and 400 cold calls in week one, deferring insurance and supplies until a contract is ready to close.",
       "assumptions_note": "Step order follows AJ Simmons's launch plan and operator gates. Dollar figures and call counts are his attributed claims; funnel yields are his ranges, not guarantees.",
-      "note": "Source AJ SIMMONS (VrlDbQP4iQI at 00:14:20, 00:15:12, 00:16:03; QBuGc_Q36dg at 00:05:39; mk-8avM72Ms at 00:02:52). [AJ SIMMONS — VrlDbQP4iQI @ 00:15:51] [Solo Business Systems — hf0U17FyA58 @ 00:04:37] [VrlDbQP4iQI @ 00:05:27]",
+      "note": "Source AJ SIMMONS (VrlDbQP4iQI at 00:14:20, 00:15:12, 00:16:03; QBuGc_Q36dg at 00:05:39; mk-8avM72Ms at 00:02:52). [AJ SIMMONS — VrlDbQP4iQI @ 00:15:51] [Solo Business Systems — hf0U17FyA58 @ 00:04:37] [VrlDbQP4iQI @ 00:05:27] [skflEiwVHxw @ 00:03:35]",
       "stages": [
         {
           "step": "01",
@@ -193,7 +193,7 @@
       "subtitle": "Scope, labor, full cost, target margin, then a stress test",
       "caption": "Worked bids convert footage and fixture counts into hours, load the wage, divide by one minus the margin, multiply by 4.33 weeks, and survive one extra worker hour per visit.",
       "assumptions_note": "Gate thresholds are the practitioners' own figures; the 25% to about 13.4% collapse comes from a 20,000 sq ft, three-visit-a-week model priced at $2,800.",
-      "note": "Sources Commercial Cleaning CEO (IMbK5m7qbY0 at 00:04:42, 00:07:02, 00:10:01); Channel Zero Marketing (Ey7iPjW1uZQ at 00:13:44); Bid & Profit Lab (T-l3Df3Iino at 00:04:10 and 00:04:26). [Bid & Profit Lab — T-l3Df3Iino @ 00:04:10] [Ey7iPjW1uZQ @ 00:15:04] [HahI_OcnGVA @ 00:06:11]",
+      "note": "Sources Commercial Cleaning CEO (IMbK5m7qbY0 at 00:04:42, 00:07:02, 00:10:01); Channel Zero Marketing (Ey7iPjW1uZQ at 00:13:44); Bid & Profit Lab (T-l3Df3Iino at 00:04:10 and 00:04:26). [Bid & Profit Lab — T-l3Df3Iino @ 00:04:10] [Ey7iPjW1uZQ @ 00:15:04] [IMbK5m7qbY0 @ 00:03:32]",
       "nodes": [
         {
           "gate": "G1",

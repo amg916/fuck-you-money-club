@@ -72,7 +72,7 @@ Build the path from attention to follow-up before sending visitors. Cesar O. Vlo
 
 > **INSIDER PRO-TIPS — Small execution details the practitioners actually use**
 > 
-> Use the demonstrated settings, content distinctions, and diagnostic checks rather than treating every tool as interchangeable.
+> Use the demonstrated settings, content distinctions, and diagnostic checks rather than treating every tool as interchangeable. [Rabbit Hole Radio — MIx20-uBG6s @ 00:34:13]
 > - In Vid IQ, open a new chat and select Max rather than Regular or Deep Thinking for the offer-discovery exercise. [Beach Bum University — fMKmS-H3tBg @ 00:02:30]
 > - In Ahrefs, search for best OR review with any rule; requiring both words misses the intended commercial queries. [SEO Jesus — lZmPGHIeaf0 @ 00:02:15]
 > - Include value-only emails without links; Cesar labels one message explicitly as a value email rather than another promotion. [Cesar O. Vlogs — 0BMb7aXEG78 @ 00:22:50]
@@ -118,7 +118,7 @@ Keep payment demonstrations, product familiarity, and selling claims separate. T
 
 > **OPERATOR GATE — Checks before treating the headline payout as working economics**
 > 
-> Use the practitioners' own reported bottlenecks: acquisition effort, retention, attribution, refunds, and purchased-level eligibility.
+> Use the practitioners' own reported bottlenecks: acquisition effort, retention, attribution, refunds, and purchased-level eligibility. [Smart Capital — GCv_2yM5JtI @ 00:08:54]
 > - Account for content work and acquisition delay: Cesar reports one year to their first commission while publishing daily, and says running ads differs from running profitable ads. [Cesar O. Vlogs — 0BMb7aXEG78 @ 01:33:39]
 > - Examine customer retention rather than selecting the largest recurring percentage; Smart Capital contrasts 50% for one month with 20% over three years. [Smart Capital — LBA0vmJPE5w @ 00:09:47]
 > - Read cookie and refund terms before counting earnings; Smart Capital says refunds erase commissions and contrasts 90-day attribution with 24 hours. [Smart Capital — GCv_2yM5JtI @ 00:06:23]

@@ -74,7 +74,7 @@ The intake process is deliberately routine. Velocity Advantage Capital sends a l
 
 > **INSIDER PRO-TIPS — Spread Protection Moves From The Funding Desk**
 > 
-> These are the moves the funders and wholesalers use to keep fees from eating the spread and to keep the deal alive through closing day.
+> These are the moves the funders and wholesalers use to keep fees from eating the spread and to keep the deal alive through closing day. [The Full Deal REI — H-3pmQVYvCI @ 00:03:17]
 > - Compare net dollar costs, not percentages. Check the minimum fee, because it can dominate smaller A-to-B transactions, and confirm exactly which funding amount the percentage applies to [LearnREInvesting — 0u7L7Q7CE5o @ 00:02:10].
 > - Use one title company for both sides, and build the funding fee plus two sets of closing costs into your numbers before you sign with the seller, not after [The Full Deal REI — H-3pmQVYvCI @ 00:03:17].
 > - Require a meaningful non-refundable deposit from your end buyer, with a clause letting escrow release it to you if the buyer fails to close, so their skin in the game covers your EMD [The Full Deal REI — H-3pmQVYvCI @ 00:06:18].
@@ -122,7 +122,7 @@ The third trap is math done too late. The Full Deal REI shows how two title comp
 
 > **OPERATOR GATE — Kill the Funder or the Deal Before Closing Day**
 > 
-> Practitioner-reported pitfalls that should stop a double close before a single wire is requested.
+> Practitioner-reported pitfalls that should stop a double close before a single wire is requested. [LearnREInvesting — 0u7L7Q7CE5o @ 00:03:07]
 > - Walk if the funder demands a big upfront application fee or pushes a 24-hour funding deadline, and confirm your title company has heard of them [The Full Deal REI — H-3pmQVYvCI @ 00:06:51].
 > - Get the total expected funding charge on the actual A-to-B amount in writing, including wire, processing, document rush, extended hold and split title company fees [LearnREInvesting — 0u7L7Q7CE5o @ 00:02:30].
 > - If the spread cannot absorb the funding fee plus two sets of closing costs, it is not a double close deal [The Full Deal REI — H-3pmQVYvCI @ 00:03:17].

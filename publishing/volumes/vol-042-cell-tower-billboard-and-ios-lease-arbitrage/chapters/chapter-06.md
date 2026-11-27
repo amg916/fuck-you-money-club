@@ -74,7 +74,7 @@ Sourcing is a public-records game. Acquisition Insider says there is no MLS for 
 
 > **INSIDER PRO-TIPS — How the sharpest operators find, protect and upgrade boards**
 > 
-> Street-level moves practitioners use to source off-market boards, avoid buying a dead corridor, and keep a grandfathered permit alive.
+> Street-level moves practitioners use to source off-market boards, avoid buying a dead corridor, and keep a grandfathered permit alive. [Acquisition Insider — 4PyMov-VjoE @ 00:03:55]
 > - Skip brokered listings and mine the public record: pull the state DOT outdoor advertising permit rolls name by name and write the mom-and-pop owners directly, the same channel Lamar uses for its tuck-in acquisitions [Acquisition Insider — 4PyMov-VjoE @ 00:05:06]
 > - Call the DOT about construction plans before closing: boards all over America stare at bypassed asphalt because buyers checked the revenue and never asked about reroutes [Acquisition Insider — 4PyMov-VjoE @ 00:04:30]
 > - Know the narrow rebuild path: a grandfathered sign destroyed by vandalism or other criminal or tortious acts can come back only where state law permits and only re-erected in kind, and weather damage does not count [Cashflow Anatomy — GzFGSTXAVaI @ 00:02:59]
@@ -122,7 +122,7 @@ The third trap is the regulator changing the rules after you buy. Plain Sight de
 
 > **OPERATOR GATE — Kill the Deal Before the Permit, Lease, or Road Kills You**
 > 
-> Four checks built from the losses practitioners reported firsthand: storm-killed permits, expiring ground leases, rerouted highways, and rezonings engineered to get a billboard erected.
+> Four checks built from the losses practitioners reported firsthand: storm-killed permits, expiring ground leases, rerouted highways, and rezonings engineered to get a billboard erected. [Acquisition Insider — 4PyMov-VjoE @ 00:03:55]
 > - Classify the permit as conforming or nonconforming and confirm your state's position on re-erection before setting a price, because a nonconforming board can be maintained but not rebuilt [Cashflow Anatomy — GzFGSTXAVaI @ 00:06:46].
 > - Confirm the ground lease runs 10-plus years with renewals and that the permit actually transfers to you, alongside advertiser contracts and 12 months of real occupancy [Acquisition Insider — 4PyMov-VjoE @ 00:05:22].
 > - Call the DOT about construction plans and pull its traffic count, never the seller's, so you do not buy a board staring at bypassed asphalt [Acquisition Insider — 4PyMov-VjoE @ 00:04:30].

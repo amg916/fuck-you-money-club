@@ -74,7 +74,7 @@ Prevention is mostly velocity management. Colin Matthew's curve: someone spendin
 
 > **INSIDER PRO-TIPS — Small Moves That Separate a Five-Day Review From a Shutdown**
 > 
-> Operators who survive reviews cleanly control the payment rails, the points balance and the spending power tool before Amex ever looks at them.
+> Operators who survive reviews cleanly control the payment rails, the points balance and the spending power tool before Amex ever looks at them. [Colin Matthew — xZwOSYlOyVc @ 00:13:03]
 > - Missed the Amex call? Dial the number on the back of your card, not the one in the voicemail, which protects against scams and spoofing while the clock keeps running [Colin Matthew — xZwOSYlOyVc @ 00:03:29].
 > - When switching payment banks, verify routing number, account number and available balance, confirm the payment cleared at both banks, and keep the old account open until every autopay has moved [Cal Barton — 3dq0zRBwn8E @ 00:10:02].
 > - Do not let a big Membership Rewards stash sit idle; one cardholder losing all nine cards only kept value because 580,000 points were moved out in time [Cal Barton — sVToTQaS_Dw @ 00:04:50].
@@ -122,7 +122,7 @@ The economics check is the points balance. RJ Financial warns that when Amex shu
 
 > **OPERATOR GATE — Pre-Spend Freeze-Proofing Gate**
 > 
-> Clear these four checks before any large charge, payment-account change, or points-heavy month, because each one maps to a freeze or shutdown practitioners took firsthand.
+> Clear these four checks before any large charge, payment-account change, or points-heavy month, because each one maps to a freeze or shutdown practitioners took firsthand. [Cal Barton — 3dq0zRBwn8E @ 00:11:51]
 > - Verify routing and account numbers, confirm the payment cleared at both banks, and keep the old account open until every autopay has moved [Cal Barton — 3dq0zRBwn8E @ 00:10:02].
 > - Ramp spend on a curve, 5K then 10K then 15K across months, and call ahead before any massive purchase instead of after the decline [Colin Matthew — xZwOSYlOyVc @ 00:13:41].
 > - Never push PayPal, Cash App, Square or Venmo transfers through an Amex card; use Amex Send and Split for family money instead [Cal Barton — 0pnnp262mLg @ 00:10:15].

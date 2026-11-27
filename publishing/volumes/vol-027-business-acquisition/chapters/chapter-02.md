@@ -15,7 +15,7 @@ Walker Deibel, Alex Hormozi, Neil Rice and Jonathan Jay all treat buying an exis
 | Acquisition Entrepreneur Success Rate | 98% (vs. about 10% for startups and 25% for VC-backed companies) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jake & Gino — xpFa8hcRy_k @ 00:04:53] |
 | SBA Acquisition Financing Ceiling | Up to $5M for up to 90% of purchase price, personal guarantee required | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Making Billions with Ryan Miller — iYE-lc1tFUI @ 00:41:01] |
 | Searchers Who Never Close | 90% of people who start looking for a business never buy one | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [DigitalTriggers — u2bZWIf9b5k @ 00:58:38] |
-| Small Business Valuation Multiple | 2.5-4.5x earnings (vs. 19-28x for public companies) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jake & Gino — xpFa8hcRy_k @ 00:17:02] |
+| Small Business Valuation Multiple | 2.5-4.5x earnings (vs. 19-28x for public companies) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jake & Gino — xpFa8hcRy_k @ 00:17:02] [Making Billions with Ryan Miller — iYE-lc1tFUI @ 00:41:01] |
 
 ## The Practitioner Consensus
 
@@ -108,7 +108,7 @@ Diligence misses are where buyers bleed quietly. Lucas Phillips paid for a quali
 
 Post-close discipline separates survivors. Deibel's first acquisition closed with no plan, and the three-way miscommunication between seller, general manager and owner 'destroyed value'; the fix is a person's name next to every P&L line and meetings with the top 20 paying customers the week after closing [WP5MdYhV05A @ 00:16:24]. Deibel also admits waiting too long to make changes on that first deal, and warns against taking a CEO salary on day one because a debt-loaded business is 'overweight' [aoPPGxWI8dY @ 00:00:29]. Expect everyone to hit you up for a raise once you own it. Run the economics before signing: on $1M revenue with $150K SDE bought at 3x plus $100K of inventory, working capital and closing costs, a 90% SBA loan means about $55K cash in and about $75K of annual principal and interest, leaving the owner $75K [u2bZWIf9b5k @ 00:36:45]. Deibel puts the haggle in perspective: fighting over 3.2x versus 3.5x is about 90 days of earnings on a 10-year loan, and buyers belong in $1M to $5M revenue rather than sub-$1M shops [iYE-lc1tFUI @ 00:38:14]. Search itself is the biggest kill zone, since nine in ten searchers never buy anything.
 
-**Firsthand failure modes and the economics check that catches each one [Master Afle — LzJITHl_i2k @ 00:54:46]**
+**Firsthand failure modes and the economics check that catches each one [LzJITHl_i2k @ 01:35:43]**
 
 | Failure Mode | What Actually Happened | Economics Check Or Fix | Expert Source |
 | --- | --- | --- | --- |
@@ -122,8 +122,8 @@ Post-close discipline separates survivors. Deibel's first acquisition closed wit
 
 > **OPERATOR GATE — Four Kill Switches Before You Sign**
 > 
-> Every one of these gates comes from a deal that blew up or nearly blew up for a named operator. If a target fails any gate, walk or restructure before the LOI turns into an engagement to get married.
-> - Margin gate: if net margin is razor thin and the business is labor-intensive, capital-intensive or cyclical, kill it; a 1% margin sandwich shop folded in 90 days [Darius Mirshahzadeh — AKE-710SdA4 @ 00:27:47]. [Master Afle — LzJITHl_i2k @ 00:54:46]
+> Every one of these gates comes from a deal that blew up or nearly blew up for a named operator. If a target fails any gate, walk or restructure before the LOI turns into an engagement to get married. [Let's Buy a Business — WP5MdYhV05A @ 00:36:06]
+> - Margin gate: if net margin is razor thin and the business is labor-intensive, capital-intensive or cyclical, kill it; a 1% margin sandwich shop folded in 90 days [Darius Mirshahzadeh — AKE-710SdA4 @ 00:27:47]. [LlIJ71_IXbs @ 00:06:38]
 > - Labor-reality gate: pull the time cards and phantom labor costs even after buying a quality of earnings report, because nobody at one target worked 40 hours [Making Billions with Ryan Miller — iYE-lc1tFUI @ 00:31:15].
 > - Concentration gate: confirm no single client exceeds 10% of sales, or shift risk back to the seller with an earnout or seller note [Master Afle — LzJITHl_i2k @ 01:14:56].
 > - Day-one plan gate: write a person's name next to every P&L line and book the top 20 paying customers before closing, and keep your own salary low [Let's Buy a Business — WP5MdYhV05A @ 00:16:59].

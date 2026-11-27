@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Operators working Ritchie Bros., IronPlanet, AuctionTime and BidSpotter agree on one core rule: on Ritchie's unreserved floor the hammer price is the price, so the edge belongs to the buyer who inspects in person, reads the terms, and sets a hard ceiling before the clock runs. ET Transport's Ronin used the Bid Agent Chrome extension and $500k of Ritchie credit to land a 2023 Cascadia at $76k against $81k-$85k comps. The same session walked away when a favored unit hit $102k. Street costs stack fast: 12-19% buyer's premiums, a 10% auction fee plus 13% HST, a 3-4% card surcharge, and wire-preferred payment. Operators split on gambling on inoperable iron and on buying sight unseen. Burned buyers report hidden rust, dead batteries and no returns, and one seller's results landed about $18k under expectation. [ET Transport — UnNSCtlW-0k @ 00:12:21] [ubGpPmWhLFE @ 00:42:10] [ET Transport — UnNSCtlW-0k @ 00:22:56] [edx6wEhgoE8 @ 00:02:04] [Make Everything — x7M1QNicFvc @ 00:04:48]
+Operators working Ritchie Bros., IronPlanet, AuctionTime and BidSpotter agree on one core rule: on Ritchie's unreserved floor the hammer price is the price, so the edge belongs to the buyer who inspects in person, reads the terms, and sets a hard ceiling before the clock runs. ET Transport's Ronin used the Bid Agent Chrome extension and $500k of Ritchie credit to land a 2023 Cascadia at $76k against $81k-$85k comps. The same session walked away when a favored unit hit $102k. Street costs stack fast: 12-19% buyer's premiums, a 10% auction fee plus 13% HST, a 3-4% card surcharge, and wire-preferred payment. Operators split on gambling on inoperable iron and on buying sight unseen. Burned buyers report hidden rust, dead batteries and no returns, and one seller's results landed about $18k under expectation. [ET Transport — UnNSCtlW-0k @ 00:12:21] [ubGpPmWhLFE @ 00:42:10] [Make Everything — x7M1QNicFvc @ 00:04:48] [ET Transport — UnNSCtlW-0k @ 00:22:56] [edx6wEhgoE8 @ 00:02:04]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ The win price is never the cost. Christopher of Make Everything pegs buyer's pre
 
 > **INSIDER PRO-TIPS — Small Moves That Save Money and Hours at the Auction Yard**
 > 
-> These are the operational shortcuts buyers learned on their own lots: faster release paperwork, cleaner lot identification, cheaper pickup, and a wider target list that keeps bidding disciplined.
+> These are the operational shortcuts buyers learned on their own lots: faster release paperwork, cleaner lot identification, cheaper pickup, and a wider target list that keeps bidding disciplined. [BuildWitt — VLza4LoUZfo @ 00:31:00]
 > - Email the wire confirmation with your bidder number in the subject line to speed up release papers; Graham's card on file was never charged [613 Equipment Rentals — edx6wEhgoE8 @ 00:09:55]
 > - Trust the serial or model plate, not the listing title. Listers mislabel similar mills as Bridgeports, and an email to SawStop confirmed a serial had no warranty claims [Make Everything — x7M1QNicFvc @ 00:04:48]
 > - Terms often demand $1M of insurance for pickup, but every house allowed self-pickup when called in advance. Riggers who hold first right of refusal may quote better rates [Make Everything — x7M1QNicFvc @ 00:07:22]
@@ -108,7 +108,7 @@ The second trap is fee stacking that turns a cheap hammer price into a mid-price
 
 The third trap is logistics, where trips and loads get blown. Makers Acres nearly drove 1.5 hours for nothing because pickup had moved to appointment windows, a change learned only by phone. On the way home they pulled over after about one mile and found two straps already loose [vUTKwba3CBk @ 00:08:13]. Make Everything hit terms demanding $1M in insurance for pickup, yet every house allowed self-pickup when called in advance. For anything past your own limits, riggers and machinery movers hold first right of refusal and may quote better rates [x7M1QNicFvc @ 00:07:22]. Diesel Down Under widened the float to 3.5 m over the wheels and about 4.25 m over the blade, then watched the compactor slide on a deck with no rubber. They secured it with eight chains, two per direction per end, plus flags, lights and an escort [cNP1VdOt1J4 @ 00:51:36]. 613 Equipment Rentals rolled up to two excavators with dead batteries, struck out on a kill-switch check and a cross-boost, and needed the yard boost truck. Earlier they had discovered that the heart watchlist does not carry into the live auction watchlist, so every lot gets added twice [edx6wEhgoE8 @ 00:22:34]. Book the slot, plan for a dead battery, and recheck tie-downs early. [Millionaires Fast Track — V7R5ptjXKjI @ 00:09:48]
 
-**Firsthand losses, traps and the economics behind them [PHnFlcmti2s @ 00:08:22] [Make Everything — x7M1QNicFvc @ 00:04:48] [Makers Acres — vUTKwba3CBk @ 00:12:08] [ubGpPmWhLFE @ 00:33:18] [613 Equipment Rentals — edx6wEhgoE8 @ 00:11:19] [ET Transport — UnNSCtlW-0k @ 00:33:18] [Millionaires Fast Track — V7R5ptjXKjI @ 00:07:09]**
+**Firsthand losses, traps and the economics behind them [Make Everything — x7M1QNicFvc @ 00:04:48] [PHnFlcmti2s @ 00:08:22] [Makers Acres — vUTKwba3CBk @ 00:12:08] [ubGpPmWhLFE @ 00:33:18] [613 Equipment Rentals — edx6wEhgoE8 @ 00:11:19] [ET Transport — UnNSCtlW-0k @ 00:33:18] [Millionaires Fast Track — V7R5ptjXKjI @ 00:07:09]**
 
 | Failure Mode | What Happened Firsthand | Economics Check | Expert Source |
 | --- | --- | --- | --- |
@@ -122,8 +122,8 @@ The third trap is logistics, where trips and loads get blown. Makers Acres nearl
 
 > **OPERATOR GATE — Four checks before the bid button and the drive**
 > 
-> Every item below comes from a buyer who lost time, money or a lot by skipping it. Clear all four before committing cash or diesel.
-> - Confirm the pickup appointment window by phone rather than email before driving out, and note that the yard closes at 4 [Makers Acres — vUTKwba3CBk @ 00:01:30].
+> Every item below comes from a buyer who lost time, money or a lot by skipping it. Clear all four before committing cash or diesel. [ET Transport — ubGpPmWhLFE @ 00:53:00] [ubGpPmWhLFE @ 00:49:00]
+> - Confirm the pickup appointment window by phone rather than email before driving out, and note that the yard closes at 4 [Makers Acres — vUTKwba3CBk @ 00:01:30]. [vUTKwba3CBk @ 00:08:13]
 > - Write out the landed cost before setting a max bid: subtotal, 10% auction fee, 13% HST, the $115 title fee and any card surcharge of about 3% [613 Equipment Rentals — edx6wEhgoE8 @ 00:03:01].
 > - Treat a machine shown running in the listing video as unverified, and budget for water-in-oil and blow-by repairs on non-runners [Diesel Down Under — cNP1VdOt1J4 @ 00:19:13].
 > - Lock the hard stop before the last 3-4 minutes, when most bids land and every new bid adds a 2-minute extension [ET Transport — wzN9KKrhTBo @ 00:18:36].

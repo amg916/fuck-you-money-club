@@ -72,7 +72,7 @@ Ericas turns customer support into a review-producing operation. Kaching asks in
 
 > **INSIDER PRO-TIPS — Small moves the operators actually used**
 > 
-> Demand research, persistent state, support context, and review requests appear as concrete execution moves.
+> Demand research, persistent state, support context, and review requests appear as concrete execution moves. [W3 NOTES | The Internet Cash Flow Library — WqPZRP04bc0 @ 00:02:50]
 > - Search every alphabet letter in Shopify autocomplete, collect the keywords, and compare recent review velocity with the leading app's rating. Super Lemon shortlisted active demand where the leading product left room to compete. [hexdevs — KP61wa0qiSU @ 00:16:31]
 > - Use three-star extension reviews or Google autocomplete to find complaints, then put Figma mockups on a landing page and watch whether people try to sign up or pay before building, as W3 NOTES teaches. [W3 NOTES | The Internet Cash Flow Library — WqPZRP04bc0 @ 00:02:50]
 > - Put help beside the exact control causing confusion. Super Lemon reports that two sentences reduced one recurring question from roughly 10 daily messages to one or zero. [hexdevs — KP61wa0qiSU @ 00:33:23]
@@ -118,7 +118,7 @@ Operating costs and support work remain visible even in the lean businesses. And
 
 > **OPERATOR GATE — Checks drawn from actual reversals and operating pressure**
 > 
-> Check whether customers act, whether the interface works for them, and whether the growing business remains supportable.
+> Check whether customers act, whether the interface works for them, and whether the growing business remains supportable. [Connor Gross — 7QQuWqdy4l4 @ 00:03:27]
 > - When prospects say they need the product, ask why they are not using existing alternatives. The Session Fox founders changed their conclusion after those questions exposed weak urgency. [hexdevs — KP61wa0qiSU @ 00:08:51]
 > - Run user testing early and repeatedly. Andy's warning comes from nearly a year without customer conversations and an afternoon that uncovered revenue-affecting UX problems. [Starter Story — NvtsM8Nk72c @ 00:09:53]
 > - Read installs and uninstalls alongside revenue. Jack openly reports 43 uninstalls and 47 installs while most of Profit AI's 122 users are free. [Starter Story — d8PdJJcEtE0 @ 00:02:49]

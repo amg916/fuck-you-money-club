@@ -122,7 +122,7 @@ Sizing and signal-reading errors quietly bleed rolls. The OddsJam beginner break
 
 > **OPERATOR GATE — Four Kill Switches Before Money Moves**
 > 
-> Every play clears all four checks or it does not get placed, straight from the losses and passes these operators reported.
+> Every play clears all four checks or it does not get placed, straight from the losses and passes these operators reported. [OddsJam: Sports Betting Strategy & Education — Gl7DgicTVxk @ 00:05:43]
 > - Kill any leg or single where no sharp book prices the market; a 1.95% edge on Cal Raleigh singles is not a real edge [Billy Collins — AcW1ucJmvQc @ 00:08:24].
 > - Only tail a Sharp Money order that clears the sharp book limit by at least 3x, inside 2 hours of start, and never pay more than 5 cents above the sharp bettor's price [OddsJam: Sports Betting Strategy & Education — J3KQ5FaneSs @ 00:07:45].
 > - Before treating a big exchange order as conviction, check whether the poster is just finishing an arbitrage after grabbing the other side cheaper [OddsJam: Sports Betting Strategy & Education — Gl7DgicTVxk @ 00:06:00].

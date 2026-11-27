@@ -74,7 +74,7 @@ Upfront structure is the other lever. Rich Norton says the Payrock program offer
 
 > **INSIDER PRO-TIPS — Moves practitioners use to price and protect the book**
 > 
-> These are the field-level habits the speakers lean on to forecast residuals accurately and keep accounts from leaking.
+> These are the field-level habits the speakers lean on to forecast residuals accurately and keep accounts from leaking. [CCSalesPro — VNId5AUIElE @ 00:07:19]
 > - Email your processor's Schedule A to support@instantquotetool.com so it can be loaded into the instant quote tool, then compare competing processors apples to apples by projected residual per month [CCSalesPro — ruAqtp4NcPA @ 00:02:04]
 > - Once the raw math gives you a merchant count, add another 15 to 20 clients on top, so a 35-client target becomes 50 [Residual Builders — 4z4EyZ1Rkbk @ 00:04:50]
 > - Count only three revenue hours when you forecast upfront pay: meeting owners, obtaining processing statements and presenting cost analyses; admin and installs are just taking care of business [CCSalesPro — VNId5AUIElE @ 00:02:57]
@@ -122,7 +122,7 @@ The ramp is where new reps break. Rich Norton says the first year is the most ch
 
 > **OPERATOR GATE — Kill The Deal Before It Kills The Book**
 > 
-> Each item below is a trap the practitioners watched wipe out residual books or drive merchants away. Clear all four before you sign with a processor or submit a single application.
+> Each item below is a trap the practitioners watched wipe out residual books or drive merchants away. Clear all four before you sign with a processor or submit a single application. [Electronic Money Company — AdPAOJ52cvk @ 00:03:19] [ruAqtp4NcPA @ 00:01:12]
 > - Get vesting, residual rights after you stop selling, and what happens on sale or termination of the company in writing before signing a single merchant [Joe Wagner | Merchant Services & Passive Income — Em1hM53SuTA @ 00:00:48].
 > - Obtain the Schedule A and run different merchant sizes through the instant quote tool; a processor that will not share your costs is a huge red flag [CCSalesPro — ruAqtp4NcPA @ 00:02:04].
 > - Confirm the processor does not play the six-month rate and fee increase game on your merchants through tiny print on the statement [Electronic Money Company — AdPAOJ52cvk @ 00:03:58].

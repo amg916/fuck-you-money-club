@@ -61,7 +61,7 @@
   "title": "SAAS DISCOUNT BROKERAGE & GPO ARBITRAGE",
   "subtitle": "From Partner Center to Pooled Buying - Indirect CSP Incentive Stacking, Distributor Margin Wraps, VIPMP Migrations, Brokered UCaaS, GPO Admin Fees, Contingency Telecom Audits, SaaS Rightsizing and Renewal Defense",
   "chapter_count": 12,
-  "total_word_count": 72444,
+  "total_word_count": 72734,
   "expert_youtube_link_count": 213,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:33Z",
+  "updated_at": "2026-11-27T06:24:07Z",
   "provenance_verification": {
     "volume_id": "vol-037-saas-discount-and-gpo-arbitrage",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "1a27756fea68a35566d1da5e52a7aff775f456ad7563c396dc1235ee5429d7c7",
-    "content_sha256": "87c102c2acd794b4296615be3aa6480953e9166ec222a4949c1a5a5c97d3d76a",
+    "content_sha256": "f18456c4b6c88188cb5d7668250125db00b4b7a502fb9cc772eafcdd483a62fb",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 684,
+    "total_verified_elements": 708,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "2d94c8adf6dfd48bcceb584a266ecbd1b6112cf6911b7623554c63680eebd5c5",
+    "claim_ledger_sha256": "278808708088978083d618ec39b6b7c56b8d978646716978a22dfcda06be12fe",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -220,6 +220,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "ebfc867734bc764f701fcab7"
+    "builder_source_sha256": "415b93145d8308ca41f7f5f2"
   }
 }

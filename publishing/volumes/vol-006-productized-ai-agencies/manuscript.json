@@ -249,7 +249,7 @@
           "fallback": "Enforce token-bucket rate limiting at 5 req/sec and mirror SEC nightly bulk zip archives for historical lookbacks"
         }
       ],
-      "practitioner_reference": "[Mikey No Code — i4z0kCcByY8 @ 00:29:31]"
+      "practitioner_reference": "[Mikey No Code — i4z0kCcByY8 @ 00:29:31] [Mikey No Code — i4z0kCcByY8 @ 00:40:05]"
     },
     {
       "id": "patent_trademark_office_action_arbitrage",
@@ -373,7 +373,7 @@
           "fallback": "Never claim a single JS snippet prevents lawsuits; deliver verifiable HTML/liquid template code fixes, manual screen-reader testing, and accurate WCAG audit logs"
         }
       ],
-      "practitioner_reference": "[Ventra Technologies — b5pi4BcdrKk @ 00:03:12]"
+      "practitioner_reference": "[Ventra Technologies — b5pi4BcdrKk @ 00:03:12] [freeCodeCamp.org — mHxLXzYjQRE @ 01:55:09] [Kenzi Touadi — y9NQp6gTMNk @ 00:11:02] [Aaron Shepherd | GrowthFlare — RQg5jgraVg8 @ 00:18:40]"
     },
     {
       "id": "llm_citation_geo_poisoning",
@@ -532,7 +532,7 @@
           "fallback": "Enforce strict zero-cross-interaction rules between fleet accounts, isolate every persona on dedicated cellular proxies, and never link raw affiliate URLs directly"
         }
       ],
-      "practitioner_reference": "[The AI Blueprint — 1mZ0bWq9y-M @ 00:02:20]"
+      "practitioner_reference": "[The AI Blueprint — 1mZ0bWq9y-M @ 00:02:20] [Milan Tahliani — 2goNKtgnIKg @ 00:13:46]"
     },
     {
       "id": "platform_privilege_tier_account_arbitrage",
@@ -644,10 +644,10 @@
         "Onboard high-volume DTC, subscription, telehealth, and gaming merchants rejected or frozen by mainstream aggregators",
         "Underwrite and provision each merchant with a diversified cluster of 3–8 dedicated Merchant IDs (MIDs) across distinct acquiring banks",
         "Route live checkout transactions through the orchestration vault—matching card BINs to the highest-approval acquirer and automatically re-trying soft declines on secondary MIDs",
-        "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting 300–550 bps in recurring net processing residuals"
+        "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting recurring net processing residuals"
       ],
       "metrics": [
-        "Monthly Gross Processing Volume (GPV) and net retained residual spread (300–550 bps)",
+        "Monthly Gross Processing Volume (GPV) and net retained residual spread",
         "Post-RDR net chargeback ratio",
         "Cross-MID authorization approval lift"
       ],
@@ -660,7 +660,7 @@
           "fallback": "Enforce mandatory contractual rolling reserves, automated Verifi RDR pre-dispute refunds, 3DS2 step-up authentication on high-risk BINs, and strict merchant descriptor transparency"
         }
       ],
-      "practitioner_reference": "[Bo Sar — pba8FIkOilY @ 00:20:45] [Rocket Research — swIGkbLXEdM @ 00:00:19] [Jordan Platten — 503m0iczN0Q @ 00:19:37]"
+      "practitioner_reference": "[Bo Sar — pba8FIkOilY @ 00:20:45] [The Futur — 8vwgUwgH2Js @ 00:43:51] [Jordan Platten — 503m0iczN0Q @ 00:19:37]"
     },
     {
       "id": "cipa_vppa_wiretap_pixel_settlement_arbitrage",
@@ -962,7 +962,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Make the next action obvious",
-            "body": "Use the practitioner-specific packaging moves below without turning every offer into a giant custom build.",
+            "body": "Use the practitioner-specific packaging moves below without turning every offer into a giant custom build. [Mikey No Code — i4z0kCcByY8 @ 00:29:31]",
             "items": [
               "Use the business owner's subject-matter expertise to customize a strong reusable base; Nate says a template bundle alone is not the service. [Nate Herk | AI Automation — SAerRtQLD0I @ 00:04:08]",
               "Show the arriving lead, response, routing decision, and final report in a short Loom walkthrough; Mikey recommends two or three minutes, not a tour of platform settings. [Mikey No Code — i4z0kCcByY8 @ 00:33:46]",
@@ -1097,7 +1097,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Checks the practitioners put between a pitch and repeatable delivery",
-            "body": "Keep the offer attached to buyer demand, a bounded installation, working outputs, and the revenue actually being reported.",
+            "body": "Keep the offer attached to buyer demand, a bounded installation, working outputs, and the revenue actually being reported. [Hyperautomation Labs — Bm9fbVEZvHc @ 00:02:52]",
             "items": [
               "Identify a business willing to pay before committing to the build. Noah changed their sequence after creating workflows nobody wanted. [Noah Epstein — fMdUS6amki0 @ 00:02:14]",
               "Write the connected tools, three-agent initial limit, and setup-payment terms into the scope before client-specific configuration. [Mikey No Code — i4z0kCcByY8 @ 00:38:08]",
@@ -1397,7 +1397,7 @@
           "relevance": "Firsthand practitioner testimony on outreach workload and booked-call outcomes."
         }
       ],
-      "revision": "95512529404316a7"
+      "revision": "4e82479e2e244d29"
     },
     {
       "id": "Q2",
@@ -1545,7 +1545,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small operating choices Williams and Roper actually use",
-            "body": "Williams favors manual visibility and decisive design; Roper adds explicit update tracking and playful delivery.",
+            "body": "Williams favors manual visibility and decisive design; Roper adds explicit update tracking and playful delivery. [Harry Roper — rO0i7sGwhCU @ 00:04:40]",
             "items": [
               "Spend more effort on the first project. Williams uses it to establish the client's aesthetic foundation, then reuses that foundation rather than restarting exploration on each request. [Creative Crew with Brad Hussey — o-UR3rkPgJ4 @ 00:14:21]",
               "Keep the daily board inspection. Williams manually updates Airtable because reviewing client cards catches changed requests, approvals, and unresolved issues that automation would remove from their routine inspection. [Brett Malinowski — IvZxfvECZnA @ 00:37:20]",
@@ -1678,7 +1678,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Controls drawn from breakdowns, not the revenue headline",
-            "body": "Williams's reversals center on volume and boundaries; Roper's delivery control centers on remembering the next customer update.",
+            "body": "Williams's reversals center on volume and boundaries; Roper's delivery control centers on remembering the next customer update. [Harry Roper — rO0i7sGwhCU @ 00:04:40]",
             "items": [
               "Guard client volume and select projects deliberately: Williams's earlier inability to refuse money eliminated breaks, vacation flexibility, and room for sickness. [Creative Crew with Brad Hussey — o-UR3rkPgJ4 @ 00:06:09]",
               "Keep customers in the published communication and request process: Williams says accommodating email and client-specific tools caused mistakes before they stopped accepting deviations. [The Futur — 8vwgUwgH2Js @ 00:29:33]",
@@ -1978,7 +1978,7 @@
           "relevance": "Verbatim practitioner testimony on the workload surrounding the initial launch."
         }
       ],
-      "revision": "b0961f7eb9af3f02"
+      "revision": "6427f73e88509067"
     },
     {
       "id": "Q3",
@@ -1992,7 +1992,7 @@
       "subtitle": "Opportunity-assessment frameworks, workflow mapping, audit sales processes and case studies, AI visibility audits, and Excel agents for audit and compliance.",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Across these sixteen practitioner accounts, the recurring offer is paid diagnosis before development: interview the people doing the work, map expensive friction, rank feasible improvements, and present a priced roadmap. Antonio sells a $1,500–$3,000 bronze audit; Andrew Dunn describes $5,000–$15,000 engagements and a fourteen-day delivery process. Liam Ottley reports progressing from a free audit that cost $30,000 to a $60,000 engagement. Agreement ends at packaging: Carly Meyers permits audit-only delivery and referrals, while Dunn emphasizes implementation and recurring support. Human interviews compete with Orcus self-service intake; custom infrastructure competes with ready-made tools and non-AI integrations. Clifford Almeida sells visibility assessments around buyer prompts, whereas DataSnipper demonstrates evidence-based Excel procedures. Scheduling, adoption, weak discovery, inconsistent economics, and unreliable inputs remain recurring operational checks. [Andrew Dunn | AI Consulting — HPGSE4LXaQA @ 00:02:00] [Liam Ottley — noivN2hIXLY @ 00:19:07] [Liam Ottley — noivN2hIXLY @ 00:14:44]",
+      "executive_summary": "Across these sixteen practitioner accounts, the recurring offer is paid diagnosis before development: interview the people doing the work, map expensive friction, rank feasible improvements, and present a priced roadmap. Antonio sells a $1,500–$3,000 bronze audit; Andrew Dunn describes $5,000–$15,000 engagements and a fourteen-day delivery process. Liam Ottley reports progressing from a free audit that cost $30,000 to a $60,000 engagement. Agreement ends at packaging: Carly Meyers permits audit-only delivery and referrals, while Dunn emphasizes implementation and recurring support. Human interviews compete with Orcus self-service intake; custom infrastructure competes with ready-made tools and non-AI integrations. Clifford Almeida sells visibility assessments around buyer prompts, whereas DataSnipper demonstrates evidence-based Excel procedures. Scheduling, adoption, weak discovery, inconsistent economics, and unreliable inputs remain recurring operational checks. [Andrew Dunn | AI Consulting — HPGSE4LXaQA @ 00:02:00] [Liam Ottley — noivN2hIXLY @ 00:19:07] [Liam Ottley — noivN2hIXLY @ 00:14:44] [Mert Yerlikaya — 1leregs81ik @ 00:06:25]",
       "key_metrics": [
         {
           "label": "Bronze entry-audit price",
@@ -2128,7 +2128,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small delivery moves that the practitioners emphasize",
-            "body": "Schedule access early, inspect actual work, validate priorities, and sell the business outcome.",
+            "body": "Schedule access early, inspect actual work, validate priorities, and sell the business outcome. [Tom Hartnell — WFW7vb6wXZM @ 00:10:58]",
             "items": [
               "Book the final presentation during onboarding and schedule interviewees together; Dunn reports audits waiting three weeks for one missing person. [Andrew Dunn | AI Consulting — LSmxwtNHu4k @ 00:06:31]",
               "Ask employees to screen-share their real steps and explain handoffs; Meyers finds actual work can contradict the written SOP. [Carly Meyers — stoZ9wFob2E @ 00:42:17]",
@@ -2168,7 +2168,7 @@
           "title": "Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
             "There is no single audit size or mandatory route into the business. Carly Meyers promises clarity within five days and lets beginners start with roughly five free business audits, then $200 or $500 engagements before progressing toward $5,000–$10,000. Interview count and client size shape the package, and implementation can be outsourced or omitted from the consultant's own workload [stoZ9wFob2E @ 01:06:44]. Milan Tahliani takes the opposite presales position: never give away audits. Their earlier paid engagements were $1,000–$5,000 for one or two weeks maximum, while later pure-strategy work reached upwards of $25,000. They prefer flat fees tied to checkable deliverables but accept hourly work when the client prefers it and profitability remains intact [2goNKtgnIKg @ 00:10:58]. Liam Ottley's enterprise progression is different again: an initial free eight-week audit cost Morningside $30,000, the next engagement charged $30,000 over six weeks, and a subsequent engagement charged $60,000 over four weeks. Their smaller-business beta wanted immediate tools and ROI; larger organizations needed education, alignment, cultural planning, and accommodation of legacy systems [noivN2hIXLY @ 00:12:56]. Ottley does not present the enterprise engagement as effortless beginner work. The differences concern experience, organizational access, deliverables, and whether the initial audit is a learning investment or a paid standalone service. [Liam Ottley — noivN2hIXLY @ 00:03:53] [HPGSE4LXaQA @ 00:04:05]",
-            "Automation inside the audit is another dividing line. Andrew Dunn rejects AI-voice substitutes for discovery interviews, arguing that they reduce effectiveness and the fees the consultant can command. Their analysis phase can still use AI: Consultics reportedly compresses production of maps, matrices, ROI models, and an initial deck to thirty to forty-five minutes [LSmxwtNHu4k @ 00:09:03]. The company in progress practitioner deliberately offers both self-service and consultant-led Orcus audits. A thirty-eight-question intake accepts uploads, transcripts, or spoken answers, then generates findings and opportunities. The speaker nevertheless says interviews create a more personalized, detailed plan than automatic generation [fSAazWLuDyQ @ 00:03:44]. Tool selection also separates the playbooks. Stefan emphasizes logic-first operational infrastructure rather than generic tools dropped into a fragmented business [NFQnvr9xNf8 @ 00:01:07]. Lobo Brother's evaluates employee adoption difficulty, not merely developer build difficulty, and uses a different traffic-light meaning: red can designate valuable structural work for later, rather than a low-value project to reject [dqDWqV07r6M @ 00:06:37]. Their green projects must justify investment before expensive builds proceed. These distinctions change the interview format, the implementation architecture, and the meaning of a roadmap label; identical colors or the shared word audit do not make the operating methods interchangeable.",
+            "Automation inside the audit is another dividing line. Andrew Dunn rejects AI-voice substitutes for discovery interviews, arguing that they reduce effectiveness and the fees the consultant can command. Their analysis phase can still use AI: Consultics reportedly compresses production of maps, matrices, ROI models, and an initial deck to thirty to forty-five minutes [LSmxwtNHu4k @ 00:09:03]. The company in progress practitioner deliberately offers both self-service and consultant-led Orcus audits. A thirty-eight-question intake accepts uploads, transcripts, or spoken answers, then generates findings and opportunities. The speaker nevertheless says interviews create a more personalized, detailed plan than automatic generation [fSAazWLuDyQ @ 00:03:44]. Tool selection also separates the playbooks. Stefan emphasizes logic-first operational infrastructure rather than generic tools dropped into a fragmented business [NFQnvr9xNf8 @ 00:01:07]. Lobo Brother's evaluates employee adoption difficulty, not merely developer build difficulty, and uses a different traffic-light meaning: red can designate valuable structural work for later, rather than a low-value project to reject [dqDWqV07r6M @ 00:06:37]. Their green projects must justify investment before expensive builds proceed. These distinctions change the interview format, the implementation architecture, and the meaning of a roadmap label; identical colors or the shared word audit do not make the operating methods interchangeable. [Lobo Brother's | AI Systems for Business Owners — dqDWqV07r6M @ 00:02:25]",
             "Visibility audits and finance procedures have different objects of inspection from an operational opportunity assessment. Clifford Almeida sells a $299–$999 visibility audit into a prioritized ninety-day plan, productized implementation, and monthly retainer. The work examines buyer-intent prompts across selected AI platforms: mentions, competing recommendations, cited sources, content, and technical foundations. Their generator creates twenty prompts, and the client selects, edits, or replaces ten before paying, preventing later arguments about whether the questions resemble real customer searches [tT1dV4_aC0M @ 00:19:56]. DataSnipper instead demonstrates Excel agents performing revenue testing, accounts-payable approval checks, control-report extraction, and bank reconciliation. The system uses documents, spreadsheet templates, specialized agent roles, and evidence snips; it is not simply a chatbot placed inside Excel. Planning mode helps organize work before execution, and existing document-reading and snipping capabilities remain available [fabs_LzN3oI @ 00:00:00]. Tom Hartnell's opportunity audit has a third deliverable: a prioritized inventory of workflow improvements followed by phased implementation. Their North Star Recruitment example is explicitly fictional, using screening, job-ad generation, scheduling, and candidate matching to demonstrate prioritization [WFW7vb6wXZM @ 00:07:17]. Almeida measures visibility around chosen prompts; DataSnipper inspects evidence against specified procedures; Hartnell maps where a business might improve. Each practitioner names a different decision the client or operator is trying to make. [My Web Audit — tT1dV4_aC0M @ 00:41:42] [2goNKtgnIKg @ 00:10:58]"
           ],
           "table": {
@@ -2268,7 +2268,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Checks before calling the diagnostic complete",
-            "body": "Use the practitioners' own delivery checks: access, validated priorities, usable evidence, and continued measurement.",
+            "body": "Use the practitioners' own delivery checks: access, validated priorities, usable evidence, and continued measurement. [Andrew Dunn | AI Consulting — LSmxwtNHu4k @ 00:11:29]",
             "items": [
               "Confirm interview access and expectations at onboarding; do not let the audit wait indefinitely for one participant while the final presentation remains unscheduled. [Andrew Dunn | AI Consulting — LSmxwtNHu4k @ 00:06:31]",
               "Challenge generated recommendations instead of shipping the first GPT output; Meyers describes that initial analysis as only about sixty percent of the work. [Carly Meyers — stoZ9wFob2E @ 00:46:37] [Andrew Dunn | AI Consulting — HPGSE4LXaQA @ 00:02:00]",
@@ -2568,7 +2568,7 @@
           "relevance": "Verbatim practitioner testimony on charging for discovery before development for Chapter Q3."
         }
       ],
-      "revision": "dcac9901b408d33f"
+      "revision": "60550aad345fae9c"
     },
     {
       "id": "Q4",
@@ -2582,7 +2582,7 @@
       "subtitle": "Project-versus-retainer pricing, 90-day client relationships, productized service formats, B2B automations, AI avatars, newsletter services, scope boundaries, and voice-platform costs.",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Nick Saraev, Automate AI Consulting, and Liam Ottley connect recurring revenue to successful delivery, existing trust, and work that continues after installation. Their packages range from maintenance and prepaid build time to ongoing automation partnerships. Jeff Sauer sells accountability through a 90-day relationship; Sean Malone sells the client's problem disappearing rather than the underlying AI. Execution varies sharply: Sean Standberry proposes $500 setup plus $1,000 monthly for avatar content and lead conversion, while Agency Stack Guide illustrates a $297 managed newsletter. Wayfront and Brett Malinowski distinguish fixed deliverables from request queues. Practitioners disagree about beginner retainers, pitch timing, communication access, and account ownership. Their economics checks expose developer hours, client revisions, underused capacity, and voice-platform access fees as decisive parts of the monthly offer. [Liam Ottley — kgE01J875dY @ 00:18:22] [ArriSse Corp — XKoGenFWVHs @ 00:05:30] [Liam Ottley — kgE01J875dY @ 00:22:21]",
+      "executive_summary": "Nick Saraev, Automate AI Consulting, and Liam Ottley connect recurring revenue to successful delivery, existing trust, and work that continues after installation. Their packages range from maintenance and prepaid build time to ongoing automation partnerships. Jeff Sauer sells accountability through a 90-day relationship; Sean Malone sells the client's problem disappearing rather than the underlying AI. Execution varies sharply: Sean Standberry proposes $500 setup plus $1,000 monthly for avatar content and lead conversion, while Agency Stack Guide illustrates a $297 managed newsletter. Wayfront and Brett Malinowski distinguish fixed deliverables from request queues. Practitioners disagree about beginner retainers, pitch timing, communication access, and account ownership. Their economics checks expose developer hours, client revisions, underused capacity, and voice-platform access fees as decisive parts of the monthly offer. [Liam Ottley — kgE01J875dY @ 00:18:22] [ArriSse Corp — XKoGenFWVHs @ 00:04:40] [Liam Ottley — kgE01J875dY @ 00:22:21]",
       "key_metrics": [
         {
           "label": "Prepaid build-time example",
@@ -2718,7 +2718,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Make the recurring value tangible",
-            "body": "Practitioners attach the monthly conversation to documentation, visible improvements, controlled access, and reviewed deliverables.",
+            "body": "Practitioners attach the monthly conversation to documentation, visible improvements, controlled access, and reviewed deliverables. [ArriSse Corp — XKoGenFWVHs @ 00:04:40]",
             "items": [
               "Use Saraev's 70/30 delivery split: celebrate completed work for most of the handoff, then introduce the next opportunities. [Nick Saraev — RmYTguzXrVM @ 00:19:01]",
               "Offer one new feature monthly rather than letting a maintenance and improvement package imply infinite additions. [Liam Ottley — kgE01J875dY @ 00:13:59]",
@@ -2853,7 +2853,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Check the obligation behind the monthly payment",
-            "body": "Ottley stresses client fit, sufficient margin, and an exit route; the other practitioners make workload and supplier costs explicit.",
+            "body": "Ottley stresses client fit, sufficient margin, and an exit route; the other practitioners make workload and supplier costs explicit. [Liam Ottley — kgE01J875dY @ 00:18:22]",
             "items": [
               "Before accepting a long relationship, consider whether the client is workable, especially when chatbot outputs invite subjective criticism. [Liam Ottley — kgE01J875dY @ 00:22:21]",
               "Make the sign-off lead explicit and route extra work either to the phase-two backlog or to a priced change with a schedule adjustment. [ArriSse Corp — XKoGenFWVHs @ 00:02:47] [ArriSse Corp — XKoGenFWVHs @ 00:04:40]",
@@ -3153,7 +3153,7 @@
           "relevance": "Practitioner comparison of platform access fees and voice usage costs."
         }
       ],
-      "revision": "558382843da0c87e"
+      "revision": "5aaf0cb937bed5ae"
     },
     {
       "id": "Q5",
@@ -3303,7 +3303,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small moves that change the sales conversation",
-            "body": "These are specific practitioner moves, with their original operating context retained.",
+            "body": "These are specific practitioner moves, with their original operating context retained. [Johnny — MlJ3XSy3k7A @ 00:17:58]",
             "items": [
               "Reuse the same five-minute niche demo when the workflow problem is shared; keep company-specific research in the email or LinkedIn message instead of re-recording every demonstration. [Lily Latzo | AI Automation — NjvNF17_97w @ 00:07:55]",
               "Call a positive local-service reply instead of sending a polished email flyer. Cushing opens by referencing the email exchange and asks when they can visit for a walkthrough. [The Workbench — NT0JXm1lCyE @ 00:13:36]",
@@ -3438,7 +3438,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Checks before counting the next win",
-            "body": "Use the checks practitioners attached to their own delivery and sales problems.",
+            "body": "Use the checks practitioners attached to their own delivery and sales problems. [Aletto — IfS3QohXxG8 @ 00:21:55]",
             "items": [
               "Open the actual business profile before presenting an audit gap. Gaddis found real review responses where Claude had reported none. [Tom Gaddis | Smart AI Operators — Z3ZaxxexqYE @ 00:16:04]",
               "Keep interested replies, booked meetings, attended calls, and projected deals separate. Shepherd counted about 20 bookings, then described later outcomes through show-rate and close-rate assumptions. [Aaron Shepherd | GrowthFlare — RQg5jgraVg8 @ 00:19:17]",
@@ -3738,7 +3738,7 @@
           "relevance": "Practitioner testimony on follow-up and adoption in the training business model."
         }
       ],
-      "revision": "66ad9036bba77914"
+      "revision": "39273e51ae142e13"
     },
     {
       "id": "Q6",
@@ -3752,7 +3752,7 @@
       "subtitle": "LinkedIn content, ads, direct outreach, intent-based targeting, HubSpot and Clay prospecting, job-change updates, and Claude Code contact enrichment.",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "LinkedIn acquisition starts with a recognizable offer, relevant prospects, and a profile that makes the next step obvious. Content-led practitioners build familiarity before messaging; outbound operators segment lists and start conversations around observed business activity. Adam Holmgren separates cold advertising from retargeting rather than expecting an immediate signup. Tommy Clark recommends five weekly posts in a 1:3:1 content mix, while Lead Gen Jay favors three weekly case studies. Automation divides the field: Patrick Dang prefers manual conversations, Alex Berman uses Expandi, and Ben Greening-James automates preparation before human replies. CRM specialists address missing fields, stale employment records, duplicate contacts, and expensive repeated research. Their implementations range from Claude Code enrichment with MoltSets to scheduled Clay job-change checks, HubSpot prospecting cards, and custom enrichment rules. [Expandi — IqCv6BL9r6o @ 00:04:42]",
+      "executive_summary": "LinkedIn acquisition starts with a recognizable offer, relevant prospects, and a profile that makes the next step obvious. Content-led practitioners build familiarity before messaging; outbound operators segment lists and start conversations around observed business activity. Adam Holmgren separates cold advertising from retargeting rather than expecting an immediate signup. Tommy Clark recommends five weekly posts in a 1:3:1 content mix, while Lead Gen Jay favors three weekly case studies. Automation divides the field: Patrick Dang prefers manual conversations, Alex Berman uses Expandi, and Ben Greening-James automates preparation before human replies. CRM specialists address missing fields, stale employment records, duplicate contacts, and expensive repeated research. Their implementations range from Claude Code enrichment with MoltSets to scheduled Clay job-change checks, HubSpot prospecting cards, and custom enrichment rules. [Expandi — IqCv6BL9r6o @ 00:04:42] [Lead Gen Jay — R32IyS7IErQ @ 00:02:35]",
       "key_metrics": [
         {
           "label": "Cold thought-leader engagement target",
@@ -3888,7 +3888,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small details inside the working playbooks",
-            "body": "These are specific adjustments the practitioners make inside their own acquisition and enrichment routines.",
+            "body": "These are specific adjustments the practitioners make inside their own acquisition and enrichment routines. [Lead Gen Jay — R32IyS7IErQ @ 00:05:36]",
             "items": [
               "Separate social engagement from product curiosity: Holmgren edits thought-leader posts before sponsorship to add a site link, then looks for landing-page clicks above 10% of total social actions. [Adam Holmgren — qy4FW_qglNo @ 00:06:42] [Adam Holmgren — qy4FW_qglNo @ 00:07:00]",
               "Put the segment's reason for relevance in the first six words of the connection request; Cleverly uses this to make persona-based copy look personal rather than generic. [Cleverly | #1 B2B Lead Generation Agency — h66nRoG6w0E @ 00:10:30]",
@@ -4023,7 +4023,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Checks drawn from the practitioners' own breakdowns",
-            "body": "Use the specific checks the operators attach to bad lists, incomplete enrichment, stale jobs, and misleading response signals.",
+            "body": "Use the specific checks the operators attach to bad lists, incomplete enrichment, stale jobs, and misleading response signals. [Ben Greening-James — Lw2iBa2oM44 @ 00:10:16]",
             "items": [
               "Inspect what the job-title filter actually returns. Greening-James's buyers-agent campaign reached a sports-car agent because the qualification was too loose for the property offer. [Ben Greening-James — Lw2iBa2oM44 @ 00:06:34]",
               "Check the enrichment budget and proposed changes before updating the CRM. AIMS's run exposed missing phone tokens, excluded sample contacts, and requested confirmation after producing the report. [AIMS Consulting Services — fk7OXnsQu-o @ 00:04:27] [AIMS Consulting Services — fk7OXnsQu-o @ 00:05:10]",
@@ -4323,7 +4323,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "9e99e4f7d4e290f7"
+      "revision": "7331b2addfc0ee4e"
     },
     {
       "id": "Q7",
@@ -4474,7 +4474,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small configuration choices that change the build",
-            "body": "Use the specific shortcuts and structural choices these builders demonstrate.",
+            "body": "Use the specific shortcuts and structural choices these builders demonstrate. [Whizz AI — Pz3jLYQwsX4 @ 00:04:57]",
             "items": [
               "Map first name, last name, company, and email dynamically. Marc explains that typing the example person's name directly would repeat it on every run. [Automate with Marc | AI Automation — syCqaV7N73s @ 00:08:38]",
               "Keep most processing in ordinary workflow steps and call the model where needed. SaaS Master places a DeepSeek step inside Product Radar and estimates roughly eight or nine cents to run that complex workflow. [SaaS Master — TdMeBa69Y8Y @ 00:04:50]",
@@ -4609,7 +4609,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "The checks these operators perform before calling a workflow dependable",
-            "body": "Check the destination, the failure path, the retained credentials, and the billing configuration.",
+            "body": "Check the destination, the failure path, the retained credentials, and the billing configuration. [12_5 Tech — 0EeWohGy6RM @ 00:02:35]",
             "items": [
               "Run normal, emergency, blank-message, and discount-manipulation cases; inspect actual emails and spreadsheet fields. Owner's Bot Lab's stress test found repeated discount wording, and its column-change test exposed a blank summary without an emailed alert. [Owner's Bot Lab — EtiRX0GduSI @ 00:03:44] [Owner's Bot Lab — EtiRX0GduSI @ 00:04:25]",
               "Make the workflow duplicate-safe, add a separate failure-notification workflow, and check connections. Jonas reports hourly checks because connections disconnect quietly. [Jonas | AI Tools & Automation — 4imOFZeP7nk @ 00:07:20] [Jonas | AI Tools & Automation — 4imOFZeP7nk @ 00:07:34]",
@@ -4909,7 +4909,7 @@
           "relevance": "Practitioner testimony summarizing platform selection after the three-platform build demonstration."
         }
       ],
-      "revision": "491c9cd6ffb24cef"
+      "revision": "e1ce898b6bcb3623"
     },
     {
       "id": "Q8",
@@ -5014,7 +5014,7 @@
           "paragraphs": [
             "Alex Leischow's speed-to-lead build starts with a website form carrying the caller's name, number, address, and request. The router's opening message receives those fields dynamically, so the callback can identify the submitted inquiry and confirm the address instead of starting cold. Its only job is deciding which workflow should take over [8yIHmsMHMYc @ 00:05:05]. Specialized assistants then handle their own questioning: sales collects project details, while service investigates the issue and whether it is an emergency. Handoff tools connect those assistants inside a squad; separate tools end the call or transfer to a live person. In the plumbing demonstration, the caller describes old pipes, rust, and an approximately twenty-year age, and the agent says a coordinator will follow up with the estimate. Alex reports receiving the callback within ten seconds. Make then supports the downstream work: logging the call in Airtable, notifying the relevant team by email, updating a CRM, or sending Slack notifications from the call data. Anthony Shoosh shows the corresponding post-call mechanism in Bland: specify extracted details such as name, phone number, and reason for calling, then place the destination webhook in the advanced settings [S5UwzzP_Qec @ 00:10:09]. In both walkthroughs, the conversation produces structured information that another workflow can use after the caller hangs up. [Alex Leischow — 8yIHmsMHMYc @ 00:15:01] [Jonas | AI Tools & Automation — 4imOFZeP7nk @ 00:04:32]",
             "For direct appointment booking, Venture Harbour builds a Vapi workflow with a greeting, a booking conversation, availability checking, event creation, confirmation, and a polite ending. The booking prompt collects the requested date and time, name, number of players, nine or eighteen holes, and contact number. It passes the current time through a now variable so relative dates can be converted into actual dates [ZVSDm5siKr4 @ 00:00:54]. The Google Calendar tools require the calendar ID, the correct timezone, and an enabled integration. The unavailable branch checks for the nearest alternative and returns to the booking conversation. Sonny Sangha takes a generated-workflow route in Bland: upload the dental clinic information, ask Norm to create the receptionist, and connect appointment booking. His example uses Cal.com, a sixty-minute dental consultation event, an API key, and the event type ID [JSYOZvtkAx4 @ 00:09:33]. Daniel's Retell route begins with a written plan, then Build produces nine connected nodes, including branches for failed transfers and callers withholding contact information [PgrkNMNc_Cw @ 00:04:23]. These walkthroughs show three distinct construction methods: manually assembled Vapi nodes, Norm-generated Bland personas and pathways, and Conductor-generated Retell workflows. Each includes more than spoken appointment language: there is either a connected booking tool or an explicit process for collecting details and passing the request onward.",
-            "Bland's FNOL pathway starts by checking safety, then collects policy information and can dynamically look up the policy from details the caller supplies. Once the policy is confirmed, the flow separates auto, property, and other losses; auto handling includes vehicle information and injuries, while assistance tools can support towing or a rental car [W1Y3bHct_e0 @ 00:01:35]. The design confirms the collected information, creates the claim, and provides a closing message. A missing policy or a more delicate issue can go to a specialist through a warm transfer. Its interrupted emergency demonstration tells the caller to stop the claim conversation and call 911. For a simpler inbound build, Shoosh buys a Bland number, chooses a voice, uses the recommended prompt structure, and reports a $15 monthly number charge plus nine cents per minute [S5UwzzP_Qec @ 00:04:37]. Those figures differ from Sonny Sangha's stated fourteen-cent rate and Voice AI Decoded's roughly eleven-to-twelve-cent Bland estimate. Voice AI Decoded also reports Retell at about thirteen cents per minute for a standard stack and explains that model and telephony choices change the total [UiKoEHbio38 @ 00:08:42]. The practitioners attach prices to their particular configurations and comparisons; their quoted Bland rates are not identical, even though the monthly number price recurs across the walkthroughs."
+            "Bland's FNOL pathway starts by checking safety, then collects policy information and can dynamically look up the policy from details the caller supplies. Once the policy is confirmed, the flow separates auto, property, and other losses; auto handling includes vehicle information and injuries, while assistance tools can support towing or a rental car [W1Y3bHct_e0 @ 00:01:35]. The design confirms the collected information, creates the claim, and provides a closing message. A missing policy or a more delicate issue can go to a specialist through a warm transfer. Its interrupted emergency demonstration tells the caller to stop the claim conversation and call 911. For a simpler inbound build, Shoosh buys a Bland number, chooses a voice, uses the recommended prompt structure, and reports a $15 monthly number charge plus nine cents per minute [S5UwzzP_Qec @ 00:04:37]. Those figures differ from Sonny Sangha's stated fourteen-cent rate and Voice AI Decoded's roughly eleven-to-twelve-cent Bland estimate. Voice AI Decoded also reports Retell at about thirteen cents per minute for a standard stack and explains that model and telephony choices change the total [UiKoEHbio38 @ 00:08:42]. The practitioners attach prices to their particular configurations and comparisons; their quoted Bland rates are not identical, even though the monthly number price recurs across the walkthroughs. [David Alex — Ucjk1DJkxuE @ 00:08:42]"
           ],
           "table": {
             "caption": "Build components, quoted prices, and the exact work each component performs",
@@ -5059,7 +5059,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small build decisions the practitioners actually use",
-            "body": "Keep the conversational details and the downstream data handling as deliberate as the voice selection.",
+            "body": "Keep the conversational details and the downstream data handling as deliberate as the voice selection. [Daniel | Tech & Data — PgrkNMNc_Cw @ 00:04:23]",
             "items": [
               "Use a phone number instead of an email address as the golf booking identifier; Venture Harbour avoids letter-by-letter email capture because one wrong character makes it useless. [Venture Harbour — ZVSDm5siKr4 @ 00:01:32]",
               "Extract number of holes as a numeric variable instead of leaving it buried in a calendar title; Venture Harbour notices the second booking omitted that detail. [Venture Harbour — ZVSDm5siKr4 @ 00:11:04]",
@@ -5090,7 +5090,7 @@
               "step": 4,
               "title": "Exercise the unsuccessful routes as well as the main route",
               "action": "Test corrections, withheld details, and interrupted conversations before reviewing outcomes.",
-              "detail": "Daniel deliberately corrects an incorrect phone number, refuses to provide contact information, and introduces an emergency; he then inspects summaries, outcomes, and sentiment. [Daniel | Tech & Data — PgrkNMNc_Cw @ 00:06:04]"
+              "detail": "Daniel deliberately corrects an incorrect phone number, refuses to provide contact information, and introduces an emergency; he then inspects summaries, outcomes, and sentiment. [Daniel | Tech & Data — PgrkNMNc_Cw @ 00:06:04] [JSYOZvtkAx4 @ 00:09:33]"
             }
           ]
         },
@@ -5194,7 +5194,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Checks drawn from actual build and deployment problems",
-            "body": "Use the failed routes, delayed tools, and support burden to evaluate the working service.",
+            "body": "Use the failed routes, delayed tools, and support burden to evaluate the working service. [Alex Leischow — 8yIHmsMHMYc @ 00:11:23]",
             "items": [
               "Test the human-transfer request and its failure path, not just the spoken promise to connect someone; Daniel's emergency transfer failed and was marked unsuccessful despite the fallback response. [Daniel | Tech & Data — PgrkNMNc_Cw @ 00:07:31]",
               "Move CRM updates, confirmation emails, and team notifications after the call when they are not needed to continue the conversation; Jowett reports live execution causing silence and broken function calls. [Brendan Jowett — Ky2Z6kGp1Vk @ 00:07:54]",
@@ -5494,7 +5494,7 @@
           "relevance": "Verbatim practitioner testimony on the agency's experience with upfront AI disclosure."
         }
       ],
-      "revision": "c240e58c64a6fa4f"
+      "revision": "832450c6619847ce"
     },
     {
       "id": "Q9",
@@ -5644,7 +5644,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Adjust the retrieval machinery, not just the final wording",
-            "body": "These implementation choices come directly from the practitioners' demonstrations and working preferences.",
+            "body": "These implementation choices come directly from the practitioners' demonstrations and working preferences. [Professor Patterns — LmXaPUky_u4 @ 00:08:04]",
             "items": [
               "Use a reranker to inspect more candidate knowledge while sending only a few high-relevance chunks to the answering model. Medin uses this in almost every RAG implementation. [Cole Medin — tLMViADvSNE @ 00:02:17]",
               "Keep existing entities available during graph extraction. Neo4j describes passing known products, partners, clients, or other structured entities into the prompt so the model recognizes them and extracts relationships. [AI Engineer — XNneh6-eyPg @ 00:11:00]",
@@ -5779,7 +5779,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Checks before calling the knowledge system operational",
-            "body": "Use the practitioners' retrieval, maintenance, permission, and outcome checks to distinguish a working demonstration from a dependable business workflow.",
+            "body": "Use the practitioners' retrieval, maintenance, permission, and outcome checks to distinguish a working demonstration from a dependable business workflow. [Unstructured — ruilmyfVgrI @ 00:17:28]",
             "items": [
               "Can known relevant cases be separated from unrelated nearest matches? Test retrieval alone, measure the match scores, and tune the cutoff as Case Resolver's team did. [Mirketa Inc — 8N3k2qP_0SY @ 00:30:10]",
               "Does retrieved access match source-system access? Scoffield describes mirroring existing permissions, with metadata prefiltering and finer post-retrieval checks as one production approach. [Unstructured — ruilmyfVgrI @ 00:15:04] [Unstructured — ruilmyfVgrI @ 00:16:24]",
@@ -6079,7 +6079,7 @@
           "relevance": "Additional practitioner testimony on measuring existing business outcomes."
         }
       ],
-      "revision": "c3b8607fc901ad4c"
+      "revision": "199af662c2d8370b"
     },
     {
       "id": "Q10",
@@ -6229,7 +6229,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Build the smallest working service, then make delivery repeatable",
-            "body": "These moves come directly from the operators' setup, testing, and client-delivery routines.",
+            "body": "These moves come directly from the operators' setup, testing, and client-delivery routines. [Ventra Technologies — b5pi4BcdrKk @ 00:03:12]",
             "items": [
               "Keep the local business's existing public phone number; forward unanswered calls to the new AI backup number instead. [Travis Wardrop — CDVbVmBQVyc @ 00:07:12]",
               "Use five fixed-answer questions first, test them in customer wording, and expand only after those answers work correctly. [AIWealthPath — JKmSoDIpfdI @ 00:02:09]",
@@ -6364,7 +6364,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Check the escape route, the meter, and the agency pool",
-            "body": "Use the speakers' specific operating checks before treating the service as ready to keep running.",
+            "body": "Use the speakers' specific operating checks before treating the service as ready to keep running. [AI Tools for Business — T6Ij8zqR4Bo @ 00:06:10]",
             "items": [
               "Confirm that customers can request a person and that two unsuccessful AI attempts trigger a transfer with the conversation attached. [AIWealthPath — JKmSoDIpfdI @ 00:03:16]",
               "Separate recurring free-plan conversations from the one-time fifty-conversation Lyro grant before budgeting continued AI use. [AI Tools for Business — T6Ij8zqR4Bo @ 00:04:13]",
@@ -6664,7 +6664,7 @@
           "relevance": "Practitioner testimony on trial-credit consumption as an agency operating expense."
         }
       ],
-      "revision": "4ceb7cb8afc8b417"
+      "revision": "ff640a4089138c9b"
     },
     {
       "id": "Q11",
@@ -6826,7 +6826,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small implementation details the practitioners emphasize",
-            "body": "Herk tracks migration status externally; Reed simplifies repeated key changes; Quiet Client leaves missing facts visible; Chen reviews classifications weekly.",
+            "body": "Herk tracks migration status externally; Reed simplifies repeated key changes; Quiet Client leaves missing facts visible; Chen reviews classifications weekly. [Quiet Client — csELc0aBrp4 @ 00:03:04]",
             "items": [
               "Filter the migration sheet to 'to process' and mark each created workflow 'processed' rather than repeatedly importing the same inventory. [Nate Herk | AI Automation — t1PTmpas0bg @ 00:03:55]",
               "For multiple HTTP nodes calling the same service, Reed places an edit node at the beginning so changing one API key updates their shared source. [Austin Reed — mw1V2GoYHsk @ 00:05:01]",
@@ -6959,7 +6959,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Check the missing handoff, the stalled request, and the unpaid extra",
-            "body": "Use the practitioners' stated checks before calling the delivery complete.",
+            "body": "Use the practitioners' stated checks before calling the delivery complete. [Kelsey Hastie — cqaukVEOmJ4 @ 00:03:14]",
             "items": [
               "After workflow migration, manually reset credentials and account for users and executions that Herk says do not transfer through this method. [Nate Herk | AI Automation — t1PTmpas0bg @ 00:08:56]",
               "Investigate pending intake rows after model failure, test simultaneous requests, and inspect failed executions before retrying because a timeout may already have created a draft. [Kelsey Hastie — cqaukVEOmJ4 @ 00:03:14] [Kelsey Hastie — cqaukVEOmJ4 @ 00:05:43]",
@@ -7291,7 +7291,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "ce4249e3938fa2ef"
+      "revision": "58136dc0a6a61fe1"
     },
     {
       "id": "Q12",
@@ -7305,7 +7305,7 @@
       "subtitle": "Data-retention policies, OpenAI privacy and training settings, local PII redaction, AWS guardrails, frozen requirements, scope creep, indemnity clauses, and uncapped API costs.",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "The operators converge on explicit boundaries: define the shipped outcome, make requirements observable, separate extra work from the original fee, and control sensitive data before sending it onward. Augusto Digital reports shipping a human-reviewed quoting workflow in six weeks; neomanex reports 36 requirements passing after five testing rounds. Bryan Taylor's customer incurred $30,000 in first-month costs after giving away video storage and usage. Privacy approaches diverge: Micah Johnson favors the API for sensitive business work, Matt Williams demonstrates local Ollama models, and Protecto separates training, retention, and residency rather than treating any one promise as complete protection. ProtaSystem presses for priced change orders and an aggregate liability cap. SecureCyberGates makes retention and deletion verification explicit, while Cognitive Capital emphasizes testing redaction against actual business data. [Augusto Digital — VzBpfD_Dcq8 @ 00:07:01] [Bryan Taylor — yLxvwa45vR8 @ 00:03:17]",
+      "executive_summary": "The operators converge on explicit boundaries: define the shipped outcome, make requirements observable, separate extra work from the original fee, and control sensitive data before sending it onward. Augusto Digital reports shipping a human-reviewed quoting workflow in six weeks; neomanex reports 36 requirements passing after five testing rounds. Bryan Taylor's customer incurred $30,000 in first-month costs after giving away video storage and usage. Privacy approaches diverge: Micah Johnson favors the API for sensitive business work, Matt Williams demonstrates local Ollama models, and Protecto separates training, retention, and residency rather than treating any one promise as complete protection. ProtaSystem presses for priced change orders and an aggregate liability cap. SecureCyberGates makes retention and deletion verification explicit, while Cognitive Capital emphasizes testing redaction against actual business data. [Augusto Digital — VzBpfD_Dcq8 @ 00:07:01] [Bryan Taylor — yLxvwa45vR8 @ 00:03:17] [neomanex — wOkT9r5iVME @ 00:06:03]",
       "key_metrics": [
         {
           "label": "First-month video-service cost",
@@ -7441,7 +7441,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small wording and placement choices that change the result",
-            "body": "Use the speakers' concrete refinements rather than broad promises.",
+            "body": "Use the speakers' concrete refinements rather than broad promises. [neomanex — wOkT9r5iVME @ 00:02:25]",
             "items": [
               "Replace 'once more' with 'exactly one more attempt' where that is the intended retry behavior. neomanex caught a design that otherwise could retry forever. [neomanex — wOkT9r5iVME @ 00:05:45]",
               "Put the requester's name beside each not-yet idea. Augusto Digital uses that visible credit to acknowledge the idea without moving it into the current build. [Augusto Digital — VzBpfD_Dcq8 @ 00:10:27]",
@@ -7576,10 +7576,10 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Checks tied to the failures the speakers describe",
-            "body": "Use these checks before calling the corresponding work finished.",
+            "body": "Use these checks before calling the corresponding work finished. [Protecto — e8kcLoVVX_A @ 00:01:05]",
             "items": [
               "Can each promised screen or state be observed in the shipped product? neomanex failed a runner-name requirement even though the value existed in code and the API. [neomanex — wOkT9r5iVME @ 00:06:42]",
-              "Is consumption visible through reporting and an admin tool? Taylor puts those early in the build and recounts the customer's thirty-thousand-dollar video bill. [Bryan Taylor — yLxvwa45vR8 @ 00:03:04]",
+              "Is consumption visible through reporting and an admin tool? Taylor puts those early in the build and recounts the customer's thirty-thousand-dollar video bill. [Bryan Taylor — yLxvwa45vR8 @ 00:03:04] [Micah Johnson — lBhO8Q-MxYI @ 00:00:33]",
               "Has the agreement bounded extra work and liability? ProtaSystem calls for a priced change-order pause and an aggregate cap tied to the amount actually paid. [ProtaSystem — 6l0a6If9Oyk @ 00:02:38] [ProtaSystem — 6l0a6If9Oyk @ 00:03:49]",
               "Have training, retention eligibility, exceptions, abuse monitoring, storage location, inference location, and necessary sensitive fields been checked separately? [Protecto — e8kcLoVVX_A @ 00:01:54]"
             ]
@@ -7876,11 +7876,11 @@
           "relevance": "WNT's skeptical interpretation of training exclusions and their verifiability, rather than evidence of a specific training event."
         }
       ],
-      "revision": "c418208462a3b00d"
+      "revision": "8309e03545ab9f0a"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 68559,
+  "total_word_count": 68750,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol006_productized_ai_agencies_corpus.json.",
-  "updated_at": "2026-11-27T02:24:28Z"
+  "updated_at": "2026-11-27T06:24:00Z"
 }

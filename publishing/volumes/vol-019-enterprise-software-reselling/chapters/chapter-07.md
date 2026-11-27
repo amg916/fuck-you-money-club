@@ -74,7 +74,7 @@ Rate versus usage is the sharpest piece of street math on the board, and it is w
 
 > **INSIDER PRO-TIPS — Moves the operators actually run**
 > 
-> Small, specific plays that the speakers report returning money or leverage at renewal time.
+> Small, specific plays that the speakers report returning money or leverage at renewal time. [FinOps Foundation — LF1AK1WypX0 @ 00:44:13]
 > - Time the negotiation to the vendor's fiscal year-end (April in Mason's worked example), when the vendor needs to close [FinOps Foundation — LF1AK1WypX0 @ 00:24:28].
 > - On unmetered enterprise SKUs, Amy Ashby hounded a vendor for months to get a usage extract, found a calculation error, and got a credit back [FinOps Foundation — iIwpcQbBkmM @ 00:41:34].
 > - At every renewal, strip out auto-uplifts or drop to a lower tier instead of rolling the contract forward as-is [FinOps Weekly — sqpO85TKjEI @ 00:05:26].
@@ -122,7 +122,7 @@ The third trap is data you cannot get and paper you did not check. Peter Greensh
 
 > **OPERATOR GATE — Four checks before any renewal or commitment is signed**
 > 
-> Each check below comes from a loss or near-miss a practitioner reported firsthand. Clear all four before money moves.
+> Each check below comes from a loss or near-miss a practitioner reported firsthand. Clear all four before money moves. [FinOps Foundation — LF1AK1WypX0 @ 00:33:07]
 > - Model the shortfall before committing: $1M committed against $900K spent still owes $100K unless a $1.2M mini business case gets it forgiven [FinOps Foundation — LF1AK1WypX0 @ 00:14:06].
 > - Recompute the effective rate as contract cost divided by actual usage, and tell procurement the recorded savings are not real if it meets or exceeds on-demand [FinOps Foundation — iIwpcQbBkmM @ 00:11:03].
 > - Clean up seats before any self-attestation audit, and plan for 10 to 20% organic growth in the count [FinOps Foundation — LF1AK1WypX0 @ 00:41:17].

@@ -74,7 +74,7 @@ The field kit is cheap. Sitting in a 2019 F-150 XLT on the GSA lot, Jeff tells s
 
 > **INSIDER PRO-TIPS — Edges the lot-walkers use to buy under the room**
 > 
-> Small reads on timing, tires, wiring, and body damage that the practitioners use to spot value or dodge a hidden fix.
+> Small reads on timing, tires, wiring, and body damage that the practitioners use to spot value or dodge a hidden fix. [Retired and Winging it — pl4wTzpNWRQ @ 00:24:48]
 > - Time the calendar: from Jeff's experience prices tend to run a little lower at the end of the year, November and December and sometimes October, so they flag a December sale as a buying window [Auction Reviews With Jeff — iauTGRI39kE @ 00:11:24].
 > - Read the rubber: Jeff says tires in really good shape usually mark a government unit, because agencies carry a maintenance budget and keep tires replaced [Auction Reviews With Jeff — 3ej4xfd_ers @ 00:04:48].
 > - Check the ports on ex-police Tahoes: Jeff found the USB connections disconnected, likely from the police equipment wiring, and reconnecting them still did not restore charging [Auction Reviews With Jeff — J-UWth-6Hd0 @ 00:21:42].
@@ -122,7 +122,7 @@ The economics failures come down to bid discipline. Sean Drake let a small milit
 
 > **OPERATOR GATE — Hard Stops Before The Bid Card Goes Up**
 > 
-> Every gate below comes from something that went wrong, or nearly went wrong, on the lot for these practitioners. Clear all four before bidding on any unit.
+> Every gate below comes from something that went wrong, or nearly went wrong, on the lot for these practitioners. Clear all four before bidding on any unit. [Sean Drake — ovCY1VA7klw @ 00:04:22] [ovCY1VA7klw @ 00:04:06]
 > - Crank it, sit in it, and pull the codes before bidding; Jeff points out a scanner under $100 handles that [Auction Reviews With Jeff — E3mh6G6h8zM @ 00:21:53].
 > - Read the as-is buyer's guide that Florida law requires on each unit, and walk away from listed issues you are not set up to fix [Auction Reviews With Jeff — YaIalHq0RVU @ 00:40:41].
 > - Write the ceiling down before the lot comes up, because on an absolute sale the high bidder gets it no matter what [Auction Reviews With Jeff — 6-YX9_QfY1A @ 00:08:57].

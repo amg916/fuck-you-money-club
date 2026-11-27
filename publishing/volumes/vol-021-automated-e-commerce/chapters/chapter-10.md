@@ -74,7 +74,7 @@ Tarun Brar's unit economics justify the retention build. A $100 AOV at 60% margi
 
 > **INSIDER PRO-TIPS — Small settings that change the bill and the inbox**
 > 
-> Four adjustments the practitioners make that cut AI cost, protect deliverability and keep offers urgent.
+> Four adjustments the practitioners make that cut AI cost, protect deliverability and keep offers urgent. [Derek Stroh — cerX0RFHJ0c @ 00:09:35]
 > - Never let the agent quote a delivery date. Shopify holds the tracking number, not the latest carrier scan, so point the customer to the tracking link [Macha — VsY0GsB1UI0 @ 00:03:22].
 > - Model your own resolution rate before signing up for per-resolution pricing. With Fini and similar tools, the bill grows as the AI resolves more tickets [Macha — iqOjQraqwcM @ 00:03:11].
 > - Turn off Shopify's shipping email and apply for transactional status in Klaviyo so the email lands in Updates, not Promotions: 'You get better deliverability if it ends up here' [Gavin Hewitson — Cu4iN3jgMwI @ 00:07:54].
@@ -122,7 +122,7 @@ Retention flows break on timing, triggers and lazy copy. Derek Stroh lists the k
 
 > **OPERATOR GATE — Four checks before AI support and retention flows go live**
 > 
-> Every item below comes from a pitfall a practitioner hit or flagged directly. Clear all four before turning on automated replies or the post-purchase sequence.
+> Every item below comes from a pitfall a practitioner hit or flagged directly. Clear all four before turning on automated replies or the post-purchase sequence. [Emiel Dingemans | eCommerce Retention Marketing — 6OklvvWTGmw @ 00:28:08] [6OklvvWTGmw @ 00:41:03]
 > - Hard-route delivered-not-received, damaged or wrong items, address changes, cancelled or refunded orders, anger and chargebacks to a human, and block any refund or reship the rules do not allow [Macha — VsY0GsB1UI0 @ 00:05:00].
 > - Model your own resolution rate before signing a per-resolution AI contract, because the bill grows as the AI resolves more tickets [Macha — iqOjQraqwcM @ 00:03:11].
 > - Hold every review request until after delivery, with the product in hand roughly 7 to 10 days [Tarun Brar - eCom Email Marketing — coevagBV6wU @ 00:12:12].

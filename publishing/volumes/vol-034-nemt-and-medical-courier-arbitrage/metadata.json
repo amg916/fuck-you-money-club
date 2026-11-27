@@ -61,7 +61,7 @@
   "title": "NEMT & MEDICAL COURIER DISPATCH ARBITRAGE",
   "subtitle": "Land the contract before the van, price every route on miles, hours and deadhead, stack STAT and direct facility work over gig apps, enroll before you bill, diversify off broker dependence, and prove every trip",
   "chapter_count": 12,
-  "total_word_count": 75530,
+  "total_word_count": 75772,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:32Z",
+  "updated_at": "2026-11-27T06:24:07Z",
   "provenance_verification": {
     "volume_id": "vol-034-nemt-and-medical-courier-arbitrage",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "025e4d102360c3951b3ac16baa676c21186da29eb94c1ddfae40e02fbdfe625b",
-    "content_sha256": "7cb953b89e075d7c3db2dae464829ec8a0f577a0ef18b6cf635a77c0084efa86",
+    "content_sha256": "8ecaa3b9827859a759ed49a9d89d8da71a1f322519e0e06a76a4e1d38fba0815",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 679,
+    "total_verified_elements": 703,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "16a81eb9def437edf0dd4a769e3bb7cdfdcd850fb737c1aa7555290a3184d3df",
+    "claim_ledger_sha256": "1190d71d5e4a65231a5ffd97d0d7bf244246c50729cbd8619fed04f963d5ecee",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -225,6 +225,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "65a7cca5dea8bc81afa570b7"
+    "builder_source_sha256": "8370d0ce15e1be44e803f1a9"
   }
 }

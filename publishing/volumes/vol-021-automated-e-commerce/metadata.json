@@ -60,7 +60,7 @@
   "title": "AUTOMATED E-COMMERCE",
   "subtitle": "Authorized-dealer dropshipping on $1,000-plus US brands, supplier accounts won by persistent outreach, contribution margin before CAC, landed cost beyond the invoice, a shorter cash cycle, register-first sales tax, tested 3PLs, scam-proof automation, budgeted returns, AI support with human refund gates, feed-first Google Shopping, and scaling on CAC payback",
   "chapter_count": 12,
-  "total_word_count": 73660,
+  "total_word_count": 73906,
   "expert_youtube_link_count": 207,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,25 +76,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:30Z",
+  "updated_at": "2026-11-27T06:24:04Z",
   "provenance_verification": {
     "volume_id": "vol-021-automated-e-commerce",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "cefd9118d1511f5cd64bc9d5cc3f3b9191be61020428df040ed5af738076b3a3",
-    "content_sha256": "753fc4b75111740f3b086d235d88a7df9215e74dd942378d0a87005574671c9d",
+    "content_sha256": "6ee1090025f3de887e34a425de0198f6e86fc563ebc9aec184422c1073fc9a7e",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 684,
+    "total_verified_elements": 708,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "e7b1f2186eeb933acd7b644166712cb7aa5bc4a6b8b7924e40f098356e7fc0b2",
+    "claim_ledger_sha256": "2360265c5ff22e72e46790bbdbefcb073f49e5b901397ea5084001e088afd1bb",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -227,6 +227,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "81e1800c0903488f888d5d92"
+    "builder_source_sha256": "95552f210b8781ec7180d338"
   }
 }

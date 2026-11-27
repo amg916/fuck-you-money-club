@@ -73,7 +73,7 @@ Sattler's native sequence starts before the offer page. The ad sells the click, 
 
 > **INSIDER PRO-TIPS — Small execution choices the operators actually use**
 > 
-> Specific page, research, and monetization moves from the working playbooks.
+> Specific page, research, and monetization moves from the working playbooks. [Powerhouse Affiliate — cuIiOD3qJ2o @ 00:15:12]
 > - Research the actual country experience: Sattler uses a VPN when inspecting US native placements from Austria because otherwise the networks show Austrian ads. [Marcel Sattler | Leading Native Advertising Expert — zxw8X11thwQ @ 00:01:49]
 > - Check countries beyond the United States during creative research. Powerhouse identifies a German affiliate page and uses Claude Code to produce a German version of their own page. [Powerhouse Affiliate — cuIiOD3qJ2o @ 00:05:23]
 > - Zee adds a discount-expiry note using Today's Date WordPress Plugin and a shortcode inserting the current date, reporting a 10% to 15% conversion uplift from the tactic. [Jitendra Vaswani — E6Nq0auvJ-8 @ 00:08:54]
@@ -122,7 +122,7 @@ The final check is whether the reported campaign result matches the business res
 
 > **OPERATOR GATE — Checks attached to actual operator mistakes and reversals**
 > 
-> Use the checks the practitioners connect to lost visibility, lost commissions, or wasted spend.
+> Use the checks the practitioners connect to lost visibility, lost commissions, or wasted spend. [Jitendra Vaswani — E6Nq0auvJ-8 @ 00:10:01]
 > - Check both keyword attribution and conversion delivery to Google. Gomes installed ClickMagick but forgot audience optimization, leaving a tracked sale absent from Google's reporting. [Aldo Gomes — TpcIvpsamnM @ 00:07:05]
 > - Read the product's brand-bidding restrictions and check whether commissions are still being paid; Mana says a live Google or Microsoft ad can survive a vendor's product ban. [Ivan Mana — HRjV85omYRA @ 00:06:39] [Ivan Mana — HRjV85omYRA @ 00:07:43]
 > - Match native startup funding to Sattler's stated commitment: they reject starting with only $100 left and discuss around $10,000 the operator is comfortable investing. [Marcel Sattler | Leading Native Advertising Expert — ddPVFbuyYS0 @ 00:18:44]

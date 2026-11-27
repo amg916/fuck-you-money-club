@@ -73,7 +73,7 @@ The economics are negotiated percentages on particular recoveries, with differen
 
 > **INSIDER PRO-TIPS — Porter's moves for incomplete packets and stalled conversations**
 > 
-> Porter's follow-up tactics address clients who hesitate over identification, return incomplete documents, or stop short of notarization.
+> Porter's follow-up tactics address clients who hesitate over identification, return incomplete documents, or stop short of notarization. [Spring Solutions, LLC — YKjd__UIhB8 @ 00:03:26]
 > - If the client will not give you a copy of their ID, Porter suggests having them send it directly to the court while you send the other documents separately. Porter also reports the drawback: some clerks may issue a deficiency notice when the packet arrives in pieces. [Spring Solutions, LLC — YKjd__UIhB8 @ 00:01:20]
 > - For an incomplete return, Porter texts a photograph of the already signed contract and reminds the client about the missing material. The conversational approach produced responses for Porter when another phone message was not getting the paperwork back. [Spring Solutions, LLC — YKjd__UIhB8 @ 00:02:05]
 > - Complete the remaining preparation while waiting for the client's documents. Porter then follows up with the concrete message that the operator's portion is finished and the missing client documents are what remain before submission. [Spring Solutions, LLC — YKjd__UIhB8 @ 00:06:04]
@@ -119,7 +119,7 @@ Institutional access and unfinished client paperwork create bottlenecks before p
 
 > **OPERATOR GATE — Resolve the amount, the paperwork, and the payout record**
 > 
-> Porter's operating checks address conflicting balances, incomplete submissions, forgotten prospects, and incorrect client distributions.
+> Porter's operating checks address conflicting balances, incomplete submissions, forgotten prospects, and incorrect client distributions. [ACE SURPLUS — daCZb9lQvnc @ 00:03:42]
 > - Resolve a material balance discrepancy before approaching the owner with that amount. Porter pursued the clerk, trustee's office, and courtroom deputy rather than preparing a claim around an unresolved figure. [Spring Solutions, LLC — y2j1Ux0R9jY @ 00:06:02]
 > - Record prospects before their callbacks arrive, including the amount, quoted percentage, working contact details, and preferred communication method. Porter describes forgetting mailed prospects and struggling to reconstruct earlier conversations. [Spring Solutions, LLC — YKjd__UIhB8 @ 00:03:26]
 > - Follow up on missing notarization and consider offering a mobile notary when that is the remaining obstacle. Porter reports receiving contracts while the other required document remained unnotarized. [Spring Solutions, LLC — YKjd__UIhB8 @ 00:08:53]

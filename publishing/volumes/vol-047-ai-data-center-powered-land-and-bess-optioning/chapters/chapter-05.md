@@ -74,7 +74,7 @@ The cost-of-waiting mechanics are now written into federal rules. Under the old 
 
 > **INSIDER PRO-TIPS — Reading the Line and the Price Before You Commit**
 > 
-> Shortcuts the speakers use to read queues and price signals faster than the headline numbers.
+> Shortcuts the speakers use to read queues and price signals faster than the headline numbers. [US Energy Weekly — DzkVggOvJGs @ 00:04:55]
 > - Always quote a queue number with its date; ERCOT's GIS Report is a monthly snapshot as projects enter and drop out [US Energy Weekly — DzkVggOvJGs @ 00:04:20]
 > - Watch ERCOT's gas queue as a demand signal for firm, dispatchable capacity: it nearly doubled from 26 GW to 48 GW between October 2024 and October 2025 [US Energy Weekly — DzkVggOvJGs @ 00:04:55]
 > - Read nodal price spreads as a map of where the grid needs transmission: power is cheap near West Texas wind farms and expensive in congested cities [US Energy Weekly — sxulqIJRZrM @ 00:03:18]
@@ -122,7 +122,7 @@ Price and hardware traps finish the list. US Energy Weekly reports that during W
 
 > **OPERATOR GATE — Pre-Security Interconnection Gate**
 > 
-> Clear these four checks before posting interconnection security or committing land and capital to a node.
+> Clear these four checks before posting interconnection security or committing land and capital to a node. [US Energy Weekly — DzkVggOvJGs @ 00:04:55]
 > - Divide the network upgrade estimate by project kilowatts and compare it to the roughly $84 per kilowatt completed projects paid versus about $600 for projects that quit [Wattlore — CDd-hsI3tKQ @ 00:04:31].
 > - Look at how solid the projects ahead of you are and price in attrition, since only a fraction of the headline queue will ever get built [US Energy Weekly — DzkVggOvJGs @ 00:04:41].
 > - On an ERCOT connect-and-manage site, model curtailment when the wires are full, because it hits revenue directly [US Energy Weekly — DzkVggOvJGs @ 00:04:55].

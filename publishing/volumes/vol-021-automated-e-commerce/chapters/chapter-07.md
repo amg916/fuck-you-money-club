@@ -74,7 +74,7 @@ Inside the warehouse, the tools that make the biggest difference are rate-shoppi
 
 > **INSIDER PRO-TIPS — Moves practitioners use before and after signing**
 > 
-> These are low-cost tests and setup choices that operators use to verify a 3PL's claims and protect margin before committing the full catalog.
+> These are low-cost tests and setup choices that operators use to verify a 3PL's claims and protect margin before committing the full catalog. [Monopoly — SeloMfYsYk0 @ 00:03:59]
 > - Send a $10 test order to your own address and another to a friend in a different region, then time both. Olivia says that tells you more about real delivery speed than any sales call [Smart Capital — 8R8um_CLrWI @ 00:15:15].
 > - Never send your whole inventory in the first shipment. Ship about a third, run it for two or three weeks, measure delivery times and error rate, then move the rest [Smart Capital — 8R8um_CLrWI @ 00:19:08].
 > - Push the warehouse's real rates to the Shopify front end so handling and pick-pack markup are covered automatically, instead of guessing at handling charges in the back end [ShipWise — PTU-PzhQg_4 @ 00:03:38].
@@ -122,7 +122,7 @@ Manual exception work is the third bottleneck, and the operators who lived it ar
 
 > **OPERATOR GATE — Four Checks Before Any Inventory Moves**
 > 
-> These are the four tests operators used to catch sync gaps, fake two-day claims and fee creep before they hit live customers.
+> These are the four tests operators used to catch sync gaps, fake two-day claims and fee creep before they hit live customers. [Smart Capital — 8R8um_CLrWI @ 00:34:26] [Smart Capital — 8R8um_CLrWI @ 00:14:26]
 > - Send a $10 test order to your own address and to a friend in another region, and time both. Get the coverage map and the cutoff time written into the service agreement, not just an email [Smart Capital — 8R8um_CLrWI @ 00:15:15].
 > - Price your actual order profile, including multi-line orders, bundles, inserts, returns, bin and pallet storage, and manual edits, rather than the advertised pick and pack rate [SHIPHYPE Fulfillment — CB8e30IUILU @ 00:00:40].
 > - Place five test orders with different products, quantities and one out-of-region address, and trace each from store to doorstep before trusting the sync [Smart Capital — 8R8um_CLrWI @ 00:24:30].

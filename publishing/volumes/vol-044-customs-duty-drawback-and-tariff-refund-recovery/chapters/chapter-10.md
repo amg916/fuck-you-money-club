@@ -6,14 +6,14 @@
 
 ## Executive Summary
 
-Practitioners converge on one rule: the importer of record owns the liability, and a broker cannot absorb it. Shapiro's compliance director targets a 95% entry-audit pass rate, audits monthly or quarterly in a spreadsheet, and pulls free ACE reports plus a $250 to $300 ITRA to expose unauthorized filers. Grassi and CargoTrans treat IEEPA refunds as a test of the whole entry: the CAPE checkbox attests to classification, origin and value, and a CSV upload pushes entries into liquidation, killing further PSCs, so file the cleanest entries first and spend the 6% interest on an audit. TRG and GHY push 5106 hygiene, bond queries and an IRS 147C before CBP voids an IOR. The split: IEEPA Tariff Watch sells counsel-led refund routes with privilege and cash advances in weeks, versus 1 to 3 year broker waits, while Grassi's team files directly through ACE. [IEEPA Tariff Watch — V9_1adwF1c8 @ 00:04:52] [Shapiro — cjNgBgUI1As @ 00:31:13] [Shapiro — cjNgBgUI1As @ 00:02:32]
+Practitioners converge on one rule: the importer of record owns the liability, and a broker cannot absorb it. Shapiro's compliance director targets a 95% entry-audit pass rate, audits monthly or quarterly in a spreadsheet, and pulls free ACE reports plus a $250 to $300 ITRA to expose unauthorized filers. Grassi and CargoTrans treat IEEPA refunds as a test of the whole entry: the CAPE checkbox attests to classification, origin and value, and a CSV upload pushes entries into liquidation, killing further PSCs, so file the cleanest entries first and spend the 6% interest on an audit. TRG and GHY push 5106 hygiene, bond queries and an IRS 147C before CBP voids an IOR. The split: IEEPA Tariff Watch sells counsel-led refund routes with privilege and cash advances in weeks, versus 1 to 3 year broker waits, while Grassi's team files directly through ACE. [IEEPA Tariff Watch — V9_1adwF1c8 @ 00:04:52] [Shapiro — cjNgBgUI1As @ 00:31:13] [Shapiro — cjNgBgUI1As @ 00:02:32] [Grassi — xA8LxqtatDo @ 00:18:21]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Entry audit pass-rate target | At least 95% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Shapiro — cjNgBgUI1As @ 00:02:32] |
-| CAPE Phase 1 declaration pass rate | 47,000 of 75,000 declarations passed (about 63%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Grassi — xA8LxqtatDo @ 00:18:21] |
+| CAPE Phase 1 declaration pass rate | 47,000 of 75,000 declarations passed (about 63%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Grassi — xA8LxqtatDo @ 00:18:21] [xA8LxqtatDo @ 00:04:06] |
 | ITRA report cost | $250 to $300 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Shapiro — cjNgBgUI1As @ 00:31:13] |
 | Penalty mitigation outcome | $4M penalty reduced to $4,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Meaningful Mediation — OFX0_mQm-Qo @ 00:15:49] |
 
@@ -45,7 +45,7 @@ The second mechanic is defending the IOR record itself, because a voided or stal
 
 Refund sequencing is where Grassi's team gets tactical. A CAPE CSV upload pushes entries into liquidation, which bars further PSCs, so corrections must happen before the upload, not after [xA8LxqtatDo @ 00:13:07]. Phase 1 excludes warehouse, recon and AD entries; the reported numbers were a 70% rise in ACE logins, 75,000 declarations filed with 47,000 passing, 11.2M entries accepted, 2.1M rejected and 1.74M liquidated for refund [xA8LxqtatDo @ 00:18:21]. The play: put the 6% interest toward an audit, file the cleanest entries first, sequence the rest, and expect money 60 to 90 days after reliquidation; the panel even suggests working ACE after hours. The downside math frames every decision. Shapiro lists negligence at 2x lost duties or 20% of dutiable value if duty-free, gross negligence at 4x or 40%, and fraud at 8x or 80% [cjNgBgUI1As @ 00:06:43]. Jennifer Diaz, interviewed on Meaningful Mediation, prices prior disclosure at duties plus interest against penalty exposure listed as 2x, 4x and 5x for fraud, valid only before CBP opens an investigation, under a 5-year statute of limitations, and warns that an unpayable disclosure becomes “exhibit A” in a criminal case [OFX0_mQm-Qo @ 00:18:36].
 
-**Audit, IOR-record and refund mechanics with the exact numbers practitioners use [cjNgBgUI1As @ 00:04:11]**
+**Audit, IOR-record and refund mechanics with the exact numbers practitioners use [cjNgBgUI1As @ 00:04:11] [xA8LxqtatDo @ 00:04:06]**
 
 | Mechanic | Exact Number or Tool | How Operators Run It | Expert Source |
 | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ Refund sequencing is where Grassi's team gets tactical. A CAPE CSV upload pushes
 
 > **INSIDER PRO-TIPS — Moves the Practitioners Make Before CBP Looks**
 > 
-> Small, cheap checks that close the gaps CBP finds first and keep refund filings defensible.
+> Small, cheap checks that close the gaps CBP finds first and keep refund filings defensible. [VoraPrep — xq7kXAXH3GQ @ 00:05:10]
 > - Never take country of origin from the ISF sheet, and check payables against the 7501 on every audited entry [Shapiro — cjNgBgUI1As @ 00:40:59].
 > - Call 1-800-829-0115, press 3, around 6:30 Central to get the IRS 147C letter, and get it now because even correct IOR data may be voided [Trade Risk Guaranty — PymimTwXXVM @ 00:07:27].
 > - A broker bond query cannot show email or phone, so log into ACE yourself monthly and confirm the red-asterisk required fields [GHY International — pyMQL8u25fU @ 00:35:13].
@@ -108,7 +108,7 @@ Refund filings carry their own reversal risk. Grassi and CargoTrans warn that a 
 
 The foreign IOR rule makes DDP setups a failure mode on a fixed date. How Stuff Moves models that 16% of importers are foreign and that 32% of those will lose their path, about 5.4% of all importers [GGGUB13U6vk @ 00:07:25]. A wrong status declaration triggers live entry, and broker violations become reachable under 1592, with possible False Claims Act treble damages [GGGUB13U6vk @ 00:09:10]. Ask The Customs Manager confirms the risks include live entry and loss of immediate delivery [44NIfUvkQRo @ 00:04:30], and expects brokers to fully comply by May 6, 2027 [44NIfUvkQRo @ 00:04:47]. Recordkeeping traps are just as mechanical. VoraPrep notes that archiving records offline after four years is a violation [xq7kXAXH3GQ @ 00:07:11], because "just having the record isn't enough. You have to be able to find it" [xq7kXAXH3GQ @ 00:02:26]. Trade Counsel prices a single ISF slip: "If it's late, wrong or missing, customs can claim $5,000 per violation against your bond" [-WXoF_u08g0 @ 00:03:34]. Economics check: on Trade Counsel's $10,000 bin order the duty is $2,340 [-WXoF_u08g0 @ 00:02:19], so one ISF violation costs more than double the duty bill. DDP shippers who never confirmed the IOR in writing face the steepest cliff [GGGUB13U6vk @ 00:11:36].
 
-**Firsthand traps, what broke, and the economics practitioners attach to each**
+**Firsthand traps, what broke, and the economics practitioners attach to each [Grassi — xA8LxqtatDo @ 00:18:21]**
 
 | Trap | What Went Wrong | Economics Check | Expert Source |
 | --- | --- | --- | --- |
@@ -122,7 +122,7 @@ The foreign IOR rule makes DDP setups a failure mode on a fixed date. How Stuff 
 
 > **OPERATOR GATE — Clear These Four Before You Touch a Refund Claim**
 > 
-> Every refund dollar depends on a clean IOR record, clean entries, and correct disclosure timing. Practitioners report that skipping any of these turns a recovery into an audit, a void, or a penalty case.
+> Every refund dollar depends on a clean IOR record, clean entries, and correct disclosure timing. Practitioners report that skipping any of these turns a recovery into an audit, a void, or a penalty case. [VoraPrep — xq7kXAXH3GQ @ 00:05:10]
 > - Pull a bond query and review the ACE importer view first. Confirm the IOR, physical and mailing addresses, bond number, and active or sufficient status before any refund filing [Trade Risk Guaranty — PymimTwXXVM @ 00:04:25].
 > - Do not upload a CAPE CSV until the entries are clean. The upload pushes entries into liquidation and bars further PSCs, and the checkbox attests to classification, origin and value [Grassi — xA8LxqtatDo @ 00:13:07].
 > - Get any prior disclosure on file before CBP issues a notice. No prior disclosure is possible once a notice has been issued [VoraPrep — xq7kXAXH3GQ @ 00:06:20].

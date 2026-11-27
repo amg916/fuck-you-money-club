@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Public sector resellers win on contract vehicles, not relationships. Clovity and Carahsoft frame commercial selling as relationship-driven and public sector selling as efficiency-driven, with vehicles able to 'quadruple' efficiency. GSA trainers agree the MAS schedule is self-funded by a 0.75% Industrial Funding Fee embedded in price, and more than 60% of schedule holders log zero sales. The street mechanics include AWS Marketplace private partner offers with 1-60 month terms, up to 60 payments, and 'naso' or bid terms swapped in for commercial terms. They also include CALC rate benchmarking, tiered labor categories, and a $25,000 annual sales minimum. The disagreements are sharp. GovClose calls GSA optional and a 6-12 month pain. An exposé alleges Carahsoft bought at 40% discounts and sold at list. Vendor-risk practitioners insist you can outsource the function but never the risk. [AWS Public Sector — F4gkR0s1Blw @ 00:03:26] [WZkYFEEekIk @ 00:06:23] [ZFZMcTSC-0M @ 00:04:47] [GSA (General Services Administration) — NVfgGOTkm4Q @ 00:02:34] [p3DsAuDE32c @ 00:55:45]
+Public sector resellers win on contract vehicles, not relationships. Clovity and Carahsoft frame commercial selling as relationship-driven and public sector selling as efficiency-driven, with vehicles able to 'quadruple' efficiency. GSA trainers agree the MAS schedule is self-funded by a 0.75% Industrial Funding Fee embedded in price, and more than 60% of schedule holders log zero sales. The street mechanics include AWS Marketplace private partner offers with 1-60 month terms, up to 60 payments, and 'naso' or bid terms swapped in for commercial terms. They also include CALC rate benchmarking, tiered labor categories, and a $25,000 annual sales minimum. The disagreements are sharp. GovClose calls GSA optional and a 6-12 month pain. An exposé alleges Carahsoft bought at 40% discounts and sold at list. Vendor-risk practitioners insist you can outsource the function but never the risk. [AWS Public Sector — F4gkR0s1Blw @ 00:03:26] [WZkYFEEekIk @ 00:06:23] [Boring, But Billions — ZFZMcTSC-0M @ 00:04:47] [GSA (General Services Administration) — NVfgGOTkm4Q @ 00:02:34] [p3DsAuDE32c @ 00:55:45]
 
 ### Key Metrics
 
@@ -70,11 +70,11 @@ Post-award, the mechanics shift to tracking and controls. Robin's reportable-sal
    - Swap the commercial terms for the 'naso' contract, a university systemwide contract, or one-off bid terms. Reissue any offer that expires, and let the buyer attach the award letter, winning bid, and PO [AWS Public Sector — F4gkR0s1Blw @ 00:03:26].
 4. Track Reportable Sales and Lock Payment Controls
    - Apply the three-part reportable-sale test to every order and harden vendor payment changes.
-   - Report only contract items sold to eligible users, never open-market items [GSA (General Services Administration) — NVfgGOTkm4Q @ 00:07:03]. Verify any bank-detail change by calling a known number, with dual approval and separation of duties [SecureOps with Ayden Connor — fOUGaSjlTBY @ 00:00:36]. [p3DsAuDE32c @ 00:41:39] [p3DsAuDE32c @ 00:24:08]
+   - Report only contract items sold to eligible users, never open-market items [GSA (General Services Administration) — NVfgGOTkm4Q @ 00:07:03]. Verify any bank-detail change by calling a known number, with dual approval and separation of duties [SecureOps with Ayden Connor — fOUGaSjlTBY @ 00:00:36]. [p3DsAuDE32c @ 00:41:39] [p3DsAuDE32c @ 00:24:08] [p3DsAuDE32c @ 01:30:15]
 
 > **INSIDER PRO-TIPS — Moves the Operators Actually Use**
 > 
-> These tactics come straight from resellers, GSA trainers, and negotiators. Each one shifts cash timing, pricing leverage, or prospect targeting in the operator's favor.
+> These tactics come straight from resellers, GSA trainers, and negotiators. Each one shifts cash timing, pricing leverage, or prospect targeting in the operator's favor. [Boring, But Billions — ZFZMcTSC-0M @ 00:04:47]
 > - Structure an AWS private offer with a small payment now and push the remainder past the fiscal-year change. Amounts can vary, and two payments can land in the same month [AWS Public Sector — F4gkR0s1Blw @ 00:02:49].
 > - Mine ADM 4800.2I as a prospecting asset. Robin calls the eligible-user list a marketing target list worth studying [GSA (General Services Administration) — NVfgGOTkm4Q @ 00:12:48].
 > - Treat GSA rates as a ceiling and bid lower on task orders. When GSA counteroffers, never answer on the spot: say you need to run numbers internally and will reply by close of business tomorrow [How To Sell To & Win Federal Government Contracts — p3DsAuDE32c @ 01:35:42].
@@ -122,7 +122,7 @@ The back-office failure modes are where money and data walk out the door. Secure
 
 > **OPERATOR GATE — Clear These Four Before Money or Paper Moves**
 > 
-> Each check below comes from a trap the practitioners report firsthand. Run all four before a schedule price, a renewal, a sales report, or a vendor payment goes out.
+> Each check below comes from a trap the practitioners report firsthand. Run all four before a schedule price, a renewal, a sales report, or a vendor payment goes out. [GSA (General Services Administration) — NVfgGOTkm4Q @ 00:34:10] [NVfgGOTkm4Q @ 00:22:53]
 > - Before quoting any commercial buyer, confirm the rate does not sit below your GSA rate, because the price reduction rule forces the GSA rate down [How To Sell To & Win Federal Government Contracts — p3DsAuDE32c @ 00:12:11].
 > - Strip open-market items and travel out of IFF reporting and report under the correct SIN, or the fee on misreported sales comes out of your own pocket [GSA (General Services Administration) — NVfgGOTkm4Q @ 00:10:16].
 > - Load every cancellation window into an owned obligation tracker with reminders, because one missed window left a company liable for 75 percent of the remaining contract [Leegality — DeATzRK3azc @ 00:03:22].

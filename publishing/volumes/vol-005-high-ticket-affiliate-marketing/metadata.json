@@ -61,7 +61,7 @@
   "title": "HIGH-TICKET AFFILIATE MARKETING",
   "subtitle": "Recurring SaaS, Buyer-Intent Content, and Trust-Building Funnels—Scale Calls, Leads, Paid Traffic, and Email with Verified Tracking and Clear Disclosures",
   "chapter_count": 12,
-  "total_word_count": 66216,
+  "total_word_count": 66400,
   "expert_youtube_link_count": 192,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:28Z",
+  "updated_at": "2026-11-27T06:24:00Z",
   "provenance_verification": {
     "volume_id": "vol-005-high-ticket-affiliate-marketing",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "1d6b29100f851aa584c7199837b10199f689d2c1c79575408ddacdbc096d08fe",
-    "content_sha256": "ed73f8487e67a8aef86b1de84046bd00333fa3d5ce2df31fef66ff9b0b512660",
+    "content_sha256": "0a6fc9ae8db4b35a91d7dad8137050aa6d03e47d609be41384ca2ba76e3d45a6",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 685,
+    "total_verified_elements": 709,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 47,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "d067339a2bfbc7846c4d0e30f67274ba19bb9abf38ad835b3539c1a0969d5e58",
+    "claim_ledger_sha256": "55f91e1f84e67c2945d408426808f942bc0cb2fa284c506ea42ad048f54a27f0",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -215,6 +215,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "b8cba91bd3532a19acf5cfc9"
+    "builder_source_sha256": "96f33ef5cfe7c0c1cdeb879c"
   }
 }

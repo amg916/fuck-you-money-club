@@ -74,7 +74,7 @@ Local SEO Made Easy puts hard numbers on the call side of distribution. The host
 
 > **INSIDER PRO-TIPS — Integration Tricks That Save A Buyer Launch**
 > 
-> Small settings in the payload builder and the source record decide whether a buyer integration bids cleanly or silently breaks.
+> Small settings in the payload builder and the source record decide whether a buyer integration bids cleanly or silently breaks. [boberdoo.com — DSbDVWpyXUI @ 00:14:44]
 > - Set the payload type (form or JSON) before making any edits, because switching it after editing resets the builder [Lead Prosper — gX0fjRlg1lg @ 00:01:33].
 > - Strip lp_action test out of the payload builder before going live, or the buyer keeps treating real leads as tests [Lead Prosper — gX0fjRlg1lg @ 00:05:22].
 > - On Phonexa posts most fields are optional, so confirm with the buyer exactly which fields they want before launch [Lead Prosper — Pzlk50aGkUg @ 00:01:37].
@@ -122,7 +122,7 @@ Unit economics punish anyone who skips the math. The Callvane host prices Ringba
 
 > **OPERATOR GATE — Four checks before any buyer, call or lead goes live**
 > 
-> Every one of these gates comes from a leak a practitioner hit or built a fix for. Run all four before routing paid traffic.
+> Every one of these gates comes from a leak a practitioner hit or built a fix for. Run all four before routing paid traffic. [boberdoo.com — DSbDVWpyXUI @ 00:14:44] [DSbDVWpyXUI @ 00:29:47]
 > - Do not bill or pay a call until it clears the buyer's duration qualifier; the 47-second call in the network example never bills [Local SEO Made Easy — Bu_9XhXpDSs @ 01:03:07].
 > - Set a max best price ceiling on every dynamic buyer so a $1,000 typo bid cannot pass $900 back to a seller [boberdoo.com — DSbDVWpyXUI @ 00:17:44].
 > - Strip lp_action test from the payload builder before go-live, then copy all to the buyer [Lead Prosper — gX0fjRlg1lg @ 00:05:22].

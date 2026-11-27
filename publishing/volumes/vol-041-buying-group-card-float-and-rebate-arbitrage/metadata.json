@@ -61,7 +61,7 @@
   "title": "BUYING GROUP, COMMERCIAL CARD-FLOAT & REBATE ARBITRAGE",
   "subtitle": "Buying-group spreads of 2-5 percent turned into points, $500-$1,000 orders that survive cancellation, liquidation fees of 5-6 percent netted against rewards, 0% intro stacks spaced six months apart, Plum 60-day float vs. the 1.5 percent early-pay discount, Spark and Ink flat-rate engines, Amex financial-review survival, and portal stacks that only pay when every statement is cleared in full",
   "chapter_count": 12,
-  "total_word_count": 73669,
+  "total_word_count": 73812,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:33Z",
+  "updated_at": "2026-11-27T06:24:08Z",
   "provenance_verification": {
     "volume_id": "vol-041-buying-group-card-float-and-rebate-arbitrage",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "55ddd5bd6332980591571963bdf1f53c3f99a13657aec90593b70cf0afb76677",
-    "content_sha256": "642ae005805447525089e9b2d1cbb655a09c49d70a48620059d869c39d683af4",
+    "content_sha256": "8af87b56b99e06c0295268eb225569ede5fe512d86d467ab79c58ec53fe1e206",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 684,
+    "total_verified_elements": 704,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 100,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "038f9799a006fe8739febed05177210cd06661727fc55a07a4cde81bca6bf0cd",
+    "claim_ledger_sha256": "ccb1a4c074a6970dbdbd444e98b95bab900c40d839590caf61028bf86d6dfdf6",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -226,6 +226,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "a66d5404ee4cde4505c9d37f"
+    "builder_source_sha256": "83c4fa3b18f216ed27be3ba9"
   }
 }

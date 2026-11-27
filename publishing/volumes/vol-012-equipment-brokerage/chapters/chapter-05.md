@@ -74,7 +74,7 @@ Closing mechanics carry the fraud exposure. Adam at Boom & Bucket says a $155,00
 
 > **INSIDER PRO-TIPS — Search Moves the Pros Run That Beginners Skip**
 > 
-> These are the extra passes and checks practitioners run after the basic name search comes back clean or cluttered.
+> These are the extra passes and checks practitioners run after the basic name search comes back clean or cluttered. [Garden Shop Pro — xe1J4TAACZE @ 00:07:01]
 > - Run the debtor name first, then a completely separate search under the secured party's name to surface blanket liens that never show on the first pass [Garden Shop Pro — F-yeb_XOivY @ 00:03:29].
 > - Never clear collateral on a UCC-3 termination alone; verify the underlying debt is actually satisfied before treating the machine as free [Garden Shop Pro — xe1J4TAACZE @ 00:06:28].
 > - UCC filings are public, so anyone can run a reverse UCC search on a secured party to map its customer list; lenders hide this with a secured party representative service [CSC — mwPfMMgcYNI @ 00:08:59].
@@ -122,7 +122,7 @@ Paperwork and warranty traps move slower but land just as hard. Matt Hudson at O
 
 > **OPERATOR GATE — Release Nothing Until These Four Checks Clear**
 > 
-> Four stop-conditions taken from losses the practitioners suffered, investigated or watched happen on equipment and closing deals.
+> Four stop-conditions taken from losses the practitioners suffered, investigated or watched happen on equipment and closing deals. [Living in Fort Myers — sF15mNe2_l4 @ 00:01:34] [Garden Shop Pro — xe1J4TAACZE @ 00:06:45]
 > - No machine leaves the yard on a cashier's check, and an out-of-state buyer sending an uncle, brother or friend to collect is an automatic stop [Boom & Bucket — 6UVHinO3tHg @ 00:00:43].
 > - Wiring instructions do not change; any emailed or phoned change gets ignored until verified by calling a number you already hold, never one from the email or voicemail [Living in Fort Myers — sF15mNe2_l4 @ 00:01:34].
 > - Match the beneficiary email domain, bank and phone line against the real company before funding, because a lookalike domain and a Google Voice number exposed the TNR Holding wire as fraud [jesseleblancatlanta — aLJ1Y8lZsRs @ 00:07:39].

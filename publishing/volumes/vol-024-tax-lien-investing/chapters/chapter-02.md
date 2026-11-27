@@ -74,7 +74,7 @@ Execution starts with a phone call and ends with a title company. Dustin Hahn's 
 
 > **INSIDER PRO-TIPS — How the pros tilt the odds before they bid**
 > 
-> Four edges practitioners use to steer redemption odds, penalty timing, and margin in their favor.
+> Four edges practitioners use to steer redemption odds, penalty timing, and margin in their favor. [Tax Sale Secrets — 0adTzNpuLtk @ 00:11:13] [ul1onF24UbM @ 00:03:56]
 > - Buy liens further into the redemption period, or county-held leftovers, to start foreclosing quicker instead of waiting out the full clock [Tax Sale Secrets — 0adTzNpuLtk @ 00:02:55]
 > - For pure yield, target occupied homes and businesses with a high likelihood of redeeming; to land property, target liens with a lower chance of redemption [Tax Sale Academy — oKQjnGAQlGs @ 00:08:22]
 > - In penalty states like Georgia, a one-day redemption pays the same 20% as a twelve-month one, which is why Cecil Jones prefers redeemable-deed states over interest-rate liens [Cecil Jones — Yq9tyhYQJGY @ 00:04:13]
@@ -122,7 +122,7 @@ The economics breaks are quieter but just as costly. Cecil Jones warns that a Fl
 
 > **OPERATOR GATE — Four checks before any lien, deed or redeemable deed bid**
 > 
-> Every one of these gates comes from a loss, a near-miss or a hard warning reported by the practitioners. Clear all four or do not raise your hand.
+> Every one of these gates comes from a loss, a near-miss or a hard warning reported by the practitioners. Clear all four or do not raise your hand. [Tax Sale Secrets — 0adTzNpuLtk @ 00:11:13]
 > - Look at the property and confirm value before buying any certificate, because a lot of tax lien certificates sit on worthless property [Ted Thomas — PSfIJ8cKE5I @ 00:04:58].
 > - Run the all-in number: lien or deed price plus roughly $2,500 in attorney foreclosure cost must sit well under the parcel's resale value, or a landlocked lot turns it negative [Tax Sale Academy — FgLt0Zd5dxo @ 00:04:14].
 > - Search municipal liens and code violations, which survive the sale to the new buyer, and get eyes on condition since no one lets you inside [The Residential Buyer — 2S4mkxCrOhM @ 00:03:06].

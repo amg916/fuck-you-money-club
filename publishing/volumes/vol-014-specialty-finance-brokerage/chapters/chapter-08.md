@@ -74,7 +74,7 @@ Timelines and funding mechanics decide whether a deal closes on the contract dat
 
 > **INSIDER PRO-TIPS — Desk-Level Moves That Speed SBA Files**
 > 
-> Four moves practitioners use to triage deals fast, protect credibility with lenders, and size loans before anyone over-promises.
+> Four moves practitioners use to triage deals fast, protect credibility with lenders, and size loans before anyone over-promises. [Beau Eckstein, Business Ownership Coach — aBEJBn_bUA0 @ 00:01:28] [jaczYsctbgs @ 00:10:14]
 > - Triage any owner-user deal with three items only: use of proceeds and amount, the business website, and the property address, then call lender fit in about three minutes [My SBA Loan Pro Podcast — XKIBsDDkBUI @ 00:30:41]
 > - Send complete packages so the file lands in the lender's A bucket; a top producer sees seven or eight new deals a day and the C bucket never gets touched [Commercial Loan Broker Institute — 8-4I4VOIIqg @ 00:52:04]
 > - Before a seller lists, run three years of the seller's returns through a lender spreadsheet to solve for maximum loan, then present a stretch, liquidation, and realistic price [Commercial Loan Broker Institute — CvS7BttXuu0 @ 00:21:49]
@@ -122,7 +122,7 @@ Some traps only hit after closing. Rosenthal watched borrowers who bought real e
 
 > **OPERATOR GATE — Kill-switch checks before a file goes to credit**
 > 
-> Each check below targets a failure that practitioners watched kill or stall a real SBA 7(a) or 504 deal. Clear all four before committing any time to a lender.
+> Each check below targets a failure that practitioners watched kill or stall a real SBA 7(a) or 504 deal. Clear all four before committing any time to a lender. [Commercial Loan Broker Institute — CvS7BttXuu0 @ 00:07:35] [CvS7BttXuu0 @ 00:24:02]
 > - Before the LOI, confirm the seller's returns were actually filed and that cash-heavy revenue appears on the tax return, because underwriting reconciles returns to IRS transcripts [Commercial Loan Broker Institute — 8-4I4VOIIqg @ 00:38:11].
 > - Make sure the seller's most recent returns will be received by June 30 and not left on an October extension, or the SBA loan money waits [Commercial Loan Broker Institute — CvS7BttXuu0 @ 00:15:04].
 > - Narrow the net working capital figure from the moment the LOI is signed instead of leaving a 500,000 versus 100,000 gap for the closing table [Commercial Loan Broker Institute — 8-4I4VOIIqg @ 00:39:20].

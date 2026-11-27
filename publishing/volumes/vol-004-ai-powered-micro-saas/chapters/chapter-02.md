@@ -68,11 +68,11 @@ Cuffe’s deployment sequence begins with the insurance carrier’s operations l
    - Heller starts with a cited legal memo, then decomposes the work into search queries, reading, notes, outlines, and writing, with tests for the intermediate prompts. [Y Combinator — eBVi_sLaYsc @ 00:21:14]
 4. Deploy against defined customer success criteria
    - Use real operating work, existing procedures, and the customer's actual systems.
-   - Cuffe defines success upfront and works onsite with customer procedures; Pace writes back through APIs where possible and web agents where necessary. [Sequoia Capital — Uqr2U24uxOs @ 00:36:00] [Sequoia Capital — Uqr2U24uxOs @ 00:38:49]
+   - Cuffe defines success upfront and works onsite with customer procedures; Pace writes back through APIs where possible and web agents where necessary. [Sequoia Capital — Uqr2U24uxOs @ 00:36:00] [Sequoia Capital — Uqr2U24uxOs @ 00:38:49] [eBVi_sLaYsc @ 00:24:42]
 
 > **INSIDER PRO-TIPS — The narrow work behind a product that does more than chat**
 > 
-> Buyer selection, tested intermediate work, and dependable execution are explicit parts of these practitioners' builds.
+> Buyer selection, tested intermediate work, and dependable execution are explicit parts of these practitioners' builds. [Y Combinator — eBVi_sLaYsc @ 00:23:22]
 > - Explore segments one after another and compare buying behavior; Crawford explicitly warns against trying ten segments simultaneously. [Jordan Crawford (Blueprint) — RINTsdOTWfc @ 00:07:14]
 > - Test the image model directly on Replicate, then copy its configuration into the Lovable implementation and specify the polling behavior. [Simon Høiberg — QIA9Ry42Lbs @ 00:08:22]
 > - Write gold-standard answers for individual workflow stages before tuning prompts; Heller uses expected search queries as a concrete example. [Y Combinator — eBVi_sLaYsc @ 00:23:51]
@@ -118,7 +118,7 @@ Cuffe describes a large traditional outsourcing business with unchanged economic
 
 > **OPERATOR GATE — Checks drawn from actual product and operating friction**
 > 
-> These checks follow the failures, deployment requirements, and economic tests the practitioners describe.
+> These checks follow the failures, deployment requirements, and economic tests the practitioners describe. [Y Combinator — eBVi_sLaYsc @ 00:23:22]
 > - Identify the single value proposition a customer will buy without a promised enterprise wishlist; Poddar sells the minimal valuable product, while Luke describes years repairing trust after overselling. [Verticals: A Weekly Biz Show On Vertical AI — y6eOdHpH5W8 @ 00:17:57]
 > - Resolve missing authentication before publishing a paid-generation application; Høiberg's mock-user build otherwise let anyone consume the founder's Replicate account. [Simon Høiberg — QIA9Ry42Lbs @ 00:11:33]
 > - Run the existing tests after prompt changes, not only the examples that motivated the change; Heller reports fixes breaking other test sets. [Y Combinator — eBVi_sLaYsc @ 00:24:42]

@@ -58,7 +58,7 @@
           "name": "fact_sheet_calendar",
           "type": "text",
           "prompt": "Enter the plaintiff fact sheet deadline for every client in the current inventory and the staff member responsible. Note that fact sheets are sworn, then describe the internal review step that catches inaccurate answers before signature.",
-          "example": "Fact sheets are sworn with perjury exposure and late filings can lead to dismissal, so every deadline is calendared [LawShelf — sozfq7mjvKE @ 00:12:39]. Our entry: 212 clients, deadlines staggered across three months, a paralegal owner per batch, and an attorney read-through comparing each answer against gathered records before the client signs."
+          "example": "Fact sheets are sworn with perjury exposure and late filings can lead to dismissal, so every deadline is calendared [LawShelf — sozfq7mjvKE @ 00:12:39]. Our entry: 100 clients, deadlines staggered across three months, a paralegal owner per batch, and an attorney read-through comparing each answer against gathered records before the client signs."
         },
         {
           "name": "trial_readiness_audit",
@@ -393,7 +393,7 @@
       "worksheet_id": "ws-06",
       "number": 6,
       "title": "Law-Firm MSO, Outside Capital & Arizona ABS Structuring",
-      "purpose": "Design a management services organization or ABS path that brings in outside capital without surrendering professional judgment, pricing the services fee correctly, benchmarking valuation multiples, and walling client files, intake control, and settlement authority off from investors. [Tt2FvNxVuCs @ 00:17:14] [The PE Podcast — R60PdSP1C24 @ 00:01:47]",
+      "purpose": "Design a management services organization or ABS path that brings in outside capital without surrendering professional judgment, pricing the services fee correctly, benchmarking valuation multiples, and walling client files, intake control, and settlement authority off from investors. [Tt2FvNxVuCs @ 00:17:14] [The PE Podcast — R60PdSP1C24 @ 00:01:47] [The National Law Review — 9teRv9eFpEc @ 00:02:07]",
       "chapter_ref": "Q11-Q12",
       "instructions": [
         "List every non-lawyer asset and function before drafting the MSO carve-out, then mark which items legally must stay inside the law firm under attorney control.",

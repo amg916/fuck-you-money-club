@@ -2043,14 +2043,14 @@
       "id": "erisa_self_funded_specialty_drug_importation_arbitrage",
       "track_id": "track_1",
       "name": "Employer Self-Funded ERISA Plan International Specialty-Drug Importation Arbitrage",
-      "mechanism": "Contracting with mid-market US employers (100–5,000 employees) operating self-funded ERISA health plans to carve out high-cost specialty biologics and GLP-1s and source the identical manufacturer-sealed drugs from licensed Tier-1 pharmacies in Canada, the UK, Australia, and New Zealand at steep international wholesale discounts—waiving the employee's copay while taking a shared-savings percentage of the employer's verified per-patient savings.",
+      "mechanism": "Contracting with small and mid-market US employers operating self-funded ERISA health plans to carve out high-cost specialty biologics and GLP-1s and source the identical manufacturer-sealed drugs from licensed Tier-1 pharmacies in Canada, the UK, Australia, and New Zealand at steep international wholesale discounts—waiving the employee's copay while taking a shared-savings percentage of the employer's verified per-patient savings.",
       "inputs": [
         "Department of Labor (DOL) Form 5500 Schedule A/C database identifying self-funded ERISA employers by broker, TPA, and stop-loss carrier",
         "Licensed international pharmacy dispensation network across Tier-1 jurisdictions (Canada, UK, Australia, New Zealand) with cold-chain courier logistics",
         "Turnkey ERISA Summary Plan Description (SPD) 'Specialty Drug Carve-Out Amendment' and zero-copay patient concierge portal"
       ],
       "workflow": [
-        "Mine DOL Form 5500 filings to target CFOs and benefits directors of self-funded companies with 150–3,000 covered lives",
+        "Mine DOL Form 5500 filings to target CFOs and benefits directors of self-funded employer health plans",
         "Audit the employer's anonymized pharmacy claims file to flag the small fraction of members driving the majority of total drug spend (Humira, Stelara, Skyrizi, Dupixent, Enbrel, Ozempic)",
         "Plug in a voluntary zero-copay international personal-importation program alongside the existing TPA, fulfilling multi-month cold-chain prescriptions well below US PBM prices",
         "Bill the self-funded employer plan a shared-savings contingency fee equal to a contracted share of verified net claim reduction"
@@ -2229,7 +2229,7 @@
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
       "track_id": "track_1",
       "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
       "inputs": [
         "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
         "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -2243,7 +2243,7 @@
       ],
       "metrics": [
         "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-        "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+        "Net retained interchange spread in basis points after bank processor fees and client revenue share",
         "Vendor card-acceptance retention rate across repeat monthly invoices"
       ],
       "platform_risks": [
@@ -2270,10 +2270,10 @@
         "Onboard high-volume DTC, subscription, telehealth, and gaming merchants rejected or frozen by mainstream aggregators",
         "Underwrite and provision each merchant with a diversified cluster of 3–8 dedicated Merchant IDs (MIDs) across distinct acquiring banks",
         "Route live checkout transactions through the orchestration vault—matching card BINs to the highest-approval acquirer and automatically re-trying soft declines on secondary MIDs",
-        "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting 300–550 bps in recurring net processing residuals"
+        "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting recurring net processing residuals"
       ],
       "metrics": [
-        "Monthly Gross Processing Volume (GPV) and net retained residual spread (300–550 bps)",
+        "Monthly Gross Processing Volume (GPV) and net retained residual spread",
         "Post-RDR net chargeback ratio",
         "Cross-MID authorization approval lift"
       ],
@@ -4957,7 +4957,7 @@
           "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
           "track_id": "track_1",
           "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
           "inputs": [
             "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
             "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -4971,7 +4971,7 @@
           ],
           "metrics": [
             "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-            "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+            "Net retained interchange spread in basis points after bank processor fees and client revenue share",
             "Vendor card-acceptance retention rate across repeat monthly invoices"
           ],
           "platform_risks": [
@@ -7199,10 +7199,10 @@
             "Onboard high-volume DTC, subscription, telehealth, and gaming merchants rejected or frozen by mainstream aggregators",
             "Underwrite and provision each merchant with a diversified cluster of 3–8 dedicated Merchant IDs (MIDs) across distinct acquiring banks",
             "Route live checkout transactions through the orchestration vault—matching card BINs to the highest-approval acquirer and automatically re-trying soft declines on secondary MIDs",
-            "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting 300–550 bps in recurring net processing residuals"
+            "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting recurring net processing residuals"
           ],
           "metrics": [
-            "Monthly Gross Processing Volume (GPV) and net retained residual spread (300–550 bps)",
+            "Monthly Gross Processing Volume (GPV) and net retained residual spread",
             "Post-RDR net chargeback ratio",
             "Cross-MID authorization approval lift"
           ],
@@ -7220,7 +7220,7 @@
           "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
           "track_id": "track_1",
           "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
           "inputs": [
             "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
             "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -7234,7 +7234,7 @@
           ],
           "metrics": [
             "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-            "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+            "Net retained interchange spread in basis points after bank processor fees and client revenue share",
             "Vendor card-acceptance retention rate across repeat monthly invoices"
           ],
           "platform_risks": [
@@ -8074,7 +8074,7 @@
           "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
           "track_id": "track_1",
           "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
           "inputs": [
             "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
             "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -8088,7 +8088,7 @@
           ],
           "metrics": [
             "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-            "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+            "Net retained interchange spread in basis points after bank processor fees and client revenue share",
             "Vendor card-acceptance retention rate across repeat monthly invoices"
           ],
           "platform_risks": [
@@ -8746,7 +8746,7 @@
           "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
           "track_id": "track_1",
           "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
           "inputs": [
             "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
             "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -8760,7 +8760,7 @@
           ],
           "metrics": [
             "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-            "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+            "Net retained interchange spread in basis points after bank processor fees and client revenue share",
             "Vendor card-acceptance retention rate across repeat monthly invoices"
           ],
           "platform_risks": [
@@ -10424,7 +10424,7 @@
           "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
           "track_id": "track_1",
           "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
           "inputs": [
             "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
             "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -10438,7 +10438,7 @@
           ],
           "metrics": [
             "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-            "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+            "Net retained interchange spread in basis points after bank processor fees and client revenue share",
             "Vendor card-acceptance retention rate across repeat monthly invoices"
           ],
           "platform_risks": [
@@ -11086,14 +11086,14 @@
           "id": "erisa_self_funded_specialty_drug_importation_arbitrage",
           "track_id": "track_1",
           "name": "Employer Self-Funded ERISA Plan International Specialty-Drug Importation Arbitrage",
-          "mechanism": "Contracting with mid-market US employers (100–5,000 employees) operating self-funded ERISA health plans to carve out high-cost specialty biologics and GLP-1s and source the identical manufacturer-sealed drugs from licensed Tier-1 pharmacies in Canada, the UK, Australia, and New Zealand at steep international wholesale discounts—waiving the employee's copay while taking a shared-savings percentage of the employer's verified per-patient savings.",
+          "mechanism": "Contracting with small and mid-market US employers operating self-funded ERISA health plans to carve out high-cost specialty biologics and GLP-1s and source the identical manufacturer-sealed drugs from licensed Tier-1 pharmacies in Canada, the UK, Australia, and New Zealand at steep international wholesale discounts—waiving the employee's copay while taking a shared-savings percentage of the employer's verified per-patient savings.",
           "inputs": [
             "Department of Labor (DOL) Form 5500 Schedule A/C database identifying self-funded ERISA employers by broker, TPA, and stop-loss carrier",
             "Licensed international pharmacy dispensation network across Tier-1 jurisdictions (Canada, UK, Australia, New Zealand) with cold-chain courier logistics",
             "Turnkey ERISA Summary Plan Description (SPD) 'Specialty Drug Carve-Out Amendment' and zero-copay patient concierge portal"
           ],
           "workflow": [
-            "Mine DOL Form 5500 filings to target CFOs and benefits directors of self-funded companies with 150–3,000 covered lives",
+            "Mine DOL Form 5500 filings to target CFOs and benefits directors of self-funded employer health plans",
             "Audit the employer's anonymized pharmacy claims file to flag the small fraction of members driving the majority of total drug spend (Humira, Stelara, Skyrizi, Dupixent, Enbrel, Ozempic)",
             "Plug in a voluntary zero-copay international personal-importation program alongside the existing TPA, fulfilling multi-month cold-chain prescriptions well below US PBM prices",
             "Bill the self-funded employer plan a shared-savings contingency fee equal to a contracted share of verified net claim reduction"
@@ -11656,7 +11656,7 @@
           "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
           "track_id": "track_1",
           "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
           "inputs": [
             "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
             "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -11670,7 +11670,7 @@
           ],
           "metrics": [
             "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-            "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+            "Net retained interchange spread in basis points after bank processor fees and client revenue share",
             "Vendor card-acceptance retention rate across repeat monthly invoices"
           ],
           "platform_risks": [
@@ -13799,10 +13799,10 @@
             "Onboard high-volume DTC, subscription, telehealth, and gaming merchants rejected or frozen by mainstream aggregators",
             "Underwrite and provision each merchant with a diversified cluster of 3–8 dedicated Merchant IDs (MIDs) across distinct acquiring banks",
             "Route live checkout transactions through the orchestration vault—matching card BINs to the highest-approval acquirer and automatically re-trying soft declines on secondary MIDs",
-            "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting 300–550 bps in recurring net processing residuals"
+            "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting recurring net processing residuals"
           ],
           "metrics": [
-            "Monthly Gross Processing Volume (GPV) and net retained residual spread (300–550 bps)",
+            "Monthly Gross Processing Volume (GPV) and net retained residual spread",
             "Post-RDR net chargeback ratio",
             "Cross-MID authorization approval lift"
           ],
@@ -17343,7 +17343,7 @@
           "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
           "track_id": "track_1",
           "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
           "inputs": [
             "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
             "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -17357,7 +17357,7 @@
           ],
           "metrics": [
             "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-            "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+            "Net retained interchange spread in basis points after bank processor fees and client revenue share",
             "Vendor card-acceptance retention rate across repeat monthly invoices"
           ],
           "platform_risks": [
@@ -17384,10 +17384,10 @@
             "Onboard high-volume DTC, subscription, telehealth, and gaming merchants rejected or frozen by mainstream aggregators",
             "Underwrite and provision each merchant with a diversified cluster of 3–8 dedicated Merchant IDs (MIDs) across distinct acquiring banks",
             "Route live checkout transactions through the orchestration vault—matching card BINs to the highest-approval acquirer and automatically re-trying soft declines on secondary MIDs",
-            "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting 300–550 bps in recurring net processing residuals"
+            "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting recurring net processing residuals"
           ],
           "metrics": [
-            "Monthly Gross Processing Volume (GPV) and net retained residual spread (300–550 bps)",
+            "Monthly Gross Processing Volume (GPV) and net retained residual spread",
             "Post-RDR net chargeback ratio",
             "Cross-MID authorization approval lift"
           ],
@@ -21432,14 +21432,14 @@
           "id": "erisa_self_funded_specialty_drug_importation_arbitrage",
           "track_id": "track_1",
           "name": "Employer Self-Funded ERISA Plan International Specialty-Drug Importation Arbitrage",
-          "mechanism": "Contracting with mid-market US employers (100–5,000 employees) operating self-funded ERISA health plans to carve out high-cost specialty biologics and GLP-1s and source the identical manufacturer-sealed drugs from licensed Tier-1 pharmacies in Canada, the UK, Australia, and New Zealand at steep international wholesale discounts—waiving the employee's copay while taking a shared-savings percentage of the employer's verified per-patient savings.",
+          "mechanism": "Contracting with small and mid-market US employers operating self-funded ERISA health plans to carve out high-cost specialty biologics and GLP-1s and source the identical manufacturer-sealed drugs from licensed Tier-1 pharmacies in Canada, the UK, Australia, and New Zealand at steep international wholesale discounts—waiving the employee's copay while taking a shared-savings percentage of the employer's verified per-patient savings.",
           "inputs": [
             "Department of Labor (DOL) Form 5500 Schedule A/C database identifying self-funded ERISA employers by broker, TPA, and stop-loss carrier",
             "Licensed international pharmacy dispensation network across Tier-1 jurisdictions (Canada, UK, Australia, New Zealand) with cold-chain courier logistics",
             "Turnkey ERISA Summary Plan Description (SPD) 'Specialty Drug Carve-Out Amendment' and zero-copay patient concierge portal"
           ],
           "workflow": [
-            "Mine DOL Form 5500 filings to target CFOs and benefits directors of self-funded companies with 150–3,000 covered lives",
+            "Mine DOL Form 5500 filings to target CFOs and benefits directors of self-funded employer health plans",
             "Audit the employer's anonymized pharmacy claims file to flag the small fraction of members driving the majority of total drug spend (Humira, Stelara, Skyrizi, Dupixent, Enbrel, Ozempic)",
             "Plug in a voluntary zero-copay international personal-importation program alongside the existing TPA, fulfilling multi-month cold-chain prescriptions well below US PBM prices",
             "Bill the self-funded employer plan a shared-savings contingency fee equal to a contracted share of verified net claim reduction"
@@ -21494,7 +21494,7 @@
           "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
           "track_id": "track_1",
           "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
           "inputs": [
             "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
             "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -21508,7 +21508,7 @@
           ],
           "metrics": [
             "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-            "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+            "Net retained interchange spread in basis points after bank processor fees and client revenue share",
             "Vendor card-acceptance retention rate across repeat monthly invoices"
           ],
           "platform_risks": [
@@ -22768,14 +22768,14 @@
           "id": "erisa_self_funded_specialty_drug_importation_arbitrage",
           "track_id": "track_1",
           "name": "Employer Self-Funded ERISA Plan International Specialty-Drug Importation Arbitrage",
-          "mechanism": "Contracting with mid-market US employers (100–5,000 employees) operating self-funded ERISA health plans to carve out high-cost specialty biologics and GLP-1s and source the identical manufacturer-sealed drugs from licensed Tier-1 pharmacies in Canada, the UK, Australia, and New Zealand at steep international wholesale discounts—waiving the employee's copay while taking a shared-savings percentage of the employer's verified per-patient savings.",
+          "mechanism": "Contracting with small and mid-market US employers operating self-funded ERISA health plans to carve out high-cost specialty biologics and GLP-1s and source the identical manufacturer-sealed drugs from licensed Tier-1 pharmacies in Canada, the UK, Australia, and New Zealand at steep international wholesale discounts—waiving the employee's copay while taking a shared-savings percentage of the employer's verified per-patient savings.",
           "inputs": [
             "Department of Labor (DOL) Form 5500 Schedule A/C database identifying self-funded ERISA employers by broker, TPA, and stop-loss carrier",
             "Licensed international pharmacy dispensation network across Tier-1 jurisdictions (Canada, UK, Australia, New Zealand) with cold-chain courier logistics",
             "Turnkey ERISA Summary Plan Description (SPD) 'Specialty Drug Carve-Out Amendment' and zero-copay patient concierge portal"
           ],
           "workflow": [
-            "Mine DOL Form 5500 filings to target CFOs and benefits directors of self-funded companies with 150–3,000 covered lives",
+            "Mine DOL Form 5500 filings to target CFOs and benefits directors of self-funded employer health plans",
             "Audit the employer's anonymized pharmacy claims file to flag the small fraction of members driving the majority of total drug spend (Humira, Stelara, Skyrizi, Dupixent, Enbrel, Ozempic)",
             "Plug in a voluntary zero-copay international personal-importation program alongside the existing TPA, fulfilling multi-month cold-chain prescriptions well below US PBM prices",
             "Bill the self-funded employer plan a shared-savings contingency fee equal to a contracted share of verified net claim reduction"
@@ -22892,7 +22892,7 @@
           "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
           "track_id": "track_1",
           "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
           "inputs": [
             "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
             "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -22906,7 +22906,7 @@
           ],
           "metrics": [
             "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-            "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+            "Net retained interchange spread in basis points after bank processor fees and client revenue share",
             "Vendor card-acceptance retention rate across repeat monthly invoices"
           ],
           "platform_risks": [
@@ -22933,10 +22933,10 @@
             "Onboard high-volume DTC, subscription, telehealth, and gaming merchants rejected or frozen by mainstream aggregators",
             "Underwrite and provision each merchant with a diversified cluster of 3–8 dedicated Merchant IDs (MIDs) across distinct acquiring banks",
             "Route live checkout transactions through the orchestration vault—matching card BINs to the highest-approval acquirer and automatically re-trying soft declines on secondary MIDs",
-            "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting 300–550 bps in recurring net processing residuals"
+            "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting recurring net processing residuals"
           ],
           "metrics": [
-            "Monthly Gross Processing Volume (GPV) and net retained residual spread (300–550 bps)",
+            "Monthly Gross Processing Volume (GPV) and net retained residual spread",
             "Post-RDR net chargeback ratio",
             "Cross-MID authorization approval lift"
           ],
@@ -25688,10 +25688,10 @@
             "Onboard high-volume DTC, subscription, telehealth, and gaming merchants rejected or frozen by mainstream aggregators",
             "Underwrite and provision each merchant with a diversified cluster of 3–8 dedicated Merchant IDs (MIDs) across distinct acquiring banks",
             "Route live checkout transactions through the orchestration vault—matching card BINs to the highest-approval acquirer and automatically re-trying soft declines on secondary MIDs",
-            "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting 300–550 bps in recurring net processing residuals"
+            "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting recurring net processing residuals"
           ],
           "metrics": [
-            "Monthly Gross Processing Volume (GPV) and net retained residual spread (300–550 bps)",
+            "Monthly Gross Processing Volume (GPV) and net retained residual spread",
             "Post-RDR net chargeback ratio",
             "Cross-MID authorization approval lift"
           ],
@@ -29206,14 +29206,14 @@
           "id": "erisa_self_funded_specialty_drug_importation_arbitrage",
           "track_id": "track_1",
           "name": "Employer Self-Funded ERISA Plan International Specialty-Drug Importation Arbitrage",
-          "mechanism": "Contracting with mid-market US employers (100–5,000 employees) operating self-funded ERISA health plans to carve out high-cost specialty biologics and GLP-1s and source the identical manufacturer-sealed drugs from licensed Tier-1 pharmacies in Canada, the UK, Australia, and New Zealand at steep international wholesale discounts—waiving the employee's copay while taking a shared-savings percentage of the employer's verified per-patient savings.",
+          "mechanism": "Contracting with small and mid-market US employers operating self-funded ERISA health plans to carve out high-cost specialty biologics and GLP-1s and source the identical manufacturer-sealed drugs from licensed Tier-1 pharmacies in Canada, the UK, Australia, and New Zealand at steep international wholesale discounts—waiving the employee's copay while taking a shared-savings percentage of the employer's verified per-patient savings.",
           "inputs": [
             "Department of Labor (DOL) Form 5500 Schedule A/C database identifying self-funded ERISA employers by broker, TPA, and stop-loss carrier",
             "Licensed international pharmacy dispensation network across Tier-1 jurisdictions (Canada, UK, Australia, New Zealand) with cold-chain courier logistics",
             "Turnkey ERISA Summary Plan Description (SPD) 'Specialty Drug Carve-Out Amendment' and zero-copay patient concierge portal"
           ],
           "workflow": [
-            "Mine DOL Form 5500 filings to target CFOs and benefits directors of self-funded companies with 150–3,000 covered lives",
+            "Mine DOL Form 5500 filings to target CFOs and benefits directors of self-funded employer health plans",
             "Audit the employer's anonymized pharmacy claims file to flag the small fraction of members driving the majority of total drug spend (Humira, Stelara, Skyrizi, Dupixent, Enbrel, Ozempic)",
             "Plug in a voluntary zero-copay international personal-importation program alongside the existing TPA, fulfilling multi-month cold-chain prescriptions well below US PBM prices",
             "Bill the self-funded employer plan a shared-savings contingency fee equal to a contracted share of verified net claim reduction"
@@ -29330,7 +29330,7 @@
           "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
           "track_id": "track_1",
           "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
           "inputs": [
             "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
             "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -29344,7 +29344,7 @@
           ],
           "metrics": [
             "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-            "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+            "Net retained interchange spread in basis points after bank processor fees and client revenue share",
             "Vendor card-acceptance retention rate across repeat monthly invoices"
           ],
           "platform_risks": [
@@ -29371,10 +29371,10 @@
             "Onboard high-volume DTC, subscription, telehealth, and gaming merchants rejected or frozen by mainstream aggregators",
             "Underwrite and provision each merchant with a diversified cluster of 3–8 dedicated Merchant IDs (MIDs) across distinct acquiring banks",
             "Route live checkout transactions through the orchestration vault—matching card BINs to the highest-approval acquirer and automatically re-trying soft declines on secondary MIDs",
-            "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting 300–550 bps in recurring net processing residuals"
+            "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting recurring net processing residuals"
           ],
           "metrics": [
-            "Monthly Gross Processing Volume (GPV) and net retained residual spread (300–550 bps)",
+            "Monthly Gross Processing Volume (GPV) and net retained residual spread",
             "Post-RDR net chargeback ratio",
             "Cross-MID authorization approval lift"
           ],
@@ -31386,14 +31386,14 @@
           "id": "erisa_self_funded_specialty_drug_importation_arbitrage",
           "track_id": "track_1",
           "name": "Employer Self-Funded ERISA Plan International Specialty-Drug Importation Arbitrage",
-          "mechanism": "Contracting with mid-market US employers (100–5,000 employees) operating self-funded ERISA health plans to carve out high-cost specialty biologics and GLP-1s and source the identical manufacturer-sealed drugs from licensed Tier-1 pharmacies in Canada, the UK, Australia, and New Zealand at steep international wholesale discounts—waiving the employee's copay while taking a shared-savings percentage of the employer's verified per-patient savings.",
+          "mechanism": "Contracting with small and mid-market US employers operating self-funded ERISA health plans to carve out high-cost specialty biologics and GLP-1s and source the identical manufacturer-sealed drugs from licensed Tier-1 pharmacies in Canada, the UK, Australia, and New Zealand at steep international wholesale discounts—waiving the employee's copay while taking a shared-savings percentage of the employer's verified per-patient savings.",
           "inputs": [
             "Department of Labor (DOL) Form 5500 Schedule A/C database identifying self-funded ERISA employers by broker, TPA, and stop-loss carrier",
             "Licensed international pharmacy dispensation network across Tier-1 jurisdictions (Canada, UK, Australia, New Zealand) with cold-chain courier logistics",
             "Turnkey ERISA Summary Plan Description (SPD) 'Specialty Drug Carve-Out Amendment' and zero-copay patient concierge portal"
           ],
           "workflow": [
-            "Mine DOL Form 5500 filings to target CFOs and benefits directors of self-funded companies with 150–3,000 covered lives",
+            "Mine DOL Form 5500 filings to target CFOs and benefits directors of self-funded employer health plans",
             "Audit the employer's anonymized pharmacy claims file to flag the small fraction of members driving the majority of total drug spend (Humira, Stelara, Skyrizi, Dupixent, Enbrel, Ozempic)",
             "Plug in a voluntary zero-copay international personal-importation program alongside the existing TPA, fulfilling multi-month cold-chain prescriptions well below US PBM prices",
             "Bill the self-funded employer plan a shared-savings contingency fee equal to a contracted share of verified net claim reduction"
@@ -32330,7 +32330,7 @@
           "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
           "track_id": "track_1",
           "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+          "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
           "inputs": [
             "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
             "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -32344,7 +32344,7 @@
           ],
           "metrics": [
             "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-            "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+            "Net retained interchange spread in basis points after bank processor fees and client revenue share",
             "Vendor card-acceptance retention rate across repeat monthly invoices"
           ],
           "platform_risks": [
@@ -33273,10 +33273,10 @@
             "Onboard high-volume DTC, subscription, telehealth, and gaming merchants rejected or frozen by mainstream aggregators",
             "Underwrite and provision each merchant with a diversified cluster of 3–8 dedicated Merchant IDs (MIDs) across distinct acquiring banks",
             "Route live checkout transactions through the orchestration vault—matching card BINs to the highest-approval acquirer and automatically re-trying soft declines on secondary MIDs",
-            "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting 300–550 bps in recurring net processing residuals"
+            "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting recurring net processing residuals"
           ],
           "metrics": [
-            "Monthly Gross Processing Volume (GPV) and net retained residual spread (300–550 bps)",
+            "Monthly Gross Processing Volume (GPV) and net retained residual spread",
             "Post-RDR net chargeback ratio",
             "Cross-MID authorization approval lift"
           ],
@@ -36950,5 +36950,5 @@
       "min_expert_youtube_links_per_chapter": 12
     }
   ],
-  "generated_at": "2026-11-27T02:24:27Z"
+  "generated_at": "2026-11-27T06:23:59Z"
 }

@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners from growthink, The Finance Lab, Transact Capital, A Simple Model and John Colley converge on one operating truth: adjusted EBITDA sets the price, but working capital and cash conversion decide what the buyer actually gets. growthink shows $250,000 of accepted add-backs worth about $1.5 million at six times, with the burden of proof on the seller. The Finance Lab's three-question test caps credible add-backs near 15 to 20 percent of reported EBITDA and sizes owner pay against a replacement salary. Transact Capital adjusts $1.8 million of reported working capital to $1.85 million, sets a $1.6 million twelve-month target, and books a $143,000 closing excess. Colley's bridge turns $20.7 million of EBITDA into $8.1 million of free cash flow. Fault lines run through owner-salary add-backs, debt-like liabilities, deferred revenue and lookback periods. [CandiMentor — siH_wi11PX8 @ 00:04:52] [UfQ-Ho_j61s @ 00:02:54] [John Colley | The Investment Banking Practitioner — ha9dRzcYak4 @ 00:03:17] [Transact Capital — YAk3dxgnsBU @ 00:11:52] [The Finance Lab — hIU9zSg4cQg @ 00:00:59]
+Practitioners from growthink, The Finance Lab, Transact Capital, A Simple Model and John Colley converge on one operating truth: adjusted EBITDA sets the price, but working capital and cash conversion decide what the buyer actually gets. growthink shows $250,000 of accepted add-backs worth about $1.5 million at six times, with the burden of proof on the seller. The Finance Lab's three-question test caps credible add-backs near 15 to 20 percent of reported EBITDA and sizes owner pay against a replacement salary. Transact Capital adjusts $1.8 million of reported working capital to $1.85 million, sets a $1.6 million twelve-month target, and books a $143,000 closing excess. Colley's bridge turns $20.7 million of EBITDA into $8.1 million of free cash flow. Fault lines run through owner-salary add-backs, debt-like liabilities, deferred revenue and lookback periods. [CandiMentor — siH_wi11PX8 @ 00:04:52] [UfQ-Ho_j61s @ 00:02:54] [John Colley | The Investment Banking Practitioner — ha9dRzcYak4 @ 00:03:17] [The Finance Lab — hIU9zSg4cQg @ 00:00:59] [Transact Capital — YAk3dxgnsBU @ 00:11:52]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ The true-up follows a fixed sequence. A Simple Model lays it out: agree a target
 
 > **INSIDER PRO-TIPS — How the pros protect add-back credit and the working capital number**
 > 
-> These are the moves practitioners use to keep add-backs from getting haircut in quality of earnings and to keep the working capital peg from turning into a post-close fight.
+> These are the moves practitioners use to keep add-backs from getting haircut in quality of earnings and to keep the working capital peg from turning into a post-close fight. [growthink — UfQ-Ho_j61s @ 00:18:34]
 > - Run personal pass-through expenses on one credit card and track add-backs monthly so they can be brought back cleanly at transaction time [growthink — UfQ-Ho_j61s @ 00:14:50]
 > - Build your own adjusted EBITDA schedule from scratch and use the seller's schedule only as a starting point, never a conclusion [The Finance Lab — hIU9zSg4cQg @ 00:01:19]
 > - Split maintenance from growth CapEx with one test: if all CapEx stopped, what breaks within 12 months; demand a three-year breakdown by asset category [John Colley | The Investment Banking Practitioner — ha9dRzcYak4 @ 00:03:57]
@@ -122,7 +122,7 @@ The final economics check is whether the cash actually shows up. John Colley has
 
 > **OPERATOR GATE — Four Kill Switches Before You Sign**
 > 
-> Each gate comes straight from a loss, dispute, or retrade the practitioners watched happen. Clear all four before the purchase agreement locks the numbers.
+> Each gate comes straight from a loss, dispute, or retrade the practitioners watched happen. Clear all four before the purchase agreement locks the numbers. [Transact Capital — YAk3dxgnsBU @ 00:12:43] [CandiMentor — siH_wi11PX8 @ 00:04:52]
 > - Do not agree to a net working capital peg in the letter of intent until you understand exactly what the formula means, because the LOI is a ceiling that only gets worse [Kirk Michie — QqemANnN2ZM @ 00:03:07].
 > - Strike any add-back that fails the three-question test: truly non-recurring, actually saved by a new owner, and reasonable in size, and demand the invoice behind every legal fee [The Finance Lab — hIU9zSg4cQg @ 00:00:20].
 > - Build the EBITDA-to-free-cash-flow bridge and, if conversion lands below 60%, find exactly where the cash is going and whether that is fixable [John Colley | The Investment Banking Practitioner — ha9dRzcYak4 @ 00:08:30].

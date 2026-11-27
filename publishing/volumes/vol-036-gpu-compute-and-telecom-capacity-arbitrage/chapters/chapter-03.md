@@ -74,7 +74,7 @@ Setup time is the hidden meter, and the speakers attack it with storage choices.
 
 > **INSIDER PRO-TIPS — Field Tricks From Operators Who Rent Every Day**
 > 
-> These are the small moves the speakers credit with turning the Vast floor price into real savings and keeping RunPod bills flat.
+> These are the small moves the speakers credit with turning the Vast floor price into real savings and keeping RunPod bills flat. [GPU Battle — WhTJ6B-YCmw @ 00:03:42]
 > - Test fast and bail: duds cost pennies while slow hosts cost real money, so check every Vast host in the first minute and delete it if the numbers are off [GPU Battle — kvP__Lh53oM @ 00:02:02].
 > - Give the AI agent an explicit underclock check, telling it to confirm the GPU is not underclocked by 65 to 70% before the workload starts [GPU Battle — WhTJ6B-YCmw @ 00:04:31].
 > - On Vast, add a private Tailscale auth key to the template so UDP ports work for WebRTC streaming, since possibly blocked UDP ports otherwise break the client connection [hrithik verma — CkxWiz2Qzi8 @ 00:15:18].
@@ -122,7 +122,7 @@ The quietest bleed is the bill that keeps running after the work stops. HostingC
 
 > **OPERATOR GATE — Do Not Launch The Real Job Until The Host Passes**
 > 
-> Every practitioner who lost money on marketplace GPUs lost it on hosts that looked fine on the listing. Clear these four checks before committing a long run or walking away from a pod.
+> Every practitioner who lost money on marketplace GPUs lost it on hosts that looked fine on the listing. Clear these four checks before committing a long run or walking away from a pod. [GPU Battle — kvP__Lh53oM @ 00:01:44] [Ez2jsa33jFY @ 00:06:13]
 > - In the first two minutes, check the power limit, CPU, and download speed, and destroy the machine if anything is off [GPU Battle — dWC3n2Bn3r8 @ 00:05:34].
 > - Set a minimum reliability score before sorting by price, because if one retry ruins the deadline the lowest row becomes the most expensive decision [HostingCompared with Natalie — cEAhnKuawL8 @ 00:00:40].
 > - Route spot and interruptible pods only to restartable work, since about half of 17 spot attempts were kicked off before finishing [GPU Battle — kvP__Lh53oM @ 00:01:13].

@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Payer-side practitioners agree ALE only moves when a covered loss makes the home uninhabitable, and it only pays the increase over normal living costs. United Policyholders shows rent rising from $1,500 to $2,000 paying $500; Kela Trishaan reimburses $50 when a $150 weekly food baseline hits $200. Caps run as 20 to 30 percent of dwelling, such as $90,000 on a $300,000 home, or as Actual Loss Sustained with a usual 12-month clock, while California sets a 24-month floor extendable to 36. Adjusters switch families from hotels to comparable long-term housing after one to two weeks, which is where 30-plus-day corporate housing plugs in. Speakers split on flood as a covered peril, on whether to use furnished-rental vendors, and on how public adjusters should structure their 10 to 20 percent fees. [Kela Trishaan — awTD63In04A @ 00:07:29] [Xnrpk3PKFg4 @ 00:01:55] [United Policyholders — bPQqrGrXfiI @ 00:14:45] [TkI2Qak3r34 @ 00:01:47]
+Payer-side practitioners agree ALE only moves when a covered loss makes the home uninhabitable, and it only pays the increase over normal living costs. United Policyholders shows rent rising from $1,500 to $2,000 paying $500; Kela Trishaan reimburses $50 when a $150 weekly food baseline hits $200. Caps run as 20 to 30 percent of dwelling, such as $90,000 on a $300,000 home, or as Actual Loss Sustained with a usual 12-month clock, while California sets a 24-month floor extendable to 36. Adjusters switch families from hotels to comparable long-term housing after one to two weeks, which is where 30-plus-day corporate housing plugs in. Speakers split on flood as a covered peril, on whether to use furnished-rental vendors, and on how public adjusters should structure their 10 to 20 percent fees. [Kela Trishaan — awTD63In04A @ 00:07:29] [Xnrpk3PKFg4 @ 00:01:55] [United Policyholders — bPQqrGrXfiI @ 00:14:45] [Public Adjuster Show with Vince Perri — ZQjrOy75-Ow @ 00:09:02]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ On the supply side, money moves through direct billing and stay length. Vince Pe
 
 > **INSIDER PRO-TIPS — Moves That Separate a Fully Paid ALE File From a Shortchanged One**
 > 
-> Four field-tested plays from adjusters and policyholders who have run ALE claims to the end.
+> Four field-tested plays from adjusters and policyholders who have run ALE claims to the end. [Public Adjuster Show with Vince Perri — ZQjrOy75-Ow @ 00:09:02]
 > - Never pad the normal-expense baseline: overestimating normal expenses shortchanges the recovery, so find out the answer before stating a number [Bill Coffman — idtxFNBKKIA @ 00:01:44].
 > - Living below your prior standard is leverage: treat it as a bargaining chip the way Camp Fire families did, and ask to move up as the housing market loosens [United Policyholders — bPQqrGrXfiI @ 00:14:45].
 > - Skip furnished-rental vendors where possible: the family pays for vendor damage down to a thrown-away fork, so borrow items or source them on Facebook [Driven Saver — uCQYAZ1ws_w @ 00:04:10].
@@ -122,7 +122,7 @@ The third trap is assuming the clock extends itself. Amy and Sandy Watts at Unit
 
 > **OPERATOR GATE — Four Payer-Side Checks Before a Displaced Family Moves In**
 > 
-> Every failure above traces back to an intake question nobody asked. Run these four checks before quoting a furnished stay to an ALE-funded or relocation-funded guest.
+> Every failure above traces back to an intake question nobody asked. Run these four checks before quoting a furnished stay to an ALE-funded or relocation-funded guest. [Nurse Lexi — v2OZyLu0O58 @ 00:02:08] [United Policyholders — bPQqrGrXfiI @ 00:14:45]
 > - Confirm whether the family's limit is dollar, time, both or neither, and how much runway is left, because a neighbor's policy can read completely differently [United Policyholders — bPQqrGrXfiI @ 00:05:54].
 > - Ask about pets and any pre-planned trips at intake; it is better to have the conversation in the beginning than to argue about it on the back end [Kela Trishaan — awTD63In04A @ 00:13:11].
 > - Price the unit against comparable local housing, such as a San Diego 3bd/2ba at about $5,000 a month, because the carrier does not owe for a $10,000 place [Kela Trishaan — awTD63In04A @ 00:06:59].
@@ -138,7 +138,7 @@ The third trap is assuming the clock extends itself. Amy and Sandy Watts at Unit
 - [ ] Build the utility baseline from the 3 prior months plus the month with the increase, and claim only the difference [Kela Trishaan — awTD63In04A @ 00:03:56].
 - [ ] Log extra mileage in a notebook and roll it into a monthly Excel sheet for the top 3 destinations [Driven Saver — uCQYAZ1ws_w @ 00:01:11].
 - [ ] Keep a receipt for every claimed expense, because most companies will not consider one without it [Bill Coffman — idtxFNBKKIA @ 00:02:18].
-- [ ] Send follow-ups that open with 'this will confirm', use bullets, skip the venting, and set a 10-business-day reply window [United Policyholders — bPQqrGrXfiI @ 00:51:41].
+- [ ] Send follow-ups that open with 'this will confirm', use bullets, skip the venting, and set a 10-business-day reply window [United Policyholders — bPQqrGrXfiI @ 00:51:41]. [bPQqrGrXfiI @ 00:48:43]
 - [ ] Ask the corporate housing provider for photos of the exact unit and for move-in deals, such as $250 off month one [Nurse Lexi — v2OZyLu0O58 @ 00:02:44].
 
 ## Statutory & Primary Authorities

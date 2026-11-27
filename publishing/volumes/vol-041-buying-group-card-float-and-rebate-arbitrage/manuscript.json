@@ -102,7 +102,7 @@
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
       "track_id": "track_1",
       "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
       "inputs": [
         "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
         "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -116,7 +116,7 @@
       ],
       "metrics": [
         "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-        "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+        "Net retained interchange spread in basis points after bank processor fees and client revenue share",
         "Vendor card-acceptance retention rate across repeat monthly invoices"
       ],
       "platform_risks": [
@@ -288,7 +288,7 @@
           "fallback": "Enforce strict client-side execution where each participant operates exclusively on their own personal mobile device and cellular connection, sticking to high-liquidity mainlines"
         }
       ],
-      "practitioner_reference": "[CREDNCARD — 9HLY-5lw8uA @ 00:01:21] [Lets Get To The Points — mEjNm8zKoQs @ 00:40:18] [WealthRoom AI — 8_GgpKDJJTE @ 00:04:50]"
+      "practitioner_reference": "[CREDNCARD — 9HLY-5lw8uA @ 00:01:21] [Lets Get To The Points — mEjNm8zKoQs @ 00:42:29]"
     },
     {
       "id": "platform_privilege_tier_account_arbitrage",
@@ -383,7 +383,7 @@
           "fallback": "Focus on non-301 origin goods (Vietnam, India, EU, Bangladesh, Cambodia) where high MFN duties remain eligible for Section 321 entry, and pair with CBP First-Sale Valuation for remaining SKUs"
         }
       ],
-      "practitioner_reference": "[Hands Off Sales Tax (HOST) — w-siA5UEWLY @ 00:03:40]"
+      "practitioner_reference": "[Hands Off Sales Tax (HOST) — w-siA5UEWLY @ 00:03:40] [Geobreeze Travel — zay5oOKCEls @ 00:08:30]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -604,7 +604,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small moves that keep group orders from dying",
-            "body": "Four habits practitioners use to lock deals, dodge fraud filters and protect shipments.",
+            "body": "Four habits practitioners use to lock deals, dodge fraud filters and protect shipments. [Geobreeze Travel — zay5oOKCEls @ 00:18:25] [zay5oOKCEls @ 00:06:09]",
             "items": [
               "Reserve before you research: commit to the deal first, because reservations hold only a 12 to 24 hour window [Lets Get To The Points — mEjNm8zKoQs @ 00:35:32]",
               "Check out through PayPal, Apple Pay or Shop Pay to mask billing, and set the card's billing address to the prep center [John Muscarello — ThO9ard-k8E @ 00:04:04]",
@@ -763,7 +763,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Clear these four checks before every reserve",
-            "body": "Each gate comes from a loss a practitioner took or watched happen. If any one fails, skip the deal.",
+            "body": "Each gate comes from a loss a practitioner took or watched happen. If any one fails, skip the deal. [Geobreeze Travel — zay5oOKCEls @ 00:18:25]",
             "items": [
               "Float capped at cash on hand: never float more than your bank balance; Julie recalls an attendee who said \"I lost $60,000\" [Geobreeze Travel — zay5oOKCEls @ 00:18:11].",
               "Ship-to address verified: use only addresses posted by the group and ignore Discord DMs from \"admins\"; impersonators redirected about $20k of goods [Geobreeze Travel — zay5oOKCEls @ 00:18:25].",
@@ -780,7 +780,7 @@
         "Check stock and ship date at the retailer before subscribing to a deal, then ship to the group address and upload tracking [Pack Your Bag With Points — aJ7DjHaD-XU @ 00:01:27].",
         "Reserve the spot first and research inside the 12-24 hour window, since spots fill fast [Lets Get To The Points — mEjNm8zKoQs @ 00:35:32].",
         "Split checkouts at about 10 units each and keep most orders around $500 to stay under fraud flags [John Muscarello — rpJHRiGfebQ @ 00:02:05]. [John Muscarello — rpJHRiGfebQ @ 00:12:36]",
-        "Run the OA Buddy extension ($75/year or $150 lifetime) to check a site's reseller-friendliness across 190 sites before ordering [Christopher Grant — GFmuZ9Z3Drg @ 00:00:19]. [GFmuZ9Z3Drg @ 00:05:10]",
+        "Run the OA Buddy extension ($75/year or $150 lifetime) to check a site's reseller-friendliness across 190 sites before ordering [Christopher Grant — GFmuZ9Z3Drg @ 00:00:19]. [GFmuZ9Z3Drg @ 00:05:10] [GFmuZ9Z3Drg @ 00:01:57]",
         "Upload resale certificates under Billing, Tax information, Resale certificates and allow a few business days for review [Hands Off Sales Tax (HOST) — w-siA5UEWLY @ 00:02:28]."
       ],
       "statutory_citations": [
@@ -1079,7 +1079,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "2760482be9f768cf"
+      "revision": "570acdeae0a2ab03"
     },
     {
       "id": "Q2",
@@ -1253,7 +1253,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Shutdown-Avoidance and Deposit Hygiene From the Floor",
-            "body": "Four operational habits the resellers and liquidators use to keep cards open, offers triggering, and cash flowing without tripping issuer or bank alarms.",
+            "body": "Four operational habits the resellers and liquidators use to keep cards open, offers triggering, and cash flowing without tripping issuer or bank alarms. [Frequent Miler — p6KX6rsg_Rk @ 01:12:44]",
             "items": [
               "Spread spend across multiple cards and add bananas to the basket so totals are never round; Taylor cycled through seven cards per trip [Geobreeze Travel — QTa7eNv00k4 @ 00:36:15]",
               "Buy physical or in-store cards for Amex offers, because e-gift cards processed through CashStar will not trigger the offer [Geobreeze Travel — QTa7eNv00k4 @ 00:25:09]",
@@ -1354,7 +1354,7 @@
           "paragraphs": [
             "Gift card resale breaks first on inventory risk. Taylor from QCGC says you probably shouldn't buy a bunch of gift cards from a promotion without a buyer lined up at an agreed rate, and names typos as the most common submission error, so every card gets balance-checked before it goes in [QTa7eNv00k4 @ 00:28:36]. He also flags two trigger traps: buying gift cards on an Amex while chasing its signup bonus, and e-gift cards processed through CashStar that never trigger the Amex offer, while physical or in-store buys do. On the later episode, Taylor adds that denials come back within one to two business days, that cards can be drained after purchase, that some cannot be balance-checked online, and that only listed denominations at full balance are accepted [638DPuaWt9s @ 00:18:43]. His risk list runs Amex clawbacks, shutdowns from Chase, Citi, or Capital One, retailers limiting purchases to cash or debit, and tampered cards, and his line is to operate within your own risk tolerance. Frequent Miler confirms counterparty risk is real: the resale site Plastic Merchant folded, and a Max Out Deals buyers club payout stalled over a tracking-number error [p6KX6rsg_Rk @ 01:05:41].",
             "Account shutdowns are the operational ceiling. Taylor spreads spend across cards and adds bananas so totals never land on round numbers, describing carrying seven cards and cycling through all of them [QTa7eNv00k4 @ 00:36:15]. Taylor's framing for staying open is that it's a marathon, not a sprint. airelle warns that buying thousands in gift cards red-flags your account and that nobody knows the safe limit, even on a $500 prepaid Mastercard carrying a $9.95 fee [MWPOAsKJ1-g @ 00:07:50]. Her cleaner routes for hitting $5K to $15K minimums are rent via Chexy at 1.75% and taxes via PaySimply near 2.5%. Frequent Miler reports many Serve and Bluebird users shut down, and on money orders tells operators not to deposit at Chase and not to mail money orders to the card issuer, noting that people run complicated routes because the easy ways don't work [p6KX6rsg_Rk @ 01:12:14]. Frequent Miler adds that money-order rules are local, so each store runs its own limits. Naam Wynn layers on a banking rule: never deposit cash into the same bank you pull it from, keep business money in separate accounts, and go easy on new Amex cards [AsYTdszcmx8 @ 00:06:33]. [airelle — MWPOAsKJ1-g @ 00:04:16] [p6KX6rsg_Rk @ 01:05:41]",
-            "The economics check kills thin plays before they start. Chris Hutchins ran federal taxes through pay1040.com at 1.87%: $10K cost $187 and earned $200 at 2%, a $13 net, and he concluded this is not a way to make money, only a way to clear minimum spend [Dbhznmaq0Bg @ 00:51:53]. Taylor accepts 0.5 to 1% resale losses only when the card earns 3 to 4%, and reports both sales and cost of goods sold at tax time [QTa7eNv00k4 @ 00:40:55]. Monty The Card Nerd warns that 0% APR only defers interest until the promo ends, so a missed payment brings a late fee, a score hit, penalty APR, and backloaded interest [7n9y5L1-mD0 @ 00:05:37]. James Baker CPA closes the loop on reporting: sales must be at least the 1099-K total or you invite an audit, and one non-filer took an IRS substitute return assessing over $100K with zero expenses counted [w7-zxRnNOSo @ 00:01:47]. His rule is to file and report those sales even if there's no tax to pay, because the 1099-K may be the only information the IRS has on you, and if you don't, the IRS will just assume you made the money."
+            "The economics check kills thin plays before they start. Chris Hutchins ran federal taxes through pay1040.com at 1.87%: $10K cost $187 and earned $200 at 2%, a $13 net, and he concluded this is not a way to make money, only a way to clear minimum spend [Dbhznmaq0Bg @ 00:51:53]. Taylor accepts 0.5 to 1% resale losses only when the card earns 3 to 4%, and reports both sales and cost of goods sold at tax time [QTa7eNv00k4 @ 00:40:55]. Monty The Card Nerd warns that 0% APR only defers interest until the promo ends, so a missed payment brings a late fee, a score hit, penalty APR, and backloaded interest [7n9y5L1-mD0 @ 00:05:37]. James Baker CPA closes the loop on reporting: sales must be at least the 1099-K total or you invite an audit, and one non-filer took an IRS substitute return assessing over $100K with zero expenses counted [w7-zxRnNOSo @ 00:01:47]. His rule is to file and report those sales even if there's no tax to pay, because the 1099-K may be the only information the IRS has on you, and if you don't, the IRS will just assume you made the money. [a1MwAkYtYBE @ 00:07:02]"
           ],
           "table": {
             "caption": "Firsthand traps, what broke, and the fix practitioners applied",
@@ -1412,7 +1412,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Pre-Flight Checks Before Any Liquidation Cycle",
-            "body": "Every loss reported by these operators traces back to skipping one of four checks: no committed buyer, no test transfer, overextended checking, or sales reported below the 1099-K figure. Clear all four before charging a single card.",
+            "body": "Every loss reported by these operators traces back to skipping one of four checks: no committed buyer, no test transfer, overextended checking, or sales reported below the 1099-K figure. Clear all four before charging a single card. [Naam Wynn — AsYTdszcmx8 @ 00:05:53] [AsYTdszcmx8 @ 00:01:43]",
             "items": [
               "Confirm a buyer at an agreed rate before buying any promo gift cards [Geobreeze Travel — QTa7eNv00k4 @ 00:28:36].",
               "Send $100 through any invoice, processor, or liquidator route and confirm it lands before moving thousands [Naam Wynn — AsYTdszcmx8 @ 00:05:53].",
@@ -1728,7 +1728,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "421f19bf63310d74"
+      "revision": "f5f135e9fbccce67"
     },
     {
       "id": "Q3",
@@ -2065,7 +2065,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Float Survival Checks Before Scaling Spend",
-            "body": "Every one of these checks comes from a limit cut, an expired window, or a cash crunch practitioners hit firsthand. Clear all four before pushing more inventory spend through the stack.",
+            "body": "Every one of these checks comes from a limit cut, an expired window, or a cash crunch practitioners hit firsthand. Clear all four before pushing more inventory spend through the stack. [Joey | Amazon FBA — tKw8SljNcPE @ 00:10:56]",
             "items": [
               "Confirm at least three banks are in rotation before scaling spend, after Amex cut one card to a third and halved the charge card line [Joey | Amazon FBA — tKw8SljNcPE @ 00:11:11].",
               "Do not run a charge-card-heavy stack unless cash conversion can clear the full statement balance inside roughly 30 days [Joey | Amazon FBA — tKw8SljNcPE @ 00:02:52].",
@@ -2381,7 +2381,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "0c190cc7d7f92a7d"
+      "revision": "8eaa6f883d3dfe21"
     },
     {
       "id": "Q4",
@@ -2555,7 +2555,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Edge plays operators use to stack increases faster",
-            "body": "These moves come from practitioners who tested them on their own files and client files. Each one shifts timing, pull type or exposure in the operator's favor.",
+            "body": "These moves come from practitioners who tested them on their own files and client files. Each one shifts timing, pull type or exposure in the operator's favor. [Bella Sloan Enterprises — 2sUP7XrGRgM @ 00:05:32]",
             "items": [
               "A product change from Quicksilver to Venture X allowed two limit increases inside 60 days, resetting the usual waiting clock [Cal Barton — D6bPd67bgps @ 00:10:08].",
               "Amex watches personal utilization. A maxed personal Blue card depressed the Business Gold limit, and paying it to $0 raised it, so keep personal utilization at 25% or below [Business Credit Workshop — W98zAyWtnrI @ 00:04:21].",
@@ -2714,7 +2714,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Clear These Four Checks Before Every Cycle or CLI Request",
-            "body": "Each check comes from a closure, denial, or limit cut that a named practitioner reported firsthand.",
+            "body": "Each check comes from a closure, denial, or limit cut that a named practitioner reported firsthand. [Stephen Smith — RY2Q9yq3v3E @ 00:04:25]",
             "items": [
               "Diversify card spend before cycling: mix in gas, groceries, movie tickets, and shoes instead of the same item repeatedly; Just Money Ish says gift cards bought at Office Depot or grocery stores code differently [Just Money Ish — Cm-vEtFQnC0 @ 00:03:08].",
               "Cap cycling at one to three times per month with each charge under 70% of the line, never more than three [Colin Matthew — gTpUtrhQsnM @ 00:12:28].",
@@ -3046,7 +3046,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "c6e56e06a0047fed"
+      "revision": "efabc9b53796f44f"
     },
     {
       "id": "Q5",
@@ -3220,7 +3220,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small Moves That Separate a Five-Day Review From a Shutdown",
-            "body": "Operators who survive reviews cleanly control the payment rails, the points balance and the spending power tool before Amex ever looks at them.",
+            "body": "Operators who survive reviews cleanly control the payment rails, the points balance and the spending power tool before Amex ever looks at them. [Colin Matthew — xZwOSYlOyVc @ 00:13:03]",
             "items": [
               "Missed the Amex call? Dial the number on the back of your card, not the one in the voicemail, which protects against scams and spoofing while the clock keeps running [Colin Matthew — xZwOSYlOyVc @ 00:03:29].",
               "When switching payment banks, verify routing number, account number and available balance, confirm the payment cleared at both banks, and keep the old account open until every autopay has moved [Cal Barton — 3dq0zRBwn8E @ 00:10:02].",
@@ -3379,7 +3379,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Pre-Spend Freeze-Proofing Gate",
-            "body": "Clear these four checks before any large charge, payment-account change, or points-heavy month, because each one maps to a freeze or shutdown practitioners took firsthand.",
+            "body": "Clear these four checks before any large charge, payment-account change, or points-heavy month, because each one maps to a freeze or shutdown practitioners took firsthand. [Cal Barton — 3dq0zRBwn8E @ 00:11:51]",
             "items": [
               "Verify routing and account numbers, confirm the payment cleared at both banks, and keep the old account open until every autopay has moved [Cal Barton — 3dq0zRBwn8E @ 00:10:02].",
               "Ramp spend on a curve, 5K then 10K then 15K across months, and call ahead before any massive purchase instead of after the decline [Colin Matthew — xZwOSYlOyVc @ 00:13:41].",
@@ -3695,7 +3695,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "134089dd62647e94"
+      "revision": "d0c8d7f34e8de9b2"
     },
     {
       "id": "Q6",
@@ -3869,7 +3869,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Squeezing more out of the Capital One business stack",
-            "body": "Small operational moves the practitioners use to pull extra value, control exposure, and reach thresholds faster.",
+            "body": "Small operational moves the practitioners use to pull extra value, control exposure, and reach thresholds faster. [Ryan Maya — bQr7v1bOiXo @ 00:01:50]",
             "items": [
               "Work the assigned personal banker directly: Ryan Maya keeps his Capital One banker's cell number, reached her at 9:30 at night to fix a card problem, and uses the relationship for new credit lines and loans [Ryan Maya — bQr7v1bOiXo @ 00:02:27].",
               "Generate single-use virtual cards for specific online sites and set a separate limit for each employee card so low spenders carry less at risk [Ask Sebby Business — x9-GMvg8lPA @ 00:03:12].",
@@ -4028,7 +4028,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before a Spark or Venture X Business Application Goes In",
-            "body": "Each check comes from a loss, a burned approval, or a cash-flow hit the practitioners reported firsthand.",
+            "body": "Each check comes from a loss, a burned approval, or a cash-flow hit the practitioners reported firsthand. [Just Money Ish — Zu5102EGxLc @ 00:03:44]",
             "items": [
               "Count your Chase 5/24 slots and stacking plans before applying, because Spark pulls all three personal bureaus and its personal reporting adds the card to the 5/24 tally [Just Money Ish — Zu5102EGxLc @ 00:03:20].",
               "Do not swipe what cannot be cleared before the balance reports: a $5,000 charge on a $10,000 line reads as 50% utilization and drops the personal score even with the minimum paid [HowToCredit — NhkTWTt1RKI @ 00:03:46].",
@@ -4344,7 +4344,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "3e1a70e38c7ba392"
+      "revision": "6d435a066126b942"
     },
     {
       "id": "Q7",
@@ -4520,7 +4520,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Float-Stacking Moves From the Field",
-            "body": "Four execution edges the operators use to stretch the window, unlock capacity and protect approval slots.",
+            "body": "Four execution edges the operators use to stretch the window, unlock capacity and protect approval slots. [u2 credit consulting — UYH3UwJ9oOM @ 00:01:38] [u2 credit consulting — UYH3UwJ9oOM @ 00:03:53]",
             "items": [
               "Buy on the day the statement cycle closes: Stephen Smith reads the Plum as a full cycle plus 60 days, roughly 90 days of 0% on inventory [Stephen Smith — zOrHXaEEgxk @ 00:10:51] [Stephen Smith — zOrHXaEEgxk @ 00:03:50]",
               "Call Amex before a big charge: with a good relationship on a charge card, a phone call ahead of a large purchase can get it authorized [Jake Broe — UdDb_X5YHDI @ 00:04:37]",
@@ -4681,7 +4681,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Clear These Four Before Running Inventory on the Float",
-            "body": "Every item below comes from a cost, penalty or capacity failure the practitioners measured or warned about directly. If any one fails, the Net-60 float turns into expensive debt [Jake Broe — UdDb_X5YHDI @ 00:06:47].",
+            "body": "Every item below comes from a cost, penalty or capacity failure the practitioners measured or warned about directly. If any one fails, the Net-60 float turns into expensive debt . [StartupWise — q2u8OT37r4s @ 00:02:49]",
             "items": [
               "Never carry past day 60: Stephen Smith warns the interest rate can be a killer if it goes over the 60 days, and they only buy what they already have the cash on hand to pay [Stephen Smith — zOrHXaEEgxk @ 00:10:35].",
               "Pick one mode per dollar: taking the full 60 days forfeits the 1.5 percent early-pay cash back, which Jake Broe equates to roughly an 18 percent APR on top of the 250 dollar fee [Jake Broe — UdDb_X5YHDI @ 00:06:47].",
@@ -5013,7 +5013,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "bad380e6e03c0bdc"
+      "revision": "a24b16fcf90562fd"
     },
     {
       "id": "Q8",
@@ -5189,7 +5189,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Running the Ink Cash Gift Card and Redemption Loop Clean",
-            "body": "Execution details the practitioners use to keep the 5x bucket producing and to squeeze more than one cent out of no-fee Ink points.",
+            "body": "Execution details the practitioners use to keep the 5x bucket producing and to squeeze more than one cent out of no-fee Ink points. [Leen on Travel — zK3uQ4upb_4 @ 00:01:15]",
             "items": [
               "Never let a gift card purchase total end in 000; throw a soda or pack of gum on the order because round numbers look like manufactured spending to the issuer [Leen on Travel — zK3uQ4upb_4 @ 00:01:15]",
               "Branded gift cards like Chewy or Amazon bought on staples.com still earn 5x, while the other office-store website codes as a third party instead of an office supply store [Leen on Travel — zK3uQ4upb_4 @ 00:02:10]",
@@ -5348,7 +5348,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before You Apply or Load Gift Cards",
-            "body": "Every item below is a trap a practitioner hit or watched someone hit. Clear all four before submitting an Ink application or running gift card volume through the 5x office category.",
+            "body": "Every item below is a trap a practitioner hit or watched someone hit. Clear all four before submitting an Ink application or running gift card volume through the 5x office category. [Jake's Tech Lab — W3nb-AdwMck @ 00:02:03] [oH1xNl2vB28 @ 00:04:30]",
             "items": [
               "Count every card opened in the last 24 months from any issuer, including authorized-user accounts, and stay under five before applying [Just Money Ish — 04bDgAQcsYs @ 00:02:03].",
               "Confirm the product is the Ink Cash, Unlimited or Preferred, not the $195 Ink Premier whose rewards cannot combine or transfer [The Rewards Master — j9y58XP66lw @ 00:06:15].",
@@ -5680,7 +5680,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "b35bcff2f616597c"
+      "revision": "6222a30aa3ff1ee6"
     },
     {
       "id": "Q9",
@@ -5797,11 +5797,11 @@
           "title": "Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "Offer hunting is the first workflow, and each practitioner brings a technique. Phillip Pak [Ye64oVq2FgU @ 00:00:39] surfaces the 200K referral offer through Opera's private browser with its built-in VPN, applies with an SSN and enters no income. Spencer Johnson [Fk75okyk2W4 @ 00:10:07] keeps pasting referral links into incognito windows until the highest number appears. Their targeted 150K offer beat the 120K Discord referral links. Professor Oak [9eT88-uWTrw @ 00:05:44] runs the pre-approval tool, which reveals the targeted figure. To shake loose better offers, they rotate incognito mode, a different browser and a phone on LTE. Mark Reese adds that targeted offers show up by email, inside the account and in incognito windows. The repeat-bonus play runs on no-lifetime-language offers, which lack the bold lifetime text. Phillip Pak [uXsekqVFn10 @ 00:03:14] has collected three bonuses and canceled two cards. They watch the email promotions tab, physical mail and Amex Offers, and the third bonus came straight out of Amex Offers. Credit Card BS says NLL offers bypass both the prior-cardholder bar and pop-up jail, though results vary. Professor Oak opened the card in September 2024 for 200K and closed it in October 2025 after paying one fee. They reopened it in May for 175K on $15K of spend, with no hard pull because they were an existing Amex holder.",
-            "Practitioners engineer the $15,000 in 90 days instead of waiting for it. Phillip Pak [uXsekqVFn10 @ 00:00:44] pays group dinner checks and collects the money back through Venmo, and books group hotels of around $4,000. They also run rent through Bilt at a 3% fee because the points outrun the fee. In a later breakdown, Phillip Pak [Ye64oVq2FgU @ 00:09:16] adds Melio, which pushes ACH payments to contractors or a nanny at a 3% fee, alongside $2,000 to $3,000 a month of Bilt rent. Spencer Johnson [Fk75okyk2W4 @ 00:07:28] used a roughly $7,000 tax bill. A 30% return minus the 3% processing fee nets 27%, 'which for me, I'll take all day.' That payment covered 70% of the spend requirement. Spencer Johnson flags that tax payments may not count if they are what pushes you over the threshold. Professor Oak timed the second bonus to a $20,000 to $30,000 septic-system repair. Points with Phillip [nZSZ4gP-QwI @ 00:04:22] timed a targeted 150K offer to tax season as a backstop. The Rewards Master tells low spenders to wait for a big expense rather than force the spend. The redemptions justify the grind. Phillip Pak prices Cathay business class from LAX to Tokyo at 173,200 points round-trip against $6,000 to $7,000 in cash. [Ye64oVq2FgU @ 00:04:45] [Fk75okyk2W4 @ 00:24:10]",
-            "Practitioners harvest the monthly credit on a fixed schedule. Leen on Travel [TvJBiMpMRhw @ 00:01:33] buys a $20 Amazon gift card on Staples.com every month and avoids Office Depot.com because it runs through a third party. Target gift cards also work. Across both spouses' cards, Leen on Travel has stacked $400+ for Christmas. Mark Reese [PsWV8Q1E-k0 @ 00:05:47] tested Grubhub with $9.52 and $18.03 charges, which returned $9.52 and $10.48 in credits. Both were pickup orders, which Spencer Johnson also calls the best way to extract value. On ChatGPT Business, Leen on Travel notes that the two-seat minimum at $25 a seat runs $50 a month. A recurring promo makes the second seat free, so the $300 annual credit covers the full year. The Rewards Master instead bills the other half-year to a Business Platinum. Spencer Johnson [Fk75okyk2W4 @ 00:19:59] confirmed the application fields by phone. Amex support said a single-member LLC should select 'corporation.' Spencer Johnson entered 1 to 2 years in business and 1 employee, because 0 is rejected. They also used projected revenue rather than $0 [Fk75okyk2W4 @ 00:21:29]. Approval came in about 30 seconds. Afterward, pay before the statement closes: Spencer Johnson saw utilization knock about 20 points off a score. [Wf33Dss7Sl8 @ 00:05:55] [Fk75okyk2W4 @ 00:24:10] [Colin Matthew — xZwOSYlOyVc @ 00:08:21]"
+            "Practitioners engineer the $15,000 in 90 days instead of waiting for it. Phillip Pak [uXsekqVFn10 @ 00:00:44] pays group dinner checks and collects the money back through Venmo, and books group hotels of around $4,000. They also run rent through Bilt at a 3% fee because the points outrun the fee. In a later breakdown, Phillip Pak [Ye64oVq2FgU @ 00:09:16] adds Melio, which pushes ACH payments to contractors or a nanny at a 3% fee, alongside $2,000 to $3,000 a month of Bilt rent. Spencer Johnson [Fk75okyk2W4 @ 00:07:28] used a roughly $7,000 tax bill. A 30% return minus the 3% processing fee nets 27%, 'which for me, I'll take all day.' That payment covered 70% of the spend requirement. Spencer Johnson flags that tax payments may not count if they are what pushes you over the threshold. Professor Oak timed the second bonus to a $20,000 to $30,000 septic-system repair. Points with Phillip [nZSZ4gP-QwI @ 00:04:22] timed a targeted 150K offer to tax season as a backstop. The Rewards Master tells low spenders to wait for a big expense rather than force the spend. The redemptions justify the grind. Phillip Pak prices Cathay business class from LAX to Tokyo at 173,200 points round-trip against $6,000 to $7,000 in cash. [Phillip Pak — Ye64oVq2FgU @ 00:04:45] [Fk75okyk2W4 @ 00:24:10]",
+            "Practitioners harvest the monthly credit on a fixed schedule. Leen on Travel [TvJBiMpMRhw @ 00:01:33] buys a $20 Amazon gift card on Staples.com every month and avoids Office Depot.com because it runs through a third party. Target gift cards also work. Across both spouses' cards, Leen on Travel has stacked $400+ for Christmas. Mark Reese [PsWV8Q1E-k0 @ 00:05:47] tested Grubhub with $9.52 and $18.03 charges, which returned $9.52 and $10.48 in credits. Both were pickup orders, which Spencer Johnson also calls the best way to extract value. On ChatGPT Business, Leen on Travel notes that the two-seat minimum at $25 a seat runs $50 a month. A recurring promo makes the second seat free, so the $300 annual credit covers the full year. The Rewards Master instead bills the other half-year to a Business Platinum. Spencer Johnson [Fk75okyk2W4 @ 00:19:59] confirmed the application fields by phone. Amex support said a single-member LLC should select 'corporation.' Spencer Johnson entered 1 to 2 years in business and 1 employee, because 0 is rejected. They also used projected revenue rather than $0 [Fk75okyk2W4 @ 00:21:29]. Approval came in about 30 seconds. Afterward, pay before the statement closes: Spencer Johnson saw utilization knock about 20 points off a score. [Fk75okyk2W4 @ 00:24:10]"
           ],
           "table": {
-            "caption": "Business Gold street mechanics with the exact numbers practitioners quote [9mXtEwhakHo @ 00:15:00] [Fk75okyk2W4 @ 00:24:10] [Colin Matthew — xZwOSYlOyVc @ 00:08:21]",
+            "caption": "Business Gold street mechanics with the exact numbers practitioners quote [Fk75okyk2W4 @ 00:24:10]",
             "headers": [
               "Mechanic",
               "Exact Numbers",
@@ -5856,7 +5856,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Four edges the operators actually use",
-            "body": "These are small execution details that separate a 200K haul with a $135 net fee from a public 100K offer paid at full sticker price. [StartupWise — B-JWfjeKKyU @ 00:01:47] [Wf33Dss7Sl8 @ 00:05:55]",
+            "body": "These are small execution details that separate a 200K haul with a $135 net fee from a public 100K offer paid at full sticker price. [Phillip Pak — Ye64oVq2FgU @ 00:04:45] [Ye64oVq2FgU @ 00:09:16]",
             "items": [
               "Load referral links in Opera's private browser with the built-in VPN to surface the 200K offer instead of the default figure [Phillip Pak — Ye64oVq2FgU @ 00:00:39]",
               "Set every Grubhub order to pickup to get the most value from the $20 monthly credit [Spencer Johnson — Fk75okyk2W4 @ 00:02:51]",
@@ -6015,7 +6015,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before the Card Earns a Dollar",
-            "body": "Each check below comes from an exclusion, loss or reversal the practitioners hit or warned about firsthand.",
+            "body": "Each check below comes from an exclusion, loss or reversal the practitioners hit or warned about firsthand. [Spencer Johnson — Fk75okyk2W4 @ 00:08:18]",
             "items": [
               "Confirm the 4x merchant type before routing spend: gas at supermarkets, superstores and warehouse clubs is excluded, and the ad category narrows to a named list from February 17, 2027 [Daniel Shepherd — 9mXtEwhakHo @ 00:04:32].",
               "Verify every credit is actually live on the account before counting it, since a missing Squarespace credit drove two cancellations [Phillip Pak — uXsekqVFn10 @ 00:03:26].",
@@ -6347,7 +6347,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "b9c0bb545a14870c"
+      "revision": "59a3caa4bb2d012c"
     },
     {
       "id": "Q10",
@@ -6369,7 +6369,7 @@
           "value": "$141.10 on a $200 order (nearly 30% saved)",
           "confidence": "attributed_practitioner_claim",
           "context": "15% code to $170, Rakuten 10% ($17), 5% card offer ($8.50), and 2% card cashback layered on one Nike purchase.",
-          "source": "[Everyday Money Heroes — HbZGYalSsyc @ 00:19:01]"
+          "source": "[Everyday Money Heroes — HbZGYalSsyc @ 00:19:01] [lfbv6SuAgRE @ 00:12:36]"
         },
         {
           "label": "Points earned purely through shopping portals",
@@ -6676,7 +6676,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Any Rakuten Stack Goes Live",
-            "body": "Every item below comes from a loss, reversal or warning a named practitioner reported firsthand. Clear all four before routing a large order through the portal.",
+            "body": "Every item below comes from a loss, reversal or warning a named practitioner reported firsthand. Clear all four before routing a large order through the portal. [KaungFi — VAOuseYv0SI @ 00:10:07]",
             "items": [
               "No carried balance: Lane calls 10% back on unpaid card debt 'a loan with a coupon,' so the stack only pays if the statement is cleared in full [Points Rookie — lfbv6SuAgRE @ 00:06:03].",
               "Bilt status confirmed: without Silver status, do not set Rakuten to Bilt, because no-status accounts convert at 2:1, a 50% cut [Travel Hacking Tips WITHOUT Juggling Credit Cards — _xs_maW_2ZM @ 00:09:23].",
@@ -7008,7 +7008,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "569156e122260fd9"
+      "revision": "d6c1fa21ad9ce272"
     },
     {
       "id": "Q11",
@@ -7327,7 +7327,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Lock the Reward Before a Dollar Moves",
-            "body": "Every check below comes from a loss, a reversal, or a voided payout that practitioners hit themselves. Clear all four before activating an offer or moving points.",
+            "body": "Every check below comes from a loss, a reversal, or a voided payout that practitioners hit themselves. Clear all four before activating an offer or moving points. [Michael Martinez — CDTjD80PdZk @ 00:12:30] [Eli — L5V4-qjpKSw @ 00:02:52]",
             "items": [
               "Screenshot every targeted offer with the amount, expiration date, and current date before activating, and file a reward request with those screenshots if it has not posted within 30 days [Michael Martinez — CDTjD80PdZk @ 00:12:03].",
               "Read the offer terms for excluded items such as Apple products and run a small test purchase at the store before the big one [Twin Finances — OxMh5dpHvJk @ 00:03:13].",
@@ -7643,7 +7643,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "6f8a7a38d9514de8"
+      "revision": "f617eae547b93fe2"
     },
     {
       "id": "Q12",
@@ -7811,12 +7811,12 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Street-level edges operators use to squeeze the fee math",
-            "body": "Small execution details that shift credit capture, approval odds and earn rates in the operator's favor.",
+            "body": "Small execution details that shift credit capture, approval odds and earn rates in the operator's favor. [Luke's Points and Miles — qV4hh99M_Xs @ 00:03:43]",
             "items": [
               "Gift-card stacking no longer triggers the $75-per-quarter Lululemon credit, so buy items under $75 through the We Made Too Much section at 20-30% off [Ben Hedges — 1K72JHTnPlw @ 00:00:41].",
               "Langley FCU denied the application from a non-member. Pay the $5 to join the credit union first, then call to resubmit without a new hard pull [Luke's Points and Miles — qV4hh99M_Xs @ 00:03:43].",
               "Because of the Amex family language, get the Gold before the Platinum. You can check the welcome offer with no credit score impact unless you accept it [Leo's Travel Hacks — 4uIEMf5mkHg @ 00:07:25].",
-              "HSBC Premier caps accelerated points at 18k per month, so split large portal hotel bookings across months to keep earning at the high rate [Finance With Sharan — M4SMio3nUKs @ 00:41:25]."
+              "HSBC Premier caps accelerated points at 18k per month, so split large portal hotel bookings across months to keep earning at the high rate [Finance With Sharan — M4SMio3nUKs @ 00:41:25]. [9JkcZCA1q_M @ 00:02:34]"
             ]
           },
           "sop_steps": [
@@ -7964,7 +7964,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Paying a Premium Fee",
-            "body": "Each gate comes straight from a loss, denial, devaluation or rule change a practitioner reported firsthand.",
+            "body": "Each gate comes straight from a loss, denial, devaluation or rule change a practitioner reported firsthand. [Card & Capital — -JFBxMqq458 @ 00:07:27]",
             "items": [
               "Confirm the full balance gets paid before any 0% window closes, because an 18 to 25 percent APR wipes out the rewards [Fat Stacks Academy — 9JkcZCA1q_M @ 00:05:49].",
               "Count only credits that replace existing spend; under that rule a light user of the $895 Platinum lands at minus $715 [Card & Capital — -JFBxMqq458 @ 00:07:27]. [OdpslnuP7q8 @ 00:11:16]",
@@ -8264,11 +8264,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "7952d8f1692796d7"
+      "revision": "516dfee7c2c0583a"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 73669,
+  "total_word_count": 73812,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol041_buying_group_card_float_and_rebate_arbitrage_corpus.json.",
-  "updated_at": "2026-11-27T02:24:33Z"
+  "updated_at": "2026-11-27T06:24:08Z"
 }

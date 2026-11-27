@@ -74,7 +74,7 @@ Turning limits into deployable cash has its own price sheet. Naam Wynn runs vend
 
 > **INSIDER PRO-TIPS — Small Moves That Separate $5K Approvals From $50K Approvals**
 > 
-> These are the quieter edges operators use to squeeze extra limit out of the same file without burning extra inquiries or losing promo days.
+> These are the quieter edges operators use to squeeze extra limit out of the same file without burning extra inquiries or losing promo days. [Cal Barton — Eh5z4F-toEI @ 00:09:05]
 > - Existing Amex customers can land a business line of credit for $10,000-plus with no hard pull, which Cal Barton calls zero risk to the score [Cal Barton — Eh5z4F-toEI @ 00:13:35]
 > - Ask whether multiple cards can ride on one hard pull; Navy Federal and PNC will do it but only if you ask [Cal Barton — Eh5z4F-toEI @ 00:10:20]
 > - Amex Blue Business Plus counts its 12-month 0% window from account opening, while US Bank counts billing cycles, so a partial first cycle can cost weeks [HowToCredit — 0jZD4_NoCTs @ 00:04:32]
@@ -122,7 +122,7 @@ Shutdowns and decay hit operators who push past a bank's tolerance. Cal Barton r
 
 > **OPERATOR GATE — Four Checks Before Swiping the Stack**
 > 
-> Every one of these gates comes from a loss, denial or reversal practitioners reported firsthand. Clear all four before the first application goes in.
+> Every one of these gates comes from a loss, denial or reversal practitioners reported firsthand. Clear all four before the first application goes in. [Colin Matthew — WAqBw-d5K44 @ 00:01:42]
 > - Confirm whether each card's 0% covers purchases, balance transfers or both before moving a single dollar [HowToCredit — 0jZD4_NoCTs @ 00:01:43].
 > - Write the exit first: sale, refinance or a set repayment date that clears balances before the promo ends [Gap Funding | 100% Real Estate Financing — ItOMPgJwT_4 @ 00:05:21].
 > - Hold every bureau under three hard inquiries, because three on any single bureau means flat denial at most banks [Colin Matthew — WAqBw-d5K44 @ 00:01:42].

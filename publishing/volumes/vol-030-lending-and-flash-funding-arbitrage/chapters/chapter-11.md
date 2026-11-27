@@ -74,9 +74,9 @@ On lines of credit, Fast Business Lending runs the cleanest math. On a $50K line
 
 > **INSIDER PRO-TIPS — Moves the operators use to cut cost and tighten the file**
 > 
-> These are small execution details the lenders and loan officers flag. Each one changes the size of the advance, the all-in cost, or how fast the lender says yes.
+> These are small execution details the lenders and loan officers flag. Each one changes the size of the advance, the all-in cost, or how fast the lender says yes. [Aravision Funding — 4jdvXuchjXo @ 00:01:01]
 > - Keep every receipt on properties owned under 12 months, because the bridge sizes off cost basis instead of appraised value until the asset is seasoned [Easy Lending USA — GcefOZxHIAg @ 00:04:35]
-> - Before signing, ask the lender four things: what an extension costs, whether there is a prepayment penalty, how draws are staged, and what exit they expect [Michael Daniel Investments — 0EcBhBq5U08 @ 00:03:02]
+> - Before signing, ask the lender four things: what an extension costs, whether there is a prepayment penalty, how draws are staged, and what exit they expect [Michael Daniel Investments — 0EcBhBq5U08 @ 00:03:02] [Easy Lending USA — GcefOZxHIAg @ 00:03:53]
 > - Budget unit turns at $25K to $30K each, not the $5K to $10K that sponsors assume when building rehab budgets [Rene Nelson — VIt86OFRY3Y @ 00:21:33] [Fast Business Lending — -EPbq7NKBZY @ 00:04:00] [UkLPuHL4krM @ 00:06:12]
 > - Ask "What would this cost me?" on every bridge quote; Tim claims a cheaper option emerges nine times out of 10 [Tim Talks Real Estate — AkHsQo6uSuU @ 00:04:36]
 
@@ -122,7 +122,7 @@ On the credit-line side, the failures are pricing and profile mistakes. Fast Bus
 
 > **OPERATOR GATE — Do Not Fund Until These Clear**
 > 
-> Every item below comes from a deal the speakers watched go sideways or a term they flag as a trap. Clear all four before the money moves.
+> Every item below comes from a deal the speakers watched go sideways or a term they flag as a trap. Clear all four before the money moves. [Michael Daniel Investments — 0EcBhBq5U08 @ 00:01:28] [GcefOZxHIAg @ 00:05:18]
 > - Write down a primary exit and a second exit matched to slow or hot market conditions before applying [Michael Daniel Investments — 0EcBhBq5U08 @ 00:02:05].
 > - Price turns at $25-30K per unit and keep reserves inside the deal; diverted reserves forced a cross-collateralization [Rene Nelson — VIt86OFRY3Y @ 00:37:31]. [Fast Business Lending — -EPbq7NKBZY @ 00:04:00] [UkLPuHL4krM @ 00:07:21]
 > - Screen the loan terms for Dutch interest and junk fees like $250-500 draw charges and surprise inspections [Rene Nelson — VIt86OFRY3Y @ 00:54:38].

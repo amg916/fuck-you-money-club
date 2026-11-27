@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Equipment finance practitioners agree the money is behind the seller, not in front of the borrower: Jermane Cheathem, Buzz Glover, and Equipment Finance Academy all source deals through equipment vendors, CPAs, and bankers who already hold a trusting buyer, then match the file to a lender who can resell the collateral. Street numbers run wide: 4% to 6% spreads paying $12,500 to $20,000 on heavy iron, medical, and vocational fleets; Cheathem's claim of up to 20 points; and the Academy's more grounded $2,000 to $5,000 per funded deal, illustrated by a $4,200 first-deal commission on a $180,000 excavator. Glover's workflow adds hard rules: credit-app-only up to $75,000, one monthly payment as a performance deposit, and phone-first lender pitches. Disagreements center on commission size, application-only ceilings from $75,000 to $350,000, and credit floors from 580 to 650. [Equipment Finance Academy — YIQEV-r00oA @ 00:04:02] [uzLIopNJDJY @ 00:02:05] [p-1FbIYoOCs @ 00:01:36] [kOdpTliR_HM @ 00:16:47]
+Equipment finance practitioners agree the money is behind the seller, not in front of the borrower: Jermane Cheathem, Buzz Glover, and Equipment Finance Academy all source deals through equipment vendors, CPAs, and bankers who already hold a trusting buyer, then match the file to a lender who can resell the collateral. Street numbers run wide: 4% to 6% spreads paying $12,500 to $20,000 on heavy iron, medical, and vocational fleets; Cheathem's claim of up to 20 points; and the Academy's more grounded $2,000 to $5,000 per funded deal, illustrated by a $4,200 first-deal commission on a $180,000 excavator. Glover's workflow adds hard rules: credit-app-only up to $75,000, one monthly payment as a performance deposit, and phone-first lender pitches. Disagreements center on commission size, application-only ceilings from $75,000 to $350,000, and credit floors from 580 to 650. [Equipment Finance Academy — YIQEV-r00oA @ 00:04:02] [uzLIopNJDJY @ 00:02:05] [p-1FbIYoOCs @ 00:01:36] [kOdpTliR_HM @ 00:16:47] [oP0hP2pgigg @ 00:05:19] [yAx4SRG_bfs @ 00:01:27]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ The back half is paperwork and communication. Bigger packages go through Dropbox
 
 > **INSIDER PRO-TIPS — Small moves that protect the deal and the commission**
 > 
-> Field habits the practitioners use to keep deals from leaking, get lenders to answer, and widen the funded amount.
+> Field habits the practitioners use to keep deals from leaking, get lenders to answer, and widen the funded amount. [Jermane Cheathem — I8ZezTXbvqQ @ 00:06:35]
 > - Pitch every lender by phone with bullet points only, withholding the company name until the lender says the deal fits its wheelhouse, so nobody poaches it [BizLoanConsultants.com — kOdpTliR_HM @ 00:14:56]
 > - Train equipment vendor reps to quote a monthly payment on every deal, ideally your company's payment, so the borrower sees your numbers before you ever call [BizLoanConsultants.com — kOdpTliR_HM @ 00:05:25]
 > - Mine public municipal contract awards and infrastructure bids to find regional contractors that just won major projects and need vocational fleets [Equipment Finance Academy — uzLIopNJDJY @ 00:04:17]
@@ -122,7 +122,7 @@ The economics checks come from the borrower side and the beginner side. Joe Camb
 
 > **OPERATOR GATE — Four Gates Before a Deal Moves Forward**
 > 
-> Every gate below comes from a deal that practitioners lost, stalled, or could not place. Clear all four before you spend underwriting time.
+> Every gate below comes from a deal that practitioners lost, stalled, or could not place. Clear all four before you spend underwriting time. [BizLoanConsultants.com — kOdpTliR_HM @ 00:09:13]
 > - No credit application goes to a lender until the borrower signs the proposal and posts one monthly payment as a performance deposit [BizLoanConsultants.com — kOdpTliR_HM @ 00:09:33].
 > - Phone-qualify every funding source on bullet points first, withholding the company name, and only email the package once the lender says it fits their wheelhouse [BizLoanConsultants.com — kOdpTliR_HM @ 00:15:12].
 > - Ask whether the client is buying equipment or borrowing against existing equipment, and kill collateral deals on assets that already carry a UCC filing [ION Capital - Loan Broker University — WfAvAf4wk0k @ 00:04:04].

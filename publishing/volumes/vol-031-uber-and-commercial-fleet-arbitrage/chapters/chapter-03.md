@@ -74,7 +74,7 @@ The highest-margin mechanic is converting app riders into private cash. Rideshar
 
 > **INSIDER PRO-TIPS — Timing, Geography and Queue Rules That Move the Daily Gross**
 > 
-> Practitioners squeeze extra dollars out of start times, holiday scheduling, event loops and airport queue rules rather than out of any single fare.
+> Practitioners squeeze extra dollars out of start times, holiday scheduling, event loops and airport queue rules rather than out of any single fare. [The Startup Hub — aykNFM9361U @ 00:02:11]
 > - Start at 4am around River Oaks and Post Oak; a $34-35 Comfort airport run set up a $107 hotel Black pickup [TJackk — iCdSnX4vLHI @ 00:05:16]
 > - Work Tuesdays, Wednesdays and holidays: one holiday paid $900 while the following day paid only $200 [Khushnud Numonov — uhkmLcXXwMk @ 00:30:17]
 > - Avoid Heathrow Express waiting: declining 2-3 jobs gets you kicked out, charged £7.50 parking, and sent to the back of the queue [Mr SharK — V5kch9SIAjI @ 00:03:40]
@@ -122,7 +122,7 @@ Hardware and middlemen produce the costliest surprises. Kevin's 2019 Cadillac XT
 
 > **OPERATOR GATE — Four checks before committing a car, a queue, or a fleet split**
 > 
-> Every item below is a loss a working driver already ate. Clear all four before the next shift, the next purchase, or the next fleet agreement.
+> Every item below is a loss a working driver already ate. Clear all four before the next shift, the next purchase, or the next fleet agreement. [Khushnud Numonov — uhkmLcXXwMk @ 00:04:52]
 > - Price the fixed daily burn first: inspection, gas, and wash put one NYC shift at negative $91 before the first ride [maxxito — GsXJ5ED0hT8 @ 00:00:03].
 > - Know the decline penalties of each airport lot: two or three declines in Heathrow Express waiting means ejection, GBP 7.50 parking, and a queue restart [Mr SharK — V5kch9SIAjI @ 00:03:40].
 > - Get the real fare in writing from any fleet owner, because some quote $70 on a $90 Blacklane ride and still take 15 percent [Khushnud Numonov — uhkmLcXXwMk @ 00:17:34].

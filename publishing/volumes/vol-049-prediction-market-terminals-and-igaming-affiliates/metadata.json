@@ -61,7 +61,7 @@
   "title": "REGULATED PREDICTION-MARKET TERMINALS & LICENSED IGAMING AFFILIATES",
   "subtitle": "Cache the catalog, normalize Kalshi and Polymarket, gate every cross-venue pair on equivalence and book depth, make markets where retail buys longshots, read the rules before the first order, and run every affiliate deal through NGR math, FTD-first traffic and registration checks",
   "chapter_count": 12,
-  "total_word_count": 73503,
+  "total_word_count": 73852,
   "expert_youtube_link_count": 213,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:35Z",
+  "updated_at": "2026-11-27T06:24:10Z",
   "provenance_verification": {
     "volume_id": "vol-049-prediction-market-terminals-and-igaming-affiliates",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "67f39c12a3a069bbfcf430a8b0a4704b24434eb4692f7e3859ecaae222f267f5",
-    "content_sha256": "15ddb301c0d6ddd6871a89e6422f0409da2db17b371335522c59fa28da1b8d38",
+    "content_sha256": "ea57c6a827fe6c84ecf3540574b342ca243cd127591143f0fbcfd22eab08f9a5",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 684,
+    "total_verified_elements": 708,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "201690e992bd7ae9b56c2f1c53f450bac578f4a64c4e2f61b47ff8239673920f",
+    "claim_ledger_sha256": "d57d951c2c5672419684fa3a25453911cc532fd4fd28b8ccba71a9b1b235f871",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -228,6 +228,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "ac6d48e53eab626c7ca79099"
+    "builder_source_sha256": "8a94e59b6a58f450acc2c1aa"
   }
 }

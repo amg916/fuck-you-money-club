@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Operators who run Uber Fleet agree the program is the cheapest back office in the game: a free web dashboard and app that routes driver earnings into the owner's account, maps active cars, and feeds inbound renter leads. Rideshare Professor claims 58 vehicles and high six figures yearly; TJackk runs three Uber Black SUVs in Houston and warns finding drivers is 90% of the business. Street mechanics converge on starting with one vehicle, holding commercial insurance yourself, buying large black SUVs, and charging weekly: $450 to $800 per week flat, or a 50/50 earnings split. Payback claims range from moe.capital's five months on a $10,000 car to Rideshare Professor's 15 to 18 months on auction SUVs, while Owners Risk models just $225 net per car weekly and warns Uber's algorithm controls the margin. [Owners Risk — oDmpBy9CTek @ 00:08:42] [Rideshare Professor — 4Y5_eWf85tM @ 00:05:51] [7e3yD_HEDec @ 00:04:51]
+Operators who run Uber Fleet agree the program is the cheapest back office in the game: a free web dashboard and app that routes driver earnings into the owner's account, maps active cars, and feeds inbound renter leads. Rideshare Professor claims 58 vehicles and high six figures yearly; TJackk runs three Uber Black SUVs in Houston and warns finding drivers is 90% of the business. Street mechanics converge on starting with one vehicle, holding commercial insurance yourself, buying large black SUVs, and charging weekly: $450 to $800 per week flat, or a 50/50 earnings split. Payback claims range from moe.capital's five months on a $10,000 car to Rideshare Professor's 15 to 18 months on auction SUVs, while Owners Risk models just $225 net per car weekly and warns Uber's algorithm controls the margin. [Owners Risk — oDmpBy9CTek @ 00:08:42] [Rideshare Professor — 4Y5_eWf85tM @ 00:05:51] [7e3yD_HEDec @ 00:04:51] [tKKCFcEvdl4 @ 00:03:49]
 
 ### Key Metrics
 
@@ -69,11 +69,11 @@ The money mechanics run through the owner's account first. Rideshare Professor e
    - Enter business and tax information exactly as it appears in official records, double-check every field, submit, and watch the business inbox for verification [Norman Tutorials — 70EXcECzC70 @ 00:01:33].
 4. Invite and pay drivers
    - Add each vetted renter in the Fleet app and run weekly payouts from the fleet account.
-   - Open Drivers, tap add, enter phone, the email tied to the driver's Uber Black account, and name; the driver confirms by link, and Uber Hub can add drivers manually if the app fails [Khushnud Numonov — i1B7HEM_kcM @ 00:01:59].
+   - Open Drivers, tap add, enter phone, the email tied to the driver's Uber Black account, and name; the driver confirms by link, and Uber Hub can add drivers manually if the app fails [Khushnud Numonov — i1B7HEM_kcM @ 00:01:59]. [GBM9d0WqM-0 @ 00:22:44]
 
 > **INSIDER PRO-TIPS — Moves the Houston and Los Angeles operators actually use**
 > 
-> Small procedural edges that save money, surface renters, and keep the fleet account clean.
+> Small procedural edges that save money, surface renters, and keep the fleet account clean. [TJackk — 4NPuQA-V4ZA @ 00:01:51]
 > - Quote commercial auto insurance off the VIN before buying; swapping a Tahoe VIN for an Infiniti can come back cheaper, and once the truck is bought you are stuck with it [TJackk — GBM9d0WqM-0 @ 00:20:42].
 > - Find live commission-split cars by searching Uber Black, then Vehicle Solutions, Uber Vehicle Marketplace, and the Earnings Share tab; skip the purchase listings, which TJackk calls run-down garbage [TJackk — Bf1i8iZKK5M @ 00:17:30].
 > - Treat a repeating 'action needed' flag when moving a renter under your fleet as a red alert: the first renter TJackk and Camila onboarded was running a bought Uber Black account that Uber kept flagging [TJackk — 4NPuQA-V4ZA @ 00:02:52].
@@ -121,7 +121,7 @@ Owners Risk puts the structural trap in plain numbers: Uber sets the rider's pri
 
 > **OPERATOR GATE — Four Checks Before Any Key Changes Hands**
 > 
-> Every item below comes from money or time these operators already lost. Clear all four before a vehicle is listed or a renter is approved.
+> Every item below comes from money or time these operators already lost. Clear all four before a vehicle is listed or a renter is approved. [TJackk — UTnHLaPqh1s @ 00:03:31] [GBM9d0WqM-0 @ 00:22:17]
 > - No limousine license and no full payment up front means no car; pay-you-later requests and hardship discounts are off the table [TJackk — 4NPuQA-V4ZA @ 00:04:57].
 > - Get a commercial auto insurance quote on the exact VIN before buying, because once the vehicle is bought the owner is stuck with it [TJackk — GBM9d0WqM-0 @ 00:20:42].
 > - If the cash only covers the SUV, do not start; the reserve has to absorb licensing, permits, insurance, and a surprise repair week [TJackk — UTnHLaPqh1s @ 00:04:02].

@@ -74,7 +74,7 @@ The numbers that decide whether the machine pays come from testing and pricing. 
 
 > **INSIDER PRO-TIPS — Small Settings That Move Acceptance and Reply Rates**
 > 
-> Four list and timing adjustments practitioners run before scaling sender accounts.
+> Four list and timing adjustments practitioners run before scaling sender accounts. [HeyReach — Cgx8HVnGOdY @ 00:07:34] [Cgx8HVnGOdY @ 00:53:13]
 > - Turn on the 'posted on LinkedIn' filter in Sales Navigator; Amon says it lifts acceptance rates by 2 to 4X because requests reach people who actually use the platform and will see them [HeyReach — Cgx8HVnGOdY @ 00:24:08].
 > - Let location drive both send time and greeting, down to a 'Buongiorno' opener for Italian prospects [HeyReach — 5JAMkYMtvhw @ 00:01:20].
 > - Like and comment on a prospect's post the day before sending the request; lemlist reports an 18% acceptance lift [lemlist — -LtGmHnpioI @ 00:08:45].
@@ -122,7 +122,7 @@ The economics checks start with decay. HeyReach's 2026 strategy data from about 
 
 > **OPERATOR GATE — Pre-Launch Kill Switches**
 > 
-> Four practitioner-tested checks to clear before any LinkedIn campaign or AI booking agent touches a live lead.
+> Four practitioner-tested checks to clear before any LinkedIn campaign or AI booking agent touches a live lead. [HeyReach — Cgx8HVnGOdY @ 00:07:34] [-LtGmHnpioI @ 00:01:37]
 > - Do not launch until the offer is clear in 5 seconds, the targeting is right, and the first message starts a conversation instead of a lecture [Matt Harriman — hm5isqC1d74 @ 00:06:18].
 > - Run cold accounts at 20 or fewer connection requests a day before moving toward the 35 to 40 a day Amon runs on his own account [HeyReach — Cgx8HVnGOdY @ 00:53:59].
 > - If more than 10% of AI-written messages need manual fixes, stop and rework the prompt before sending more [HeyReach — RYTMEUD8-FQ @ 00:05:37].
@@ -139,7 +139,7 @@ The economics checks start with decay. HeyReach's 2026 strategy data from about 
 - [ ] Pull post engagers from a creator who targets your exact ICP by pasting the post URL into Aimfox to import likes, comments, and reposts [Aimfox — O8VBEriCr60 @ 00:03:04].
 - [ ] Send the connection request blank, then a 3 to 5 sentence value-first first message with no pitch and the smallest possible ask [HeyReach — 5JAMkYMtvhw @ 00:05:23].
 - [ ] Split 1,000 requests into variants of about 150 accepted each, decide on roughly 100 messages, and test offer first, then pain point, then lead source [HeyReach — Cgx8HVnGOdY @ 01:10:19].
-- [ ] Fire an AI voice call within minutes of a form fill by POSTing name, phone, and email in E.164 format to the outbound agent webhook [Tommy Chryst — YQbr_FhZTo8 @ 00:14:05].
+- [ ] Fire an AI voice call within minutes of a form fill by POSTing name, phone, and email in E.164 format to the outbound agent webhook [Tommy Chryst — YQbr_FhZTo8 @ 00:14:05]. [Tommy Chryst — YQbr_FhZTo8 @ 00:19:13]
 
 ## Statutory & Primary Authorities
 

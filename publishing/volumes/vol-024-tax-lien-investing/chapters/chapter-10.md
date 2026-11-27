@@ -74,7 +74,7 @@ The exit from a dead-money waiting period is paperwork, not patience. Global Est
 
 > **INSIDER PRO-TIPS — Bidder Moves That Protect Capital During the IRS Window**
 > 
-> Auction-side practitioners converge on four habits that keep money recoverable and title clearable while the IRS decides whether to redeem.
+> Auction-side practitioners converge on four habits that keep money recoverable and title clearable while the IRS decides whether to redeem. [Global Estate Hub LLC — q4Kqh7Vleyg @ 00:05:23]
 > - Freeze the cosmetic flip until the window closes: cabinets, granite, and hardwood floors are not reimbursable, and a redemption wipes out every cent spent on them [Global Estate Hub LLC — q4Kqh7Vleyg @ 00:05:23]
 > - Spend only on what preserves the asset and outranks the IRS, such as delinquent prior-year property taxes and roof repairs, and keep receipts ready for the 15-day claim [LCO Law LLC | Estate Planning & Real Estate Law — GoBskUnMJ5k @ 00:02:37]
 > - When the property has thin equity, apply for a waiver of the redemption right; if the IRS sees no profit in flipping, the release is issued for free [Global Estate Hub LLC — q4Kqh7Vleyg @ 00:07:23]
@@ -122,11 +122,11 @@ The real estate closing table is where sequencing errors quietly cost operators 
 
 > **OPERATOR GATE — Four Hard Stops Before Capital Moves**
 > 
-> Each gate comes straight from losses and near-misses the practitioners reported. Clear every one before bidding, spending, or mailing.
+> Each gate comes straight from losses and near-misses the practitioners reported. Clear every one before bidding, spending, or mailing. [Clarity Tax Relief — oPKD4zP1XUQ @ 00:02:14]
 > - Before bidding, confirm the foreclosing party delivered written notice to the IRS at least 25 days before sale and that the case actually went to sale rather than a deed in lieu [Global Estate Hub LLC — q4Kqh7Vleyg @ 00:06:35] [LCO Law LLC | Estate Planning & Real Estate Law — GoBskUnMJ5k @ 00:01:19].
 > - Freeze cosmetic spending until the 120-day window (or the longer state-law period) closes or a redemption waiver issues; spend only on insurance, locks, superior-position taxes, and preservation repairs [Global Estate Hub LLC — q4Kqh7Vleyg @ 00:05:23].
 > - Calendar the 15-day deadline the moment an IRS redemption letter lands and ship every receipt plus proof of senior-lien releases [LCO Law LLC | Estate Planning & Real Estate Law — GoBskUnMJ5k @ 00:03:16].
-> - On any Letter 3172, count 30 days from the end of the 5-business-day period, mail Form 12153 early, and keep proof of the mailing date [Read The Corner — FEsG-qPFvMc @ 00:10:01].
+> - On any Letter 3172, count 30 days from the end of the 5-business-day period, mail Form 12153 early, and keep proof of the mailing date [Read The Corner — FEsG-qPFvMc @ 00:10:01]. [FEsG-qPFvMc @ 00:06:13]
 
 ---
 
@@ -137,7 +137,7 @@ The real estate closing table is where sequencing errors quietly cost operators 
 - [ ] Pull the IRS account transcript and check the lien year and amount against your own records, because some liens get filed on balances already paid or misapplied [Clarity Tax Relief — oPKD4zP1XUQ @ 00:08:27].
 - [ ] Find the date on Letter 3172, count 30 days from the end of the 5-business-day period, and file Form 12153 with an installment agreement or offer ready for Appeals [Logan Allec — joIEfxnWZzE @ 00:08:41].
 - [ ] If the balance is $25,000 or less, or can be paid down to it, set up a direct debit installment agreement paying out within 60 months, make three consecutive payments, then file Form 12277 [Bob Jablonsky — EpqtO6uiV_E @ 00:02:19].
-- [ ] On Form 12277, attach the Form 668(Y) copy for line 9 and use line 12 to document a compelling reason, such as a refinance that eliminates PMI and frees cash to pay the IRS [Teach Me! Personal Finance — Yxne6RuhWyg @ 00:08:03].
+- [ ] On Form 12277, attach the Form 668(Y) copy for line 9 and use line 12 to document a compelling reason, such as a refinance that eliminates PMI and frees cash to pay the IRS [Teach Me! Personal Finance — Yxne6RuhWyg @ 00:08:03]. [Canopy — stcKbUxhc84 @ 00:03:37]
 - [ ] For a sale or refinance, file Form 14135 for discharge or Form 14134 for subordination at least 45 days before closing so escrow is not delayed [Logan Allec — joIEfxnWZzE @ 00:11:03].
 - [ ] After winning a foreclosure bid encumbered by a junior federal lien, calculate the 120-day window from the sale date and apply to the IRS Collection Advisory Group for a waiver when equity is thin [Global Estate Hub LLC — q4Kqh7Vleyg @ 00:07:07].
 

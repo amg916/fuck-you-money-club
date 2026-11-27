@@ -72,7 +72,7 @@ Volume changes the answer in Stack Receipts' monthly comparison. For $20 product
 
 > **INSIDER PRO-TIPS — Small setup choices the operators emphasize**
 > 
-> Use stable links, visible delivery, captured contacts, and recorded tests rather than treating publication as the end of setup.
+> Use stable links, visible delivery, captured contacts, and recorded tests rather than treating publication as the end of setup. [MakeMoneyOptimizer — 3M0VdJeO_O0 @ 00:02:18]
 > - Use Lemon Squeezy's share URL when submitting a template to Framer or sharing it elsewhere; Framer says it remains unchanged when listing details change. [Framer — RN0VWAvL-qc @ 00:03:18]
 > - Move the free sample to a Gumroad product page to collect the downloader's email instead of offering only a Google Drive download. [Etsy Automation - Skool — SdOJJLR3JQo @ 00:02:56]
 > - Test one listing change for at least two weeks and record the conversion rate in a spreadsheet before changing another element. [Smart Capital — GmI0MYeyMg0 @ 00:12:22]
@@ -118,7 +118,7 @@ Payment handling and payment independence are separate questions in Maria Sparag
 
 > **OPERATOR GATE — Checks before committing the storefront and scaling sales**
 > 
-> Use the practitioners' research, checkout, delivery, and payment checks to address the specific bottleneck they describe.
+> Use the practitioners' research, checkout, delivery, and payment checks to address the specific bottleneck they describe. [Brandon Timothy — 0plVE1LRxYo @ 00:10:35]
 > - Complete the category and competitor-review research before building the catalog; Timothy says skipping this work was a mistake they personally repeated. [Brandon Timothy — 0plVE1LRxYo @ 00:08:29]
 > - Read the complete checkout breakdown, including buyer service charges; Skool News demonstrates an added $7.50 charge on a $150 offer. [Skool News — ZoLyT1PDXow @ 00:10:01]
 > - Test a Notion update by duplicating it into a fresh account before announcing it, rather than creating another support problem with a broken update. [Smart Capital — GmI0MYeyMg0 @ 00:32:15]

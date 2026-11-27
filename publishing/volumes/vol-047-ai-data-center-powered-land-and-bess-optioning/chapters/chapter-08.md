@@ -12,7 +12,7 @@ The practitioners include turbine OEMs, recip packagers, gas marketers and build
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Recip fleet for three nines on 250 MW islanded | 115 units of 2.5 MW (290 MW installed for 250 MW firm) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Collicutt Energy Services — CVfxSDNW3G4 @ 00:26:50] |
+| Recip fleet for three nines on 250 MW islanded | 115 units of 2.5 MW (290 MW installed for 250 MW firm) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Collicutt Energy Services — CVfxSDNW3G4 @ 00:26:50] [s-MjCamBeVI @ 00:05:26] |
 | Air permit speed in severe nonattainment | 200 MW approved in 21 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [VoltaGrid — rQu_8zcOaZU @ 00:02:16] |
 | Modular recip time to first power | 13 months from PO to first power; 16 months to full 50 MW block | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Collicutt Energy Services — CVfxSDNW3G4 @ 00:53:19] |
 | BESS sizing starting heuristic | About 30 percent of designed gas capacity at two-hour duration | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Uintah County Economic Development (Official) — 169FuRa1T-0 @ 00:18:34] |
@@ -74,7 +74,7 @@ Permitting and fuel logistics are where the street operators separate from the a
 
 > **INSIDER PRO-TIPS — What the operators do that the press releases skip**
 > 
-> These moves come from people qualifying deals, permitting plants and racking engines in the field. They decide whether a behind-the-meter project energizes or stalls.
+> These moves come from people qualifying deals, permitting plants and racking engines in the field. They decide whether a behind-the-meter project energizes or stalls. [The Machine Room Podcast — rED467a2820 @ 00:15:57]
 > - Qualify every developer by asking who their air consultant is and what their plan is for nonattainment and emission reduction credit trading and banking. A blank stare means they have not done the homework [Uintah County Economic Development (Official) — 169FuRa1T-0 @ 00:22:28].
 > - Bridge the fuel, not just the power. Compress pipeline gas into CNG and truck it as a virtual pipeline before the line gets built, and own the compressors, trucks and trailers to control the supply chain [VoltaGrid — rQu_8zcOaZU @ 00:01:10].
 > - Plan the exit on day one. When the grid arrives, recip units can be jacked and rolled out or run as a peaker, and the freed hall can become data-center space with cooling already installed [Collicutt Energy Services — CVfxSDNW3G4 @ 00:48:27].
@@ -122,7 +122,7 @@ The economics break on utilization and supply. Swinmer warns that AI inference c
 
 > **OPERATOR GATE — Four Gates Before You Sign the Generator PO**
 > 
-> Every one of these gates comes from a failure a practitioner hit or watched: tripped plants, missing protection design, permits that stopped construction, and fleets sized without spare units. Clear all four before committing to equipment.
+> Every one of these gates comes from a failure a practitioner hit or watched: tripped plants, missing protection design, permits that stopped construction, and fleets sized without spare units. Clear all four before committing to equipment. [The Machine Room Podcast — rED467a2820 @ 00:15:57]
 > - Never couple generators directly to AI training or inference load; budget a battery layer to protect the power plant from load swings [Collicutt Energy Services — CVfxSDNW3G4 @ 00:36:22].
 > - Close out compensation, protection and control design for island mode before generation equipment lands on site [The Machine Room Podcast — rED467a2820 @ 00:16:43]
 > - Check the site location first, then confirm the plant can stay under the minor new source review 250 tons per year threshold for that air district [VoltaGrid — rQu_8zcOaZU @ 00:02:59].

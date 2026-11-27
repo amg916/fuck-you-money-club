@@ -25,7 +25,7 @@ The second point of agreement is that unpriced inventory stalls. Afternic's sale
 
 Third, everyone wires up the plumbing that turns a listing into a payout. A for-sale lander is treated as non-negotiable: GoDaddy's Emma calls it the free equivalent of putting a for-sale sign in front of a house, so anyone visiting the domain sees it is on the market [9335u-6w_ZQ @ 00:01:21]. Ralph goes further and replaces the default request-price lander with a custom Buy It Now plus Make Offer lander, since forcing a visitor to contact Afternic for a price is one more step in the way of a sale, and notes GoDaddy claims a for-sale lander cuts commission by 40% and doubles the chance of selling [7r4PuUv52Pw @ 00:05:04]. Fast transfer is the other must-have: Todd of the Afternic sales team describes it as instant ownership change across registrars with no pushing and no authorization codes, and warns that several large registrars will only list fast-transfer names at all [PPJ8y-pwY38 @ 00:11:14]. Payouts close the loop. Emma adds a payment method under account details, chooses direct deposit or PayPal, and completes a W9 as a United States seller, after which a sold domain transfers to the buyer automatically and an unsold one simply stays listed [9335u-6w_ZQ @ 00:03:17]. [7r4PuUv52Pw @ 00:03:25]
 
-**Where Afternic, Sedo, and Atom sellers agree on the listing baseline**
+**Where Afternic, Sedo, and Atom sellers agree on the listing baseline [PPJ8y-pwY38 @ 00:02:51]**
 
 | Consensus Point | What Practitioners Do | Why It Matters To Sellers | Expert Source |
 | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ Commission math decides where names get pointed. Afternic's own warning reads th
 
 > **INSIDER PRO-TIPS — Squeezing More Net Out Of Every Listing**
 > 
-> Four field-tested moves sellers use to protect margin, revive stale offers, and reprice on real demand signals.
+> Four field-tested moves sellers use to protect margin, revive stale offers, and reprice on real demand signals. [Andrew Allemann — memimdQC7MY @ 00:25:22] [PPJ8y-pwY38 @ 00:02:51]
 > - Mark up for the fee: Reza prices names up to 20% higher on Afternic than elsewhere because Afternic takes around 20% commission, versus Atom's 7.5% standard [Reza Taheri — 2jfssBvnbfw @ 00:03:33]
 > - Flip stale make-offer names to Buy Now: Sedo automatically emails every previous bidder that the name is no longer under negotiation and can be bought at a fixed price [Sedo.com, LLC — XPj2Qjpi55Y @ 00:01:25]
 > - Reprice on demand signals, not on a whim: Wade says avoid frequent changes, but when an offer lands, recheck the signals behind the original price, such as whether the keyword's TLD registration count has risen [Andrew Allemann — memimdQC7MY @ 00:22:42]
@@ -122,7 +122,7 @@ Operational traps are mostly self-inflicted. GoDaddy says fast transfer lifts sa
 
 > **OPERATOR GATE — Pre-Listing Checks Before Any Name Goes Live**
 > 
-> Each check below comes from a loss or bottleneck a practitioner hit firsthand. Clear all four before a name is exposed to buyers or a sale is routed through a marketplace.
+> Each check below comes from a loss or bottleneck a practitioner hit firsthand. Clear all four before a name is exposed to buyers or a sale is routed through a marketplace. [Tutorials With Alen — 53UqsOGx89Q @ 00:01:10] [PPJ8y-pwY38 @ 00:02:51]
 > - Never repoint a live website's name servers to Afternic or Sedo parking just to list it, because bytecash reports the site stops working and the parking is terrible [bytecash — Hw6wg0dsANM @ 00:09:26].
 > - Budget cash flow for Afternic transfer-pending delays: Reza Taheri waited 12 days against a quoted five to seven business days while the buyer already held the domain [Reza Taheri — 2jfssBvnbfw @ 00:02:00].
 > - Confirm fast-transfer eligibility before relying on the 10 to 15% lift: no expiry within 30 days, no 60-day lock, and a BIN between $50 and $25,000 [GoDaddy — PPJ8y-pwY38 @ 00:12:51].
@@ -137,7 +137,7 @@ Operational traps are mostly self-inflicted. GoDaddy says fast transfer lifts sa
 - [ ] Bulk-list the whole portfolio through Afternic's downloadable Excel sheet: paste the domains, fill in minimum offers, save as CSV and upload, and expect names to clear the integrity check within 24 hours [GoDaddy — PPJ8y-pwY38 @ 00:05:22].
 - [ ] Set the floor at the number you're happy selling for, put the Buy Now price 25 to 30% higher, and set the minimum offer near half the floor, as in the $1,000 floor, $1,500 BIN and $500 minimum offer example [GoDaddy — PPJ8y-pwY38 @ 00:17:21].
 - [ ] Switch Afternic's default Request Price lander to a custom Buy It Now plus Make Offer lander so visitors see a price without contacting the sales team [Jazzy Domainz — 7r4PuUv52Pw @ 00:05:04].
-- [ ] For names held at NameBright, copy Afternic's two name servers into the registrar's DNS settings, then search the name on GoDaddy to confirm it shows as premium at your price [ReviewUP — S2dl3wpQtus @ 00:00:49].
+- [ ] For names held at NameBright, copy Afternic's two name servers into the registrar's DNS settings, then search the name on GoDaddy to confirm it shows as premium at your price [ReviewUP — S2dl3wpQtus @ 00:00:49]. [m0396LLUymU @ 00:00:51]
 - [ ] On Atom, keep the standard 7.5% listing unless the name justifies Plus at 15%, and verify ownership with Atom name servers or a TXT record holding the verification ID [ReviewUP — Tf5gRH1YWFE @ 00:00:50].
 - [ ] Set the Afternic payout method (direct deposit, PayPal or another option) and complete the W-9 form before a sale lands, so a sold name settles without delay [GoDaddy Help Center — 9335u-6w_ZQ @ 00:02:36].
 

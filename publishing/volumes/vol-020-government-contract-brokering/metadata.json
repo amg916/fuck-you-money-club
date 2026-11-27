@@ -61,7 +61,7 @@
   "title": "GOVERNMENT CONTRACT BROKERING",
   "subtitle": "Three Quotes, a 7-25% Markup, and the 50% Line: Middleman Primes, DIBBS Parts Brokering, FPDS Price Intelligence, Set-Aside Outreach, and Funding the 30-Day Payment Gap",
   "chapter_count": 12,
-  "total_word_count": 72715,
+  "total_word_count": 73086,
   "expert_youtube_link_count": 210,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:30Z",
+  "updated_at": "2026-11-27T06:24:03Z",
   "provenance_verification": {
     "volume_id": "vol-020-government-contract-brokering",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "29d7452a8a2310c332b81f65700c23b4b76fc13d868dc1fddf7c7b67fd9b5a1e",
-    "content_sha256": "cbef7d329e524236f38b14827f094df9c2685b3c0fc03f87efb08aaabbff5720",
+    "content_sha256": "a46869ecc259a567c9845d30100c1007450e55782d428d0178b03be622c0dda3",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 676,
+    "total_verified_elements": 700,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "e9cd90ca83b4771d9668287bd75e8e74ee9ffd28ffd40b2ec768d4a3e259c29f",
+    "claim_ledger_sha256": "0eb36d87db0d58953f24434c7287648c879609140e84e87d5d2e18e02b082471",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "50786ad6cb39d1aabc7a3a54"
+    "builder_source_sha256": "e614d08e2dd02730fc0dbbd4"
   }
 }

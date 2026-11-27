@@ -13,7 +13,7 @@ Land operators converge on one engine: buy acreage at the bulk per-acre price an
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Minnesota 80-Acre Four-Lot Split Net Profit | $235K net on $134K total cost, under 6 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Clay Hepler — o_c7zC-iYqE @ 00:01:35] |
-| Texas Exempt-Plat Seller-Financed Notes Created | $818K notes receivable; ~$538K after debt and down payment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jon Jasniak — N5LpbcKdDVE @ 00:04:19] |
+| Texas Exempt-Plat Seller-Financed Notes Created | $818K notes receivable; ~$538K after debt and down payment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jon Jasniak — N5LpbcKdDVE @ 00:04:19] [N5LpbcKdDVE @ 00:02:47] |
 | Arizona Five Split Application Cost And Timeline | ~$400 application fee, a few hundred dollars for descriptions, ~6 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jack Bosch — JXUkA5K7RSc @ 00:06:56] |
 | Infill Land Cost Ceiling Versus Home Value | Land at 20% or less of total home value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [David Reitz — WHUzvXvl_18 @ 00:02:40] |
 
@@ -74,9 +74,9 @@ Sourcing is systematized. The Apke Brothers run Landportal's LP Intelligence acr
 
 > **INSIDER PRO-TIPS — Street-level edges operators use on split deals**
 > 
-> Funding, presale, distressed-land and layout moves that operators report adding speed or margin to a subdivide.
+> Funding, presale, distressed-land and layout moves that operators report adding speed or margin to a subdivide. [Jerome Maldonado — ZvmmZBcu3kc @ 00:02:55]
 > - Bring in deal funders to cover 100% of acquisition and split costs on 45/50/50/60-40 profit splits instead of using your own cash [Clay Hepler — o_c7zC-iYqE @ 00:05:18]
-> - Sketch lots on Google Earth for the surveyor, then pre-sell; all seven Texas lots sold within 3 days on seller-finance terms [Jon Jasniak — N5LpbcKdDVE @ 00:04:00]
+> - Sketch lots on Google Earth for the surveyor, then pre-sell; all seven Texas lots sold within 3 days on seller-finance terms [Jon Jasniak — N5LpbcKdDVE @ 00:04:00] [8LneZstpCGY @ 00:02:39]
 > - Target parcels with an old building on them: land worth $250K/acre can sell at $100-150K/acre with the structure, so buy, demolish and subdivide [Jerome Maldonado — ZvmmZBcu3kc @ 00:02:55]
 > - Orient cuts to dodge overgrown ground; vertical cuts avoided per-acre brush hogging costs, and the layout alone added $20-30K to expected profit [Sumner Healey — pWQCNBiSpUY @ 00:05:21] [pWQCNBiSpUY @ 00:04:23]
 
@@ -102,7 +102,7 @@ Acquisition posture and exit structure split the field too. REtipster's Neil Cle
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 
-The most repeated trap is access. Clay Hepler names not checking road access as the biggest subdivision mistake [o_c7zC-iYqE @ 00:03:26], and Dr. Dirt warns that without physical access, value drops sharply [7wJsf4BbLHY @ 00:50:27]. Frontage math quietly cuts lot counts. Dr. Dirt walks through 1,300 feet of frontage divided by four, which looks like 325 feet per lot. But the county minimum is 350 feet, which yields only 3.7 lots, so the deal is really three [7wJsf4BbLHY @ 00:54:54]. Simply Invested hits the same ceiling in the field. He notes that a narrow-frontage parcel would probably be one lot, maybe two, and then you are stuck with awkward long rectangle lots [bYgyURXYuP0 @ 00:04:26]. Dr. Dirt adds that just because a layout works on a map does not mean it is going to sell, and he calls flagpole lots love-it-or-hate-it with buyers. Sumner Healey refuses to build roads at all. He screens out 20 to 30 degree slopes and parcels with more than 30 to 50 percent flood or wetlands before ever drawing lines. Divide the frontage by the county minimum and round down before putting a number on any lot.
+The most repeated trap is access. Clay Hepler names not checking road access as the biggest subdivision mistake [o_c7zC-iYqE @ 00:03:26], and Dr. Dirt warns that without physical access, value drops sharply [7wJsf4BbLHY @ 00:50:27]. Frontage math quietly cuts lot counts. Dr. Dirt walks through 1,300 feet of frontage divided by four, which looks like 325 feet per lot. But the county minimum is 350 feet, which yields only 3.7 lots, so the deal is really three [7wJsf4BbLHY @ 00:54:54]. Simply Invested hits the same ceiling in the field. He notes that a narrow-frontage parcel would probably be one lot, maybe two, and then you are stuck with awkward long rectangle lots [bYgyURXYuP0 @ 00:04:26]. Dr. Dirt adds that just because a layout works on a map does not mean it is going to sell, and he calls flagpole lots love-it-or-hate-it with buyers. Sumner Healey refuses to build roads at all. He screens out 20 to 30 degree slopes and parcels with more than 30 to 50 percent flood or wetlands before ever drawing lines. Divide the frontage by the county minimum and round down before putting a number on any lot. [pWQCNBiSpUY @ 00:04:23]
 
 Hidden infrastructure costs are where margins evaporate. Kent Cliffe hit a 4.5-metre-deep sewer with a 2.5-metre water table that required dewatering, turning a roughly $3.5K connection into about $17K. Separately, a structural truncation of about 6 square metres cost him around $40K [Ie0jq4Go9is @ 00:05:32]. David Reitz's Depew layout needed a shared driveway priced at $60K to $80K plus utility feed lines. That pushed a $50K land deal to $120K to $150K all-in for four lots worth roughly $200K [WHUzvXvl_18 @ 00:02:15]. Dr. Dirt flags power as a deal-breaker: if bringing electricity runs around $200K, lot prices must rise or the cost gets split across every lot [7wJsf4BbLHY @ 00:49:01]. Jerome Maldonado tells operators to check utilities and infrastructure first, naming asphalt, curbs, and gutters, and says sewage became a huge issue on his 110-acre project [ZvmmZBcu3kc @ 00:02:42]. Smaller line items stack up too. Sumner Healey laid out vertical cuts specifically to avoid brush hogging. Kent Cliffe calls stormwater soakwells, concrete, and retaining big lumpy costs. Price utilities, access construction, and site clearing before making the offer. [Kent Cliffe — Ie0jq4Go9is @ 00:09:53]
 
@@ -122,7 +122,7 @@ Time and approvals are the final failure layer. REtipster warns that a major pla
 
 > **OPERATOR GATE — Four Kill-or-Reprice Checks Before Signing**
 > 
-> If any one of these checks fails, re-price the offer or walk before committing earnest money.
+> If any one of these checks fails, re-price the offer or walk before committing earnest money. [Apke Brothers — 8LneZstpCGY @ 00:01:56]
 > - Confirm physical road access and public frontage for every proposed lot; skipping this is the biggest subdivision mistake [Clay Hepler — o_c7zC-iYqE @ 00:03:26].
 > - Divide total frontage by the county minimum lot width and round down; 1,300 feet against a 350-foot minimum is three lots, not four [Dr. Dirt l Land Investor — 7wJsf4BbLHY @ 00:54:54].
 > - Verify sewer location and depth plus power cost; dewatering pushed a $3.5K connection to about $17K [Kent Cliffe — Ie0jq4Go9is @ 00:06:04]. [Kent Cliffe — Ie0jq4Go9is @ 00:08:36]

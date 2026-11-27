@@ -74,7 +74,7 @@ Validation and margin control close the loop. The Innovation Attorney sets the m
 
 > **INSIDER PRO-TIPS — Where the Money Hides in Uplifts, Fees, and Meters**
 > 
-> The operators who extract the most from SaaS pricing treat the renewal clause, the fee lines, and the overage meter as negotiable surfaces in their own right, not as fine print.
+> The operators who extract the most from SaaS pricing treat the renewal clause, the fee lines, and the overage meter as negotiable surfaces in their own right, not as fine print. [Willingness to Pay — BGb6-WKMNN4 @ 00:08:54]
 > - Use the maximum uplift setting as a ceiling for negotiation or CPI instead of a fixed rate when the buyer is expected to haggle at renewal [MonetizeNow — x0K0bAATQIA @ 00:00:21].
 > - Open escalator talks at seven percent; procurement will take you down to four, so the high anchor is what protects the uplift [Champion Leadership — jOL79tUtq3o @ 00:31:08].
 > - Infrastructure fees moved one insurtech from roughly 60M to 100M DKK ARR across 30 customers, a 60 raise with no churn [Willingness to Pay — BGb6-WKMNN4 @ 00:28:52].
@@ -122,7 +122,7 @@ Packaging and metric errors kill deals before price is ever discussed. Willingne
 
 > **OPERATOR GATE — Close the Leaks Before the New Price Ships**
 > 
-> Four gates to clear before launching a seat, usage or credit architecture, each pulled from a loss or blowup a practitioner reported.
+> Four gates to clear before launching a seat, usage or credit architecture, each pulled from a loss or blowup a practitioner reported. [The Innovation Attorney — ubYfOw6FSPA @ 00:10:16]
 > - Cap AI losses with a fair-use policy and pilot with 5 to 20 customers before opening usage to the full base [Champion Leadership — jOL79tUtq3o @ 00:18:01].
 > - Store the renewal uplift as a fixed or maximum percentage on the quote so it is never missed at renewal [MonetizeNow — x0K0bAATQIA @ 00:00:21].
 > - Model P50 and P90 cost per user against the price point and hold at least 60% gross margin at P50 users [The Innovation Attorney — ubYfOw6FSPA @ 00:21:13].

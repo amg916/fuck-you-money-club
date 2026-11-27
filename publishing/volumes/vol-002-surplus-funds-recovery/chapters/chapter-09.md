@@ -72,7 +72,7 @@ Execution continues through the notary appointment, return shipment, and submiss
 
 > **INSIDER PRO-TIPS — Small execution details that move the packet**
 > 
-> These are the practitioners' specific ways to reduce signature friction, ownership-document confusion, and undocumented handoffs.
+> These are the practitioners' specific ways to reduce signature friction, ownership-document confusion, and undocumented handoffs. [Surplus Systems — TA1G1Ejrb0M @ 00:03:08]
 > - Read the agreement with the client while they are at the computer; point directly to what they owe, when compensation is earned, and what must be signed. [Surplus Institute / David Church / Unclaimed Funds — A47AbsTHlkY @ 00:05:44]
 > - Pull the former owner's grant deed, not the tax deed documenting the new purchaser's acquisition after the auction. [Overage Acquisition — X_Oq8vv4j_c @ 00:00:42]
 > - Email the mobile notary a preprinted return label so the signed documents can come back through FedEx or UPS. [SurplusFundsRiches — 8d9ubOXmCPA @ 00:02:46]
@@ -118,7 +118,7 @@ The filing clock and the client relationship can fail independently. Fullmer des
 
 > **OPERATOR GATE — Four practitioner checks before calling the packet ready**
 > 
-> Use the checks tied to the specific failures and document problems these practitioners describe.
+> Use the checks tied to the specific failures and document problems these practitioners describe. [Surplus Systems — TA1G1Ejrb0M @ 00:03:08]
 > - Read the signing instructions again, including the requested ink color; TSYon's wrong-ink mistake required a late-night return trip. [TSYon Notary Services -    Winners YOUniversity — EoPxW-Qz9Ck @ 00:09:23]
 > - Confirm whether originals or certified documents are required and whether each claimant needs a separate packet; Taren identifies these mechanical distinctions as recurring reasons claims come back. [Alfred Taren — ouYE5P3UJdQ @ 00:07:39]
 > - Check the deceased-owner evidence, especially the death certificate; Richardson attributes Christian's year-plus stall on a $138,000 deal to that single missing document. [Money Making Juggernaut — MVCNlj7HQBQ @ 00:12:31]

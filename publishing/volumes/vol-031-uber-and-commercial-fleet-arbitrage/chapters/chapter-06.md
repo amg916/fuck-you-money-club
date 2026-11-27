@@ -70,11 +70,11 @@ The real math comes from the operators who publish costs line by line. Etienne E
    - Require an active driver profile with 500 to 1,000 trips, earnings screenshots, identity verification, and your own background check, because new drivers are definitely a gamble [Etienne Elsaesser — amfsF8yd5hg @ 00:04:36].
 4. Hand over in person and collect upfront
    - Meet face to face and take payment before the keys move.
-   - Match the renter's face to the license, take payment on the spot, refuse contactless pickup, and keep oil changes on a 30 to 45 day cycle [Alex Auto — Q9fRvJfTKk0 @ 00:06:22]. [zIGomHkXMms @ 00:04:27]
+   - Match the renter's face to the license, take payment on the spot, refuse contactless pickup, and keep oil changes on a 30 to 45 day cycle [Alex Auto — Q9fRvJfTKk0 @ 00:06:22]. [zIGomHkXMms @ 00:04:27] [Social Proof — 5liDEdRcRhY @ 00:24:08]
 
 > **INSIDER PRO-TIPS — Small Levers the Bigger Fleets Pull**
 > 
-> Low-cost habits operators credit with protecting margin, hiding wear, and keeping cars rented week after week.
+> Low-cost habits operators credit with protecting margin, hiding wear, and keeping cars rented week after week. [Etienne Elsaesser — l8b3Oi2g48I @ 00:03:28]
 > - Deliver cars at half a tank, and after a delayed handoff give $50 off plus a full tank to keep the renter loyal [CAMTHECEO — grHcYj2iy-c @ 00:10:15].
 > - Buy economy cars with a dark interior and skip sunroofs and leather, because a darker interior hides stains and renters will jack up your car [Mr Jay Hill Network — fqYaTfdZsQ8 @ 00:30:41].
 > - Run two trackers per car, sometimes three, wired to a remote engine cut-off so the car can be located and stopped [darius benders — NFLtPz5bUp4 @ 00:13:20].
@@ -122,7 +122,7 @@ The last checks are pure arithmetic. King of Rentals holds up 'The General,' an 
 
 > **OPERATOR GATE — Four hard stops before the keys leave your hand**
 > 
-> Every gate below comes from an operator who lost a car, a payment, or a claim before installing it. No car goes out until all four are cleared.
+> Every gate below comes from an operator who lost a car, a payment, or a claim before installing it. No car goes out until all four are cleared. [Alex Auto — bHUp-OA4bH8 @ 00:08:40]
 > - Renter-side liability coverage is bound in the renter's own name before handoff; Etienne Elsaesser calls this non-negotiable [Etienne Elsaesser — amfsF8yd5hg @ 00:08:56].
 > - A tracker and kill switch are installed on every car before its first rental, because without them you will lose your car [Alex Auto — bHUp-OA4bH8 @ 00:08:40].
 > - Payment clears on a card in the renter's name; never accept a Zelle transfer on the renter's word [King of Rentals — qwQ8yQbhunw @ 01:09:58].

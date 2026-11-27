@@ -14,7 +14,7 @@ Practitioners converge on a consignment model: the broker never owns iron, works
 | --- | --- | --- | --- |
 | Equipment broker commission band | 5% to 12% of unit value; $12,500 on a $250,000 unit at 5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Equipment Broker Academy — _c4_PRT-_rE @ 00:00:42] |
 | Average retail commission per sale | $2,700 to $4,500 per retail sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Equipment Broker Academy — C4UjO7bAqGI @ 00:03:08] |
-| Units consigned per average seller | 3.5 units per client; first 100 units equals about 27 clients | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Equipment Broker Academy — C4UjO7bAqGI @ 00:10:39] |
+| Units consigned per average seller | 3.5 units per client; first 100 units equals about 27 clients | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Equipment Broker Academy — C4UjO7bAqGI @ 00:10:39] [R8KSspUuldY @ 00:04:05] |
 | Days on market for a 972M wheel loader | 105 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mike Whicita- Where To Sell My Used Equipment — h_gTFo7GYEo @ 00:00:35] |
 
 ## The Practitioner Consensus
@@ -74,7 +74,7 @@ Deal mechanics run through the phone, not the inbox. Noah Graff tells buyers to 
 
 > **INSIDER PRO-TIPS — Sell faster, screen harder, buy smarter**
 > 
-> Four plays the operators use to compress the sales cycle and widen margin without owning the iron.
+> Four plays the operators use to compress the sales cycle and widen margin without owning the iron. [Equipment Broker Academy — _c4_PRT-_rE @ 00:00:42] [_c4_PRT-_rE @ 00:01:56]
 > - Build the operation to close remotely: the Academy teaches brokers to sell over 50 percent of their equipment sight unseen [Equipment Broker Academy — _c4_PRT-_rE @ 00:03:16].
 > - Shield the seller from tire kickers and only call when a buyer is serious; Shane's Boom & Bucket rep simply called to ask 'will you take the list price' once a real buyer surfaced [Boom & Bucket — wIrb4GAXyy0 @ 00:01:17].
 > - Mine every call for serendipity: Graff's Idaho buyer did not want the listed machine, so Graff got a discount on a 32mm unit from a California dealer and closed the whole deal in a week [Swarfcast — NZVF_mbrYPQ @ 00:12:49].
@@ -82,7 +82,7 @@ Deal mechanics run through the phone, not the inbox. Noah Graff tells buyers to 
 
 ## Section 3: Where Practitioners Disagree & Alternative Playbooks
 
-Consign-only versus own-the-iron is the deepest split. Charles Petrov of Equipment Broker Academy insists you never buy a machine: you consign it under a listing agreement, work from a home office and your vehicle, and carry zero inventory or location cost [C4UjO7bAqGI @ 00:07:09]. The Find it Fix it Farm it crew ran the opposite playbook for 12 months, buying 41 machines outright at auctions, farm sales, and dealers, wrenching on them in their own workshop, and booking roughly 37 grand in gross profit while openly admitting that wages, tools, oil, parts, and electricity still come out before anything counts as net [8CoH6zx1FWE @ 00:16:33]. Noah Graph at Swarfcast also buys stock, picking three fire-damaged mills out of an auction, getting them running in-house, and reselling them with full disclosure of the fire [NZVF_mbrYPQ @ 00:08:20]. BizMove frames any heavy equipment business as a substantial investment that needs financing, equipment acquisition, a physical location, insurance, and staff [9pYbF2gxpys @ 00:00:19]. The practical read: consignment keeps the downside near zero but caps you at commission, while buying lets a single lucky lot, like the Komatsu loading shovel clicked for 8,000 pounds, swing the year's numbers, and a single dud eat the margin.
+Consign-only versus own-the-iron is the deepest split. Charles Petrov of Equipment Broker Academy insists you never buy a machine: you consign it under a listing agreement, work from a home office and your vehicle, and carry zero inventory or location cost [C4UjO7bAqGI @ 00:07:09]. The Find it Fix it Farm it crew ran the opposite playbook for 12 months, buying 41 machines outright at auctions, farm sales, and dealers, wrenching on them in their own workshop, and booking roughly 37 grand in gross profit while openly admitting that wages, tools, oil, parts, and electricity still come out before anything counts as net [8CoH6zx1FWE @ 00:16:33]. Noah Graph at Swarfcast also buys stock, picking three fire-damaged mills out of an auction, getting them running in-house, and reselling them with full disclosure of the fire [NZVF_mbrYPQ @ 00:08:20]. BizMove frames any heavy equipment business as a substantial investment that needs financing, equipment acquisition, a physical location, insurance, and staff [9pYbF2gxpys @ 00:00:19]. The practical read: consignment keeps the downside near zero but caps you at commission, while buying lets a single lucky lot, like the Komatsu loading shovel clicked for 8,000 pounds, swing the year's numbers, and a single dud eat the margin. [8CoH6zx1FWE @ 00:01:22]
 
 Practitioners split hard on how fast iron moves and how clean the buyers are. Equipment Broker Academy pitches a $45,000 backhoe that sells in a day or a couple of weeks, a business sale with few looky-loos and no emotion [_c4_PRT-_rE @ 00:01:24], and Petrov adds that buyers hope the very first dozer they look at is the one they want so they can get back to work [C4UjO7bAqGI @ 00:09:20]. Mike Whicita tells sellers the opposite: play the long game like real estate, because the average 972M wheel loader sits 105 days on Machinery Trader, and distant buyers may refuse to pay transport across the state or nation [h_gTFo7GYEo @ 00:00:35]. Shane, selling through Boom & Bucket, describes the self-sell grind as redundant is-this-still-available messages, ghosting, price grinding, and tire kickers who could not afford the machine; one piece sat six months on their own listing and moved in three weeks once Enrique took it [wIrb4GAXyy0 @ 00:00:23]. The reconciling detail is service: Shane only got calls when a buyer was serious and would take list price, which is the filtering function a broker is actually selling. Build your pitch around saved time, not just commission math.
 
@@ -108,7 +108,7 @@ Second trap: confusing gross with net and leaving money on the table through wea
 
 Third trap is scope creep and dropped follow-through. Petrov calls the single-revenue-stream broker the industry's biggest mistake: the same seller can feed retail, wholesale, and auction income, and pigeonholing into retail only limits what you can do for that client [C4UjO7bAqGI @ 00:01:16]. Petrov also tells brokers to stay out of export paperwork, since a buyer can pay a customs broker $300 to $500 and export is a small share of sales, and never to perform mechanical inspections, because a buyer who wants one pays for it [R8KSspUuldY @ 00:03:34]. The diggersanddozers story shows what happens when follow-through dies: a buyer for half a dozen or more machines laid out financing and destinations to two well-known manufacturers, one priced the wrong machines, and the other never came back [UEa5rUq-aB0 @ 00:00:33]. Jeff Spencer at ProfitDig adds the partner-capacity trap: subcontractors hit with major change orders have bailed over time conflicts, forcing a replacement hire or self-performance, and a sloppy partner costs you the relationship with the owner along with the money [AP6szJXIhss @ 00:09:43]. Vet every partner through references and people you trust before you put your name next to theirs.
 
-**Firsthand losses, near-misses, and the economics behind them**
+**Firsthand losses, near-misses, and the economics behind them [Everything Elliott — rL0RrJnr_oM @ 00:07:08]**
 
 | Failure Mode | What Happened Firsthand | Economics or Fix | Expert Source |
 | --- | --- | --- | --- |
@@ -122,7 +122,7 @@ Third trap is scope creep and dropped follow-through. Petrov calls the single-re
 
 > **OPERATOR GATE — Kill-Switch Checks Before You Commit Money or Your Name**
 > 
-> Run every unit and every partner through these four checks, each pulled from operators who lost money or deals by skipping them.
+> Run every unit and every partner through these four checks, each pulled from operators who lost money or deals by skipping them. [Find it Fix it Farm it — 8CoH6zx1FWE @ 00:01:37] [8CoH6zx1FWE @ 00:05:18]
 > - Never bid blind: call the seller and get the story of why the machine is on the market, whether a fire, worn-out iron, or a job that ran out, before money moves [Swarfcast — NZVF_mbrYPQ @ 00:07:21].
 > - Price on condition, not seller hope; overpriced units die because people do not pay more than something is worth [Equipment Broker Academy — R8KSspUuldY @ 00:02:25].
 > - Track every flip net of wages, workshop, tools, oil, consumables, and part-hunting time, not just the gross spread [Find it Fix it Farm it — 8CoH6zx1FWE @ 00:16:51].

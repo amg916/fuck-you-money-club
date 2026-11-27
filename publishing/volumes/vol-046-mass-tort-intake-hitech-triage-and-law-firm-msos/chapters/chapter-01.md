@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners from Roberts & Roberts, ReelLawyers, Searcy Law and Dolman Law Group converge on one rule: a mass tort is the injury, while the class action and the MDL are the payout vehicles. Class actions run one case, one representative, uniform damages and automatic opt-out membership, and fit small monetary harms like Brandi's million-person, three-dollar overcharge. Serious injury and death claims go into MDLs, where each plaintiff keeps an individual lawsuit, attorney and verdict after consolidated pretrial work. Searcy puts the JPML trigger at 20 to 50 cases with hundreds or thousands expected, and describes leadership committees self-funding a common fund. Dolman describes 50 to 100 claims pulled into a bellwether pool that feeds a settlement matrix. The live tension: Roberts tells MDL clients they each get their own trial, while Dolman says very few cases are ever tried. [Randell C. Roberts — ErJCmvkCs0o @ 00:00:41]
+Practitioners from Roberts & Roberts, ReelLawyers, Searcy Law and Dolman Law Group converge on one rule: a mass tort is the injury, while the class action and the MDL are the payout vehicles. Class actions run one case, one representative, uniform damages and automatic opt-out membership, and fit small monetary harms like Brandi's million-person, three-dollar overcharge. Serious injury and death claims go into MDLs, where each plaintiff keeps an individual lawsuit, attorney and verdict after consolidated pretrial work. Searcy puts the JPML trigger at 20 to 50 cases with hundreds or thousands expected, and describes leadership committees self-funding a common fund. Dolman describes 50 to 100 claims pulled into a bellwether pool that feeds a settlement matrix. The live tension: Roberts tells MDL clients they each get their own trial, while Dolman says very few cases are ever tried. [Randell C. Roberts — ErJCmvkCs0o @ 00:00:41] [yIQ0NYXRsmQ @ 00:04:07]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ On the client file, Joe Lyon gives the exact sequence once a case enters the MDL
 
 > **INSIDER PRO-TIPS — Street-Level Edges From the MDL Trenches**
 > 
-> Moves the practitioners use to source dockets, protect client files and read the consolidation process before it reads them.
+> Moves the practitioners use to source dockets, protect client files and read the consolidation process before it reads them. [Searcy Law Video — yIQ0NYXRsmQ @ 00:01:12]
 > - Mine single-family intake for the next docket: the baby formula litigation started with one mother who lost a child and went to a firm that did not do mass torts, and only later did lawyers find other families with the same story [CW33 (KDAF) — hSl_yaMfnv0 @ 00:02:57].
 > - Front-load records before the plaintiff fact sheet: by the time defendants get medical authorizations, Lyon's firm has already gathered most of the critical medical records that substantiate the case [Attorney Joseph Lyon — nUl1KZ2z_es @ 00:02:45].
 > - Never bank on venue from oral argument: the panel has judges it likes to give cases to, sometimes picks a location where only one case was filed, and has sent MDLs to places nobody requested [Searcy Law Video — yIQ0NYXRsmQ @ 00:01:43].
@@ -122,7 +122,7 @@ The firsthand intake failures are about undervaluing the individual file. Seth S
 
 > **OPERATOR GATE — Pre-Commitment Checks Before Signing Into A Consolidated Docket**
 > 
-> Practitioners report that capital, causation science, claimant variance, and damages workup decide whether a consolidated inventory pays out or stalls. Clear each check before committing intake spend to a docket.
+> Practitioners report that capital, causation science, claimant variance, and damages workup decide whether a consolidated inventory pays out or stalls. Clear each check before committing intake spend to a docket. [Attorney Joseph Lyon — nUl1KZ2z_es @ 00:04:42]
 > - Confirm co-counsel or leadership-firm funding before committing to a docket, because MDL leadership finances document review, depositions, and experts out of pocket through a common fund [Searcy Law Video — yIQ0NYXRsmQ @ 00:04:07].
 > - Price every inventory against the Daubert outcome, since a global ruling on whether the drug can cause the disease can dismiss the litigation as a whole [Attorney Joseph Lyon — nUl1KZ2z_es @ 00:04:42].
 > - Screen each claimant's individual injury profile, because in Zantac not everyone developed cancer and those who did may have different types [The Texas Hammer - Official Channel — zQ_r4HK402Y @ 00:01:55].

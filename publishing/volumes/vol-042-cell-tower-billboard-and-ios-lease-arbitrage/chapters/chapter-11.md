@@ -14,7 +14,7 @@ Operators building IOS and truck parking yards agree on a land-first, low-covera
 | --- | --- | --- | --- |
 | Truck Stall Rent Lift | $100 to $215-225 per stall per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ronald Rohde Law — gcg4K6xqYaU @ 00:04:24] |
 | One-Acre Truck Parking Gross and NOI | About 40 spaces x $175/mo = $7,000/mo gross; about $57K NOI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tyler Cauble — q7HQGiIiT_8 @ 00:19:30] [q7HQGiIiT_8 @ 00:29:31] |
-| Marketplace Host Revenue Split | 70/30 owner/platform starting rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [REtipster — Ombo8TjihMk @ 00:12:41] |
+| Marketplace Host Revenue Split | 70/30 owner/platform starting rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [REtipster — Ombo8TjihMk @ 00:12:41] [ulBXkeE5I_8 @ 00:03:11] |
 | Automatic Cantilever Gate Cost | About $30K installed for a 30 ft cantilever; operator about $5K | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ronald Rohde Law — rPXHwXgqWs8 @ 00:06:59] [rPXHwXgqWs8 @ 00:10:01] |
 
 ## 1. The Practitioner Consensus
@@ -74,11 +74,11 @@ The operating stack is software plus remote access. Chris Long runs QR onboardin
 
 > **INSIDER PRO-TIPS — Small Edges Yard Operators Actually Use**
 > 
-> Four moves practitioners use to squeeze more revenue and fewer headaches out of the same dirt.
+> Four moves practitioners use to squeeze more revenue and fewer headaches out of the same dirt. [Truck Parking Media — ulBXkeE5I_8 @ 00:02:13]
 > - Answer first or lose the truck: inbound callers are dialing three yards at once, and a 20-minute callback lost bookings, so get the caller into the system immediately [Truck Parking Media — ulBXkeE5I_8 @ 00:02:30]
 > - Mark up vendor services on Class A yards: Rohde charges $225 for wash services the vendor prices at $200, alongside showers and a 24-hour golf-cart patrol at about $5K a month [Ronald Rohde Law — tonuCLfZrYE @ 00:14:14] [tonuCLfZrYE @ 00:10:32]
 > - Skip commercial Wi-Fi: carriers see the address and quote a $150 monthly commercial minimum while SIM cards run about $10 each, and never mix the two technologies across one site [Ronald Rohde Law — tonuCLfZrYE @ 00:21:27]
-> - Work the underutilized-yard play: spot candidates on Google Earth, count dock trailers as a utilization proxy, have the tenant give back 1.5 acres to save $3,000 a month, and re-lease at $6,000 NNN to turn a 6.25 cap into an 8 [Jonathan Hayek — mPrS0VognEo @ 00:22:53]
+> - Work the underutilized-yard play: spot candidates on Google Earth, count dock trailers as a utilization proxy, have the tenant give back 1.5 acres to save $3,000 a month, and re-lease at $6,000 NNN to turn a 6.25 cap into an 8 [Jonathan Hayek — mPrS0VognEo @ 00:22:53] [tonuCLfZrYE @ 00:27:03]
 
 ## Where Practitioners Disagree & Alternative Playbooks
 
@@ -122,7 +122,7 @@ The daily grind leaks money through access, collections and tenants who abuse th
 
 > **OPERATOR GATE — Four Kill Checks Before You Wire Money**
 > 
-> Each check below comes from an operator who paid for the lesson in lost tours, lost years, or leaked rent.
+> Each check below comes from an operator who paid for the lesson in lost tours, lost years, or leaked rent. [Truck Parking Media — ulBXkeE5I_8 @ 00:02:13]
 > - Confirm the city is friendly before going under contract; Ron's 5.5-acre site drew 50 to 75+ tours and still could not lease without the city's green light [Ronald Rohde Law — gcg4K6xqYaU @ 00:06:51].
 > - Learn the certificate-of-occupancy process before buying, the one step Ron says they wish they had mastered first [Tyler Cauble — q7HQGiIiT_8 @ 00:32:22].
 > - Pull every easement before closing; Chris Long lost 2 years and saw costs rise by a third on a site carrying 12 easements [Garret Wong Podcast — RPNJmiZNQdY @ 00:39:23].

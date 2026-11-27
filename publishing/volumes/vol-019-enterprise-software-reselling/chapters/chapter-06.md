@@ -74,7 +74,7 @@ Once inside, the pricing levers are concrete. For partners chasing rebates, Buja
 
 > **INSIDER PRO-TIPS — Small Edges Operators Use to Bank Points, Leads and Margin**
 > 
-> Low-effort moves named practitioners use to hit incentive tiers faster, keep inbound leads, and reprice existing seats.
+> Low-effort moves named practitioners use to hit incentive tiers faster, keep inbound leads, and reprice existing seats. [Manage Protect — Je2jbg9tm0Q @ 00:16:12]
 > - Do not burn all your customer usage hitting a designation in the first go; reach exactly what you need and save the rest, because you will have to show more next year [Manage Protect — Je2jbg9tm0Q @ 00:16:12].
 > - Fastest capability-point play: two team members completing intermediate-level Microsoft certifications earns 10 points straight away toward the 25 needed [Manage Protect — Je2jbg9tm0Q @ 00:15:57].
 > - Action or self-assign Partner Center referral leads the moment they land, or they get reassigned to other partners [Leader Academy — GAif9Dapd50 @ 00:10:35].
@@ -121,7 +121,7 @@ Even compliant partners bleed margin through commitment and consumption mechanic
 
 > **OPERATOR GATE — Pre-Renewal Survival Gate**
 > 
-> Clear these four checks before your CSP anniversary date, because operators report enforcement lands at renewal and suspensions are already happening.
+> Clear these four checks before your CSP anniversary date, because operators report enforcement lands at renewal and suspensions are already happening. [Softspend — ziNVpGkDNI4 @ 00:02:07]
 > - Audit trailing 12-month CSP revenue and support plan spend against the $1 million direct-bill bar before your renewal, not on October 1 [Stratos Cloud Alliance — rV-Q2IVur6I @ 00:12:14].
 > - Confirm the Partner Center legal entity name, primary business address and a current employee contact, then have a global admin accept the MPA [Manage Protect — Je2jbg9tm0Q @ 00:10:39].
 > - Enforce multi-factor authentication for all users in all partner tenants and implement the secure application model for API integrations [Microsoft Americas Partner Community — ybzVv-GZvMc @ 00:09:59].

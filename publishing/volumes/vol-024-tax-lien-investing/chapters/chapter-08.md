@@ -74,7 +74,7 @@ Pricing spreads wide. Findlay quotes about 120 days and a flat $1,400 plus costs
 
 > **INSIDER PRO-TIPS — Compressing Time and Cost from Lien to Insurable Title**
 > 
-> Four moves practitioners use to speed up foreclosure and shave the title-cure bill.
+> Four moves practitioners use to speed up foreclosure and shave the title-cure bill. [Stacked Legal — XgowlA2cjZA @ 00:03:54]
 > - Buy foreclosable liens straight out of county inventory: certificates already past redemption let you start foreclosure immediately, which Higgins likens to taking 20 shots on goal now instead of waiting two years [Saen Higgins — EXkUbWWenl0 @ 00:08:53].
 > - Buy the first-year lien, not the second or third, so you hold the priority to foreclose; Hahn warns that a third-year lien buyer cannot foreclose [Dustin Hahn — tXVBp8vbkT4 @ 00:05:49].
 > - Batch your files: Dimmon's cheapest quiet titles came from handing one attorney ten properties at once, which gave leverage to back the price down [Tax Sale Academy — vMMozg0xaSA @ 00:05:22].
@@ -122,7 +122,7 @@ The third cluster detonates before the gavel. Darren Findlay has watched clients
 
 > **OPERATOR GATE — Clear These Four Gates Before Funding Any Foreclosure or Tax Deed Bid**
 > 
-> Each gate below traces to a delay, loss, or restart that a practitioner hit personally or watched clients hit. A file that fails any one of them gets repriced or passed.
+> Each gate below traces to a delay, loss, or restart that a practitioner hit personally or watched clients hit. A file that fails any one of them gets repriced or passed. [Lawyer Greg McIntyre — fhcWO24GS_w @ 00:05:12]
 > - Carry-cost gate: underwrite three to six months and $3,000 to $5,000 for a normal quiet title. Then stress-test a 13-month hold that includes taxes, heat, snow removal, and security, because buyers cannot get a mortgage until the title clears [Ted Thomas — O8MWhOJE6Oc @ 00:08:01]. [Ted Thomas — MzL0xEaYnUI @ 00:01:31]
 > - Entity gate: decide on individual, LLC, or joint ownership before bidding. Re-deeding afterward can trigger property tax uncapping or gift conveyance issues [Quiet Title Michigan — 7yD_brKdgXk @ 00:13:04]. An LLC-owned parcel also cannot be quieted pro se [Tax Sale Academy — vMMozg0xaSA @ 00:02:46].
 > - Defendant-net gate: build the full chain of title, name every undischarged interest, and serve each one properly, because one missed party forces a full restart [Quiet Title Michigan — kJRxvYeK_eU @ 00:03:19].

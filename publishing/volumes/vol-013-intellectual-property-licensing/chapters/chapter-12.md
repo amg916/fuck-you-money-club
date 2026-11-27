@@ -6,14 +6,14 @@
 
 ## Executive Summary
 
-Practitioners licensing digital IP, AI data and software converge on one rule: you license copies, never the asset, and every category of data, output, embedding and model must be named in the contract. Jason Varner and the micro1 team describe a manifest-driven AI-data pipeline that prices anonymized operational records like tickets and Slack exports at $100K to $3M-plus, closing in two to three weeks with payout around 60 days out. Gait Gain prices creative assets on an exclusive-premium versus non-exclusive-volume axis and warns stock sites take 50 to 80%. Software operators at NVIDIA, CAM Logic and 3HTi teach lease, token-pool and subscription mechanics. Disagreement centers on exclusivity versus selling to multiple labs, and on whether infringement sits at training or output. [Jason Varner — 0ZCFBJ3aOOA @ 00:08:46] [Jason Varner — nKuxu_x-s6o @ 00:01:44] [Sya3mBgQK7Q @ 00:02:49] [7NRKyXl9j6U @ 00:24:13]
+Practitioners licensing digital IP, AI data and software converge on one rule: you license copies, never the asset, and every category of data, output, embedding and model must be named in the contract. Jason Varner and the micro1 team describe a manifest-driven AI-data pipeline that prices anonymized operational records like tickets and Slack exports at $100K to $3M-plus, closing in two to three weeks with payout around 60 days out. Gait Gain prices creative assets on an exclusive-premium versus non-exclusive-volume axis and warns stock sites take 50 to 80%. Software operators at NVIDIA, CAM Logic and 3HTi teach lease, token-pool and subscription mechanics. Disagreement centers on exclusivity versus selling to multiple labs, and on whether infringement sits at training or output. [Jason Varner — 0ZCFBJ3aOOA @ 00:08:46] [lvsa9U4qZJA @ 00:08:42] [Jason Varner — nKuxu_x-s6o @ 00:01:44] [Sya3mBgQK7Q @ 00:02:49] [nKuxu_x-s6o @ 00:06:07]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | AI Data License Payout Range | $100K to $3M+ (with a $10M deal heard of) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jason Varner — nKuxu_x-s6o @ 00:01:44] |
-| Datasets Carrying Commercial Risk | 65% of 221 datasets studied | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Linux Foundation — bii4_gwgoBY @ 00:16:50] |
+| Datasets Carrying Commercial Risk | 65% of 221 datasets studied | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Linux Foundation — bii4_gwgoBY @ 00:16:50] [bii4_gwgoBY @ 00:13:05] |
 | Stock Marketplace Commission | 50-80% of each sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Gait Gain — lvsa9U4qZJA @ 00:10:33] |
 | Interest-to-Completion Timeline | 2-3 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [micro1 — Sya3mBgQK7Q @ 00:11:30] |
 
@@ -25,7 +25,7 @@ The second consensus is that the contract has to name every category of data and
 
 Third, practitioners agree that provenance and exclusivity are where money is made or lost. Gopi Krishnan Rajbahadur of OpenDataology frames dataset licensing around three challenges, provenance, lineage and license, and traces CIFAR-10 from 2009 back through 80M Tiny Images to Google around 2006, concluding that commercialization of CIFAR-10 is not allowed [bii4_gwgoBY @ 00:04:43]. Archive Trove tells licensors to keep their own provenance record logging origin, license, uses and restrictions for every set that leaves the building [y5YpFZxHpYE @ 00:02:36]. On pricing, the creative and AI-data camps land on the same lever. Gait Gain teaches that non-exclusive licenses run low price and high volume while exclusive grants command a premium, and insists the contract spell out which one is being granted [lvsa9U4qZJA @ 00:08:06]. Varner prices AI data the same way: exclusivity earns a premium, or the owner can sell non-exclusively to five labs, and the instruction is "Don't rush it" [0ZCFBJ3aOOA @ 00:09:26]. Baseline eligibility is also broadly shared. Varner cites more than 25 employees and two years in business, while micro1 cites 25 to 30-plus employees and a few years operating, and both tie price to headcount and data volume.
 
-**Where practitioners agree on licensing digital IP, AI data and software**
+**Where practitioners agree on licensing digital IP, AI data and software [bii4_gwgoBY @ 00:04:43]**
 
 | Consensus Point | What Practitioners Report | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
@@ -75,7 +75,7 @@ Software licensing practitioners teach the server-side economics. NVIDIA's free,
 
 > **INSIDER PRO-TIPS — Moves the operators actually use to win and protect licensing deals**
 > 
-> Four practitioner-tested plays that separate a fast, well-priced license from a leaky one.
+> Four practitioner-tested plays that separate a fast, well-priced license from a leaky one. [NVIDIA Developer — 7NRKyXl9j6U @ 00:24:13]
 > - Mine IT ticketing first: Varner calls tickets the "perfect" training data because each one holds a problem, an action and a fix [Jason Varner — XDzwbT8LWMQ @ 00:05:22]
 > - Close skeptical owners by connecting them with owners who already completed the process, since 90% assume the program is too good to be true [micro1 — Sya3mBgQK7Q @ 00:19:49] [micro1 — Sya3mBgQK7Q @ 00:11:30]
 > - Write deletion clauses that reach labels, caches, backups and checkpoints, because clauses limited to source files miss them [Archive Trove — y5YpFZxHpYE @ 00:02:01]
@@ -107,9 +107,9 @@ The most expensive data-licensing failures come from clauses that look complete 
 
 The economics need hard checking before a seller builds a plan around them. Jason Varner's own valuation walkthrough shows how one adjustment moves the number: $300K of SDE at 5X is $1.5M, subtracting a $90K general manager leaves $210K and roughly $1.05M, yet the gap is then misstated on camera as "almost 450 million" [0ZCFBJ3aOOA @ 00:04:06]. Varner discloses being paid on deals through datahasvalue.ai and reports five clients currently in process with none completed [0ZCFBJ3aOOA @ 00:08:46]. micro1's Beatrice and Cheyenne concede that at least 90% of owners hear the pitch as too good to be true, put the payout at about 60 days after engagement, and screen for 25 to 30+ employees, sizable data and at least a few years in business [Sya3mBgQK7Q @ 00:10:40]. OneHourProfessor, who promotes an affiliate link to the same company, stresses that meeting its criteria is no promise of acceptance and that any online payment estimate is non-binding [SU66nYi95IY @ 00:07:04]. The pipeline math is thinner than the headline ranges suggest: an introducer paid on closings, an unclosed client list, a two-month payout lag and non-binding estimates all sit between a manifest submission and actual cash in the bank. [Sya3mBgQK7Q @ 00:02:49]
 
-Agent-built IP work and inherited datasets fail in quieter but equally costly ways. On the IP Author panel, Dan Holmander fears AI slop, insists on a QA checklist, and wants agent methodology audited the way a Boolean search report would be: "And if you can't do that, then you shouldn't use the tools" [IJ_WZiM4dKk @ 00:41:23]. Holmander's field evidence is harsh. An examiner who received 60-page responses replied in two sentences, and pro se filers are already filing slop that the patent office tunes out [IJ_WZiM4dKk @ 00:48:48]. Gopi Krishnan Rajbahadur's OpenDataology work exposes the upstream trap: CIFAR-10 traces back through 80M Tiny Images to images pulled from Google, commercialization turns out not to be allowed, and across 221 datasets 65% carry commercial risk while 62% explicitly bar commercial use [bii4_gwgoBY @ 00:16:50]. CAM Logic shows the token pool's failure mode inside a single workday. At 10:00 normal modes take 12 tokens, at 10:30 PMI takes 4 more, lunch returns all 25, and then one engineer launches generative design and takes the entire pool, "hogging the tokens" for everyone else [jv3KcPKvwZs @ 00:11:04]. The common thread is a skipped audit: no QA pass on agent output, no provenance trace on the dataset, no usage map before sizing the pack.
+Agent-built IP work and inherited datasets fail in quieter but equally costly ways. On the IP Author panel, Dan Holmander fears AI slop, insists on a QA checklist, and wants agent methodology audited the way a Boolean search report would be: "And if you can't do that, then you shouldn't use the tools" [IJ_WZiM4dKk @ 00:41:23]. Holmander's field evidence is harsh. An examiner who received 60-page responses replied in two sentences, and pro se filers are already filing slop that the patent office tunes out [IJ_WZiM4dKk @ 00:48:48]. Gopi Krishnan Rajbahadur's OpenDataology work exposes the upstream trap: CIFAR-10 traces back through 80M Tiny Images to images pulled from Google, commercialization turns out not to be allowed, and across 221 datasets 65% carry commercial risk while 62% explicitly bar commercial use [bii4_gwgoBY @ 00:16:50]. CAM Logic shows the token pool's failure mode inside a single workday. At 10:00 normal modes take 12 tokens, at 10:30 PMI takes 4 more, lunch returns all 25, and then one engineer launches generative design and takes the entire pool, "hogging the tokens" for everyone else [jv3KcPKvwZs @ 00:11:04]. The common thread is a skipped audit: no QA pass on agent output, no provenance trace on the dataset, no usage map before sizing the pack. [bii4_gwgoBY @ 00:13:05] [bii4_gwgoBY @ 00:04:43]
 
-**Firsthand traps in data, digital asset and software licensing [0ZCFBJ3aOOA @ 00:04:27] [The Linux Foundation — bii4_gwgoBY @ 00:16:50] [3HTi — UPnBwRHoelM @ 00:07:15]**
+**Firsthand traps in data, digital asset and software licensing [0ZCFBJ3aOOA @ 00:04:27] [The Linux Foundation — bii4_gwgoBY @ 00:16:50] [3HTi — UPnBwRHoelM @ 00:07:15] [bii4_gwgoBY @ 00:04:43]**
 
 | Failure Mode | What Went Wrong Firsthand | Economics Or Operational Check | Expert Source |
 | --- | --- | --- | --- |
@@ -123,7 +123,7 @@ Agent-built IP work and inherited datasets fail in quieter but equally costly wa
 
 > **OPERATOR GATE — Four Checks Before Any Data, Asset or Agent Deal Goes Live**
 > 
-> Each gate below comes straight from a trap a practitioner hit or warned about on camera. Clear all four before signing, exporting or filing.
+> Each gate below comes straight from a trap a practitioner hit or warned about on camera. Clear all four before signing, exporting or filing. [OneHourProfessor — SU66nYi95IY @ 00:08:21] [jv3KcPKvwZs @ 00:09:42]
 > - Hold the signature until the deletion clause names labels, caches, backups and checkpoints and the agreement decides the trained model's fate [Archive Trove — y5YpFZxHpYE @ 00:02:17].
 > - Treat pricing data as exposed even after names are removed, and settle retention, copies and models after termination before export [OneHourProfessor — SU66nYi95IY @ 00:05:38].
 > - Lock in diligence, regulator access and audit access to every model version before your data trains a provider's cloud tool [Mayer Brown — 5gxaM62YYFk @ 00:25:24].

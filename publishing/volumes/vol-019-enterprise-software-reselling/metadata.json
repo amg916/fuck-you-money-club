@@ -61,7 +61,7 @@
   "title": "ENTERPRISE SOFTWARE RESELLING",
   "subtitle": "Thin License Margins, Fat Services Stacks: Tiered Partner Margins, Marketplace Private Offers, CSP Thresholds, Renewal Deadlines and Audit Defense from Working Resellers",
   "chapter_count": 12,
-  "total_word_count": 75011,
+  "total_word_count": 75261,
   "expert_youtube_link_count": 212,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:30Z",
+  "updated_at": "2026-11-27T06:24:03Z",
   "provenance_verification": {
     "volume_id": "vol-019-enterprise-software-reselling",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "35ce8c0f9b3ca6861cbf7f6496134175486de9adc5e1c21c2f0ba24ef4cd0e6a",
-    "content_sha256": "91f03c546332ab0f4ce310e855b87199edf25f4b7a68cfb8c5d8e552cdb568bf",
+    "content_sha256": "b1dac15b2595d782f17e68b272938c8a67999ec21a7aaa66e8d293dfb1ed6266",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 680,
+    "total_verified_elements": 704,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "2c8dc64be102a76311d321a52e553d446bab518f7bfd27829b846d5b11e24df9",
+    "claim_ledger_sha256": "96ffd39a8df1501a253ff85399a3dd4c8919b64bce185e51d5ab399768dac381",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "3f5a73ab262772a906d396b8"
+    "builder_source_sha256": "78468827f06b22db3c7a78dd"
   }
 }

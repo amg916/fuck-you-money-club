@@ -74,7 +74,7 @@ Fee structures cluster on contingency but vary in the cut. Roy keeps it simple: 
 
 > **INSIDER PRO-TIPS — Hearing-Room and Deal-Flow Leverage Moves**
 > 
-> Four moves the practitioners use to tilt hearings and widen the revenue stream beyond a basic filing.
+> Four moves the practitioners use to tilt hearings and widen the revenue stream beyond a basic filing. [Save Paulding — oIIj8lWBYVY @ 00:23:06]
 > - Make the county prove its value first: Roy always requests that the appraiser present first, and in one Douglas County hearing the appraiser's own tax map revealed a parcel across the street at $12,000 an acre, so the board cut Roy's land from $32,000 to $12,000 an acre [Save Paulding — oIIj8lWBYVY @ 00:13:11].
 > - Ask the county for its evidence, and if it is not provided in a timely manner, ask the board chairman to disallow it; Roy says nearly every time that request has been made, the appraiser's evidence was disallowed [Save Paulding — oIIj8lWBYVY @ 00:22:46].
 > - Off-market deals still count: Jimmy copies the purchase contract and closing statement right after a helpful closing, plus any supporting appraisal, and submits all three even when the sale was never publicly listed [Quality Builders — tHXC3Ph5z0Q @ 00:39:58].
@@ -122,7 +122,7 @@ The contingency math needs auditing before anyone builds a book on it. George Ev
 
 > **OPERATOR GATE — Four Pitfalls to Clear Before an Appeal Goes Out**
 > 
-> Every item below is a trap a named practitioner hit or watched clients hit; clear all four before filing.
+> Every item below is a trap a named practitioner hit or watched clients hit; clear all four before filing. [Shannon & Snyder CPAs — xZLoFvHJUec @ 00:04:28] [xZLoFvHJUec @ 00:03:05]
 > - Calendar the original filing deadline and every 30-day change notice the county sends mid-appeal; letting either lapse forfeits the year [Save Paulding — oIIj8lWBYVY @ 00:08:18].
 > - Walk the property for unrecorded improvements such as a new roof or deck before filing, because the filing itself triggers a county review that can raise value [Save Paulding — oIIj8lWBYVY @ 00:04:53].
 > - Never misstate unit counts or income on a rent roll to stay under the seven-unit income threshold; Jimmy calls that fraud [Quality Builders — tHXC3Ph5z0Q @ 00:35:04].

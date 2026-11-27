@@ -74,8 +74,8 @@ Intake is where the case is won or lost, and the operators script it tightly. Lo
 
 > **INSIDER PRO-TIPS — Edges the Operators Actually Use**
 > 
-> Four moves that cut cost per signed case or lift retainer pricing, straight from the operators running them.
-> - Build interest stacks in Facebook Audience Insights by keeping only interests where 70 to 80% of related page likes are military, then layer Fort Benning, USAA, Veterans Affairs, Veterans United Network, and We Are The Mighty [Lawyer Marketing and AI with Andrew Stickel — aAMJ5QeSrvU @ 00:10:46] [New Law Business Model — mDqUwOQyPnc @ 00:24:38]
+> Four moves that cut cost per signed case or lift retainer pricing, straight from the operators running them. [Ana Leiman — ngCxldTE3UI @ 00:12:28]
+> - Build interest stacks in Facebook Audience Insights by keeping only interests where 70 to 80% of related page likes are military, then layer Fort Benning, USAA, Veterans Affairs, Veterans United Network, and We Are The Mighty [Lawyer Marketing and AI with Andrew Stickel — aAMJ5QeSrvU @ 00:10:46] [New Law Business Model — mDqUwOQyPnc @ 00:24:38] [gFY3JFigbao @ 00:18:15]
 > - Dispute unqualified LSA calls every cycle; Ryan disputes '10 and up to 50' of calls and recovers that spend in about a month and a half, while a backup call service keeps answer rates up because Google only gets paid when you answer [Local Service Ads — abdd1rgCZ90 @ 00:01:11]
 > - Demand a viability score with the reason on every signed file so nonviable cases get released on ingestion and the marketer can shut down the source producing them [IMG — dxqvZPB25eo @ 00:03:43]
 > - Price retainers at 10 to 20% of the value created over the next 12 months, never show hours, and recommend one option, changing scope rather than price [Ana Leiman — ngCxldTE3UI @ 00:05:08]
@@ -122,7 +122,7 @@ The last traps are wasted spend and broken promises. Ali Katz watched lawyers bu
 
 > **OPERATOR GATE — Hold Spend Until These Four Checks Pass**
 > 
-> Every gate below comes straight from a loss, leak, or fraud pattern the practitioners hit firsthand. Each one targets a failure that burns ad budget or case inventory before anyone notices.
+> Every gate below comes straight from a loss, leak, or fraud pattern the practitioners hit firsthand. Each one targets a failure that burns ad budget or case inventory before anyone notices. [New Law Business Model — mDqUwOQyPnc @ 00:23:44]
 > - Do not count a mass tort case as inventory until secondary QC clears it: background check, internal database search for dual representation and known frauds, and a facility call confirming treatment [IMG — dxqvZPB25eo @ 00:00:37].
 > - Do not scale LSA spend while calls go unanswered. Route overflow to a backup call service and tag every missed and abandoned call on a daily disposition sheet [Local Service Ads — abdd1rgCZ90 @ 00:03:00].
 > - Do not turn on paid traffic until 50% of inquiries book planning sessions and 80% of sessions become clients at $4,000 to $6,000 [New Law Business Model — mDqUwOQyPnc @ 00:24:38].

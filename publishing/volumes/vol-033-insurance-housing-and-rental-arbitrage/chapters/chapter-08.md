@@ -14,7 +14,7 @@ Operators pivoting off Airbnb agree the move is a data call, not an escape. Than
 | --- | --- | --- | --- |
 | Furnished Finder Average Stay | 90 days average stay, about 4 guests per year, about 40-day book-to-stay window | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Landlord Diaries - The Monthly Rentals Podcast — JtRa4_SzshI @ 00:12:47] |
 | MTR Furnishing Payback | $6,000 furnishing cost paid back in a little over 10 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [John Racine — iNwc9csMvTA @ 00:09:08] [iNwc9csMvTA @ 00:04:48] |
-| Co-Hosting Fee Structure | 15% monthly plus a $1,500 onboarding fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Allen Duan \| Midterm Rental + Co-Hosting Expert — aDxy2Ei3pfQ @ 00:09:49] |
+| Co-Hosting Fee Structure | 15% monthly plus a $1,500 onboarding fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Allen Duan \| Midterm Rental + Co-Hosting Expert — aDxy2Ei3pfQ @ 00:09:49] [Allen Duan \| Midterm Rental + Co-Hosting Expert — aDxy2Ei3pfQ @ 00:19:07] |
 | Hotel-Style Self-Employment Tax | 15.3% SE tax on Schedule C when the average stay is 7 days or less with hotel-style services | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Restart Tax Talk — SpF7mXFixD8 @ 00:00:59] |
 
 ## Section 1: The Practitioner Consensus - Pivot on Data, Not Emotion
@@ -74,7 +74,7 @@ The lease and coverage stack gets rebuilt once stays cross 28-30 days. Karakayan
 
 > **INSIDER PRO-TIPS — Calendar, Trust, and Turnover Tricks From Operators Running Both Lanes**
 > 
-> These are the small operating moves that separate hosts who make the pivot stick from hosts who end up with empty gaps and angry reviews.
+> These are the small operating moves that separate hosts who make the pivot stick from hosts who end up with empty gaps and angry reviews. [The Matus Law Group — UPCGK8bIfnU @ 00:01:18]
 > - Block the MTR calendar early to avoid 'polka dot stays,' and never cancel booked STR guests to make room [Landlord Diaries - The Monthly Rentals Podcast — JtRa4_SzshI @ 00:39:20].
 > - Replace in-person showings with true-to-property photos and pre-recorded walkthroughs, then reply to inquiries within minutes [Landlord Diaries - The Monthly Rentals Podcast — n77MirHjIVo @ 00:26:26].
 > - Make bi-weekly cleans by your own team mandatory for any guest staying longer than 30 days, and stock extra linens [Landlord Diaries - The Monthly Rentals Podcast — JtRa4_SzshI @ 00:16:18].
@@ -122,7 +122,7 @@ The economics checks are where pivots die on paper. John Racine's $3,000 comp sc
 
 > **OPERATOR GATE — Four Checks Before You Sign, Furnish, or Block the Calendar**
 > 
-> Every one of these gates comes from a loss, reversal, or bottleneck a named operator hit firsthand. Clear all four before committing capital to an STR-to-MTR pivot or a new arbitrage lease.
+> Every one of these gates comes from a loss, reversal, or bottleneck a named operator hit firsthand. Clear all four before committing capital to an STR-to-MTR pivot or a new arbitrage lease. [The Fearless Investors — L48GgPbkHHU @ 00:35:17]
 > - Stress-test the pivot at both 95% and 65% occupancy, and count added utilities and cleaning before calling it a raise [John Racine — iNwc9csMvTA @ 00:12:36].
 > - Call the insurer, say 'furnished mid-term rental,' and confirm the landlord package allows furnished short-to-mid occupancy instead of assuming a 12-month lease [Short-Term Stays & Rentals — QIziS47827w @ 00:01:50].
 > - Get a sublet clause or addendum worded by an attorney, and plan for the building selling to a new owner, the one landlord problem across 25 to 30-plus deals [Allen Duan | Midterm Rental + Co-Hosting Expert — aDxy2Ei3pfQ @ 00:05:32].

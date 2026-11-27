@@ -74,7 +74,7 @@ Scaling to volume is a machine, and Craig of Merchant Service Slayers lays out t
 
 > **INSIDER PRO-TIPS — Insider Pro-Tips from the Desk**
 > 
-> Small structural choices that change what an ISO owns, earns, and carries.
+> Small structural choices that change what an ISO owns, earns, and carries. [Finance Blueprint — _wQk1Avcku8 @ 00:06:22]
 > - Sign the agent agreement in your LLC or corporation's name from day one so the entity, not you personally, is the agent [CCSalesPro — KFKUpD0sDxk @ 00:02:25].
 > - Ask partners whether branded statements, applications, dashboards and support come bundled into the residual split instead of per-seat or per-agent fees [CCSalesPro — -sMJDgFoiSM @ 00:02:26].
 > - Under Shaw's registered DBA program you can take bonuses up front or free equipment and dial how much liability you participate in [Scott Shaw — wOJ4s_5GRDY @ 00:01:40].
@@ -122,7 +122,7 @@ On the sales floor, the traps come down to pipeline and people. Craig of Merchan
 
 > **OPERATOR GATE — Clear These Four Checks Before Scaling the ISO**
 > 
-> Each check is drawn from losses, bottlenecks and reversals practitioners reported while converting agent books into branded or registered ISOs.
+> Each check is drawn from losses, bottlenecks and reversals practitioners reported while converting agent books into branded or registered ISOs. [Scott Shaw — wOJ4s_5GRDY @ 00:02:20]
 > - Do not file for a registered brand until the logo on the merchant agreement is worth roughly six months and $30,000 to $40,000, because registration alone does not lift sales [CCSalesPro — KFKUpD0sDxk @ 00:04:55].
 > - Before signing, confirm who owns the residuals and whether the portfolio leaves with you, then test how the processor handles high-risk or niche files [The Digital Merchant — kpo2g7o_Ylg @ 00:02:08].
 > - Count a merchant only after it is approved, boarded and processing its first live transaction, since signed applications can fail underwriting or never process [Finance Blueprint — _wQk1Avcku8 @ 00:08:59].

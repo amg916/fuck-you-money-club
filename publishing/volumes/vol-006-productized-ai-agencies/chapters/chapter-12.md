@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-The operators converge on explicit boundaries: define the shipped outcome, make requirements observable, separate extra work from the original fee, and control sensitive data before sending it onward. Augusto Digital reports shipping a human-reviewed quoting workflow in six weeks; neomanex reports 36 requirements passing after five testing rounds. Bryan Taylor's customer incurred $30,000 in first-month costs after giving away video storage and usage. Privacy approaches diverge: Micah Johnson favors the API for sensitive business work, Matt Williams demonstrates local Ollama models, and Protecto separates training, retention, and residency rather than treating any one promise as complete protection. ProtaSystem presses for priced change orders and an aggregate liability cap. SecureCyberGates makes retention and deletion verification explicit, while Cognitive Capital emphasizes testing redaction against actual business data. [Augusto Digital — VzBpfD_Dcq8 @ 00:07:01] [Bryan Taylor — yLxvwa45vR8 @ 00:03:17]
+The operators converge on explicit boundaries: define the shipped outcome, make requirements observable, separate extra work from the original fee, and control sensitive data before sending it onward. Augusto Digital reports shipping a human-reviewed quoting workflow in six weeks; neomanex reports 36 requirements passing after five testing rounds. Bryan Taylor's customer incurred $30,000 in first-month costs after giving away video storage and usage. Privacy approaches diverge: Micah Johnson favors the API for sensitive business work, Matt Williams demonstrates local Ollama models, and Protecto separates training, retention, and residency rather than treating any one promise as complete protection. ProtaSystem presses for priced change orders and an aggregate liability cap. SecureCyberGates makes retention and deletion verification explicit, while Cognitive Capital emphasizes testing redaction against actual business data. [Augusto Digital — VzBpfD_Dcq8 @ 00:07:01] [Bryan Taylor — yLxvwa45vR8 @ 00:03:17] [neomanex — wOkT9r5iVME @ 00:06:03]
 
 ### Key Metrics
 
@@ -72,7 +72,7 @@ SecureCyberGates starts retention with the project and the data category, not a 
 
 > **INSIDER PRO-TIPS — Small wording and placement choices that change the result**
 > 
-> Use the speakers' concrete refinements rather than broad promises.
+> Use the speakers' concrete refinements rather than broad promises. [neomanex — wOkT9r5iVME @ 00:02:25]
 > - Replace 'once more' with 'exactly one more attempt' where that is the intended retry behavior. neomanex caught a design that otherwise could retry forever. [neomanex — wOkT9r5iVME @ 00:05:45]
 > - Put the requester's name beside each not-yet idea. Augusto Digital uses that visible credit to acknowledge the idea without moving it into the current build. [Augusto Digital — VzBpfD_Dcq8 @ 00:10:27]
 > - Scrub observability records as well as incoming documents. Cognitive Capital specifically targets raw prompts and responses before they become permanent logs. [Cognitive Capital — j2Bqq0VTv0o @ 00:03:38]
@@ -118,9 +118,9 @@ Privacy failures do not all begin at the model provider. Williams identifies a s
 
 > **OPERATOR GATE — Checks tied to the failures the speakers describe**
 > 
-> Use these checks before calling the corresponding work finished.
+> Use these checks before calling the corresponding work finished. [Protecto — e8kcLoVVX_A @ 00:01:05]
 > - Can each promised screen or state be observed in the shipped product? neomanex failed a runner-name requirement even though the value existed in code and the API. [neomanex — wOkT9r5iVME @ 00:06:42]
-> - Is consumption visible through reporting and an admin tool? Taylor puts those early in the build and recounts the customer's thirty-thousand-dollar video bill. [Bryan Taylor — yLxvwa45vR8 @ 00:03:04]
+> - Is consumption visible through reporting and an admin tool? Taylor puts those early in the build and recounts the customer's thirty-thousand-dollar video bill. [Bryan Taylor — yLxvwa45vR8 @ 00:03:04] [Micah Johnson — lBhO8Q-MxYI @ 00:00:33]
 > - Has the agreement bounded extra work and liability? ProtaSystem calls for a priced change-order pause and an aggregate cap tied to the amount actually paid. [ProtaSystem — 6l0a6If9Oyk @ 00:02:38] [ProtaSystem — 6l0a6If9Oyk @ 00:03:49]
 > - Have training, retention eligibility, exceptions, abuse monitoring, storage location, inference location, and necessary sensitive fields been checked separately? [Protecto — e8kcLoVVX_A @ 00:01:54]
 

@@ -74,7 +74,7 @@ Card-not-present is where Shepherd and payroc's James Derby say these programs s
 
 > **INSIDER PRO-TIPS — How Field Operators Close and Protect Pass-Through Deals**
 > 
-> Tactics practitioners use to win the objection, read the competition, and keep the merchant clear of secret-shopper fines.
+> Tactics practitioners use to win the objection, read the competition, and keep the merchant clear of secret-shopper fines. [Global Legal Law Firm — rj9tjHr1nNo @ 00:10:39]
 > - Open with the fuel-station question: ask the owner whether a cash price and a card price at the pump is dishonest. Once they say no and explain it is about avoiding processing fees, they have defended dual pricing before you pitch it [CCSalesPro — gBwNpKmRuWY @ 00:38:58]
 > - For restaurants, offer to pay for the menu redesign and reprint yourself so the merchant gets compliant fast, because secret shoppers are still out handing down fines [Global Legal Law Firm — rj9tjHr1nNo @ 00:10:55]
 > - When a competitor's dual pricing statement shows almost no fees, look for the batch pull, the 'consumer credit' line, or a daily discount matching a flat rate above 3% before quoting [CCSalesPro — ZRmKamGyTPc @ 00:04:04] [CCSalesPro — ZRmKamGyTPc @ 00:03:07]
@@ -122,7 +122,7 @@ The economics checks are where agents and merchants get misled. CCSalesPro's Jam
 
 > **OPERATOR GATE — Four Pitfalls Practitioners Say to Fix Before Turning On Any Pass-Through Program**
 > 
-> Practitioners report that each of these mistakes has led to card-brand fines, frozen accounts, or programs that do not actually offset the merchant's fees.
+> Practitioners report that each of these mistakes has led to card-brand fines, frozen accounts, or programs that do not actually offset the merchant's fees. [Ryan Anthony — KsqD8Ch93YI @ 00:12:13]
 > - Make sure the terminal or POS software stops any surcharge on a debit card, whether the customer enters a PIN or the card is run as credit; a debit card is a debit card [Ryan Anthony — KsqD8Ch93YI @ 00:07:07].
 > - Make every price exist twice — on shelf labels, menus, the website, and even quotes — and make sure the POS stores two real prices rather than adding a percentage at the till [POS Nexus — ZAtYPaS2xkA @ 00:01:04].
 > - Remove any non-cash adjustment fee that gets added and then discounted back off for cash, because the card brands treat it as an effective surcharge subject to the 3% cap and the debit ban [Ryan Anthony — KsqD8Ch93YI @ 00:12:13].

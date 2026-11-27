@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Cash and out-of-network practitioners agree on a two-track model. Collect the full fee at the visit. Then either hand over a superbill for patient self-claims, or courtesy-bill the payer with assignment declined so reimbursement flows to the patient. The working math is a separate out-of-network deductible, an allowed amount often set below the fee, and a reimbursement rate commonly reported at 50 to 80 percent. Street mechanics include SimplePractice and Jane auto-generated superbills, a single per-CPT fee schedule with line-item discounts for packages, NPI-first payer calls, and embedded benefit checkers such as Reimbursify and Mentaya at $29 a month. The practitioners split on quoting benefits. Jarod Carter refuses to quote benefits to patients because the practice gets blamed when claims deny. Alicia Murray and Reimbursify put real-time benefit checks directly on the website to drive conversion. [Jarod Carter — cA7tBJf4KyY @ 00:06:06] [Alicia Murray | The Therapist HQ 🪩 — eXrZnEwRRH4 @ 00:23:09] [Ask The Biller — SdYPzcQPWOw @ 00:01:57]
+Cash and out-of-network practitioners agree on a two-track model. Collect the full fee at the visit. Then either hand over a superbill for patient self-claims, or courtesy-bill the payer with assignment declined so reimbursement flows to the patient. The working math is a separate out-of-network deductible, an allowed amount often set below the fee, and a reimbursement rate commonly reported at 50 to 80 percent. Street mechanics include SimplePractice and Jane auto-generated superbills, a single per-CPT fee schedule with line-item discounts for packages, NPI-first payer calls, and embedded benefit checkers such as Reimbursify and Mentaya at $29 a month. The practitioners split on quoting benefits. Jarod Carter refuses to quote benefits to patients because the practice gets blamed when claims deny. Alicia Murray and Reimbursify put real-time benefit checks directly on the website to drive conversion. [Jarod Carter — cA7tBJf4KyY @ 00:06:06] [Ask The Biller — SdYPzcQPWOw @ 00:01:57] [Alicia Murray | The Therapist HQ 🪩 — eXrZnEwRRH4 @ 00:23:09]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ Benefit checks are increasingly self-serve. The Reimbursify host pushes clinicia
 
 > **INSIDER PRO-TIPS — Small superbill moves that keep reimbursement flowing**
 > 
-> Field-tested details from practitioners who submit, chase and price out-of-network claims every week.
+> Field-tested details from practitioners who submit, chase and price out-of-network claims every week. [Jarod Carter — cA7tBJf4KyY @ 00:06:06]
 > - Give payers the NPI first, not just the EIN: Baker says insurers never locate an out-of-network provider by tax ID but find the NPI immediately, and a dropped NPI is the usual reason a claim stalls [Dr. Lauren Baker — zsaby8gJNmg @ 00:13:48]
 > - In Murray's experience, an adjustment disorder on its own does not get reimbursed out-of-network, so a secondary diagnosis is needed. A payer asking for a W-9 on a first out-of-network claim is routine admin, not a trap [Alicia Murray | The Therapist HQ 🪩 — eXrZnEwRRH4 @ 00:26:08]
 > - Plans can cap member submission windows at as little as ninety days, so issue superbills monthly or have the software send them automatically rather than letting clients hoard six months of paperwork [Craft Your Practice — tkUfu8WA56U @ 00:09:32]
@@ -121,7 +121,7 @@ Cash and time leaks come from deadlines, follow-up and expired cards. Lisa warns
 
 > **OPERATOR GATE — Clear These Four Checks Before The First Superbill Goes Out**
 > 
-> Every item below comes from a kickback, a lost reimbursement, or a misdirected check that practitioners hit firsthand. Run them once against a test superbill and your intake paperwork before the next new client starts.
+> Every item below comes from a kickback, a lost reimbursement, or a misdirected check that practitioners hit firsthand. Run them once against a test superbill and your intake paperwork before the next new client starts. [Craft Your Practice — tkUfu8WA56U @ 00:09:32]
 > - Confirm the superbill carries name and credentials, individual NPI, license number, tax ID or EIN, CPT, place-of-service and diagnosis codes, fee and amount paid, because a missing field is what bounces submissions [Craft Your Practice — tkUfu8WA56U @ 00:05:12].
 > - Confirm per-CPT charges are identical for every patient and session length, with package and full-hour pricing handled through line-item discounts that match what the patient actually paid [Jarod Carter — heiuukmxgss @ 00:07:34].
 > - Confirm the client knows a diagnosis code goes on the superbill and to the plan before the first one is handed over, so the choice to submit is theirs [Craft Your Practice — tkUfu8WA56U @ 00:08:22].

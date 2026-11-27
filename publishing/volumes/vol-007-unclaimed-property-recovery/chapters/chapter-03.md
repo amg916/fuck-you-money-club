@@ -74,7 +74,7 @@ Verification and cost control are where the numbers live. Jordan Liles checks a 
 
 > **INSIDER PRO-TIPS — Small moves that surface more hits and cleaner claims**
 > 
-> These are the practitioners' own shortcuts for widening the search net, jumping straight to a record, and keeping balances from going dormant in the first place.
+> These are the practitioners' own shortcuts for widening the search net, jumping straight to a record, and keeping balances from going dormant in the first place. [Nobody Asked, I Checked — z2nZM27w4qU @ 00:04:59]
 > - Search every business name and any alternate name you ever traded under, not just your personal name [Knowledge Work Nexus — wO5QkFr7vdQ @ 00:00:53]
 > - If a mailer, newspaper notice, or event handout gave you a property ID, enter it on Delaware's portal to jump straight to the record [Michael Curtis — JGravBgJTJo @ 00:02:58]
 > - When an unrecognized letter arrives, look up the holder's name and the amount in the state's official search instead of replying or clicking [Nobody Asked, I Checked — z2nZM27w4qU @ 00:06:37]
@@ -122,7 +122,7 @@ Owner-side unit economics are mostly small tickets with real paperwork friction.
 
 > **OPERATOR GATE — Stop Before You File, Pay, or Leave an Account Idle**
 > 
-> Every gate below traces to a loss, a near miss, or a scam pattern practitioners reported firsthand. Clear all four before submitting personal data or letting a holder escheat an investment position.
+> Every gate below traces to a loss, a near miss, or a scam pattern practitioners reported firsthand. Clear all four before submitting personal data or letting a holder escheat an investment position. [Nobody Asked, I Checked — z2nZM27w4qU @ 00:04:59] [z2nZM27w4qU @ 00:05:15]
 > - Never pay anyone to see or release a balance; the state does not charge to give you your own money back, and an upfront fee is a red flag [Lunch Cash — R6nRcAkxVdA @ 00:08:43].
 > - Verify any unexpected letter or check by looking up the holder name and amount in the state's official search before acting on it [Nobody Asked, I Checked — z2nZM27w4qU @ 00:06:37].
 > - Write down the claim number the moment it appears so you can refer to it later when the state follows up [Michael Curtis — JGravBgJTJo @ 00:05:29].

@@ -8,7 +8,7 @@
       "worksheet_id": "ws-01",
       "number": 1,
       "title": "Small-Parcel Refund and Surcharge Recovery Ledger",
-      "purpose": "Build a recovery ledger that captures every guaranteed service refund, blocks automatic denials, exposes auditor fee overreach, and rerates surcharges package by package so that parcel spend is both recovered and repriced on a strict contingency basis. [George Ghazarian, CPA — Exr84oxoKzc @ 00:02:54] [sY8onoIne8Q @ 00:06:08]",
+      "purpose": "Build a recovery ledger that captures every guaranteed service refund, blocks automatic denials, exposes auditor fee overreach, and rerates surcharges package by package so that parcel spend is both recovered and repriced on a strict contingency basis. [sY8onoIne8Q @ 00:06:08] [RzWkA9XcT7g @ 00:07:55]",
       "chapter_ref": "Q1-Q2",
       "instructions": [
         "Grant the auditor online billing credentials for every FedEx and UPS account before completing any other field, so every invoice downloads automatically and nothing depends on manual pulls.",
@@ -393,7 +393,7 @@
       "worksheet_id": "ws-06",
       "number": 6,
       "title": "Contingency Fee Vetting and Reverse-Audit Recovery Plan",
-      "purpose": "Vet every contingency or shared-savings arrangement against a defensible baseline, then run your own look-back across sales tax, workers' comp, customs, CAM, and contractor rates to find overpayments the other side's audit will never surface. [USA Senior Laws Guide — LopTSxbolHY @ 00:11:48] [VMuMGmjYplc @ 00:22:59]",
+      "purpose": "Vet every contingency or shared-savings arrangement against a defensible baseline, then run your own look-back across sales tax, workers' comp, customs, CAM, and contractor rates to find overpayments the other side's audit will never surface. [VMuMGmjYplc @ 00:22:59] [USA Senior Laws Guide — LopTSxbolHY @ 00:11:48]",
       "chapter_ref": "Q11-Q12",
       "instructions": [
         "Get the fee percentage, billing trigger, and full scope in writing before any contingency firm touches your records.",

@@ -72,7 +72,7 @@ Adam Lucek's GraphRAG build starts with a fine-tuning guide converted from PDF t
 
 > **INSIDER PRO-TIPS — Adjust the retrieval machinery, not just the final wording**
 > 
-> These implementation choices come directly from the practitioners' demonstrations and working preferences.
+> These implementation choices come directly from the practitioners' demonstrations and working preferences. [Professor Patterns — LmXaPUky_u4 @ 00:08:04]
 > - Use a reranker to inspect more candidate knowledge while sending only a few high-relevance chunks to the answering model. Medin uses this in almost every RAG implementation. [Cole Medin — tLMViADvSNE @ 00:02:17]
 > - Keep existing entities available during graph extraction. Neo4j describes passing known products, partners, clients, or other structured entities into the prompt so the model recognizes them and extracts relationships. [AI Engineer — XNneh6-eyPg @ 00:11:00]
 > - Tune the similarity cutoff against known cases. Case Resolver's team measured relevant and unrelated match scores before drawing the dividing line. [Mirketa Inc — 8N3k2qP_0SY @ 00:30:10]
@@ -118,7 +118,7 @@ Enterprise rollout introduces failures beyond the answer itself. Unstructured's 
 
 > **OPERATOR GATE — Checks before calling the knowledge system operational**
 > 
-> Use the practitioners' retrieval, maintenance, permission, and outcome checks to distinguish a working demonstration from a dependable business workflow.
+> Use the practitioners' retrieval, maintenance, permission, and outcome checks to distinguish a working demonstration from a dependable business workflow. [Unstructured — ruilmyfVgrI @ 00:17:28]
 > - Can known relevant cases be separated from unrelated nearest matches? Test retrieval alone, measure the match scores, and tune the cutoff as Case Resolver's team did. [Mirketa Inc — 8N3k2qP_0SY @ 00:30:10]
 > - Does retrieved access match source-system access? Scoffield describes mirroring existing permissions, with metadata prefiltering and finer post-retrieval checks as one production approach. [Unstructured — ruilmyfVgrI @ 00:15:04] [Unstructured — ruilmyfVgrI @ 00:16:24]
 > - Has a changed embedding model been followed by document reimport? Professor Patterns performs that step after Open WebUI's warning even though the existing resume collection remains visible. [Professor Patterns — LmXaPUky_u4 @ 00:08:04]

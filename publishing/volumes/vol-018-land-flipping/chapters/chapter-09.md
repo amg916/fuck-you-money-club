@@ -74,7 +74,7 @@ On recorded restrictions and mineral claims, the mechanics are records work. Dan
 
 > **INSIDER PRO-TIPS — Field Moves From The Recorder's Office And The County Counter**
 > 
-> These are the small moves the operators use to read a parcel's real constraints before they commit capital or make a promise to a buyer.
+> These are the small moves the operators use to read a parcel's real constraints before they commit capital or make a promise to a buyer. [Real Estate Made Crystal Clear — okIP6dYiTD4 @ 00:04:03]
 > - Drive the neighborhood and compare actual compliance to the CC&Rs: if there are no horses, don't get horses, and if farms are everywhere, enforcement is less likely [Tyler Bobo Investor, Alaska Realtor — zzxrwQSJnC4 @ 00:01:33].
 > - Run the Secretary of State corporations search to find the HOA's exact name, then pull the recorded covenants from the gsccca.org index with 'view image'; the broker may pay for printing [Real Estate Made Crystal Clear — okIP6dYiTD4 @ 00:08:27].
 > - On coastal parcels, check the date of the coastal study rather than the map date, because detailed FEMA analysis exists only at transects that are interpolated between [MassDEP — lRc-2cEUn7U @ 00:08:36].
@@ -122,7 +122,7 @@ Encumbrance traps hit after the contract is signed if the paperwork pull comes l
 
 > **OPERATOR GATE — Do Not Close Until These Four Checks Clear**
 > 
-> Every item below comes from a cost overrun, a dead split, or a covenant fight practitioners ran into firsthand. Keep contingencies alive until each one is answered on paper.
+> Every item below comes from a cost overrun, a dead split, or a covenant fight practitioners ran into firsthand. Keep contingencies alive until each one is answered on paper. [HOA Insanity — KuFkYy1kf7s @ 00:07:15]
 > - Make the offer contingent on a perc test run by a licensed local tester, knowing results stay valid 2 to 5 years and a mound system can run $15,000 to $30,000 [Barndo And Tiny Homes Vision — VIdzLB23cAw @ 00:03:30].
 > - Confirm a recorded easement or frontage on an actual county approved road, because verbal access means nothing to lenders and title companies [Barndo And Tiny Homes Vision — VIdzLB23cAw @ 00:04:05].
 > - Run a title search and pull the county clerk's deed abstract listing every restriction before the buyer plans substantial changes [US Realty Training — B_XnC97BYF8 @ 00:03:38].

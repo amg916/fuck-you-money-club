@@ -74,7 +74,7 @@ Closing speed hinges on paperwork, not the gavel. Gross measured that after a pe
 
 > **INSIDER PRO-TIPS — Courtroom Edges From Operators Who Work the Calendar**
 > 
-> Small moves that the speakers say win overbids, protect deposits and keep escrows on schedule.
+> Small moves that the speakers say win overbids, protect deposits and keep escrows on schedule. [Bill Gross, the LA Probate Expert — ih5FQvZZVck @ 00:03:52]
 > - Put the hearing date, court location, court number and room number in the agent remarks, and offer to coach overbidders, because the listing agent's job is to draw bidders for the estate [Bill Gross, the LA Probate Expert — ih5FQvZZVck @ 00:06:45]
 > - Dress like an attorney when you go to court: dark suit, white shirt, silk tie and a black rolling briefcase. Hand attorneys plain black-and-white business cards so they see you as one of them [Bill Gross, the LA Probate Expert — 98dpuziGiYY @ 00:22:01]
 > - Build goodwill with clerks by handing them a business card that shows the day's court item number and your client's name in writing, then act on any request immediately [Bill Gross, the LA Probate Expert — 98dpuziGiYY @ 00:17:06]
@@ -122,7 +122,7 @@ Buyers and heirs who misread the stakes pay real money. Heyman has seen courts o
 
 > **OPERATOR GATE — Four checks before you list, petition, or walk into a confirmation hearing**
 > 
-> Every item below traces to a loss, delay, or blown deal the practitioners reported firsthand. Clear all four before money and time are committed.
+> Every item below traces to a loss, delay, or blown deal the practitioners reported firsthand. Clear all four before money and time are committed. [Bill Gross, the LA Probate Expert — ih5FQvZZVck @ 00:06:45]
 > - Title pulled before listing: order a preliminary title report the moment letters with full authority issue so liens surface before any buyer does [California Probate Real Estate Made Simple — -UQpV25bgAM @ 00:02:50].
 > - Contract frozen before filing: remove all contingencies and agree any closing-cost credit before the petition and newspaper publication go out, or the estate repeats those fees [Sell a House in Probate California | Brendan Mohr — Gz6Ih7tLzdQ @ 00:13:33].
 > - Second marketing documented: hearing date, court location, court number and room number in agent remarks, with reports and inspection access kept open through the hearing [Bill Gross, the LA Probate Expert — ih5FQvZZVck @ 00:06:45].

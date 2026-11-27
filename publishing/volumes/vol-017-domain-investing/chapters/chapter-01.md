@@ -74,7 +74,7 @@ Listing mechanics decide the fee spread. David Utke lists a Namecheap-registered
 
 > **INSIDER PRO-TIPS — Edges Beyond the Standard Filter-and-List Loop**
 > 
-> Four plays the operators ran or reported that go past basic appraisal-and-list mechanics.
+> Four plays the operators ran or reported that go past basic appraisal-and-list mechanics. [The Money Matrix — k7NkpB1JgSk @ 00:01:44] [Rare Capital — MLCZYgIwlww @ 00:04:38]
 > - Treat AI output as raw ore: FleetVision.ai came off a ChatGPT list, swapping Fleet for Gaming landed GamingVision.ai available at $90, and swapping Forecast for Weather surfaced WeatherVision, with every combo checked for natural phrasing that Google NLP reads as sensible [KT Blogger — yz0jUQvunAI @ 00:35:43]
 > - Move fast on make-offer listings with deep backlink profiles: targetedfollowers.com had a $100 minimum offer, the bid lost, and the name resold for $2,500 about two days later [Lanre Enlight — dEguqGldBcI @ 00:20:06]
 > - Trade the news cycle: a domain investor friend of GoDaddy's Joe watches politically trending keywords on Twitter, registers the matching names, and sells them to political candidates and PACs [GoDaddy — qJ6o0aD4Msg @ 00:07:18]
@@ -122,7 +122,7 @@ The remaining traps sit in execution. Stacy La names three name-killers: symbols
 
 > **OPERATOR GATE — Kill-or-Keep Gate Before Every Buy, Listing, and Renewal**
 > 
-> Run every name through these four checks drawn from losses the practitioners took themselves. A name that fails any check does not get registered, listed, renewed, or transferred.
+> Run every name through these four checks drawn from losses the practitioners took themselves. A name that fails any check does not get registered, listed, renewed, or transferred. [DomainRacer Hindi — eDmh_k07UEg @ 00:03:00]
 > - Reject any candidate with a dash, a creative misspelling, or a date in it before it reaches the cart [Make Money with Stacy La — SuiwtFN2AO8 @ 00:04:48].
 > - Price only after pairing the GoDaddy appraisal with NameBio comparable sales, and relist at a new price if 90 days pass without a sale [David Utke — A6-lVEeaHEs @ 00:05:02].
 > - Turn on auto-renew for every name you intend to keep, and consciously drop unsold dead weight before the renewal bill hits [Andrey Verevko — bVQnMN-Qrd8 @ 00:09:05].

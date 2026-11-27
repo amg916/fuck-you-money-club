@@ -68,11 +68,11 @@ The remaining Florida examples require a different scrolling strategy, not a dif
    - Taren asks the clerk, trustee, or county what sold and how much money is held; current second-mortgage and HOA balances come from lienholders. Fullmer calls the entity that recorded a lien when its amount is missing. [Alfred Taren — LdemHPCk0dk @ 00:04:51] [Nick Fullmer- Overage Syndicate — KOYBZFn2k7w @ 00:03:25]
 4. Check the claimant before making the recovery call
    - Review the sale file, competing debt, and the person entitled to pursue funds.
-   - Taren's pre-call checks are the actual case or sale file, everything recorded against the house, and the right person to contact. For a deceased owner, he names an obituary or skip trace as ways to find family. [Alfred Taren — SzfjJzM76ls @ 00:04:17]
+   - Taren's pre-call checks are the actual case or sale file, everything recorded against the house, and the right person to contact. For a deceased owner, he names an obituary or skip trace as ways to find family. [Alfred Taren — SzfjJzM76ls @ 00:04:17] [6IAi_pcEgFY @ 00:04:48]
 
 > **INSIDER PRO-TIPS — Small research details the practitioners actually use**
 > 
-> Owner-name searches, embedded claim documents, exact labels, and direct payoff questions drive these methods.
+> Owner-name searches, embedded claim documents, exact labels, and direct payoff questions drive these methods. [Money Making Juggernaut — q95klfFm9mE @ 00:02:04]
 > - Richardson searches recorded liens under the previous owner's name, then checks the asset identified in the document rather than relying on the property address alone. [Money Making Juggernaut — q95klfFm9mE @ 00:02:04]
 > - In Polk, choose NOA party labels for notification names and addresses; the researcher first opens NOA parties and then corrects that selection. [Tax Deed Surplus & Lien-Research Records — C9X-hGZ_2bI @ 00:03:10]
 > - In Citrus, keep scrolling beyond the blank claim forms: the same file accumulates emails, letters, completed claims, and supporting documents. [Tax Deed Surplus & Lien-Research Records — bmmWj7_LTrw @ 00:03:09]
@@ -118,7 +118,7 @@ The document walkthroughs expose small navigation failures with direct consequen
 
 > **OPERATOR GATE — Practitioner checks before treating the file as a recovery**
 > 
-> Existing applications, unidentified debt, missing payoffs, and ownership mismatches are the recurring stop-and-check points.
+> Existing applications, unidentified debt, missing payoffs, and ownership mismatches are the recurring stop-and-check points. [Alfred Taren — LdemHPCk0dk @ 00:07:15]
 > - Inspect the application status rather than chasing the displayed amount: Richardson leaves his $47,000 example alone because somebody has already filed. [Money Making Juggernaut — ZU8-PRxVeCg @ 00:03:15]
 > - Resolve a lien's missing amount with its recording entity; Fullmer's lien-renewal example does not disclose the balance needed to judge the surplus case. [Nick Fullmer- Overage Syndicate — KOYBZFn2k7w @ 00:03:25]
 > - Keep the owner-facing amount estimated: Taren reports delayed payoffs and remainders that rise or shrink, then explicitly says never to promise a number. [Alfred Taren — LdemHPCk0dk @ 00:07:15]

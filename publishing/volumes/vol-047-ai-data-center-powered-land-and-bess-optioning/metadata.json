@@ -61,7 +61,7 @@
   "title": "AI DATA-CENTER POWERED LAND, SUBSTATION HEADROOM & BESS SITE OPTIONING",
   "subtitle": "Power Is the Site: Megawatt-First Land Control, Paper-Queue Haircuts, Hosting-Capacity Ceilings, Long-Lead Gear Locks, Behind-the-Meter Bridges, Grid-Forming BESS and Community-Proofed Siting for AI Campuses",
   "chapter_count": 12,
-  "total_word_count": 74231,
+  "total_word_count": 74611,
   "expert_youtube_link_count": 215,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:34Z",
+  "updated_at": "2026-11-27T06:24:10Z",
   "provenance_verification": {
     "volume_id": "vol-047-ai-data-center-powered-land-and-bess-optioning",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "d8c0c9a4a422e82da2c55e36b54bd21b8a145b9fcd640ad59d9abe263bec1f4d",
-    "content_sha256": "f58807a0db2b1e4ff4e12006fe7108640bb9abc3b5e181e690bd73dd26078a2f",
+    "content_sha256": "d4fe85b06373a0364266c08e4e7f34a7df79b4e56de4b84e89ea71da7fcadc36",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 685,
+    "total_verified_elements": 709,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "0f8a4c31b32eb858d1dc395c642ccb6eebda6aeabeae526e6309408a97c576d8",
+    "claim_ledger_sha256": "678be86996a990286fa2cc0e71f8907bf06d68b29a3dfa1485fc1472896732a7",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -228,6 +228,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "0a4e00e0ba36434602698cd4"
+    "builder_source_sha256": "d512a666962f811b1562de3d"
   }
 }

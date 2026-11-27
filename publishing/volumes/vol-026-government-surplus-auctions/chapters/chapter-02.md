@@ -74,7 +74,7 @@ Pricing discipline comes from outside comps. JR sets a stop price from KBB befor
 
 > **INSIDER PRO-TIPS — Edges the fleet buyers actually use**
 > 
-> Small habits that separate the operators posting spreads from the ones overpaying in the lane.
+> Small habits that separate the operators posting spreads from the ones overpaying in the lane. [Street Rat Garage — cqTAqIJLC10 @ 00:15:09] [WFVGJDWST7I @ 00:02:30]
 > - Hunt wheel-off listings whose photos look terrible, because those images scare off other bidders [Street Rat Garage — cqTAqIJLC10 @ 00:24:37].
 > - Watch the color premium: a black Explorer brought $6,600 while identical white units sold around $5,000, so white units are the cheaper buy [Street Rat Garage — 6chXsHCTJA4 @ 00:11:02].
 > - Strip police wiring, pull console, rear hatch, and grille from the junkyard, and flame-restore oxidized black cladding with a propane torch, flame only on the black, never on the paint [Tool Demos — EFXJtp6q_B8 @ 00:06:34].
@@ -122,7 +122,7 @@ The last cluster is self-inflicted: bidding emotion and pickup logistics. Street
 
 > **OPERATOR GATE — Four checks before any fleet-vehicle bid goes in**
 > 
-> Every item below comes from a loss, overpay, or lockout a practitioner hit or watched happen in the lane.
+> Every item below comes from a loss, overpay, or lockout a practitioner hit or watched happen in the lane. [JR — 14j6GQVGkBk @ 00:02:42]
 > - Set a KBB-based stop price, then read the screen: 'current bid' is real money, 'asking' means nobody has bid [JR — 14j6GQVGkBk @ 00:02:42].
 > - Confirm the weekday pickup window and print the buyer certificate before bidding; no-shows lock the account while storage accrues [Junk Solutions Experts LLC — El3cLMGi_9s @ 00:05:01].
 > - Price the no-test-drive, fixed-preview risk into the bid, because there is no makeup session if you miss the window [East Coast Classics — g9Wt5wG1aGM @ 00:03:48].
@@ -139,7 +139,7 @@ The last cluster is self-inflicted: bidding emotion and pickup logistics. Street
 - [ ] On site, check all four tires, match the door sticker VIN and paint code to the listing, check brake fluid, and smell and rub the oil [UX Auctions — IUAs4NGQfyo @ 00:01:14].
 - [ ] Walk the lot the day before with your run list, start every unlocked unit, and plug in an OBD reader since no maintenance records are handed over [Handyman Process — FZRiWN_dcS4 @ 00:01:50].
 - [ ] Set a KBB stop price, then add buyer premium, sales tax, and $780-$1,400 transport quotes to get the true all-in before bidding [JR — 14j6GQVGkBk @ 00:02:42]. [14j6GQVGkBk @ 00:07:12]
-- [ ] Clear new-account probation by completing three cheap auctions, meaning bid, win, pick up, before chasing a vehicle [Junk Solutions Experts LLC — El3cLMGi_9s @ 00:15:45].
+- [ ] Clear new-account probation by completing three cheap auctions, meaning bid, win, pick up, before chasing a vehicle [Junk Solutions Experts LLC — El3cLMGi_9s @ 00:15:45]. [El3cLMGi_9s @ 00:03:39]
 
 ## Statutory & Primary Authorities
 

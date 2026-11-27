@@ -74,7 +74,7 @@ Upstream, Scale Like ZK works the weekly math backwards. One buyer a week at abo
 
 > **INSIDER PRO-TIPS — Small moves the operators swear by**
 > 
-> These are low-effort tactics the practitioners use to lift close, show, and ascension rates without adding more lead flow.
+> These are low-effort tactics the practitioners use to lift close, show, and ascension rates without adding more lead flow. [Scale Like ZK — uBQvqV_-nz0 @ 00:02:01]
 > - Probe every objection with what, why, and how, and 'act like really dumb' instead of answering it head-on, because every objection is a smokescreen [Daniel Coutts — RHobLxb_gLQ @ 00:15:24].
 > - Ask about cash on hand in the application. A '$500' answer means you cancel the call or offer a low-ticket downsell instead of burning a closer slot [Scale Like ZK — uBQvqV_-nz0 @ 00:07:41].
 > - Put the book-a-call invite on the thank-you page, 'where the most excitement happens,' to pull low-ticket buyers into the high-ticket step [Hernan Vazquez — PeOr6rOEN2Q @ 00:04:04].
@@ -122,7 +122,7 @@ The last set of traps is behavioral. Hudson Cosper puts the dropout window at we
 
 > **OPERATOR GATE — Clear These Four Checks Before You Commit Your Calendar**
 > 
-> Each gate comes from a loss, a firing, or a dead pipeline that practitioners reported firsthand. Fail any one and the seat or the funnel is leaking money before the first call.
+> Each gate comes from a loss, a firing, or a dead pipeline that practitioners reported firsthand. Fail any one and the seat or the funnel is leaking money before the first call. [Colby Lyman — IlInXj9aPFg @ 00:04:11]
 > - Interview the owner back before taking the seat: ask how many reps they have, what reps make, how long the program has run, and for case studies and testimonials [Colby Lyman — IlInXj9aPFg @ 00:03:13].
 > - Demand proof of the numbers and treat a calendar with fewer than 20 calls a week as a flag unless there is a clear exception [Frankie Isaac — _ZU2OAxnSMI @ 00:08:56].
 > - Reject pay-to-apply roles, murky commission, tickets under 2K, and any '10K guaranteed' pitch, and price refund clawbacks into your expectations [Hudson Cosper — 4HgyBCSnkLE @ 00:08:04].

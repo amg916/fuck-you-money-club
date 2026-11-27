@@ -74,7 +74,7 @@ Once production casing is cemented, the rig leaves and the service crew takes ov
 
 > **INSIDER PRO-TIPS — Cost and surveillance moves operators actually use**
 > 
-> Four field-tested edges pulled from rig floors, frac sites, pilot surveillance and core libraries.
+> Four field-tested edges pulled from rig floors, frac sites, pilot surveillance and core libraries. [Hart Energy — KynEhshipEg @ 00:07:34]
 > - Run a cheaper air rig for every vertical section on the pad and save the big horizontal rig for the laterals; Range calls the vertical rigs more cost efficient than the larger rigs that drill the horizontals [Range Resources Corporation — 8M30VzyjEpk @ 00:11:39]
 > - Reverse an existing pipeline to power the rig on field gas: scrub liquids out in wet gas areas, run it through a conversion kit in place of diesel, and cut fuel cost because the gas is cheaper [Range Resources Corporation — 8M30VzyjEpk @ 00:19:26]
 > - Watch intermediate casing pressure even on strings that receive no gas directly; Chevron saw it rise during injection from heat and conduction and flagged unmonitored pressure as a path to casing failure [Whitson Academy — r0aIro_ccSI @ 00:18:12]
@@ -122,7 +122,7 @@ The economics checks are blunt. Mark Roach traces Chesapeake from leasing well o
 
 > **OPERATOR GATE — Four Checks Before Capital Goes Downhole**
 > 
-> Each gate below comes from a loss, near-miss, or blind spot practitioners hit in the field. Clear all four before committing rig days, frac spreads, or compressor horsepower.
+> Each gate below comes from a loss, near-miss, or blind spot practitioners hit in the field. Clear all four before committing rig days, frac spreads, or compressor horsepower. [Energy Window Insights — aY0LJMEZzZo @ 00:00:58] [Whitson Academy — r0aIro_ccSI @ 00:18:12]
 > - Freeze the decline-curve baseline before the first injection cycle touches any connected well, then measure uplift at the tank level instead of the single well [Whitson Academy — r0aIro_ccSI @ 00:14:03].
 > - Monitor intermediate casing pressure through every injection cycle, because heat and conduction can push it up and lead to casing failure [Whitson Academy — r0aIro_ccSI @ 00:18:50].
 > - Reconcile mud returns against pumped volume on every circulation, because a mismatch means either losses or a kick [Offshore Engineering Academy — YPFuHij-FYk @ 00:03:48].

@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Operators converge on one rule for the first 100 days: don't break the business. Stabilize cash, people and controls before accelerating, tell employees before customers, and keep the market from seeing a blackout. Lighthouse Capital wants a 13-week cash forecast live within two weeks, dual bank signatures by Day 15, and a close of 10 business days or less for three straight months by Day 100. Walker Deibel reports revenue fell 5-10% in the year after each of seven acquisitions, so the plan must survive a stress test. Deibel's roll-up model centralizes back office, buys at 4-5x and targets 7-7.5x exits. The fights are about timing: Deibel has watched drastic early change both create value and wreck a personally guaranteed loan, while Middle Market Smart warns that delaying hard decisions is a top integration mistake. [Walker Deibel — fFDPLnXTi0o @ 00:03:19] [slGlxgrDvps @ 00:02:42]
+Operators converge on one rule for the first 100 days: don't break the business. Stabilize cash, people and controls before accelerating, tell employees before customers, and keep the market from seeing a blackout. Lighthouse Capital wants a 13-week cash forecast live within two weeks, dual bank signatures by Day 15, and a close of 10 business days or less for three straight months by Day 100. Walker Deibel reports revenue fell 5-10% in the year after each of seven acquisitions, so the plan must survive a stress test. Deibel's roll-up model centralizes back office, buys at 4-5x and targets 7-7.5x exits. The fights are about timing: Deibel has watched drastic early change both create value and wreck a personally guaranteed loan, while Middle Market Smart warns that delaying hard decisions is a top integration mistake. [Walker Deibel — fFDPLnXTi0o @ 00:03:19] [slGlxgrDvps @ 00:02:42] [Lighthouse Capital — OwAOc9xgv9U @ 00:00:51]
 
 ### Key Metrics
 
@@ -45,7 +45,7 @@ The tooling is named down to the vendor. E2E's team on the McGuireWoods LLP pane
 
 For roll-ups, the numbers are explicit. Walker Deibel's model is ten companies averaging $2M EBITDA for $20M combined, bought at 4x to 5x and sold at 7x to 7.5x on multiple expansion, with marketing, accounting, governance and HR centralized and each company paying a low and reasonable management fee [uY1iPCwJqk8 @ 00:11:22]. Deibel insists you can't run ten companies separately: meld the culture, meld the systems, and seat a formal board, with the eventual exit pitched to private equity at 7x to 9x. Byron Thomas Recruitment prices the same arbitrage at buying at 6x and folding into a 12x platform, but warns that add-on-heavy platforms exit about 12 months later, turning a five-year exit into six, and that exit buyers discount for three payroll systems or unmapped charts of accounts [NotNaT329hg @ 00:09:19]. HTL shows the operating version: shipper pays $1,000, the carrier gets $900, HTL keeps $100, staffing runs about one employee per $1M of revenue, and raising outside capital after three bootstrapped deals brought roughly 10x the money for the same dilution [YsZAnvfQAqk @ 00:35:03]. For prioritization inside each acquired unit, Patrick O'Connell's guest uses RICE scoring to find the constraint, noting that lifting customer success from 1 to 7 beats lifting sales from 4 to 6 [6AT45jrM2CU @ 00:22:08].
 
-**Street mechanics, exact numbers and named tools [The Intentional Owner — cC2-F0YZb9M @ 00:32:12] [_sFK2HgcBFo @ 00:11:11]**
+**Street mechanics, exact numbers and named tools [_sFK2HgcBFo @ 00:11:11]**
 
 | Mechanic | Exact Number Or Tool | How The Operator Runs It | Expert Source |
 | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ For roll-ups, the numbers are explicit. Walker Deibel's model is ten companies a
 
 > **INSIDER PRO-TIPS — Week-One Moves the Operators Actually Run**
 > 
-> Small, specific asks that surface the real state of the business before any big change lands.
+> Small, specific asks that surface the real state of the business before any big change lands. [Bridgeyard — wjVsYwI5G_E @ 00:01:40]
 > - Before Friday, ask for three things: the last completed bank reconciliation for every account, the age of the oldest suspense item, and what the local controller would fix first, since they already know and usually nobody has asked them [Neo Expertise — 4kQ8R30J5q4 @ 00:02:14]
 > - Record 1 to 2 hour tribal-knowledge interviews with key staff and convert the transcripts into SOPs and FAQs instead of waiting for documentation to appear [Patrick O'Connell - M&A Transaction Services — 6AT45jrM2CU @ 00:23:24]
 > - Give every temporary system access an owner, a scope, an expiry date and a removal action, because a calendar reminder cannot extend a service or change a contract [Bridgeyard — wjVsYwI5G_E @ 00:01:58]
@@ -122,7 +122,7 @@ The slower failures are synergy leakage and talent loss. UNSW eLearning's integr
 
 > **OPERATOR GATE — Day-100 Kill Switches**
 > 
-> Four pass/fail checks pulled straight from the losses and red flags operators reported. Fail one and the growth agenda waits until it is fixed.
+> Four pass/fail checks pulled straight from the losses and red flags operators reported. Fail one and the growth agenda waits until it is fixed. [Lighthouse Capital — slGlxgrDvps @ 00:04:57]
 > - Every bank account on dual signatures by Day 15 and a 13-week cash forecast live by week two, or the business is effectively unmonitored [Lighthouse Capital — OwAOc9xgv9U @ 00:01:07].
 > - No single customer above 20% concentration sitting on top of SBA debt; run the voice-of-customer tour before assuming retention [Patrick O'Connell - M&A Transaction Services — 6AT45jrM2CU @ 00:25:49].
 > - Seller delivers the company debt-free, and any debt you do assume comes straight off the valuation [Walker Deibel — fFDPLnXTi0o @ 00:08:31].

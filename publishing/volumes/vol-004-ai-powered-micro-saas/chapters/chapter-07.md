@@ -72,7 +72,7 @@ For model-sensitive pricing, Kimberly Hou creates a Metronome rate card with pro
 
 > **INSIDER PRO-TIPS — Use the implementation shortcuts the speakers actually show**
 > 
-> These shortcuts address aggregation, customer-facing units, reconciliation, and chatbot controls.
+> These shortcuts address aggregation, customer-facing units, reconciliation, and chatbot controls. [Medical Chat — yo4GOxbqovo @ 00:01:52]
 > - For an aggregation Stripe does not directly support, the Sessions speaker describes calculating it in application logic and using the last aggregation as an escape hatch, including a P95 example. [Stripe Developers — Hr9MP_3-QPg @ 00:11:46]
 > - Keep model and token-type complexity behind a custom pricing unit: Kimberly Hou uses agent credits and converts dollar rates into those units. [Stripe Developers — j7TlXzIV4uo @ 00:08:36]
 > - Save the returned usage record ID on each generated suggestion so the application can reconcile generation activity with reported billing usage. [CJ Avilla (cjav_dev) — v8cN4pEofy8 @ 00:55:55]
@@ -118,7 +118,7 @@ The operational warnings extend beyond arithmetic. Avilla discovers that success
 
 > **OPERATOR GATE — Checks drawn from the demonstrated mistakes and warnings**
 > 
-> Inspect units, time, event handling, and collection exposure before treating the workflow as finished.
+> Inspect units, time, event handling, and collection exposure before treating the workflow as finished. [McPlum — DmG3y3ZXzZA @ 00:00:36]
 > - Read the actual unit shown in Checkout and compare reported usage with the invoice. Avilla's first price billed 328 tokens at the wrong unit before the divide-by-1,000 correction. [CJ Avilla (cjav_dev) — v8cN4pEofy8 @ 01:00:47] [McPlum — DmG3y3ZXzZA @ 00:01:14]
 > - When testing repeated usage against a frozen clock, account for its frozen timestamp. Avilla explains that current-time reports stay pinned unless the clock advances. [CJ Avilla (cjav_dev) — v8cN4pEofy8 @ 01:09:53]
 > - Verify incoming Stripe signature headers and store processed event IDs; AL SADDAT uses these checks to keep webhook retries from issuing duplicate credits. [E Learning by AL SADDAT — 0K7i4CFP_qc @ 00:01:19]

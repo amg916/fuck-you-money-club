@@ -73,11 +73,11 @@ On premium cards, the street mechanics come down to timing credits and stacking 
 
 > **INSIDER PRO-TIPS — Street-level edges operators use to squeeze the fee math**
 > 
-> Small execution details that shift credit capture, approval odds and earn rates in the operator's favor.
+> Small execution details that shift credit capture, approval odds and earn rates in the operator's favor. [Luke's Points and Miles — qV4hh99M_Xs @ 00:03:43]
 > - Gift-card stacking no longer triggers the $75-per-quarter Lululemon credit, so buy items under $75 through the We Made Too Much section at 20-30% off [Ben Hedges — 1K72JHTnPlw @ 00:00:41].
 > - Langley FCU denied the application from a non-member. Pay the $5 to join the credit union first, then call to resubmit without a new hard pull [Luke's Points and Miles — qV4hh99M_Xs @ 00:03:43].
 > - Because of the Amex family language, get the Gold before the Platinum. You can check the welcome offer with no credit score impact unless you accept it [Leo's Travel Hacks — 4uIEMf5mkHg @ 00:07:25].
-> - HSBC Premier caps accelerated points at 18k per month, so split large portal hotel bookings across months to keep earning at the high rate [Finance With Sharan — M4SMio3nUKs @ 00:41:25].
+> - HSBC Premier caps accelerated points at 18k per month, so split large portal hotel bookings across months to keep earning at the high rate [Finance With Sharan — M4SMio3nUKs @ 00:41:25]. [9JkcZCA1q_M @ 00:02:34]
 
 ## Section 3: Where Practitioners Disagree & Alternative Playbooks
 
@@ -120,7 +120,7 @@ The last traps are approval friction, acceptance gaps, tax drag and plain forget
 
 > **OPERATOR GATE — Four Checks Before Paying a Premium Fee**
 > 
-> Each gate comes straight from a loss, denial, devaluation or rule change a practitioner reported firsthand.
+> Each gate comes straight from a loss, denial, devaluation or rule change a practitioner reported firsthand. [Card & Capital — -JFBxMqq458 @ 00:07:27]
 > - Confirm the full balance gets paid before any 0% window closes, because an 18 to 25 percent APR wipes out the rewards [Fat Stacks Academy — 9JkcZCA1q_M @ 00:05:49].
 > - Count only credits that replace existing spend; under that rule a light user of the $895 Platinum lands at minus $715 [Card & Capital — -JFBxMqq458 @ 00:07:27]. [OdpslnuP7q8 @ 00:11:16]
 > - Rebuild Platinum hotel credit plans around the two-night minimum confirmed for January 1, 2027 [Ben Hedges — 1K72JHTnPlw @ 00:03:14].

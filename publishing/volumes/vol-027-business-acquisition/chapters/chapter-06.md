@@ -74,7 +74,7 @@ For notes outside the injection and for contingent money, the mechanics get crea
 
 > **INSIDER PRO-TIPS — How Operators Get Sellers to Sign the Paper**
 > 
-> These four negotiation moves come from lenders, brokers, and dealmakers who structure seller notes and earnouts on live deals.
+> These four negotiation moves come from lenders, brokers, and dealmakers who structure seller notes and earnouts on live deals. [Keira Hamilton — 7RAyVC1b9Pg @ 00:02:02] [s5o1MBGuspY @ 00:04:56]
 > - Never call it a 10-year note. Call it 'for the life of the loan,' then sell your plan to pay down early or refinance to conventional once you have three years of returns as owner [JackQuisitions — I6M8wAaqm5s @ 00:30:56].
 > - Present one structure only, the one most favorable to you. Keep five or six ranked fallback earnout and financing positions in your pocket instead of offering an A/B/C menu [Roland Frasier — onN8dTJIXAM @ 00:08:01].
 > - Steer sellers away from demanding payoff in 24 or 36 months. That quick repayment squeezes the buyer's cash flow and actually makes the seller's note riskier [David C Barnett Small Business and Deal Making SMB — PO1M-_wq-m4 @ 00:08:25].
@@ -122,7 +122,7 @@ The buyer's own balance sheet is the last trap, and the economics checks are spe
 
 > **OPERATOR GATE — Clear These Four Before Signing the Note, the Earnout, or the PG**
 > 
-> Every item below is a pitfall practitioners hit or watched kill deals; do not move to signatures until each one is answered on paper.
+> Every item below is a pitfall practitioners hit or watched kill deals; do not move to signatures until each one is answered on paper. [Beau Eckstein, Business Ownership Coach — 1-sviMTVjUs @ 00:04:19]
 > - Do not lock seller-financing terms until the lender confirms the combined structure meets debt service coverage and SBA eligibility requirements [Josh Kim — W3nhTnkKZcU @ 00:07:15].
 > - Stress-test the seller note against a 10% revenue decline and confirm the buyer can still pay both the bank and the seller [David C Barnett Small Business and Deal Making SMB — PO1M-_wq-m4 @ 00:07:24].
 > - Require an earnout process covering when the buyer delivers the calculation, what records come with it, how long the seller reviews it, and how disputes are resolved [Escamilla Law Office — ZGklOUqHKYg @ 00:10:27].

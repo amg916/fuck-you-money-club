@@ -72,7 +72,7 @@ Stephen S. demonstrates Managed Payments from an existing Astro application rath
 
 > **INSIDER PRO-TIPS — Use the details hidden behind the headline rate**
 > 
-> The speakers' useful shortcuts concern the work included, the setup that remains, and the dependencies that survive a platform change.
+> The speakers' useful shortcuts concern the work included, the setup that remains, and the dependencies that survive a platform change. [SoloBuild — i05UCC3UvNY @ 00:07:25]
 > - Price your own filing time and accountant costs against the handoff premium: SoloBuild's forty-sales example puts the Stripe-with-Tax versus Lemon Squeezy/Paddle gap at about $40 monthly, or $480 yearly. [SoloBuild — i05UCC3UvNY @ 00:07:02]
 > - For products under $10, use Paddle's custom-pricing conversation rather than assuming its quoted pay-as-you-go rate is the only arrangement. [SoloBuild — i05UCC3UvNY @ 00:05:19]
 > - Do not treat an active Stripe connection as Stripe Tax activation: turn on Stripe Tax in the dashboard and then its course-platform integration. [OCH Platform — H8_HQ-GZOwc @ 00:00:17]
@@ -118,7 +118,7 @@ The handoff fails as a like-for-like replacement wherever payment migration is m
 
 > **OPERATOR GATE — Check the dependencies the practitioners say can break the move**
 > 
-> These checks follow the reported eligibility, timing, fulfillment, and payout constraints rather than the appearance of the checkout page.
+> These checks follow the reported eligibility, timing, fulfillment, and payout constraints rather than the appearance of the checkout page. [heyymilian — 0R3CB1EcgKA @ 00:02:37]
 > - Check seller-location eligibility before treating Managed Payments as the destination: Gaurav says their India-based plugin business is excluded from that path. [Gaurav Tiwari — cNc29NtuCYU @ 00:01:33]
 > - Plan around the recommended mid-January migration start rather than the last processing day: Gaurav warns that starting in February leaves no time to fix a failed import. [Gaurav Tiwari — cNc29NtuCYU @ 00:00:19]
 > - Account for file delivery, license keys, download links, storefronts, and affiliates separately; heyymilian says Managed Payments does not include those Lemon Squeezy functions. [heyymilian — 0R3CB1EcgKA @ 00:02:21] [heyymilian — 0R3CB1EcgKA @ 00:02:37]

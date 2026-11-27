@@ -381,7 +381,7 @@
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
       ],
-      "practitioner_reference": "[Watchdog Advisory — 5eTaFaKQdHY @ 00:01:47] [Garrett Schmitt — UEDbkKJ-9Xk @ 00:56:21] [MTC Recovery Consultants — bNqu0vah45U @ 00:01:01]"
+      "practitioner_reference": "[Watchdog Advisory — 5eTaFaKQdHY @ 00:01:47] [Cerasis , now part of GlobalTranz — nGN0KikmdVk @ 00:04:33] [Commercial Property Advisors — lJFBf789ODI @ 00:03:13]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -635,7 +635,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Where the extra refunds and honest billing actually come from",
-            "body": "These are the edge moves practitioners use to squeeze more credits out of the carriers and to catch auditors billing for work they never did.",
+            "body": "These are the edge moves practitioners use to squeeze more credits out of the carriers and to catch auditors billing for work they never did. [Compete Consulting Group — RCPFFZVF7qs @ 00:00:17]",
             "items": [
               "Check the original reason column in FedEx online billing invoice history: 'systematic SVC fail' means FedEx refunded automatically, and an auditor billing you for it may be dishonest [Refund Retriever — 8Bw_30ivpb4 @ 00:00:48]",
               "Read the refund method as an audit-speed meter: credits on unpaid invoices signal a fast audit, while credit-card refunds or mailed checks signal late filing [Share a Refund — PheSsrwvW9c @ 00:01:23]",
@@ -794,7 +794,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Pre-Signature Recovery Checks",
-            "body": "Four practitioner-reported leaks that zero out parcel refunds before any contingency split even matters.",
+            "body": "Four practitioner-reported leaks that zero out parcel refunds before any contingency split even matters. [Share a Refund — eTB0fyueR5A @ 00:07:18] [Refund Retriever — vOX4irOA_Tk @ 00:05:11]",
             "items": [
               "Hold FedEx invoice payment until GSR disputes are filed inside the 15-day window, because an existing payment on file triggered automatic denial of every late-package claim [Refund Retriever — JeLyjRF9HEk @ 00:01:06].",
               "Scan the FedEx online billing original reason column for systematic SVC fail credits before paying any auditor fee on those refunds [Refund Retriever — 8Bw_30ivpb4 @ 00:00:48].",
@@ -1094,7 +1094,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "1721952b711450ad"
+      "revision": "f44e52003cb05272"
     },
     {
       "id": "Q2",
@@ -1208,7 +1208,7 @@
         {
           "heading": "2. Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
-            "Rerating starts with the tape measure. The FedEx guide defines three measurements, all taken externally at the widest points with bulges included [OpAC2Ev8SH0 @ 00:00:30]:\n- Length: the longest side.\n- Width: the shortest side of the base.\n- Height: from the base to the top, ignoring flaps.\nAny fraction rounds up, so 11.2 inches becomes 12. FedEx's worked example: 20 by 12 by 10 inches is 2,400 cubic inches. Divided by 139, that is 17.26, billed as 18 pounds of DIM weight [OpAC2Ev8SH0 @ 00:01:33].\n\nOn metric UPS small parcel, dimensions go in centimeters and cubic centimeters are divided by 5,000. Every weight fraction rounds up to the next half kilogram, so 5.3 kg bills as 5.5 kg [dp5xVhpuf64 @ 00:01:09].\n\nS3 Stores runs a different domestic US model [q9kvSNRcgfs @ 00:16:11]:\n- Rounding: dimensions round to the nearest whole inch, so 13.2 drops to 13 while 14.6 goes to 15.\n- Domestic ground: volume is divided by 194. DIM only overrides actual weight when volume exceeds 5,184 cubic inches, which works out to a DIM weight of 27 pounds or more.\n- Air: the 27-pound floor disappears.\n- International, including Canada: the divisor is 166.\nThe result is that the same box can bill at actual weight on domestic ground but at DIM on air or export.",
+            "Rerating starts with the tape measure. The FedEx guide defines three measurements, all taken externally at the widest points with bulges included [OpAC2Ev8SH0 @ 00:00:30]:\n- Length: the longest side.\n- Width: the shortest side of the base.\n- Height: from the base to the top, ignoring flaps.\nAny fraction rounds up, so 11.2 inches becomes 12. FedEx's worked example: 20 by 12 by 10 inches is 2,400 cubic inches. Divided by 139, that is 17.26, billed as 18 pounds of DIM weight [OpAC2Ev8SH0 @ 00:01:33].\n\nOn metric UPS small parcel, dimensions go in centimeters and cubic centimeters are divided by 5,000. Every weight fraction rounds up to the next half kilogram, so 5.3 kg bills as 5.5 kg [dp5xVhpuf64 @ 00:01:09].\n\nS3 Stores runs a different domestic US model [q9kvSNRcgfs @ 00:16:11]:\n- Rounding: dimensions round to the nearest whole inch, so 13.2 drops to 13 while 14.6 goes to 15.\n- Domestic ground: volume is divided by 194. DIM only overrides actual weight when volume exceeds 5,184 cubic inches, which works out to a DIM weight of 27 pounds or more.\n- Air: the 27-pound floor disappears.\n- International, including Canada: the divisor is 166.\nThe result is that the same box can bill at actual weight on domestic ground but at DIM on air or export. [TzPaNZCC4js @ 00:02:06] [q9kvSNRcgfs @ 00:09:29]",
             "Once a box crosses the oversize line, the math changes category. Refund Retriever's 2025 UPS breakdown covers the large package surcharge [v9AT9Omrd5c @ 00:00:15]:\n- Trigger: the longest side exceeds 96 inches, or length plus girth exceeds 130 inches. Girth is two times width plus two times height.\n- Price: $205 to $297 per package, depending on destination type and zone.\n- Minimum: a 90-pound billable weight.\n- Stacking: no additional handling charge is added once the large package charge applies.\nPast 165 inches length plus girth, UPS bills an over maximum fee of $1,325 per package [v9AT9Omrd5c @ 00:00:57].\n\nFedEx's 2026 oversize triggers are length over 96 inches, length plus girth over 130 inches, cubic size over 17,280 inches, or actual weight over 110 pounds. Any one of these flags the parcel, and the 90-pound minimum applies. Express and Ground fees, including home delivery, run as follows [iizNycveRfc @ 00:01:25]:\n- Zone 2: $255.\n- Zones 3 and 4: $275.\n- Zones 5 and 6: $320.\n- Zone 7 and up: $330.\n- International: an additional $280 per package.\nBrian's sharpest warning is that FedEx can remeasure in transit. A parcel that leaves compliant can arrive oversize with a $300 charge attached [iizNycveRfc @ 00:01:08]. S3 Stores had logged the older UPS oversize regime as a 90-pound floor plus a $45 surcharge [q9kvSNRcgfs @ 00:27:01].",
             "Gooding's 5-cubic-foot case is the cleanest rerating drill. UPS moved domestic additional handling off length plus girth and onto cubic size above 8,640 cubic inches. The effective date slid from June 1 to August 17 [H64bWcLI0O8 @ 00:02:59]. His test box is 20 by 20 by 22 inches and weighs 20 pounds on the scale. Under the old rules, with a negotiated custom DIM factor of 250 instead of the published 139:\n- 8,800 cubic inches bills at 36 pounds.\n- In zone 5 at a 50 percent ground commercial discount, transportation costs $19.69.\nUnder the new rule:\n- The custom DIM factor no longer applies, and the parcel bills at a 40-pound minimum.\n- Transportation becomes $21.18, plus a $36 additional handling charge.\n- The total is $57.18, a 190 percent jump before fuel, DAS or residential surcharges [H64bWcLI0O8 @ 00:08:32].\nThe trap is that most UPS billing detail lines carry no package dimensions. Post-audit math comes up blank unless the shipper holds its own dimension data for every SKU [H64bWcLI0O8 @ 00:10:19].\n\nOn detection, Experidium's agent rerated 90 days from one carrier: 402 invoices and 1,870 lines, with no sampling. It surfaced 42 findings worth $11,414. Among them was a shipment invoiced twice and paid twice. Another invoice was billed at $2,791 against $1,339 expected, because the carrier charged the full $2,342 tariff on the linehaul and never applied the contracted 62 percent discount [8-Sguow2LDM @ 00:01:31]."
           ],
@@ -1268,7 +1268,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Bend the definition, not just the price",
-            "body": "The highest-leverage plays change which bucket a parcel falls into, or attack spend the carrier never negotiates on.",
+            "body": "The highest-leverage plays change which bucket a parcel falls into, or attack spend the carrier never negotiates on. [Refund Retriever — TzPaNZCC4js @ 00:02:57]",
             "items": [
               "Request a size variance instead of only a discount. A 97-inch product against FedEx's 96-inch limit carries a massive fee; ask FedEx to raise your limit to 98 inches, which can eliminate the charge entirely [Refund Retriever — iizNycveRfc @ 00:02:04].",
               "Negotiate the additional handling definition itself. Push the actual weight trigger to 53 or 55 pounds when a product sits just over 50, rather than settling for a 25 to 75 percent fee reduction [Refund Retriever — TzPaNZCC4js @ 00:02:57].",
@@ -1427,7 +1427,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before you pay, rerate, or dispute a parcel invoice",
-            "body": "Each check comes straight from a loss or trap a practitioner reported. Run all four before an invoice is paid or a dispute leaves the building.",
+            "body": "Each check comes straight from a loss or trap a practitioner reported. Run all four before an invoice is paid or a dispute leaves the building. [Experidium — 8-Sguow2LDM @ 00:01:31] [WvGPHvucRD0 @ 00:00:51]",
             "items": [
               "Measure every oversize-adjacent SKU sealed, at its widest points including bulges, because FedEx can remeasure in transit and hit a compliant-looking carton with a $300 oversize charge [Refund Retriever — iizNycveRfc @ 00:01:08].",
               "Build your own SKU dimension file before modeling the 5-cubic-foot rule, since most UPS billing detail carries no package dimensions and any estimate without them is a swag at best [iDrive Logistics — H64bWcLI0O8 @ 00:10:19].",
@@ -1759,7 +1759,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "b665e14d1388f9ac"
+      "revision": "bff653200ab6728e"
     },
     {
       "id": "Q3",
@@ -1773,7 +1773,7 @@
       "subtitle": "Agreement structure, minimum charges, residential and accessorial surcharge terms, contract engineering, negotiation checklists and tips, playing carriers against each other, and the five mistakes that undermine negotiations",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Carrier-contract practitioners from Refund Retriever, LJM, Shipware, Scarbrough Global and Good Citizens Society converge on one rule: every line of a UPS or FedEx agreement is negotiable at any point in the term, but only the shipper who knows its own zone, weight, service and accessorial profile better than the carrier wins. The street mechanics center on loading guaranteed grid discounts over volume-dependent tiers, cutting minimum net charges that silently pin a 50% discount to an effective 38%, discounting the top accessorials, and never signing away the money-back guarantee for a 1-2% sweetener. Reported outcomes run 25-35% from full contract engineering versus roughly 3% from audit alone. Practitioners split on who sits at the table, whether small shippers can move the DIM divisor, and how often to blow up the contract. [Refund Retriever — JAnVvaSg0TA @ 00:03:38] [rjelY0C_iQg @ 00:06:14]",
+      "executive_summary": "Carrier-contract practitioners from Refund Retriever, LJM, Shipware, Scarbrough Global and Good Citizens Society converge on one rule: every line of a UPS or FedEx agreement is negotiable at any point in the term, but only the shipper who knows its own zone, weight, service and accessorial profile better than the carrier wins. The street mechanics center on loading guaranteed grid discounts over volume-dependent tiers, cutting minimum net charges that silently pin a 50% discount to an effective 38%, discounting the top accessorials, and never signing away the money-back guarantee for a 1-2% sweetener. Reported outcomes run 25-35% from full contract engineering versus roughly 3% from audit alone. Practitioners split on who sits at the table, whether small shippers can move the DIM divisor, and how often to blow up the contract. [Refund Retriever — JAnVvaSg0TA @ 00:03:38] [rjelY0C_iQg @ 00:06:14] [Good Citizens Society — 72KTU2Th6eY @ 00:02:42]",
       "key_metrics": [
         {
           "label": "Headline vs Effective Discount Under Minimums",
@@ -1805,14 +1805,14 @@
           "value": "3-6 rounds over 6-10 weeks",
           "confidence": "attributed_practitioner_claim",
           "context": "LJM's ex-DHL and ex-UPS team, closing 5-6 new contracts per day across ~150 shippers, on how long a carrier negotiation actually runs.",
-          "source": "[LJM — 56winzXYmPA @ 00:39:24]"
+          "source": "[LJM — 56winzXYmPA @ 00:39:24] [56winzXYmPA @ 00:03:26]"
         }
       ],
       "sections": [
         {
           "heading": "Section 1: The Practitioner Consensus",
           "paragraphs": [
-            "Every operator on the circuit opens from the same premise: the carrier's paper is a starting bid, not a fixed tariff. Refund Retriever's Brian walks UPS agreements page by page and states flatly that every part of the contract is negotiable and can be reopened at any time rather than at expiry [Tu2F34LOK0g @ 00:00:30]. LJM's ex-DHL and ex-UPS team, closing five to six new contracts a day across roughly 150 shippers, hammers the same line: you do not have to wait for the end of the term, and every letter and number moves if you hold leverage [56winzXYmPA @ 00:37:47]. The timing nuance is where expiring discounts bite. Refund Retriever advises starting at least two months before discounts expire, because lapsed discounts raise costs significantly [wDr_1xPxOXA @ 00:02:15]. Scarbrough Global's Adam Hill frames the cadence even more aggressively, noting that the biggest shippers already rebuild their agreements every 12 to 18 months and that anyone sitting at 20 to 24 months is probably behind the curve [jEjymzbOEFQ @ 00:52:23]. The consensus prerequisite is therefore calendar discipline: track every term date and expiration window, treat renegotiation as a recurring operation rather than a crisis response, and never let the carrier set the clock.",
+            "Every operator on the circuit opens from the same premise: the carrier's paper is a starting bid, not a fixed tariff. Refund Retriever's Brian walks UPS agreements page by page and states flatly that every part of the contract is negotiable and can be reopened at any time rather than at expiry [Tu2F34LOK0g @ 00:00:30]. LJM's ex-DHL and ex-UPS team, closing five to six new contracts a day across roughly 150 shippers, hammers the same line: you do not have to wait for the end of the term, and every letter and number moves if you hold leverage [56winzXYmPA @ 00:37:47]. The timing nuance is where expiring discounts bite. Refund Retriever advises starting at least two months before discounts expire, because lapsed discounts raise costs significantly [wDr_1xPxOXA @ 00:02:15]. Scarbrough Global's Adam Hill frames the cadence even more aggressively, noting that the biggest shippers already rebuild their agreements every 12 to 18 months and that anyone sitting at 20 to 24 months is probably behind the curve [jEjymzbOEFQ @ 00:52:23]. The consensus prerequisite is therefore calendar discipline: track every term date and expiration window, treat renegotiation as a recurring operation rather than a crisis response, and never let the carrier set the clock. [56winzXYmPA @ 00:03:26]",
             "The second pillar of agreement is data supremacy: the shipper must know its own mix better than the carrier's pricing desk does. Refund Retriever's Brian Gibbs makes the baseline step one: yearly volume, spend by carrier and service, accessorial counts, DIM package count and divisor, and the full zone and weight distribution, all assembled before a single rate is requested [JAnVvaSg0TA @ 00:00:49]. The same channel's checklist warns that FedEx and UPS thrive on your lack of data, so the shipper who cannot describe its own profile is negotiating blind [EsbQUsT8hWs @ 00:06:44]. Refund Retriever's analytics tip goes further, instructing shippers to model cost per package, per pound, per zone and per service and to estimate annual savings themselves, because carrier projections blend hard and soft costs into a flattering number [VpvZiUp02QU @ 00:00:16]. LJM's team puts a blunt figure on that risk: carrier savings analyses are wrong nine times out of ten in their experience [56winzXYmPA @ 00:39:07]. The operating consensus is that no offer gets evaluated on the carrier's spreadsheet. Every proposal is rerun against the shipper's own invoices, line by line, before anyone signs, and the internal model becomes the only scoreboard that counts when the carrier rep claims a headline percentage.",
             "The third point of unanimity is defensive: never trade away the money-back guarantee. Refund Retriever's Part 1 tips state it without qualification: never sign away the right to the guarantee, even when the carrier dangles a hefty discount in exchange, and keep auditing late packages instead [C_7KIASDpS8 @ 00:02:41]. Brian Gibbs adds that waiving it also shrinks the free reporting a shipper relies on [JAnVvaSg0TA @ 00:03:52]. Scarbrough Global's Adam Hill explains why the trade is rotten: the waiver usually buys only one to two points of extra discount, it is buried in two separate places in FedEx agreements and in fine print or a side document at UPS, and once signed the carrier starts holding freight and reliability drops [jEjymzbOEFQ @ 00:40:11]. Refund Retriever's FedEx breakdown warns the waiver language can appear in multiple sections and even contradict itself, so the instruction is to read it twice [aXk57leOw6I @ 00:01:59]. Underneath the guarantee fight sits a broader shared conviction that headline discounts lie, because minimums, accessorials and fine-print clauses decide what actually lands on the invoice. Every operator here treats those line items as the real battlefield and the guarantee as the one asset that keeps paying back through late-package refunds for the life of the agreement."
           ],
@@ -1917,7 +1917,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small Asks That Pay Back on Every Invoice Line",
-            "body": "Operators report these concessions rarely make the carrier's first draft but repeatedly land when the shipper asks for them by name.",
+            "body": "Operators report these concessions rarely make the carrier's first draft but repeatedly land when the shipper asks for them by name. [Shipware — 6WEh56BpnbM @ 00:16:49]",
             "items": [
               "Demand a scan-based UPS account so canceled orders and unused return labels never get billed [Good Citizens Society — 72KTU2Th6eY @ 00:02:42].",
               "Ask for the 2% processing fee to be waived; LJM reports it gets waived about 75% of the time [LJM — 56winzXYmPA @ 00:18:26].",
@@ -2076,7 +2076,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before the carrier gets a signature",
-            "body": "Every item below comes from a loss, clawback, or billing leak that practitioners hit or measured firsthand. Clear all four before the new agreement goes live.",
+            "body": "Every item below comes from a loss, clawback, or billing leak that practitioners hit or measured firsthand. Clear all four before the new agreement goes live. [Refund Retriever — VpvZiUp02QU @ 00:02:56]",
             "items": [
               "Strike any guaranteed service refund waiver, even when the carrier dangles a hefty discount for it, and read the waiver language twice because it hides in multiple sections [Refund Retriever — C_7KIASDpS8 @ 00:02:41].",
               "Run every proposed discount against the minimum net charge and quantify how much volume gets pinned to the floor before you count the savings [Shipware — rjelY0C_iQg @ 00:07:24].",
@@ -2392,7 +2392,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "d6489c31caa24d8d"
+      "revision": "e7a06962504a377e"
     },
     {
       "id": "Q4",
@@ -2566,7 +2566,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "How the contingent auditors squeeze extra findings out of a file",
-            "body": "The working auditors win by going behind the face of the bill, pulling the full account universe, and re-checking items the client assumes were settled long ago.",
+            "body": "The working auditors win by going behind the face of the bill, pulling the full account universe, and re-checking items the client assumes were settled long ago. [Daniel Burke — 4pb6YRGZx4s @ 00:06:16]",
             "items": [
               "Get signed authorization to download historical invoices straight from each utility rather than making the client dig up years of paper [Puleo Energy — a4dO2n1QfzQ @ 00:04:47]",
               "Comb the customer service records and the utility tariffs, not just the invoice, because that is where NUR says hidden billing errors are resolved [Vincent DiMaio — E0kxjgPAax0 @ 00:00:59]",
@@ -2725,7 +2725,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Clear These Four Gates Before Signing or Disputing",
-            "body": "Every gate below comes from a trap a named practitioner hit or measured in the field. Clear all four before the engagement letter is signed or a dispute goes to the utility.",
+            "body": "Every gate below comes from a trap a named practitioner hit or measured in the field. Clear all four before the engagement letter is signed or a dispute goes to the utility. [Oncor — yHlhF0nEJ14 @ 00:01:46] [4pb6YRGZx4s @ 00:12:20]",
             "items": [
               "Never approve a bill on its total alone; recalculate each line against the rate book, which is the source of truth, because internal reviews rarely go line by line [Daniel Burke — 4pb6YRGZx4s @ 00:08:21].",
               "Rebuild the demand ratchet yourself: confirm it equals 80 percent of the highest peak across the current and previous 11 months, and that months above the ratchet bill actual demand [Oncor — yHlhF0nEJ14 @ 00:01:46].",
@@ -3041,7 +3041,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "bf783ec2f7ea4f1d"
+      "revision": "58f0a0f11acd7540"
     },
     {
       "id": "Q5",
@@ -3055,7 +3055,7 @@
       "subtitle": "Schooley Mitchell's independent cost-reduction model, telecom expense management and bill-audit credits, waste-hauling cost audits for manufacturers, step-by-step waste and zero-waste audits, workers' comp premium recovery, and utility shared-savings programs",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Telecom, shipping, waste and workers' comp recovery operators sell the same deal: no savings, no fee, with the auditor carrying the dry-hole risk. Schooley Mitchell practitioners claim average savings of 28 to 30 percent, mostly inside existing vendor relationships, with 80 percent of recommendations requiring no supplier change. Street numbers include a 37 percent UPS cut on a $400K account by stripping the fuel surcharge, three years of credits clawed back on a $25-a-week waste overfill fee, roughly $370K in Auditel telecom credits, and workers' comp lookbacks of five to seven years across 40-plus error areas. The split is over who does the work: Rob Sullivan calls DIY a mistake without proprietary software, Macronet says analysts beat software, and Rich Bellow hands plant managers a three-step baseline, shop-the-haulers, implement playbook. [Watchdog Advisory — Joo1fuo4HkY @ 00:01:49] [u-o74Ze2VNs @ 00:04:20] [Auditel, Inc. Telecom Expense Management — gIcFGhjFIKI @ 00:02:05]",
+      "executive_summary": "Telecom, shipping, waste and workers' comp recovery operators sell the same deal: no savings, no fee, with the auditor carrying the dry-hole risk. Schooley Mitchell practitioners claim average savings of 28 to 30 percent, mostly inside existing vendor relationships, with 80 percent of recommendations requiring no supplier change. Street numbers include a 37 percent UPS cut on a $400K account by stripping the fuel surcharge, three years of credits clawed back on a $25-a-week waste overfill fee, roughly $370K in Auditel telecom credits, and workers' comp lookbacks of five to seven years across 40-plus error areas. The split is over who does the work: Rob Sullivan calls DIY a mistake without proprietary software, Macronet says analysts beat software, and Rich Bellow hands plant managers a three-step baseline, shop-the-haulers, implement playbook. [Watchdog Advisory — Joo1fuo4HkY @ 00:01:49] [u-o74Ze2VNs @ 00:04:20] [RiverForest Connections — VvAP-sQig0I @ 00:00:00] [Auditel, Inc. Telecom Expense Management — gIcFGhjFIKI @ 00:02:05]",
       "key_metrics": [
         {
           "label": "Average Savings Since 1998",
@@ -3215,12 +3215,12 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Levers the practitioners actually pull",
-            "body": "Four field tactics the speakers use to open doors, time negotiations and find hidden charges.",
+            "body": "Four field tactics the speakers use to open doors, time negotiations and find hidden charges. [Macronet Services — QMubvpeApZk @ 00:03:13] [Watchdog Advisory — Joo1fuo4HkY @ 00:01:49]",
             "items": [
               "Open the CFO conversation with one question: 'What are you going to do with the money I save you?' Sullivan also flags prospects in financial stress and prospects who go dark as referral cues; one client held off layoffs [Zog Inc — u-o74Ze2VNs @ 00:08:15].",
               "Hit the hauler near renewal: talk to your current hauler and to competing haulers, because price jumps land at the end of a contract term with no inflation cap [Barracuda B2B — vnkFP_2Jzng @ 00:09:37].",
               "Hunt half-disconnected circuits where the modem or NID is still billing, and check USF taxes and exemptions line by line [Macronet Services — QMubvpeApZk @ 00:03:13].",
-              "Ditch compactors or make them commodity-specific: 'They're a black hole. You don't know what's going in. It's really hard to audit and they can cost you a lot of money.' Compare weight vs. volume billing and a 6-yard weekly container vs. a 3-yard [Busch Systems — LoP7CFupHr8 @ 00:30:02]."
+              "Ditch compactors or make them commodity-specific: 'They're a black hole. You don't know what's going in. It's really hard to audit and they can cost you a lot of money.' Compare weight vs. volume billing and a 6-yard weekly container vs. a 3-yard [Busch Systems — LoP7CFupHr8 @ 00:30:02]. [LoP7CFupHr8 @ 00:25:49]"
             ]
           },
           "sop_steps": [
@@ -3374,7 +3374,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before You Sign, Sort, or Close an Audit",
-            "body": "Every item below is a pitfall a named practitioner hit or priced out firsthand. Clear all four before you present savings to a client or renew a vendor.",
+            "body": "Every item below is a pitfall a named practitioner hit or priced out firsthand. Clear all four before you present savings to a client or renew a vendor. [Zog Inc — u-o74Ze2VNs @ 00:09:52] [Zog Inc — u-o74Ze2VNs @ 00:08:15]",
             "items": [
               "Lock a ledger baseline and push for an inflation cap before the contract term ends, because rates have jumped as much as 25% at year end with no cap in place [Barracuda B2B — vnkFP_2Jzng @ 00:03:47].",
               "Demand proof for every overfill or overage fee and back-claim credits when drivers took no photos, as Paige did to recover three years of credits [Zog Inc — u-o74Ze2VNs @ 00:05:18].",
@@ -3706,7 +3706,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "d5a287213dd6841d"
+      "revision": "0b8a88e6a844b79b"
     },
     {
       "id": "Q6",
@@ -3880,7 +3880,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Hearing-Room and Deal-Flow Leverage Moves",
-            "body": "Four moves the practitioners use to tilt hearings and widen the revenue stream beyond a basic filing.",
+            "body": "Four moves the practitioners use to tilt hearings and widen the revenue stream beyond a basic filing. [Save Paulding — oIIj8lWBYVY @ 00:23:06]",
             "items": [
               "Make the county prove its value first: Roy always requests that the appraiser present first, and in one Douglas County hearing the appraiser's own tax map revealed a parcel across the street at $12,000 an acre, so the board cut Roy's land from $32,000 to $12,000 an acre [Save Paulding — oIIj8lWBYVY @ 00:13:11].",
               "Ask the county for its evidence, and if it is not provided in a timely manner, ask the board chairman to disallow it; Roy says nearly every time that request has been made, the appraiser's evidence was disallowed [Save Paulding — oIIj8lWBYVY @ 00:22:46].",
@@ -4039,7 +4039,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Pitfalls to Clear Before an Appeal Goes Out",
-            "body": "Every item below is a trap a named practitioner hit or watched clients hit; clear all four before filing.",
+            "body": "Every item below is a trap a named practitioner hit or watched clients hit; clear all four before filing. [Shannon & Snyder CPAs — xZLoFvHJUec @ 00:04:28] [xZLoFvHJUec @ 00:03:05]",
             "items": [
               "Calendar the original filing deadline and every 30-day change notice the county sends mid-appeal; letting either lapse forfeits the year [Save Paulding — oIIj8lWBYVY @ 00:08:18].",
               "Walk the property for unrecorded improvements such as a new roof or deck before filing, because the filing itself triggers a county review that can raise value [Save Paulding — oIIj8lWBYVY @ 00:04:53].",
@@ -4371,7 +4371,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "8402195ed935f315"
+      "revision": "123290f88af34002"
     },
     {
       "id": "Q7",
@@ -4385,7 +4385,7 @@
       "subtitle": "Reclassifying building components into shorter lives, $350K and $750K benefit estimates, short-term rental and real-estate-professional use cases, a real study walkthrough, referral processes, and cases where cost seg backfires",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "CPAs, tax attorneys and engineering-led study shops agree cost segregation is a timing weapon: carve 25-40% of a building's basis into 5-, 7- and 15-year buckets and, with 100% bonus restored, write it off in year one. Engineered Tax Services turns a $2.5M depreciable basis from $64K of straight-line into $794K in year one; CostSegRx shows $25,921 saved on a $750K commercial buy at 24%. Studies run $500 DIY to $15K, averaging $3-6K, with the free benefit analysis back in 1-2 days and final reports inside about six weeks. Land value is, per CSA Partners' Chris Streit, the easiest thing for the IRS to deny. The fault lines: whether the loss is usable outside REPS or the short-term-rental loophole, what rate recapture hits at, whether 2026 bonus sits at 100% or 20%, and whether small deals beat the fee. [Engineered Tax Services — qEFJIGNNOkw @ 00:22:55] [qEFJIGNNOkw @ 00:13:12] [IFbN2m1Gw3Y @ 00:01:44] [Engineered Tax Services — qEFJIGNNOkw @ 00:20:51] [3bjz5YCldWA @ 00:22:05] [fV7tusLGp3E @ 00:10:56]",
+      "executive_summary": "CPAs, tax attorneys and engineering-led study shops agree cost segregation is a timing weapon: carve 25-40% of a building's basis into 5-, 7- and 15-year buckets and, with 100% bonus restored, write it off in year one. Engineered Tax Services turns a $2.5M depreciable basis from $64K of straight-line into $794K in year one; CostSegRx shows $25,921 saved on a $750K commercial buy at 24%. Studies run $500 DIY to $15K, averaging $3-6K, with the free benefit analysis back in 1-2 days and final reports inside about six weeks. Land value is, per CSA Partners' Chris Streit, the easiest thing for the IRS to deny. The fault lines: whether the loss is usable outside REPS or the short-term-rental loophole, what rate recapture hits at, whether 2026 bonus sits at 100% or 20%, and whether small deals beat the fee. [Engineered Tax Services — qEFJIGNNOkw @ 00:22:55] [mKOnV6RitlA @ 00:06:04] [qEFJIGNNOkw @ 00:13:12] [3bjz5YCldWA @ 00:22:05] [IFbN2m1Gw3Y @ 00:01:44] [fV7tusLGp3E @ 00:10:56]",
       "key_metrics": [
         {
           "label": "Typical Reclassification Range on Good Candidates",
@@ -4489,7 +4489,7 @@
           "paragraphs": [
             "The worked numbers line up across shops. Engineered Tax Services runs a $3M building with $2.5M left after land: $64K a year straight-line, $172K accelerated without bonus, and $794K in year one with bonus, and because bonus is not prorated, a December close still books about $770K against roughly $6K of straight-line [qEFJIGNNOkw @ 00:13:12]. CostSegRx's $750K commercial file backs land out at 20%, or $150,000, straight from county tax records, adds $75,000 of improvements for a $675,000 basis, and lands $101,250 accelerated, $108,003 of first-year depreciation and $25,921 of savings at a 24% rate [IFbN2m1Gw3Y @ 00:01:44]. Its $350K Sarasota rental placed in service 7/15/2026 uses 25% land for a $262,500 basis, then $46,200 accelerated, $49,806 first-year and $11,953 saved at 24% [Ha5KYCa_Yjk @ 00:01:20]. Karlton Dennis opens his own 2023 duplex study at 80% bonus: $404,990 cost, $29,295 land, $375,695 basis, split into $83K of 5-year, $24K of 15-year and $266K of 27.5-year, which put $93,505 of year-one depreciation on his return [NOA2tGOp9G8 @ 00:13:45]. Each file shows the same shape: a fat first year, then thinner trailing depreciation, which CostSegRx quantifies at $14,711 with the study versus $17,307 without on the commercial deal and $7,865 versus $9,545 on the rental.",
             "Execution is a short, mostly manual pipeline. Engineered Tax Services times it: a benefit analysis that takes 1-2 days and is 'not automated,' a site visit within 2-3 weeks, and a final report in no more than about 6 weeks [qEFJIGNNOkw @ 00:21:39]. In its real-estate-pro webinar the same firm quotes the benefit analysis at about 24 hours and no cost, prices an in-person visit at 'a couple hundred bucks,' and calls a virtual visit 'not ideal' if the study ever lands in audit; its calculator defaults to 20% land, 23% to 5-year and 5% to 15-year, turning a $5M property into $1.1M of bonus and then about $104K a year [sXpa52KOvog @ 00:29:02]. Pricing is down hard from the era when studies ran $20-25K and large projects $100K-plus. Mark Perlberg puts today's range at $500 DIY up to $15K, averaging $3-6K [3bjz5YCldWA @ 00:21:12]. Peter Harris budgets $4-5K for a 10-unit and about $20K for a 100-unit, and his own math shows why scale wins: the fee roughly quadruples while the reclassified basis jumps from $300K to $2.1M, about sevenfold, which on his 100-unit deal split across 10 investors hands each $210K of write-off in year one [lJFBf789ODI @ 00:12:14]. [Commercial Property Advisors — lJFBf789ODI @ 00:11:09]",
-            "The defense file is built before the IRS ever asks. Chris Streit puts land value at the top of the red-flag list because 'it is the easiest thing for the IRS to deny'; examiners pull the county appraisal district number, and flat 80/20, 15% or 10% land splits have been 'lost in less than three minutes' [beMOZDrXOJ8 @ 00:21:41]. His next two flags are no site visit and no cost methodology such as RSMeans, and he warns that 'there are firms right now who can give you a report in 30 minutes with no site visit'; his own shop handles 70% of visits remotely but live [beMOZDrXOJ8 @ 00:23:34]. Engineered Tax Services pushes land value back to the CPA, notes a California property can be 80% land, and says the IRS audits land value more often [qEFJIGNNOkw @ 00:52:48]. Stefan Morris of Advise RE starts every analysis with the land-building allocation and treats it as a facts-and-circumstances call [8ZzVeQLb80E @ 00:00:26]. Audit odds are low but not zero: Streit's firm runs about 5,000 studies a year and sees roughly 4-5 audits, about 1 in 1,000, and Engineered Tax Services says 99% of IDRs close once the study is sent and covers clients through appeals."
+            "The defense file is built before the IRS ever asks. Chris Streit puts land value at the top of the red-flag list because 'it is the easiest thing for the IRS to deny'; examiners pull the county appraisal district number, and flat 80/20, 15% or 10% land splits have been 'lost in less than three minutes' [beMOZDrXOJ8 @ 00:21:41]. His next two flags are no site visit and no cost methodology such as RSMeans, and he warns that 'there are firms right now who can give you a report in 30 minutes with no site visit'; his own shop handles 70% of visits remotely but live [beMOZDrXOJ8 @ 00:23:34]. Engineered Tax Services pushes land value back to the CPA, notes a California property can be 80% land, and says the IRS audits land value more often [qEFJIGNNOkw @ 00:52:48]. Stefan Morris of Advise RE starts every analysis with the land-building allocation and treats it as a facts-and-circumstances call [8ZzVeQLb80E @ 00:00:26]. Audit odds are low but not zero: Streit's firm runs about 5,000 studies a year and sees roughly 4-5 audits, about 1 in 1,000, and Engineered Tax Services says 99% of IDRs close once the study is sent and covers clients through appeals. [Toby Mathis Esq | Tax Planning & Asset Protection — beMOZDrXOJ8 @ 00:18:44]"
           ],
           "table": {
             "caption": "Deal-level numbers practitioners ran on camera [NOA2tGOp9G8 @ 00:01:58]",
@@ -4547,7 +4547,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "What the Study Shops Do That Retail Investors Miss",
-            "body": "Four moves the study firms and their CPAs use to squeeze more out of the same building and the same calendar.",
+            "body": "Four moves the study firms and their CPAs use to squeeze more out of the same building and the same calendar. [CostSegRx — IFbN2m1Gw3Y @ 00:01:44] [beMOZDrXOJ8 @ 00:17:33]",
             "items": [
               "Run the free benefit analysis before spending a dollar: Engineered Tax Services turns it around in about 24 hours at no cost [Engineered Tax Services — sXpa52KOvog @ 00:25:23].",
               "Close in December without fear: bonus is not prorated, so a late-year buy still books about $770K on a $2.5M basis versus about $6K straight-line [Engineered Tax Services — qEFJIGNNOkw @ 00:13:12].",
@@ -4648,7 +4648,7 @@
           "paragraphs": [
             "The most common way a study backfires is a loss with nowhere to land. Clint Coons walks through Marcus: $300,000 of W-2 income, a $100,000 study-driven loss against $45,000 of rent, leaving a $55,000 loss suspended under Section 469. His verdict is flat: \"He saved nothing\" [fV7tusLGp3E @ 00:04:59]. LYFE Accounting reports the same trap at scale, describing a client now sitting on \"hundreds of thousands\" of passive losses that sit unusable, because passive losses only offset passive income unless the owner qualifies as a real estate professional [w16nUKkydYc @ 00:07:57]. Brendan Hall spells out the ceiling for non-professionals: a $25,000 passive allowance below $100,000 of MAGI, phased out above $150,000, with suspended losses carrying forward, while real estate professionals who materially participate are unlimited [6eVkkFsis9g @ 00:02:33]. Chris Streit builds his whole intake on this, running a two-part test of whether the buyer owns income-producing property and whether their tax status lets the loss offset all income or only rental and passive income [beMOZDrXOJ8 @ 00:10:13]. The economics check is simple: before paying a fee, map exactly which income the year-one loss will hit, whether through 750-hour professional status, the short-term-rental route, or other passive income already on the return.",
             "The second failure mode is buying a study that cannot beat its own fee. Stefan Morris runs a Santa Monica purchase at $1 million with $800,000 of land: 25 percent of the $200,000 building yields $50,000 of bonus, roughly $13,000 to $14,000 of tax impact against a $5,000 to $6,000 study, which he calls \"not that interesting\" [8ZzVeQLb80E @ 00:02:41]. Engineered Tax Services flags the same geography problem, noting a California property can run 80 percent land, and they push the land number back to the CPA [qEFJIGNNOkw @ 00:23:12]. Clint Coons describes Ryan, buying at $180,000 with $90,000 of land, who is \"barely going to beat the fee\" [fV7tusLGp3E @ 00:10:56]. Bracket is the other half of the math: Coons prices a $10,000 deduction at $3,700 for a 37 percent filer but only $1,200 at 12 percent, and tells Lisa, who has a business sale coming, to time the study to the income arc rather than burn it in a low year [fV7tusLGp3E @ 00:05:56]. Morris's counterexample in the High Desert, a $200,000 to $300,000 deduction, clears a $5,000 fee easily, which is why the land-to-building allocation is the first line of every analysis. [lJFBf789ODI @ 00:05:57]",
-            "Audit exposure clusters in a few predictable spots. Chris Streit says land value \"is the easiest thing for the IRS to deny,\" because the examiner reaches for the county appraisal district, and flat 80/20, 15 percent or 10 percent land splits have \"lost in less than three minutes\" [beMOZDrXOJ8 @ 00:21:41]. His other red flags are no site visit and no cost methodology such as RSMeans, and he warns that some firms now deliver a report in 30 minutes without a visit; Toby Mathis adds that cheap reports tend to \"sandbag\" the percentages [beMOZDrXOJ8 @ 00:24:52]. Streit's firm runs about 5,000 studies a year and sees roughly four or five audits, about one in 1,000. Engineered Tax Services claims 99 percent of IDRs close once the study is sent, with support through appeals and hourly billing if it goes to tax court [qEFJIGNNOkw @ 00:51:34]. The deepest trap is strategic rather than technical. Clint Coons says he never does a deal only on the tax side, and closes with a three-question filter: can you use the loss this year, how long will you hold, and does the deal work without the tax benefit, \"otherwise you got a bad deal wrapped up in a costume\" [fV7tusLGp3E @ 00:14:49]."
+            "Audit exposure clusters in a few predictable spots. Chris Streit says land value \"is the easiest thing for the IRS to deny,\" because the examiner reaches for the county appraisal district, and flat 80/20, 15 percent or 10 percent land splits have \"lost in less than three minutes\" [beMOZDrXOJ8 @ 00:21:41]. His other red flags are no site visit and no cost methodology such as RSMeans, and he warns that some firms now deliver a report in 30 minutes without a visit; Toby Mathis adds that cheap reports tend to \"sandbag\" the percentages [beMOZDrXOJ8 @ 00:24:52]. Streit's firm runs about 5,000 studies a year and sees roughly four or five audits, about one in 1,000. Engineered Tax Services claims 99 percent of IDRs close once the study is sent, with support through appeals and hourly billing if it goes to tax court [qEFJIGNNOkw @ 00:51:34]. The deepest trap is strategic rather than technical. Clint Coons says he never does a deal only on the tax side, and closes with a three-question filter: can you use the loss this year, how long will you hold, and does the deal work without the tax benefit, \"otherwise you got a bad deal wrapped up in a costume\" [fV7tusLGp3E @ 00:14:49]. [Toby Mathis Esq | Tax Planning & Asset Protection — beMOZDrXOJ8 @ 00:18:44]"
           ],
           "table": {
             "caption": "Firsthand Cost Segregation Failure Modes and the Numbers Behind Them",
@@ -4706,7 +4706,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Kill Switches Before Paying for a Study",
-            "body": "Practitioners who watched studies backfire run every deal through the same four checks: usable income, defensible land value, fee coverage, and the exit.",
+            "body": "Practitioners who watched studies backfire run every deal through the same four checks: usable income, defensible land value, fee coverage, and the exit. [Clint Coons Esq. | Real Estate Asset Protection — fV7tusLGp3E @ 00:14:17] [6eVkkFsis9g @ 00:02:01]",
             "items": [
               "Map the year-one loss to income you can actually offset; Marcus's $55,000 loss was suspended and \"He saved nothing\" [Clint Coons Esq. | Real Estate Asset Protection — fV7tusLGp3E @ 00:04:59].",
               "Pull land value from the county appraisal district; flat 80/20, 15 percent, or 10 percent splits \"lost in less than three minutes\" [Toby Mathis Esq | Tax Planning & Asset Protection — beMOZDrXOJ8 @ 00:21:41].",
@@ -5038,7 +5038,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "426effd2b1784be1"
+      "revision": "0eb65ff76352135f"
     },
     {
       "id": "Q8",
@@ -5052,7 +5052,7 @@
       "subtitle": "Form 3115 look-back studies, 1031 exchange timing, bonus depreciation, engineering vs. limited-scope study types, 179D for A&E firms and contractors, Form 7205, IRA-expanded deduction amounts, and 179D allocations for not-for-profits",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on two retroactive money levers: catch-up depreciation through a Form 3115 accounting-method change that lands a negative 481A adjustment in the current year without amending returns, and the Section 179D deduction that Inflation Reduction Act changes pushed from $1.80 to as much as $5 per square foot. Tax Modern and The Wealthy Accountant walk the 3115 line by line, though they cite different DCN codes (7 versus 8). PorterKinney pegs bonus-eligible components at 20 to 30% of a building. Cherry Bekaert, Engineered Tax Services and George Ghazarian map the 179D stack: 25% savings over ASHRAE 90.1-2007, prevailing wage and apprenticeship for the 5x bonus, third-party engineer certification, and a signed allocation letter from tax-exempt owners. Disagreements center on study quality, passive-loss usability, recapture on sale, and Ghazarian's June 30, 2026 construction-start cutoff. [George Ghazarian, CPA — Exr84oxoKzc @ 00:02:54] [zU4xMPqHWY0 @ 00:03:48]",
+      "executive_summary": "Practitioners converge on two retroactive money levers: catch-up depreciation through a Form 3115 accounting-method change that lands a negative 481A adjustment in the current year without amending returns, and the Section 179D deduction that Inflation Reduction Act changes pushed from $1.80 to as much as $5 per square foot. Tax Modern and The Wealthy Accountant walk the 3115 line by line, though they cite different DCN codes (7 versus 8). PorterKinney pegs bonus-eligible components at 20 to 30% of a building. Cherry Bekaert, Engineered Tax Services and George Ghazarian map the 179D stack: 25% savings over ASHRAE 90.1-2007, prevailing wage and apprenticeship for the 5x bonus, third-party engineer certification, and a signed allocation letter from tax-exempt owners. Disagreements center on study quality, passive-loss usability, recapture on sale, and Ghazarian's June 30, 2026 construction-start cutoff. [George Ghazarian, CPA — Exr84oxoKzc @ 00:02:54] [zU4xMPqHWY0 @ 00:03:48] [G6l9WU9XBgI @ 00:01:56] [Tax Modern — hjpQzDqWetI @ 00:20:15]",
       "key_metrics": [
         {
           "label": "179D Maximum Deduction Per Square Foot",
@@ -5060,7 +5060,7 @@
           "value": "$5.00 per square foot, up from $1.80",
           "confidence": "attributed_practitioner_claim",
           "context": "Ron Wayne Wright's 100,000 square foot example: a $180,000 deduction under the old 50% rule becomes $500,000 when the building meets the 25% standard plus prevailing wage and apprenticeship requirements.",
-          "source": "[Cherry Bekaert — JZ5NlVOVnnw @ 00:11:07] [t695zwyQZ7M @ 00:01:27]"
+          "source": "[Cherry Bekaert — JZ5NlVOVnnw @ 00:11:07] [Cherry Bekaert — JZ5NlVOVnnw @ 00:07:35]"
         },
         {
           "label": "Bonus-Eligible Share of a Building",
@@ -5096,7 +5096,7 @@
             "The third point of agreement: when the building owner pays no tax, the deduction migrates to whoever designed the energy systems, and the paper trail is the whole game. Mitchell Tax Law explains that Congress added the allocation path because governments own a sizable share of commercial real estate; the owner allocates to the person primarily responsible for design, which can be an architect, engineer, contractor, environmental consultant or energy services provider, and the designer must hold the written, signed allocation before claiming, does not book it as income, and does not reduce future deductions by it [-ANQF-t6DyU @ 00:01:22]. George Ghazarian calls 179D probably the most overlooked deduction for contractors and puts it flatly: no allocation letter, no deduction, and the letter must be signed by the agency or tax-exempt owner, specify your designer role, and state which part of the project is allocated [Exr84oxoKzc @ 00:02:54]. Cherry Bekaert's Andre Khan lists the IRA expansion that opened private schools, charity hospitals, nonprofits, religious institutions and other non-taxpaying entities to allocation [zU4xMPqHWY0 @ 00:03:48]. Brady's Corner warns that government owners typically allocate to only one or two consultants per project, so the sooner the letter is secured, the better [t695zwyQZ7M @ 00:01:13]."
           ],
           "table": {
-            "caption": "Where the practitioners line up on catch-up depreciation and 179D",
+            "caption": "Where the practitioners line up on catch-up depreciation and 179D [hjpQzDqWetI @ 00:10:16]",
             "headers": [
               "Consensus Point",
               "What Practitioners Report",
@@ -5152,7 +5152,7 @@
         {
           "heading": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
-            "Tax Modern's line-by-line build of the 3115 is the most granular walkthrough: tax year is just the current year (1/1/2025 to 12/31/2025), filer type is individual even for a single-member LLC, the DCN code entered is 7, audit protection is answered yes, and the conference-request box is checked yes because it gives more options [hjpQzDqWetI @ 00:07:05]. The number that matters lands in Part IV, question 26: the cumulative 481A adjustment, entered as a negative figure because the study reduces taxable income [hjpQzDqWetI @ 00:10:16]. On the return itself, that same amount is booked as a positive other expense named 481A adjustment so it flows to Schedule E line 19, and a second signed copy of the 3115, with the depreciation spreadsheet and Rev. Proc. 2022-14 statements, is mailed to the IRS separately [hjpQzDqWetI @ 00:25:32]. Software is a real choke point: TurboTax online cannot produce the form, TurboTax desktop fills it only in forms mode with no attachments, so e-file first and paper-file via Form 8453. Keith Schrader keeps it lean: only pages 1, 2, 3 and 8 take entries, and Schedule E of the form carries five questions, including whether the filer ever lived in the property [XhVfWjlDk3w @ 00:01:47].",
+            "Tax Modern's line-by-line build of the 3115 is the most granular walkthrough: tax year is just the current year (1/1/2025 to 12/31/2025), filer type is individual even for a single-member LLC, the DCN code entered is 7, audit protection is answered yes, and the conference-request box is checked yes because it gives more options [hjpQzDqWetI @ 00:07:05]. The number that matters lands in Part IV, question 26: the cumulative 481A adjustment, entered as a negative figure because the study reduces taxable income [hjpQzDqWetI @ 00:10:16]. On the return itself, that same amount is booked as a positive other expense named 481A adjustment so it flows to Schedule E line 19, and a second signed copy of the 3115, with the depreciation spreadsheet and Rev. Proc. 2022-14 statements, is mailed to the IRS separately [hjpQzDqWetI @ 00:25:32]. Software is a real choke point: TurboTax online cannot produce the form, TurboTax desktop fills it only in forms mode with no attachments, so e-file first and paper-file via Form 8453. Keith Schrader keeps it lean: only pages 1, 2, 3 and 8 take entries, and Schedule E of the form carries five questions, including whether the filer ever lived in the property [XhVfWjlDk3w @ 00:01:47]. [Cherry Bekaert — JZ5NlVOVnnw @ 00:01:59]",
             "The catch-up math is mechanical once the study's cost summary is in hand. Schrader's duplex example: $400,000 purchase, $355,309 depreciable building, six years at 27.5-year straight line producing $77,522 of prior depreciation. The study carves out $85,600 of five-year and $6,893 of 15-year property, leaving $262,816 on the 27.5-year line, whose prior depreciation is restated to $57,342 [XhVfWjlDk3w @ 00:09:14]. Because the five-year class is fully expired, the remaining $66,922 ($85,600 minus $18,678 of reallocated prior depreciation) is keyed in as a manual current-year override; the 15-year bucket takes seven years of the table, 48.81%, or $3,433, less the $1,502 cited as already taken, for a $1,931 current deduction, and Schedule E depreciation jumps to roughly $78,000 [XhVfWjlDk3w @ 00:13:03]. For sizing deals before ordering a study, PorterKinney's rule of thumb is that 20 to 30% of a building lands in bonus-eligible classes, so a $1 million property throws off a $300,000 year-one deduction regardless of the down payment [G6l9WU9XBgI @ 00:01:56]. GavTax Advisory Services quotes the same band, 25% to 30%, or about $250,000 to $300,000 on a $1 million commercial building, tying that to the 100% bonus depreciation investors regained in 2025 under the One Big Beautiful Bill Act [jNwzCbQub20 @ 00:03:39]. [XhVfWjlDk3w @ 00:15:01] [The Wealthy Accountant — XhVfWjlDk3w @ 00:07:10]",
             "On the 179D side, Cherry Bekaert's Bill Harson describes the production line: collect drawings and pay applications, build the building as it stands in energy modeling software and run it for 365 hypothetical days, rebuild the same building to ASHRAE 90.1-2007 and run it again, then price the hypothetical cost savings, capped at 50% for the $5 per square foot maximum; a licensed professional engineer then inspects, confirms the building matches the model, and stamps the certification [0wGT1LCIPkY @ 00:19:08]. Cherry Bekaert's Ron Wayne Wright adds that Form 7205 is now mandatory and runs four sections: building and property data, the maximum-deduction calculation, the third-party certifier's contact information, and designer allocation details including every authorized signer [JZ5NlVOVnnw @ 00:12:27]. Engineered Tax Services pins down the bonus-rate labor math: contractors with at least four workers must hire at least one apprentice, with apprentice hours of 10% for 2022 starts, 12.5% for 2023 and 15% for 2024 or later, unlocking $2.50 at 25% savings and $5 at 50% [1NYU-FDekUs @ 00:01:54]. Eide Bailly's sequence is model, site survey of HVAC, envelope and lighting, then report and claim, which qualified a 200,000 square foot manufacturing addition at the full $1.80 per square foot for roughly $320,000 [OfVPZqJ7nxY @ 00:02:09]."
           ],
@@ -5212,10 +5212,10 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Timing, Fixes and Leverage the Practitioners Exploit",
-            "body": "Four moves the speakers use to squeeze more out of catch-up depreciation and 179D allocations.",
+            "body": "Four moves the speakers use to squeeze more out of catch-up depreciation and 179D allocations. [Engineered Tax Services — XTuAPOFbamo @ 00:02:25] [0wGT1LCIPkY @ 00:13:00]",
             "items": [
-              "Time the study to your peak bracket: skip the cost seg in a low-income purchase year, then run it through a 3115 once income pushes into the 37% bracket and accelerate all the depreciation into that year [PorterKinney — G6l9WU9XBgI @ 00:08:46].",
-              "If the property was a short-term rental with an average stay under 30 days, use the same 3115 statement to correct the structure's life from 27.5 years to 39 years while applying the study [Tax Modern — hjpQzDqWetI @ 00:15:38].",
+              "Time the study to your peak bracket: skip the cost seg in a low-income purchase year, then run it through a 3115 once income pushes into the 37% bracket and accelerate all the depreciation into that year [PorterKinney — G6l9WU9XBgI @ 00:08:46]. [0wGT1LCIPkY @ 00:13:54]",
+              "If the property was a short-term rental with an average stay under 30 days, use the same 3115 statement to correct the structure's life from 27.5 years to 39 years while applying the study [Tax Modern — hjpQzDqWetI @ 00:15:38]. [Tax Modern — hjpQzDqWetI @ 00:20:15]",
               "Ask during bidding whether the project will qualify for 179D and whether the owner will allocate it to you, and line up the third-party engineer before the project ends rather than after [George Ghazarian, CPA — Exr84oxoKzc @ 00:04:26].",
               "Treat the allocation as a bargaining chip: nonprofit owners have negotiated reduced construction costs, extended warranty periods and donations back to campus programs from design teams in exchange for the 179D allocation [Cherry Bekaert — zU4xMPqHWY0 @ 00:07:05]."
             ]
@@ -5371,7 +5371,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four kill switches before you file the catch-up or the 179D claim",
-            "body": "Each gate below comes from a trap a practitioner hit or flagged directly. If any one fails, stop and fix it before the return goes out.",
+            "body": "Each gate below comes from a trap a practitioner hit or flagged directly. If any one fails, stop and fix it before the return goes out. [Cherry Bekaert — 0wGT1LCIPkY @ 00:16:06]",
             "items": [
               "Five-year lookback: this cost segregation method change can only be applied once every five years, so confirm no prior change sits in that window [Tax Modern — hjpQzDqWetI @ 00:08:27].",
               "Placed-in-service check: depreciation starts when the property is ready and available for rental use, not at closing, so verify the date before booking year-one deductions [Asset Wise Institute — e9edFqL1urU @ 00:06:50].",
@@ -5687,7 +5687,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "353727d5cb2a3289"
+      "revision": "8009a17774f400a9"
     },
     {
       "id": "Q9",
@@ -5740,7 +5740,7 @@
         {
           "title": "The Practitioner Consensus: Dollar-for-Dollar Credit, a 28-Day Clock, and Screening Every Hire",
           "paragraphs": [
-            "Every practitioner frames WOTC the same way: a federal credit paid for hiring from roughly ten targeted groups, applied dollar for dollar against tax rather than as a deduction. Fenton Tax Help puts it in operator terms: a business owing $20,000 that qualifies for a $5,000 WOTC drops its bill to $15,000 [3iHBB7snmho @ 00:01:33]. TGG Accounting calls the baseline $2,400 per qualifying hire 'newfound money' generated just by making a hiring decision [DBpv31eMcBA @ 00:00:53]. The ceiling everyone quotes is $9,600 per qualified employee. The target list repeats across speakers: SNAP households, TANF and long-term TANF recipients, qualified veterans, ex-felons hired within a year of conviction or release, designated community residents in empowerment zones or rural renewal counties, vocational rehab referrals, summer youth, SSI recipients, and long-term unemployed with 27 consecutive weeks out of work. Workstream's Lydia stresses the street reality that the program is not about ex-cons; SNAP is the dominant bucket, and a hire qualifies even when only a family member draws the benefit [3hIbQPQR66Y @ 00:02:13]. Gift CPAs lays down the exclusions: no relatives or dependents, no majority owners, and no former employees regardless of how long they have been gone, so firing and rehiring to manufacture the credit is dead on arrival [RzWkA9XcT7g @ 00:01:59].",
+            "Every practitioner frames WOTC the same way: a federal credit paid for hiring from roughly ten targeted groups, applied dollar for dollar against tax rather than as a deduction. Fenton Tax Help puts it in operator terms: a business owing $20,000 that qualifies for a $5,000 WOTC drops its bill to $15,000 [3iHBB7snmho @ 00:01:33]. TGG Accounting calls the baseline $2,400 per qualifying hire 'newfound money' generated just by making a hiring decision [DBpv31eMcBA @ 00:00:53]. The ceiling everyone quotes is $9,600 per qualified employee. The target list repeats across speakers: SNAP households, TANF and long-term TANF recipients, qualified veterans, ex-felons hired within a year of conviction or release, designated community residents in empowerment zones or rural renewal counties, vocational rehab referrals, summer youth, SSI recipients, and long-term unemployed with 27 consecutive weeks out of work. Workstream's Lydia stresses the street reality that the program is not about ex-cons; SNAP is the dominant bucket, and a hire qualifies even when only a family member draws the benefit [3hIbQPQR66Y @ 00:02:13]. Gift CPAs lays down the exclusions: no relatives or dependents, no majority owners, and no former employees regardless of how long they have been gone, so firing and rehiring to manufacture the credit is dead on arrival [RzWkA9XcT7g @ 00:01:59]. [3iHBB7snmho @ 00:03:11]",
             "The single hard deadline every speaker hammers is 28 days. Gift CPAs is blunt: Form 8850 and the accompanying Form 9061 must reach the State Workforce Agency by day 28 after the start date, and if they do not, 'don't bother doing it,' because no credit will be granted [RzWkA9XcT7g @ 00:05:34]. Fenton Tax Help repeats it as 'no exceptions' and lists late filing as the number-one reason businesses lose the credit [3iHBB7snmho @ 00:08:39]. Buffalo Tax Strategies adds the mailing detail that matters operationally: the packet must be postmarked within 28 days of hire or the application is immediately denied, so the forms belong inside the same envelope as initial hiring paperwork [AUiM2KAknsw @ 00:02:25]. Paul Corellis of MP: Wired for HR reports watching employers who collected forms and sat on them until long after the fact, and it 'didn't go well for them,' because agencies check the hire date and reject anything past the window [tAf8rI1hwtc @ 00:25:25]. The clock runs from the start date, not the offer date: someone hired today but starting Monday is measured from Monday. That same deadline is why the credit is forward-only; there is no retroactive sweep of past hires the way ERTC allowed.",
             "The third pillar of agreement is that every new hire fills out the screening form, no cherry-picking. Gift CPAs warns that selecting one employee over another to complete Form 8850 creates a discrimination issue, so everyone signs it even if they plainly do not qualify [RzWkA9XcT7g @ 00:04:57]. Eric Lynch of The TLC Companies, who ran blue-collar staffing employing hundreds of thousands of lower-income workers, says their old shop 'just submitted for everybody no matter what,' and Doug Simon of WOTC.com calls it 'brushing your teeth,' because people do not know they live in an empowerment zone and prideful households hide benefits; Simon's two-word takeaway is 'capture rate' [kuYWnLG5-A4 @ 00:24:28]. The ReadyATS hosts land on the same logic: screening everyone upfront automatically means no eligible hire slips through because a manager forgot to ask [KqRldQ_XlyA @ 00:11:54]. The eligibility hit rate that justifies the habit clusters tightly. Simon uses the Department of Labor figure of 20 percent of new hires, Corellis cites estimates of up to 20 percent varying by industry, and ReadyATS cites research putting 12 to 15 percent of a typical restaurant workforce in range [tAf8rI1hwtc @ 00:06:41]. Lynch says the credits were material to their former staffing firm's profit and loss every year."
           ],
@@ -5861,7 +5861,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Field Moves That Raise Capture Rate And Turn The Credit Into A Hiring Lever",
-            "body": "Four tactics practitioners use to get more forms completed, more hires certified, and more value out of each certified dollar.",
+            "body": "Four tactics practitioners use to get more forms completed, more hires certified, and more value out of each certified dollar. [Gift CPAs — RzWkA9XcT7g @ 00:05:34]",
             "items": [
               "Split the ex-felon and veteran screener questions away from the SNAP, welfare and residency questions; Lydia reports applicants are about 20 percent less likely to fill out the form when they see ex-felon wording [Workstream — 3hIbQPQR66Y @ 00:06:34].",
               "Drop the 8850 right next to the I-9 in electronic onboarding; Doug Simon says clients have had success there because much of the I-9 data is what the 8850 asks for anyway [The TLC Companies — kuYWnLG5-A4 @ 00:19:52].",
@@ -6038,7 +6038,7 @@
         "Send Form 8850 with Form 9061, or 9062 for agency referrals, to the state workforce agency within 28 days of the start date [MP: Wired for HR — tAf8rI1hwtc @ 00:16:44].",
         "Track hours and wages for each certified hire against the 120 and 400 hour marks using W-2 data and a payroll register [Buffalo Tax Strategies — AUiM2KAknsw @ 00:03:38].",
         "Claim the credit on Form 5884 with the business return and carry any unused amount back one year or forward 20 years [David Fiene — dg087iZZfsQ @ 00:05:10].",
-        "Generate the 5884 two to four times a year based on hiring volume and route each credit to your CPA as it is created [The TLC Companies — kuYWnLG5-A4 @ 00:09:39]."
+        "Generate the 5884 two to four times a year based on hiring volume and route each credit to your CPA as it is created [The TLC Companies — kuYWnLG5-A4 @ 00:09:39]. [dg087iZZfsQ @ 00:04:20]"
       ],
       "statutory_citations": [
         {
@@ -6336,7 +6336,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "f8843f4599b42836"
+      "revision": "74c21c294783430f"
     },
     {
       "id": "Q10",
@@ -6382,7 +6382,7 @@
           "value": "$5.65 per square foot (up from $5.36 in 2023)",
           "confidence": "attributed_practitioner_claim",
           "context": "The IRA raised 179D from $1.80 to $5 and indexed it to inflation. The maximum requires performance 50% better than ASHRAE 90.1.",
-          "source": "[Regenerative Shift — qYAmJlpkzAw @ 00:09:42] [Biz-Reps — sY8onoIne8Q @ 00:05:48]"
+          "source": "[Regenerative Shift — qYAmJlpkzAw @ 00:09:42] [qYAmJlpkzAw @ 00:39:41]"
         }
       ],
       "sections": [
@@ -6512,7 +6512,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Field Moves That Protect the Window and the Claim Value",
-            "body": "These are the small execution details practitioners use to keep a valid claim from dying on a technicality or leaking value.",
+            "body": "These are the small execution details practitioners use to keep a valid claim from dying on a technicality or leaking value. [SC DEW — ujWX1IZPyFc @ 00:05:22]",
             "items": [
               "Hand Form 8850 to the candidate at the job offer, which the IRS liaisons call best practice. Past 28 days, the state agency will likely decline the request [VA OSDBU (On Demand) — onLA9L1sYIc @ 00:49:10]. [onLA9L1sYIc @ 00:18:03]",
               "Postage meter stamps do not satisfy the postmark rule, and email or fax submissions are not accepted. Use the e-file portal or a real postmark on mailed packets [SC DEW — ujWX1IZPyFc @ 00:07:11].",
@@ -6550,7 +6550,7 @@
         {
           "heading": "Section 3: Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
-            "The sharpest split on WOTC paperwork is when the Form 8850 lands in front of the applicant. Workforce3One draws a hard line: the 8850 needs to be completed on or before the day the job offer is made [w5ydUbSH5TI @ 00:02:11]. Workforce3One also wants eligibility documentation attached to the 9061. Jason D. Knott runs a looser pre-hire play where the employer may ask before hiring and the worker is free to refuse. His worked example walks an April 22 information date, an April 29 offer, and a May 2 hire before pulling line 24 documents such as police reports and criminal records for an ex-felon driver [RmnPUe0eO7s @ 00:07:14]. Knott also has the 9061 completed jointly. The IRS stakeholder liaisons on the VA OSDBU webinar take a third position on proof: certification rides on the employee's self-check, and if the applicant checks the box saying yes to receiving payments, that is all you need [onLA9L1sYIc @ 00:37:25]. Those same liaisons say the gave-information date must sit on or before the offered date and call handing the form over at the job offer best practice. SC DEW resolves the documentation standoff operationally, telling employers never to hold a request while waiting for documentation [ujWX1IZPyFc @ 00:05:42].",
+            "The sharpest split on WOTC paperwork is when the Form 8850 lands in front of the applicant. Workforce3One draws a hard line: the 8850 needs to be completed on or before the day the job offer is made [w5ydUbSH5TI @ 00:02:11]. Workforce3One also wants eligibility documentation attached to the 9061. Jason D. Knott runs a looser pre-hire play where the employer may ask before hiring and the worker is free to refuse. His worked example walks an April 22 information date, an April 29 offer, and a May 2 hire before pulling line 24 documents such as police reports and criminal records for an ex-felon driver [RmnPUe0eO7s @ 00:07:14]. Knott also has the 9061 completed jointly. The IRS stakeholder liaisons on the VA OSDBU webinar take a third position on proof: certification rides on the employee's self-check, and if the applicant checks the box saying yes to receiving payments, that is all you need [onLA9L1sYIc @ 00:37:25]. Those same liaisons say the gave-information date must sit on or before the offered date and call handing the form over at the job offer best practice. SC DEW resolves the documentation standoff operationally, telling employers never to hold a request while waiting for documentation [ujWX1IZPyFc @ 00:05:42]. [RmnPUe0eO7s @ 00:08:06]",
             "Target-group definitions do not line up across the agencies running the program. SC DEW pays the $2,400 SNAP credit on six consecutive months of benefits for ages 18 to 39 [ujWX1IZPyFc @ 00:01:38], while the IRS liaisons read the same group as the previous six months or at least three of the previous five months [onLA9L1sYIc @ 00:13:02]. Veteran SNAP splits too: SC DEW measures three of the 15 months prior to hire, and the IRS speaker said first 15 months of employment. Filing location is another fault line. The VA OSDBU slides said file in each employee's state, the form instructions say the business's state, and the speakers told employers to follow the form; meanwhile Louisiana's Nicole Larrison insists the program is the same in every state. Sizing the prize diverges as well. WOTC Planet pitches anywhere from $1,200 to $9,600 per qualifying hire across 14 detailed situations [OtVpur6j8k8 @ 00:00:39], and Workforce3One quotes the same $1,200 to $9,600 band for each WOTC-eligible hire. Larrison instead frames the typical maximum near $2,400 on first-year wages capped around $6,000, with veterans reaching $9,600, and walks nine target groups [xtpFtLZJyrM @ 00:08:58]. Both camps agree there is no cap on the number of qualifying hires.",
             "On R&D catch-up, Cherry Bekaert's two panels converge on a playbook but leave operators real choices. One team says the most advantageous move in most cases is taking the deduction in the current year [IYUnmXCy8I0 @ 00:10:25], and recommends 2025 or 2026 to dodge the refund wait and keep gross credits; spreading over two years can help with the QBI wage limit. The other team lays out four options, running out amortization, deducting in 2025, splitting 50/50 across 2025 and 2026, or amending, then concludes it does not make sense to go back and amend for the myriad of reasons listed [nR3lgfqRNqg @ 00:20:26]. Carolyn Smith Driscoll adds that 280C should be run both ways. On 179D, the Regenerative Shift panel openly disagrees on minimum building size: Caleb Quaid calls 12,500 square feet on the edge and says 15,000 to 20,000 works, while CPA Randy Lucas puts the cutoff around 20,000 to 25,000, down from 50,000, warning against spending $12 to get a $10 tax deduction [qYAmJlpkzAw @ 00:50:47]. Rich Smith pushes the other direction, pitching roughly $330,000 in claimed savings on a two-story building just over 5,000 square feet by stacking cost segregation, 179D, and 45L [6593ENbIrIY @ 00:00:17]."
           ],
@@ -6613,7 +6613,7 @@
           "paragraphs": [
             "The WOTC kill switch is the 28-day clock. Workforce3One says forms must be submitted within 28 days after the new employee starts [w5ydUbSH5TI @ 00:03:41], and Louisiana's Nicole Larrison calls it an IRS mandated deadline with no way around it, postmarked or uploaded inside the window [xtpFtLZJyrM @ 00:20:41]. SC DEW adds a mailroom trap: postage meter stamps do not satisfy the postmark rule, and email or fax submissions are refused outright, leaving only e-file or mail [ujWX1IZPyFc @ 00:07:11]. The IRS liaisons expect the state agency to decline anything past 28 days. The only reported escape hatch was narrow: Notice 2021-43 extended the deadline to November 8, 2021 solely for designated community resident and summer youth hires made during the empowerment zone lapse. The second trap is hours. Jason D. Knott warns that a hire working only 20 hours in the year produces no credit, since nothing federal is available below 120 hours [RmnPUe0eO7s @ 00:11:55], and Workforce3One repeats the 120-hour floor before filing. Knott's percentages bite at the margin too: 25 percent of wages between 120 and 400 hours, 40 percent at 400 or more. Rehires, relatives, and 1099 workers are dead on arrival per SC DEW.",
             "Sales Tax Sisters Stephanie and Eric Thomas report the refund side bites back. A material refund can trigger an audit of the whole company, because the state is not going to hand over $200,000 if you owe it a penny [LibBgjGxja4 @ 00:01:30]. The old shortcut of self-crediting on a return or filing an amended return is closing: one client tried it recently and was refused, with the state's position that it will not give you the use of a refund it has not verified [LibBgjGxja4 @ 00:02:28]. Expect desk audits, and expect clients who fat-finger an extra zero to grind through the full refund process anyway. Their remedy: documentation, documentation, documentation; do not throw money at this; keep records from the old system when switching platforms; and remember that automation is garbage in, garbage out, so the audit trail must cover the entire audit period [LibBgjGxja4 @ 00:05:34]. Auditor John Kelly of Professional Workshops Inc. confesses a parallel blind spot on the review side: he always forgets to read the minutes, and missing items buried there makes the auditor look really silly, even though reading minutes is required in five or six or 10 sections [loBLG0SW_90 @ 00:01:22].",
-            "On R&D, Cherry Bekaert's Vivian Kors and Brian Moors list the amending traps firsthand: a reduced credit under 280C, refund claims taking up to a year, IRS data scans that may wrongly trigger CCM, and deferred-tax-asset pricing exposure from ownership and rate changes [nR3lgfqRNqg @ 00:14:03]. They report court results running 90 to 95 percent unfavorable to taxpayers, citing Meyer Borgman, where payment was not contingent on success, and Moore, where the COO's time was undocumented; examiners attack funded research more than whether you performed qualified research [nR3lgfqRNqg @ 00:52:48]. Have contracts reviewed before execution, they advise. State windows slam shut fast: once a 30-day window closes you are out of luck, and one $5 million pool was exhausted by March. On 179D, Rich Smith warns the energy model must be certified before installation, so December calls are too late, and that documentation is just as important as the upgrade because without it 179D falls apart [jW2x9diynM0 @ 00:05:14]. The Regenerative Shift panel adds that missing prevailing wage and apprenticeship means an 80 percent cut, and the 90.1-2007 baseline gives way after 2027 to a lighting baseline 56 percent stricter and an envelope baseline 25 percent stricter [qYAmJlpkzAw @ 00:23:38]. [IYUnmXCy8I0 @ 00:34:55] [Cherry Bekaert — nR3lgfqRNqg @ 00:39:46] [Cherry Bekaert — nR3lgfqRNqg @ 00:49:10] [Regenerative Shift — qYAmJlpkzAw @ 00:32:27]"
+            "On R&D, Cherry Bekaert's Vivian Kors and Brian Moors list the amending traps firsthand: a reduced credit under 280C, refund claims taking up to a year, IRS data scans that may wrongly trigger CCM, and deferred-tax-asset pricing exposure from ownership and rate changes [nR3lgfqRNqg @ 00:14:03]. They report court results running 90 to 95 percent unfavorable to taxpayers, citing Meyer Borgman, where payment was not contingent on success, and Moore, where the COO's time was undocumented; examiners attack funded research more than whether you performed qualified research [nR3lgfqRNqg @ 00:52:48]. Have contracts reviewed before execution, they advise. State windows slam shut fast: once a 30-day window closes you are out of luck, and one $5 million pool was exhausted by March. On 179D, Rich Smith warns the energy model must be certified before installation, so December calls are too late, and that documentation is just as important as the upgrade because without it 179D falls apart [jW2x9diynM0 @ 00:05:14]. The Regenerative Shift panel adds that missing prevailing wage and apprenticeship means an 80 percent cut, and the 90.1-2007 baseline gives way after 2027 to a lighting baseline 56 percent stricter and an envelope baseline 25 percent stricter [qYAmJlpkzAw @ 00:23:38]. [IYUnmXCy8I0 @ 00:34:55] [Cherry Bekaert — nR3lgfqRNqg @ 00:39:46] [Jason D. Knott — RmnPUe0eO7s @ 00:03:04] [Cherry Bekaert — nR3lgfqRNqg @ 00:49:10] [Regenerative Shift — qYAmJlpkzAw @ 00:32:27]"
           ],
           "table": {
             "caption": "Firsthand traps and the economic hit practitioners report [ujWX1IZPyFc @ 00:05:42]",
@@ -6671,7 +6671,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill-Switch Checks Before Any Claim Goes Out",
-            "body": "Every one of these gates comes from a deadline, hour floor, refund audit, or certification miss that practitioners watched destroy a claim.",
+            "body": "Every one of these gates comes from a deadline, hour floor, refund audit, or certification miss that practitioners watched destroy a claim. [Rich Smith — jW2x9diynM0 @ 00:05:14]",
             "items": [
               "Calendar the 28-day postmark or upload deadline from each start date and never rely on postage meter stamps, email, or fax [SC DEW — ujWX1IZPyFc @ 00:07:11].",
               "Confirm at least 120 hours worked before claiming, because a hire at 20 hours in the year yields zero credit [Jason D. Knott — RmnPUe0eO7s @ 00:11:55].",
@@ -7003,7 +7003,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "af511174c8aec744"
+      "revision": "3c932ebedd9dd102"
     },
     {
       "id": "Q11",
@@ -7017,7 +7017,7 @@
       "subtitle": "No-win-no-pay fee rules, vetting contingency arrangements, contingency-based cost reduction consultants, Medicare Shared Savings Program ACO mechanics and rule changes, gainsharing and co-management, contract contingencies, and IATF 16949 contingency-planning audits",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners across healthcare, law, real estate, manufacturing audits and corporate expense recovery converge on one model: get paid from measured results against a defensible baseline. Expense Consulting audits telecom, waste and utilities at no cost to start and shares the savings; McDivitt fronts case costs with no monthly bills. In MSSP, ACOs bill fee-for-service and earn bonuses only after clearing a roughly 3% minimum savings corridor, with quality setting bonus size. Fredrikson caps physician gainsharing near 50% and uses 85/90/95% tiers rather than all-or-nothing triggers. Markovitz shows dispersed convener ACOs earning about $171 per beneficiary versus $95 for local ones, with strategic clinician selection the leading suspect. The friction: Aaron Hall warns contingency lawyers look out for themselves first, and IATF auditors hand out major nonconformances for undocumented, untested contingency plans. [Expense Consulting — o2wyRpIYL0w @ 00:01:34] [Health Affairs — Zzb5OKFwcbg @ 00:11:28] [Fredrikson — VMuMGmjYplc @ 00:34:48] [VMuMGmjYplc @ 00:22:59]",
+      "executive_summary": "Practitioners across healthcare, law, real estate, manufacturing audits and corporate expense recovery converge on one model: get paid from measured results against a defensible baseline. Expense Consulting audits telecom, waste and utilities at no cost to start and shares the savings; McDivitt fronts case costs with no monthly bills. In MSSP, ACOs bill fee-for-service and earn bonuses only after clearing a roughly 3% minimum savings corridor, with quality setting bonus size. Fredrikson caps physician gainsharing near 50% and uses 85/90/95% tiers rather than all-or-nothing triggers. Markovitz shows dispersed convener ACOs earning about $171 per beneficiary versus $95 for local ones, with strategic clinician selection the leading suspect. The friction: Aaron Hall warns contingency lawyers look out for themselves first, and IATF auditors hand out major nonconformances for undocumented, untested contingency plans. [Expense Consulting — o2wyRpIYL0w @ 00:01:34] [VMuMGmjYplc @ 00:22:59] [Health Affairs — Zzb5OKFwcbg @ 00:11:28] [Fredrikson — VMuMGmjYplc @ 00:34:48]",
       "key_metrics": [
         {
           "label": "Physician gainsharing split ceiling",
@@ -7057,7 +7057,7 @@
           "heading": "Section 1: The Practitioner Consensus",
           "paragraphs": [
             "Every practitioner selling on contingency runs the same core bargain: the client fronts nothing, and the operator eats only from the result. Expense Consulting audits telecom, waste, supplies and utilities off-site, starts at no cost, and splits the savings it finds, then keeps auditing invoices on an ongoing basis [o2wyRpIYL0w @ 00:01:34]. McDivitt Law Firm frames the identical deal for litigation: no upfront money, no monthly bills, the lawyer fronts expert and medical-record costs, and calls and emails are never billed, because 'the lawyer's incentive is to just do work' [61zkacizavY @ 00:01:25]. Medicare's Shared Savings Program bolts the same logic onto physician practices. Advisory Board explains that providers keep billing fee-for-service exactly as normal, and a bonus is earned on top only when the ACO beats a spending target [hGtjN7H07Bo @ 00:00:48]. That target is built from historical cost, so a $10,000 historical cost could translate into a target of less than $9,800, and the ACO is on the hook for all of a patient's care, even from providers outside the ACO. Land above target and there is no bonus; miss by too much and Medicare can demand money back [hGtjN7H07Bo @ 00:01:41]. The upside is a check with few strings attached, but, as Advisory Board warns, the devil is in the details.",
-            "The second point of agreement is that the benchmark is the entire game, and whoever controls the baseline controls the payout. Reyann Davis of Value Health Innovations describes the MSSP benchmark as three years of history, trended forward and risk-adjusted, with participation running by TIN rather than by individual provider and a 5,000-beneficiary floor on traditional Medicare lives [EotsrYaUjUs @ 00:07:04]. Dr. Adam Markovitz goes further: these are voluntary programs built on benchmarks, 'and any benchmark can be gamed,' and every new anti-gaming rule adds complexity that only increases demand for conveners [Zzb5OKFwcbg @ 00:22:28]. On the gainsharing side, Fredrikson's lawyers distill the OIG advisory opinions into the same discipline: cap the payments, tie them to prior utilization, and disclose the arrangement, since a key element of a kickback is that it is secret [VMuMGmjYplc @ 00:12:12]. Quality is the second lock on the vault. Advisory Board states plainly that quality determines how big the bonus is, and an ACO that sacrifices quality to cut costs will not be rewarded for it [hGtjN7H07Bo @ 00:02:17]. The operator lesson across all four speakers is identical: savings only count when measured against a defensible historical baseline, with quality scores holding, and with the arrangement documented in the open.",
+            "The second point of agreement is that the benchmark is the entire game, and whoever controls the baseline controls the payout. Reyann Davis of Value Health Innovations describes the MSSP benchmark as three years of history, trended forward and risk-adjusted, with participation running by TIN rather than by individual provider and a 5,000-beneficiary floor on traditional Medicare lives [EotsrYaUjUs @ 00:07:04]. Dr. Adam Markovitz goes further: these are voluntary programs built on benchmarks, 'and any benchmark can be gamed,' and every new anti-gaming rule adds complexity that only increases demand for conveners [Zzb5OKFwcbg @ 00:22:28]. On the gainsharing side, Fredrikson's lawyers distill the OIG advisory opinions into the same discipline: cap the payments, tie them to prior utilization, and disclose the arrangement, since a key element of a kickback is that it is secret [VMuMGmjYplc @ 00:12:12]. Quality is the second lock on the vault. Advisory Board states plainly that quality determines how big the bonus is, and an ACO that sacrifices quality to cut costs will not be rewarded for it [hGtjN7H07Bo @ 00:02:17]. The operator lesson across all four speakers is identical: savings only count when measured against a defensible historical baseline, with quality scores holding, and with the arrangement documented in the open. [lKGpIaNHgRw @ 00:03:04]",
             "Contingency in the planning sense draws the same consensus: the escape hatch has to be written, owned, and tested before the crisis hits. Jeb Smith calls a purchase contingency an if/then escape clause, and under the California purchase agreement it buys 17 days of due diligence while protecting earnest money in escrow, typically 3% of price, or $15,000 on a $500,000 home [HDpLh9uRXMo @ 00:04:05]. The moment the buyer signs a full release, that deposit is at risk and in theory becomes the seller's money. The IATF 16949 auditors apply identical logic to plants. simpleQuE ranks contingency planning a top-10 certification-body nonconformance and stresses the plan 'is not intended to be a method of prevention' [Sf10tIpwF74 @ 00:00:25]. Requirements include annual multidisciplinary review, periodic simulation testing with records, staff training, and customer approval of alternate sites. The IATF 16949 Auditing channel shows what happens when that discipline lapses: an audited site with only emails instead of a documented action plan, last reviewed 15 months earlier, took a major nonconformance because the customer had already been disrupted [4-TMYIb48FA @ 00:04:38]. Ownership belongs with top management, not a single individual [4-TMYIb48FA @ 00:05:39]. Every one of these speakers agrees that an unwritten, untested, single-owner contingency is effectively no contingency."
           ],
           "table": {
@@ -7177,7 +7177,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Insider Pro-Tips From the Practitioners",
-            "body": "The moves practitioners use to widen the savings spread, protect the payout, and keep deals moving on time.",
+            "body": "The moves practitioners use to widen the savings spread, protect the payout, and keep deals moving on time. [Fredrikson — VMuMGmjYplc @ 00:11:33]",
             "items": [
               "Start risk-score capture and annual wellness visits during the benchmark years, because Davis flags that 2024 counted as a benchmark year and documentation must support the coding [Reyann Davis — EotsrYaUjUs @ 00:30:18]",
               "Do not just trust the data because the payer said so: Forster validates third-party and payer data with clinical input before tiering any preferred network [Garrett Schmitt — UEDbkKJ-9Xk @ 00:18:12]",
@@ -7352,7 +7352,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Hard Stops Before Money or Certification Moves",
-            "body": "Each gate below comes straight from a loss, a major nonconformance, or a missed check that a practitioner reported firsthand. Clear all four before signing a contingency arrangement, a shared-savings agreement, or a contingency plan sign-off.",
+            "body": "Each gate below comes straight from a loss, a major nonconformance, or a missed check that a practitioner reported firsthand. Clear all four before signing a contingency arrangement, a shared-savings agreement, or a contingency plan sign-off. [Advisory Board — hGtjN7H07Bo @ 00:02:17] [Fredrikson — VMuMGmjYplc @ 00:57:58]",
             "items": [
               "Block sign-off on any contingency plan that lives only in emails or has gone more than a year without review; the 15-month-old, email-only plan drew a major NC once the customer was disrupted [IATF 16949 Auditing — 4-TMYIb48FA @ 00:04:38].",
               "Reject any gainsharing metric the physicians cannot fully control; a $100,000 bonus at 90% on-time starts died at about 87% on anesthesia and nursing delays [Fredrikson — VMuMGmjYplc @ 00:20:34].",
@@ -7684,7 +7684,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "55fb722ce42c8ac3"
+      "revision": "4629de85953bfc91"
     },
     {
       "id": "Q12",
@@ -7858,7 +7858,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small Moves That Get Claims Read, Paid and Kept",
-            "body": "Four field tactics the operators use to get the counterparty to read their numbers, pay the claim and stop the overpayments from coming back.",
+            "body": "Four field tactics the operators use to get the counterparty to read their numbers, pay the claim and stop the overpayments from coming back. [PM Business Advisors — ePf76grjr8U @ 00:00:30]",
             "items": [
               "Submit unique characteristics as a Google link so you can see who opens them and when; if nobody has clicked in three weeks, nudge your SPS and the whole group [Route Consultant — 39UxCZgtvHU @ 00:24:34]",
               "Before chasing refunds, run the CBP smell test on your own files: the 7501 value should match the commercial invoice and payments, and weight, quantity and dates should all line up [Flexport — xtorVFI9g4c @ 00:18:56]",
@@ -8017,7 +8017,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Pre-Filing Gate Before Any Recovery or Renegotiation Claim Goes Out",
-            "body": "Every item below comes from a loss, delay, or rejection a practitioner hit firsthand. Clear all four before submitting a refund claim, a CAPE upload, a CAM payment, or a FedEx renegotiation request.",
+            "body": "Every item below comes from a loss, delay, or rejection a practitioner hit firsthand. Clear all four before submitting a refund claim, a CAPE upload, a CAM payment, or a FedEx renegotiation request. [Route Consultant — -AnzYDP3LQw @ 00:08:37] [39UxCZgtvHU @ 00:10:06]",
             "items": [
               "Submit unique characteristics four to six months ahead through a Google link that shows who opened it and when, and resubmit every year because last year's file may not be saved [Route Consultant — 39UxCZgtvHU @ 00:24:34]. [39UxCZgtvHU @ 00:34:56]",
               "Before a CAPE upload, add 80 days to each liquidation date, confirm a US ACH account is linked in ACE, and confirm no drawback was claimed on any line of the entry [Flexport — xtorVFI9g4c @ 00:47:05].",
@@ -8333,11 +8333,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "4af7b55b995f943f"
+      "revision": "b377c25380b878c5"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 75618,
+  "total_word_count": 75918,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol038_contingent_bill_audit_and_tax_credit_recovery_corpus.json.",
-  "updated_at": "2026-11-27T02:24:33Z"
+  "updated_at": "2026-11-27T06:24:07Z"
 }

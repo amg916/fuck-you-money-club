@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Defense, plaintiff, mediator, and bench practitioners agree the MDL is the dominant container for mass harm: LawShelf puts MDLs at 39% of open federal cases, Sullivan & Cromwell says 'closer to 70 percent' of civil cases, and Judge Robreno reports more than 98% of cases never reach trial. Consolidation under §1407 hands one transferee judge discovery, Daubert, and dispositive motions, followed by leadership slates, sworn plaintiff fact sheets, and bellwethers that price the inventory into settlement grids. The street numbers are hard: a testosterone funnel of about 600 cases cut to 8 trials, Vioxx settling for $4.85B with about one-third to fees, and $20–40M in discovery spend. Practitioners split on bellwether selection, Lone Pine orders, remand, and Rule 16.1 coordinating counsel, with defense voices pushing early vetting and plaintiff voices resisting blanket rules. [Sullivan & Cromwell LLP — X7eQYHQmnm8 @ 00:02:35] [LVcpWtomEvU @ 00:07:28] [sozfq7mjvKE @ 00:02:10] [The Federalist Society — vk0M8TfTG9g @ 00:17:07] [The Federalist Society — LVcpWtomEvU @ 00:46:03]
+Defense, plaintiff, mediator, and bench practitioners agree the MDL is the dominant container for mass harm: LawShelf puts MDLs at 39% of open federal cases, Sullivan & Cromwell says 'closer to 70 percent' of civil cases, and Judge Robreno reports more than 98% of cases never reach trial. Consolidation under §1407 hands one transferee judge discovery, Daubert, and dispositive motions, followed by leadership slates, sworn plaintiff fact sheets, and bellwethers that price the inventory into settlement grids. The street numbers are hard: a testosterone funnel of about 600 cases cut to 8 trials, Vioxx settling for $4.85B with about one-third to fees, and $20–40M in discovery spend. Practitioners split on bellwether selection, Lone Pine orders, remand, and Rule 16.1 coordinating counsel, with defense voices pushing early vetting and plaintiff voices resisting blanket rules. [Sullivan & Cromwell LLP — X7eQYHQmnm8 @ 00:02:35] [LVcpWtomEvU @ 00:07:28] [sozfq7mjvKE @ 00:02:10] [The Federalist Society — vk0M8TfTG9g @ 00:17:07] [The Federalist Society — LVcpWtomEvU @ 00:46:03] [The Federalist Society — vk0M8TfTG9g @ 00:37:28]
 
 ### Key Metrics
 
@@ -70,11 +70,11 @@ The money mechanics expose exactly how heavy the transaction costs run. Seeger r
    - Burnick's testosterone model paired plaintiff fact sheets with pool stratification, cross-cutting issues, and bellwether discovery, avoiding '$10 million gathering medical records' [The Federalist Society — LVcpWtomEvU @ 00:57:14]
 4. Run the Bellwether Funnel Into a Grid
    - Narrow a randomized pool through core discovery to a handful of trials, then price the inventory into buckets.
-   - Testosterone ran about 600 to 100 randomized to 32 in core discovery to 8 tried, with selected cases dismissable only with prejudice [The Federalist Society — vk0M8TfTG9g @ 00:35:27]
+   - Testosterone ran about 600 to 100 randomized to 32 in core discovery to 8 tried, with selected cases dismissable only with prejudice [The Federalist Society — vk0M8TfTG9g @ 00:35:27] [X7eQYHQmnm8 @ 00:03:57] [The Federalist Society — vk0M8TfTG9g @ 00:48:54]
 
 > **INSIDER PRO-TIPS — Cheap Leverage Moves Practitioners Actually Use**
 > 
-> Low-cost moves that cut record-collection spend, speed access to the court, and sharpen expert fights inside an MDL.
+> Low-cost moves that cut record-collection spend, speed access to the court, and sharpen expert fights inside an MDL. [The Federalist Society — LVcpWtomEvU @ 00:21:11]
 > - Front-load proof: Seeger now requires a pharmacy record and proof of income, because collecting medical records across an inventory can run 'tens of millions' [The Federalist Society — vk0M8TfTG9g @ 00:56:39]
 > - Use minimal verification instead of full expert reports: a qualified doctor attests that the product caused the injury, no full expert report needed [The Federalist Society — LVcpWtomEvU @ 00:14:37]
 > - Contact the special master directly rather than hiring local counsel, and build in camera communication into the appointment letter [Upchurch Watson White & Max Mediation Group — 10ygaMXLKfM @ 00:20:21]
@@ -122,7 +122,7 @@ Procedural and control traps hit the claimant file directly. LawShelf warns that
 
 > **OPERATOR GATE — Four Traps To Clear Before Scaling An MDL Docket**
 > 
-> Each gate below comes from losses, exclusions, dismissals, or stranded money that practitioners saw firsthand inside consolidated dockets. Clear all four before adding more claimants to the inventory.
+> Each gate below comes from losses, exclusions, dismissals, or stranded money that practitioners saw firsthand inside consolidated dockets. Clear all four before adding more claimants to the inventory. [Center for Litigation and Courts — ZZ-JHbBTjyw @ 00:14:15] [X7eQYHQmnm8 @ 00:06:14]
 > - Audit every file for disability and injury claims that would collapse under trial selection, because a wood-chopping video and a speedboat trophy shrank one inventory once trial-readiness certification hit [The Federalist Society — vk0M8TfTG9g @ 00:52:08].
 > - Calendar every plaintiff fact sheet deadline, because fact sheets are sworn with perjury exposure and late filings can lead to dismissal [LawShelf — sozfq7mjvKE @ 00:12:39].
 > - Match each expert to the exact product and method at issue, because a forklift expert was excluded for lacking forklift-specific expertise [McGuireWoods LLP — tBtb3Kmq3ZA @ 00:18:39].

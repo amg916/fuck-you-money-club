@@ -74,7 +74,7 @@ Paid placement and expansion run on hard settings. Surge Digital Marketing says 
 
 > **INSIDER PRO-TIPS — Small moves practitioners use to get more out of Maps and LSA**
 > 
-> These are low-cost adjustments the speakers say shift lead quality, ranking weight, or prospecting yield without adding ad spend.
+> These are low-cost adjustments the speakers say shift lead quality, ranking weight, or prospecting yield without adding ad spend. [Local View — bzWbX2kyAhg @ 00:00:44]
 > - When rating LSA leads, mark out-of-area calls as 'not relevant' so targeting retrains toward jobs you actually serve [Local View — bzWbX2kyAhg @ 00:02:21]
 > - Ask past reviewers to edit photos into their existing reviews. A profile with 30 reviews, about half with photos, ranked #1-2 [Steve Hunsaker | Home Service Accelerator — wdo4cRHVxXA @ 00:07:15]
 > - Collect reviews that mention price ranges such as $8k-$15k so bad-fit customers self-select out before they call [PushLeads — vWdPlgxdJUA @ 00:06:16]
@@ -122,7 +122,7 @@ The headline math in Chapter Q9 needs a haircut before anyone builds a budget on
 
 > **OPERATOR GATE — Clear These Before Adding Pins Or Scaling Spend**
 > 
-> Every item below is a loss a Chapter Q9 practitioner saw firsthand: suspensions, wiped history, paused campaigns and profiles reported by competitors.
+> Every item below is a loss a Chapter Q9 practitioner saw firsthand: suspensions, wiped history, paused campaigns and profiles reported by competitors. [Surge Digital Marketing — pZ9P9Hmof3g @ 00:10:54]
 > - Lock name, address and phone at setup and never edit phone or address on a ranking profile, because the edit risks suspension [Steve Hunsaker | Home Service Accelerator — PlZ43ZKMk34 @ 00:13:28].
 > - Give every added profile its own phone number with forwarding allowed, since a shared number gets the main profile suspended [Andy Walker — FcZZMpjLVNo @ 00:09:14].
 > - Confirm the admin email owns the LSA account, screenshot performance history and freeze all GBP edits during migration week [Surge Digital Marketing — pZ9P9Hmof3g @ 00:06:58].

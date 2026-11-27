@@ -74,11 +74,11 @@ Lender access and fee collection round out the launch mechanics. Walton warns th
 
 > **INSIDER PRO-TIPS — Street-level edges the practitioners actually use**
 > 
-> Small operational moves that separate brokers lenders trust from brokers lenders ignore.
+> Small operational moves that separate brokers lenders trust from brokers lenders ignore. [Commercial Loan Broker Institute — svRIdayYOLo @ 00:08:50]
 > - Answer every borrower and referral within 24 to 48 hours; Eric Johnson's rule is 'there's no excuse not to' [Commercial Capital Training Group, LLC — UBxQzlMJT7k @ 00:22:52].
 > - Run the USDA population map first (towns at or under 50,000) because 'you'll know in two seconds whether it's eligible'; one $10M Reno project was relocated 5 miles to qualify [Commercial Capital Training Group, LLC — UBxQzlMJT7k @ 00:10:32] [Commercial Capital Training Group, LLC — UBxQzlMJT7k @ 00:28:22].
 > - Kevin Smith puts 'advisor' in the firm name to sidestep broker stigma and refuses to operate from a Gmail or Yahoo address when asking clients for financials [Commercial Capital Training Group, LLC — nxxklr3VSSo @ 00:09:39] [Commercial Capital Training Group, LLC — nxxklr3VSSo @ 00:29:27].
-> - When a rental's DSCR lands at 0.97-0.99, Mark Glazer suggests a 40-year term, and interest-only payments also raise the ratio [AD Mortgage — -j6-Ev4L24c @ 01:09:49].
+> - When a rental's DSCR lands at 0.97-0.99, Mark Glazer suggests a 40-year term, and interest-only payments also raise the ratio [AD Mortgage — -j6-Ev4L24c @ 01:09:49]. [Commercial Capital Training Group, LLC — UBxQzlMJT7k @ 00:33:01]
 
 ## 3. Where Practitioners Disagree & Alternative Playbooks
 
@@ -122,7 +122,7 @@ Time and clients kill deals as surely as credit does. Host Chris of Commercial C
 
 > **OPERATOR GATE — Four checks before any file leaves your desk**
 > 
-> Each gate is built from a loss, dead deal, or underwriting kickback a working practitioner reported firsthand. Clear all four before a lender ever sees the file.
+> Each gate is built from a loss, dead deal, or underwriting kickback a working practitioner reported firsthand. Clear all four before a lender ever sees the file. [Commercial Loan Broker Institute — dIwbKzTxcQk @ 00:11:29]
 > - Place the file with one lender whose credit box fits it; spraying deals burns credibility with lenders already wary of unknown brokers [Commercial Loan Broker Institute — dIwbKzTxcQk @ 00:06:19].
 > - Check that what the prospect tells you lines up with the actual bank statements and balance sheet before you package anything [The Loan Broker Academy — 4AAOQcVDMIo @ 00:06:16].
 > - Run LTV, DSCR, and debt yield yourself; a 10% debt yield against an 11% lender test opens a gap above $300,000 [Bill Rapp, CCIM - Director - Commloan — TlDScaCI3fE @ 00:06:00].

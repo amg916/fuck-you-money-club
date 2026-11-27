@@ -604,7 +604,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Wrap Spread Plays Operators Actually Run",
-            "body": "Four field moves from operators who structure, buy, and resell wraps on live underlying loans.",
+            "body": "Four field moves from operators who structure, buy, and resell wraps on live underlying loans. [kris haskins — kM__5b36grI @ 00:10:56]",
             "items": [
               "Buy on a mirror wrap when there is little or no equity, then sell on an equity wrap that marks up both price and interest rate so the spread runs on the full balance [kris haskins — kM__5b36grI @ 00:13:02].",
               "Before paying off or selling a property bought on a balloon wrap, ask the seller to renew and extend for another three or five years; if you don't ask, you don't get [Scott Horne's Owner Finance Network — VDXOvtqzbZk @ 00:03:10].",
@@ -763,7 +763,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before a wrap closes",
-            "body": "Each check below comes from a trap a practitioner named or hit directly. Fail any one and the wrap does not close as structured.",
+            "body": "Each check below comes from a trap a practitioner named or hit directly. Fail any one and the wrap does not close as structured. [Pace Morby — hTxjhDN2Cyo @ 00:05:25]",
             "items": [
               "Name the exact plan if the underlying lender calls the loan due: refinance path, reserves, and a timeline [Tim Talks Real Estate — Dklhw3jMfVo @ 00:05:31].",
               "Route every buyer payment through a loan servicer that pays the underlying lender first and the seller last [Scott Horne's Owner Finance Network — VDXOvtqzbZk @ 00:07:47].",
@@ -1095,7 +1095,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "ff52fb0e27f30916"
+      "revision": "0fb206ee1d8c5072"
     },
     {
       "id": "Q2",
@@ -1213,7 +1213,7 @@
           "paragraphs": [
             "On agent calls the script is built around the commission. Flipping Mastery TV treats an agent's 5% commission objection as the signal that a sub-2 conversation is on the table [rYMNGajRMfo @ 00:00:18], and Morby's go-to line is to ask, on the spot, whether the seller would let him take over payments if he could get the agent's commission paid [Ou7n95pTZFE @ 00:42:25]. On a live call with agent Victoria, whose North Carolina buyer had fallen out, Morby opened by refusing to touch price: \"I will never negotiate with you on price\" at $340K, close in 24 hours on a warranty deed, commissions paid by him, against a retail net of about $320K and a cash buyer at $260–270K [bKMcgnoYXfQ @ 00:02:27]. The loan sat at 3.75% with roughly $180–200K owed. Maximilian Dier, testing Richard Taylor's seller-finance version on realtors, opens with investor vocabulary, a 1031 exchange, cash flow, a pre-approval letter, asks the agent for rent, then lays the checkmate: a lender demands 20% down and at high rates the payment exceeds rent, while a cash buyer's poor cash-on-cash return means a lowball. He then asks how they expect to sell it and stays silent for 3–10 seconds [GqiH4Kh8eaQ @ 00:03:50]. [rYMNGajRMfo @ 00:01:12] [NKTKZd6UIHg @ 00:03:36] [Pace Morby — bKMcgnoYXfQ @ 00:06:58] [Pace Morby — bKMcgnoYXfQ @ 00:04:35]",
             "Sellers who want equity get it deferred, not paid. Morby says 80% of his sellers defer equity 3–4 years; his offer on the North Carolina deal was $20K down with the remainder paid within about 24 months through a refinance, adding, \"I would be an idiot to refinance right now\" [bKMcgnoYXfQ @ 00:06:58]. His TC writes refinance conditions into the paperwork, such as a 2.5% rate trigger, and he raises objections before the seller does [bKMcgnoYXfQ @ 00:27:23]. Levinrad handles the same ask smaller: if a seller wants $15,000–20,000, offer $5,000 down plus installments [NKTKZd6UIHg @ 00:03:36]. Ben Jensen's version, on his seller-finance-to-wrap deal in Carrollton, is to reverse-engineer the seller's desired monthly payment and price and never mention interest; he took a $150K price off the seller's Zillow number, $5K down, $800 a month at 0%, shortened the amortization to 15 years because 30 years produced only about $400 a month, and set a 7-year balloon, his floor [t96wzMUDN58 @ 00:06:18]. On free-and-clear rentals Morby lets the seller build the terms: the 86-year-old Las Vegas seller and spouse set their own down payment and monthly figure that night, wanting payments \"close to the rent\" [vJ6uGVFs4M4 @ 00:04:13].",
-            "Once a seller says yes, the work moves to escrow and the lender. Morby's TC Molly sends the agreement, he opens escrow with a $5K EMD from a gator, runs each deal in its own Slack channel, and only underwrites after escrow opens because he \"will go and comp and underwrite a 100 houses to get one under contract\" [X94W660WDh8 @ 00:22:00]. On 3932 W Myrtle the gator funded arrears, EMD, the attorney, the TC, two months of buffer payments, and $15K to Morby upfront. kris haskins works the servicer directly: a reinstatement on his Virginia Beach preforeclosure required an authorization to release form, and the $46,000 figure, with about $10,000–11,000 of it principal, put the entry near $50,000 [DhOoZcypJCM @ 00:07:25]. To talk to the seller's mortgage company he gathers the seller's SSN (last four or full), an authorization to release, and a notarized limited POA; PNC verified those documents on file [FybFcuS9T7s @ 00:06:23]. Levinrad says insurance \"trips up 90%\": keep the existing policy and add the trust as additional insured [YY7F8y8K0cU @ 00:08:36]. Robert Crager's standing rule is to always pay the bank directly and send the seller proof [q1drqFk-FH4 @ 00:10:01]."
+            "Once a seller says yes, the work moves to escrow and the lender. Morby's TC Molly sends the agreement, he opens escrow with a $5K EMD from a gator, runs each deal in its own Slack channel, and only underwrites after escrow opens because he \"will go and comp and underwrite a 100 houses to get one under contract\" [X94W660WDh8 @ 00:22:00]. On 3932 W Myrtle the gator funded arrears, EMD, the attorney, the TC, two months of buffer payments, and $15K to Morby upfront. kris haskins works the servicer directly: a reinstatement on his Virginia Beach preforeclosure required an authorization to release form, and the $46,000 figure, with about $10,000–11,000 of it principal, put the entry near $50,000 [DhOoZcypJCM @ 00:07:25]. To talk to the seller's mortgage company he gathers the seller's SSN (last four or full), an authorization to release, and a notarized limited POA; PNC verified those documents on file [FybFcuS9T7s @ 00:06:23]. Levinrad says insurance \"trips up 90%\": keep the existing policy and add the trust as additional insured [YY7F8y8K0cU @ 00:08:36]. Robert Crager's standing rule is to always pay the bank directly and send the seller proof [q1drqFk-FH4 @ 00:10:01]. [Pace Morby — X94W660WDh8 @ 00:01:50]"
           ],
           "table": {
             "caption": "Street numbers, scripts and paperwork the practitioners run on live deals [Flipping Mastery TV — rYMNGajRMfo @ 00:07:42]",
@@ -1271,7 +1271,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "How the operators steer the call",
-            "body": "Small framing moves the practitioners use to keep the seller on terms and off price.",
+            "body": "Small framing moves the practitioners use to keep the seller on terms and off price. [Ben Jensen | Preforeclosure Real Estate — t96wzMUDN58 @ 00:18:51]",
             "items": [
               "Never mention interest; reverse-engineer the seller's monthly number and price. If the seller insists on 4%, the price drops to 250 instead of 300 [Ben Jensen | Preforeclosure Real Estate — t96wzMUDN58 @ 00:08:59]",
               "Anchor with a low cash offer first, then pivot to the sub-2 takeover, and run it through a sub-2 transaction coordinator [Flipping Mastery TV — rYMNGajRMfo @ 00:07:42]",
@@ -1430,7 +1430,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Hard Stops Before You Fund the Deal",
-            "body": "These checks come straight from files where practitioners lost weeks, cash, or spread after the seller had already said yes.",
+            "body": "These checks come straight from files where practitioners lost weeks, cash, or spread after the seller had already said yes. [kris haskins — FybFcuS9T7s @ 00:16:43]",
             "items": [
               "Do not underwrite or promise a move-out date until escrow is open and the title report is in hand; Morby says 99% of the reports he sees show issues [Pace Morby — X94W660WDh8 @ 00:27:19].",
               "Assemble the lender access package first: the seller’s SSN, an authorization to release, and a notarized limited POA [kris haskins — FybFcuS9T7s @ 00:06:23].",
@@ -1762,7 +1762,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "59f6f39359f4f09c"
+      "revision": "6b6943d372225ab2"
     },
     {
       "id": "Q3",
@@ -1877,7 +1877,7 @@
           "title": "Section 2: Exact Street Mechanics, Tools & Numbers — Pricing, Payment Design, and Deal Math",
           "paragraphs": [
             "Dom Inglese's Tampa wrap is the cleanest unit-economics template. His mortgage balance was $290,000 and he had $40,000 in, for $330,000 all-in; he priced the wrap at $400,000, took $50,000 down from his buyer Tom, and carried a $350,000 note, which put him positive $10,000 before the first spread payment ever landed [Lv34MZLHg1I @ 00:02:59]. His Johnny's-house example runs the same formula: buy subject-to at $300,000 on a $280,000 balance at 3% with $20,000 of his own cash, resell at the typical 10 to 15% markup for $330,000 with $33,000 down, and wrap at 7 to 8% for $13,000 net at entry plus the rate spread, both loans 30-year fixed [VRUDR8FXNo0 @ 00:03:11]. On the Seminole Heights block house he carries about $250,000 of debt at 3.125% with roughly $40,000 in, for about $290,000 all-in, and targets a buyer rate of 7.5 to 8% to clear about $1,000 a month net, with a rental fallback at $2,300 to $2,500 for $600 to $800 gross [StKrDLiCONM @ 00:10:41]. Nick Disney buys at 75 cents or less, often 70, averaging $120,000 purchases with 85 to 90 cents all-in [DAhcIhHIoI0 @ 00:15:10]. The entry profit is the down payment minus cash in; everything after is spread.",
-            "Payment design is where the operators control the spread. Ron LeGrand sets the outgoing wrap payment first, $2,700 in his example and as high as you want it, strips out taxes and insurance such as $400 to reach $2,300, then matches principal and interest from the amortization schedule; on the contract he writes the $450,000 seller carryback in paragraph 2B as $2,700 including taxes and insurance with principal and interest left to be determined [qGlXYUEjyr8 @ 00:00:59]. Ron uses a five-year example term on the schedule. Caleb Christopher runs it through his Creative Underwriter Spreadsheet: a $155,000 underlying at 4.75% over 30 years pays 808, while the same balance at 7.5% pays 1,083 for a $275 spread, and pricing the house at 250 with 30 down adds another 65,000 at 7.5% worth $454, for $729 a month total [UOyoE5Fc7VE @ 00:01:03]. He tells operators not to talk about interest rate at all and to sell the monthly payment instead [UOyoE5Fc7VE @ 00:02:24]. Grant Kemp pushes operators to prefer principal over interest, because $90,000 at 6% over 30 years produces $539.60 a month, the same payment as $64,000 at 9%, and any sale, refinance or note sale pays off principal only [pCK7ihJF_-Q @ 00:18:50].",
+            "Payment design is where the operators control the spread. Ron LeGrand sets the outgoing wrap payment first, $2,700 in his example and as high as you want it, strips out taxes and insurance such as $400 to reach $2,300, then matches principal and interest from the amortization schedule; on the contract he writes the $450,000 seller carryback in paragraph 2B as $2,700 including taxes and insurance with principal and interest left to be determined [qGlXYUEjyr8 @ 00:00:59]. Ron uses a five-year example term on the schedule. Caleb Christopher runs it through his Creative Underwriter Spreadsheet: a $155,000 underlying at 4.75% over 30 years pays 808, while the same balance at 7.5% pays 1,083 for a $275 spread, and pricing the house at 250 with 30 down adds another 65,000 at 7.5% worth $454, for $729 a month total [UOyoE5Fc7VE @ 00:01:03]. He tells operators not to talk about interest rate at all and to sell the monthly payment instead [UOyoE5Fc7VE @ 00:02:24]. Grant Kemp pushes operators to prefer principal over interest, because $90,000 at 6% over 30 years produces $539.60 a month, the same payment as $64,000 at 9%, and any sale, refinance or note sale pays off principal only [pCK7ihJF_-Q @ 00:18:50]. [Ron LeGrand — qGlXYUEjyr8 @ 00:02:53]",
             "Grant Kemp's resale case shows how all three income streams compound. He sells a $100,000 house with 10%, or $10,000, down, carries a $90,000 note at 9.5% over 30 years at $756 a month, and nets $7,000 from the down payment after a $3,000 agent fee; the spread is $245 a month for 22 years, about $65,000, then the full $756 for the last 8 years, about $73,000, for $142,377 total on $20,000 of equity, which he discounts by a third to a half for time value of money [pCK7ihJF_-Q @ 00:15:27]. Nick Disney layers private money underneath: a $50,000 private loan at 10% interest-only costs about $400, while the buyer's $100,000 at 11% pays about $900, leaving a roughly $500 spread [DAhcIhHIoI0 @ 00:25:42]. Scott Horne's firm reports Andrew Webb wrapping a 3% loan at 5.99% for underwater sellers, against roughly 7% from banks, pushing price to 410 to 415 on a $400,000 house with $25,000 down [00RujvVfDRc @ 00:08:37]. The firm layers balloons at 5, 7 or 10 years or step-ups to 7% in year 3 and 8% in year 5, and notes that note buyers want a higher rate and more equity [00RujvVfDRc @ 00:12:48]."
           ],
           "table": {
@@ -1930,7 +1930,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Street-Level Moves That Widen the Spread",
-            "body": "Four tactics the operators use to price, pitch and protect a wrap resale.",
+            "body": "Four tactics the operators use to price, pitch and protect a wrap resale. [Propelio TV — pCK7ihJF_-Q @ 00:04:06]",
             "items": [
               "Never say wrap or subject-to to a seller; call it seller financing where the existing loan stays in place, because a confused mind says no [Creative Finance Playbook — u3lV-kVx-LU @ 00:02:36]",
               "Do not talk about interest rate with the buyer; sell the monthly payment and benchmark it against local rent, with 9% possible [Caleb Christopher — UOyoE5Fc7VE @ 00:02:24]",
@@ -2089,7 +2089,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Pre-Close Wrap Arbitrage Gate",
-            "body": "Run every wrap sale through these four checks before the buyer signs, built from the failures and fixes the practitioners reported on live deals.",
+            "body": "Run every wrap sale through these four checks before the buyer signs, built from the failures and fixes the practitioners reported on live deals. [Caleb Christopher — UBngwrCrCxM @ 00:02:38]",
             "items": [
               "Rent-test the wrap payment first; wraps priced at $6,000 a month in $3,500 rent areas sit unsold [Creative Finance Playbook — u3lV-kVx-LU @ 00:18:26].",
               "Vet every non-qualifying buyer for affordability of the full payment before selling the property to them [Dom Inglese — VRUDR8FXNo0 @ 00:05:40].",
@@ -2421,7 +2421,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "561a234c0a827836"
+      "revision": "ae99ac925a8e4a02"
     },
     {
       "id": "Q4",
@@ -2595,7 +2595,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Script Lines and Structure Moves That Close Terms Deals",
-            "body": "The small word choices and sequencing moves the practitioners use to get sellers to carry paper on their terms.",
+            "body": "The small word choices and sequencing moves the practitioners use to get sellers to carry paper on their terms. [Flipping Mastery TV — MeNrueZIYeE @ 00:12:32]",
             "items": [
               "Say 'principal only payments,' never 'zero percent,' in every written offer and on every seller call [Pace Morby — IdhS21bvT_o @ 01:02:52].",
               "Let the seller name terms first, then say you are 'probably not your buyer' and step back; Pace wants to be the one saying no [Flipping Mastery TV — MeNrueZIYeE @ 00:12:32].",
@@ -2754,7 +2754,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill-Switch Checks Before You Carry or Take a Note",
-            "body": "Four hard stops pulled from losses and near-misses the practitioners reported firsthand. Clear every one before signing.",
+            "body": "Four hard stops pulled from losses and near-misses the practitioners reported firsthand. Clear every one before signing. [Pace Morby — p0ukMOdzoAc @ 00:11:34] [Key & Capital — dzuLMB2Szxc @ 00:04:24]",
             "items": [
               "Never be the party that writes the first check into a seller-finance deal; Pace calls that the number one deterrent for lawsuits [Pace Morby — w1wq3uZtNx8 @ 01:28:46].",
               "Pull Carfax before carrying any vehicle note; a stolen-vehicle history can mean a salvage title or an uninsurable car that cannot go on Turo [Pace Morby — B5EMtjV6RJM @ 00:18:40].",
@@ -3086,7 +3086,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "43b4771a90ac4ffd"
+      "revision": "926f4f5765990776"
     },
     {
       "id": "Q5",
@@ -3252,7 +3252,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Street-level moves for structuring the hybrid stack",
-            "body": "Four moves the operators use to keep the acquisition clean, get past seller-side resistance, and find the deals in the first place.",
+            "body": "Four moves the operators use to keep the acquisition clean, get past seller-side resistance, and find the deals in the first place. [Flipping Mastery TV — 6Bdxz-HKeFI @ 00:17:20] [Flipping Mastery TV — 6Bdxz-HKeFI @ 00:02:31]",
             "items": [
               "Don't buy on a wrap and keep the sub-to note clean; acquire on hybrid and dispo on wrap, where a 6% wrap over a 3% loan is the arbitrage [Flipping Mastery TV — 6Bdxz-HKeFI @ 00:05:33].",
               "When a seller's attorney kills a straight sub-to over the deed-and-mortgage split, switch to an agreement for sale: the seller keeps the deed and mortgage, seller-finances for about 5 years, and you refinance once there is enough equity [Pace Morby — 11lUs1njQMw @ 00:01:22].",
@@ -3411,7 +3411,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four go/no-go checks pulled from reported losses",
-            "body": "Every check below comes from a deal that went sideways, stalled, or bled cash for a named practitioner. Clear all four before signing a hybrid, wrap, or Morby Method structure.",
+            "body": "Every check below comes from a deal that went sideways, stalled, or bled cash for a named practitioner. Clear all four before signing a hybrid, wrap, or Morby Method structure. [The Landlord Dropout — hIflx_8aWVI @ 00:04:26] [Pace Morby — IHTKcj3dVN0 @ 02:31:35]",
             "items": [
               "Confirm the wrap balance is at least equal to every underlying lien, including modification liens, down-payment assistance and 0% no-payment HUD liens, so the position cannot drift upside down [Scott Horne's Owner Finance Network — it6vSh38OhY @ 00:05:25].",
               "Get the real payoff and arrears from the lender, and add about $5,000 for legal fees, because the title company is not the bank [Pace Morby — t7aFESM6V_k @ 00:05:54].",
@@ -3743,7 +3743,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "f71e90fbaee2e9a2"
+      "revision": "f840be27cea3c7ad"
     },
     {
       "id": "Q6",
@@ -3757,7 +3757,7 @@
       "subtitle": "Loan acceleration mechanics, Garn-St. Germain exceptions, land trusts and LLC transfers, deed-back and lease-option fallbacks, myth-busting live sessions, and what happens when a lender invokes the clause",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the due-on-sale clause is a lender right that is rarely exercised. Pace Morby puts calls at roughly one in 500 houses, the Investor Army Podcast guest reports fewer than ten across fifteen thousand owner-financed mortgages, and William Tingle reports 24 plus years without one. The real triggers are operational, not the recorded deed: botched insurance, missed payments, bad paperwork, a deed moved too fast after a foreclosure reinstatement, small local banks, and angry sellers or ex-spouses. Street mechanics include a 10 to 15 day post-reinstatement wait, Westar servicing at $27 a month, due-on-sale insurance near 1% of price, and a deed-back-plus-agreement-for-sale cure inside a 30 to 35 day letter window. The sharpest split is land trusts: Clint Coons builds subject-to deals around them, while Morby says a land trust does not stop the clause. [Investor Army Podcast — WFGzQCgPP54 @ 00:02:26] [dMDfltvY39k @ 00:33:30] [Pace Morby — cOTyo3LTDPk @ 00:03:27]",
+      "executive_summary": "Practitioners agree the due-on-sale clause is a lender right that is rarely exercised. Pace Morby puts calls at roughly one in 500 houses, the Investor Army Podcast guest reports fewer than ten across fifteen thousand owner-financed mortgages, and William Tingle reports 24 plus years without one. The real triggers are operational, not the recorded deed: botched insurance, missed payments, bad paperwork, a deed moved too fast after a foreclosure reinstatement, small local banks, and angry sellers or ex-spouses. Street mechanics include a 10 to 15 day post-reinstatement wait, Westar servicing at $27 a month, due-on-sale insurance near 1% of price, and a deed-back-plus-agreement-for-sale cure inside a 30 to 35 day letter window. The sharpest split is land trusts: Clint Coons builds subject-to deals around them, while Morby says a land trust does not stop the clause. [Investor Army Podcast — WFGzQCgPP54 @ 00:02:26] [dMDfltvY39k @ 00:33:30] [Pace Morby — cOTyo3LTDPk @ 00:03:27] [dMDfltvY39k @ 00:31:29]",
       "key_metrics": [
         {
           "label": "Due-on-sale call frequency",
@@ -3913,7 +3913,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "What the operators do that most subject-to buyers miss",
-            "body": "Four moves that keep the lender asleep or turn a called clause into a routine paperwork swap.",
+            "body": "Four moves that keep the lender asleep or turn a called clause into a routine paperwork swap. [Pace Morby — dMDfltvY39k @ 00:15:02] [dMDfltvY39k @ 00:31:29]",
             "items": [
               "Never notify the bank: there is no due-on-sale department, phone support is mostly overseas virtual assistants, and on the Whitman deal Morby spent a 4-hour round trip calling the bank trying to get the clause called and could not [Pace Morby — dMDfltvY39k @ 01:56:03] [Pace Morby — dMDfltvY39k @ 01:58:25]",
               "On LLC transfers, match LLC ownership and percentages to the deed; Fannie Mae exempts transfers to a borrower-controlled LLC on loans from June 1st, 2016 onward, and Freddie Mac requires the original borrower to be managing member [Ken McElroy — ulx_sqYnYVA @ 00:04:01]",
@@ -3952,7 +3952,7 @@
           "heading": "Section 3: Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
             "The sharpest split on the street is whether a land trust shields a subject-to deal. Clint Coons now structures acquisitions through a land trust with the investor's LLC as beneficiary, puts the seller on title as initial trustee so the record reads 'Tom as trustee,' then has Tom resign so the buyer steps in as undisclosed successor trustee, arguing that nobody sees the trustee because the trust is not a public document [0hSERgZotJM @ 00:05:06]. Pace Morby calls that theory a myth: a land trust hides who the new owner is but does not change the fact that the deed moved to a new entity, beneficiaries stay visible in Arizona, and half of the called loans Morby hears about were bought in land trusts [KXUHeABJyeY @ 00:29:41]. The Garn-St Germain camp narrows the argument further: Brooke and Dan read the 1982 act as protecting a transfer into a revocable inter vivos trust only when the property is under five units and the borrower stays beneficiary [l81_UM-dG9Y @ 00:02:38], while Joe Seagull says that exception is gone once the property is out of the borrower's name and the borrower has moved out, and flatly refuses to extend it to second homes or investment property [yd3L18YPXDU @ 00:02:04].",
-            "Practitioners also split on how often the clause actually fires and how hard it bites. Pace Morby's own numbers drift across appearances, from roughly one in 500 deals to four out of about 700 to ten calls with one active, and the takeaway Morby pushes is that the clause is a boogeyman that is easy to solve [dMDfltvY39k @ 00:15:02]. William Tingle goes further, reporting 24-plus years with no loan called as long as payments land on time and insurance is set up properly [ccfeK6C6SeI @ 00:01:15]. Joe Seagull runs the opposite read: legacy loans at 2 to 3 percent sitting against 6 to 7 percent money give lenders a reason to call notes and relend, and while judges may stall out of sympathy, the lender ultimately gets its non-monetary foreclosure [yd3L18YPXDU @ 00:02:24]. UpCounsel frames the consequence as immediate full repayment or foreclosure, whereas Morby counters that acceleration runs through a foreclosure process that takes three to 12 months depending on the state, which is the cure window operators actually work inside [KXUHeABJyeY @ 00:16:41]. Morby's own answer to whether an operator should worry is a flat yes, with the worry dial pinned at level 10 only for the uninformed.",
+            "Practitioners also split on how often the clause actually fires and how hard it bites. Pace Morby's own numbers drift across appearances, from roughly one in 500 deals to four out of about 700 to ten calls with one active, and the takeaway Morby pushes is that the clause is a boogeyman that is easy to solve [dMDfltvY39k @ 00:15:02]. William Tingle goes further, reporting 24-plus years with no loan called as long as payments land on time and insurance is set up properly [ccfeK6C6SeI @ 00:01:15]. Joe Seagull runs the opposite read: legacy loans at 2 to 3 percent sitting against 6 to 7 percent money give lenders a reason to call notes and relend, and while judges may stall out of sympathy, the lender ultimately gets its non-monetary foreclosure [yd3L18YPXDU @ 00:02:24]. UpCounsel frames the consequence as immediate full repayment or foreclosure, whereas Morby counters that acceleration runs through a foreclosure process that takes three to 12 months depending on the state, which is the cure window operators actually work inside [KXUHeABJyeY @ 00:16:41]. Morby's own answer to whether an operator should worry is a flat yes, with the worry dial pinned at level 10 only for the uninformed. [Pace Morby — RZpKVqqUZPQ @ 00:00:20]",
             "The LLC question and the fallback-clause question draw a third line. Ken McElroy tells investors not to fear moving property into an LLC, citing Fannie Mae's exemption for transfers to a borrower-controlled LLC on loans from June 1st, 2016, Freddie Mac's requirement that the original borrower be managing member, and the tactic of matching LLC ownership and percentages to the deed [ulx_sqYnYVA @ 00:04:01]. Clint Coons has moved the other way on subject-to deals, no longer deeding to an LLC because it reads as a red flag if the lender pulls title, a reversal Coons ties directly to higher interest rates [0hSERgZotJM @ 00:01:46]. Pace Morby goes the opposite direction from silence on paperwork, loading a sub2 purchase agreement with about 19 disclosures that spell out continued liability and a due-on-sale plan, and Morby insists the clause is something to bring up with the seller even when the seller does not care [W60Ytz4Wb5U @ 00:08:09]. William Tingle refuses to write a deed-back or lease-option fallback clause into the contract at all, because it unsettles sellers who want certainty [ccfeK6C6SeI @ 00:00:04]. The In Rem Podcast lands closer to Morby, laying out restructure, sale, or refinance as the three paths once a 30-day acceleration notice arrives. [d9fjKwIC-VE @ 00:01:43]"
           ],
           "table": {
@@ -4072,12 +4072,12 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Pre-Close Kill Switch",
-            "body": "Every item below is a trigger that practitioners watched fire on live deals. Clear all four before the deed moves.",
+            "body": "Every item below is a trigger that practitioners watched fire on live deals. Clear all four before the deed moves. [Pace Morby — cOTyo3LTDPk @ 00:03:27] [Pace Morby — dMDfltvY39k @ 01:56:03]",
             "items": [
               "Reinstatement timing cleared: no deed transfer until 10 to 15 days after the loan is reinstated, with the physical warranty deed held about 30 days on small-bank loans [Pace Morby — cOTyo3LTDPk @ 00:03:27]. [KXUHeABJyeY @ 00:42:38]",
               "Insurance structure verified: investor named insured, seller additional insured, lender mortgagee, and on wraps the end buyer named insured with the investor as secondary mortgagee [Investor Army Podcast — WFGzQCgPP54 @ 00:04:00].",
               "No false paperwork to the lender: a false affidavit emailed to a federally regulated lender is wire fraud and bank fraud [TrustThisTV — yd3L18YPXDU @ 00:03:48].",
-              "Seller and ex-spouse risk mapped: confirm who is on the mortgage versus the deed, because an angry ex-spouse on the loan is a top-five trigger [Pace Morby — KXUHeABJyeY @ 00:51:27]."
+              "Seller and ex-spouse risk mapped: confirm who is on the mortgage versus the deed, because an angry ex-spouse on the loan is a top-five trigger [Pace Morby — KXUHeABJyeY @ 00:51:27]. [KXUHeABJyeY @ 00:55:00]"
             ]
           }
         }
@@ -4388,7 +4388,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "dff2b907ced9da1e"
+      "revision": "af3b6488a3893580"
     },
     {
       "id": "Q7",
@@ -4446,7 +4446,7 @@
             "The second consensus risk is a seller bankruptcy, and the lawyers agree on the 90-day line. Jeff Hampton cites section 547 of the Federal Bankruptcy Code. If the seller files within 90 days of the transaction, the trustee can treat it as an avoidable preference and unwind the whole deal. The buyer loses title and possibly the money sunk into improvements [nAfkFrw2mTU @ 00:01:00]. The In Rem Podcast attorney gives the same window. After 90 days, they add, the trustee generally cannot set aside a straight arm's-length deal unless there was insider dealing, fraud, or impropriety [2ZZq6UibGDE @ 00:02:29]. Kelly Zitlow asked what happens to a buyer's $100,000 cash in a seller bankruptcy. Patrick McQueen's answer is 'probably gone,' because that money may need to go to the seller's creditors, and the buyer will be dragged into the case either way [pYujIjfIOkE @ 00:07:38]. The shared prescription is having the capacity to absorb a blowup. Speed says the savvy operators doing sub-to can write a check and pay off the underlying mortgage if something goes wrong. Speed also says a first deal probably should not be a sub-to [coT9sTaZqQg @ 00:04:59]. McQueen likewise steers buyers toward a short time frame and a fix-and-flip exit, with enough runway to finish the flip if the lender calls the loan."
           ],
           "table": {
-            "caption": "Where Sub-To and Wrap Practitioners Agree on Structure and Breakpoints",
+            "caption": "Where Sub-To and Wrap Practitioners Agree on Structure and Breakpoints [nAfkFrw2mTU @ 00:05:44]",
             "headers": [
               "Consensus Point",
               "What Practitioners Report",
@@ -4562,7 +4562,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "How Operators Keep a Sideways Sub-To Deal Alive",
-            "body": "These are field-tested moves from operators who had a due-on-sale scare, insurance confusion, or trust-structure questions land on their desk.",
+            "body": "These are field-tested moves from operators who had a due-on-sale scare, insurance confusion, or trust-structure questions land on their desk. [Evan Ragsdale — m8scT0nPuzY @ 00:01:16]",
             "items": [
               "When the due-on-sale clause was called on a PennyMac loan with current payments, Evan Ragsdale's team deeded the property back to the original borrower to resolve the lender's concern. They then restructured as a contract for deed, keeping control, cash flow, and upside on the same economics [Evan Ragsdale — m8scT0nPuzY @ 00:02:08].",
               "Hans's mobile notary mailed the full closing packet to Freedom Mortgage instead of the title company: deed, settlement statement, trust documents, and the title exception sheet. Nothing happened, and the loan modification still went through. Hans's mentor's read was that there is no due-on-sale department at the mortgage company [Sub2Investor — WxPHAXmQ-j4 @ 00:09:36].",
@@ -4721,7 +4721,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Kill-Switches Before You Fund a Subject-To or Wrap",
-            "body": "Each gate below comes from a loss, a scare, or a called loan the practitioners lived through. If any gate fails, the deal does not fund until it is fixed.",
+            "body": "Each gate below comes from a loss, a scare, or a called loan the practitioners lived through. If any gate fails, the deal does not fund until it is fixed. [Sub2Investor — WxPHAXmQ-j4 @ 00:08:54]",
             "items": [
               "Ask the seller point-blank whether they are in or considering bankruptcy, and scan for multiple judgments, tax liens, collections or pending evictions before closing [William Tingle — D8NZHrMYpSE @ 00:06:02].",
               "Lock down insurance at closing: seller switches to a landlord policy with the investor added as additional insured, because the declarations page is the trigger 90% of the time [James Bealer — Y7CyY8gLd3U @ 00:03:10]. [coT9sTaZqQg @ 00:15:06]",
@@ -5037,7 +5037,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "82cb384d310a1e1c"
+      "revision": "42d236ebe00ecd34"
     },
     {
       "id": "Q8",
@@ -5051,7 +5051,7 @@
       "subtitle": "Title company vs. law firm closings, title-company questions for creative files, Texas wrap rules and seller disclosures, IRC Section 453 installment sales, Form 6252 reporting, AFR minimum interest, monetized and structured installment sales, 1031 with seller financing, and wrap seller taxation",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Creative-finance closers agree the wrap and subject-to deal lives or dies at the closing table and on Form 6252. Attorney Hamilton Rucker and Scott Horne push files to attorney-run closing offices because escrow officers cannot draft notes or deeds and Texas demands a 7-day underlying-lien disclosure, while Caleb Christopher got turned away cold by a Wisconsin title office. Hans Goldstein shows Professional Equities lets a wrap seller keep the wrapped loan inside the contract price, taxing only cash received, and walks a $1,200,000 sale to a 0.6067 gross profit percentage. Mark J Kohler bars dealers from installment treatment, Patrick Moore models an 8% note netting $10.9 million versus $7.652 million lump sum, and practitioners split over intermediary structures, 1031 note handling, and monetized installment sales flagged on the IRS dirty dozen list. [Hans Goldstein: Tax & Exit Planning — v8iQSeRjmR8 @ 00:00:38] [48sBi3Y9sgE @ 00:06:34] [Attorney Hamilton Rucker — 4coBBRVrtIA @ 00:05:06]",
+      "executive_summary": "Creative-finance closers agree the wrap and subject-to deal lives or dies at the closing table and on Form 6252. Attorney Hamilton Rucker and Scott Horne push files to attorney-run closing offices because escrow officers cannot draft notes or deeds and Texas demands a 7-day underlying-lien disclosure, while Caleb Christopher got turned away cold by a Wisconsin title office. Hans Goldstein shows Professional Equities lets a wrap seller keep the wrapped loan inside the contract price, taxing only cash received, and walks a $1,200,000 sale to a 0.6067 gross profit percentage. Mark J Kohler bars dealers from installment treatment, Patrick Moore models an 8% note netting $10.9 million versus $7.652 million lump sum, and practitioners split over intermediary structures, 1031 note handling, and monetized installment sales flagged on the IRS dirty dozen list. [Hans Goldstein: Tax & Exit Planning — v8iQSeRjmR8 @ 00:00:38] [48sBi3Y9sgE @ 00:06:34] [Attorney Hamilton Rucker — 4coBBRVrtIA @ 00:05:06] [Hans Goldstein: Tax & Exit Planning — mIvRRP_DEd0 @ 00:01:46]",
       "key_metrics": [
         {
           "label": "Texas Wrap Underlying-Loan Disclosure Lead Time",
@@ -5211,7 +5211,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Closer and Tax-Desk Moves the Pros Actually Run",
-            "body": "Field-tested moves from the closing table and the Form 6252 desk that keep creative files funded and the tax bill tied to cash actually received.",
+            "body": "Field-tested moves from the closing table and the Form 6252 desk that keep creative files funded and the tax bill tied to cash actually received. [Music City TC — -AAdJ4WwUuM @ 00:05:37]",
             "items": [
               "Flippers who cannot use installment treatment should still carry paper, but back into a down payment big enough to net the full tax on the gain at closing, so every later payment is after-tax money taxed only on interest [Mark J Kohler — jThMHTcyEdY @ 00:01:40].",
               "Put the carryback note in the qualified intermediary's name: if the seller of the replacement property will not take it, the note is not paid within 180 days, and nobody buys it, the intermediary simply assigns it back and the seller falls back to installment treatment [Asset Preservation, Inc. — uBB6B7Fz6Xc @ 00:09:27]. [Asset Preservation, Inc. — uBB6B7Fz6Xc @ 00:07:59]",
@@ -5702,7 +5702,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "ab61acd53f93c9ac"
+      "revision": "413e8fea3cc0ef78"
     },
     {
       "id": "Q9",
@@ -5724,7 +5724,7 @@
           "value": "$500 for roughly 40 minutes of originator work",
           "confidence": "attributed_practitioner_claim",
           "context": "Bronchick paid an originator down the hall $500 to take the application, document the eight factors, and print the disclosure stack when Colorado briefly had no state exemption.",
-          "source": "[William Bronchick — ZGvGq-_10yA @ 00:32:42]"
+          "source": "[William Bronchick — ZGvGq-_10yA @ 00:32:42] [William Bronchick — MNznbFmtOwI @ 00:25:41]"
         },
         {
           "label": "Dodd-Frank Back-End DTI Line",
@@ -5878,7 +5878,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Structuring Moves Operators Use Inside the Rules",
-            "body": "Levers the practitioners use to protect yield, qualify thin-file buyers, and keep lease-option exits clean while staying inside the owner-occupant rules.",
+            "body": "Levers the practitioners use to protect yield, qualify thin-file buyers, and keep lease-option exits clean while staying inside the owner-occupant rules. [Tax Sale Academy — o4SYyovrZw4 @ 00:01:24]",
             "items": [
               "Rent first, then convert: holding a year or more on a rent-to-own before switching to a wrap or contract for deed gives you a payment history to document and long-term capital gain treatment instead of a short-term gain [William Bronchick — ZGvGq-_10yA @ 00:19:33].",
               "On a free-and-clear house, throw a $1,000 mortgage on it and sell on a wraparound so the paper becomes a second lien with the 8.5% markup allowance instead of the 6.5% first-lien allowance [William Bronchick — MNznbFmtOwI @ 00:29:01].",
@@ -6039,7 +6039,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Kill Switches Before You Carry Paper To An Owner-Occupant",
-            "body": "Each gate below comes straight from a trap a practitioner walked into, watched a client hit, or flagged from closing files. Clear all four before the buyer signs.",
+            "body": "Each gate below comes straight from a trap a practitioner walked into, watched a client hit, or flagged from closing files. Clear all four before the buyer signs. [William Bronchick — MNznbFmtOwI @ 00:25:41]",
             "items": [
               "Occupancy purpose decides coverage, not the name on the deed: a buyer LLC, or an investor story for a house that is really for a sister, does not take a primary residence outside Dodd-Frank [William Bronchick — ZGvGq-_10yA @ 00:37:21].",
               "Never take a deed in lieu at closing as your default remedy, because it is effective on the date signed and can void the loan and force a refund of every payment [Sub2Investor — 1oenw8zc-5s @ 00:41:26].",
@@ -6355,7 +6355,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "f26f6b6ef0336ce8"
+      "revision": "cdc1d999a79d95e2"
     },
     {
       "id": "Q10",
@@ -6410,7 +6410,7 @@
           "title": "The Practitioner Consensus",
           "paragraphs": [
             "Every operator in this back office starts from the same point: the servicer is not optional overhead, it is the core of the note business. Chris of 7e Investments calls the servicer the heart of the operation, the company that collects payments, keeps the investor inside state and federal rules, and through which everything flows [SZhJFIusBp4 @ 00:00:43]. JKP Holdings host Dave Putz tells every note creator to board with a servicer, because the servicer can and will reject flawed paper, not to be rude but to protect itself from audits [uKK5_EVlvus @ 00:06:44]. On the Owner Finance Network walkthrough, Sohail Badruddin and Scott Horne keep the job narrow: the servicer does not modify loans and is not a hardcore collection agency; it collects payments, distributes them properly, and acts as the fraud preventer that keeps money from being pocketed in a distressed stretch instead of paying the mortgage [adTW0EyLeRk @ 00:10:34]. The Loan Note Exchange breakdown calls collecting and servicing the long part of a note's life, ten to twenty years of tracking interest, principal, taxes, insurance, and late follow-ups, and rates a clean payment record among the most valuable things a holder owns, because it drives what the note is worth today [epnA26NInuc @ 00:03:37].",
-            "The second point of agreement is that the paperwork and the escrow money have to be clean before a servicer will touch them. Sohail reports that Provident Loan Servicing sees at least a couple of noncompliant notes every week; blatant ones get rejected or sent back to be reclosed on the servicer's suggestions, and lenders who refuse cannot be onboarded because a foreclosed borrower will sue everybody involved [uKK5_EVlvus @ 00:07:44]. Nathan Turner's North Carolina land contract shows the pattern: a promissory note under one page when Sohail puts normal at three to four pages, a blank notary block, an unrecorded contract, and a seller collecting taxes and insurance inside the payment instead of escrowing them, which Nathan calls the borrower's money, not the lender's [uKK5_EVlvus @ 00:20:37]. Horne and Sohail run escrow the same way in daily operations: where no underlying lender escrows, the servicer holds taxes and insurance in a dedicated trust account that nobody else touches, and only principal and interest move on to the investor [adTW0EyLeRk @ 00:11:59]. Chris of 7e lists escrow collection as a function every investor must consciously assign, to the servicer, an internal team, or another hire, alongside workouts on non-performing paper [SZhJFIusBp4 @ 00:01:36].",
+            "The second point of agreement is that the paperwork and the escrow money have to be clean before a servicer will touch them. Sohail reports that Provident Loan Servicing sees at least a couple of noncompliant notes every week; blatant ones get rejected or sent back to be reclosed on the servicer's suggestions, and lenders who refuse cannot be onboarded because a foreclosed borrower will sue everybody involved [uKK5_EVlvus @ 00:07:44]. Nathan Turner's North Carolina land contract shows the pattern: a promissory note under one page when Sohail puts normal at three to four pages, a blank notary block, an unrecorded contract, and a seller collecting taxes and insurance inside the payment instead of escrowing them, which Nathan calls the borrower's money, not the lender's [uKK5_EVlvus @ 00:20:37]. Horne and Sohail run escrow the same way in daily operations: where no underlying lender escrows, the servicer holds taxes and insurance in a dedicated trust account that nobody else touches, and only principal and interest move on to the investor [adTW0EyLeRk @ 00:11:59]. Chris of 7e lists escrow collection as a function every investor must consciously assign, to the servicer, an internal team, or another hire, alongside workouts on non-performing paper [SZhJFIusBp4 @ 00:01:36]. [epnA26NInuc @ 00:01:59]",
             "Licensing trainers and servicers describe the same federal overlay, built after the 2008 crisis, sitting on top of owner-occupied paper. Ameritrain boils Dodd-Frank down to three things for an MLO: it created the CFPB, delivered the ability-to-repay rule, and strengthened protections for homeowners after closing [35EmXeZQAsY @ 00:05:13]. Shari Olefson lays out the qualified mortgage lines: no riskier adjustable or balloon structures, a term no longer than 30 years, fees capped at 3%, and monthly expenses no higher than 43% of monthly income, with QM lenders getting protection against lawsuits [g-UjM12V8m0 @ 00:02:32]. Sohail maps that directly onto seller paper: a 30-year, fully amortized, regular-payment note typically lands as QM, while balloons and prepayment penalties push it into non-QM, so the recommendation is to err toward QM because a bank buyer pays more for it, even though most note buyers ignore the distinction [uKK5_EVlvus @ 01:02:09]. SAFE Act trainer Pat O'Connor defines an MLO as someone who takes a residential application and offers or negotiates terms for compensation or gain, and flags the NMLS identifier required on the application, the note, and the mortgage or deed of trust, on top of a 20-hour prelicensing minimum and eight hours of annual continuing education [xZohXlsFnks @ 00:22:30]. [Affinity Real Estate & Mortgage Training — 5IxbTVhJdr8 @ 00:03:23]"
           ],
           "table": {
@@ -6531,7 +6531,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Servicer-Side Edges the Pros Actually Use",
-            "body": "These are the moves operators run on top of the standard servicing stack to find hidden exits, speed up workouts, and keep paper boardable.",
+            "body": "These are the moves operators run on top of the standard servicing stack to find hidden exits, speed up workouts, and keep paper boardable. [Paperstac — kXMfkHu1Tu0 @ 00:03:17]",
             "items": [
               "Read the servicing notes, not just the ledger: one Paperstac operator paid about $30,000 for a four-years-delinquent contract for deed with a $40,000 payoff because the notes said the borrower would sign a deed in lieu, and the borrower signed once a new owner replaced the rude attorney [Paperstac — VkGqESM8fdY @ 00:03:17].",
               "Hold delegated authority and negotiate yourself: FIXnotes preps the modification the day of the borrower call, sends it with the servicer's ACH authorization form, and sees the loan modified within about 30 days [FIXnotes | Non-Performing Note Investing — 5H6jVWw2QK0 @ 00:02:02].",
@@ -6690,7 +6690,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill Or Reprice The Note Before It Boards",
-            "body": "Every item below comes from a file a practitioner either walked away from, got rejected on, or had to clean up after. Run all four before money moves.",
+            "body": "Every item below comes from a file a practitioner either walked away from, got rejected on, or had to clean up after. Run all four before money moves. [Scott Horne's Owner Finance Network — adTW0EyLeRk @ 00:09:56]",
             "items": [
               "Pull the promissory note, notary block and recording proof first; a sub-one-page note, a blank notary block or an unrecorded contract for deed means walk or force a reclose [Note Investing & Seller Financing - JKP Holdings — uKK5_EVlvus @ 00:20:04].",
               "Read 12 to 24 months of pay history alongside the servicing notes; knock the price down for rolling 30s and price in heavy risk for rolling 60s [Paperstac — VkGqESM8fdY @ 00:06:38].",
@@ -6700,7 +6700,7 @@
           }
         }
       ],
-      "pull_quote": "A servicer is kind of like the placeholder in football where they hold it for the kicker; they did their job as expected, but if they screw up then it's magnified to the extreme. Attributed to 7e Investments (SZhJFIusBp4 @ 00:02:11).",
+      "pull_quote": "A servicer is kind of like the placeholder in football where they hold it for the kicker; they did their job as expected, but if they screw up then it's magnified to the extreme. Attributed to 7e Investments (SZhJFIusBp4 @ 00:02:11). [Affinity Real Estate & Mortgage Training — 5IxbTVhJdr8 @ 00:03:23]",
       "diagram_id": "diag-02-due-on-sale-exposure-funnel",
       "action_checklist": [
         "Download and complete the investor side of the servicer's boarding package before closing, then deliver the note, deed of trust, closing disclosure and ACH paperwork right after signing [Scott Horne's Owner Finance Network — adTW0EyLeRk @ 00:01:08].",
@@ -7006,7 +7006,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "e8e5d8cc5b5c5e47"
+      "revision": "b4067956c48e5fce"
     },
     {
       "id": "Q11",
@@ -7020,7 +7020,7 @@
       "subtitle": "Where to source notes, buying at deep discounts, non-performing note resolutions and six exit strategies, notes vs. rentals returns, note funds vs. direct buying, first-purchase stories, and 'become the bank' breakdowns",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Note buyers, from boutique shops to a $600-700M NPL desk, agree that non-performing mortgage paper trades cheap because banks refuse partial payments and dump defaults at 25-60% of value. They also report that most defaults trace to a life event and that many of those borrowers can be brought back to paying. The operator consensus is to buy first-position, secured, single-family collateral with deep equity. Hire a licensed servicer. Then exit through the borrower via forbearance, modification and resale rather than foreclosure. Street pricing runs from 96 cents for scratch-and-dent paper down to roughly 40 cents at notice of sale, and PPR prices off the lower of UPB or property value. Reported results include 90% reperformance, an 11.5% average yield and a 20% IRR on a 189-loan trade. Practitioners split on whether NPL foreclose-and-flip suits beginners and whether to buy notes directly or through a fund. [7e Investments — El1w73FgjM0 @ 00:08:35] [DEk2gIFHJiM @ 00:02:11] [UimgP_cJydU @ 00:15:35] [El1w73FgjM0 @ 00:03:15] [nauUgmh1YZg @ 00:09:18]",
+      "executive_summary": "Note buyers, from boutique shops to a $600-700M NPL desk, agree that non-performing mortgage paper trades cheap because banks refuse partial payments and dump defaults at 25-60% of value. They also report that most defaults trace to a life event and that many of those borrowers can be brought back to paying. The operator consensus is to buy first-position, secured, single-family collateral with deep equity. Hire a licensed servicer. Then exit through the borrower via forbearance, modification and resale rather than foreclosure. Street pricing runs from 96 cents for scratch-and-dent paper down to roughly 40 cents at notice of sale, and PPR prices off the lower of UPB or property value. Reported results include 90% reperformance, an 11.5% average yield and a 20% IRR on a 189-loan trade. Practitioners split on whether NPL foreclose-and-flip suits beginners and whether to buy notes directly or through a fund. [7e Investments — El1w73FgjM0 @ 00:08:35] [R_jwbBWh1LA @ 00:04:43] [DEk2gIFHJiM @ 00:02:11] [tszcHb-Spo4 @ 00:02:25] [El1w73FgjM0 @ 00:03:15] [nauUgmh1YZg @ 00:09:18] [DEk2gIFHJiM @ 00:20:18]",
       "key_metrics": [
         {
           "label": "NPL Reperformance Rate",
@@ -7028,7 +7028,7 @@
           "value": "About 90% reperform; under 5% liquidated",
           "confidence": "attributed_practitioner_claim",
           "context": "Lauren Wells of 7e Investments reports that about 90% of the non-performing notes the firm buys return to paying status. Under 5% are liquidated, tracked against biweekly benchmarks.",
-          "source": "[Preferred Trust — nauUgmh1YZg @ 00:08:27]"
+          "source": "[Preferred Trust — nauUgmh1YZg @ 00:08:27] [El1w73FgjM0 @ 00:07:24]"
         },
         {
           "label": "Seasoned Portfolio Average Yield",
@@ -7065,7 +7065,7 @@
             "Third, practitioners agree the money is made through the borrower, not the courthouse. PPR's Taylor Nelson says every exit decision starts with borrower intent. Nelson adds that exiting through the borrower (reperform, season, resell) is more profitable '99% of the time' [DEk2gIFHJiM @ 00:06:37]. Mencarow has been investing in notes since the 1980s, has never foreclosed and negotiates instead [LuxJXWLFKHI @ 00:16:46]. FIXnotes lays out six exits: full or discounted payoff, modification or structured settlement, cash for keys or deed in lieu, short sale, foreclosure, and an NPL loan sale to a local investor. It ranks foreclosure as the least favorable of the six [qxx8ymWOrGU @ 00:03:34]. Colin Whitenack describes the same posture. Close, get a servicer involved because you cannot service the mortgage yourself, then enter 'problem-solving mode,' where the borrower either reperforms or gets help exiting the property [gxiK62dzE34 @ 00:00:42]. The servicer point is near-universal. PPR outsourced servicing after Dodd-Frank, Davis insists on a licensed servicer, and FIXnotes calls skipping servicing to save $25 a false economy. A reperformed loan can then be held for cash flow or sold to performing-note buyers. That resale is the flip that turns a distressed purchase into a realized gain, with foreclosure kept as the backstop that gives negotiation its teeth. [lxjMbDIOEGw @ 00:08:50]"
           ],
           "table": {
-            "caption": "Core Operating Principles Shared Across Note Buyers",
+            "caption": "Core Operating Principles Shared Across Note Buyers [lxjMbDIOEGw @ 00:09:31]",
             "headers": [
               "Consensus Principle",
               "What Practitioners Say",
@@ -7182,7 +7182,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Edges the Operators Use at the Bid and the Workout",
-            "body": "These are the moves practitioners say widen the spread between purchase basis and realized exit, from bidding to deal structure to off-market sourcing.",
+            "body": "These are the moves practitioners say widen the spread between purchase basis and realized exit, from bidding to deal structure to off-market sourcing. [Investor Fuel - Real Estate Mastermind — VrGeElvxk5E @ 00:17:02]",
             "items": [
               "Bid lower on loans carrying legacy 3-5% rates. Those borrowers can afford to reinstate, which kills the upside, so write your own modifications at 9% and up [FIXnotes | Non-Performing Note Investing — lxjMbDIOEGw @ 00:07:28].",
               "In a partial, the buyer still receives a full assignment and endorsement, the purchase agreement limits the months bought, and the note is reassigned back afterward. The ideal partial makes you whole, and everything after it is gravy [Paperstac — Il6eOQ_69VM @ 00:14:44].",
@@ -7213,7 +7213,7 @@
               "step": 4,
               "title": "Work Out, Reperform, Resell",
               "action": "Move the borrower through a trial plan into a modification, then sell the reperformed note.",
-              "detail": "Use forbearance or a six-month trial plan, then a loan modification with arrears wrapped to the end or paid quarterly. Then resell the reperformed note for profit [Preferred Trust — nauUgmh1YZg @ 00:05:15]. [Sierra Davis — UimgP_cJydU @ 00:37:13]"
+              "detail": "Use forbearance or a six-month trial plan, then a loan modification with arrears wrapped to the end or paid quarterly. Then resell the reperformed note for profit [Preferred Trust — nauUgmh1YZg @ 00:05:15]. [Sierra Davis — UimgP_cJydU @ 00:37:13] [DEk2gIFHJiM @ 00:20:18] [lxjMbDIOEGw @ 00:08:50]"
             }
           ]
         },
@@ -7221,7 +7221,7 @@
           "heading": "Section 3: Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
             "The sharpest split is whether to run your own tape or hand capital to a fund. Rick Allen and TJ Osterman of Paperstac put DIY returns at 12 to 18 percent, with non-performing loans hitting 40 to 50 percent, but they warn flatly that you will lose some deals, while fund returns sit in the 8 to 12 percent band with risk spread across the book [EdBetMgLDeQ @ 00:06:20]. Their answer is a hybrid: park $100K of $150K in funds and run the remainder through partials and hypothecation, or split $500K into $400K passive and $100K active [EdBetMgLDeQ @ 00:15:35]. 7e Investments sells the passive side directly, quoting a $5K Reg A+ minimum at 7 percent for one year or 8 percent for four years, and an accredited-only Reg D Class E5 bond paying 11 percent annually, paid monthly, on a $500K minimum [El1w73FgjM0 @ 00:03:15]. Kevin Shortle, running a personal book after 30-plus years, reports an 11.5 percent average yield at 86 percent investment-to-balance and under 60 percent investment-to-value [VrGeElvxk5E @ 00:17:02]. The operator read: a solo buyer who executes well matches or beats the top fund tier, but absorbs every blown deal personally instead of across 120-plus pooled assets.",
-            "Practitioners split hard on whether non-performing paper is a beginner play. Stealth Wealth pitches buying non-performing notes, foreclosing, and flipping as low risk and says it works especially well for investors who are just starting out [0m8vHNeASRY @ 00:06:24]. Bill Mencarow of Paper Source tells newcomers on Toby Mathis's channel to get a mentor and stick only with first-position notes, and adds that in notes since the 80s Bill has never foreclosed, negotiating every time instead [LuxJXWLFKHI @ 00:13:54]. FIXnotes treats the property as the outcome to avoid: set upset bids low because REOs are the opposite of why they are in the business, and buy under 60 cents so even a 70-cent recovery still pays [lxjMbDIOEGw @ 00:04:18]. Taylor Nelson at PPR Capital Management ranks exiting through the borrower as more profitable 99 percent of the time, reperforming, seasoning, and reselling rather than taking title [DEk2gIFHJiM @ 00:06:37]. The FIXnotes six-exit menu still keeps foreclosure live as the least favorable lever, alongside cash for keys, deed in lieu as the stick, and short sales where waiving the deficiency buys cooperation. Net: the foreclose-and-flip camp is a minority voice, and the operators with the biggest books push negotiation and treat the courthouse as leverage, not the business model.",
+            "Practitioners split hard on whether non-performing paper is a beginner play. Stealth Wealth pitches buying non-performing notes, foreclosing, and flipping as low risk and says it works especially well for investors who are just starting out [0m8vHNeASRY @ 00:06:24]. Bill Mencarow of Paper Source tells newcomers on Toby Mathis's channel to get a mentor and stick only with first-position notes, and adds that in notes since the 80s Bill has never foreclosed, negotiating every time instead [LuxJXWLFKHI @ 00:13:54]. FIXnotes treats the property as the outcome to avoid: set upset bids low because REOs are the opposite of why they are in the business, and buy under 60 cents so even a 70-cent recovery still pays [lxjMbDIOEGw @ 00:04:18]. Taylor Nelson at PPR Capital Management ranks exiting through the borrower as more profitable 99 percent of the time, reperforming, seasoning, and reselling rather than taking title [DEk2gIFHJiM @ 00:06:37]. The FIXnotes six-exit menu still keeps foreclosure live as the least favorable lever, alongside cash for keys, deed in lieu as the stick, and short sales where waiving the deficiency buys cooperation. Net: the foreclose-and-flip camp is a minority voice, and the operators with the biggest books push negotiation and treat the courthouse as leverage, not the business model. [DEk2gIFHJiM @ 00:19:19]",
             "Pricing frameworks diverge too. Lee Arnold anchors to cents on the note balance by delinquency stage: 96 for scratch-and-dent, 92 for slow-pay, 80 to 84 for non-performing with no response, 60 to 65 at notice of default, and about 40 at notice of sale [tszcHb-Spo4 @ 00:02:25]. PPR instead works off the lower of loan balance or property value, paying 80 to 90 cents of UPB on equity loans and about 70 cents of property value on upside-down loans [DEk2gIFHJiM @ 00:14:14]. Larry Hoffman frames bank dumps at 25 to 60 percent of actual dollar value, while Preferred Trust guest Lauren Wells of 7e buys at 40 to 60 percent [R_jwbBWh1LA @ 00:04:58]. Servicing splits the same way: PPR outsourced to a licensed servicer that executes its loss-mitigation waterfall, while FIXnotes pushes client-managed servicing and calls skipping a servicer to save $25 a false economy [lxjMbDIOEGw @ 00:09:31]. On exits, Bill Mencarow sells the next nine years of payments and keeps the tail, Tracy Rewey sells a partial that makes the seller whole so everything out in the future is gravy, and Kevin Shortle buys the next 40 of 56 payments. Pick one pricing model and one servicing model before you bid, and run every tape through the same math. [Paperstac — EdBetMgLDeQ @ 00:06:20]"
           ],
           "table": {
@@ -7367,7 +7367,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Kill Switches Before You Wire Funds",
-            "body": "Each gate comes from a loss, delay, or pricing mistake the practitioners hit or watched others hit. If a file fails any one of them, the bid dies or the price drops.",
+            "body": "Each gate comes from a loss, delay, or pricing mistake the practitioners hit or watched others hit. If a file fails any one of them, the bid dies or the price drops. [PPR Capital Management — DEk2gIFHJiM @ 00:14:14]",
             "items": [
               "Kill the bid if diligence on the 3 Ps (people, property, paperwork) is not finished inside the 14 to 21 day window, including a BPO, insurance on the property, and current taxes [Sierra Davis — UimgP_cJydU @ 00:33:40] [Colin Whitenack | Real Estate & Investing — gxiK62dzE34 @ 00:00:29]. [Sierra Davis — UimgP_cJydU @ 00:37:13]",
               "Kill the bid if the price only works at full reperformance; buy under 60 cents so even a 70-cent recovery still pays [FIXnotes | Non-Performing Note Investing — lxjMbDIOEGw @ 00:04:18].",
@@ -7733,7 +7733,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "e59a8783d828888e"
+      "revision": "1f41c956d338b5d5"
     },
     {
       "id": "Q12",
@@ -7747,7 +7747,7 @@
       "subtitle": "Selling partials, selling a note after one payment, pricing a note for sale, buying notes with no money, five creative funding sources, hypothecation with local banks, turning a rental into a note, Paperstac listings and trading, note arbitrage, and first-deal mistakes",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Note holders exit through three doors: a full sale, a partial sale of the next block of payments, or borrowing against the paper. Fred and Tracy Rewey, Cal Ewing, and the Paperstac operators agree the partial is the sharpest lever. It lets a holder raise cash at 10-13% investor yields while keeping the tail, and the buy-full, sell-front-partial play can recover nearly all capital. Seasoning drives price: Moxxie buys after one payment, but 6-12 months moves offers and 24+ is stronger. Bank-like paper fetches 95-98% of principal versus 90%-70% for seller-finance notes. Marketplaces bundle listing, escrow, collateral audit, timed auctions, and an AI price predictor. Disagreements center on leverage: Justin Roberts hypothecates notes with local banks at about 80%, the JKP host doubts a 10x leverage claim, and Paperstac calls partials on wraps potentially sticky. [Paperstac — XRyBErGyKgQ @ 00:13:25] [Texas Capital Finance — w4PRGbUrreA @ 00:08:46] [5bOm5hdSRXc @ 00:08:58] [Paperstac — XRyBErGyKgQ @ 00:09:50]",
+      "executive_summary": "Note holders exit through three doors: a full sale, a partial sale of the next block of payments, or borrowing against the paper. Fred and Tracy Rewey, Cal Ewing, and the Paperstac operators agree the partial is the sharpest lever. It lets a holder raise cash at 10-13% investor yields while keeping the tail, and the buy-full, sell-front-partial play can recover nearly all capital. Seasoning drives price: Moxxie buys after one payment, but 6-12 months moves offers and 24+ is stronger. Bank-like paper fetches 95-98% of principal versus 90%-70% for seller-finance notes. Marketplaces bundle listing, escrow, collateral audit, timed auctions, and an AI price predictor. Disagreements center on leverage: Justin Roberts hypothecates notes with local banks at about 80%, the JKP host doubts a 10x leverage claim, and Paperstac calls partials on wraps potentially sticky. [Paperstac — XRyBErGyKgQ @ 00:13:25] [Texas Capital Finance — w4PRGbUrreA @ 00:08:46] [Paperstac — XRyBErGyKgQ @ 00:09:50] [5bOm5hdSRXc @ 00:08:58]",
       "key_metrics": [
         {
           "label": "Rewey partial sale vs seller reassignment",
@@ -7849,10 +7849,10 @@
           "paragraphs": [
             "The most-repeated street play is to buy the whole note, sell a front partial that recovers the cost, and keep the tail for close to nothing. The Reweys' Dallas deal is the template. They bought a $54,000 note at 11.5% for $47,500, then sold the next 279 payments for $51,000 to an investor earning 11.7%. They netted $3,500 at closing and kept 79 payments, which paid out when the loan cleared after 18 years [UwiEQOh84Y4 @ 00:28:05]. On their base deal, selling 144 of 176 payments for the full $68,430 purchase price left 32 payments of about $800 with an 'infinite' return. Paperstac's funding episode runs the non-performing version: buy at $35,000 on a $55,000-60,000 UPB, reperform it, and sell a partial for $34,000. The buyer then sits on a $1,000 basis plus the tail. In Eddie Speed's '$100 model,' $100 stays in as the IRS 'substantial investment' [_BvWeumu2WI @ 00:02:01]. Inside a self-directed IRA the same move was described as 'bought it for 30... sold it for 30 100,' keeping $15,000-16,000 tax-free. Josh Andrews pre-sells partials before buying [XRyBErGyKgQ @ 00:13:59]. [UwiEQOh84Y4 @ 00:23:31]",
             "The paperwork has to spell out what happens when the stream breaks early. The Reweys' rule is that on payoff each party receives the present value of its share. That can be calculated either on yield, which they favor when selling, or as present value at the note rate, and servicing stays where it already is [UwiEQOh84Y4 @ 00:20:16]. Cal Ewing modeled three 36-month outcomes on the Laredo partial. On payoff, the investor has collected 26,217 and takes 41,900 more, for 68,000 total and a 13,017 profit, while Cal gets about 20,600 [LCY-eZOK6gw @ 00:12:50]. At a Texas non-judicial auction, a 105,000 bid less a 5,000 attorney fee against 62,500 owed produces the same 41,900 and 20,600 split, with the surplus going to the borrower. In an REO, the investor's interest converts to a present-value claim. ARV of 130,000 less 20,000 in costs nets 110,000. The investor takes 41,900 plus 10,215, described as 15% of the net, for 52,115, and Cal keeps 57,885 [LCY-eZOK6gw @ 00:19:21]. Paperstac notes that FCI is among the servicers that handle partials, and who pays servicing on default depends on the agreement [XRyBErGyKgQ @ 00:11:22].",
-            "When the holder wants cash without giving up ownership at all, Justin Roberts borrows against the paper instead. Roberts got about $80,000 against a roughly $100,000 note, plus a portfolio loan on 24 notes for about $2 million priced 'a little bit under prime.' Roberts also warns not to bank on 80% from day one [b-4NVMQ1GZ8 @ 00:20:09]. Paperstac's wrap play turns a rental into sellable paper. A property bought in 2015, owing $80,000 and worth $230,000-240,000, sells at $240,000 with $30,000 down on a $210,000 note at 8.5-9% over 30 years. After six months of seasoning the note sells for $180,000-190,000, and Paperstac pays off the $80,000 underlying lien before releasing funds [5bOm5hdSRXc @ 00:08:58]. On the closing side, 88-90% of Paperstac buyers use escrow plus collateral audit and sign a disbursement agreement only after reviewing the audit. The platform pays for FedEx two-day shipping so files land in 3-5 days, instead of a buyer wiring $50,000 and waiting 30 days [y6ljJ3T0eNg @ 00:43:47]. The relaunched site adds timed auctions of 1 to 30 days. Winning means being 'awarded' the asset, followed by a 14-day due diligence window [zhg1k-uMJM0 @ 00:04:54]. [MkofIE1Xq0o @ 00:10:25]"
+            "When the holder wants cash without giving up ownership at all, Justin Roberts borrows against the paper instead. Roberts got about $80,000 against a roughly $100,000 note, plus a portfolio loan on 24 notes for about $2 million priced 'a little bit under prime.' Roberts also warns not to bank on 80% from day one [b-4NVMQ1GZ8 @ 00:20:09]. Paperstac's wrap play turns a rental into sellable paper. A property bought in 2015, owing $80,000 and worth $230,000-240,000, sells at $240,000 with $30,000 down on a $210,000 note at 8.5-9% over 30 years. After six months of seasoning the note sells for $180,000-190,000, and Paperstac pays off the $80,000 underlying lien before releasing funds [5bOm5hdSRXc @ 00:08:58]. On the closing side, 88-90% of Paperstac buyers use escrow plus collateral audit and sign a disbursement agreement only after reviewing the audit. The platform pays for FedEx two-day shipping so files land in 3-5 days, instead of a buyer wiring $50,000 and waiting 30 days [y6ljJ3T0eNg @ 00:43:47]. The relaunched site adds timed auctions of 1 to 30 days. Winning means being 'awarded' the asset, followed by a 14-day due diligence window [zhg1k-uMJM0 @ 00:04:54]. [MkofIE1Xq0o @ 00:10:25] [b-4NVMQ1GZ8 @ 00:41:50]"
           ],
           "table": {
-            "caption": "Exit mechanics with the exact numbers practitioners stated [XRyBErGyKgQ @ 00:11:22]",
+            "caption": "Exit mechanics with the exact numbers practitioners stated [XRyBErGyKgQ @ 00:11:22] [Cal Ewing — LCY-eZOK6gw @ 00:08:19]",
             "headers": [
               "Mechanic",
               "Exact Numbers Stated",
@@ -7907,7 +7907,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Partial Structuring Edges From the Desk",
-            "body": "Small structuring moves the practitioners use to squeeze yield, protect the tail, and time the market.",
+            "body": "Small structuring moves the practitioners use to squeeze yield, protect the tail, and time the market. [Paperstac — XRyBErGyKgQ @ 00:13:25]",
             "items": [
               "Re-amortize a restarted loan at 360 months so payments are front-loaded with interest, and track three balances: the partial buyer's balance, the reassignment/entitlement balance, and current UPB [Paperstac — XRyBErGyKgQ @ 00:17:35].",
               "Size the partial to your cash and yield target: on a $400 payment, 12 months equals $4,800, so paying $4,000 earns about 20% while paying $5,000 loses money [Paperstac — XRyBErGyKgQ @ 00:09:50].",
@@ -7947,7 +7947,7 @@
           "paragraphs": [
             "Partials split the room on who should sit on which side of the trade. Fred and Tracy Rewey treat buy-full, sell-partial as the cleanest exit. They sell 144 of 176 payments for the same $68,430 paid for the whole note, and the remaining 32 payments of roughly $800 carry an 'infinite' return. Their Dallas deal, bought at $47,500, sold the next 279 payments for $51,000, netting $3,500 while keeping 79 payments [UwiEQOh84Y4 @ 00:23:31]. Cal Ewing came at partials from the opposite direction, as a reluctant first-timer. Texas is Cal's favorite state and Cal did not want to sell, but the private lender on the deal needed repair cash. So an IRA investor paid 55,000 for the next 120 payments at a 10.48% IRR, while Cal kept a tail of 130-plus payments worth 95,402 at full term [LCY-eZOK6gw @ 00:09:12]. Buy-side yield expectations diverge hard. The Reweys show a 9.5% note yielding 11.36% over 176 payments while selling the front 96 payments for $47,615 [UwiEQOh84Y4 @ 00:15:03]. Paperstac's hosts pitch whole-loan yields of 12 or 13 percent becoming '30 35' through partial structuring, and call the 10 to 20 percent buyers target expensive money for the seller [XRyBErGyKgQ @ 00:09:02]. The Paperstac guests on Patrick Franz's show quote partial purchases at '30 40%' yields [y6ljJ3T0eNg @ 00:13:08]. A seller reading those numbers is looking at what buyers think the lump sum is worth to them. [UwiEQOh84Y4 @ 00:28:05] [Paperstac — UwiEQOh84Y4 @ 00:17:14]",
             "Pricing method is the second fault line. The Reweys run partials two ways: on yield, which they favor when selling, or at present value using the note rate. On any payoff, each party collects the present value of its share [UwiEQOh84Y4 @ 00:21:17]. Sierra Davis prices off yield and LTV together: 12% is the target, 13% is good, and nothing goes under a 10% floor. A 70% LTV cap turns roughly $85,000 to $86,000 owed on a $120,000 sale into a $75,000 offer at 11% [XsNZ5SQXdCI @ 00:41:16]. The JKP Holdings hosts push back on that mindset. They warn against pricing performing paper on yield alone and against assuming it keeps performing, and they dismiss percent-of-UPB pricing as 'an old wise sale' [b-4NVMQ1GZ8 @ 00:05:05]. Texas Capital Finance frames price from the seller's chair instead: the closer a note resembles a traditional bank mortgage, the higher the price. Bank-like paper fetches 95 to 98% of principal, while typical seller-finance notes land between 90% and 70% [w4PRGbUrreA @ 00:08:46]. These camps write very different checks on identical paper. Whoever sells a partial or a whole note has to know which lens the buyer uses: yield, LTV, or how closely the file looks like bank paper. [Paperstac — XRyBErGyKgQ @ 00:09:50]",
-            "Leverage is where the playbooks split widest. JKP's hosts draw the line cleanly: a partial buyer owns the note for a period, while hypothecation lets the creator keep the note and borrow against it [b-4NVMQ1GZ8 @ 00:08:47]. Justin Roberts went the bank route after five or six notes drained their cash. They pulled about $80,000 against a roughly $100,000 note, plus a 24-note portfolio loan near $2 million priced a little under prime. Yet the host openly doubted 10x leverage claims and pegged fund financing at 75 to 80% advances at 4 to 5% [b-4NVMQ1GZ8 @ 00:41:50]. Justin also refuses private money at 8 to 12%, even while lending at 12% themselves. Paperstac's funding playbook runs another way. It sells a partial off a reperformed non-performer, brings in patient rather than active JV capital, or raises a Reg D fund from accredited investors. Their Reg A+ raise left them doubting they would do another, because collecting $1,000 at a time is brutal next to $100,000 to $500,000 checks [_BvWeumu2WI @ 00:06:12]. Dave Van Horn takes yet another lane: borrowing 80% of about $2 million in home equity at 4% to lend $1.6 million at 14%. Van Horn stays mixed on HELOCs, though, because undisciplined borrowers 'go to vegas' [jFBvJbcMbFA @ 00:20:36]. [b-4NVMQ1GZ8 @ 00:47:49]"
+            "Leverage is where the playbooks split widest. JKP's hosts draw the line cleanly: a partial buyer owns the note for a period, while hypothecation lets the creator keep the note and borrow against it [b-4NVMQ1GZ8 @ 00:08:47]. Justin Roberts went the bank route after five or six notes drained their cash. They pulled about $80,000 against a roughly $100,000 note, plus a 24-note portfolio loan near $2 million priced a little under prime. Yet the host openly doubted 10x leverage claims and pegged fund financing at 75 to 80% advances at 4 to 5% [b-4NVMQ1GZ8 @ 00:41:50]. Justin also refuses private money at 8 to 12%, even while lending at 12% themselves. Paperstac's funding playbook runs another way. It sells a partial off a reperformed non-performer, brings in patient rather than active JV capital, or raises a Reg D fund from accredited investors. Their Reg A+ raise left them doubting they would do another, because collecting $1,000 at a time is brutal next to $100,000 to $500,000 checks [_BvWeumu2WI @ 00:06:12]. Dave Van Horn takes yet another lane: borrowing 80% of about $2 million in home equity at 4% to lend $1.6 million at 14%. Van Horn stays mixed on HELOCs, though, because undisciplined borrowers 'go to vegas' [jFBvJbcMbFA @ 00:20:36]. [b-4NVMQ1GZ8 @ 00:47:49] [Cal Ewing — LCY-eZOK6gw @ 00:08:19]"
           ],
           "table": {
             "caption": "Contrasting exit, pricing, and liquidity playbooks reported by note practitioners [XRyBErGyKgQ @ 00:13:59]",
@@ -8066,7 +8066,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Clear These Four Gates Before Any Note Exit or Partial",
-            "body": "Every gate below comes from a deal that stalled, unraveled, or lost money for a named practitioner. Clear all four before signing a purchase, a partial sale, or a full note sale.",
+            "body": "Every gate below comes from a deal that stalled, unraveled, or lost money for a named practitioner. Clear all four before signing a purchase, a partial sale, or a full note sale. [Paperstac — MkofIE1Xq0o @ 00:13:10]",
             "items": [
               "Lock an indicative bid off verified rate, UPB, origination date, and last pay date, and never lowball every listing by $20,000 [Paperstac — MkofIE1Xq0o @ 00:04:12]. [MkofIE1Xq0o @ 00:14:43]",
               "Confirm FBO wording, address, and signer on the vesting and screenshot it before collateral goes to the auditor [Paperstac — MkofIE1Xq0o @ 00:12:07].",
@@ -8382,11 +8382,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "480e4c24f730f05e"
+      "revision": "0f8b914f357d98ba"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 76843,
+  "total_word_count": 77123,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol035_subject_to_and_wraparound_note_arbitrage_corpus.json.",
-  "updated_at": "2026-11-27T02:24:32Z"
+  "updated_at": "2026-11-27T06:24:07Z"
 }

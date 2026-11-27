@@ -193,7 +193,7 @@
       "subtitle": "The plug, not the panel or the chip, sets the clock",
       "caption": "Median 2025 builds waited 61 months from request to commercial operation, versus 36 months in 2015 and 22 months in 2008 (THE PHYSICAL LAYER).",
       "assumptions_note": "Gate order is a screening sequence assembled from practitioner operator gates. Per-kW benchmarks, attrition shares and the $598M upgrade bill are attributed practitioner claims drawn from Berkeley Lab and PJM study figures they cited.",
-      "note": "Attributed to Wattlore (CDd-hsI3tKQ), The Pharos Project (Br7K7fGD4uk), US Energy Weekly (DzkVggOvJGs) and learnBESS (m0yVO4ZOmdc). [THE PHYSICAL LAYER — v5uOMJOzPbk @ 00:04:55] [Wattlore — CDd-hsI3tKQ @ 00:04:14]",
+      "note": "Attributed to Wattlore (CDd-hsI3tKQ), The Pharos Project (Br7K7fGD4uk), US Energy Weekly (DzkVggOvJGs) and learnBESS (m0yVO4ZOmdc). [THE PHYSICAL LAYER — v5uOMJOzPbk @ 00:04:55] [Wattlore — CDd-hsI3tKQ @ 00:04:14] [Br7K7fGD4uk @ 00:05:48]",
       "nodes": [
         {
           "gate": "G1",
@@ -229,7 +229,7 @@
       "subtitle": "Grid-forming storage as the price of interconnection, not an add-on",
       "caption": "AI training loads jump 30-60% in milliseconds and mass-trip on voltage dips; Lyten reports flattening up to 99.5% of load-step volatility in controlled tests (Volta Foundation).",
       "assumptions_note": "Spoke roles map practitioner specialties to integration functions; no speaker prescribed this org chart or a headcount. KPI figures are attributed claims from the named firms.",
-      "note": "Attributed to Keentel Engineering (BTkszCEW7nY), Digital Infrastructure Network for ABB (U2apRbTTZuE), UL Solutions (TtbHyJ6xzNg), ALL4 Environmental Consultants (-B0ACVnCSu0) and Rand Simulation (LBt7MoTnFFQ). [FlexGen — LhqvSN3OdlI @ 00:01:32] [GAM0L1fXtiA @ 00:02:50] [Volta Foundation — 7h6DABJ_xgs @ 00:18:08]",
+      "note": "Attributed to Keentel Engineering (BTkszCEW7nY), Digital Infrastructure Network for ABB (U2apRbTTZuE), UL Solutions (TtbHyJ6xzNg), ALL4 Environmental Consultants (-B0ACVnCSu0) and Rand Simulation (LBt7MoTnFFQ). [FlexGen — LhqvSN3OdlI @ 00:01:32] [GAM0L1fXtiA @ 00:02:50] [Volta Foundation — 7h6DABJ_xgs @ 00:18:08] [LBt7MoTnFFQ @ 00:27:17]",
       "center": {
         "role": "Data center BESS integration lead",
         "headcount": "Not reported by practitioners",
@@ -267,7 +267,7 @@
       "total_range": "$0 to $2,700/kW across cited interconnection cost studies",
       "caption": "Price the withdrawal ladder before posting; on 200 MW with $178M allocated, exits run $8.9M at 5%, $17.88M at 10% and $35.6M at 20% (Keentel Engineering).",
       "assumptions_note": "Buckets compare cited per-kW figures from different regions and datasets; they are not additive. Single-value buckets carry equal low and high values.",
-      "note": "Attributed to Environmental Defense Fund, Sarah Johnson (M62wgLYBKBw), and Keentel Engineering (TM7qt8CCWxk). [Keentel Engineering — gGBYCEdn18o @ 00:04:44] [TM7qt8CCWxk @ 00:03:31] [TM7qt8CCWxk @ 00:09:17] [US Energy Weekly — JwCWz91cMQc @ 00:02:41] [CDd-hsI3tKQ @ 00:05:28]",
+      "note": "Attributed to Environmental Defense Fund, Sarah Johnson (M62wgLYBKBw), and Keentel Engineering (TM7qt8CCWxk). [Keentel Engineering — gGBYCEdn18o @ 00:04:44] [TM7qt8CCWxk @ 00:03:31] [TM7qt8CCWxk @ 00:09:17] [CDd-hsI3tKQ @ 00:05:28] [CDd-hsI3tKQ @ 00:02:51]",
       "buckets": [
         {
           "label": "PJM cost, median to 90th percentile",

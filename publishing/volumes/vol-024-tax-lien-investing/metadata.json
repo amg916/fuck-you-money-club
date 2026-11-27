@@ -60,7 +60,7 @@
   "title": "TAX LIEN INVESTING",
   "subtitle": "Statutory-Rate Certificates, Bid-Down and Premium Auctions, Over-the-Counter Leftovers, Redeemable Deeds, Quiet Title Exits, and IRA-Funded Lien Portfolios as County Tax Sale Practitioners Actually Run Them",
   "chapter_count": 12,
-  "total_word_count": 76435,
+  "total_word_count": 76678,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,25 +76,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:31Z",
+  "updated_at": "2026-11-27T06:24:04Z",
   "provenance_verification": {
     "volume_id": "vol-024-tax-lien-investing",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "603db4297cfac44529ac4c10ef8fb3a1c5cfa1f3f9a059de646bcf9acf3460b5",
-    "content_sha256": "4c2664e16629be982a5bdca0dad3a132b5cc6250f51fc2fc27a40917d1fe8e7e",
+    "content_sha256": "a827834565e30112d4dc6819a41973d75929a26d78ca1a6e06372495308f6b76",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 672,
+    "total_verified_elements": 696,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "db4c4c079d6888fd49262ded587eb51142e171819a736c4ce6fea588781dfa51",
+    "claim_ledger_sha256": "f791f8be2ab52e79533f19a921e2cc1ffa6cb9600e32b738d9ea9b296114f35b",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -228,6 +228,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "049e00bea915c1aebb1c784f"
+    "builder_source_sha256": "854597de3f298f4cc974d8ec"
   }
 }

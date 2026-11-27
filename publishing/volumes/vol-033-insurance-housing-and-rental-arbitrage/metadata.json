@@ -61,7 +61,7 @@
   "title": "INSURANCE HOUSING & CORPORATE RENTAL ARBITRAGE",
   "subtitle": "Getting booked by ALE Solutions, CRS, and Sedgwick, pricing claim homes off Coverage D and hotel bills, pitching landlords as a corporate housing company, lining up demand before the lease, scaling with VAs, and locking sublease, exit, and landlord-policy protections in writing",
   "chapter_count": 12,
-  "total_word_count": 73870,
+  "total_word_count": 74161,
   "expert_youtube_link_count": 215,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:32Z",
+  "updated_at": "2026-11-27T06:24:06Z",
   "provenance_verification": {
     "volume_id": "vol-033-insurance-housing-and-rental-arbitrage",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "49822580cdface3ab1b528297ba6e4b1ee26ba26467e25cf20db276e7a2e2a00",
-    "content_sha256": "9823897ba3fa5cc8fac53d8f9685fdf14248db61ddc2deb97c584f7c2b1e1766",
+    "content_sha256": "51950706ee2dc4cd933c45744af8745bfcb65e39331f4f25b40645f89986091d",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 686,
+    "total_verified_elements": 710,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "660ae4b098b9eec29d309b8648a4ae25d3244ed27c7f5bce787e132915dbcd9e",
+    "claim_ledger_sha256": "9017bb8a2abff0d554fc8c33cfe1b0737af25740f022908d6a3a281efa98f181",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -226,6 +226,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "cbe93bc2ce95e67683aa3560"
+    "builder_source_sha256": "a66213b5d9db11394e158027"
   }
 }

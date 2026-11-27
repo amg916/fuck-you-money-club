@@ -122,7 +122,7 @@ Approval mechanics punish operators who apply cold. Jack McColl has seen Wells F
 
 > **OPERATOR GATE — Float Survival Checks Before Scaling Spend**
 > 
-> Every one of these checks comes from a limit cut, an expired window, or a cash crunch practitioners hit firsthand. Clear all four before pushing more inventory spend through the stack.
+> Every one of these checks comes from a limit cut, an expired window, or a cash crunch practitioners hit firsthand. Clear all four before pushing more inventory spend through the stack. [Joey | Amazon FBA — tKw8SljNcPE @ 00:10:56]
 > - Confirm at least three banks are in rotation before scaling spend, after Amex cut one card to a third and halved the charge card line [Joey | Amazon FBA — tKw8SljNcPE @ 00:11:11].
 > - Do not run a charge-card-heavy stack unless cash conversion can clear the full statement balance inside roughly 30 days [Joey | Amazon FBA — tKw8SljNcPE @ 00:02:52].
 > - Map every 0% expiry date and line up the next window or an Elan balance transfer at around a 3% fee before the intro rate dies [Jack McColl — c5MGulNCfZ8 @ 00:07:07].

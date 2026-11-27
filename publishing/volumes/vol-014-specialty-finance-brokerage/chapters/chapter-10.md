@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-The funding-side practitioners agree that banks have shut out most small operators. Today Capital Group puts bank approval rates below 14%, and Alex Shvarts says the real bank requirements are a 700-plus personal score, two profitable years and 20-25% collateral. Revenue-based financing fills the gap by buying future receivables at a discount. Lenders underwrite it from three to six months of bank statements instead of FICO. Joe Camberato sizes advances at 100-150% of monthly gross revenue, at factor rates like 1.10 plus 1-3% origination. Holdbacks run 4-8% according to Today Capital and 5-16% according to Zach Siegel. Bootstrapp shows the same 6% fee turning into a 44% APR when revenue spikes. Practitioners split on three points: daily debits, merchant cash advance versus true RBF, and whether speed is worth the cost compared with refinancing into SBA loans. [Joe Camberato — U1zLsMRu1ig @ 00:02:05] [6tGMlJx13g8 @ 00:02:03] [U0fB6ZY7Cpo @ 00:04:16] [Yq5OojmQIac @ 00:02:08]
+The funding-side practitioners agree that banks have shut out most small operators. Today Capital Group puts bank approval rates below 14%, and Alex Shvarts says the real bank requirements are a 700-plus personal score, two profitable years and 20-25% collateral. Revenue-based financing fills the gap by buying future receivables at a discount. Lenders underwrite it from three to six months of bank statements instead of FICO. Joe Camberato sizes advances at 100-150% of monthly gross revenue, at factor rates like 1.10 plus 1-3% origination. Holdbacks run 4-8% according to Today Capital and 5-16% according to Zach Siegel. Bootstrapp shows the same 6% fee turning into a 44% APR when revenue spikes. Practitioners split on three points: daily debits, merchant cash advance versus true RBF, and whether speed is worth the cost compared with refinancing into SBA loans. [Joe Camberato — U1zLsMRu1ig @ 00:02:05] [6tGMlJx13g8 @ 00:02:03] [U0fB6ZY7Cpo @ 00:04:16] [Yq5OojmQIac @ 00:02:08] [MNdDLiTLoNY @ 00:01:39]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ The details inside real lender requirements get granular. Carbajo's direct lende
 
 > **INSIDER PRO-TIPS — Squeezing Cost Out of a Revenue-Based Deal**
 > 
-> These are the levers practitioners pull to make fast money cheaper and safer to carry once the file is approved.
+> These are the levers practitioners pull to make fast money cheaper and safer to carry once the file is approved. [Joe Camberato — GwPGzetluZM @ 00:02:14]
 > - Demand prepayment incentives. Some funders forgive as much as 100% of interest, others take 5-20% off the remaining fees, and an offer with no incentive at all is an instant red flag [Zach Siegel — Yq5OojmQIac @ 00:02:26].
 > - Use a revenue-based revolving line as a receivables bridge. Simple-interest, unsecured lines can cost as little as 1% a month: draw to start a job, then pay off the draw when receivables arrive [Zach Siegel — Yq5OojmQIac @ 00:03:37].
 > - Tell owners that purchase and sale agreements usually carry no personal guarantee. They typically carry only a performance guarantee that the owner will not divert sales away from the funder [Joe Camberato — U1zLsMRu1ig @ 00:03:41].
@@ -88,7 +88,7 @@ Practitioners also split on how to judge price. Camberato frames cost as a facto
 
 The widest disagreement is whether to raise outside money at all. Kevin O'Leary and Mark Cuban answer a founder without a wealthy network with the line that sweat equity is the best equity, claiming at least 90 to 95% of small business startups can start without raising any capital, and they tell the founder to keep the day job, drive Uber nights and weekends, and get revenue in before quitting [HKB_cwWcRaE @ 00:00:20]. Taber Small of Prominence Strategic Capital pushes the opposite end: anything under $20 million is barely a private equity deal to family offices, and a $10 million deal takes the same time as a $100 million one, so Small chases bigger structures and bigger investors [2_gq6XRm47I @ 00:23:25]. Today Capital Group frames venture money as selling a permanent 25% slice that shrinks with every round, while RBF leaves the pie 100% yours and adds no new voice to the board [6tGMlJx13g8 @ 00:03:33]. Enterprise Industry Network refuses to crown a winner: debt protects ownership but demands repayment discipline, equity is a control decision as much as a capital decision, and revenue-based funding adds flexibility but can squeeze cash flow if structured carelessly [mXnUmcIc8Ek @ 00:01:33]. Capital has to match the stage.
 
-**Competing playbooks on working capital, revenue-based financing and capital raising**
+**Competing playbooks on working capital, revenue-based financing and capital raising [L3n2zgxag4E @ 00:04:25]**
 
 | Decision Point | Playbook A | Playbook B | Expert Source |
 | --- | --- | --- | --- |
@@ -122,7 +122,7 @@ The hardest losses come from borrowing into a business that cannot convert the m
 
 > **OPERATOR GATE — Kill Switches Before Any Signature or Draw**
 > 
-> Every item below comes from a loss, downgrade or decline the practitioners watched happen. Clear all four before an offer gets signed or a card program gets switched.
+> Every item below comes from a loss, downgrade or decline the practitioners watched happen. Clear all four before an offer gets signed or a card program gets switched. [Brian M. Hazel Quotes — e3NbWehFdJs @ 00:02:25]
 > - Refuse a first funding quoted at a 1.499 factor or with origination above 10% of the advance [Zach Siegel — Yq5OojmQIac @ 00:01:47].
 > - Clear negative days to four or fewer per month and hold a $3,000 average daily balance before connecting Plaid [Business Credit — L3n2zgxag4E @ 00:06:10].
 > - Pull current card statements, compare them with year-ago rates, and confirm Level 3 data is real line-item data rather than placeholders [Insightful Accountant — TEwsEYj6XTI @ 00:22:57].

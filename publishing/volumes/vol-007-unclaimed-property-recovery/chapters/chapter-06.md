@@ -74,7 +74,7 @@ Under the cap, the economics are a volume game. Church says 10% of claims in the
 
 > **INSIDER PRO-TIPS — How licensed operators squeeze more out of a capped claim**
 > 
-> Small moves on disclosure, cost separation, timing, and shipping protect the fee when the percentage itself cannot move.
+> Small moves on disclosure, cost separation, timing, and shipping protect the fee when the percentage itself cannot move. [Surplus Institute / David Church / Unclaimed Funds — D3Fcqm3xaco @ 00:03:44]
 > - Disclose the real nature and value of the property before signing. Clause three of California's agreement voids the claimant's obligation if you did not, and Church would rather take a smaller fee than nothing [Surplus Institute / David Church / Unclaimed Funds — D3Fcqm3xaco @ 00:04:35].
 > - Bill probate costs on deceased-owner files separately from the 10% recovery fee, the same way overage operators separate their costs [Money Making Juggernaut — vp2uuB23fww @ 00:34:21].
 > - Lock the claimant under agreement before funds escheat to the state. The check goes to the client, and you invoice them under the agreement already in place [Money Making Juggernaut — vp2uuB23fww @ 00:26:05].
@@ -122,7 +122,7 @@ Time and death are the slowest killers. David Church describes a $1,500 Californ
 
 > **OPERATOR GATE — Kill Switches Before You Sign a Claimant**
 > 
-> Every one of these stops cost a working operator money, a license, or a payout. Clear all four before the agreement goes out.
+> Every one of these stops cost a working operator money, a license, or a payout. Clear all four before the agreement goes out. [Money Making Juggernaut — vp2uuB23fww @ 00:27:00] [vp2uuB23fww @ 00:04:45]
 > - Confirm your license or registration status in the target state before outreach, because unlicensed investigative work can bar you from a PI license with no time limit [ShadowAnyone — 5gSBjAC1g0s @ 00:06:09].
 > - Write the agreed percentage at or under 10% on California and Texas agreements and mark every spot the claimant must initial [Surplus Institute / David Church / Unclaimed Funds — D3Fcqm3xaco @ 00:04:18].
 > - Disclose the nature and value of the property before execution, or clause three lets the claimant walk away owing nothing [Surplus Institute / David Church / Unclaimed Funds — D3Fcqm3xaco @ 00:04:51].

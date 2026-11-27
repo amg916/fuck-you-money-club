@@ -74,7 +74,7 @@ The call itself is scripted around questions, not pitches. Bruce Hill opens with
 
 > **INSIDER PRO-TIPS — Small Moves the Top Probate Operators Swear By**
 > 
-> Tactics the practitioners use to tighten calls, speed sales and widen the referral funnel.
+> Tactics the practitioners use to tighten calls, speed sales and widen the referral funnel. [Beau Eckstein, Business Ownership Coach — cbWbIqZ3KnU @ 00:04:48]
 > - Record and replay every call, then write out the script and trim the words; this was Bill Gross's top tool back when one-on-one coaching ran $1,000 a month [Probate Mastery — 6dyFJnKpQDI @ 00:20:24]
 > - List 15% under market and review no offers until day 8; Chad Corbett averaged 8 days to sell in Roanoke even after volume dropped by two-thirds [Bill Gross, the LA Probate Expert — 4hp5f-_boUM @ 00:27:23]
 > - Send probate referees comps and interior photos; referees charge about $65 for photos but do not go inside the property [Probate Mastery — 6dyFJnKpQDI @ 00:44:12]
@@ -122,7 +122,7 @@ Deal-level traps surface late and kill margin. In California, the court's invent
 
 > **OPERATOR GATE — Clear these gates before scaling a probate specialty**
 > 
-> Each gate comes from a loss, stall or reversal the practitioners lived through themselves.
+> Each gate comes from a loss, stall or reversal the practitioners lived through themselves. [Bill Gross, the LA Probate Expert — sy23pOWuMEU @ 00:20:35]
 > - Do not make probate the main business until it produces 5-6 deals a month; at one or two deals, a single source can hand you a dry year [Probate Mastery — 7FoxQuVXm2k @ 00:02:34].
 > - Fund at least eight months of runway: David Pannell sat at zero closings for eight months before hitting 27 closings and about $600K [Bill Gross, the LA Probate Expert — sy23pOWuMEU @ 00:25:49].
 > - Lock the written why, vendor team and 30-second USP before marketing; coached agents who jumped in haphazardly usually failed [Chad Corbett — jgstz7zruMg @ 00:05:14].

@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-These sixteen transcript accounts separate update reporting, observed site movement, practitioner explanations, and proposed repairs. Barry Schwartz reports rollout timing; Kate Smoothy adds seasonal and AI-overview complications. Edward Sturm presents severe AI-content losses alongside gains, while WordsAtScale demonstrates surviving automated projects. Surfside PPC describes unrecovered affiliate sites. BSM demonstrates impression-led comparisons; Julian Goldie turns monitoring and content assessment into repeatable workflows. Tim The SEO Guru, True SEO, and Bill Mcintosh emphasize reviewed content, genuine authorship, and useful answers. Kasra Dash connects service-focused planning with crawl, indexing, and speed checks; Koray Tuğberk GÜBÜR demonstrates semantic coverage and continued updating. Authority Hacker supplies the interpretive discipline: inspect winners, challenge broad explanations, and distinguish observed recovery from knowing what caused it. [Bill Mcintosh — UGKO4HDAk8w @ 00:04:10]
+These sixteen transcript accounts separate update reporting, observed site movement, practitioner explanations, and proposed repairs. Barry Schwartz reports rollout timing; Kate Smoothy adds seasonal and AI-overview complications. Edward Sturm presents severe AI-content losses alongside gains, while WordsAtScale demonstrates surviving automated projects. Surfside PPC describes unrecovered affiliate sites. BSM demonstrates impression-led comparisons; Julian Goldie turns monitoring and content assessment into repeatable workflows. Tim The SEO Guru, True SEO, and Bill Mcintosh emphasize reviewed content, genuine authorship, and useful answers. Kasra Dash connects service-focused planning with crawl, indexing, and speed checks; Koray Tuğberk GÜBÜR demonstrates semantic coverage and continued updating. Authority Hacker supplies the interpretive discipline: inspect winners, challenge broad explanations, and distinguish observed recovery from knowing what caused it. [Bill Mcintosh — UGKO4HDAk8w @ 00:04:10] [Kasra Dash — yzNo7jJ8WBE @ 00:22:54]
 
 ### Key Metrics
 
@@ -71,7 +71,7 @@ These sixteen transcript accounts separate update reporting, observed site movem
 
 > **INSIDER PRO-TIPS — Make the comparison useful before making it dramatic**
 > 
-> These checks come from the speakers' demonstrated monitoring and review routines.
+> These checks come from the speakers' demonstrated monitoring and review routines. [Julian Goldie SEO — s_GIhK4WE18 @ 00:04:23]
 > - Start with impressions when improved rankings have not yet translated into more clicks. [BSM - A Denver SEO Company — 2jejTy2fWTg @ 00:02:36]
 > - Read the AI overview itself; a competitor's highlighted delivery or review information can suggest a concrete page improvement. [Kate Smoothy | SEO Specialist — zS5xebRUE5Y @ 00:09:49]
 > - Ask the page-check agent to quote the line supporting its assessment and supply one specific fix. [Julian Goldie SEO — HWSpTVX7qMI @ 00:04:37]
@@ -117,7 +117,7 @@ These sixteen transcript accounts separate update reporting, observed site movem
 
 > **OPERATOR GATE — Checks before a recovery claim or a destructive response**
 > 
-> Apply the speakers' explicit cautions about timing, deletion, visibility barriers, and causal explanations.
+> Apply the speakers' explicit cautions about timing, deletion, visibility barriers, and causal explanations. [Bill Mcintosh — UGKO4HDAk8w @ 00:04:10]
 > - Do not rewrite the whole site during the rollout; distinguish a small position slip from a much larger fall before choosing deeper work. [Julian Goldie SEO — HWSpTVX7qMI @ 00:01:29]
 > - Treat deletion as a last resort and inspect the manual-actions report when a penalty is suspected. [Bill Mcintosh — UGKO4HDAk8w @ 00:09:25]
 > - Fix a critical crawler-access block immediately rather than placing it behind ordinary speed or content work. [Kasra Dash — yzNo7jJ8WBE @ 00:31:00]

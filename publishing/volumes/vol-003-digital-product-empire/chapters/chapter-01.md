@@ -69,11 +69,11 @@ Selling mechanics split into email nurture, partner distribution, and premium pr
    - Chang demonstrates file upload with emailed download access, chooses seven-day availability, and then sets up Stripe or PayPal. [Charlie Chang — M_CZeA9sJJM @ 00:16:18]
 4. Publish demonstrations and collect emails
    - Connect short-form content to a freebie and an offer sequence.
-   - sivra studio teaches daily demos, tips, stories, objections, and behind-the-scenes posts, followed by freebie, welcome, nurture, and offer. [sivra studio — HQygShA8LBg @ 00:01:02]
+   - sivra studio teaches daily demos, tips, stories, objections, and behind-the-scenes posts, followed by freebie, welcome, nurture, and offer. [sivra studio — HQygShA8LBg @ 00:01:02] [4e4pRrWsJvU @ 00:24:30]
 
 > **INSIDER PRO-TIPS — Small execution details the practitioners actually use**
 > 
-> Use the specific production and distribution moves behind the offer.
+> Use the specific production and distribution moves behind the offer. [Rochelle Be — 4e4pRrWsJvU @ 00:24:30]
 > - Duplicate a Canva page once its layout works instead of rebuilding each page; export the ebook as PDF standard. [Baddie In Business — EZ9234g-l7Q @ 00:08:29]
 > - Build the freebie around one small win that directly leads into the paid product: goal-specific, linked, outcome-focused, and worth paying for. [Rochelle Be — 4e4pRrWsJvU @ 00:22:39]
 > - Start audience-building while making free Notion templates, using tips, insights, and behind-the-scenes creation posts. [Victor Jaro — DUY7O02C0Ps @ 00:03:32]
@@ -121,7 +121,7 @@ Measure what actually happened rather than treating traffic or a launch headline
 
 > **OPERATOR GATE — Checks drawn from practitioner reversals**
 > 
-> Use the mistakes and operating checks the practitioners identify.
+> Use the mistakes and operating checks the practitioners identify. [Tatyana Savage — TGNTFquVxZU @ 00:12:21]
 > - Before spending hours on a paid Notion template, research the buyer and topic; Jaro's first two student-and-teacher templates made zero sales. [Victor Jaro — DUY7O02C0Ps @ 00:02:42]
 > - Put download instructions and FAQs into listing images and usage instructions into delivered files, as Savage did to reduce questions. [Tatyana Savage — TGNTFquVxZU @ 00:13:01]
 > - Check whether the digital product attracts the same customer as the premium offer; the branding coach needed messaging changes, not new templates. [Your Content Empire — JTj-M2M-XOU @ 00:18:48]

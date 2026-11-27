@@ -60,7 +60,7 @@
   "title": "HIGH-TICKET BROKERAGE",
   "subtitle": "Commission-only closer seats, Main Street and double Lehman fee ladders, state-by-state M&A broker exemptions, license-state maps, genuine NCNDAs, 60/40 yacht splits and scrubbed jet specs, sub-60-word off-market outreach, SDE and EBITDA multiples, specialist-lane pricing, and seller notes with offset rights that protect closing certainty",
   "chapter_count": 12,
-  "total_word_count": 74462,
+  "total_word_count": 74759,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,25 +76,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:29Z",
+  "updated_at": "2026-11-27T06:24:01Z",
   "provenance_verification": {
     "volume_id": "vol-011-high-ticket-brokerage",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "45b90abf69d5c5b02e71eab555fd590438a9a2a5a850a2aad4590dc81ae9fd15",
-    "content_sha256": "d621e58208c8426a5b9669ffc8324bd8818e5f6ca7b1002dc6d5e23410c855e8",
+    "content_sha256": "af8c53be226440abfc95a06d232e82b37e7770436fc80b9f9d9e91f2c5f73ad9",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 689,
+    "total_verified_elements": 713,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "61da88e1fa146f265252e0cdf04e6310fb38d7c6d63d65e386b8fd9716246ee0",
+    "claim_ledger_sha256": "77c2916122607814db4af347f4411f13a3364819476e8e167613c23aed8897db",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -225,6 +225,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "635b60098a4d25a8559e6e52"
+    "builder_source_sha256": "b4816fcad606862eff6fe1d2"
   }
 }

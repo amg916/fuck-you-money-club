@@ -74,7 +74,7 @@ Statement mechanics trip up new operators. Molly Gilbert of Train Title, on Tony
 
 > **INSIDER PRO-TIPS — Four Plays That Squeeze Cost, Time, and Risk Out of the Closing File**
 > 
-> Operators pull these levers inside the title file to cut fees, lock contracts, and close faster than the deal would close on its own.
+> Operators pull these levers inside the title file to cut fees, lock contracts, and close faster than the deal would close on its own. [Flip With Rick — itXS_PDnxa8 @ 00:05:08]
 > - Ask for the reissue credit on any double close or quick resale; title applies a 50 to 55% discount on the second-side policy only when asked [Flip With Rick — itXS_PDnxa8 @ 00:14:39].
 > - Call a title company's legal department and have the staff attorney hand over the assignment, double-close, and creative-deal documents the company is comfortable closing, free, because the company wants the business [Jamil Damji — _4J_JXkaaMg @ 00:10:26].
 > - Write 'check or wire' in the earnest money delivery field of the contract so the form of payment can never be contested [Realtypath — XlKk96ekJTE @ 00:28:55].
@@ -122,7 +122,7 @@ Paperwork gaps and timing assumptions are the quiet killers. Heather Jackson has
 
 > **OPERATOR GATE — Kill-Switch Checks Before Money or Paper Moves**
 > 
-> Four practitioner-tested checks that stop the failures above before they cost a deal, a deposit, or the closing funds.
+> Four practitioner-tested checks that stop the failures above before they cost a deal, a deposit, or the closing funds. [Realtypath — XlKk96ekJTE @ 01:03:08] [XlKk96ekJTE @ 00:27:02]
 > - Do not wire a dollar until the escrow company has been called a second time to verify the instructions directly, and send a true wire, never an ACH transfer [Tom Olsewski - Team Olsewski — haXXzqITogY @ 00:01:08].
 > - Submit the executed contract and pull title immediately; waiting for a cash buyer can turn a small title defect into a 90 to 120 day delay [Flip With Rick — itXS_PDnxa8 @ 00:10:47].
 > - Lock the buyer's title of choice into the seller contract before any assignment lands on a desk that might call it a scam [Flipping Mastery TV — 3aAzZildhKk @ 00:03:07].

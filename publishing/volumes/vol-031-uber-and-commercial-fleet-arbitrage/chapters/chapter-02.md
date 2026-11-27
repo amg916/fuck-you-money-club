@@ -15,7 +15,7 @@ Black-car, hybrid and cargo-van operators agree that the job picks the vehicle. 
 | All-In Navigator Purchase, 100 Percent Financed | $125,000 total at 0% APR, $1,733 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ESCAPE THE MATRIX — fPh6slkW9Tk @ 00:05:15] [fPh6slkW9Tk @ 00:02:33] |
 | Monthly Cost To Run A Black SUV In NYC | $3,000 to $3,300 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ESCAPE THE MATRIX — fPh6slkW9Tk @ 00:06:08] |
 | Daily Floor With Five Ride Types On A QX80 | About $300 minimum per day; $250 to $400 range | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TJackk — E0a86uKzcuk @ 00:03:08] |
-| 2025 Escalade Cost At A 620 Credit Score | $2,993.81 note, about $3,500 per month with insurance | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Yusuf Benallal — xrJ-xGav6Xo @ 00:03:19] |
+| 2025 Escalade Cost At A 620 Credit Score | $2,993.81 note, about $3,500 per month with insurance | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Yusuf Benallal — xrJ-xGav6Xo @ 00:03:19] [xrJ-xGav6Xo @ 00:02:35] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -74,7 +74,7 @@ The New York City unit economics are spelled out to the dollar. ESCAPE THE MATRI
 
 > **INSIDER PRO-TIPS — Margin Protection Moves From The Drivers' Seat**
 > 
-> Small operating edges the practitioners use to keep a revenue vehicle earning instead of bleeding, across black SUVs, Toyota hybrids and leased vans.
+> Small operating edges the practitioners use to keep a revenue vehicle earning instead of bleeding, across black SUVs, Toyota hybrids and leased vans. [The Rideshare CEO — Ap3NIbDoDDg @ 00:01:59]
 > - Clean the Prius battery cooling intake vent by the rear seat; it clogs with hair and dust, the battery cooks and fails early, and the fix is a 10-minute job [The Rideshare CEO — Ap3NIbDoDDg @ 00:02:38].
 > - Set the exit plan before buying: either the 150,000-mile flip while the car still holds value or the 400,000-mile grind to zero, because a Highlander kept to 395,000 miles still owes $12,000 with zero trade-in value [rideXserve — pOWoMXyVapQ @ 00:15:13].
 > - Do not dump the old car when upgrading; renting out the former Tesla clears about $500 a month in profit that chips away at the almost $3,000 monthly Navigator cost [ESCAPE THE MATRIX — fPh6slkW9Tk @ 00:09:45].
@@ -122,7 +122,7 @@ The third trap is buying the truck before the demand. TJackk tells of a driver w
 
 > **OPERATOR GATE — Four Pass/Fail Checks Before You Sign for the Truck or Van**
 > 
-> Each check is built from a loss these operators took themselves. Fail one and the vehicle waits.
+> Each check is built from a loss these operators took themselves. Fail one and the vehicle waits. [TJackk — CB9UNWu4LMM @ 00:08:05]
 > - Confirm your market's model-year floor before ordering; the NYC call surfaces a 2024-and-newer requirement for Uber Black that kills cheap older Escalades [Yusuf Benallal — xrJ-xGav6Xo @ 00:02:35].
 > - Stack the full monthly nut before signing: car note, commercial insurance, and fuel ran $3,000 to $3,300 on a 13 mpg Navigator [ESCAPE THE MATRIX — fPh6slkW9Tk @ 00:06:08].
 > - When a shop replaces an alternator, make them check or replace the battery in the same visit; skipping it stranded the Expedition in an intersection [TJackk — fIZp2tBd2tY @ 00:08:02].

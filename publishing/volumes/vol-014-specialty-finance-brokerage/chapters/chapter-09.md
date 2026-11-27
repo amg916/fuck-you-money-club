@@ -74,7 +74,7 @@ Restructuring and settlement come with their own price sheet. Granados says a re
 
 > **INSIDER PRO-TIPS — Moves the Restructure Desks and Honest ISOs Actually Run**
 > 
-> Four field-level moves that change the outcome of an MCA exit file before a single payoff letter is requested.
+> Four field-level moves that change the outcome of an MCA exit file before a single payoff letter is requested. [Zach Siegel — w-ETPb-Trek @ 00:03:16] [Zach Siegel — w-ETPb-Trek @ 00:10:22]
 > - Never ask the MCA funder for a copy of the agreement, because that tips them off. Pull the originals from the client's own records and work around the funder if needed [Zeus Commercial Capital | Business & RE Loans — OccRWwWbI2M @ 00:02:10].
 > - Audit the UCC-1 itself. One typo in the business name, or a DBA used instead of the legal entity, can invalidate the lien. If the deal was framed as a sale, the funder may have had no right to file a security interest at all [Berkshire Financial Services LLC — V8S0sywozwU @ 00:00:47].
 > - Use the withholding percentage. If revenue drops while the fixed payment stays the same, the funder is only entitled to a smaller payment. The trade-off is that good funders may agree but refuse to fund that merchant again [Zach Siegel — w-ETPb-Trek @ 00:10:22].
@@ -122,7 +122,7 @@ The economics check comes down to two questions: does the money earn more than i
 
 > **OPERATOR GATE — Gate Before Any MCA Exit Move Goes Live**
 > 
-> Four checks the practitioners run before a restructure, refinance, settlement, or default strategy touches a single funder.
+> Four checks the practitioners run before a restructure, refinance, settlement, or default strategy touches a single funder. [Gap Funding | 100% Real Estate Financing — OWlnOeMGBkg @ 00:04:41]
 > - Build a written debt schedule from the funder contracts, not broker summaries. List every position, the remaining balance, the daily or weekly pull, and the true payback [Zach Siegel — w-ETPb-Trek @ 00:03:56].
 > - Route any active UCC enforcement action, confession of judgment, or lawsuit to an attorney rather than a non-attorney relief company [Gap Funding | 100% Real Estate Financing — OWlnOeMGBkg @ 00:02:53].
 > - Collect the original MCA agreements, a current debt schedule, month-to-date and last-month bank statements, and the owner's license without alerting the funder [Zeus Commercial Capital | Business & RE Loans — OccRWwWbI2M @ 00:01:55].

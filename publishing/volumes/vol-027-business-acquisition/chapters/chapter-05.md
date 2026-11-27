@@ -74,7 +74,7 @@ Injection sourcing is the next checkpoint. Ray Drew calls verification one of th
 
 > **INSIDER PRO-TIPS — Edges Lenders and Advisors Actually Use on 8.1 Deals**
 > 
-> These tactics come from lenders and advisors who close SBA acquisitions. Each one either widens the lender pool or removes a common underwriting objection before it reaches the credit memo.
+> These tactics come from lenders and advisors who close SBA acquisitions. Each one either widens the lender pool or removes a common underwriting objection before it reaches the credit memo. [Matthias Smith — 3tkWRQX9WjI @ 00:06:12]
 > - Target DSCR above the 1.25x floor rather than at it. Matthias Smith says the extra coverage brings in more lenders and a better rate. [Matthias Smith — 3tkWRQX9WjI @ 00:05:53]
 > - Close an industry-experience gap with a one- or two-paragraph addendum to the resume that explains how your skills carry over and why you want this business. Jack Pastrana coaches borrowers to write exactly this. [Tresle Inc — NmgNpE_W_po @ 00:12:26]
 > - If a license such as HVAC is tied to the seller, have an employee qualify for it, and bind that employee to the business with equity or an employment agreement. [SBA Ray — 9Sl18GknuZE @ 00:02:48]
@@ -121,7 +121,7 @@ The third trap hits after closing. Ray Drew calls inadequate working capital the
 
 > **OPERATOR GATE — Kill-or-Proceed Checks Before the LOI**
 > 
-> Each check below comes from a deal pattern these practitioners watched fail or nearly fail. Clear all four before committing serious time or diligence money to a target.
+> Each check below comes from a deal pattern these practitioners watched fail or nearly fail. Clear all four before committing serious time or diligence money to a target. [Lion Business Advisors — orHTcAJcuAM @ 00:27:28] [Lion Business Advisors — orHTcAJcuAM @ 00:07:05]
 > - Recompute DSCR on supported historical earnings only; $700K claimed that shrinks to $550K against $500K of debt service is 1.10x and fails the 1.25x floor [Lion Business Advisors — orHTcAJcuAM @ 00:15:11].
 > - Season the injection for two full bank statement cycles, and pair any HELOC or borrowed money with an outside repayment source such as a spouse's W-2 income [SBA Ray — 9Sl18GknuZE @ 00:04:31].
 > - Check the asking price against researched multiples before the LOI, because the SBA loan plus any amortizing seller note cannot exceed the valuation [Matthias Smith — 3tkWRQX9WjI @ 00:14:43].

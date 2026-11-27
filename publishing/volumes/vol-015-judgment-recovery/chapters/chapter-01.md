@@ -74,7 +74,7 @@ Investigation is cheap desk work. TheJRInstitute's happy-hour session builds the
 
 > **INSIDER PRO-TIPS — Desk-Level Edges From Working Collectors**
 > 
-> Small habits that working collectors use to protect files, find leverage, and keep dead cases from staying dead.
+> Small habits that working collectors use to protect files, find leverage, and keep dead cases from staying dead. [Judgment Recovery Training Online — U_rmTsuyYV8 @ 00:00:54]
 > - Never email a debtor before mailing a hard-copy letter that includes a PIN, then use that PIN to encrypt every later email [TheJRInstitute — 3p5TZGrk1og @ 00:01:38].
 > - Confirmed active-duty military status is not game over for a file; wages can still be garnished [TheJRInstitute — 3p5TZGrk1og @ 00:07:27].
 > - Build lead lists from asset registries first: pull registered aircraft owners and run those names through county public records for judgments, because plane and boat owners come out of the woodwork when a levy is threatened [Default Investor Association — fjA8sRRh0ZI @ 00:40:13].
@@ -122,7 +122,7 @@ The third trap is cash-flow timing. Evan Ross tells Judgment Business licensees 
 
 > **OPERATOR GATE — Kill-Switch Checks Before Taking Any Assignment**
 > 
-> Every check below comes from a practitioner who lost time or money skipping it. Run all four before a single form gets filed or a creditor signs.
+> Every check below comes from a practitioner who lost time or money skipping it. Run all four before a single form gets filed or a creditor signs. [Hard Hat Economics — -FdK6kbQiio @ 00:02:16] [Default Investor Association — fjA8sRRh0ZI @ 00:19:34]
 > - Check bankruptcy filings and death records first, before preparing the assignment, so you never start work on a dead file [TheJRInstitute — 3p5TZGrk1og @ 00:05:09].
 > - Confirm an attachable asset exists before signing the creditor, because exemptions such as head of household make wage and bank garnishment difficult [Default Investor Association — fjA8sRRh0ZI @ 00:05:29].
 > - Rate every judgment on where the debtor moved, the judgment size, and other judgments, and refuse assignment of the 30 percent you cannot collect [Collect Back Rent Training Course — 5T2nU_IZTXs @ 00:00:43].

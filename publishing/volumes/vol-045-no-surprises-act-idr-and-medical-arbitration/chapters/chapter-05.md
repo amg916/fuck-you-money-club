@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Payer, provider, and policy practitioners agree that the No Surprises Act's patient protections work. IDR is where the system broke: 17,000 expected disputes became more than 2.6 million, a handful of repeat filers including HaloMD drive most of the volume, and providers win roughly 85 to 88 percent of determinations. The May 28, 2026 operations final rule changes the plumbing, not the substance. The CMS administrative fee drops from $115 to $15 per party. Batches are capped at 50 line items for open negotiations starting on or after November 1, 2026. Non-initiating parties must respond by business day 15. A 30-business-day cooling-off period now feeds a four-business-day filing window with no grace period, and unregistered plans default at the offer stage. Practitioners split on whether the batch cap rose from 25 or from unlimited, and on whether the rule fixes anything that matters. [KLGatesLaw — NwapzBNojY0 @ 00:04:19] [ksxW878eWWk @ 00:08:47]
+Payer, provider, and policy practitioners agree that the No Surprises Act's patient protections work. IDR is where the system broke: 17,000 expected disputes became more than 2.6 million, a handful of repeat filers including HaloMD drive most of the volume, and providers win roughly 85 to 88 percent of determinations. The May 28, 2026 operations final rule changes the plumbing, not the substance. The CMS administrative fee drops from $115 to $15 per party. Batches are capped at 50 line items for open negotiations starting on or after November 1, 2026. Non-initiating parties must respond by business day 15. A 30-business-day cooling-off period now feeds a four-business-day filing window with no grace period, and unregistered plans default at the offer stage. Practitioners split on whether the batch cap rose from 25 or from unlimited, and on whether the rule fixes anything that matters. [KLGatesLaw — NwapzBNojY0 @ 00:04:19] [wJkWOgxZj6k @ 00:12:03] [ksxW878eWWk @ 00:08:47]
 
 ### Key Metrics
 
@@ -70,11 +70,11 @@ The third mechanic is identity and coding, and it is the one most likely to prod
    - Fax and email proof is 'completely dead,' and 'missing a deadline now has zero margin for error,' so the portal must be monitored daily [Xpert Billing Talk — CwSXrQBZiOg @ 00:03:54]
 4. Track awards and flag repeat initiators
    - Pay awards inside 30 calendar days through a dedicated tracker, and run a dispute dashboard that flags repeat initiators.
-   - IDR awards must be paid within 30 calendar days of the determination, so build an award-payment tracker alongside a dashboard that flags repeat initiators [The Phia Group, LLC — ksxW878eWWk @ 00:14:13]
+   - IDR awards must be paid within 30 calendar days of the determination, so build an award-payment tracker alongside a dashboard that flags repeat initiators [The Phia Group, LLC — ksxW878eWWk @ 00:14:13] [Xpert Billing Talk — g3C-DoM_9CI @ 00:02:36]
 
 > **INSIDER PRO-TIPS — How the operators are actually running the new rulebook**
 > 
-> Billing shops, TPAs, and provider-side filers are converging on the same habits: separate the legacy and new-rule caseloads, document everything in writing, and police eligibility code by code before the portal or the arbitrator does it for you.
+> Billing shops, TPAs, and provider-side filers are converging on the same habits: separate the legacy and new-rule caseloads, document everything in writing, and police eligibility code by code before the portal or the arbitrator does it for you. [Xpert Billing Talk — g3C-DoM_9CI @ 00:02:36]
 > - Split the caseload into pre- and post-November 1 tracking systems keyed on the open-negotiation start date, and run deadlines on a calendar-based tool rather than spreadsheets [Xpert Billing Talk — g3C-DoM_9CI @ 00:01:47]
 > - Radiology batching runs on Category I CPT codes. Coders must cross-reference manually, because mixing eligible and ineligible codes in one batch triggers automatic rejection [Xpert Billing Talk — g3C-DoM_9CI @ 00:03:22]
 > - Billing agencies initiate on everything and ignore negotiation requests, so log every good-faith outreach and submit the log in IDR, where it is considered, unlike settlement talks in litigation [The Phia Group, LLC — ksxW878eWWk @ 00:03:31]
@@ -122,7 +122,7 @@ Winning is not the same as collecting. Anders Gilberg says providers win more th
 
 > **OPERATOR GATE — Four Ways Disputes Die Before Anyone Argues the Merits**
 > 
-> Every item below is a loss practitioners watched happen on procedure alone, before an arbitrator ever weighed an offer.
+> Every item below is a loss practitioners watched happen on procedure alone, before an arbitrator ever weighed an offer. [Xpert Billing Talk — g3C-DoM_9CI @ 00:02:36]
 > - Hard-calendar the four-business-day filing window after the 30-business-day cooling-off period, because the portal blocks late filings with no grace period and dumps them into denial queues as permanent losses [Xpert Billing Talk — g3C-DoM_9CI @ 00:02:36].
 > - Register every plan in the IDR registry before the deadline, because an unregistered plan cannot respond, defaults at the offer stage, and late registration only covers steps going forward [HaloMD — of6CD7esHY0 @ 00:19:47].
 > - Verify the current administrative and entity fees before every payment, because paying the wrong fee means your offer is denied [The Phia Group, LLC — ksxW878eWWk @ 00:17:28].

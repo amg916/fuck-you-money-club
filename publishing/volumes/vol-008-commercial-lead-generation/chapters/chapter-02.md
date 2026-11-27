@@ -74,7 +74,7 @@ Outbound has its own arithmetic. Harry Latos buys 10 domains on GoDaddy, spins u
 
 > **INSIDER PRO-TIPS — Edges the operators actually use**
 > 
-> Four moves that separate the operators posting real numbers from agencies chasing raw volume.
+> Four moves that separate the operators posting real numbers from agencies chasing raw volume. [Rafael Hernandez ⚡️ — ngsR38BAFbc @ 00:06:33]
 > - Only let qualified answers fire the conversion: Market Lead uses a Google Tag Manager enhanced conversion with the UTM string so that out of 100 good leads, roughly 70 qualified ones get passed back to Google, Microsoft, and Facebook Ads and the algorithm chases only those [Michael Nadalin | Google Ads & Paid Ads Lead Gen — g88QMH5r_8M @ 00:05:01]
 > - Engineer timing with signals: an exec search client placing CFOs signed a $100,000 retained deal after outreach targeted only CFOs new to the seat in the last 90 days, found with tools like Deep Line, Clay, and Cold IQ [Harry Latos — z85zvw9drj8 @ 00:12:18]
 > - Call trucking accounts inside the renewal window: hot leads renew in 30 to 60 days and show shopping signs like out-of-service rates above the national average, and the application fills itself from federal records [Insight Carrier — DG-DCGF3xHk @ 00:00:15]
@@ -123,7 +123,7 @@ The third cluster is bad signals fed into machines. reachmarketingllc warns that
 
 > **OPERATOR GATE — Four Gates Before Scaling Spend**
 > 
-> Each gate comes from a loss or leak these operators hit firsthand. Clear all four before adding budget, inboxes or clients.
+> Each gate comes from a loss or leak these operators hit firsthand. Clear all four before adding budget, inboxes or clients. [Nato Guajardo | Insurance Agency Growth — VSivqJQ89ow @ 00:19:21]
 > - Margin gate: confirm the sale price per lead beats the generated cost per lead before scaling; a $30 sale on a $40 lead is minus $10 every time [Rafael Hernandez ⚡️ — ngsR38BAFbc @ 00:06:33].
 > - Signal gate: fire ad-platform conversions only on qualified answers or sales-accepted leads, never on thank-you page views [reachmarketingllc — M0v6X1EjkRM @ 00:04:17].
 > - Speed gate: wire round-robin assignment and auto-call transfer so every lead is touched inside 1 to 5 minutes, backed by a 5-to-7-day text and email sequence [Nato Guajardo | Insurance Agency Growth — VSivqJQ89ow @ 00:20:16].

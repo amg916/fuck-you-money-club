@@ -72,7 +72,7 @@ Build the worksheet from the fields the sale and property records actually suppl
 
 > **INSIDER PRO-TIPS — Small sourcing moves the practitioners actually use**
 > 
-> Search, record extraction, and auction tracking details from the demonstrated workflows.
+> Search, record extraction, and auction tracking details from the demonstrated workflows. [Money Making Juggernaut — 7oTjcr1c2u8 @ 00:03:31]
 > - Add PDF to the county search when looking for a direct downloadable list; include the state when county names could point somewhere else. [Next Level VA — 2e4YGOesnUY @ 00:15:20] [Next Level VA — 2e4YGOesnUY @ 00:20:04]
 > - On Auction.com, Eric Richardson favorites properties with a free account before the auction; they say the site emails final results afterward. [Money Making Juggernaut — 7oTjcr1c2u8 @ 00:05:09]
 > - In Marion, several notification-name lines lead to the same documents. Open any of those lines, then use PDF all pages for the ownership and encumbrance report. [Tax Deed Surplus & Lien-Research Records — JP-3QXkQsUM @ 00:00:44]
@@ -118,7 +118,7 @@ Availability and recovery expense are separate checks from obtaining the list. N
 
 > **OPERATOR GATE — Four practitioner checks before pursuing the record**
 > 
-> Use the checks demonstrated for the sale type and county being worked.
+> Use the checks demonstrated for the sale type and county being worked. [Money Making Juggernaut — FNbqvZGEzeE @ 00:00:38]
 > - Confirm the sale actually produced a candidate: Alachua's demonstration excludes certificate-holder outcomes, and Taren excludes third-party mortgage sales below the final judgment. [Tax Deed Surplus & Lien-Research Records — SGYpi5oeqOc @ 00:00:35] [Alfred Taren — YCb5jYZX_A8 @ 00:02:25]
 > - Check whether somebody has already filed: Richardson uses the civil docket for mortgage cases and RealTDM claim indicators for tax deeds before spending effort on outreach. [Money Making Juggernaut — 7oTjcr1c2u8 @ 00:06:54]
 > - Reduce the preliminary figure for other taxes before deciding whether the case is worth working; Mark says their initial $17,933 will likely decrease after that research. [Texas FundFinding — 8UHfSY8oKfQ @ 00:08:14]

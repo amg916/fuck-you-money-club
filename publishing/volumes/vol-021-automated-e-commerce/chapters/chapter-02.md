@@ -73,7 +73,7 @@ Outreach is where the scripts get specific. Brad Sherman's seven-step call opens
 
 > **INSIDER PRO-TIPS — Shortcuts practitioners use to get the right contact and the right account**
 > 
-> These are the small moves the speakers credit with saving time on research or turning a cold contact into an open account.
+> These are the small moves the speakers credit with saving time on research or turning a cold contact into an open account. [Brad Sherman | OperationAMZ — G9hSjTySxP0 @ 00:03:40]
 > - On Alani Nu's retail-inquiry form, select 'distributor'. The 'who are you currently purchasing from' field then lists the brand's authorized distributors, and you Google each one, such as NYB Distributors [Thomas | Amazon Wholesale — 48JkrcvKaVs @ 00:00:46].
 > - Don't restrict Supplier Map searches to your local area. The map plots headquarters, and suppliers may run warehouses nationwide [Third-Party Profits — 1lcG6ji-5ls @ 00:02:07].
 > - With brands that say an easy 'yes', don't pitch exclusivity; just get the price list. The middle, unsure-sounding brands become the best accounts and lead to exclusives [Brad Sherman | OperationAMZ — G9hSjTySxP0 @ 00:24:44].
@@ -121,7 +121,7 @@ On the dropshipping side, the failures come from the model and the paperwork. Ma
 
 > **OPERATOR GATE — Four Checks Before Money or Inventory Moves**
 > 
-> Every item below comes from a loss, scam, or reversal the practitioners hit or watched students hit. Clear all four before the first purchase order or the first ad dollar.
+> Every item below comes from a loss, scam, or reversal the practitioners hit or watched students hit. Clear all four before the first purchase order or the first ad dollar. [Marvin — fHLUiiiopmw @ 00:24:00] [nm9aWWMYnEg @ 00:10:32]
 > - Confirm the supplier exists: check the address on Google Maps, the About Us page, social media, Trustpilot, and BBB before paying, because a fake distributor used a gym photo and an unfinished building [Marvin — fHLUiiiopmw @ 00:12:24].
 > - Reject dropship suppliers with $5,000-plus minimums, drop-ship fees over $15 per order, no other online retailers, or margin under 10 to 15 percent [Ecommerce Paradise | High Ticket Dropshipping — hHXf1_WdANY @ 00:09:24].
 > - Never buy pre-made ASIN lists, and walk away from any brand that already sells well on Amazon itself [Pedro Bermudez — nm9aWWMYnEg @ 00:06:03].

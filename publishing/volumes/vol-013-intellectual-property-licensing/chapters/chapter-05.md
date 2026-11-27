@@ -74,7 +74,7 @@ Clock terms are where the board game trade gives the hardest numbers. The Flatli
 
 > **INSIDER PRO-TIPS — Small clauses that move real money**
 > 
-> Four drafting moves practitioners use to protect the royalty stream and keep pending-stage deals alive.
+> Four drafting moves practitioners use to protect the royalty stream and keep pending-stage deals alive. [UpCounsel — AaEw4SGbkk0 @ 00:02:27]
 > - Foreign-currency royalties can deliver an exchange gain or lose badly; if you are driven to a fixed royalty in a foreign currency, always provide for proper indexation [BaxterIPAttorneys — yl8L7tuwNuI @ 00:04:55]
 > - You do not need to wait for grant to license: when licensing a pending patent, include a clause specifying that rights become active upon patent grant, and file before disclosing details [UpCounsel — AaEw4SGbkk0 @ 00:02:27]
 > - Know-how being licensed should be properly documented, and at the very least listed in summary bullet form, so it can actually be defined in the grant [BaxterIPAttorneys — yl8L7tuwNuI @ 00:02:40]
@@ -122,7 +122,7 @@ The surprise Andrew Ayers warns clients about is believing they signed an exclus
 
 > **OPERATOR GATE — Kill-Switch Clauses to Lock Before Signature**
 > 
-> Every item below comes from a trap the practitioners hit or watched counterparties exploit. If any one is missing from the draft, the deal is not ready to sign.
+> Every item below comes from a trap the practitioners hit or watched counterparties exploit. If any one is missing from the draft, the deal is not ready to sign. [Ayers Law TV ~ Andrew M. Ayers, Esq. — lVFYoVaNnrs @ 00:04:35]
 > - Confirm in the grant language whether the license is exclusive, sole, or non-exclusive, because finding out later that it was non-exclusive leaves no way to stop a competitor [Ayers Law TV ~ Andrew M. Ayers, Esq. — lVFYoVaNnrs @ 00:04:35].
 > - Attach a performance clause to any exclusive grant so the licensor can exit if the licensee shelves the product [J.D. Houvener / Bold Patents Law Firm — -VhDIVEwvzI @ 00:00:58].
 > - Index every per-unit or foreign currency royalty, since a fixed royalty in a foreign currency can lose badly [BaxterIPAttorneys — yl8L7tuwNuI @ 00:05:12].

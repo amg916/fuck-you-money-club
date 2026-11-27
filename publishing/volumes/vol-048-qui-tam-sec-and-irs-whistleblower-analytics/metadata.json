@@ -61,7 +61,7 @@
   "title": "DATA-MINED QUI TAM, SEC & IRS WHISTLEBLOWER ANALYTICS",
   "subtitle": "Silence, Seal Discipline, and First-to-File Speed: How Relators, Data Miners, and Bounty Counsel Turn Lawfully Held Evidence Into 15 to 30 Percent Awards Across the False Claims Act, SEC, CFTC, and IRS Form 211 Programs",
   "chapter_count": 12,
-  "total_word_count": 75825,
+  "total_word_count": 76232,
   "expert_youtube_link_count": 213,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:34Z",
+  "updated_at": "2026-11-27T06:24:10Z",
   "provenance_verification": {
     "volume_id": "vol-048-qui-tam-sec-and-irs-whistleblower-analytics",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "4bc2132902ff8b4cdd885a2384d5c6da4d317605bae822df282910df93cc7421",
-    "content_sha256": "ad8061eeb3a14275dc98f37cac1f0b0c1f6a3ef4f618c747f68a99449b055ace",
+    "content_sha256": "e3f65e5afc12c2381a7f80342023203a942d7d99c11991b424ec159c9327c40c",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 683,
+    "total_verified_elements": 707,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "a785ef4785c843e6183f4aae6b79914bbd8263d442b53c8d2a3067264e16a624",
+    "claim_ledger_sha256": "1741e39a58f6ebdc8e62e384fe5f3001cd61ed4a23c68a5ac3c80e6205ac7036",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "e958989ed62ca74a8b8675f8"
+    "builder_source_sha256": "39d8876b3d2f82127048c3bc"
   }
 }

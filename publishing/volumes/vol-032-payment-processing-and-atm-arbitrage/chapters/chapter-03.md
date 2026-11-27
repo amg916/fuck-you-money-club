@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners agree interchange, not processor markup, is the margin pool: Sean Jones puts it at 75 to 90 percent of card fees, and VeraSave's Jeremy Layton says interchange drives 80 to 90 percent of delivered savings. Only business, corporate, purchasing and government cards benefit, via a Level 3-capable gateway. The street mechanics are statement-driven: flag standard and EIRF downgrades, fix batch timing, and pass real line items. Quoted Visa spreads run 75 to 120 basis points, and Jones reports one client saving $35,000 per month. Visa CEDP changed the rules: Level 2 programs retired in April 2026, a 0.05 percent fee now applies to enhanced-data transactions, and unverified merchants get no Level 3 rate. Practitioners split on whether Level 3 can be automatic, and the 8th Circuit's October 2026 debit ruling has not yet moved the 21 cent cap. [TouchSuite — mFDxx7C-_EA @ 00:00:02] [AKvayIEwefA @ 00:48:15] [AKvayIEwefA @ 00:18:34]
+Practitioners agree interchange, not processor markup, is the margin pool: Sean Jones puts it at 75 to 90 percent of card fees, and VeraSave's Jeremy Layton says interchange drives 80 to 90 percent of delivered savings. Only business, corporate, purchasing and government cards benefit, via a Level 3-capable gateway. The street mechanics are statement-driven: flag standard and EIRF downgrades, fix batch timing, and pass real line items. Quoted Visa spreads run 75 to 120 basis points, and Jones reports one client saving $35,000 per month. Visa CEDP changed the rules: Level 2 programs retired in April 2026, a 0.05 percent fee now applies to enhanced-data transactions, and unverified merchants get no Level 3 rate. Practitioners split on whether Level 3 can be automatic, and the 8th Circuit's October 2026 debit ruling has not yet moved the 21 cent cap. [TouchSuite — mFDxx7C-_EA @ 00:00:02] [AKvayIEwefA @ 00:48:15] [AKvayIEwefA @ 00:18:34] [PayTrace — 5z1bCzU6Luw @ 00:20:53]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ Visa's Commercial Enhanced Data Program rewired the mechanics. TouchSuite report
 
 > **INSIDER PRO-TIPS — How Top Reps Open, Close and Keep Commercial Card Deals**
 > 
-> Field moves the speakers use to get statements, justify integration work and lift residuals without cutting margin.
+> Field moves the speakers use to get statements, justify integration work and lift residuals without cutting margin. [CCSalesPro — AKvayIEwefA @ 00:33:36]
 > - Lead with ISO Amp's quick estimate to flash a number like 'over $1,000 a year' before asking for the statement [CCSalesPro — AKvayIEwefA @ 00:12:06].
 > - Sell the integration as payroll math: three weeks of a developer's time, about $8,000 in payroll, yields $70,000 a year in savings [CCSalesPro — tG2nIK3Th4Q @ 00:18:33].
 > - On a compliant surcharge program, adding a signature-debit per-item fee lifts the residual from about $40 to $82 [CCSalesPro — AKvayIEwefA @ 00:22:59].
@@ -122,7 +122,7 @@ The economics check that trips up most merchants is whether savings ever reach t
 
 > **OPERATOR GATE — Four checks before quoting any Level 2/3 or CEDP savings**
 > 
-> Every item below comes from a loss, downgrade or reversal a practitioner reported firsthand. Clear all four before a savings number goes in front of a merchant.
+> Every item below comes from a loss, downgrade or reversal a practitioner reported firsthand. Clear all four before a savings number goes in front of a merchant. [CCSalesPro — mqEQN-xgAAk @ 00:04:03] [Sean Jones Revolution Payments — EQEdEkxVIXU @ 00:01:14]
 > - Force daily auto-batching on the account before modeling savings; weekly batching to dodge a 25-cent fee downgraded 80% of an auto shop's tickets and cost about $1,000 a month [CCSalesPro — mqEQN-xgAAk @ 00:04:03].
 > - Confirm CEDP Verified status before pricing Product 3 rates, because an unverified merchant does not get Level 3 regardless of what it sends [PayTrace — 5z1bCzU6Luw @ 00:26:40].
 > - Shut off Level 2-only submissions on Visa commercial cards, since they can trigger the 0.05% participation fee with no rate benefit [TouchSuite — mFDxx7C-_EA @ 00:00:40].

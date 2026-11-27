@@ -1098,10 +1098,10 @@
         "Onboard high-volume DTC, subscription, telehealth, and gaming merchants rejected or frozen by mainstream aggregators",
         "Underwrite and provision each merchant with a diversified cluster of 3–8 dedicated Merchant IDs (MIDs) across distinct acquiring banks",
         "Route live checkout transactions through the orchestration vault—matching card BINs to the highest-approval acquirer and automatically re-trying soft declines on secondary MIDs",
-        "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting 300–550 bps in recurring net processing residuals"
+        "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting recurring net processing residuals"
       ],
       "metrics": [
-        "Monthly Gross Processing Volume (GPV) and net retained residual spread (300–550 bps)",
+        "Monthly Gross Processing Volume (GPV) and net retained residual spread",
         "Post-RDR net chargeback ratio",
         "Cross-MID authorization approval lift"
       ],

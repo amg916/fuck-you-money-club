@@ -74,7 +74,7 @@ Getting onto Google's wholesale price sheet starts with Partner Advantage. HowTo
 
 > **INSIDER PRO-TIPS — Checkout and Panel Edges Practitioners Actually Use**
 > 
-> Small moves at checkout and in the partner relationship that separate a real discount from a trap.
+> Small moves at checkout and in the partner relationship that separate a real discount from a trap. [Tech Meets East — IIVbCmH7kHA @ 00:22:18]
 > - Skip the 7-day Adobe Stock trial pushed at Creative Cloud checkout and claim the extended 30-day Stock trial link instead, cancelling inside the window if unwanted [Daniel Studios — 4XzZib-kFMg @ 00:02:23]
 > - Enter a school email at the Adobe account step so student status verifies automatically and skips the manual document check [Daniel Studios — 4XzZib-kFMg @ 00:03:09]
 > - Before trusting cheap Workspace seats, file Google's support form under the suspended administrator option, choose a phone callback (InboxKit got one within a few hours), and ask what license type the domain runs on [InboxKit — 0Vk8NzIt_RM @ 00:01:51]
@@ -122,7 +122,7 @@ Rook Technology Consulting runs the economics check every switch pitch skips. A 
 
 > **OPERATOR GATE — Four Kill-Switch Checks Before You Sign, Resell, or Switch**
 > 
-> Every one of these traps cost a named buyer real money or service access. Clear all four before committing seats, cash, or a client account.
+> Every one of these traps cost a named buyer real money or service access. Clear all four before committing seats, cash, or a client account. [InboxKit — 0Vk8NzIt_RM @ 00:00:29] [kt871J4EiG4 @ 00:02:50]
 > - Before signing Adobe annual-paid-monthly, price the exit: half of every remaining payment is owed on early cancellation, and the fee was reportedly buried in fine print or behind hover icons [Tech Meets East — ZnXsR4iADwM @ 00:02:30].
 > - Never accept free months at the Adobe cancellation screen without confirming whether they restart a new one-year commitment [Tech Meets East — ZnXsR4iADwM @ 00:07:28].
 > - Before buying or reselling cheap Workspace seats, get Google to confirm whether the domain sits on a nonprofit, edu, legacy, or official partner license [InboxKit — 0Vk8NzIt_RM @ 00:02:34].

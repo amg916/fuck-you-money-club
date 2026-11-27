@@ -73,7 +73,7 @@ The third layer runs through owned pharmacies. RxPreferred's repackaging game: t
 
 > **INSIDER PRO-TIPS — How Practitioners Pry Open the PBM Black Box**
 > 
-> These are the specific questions, contract reads and structural moves the speakers use to find where the spread and retained rebates are hiding.
+> These are the specific questions, contract reads and structural moves the speakers use to find where the spread and retained rebates are hiding. [American Health Law Association — bO0c-bD-CEA @ 00:13:15]
 > - Ask the transparency question that actually matters: does the PBM have another customer besides the health plan? Demand disclosure of market share and bonus payments, not just rebates [AHealthcareZ - Healthcare Finance Explained — vT0NNXYjQ_Y @ 00:04:07].
 > - Read how 'rebate' is defined in any pass-through clause; Desai warns the definition has been narrowed over the years to create other pockets of revenue that escape a pass-through requirement [American Health Law Association — bO0c-bD-CEA @ 00:14:31].
 > - If you are self-funded, carve out the PBM: fully insured plans are locked to the carrier's PBM, but self-funded sponsors run UnitedHealthcare medical with CVS Caremark or Express Scripts, or use a smaller PBM [AHealthcareZ - Healthcare Finance Explained — -xH2R8NZ4pU @ 00:12:22].
@@ -121,7 +121,7 @@ The third trap lives in PBM-owned pharmacies. RxPreferred's repackaging game lur
 
 > **OPERATOR GATE — Four Pre-Signature Kill Checks**
 > 
-> Run these before any PBM contract or renewal. Each one maps to a loss a practitioner documented on a real claim, rebate or contract clause.
+> Run these before any PBM contract or renewal. Each one maps to a loss a practitioner documented on a real claim, rebate or contract clause. [American Health Law Association — bO0c-bD-CEA @ 00:16:42]
 > - Demand the actual pharmacy-paid amount next to the plan-billed amount on every claim; the $10 paid versus $100 billed case shows what an AWP-only invoice hides [RxPreferred — 15IQO_jTMUM @ 00:01:17].
 > - Ask whether the PBM has another customer besides the health plan, and get formulary, market share and bonus payments disclosed, not just rebates [AHealthcareZ - Healthcare Finance Explained — vT0NNXYjQ_Y @ 00:04:07].
 > - Lock the contract definition of rebate to include all discounts and amounts based on a percentage of drug cost, because a narrowed definition creates new revenue pockets [American Health Law Association — bO0c-bD-CEA @ 00:14:31].

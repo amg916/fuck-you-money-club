@@ -6,14 +6,14 @@
 
 ## Executive Summary
 
-Landmen and mineral owners working these numbers agree on one spine: before a lease the mineral owner holds 100% working interest and 100% net revenue interest; after the lease the lessee takes 100% of the WI and the lessor keeps only the royalty fraction. From there every division-order decimal is built by multiplication: royalty times mineral interest times tract acres over unit acres. Matt Sands turns 16 net acres in a 1,280-acre DSU at a 15% royalty into .001875 and a roughly $937 three-month check estimate. Alyce Hoge and the Land Training drills show 1/8 leaving the operator 0.875 and 3/16 leaving 0.8125, with overrides and NPRIs carved out further. UHD's instructor insists on a lease-level check-and-balance, while Land Training leans on Excel fill-down and summing back to the tract share. [Matt Sands — Yy7az5T7_vs @ 00:11:24] [wUqopw4hh2o @ 00:04:21] [Yy7az5T7_vs @ 00:18:14]
+Landmen and mineral owners working these numbers agree on one spine: before a lease the mineral owner holds 100% working interest and 100% net revenue interest; after the lease the lessee takes 100% of the WI and the lessor keeps only the royalty fraction. From there every division-order decimal is built by multiplication: royalty times mineral interest times tract acres over unit acres. Matt Sands turns 16 net acres in a 1,280-acre DSU at a 15% royalty into .001875 and a roughly $937 three-month check estimate. Alyce Hoge and the Land Training drills show 1/8 leaving the operator 0.875 and 3/16 leaving 0.8125, with overrides and NPRIs carved out further. UHD's instructor insists on a lease-level check-and-balance, while Land Training leans on Excel fill-down and summing back to the tract share. [Matt Sands — Yy7az5T7_vs @ 00:11:24] [wUqopw4hh2o @ 00:04:21] [Yy7az5T7_vs @ 00:18:14] [eZU5hvGcngg @ 00:12:21]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Owner NRI in Bakken DSU example | .001875 (0.1875% of oil and gas sold) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — Yy7az5T7_vs @ 00:12:22] |
-| Estimated three-month oil royalty | About $937 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — Yy7az5T7_vs @ 00:15:38] |
+| Estimated three-month oil royalty | About $937 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — Yy7az5T7_vs @ 00:15:38] [Yy7az5T7_vs @ 00:13:41] |
 | Going-rate well cost carried by the lessee | About $6 million per well | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Land Training www.landtraining.net — eZU5hvGcngg @ 00:05:34] |
 | Sunrise lease-level take and unit NRI | 82.5 cents per dollar; 0.20625 unit NRI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [UHD Continuing and Professional Education — oHKF06pFkh0 @ 00:05:22] [JVbDAxk_YTU @ 00:04:49] |
 
@@ -74,7 +74,7 @@ Burdens get the same discipline. The UHD instructor's Sunrise Oil and Gas exampl
 
 > **INSIDER PRO-TIPS — Shortcuts and tells the practitioners lean on**
 > 
-> Small habits that keep a division-order decimal honest before anyone signs or cashes a check.
+> Small habits that keep a division-order decimal honest before anyone signs or cashes a check. [Matt Sands — Yy7az5T7_vs @ 00:11:24]
 > - Watch for 'produced and saved' in any conveyance: it signals a royalty, not minerals, so the grantee is an NPRI holder and the mineral owner's NRI shrinks once a lease is signed [Land Training www.landtraining.net — JVbDAxk_YTU @ 00:01:03].
 > - Do not answer 9.5% when no lease exists yet: David simply owns 100% of the minerals subject to Charlie's 3% NPRI until a lease royalty is set [Land Training www.landtraining.net — HkEK5QVZAJ0 @ 00:04:30].
 > - Expect the realized price to trail the benchmark: Sands cites WTI at $60 while Bakken barrels bring $50 because of the price differential for transport and processing, and state production data can lag a couple of months [Matt Sands — Yy7az5T7_vs @ 00:16:47].
@@ -122,7 +122,7 @@ The third failure mode is running a check that cannot catch the error. The UHD i
 
 > **OPERATOR GATE — Do not release a decimal to the pay deck until these four clear**
 > 
-> Every gate below comes from a mistake or warning a practitioner reported while working live WI and NRI numbers.
+> Every gate below comes from a mistake or warning a practitioner reported while working live WI and NRI numbers. [UHD Continuing and Professional Education — oHKF06pFkh0 @ 00:08:28]
 > - Recompute every division order decimal from NMA, DSU acres, and royalty rate, and challenge the operator if your number does not match [Matt Sands — Yy7az5T7_vs @ 00:12:22].
 > - Never take mineral interest from the face of the lease; confirm it on the lease purchase report [Land Training www.landtraining.net — wUqopw4hh2o @ 00:02:40].
 > - Run the check and balance lease by lease when an operator brings multiple leases with different burdens into a unit [UHD Continuing and Professional Education — oHKF06pFkh0 @ 00:10:21].
@@ -136,10 +136,10 @@ The third failure mode is running a check that cannot catch the error. The UHD i
 
 - [ ] Multiply gross tract acreage by your decimal interest to get net mineral acres, and order a title search if the decimal is unknown [Matt Sands — Yy7az5T7_vs @ 00:06:19].
 - [ ] Pull the drilling spacing unit size from the state oil and gas commission GIS map by turning on the DSU layer for your section [Matt Sands — Yy7az5T7_vs @ 00:07:46].
-- [ ] Read the royalty clause on the first page of the lease and convert fractions like 1/8 or 1/5 to decimals [Matt Sands — Yy7az5T7_vs @ 00:10:11].
+- [ ] Read the royalty clause on the first page of the lease and convert fractions like 1/8 or 1/5 to decimals [Matt Sands — Yy7az5T7_vs @ 00:10:11]. [Yy7az5T7_vs @ 00:01:35]
 - [ ] Build an Excel sheet with royalty, mineral interest, tract acres, and unit acres columns, then drag the formula down every owner row [Land Training www.landtraining.net — wUqopw4hh2o @ 00:10:21].
 - [ ] Subtract any override from the operator's 0.875 before reporting its NRI, as in 0.875 minus 0.03 equals 0.845 [Land Training www.landtraining.net — B5fBIyi1-hw @ 00:05:00].
-- [ ] Estimate the royalty check as barrels times price times NRI, as in 10,000 barrels times 50 dollars times .001875 equals about 937 dollars, and dig deeper if the actual check differs significantly [Matt Sands — Yy7az5T7_vs @ 00:15:38].
+- [ ] Estimate the royalty check as barrels times price times NRI, as in 10,000 barrels times 50 dollars times .001875 equals about 937 dollars, and dig deeper if the actual check differs significantly [Matt Sands — Yy7az5T7_vs @ 00:15:38]. [Matt Sands — Yy7az5T7_vs @ 00:12:22]
 
 ## Statutory & Primary Authorities
 

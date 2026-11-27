@@ -191,7 +191,7 @@
           "fallback": "Focus on non-301 origin goods (Vietnam, India, EU, Bangladesh, Cambodia) where high MFN duties remain eligible for Section 321 entry, and pair with CBP First-Sale Valuation for remaining SKUs"
         }
       ],
-      "practitioner_reference": "[Radial — p-c3zl1yoVk @ 00:01:40]"
+      "practitioner_reference": "[Radial — p-c3zl1yoVk @ 00:01:40] [Alliance Duty Drawback Services — UEMZ8mxHAnA @ 00:07:10]"
     },
     {
       "id": "parcel_carrier_refund_tariff_audit_contingency",
@@ -348,7 +348,7 @@
           "fallback": "Enforce token-bucket rate limiting at 5 req/sec and mirror SEC nightly bulk zip archives for historical lookbacks"
         }
       ],
-      "practitioner_reference": "[Vmani International — WyZnXlLGG-o @ 00:02:43] [Ask The Customs Manager — 2H7zdtUvSDA @ 00:02:33]"
+      "practitioner_reference": "[Vmani International — WyZnXlLGG-o @ 00:02:43] [Steve Fodor — NXnGUZwargM @ 00:07:23] [Alliance Duty Drawback Services — UEMZ8mxHAnA @ 00:07:10]"
     },
     {
       "id": "multi_inbox_free_workspace_outbound_clusters",
@@ -380,7 +380,7 @@
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
       ],
-      "practitioner_reference": "[OSV FTWZ — gKGLwtinJk8 @ 00:06:57] [International Trade Council — O5a8FOALaXk @ 00:43:11]"
+      "practitioner_reference": "[OSV FTWZ — gKGLwtinJk8 @ 00:06:57] [International Trade Council — O5a8FOALaXk @ 00:42:31] [Simply Trade Podcast — 3N8L-IKPY4A @ 00:25:29]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -635,7 +635,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "How Specialists Squeeze Extra Recovery Out of the Same Paperwork",
-            "body": "The operators who recover the most treat drawback as a supply-chain play, not just a filing exercise: they size the backlog first, then build bridges to importers and exporters who hold the other half of the match.",
+            "body": "The operators who recover the most treat drawback as a supply-chain play, not just a filing exercise: they size the backlog first, then build bridges to importers and exporters who hold the other half of the match. [CITTA Brokerage — fzs6ZIUot2s @ 00:05:41]",
             "items": [
               "Run the five-year lookback test before pitching leadership; mid-sized companies that assume drawback is only for big companies find the number gets their CFO's attention [Evana — 6bp1bi4-zH4 @ 00:03:47]",
               "Commodity players without an organic relationship can insert an outside trading company between an unrelated importer and exporter sharing one HTS number, an arrangement confirmed by a favorable 2003 customs ruling, while selling unused drawback credits on a secondary market is not compliant [International Trade Council — O5a8FOALaXk @ 00:37:47]",
@@ -810,7 +810,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Kill Switches Before the First Claim Hits ACE",
-            "body": "Clear all four before filing. Scarbrough Global's attorney says filing drawback does not by itself raise a red flag; playing classification games and getting caught is what brings the scrutiny.",
+            "body": "Clear all four before filing. Scarbrough Global's attorney says filing drawback does not by itself raise a red flag; playing classification games and getting caught is what brings the scrutiny. [Scarbrough Global — GDJSfFVXx1M @ 00:01:28] [Pso0Iq3i3Xk @ 00:04:01]",
             "items": [
               "Run a one-shipment trace from purchase order to import, through inventory, to export before applying for waiver of prior notice, because Customs grants the privilege off that trace [Connecticut District Export Council — bOFLeOBOaF0 @ 00:31:30].",
               "Stage a mock audit of your own documentation so you know where every record and data element lives before Customs asks for it in a desk review [KPMG US — uQ6wwWd5plE @ 00:01:31].",
@@ -1126,7 +1126,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "a4aebe5351b560a1"
+      "revision": "6cb21b530a5a93a4"
     },
     {
       "id": "Q2",
@@ -1140,7 +1140,7 @@
       "subtitle": "Direct-identification and substitution unused merchandise drawback, destroyed-merchandise documentation, DDP and packaging drawback, FTZ zone-status interplay, ISF linkage, and advanced claim-maximization practices from broker and Flexport webinars",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Brokers, attorneys and software teams agree on the core math. Drawback returns 99% of eligible duties, taxes and fees, including Section 301 and 201. Section 232, AD/CVD and over-quota duties are not recoverable. Substitution now depends on an 8-digit HTS match. 'Other' lines get pushed to 10 digits, 'other other' lines are barred, and the lesser-of rule caps every substituted claim. Execution runs through the 7553 notice, the 7551 claim, exact ACE data matching, and a privilege application filed on a chosen day to lock the 5-year look-back. Flexport reports optimal matching beating greedy logic 70 to 11 and averaging roughly 35% more on substitution. Practitioners split on notice periods, record retention, accelerated payment speed, liquidation delays and the minimum claim worth filing, which ranges from a $10-20k lookback to CEDA's $250K floor. [Flexport — 1_L7fnmAAU0 @ 00:36:06] [World Trade Center Denver — SO9sA-x5K0k @ 00:28:03] [Thompson Hine LLP — WqGvMD-AOqg @ 00:40:40] [Flexport — A7RUPXhyx4M @ 00:20:38] [wEYqdvTPaqM @ 00:56:21]",
+      "executive_summary": "Brokers, attorneys and software teams agree on the core math. Drawback returns 99% of eligible duties, taxes and fees, including Section 301 and 201. Section 232, AD/CVD and over-quota duties are not recoverable. Substitution now depends on an 8-digit HTS match. 'Other' lines get pushed to 10 digits, 'other other' lines are barred, and the lesser-of rule caps every substituted claim. Execution runs through the 7553 notice, the 7551 claim, exact ACE data matching, and a privilege application filed on a chosen day to lock the 5-year look-back. Flexport reports optimal matching beating greedy logic 70 to 11 and averaging roughly 35% more on substitution. Practitioners split on notice periods, record retention, accelerated payment speed, liquidation delays and the minimum claim worth filing, which ranges from a $10-20k lookback to CEDA's $250K floor. [Flexport — 1_L7fnmAAU0 @ 00:36:06] [World Trade Center Denver — SO9sA-x5K0k @ 00:28:03] [Thompson Hine LLP — WqGvMD-AOqg @ 00:40:40] [Flexport — A7RUPXhyx4M @ 00:20:38] [wEYqdvTPaqM @ 00:56:21] [6Ogi9iKVSTE @ 00:10:09]",
       "key_metrics": [
         {
           "label": "Refund Rate on Eligible Duties, Taxes and Fees",
@@ -1294,7 +1294,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Street-level levers practitioners use to protect and grow claims",
-            "body": "These are the small operational moves that keep claims eligible, documented and paid.",
+            "body": "These are the small operational moves that keep claims eligible, documented and paid. [Star USA, Inc. — NK99CBNOeJA @ 00:34:14]",
             "items": [
               "Commingled open retail returns disqualify unused drawback and Canada/Mexico exports. Physically separate them with red stickers, separate zones or an '-R' SKU suffix [Flexport — 1_L7fnmAAU0 @ 00:29:29]",
               "Courier proof-of-delivery records expire, so archive them as shipments move rather than trying to retrieve them at claim time [Flexport — 1_L7fnmAAU0 @ 00:27:04]",
@@ -1332,7 +1332,7 @@
         {
           "heading": "Section 3: Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
-            "Advance notice to CBP is where the playbooks split hardest. Pat Caulfield and Adam at Scarbrough Global teach that an export notice gives CBP 72 hours, and that destruction is usually supervised, with bottles broken and textiles cut [wEYqdvTPaqM @ 00:37:24]. Aaron Mandelbaum at Thompson Hine LLP breaks the Form 7553 clock into pieces. CBP decides within 2 working days and examines within 5. Manufacturing exports need no notice, rejected-merchandise exports need 5 days, and destruction needs 7 days [WqGvMD-AOqg @ 00:36:54]. Jill La Madeleine at International Tariff Management runs destruction as a live event with 5 days' notice to CBP, carried out by a third party with affidavits [gf35xQR8Lz0 @ 00:06:15]. Allison Shower at Scarbrough Global budgets about one week for Customs to review a one-time 7553 before it waives or examines the goods, and tells operators to build examination time into shipping deadlines [6Ogi9iKVSTE @ 00:03:01]. Shower adds that Customs wants to witness destruction '98 of the time,' so destruction slots are scheduled events rather than ad hoc disposals. The common thread across all four is that notice periods differ by drawback type and by who is talking. Set 7553 timing per claim type, with examination time built into the ship date.",
+            "Advance notice to CBP is where the playbooks split hardest. Pat Caulfield and Adam at Scarbrough Global teach that an export notice gives CBP 72 hours, and that destruction is usually supervised, with bottles broken and textiles cut [wEYqdvTPaqM @ 00:37:24]. Aaron Mandelbaum at Thompson Hine LLP breaks the Form 7553 clock into pieces. CBP decides within 2 working days and examines within 5. Manufacturing exports need no notice, rejected-merchandise exports need 5 days, and destruction needs 7 days [WqGvMD-AOqg @ 00:36:54]. Jill La Madeleine at International Tariff Management runs destruction as a live event with 5 days' notice to CBP, carried out by a third party with affidavits [gf35xQR8Lz0 @ 00:06:15]. Allison Shower at Scarbrough Global budgets about one week for Customs to review a one-time 7553 before it waives or examines the goods, and tells operators to build examination time into shipping deadlines [6Ogi9iKVSTE @ 00:03:01]. Shower adds that Customs wants to witness destruction '98 of the time,' so destruction slots are scheduled events rather than ad hoc disposals. The common thread across all four is that notice periods differ by drawback type and by who is talking. Set 7553 timing per claim type, with examination time built into the ship date. [6Ogi9iKVSTE @ 00:06:23]",
             "Refund speed is the second big split, and it drives cash-flow planning. Joe Harper at Star USA, Inc. quotes about 3 weeks with accelerated payment. Without it, the money waits for liquidation, which can take 'up to four or five years' [NK99CBNOeJA @ 00:34:14]. Allison Shower at Scarbrough Global puts accelerated payment at 4 to 6 weeks and notes it requires a bond. Without it, refunds run 6 months to almost 3 years because, in Shower's words, there are 'only like 25 drawback specialists across the country and they are super backed up' [6Ogi9iKVSTE @ 00:10:52]. Aaron Mandelbaum at Thompson Hine LLP quotes 45 to 60 days and calls 45 days a floor that CBP itself describes as ambitious [WqGvMD-AOqg @ 00:39:45]. Flexport sidesteps the wait entirely. Monica Pascarella describes an instant drawback product that advances 70% of the claim in 1 day for a 2 to 10% advance fee. The fee level depends on whether the claim is already approved for accelerated payment [1_L7fnmAAU0 @ 00:35:25]. The alternative playbooks, then, are to trade a slice of the refund for speed, or to post a dollar-for-dollar drawback bond and wait weeks instead of years.",
             "Section 232 eligibility and the FTZ-versus-drawback choice produce the sharpest strategic splits. Allison Shower at Scarbrough Global states flatly that 'section 232 we can't claim' [6Ogi9iKVSTE @ 00:20:06]. Aaron Mandelbaum at Thompson Hine LLP counters with a live exception: Section 232 auto parts now qualify for manufacturing drawback through the medium- and heavy-duty vehicle action [WqGvMD-AOqg @ 00:52:18]. The CEDA team, presenting for World Trade Center Denver, goes further. Their carve-out list covers lumber, some automotive, copper and aluminum in some manufacturing instances, and some pharmaceuticals, though they concede 'a majority of the 232s are not eligible' [SO9sA-x5K0k @ 00:44:09]. On zones, Scarbrough Global frames the choice as a cost contest: a 'twenty percent recovery' contingency fee against the cost of standing up a zone, decided case by case [m4ePKta6BXo @ 00:02:58]. CEDA rejects the either-or framing. An FTZ is forward-only and suits duties drawback cannot touch, a drawback privilege approval is permanent, and the retroactive 5-year claim can run while the zone is still being built. Don adds that eligibility tends to expand rather than shrink, so operators who wrote off 232 categories should re-screen them against the current carve-out list."
           ],
@@ -1453,7 +1453,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Failure Points to Close Before the First Claim Goes Out",
-            "body": "Each gate below maps to a loss, denial, or rejection the speakers saw firsthand. Hold the first claim until all four are closed.",
+            "body": "Each gate below maps to a loss, denial, or rejection the speakers saw firsthand. Hold the first claim until all four are closed. [Star USA, Inc. — NK99CBNOeJA @ 00:34:14]",
             "items": [
               "Lock the 5-year clock on day one: file claims the same day the privilege application is submitted, and assign an owner to every CBP information request [World Trade Center Denver — SO9sA-x5K0k @ 00:33:40] [Scarbrough Global — wEYqdvTPaqM @ 00:30:38].",
               "Reconcile every claim line to ACE down to unit of measure, and clear open PSCs, protests and Recon before filing [Scarbrough Global — 6Ogi9iKVSTE @ 00:21:06].",
@@ -1785,7 +1785,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "5f3662749d28dabe"
+      "revision": "edbe2688380c2f85"
     },
     {
       "id": "Q3",
@@ -1799,7 +1799,7 @@
       "subtitle": "The February 20, 2026 ruling, the CAPE refund process and interest, why filing now matters, IEEPA refunds versus drawback, refund buyout financing, and why refunds flow to importers of record like Target rather than shoppers",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the roughly $166 billion in IEEPA duties flows only to the importer of record, through CBP's CAPE module inside ACE, with refunds paid by ACH plus interest. Downstream buyers and shoppers hold no government claim. Their only roads back are carrier-collected duties and contract leverage over the importer. The street mechanics come down to data discipline: pull the ES003 report, map every entry's liquidation status against the 80-day cutoff, and file clean declarations. Only about 70% passed initial validation, and an accepted filing cannot be amended. As of October 2, about $126 billion was certified to Treasury. Practitioners disagree on three points. The first is speed, which ranges from one week to 90 days against a quoted 2 to 5 years. The second is whether to file protective Court of International Trade suits. The third is claim-buyout pricing, which moved from about 20 cents to 55-75 cents on the dollar. [Tariffs Lawsuit — DOHCXtY_zI0 @ 00:02:08] [uhEb06Zt2cw @ 00:09:01]",
+      "executive_summary": "Practitioners agree the roughly $166 billion in IEEPA duties flows only to the importer of record, through CBP's CAPE module inside ACE, with refunds paid by ACH plus interest. Downstream buyers and shoppers hold no government claim. Their only roads back are carrier-collected duties and contract leverage over the importer. The street mechanics come down to data discipline: pull the ES003 report, map every entry's liquidation status against the 80-day cutoff, and file clean declarations. Only about 70% passed initial validation, and an accepted filing cannot be amended. As of October 2, about $126 billion was certified to Treasury. Practitioners disagree on three points. The first is speed, which ranges from one week to 90 days against a quoted 2 to 5 years. The second is whether to file protective Court of International Trade suits. The third is claim-buyout pricing, which moved from about 20 cents to 55-75 cents on the dollar. [Tariffs Lawsuit — DOHCXtY_zI0 @ 00:02:08] [uhEb06Zt2cw @ 00:09:01] [Commercial Funding Marketplace — LaWXf8aLv1o @ 00:03:29]",
       "key_metrics": [
         {
           "label": "IEEPA refund pool, importers and entries",
@@ -1961,7 +1961,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Squeezing More Dollars Out of the Same Entry History",
-            "body": "Moves practitioners use to find missed money, avoid stalls, and see the real net value of a refund before it lands.",
+            "body": "Moves practitioners use to find missed money, avoid stalls, and see the real net value of a refund before it lands. [Leyton USA — JL0JHTlUx4I @ 00:24:39]",
             "items": [
               "Re-audit claims you think are already filed: a free ES003 review found an extra $1 million on top of a $2.1 million filing, and the client's own customs broker had missed it [Opscale Exchange — t98WTC5Cm9o @ 00:16:56]",
               "Check importer of record status even if you assume you are not it; Maguire has seen more businesses that were the importer of record and did not know it than the reverse [Lutz — 6Y30Cf9AeYE @ 00:26:17]",
@@ -2061,7 +2061,7 @@
           "heading": "Section 4: Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
             "The first wall is CAPE validation itself. Tariffs Lawsuit cites CBP's own reporting that only about 70% of declarations passed initial validation, so roughly one in three bounced on technicalities before anyone reviewed the merits: data that did not match CBP's records, file formatting errors, missing account or banking setup, and entry numbers already used in a prior submission [DOHCXtY_zI0 @ 00:02:08]. Worse, once a declaration is accepted it cannot be amended; bad data that slips through forces a brand-new filing and burns time you may not have [DOHCXtY_zI0 @ 00:02:26]. Watson's firm says the businesses getting paid cleanly came in with someone who understood the entry data and deadlines before filing. Ted Row explains the mechanism on the Leyton USA webinar: ACE reportedly uses an element of AI to check that the recreated CAPE entry matches the original entry data, and any mismatch gets the claim rejected for resubmission [JL0JHTlUx4I @ 00:14:33]. Freightos warns that after the automated pass, claims move to a manual CBP review where scrutiny tightens, and that is the stage where you want a broker in the loop [bZWPrOasGFY @ 00:01:55]. The common thread: build every claim from the ACE pull and run it clean the first time, because the system punishes rework far harder than it rewards speed.",
-            "The second trap is plumbing, not law. Finn's Fine Print reports that by early November Customs had approved about $128.4 billion with interest, yet about $737 million sat trapped because importers had never given Customs their bank details: the coat check only hands coats to people who show up [Pf2fDVQXfmk @ 00:03:45]. Border & Bench put the October 2 figure for the same failure at about $1.1 billion delayed [Zq36LwbWWJc @ 00:04:30]. Ted Row explains why: CBP now pays these refunds only by ACH, no paper checks, and a Canadian non-resident importer learned the account must be a US bank account denominated in USD [JL0JHTlUx4I @ 00:24:39]. Getting into ACE is its own bottleneck, since only 43 to 45% of importers used it before CAPE. Opscale Exchange flags a September 9 congressional letter after CBP failed to approve some importers' ACE accounts in time, and the banana-importer client on that call spent most of the setup effort reactivating access, sitting on hold, and coordinating a top-account token before landing a proxy account [t98WTC5Cm9o @ 00:15:28]. The Leyton panel adds that a new ACE application can be rejected if the 5106 contact data does not match CBP's records, and lockouts during peak volume took the ACE help desk about a week to reset. [JL0JHTlUx4I @ 00:10:00]",
+            "The second trap is plumbing, not law. Finn's Fine Print reports that by early November Customs had approved about $128.4 billion with interest, yet about $737 million sat trapped because importers had never given Customs their bank details: the coat check only hands coats to people who show up [Pf2fDVQXfmk @ 00:03:45]. Border & Bench put the October 2 figure for the same failure at about $1.1 billion delayed [Zq36LwbWWJc @ 00:04:30]. Ted Row explains why: CBP now pays these refunds only by ACH, no paper checks, and a Canadian non-resident importer learned the account must be a US bank account denominated in USD [JL0JHTlUx4I @ 00:24:39]. Getting into ACE is its own bottleneck, since only 43 to 45% of importers used it before CAPE. Opscale Exchange flags a September 9 congressional letter after CBP failed to approve some importers' ACE accounts in time, and the banana-importer client on that call spent most of the setup effort reactivating access, sitting on hold, and coordinating a top-account token before landing a proxy account [t98WTC5Cm9o @ 00:15:28]. The Leyton panel adds that a new ACE application can be rejected if the 5106 contact data does not match CBP's records, and lockouts during peak volume took the ACE help desk about a week to reset. [JL0JHTlUx4I @ 00:10:00] [Leyton USA — JL0JHTlUx4I @ 00:37:16]",
             "Deadlines and after-tax math eat the rest. Shapiro calls out Customs playing dirty tricks: some entries were liquidated a month after import instead of near the usual 314 days, pushing them outside the CAPE window, and Mexico entries carried a 25% rate against 10 to 15% elsewhere, so early-2025 Mexico paper fell out of the window by May, leaving court as the only door [t98WTC5Cm9o @ 00:25:42]. Watson's firm warns protest rights generally expire 180 days after liquidation and that which deadline applies depends on each entry's status, something owners cannot see without pulling the data [DOHCXtY_zI0 @ 00:03:14]. Maguire runs the economics check most operators skip. A $300,000 refund on a $1.3 million machine depreciated at a 30% tax rate nets about $210,000 once the $90,000 basis swing is unwound, and it may force an amended return or accounting-method change [6Y30Cf9AeYE @ 00:23:03]. The same webinar sets a cost floor for phase three: $5,000 still outstanding that costs $4,000 to recover may not be worth pursuing, while $50,000 probably is. Plainly Public adds the taxpayer side of delay, citing a Cato estimate that interest piled up at about $700 million a month while refunds waited [h-PcJgVckuw @ 00:05:17]. [6Y30Cf9AeYE @ 00:25:09]"
           ],
           "table": {
@@ -2120,7 +2120,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Clear These Four Before You File or Sell",
-            "body": "Every item below is a failure point practitioners hit firsthand; clear all four before a declaration goes into CAPE or a claim goes to a buyer.",
+            "body": "Every item below is a failure point practitioners hit firsthand; clear all four before a declaration goes into CAPE or a claim goes to a buyer. [Tariffs Lawsuit — DOHCXtY_zI0 @ 00:02:08]",
             "items": [
               "Confirm importer-of-record status in ACE before spending a dollar; Maguire sees more importers wrongly assume they are not the importer of record than the reverse [Lutz — 6Y30Cf9AeYE @ 00:26:17].",
               "Load US-bank, USD-denominated ACH details in ACE before filing, because $737 million sat trapped for missing bank details [Finn's Fine Print — Pf2fDVQXfmk @ 00:03:45].",
@@ -2452,7 +2452,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "ed24bb90b3f2fd6c"
+      "revision": "6e1b543b88ab473f"
     },
     {
       "id": "Q4",
@@ -2626,7 +2626,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Moves the Bond, Drawback and Protest Specialists Actually Use",
-            "body": "These are the tactical edges practitioners teach for sizing bonds, stacking drawback claims, bundling protests and catching hidden AD/CVD flags.",
+            "body": "These are the tactical edges practitioners teach for sizing bonds, stacking drawback claims, bundling protests and catching hidden AD/CVD flags. [USA Customs Clearance — khfmXSwD3DE @ 00:04:20]",
             "items": [
               "Skip the one-size bump. Going up only one bond size fails within 12 months nine times out of 10, and a $5M-to-$7M-to-$10M mid-term path stacks $22M of exposure, so start at $10M or skip $7M [Trade Risk Guaranty — M68ZVWdgp9I @ 00:07:11] [M68ZVWdgp9I @ 00:27:52]",
               "Lean on substitution drawback for mixed inventory. Commercially interchangeable goods under the same HTS qualify, and the speaker calls this route especially powerful [USA Customs Clearance — khfmXSwD3DE @ 00:02:48]",
@@ -2785,7 +2785,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Hold the Entry Until These Four Checks Clear",
-            "body": "No AD/CVD-exposed or 301-stacked entry moves, and no refund dollar is written off, until each of these practitioner-tested checks is cleared.",
+            "body": "No AD/CVD-exposed or 301-stacked entry moves, and no refund dollar is written off, until each of these practitioner-tested checks is cleared. [USA Customs Clearance — khfmXSwD3DE @ 00:04:20]",
             "items": [
               "Run AD/CVD exposure against the written scope and the AD registers for metal, wood, paper, plastics and chemicals, and get a binding scope ruling before shipping anything ambiguous [Ask The Customs Manager — Ze1pOvT4KsI @ 00:03:27].",
               "Query ABI at the 8-digit level as well as 10 digits, because 10-digit queries miss 8-digit AD/CVD flags [NCBFAA Educational Institute — CGsvr1SDN8s @ 01:19:50].",
@@ -3101,7 +3101,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "6d4096add5e4f7d6"
+      "revision": "26e8c41d74e338f9"
     },
     {
       "id": "Q5",
@@ -3277,7 +3277,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Moves the Brokers Actually Use",
-            "body": "Small portal settings decide whether a refund, a CF28 answer, or a report lands on time. These are the shortcuts the brokers and software vendors lean on.",
+            "body": "Small portal settings decide whether a refund, a CF28 answer, or a report lands on time. These are the shortcuts the brokers and software vendors lean on. [Scarbrough Global — P1YIRCE3BPQ @ 00:28:53]",
             "items": [
               "Use Save As to park a standard report in Favorites before editing it, then drag in the PSC indicator so post-summary corrections show up in the same pull [Shapiro — 605kfE-oUPM @ 00:20:16].",
               "When AES filing gets clunky after migration, look up an old ITN and save it as a template instead of rekeying every filing [Scarbrough Global — ZzvKR65Oyuw @ 00:09:17].",
@@ -3376,7 +3376,7 @@
         {
           "heading": "Section 4: Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
-            "The most expensive trap is assuming money flows back the same way it flows out. Scarbrough Global calls it the biggest myth: paying duty by ACH or periodic monthly statement does not register an importer to receive refunds, which now go only to bank information loaded in the ACE portal, and the team watched a refund check north of $2 million get mailed to a single client under the old paper regime [P1YIRCE3BPQ @ 00:10:34]. Ask The Customs Manager warns that a mistyped account number sends the refund into the void for months [NRCd8c6t8rY @ 00:02:13], and the same channel's companion briefing is blunter about liability: the importer owns accuracy, CBP won't chase you down, and if you put the wrong bank account, that's on you [2H7zdtUvSDA @ 00:02:33]. Foreign-banked importers hit a separate wall because foreign accounts cannot receive deposits at all. Scarbrough routes those refunds to a third party through a 4811, while TEU Global's fix is adding a notify party of type 10, 20, 23 or 34 with that party's IR number, a service TEU sells directly [lKk16DmiedE @ 00:02:28]. There is an asymmetry to budget for as well: refunds deposit electronically, but additional duties owed on a PSC still arrive as paper bills, so the inbound and outbound cash paths do not mirror each other. [P1YIRCE3BPQ @ 00:04:24]",
+            "The most expensive trap is assuming money flows back the same way it flows out. Scarbrough Global calls it the biggest myth: paying duty by ACH or periodic monthly statement does not register an importer to receive refunds, which now go only to bank information loaded in the ACE portal, and the team watched a refund check north of $2 million get mailed to a single client under the old paper regime [P1YIRCE3BPQ @ 00:10:34]. Ask The Customs Manager warns that a mistyped account number sends the refund into the void for months [NRCd8c6t8rY @ 00:02:13], and the same channel's companion briefing is blunter about liability: the importer owns accuracy, CBP won't chase you down, and if you put the wrong bank account, that's on you [2H7zdtUvSDA @ 00:02:33]. Foreign-banked importers hit a separate wall because foreign accounts cannot receive deposits at all. Scarbrough routes those refunds to a third party through a 4811, while TEU Global's fix is adding a notify party of type 10, 20, 23 or 34 with that party's IR number, a service TEU sells directly [lKk16DmiedE @ 00:02:28]. There is an asymmetry to budget for as well: refunds deposit electronically, but additional duties owed on a PSC still arrive as paper bills, so the inbound and outbound cash paths do not mirror each other. [P1YIRCE3BPQ @ 00:04:24] [P1YIRCE3BPQ @ 00:21:48]",
             "Mail-routed requests for information quietly destroy landed cost. Scarbrough Global's brokerage team reports CF28 letters getting misrouted in the mail; the response window is 30 days, so a letter that spends three weeks in transit leaves roughly five days to answer, and silence triggers a CF29 rate advance [P1YIRCE3BPQ @ 00:05:32]. Shapiro's workshop confirms that the mode of communication defaults to mail and shows the toggle to portal, with the catch that responding requires full access rather than read-only, and status moves from sent to closed [605kfE-oUPM @ 00:31:38]. The Section 232 derivative wave raised the stakes further: CF28s now demand smelt-and-cast proof behind claimed steel content, such as a 30 percent claim, with one request carrying 12 separate data points and others asking for bills of materials and proprietary data [P1YIRCE3BPQ @ 00:13:25]. The firsthand lesson is to over-provide on the first 28s, because a CF29 landing three months later breaks the landed cost the importer has been running on. Scarbrough's portal-transition session adds that decentralized firms in particular should push CF28 and CF29 traffic into the portal so the request reaches whoever actually owns the entry instead of sitting in a mailroom [ZzvKR65Oyuw @ 00:05:53]. [Scarbrough Global — ZzvKR65Oyuw @ 00:09:17]",
             "Credential decay and payment terms are the slow bleeds. Shapiro's workshop lays out the rules: passwords of at least 12 characters mixing upper, lower, numeric and special characters, expiring every 45 days, with three failed attempts locking the account, after which a locked-out TAO calls the ACE helpdesk armed with the shared secret [605kfE-oUPM @ 00:05:23]. Scarbrough Global flags the first-login sticking point: the very first time, the shared secret is the user ID Customs emailed, and the password link expires, possibly in about a week, so waiting means repeating the whole process [LqV0KsoyRVw @ 00:00:58]. On cash, Scarbrough's panel reports client duty runs about ten times the broker's revenue, pushing broker credit exposure from $70 to $90,000 per customer and shrinking terms to roughly five days, while PMS pays on the 15th business day of the following month, giving float stretching from the 20s into the 50s of days [P1YIRCE3BPQ @ 00:24:13]. Importers paying CBP direct should choose debit, not credit: credit users forget to authorize, it's a $1,000 per entry penalty, about a dozen credit importers get hit every year, and a duty-only bank account is the clean workaround [P1YIRCE3BPQ @ 00:27:55]. The same panel predicts mandatory direct payment within five years."
           ],
@@ -3436,7 +3436,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before counting on an ACE refund",
-            "body": "Every item below is a failure practitioners watched happen to real importers; clear all four before treating any refund as cash in hand.",
+            "body": "Every item below is a failure practitioners watched happen to real importers; clear all four before treating any refund as cash in hand. [Ask The Customs Manager — NRCd8c6t8rY @ 00:02:13] [Scarbrough Global — P1YIRCE3BPQ @ 00:05:32]",
             "items": [
               "Bank information is loaded in the ACE portal itself, not merely implied by paying duty via ACH or periodic monthly statement [Scarbrough Global — P1YIRCE3BPQ @ 00:10:34].",
               "Routing and account numbers are double-checked, because a wrong account sends the refund into the void for months and CBP won't chase you down [Ask The Customs Manager — NRCd8c6t8rY @ 00:02:13].",
@@ -3752,7 +3752,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "f3fb3514271f782d"
+      "revision": "58099cfd1dbe45f9"
     },
     {
       "id": "Q6",
@@ -3766,7 +3766,7 @@
       "subtitle": "The import process and entry types, CBP Form 7501 block by block and 2026 changes, ISF 10+2, in-bond entry automation, post summary corrections, the CBP protest process, suing at the Court of International Trade, and 19 USC foundations",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Brokers, exam coaches, a customs law office, and CBP's own protest team converge on one rule: the 7501 is the shipment's tax return, every supporting document must tell the same story, and the importer of record owns the numbers even when a broker files. CBP reports protests jumping from about 28,000 a year to 93,000 in 2020, a 221 percent increase, so packaging matters: lead entry first in ACE, grouped exclusions, 10-digit HTS plus Chapter 99 numbers, and a specific because statement for further review. The challenge ladder runs 180 days to protest after liquidation, 30 days to deemed denial under accelerated disposition, pay duties and interest, then a CIT summons within 180 days. Practitioners split on whether a revised 7501 is required with a protest and on when a continuous bond beats single-transaction bonds. [FDAImports.com, LLC — vv45EYjpwXM @ 00:07:22] [vv45EYjpwXM @ 00:03:59] [U.S. Customs and Border Protection — lGkujBtNI0A @ 00:01:41]",
+      "executive_summary": "Brokers, exam coaches, a customs law office, and CBP's own protest team converge on one rule: the 7501 is the shipment's tax return, every supporting document must tell the same story, and the importer of record owns the numbers even when a broker files. CBP reports protests jumping from about 28,000 a year to 93,000 in 2020, a 221 percent increase, so packaging matters: lead entry first in ACE, grouped exclusions, 10-digit HTS plus Chapter 99 numbers, and a specific because statement for further review. The challenge ladder runs 180 days to protest after liquidation, 30 days to deemed denial under accelerated disposition, pay duties and interest, then a CIT summons within 180 days. Practitioners split on whether a revised 7501 is required with a protest and on when a continuous bond beats single-transaction bonds. [FDAImports.com, LLC — vv45EYjpwXM @ 00:07:22] [vv45EYjpwXM @ 00:03:59] [U.S. Customs and Border Protection — lGkujBtNI0A @ 00:01:41] [595qylDVQzM @ 00:02:59]",
       "key_metrics": [
         {
           "label": "Protest Volume Surge",
@@ -3866,7 +3866,7 @@
         {
           "title": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
-            "CBP's webinar is the most granular playbook on the protest itself. Enter the lead entry first because it autofills other fields, upload extra entries as a .txt file up to 1MB, and attach anything except TIF, TIFF, or TXT up to 10MB; a refund sent care-of another party needs a CBP 4811 on file [lGkujBtNI0A @ 00:10:25]. Amendments are allowed within 180 days of liquidation while the protest is undecided, but documents that arrive late go under 'provide supplemental information,' not an amendment [lGkujBtNI0A @ 00:22:01]. FDAImports.com confirms each entry gets one protest and that an application for further review is available [vv45EYjpwXM @ 00:03:36]. On that further review, CBP's Grant wants a specific 'because statement' for eligibility; one protested entry can carry the AFR while the other nine entries stay suspended, decisions post on CROSS within 60 days, and a 1515(c) set-aside must be filed within 60 days, is reviewed only on the record that was before the center, and counts as denied if still undecided after 60 days [lGkujBtNI0A @ 00:30:50]. Sumby's fix for the backlog: group like exclusions on one protest with the 10-digit HTS, the Chapter 99 number, and product specifics, because sorting mixed exclusions 'is what becomes time consuming.' [lGkujBtNI0A @ 00:39:14]",
+            "CBP's webinar is the most granular playbook on the protest itself. Enter the lead entry first because it autofills other fields, upload extra entries as a .txt file up to 1MB, and attach anything except TIF, TIFF, or TXT up to 10MB; a refund sent care-of another party needs a CBP 4811 on file [lGkujBtNI0A @ 00:10:25]. Amendments are allowed within 180 days of liquidation while the protest is undecided, but documents that arrive late go under 'provide supplemental information,' not an amendment [lGkujBtNI0A @ 00:22:01]. FDAImports.com confirms each entry gets one protest and that an application for further review is available [vv45EYjpwXM @ 00:03:36]. On that further review, CBP's Grant wants a specific 'because statement' for eligibility; one protested entry can carry the AFR while the other nine entries stay suspended, decisions post on CROSS within 60 days, and a 1515(c) set-aside must be filed within 60 days, is reviewed only on the record that was before the center, and counts as denied if still undecided after 60 days [lGkujBtNI0A @ 00:30:50]. Sumby's fix for the backlog: group like exclusions on one protest with the 10-digit HTS, the Chapter 99 number, and product specifics, because sorting mixed exclusions 'is what becomes time consuming.' [lGkujBtNI0A @ 00:39:14] [U.S. Customs and Border Protection — lGkujBtNI0A @ 00:12:27]",
             "When the protest stalls, the escalation ladder is precise. FDAImports.com: under Section 1515 CBP has two years to decide, but an accelerated-disposition request makes the protest deemed denied at 30 days, at the price of barring amendment [vv45EYjpwXM @ 00:03:59]. CBP's Smith adds the delivery mechanics: the accelerated-disposition request goes separately by registered or certified mail, all duties and interest must be paid before a summons is filed, and the court reviews de novo [lGkujBtNI0A @ 01:04:12]. FDAImports.com locates the forum: the CIT has exclusive jurisdiction under 1581(a), the summons is due within 180 days under Section 2636, the complaint within 24 months extendable to 48, and the presumption of correctness applies even though the court decides on a de novo record [vv45EYjpwXM @ 00:05:26]. For IEEPA tariffs, struck down in February 2026, the same channel routes claims through 1581(i) on a two-year deadline, points to CAPE refunds, warns that protests can complicate them, and reports a class certified in October 2026. Upstream, CBP's Amder shows how to avoid needing any of this: request an extension of liquidation while a 232 or 301 exclusion is pending, send it straight to the center team, then file a PSC once the exclusion is granted [lGkujBtNI0A @ 00:04:52].",
             "On the front end, the mechanics that keep a refund claim clean start with the form itself. The Starikov office breaks the entry number into 11 digits in a 3-7-1 layout: a 3-character filer code that works 'like a social security number,' a 7-digit broker-set number that must never be recycled, and a check digit [1DFXItS5lCQ @ 00:04:32]. CustomsPrep flags the February 2026 rebuild: 23 of 43 block numbers moved, page one now runs 47 blocks in five zones, new blocks 21 through 24 capture steel melt-and-pour and aluminum smelt and cast countries for 232 articles 'whether or not the 232 duty applies,' duty and IR tax moved from block 34 to 38, and the broker file number from 43 to 47 [qORXZ_TDyKg @ 00:00:20]. Docxster's NetCHB demo shows the automation lane for in-bond 7512 entries: documents land by alias email, Gmail or Microsoft pickup, chat, or forms, OCR maps fields to NetCHB values, and the workflow pauses until the broker approves, with drafts never posted automatically [bsk4ScOMz_o @ 00:02:10]. When the receiving report later disagrees with the 7501, Scarbrough Global's answer is a PSC, a filing ACE 'made that easier,' after checking the roughly $20 de minimis on duty changes and keeping records [Bse6lVDGA_U @ 00:00:00]."
           ],
@@ -3926,7 +3926,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Moves the practitioners use to protect refunds before and after liquidation",
-            "body": "Small filing choices decide whether a duty challenge is clean, fast, and fully documented.",
+            "body": "Small filing choices decide whether a duty challenge is clean, fast, and fully documented. [U.S. Customs and Border Protection — lGkujBtNI0A @ 01:05:49]",
             "items": [
               "With a 232 or 301 exclusion pending, ask the center team for an extension of liquidation and file a PSC once it is granted, instead of fighting through a protest later [U.S. Customs and Border Protection — lGkujBtNI0A @ 00:04:52].",
               "Treat void-denial requests as a side bet: they run 90 days and do NOT toll the 180-day CIT clock, so the summons deadline keeps running [U.S. Customs and Border Protection — lGkujBtNI0A @ 01:01:36].",
@@ -3964,9 +3964,9 @@
         {
           "heading": "Section 3: Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
-            "The first split is whether a refund fight should ever reach the protest stage. Amder, speaking on the U.S. Customs and Border Protection webinar, pushes the avoidance route: while a 232 or 301 exclusion is pending, request an extension of liquidation, then file a post summary correction once the exclusion is granted, and send extension requests straight to the center team [lGkujBtNI0A @ 00:04:52]. Scarbrough Global runs the same PSC lane for ordinary mismatches: when the receiving report does not match the 7501, file a PSC, which ACE \"made that easier,\" and watch the roughly $20 de minimis on duty changes [Bse6lVDGA_U @ 00:00:00]. Once a protest is unavoidable, the same CBP panel splits on paperwork. Sumby calls a revised 7501 the \"gold standard\" for supporting an exclusion protest, alongside grouping like exclusions, the 10-digit HTS, the Chapter 99 number and product specifics [lGkujBtNI0A @ 00:56:21]. Ernst answers that the revised 7501 is not required except for non-EDI entries [lGkujBtNI0A @ 01:16:25]. Operator read: build the revised 7501 when the entry was filed outside EDI, and treat it as optional supporting evidence on clean EDI entries where the center already holds the data.",
+            "The first split is whether a refund fight should ever reach the protest stage. Amder, speaking on the U.S. Customs and Border Protection webinar, pushes the avoidance route: while a 232 or 301 exclusion is pending, request an extension of liquidation, then file a post summary correction once the exclusion is granted, and send extension requests straight to the center team [lGkujBtNI0A @ 00:04:52]. Scarbrough Global runs the same PSC lane for ordinary mismatches: when the receiving report does not match the 7501, file a PSC, which ACE \"made that easier,\" and watch the roughly $20 de minimis on duty changes [Bse6lVDGA_U @ 00:00:00]. Once a protest is unavoidable, the same CBP panel splits on paperwork. Sumby calls a revised 7501 the \"gold standard\" for supporting an exclusion protest, alongside grouping like exclusions, the 10-digit HTS, the Chapter 99 number and product specifics [lGkujBtNI0A @ 00:56:21]. Ernst answers that the revised 7501 is not required except for non-EDI entries [lGkujBtNI0A @ 01:16:25]. Operator read: build the revised 7501 when the entry was filed outside EDI, and treat it as optional supporting evidence on clean EDI entries where the center already holds the data. [U.S. Customs and Border Protection — lGkujBtNI0A @ 00:52:02]",
             "The second split is speed versus flexibility once a protest is on file. Smith, on the CBP webinar, lays out the fast lane: separately send a request for accelerated disposition by registered or certified mail, and the protest is deemed denied after 30 days, opening the door to the Court of International Trade [lGkujBtNI0A @ 01:04:12]. FDAImports.com, LLC flags the price: under section 1515 CBP otherwise has two years to decide, and accelerated disposition bars any later amendment to the protest [vv45EYjpwXM @ 00:03:59]. The alternative is to stay inside CBP and use further review. Grant explains that one protested entry can carry the AFR while the other nine entries sit suspended, that eligibility needs a specific \"because statement,\" and that decisions publish on CROSS within 60 days [lGkujBtNI0A @ 00:29:04]. On IEEPA duties the channels diverge again: FDAImports.com says those tariffs, struck down in February 2026, run under section 1581(i) with a two-year deadline, that CAPE refunds are the vehicle, and that protests can complicate them [vv45EYjpwXM @ 00:08:22]. Operator read: reserve accelerated disposition for a complete, final record, since amendment rights die; use AFR for test-case entries that carry a suspended batch. [lGkujBtNI0A @ 00:39:14]",
-            "The third split is who actually files and at what dollar line. Caleb Hall of Scarbrough Global states flatly, \"It is required that you hire a US Customs broker in order to file entry\" [heA5dQMIcKY @ 00:16:04]. Coach Toyin teaches the opposite option: self-file as the owner or hire a broker from the list on cbp.gov, then file in ACE within 15 days of arrival [595qylDVQzM @ 00:02:04]. Kevin, also at Scarbrough, advises being the importer of record yourself and buying FOB, but warns that multiple brokers work only with a strong internal program [c50k-4phw2w @ 00:37:31]. Thresholds also drift between speakers. The Starikov lecture says the informal limit was tested at $2,000 and is now $2,500, with anything under $200 handled as Section 321 with no duty and no HTS number; Caleb puts Section 321 at about $800 and requires a formal entry above $2,500 or for any Section 301 or 232 goods, and Coach Toyin also cites 800. Fee math diverges as well: Starikov reads MPF as 25 to 485 per formal entry, while Caleb quotes 0.3464 percent with a minimum near $26 and a maximum near 517 that they said needed double-checking [heA5dQMIcKY @ 00:25:18]. [1DFXItS5lCQ @ 00:20:38]"
+            "The third split is who actually files and at what dollar line. Caleb Hall of Scarbrough Global states flatly, \"It is required that you hire a US Customs broker in order to file entry\" [heA5dQMIcKY @ 00:16:04]. Coach Toyin teaches the opposite option: self-file as the owner or hire a broker from the list on cbp.gov, then file in ACE within 15 days of arrival [595qylDVQzM @ 00:02:04]. Kevin, also at Scarbrough, advises being the importer of record yourself and buying FOB, but warns that multiple brokers work only with a strong internal program [c50k-4phw2w @ 00:37:31]. Thresholds also drift between speakers. The Starikov lecture says the informal limit was tested at $2,000 and is now $2,500, with anything under $200 handled as Section 321 with no duty and no HTS number; Caleb puts Section 321 at about $800 and requires a formal entry above $2,500 or for any Section 301 or 232 goods, and Coach Toyin also cites 800. Fee math diverges as well: Starikov reads MPF as 25 to 485 per formal entry, while Caleb quotes 0.3464 percent with a minimum near $26 and a maximum near 517 that they said needed double-checking [heA5dQMIcKY @ 00:25:18]. [1DFXItS5lCQ @ 00:20:38] [CustomsPrep — Customs Broker License Exam — qORXZ_TDyKg @ 00:01:43]"
           ],
           "table": {
             "caption": "Competing playbooks for entry corrections, protests, filing roles, bonds and fees",
@@ -4085,7 +4085,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before any protest, correction or court filing moves",
-            "body": "Each gate below comes from a loss, reversal or warning reported by the practitioners. Clear all four before the filing goes out.",
+            "body": "Each gate below comes from a loss, reversal or warning reported by the practitioners. Clear all four before the filing goes out. [FDAImports.com, LLC — vv45EYjpwXM @ 00:07:22]",
             "items": [
               "Calendar the 180-day CIT summons date from the denial and never count on a 90-day void-denial request to pause it [U.S. Customs and Border Protection — lGkujBtNI0A @ 01:01:36].",
               "Confirm every dollar of duties and interest is paid before the summons is filed, or the court route closes [U.S. Customs and Border Protection — lGkujBtNI0A @ 01:09:33].",
@@ -4417,7 +4417,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "48af44fb728f0ccf"
+      "revision": "a04815eab1cdd454"
     },
     {
       "id": "Q7",
@@ -4593,7 +4593,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Reading the Schedule Like a Broker",
-            "body": "The schedule punishes sloppy reading. These are the page-level habits the veteran brokers use to avoid landing in the wrong line.",
+            "body": "The schedule punishes sloppy reading. These are the page-level habits the veteran brokers use to avoid landing in the wrong line. [Star USA, Inc. — HbhpILTp9v0 @ 00:56:12]",
             "items": [
               "Hold a ruler to the page: indentation shows the hierarchy, and you never classify straight from the alphabetical index [Steve Fodor — Exy48YwwPtk @ 00:13:24]",
               "Treat a semicolon in the tariff text as a full stop, and read the legal notes as mandatory text that must be followed [Star USA, Inc. — HbhpILTp9v0 @ 00:24:50]",
@@ -4633,7 +4633,7 @@
           "paragraphs": [
             "The sharpest split is where the hunt for a code begins. Supplyia Sourcing runs a fast street playbook: pull the chapter and heading from Google, the supplier, the freight forwarder, or the ITC database, then validate inside the ITC search, exactly how they landed an umbrella in 6601 and confirmed it [ff_P7M6LKEo @ 00:08:49] [ff_P7M6LKEo @ 00:09:37]. They pitch the whole lookup at about 10 minutes. Michael D. Eastston of Star USA rejects that foundation outright: a competitor's code is no excuse, and starting a novice inside CROSS is a 'fool's errand' because HQ rulings outrank NY rulings [-v_-OQnVlxE @ 00:08:45] [-v_-OQnVlxE @ 00:35:37]. Straightforward ITC sides with Eastston, warning that a code handed over by the supplier is 'not necessarily' usable and listing reliance on the supplier's code, keyword-search picking, and assuming lookalike products classify the same as the core pitfalls [CcVyqKoA9dY @ 00:00:00] [CcVyqKoA9dY @ 00:00:52]. Joe Harper of Star USA supplies the alternative playbook: know the product through composition, function, use, drawings, BOM, and outside experts, list candidate headings, read the notes, then apply the GRIs [HbhpILTp9v0 @ 00:41:08]. Harper's bottom line on vendor codes is blunt: 'Customs doesn't care if the vendor gave you the wrong HTS, they care that you use the right HTS' [HbhpILTp9v0 @ 00:56:12]. [myOI9hprs0c @ 00:46:57]",
             "The second fault line is who actually owns the classification. Cole International tells importers to put a licensed customs broker or customs attorney on the product and have that professional request a binding ruling, 'the definitive assessment,' before the goods move [x-SDVKIzJdI @ 00:01:47] [x-SDVKIzJdI @ 00:02:26]. Steve Fodor, a broker for over 30 years, pushes back from inside the trade: don't just hand everything to a broker, read CBP's 18-page Reasonable Care checklist, and remember that the importer of record carries civil and criminal exposure while broker liability is limited to the entry fee, often $100 or less [Exy48YwwPtk @ 00:08:30] [Exy48YwwPtk @ 00:35:38]. Eastston goes further, reporting that brokers are exiting classification work, that importers are responsible for classifying their goods, and that reasonable care is measured by procedure, not result [-v_-OQnVlxE @ 00:40:53] [-v_-OQnVlxE @ 00:37:54]. The KYG Trade panel adds a counterintuitive staffing call: importers do not need a licensed broker on staff, and putting one there may actually raise their reasonable-care bar [myOI9hprs0c @ 00:19:22]. The live choice is between Cole's model, where a Canada/US broker handles everything from initial assessment through the ruling, and the Fodor-Eastston model, where the importer builds and documents its own procedure, audits its classifications, and uses the broker as one input rather than the owner of the answer. [Exy48YwwPtk @ 00:24:04]",
-            "Automated classification is the newest fight. The KYG Trade panel reads CBP ruling HQ 350722 as drawing a digit line: 6-digit output is acceptable, but CBP presumes 10-digit output is customs business that requires a license, and filing CF 5106 counts too [myOI9hprs0c @ 00:12:00]. Richard Wartman of Grunfeld Desiderio dissents on tone, saying CBP 'went a little overboard' on 'bad facts' involving a non-US, unlicensed platform, while the same panel flags that ChatGPT and Gemini are 'at least today violating this ruling' [myOI9hprs0c @ 00:12:47] [myOI9hprs0c @ 00:18:19]. ImageSearch for HS classification takes the hard line, calling prediction of 10-digit codes 'strictly forbidden without a broker license,' arguing that hedging language attached to tool output fails under HQ H290535 because the 10-digit code determines duty, and pitching the ruling as a 'global blueprint' [Z20K9hWki3Q @ 00:01:27] [Z20K9hWki3Q @ 00:02:56]. Their lawful alternative is the 'mere conduit' exemption: a neutral pipeline connecting importers to brokers, with POAs executed directly and confidentiality kept under 19 CFR 111.24. Eastston stays pragmatic: customs requires a human classifier, and AI is a tool rather than a substitute [-v_-OQnVlxE @ 00:36:14]. Harper's verdict lands in the same place: 'It's a tool it's not the answer' [HbhpILTp9v0 @ 00:58:19]."
+            "Automated classification is the newest fight. The KYG Trade panel reads CBP ruling HQ 350722 as drawing a digit line: 6-digit output is acceptable, but CBP presumes 10-digit output is customs business that requires a license, and filing CF 5106 counts too [myOI9hprs0c @ 00:12:00]. Richard Wartman of Grunfeld Desiderio dissents on tone, saying CBP 'went a little overboard' on 'bad facts' involving a non-US, unlicensed platform, while the same panel flags that ChatGPT and Gemini are 'at least today violating this ruling' [myOI9hprs0c @ 00:12:47] [myOI9hprs0c @ 00:18:19]. ImageSearch for HS classification takes the hard line, calling prediction of 10-digit codes 'strictly forbidden without a broker license,' arguing that hedging language attached to tool output fails under HQ H290535 because the 10-digit code determines duty, and pitching the ruling as a 'global blueprint' [Z20K9hWki3Q @ 00:01:27] [Z20K9hWki3Q @ 00:02:56]. Their lawful alternative is the 'mere conduit' exemption: a neutral pipeline connecting importers to brokers, with POAs executed directly and confidentiality kept under 19 CFR 111.24. Eastston stays pragmatic: customs requires a human classifier, and AI is a tool rather than a substitute [-v_-OQnVlxE @ 00:36:14]. Harper's verdict lands in the same place: 'It's a tool it's not the answer' [HbhpILTp9v0 @ 00:58:19]. [myOI9hprs0c @ 00:09:35]"
           ],
           "table": {
             "caption": "Side-by-Side Playbooks Where Practitioners Split",
@@ -4752,7 +4752,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Any Code Touches an Entry",
-            "body": "Each check traces to a loss, reversal, or enforcement action practitioners reported firsthand. Clear all four before the 10-digit code goes onto Form 7501, where duty is set at the 8th digit.",
+            "body": "Each check traces to a loss, reversal, or enforcement action practitioners reported firsthand. Clear all four before the 10-digit code goes onto Form 7501, where duty is set at the 8th digit. [Straightforward ITC — CcVyqKoA9dY @ 00:00:35] [4IEk0Lxmf1c @ 00:03:44]",
             "items": [
               "Re-derive every supplier or vendor code from the tariff language, notes, and GRIs, because customs only cares that you use the right HTS [Star USA, Inc. — HbhpILTp9v0 @ 00:56:12].",
               "On DDP shipments, verify the declared invoice value yourself, because the importer of record pays all the duty plus the fine after audit [Supplyia Sourcing — ff_P7M6LKEo @ 00:14:20].",
@@ -5084,7 +5084,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "c5e7271857ab2c6e"
+      "revision": "e3d9125e3677d403"
     },
     {
       "id": "Q8",
@@ -5252,7 +5252,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Valuation and data-search edges practitioners actually use",
-            "body": "Small structuring and search moves that separate a defensible first sale claim and a clean supplier map from a rejected entry or a dead-end search.",
+            "body": "Small structuring and search moves that separate a defensible first sale claim and a clean supplier map from a rejected entry or a dead-end search. [ImportGenius — Zdmg7G-W9_Q @ 00:02:59]",
             "items": [
               "Break flash title with staggered FOB points: Tom Gould says back-to-back FOB sales can survive when delivery points differ, such as FOB Shenzhen on the first sale and FOB Hong Kong on the second [Flexport — yR_RXKhapxo @ 00:43:19].",
               "Read the contract, not just the Incoterm: Anna has seen title pass after the boat is on the water through contract language separate from the invoice terms, so a full document review decides when the middleman owned the goods [Flexport — yR_RXKhapxo @ 00:44:21].",
@@ -5292,7 +5292,7 @@
           "paragraphs": [
             "The sharpest split on first sale is how you pry factory pricing out of a middleman who has every reason to hide it. Ask The Customs Manager frames the conflict bluntly: the vendor will not hand over the factory invoice because you will see their margin and might cut them out, so major brands route the factory invoice, purchase order and bank transfer through a blind trust or third-party trade compliance auditor who packages the file and submits it straight to customs, and the importer never sees the numbers [5fk-EKpR8Zw @ 00:02:49]. Flexport's Tom Gould runs a different play: persuade the trading company directly, because there are reasons the program benefits the factory and the trading company too, and Flexport says it has done that successfully for clients [yR_RXKhapxo @ 00:42:28]. Harry F. Long's Heather Rush warns that mapping a supply chain for first sale is complicated and takes time, but sells it as a coupon code on entry value, citing shirts bought for $160,000 and declared at the $100,000 factory price [oOC1WI_WDJs @ 00:01:05]. Scarbrough Global's Pat pushes the payback case even harder, claiming the return on investment often comes back in the first month or so, after which every entry is pure savings [Cif7o8T-mG4 @ 00:04:25].",
             "Practitioners split hard on related-party structures. Flexport's Tom Gould says many first sale programs run on a related factory selling to a related middleman, and they hold up only when the company can show customs the deals were negotiated at arm's length, the way unrelated parties would bargain [yR_RXKhapxo @ 00:06:50]. Scarbrough Global's Pat concedes customs scrutinizes related-party first sale harder, because it does not want values artificially created to save duty, and that trading-company raw materials complicate the file, yet insists those issues get worked out and claims the firm has done it hundreds of thousands of times [Cif7o8T-mG4 @ 00:02:10]. Steve Cork of the Chartered Institute, a former HMRC valuation trainer, is far colder: if an officer asks whether the intercompany relationship gets you a cheaper price and you answer yes, you have just disqualified yourself from method one transaction value [mimI2zifsUA @ 00:11:48]. Geography flips the whole playbook. Flexport says first sale survives only in the United States, because Europe and Australia changed their laws [yR_RXKhapxo @ 00:05:42]. Cork describes the opposite instinct on the EU side, where customs looks to levy duty on the latest sale it can find in a chain, so importers running pre-sold, dealership-style structures should distance later sales from the original supply as much as possible.",
-            "On import-record intelligence, the vendors pitch opposite philosophies. Kiona, who sells I-Power, claims 60 countries and over 10 million records versus roughly 22 countries for ImportGenius and 19 for Panjiva, and attacks ImportGenius pricing as $199 a month for 12 months of data with 25 searches or $399 for 17 months with 50 searches, arguing search caps break you when a competitor files underwear under a different term like boxers [LggBClCtXNY @ 00:04:54]. ImportGenius's Dan McKill counters that the platform does not alter customs records with AI, applying machine learning only to standardization and formatting so the data stays as received from customs [XuTLIlW6tdk @ 00:30:01]. Contact discovery splits the same way. ImportGenius Korea's Juwan says the research team finds company contacts by hand, which caps clients at 25 companies a month, with replies inside 48 working hours [HLvI3nZIlT4 @ 00:02:40]. Kiona runs the opposite machine: AI email search, verification, AI-written templates and bulk sending, showing a campaign of 7,778 emails with 546 validated and tracking who opened and clicked, and claiming a one-person company can mail 1,000 to 10,000 prospects in a single day [i3e313EJJPE @ 00:04:50]."
+            "On import-record intelligence, the vendors pitch opposite philosophies. Kiona, who sells I-Power, claims 60 countries and over 10 million records versus roughly 22 countries for ImportGenius and 19 for Panjiva, and attacks ImportGenius pricing as $199 a month for 12 months of data with 25 searches or $399 for 17 months with 50 searches, arguing search caps break you when a competitor files underwear under a different term like boxers [LggBClCtXNY @ 00:04:54]. ImportGenius's Dan McKill counters that the platform does not alter customs records with AI, applying machine learning only to standardization and formatting so the data stays as received from customs [XuTLIlW6tdk @ 00:30:01]. Contact discovery splits the same way. ImportGenius Korea's Juwan says the research team finds company contacts by hand, which caps clients at 25 companies a month, with replies inside 48 working hours [HLvI3nZIlT4 @ 00:02:40]. Kiona runs the opposite machine: AI email search, verification, AI-written templates and bulk sending, showing a campaign of 7,778 emails with 546 validated and tracking who opened and clicked, and claiming a one-person company can mail 1,000 to 10,000 prospects in a single day [i3e313EJJPE @ 00:04:50]. [💎Kiona 職場 x 行銷筆記💎 — LggBClCtXNY @ 00:01:56]"
           ],
           "table": {
             "caption": "Competing playbooks on first sale structuring and import-record intelligence",
@@ -5411,7 +5411,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill-Switch Checks Before Filing a First Sale Entry",
-            "body": "Every item below is a failure point the practitioners watched sink first sale claims or blow up valuation files. Clear all four before the broker files the lower value.",
+            "body": "Every item below is a failure point the practitioners watched sink first sale claims or blow up valuation files. Clear all four before the broker files the lower value. [Ask The Customs Manager — 5fk-EKpR8Zw @ 00:02:49] [mimI2zifsUA @ 00:09:18]",
             "items": [
               "Confirm the middleman takes title at a separate point in time from the importer; simultaneous FOB Hong Kong transfers are flash title and customs has often rejected them [Flexport — yR_RXKhapxo @ 00:15:27].",
               "Hold the complete paper trail before declaring: original factory invoice, factory purchase order and the bank transfer showing the middleman paid the factory price [Ask The Customs Manager — 5fk-EKpR8Zw @ 00:02:16].",
@@ -5743,7 +5743,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "7aa1eb9e6327dbc8"
+      "revision": "54ec60971afc66c5"
     },
     {
       "id": "Q9",
@@ -5796,7 +5796,7 @@
         {
           "title": "Section 1: The Practitioner Consensus",
           "paragraphs": [
-            "Every zone operator here describes the same engine. Radial's Brendan Lee explains that duty is paid only when goods are sold or moved to a non-FTZ location, which matches revenue to costs and lets goods be re-exported without duty, with order processing and fulfillment running in the same building, something a bonded warehouse does not offer [p-c3zl1yoVk @ 00:01:24]. Greater Cincinnati Foreign Trade Zones lists the standard benefit stack: deferred, reduced or eliminated duty, entry fees paid weekly instead of per entry, direct delivery, zone-to-zone transfers, unlimited storage, no tariffs on exports and scrap/waste benefits, and names high-volume importers from non-FTA countries as the best fit [8TKnN_7QZFw @ 00:01:24]. Rebecca Williams of Rockefeller Group breaks activation into three tenets, designation, production authority and CBP activation, and stresses that retail sale is prohibited inside a zone [xWFmdLRN9Ro @ 00:07:33]. The prerequisite nobody skips is control. CNBC reports that CBP requires security and inventory controls and that standing up an FTZ can take up to a year, with Smoot-Hawley rates of 53% cited as the historical backdrop for the program [KFKpVuWoQLU @ 00:03:29]. Across all four sources, the zone is a structural build for importers with real, recurring volume, not a same-week patch for a single spiking shipment.",
+            "Every zone operator here describes the same engine. Radial's Brendan Lee explains that duty is paid only when goods are sold or moved to a non-FTZ location, which matches revenue to costs and lets goods be re-exported without duty, with order processing and fulfillment running in the same building, something a bonded warehouse does not offer [p-c3zl1yoVk @ 00:01:24]. Greater Cincinnati Foreign Trade Zones lists the standard benefit stack: deferred, reduced or eliminated duty, entry fees paid weekly instead of per entry, direct delivery, zone-to-zone transfers, unlimited storage, no tariffs on exports and scrap/waste benefits, and names high-volume importers from non-FTA countries as the best fit [8TKnN_7QZFw @ 00:01:24]. Rebecca Williams of Rockefeller Group breaks activation into three tenets, designation, production authority and CBP activation, and stresses that retail sale is prohibited inside a zone [xWFmdLRN9Ro @ 00:07:33]. The prerequisite nobody skips is control. CNBC reports that CBP requires security and inventory controls and that standing up an FTZ can take up to a year, with Smoot-Hawley rates of 53% cited as the historical backdrop for the program [KFKpVuWoQLU @ 00:03:29]. Across all four sources, the zone is a structural build for importers with real, recurring volume, not a same-week patch for a single spiking shipment. [gKGLwtinJk8 @ 00:06:40]",
             "On returned goods, three practitioners working different jurisdictions converge on the same test. Jaime Salazar of JSJ International teaches that the 9801 regime covers American goods returned 'at any time' as long as nothing was repaired, altered or processed, and that under the new language foreign-origin goods qualify if they come back within 3 years of the export date [W-f4Ah72J_I @ 00:14:52]. Ask The Customs Manager states the UK, EU and US relief conditions in nearly identical terms: the exact same goods, returned within 3 years, not modified or upgraded abroad, and warns that to customs a return looks like a new import 'unless you prove otherwise' [GdCve47uHF8 @ 00:01:00]. Kari Crane of Shipping Solutions adds the drawback lockout, listing among the Chapter 98 conditions that the goods were not improved or advanced in value, were not exported with drawback, and are returned within three years of export [uEeZIcpmUfw @ 00:01:43]. Salazar independently confirms the drawback point, warning that drawback or a temporary bond on export disqualifies the claim and can bring criminal penalties [W-f4Ah72J_I @ 00:55:05]. The shared baseline is that relief is never automatic. Every speaker treats the paper trail, not the physical goods sitting at the dock, as the thing that actually wins the exemption at the border.",
             "Tariff engineering draws the tightest consensus on timing. JSJ International defines it as designing a product or its packaging to qualify for a lower HTSUS rate, calls it not illegal when done correctly, and says CBP accepts it when the product is completed before importation and the intent is supported by its physical structure, citing US v. Citroen, CIT decisions and CBP rulings [OyJAzze4KyY @ 00:01:20]. The same speaker's operating line is blunt: 'CBP will classify based on condition as imported,' so the broker belongs in product development, not after manufacturing, and reclassifying after entry is called fraud [OyJAzze4KyY @ 00:05:16]. Flexport's Jen Park and Benny frame tariff engineering as 'the legal and proactive way' to minimize customs duties and run it as the fourth step after classification, exclusion review and FTAs, with origin engineering behind it [2Z2HUuGsrFI @ 00:17:23]. Both camps agree classification is the foundation and should never be handed to the factory. Flexport says vendor-provided codes are wrong '99% of the time,' that suppliers often supply the origin country's variation of the code, that competitors' codes should not be copied, and that importers carry reasonable care even when a licensed broker files the entry [2Z2HUuGsrFI @ 00:12:20]."
           ],
@@ -5917,9 +5917,9 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Moves the Practitioners Use Before the Goods Ship",
-            "body": "Each of these plays is set up before the goods move, because the speakers report that relief is lost at the border when the file, the code or the structure is not already in place.",
+            "body": "Each of these plays is set up before the goods move, because the speakers report that relief is lost at the border when the file, the code or the structure is not already in place. [Ask The Customs Manager — GdCve47uHF8 @ 00:01:41]",
             "items": [
-              "Photograph manufacturer plates and capture part and serial numbers before export; a medical instruments 9801 claim was denied for lacking them [JSJ INTERNATIONAL LCB — W-f4Ah72J_I @ 01:33:40].",
+              "Photograph manufacturer plates and capture part and serial numbers before export; a medical instruments 9801 claim was denied for lacking them [JSJ INTERNATIONAL LCB — W-f4Ah72J_I @ 01:33:40]. [W-f4Ah72J_I @ 01:31:18]",
               "Hand the carrier the original export declaration number up front, because a return cleared as a standard import gets taxed automatically by the system [Ask The Customs Manager — GdCve47uHF8 @ 00:01:21].",
               "When rates spike, park the container in a bonded warehouse instead of entering it; Deer Stags expects 30% instead of 125% on one held container [CNBC — KFKpVuWoQLU @ 00:11:52].",
               "Keep classification reasoning on file for CBP inquiries, with roughly a 20-day response window, and never copy competitors' codes [Flexport — 2Z2HUuGsrFI @ 00:15:15]."
@@ -5948,7 +5948,7 @@
               "step": 4,
               "title": "Engineer pre-import and lock a binding ruling",
               "action": "Bring the broker into product development, learn the GRIs and request a binding ruling.",
-              "detail": "JSJ International's workflow calls for a 19 CFR Part 177 ruling, retained drawings, material composition, assembly instructions and supplier declarations, and no changes after importation [JSJ INTERNATIONAL LCB — OyJAzze4KyY @ 00:04:37]."
+              "detail": "JSJ International's workflow calls for a 19 CFR Part 177 ruling, retained drawings, material composition, assembly instructions and supplier declarations, and no changes after importation [JSJ INTERNATIONAL LCB — OyJAzze4KyY @ 00:04:37]. [JSJ INTERNATIONAL LCB — W-f4Ah72J_I @ 00:52:36]"
             }
           ]
         },
@@ -6078,9 +6078,9 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Clear These Four Checks Before Filing or Redesigning",
-            "body": "Each check below is a failure a practitioner watched happen to a real client or company; clear all four before committing a container, a claim, or a product redesign.",
+            "body": "Each check below is a failure a practitioner watched happen to a real client or company; clear all four before committing a container, a claim, or a product redesign. [Ask The Customs Manager — GdCve47uHF8 @ 00:01:41] [gKGLwtinJk8 @ 00:06:40]",
             "items": [
-              "Confirm your entity is the original importer of record that paid the first duty before filing a 9801 return or a refund claim; a sister company sank five trailers and only the Form 7501 importer can claim IEEPA refunds [JSJ INTERNATIONAL LCB — W-f4Ah72J_I @ 00:23:23] [TrackIQ — Q8jgNmiJNZg @ 00:00:59].",
+              "Confirm your entity is the original importer of record that paid the first duty before filing a 9801 return or a refund claim; a sister company sank five trailers and only the Form 7501 importer can claim IEEPA refunds [JSJ INTERNATIONAL LCB — W-f4Ah72J_I @ 00:23:23] [TrackIQ — Q8jgNmiJNZg @ 00:00:59]. [JSJ INTERNATIONAL LCB — W-f4Ah72J_I @ 00:52:36]",
               "Match serial numbers between export and return paperwork and photograph manufacturer plates, because claims without part and serial numbers get denied [Ask The Customs Manager — GdCve47uHF8 @ 00:01:41] [JSJ INTERNATIONAL LCB — W-f4Ah72J_I @ 01:33:40].",
               "Do not export with drawback if the goods might come back, since drawback on export disqualifies the Chapter 98 return [Shipping Solutions — uEeZIcpmUfw @ 00:01:43].",
               "Lock classification and the binding ruling during product development and never reclassify after entry; vendor codes are wrong 99% of the time [JSJ INTERNATIONAL LCB — OyJAzze4KyY @ 00:04:37] [Flexport — 2Z2HUuGsrFI @ 00:12:20]."
@@ -6095,7 +6095,7 @@
         "Run a 5-year ACE lookback covering brokers, MIDs, origin, and top HTS codes by duty, then prioritize the highest-volume and highest-duty products [Flexport — 2Z2HUuGsrFI @ 00:29:19].",
         "Order a free FTZ feasibility study and model scrap, export, deferral, and weekly-entry savings against board fees, bond, software, staffing, and security [Montana World Trade Center — xWFmdLRN9Ro @ 00:52:08].",
         "Send each supplier the tariff formula, the amount, and all supporting data with a calendar invite for a meeting two weeks out [American Association of Exporters & Importers — g_ANnE2CVcU @ 00:14:08].",
-        "Build the 9801 file before the goods leave: original entry and invoice, electronic export Shipper's, export invoice, and the foreign entry document [JSJ INTERNATIONAL LCB — W-f4Ah72J_I @ 00:25:04].",
+        "Build the 9801 file before the goods leave: original entry and invoice, electronic export Shipper's, export invoice, and the foreign entry document [JSJ INTERNATIONAL LCB — W-f4Ah72J_I @ 00:25:04]. [W-f4Ah72J_I @ 00:55:05]",
         "Calendar the PSC window of about 300 days from entry and the protest window of 180 days post-liquidation, and act sooner rather than later [Flexport — 2Z2HUuGsrFI @ 00:42:13]."
       ],
       "statutory_citations": [
@@ -6410,7 +6410,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "d6a955de6ea64393"
+      "revision": "cb37e5cd0d655a41"
     },
     {
       "id": "Q10",
@@ -6424,7 +6424,7 @@
       "subtitle": "Entry auditing essentials, audit risk before filing refund claims, compliance manuals, recordkeeping and prior disclosures, customs-ready versus audit-ready, binding rulings, IOR database cleanup and Form 5106, the CTPAT rule for foreign IORs, seizure notices, penalty mitigation negotiation, and evolving CBP enforcement",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one rule: the importer of record owns the liability, and a broker cannot absorb it. Shapiro's compliance director targets a 95% entry-audit pass rate, audits monthly or quarterly in a spreadsheet, and pulls free ACE reports plus a $250 to $300 ITRA to expose unauthorized filers. Grassi and CargoTrans treat IEEPA refunds as a test of the whole entry: the CAPE checkbox attests to classification, origin and value, and a CSV upload pushes entries into liquidation, killing further PSCs, so file the cleanest entries first and spend the 6% interest on an audit. TRG and GHY push 5106 hygiene, bond queries and an IRS 147C before CBP voids an IOR. The split: IEEPA Tariff Watch sells counsel-led refund routes with privilege and cash advances in weeks, versus 1 to 3 year broker waits, while Grassi's team files directly through ACE. [IEEPA Tariff Watch — V9_1adwF1c8 @ 00:04:52] [Shapiro — cjNgBgUI1As @ 00:31:13] [Shapiro — cjNgBgUI1As @ 00:02:32]",
+      "executive_summary": "Practitioners converge on one rule: the importer of record owns the liability, and a broker cannot absorb it. Shapiro's compliance director targets a 95% entry-audit pass rate, audits monthly or quarterly in a spreadsheet, and pulls free ACE reports plus a $250 to $300 ITRA to expose unauthorized filers. Grassi and CargoTrans treat IEEPA refunds as a test of the whole entry: the CAPE checkbox attests to classification, origin and value, and a CSV upload pushes entries into liquidation, killing further PSCs, so file the cleanest entries first and spend the 6% interest on an audit. TRG and GHY push 5106 hygiene, bond queries and an IRS 147C before CBP voids an IOR. The split: IEEPA Tariff Watch sells counsel-led refund routes with privilege and cash advances in weeks, versus 1 to 3 year broker waits, while Grassi's team files directly through ACE. [IEEPA Tariff Watch — V9_1adwF1c8 @ 00:04:52] [Shapiro — cjNgBgUI1As @ 00:31:13] [Shapiro — cjNgBgUI1As @ 00:02:32] [Grassi — xA8LxqtatDo @ 00:18:21]",
       "key_metrics": [
         {
           "label": "Entry audit pass-rate target",
@@ -6440,7 +6440,7 @@
           "value": "47,000 of 75,000 declarations passed (about 63%)",
           "confidence": "attributed_practitioner_claim",
           "context": "Phase 1 IEEPA refund data: ACE logins up 70%, 11.2M entries accepted, 2.1M rejected, 1.74M liquidated for refund.",
-          "source": "[Grassi — xA8LxqtatDo @ 00:18:21]"
+          "source": "[Grassi — xA8LxqtatDo @ 00:18:21] [xA8LxqtatDo @ 00:04:06]"
         },
         {
           "label": "ITRA report cost",
@@ -6529,7 +6529,7 @@
             "Refund sequencing is where Grassi's team gets tactical. A CAPE CSV upload pushes entries into liquidation, which bars further PSCs, so corrections must happen before the upload, not after [xA8LxqtatDo @ 00:13:07]. Phase 1 excludes warehouse, recon and AD entries; the reported numbers were a 70% rise in ACE logins, 75,000 declarations filed with 47,000 passing, 11.2M entries accepted, 2.1M rejected and 1.74M liquidated for refund [xA8LxqtatDo @ 00:18:21]. The play: put the 6% interest toward an audit, file the cleanest entries first, sequence the rest, and expect money 60 to 90 days after reliquidation; the panel even suggests working ACE after hours. The downside math frames every decision. Shapiro lists negligence at 2x lost duties or 20% of dutiable value if duty-free, gross negligence at 4x or 40%, and fraud at 8x or 80% [cjNgBgUI1As @ 00:06:43]. Jennifer Diaz, interviewed on Meaningful Mediation, prices prior disclosure at duties plus interest against penalty exposure listed as 2x, 4x and 5x for fraud, valid only before CBP opens an investigation, under a 5-year statute of limitations, and warns that an unpayable disclosure becomes “exhibit A” in a criminal case [OFX0_mQm-Qo @ 00:18:36]."
           ],
           "table": {
-            "caption": "Audit, IOR-record and refund mechanics with the exact numbers practitioners use [cjNgBgUI1As @ 00:04:11]",
+            "caption": "Audit, IOR-record and refund mechanics with the exact numbers practitioners use [cjNgBgUI1As @ 00:04:11] [xA8LxqtatDo @ 00:04:06]",
             "headers": [
               "Mechanic",
               "Exact Number or Tool",
@@ -6584,7 +6584,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Moves the Practitioners Make Before CBP Looks",
-            "body": "Small, cheap checks that close the gaps CBP finds first and keep refund filings defensible.",
+            "body": "Small, cheap checks that close the gaps CBP finds first and keep refund filings defensible. [VoraPrep — xq7kXAXH3GQ @ 00:05:10]",
             "items": [
               "Never take country of origin from the ISF sheet, and check payables against the 7501 on every audited entry [Shapiro — cjNgBgUI1As @ 00:40:59].",
               "Call 1-800-829-0115, press 3, around 6:30 Central to get the IRS 147C letter, and get it now because even correct IOR data may be voided [Trade Risk Guaranty — PymimTwXXVM @ 00:07:27].",
@@ -6688,7 +6688,7 @@
             "The foreign IOR rule makes DDP setups a failure mode on a fixed date. How Stuff Moves models that 16% of importers are foreign and that 32% of those will lose their path, about 5.4% of all importers [GGGUB13U6vk @ 00:07:25]. A wrong status declaration triggers live entry, and broker violations become reachable under 1592, with possible False Claims Act treble damages [GGGUB13U6vk @ 00:09:10]. Ask The Customs Manager confirms the risks include live entry and loss of immediate delivery [44NIfUvkQRo @ 00:04:30], and expects brokers to fully comply by May 6, 2027 [44NIfUvkQRo @ 00:04:47]. Recordkeeping traps are just as mechanical. VoraPrep notes that archiving records offline after four years is a violation [xq7kXAXH3GQ @ 00:07:11], because \"just having the record isn't enough. You have to be able to find it\" [xq7kXAXH3GQ @ 00:02:26]. Trade Counsel prices a single ISF slip: \"If it's late, wrong or missing, customs can claim $5,000 per violation against your bond\" [-WXoF_u08g0 @ 00:03:34]. Economics check: on Trade Counsel's $10,000 bin order the duty is $2,340 [-WXoF_u08g0 @ 00:02:19], so one ISF violation costs more than double the duty bill. DDP shippers who never confirmed the IOR in writing face the steepest cliff [GGGUB13U6vk @ 00:11:36]."
           ],
           "table": {
-            "caption": "Firsthand traps, what broke, and the economics practitioners attach to each",
+            "caption": "Firsthand traps, what broke, and the economics practitioners attach to each [Grassi — xA8LxqtatDo @ 00:18:21]",
             "headers": [
               "Trap",
               "What Went Wrong",
@@ -6743,7 +6743,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Clear These Four Before You Touch a Refund Claim",
-            "body": "Every refund dollar depends on a clean IOR record, clean entries, and correct disclosure timing. Practitioners report that skipping any of these turns a recovery into an audit, a void, or a penalty case.",
+            "body": "Every refund dollar depends on a clean IOR record, clean entries, and correct disclosure timing. Practitioners report that skipping any of these turns a recovery into an audit, a void, or a penalty case. [VoraPrep — xq7kXAXH3GQ @ 00:05:10]",
             "items": [
               "Pull a bond query and review the ACE importer view first. Confirm the IOR, physical and mailing addresses, bond number, and active or sufficient status before any refund filing [Trade Risk Guaranty — PymimTwXXVM @ 00:04:25].",
               "Do not upload a CAPE CSV until the entries are clean. The upload pushes entries into liquidation and bars further PSCs, and the checkbox attests to classification, origin and value [Grassi — xA8LxqtatDo @ 00:13:07].",
@@ -7043,7 +7043,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "7b9f77fffaca6286"
+      "revision": "f2a77c1cfc4b6743"
     },
     {
       "id": "Q11",
@@ -7217,7 +7217,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Where the Float, the Savings and the Exam Points Hide",
-            "body": "Small structural moves taught by working brokers and exam coaches that cut cost, buy cash float, or recover lost exam points.",
+            "body": "Small structural moves taught by working brokers and exam coaches that cut cost, buy cash float, or recover lost exam points. [CONECT Recorded Webinars — jMlTHY21lng @ 00:57:18]",
             "items": [
               "Buy the continuous bond direct from a surety rather than through the broker; it runs around $400–500 a year and direct purchase saves money [Ask The Customs Manager — DHSVYPVM3bA @ 00:01:43]",
               "Apply for periodic monthly statements so duty payment slides to the 15th business day of the following month, buying free float time on your money [Steve Fodor — NXnGUZwargM @ 00:07:31]",
@@ -7376,7 +7376,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four POA and Records Checks Before Any Entry Moves",
-            "body": "Every item below is a failure point reported by a practitioner who handles customs POAs, ISF filings, or broker recordkeeping on the floor. Clear all four before the first entry is filed.",
+            "body": "Every item below is a failure point reported by a practitioner who handles customs POAs, ISF filings, or broker recordkeeping on the floor. Clear all four before the first entry is filed. [ISF Solution — KnedznhIyEs @ 00:03:13] [YhiuYAa1Byw @ 00:04:00]",
             "items": [
               "Confirm the POA scope covers every commodity being cleared; monitors under an “electronic components” POA need a new or amended POA [VoraPrep — 8NkJbs7UVvY @ 00:06:45].",
               "Have the signed POA in hand before the shipment sails from origin, because even a basic ISF filing needs it [Scarbrough Global — m-RN8tPLnPk @ 00:01:25].",
@@ -7389,7 +7389,7 @@
       "pull_quote": "“You charge for minutes of work, but you get paid for being right.” — Factory Floor Economics (YhiuYAa1Byw @ 00:08:01).",
       "diagram_id": "diag-06-customs-broker-operating-model",
       "action_checklist": [
-        "Tab the key 19 CFR parts (111, 134, 136) plus the HTS GRIs, each General Note, Schedule B, Sections 1-22, Chapters 1-97 and the indexes before the first practice exam [Nadeem Virk — HpYKRw5D1YQ @ 00:22:15].",
+        "Tab the key 19 CFR parts (111, 134, 136) plus the HTS GRIs, each General Note, Schedule B, Sections 1-22, Chapters 1-97 and the indexes before the first practice exam [Nadeem Virk — HpYKRw5D1YQ @ 00:22:15]. [HpYKRw5D1YQ @ 00:27:47]",
         "Buy the paper HTS and the April 2021 paper 19 CFR, and print the ACE Entry Summary Instructions at a copy shop instead of relying on slow digital versions [Kenvic Pathways — fv-WEXg5TJQ @ 00:05:12].",
         "Fill the POA so the entity type in the “In witness whereof” block matches the top of the form, signed by an authorized officer, owner or general partner with the actual signing date [Steve Fodor — NXnGUZwargM @ 00:03:23].",
         "Audit every broker invoice line for ISF, exam and compliance add-ons, demand the broker explain each one, and if they can't, find a new broker [Ask The Customs Manager — DHSVYPVM3bA @ 00:04:15].",
@@ -7692,7 +7692,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "469b9755d6dd4612"
+      "revision": "39cda096da7057cf"
     },
     {
       "id": "Q12",
@@ -7806,7 +7806,7 @@
         {
           "heading": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
-            "On the consumer side, the claim form itself is the whole job, and it runs on estimates rather than receipts. Emily P timed the beef settlement form at under two minutes. You pick individual or business and enter your address, phone, and email. Then you confirm you bought listed fresh or frozen cuts such as chuck, loin, rib, or round for personal use in an eligible state between August 1, 2014 and December 31, 2019, and estimate your monthly beef spend [X6G27vQXOic @ 00:04:11]. Payout options on that form include an Amazon e-gift card, PayPal, Venmo, an Instacart e-gift card, a Starbucks e-gift card, or a mailed check. An accuracy checkbox and a confirmation code follow, and the deadline is June 30, 2026 [X6G27vQXOic @ 00:04:32]. Receipts walks through the ATM version, where four boxes define the class. You used a Visa or Mastercard card to withdraw cash at a non-bank US ATM between October 24, 2007 and August 14, 2026, and paid a fee your bank did not fully refund [UvphNI0Wxog @ 00:05:34]. No receipt is required. You estimate how many fees you paid and sign under penalty of perjury, and the administrator can later demand bank statements. Build the count from old statements [UvphNI0Wxog @ 00:06:33].",
+            "On the consumer side, the claim form itself is the whole job, and it runs on estimates rather than receipts. Emily P timed the beef settlement form at under two minutes. You pick individual or business and enter your address, phone, and email. Then you confirm you bought listed fresh or frozen cuts such as chuck, loin, rib, or round for personal use in an eligible state between August 1, 2014 and December 31, 2019, and estimate your monthly beef spend [X6G27vQXOic @ 00:04:11]. Payout options on that form include an Amazon e-gift card, PayPal, Venmo, an Instacart e-gift card, a Starbucks e-gift card, or a mailed check. An accuracy checkbox and a confirmation code follow, and the deadline is June 30, 2026 [X6G27vQXOic @ 00:04:32]. Receipts walks through the ATM version, where four boxes define the class. You used a Visa or Mastercard card to withdraw cash at a non-bank US ATM between October 24, 2007 and August 14, 2026, and paid a fee your bank did not fully refund [UvphNI0Wxog @ 00:05:34]. No receipt is required. You estimate how many fees you paid and sign under penalty of perjury, and the administrator can later demand bank statements. Build the count from old statements [UvphNI0Wxog @ 00:06:33]. [X6G27vQXOic @ 00:03:14]",
             "Where payouts are tiered by documentation, proof is the lever. Crazy Deals and Steals breaks the $177 million AT&T data breach deal into two tiers: up to $5,000 for the 2019 breach and up to $2,500 for the 2024 breach, a $7,500 ceiling. The big money requires uploading proof [IP9zniHMMKM @ 00:00:55]. The creator's own playbook starts with the login codes. If no unique ID and PIN arrived, search your inbox for Kroll, the administrator, plus AT&T data breach and AT&T security breach. Failing that, use the resend class member ID page with your name, email, account number, and phone, or call the contact line, which worked for them [IP9zniHMMKM @ 00:01:41]. Their proof examples include a fraudster ordering a Venmo credit card in their name eight times, monthly credit monitoring kept because of a leak, a fraudulent tax return, and dark-web alerts from a bank or monitoring service. The filing deadline is December 18 [IP9zniHMMKM @ 00:02:37]. Flat-rate deals work differently. ABC15's Joe Ducey, citing Scott Hardy of topclassactions.com, reports three examples. Kettle chips pay a dollar a bag up to $20, Arm and Hammer Essentials deodorant pays $4 per purchase, and eBay good-till-canceled sellers are included automatically with an estimated 9% of fees returned [Ef-vxIV8GSg @ 00:01:17].",
             "Business and provider claims run on formulas rather than estimates of grocery spend. The Horty Springer team explains the Blue Cross hospital formula in three steps. It starts with the plans' market share in your core-based statistical area, applies it year by year from 2008 through 2024, and then adds a harm coefficient that assigns points for the degree of anti-competitive impact. Professionals earn points by payment volume, so a group or individual paid more than a million dollars over the period might receive five points [jgkO88qEcMs @ 00:07:15]. Filing splits into two options. Option A asks for basic demographics such as facility name, type, NPI, and tax ID, which most filers could submit tomorrow. Option B is mandatory for facilities in Arizona, Iowa, Louisiana, Maryland, South Dakota, Virginia, the District of Columbia, or Puerto Rico, and for facilities opened after January 1, 2015. Option B filers must estimate inpatient and outpatient allowed amounts from July 24, 2008 to October 4, 2024 [jgkO88qEcMs @ 00:11:37]. Asked whether filers need an attorney or consultant, the team says probably not. Option B filers should still keep Excel spreadsheets backing every figure in case the administrator asks questions or a dispute arises [jgkO88qEcMs @ 00:13:57]. For merchant interchange claims, Emran Hossin's CardsSettlement.org pitch says recovery depends on total card processing volume and interchange fees charged across January 2004 to January 2019 [8Em9en9nPzQ @ 00:01:00]."
           ],
@@ -7866,7 +7866,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "How practitioners squeeze more out of each claim",
-            "body": "These are field-level moves practitioners used themselves to get claim credentials, survive audits, and cash checks safely.",
+            "body": "These are field-level moves practitioners used themselves to get claim credentials, survive audits, and cash checks safely. [The Class Action Attorney — wR6-BeiQppQ @ 00:01:12]",
             "items": [
               "Missing your claim credentials? Search your email for the administrator's name (Kroll on AT&T) plus breach keywords. Then use the resend class member ID page, or call the contact line, which got the creator a working ID and PIN [Crazy Deals and Steals — IP9zniHMMKM @ 00:01:41].",
               "Build your ATM fee count from old bank statements. Claiming you hit a gas-station ATM every day since 2007 is the kind of answer that gets a follow-up letter [Receipts — UvphNI0Wxog @ 00:06:51].",
@@ -8027,7 +8027,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Pitfalls to Clear Before Any Claim Goes Out",
-            "body": "Every item below is a trap a named practitioner reported hitting or catching in the field. Clear all four before signing a claim form, cashing a check, or paying anyone a cut.",
+            "body": "Every item below is a trap a named practitioner reported hitting or catching in the field. Clear all four before signing a claim form, cashing a check, or paying anyone a cut. [Receipts — UvphNI0Wxog @ 00:06:33]",
             "items": [
               "Refuse any notice that asks you to pay upfront, wants gift cards or crypto, or demands a Social Security number; real claims carry no administrative charge [News4JAX The Local Station — kOG09tYsDhM @ 00:00:46].",
               "Before cashing an unexpected settlement check, call or email the settlement administrator named on the attached letter to confirm it is legitimate [The Class Action Attorney — wR6-BeiQppQ @ 00:01:54].",
@@ -8359,11 +8359,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "df9145cb2418deec"
+      "revision": "eae76a8c74c8fac1"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 73239,
+  "total_word_count": 73548,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol044_customs_duty_drawback_and_tariff_refund_recovery_corpus.json.",
-  "updated_at": "2026-11-27T02:24:34Z"
+  "updated_at": "2026-11-27T06:24:09Z"
 }

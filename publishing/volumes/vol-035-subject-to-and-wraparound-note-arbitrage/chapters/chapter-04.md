@@ -74,7 +74,7 @@ Term length and balloon mechanics are where Pace protects his downside and the s
 
 > **INSIDER PRO-TIPS — Script Lines and Structure Moves That Close Terms Deals**
 > 
-> The small word choices and sequencing moves the practitioners use to get sellers to carry paper on their terms.
+> The small word choices and sequencing moves the practitioners use to get sellers to carry paper on their terms. [Flipping Mastery TV — MeNrueZIYeE @ 00:12:32]
 > - Say 'principal only payments,' never 'zero percent,' in every written offer and on every seller call [Pace Morby — IdhS21bvT_o @ 01:02:52].
 > - Let the seller name terms first, then say you are 'probably not your buyer' and step back; Pace wants to be the one saying no [Flipping Mastery TV — MeNrueZIYeE @ 00:12:32].
 > - Skip the high note rate: Pace says it tells the buyer to refinance the seller out fast, while 0% locks the seller's price even if the buyer refinances in 6 months [Pace Morby — oBTB4KZYxq8 @ 00:05:00].
@@ -122,7 +122,7 @@ Vehicles and businesses add operational failure points that real estate doesn't.
 
 > **OPERATOR GATE — Kill-Switch Checks Before You Carry or Take a Note**
 > 
-> Four hard stops pulled from losses and near-misses the practitioners reported firsthand. Clear every one before signing.
+> Four hard stops pulled from losses and near-misses the practitioners reported firsthand. Clear every one before signing. [Pace Morby — p0ukMOdzoAc @ 00:11:34] [Key & Capital — dzuLMB2Szxc @ 00:04:24]
 > - Never be the party that writes the first check into a seller-finance deal; Pace calls that the number one deterrent for lawsuits [Pace Morby — w1wq3uZtNx8 @ 01:28:46].
 > - Pull Carfax before carrying any vehicle note; a stolen-vehicle history can mean a salvage title or an uninsurable car that cannot go on Turo [Pace Morby — B5EMtjV6RJM @ 00:18:40].
 > - Confirm state vehicle law before structuring subject-to on a car; North Carolina blocked it and forced a lease option after roughly $3,000 of attorney research [Pace Morby — o3cjfzx5Ykk @ 00:11:15].

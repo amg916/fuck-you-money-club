@@ -72,7 +72,7 @@ The Lee County collection shows the distance between signing and cash. Money Mak
 
 > **INSIDER PRO-TIPS — Move the file with evidence, not just a surplus figure**
 > 
-> Money Making Juggernaut, Overage Acquisition, and Dreams & Dollars teach these specific research and documentation moves.
+> Money Making Juggernaut, Overage Acquisition, and Dreams & Dollars teach these specific research and documentation moves. [Overage Acquisition — AqiLBDlPAYQ @ 00:02:04]
 > - Pair the auction results with the disbursement certificate or surplus notice when explaining the opportunity to the claimant. [Money Making Juggernaut — FIgAVvrCcC8 @ 00:03:03]
 > - Search liens by the owner's full legal name as well as the property; Overage Acquisition warns that some interests will not appear in an address-only search. [Overage Acquisition — V0TgTN8wjyM @ 00:03:24]
 > - Keep a county-by-county log of what worked instead of rebuilding the filing process each time. [Overage Acquisition — AqiLBDlPAYQ @ 00:02:04]
@@ -118,7 +118,7 @@ The economics checks distinguish reported collections from teaching examples and
 
 > **OPERATOR GATE — Practitioner checks before the file moves forward**
 > 
-> These checks follow the reported problems with remaining balances, competing claims, county paperwork, and purchase-model economics.
+> These checks follow the reported problems with remaining balances, competing claims, county paperwork, and purchase-model economics. [Dreams & Dollars: The Everyday Entrepreneur — pSC1FfAjNuo @ 00:01:56]
 > - Confirm the funds are still held using the distribution record or clerk accounting; Dreams & Dollars warns that a list is neither proof nor a current balance. [Dreams & Dollars: The Everyday Entrepreneur — Zpz5fpHax1w @ 00:03:25]
 > - Obtain a written payoff and compare recorded amounts and added fees before treating a competing lien as the final deduction. [Overage Acquisition — V0TgTN8wjyM @ 00:04:09]
 > - Match the Florida package to that county's form, attachments, and notarization standard instead of recycling another county's package. [Overage Acquisition — AqiLBDlPAYQ @ 00:01:02] [Overage Acquisition — AqiLBDlPAYQ @ 00:02:51]

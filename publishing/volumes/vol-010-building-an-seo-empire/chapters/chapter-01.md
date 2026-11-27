@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Real Estate SEO & Web Design prioritizes buyer and seller intent over traffic volume, while Jacob Shireman checks actual search results for openings among larger property portals. AeroIDX organizes websites into market pages; Emmanuel Lao develops question-led articles; Manan Gupta connects website clusters with profile optimization. Ippei describes local lead-generation properties monetized through rent, commissions, and a proposed hybrid. Caleb Ulku's Core 30 organizes categories and services around GBP relevance. Map Ranking, Vasco's SEO Tips, Saravanan Ganesh, and Chris Palmer SEO describe artificial engagement and keyword selection. SEO Mentor surveys related naming, review, and link tactics. The Blueprint Training discussions emphasize agent-owned assets while also reporting ongoing CTR costs, ranking reversals, and measurement problems rather than treating every visibility increase as additional business. [Manan Gupta — _DewVbSSXe0 @ 00:06:14]
+Real Estate SEO & Web Design prioritizes buyer and seller intent over traffic volume, while Jacob Shireman checks actual search results for openings among larger property portals. AeroIDX organizes websites into market pages; Emmanuel Lao develops question-led articles; Manan Gupta connects website clusters with profile optimization. Ippei describes local lead-generation properties monetized through rent, commissions, and a proposed hybrid. Caleb Ulku's Core 30 organizes categories and services around GBP relevance. Map Ranking, Vasco's SEO Tips, Saravanan Ganesh, and Chris Palmer SEO describe artificial engagement and keyword selection. SEO Mentor surveys related naming, review, and link tactics. The Blueprint Training discussions emphasize agent-owned assets while also reporting ongoing CTR costs, ranking reversals, and measurement problems rather than treating every visibility increase as additional business. [Manan Gupta — _DewVbSSXe0 @ 00:06:14] [Manan Gupta — _DewVbSSXe0 @ 00:00:55]
 
 ### Key Metrics
 
@@ -71,7 +71,7 @@ Real Estate SEO & Web Design prioritizes buyer and seller intent over traffic vo
 
 > **INSIDER PRO-TIPS — Small implementation details explicitly taught in the recordings**
 > 
-> These details retain the scope of the practitioner who supplied them.
+> These details retain the scope of the practitioner who supplied them. [Caleb Ulku — nW4AstHjEtc @ 00:11:16]
 > - Use original local pictures and add the town, city, or neighborhood to their descriptions, captions, and alt text. [Real Estate SEO & Web Design — xDMs5FogvQ8 @ 00:12:31]
 > - Write frequently asked questions the way people type them, then give a short answer first. [AeroIDX — 6etBe1gPZqE @ 00:02:46]
 > - Give each homepage category description a link to its corresponding detailed page, preserving the surrounding topical context. [Caleb Ulku — nW4AstHjEtc @ 00:10:29]
@@ -117,7 +117,7 @@ Real Estate SEO & Web Design prioritizes buyer and seller intent over traffic vo
 
 > **OPERATOR GATE — Practitioner-stated checks before interpreting or extending the work**
 > 
-> Each check below comes straight from a warning or limit the operators called out on camera.
+> Each check below comes straight from a warning or limit the operators called out on camera. [Ippei - Rank and Rent SEO — uJ0bhk9MeDE @ 00:01:06]
 > - Check the business's opening hours before running a ranking report; the speaker says closed-hours scans alter the results. [Map Ranking — a_7c98JU32w @ 00:04:26]
 > - Do not apply the described engagement campaign to a brand-new listing or one with no SEO foundation, following this video's stated recommendation. [Map Ranking — uH-42eKssR4 @ 00:04:34]
 > - Do not translate a ten-percent increase in keyword appearances into an extra click for every appearance; Palmer says to retain a normal average click rate. [Chris Palmer SEO — fSK1KM3C6uQ @ 00:04:01]

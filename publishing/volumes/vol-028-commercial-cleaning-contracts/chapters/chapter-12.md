@@ -74,7 +74,7 @@ Operators who skipped franchising publish their own numbers. Mike Mak models a r
 
 > **INSIDER PRO-TIPS — What the operators actually check and charge**
 > 
-> Four moves practitioners use to expose fee drag before buying in and to protect margin once running.
+> Four moves practitioners use to expose fee drag before buying in and to protect margin once running. [Mike Mak — 6MDrTK46_8g @ 00:04:31]
 > - Before signing anything, ask the franchisor two questions: what are the support fees, and what does a new account cost your business [Mike Mak — 6MDrTK46_8g @ 00:06:32]
 > - Google 'janitorial franchise complaints,' check the Ripoff Report, and interview both tenured and exited franchisees, because buying in is like getting married [Clean For A Dream — fs86ZhCBfJ8 @ 00:30:23]
 > - Price commercial work by restroom fixture count at $45 to $55 per billable labor hour instead of guessing at square footage [Business From Zero — fvJFWetfuFA @ 00:04:15]
@@ -122,7 +122,7 @@ Going independent or remote carries its own firsthand traps, mostly around marke
 
 > **OPERATOR GATE — Kill the Deal Before It Kills the Margin**
 > 
-> Run these four checks, each taken from a practitioner who paid for skipping it, before signing a franchise agreement or committing to a remote cleaning model.
+> Run these four checks, each taken from a practitioner who paid for skipping it, before signing a franchise agreement or committing to a remote cleaning model. [Business From Zero — fvJFWetfuFA @ 00:01:10]
 > - Demand the monthly support-fee percentage and the cost of each new account before buying in; Mike Mak paid four times monthly value per account and ended up stacking debt on debt [Mike Mak — 6MDrTK46_8g @ 00:06:32].
 > - Convert every package into hours: divide the post-fee payout by $16 to $30 an hour and compare it against the roughly 100 hours franchisees actually work [Clean For A Dream — fs86ZhCBfJ8 @ 00:56:29].
 > - Confirm who owns the contracts; if the franchise can reassign accounts even when the customer is happy, you walk away feeling like a glorified employee [AJ SIMMONS — Bbay8f0-XFM @ 00:03:28].

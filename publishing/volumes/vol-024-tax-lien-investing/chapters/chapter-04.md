@@ -74,7 +74,7 @@ For pricing, Casey Demmon refuses a one-size premium formula for individuals, no
 
 > **INSIDER PRO-TIPS — Where the yield hides from the crowd**
 > 
-> Operators find rate where the institutional bidders and auction-day tourists are not looking.
+> Operators find rate where the institutional bidders and auction-day tourists are not looking. [Tax Sale Resources — 6hRZuHmCM0M @ 00:01:40]
 > - Sort big lien lists by face amount: the Montezuma County, Colorado list opens with $25 and $26 liens on lots and acreage, and the well-secured $900 to $128,000 liens on homes and hotels only start showing about 11 pages in [Tax Sale Secrets — stFlmSmpP3Q @ 00:04:24]. [Tax Sale Secrets — stFlmSmpP3Q @ 00:10:01]
 > - Pull the county's past auction results first: if downtown condo liens get bid to near zero while suburban single-family liens clear at double-digit rates, the market is telling you where the crowd is not [Smart Capital — TL6AIsoe5m0 @ 00:14:44].
 > - Chase liens too big for most bidders: the hosts flagged a $128,000 lien on a Best Western valued at 5.7 million and about $250,000 in liens tied to one hotel operator, noting only so many people have that money to bid against you and you could probably still get them close to 10% [Tax Sale Secrets — stFlmSmpP3Q @ 00:10:01].
@@ -122,7 +122,7 @@ The third cluster is pure execution failure, where the bid or the paperwork brea
 
 > **OPERATOR GATE — Four Checks Before Any Bid Goes In**
 > 
-> Every loss the practitioners reported traces back to a format rule, a redemption clock, or a deadline the bidder did not price in. Clear all four gates before entering a rate, a premium, or an ownership percentage.
+> Every loss the practitioners reported traces back to a format rule, a redemption clock, or a deadline the bidder did not price in. Clear all four gates before entering a rate, a premium, or an ownership percentage. [Smart Capital — TL6AIsoe5m0 @ 00:35:11]
 > - Price every sub-1% bid against a no-redemption scenario, because a quarter-point lien held two years yields only about 2.5% a year [Tax Sale Resources — XbThUArmcIE @ 00:02:11]
 > - Confirm whether the state returns the overbid and pays interest on it before bidding any premium above face value [Tax Sale Academy — 0I_mhnrF0So @ 00:02:42]
 > - Read the county bidding rules for proxy versus direct bid before entering a low rate as a possible sole bidder [Realauction — cleRXY7vybQ @ 00:02:43]

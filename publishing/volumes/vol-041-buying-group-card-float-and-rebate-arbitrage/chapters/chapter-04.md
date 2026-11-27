@@ -74,7 +74,7 @@ The usage engine is controlled cycling. Naam Wynn makes the target card primary 
 
 > **INSIDER PRO-TIPS — Edge plays operators use to stack increases faster**
 > 
-> These moves come from practitioners who tested them on their own files and client files. Each one shifts timing, pull type or exposure in the operator's favor.
+> These moves come from practitioners who tested them on their own files and client files. Each one shifts timing, pull type or exposure in the operator's favor. [Bella Sloan Enterprises — 2sUP7XrGRgM @ 00:05:32]
 > - A product change from Quicksilver to Venture X allowed two limit increases inside 60 days, resetting the usual waiting clock [Cal Barton — D6bPd67bgps @ 00:10:08].
 > - Amex watches personal utilization. A maxed personal Blue card depressed the Business Gold limit, and paying it to $0 raised it, so keep personal utilization at 25% or below [Business Credit Workshop — W98zAyWtnrI @ 00:04:21].
 > - Pull type can differ by channel. Use a 30-second phone script asking which pull applies before submitting, because “30 seconds of asking saves you an inquiry” [Bella Sloan Enterprises — 2sUP7XrGRgM @ 00:07:12].
@@ -122,7 +122,7 @@ The economics checks cut against the pure limit-maximizing playbook. ProudMoney 
 
 > **OPERATOR GATE — Clear These Four Checks Before Every Cycle or CLI Request**
 > 
-> Each check comes from a closure, denial, or limit cut that a named practitioner reported firsthand.
+> Each check comes from a closure, denial, or limit cut that a named practitioner reported firsthand. [Stephen Smith — RY2Q9yq3v3E @ 00:04:25]
 > - Diversify card spend before cycling: mix in gas, groceries, movie tickets, and shoes instead of the same item repeatedly; Just Money Ish says gift cards bought at Office Depot or grocery stores code differently [Just Money Ish — Cm-vEtFQnC0 @ 00:03:08].
 > - Cap cycling at one to three times per month with each charge under 70% of the line, never more than three [Colin Matthew — gTpUtrhQsnM @ 00:12:28].
 > - Confirm the pull type before asking: back out if the request page says 'credit check', 'review your credit report', 'detailed credit evaluation', or 'consent to obtain your credit report' [Cal Barton — D6bPd67bgps @ 00:03:11].

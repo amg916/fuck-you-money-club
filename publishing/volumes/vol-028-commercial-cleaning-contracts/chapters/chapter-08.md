@@ -74,7 +74,7 @@ Floor care and specialty add-ons are where the margin stacks. OctoClean charges 
 
 > **INSIDER PRO-TIPS — Field-Tested Edges From the Job Site**
 > 
-> Small moves the practitioners use to protect margin, avoid blame and pull extra revenue out of every construction cleanup.
+> Small moves the practitioners use to protect margin, avoid blame and pull extra revenue out of every construction cleanup. [OctoClean Media — 9TymiXPWhyY @ 00:02:02]
 > - Ask whether the windows were covered during construction; if not, get a signed waiver before scraping drywall mud, paint and grinder burns, because scraping takes longer and risks scratched glass [The Janitorial Store — RNflg846cs4 @ 00:08:23]
 > - Scrape paint off glass only while it is soaking wet, razor at a 45-degree angle, and ask the super whether the trade fixes overspray or the cleaner does it as billable T&M [OctoClean Media — 9TymiXPWhyY @ 00:19:33]
 > - Hit stainless steel with a steam cleaner and microfiber instead of stainless polish, which leaves streaks; a good steamer saves a ton of time on adhesive too [Nova Cleaners — S9xoQxmy2bg @ 00:02:16]
@@ -122,8 +122,8 @@ Floor care carries its own failure modes. OctoClean Media warns that a bad strip
 
 > **OPERATOR GATE — Walk-Away Checks Before You Sign a Construction Clean**
 > 
-> Clear all four before committing crew hours, supplies or a price to a general contractor.
-> - Read the full spec for final only versus final, punch and trade clean language before quoting, because buried extra cleans are where the six-figure labor losses hide [OctoClean Media — 9TymiXPWhyY @ 00:10:13].
+> Clear all four before committing crew hours, supplies or a price to a general contractor. [Construction Clean Partners — vx1fwmFh0zM @ 00:01:58] [Darian Jarrett — c9LRSgPQlvE @ 00:02:15]
+> - Read the full spec for final only versus final, punch and trade clean language before quoting, because buried extra cleans are where the six-figure labor losses hide [OctoClean Media — 9TymiXPWhyY @ 00:10:13]. [OctoClean Media — 9TymiXPWhyY @ 00:02:02]
 > - Confirm water, electrical and dumpsters on the walkthrough and collect a site contact, since no water means hauling it in and no power can mean bringing generators [The Janitorial Store — RNflg846cs4 @ 00:03:41].
 > - Have the W9, general liability and workers compensation packet ready before chasing bidder lists, because builders ask for all three automatically [Darian Jarrett — _hqGinSApYg @ 00:08:14].
 > - Hold cash reserves or a business credit line big enough to buy supplies up front and meet payroll through a net 30 that can land closer to net 45 or 50 [Darian Jarrett — c9LRSgPQlvE @ 00:02:15].

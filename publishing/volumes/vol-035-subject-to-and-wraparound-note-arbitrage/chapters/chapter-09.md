@@ -12,7 +12,7 @@ Operators selling on owner carry agree Dodd-Frank only bites when a seller carri
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Originator Fee Per Seller-Carry File | $500 for roughly 40 minutes of originator work | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [William Bronchick — ZGvGq-_10yA @ 00:32:42] |
+| Originator Fee Per Seller-Carry File | $500 for roughly 40 minutes of originator work | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [William Bronchick — ZGvGq-_10yA @ 00:32:42] [William Bronchick — MNznbFmtOwI @ 00:25:41] |
 | Dodd-Frank Back-End DTI Line | 43% back-end debt-to-income | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [William Bronchick — MNznbFmtOwI @ 00:19:24] |
 | Call the Underwriter Compliance DTI Ceiling | 57% compliance threshold; 50% or lower when lending personally | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sub2Investor — 1oenw8zc-5s @ 00:23:38] |
 | Borrower Damages Window | 3 years from origination; foreclosure defense for the life of the loan | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brian Gibbons — r0FyiCHdxVU @ 00:02:15] |
@@ -74,7 +74,7 @@ The execution chain is cheap and short. Bronchick literally walked down the hall
 
 > **INSIDER PRO-TIPS — Structuring Moves Operators Use Inside the Rules**
 > 
-> Levers the practitioners use to protect yield, qualify thin-file buyers, and keep lease-option exits clean while staying inside the owner-occupant rules.
+> Levers the practitioners use to protect yield, qualify thin-file buyers, and keep lease-option exits clean while staying inside the owner-occupant rules. [Tax Sale Academy — o4SYyovrZw4 @ 00:01:24]
 > - Rent first, then convert: holding a year or more on a rent-to-own before switching to a wrap or contract for deed gives you a payment history to document and long-term capital gain treatment instead of a short-term gain [William Bronchick — ZGvGq-_10yA @ 00:19:33].
 > - On a free-and-clear house, throw a $1,000 mortgage on it and sell on a wraparound so the paper becomes a second lien with the 8.5% markup allowance instead of the 6.5% first-lien allowance [William Bronchick — MNznbFmtOwI @ 00:29:01].
 > - For ITIN or blank-credit buyers who can document income, add conditions requiring examples of bills paid every month for the last year, such as utilities, phone, rent, or online subscriptions, to establish payment behavior [Sub2Investor — 1oenw8zc-5s @ 00:21:46].
@@ -122,7 +122,7 @@ The economics checks cut both ways. Deppen has watched clean loans with big down
 
 > **OPERATOR GATE — Four Kill Switches Before You Carry Paper To An Owner-Occupant**
 > 
-> Each gate below comes straight from a trap a practitioner walked into, watched a client hit, or flagged from closing files. Clear all four before the buyer signs.
+> Each gate below comes straight from a trap a practitioner walked into, watched a client hit, or flagged from closing files. Clear all four before the buyer signs. [William Bronchick — MNznbFmtOwI @ 00:25:41]
 > - Occupancy purpose decides coverage, not the name on the deed: a buyer LLC, or an investor story for a house that is really for a sister, does not take a primary residence outside Dodd-Frank [William Bronchick — ZGvGq-_10yA @ 00:37:21].
 > - Never take a deed in lieu at closing as your default remedy, because it is effective on the date signed and can void the loan and force a refund of every payment [Sub2Investor — 1oenw8zc-5s @ 00:41:26].
 > - Keep a written file documenting your due diligence on all eight ATR factors, since considering them without documentation does not hold up when the counterclaim lands [William Bronchick — MNznbFmtOwI @ 00:18:16].

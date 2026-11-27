@@ -96,7 +96,7 @@
         "3. Acquire qualifying strips or execute documented consignment mandates, list each seat through one authoritative inventory ledger, and reserve enough cleared cash for mandatory postseason purchases and potential refunds.",
         "4. Monetize marquee games against the recovery plan, mark down weaker games before liquidity deteriorates, exercise only supported and economically justified optional allocations, and reconcile every game's net payout against the full-season basis."
       ],
-      "practitioner_reference": "[THE MARKUP FILES — rT4gQkoEVDI @ 00:13:14]"
+      "practitioner_reference": "[THE MARKUP FILES — rT4gQkoEVDI @ 00:13:14] [THE MARKUP FILES — rT4gQkoEVDI @ 00:03:16]"
     },
     {
       "id": "multi_exchange_pos_broadcast_drop_curve_arbitrage",
@@ -198,7 +198,7 @@
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
       "track_id": "track_1",
       "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
       "inputs": [
         "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
         "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -212,7 +212,7 @@
       ],
       "metrics": [
         "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-        "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+        "Net retained interchange spread in basis points after bank processor fees and client revenue share",
         "Vendor card-acceptance retention rate across repeat monthly invoices"
       ],
       "platform_risks": [
@@ -351,7 +351,7 @@
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
       ],
-      "practitioner_reference": "[Profit Mechanics — p8peX6mgbrw @ 00:05:07] [Hustle Audit — NOBp14Qcy_8 @ 00:05:59]"
+      "practitioner_reference": "[Profit Mechanics — p8peX6mgbrw @ 00:05:07] [Hustle Audit — NOBp14Qcy_8 @ 00:05:59] [Apparently Athletic — wOQ8g0C7oCw @ 00:00:45]"
     },
     {
       "id": "competitor_intent_comparison_hijacking",
@@ -637,7 +637,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "How the Desks Actually Read and Work the Super Bowl Board",
-            "body": "Four moves pulled straight from the brokers, marketplace officials and fan-desk analysts tracking the curve.",
+            "body": "Four moves pulled straight from the brokers, marketplace officials and fan-desk analysts tracking the curve. [CBS Boston — hhJFZEqMUpQ @ 00:00:40] [uK2f6TsToVA @ 00:03:30]",
             "items": [
               "Let the conference-championship spike burn off. Watch prices early, wait a few days to a week for the dip, and stay out of the final rush, when desperation pushes prices back up [N.F.L Podcast — Aj09Nv4kg04 @ 00:03:31]",
               "Read the buyer-geography split. A single traveling fan base, like the Philadelphia market, kept StubHub sales 30 to 40% ahead of the prior year even after the hometown team was knocked out [AP Archive — NwYrOSq9-5Q @ 00:00:15]",
@@ -796,7 +796,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before You Hold or Buy Super Bowl Inventory",
-            "body": "Every item below is a pitfall a practitioner hit or flagged directly. Clear all four before committing capital to a seat.",
+            "body": "Every item below is a pitfall a practitioner hit or flagged directly. Clear all four before committing capital to a seat. [The Pat McAfee Show — uK2f6TsToVA @ 00:03:08]",
             "items": [
               "Do not carry unsold inventory into a soft-matchup week without an exit plan; one broker sat on a backpack of tickets as the average slid to just over $4,400 and the low hit $1,900 [CBS Boston — hhJFZEqMUpQ @ 00:01:16].",
               "Before betting on a game-day collapse, gauge leftover supply, since StubHub said downward movement depends on how much inventory is left on game day [AP Archive — NxbqrXeuWTI @ 00:00:38].",
@@ -1128,7 +1128,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "6a31d6c3e603196f"
+      "revision": "d0d425f46ce7ff7f"
     },
     {
       "id": "Q2",
@@ -1304,7 +1304,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "How the Super Bowl ticket pros actually work the board",
-            "body": "These are the angles brokers, marketplace operators and resale veterans describe for pulling inventory and timing buys.",
+            "body": "These are the angles brokers, marketplace operators and resale veterans describe for pulling inventory and timing buys. [24H SPORT — pAU7eEVgp1A @ 00:03:42]",
             "items": [
               "Brokers report that players 35 through 53 on the roster, not the multimillion-dollar names, are the most likely to resell their Super Bowl seats [24H SPORT — pAU7eEVgp1A @ 00:02:14]",
               "Brokers in town prefer selling directly to fans to dodge secondary-site fees, but they still list the same seats on multiple sites at once; TickPick saw about 900 tickets land in 24 hours [24H SPORT — pAU7eEVgp1A @ 00:03:09]",
@@ -1335,7 +1335,7 @@
               "step": 4,
               "title": "Settle only on verified digital rails",
               "action": "Transfer seats through NFL Ticket Exchange on Ticketmaster and refuse unverified private internet sellers.",
-              "detail": "Digital tickets on the exchange cannot be copied or screenshotted, which cuts out the fraud common in private transactions [Arizona’s Family (3TV / CBS 5) — 3kV_14yzGfk @ 00:01:53]"
+              "detail": "Digital tickets on the exchange cannot be copied or screenshotted, which cuts out the fraud common in private transactions [Arizona’s Family (3TV / CBS 5) — 3kV_14yzGfk @ 00:01:53] [cd508uGHJxU @ 00:01:06]"
             }
           ]
         },
@@ -1463,7 +1463,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Any Super Bowl Money Moves",
-            "body": "Every check below comes from a loss, a near-miss or a direct warning reported by the practitioners. Do not release cash or inventory until each one clears.",
+            "body": "Every check below comes from a loss, a near-miss or a direct warning reported by the practitioners. Do not release cash or inventory until each one clears. [Yea Baby — 0a9pLnuCUAk @ 00:01:13]",
             "items": [
               "Reject any private internet seller whose tickets you cannot verify, and route the buy through NFL Ticket Exchange operated by Ticketmaster [Arizona’s Family (3TV / CBS 5) — 3kV_14yzGfk @ 00:01:46].",
               "Kill any listing sitting $1,000 to $2,000 under the going resale market, because a set market price exists for Super Bowl seats [thumbsuprun — O-Sq4DDGKAY @ 00:06:51].",
@@ -1763,7 +1763,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "984c33770af3faf5"
+      "revision": "4404a0a25e4339fe"
     },
     {
       "id": "Q3",
@@ -1937,7 +1937,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Desk-level moves the practitioners actually use",
-            "body": "Timing, resale channel, seat selection and client intelligence separate profitable premium operators from fans who overpay.",
+            "body": "Timing, resale channel, seat selection and client intelligence separate profitable premium operators from fans who overpay. [Sportico — uhgdo0oPQ0E @ 00:00:14]",
             "items": [
               "Do not dump premium inventory midweek: Caine reads early game-week softness as too much choice and expects demand to climb into the weekend when people want to go to the game [Front Office Sports News — 6ufb5u4PcIQ @ 00:06:06].",
               "Resell PSL-backed seats through Ticketmaster even though it charges more, because Ticketmaster holds the liability if a buyer misbehaves, while other sites can leave the PSL exposed to revocation [Power Raider — o_WpoJl9phM @ 00:20:53].",
@@ -2096,7 +2096,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Clear These Four Traps Before Committing Capital",
-            "body": "Each gate comes from a loss, reversal or penalty a practitioner hit or warned about firsthand.",
+            "body": "Each gate comes from a loss, reversal or penalty a practitioner hit or warned about firsthand. [David Fiene — QPC4K8A6GJg @ 00:05:16]",
             "items": [
               "Split every client suite outing into ticket and food lines; an all-inclusive suite with meals not separately stated kills the meal deduction [David Fiene — QPC4K8A6GJg @ 00:05:16].",
               "Never skip the annual season-ticket purchase on a PSL; the team can sell the tickets and possibly take the license [Power Raider — o_WpoJl9phM @ 00:16:36].",
@@ -2428,7 +2428,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "e0c5e66803054542"
+      "revision": "fdb8dc199aca1a34"
     },
     {
       "id": "Q4",
@@ -2458,7 +2458,7 @@
           "value": "1 out of 10 (68/100 overall)",
           "confidence": "attributed_practitioner_claim",
           "context": "Kayvan Goes scored the Paddock Club across 10 categories; networking was the lowest at 1.",
-          "source": "[Kayvan Goes — 2UDtC8EP8GA @ 00:24:42]"
+          "source": "[Kayvan Goes — 2UDtC8EP8GA @ 00:24:42] [XhaS3MGZL-o @ 00:03:26] [Kayvan Goes — 2UDtC8EP8GA @ 00:33:17]"
         },
         {
           "label": "Share of guests who do not pay",
@@ -2481,7 +2481,7 @@
         {
           "title": "Section 1: The Practitioner Consensus",
           "paragraphs": [
-            "Every operator who has worked or walked the Paddock Club agrees on one thing: this is a sponsor-funded corporate product that happens to sell some retail seats, not a fan ticket with extras bolted on. Pit Stop Lab puts the ceiling at up to $15,000 for a single race weekend, across 65,000 guests and over $450M in revenue, and says most of those guests are company-paid, with a $100M sponsorship bundling access and a $7,500 out-of-pocket buyer as the exception [qjr3BHunOxo @ 00:00:19]. Kayvan Goes, an event organizer with 20 years and over 4,000 events on the resume, estimates about 30% of the guests in the room never paid for their badge [2UDtC8EP8GA @ 00:21:38]. Martin Bursatil got in free because a brand brought them, and frames the whole room as a networking engine where sponsorship buys spots scaled by contribution and sponsor type, and where sponsors chase awareness and reach rather than direct profit [S5_EsejwubY @ 00:03:18]. Mercedes-AMG PETRONAS confirms the seller side: hospitality is integral to its sponsorship platform for C-level guests, customers, A-listers and influencers, and the stated goal is getting partners to resign and join again [fl-tIcZO3u4 @ 00:02:22]. For a broker, the buyer to underwrite is the corporate host, not the fan. [ePgxCdmE8o8 @ 00:14:58]",
+            "Every operator who has worked or walked the Paddock Club agrees on one thing: this is a sponsor-funded corporate product that happens to sell some retail seats, not a fan ticket with extras bolted on. Pit Stop Lab puts the ceiling at up to $15,000 for a single race weekend, across 65,000 guests and over $450M in revenue, and says most of those guests are company-paid, with a $100M sponsorship bundling access and a $7,500 out-of-pocket buyer as the exception [qjr3BHunOxo @ 00:00:19]. Kayvan Goes, an event organizer with 20 years and over 4,000 events on the resume, estimates about 30% of the guests in the room never paid for their badge [2UDtC8EP8GA @ 00:21:38]. Martin Bursatil got in free because a brand brought them, and frames the whole room as a networking engine where sponsorship buys spots scaled by contribution and sponsor type, and where sponsors chase awareness and reach rather than direct profit [S5_EsejwubY @ 00:03:18]. Mercedes-AMG PETRONAS confirms the seller side: hospitality is integral to its sponsorship platform for C-level guests, customers, A-listers and influencers, and the stated goal is getting partners to resign and join again [fl-tIcZO3u4 @ 00:02:22]. For a broker, the buyer to underwrite is the corporate host, not the fan. [ePgxCdmE8o8 @ 00:14:58] [2UDtC8EP8GA @ 00:19:00]",
             "The deliverable stack is remarkably consistent from Abu Dhabi and Shanghai to Montreal and Singapore. Only Scrans describes Abu Dhabi as upwards of 2 grand for a day ticket that bundles a pit lane walk, unlimited food and free drinks, with tiered packages where the more you pay the more access you get [XhaS3MGZL-o @ 00:00:15]. Katarina Mogus, hosted by IBM and Ferrari in Montreal, got the same core: a garage tour with no filming, a pit lane walk, second-level seating directly above the garage and a provided photographer [ouFzQnXDzjU @ 00:00:32]. At Singapore, Luxury Travel Professional was escorted into the garage under a strict no-photos rule because of classified information [6CYg2Av2xS4 @ 00:06:44], while Live The Dash in Shanghai logged unlimited food and drink, Champagne, a hair and nail salon and rooftop balconies covering five corners plus the start/finish line [emvC24ZLBWo @ 00:13:53]. Across these accounts, three anchors recur and function as the baseline any resold package must carry: escorted garage access, a pit lane walk, and all-inclusive catering positioned over the pit lane. Escort and no-camera rules come with the territory, so set client expectations before arrival.",
             "The third point of agreement is that demand for premium experiences is outrunning supply. Mercedes-AMG PETRONAS built its Miami Club for 850 guests because the demand was just too strong and they needed another space, then copied the format into an 850-guest, three-floor Vegas Club at turn four [fl-tIcZO3u4 @ 00:04:20]. John Allen, co-founder of tkt and a veteran of Ticket Network and Logitix, tells the Tickets To Travel Podcast that demand has shifted from seats to experiences, and that international buyers on holiday want premium seats rather than cheap ones [pugjl3jzpWU @ 00:23:30]. Pit Stop Lab frames the shift in corporate terms: the shared experience is replacing the golf day, and the best place to close the deal is not a meeting room [qjr3BHunOxo @ 00:01:54]. The same logic runs outside motorsport. CBS Atlanta's look at Club Magnolia near Augusta shows a private club inside a house that blends in, opens only seven days a year, and draws repeat attendees who say the people make it [vYgE480j7AA @ 00:01:08]. The consensus prerequisite for anyone brokering this tier is therefore relationship capital, because the product is sold as access to a room of decision-makers, with the race as backdrop."
           ],
@@ -2602,7 +2602,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small edges practitioners actually used",
-            "body": "Low-cost moves that changed access, cost or time on the ground at race weekends.",
+            "body": "Low-cost moves that changed access, cost or time on the ground at race weekends. [Live The Dash — emvC24ZLBWo @ 00:12:30]",
             "items": [
               "Skip the paid ticket for pit lane access where you can: going on Thursday gets a free pit lane walk at Monaco, with Japan and Bahrain testing listed as other free options [Live The Dash — emvC24ZLBWo @ 00:12:30].",
               "Re-request the ride: an Uber quoted at $78 on Saturday came back at about $35 on re-request in the Black tier [Global Nomads — ePgxCdmE8o8 @ 00:29:57].",
@@ -2761,7 +2761,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Gate Before Quoting Any Ultra-Premium Hospitality Package",
-            "body": "Every one of these failures was hit firsthand by a paying or hosted guest. Clear all four checks before a client's money moves.",
+            "body": "Every one of these failures was hit firsthand by a paying or hosted guest. Clear all four checks before a client's money moves. [LawVS — 0KKYkQr1SBk @ 00:10:22]",
             "items": [
               "Map the exit before the entry: a one-gate funnel ran a Silverstone McLaren hospitality day to about 12 hours door to door [LawVS — 0KKYkQr1SBk @ 00:15:22].",
               "Confirm stand opening time against track opening time: an 8:30 track with a 9:30 stand cost a race on a premium ticket [Global Nomads — ePgxCdmE8o8 @ 00:14:58].",
@@ -3093,7 +3093,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "8edcfd167ef51cb3"
+      "revision": "0284846c5526ec0d"
     },
     {
       "id": "Q5",
@@ -3146,9 +3146,9 @@
         {
           "heading": "Section 1: The Practitioner Consensus",
           "paragraphs": [
-            "Every operator who touched Augusta hits the same wall. The Masters runs on a ballot, not a general sale, and the club treats any ticket that did not come from its own channels as void. Sports Travel Tom calls it a ballot event: anyone who waits until early next year is already out of the picture. He also warns that even package tickets must come from Augusta itself or they are not valid [iKAz6YJRTXI @ 00:00:35]. 11Alive's Jennifer Bellamy pulled the club's own language. Augusta National is the only authorized seller, resale is strictly prohibited, and a ticket obtained from a third party by whatever means can get the holder excluded from attendance [QiKFtpmNUqo @ 00:00:51]. Joe Seaman of J Properties Group is an Augusta native and local realtor, and he kills the local-connection myth outright. Residents enter the same lottery as everyone else. Tournament-round inventory is mostly held by badge holders whose families have renewed for 40, 50, even 60 years [U3YMt8EJCrE @ 00:03:45]. Gameday Guides calls it the toughest ticket in sports, tougher than the Super Bowl or Wimbledon, and puts lottery acceptance at roughly 3 to 5 percent [LtTBm2wHjoE @ 00:00:00]. The shared baseline across all four is to register an account, apply every single year, and lock travel early, because hotels and homes fill fast once Masters week approaches.",
+            "Every operator who touched Augusta hits the same wall. The Masters runs on a ballot, not a general sale, and the club treats any ticket that did not come from its own channels as void. Sports Travel Tom calls it a ballot event: anyone who waits until early next year is already out of the picture. He also warns that even package tickets must come from Augusta itself or they are not valid [iKAz6YJRTXI @ 00:00:35]. 11Alive's Jennifer Bellamy pulled the club's own language. Augusta National is the only authorized seller, resale is strictly prohibited, and a ticket obtained from a third party by whatever means can get the holder excluded from attendance [QiKFtpmNUqo @ 00:00:51]. Joe Seaman of J Properties Group is an Augusta native and local realtor, and he kills the local-connection myth outright. Residents enter the same lottery as everyone else. Tournament-round inventory is mostly held by badge holders whose families have renewed for 40, 50, even 60 years [U3YMt8EJCrE @ 00:03:45]. Gameday Guides calls it the toughest ticket in sports, tougher than the Super Bowl or Wimbledon, and puts lottery acceptance at roughly 3 to 5 percent [LtTBm2wHjoE @ 00:00:00]. The shared baseline across all four is to register an account, apply every single year, and lock travel early, because hotels and homes fill fast once Masters week approaches. [LtTBm2wHjoE @ 00:04:52]",
             "Outside Augusta, the consensus flips. Secondary markets are the main game, and listed prices are a seller's posture rather than a clearing price. WTHR covered the IU vs Miami national title game. Nosebleeds in section 351 sat at a little over $3,000 and club seats near $30,000, yet IU economist Kyle Anderson warned that anyone can ask any price, and few transactions may actually close at those numbers [5T8RLIaR8yg @ 00:01:20]. Anderson's follow-up was blunter: nine times out of ten, prices come down closer to the event. He said resellers are cashing in on fans' fear of committing to Miami without a ticket, and that most inventory on the major platforms is resale [OSa-CK_qebs @ 00:01:13]. BAG & TRAVEL saw the same decay at the US Open. Tickets get dumped back onto Ticketmaster mid-tournament once the players buyers wanted to see are knocked out. That netted them an $85 quarterfinal seat in the same section a friend paid $185 for [B2P9oIBqq5Q @ 00:00:48]. Prodigy Slots names the supply-side reason that on-sale day still matters for UFC. As soon as tickets drop, people purchase in bulk to resell them, so anyone who misses release day ends up paying more in the long run [rYABa5xL6d0 @ 00:10:53]. Timing drives the final price as much as budget does.",
-            "The third point of agreement is that the premium tier sells access and removes friction, not just a better seat. Prodigy Slots had attended roughly nine standard UFC events before buying the On Location VIP package for UFC 310. They judged it worth it: free food, free drinks, fighter meet-and-greets and good mid-level seats came to roughly the same spend as mid-level seats bought on release day [rYABa5xL6d0 @ 00:10:32]. The Wrestling Classic's Vancouver package bundled a fan Q&A, weigh-ins, fighter meetings, a suite serving strip loin steak and ravioli, title-belt photo ops and a post-fight octagon walk. One attendee with four or five events behind them called it the best experience they had had so far [oqJoU9yO2_c @ 00:11:30]. Troydan's front-row cage-side pair ran 46,747.22 Canadian, roughly $35,000 American. It put them on the weigh-in stage dead center, next to Joe Rogan and Dana White [0jqhQFvHHcc @ 00:07:15]. Firstpost describes the same logic at Wimbledon. Center Court debentures guarantee a reserved seat every day of the championships for five years, plus VIP lounges, special viewing rooms and private parking, and the 2026-2030 cycle trades above $275,000 [R9QNsXzjvxU @ 00:02:22]. Across UFC and tennis, buyers pay for certainty and proximity. [0jqhQFvHHcc @ 00:01:21]"
+            "The third point of agreement is that the premium tier sells access and removes friction, not just a better seat. Prodigy Slots had attended roughly nine standard UFC events before buying the On Location VIP package for UFC 310. They judged it worth it: free food, free drinks, fighter meet-and-greets and good mid-level seats came to roughly the same spend as mid-level seats bought on release day [rYABa5xL6d0 @ 00:10:32]. The Wrestling Classic's Vancouver package bundled a fan Q&A, weigh-ins, fighter meetings, a suite serving strip loin steak and ravioli, title-belt photo ops and a post-fight octagon walk. One attendee with four or five events behind them called it the best experience they had had so far [oqJoU9yO2_c @ 00:11:30]. Troydan's front-row cage-side pair ran 46,747.22 Canadian, roughly $35,000 American. It put them on the weigh-in stage dead center, next to Joe Rogan and Dana White [0jqhQFvHHcc @ 00:07:15]. Firstpost describes the same logic at Wimbledon. Center Court debentures guarantee a reserved seat every day of the championships for five years, plus VIP lounges, special viewing rooms and private parking, and the 2026-2030 cycle trades above $275,000 [R9QNsXzjvxU @ 00:02:22]. Across UFC and tennis, buyers pay for certainty and proximity. [0jqhQFvHHcc @ 00:01:21] [rYABa5xL6d0 @ 00:02:43]"
           ],
           "table": {
             "caption": "Where practitioners converge across marquee events beyond the NFL",
@@ -3267,7 +3267,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Edges the practitioners actually used",
-            "body": "Small procedural moves that change odds, cost or access at marquee events.",
+            "body": "Small procedural moves that change odds, cost or access at marquee events. [J Properties Group — U3YMt8EJCrE @ 00:04:55]",
             "items": [
               "Request two tickets for every Masters day in the ballot, since a winner is only offered one day anyway [Sports Travel Tom — iKAz6YJRTXI @ 00:02:35]",
               "Stay in Columbia, South Carolina at $100 to $200 a night instead of Augusta's 5 to 10x markups, saving $300 to $800 per night, and book as soon as lottery results drop in July [Gameday Guides — LtTBm2wHjoE @ 00:06:02]",
@@ -3426,7 +3426,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Money Moves On A Marquee Ticket",
-            "body": "Each check below comes from a loss, ejection risk or blocked exit that a practitioner reported firsthand at Augusta, college finals, UFC cards or the US Open.",
+            "body": "Each check below comes from a loss, ejection risk or blocked exit that a practitioner reported firsthand at Augusta, college finals, UFC cards or the US Open. [MMALeaked — 2vauuB_YXFc @ 00:07:03]",
             "items": [
               "Price in gate-level voiding before touching a resale Masters badge: Augusta is using RFID tracking to catch brokers and permanently revoking lifetime badges [Gameday Guides — LtTBm2wHjoE @ 00:01:59].",
               "Run exactly one Masters lottery application per household address, because duplicate applications from roommates get both disqualified [Gameday Guides — LtTBm2wHjoE @ 00:01:03].",
@@ -3758,7 +3758,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "5418dc449c9374a9"
+      "revision": "7aa99175451daf1f"
     },
     {
       "id": "Q6",
@@ -3932,7 +3932,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "How the buyers actually beat the listing price",
-            "body": "The TicketWire crew and the Bills secondary market dealer agree on a few moves: never anchor to asking, pay for transaction security on big deals, and sell off games to work the cost basis down.",
+            "body": "The TicketWire crew and the Bills secondary market dealer agree on a few moves: never anchor to asking, pay for transaction security on big deals, and sell off games to work the cost basis down. [News 5 Cleveland — -zd2mlj0u8U @ 00:02:20]",
             "items": [
               "Never pay asking: Shawn suggests answering a $3,500 two-seat ask with an offer of $2,800 and expecting a counter near $3,100 [TicketWire — hlfwsoMBQS0 @ 00:02:11]",
               "Send lowball offers to several sellers: a rejected offer costs nothing, so move on to the next seller. The lowball route saved roughly $3,000 to $4,000 [TicketWire — M80btlo7xJc @ 00:01:48]",
@@ -4091,7 +4091,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Any License Buy or Flip",
-            "body": "Every item below comes from a loss, scare, or forced exit that practitioners reported firsthand. Clear all four before wiring money for a PSL or listing one for sale.",
+            "body": "Every item below comes from a loss, scare, or forced exit that practitioners reported firsthand. Clear all four before wiring money for a PSL or listing one for sale. [9NEWS — w0cU0-OiMB8 @ 00:03:41]",
             "items": [
               "Confirm you can cover every future season ticket bill, because the Bills contract forfeits the PSL on non-payment [9NEWS — w0cU0-OiMB8 @ 00:03:26].",
               "Net out both marketplace fees and any outstanding loan payoff before pricing a flip, since a $10,000 Raiders sale nets the seller $8,800 [THE MARKUP FILES — rT4gQkoEVDI @ 00:13:14].",
@@ -4439,7 +4439,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "1a20bf0641dd2574"
+      "revision": "604bb4ce951bc1ee"
     },
     {
       "id": "Q7",
@@ -4613,7 +4613,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Match-Day Edges From People Who Were Inside",
-            "body": "Small timing and positioning calls separated a smooth hospitality day from a wasted one.",
+            "body": "Small timing and positioning calls separated a smooth hospitality day from a wasted one. [Ryan's Reviews and Overviews — 25ntbvX_0_0 @ 00:00:24]",
             "items": [
               "Hit merch early: the outside FIFA shop had a massive queue an hour before kickoff, while the in-lounge store had little queue and was empty during the second half [Travel with Frodo — 3jMjNVjPzTo @ 00:06:29]",
               "Skip the Miami shuttle: buses had no dedicated lanes, sat in heavy traffic, and drivers, police and security didn't know the drop-off points [Ryan's Reviews and Overviews — 25ntbvX_0_0 @ 00:00:24]",
@@ -4707,7 +4707,7 @@
           "heading": "Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
             "The costliest failure on record is the resale ticket that never lands. CBS Boston followed April Campbell, who bought two StubHub tickets for the Scotland-Haiti match at Foxborough in January for more than 1,400 dollars, then spent six days trading emails and calls while StubHub kept saying the tickets were ready; standing in the security line 20 minutes before kickoff, the only option offered was a refund, so another 2,000 dollars went to FIFA's site on the spot, leaving the family out over 3,000 dollars with no refund four days later [QRxTlhb8Bt4 @ 00:02:01]. StubHub's explanation pinned it on FIFA's app transfer restrictions and an app launched only a month before the tournament reached Massachusetts [QRxTlhb8Bt4 @ 00:02:36]. CBS TEXAS logged the same pattern on Viagogo, which runs under StubHub's parent company: a family flew in from California, spent nearly 1,900 dollars on Japan versus the Netherlands, and the seller backed out before the match [6a_saGlb7l8 @ 00:01:35]. Viagogo's site promises comparable replacement tickets or a refund, yet a second fan whose seller also pulled out had bought the seats as a surprise for a son's graduation, calling it an emotional issue as much as a financial one, and officials told fans heading into another sold-out match to check their tickets before leaving [6a_saGlb7l8 @ 00:02:13].",
-            "Paying hospitality prices does not buy flawless execution. AwayDays found the 2,000-dollar Champions Club so short on seating that guests ate off the top of a bin, with more hospitality-entry holders still flooding in after the room was already overcrowded; the advertised champagne on arrival never appeared, the photo opportunity never materialized, and once the desserts and cheese were cleared they were simply gone [Hl-tVhzYfsw @ 00:16:50]. The verdict was blunt: 'It's oversold,' and that was them overselling it for a 2,000-dollar seat at Jordan versus Algeria [Hl-tVhzYfsw @ 00:22:48]. Travel with Frodo hit the same supply gaps at the 2,900-dollar VIP tier, where brownies and bars ran out early and the promised gift ran out entirely, prompting the complaint that organizers knew exactly how many people were booked and still did not make enough [3jMjNVjPzTo @ 00:09:55]. Ryan's Reviews and Overviews lost the most time before even reaching the Miami FIFA Pavilion: the shuttle had no special lanes, drove through heavy Miami traffic, and spent about 35 minutes circling the stadium because drivers, police and security did not know the drop-off point, then unloaded at the south end when the hospitality point sat at the north [25ntbvX_0_0 @ 00:00:24].",
+            "Paying hospitality prices does not buy flawless execution. AwayDays found the 2,000-dollar Champions Club so short on seating that guests ate off the top of a bin, with more hospitality-entry holders still flooding in after the room was already overcrowded; the advertised champagne on arrival never appeared, the photo opportunity never materialized, and once the desserts and cheese were cleared they were simply gone [Hl-tVhzYfsw @ 00:16:50]. The verdict was blunt: 'It's oversold,' and that was them overselling it for a 2,000-dollar seat at Jordan versus Algeria [Hl-tVhzYfsw @ 00:22:48]. Travel with Frodo hit the same supply gaps at the 2,900-dollar VIP tier, where brownies and bars ran out early and the promised gift ran out entirely, prompting the complaint that organizers knew exactly how many people were booked and still did not make enough [3jMjNVjPzTo @ 00:09:55]. Ryan's Reviews and Overviews lost the most time before even reaching the Miami FIFA Pavilion: the shuttle had no special lanes, drove through heavy Miami traffic, and spent about 35 minutes circling the stadium because drivers, police and security did not know the drop-off point, then unloaded at the south end when the hospitality point sat at the north [25ntbvX_0_0 @ 00:00:24]. [3jMjNVjPzTo @ 00:00:46]",
             "Scam and enforcement traps stack on top of delivery risk. The Houston broker's rule is buyer beware: if someone offers a ticket way cheaper than the online price, pass, and because FIFA issues only mobile tickets, anyone showing up with a sheet of paper or a ticket in hand is a red flag [UVUOSv2U_BM @ 00:06:17]. WFAA flagged the timing gap: even with payment and a confirmation, nobody held the actual barcode because FIFA was not releasing tickets until May 2026, which is a long time to wait to learn whether a ticket is real, and Facebook Marketplace, social media sites and Craigslist carry no buyer protection at all [OSbD9xp5Dw4 @ 00:01:26]. In Doha, Reuters documented the enforcement side: scalping carried a fine of up to 10 times face value, the highest scalps found matched exactly that multiple, and FIFA warned it would cancel any ticket identified as sold outside official platforms [2mMyznWPgpc @ 00:01:07]. The economics check comes from SeatGeek: a high listing is not a price, because sellers can list at whatever they want, and if nobody buys it the ticket is not priced at market, so watch what people are actually paying [-NeAkVXcsP4 @ 00:03:27]."
           ],
           "table": {
@@ -4766,7 +4766,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before money or a client's match day is on the line",
-            "body": "Every gate below comes from a loss, a lockout or a trap that a named practitioner or buyer hit firsthand.",
+            "body": "Every gate below comes from a loss, a lockout or a trap that a named practitioner or buyer hit firsthand. [KPRC 2 Click2Houston — UVUOSv2U_BM @ 00:05:31]",
             "items": [
               "Confirm the ticket is actually transferred and visible in the FIFA app days out; a refund-only notice landed 20 minutes before kickoff in the security line [CBS Boston — QRxTlhb8Bt4 @ 00:02:01].",
               "Walk away from paper tickets, in-hand tickets and anything priced way under the online market, since FIFA issues only mobile tickets [KPRC 2 Click2Houston — UVUOSv2U_BM @ 00:06:17].",
@@ -5082,7 +5082,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "48c813a989910560"
+      "revision": "e1dcacc07a7a953a"
     },
     {
       "id": "Q8",
@@ -5256,7 +5256,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Delivery Desk Pro-Tips",
-            "body": "Small moves practitioners use to send faster, confirm delivery and keep postponed inventory working.",
+            "body": "Small moves practitioners use to send faster, confirm delivery and keep postponed inventory working. [thumbsuprun — MP1aH4hgG70 @ 00:05:39]",
             "items": [
               "Run bulk sends from the Ticketmaster website on your phone, not the app: the site multi-selects several tickets to one email instead of sending them one at a time [Poolarity - Life Hacks — IENQeieAOCo @ 00:00:00].",
               "On mobile transfers, paste the recipient's email into the Last Name field so the confirmation screen shows exactly which address received the seats, since mobile sends no confirmation email [thumbsuprun — MP1aH4hgG70 @ 00:04:41].",
@@ -5415,7 +5415,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Kill Switches Before Any Ticket Changes Hands",
-            "body": "Each gate below comes from a transfer, wallet or refund failure the practitioners hit firsthand; clear all four before a buyer is told the tickets are on the way.",
+            "body": "Each gate below comes from a transfer, wallet or refund failure the practitioners hit firsthand; clear all four before a buyer is told the tickets are on the way. [thumbsuprun — MP1aH4hgG70 @ 00:05:39] [VBj60jqiycw @ 00:01:24]",
             "items": [
               "Do not promise delivery until the transfer button is live on the order, since an unlifted delivery delay or hard stock and will call tickets block transfers [thumbsuprun — MP1aH4hgG70 @ 00:01:35].",
               "On mobile, confirm the recipient address by pasting the email into the Last Name field before hitting transfer, because no confirmation email is sent [thumbsuprun — MP1aH4hgG70 @ 00:04:28].",
@@ -5747,7 +5747,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "85e7a7ed55bc076b"
+      "revision": "40d86055390a0906"
     },
     {
       "id": "Q9",
@@ -5761,7 +5761,7 @@
       "subtitle": "AXS app fixes, missing tickets and delivery methods, AXS-to-SeatGeek and Ticketmaster transfers, PromoTix event setup, Logitix event detail pages, Fastweigh repricing, s-ticket box office, and support-ticket and bulk order intake",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "AXS and back-office ticketing operators converge on hard rules: the phone app holds the entry credential, the purchase email controls whether inventory appears, and any trustworthy transfer voids the old QR code. AXS cannot push tickets straight into Ticketmaster, so practitioners list on StubHub or SeatGeek or sell and rebuy, and delivery-method changes go only through live chat. PromoTix runs shared inventory caps, daisy-chained price tiers, will-call comps, and a 5% or 10% organizer fee hidden inside the service fee line. Logitix One pushes inventory to marketplaces through mass edit, mass apply, and one-click activation, while s-ticket and Zippykind cover door scans, refunds, and 1,000-row imports. The split: Guide Gurus describes an AXS-to-SeatGeek claim-code transfer, while AidensGotGuides treats cross-platform moves as resale workarounds. [AidensGotGuides — xEM0K5YLBZk @ 00:02:09] [PromoTix — IdHpcPxQTfU @ 00:10:46]",
+      "executive_summary": "AXS and back-office ticketing operators converge on hard rules: the phone app holds the entry credential, the purchase email controls whether inventory appears, and any trustworthy transfer voids the old QR code. AXS cannot push tickets straight into Ticketmaster, so practitioners list on StubHub or SeatGeek or sell and rebuy, and delivery-method changes go only through live chat. PromoTix runs shared inventory caps, daisy-chained price tiers, will-call comps, and a 5% or 10% organizer fee hidden inside the service fee line. Logitix One pushes inventory to marketplaces through mass edit, mass apply, and one-click activation, while s-ticket and Zippykind cover door scans, refunds, and 1,000-row imports. The split: Guide Gurus describes an AXS-to-SeatGeek claim-code transfer, while AidensGotGuides treats cross-platform moves as resale workarounds. [AidensGotGuides — xEM0K5YLBZk @ 00:02:09] [PromoTix — IdHpcPxQTfU @ 00:10:46] [Zippykind — OaCa2-zmCe8 @ 00:00:51]",
       "key_metrics": [
         {
           "label": "Organizer Add-On Fee Bundled Into Service Fees",
@@ -5921,7 +5921,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Box Office, Comp, and Broadcast Moves the Operators Actually Use",
-            "body": "Small configuration choices decide whether free tickets leak onto the market, whether door lines move, and whether inventory ever reaches buyers on the marketplaces.",
+            "body": "Small configuration choices decide whether free tickets leak onto the market, whether door lines move, and whether inventory ever reaches buyers on the marketplaces. [PromoTix — IdHpcPxQTfU @ 00:33:47]",
             "items": [
               "Issue guest-list comps and contest-winner tickets as will call so the guest gets notified without a QR code and must show ID at the door, which Royall says stops free tickets being resold and flooding the market against your own sales [PromoTix — IdHpcPxQTfU @ 00:33:47]",
               "On a box office sale, answer no to the check-in prompt when the buyer is entering later so the items stay checked out and can be scanned at arrival; answer yes only when they walk straight in [PromoTix — IdHpcPxQTfU @ 00:29:26]",
@@ -6082,7 +6082,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Pre-Sale and Pre-Event Fulfillment Gate",
-            "body": "Run these four checks before committing AXS inventory to a buyer or a marketplace. Each one comes straight from a failure the practitioners hit or warned about: blocked cross-platform moves, locked delivery methods, duplicated barcodes, and edits that never went live.",
+            "body": "Run these four checks before committing AXS inventory to a buyer or a marketplace. Each one comes straight from a failure the practitioners hit or warned about: blocked cross-platform moves, locked delivery methods, duplicated barcodes, and edits that never went live. [Fastweigh — SqgRdPpIv_I @ 00:01:21] [IdHpcPxQTfU @ 00:22:35]",
             "items": [
               "Confirm the exit route before selling AXS seats to a Ticketmaster-bound buyer, because direct cross-platform transfers between AXS and Ticketmaster are generally not supported [AidensGotGuides — xEM0K5YLBZk @ 00:02:09].",
               "Lock the delivery method early, since it is predetermined by the venue and changes only happen through a live chat agent who takes a while to respond [Simply Finance — s7E1Yc3RoQc @ 00:00:19].",
@@ -6398,7 +6398,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "6098ce74fd28b9ba"
+      "revision": "b37367faac4626da"
     },
     {
       "id": "Q10",
@@ -6412,7 +6412,7 @@
       "subtitle": "BOTS Act grey zones, the DOJ/FTC case over 1,300 accounts, FTC suits against Live Nation/Ticketmaster and resellers, fee disclosure rules, California's AB1720 price cap, the Massachusetts resale law, refund disputes, BBB industry insight, and a local broker collapse",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one line: reselling, even at steep markups, is broadly legal, but defeating a posted purchase limit is what the 2016 BOTS Act punishes, with civil penalties now above $53,000 per violation. Enforcement sat idle until January 2021, when three New York brokers drew a $31 million judgment and paid about $3.7 million. The new wave targets account armies, not just software: Key Investment Group allegedly used 49 accounts for 273 Eras Tour tickets against a six-ticket cap, and REPS allegedly ran up to 40 accounts per name, proxies, multi-session browsers and an error bible to spend $1.3 billion and clear $120.8 million. The live fight is whether real humans on real accounts count as circumvention, while California's AB 1720 debate splits venues and artists against StubHub and a fraud criminologist over 10% resale caps. [Hustle Audit — NOBp14Qcy_8 @ 00:05:59] [Hustle Audit — NOBp14Qcy_8 @ 00:03:44] [7SSPFtppfGE @ 00:02:07]",
+      "executive_summary": "Practitioners converge on one line: reselling, even at steep markups, is broadly legal, but defeating a posted purchase limit is what the 2016 BOTS Act punishes, with civil penalties now above $53,000 per violation. Enforcement sat idle until January 2021, when three New York brokers drew a $31 million judgment and paid about $3.7 million. The new wave targets account armies, not just software: Key Investment Group allegedly used 49 accounts for 273 Eras Tour tickets against a six-ticket cap, and REPS allegedly ran up to 40 accounts per name, proxies, multi-session browsers and an error bible to spend $1.3 billion and clear $120.8 million. The live fight is whether real humans on real accounts count as circumvention, while California's AB 1720 debate splits venues and artists against StubHub and a fraud criminologist over 10% resale caps. [Hustle Audit — NOBp14Qcy_8 @ 00:05:59] [Hustle Audit — NOBp14Qcy_8 @ 00:03:44] [7SSPFtppfGE @ 00:02:07] [2Vb_eyHh2aw @ 00:07:24]",
       "key_metrics": [
         {
           "label": "REPS Alleged Ticket Spend And Profit Since 2022",
@@ -6515,7 +6515,7 @@
           "title": "Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "The fullest alleged playbook on the record is REPS and Company of San Diego. Dot Detective walks through the DOJ complaint: a buyer team mostly in the Philippines, power of attorney agreements letting the company open ticket accounts in employees' and partners' names, those names paired with company-controlled email addresses, phone numbers and virtual credit cards, and as many as 40 accounts under one person's name, 19 on average [7SSPFtppfGE @ 00:01:19]. Proxxxymiron, a proxy vendor, adds the masking layer: VPNs, rotating proxies and multi-session browsers to look like thousands of independent buyers, plus an internal error bible of Ticketmaster error messages and bypass instructions so staff could keep buying without interruption [6xTWnxPdGP0 @ 00:00:51]. When a new AXS verification system slowed purchases by around 40%, REPS allegedly answered by assigning a permanent proxy to each account to cut blocks [6xTWnxPdGP0 @ 00:01:25]. Randy Nichols told California lawmakers this tooling is an industry, citing proprietary bots and virtual credit card generators openly on display at broker conferences, which Decibel & Docket host Dave Brooks glossed as IP blockers and multiple Ticketmaster sessions in one browser built to defeat purchase limits [2Vb_eyHh2aw @ 00:18:53]. Every layer of the REPS stack is now an allegation in federal court.",
-            "The numbers attached to these operations show the scale of the prize. Dot Detective reports the government's claim that since 2022 REPS spent more than $1.3 billion on over 18.5 million tickets for at least $120.8 million in profit, bought more than eight tickets for at least 83,500 events, and for one Beyoncé Renaissance show at Arrowhead Stadium in October 2023 used at least 1,300 accounts for 7,624 tickets and about $833,000 in profit, with a 2024 Pitbull show taking roughly 700 accounts and nearly a third of the venue [7SSPFtppfGE @ 00:02:07]. Hustle Audit puts Key Investment Group, trading as Epic Seats, at nearly 380,000 tickets between late 2022 and the end of 2023, roughly $57 million spent and about $64 million in resale [NOBp14Qcy_8 @ 00:05:07]. Hidden Price shows the pattern is old: New York's attorney general found one broker bought 1,012 tickets to a single U2 show at Madison Square Garden in one minute on December 8, 2014, and six studied brokers marked up an estimated 49% on average, sometimes past 1,000% [pfp0vvw1nXo @ 00:03:03]. Assemblymember Matt Haney told the AB 1720 hearing that over 90% of resale tickets come from professionals and fans pay on average over 200% above face [2Vb_eyHh2aw @ 00:09:11].",
+            "The numbers attached to these operations show the scale of the prize. Dot Detective reports the government's claim that since 2022 REPS spent more than $1.3 billion on over 18.5 million tickets for at least $120.8 million in profit, bought more than eight tickets for at least 83,500 events, and for one Beyoncé Renaissance show at Arrowhead Stadium in October 2023 used at least 1,300 accounts for 7,624 tickets and about $833,000 in profit, with a 2024 Pitbull show taking roughly 700 accounts and nearly a third of the venue [7SSPFtppfGE @ 00:02:07]. Hustle Audit puts Key Investment Group, trading as Epic Seats, at nearly 380,000 tickets between late 2022 and the end of 2023, roughly $57 million spent and about $64 million in resale [NOBp14Qcy_8 @ 00:05:07]. Hidden Price shows the pattern is old: New York's attorney general found one broker bought 1,012 tickets to a single U2 show at Madison Square Garden in one minute on December 8, 2014, and six studied brokers marked up an estimated 49% on average, sometimes past 1,000% [pfp0vvw1nXo @ 00:03:03]. Assemblymember Matt Haney told the AB 1720 hearing that over 90% of resale tickets come from professionals and fans pay on average over 200% above face [2Vb_eyHh2aw @ 00:09:11]. [2Vb_eyHh2aw @ 00:22:13]",
             "On the sell side, the mechanics that matter are the platform fee split, the payout spread and the all-in display rule that now governs every listing. The Fine Print Audit walks a Ticket News resale example: a Bruno Mars seat listed at $299 showed buyers $422.45, while the seller's projected payout was $254.15 after a $44.85 seller fee, which is 15%, leaving a $168.30 spread between seller and buyer, and under the FTC rule the buyer must see $422.45 first, not $299 [SdsGfL0IdKk @ 00:06:27]. Consumer Context explains that since May 12, 2025 the rule makes resale marketplaces hand sellers the fee data needed to calculate the total, requires sellers to give accurate fee-inclusive prices back, and treats a speculative listing for seats to a sold-out concert the seller does not hold as not 'available' at all [L3_AaKpmtQI @ 00:05:47]. Hidden Price notes a resale company is generally paid a service charge by both seller and buyer, and that StubHub agreed in April 2026 to pay ten million dollars to settle FTC charges that it advertised prices without clearly showing mandatory fees [pfp0vvw1nXo @ 00:07:35]. Bait pricing is no longer a growth hack; it is a line item in a settlement."
           ],
           "table": {
@@ -6574,7 +6574,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "What The Courtroom Fights Reveal About The Line",
-            "body": "The live cases are teaching brokers where the government will push: identity, account counts per event, and the price a buyer sees first.",
+            "body": "The live cases are teaching brokers where the government will push: identity, account counts per event, and the price a buyer sees first. [The Fine Print Audit — SdsGfL0IdKk @ 00:04:05]",
             "items": [
               "Treat 'show me the human' as the discovery test: if an account cannot be tied to a specific real person, analyst Danny Cevallos says the government has gone a long way to proving its case [NBC News — BOIfCHick7o @ 00:02:25].",
               "Before paying for a flipping community, ask one question: does the taught method depend on beating a limit the seller set? If it does, the law already has a name for it and the gap that protected it is closing [Hustle Audit — NOBp14Qcy_8 @ 00:06:47].",
@@ -6733,7 +6733,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before scaling any buying or resale operation",
-            "body": "Every one of these traps ended a broker or put one in a federal complaint. Run all four before the next on-sale.",
+            "body": "Every one of these traps ended a broker or put one in a federal complaint. Run all four before the next on-sale. [9NEWS — rhYfYkzJGmU @ 00:02:27]",
             "items": [
               "If the method depends on beating a limit the seller set, whether bots, checkout scripts or armies of accounts, it is the exact conduct the BOTS Act punishes at over $53,000 per violation [Hustle Audit — NOBp14Qcy_8 @ 00:06:47].",
               "Every purchasing account has to map to a real, provable person, because the per-person limit is the key and discovery will ask the operator to show the human [NBC News — BOIfCHick7o @ 00:04:05].",
@@ -7065,7 +7065,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "6515ca88eb6d24de"
+      "revision": "c5cf3d6634cd2486"
     },
     {
       "id": "Q11",
@@ -7241,7 +7241,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Beat the Repricing Window and Read the Real Number",
-            "body": "Practitioners repeat four tactics for buying ahead of conversion, catching last-screen jumps and spotting tours where the flip is dead.",
+            "body": "Practitioners repeat four tactics for buying ahead of conversion, catching last-screen jumps and spotting tours where the flip is dead. [Scott Cramer — kFsH01UthzA @ 00:11:23]",
             "items": [
               "Hit the very first pre-sale wave. Ticketmaster still needs demand data before it converts seats to Official Platinum or raises face values, so early entrants see true face value [thumbsuprun — TpXJCfuFf4o @ 00:06:35]",
               "Re-verify the price at the payment screen. On a Rolling Stones general admission sale, the price jumped $50, $70 or $90 between cart and checkout, and buyers who assumed the cart price held got caught [thumbsuprun — TpXJCfuFf4o @ 00:09:44] [thumbsuprun — TpXJCfuFf4o @ 00:09:06] [p8peX6mgbrw @ 00:05:24]",
@@ -7400,7 +7400,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Capital Moves",
-            "body": "Clear each gate before committing money to a primary buy or posting a resale listing; every one maps to a loss or reversal practitioners hit firsthand.",
+            "body": "Clear each gate before committing money to a primary buy or posting a resale listing; every one maps to a loss or reversal practitioners hit firsthand. [Why It Costs — tH7bLaJI6ZE @ 00:08:16]",
             "items": [
               "Enter the waiting room for the very first presale: early buyers see true face value before the platform gathers data to convert seats to official platinum or raise face values [thumbsuprun — TpXJCfuFf4o @ 00:06:35].",
               "Re-verify the price on the final payment screen: a Shania Twain order listed at $227 each turned into $291 apiece, a 30% bump on the last step [Scott Cramer — kFsH01UthzA @ 00:11:23].",
@@ -7716,7 +7716,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "1057c0f32fcbb458"
+      "revision": "0f818b5543b5bb5e"
     },
     {
       "id": "Q12",
@@ -7771,7 +7771,7 @@
           "paragraphs": [
             "The baseline model is blunt. Ticket Flipping frames it as buying hot tickets and selling them for more once the event sells out. It is a business run 100% online in a couple of hours a week, with few people doing it [Ticket Flipping — JwHo6if-9Wo @ 00:01:02]. Emmanuel Ak is UK-based and roughly six years in, having started at 16. He pitches the same picture: digital tickets, an unsaturated field, and any event type from Dave Chappelle to WWE and UFC. His standing order is not to let personal interest interfere with the business [Emmanuel Ak — ETQnblEeP94 @ 00:03:03]. He repeats it elsewhere: most beginners lose money because they are too emotional, and numbers don't lie [Emmanuel Ak — RsyNgibgVJY @ 00:00:38]. On the sports side, thumbsuprun treats season tickets as the base inventory because they give the lowest average cost per ticket per game. The speaker monetizes them through local sales, a client list, early listing and the playoffs, which the speaker calls where the real money is made [thumbsuprun — sQtHQZ6UoRM @ 00:05:41]. The economic logic is the same in both camps. Acquire inventory below the price the market will bear once supply tightens, and stay detached from the fan side of the event. The only difference is which shows and which seats get bought.",
             "Selection is where the speakers agree most. Emmanuel Ak's jackpot combo is high-demand artists, a small venue, limited dates and weekend shows. He avoids oversaturated acts like The Weeknd, favors hometown dates such as Beyoncé in Houston, and picks Friday and Saturday over Sunday. He also notes that an 80K-capacity venue across 10 dates is 800K seats nobody needs to scramble for [Emmanuel Ak — RsyNgibgVJY @ 00:16:00]. Ticket Flipping's live venue training defines the job as determining whether the venue is too small, so that demand will exceed ticket supply. It points out that a 500 to 1,000 capacity room in New York sells out even on a Tuesday [Ticket Flipping — ajoRfqew338 @ 00:05:12]. The same channel's scarcity funnel adds that small venues move first and that the leftovers in stadiums are platinum or VIP. Standard tickets in small or GA rooms are the target [Ticket Flipping — hw92haJDs9Y @ 00:08:14]. Emmanuel Ak goes underground for the same reason, pointing to a 2K-capacity venue facing 20,000 fans. He says Taylor Swift's tour made him six figures, but he warns against chasing big names [Emmanuel Ak — ETQnblEeP94 @ 00:30:24]. The consensus filter is a ratio, not a celebrity: fans divided by seats, checked before any money moves.",
-            "The baseline toolkit is consistent too. Ticket Flipping says brokers buy and sell mainly on Ticketmaster and StubHub, which hold 26% and 22% market share, with AXS, SeatGeek and Vivid Seats also in play [Ticket Flipping — JwHo6if-9Wo @ 00:03:05]. Emmanuel Ak sells through Listed, StubHub and Vivid Seats. He recommends at least £500 to 2K of starting capital and insists on staying liquid so money keeps cycling [Emmanuel Ak — ETQnblEeP94 @ 00:20:57]. Early access is the other prerequisite. Matthew Josiah shows Amex presale opening up to days before the public, without needing the Platinum card. In his example, The Fray's presale ran almost three days ahead of a Friday public sale, and many seats were gone about a day and a half in [Matthew Josiah — qg3wvctM0wM @ 00:05:24]. Calvin Russell of 850 Club Credit says Ticketmaster presales usually go to Amex holders and sometimes Citi holders. He says a credit score around 670 to 680 is enough for a Green or Everyday card, and that people turn this into a business [850 Club Credit — p8CMjg4a_CI @ 00:04:33]. He has helped people open multiple Amex cards in one day, and says charge or credit cards work but probably not debit. Without capital, platform accounts and a presale card, the rest of the playbook cannot run."
+            "The baseline toolkit is consistent too. Ticket Flipping says brokers buy and sell mainly on Ticketmaster and StubHub, which hold 26% and 22% market share, with AXS, SeatGeek and Vivid Seats also in play [Ticket Flipping — JwHo6if-9Wo @ 00:03:05]. Emmanuel Ak sells through Listed, StubHub and Vivid Seats. He recommends at least £500 to 2K of starting capital and insists on staying liquid so money keeps cycling [Emmanuel Ak — ETQnblEeP94 @ 00:20:57]. Early access is the other prerequisite. Matthew Josiah shows Amex presale opening up to days before the public, without needing the Platinum card. In his example, The Fray's presale ran almost three days ahead of a Friday public sale, and many seats were gone about a day and a half in [Matthew Josiah — qg3wvctM0wM @ 00:05:24]. Calvin Russell of 850 Club Credit says Ticketmaster presales usually go to Amex holders and sometimes Citi holders. He says a credit score around 670 to 680 is enough for a Green or Everyday card, and that people turn this into a business [850 Club Credit — p8CMjg4a_CI @ 00:04:33]. He has helped people open multiple Amex cards in one day, and says charge or credit cards work but probably not debit. Without capital, platform accounts and a presale card, the rest of the playbook cannot run. [Emmanuel Ak — RsyNgibgVJY @ 00:22:44]"
           ],
           "table": {
             "caption": "Where the flippers agree: core rules every operator runs before buying",
@@ -7890,7 +7890,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Edges the working flippers actually use",
-            "body": "Four small habits separate a profitable buy from a stuck ticket, straight from the operators running them.",
+            "body": "Four small habits separate a profitable buy from a stuck ticket, straight from the operators running them. [Emmanuel Ak — RsyNgibgVJY @ 00:16:00]",
             "items": [
               "Buy the row where the price drops, not the front row: $89 seats behind a 113 break list at 110 to 115, and brokers are targeting just behind the break [Ticket Flipping — GORTWFnPPt0 @ 00:04:15].",
               "Watch for held inventory: releases can push a count from 500 back to 700, so look for two or three large drops relative to capacity before trusting the trend [Ticket Flipping — hw92haJDs9Y @ 00:11:21].",
@@ -8049,7 +8049,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Any Buy Goes Through",
-            "body": "Each gate comes straight from a loss, stall or reversal that a named operator reported. If a buy fails any of these checks, kill it.",
+            "body": "Each gate comes straight from a loss, stall or reversal that a named operator reported. If a buy fails any of these checks, kill it. [Emmanuel Ak — RsyNgibgVJY @ 00:25:17]",
             "items": [
               "Run the cart check: compare the resale market before paying, as with Rush seats bought at about $300 and listed near $570 [Emmanuel Ak — RsyNgibgVJY @ 00:25:17].",
               "Divide remaining tickets by capacity and require a real daily downtrend, not a 500 count that can jump back to 700 [Ticket Flipping — hw92haJDs9Y @ 00:11:21].",
@@ -8381,11 +8381,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "e288b02f93879962"
+      "revision": "9724a26ef0fa7917"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 75366,
+  "total_word_count": 75573,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol043_live_event_super_bowl_and_vip_ticket_brokering_corpus.json.",
-  "updated_at": "2026-11-27T02:24:34Z"
+  "updated_at": "2026-11-27T06:24:09Z"
 }

@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners from Andrew Rosener's eight-figure domain brokerage to GoDaddy's $500 challenge converge on one spine: .com first, generic terms over trademarks, cheap sourcing from expiring and closeout inventory, and an annual sell-through of roughly 1-3% where one or two names carry the year. The mechanics are specific: Mike Zigger hunts $1-$50 GoDaddy closeouts, Manic Millionaire runs a three-bucket ladder from $30 buys listed at $299 up to $50K-$500K holds, Andrew Allemann logs 21 of 25 sales through Afternic plus $5-7K monthly lease-to-own income, and Rosener leases names at 0.5-1 point per month. Disagreements run hot: Peter Askew overbids 2-3x flippers because he develops, Manic says sell any offer above cost, Mike Zigger rejects tagging buyers on UDRP exposure, and parking is either dead or displaced by lease-to-own. [Manic Millionaire — rMXyBJCRlDQ @ 00:14:59] [GoDaddy Domain Academy — d1VjM9-Tyig @ 00:42:09]
+Practitioners from Andrew Rosener's eight-figure domain brokerage to GoDaddy's $500 challenge converge on one spine: .com first, generic terms over trademarks, cheap sourcing from expiring and closeout inventory, and an annual sell-through of roughly 1-3% where one or two names carry the year. The mechanics are specific: Mike Zigger hunts $1-$50 GoDaddy closeouts, Manic Millionaire runs a three-bucket ladder from $30 buys listed at $299 up to $50K-$500K holds, Andrew Allemann logs 21 of 25 sales through Afternic plus $5-7K monthly lease-to-own income, and Rosener leases names at 0.5-1 point per month. Disagreements run hot: Peter Askew overbids 2-3x flippers because he develops, Manic says sell any offer above cost, Mike Zigger rejects tagging buyers on UDRP exposure, and parking is either dead or displaced by lease-to-own. [Manic Millionaire — rMXyBJCRlDQ @ 00:14:59] [rMXyBJCRlDQ @ 00:04:00] [E4jnQONuo6E @ 00:16:54]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ At the top end, Rosener prices with search math. Total addressable market equals
 
 > **INSIDER PRO-TIPS — Edges the Active Operators Actually Use**
 > 
-> Small execution habits separate the operators posting sales every month from the ones renewing dead inventory: timing, bid discipline, ignoring appraisals, and data-gated hand-registration.
+> Small execution habits separate the operators posting sales every month from the ones renewing dead inventory: timing, bid discipline, ignoring appraisals, and data-gated hand-registration. [Andrew Allemann — E4jnQONuo6E @ 00:18:19]
 > - Search closeouts in the middle of the day, every day, and push names to the newsletter fast: Zigger's newsletter names often sell before 5 a.m. Pacific [GoDaddy Domain Academy — d1VjM9-Tyig @ 00:44:08]
 > - Build a bidding bot on the GoDaddy auctions API that bids late so it never signals interest, and design it so you cannot raise your max bid later; Allemann runs it on about $7 a month in cloud fees [Andrew Allemann — E4jnQONuo6E @ 00:29:47]
 > - Ignore registrar appraisals as a pricing anchor: Koerner has seen names sell 99% below Dynadot's appraisal, and buys expired closeouts at about $5 there versus $10-20 elsewhere [Chris Koerner on The Koerner Office Podcast — aba_NmtzK1I @ 00:08:07]
@@ -122,7 +122,7 @@ Capital discipline and psychology fail together. Manic Millionaire says most dom
 
 > **OPERATOR GATE — Run These Four Checks Before Capital Goes Out**
 > 
-> Every item below comes from a loss, reversal, or near miss an operator lived through. Clear all four before a buy, a renewal cycle, or a new leverage line.
+> Every item below comes from a loss, reversal, or near miss an operator lived through. Clear all four before a buy, a renewal cycle, or a new leverage line. [The Dividend Domain — VV0hxi5TUu4 @ 00:04:57]
 > - Model the bad year first: three sales totaling $9.4K left $900 profit, and a $4K trademark dispute turned it into a roughly $3K loss [Ownerly — xPtTNJU_OGE @ 00:17:49].
 > - Buy generic terms only, because trademark terms invite UDRP filings against the portfolio [POWERS Pod — S9SNhuYObsA @ 00:30:09].
 > - Price the renewal ceiling against cash: about $100K into 260-270 names brought $28K on the first three sales, then three dry months [GoDaddy Domain Academy — d1VjM9-Tyig @ 00:41:30].

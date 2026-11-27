@@ -71,7 +71,7 @@ The comparison videos also give different commercial details, and [Site Verdict 
 
 > **INSIDER PRO-TIPS — Use the group to ask a better page question**
 > 
-> These tips retain the specific grouping and inspection moves demonstrated by the speakers.
+> These tips retain the specific grouping and inspection moves demonstrated by the speakers. [Ahrefs Product Updates — JMyPIbu7vhw @ 00:02:08]
 > - Hover over ranking URLs to see whether the phrase has dedicated competing pages before assigning it to the main service page. [Robbie Richards — P5ET0IvFReQ @ 00:03:19]
 > - Start broad with parent-topic grouping, then click a parent topic to inspect the subtopics it could cover. [Ahrefs Product Updates — JMyPIbu7vhw @ 00:02:08]
 > - Open competitor pages within the cluster; Wilkie's keto-cookie inspection reveals recipes rather than leaving the expected format to guesswork. [Travis Wilkie — 0qP8UUWuBSc @ 00:03:06]
@@ -117,7 +117,7 @@ David G. Quaid on [James Dooley — mE2Y-3fNorE @ 00:06:07] describes putting do
 
 > **OPERATOR GATE — Checks the practitioners explicitly place before the next move**
 > 
-> These checks follow the speakers' warnings about misleading scores, intent, coverage, and stalled progress.
+> These checks follow the speakers' warnings about misleading scores, intent, coverage, and stalled progress. [Topical Authority SEO | Floyi — 0XswjN-Lops @ 00:01:37]
 > - Inspect exact-query targeting in the ranked titles; a low backlink-led difficulty score can still sit beside strong domains actively pursuing the phrase. [WeStudyFunnels — PpHWPSjRYPI @ 00:05:39]
 > - Do not select cheaper competitor-business searches solely for their CPC; Wilkie warns that this traffic is typically less useful in the demonstrated advertising workflow. [Travis Wilkie — D7f-Pid5IhM @ 00:01:21]
 > - Keep published coverage separate from ranking coverage: Floyi's silo coverage counts topics ranking in the top 20, not simply pages that have been published. [Topical Authority SEO | Floyi — 0XswjN-Lops @ 00:01:18]

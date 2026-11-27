@@ -281,7 +281,7 @@
           "fallback": "Never take unhedged balance-sheet inventory risk; close strictly via simultaneous back-to-back escrow funded by the buyer's wire and backed by non-cancelable tax-credit insurance"
         }
       ],
-      "practitioner_reference": "[OffshoreAlert — j34w1ZyVNSc @ 00:26:19]"
+      "practitioner_reference": "[OffshoreAlert — j34w1ZyVNSc @ 00:26:19] [Taurus Collections (UK) Ltd — PQz21Mf4OZc @ 00:05:47]"
     },
     {
       "id": "litigation_finance_mass_tort_docket_securitization",
@@ -313,7 +313,7 @@
           "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload a portion of tranche cost basis early to institutional litigation funders"
         }
       ],
-      "practitioner_reference": "[Judgment Recovery Training Online — L2dopNFjS6s @ 00:04:17] [TheJRInstitute — 3p5TZGrk1og @ 00:05:09]"
+      "practitioner_reference": "[Judgment Recovery Training Online — L2dopNFjS6s @ 00:04:17] [Hard Hat Economics — -FdK6kbQiio @ 00:01:55] [Casengine App — 5rA-sJpvgAY @ 00:05:56] [Default Investor Association — fjA8sRRh0ZI @ 00:54:31]"
     },
     {
       "id": "hoa_super_lien_tax_deed_redemption_arbitrage",
@@ -727,7 +727,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Desk-Level Edges From Working Collectors",
-            "body": "Small habits that working collectors use to protect files, find leverage, and keep dead cases from staying dead.",
+            "body": "Small habits that working collectors use to protect files, find leverage, and keep dead cases from staying dead. [Judgment Recovery Training Online — U_rmTsuyYV8 @ 00:00:54]",
             "items": [
               "Never email a debtor before mailing a hard-copy letter that includes a PIN, then use that PIN to encrypt every later email [TheJRInstitute — 3p5TZGrk1og @ 00:01:38].",
               "Confirmed active-duty military status is not game over for a file; wages can still be garnished [TheJRInstitute — 3p5TZGrk1og @ 00:07:27].",
@@ -888,7 +888,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill-Switch Checks Before Taking Any Assignment",
-            "body": "Every check below comes from a practitioner who lost time or money skipping it. Run all four before a single form gets filed or a creditor signs.",
+            "body": "Every check below comes from a practitioner who lost time or money skipping it. Run all four before a single form gets filed or a creditor signs. [Hard Hat Economics — -FdK6kbQiio @ 00:02:16] [Default Investor Association — fjA8sRRh0ZI @ 00:19:34]",
             "items": [
               "Check bankruptcy filings and death records first, before preparing the assignment, so you never start work on a dead file [TheJRInstitute — 3p5TZGrk1og @ 00:05:09].",
               "Confirm an attachable asset exists before signing the creditor, because exemptions such as head of household make wage and bank garnishment difficult [Default Investor Association — fjA8sRRh0ZI @ 00:05:29].",
@@ -1204,7 +1204,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "185ae9de7ca85000"
+      "revision": "5b47e3199afd9230"
     },
     {
       "id": "Q2",
@@ -1260,7 +1260,7 @@
           "paragraphs": [
             "Every operator who touches someone else's judgment agrees on one prerequisite: get the paper that converts you from helper into owner before you chase a dime. Lance, a California private investigator collecting judgments since 2001, takes in a client's $10,000 Santa Clara County judgment, then fills out an assignment of judgment plus an agreement to purchase judgment so the collector has 'the legal authority to go and collect,' because 'in essence... you're buying the judgment,' even when the price is a contingency [L2dopNFjS6s @ 00:03:01]. Lee Aitken lays out why that framing matters: the common law long hated third parties meddling in another person's lawsuit under champerty and maintenance, and assignment necessarily means the assignee sues the debtor in the assignor's place [wTrr0cp_Pug @ 00:01:44]. The statutory route lets the assignee sue directly without joining the assignor, provided the assignment is in writing and notice in writing goes to the debtor [wTrr0cp_Pug @ 00:04:45]. Cynthia Schmidt builds an entire business on the same premise, pitching a judgment assignment manual that walks through finding, researching, evaluating, negotiating and purchasing judgments before collecting a single payment [t_Wf5tSZn4s @ 00:00:43]. Across all three, ownership of the judgment comes first and collection tactics come second.",
             "The second point of agreement: a deal only bites if the court has the paper. Lance's assignment form gets signed in front of a notary, mailed back, then sent to the court, and only after the court returns it does collection start [L2dopNFjS6s @ 00:01:04]. The Los Angeles County Department of Consumer and Business Affairs shows the same discipline on the exit side: once paid in full the creditor must immediately file SC-130, SC-290 or EJ-100, and when a lien was recorded the EJ-100 must be notarized, with a notarized original handed to the debtor to clear the county recorder [f4vDDF_EojM @ 00:03:25]. Florida appellate counsel Darthothy Easley hammered the cost of sloppy settlement paperwork, arguing under Paluchi that the court must explicitly approve the settlement agreement or incorporate it into the final judgment and explicitly reserve jurisdiction, and that a judgment entered without that continuing jurisdiction is void [2xja5hdZ134 @ 00:02:04]. Opposing counsel Tom Ward conceded under questioning that the word approved never appeared in the agreed order and that nothing in the record showed the judge read the confidential settlement before signing [2xja5hdZ134 @ 00:23:22]. The lesson every speaker converges on is the same: paperwork that never reaches the judge or the recorder is paperwork that can be attacked later.",
-            "The third consensus is the legal boundary around all this paperwork. Whalen Law Office, whose attorney sits on the State Bar of Texas UPL committee investigating these claims, flags drafting legal forms found on Google and passing them to a friend as a classic way to cross into unlicensed practice [pvEePhOPGhE @ 00:01:14]. North Texas Paralegal Institute draws the bright lines: Texas penal code section 38.123 makes unauthorized practice a class A misdemeanor, and preparing instruments that affect legal rights, quoting a contingency percentage, or evaluating whether a claim is strong stays with the licensed lawyer [nFhwr1E6-NE @ 00:00:23]. The same institute warns that drafting a deed for a friend without supervision is unauthorized practice 'even with no fee' [9nntBUk_Poo @ 00:02:22]. Alex of The Proper Person, a software engineer who represents people only where specific codes permit it, draws a personal working line: no preparing and signing other people's pleadings and no predicting exactly what will happen in their case, but explaining what was done in Alex's own case and giving procedural answers like computing time feels safe [DfQbJSuzkUQ @ 00:02:46]. Across all four, the pattern is consistent: facts and procedure are fair game, while legal judgment applied to somebody else's matter is not."
+            "The third consensus is the legal boundary around all this paperwork. Whalen Law Office, whose attorney sits on the State Bar of Texas UPL committee investigating these claims, flags drafting legal forms found on Google and passing them to a friend as a classic way to cross into unlicensed practice [pvEePhOPGhE @ 00:01:14]. North Texas Paralegal Institute draws the bright lines: Texas penal code section 38.123 makes unauthorized practice a class A misdemeanor, and preparing instruments that affect legal rights, quoting a contingency percentage, or evaluating whether a claim is strong stays with the licensed lawyer [nFhwr1E6-NE @ 00:00:23]. The same institute warns that drafting a deed for a friend without supervision is unauthorized practice 'even with no fee' [9nntBUk_Poo @ 00:02:22]. Alex of The Proper Person, a software engineer who represents people only where specific codes permit it, draws a personal working line: no preparing and signing other people's pleadings and no predicting exactly what will happen in their case, but explaining what was done in Alex's own case and giving procedural answers like computing time feels safe [DfQbJSuzkUQ @ 00:02:46]. Across all four, the pattern is consistent: facts and procedure are fair game, while legal judgment applied to somebody else's matter is not. [2xja5hdZ134 @ 00:09:13]"
           ],
           "table": {
             "caption": "Where practitioners line up on assignment paperwork and legal boundaries",
@@ -1380,7 +1380,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Moves the working collectors lead with",
-            "body": "Small sequencing choices made by the operators below decide whether the paper turns into cash or sits in a drawer.",
+            "body": "Small sequencing choices made by the operators below decide whether the paper turns into cash or sits in a drawer. [InfoUSA1 — OjrZdehs8Xk @ 00:08:00]",
             "items": [
               "Hit the debtor's driver's license first: Lance submits the suspension paperwork before any other collection step on a fresh assignment [Judgment Recovery Training Online — L2dopNFjS6s @ 00:02:44].",
               "Only send notices to debtors with a verified asset, and print the court location and case number on the label so the right person self-identifies and calls in [InfoUSA1 — OjrZdehs8Xk @ 00:08:00].",
@@ -1539,7 +1539,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Paper or Money Moves",
-            "body": "Each gate below comes from a trap a practitioner hit or watched someone else hit: unenforceable paperwork, statutory penalties, license exposure, and dead-paper purchases.",
+            "body": "Each gate below comes from a trap a practitioner hit or watched someone else hit: unenforceable paperwork, statutory penalties, license exposure, and dead-paper purchases. [The Proper Person — DfQbJSuzkUQ @ 00:04:01]",
             "items": [
               "Do not start collection until the assignment of judgment is signed before a notary, filed, and returned by the court [Judgment Recovery Training Online — L2dopNFjS6s @ 00:04:17].",
               "On full payment, file SC-130, SC-290, or EJ-100 right away, and never let a debtor's written demand sit 14 days; use a notarized EJ-100 if a lien was recorded [Los Angeles County Consumer and Business Affairs — f4vDDF_EojM @ 00:00:49].",
@@ -1871,7 +1871,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "033f6fc9063cfaea"
+      "revision": "030da14ad30e9dc8"
     },
     {
       "id": "Q3",
@@ -1925,7 +1925,7 @@
           "heading": "1. The Practitioner Consensus",
           "paragraphs": [
             "Every practitioner who addressed the question frames the judgment as a starting line, not a finish. Calhoun School of Law puts winning at 'about halfway' and notes the court goes 'hands-off' once the ruling issues [ObrPaCTQ6ZQ @ 00:00:00]. Eric Nano of the Sacramento County Public Law Library tells creditors that getting the judgment was 'possibly the easy part,' using the Better Off Dead paperboy who is owed $2 and never collects as the warning [bX8Hhszjuxs @ 00:00:45]. The consensus fix is to think about collection before filing. Timothy Anenberger on The National Law Review panel says to ask whether the defendant is judgment-proof, map assets, and use provisional remedies such as attachment up front, because debtors abscond, transfer, and dissipate assets 'all the time' [R3nWxu374QE @ 00:02:25]. Attorney Michael Ehline is blunter: do not sue without insurance or a known asset, and remember a settlement is not a judgment [jPO9_I_LBSw @ 00:00:00]. Jeffrey Leon closes the same loop from the panel, pulling Dun & Bradstreet reports so the client avoids suing a 'dry hole.' The operator baseline is therefore an asset thesis before a complaint, with insurance, bank relationships, and real property identified before the debtor has a chance to move them.",
-            "The core toolkit repeats almost word for word across jurisdictions. Will of Downs Law lists three primary Georgia methods: record a fifa with the superior court as a lien on real or personal property, garnish wages or bank funds, and run post-judgment discovery for documents and a sworn asset statement [K1KakWduA04 @ 00:00:23]. Calhoun School of Law names the same three instruments, liens, writs of execution and writs of garnishment, and adds that writs must be localized where the property sits, Chicago versus Dallas [ObrPaCTQ6ZQ @ 00:02:02]. Hendershot Cowart puts post-judgment discovery first in Texas to locate non-exempt assets, then layers writs of execution, garnishment, turnover orders and, last, a receiver [-kyDpaMUqFY @ 00:00:03]. The Sterling Firm opens with a written demand, then picks among a debtor appearance order, a writ of execution, and an abstract of judgment that creates a lien [UV-WyQ1-NC4 @ 00:01:01]. Across all four, the lien is the passive anchor and garnishment is the active cash tool. Will is explicit that a lien 'doesn't necessarily get you paid right then,' but forces payoff when the debtor sells or refinances, which is why operators record it immediately and run garnishment and discovery in parallel rather than waiting on a sale.",
+            "The core toolkit repeats almost word for word across jurisdictions. Will of Downs Law lists three primary Georgia methods: record a fifa with the superior court as a lien on real or personal property, garnish wages or bank funds, and run post-judgment discovery for documents and a sworn asset statement [K1KakWduA04 @ 00:00:23]. Calhoun School of Law names the same three instruments, liens, writs of execution and writs of garnishment, and adds that writs must be localized where the property sits, Chicago versus Dallas [ObrPaCTQ6ZQ @ 00:02:02]. Hendershot Cowart puts post-judgment discovery first in Texas to locate non-exempt assets, then layers writs of execution, garnishment, turnover orders and, last, a receiver [-kyDpaMUqFY @ 00:00:03]. The Sterling Firm opens with a written demand, then picks among a debtor appearance order, a writ of execution, and an abstract of judgment that creates a lien [UV-WyQ1-NC4 @ 00:01:01]. Across all four, the lien is the passive anchor and garnishment is the active cash tool. Will is explicit that a lien 'doesn't necessarily get you paid right then,' but forces payoff when the debtor sells or refinances, which is why operators record it immediately and run garnishment and discovery in parallel rather than waiting on a sale. [Casengine App — 5rA-sJpvgAY @ 00:08:06]",
             "Speed is the third point of agreement, bounded by the appeal clock. The Private Investigator Videos operator says to wait out the 30 to 60 day appeal window before seizing anything, but to start the asset search immediately [q-khGCaOPck @ 00:00:56]. Calhoun School of Law gives the same sequence: let the appellate timeframe run out, then start the next day [ObrPaCTQ6ZQ @ 00:01:16]. Scott Bernstein explains why the next day matters: debtors stretch payables across two or three vendors suing at once, and 'it's a race once you have the judgment to see who can collect first,' so nobody should sit on the paper [R3nWxu374QE @ 00:07:07]. Timothy Anenberger adds the bankruptcy penalty for slowness: an unrecorded judgment leaves the creditor unsecured when the debtor files [R3nWxu374QE @ 00:45:03]. The window is long but not unlimited. The Sterling Firm treats a judgment as valid for 10 years and renewable, Calhoun says at least 10 years extendable by 10 more with interest accruing, the investigator cites limitation periods of 5, 10 or 20 years, and SQE1window gives 6 years. The shared rule is to record fast, search during the appeal window, and calendar renewal before the clock expires. [Law Frog RN, Esq. — NL1hJNjxmU4 @ 00:10:29]"
           ],
           "table": {
@@ -2045,7 +2045,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Leverage Moves the Practitioners Actually Use",
-            "body": "Small moves from the panel, the investigator, and the self-help attorney that widen the net before and after judgment.",
+            "body": "Small moves from the panel, the investigator, and the self-help attorney that widen the net before and after judgment. [The National Law Review — R3nWxu374QE @ 00:31:20]",
             "items": [
               "Mine your own client for the debtor's bank: check copies, wire remittances, and the bank references on the original credit application [The National Law Review — R3nWxu374QE @ 00:05:05].",
               "Serve banks with garnishment even when you are not sure an account exists there [The National Law Review — R3nWxu374QE @ 00:15:27].",
@@ -2204,7 +2204,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Clear These Four Gates Before Spending on Enforcement",
-            "body": "Every gate below comes from a trap a practitioner reported. Clear them before the first levy, lien, or garnishment goes out, and again before any payment is booked as closed.",
+            "body": "Every gate below comes from a trap a practitioner reported. Clear them before the first levy, lien, or garnishment goes out, and again before any payment is booked as closed. [Calhoun School of Law — ObrPaCTQ6ZQ @ 00:01:16]",
             "items": [
               "Confirm insurance or a known, reachable asset exists before suing, because a judgment against a dry hole only adds fees [Attorney Michael Ehline — jPO9_I_LBSw @ 00:00:00].",
               "Record the judgment immediately so a bankruptcy filing does not leave you unsecured behind faster creditors [The National Law Review — R3nWxu374QE @ 00:47:09].",
@@ -2536,7 +2536,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "52e0fe93ae4b1bb1"
+      "revision": "c65c9edf46050bb3"
     },
     {
       "id": "Q4",
@@ -2550,7 +2550,7 @@
       "subtitle": "Orders of examination (ORAPs), citations to discover assets, judgment summons, post-judgment discovery, exam preparation and question lists, Mr. Grey's courthouse exam tactics, contempt for non-appearance, and pursuing \"judgment-proof\" debtors",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Creditor-side attorneys, collectors, and skip tracers converge on one point: the debtor examination or citation to discover assets forces the debtor under oath, and a no-show escalates to contempt and a warrant that is not an arrest for the debt itself. Street mechanics are specific: Sacramento's AT-138/EJ-125 order costs $60, reaches 150 miles, and needs a good-reason affidavit if repeated within 120 days; Cook County runs SEC 1803 forms plus Attachments A and E with mandatory personal service. Skip tracers script nine asset categories with 2-, 3-, and 4-year lookbacks, while Mr. Grey subpoenas anyone holding $250 or more for the debtor. Disagreements are sharp: Mr. Grey openly intimidates, Santiago Cueto rejects threats, and HELPS Law Group calls exams wasted against debtors whose income is protected. [HELPS Law Group — m3ELQTLjg20 @ 00:03:55] [Sacramento County Public Law Library — HrhPbWDRBVU @ 00:05:46] [People Locator Skip Tracing — 6mK0uU9RBO8 @ 00:01:36] [Mr. Grey Judgment Enforcement — 09e6Gzw3S0U @ 00:01:21]",
+      "executive_summary": "Creditor-side attorneys, collectors, and skip tracers converge on one point: the debtor examination or citation to discover assets forces the debtor under oath, and a no-show escalates to contempt and a warrant that is not an arrest for the debt itself. Street mechanics are specific: Sacramento's AT-138/EJ-125 order costs $60, reaches 150 miles, and needs a good-reason affidavit if repeated within 120 days; Cook County runs SEC 1803 forms plus Attachments A and E with mandatory personal service. Skip tracers script nine asset categories with 2-, 3-, and 4-year lookbacks, while Mr. Grey subpoenas anyone holding $250 or more for the debtor. Disagreements are sharp: Mr. Grey openly intimidates, Santiago Cueto rejects threats, and HELPS Law Group calls exams wasted against debtors whose income is protected. [HELPS Law Group — m3ELQTLjg20 @ 00:03:55] [Sacramento County Public Law Library — HrhPbWDRBVU @ 00:05:46] [People Locator Skip Tracing — 6mK0uU9RBO8 @ 00:01:36] [Mr. Grey Judgment Enforcement — 09e6Gzw3S0U @ 00:01:21] [HrhPbWDRBVU @ 00:01:19]",
       "key_metrics": [
         {
           "label": "Sacramento Examination Order Filing Cost",
@@ -2712,7 +2712,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Street-Tested Leverage Moves From the Exam Room",
-            "body": "These are the timing, recording, and third-party moves practitioners use to convert sworn testimony into money before the debtor can react.",
+            "body": "These are the timing, recording, and third-party moves practitioners use to convert sworn testimony into money before the debtor can react. [People Locator Skip Tracing — nwM1K55PtXM @ 00:00:16]",
             "items": [
               "Move fast after the exam: the examination tips the debtor off and funds may migrate to a different bank, so act immediately afterward [Sacramento County Public Law Library — HrhPbWDRBVU @ 00:05:46].",
               "Video-record the judgment debtor exam; Mr. Grey says the goal is to make the debtor cry, grown men included, and that judges know the speaker for it [Mr. Grey Judgment Enforcement — 09e6Gzw3S0U @ 00:00:39].",
@@ -2814,7 +2814,7 @@
           "heading": "Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
             "The first trap is the exam itself. The Sacramento County Public Law Library warns that ordering a debtor in tips them off. Money can migrate to a different bank before the creditor moves, so levies have to follow quickly once questioning exposes where the cash sits [HrhPbWDRBVU @ 00:05:46]. Service is the second choke point. Fitzgerald & Campbell stress that the order must be personally served, not mailed, because the exam compels both appearance and documents showing where the debtor banks, works, lives, and what they own [rSqWVX1naKw @ 00:00:25]. People Locator Skip Tracing treats current address information from a professional skip trace as a prerequisite to landing that service at all [leX2BIpiyNQ @ 00:00:33]. Courtroom 1401 at the Daley Center spells out what a sloppy packet costs. Incorrect service means re-service, and the citation stays inactive until it is served. A failed personal service requires an alias citation, and an unserved citation cannot be continued, so a continuance order is wasted paper [RHS2h5dUkHk @ 00:04:15]. The same courtroom denies relief to anyone ignoring its standing orders and requires Attachments A and E inside the served packet. Every week lost to a bad address or a defective packet hands the debtor another week to reposition money.",
-            "The second trap is a question worded too narrowly. On AceOfCoins, an advisor coaches a caller who opened an LLC solely in the caller's own name ahead of Colorado interrogatories. The advisor says the entity can stay off the answers unless a question names it, then states flatly, 'I'll lie if they can never discover it' [3qP0K9KK5G8 @ 00:03:37]. The same advisor recommends adding a family member to turn the entity into a 'nominee LLC,' so a creditor's writ reaches only the caller's distributions [3qP0K9KK5G8 @ 00:04:56]. Santiago Cueto sees the same moves from the creditor side: debtors lie, drive leased Mercedes, and park a million-dollar home in a spouse's name. In one example, a debtor deeded a home to a spouse the day after judgment. Cueto attacks those moves with Uniform Voidable Transactions Act claims and with reverse veil piercing built on commingling, ignored formalities, or personal use of company funds [W9UHSaFUIn8 @ 00:05:54]. People Locator Skip Tracing counters with systematic coverage of every asset category. The exam then produces either the asset or 'a record of denial' that sets up a perjury or fraudulent transfer case [6mK0uU9RBO8 @ 00:00:00]. Examiners who ask explicitly about every LLC, every entity held by family, and every transfer close that gap.",
+            "The second trap is a question worded too narrowly. On AceOfCoins, an advisor coaches a caller who opened an LLC solely in the caller's own name ahead of Colorado interrogatories. The advisor says the entity can stay off the answers unless a question names it, then states flatly, 'I'll lie if they can never discover it' [3qP0K9KK5G8 @ 00:03:37]. The same advisor recommends adding a family member to turn the entity into a 'nominee LLC,' so a creditor's writ reaches only the caller's distributions [3qP0K9KK5G8 @ 00:04:56]. Santiago Cueto sees the same moves from the creditor side: debtors lie, drive leased Mercedes, and park a million-dollar home in a spouse's name. In one example, a debtor deeded a home to a spouse the day after judgment. Cueto attacks those moves with Uniform Voidable Transactions Act claims and with reverse veil piercing built on commingling, ignored formalities, or personal use of company funds [W9UHSaFUIn8 @ 00:05:54]. People Locator Skip Tracing counters with systematic coverage of every asset category. The exam then produces either the asset or 'a record of denial' that sets up a perjury or fraudulent transfer case [6mK0uU9RBO8 @ 00:00:00]. Examiners who ask explicitly about every LLC, every entity held by family, and every transfer close that gap. [W9UHSaFUIn8 @ 00:03:28]",
             "The third trap is spending hard on a thin file or losing the bench. Mr. Grey Judgment Enforcement ran a four bank levy strategy on a drunk-driving judgment. The speaker then summed up the proceeds as 'maybe we'll be able to buy a couple of burgers,' with no dollar figure given [499-NK9hWnc @ 00:01:40]. The same operator dealt with a Tempe creditor holding a Craigslist rental-scam judgment against a landlord who 'doesn't own the property.' The speaker told the creditor 'we're never gonna collect,' refused the requested 50/50 split because the case sat low on the totem pole, and countered with 'just give me the judgment' [09e6Gzw3S0U @ 00:00:20]. Robert S. Bernstein on Five Minute Legal Master Series has clients pay discovery costs in advance or agree to reimburse them, noting that many states let those costs and fees be added to the judgment [_O0Yt0qGF-k @ 00:04:11]. Courtroom conduct carries its own bill. In a Kitchen Court Cases hearing, Judge Sylvia Holmes fined plaintiff Mark Alpert $100 for direct contempt for talking over the bench. The judge ruled that the plaintiff takes nothing over a failure to itemize the deposit, calling that duty 'the absolute clear line in this case' [nRWberpO6tg @ 02:27:03]. Treble damages died because both sides 'acted in bad faith,' leaving the defendant $2,350."
           ],
           "table": {
@@ -2873,7 +2873,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Pre-Exam Kill Switches",
-            "body": "Clear these four checks before calendaring any examination or citation, because each one maps to a failure that practitioners report in the field.",
+            "body": "Clear these four checks before calendaring any examination or citation, because each one maps to a failure that practitioners report in the field. [Sacramento County Public Law Library — HrhPbWDRBVU @ 00:05:46] [HrhPbWDRBVU @ 00:13:16]",
             "items": [
               "Run the skip trace and asset investigation first, so service lands and cross-examination has ammunition [People Locator Skip Tracing — nwM1K55PtXM @ 00:00:16].",
               "Personally serve the full packet with standing-order Attachments A and E, because mail or email service needs a special order [Courtroom 1401, Daley Center — RHS2h5dUkHk @ 00:03:32].",
@@ -3205,7 +3205,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "138a8da7d018a5ea"
+      "revision": "e36c4fefe05b55be"
     },
     {
       "id": "Q5",
@@ -3394,7 +3394,7 @@
               "step": 4,
               "title": "Apply funds and file the satisfaction",
               "action": "Credit turned-over funds against the judgment and file a partial or full satisfaction.",
-              "detail": "The bank turns funds over to the sheriff, who passes them to the creditor. The creditor applies the money to the judgment and issues a partial or full satisfaction [Bobby Benjy — a13Ojjc6ruw @ 00:05:11]"
+              "detail": "The bank turns funds over to the sheriff, who passes them to the creditor. The creditor applies the money to the judgment and issues a partial or full satisfaction [Bobby Benjy — a13Ojjc6ruw @ 00:05:11] [Verdict — aWnv0AR52jY @ 00:17:03]"
             }
           ]
         },
@@ -3522,7 +3522,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Pre-Levy Operator Gate",
-            "body": "Run these four checks before committing filing fees and sheriff time to a garnishment or levy, because each one is a place the practitioners watched collections stall or reverse.",
+            "body": "Run these four checks before committing filing fees and sheriff time to a garnishment or levy, because each one is a place the practitioners watched collections stall or reverse. [Consumer Warrior — YmCEqLCbD3s @ 00:04:40] [Verdict — aWnv0AR52jY @ 00:17:03]",
             "items": [
               "Run the interest math before relying on a 10 percent garnishment; at 28 to 30 percent contract interest the balance can grow every month and the garnishment never ends [Consumer Warrior — YmCEqLCbD3s @ 00:04:40].",
               "Confirm the employer computes the withholding correctly; in Georgia a botched amount by any small sum can make the employer liable for the entire debt [Law Office of Jeffrey B. Kelly — cHsptp1ujiI @ 00:02:54].",
@@ -3854,7 +3854,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "4a5767fd3d9d78c9"
+      "revision": "472adb585fcf0c9c"
     },
     {
       "id": "Q6",
@@ -4028,7 +4028,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Field Edges From the Collectors and Title Desks",
-            "body": "Small moves that collections attorneys and title searchers say decide whether a judgment lien gets found, attaches, and gets paid.",
+            "body": "Small moves that collections attorneys and title searchers say decide whether a judgment lien gets found, attaches, and gets paid. [Bobby Benjy — hJmfkC9gu4c @ 00:04:43]",
             "items": [
               "Skip the record-everywhere approach and record in the major counties such as LA, Orange, and San Francisco plus every county where your research shows the debtor owns land; a recorded abstract waits and attaches retroactively when the debtor buys later [Bobby Benjy — hJmfkC9gu4c @ 00:05:35]",
               "Read every instrument type under the owner's name, not just deeds and mortgages; that is the difference between finding a judgment lien and missing it [Hidden Power Files — -HFzhDO6v-A @ 00:06:17]",
@@ -4187,7 +4187,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Pre-Recording And Pre-Closing Kill Checks",
-            "body": "Run these four checks before recording an abstract, before relying on a clean chain, and before writing off a lien as dead.",
+            "body": "Run these four checks before recording an abstract, before relying on a clean chain, and before writing off a lien as dead. [Hidden Power Files — -HFzhDO6v-A @ 00:02:02] [Bobby Benjy — hJmfkC9gu4c @ 00:03:15]",
             "items": [
               "Confirm the search read every instrument type under the current owner and every prior owner name, plus any separate judgment index or docket, before treating the chain as unencumbered [Hidden Power Files — -HFzhDO6v-A @ 00:04:56].",
               "Confirm the debtor's real estate is worth more than what is owed on it; with no equity the judgment lien has nothing to attach to and the play becomes waiting for a refinance [Five Minute Legal Master Series — V5NrY_biljg @ 00:02:02].",
@@ -4503,7 +4503,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "019db0a15a4eb149"
+      "revision": "1682211bf87b8f36"
     },
     {
       "id": "Q7",
@@ -4517,7 +4517,7 @@
       "subtitle": "PI investigation strategies, locating bank accounts and offshore assets (Joe Dickerson, OffshoreAlert), skip tracing at scale and with data, free skip tracing, process-server asset secrets, and searching PACER, CourtListener, Bloomberg, and federal and bankruptcy dockets",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Judgment-recovery operators converge on one rule: build the asset map from records before the debtor knows you are coming. Joe Dickerson pegs uncollected civil judgments at 80 percent and attacks them with 24-to-36-month bank subpoenas, UCC lender trails, mortgage-escrow insurance schedules and coordinated multi-county subpoena days. Tim Santoni layers trash pulls and 4-7 days of surveillance on top of baseline property and lien searches. Data operators at Arbeit U and Receivables Info warn that skip tracing is an agency's second-largest expense, so vendors must be waterfall-ranked, re-skipped and cut on portfolio-level KPIs. On the court-record side, PACER runs roughly 10 cents a page with fees waived under $30 a quarter, while CourtListener's RECAP archive is free. Disagreements center on PACER's free threshold, database-only skipping versus field work, and free one-at-a-time lookups versus paid bulk data. [ShadowAnyone — esyMX8o3OR0 @ 00:02:53] [2ApchMyxmWg @ 00:01:31] [j34w1ZyVNSc @ 00:26:19]",
+      "executive_summary": "Judgment-recovery operators converge on one rule: build the asset map from records before the debtor knows you are coming. Joe Dickerson pegs uncollected civil judgments at 80 percent and attacks them with 24-to-36-month bank subpoenas, UCC lender trails, mortgage-escrow insurance schedules and coordinated multi-county subpoena days. Tim Santoni layers trash pulls and 4-7 days of surveillance on top of baseline property and lien searches. Data operators at Arbeit U and Receivables Info warn that skip tracing is an agency's second-largest expense, so vendors must be waterfall-ranked, re-skipped and cut on portfolio-level KPIs. On the court-record side, PACER runs roughly 10 cents a page with fees waived under $30 a quarter, while CourtListener's RECAP archive is free. Disagreements center on PACER's free threshold, database-only skipping versus field work, and free one-at-a-time lookups versus paid bulk data. [ShadowAnyone — esyMX8o3OR0 @ 00:02:53] [2ApchMyxmWg @ 00:01:31] [j34w1ZyVNSc @ 00:26:19] [ShadowAnyone — esyMX8o3OR0 @ 00:04:19]",
       "key_metrics": [
         {
           "label": "Uncollected Civil Judgments",
@@ -4677,7 +4677,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Leverage Points Most Collectors Never Pull",
-            "body": "Four moves practitioners use to read a debtor's behavior and break open protected money before the other side reacts.",
+            "body": "Four moves practitioners use to read a debtor's behavior and break open protected money before the other side reacts. [OffshoreAlert — j34w1ZyVNSc @ 00:06:01] [j34w1ZyVNSc @ 00:12:36]",
             "items": [
               "Read the open and close dates on a federal docket first: a 4-month case is short, while a case running over a year tells you the party litigates [Steve Vondran — qlw161ht_Kw @ 00:00:49].",
               "Put credit triggers on accounts: a car-loan or mortgage application means the debtor is acting right now, but only if you build a follow-up process around the alert [Arbeit U — d5DXPK2ggSk @ 00:05:17].",
@@ -4715,8 +4715,8 @@
         {
           "heading": "Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
-            "Practitioners do not agree on what federal docket access actually costs, and that split decides how aggressively an operator pulls documents. Tommy from DocketDrafter prices PACER at about 10 cents a page and says, as his own belief, that users get $15 of free downloads per quarter [ARBpLFKK8iA @ 00:03:59]. ShadowAnyone's Larry K. quotes 10 to 20 cents a page and says the free account is billed quarterly only if it reaches $30, after which the balance resets [esyMX8o3OR0 @ 00:02:53]. County Portal states the same $30-per-quarter waiver for bankruptcy pulls [IDWN8CuNtfA @ 00:00:51], while Badwolf Unincorporated quotes \"10 cents or 3 cents\" a page, roughly $3 per 30 pages. The playbooks also split on workarounds. Tommy pushes the CourtListener RECAP archive because any document bought through the RECAP extension becomes free for everyone, so the cheapest pull is the one somebody else already paid for [ARBpLFKK8iA @ 00:04:26]. County Portal goes the other way on middlemen: third-party record sites simply run PACER and charge more, so the move is to register direct at pacer.uscourts.gov. The working rule both camps share is to exhaust the free layer first, then pay per page only for the filings that actually move the asset hunt forward. [LmiTRGMtKr0 @ 00:15:55]",
-            "The bigger split is whether data vendors or field work find the debtor. Chris Ball on Arbeit U treats skip tracing as a vendor-management problem: buying \"public data\" alone means you are only buying on price, so the edge comes from better matching or unique sources, such as one vendor that ran Walmart employment verifications [d5DXPK2ggSk @ 00:02:26]. Joey Wilkins on the Receivables Info panel says data that once sat across tax assessor sites and manual skip services is now consolidated into one or two sources, and his shop puts TransUnion at the top of its vendor waterfall [PSWN-POX4Uc @ 00:38:40]. Anthony DeMario of Skip Tracers pushes back hard: a lot of skip tracing services rely solely on online databases, but databases only tell part of the story, so his team layers social media, employment records, utility bills, and surveillance on top [UqntxJnXdto @ 00:04:46]. Tim Santoni goes furthest from the screen, pulling publicly available residential trash for mailed financial statements and running four to seven days of lifestyle surveillance to document movements, contacts, and bank visits before a debtor exam or bank levy [rDAzEvzlcbo @ 00:00:58]. Jacob Blank sits at the budget end, swapping a 10-cent paid skip for a free reverse address lookup on cyberbackgroundchecks.com.",
+            "Practitioners do not agree on what federal docket access actually costs, and that split decides how aggressively an operator pulls documents. Tommy from DocketDrafter prices PACER at about 10 cents a page and says, as his own belief, that users get $15 of free downloads per quarter [ARBpLFKK8iA @ 00:03:59]. ShadowAnyone's Larry K. quotes 10 to 20 cents a page and says the free account is billed quarterly only if it reaches $30, after which the balance resets [esyMX8o3OR0 @ 00:02:53]. County Portal states the same $30-per-quarter waiver for bankruptcy pulls [IDWN8CuNtfA @ 00:00:51], while Badwolf Unincorporated quotes \"10 cents or 3 cents\" a page, roughly $3 per 30 pages. The playbooks also split on workarounds. Tommy pushes the CourtListener RECAP archive because any document bought through the RECAP extension becomes free for everyone, so the cheapest pull is the one somebody else already paid for [ARBpLFKK8iA @ 00:04:26]. County Portal goes the other way on middlemen: third-party record sites simply run PACER and charge more, so the move is to register direct at pacer.uscourts.gov. The working rule both camps share is to exhaust the free layer first, then pay per page only for the filings that actually move the asset hunt forward. [LmiTRGMtKr0 @ 00:15:55] [j34w1ZyVNSc @ 00:04:36]",
+            "The bigger split is whether data vendors or field work find the debtor. Chris Ball on Arbeit U treats skip tracing as a vendor-management problem: buying \"public data\" alone means you are only buying on price, so the edge comes from better matching or unique sources, such as one vendor that ran Walmart employment verifications [d5DXPK2ggSk @ 00:02:26]. Joey Wilkins on the Receivables Info panel says data that once sat across tax assessor sites and manual skip services is now consolidated into one or two sources, and his shop puts TransUnion at the top of its vendor waterfall [PSWN-POX4Uc @ 00:38:40]. Anthony DeMario of Skip Tracers pushes back hard: a lot of skip tracing services rely solely on online databases, but databases only tell part of the story, so his team layers social media, employment records, utility bills, and surveillance on top [UqntxJnXdto @ 00:04:46]. Tim Santoni goes furthest from the screen, pulling publicly available residential trash for mailed financial statements and running four to seven days of lifestyle surveillance to document movements, contacts, and bank visits before a debtor exam or bank levy [rDAzEvzlcbo @ 00:00:58]. Jacob Blank sits at the budget end, swapping a 10-cent paid skip for a free reverse address lookup on cyberbackgroundchecks.com. [County Portal — IDWN8CuNtfA @ 00:00:51]",
             "Joe Dickerson, interviewed by Hanna Hasl-Kelchner, attacks the standard litigation reflex of opening with depositions, interrogatories, and subpoenas duces tecum. He says early discovery tips off the debtor and \"should be malpractice,\" so operators should answer about 80 percent of their questions from records first and use the remaining 20 percent to put perjury on the record [ha0J206Xt6k @ 00:11:03]. His alternative is a \"D-Day\": 20 subpoenas served by 20 process servers across 15 counties in 5 states inside one to two days, after which any asset move becomes a fraudulent transfer that can be unwound [ha0J206Xt6k @ 00:16:57]. Tim Santoni instead carries surveillance evidence into the judgment debtor exam itself as leverage [rDAzEvzlcbo @ 00:01:10]. The trust question splits professionals too. On OffshoreAlert, Dickerson describes an attorney who wrongly told a client that a revocable trust blocked collection; his experience is that revocable trusts are an alter ego of the settlor with no asset protection, while irrevocable trusts generally carry 100 percent protection unless fraudulent conveyance can be proven and the transaction unwound [2ApchMyxmWg @ 00:03:58]. Dickerson also rejects chasing monthly checks alone, pushing turnover orders on the oil and gas royalty or rental property itself."
           ],
           "table": {
@@ -4836,7 +4836,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Stop Checks Before Any Levy, Skip Buy, or Docket Pull",
-            "body": "Each gate below comes from a loss, a zero balance, or a wasted spend that a named practitioner reported firsthand.",
+            "body": "Each gate below comes from a loss, a zero balance, or a wasted spend that a named practitioner reported firsthand. [OffshoreAlert — j34w1ZyVNSc @ 00:26:19]",
             "items": [
               "Before any bank levy, subpoena 24 to 36 months of credits and debits including wire transfers; never garnish blind [Hanna Hasl-Kelchner — ha0J206Xt6k @ 00:13:28].",
               "If balances read zero more than once, hunt for a nightly sweep and garnish the holding company's any and all banks [OffshoreAlert — j34w1ZyVNSc @ 00:26:19].",
@@ -5168,7 +5168,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "dcf5a539df5a5315"
+      "revision": "e8dd1aa978558143"
     },
     {
       "id": "Q8",
@@ -5342,7 +5342,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Moves the collectors actually run",
-            "body": "Four field tactics the practitioners describe for turning a domesticated or recognized judgment into recovered money faster.",
+            "body": "Four field tactics the practitioners describe for turning a domesticated or recognized judgment into recovered money faster. [LTS Law Firm Channel — cv-rg7aHsRE @ 00:01:27]",
             "items": [
               "Fire garnishment writs at about 10 banks at once instead of guessing one account; each writ costs roughly $50 to $100 to serve [Haber Law — ZdVZvPMh4qM @ 00:19:17]",
               "If the debtor and the assets are already in Florida, sue there directly rather than domesticating a judgment with service defects that invite a 'do-over' [Haber Law — ZdVZvPMh4qM @ 00:10:13]",
@@ -5501,7 +5501,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill-Switch Checks Before Spending a Dollar on Enforcement",
-            "body": "Each check traces to a loss, reversal or bottleneck a practitioner reported firsthand; clear all four before filing.",
+            "body": "Each check traces to a loss, reversal or bottleneck a practitioner reported firsthand; clear all four before filing. [LTS Law Firm Channel — cv-rg7aHsRE @ 00:06:50]",
             "items": [
               "Pull the originating state's limitation period and renewal history first; the 2003 Arizona judgment registered in Florida in 2006 lapsed unrenewed in 2008 and execution was not sought until 2012 [Florida Trust, Real Estate, Probate, & Foreclosure — 9x7_I2ygY9E @ 00:25:40].",
               "If the defendant sits overseas, answer the three questions first (membership, objections and declarations, language and format), because skipping the Hague route gets service quashed and defaults vacated [The Global Process Server — SUlnLzzcvIk @ 00:00:47].",
@@ -5833,7 +5833,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "e346166bd45dcfa0"
+      "revision": "3d8515f79c609b18"
     },
     {
       "id": "Q9",
@@ -5847,7 +5847,7 @@
       "subtitle": "Bankruptcy basics and Chapter 11 restructuring, the claims process and bar dates, optimizing creditor recoveries, debtor mistakes, judgments under New York bankruptcy, buying distressed assets, and bankruptcy claims trading economics and risks",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Claims-trading practitioners agree the game is played on general unsecured, vendor and customer claims, bought from sellers who need cash now rather than a slow, uncertain distribution later. Buyers range from $4B funds to high-net-worth individuals and crypto traders, chasing either a distribution above the price paid or control of votes and plans. Street numbers anchor the trade: Joe Sarachek's firm bought FTX claims at 9 cents in a case that traded at 10 cents and now sits at 150%; a classic trade claim is bought at 50 hoping for 70; a seller weighs $5K today against a $20K claim paid over seven years. The bar date (about 70 days, 180 for government) kills late claims outright. Panelists split on who holds the information edge, whether 99% of sellers keep claim risk, and whether infirmities travel with the claim or are severed by a sale. [The National Law Review — dGbPfDmUGhk @ 00:43:42] [lSw0SJbVp-A @ 00:44:36] [lSw0SJbVp-A @ 00:09:02] [The National Law Review — aQwpKSW3PEA @ 00:01:51] [lSw0SJbVp-A @ 00:34:02] [The National Law Review — dGbPfDmUGhk @ 00:11:14]",
+      "executive_summary": "Claims-trading practitioners agree the game is played on general unsecured, vendor and customer claims, bought from sellers who need cash now rather than a slow, uncertain distribution later. Buyers range from $4B funds to high-net-worth individuals and crypto traders, chasing either a distribution above the price paid or control of votes and plans. Street numbers anchor the trade: Joe Sarachek's firm bought FTX claims at 9 cents in a case that traded at 10 cents and now sits at 150%; a classic trade claim is bought at 50 hoping for 70; a seller weighs $5K today against a $20K claim paid over seven years. The bar date (about 70 days, 180 for government) kills late claims outright. Panelists split on who holds the information edge, whether 99% of sellers keep claim risk, and whether infirmities travel with the claim or are severed by a sale. [The National Law Review — dGbPfDmUGhk @ 00:43:42] [lSw0SJbVp-A @ 00:44:36] [lSw0SJbVp-A @ 00:09:02] [The National Law Review — aQwpKSW3PEA @ 00:01:51] [lSw0SJbVp-A @ 00:34:02] [The National Law Review — dGbPfDmUGhk @ 00:11:14] [Fairmax Law , a Debt Relief Law Firm — 2eXm6HnwE1g @ 00:00:49]",
       "key_metrics": [
         {
           "label": "FTX Claim Entry Price",
@@ -5947,7 +5947,7 @@
         {
           "heading": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
-            "Sarachek's entry workflow starts with monitoring the services that track 3001E transfer notices, but he warns that in a case like Saks, with more than 2,500 vendors, the unsecured claims were worthless [dGbPfDmUGhk @ 00:36:12]. When the paper is live, the numbers move fast and the field gets crowded. His firm bought FTX claims at 9 cents on the dollar at the outset, in a case that traded around 10 cents and now sits at 150%, and Karp reports the FTX auction drew 40 interested parties at roughly 15 cents [dGbPfDmUGhk @ 00:11:14]. Separately, Karp counts 45 funds inside the FTX data room, while Rutenberg says some buyers embargo the Rule 3001(e) filing and simply accept the counterparty risk that comes with it [lSw0SJbVp-A @ 00:26:53]. The anonymity kit also includes participation agreements, SPVs and a law-firm dropbox that receives the checks, and Sarachek's bidding tactic is to copy Silver Point and beat them by a point [dGbPfDmUGhk @ 00:14:34]. The advanced panel also notes the deal documents themselves are now far more standard and shorter than ever before. The operating pattern across both panels is consistent: watch the transfer notices, size the case before anything else, and know exactly who else is bidding before naming a price.",
+            "Sarachek's entry workflow starts with monitoring the services that track 3001E transfer notices, but he warns that in a case like Saks, with more than 2,500 vendors, the unsecured claims were worthless [dGbPfDmUGhk @ 00:36:12]. When the paper is live, the numbers move fast and the field gets crowded. His firm bought FTX claims at 9 cents on the dollar at the outset, in a case that traded around 10 cents and now sits at 150%, and Karp reports the FTX auction drew 40 interested parties at roughly 15 cents [dGbPfDmUGhk @ 00:11:14]. Separately, Karp counts 45 funds inside the FTX data room, while Rutenberg says some buyers embargo the Rule 3001(e) filing and simply accept the counterparty risk that comes with it [lSw0SJbVp-A @ 00:26:53]. The anonymity kit also includes participation agreements, SPVs and a law-firm dropbox that receives the checks, and Sarachek's bidding tactic is to copy Silver Point and beat them by a point [dGbPfDmUGhk @ 00:14:34]. The advanced panel also notes the deal documents themselves are now far more standard and shorter than ever before. The operating pattern across both panels is consistent: watch the transfer notices, size the case before anything else, and know exactly who else is bidding before naming a price. [1PpzRRYapuA @ 00:11:18]",
             "Once a price is set, the contract carries the risk. Karp lists the standard kit in a claims transfer agreement: representations, indemnities, put rights priced at the purchase rate plus interest, and holdbacks, and the panel says to expect mutual big-boy waivers in just about every claims transfer agreement [dGbPfDmUGhk @ 00:27:51]. The National Law Review risk segment spells out what those tools are guarding against. A claim can be designated and disallowed for voting, equitably subordinated to the bottom of the waterfall for the holder's conduct, or blocked entirely by an unpaid preference, since preferences are pre-petition transfers a debtor can claw back under section 547 and an unpaid one bars the claim from sharing in recoveries [aQwpKSW3PEA @ 00:02:11]. The panel frames every purchase as carrying two risks, the claim itself and the case, using a $50K suitcase example and noting that Lehman allowed $800K on a $1M claim [lSw0SJbVp-A @ 00:29:07]. The panel also tags that risk as comparable to the risk people take buying the bonds. Rutenberg's diligence warning is concrete: a client bought the wrong claim, a guarantee claim versus one with no guarantee [lSw0SJbVp-A @ 00:40:05]. The buyer needs a contractual remedy for each of these, because indemnities only shift the problem into counterparty risk on the seller. [dGbPfDmUGhk @ 00:33:07] [1PpzRRYapuA @ 00:11:18]",
             "The unit economics start with the cost of filing itself. Lanquist and Patel put the cost of a proof of claim in the hundreds of dollars against a recovery of about 25%, so a $1,000 claim yields $250 spread over five years, and 50% of Chapter 13 cases dismiss [1PpzRRYapuA @ 00:14:17]. They lay out three filing models: in-house keeps 100% of the recovery at the highest upfront cost, a contingent vendor takes a cut, and a claim sale hands it to buyers who may return dismissed accounts, with some checks as small as 25 cents [1PpzRRYapuA @ 00:11:18]. G2's counterpoint is automation: auto-generating forms saves about 80% of the time across roughly 40 fields per form. Christensen gives the seller's side of the same calculation: $5K now versus a $20K claim paid over seven years [lSw0SJbVp-A @ 00:44:36]. At the far end of the payoff curve, Plain Finance dramatizes a $2,400 purchase of a $2.8M allowed claim showing zero recovery; a hidden $7.6M capacity-reservation fee drove a $5M settlement, and after $1.4M in costs the remaining $3.6M paid 50 cents on the dollar, delivering $1.4M to the claim and $1,379,200 net of the buyer's own costs [i54UmAtM9Y0 @ 00:15:03]. The plain-vanilla baseline remains the trade-claim spread: buy at 50, hope for 70. [G2 Risk Solutions — 1PpzRRYapuA @ 00:20:01]"
           ],
@@ -6007,7 +6007,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "How the claims desks actually find, price and protect paper",
-            "body": "Field tactics the claims buyers and recovery operators run on live cases.",
+            "body": "Field tactics the claims buyers and recovery operators run on live cases. [The National Law Review — dGbPfDmUGhk @ 00:11:14]",
             "items": [
               "Watch the 3001E transfer-notice services to see who is selling, then size the case before bidding; in Saks, with more than 2,500 vendors, the unsecured claims were worthless [The National Law Review — dGbPfDmUGhk @ 00:36:12]",
               "Price against the leading fund: Sarachek copies Silver Point and beats them by a point, using participation agreements, SPVs or a law-firm dropbox for checks to stay anonymous [The National Law Review — dGbPfDmUGhk @ 00:14:34]",
@@ -6166,7 +6166,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Clear These Four Traps Before Funding or Filing a Claim",
-            "body": "Each gate below comes from a loss, reversal or disallowance the practitioners reported firsthand. A claim that fails any one of them gets repriced or passed.",
+            "body": "Each gate below comes from a loss, reversal or disallowance the practitioners reported firsthand. A claim that fails any one of them gets repriced or passed. [Plain Finance — i54UmAtM9Y0 @ 00:03:31]",
             "items": [
               "Match the claim to the right obligor and guarantee before wiring funds, because a client bought the wrong claim (guarantee versus none) [The National Law Review — lSw0SJbVp-A @ 00:40:05].",
               "Run preference, conduct and subordination diligence on the selling holder, and demand a contractual remedy if an unpaid section 547 preference exists [The National Law Review — aQwpKSW3PEA @ 00:02:11].",
@@ -6514,7 +6514,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "c6717629d829151e"
+      "revision": "501860970eab3cf4"
     },
     {
       "id": "Q10",
@@ -6568,7 +6568,7 @@
           "title": "Section 1: The Practitioner Consensus",
           "paragraphs": [
             "Every operator who walked through a commercial file describes the same staircase, and nobody skips the first step. Thomas Higgins Limited opens with a letter before action giving the debtor 7 days to pay, carrying the name, address and amount owed, and recommends a solicitor send it; the firm flags that this letter is not a court order, so its force comes entirely from what it threatens next [MxMjZqkhltA @ 00:01:02]. Shergroup TV runs 30 days of emails, letters and phone calls under its collection tier before issuing a free letter before action, then hands the survivors to its SRA-regulated legal arm and finally its enforcement arm [aPUKKsyL_NM @ 00:02:33]. Taurus Collections frames the threat of litigation as the lever that drags evasive debtors to the mediation table, while calling the lawsuit itself the nuclear option [PQz21Mf4OZc @ 00:02:09]. The Business Disputes Register lays out the US version of the same ladder as four plays: mediation for quality disputes, a contingency agency, small claims, and going public with a $20 dispute filing that stays up until the invoice settles [bgQht-y6jWY @ 00:01:53]. The consensus is sequencing: cheap pressure first, court second, enforcement last, with each rung making the next threat credible to a debtor who has already ignored the polite reminders.",
-            "Practitioners agree the late-paying business debtor is rarely confused; it is stalling, and time works against the creditor. Fair Capital's skit runs the standard script: resend the invoice that already went out three times, at 60 days 'speak with my partner,' at 90 days 'we'll see,' and a business owner admits having to spend another year chasing those balances alone [svZlO-c19tA @ 00:01:33]. Mike Martinez, who built a 160-person agency, puts numbers on it: roughly 90% of the people on the files are refusing to pay and not cooperating, and only about 10% did not know they owed anything [3AJVt6F_pYQ @ 00:09:25]. Martinez tells businesses to assign delinquent receivables to an agency after six months of delinquency rather than letting them rot in-house [3AJVt6F_pYQ @ 00:10:27]. Retrievables Collection Attorneys pushes the front end earlier still, with explicit contracts carrying payment deadlines and late-payment consequences, follow-ups as the due date nears, and collections treated as customer service that balances firmness with empathy [YT8Fu3qHWM0 @ 00:00:17]. The shared baseline is written terms before the sale, a collection clock that starts on the first day of lateness, and zero patience for repeated excuses that only buy the debtor more time to move money elsewhere.",
+            "Practitioners agree the late-paying business debtor is rarely confused; it is stalling, and time works against the creditor. Fair Capital's skit runs the standard script: resend the invoice that already went out three times, at 60 days 'speak with my partner,' at 90 days 'we'll see,' and a business owner admits having to spend another year chasing those balances alone [svZlO-c19tA @ 00:01:33]. Mike Martinez, who built a 160-person agency, puts numbers on it: roughly 90% of the people on the files are refusing to pay and not cooperating, and only about 10% did not know they owed anything [3AJVt6F_pYQ @ 00:09:25]. Martinez tells businesses to assign delinquent receivables to an agency after six months of delinquency rather than letting them rot in-house [3AJVt6F_pYQ @ 00:10:27]. Retrievables Collection Attorneys pushes the front end earlier still, with explicit contracts carrying payment deadlines and late-payment consequences, follow-ups as the due date nears, and collections treated as customer service that balances firmness with empathy [YT8Fu3qHWM0 @ 00:00:17]. The shared baseline is written terms before the sale, a collection clock that starts on the first day of lateness, and zero patience for repeated excuses that only buy the debtor more time to move money elsewhere. [3AJVt6F_pYQ @ 00:12:12]",
             "The hardest consensus point is that winning a judgment is the middle of the job, not the end of it. The Tribe's secured-transactions lecture is blunt that a judgment is not a lien, and lays out the unsecured creditor's five steps: judgment, discover assets, paperwork, levy, sheriff sale [r1sk4alg3RM @ 00:28:03]. The same lecture warns that the sheriff will not search for assets on the creditor's behalf, which is exactly why debtor depositions built around a dozen pointed questions matter [r1sk4alg3RM @ 00:30:03]. Richard Evans of Evanns Collection Law Firm, citing '20 30 $40 million' in judgment debt collected or satisfied over 10-plus years, treats every file as a mystery: the firm knows which private school a debtor's kids attend and their names, and traces how the tuition is paid to find collectible money, including against debtors hiding behind attorneys, corporations and LLCs [XOwPGudMeaY @ 00:01:32]. Shergroup TV closes the loop with physical leverage, describing enforcement agents removing goods and hauling a debtor's car away on a low loader [aPUKKsyL_NM @ 00:08:54]. Across UK and US speakers the rule holds: paper wins nothing until someone locates an asset and a sheriff, bailiff or enforcement officer actually seizes it."
           ],
           "table": {
@@ -6630,7 +6630,7 @@
           "paragraphs": [
             "The pricing grid is where the operators get specific. Shergroup TV prices its collection tier as no collect, no fee at 15% plus VAT with no take-on fee, and tells clients to rewrite their terms of business so those collection costs become recoverable from the customer instead of eaten by the creditor [aPUKKsyL_NM @ 00:01:38]. On enforcement, Shergroup routes judgments over £600 to the High Court with a fixed fee that was £161 at recording and is mostly recovered from the debtor, while sub-£600 work stays no collect, no fee [aPUKKsyL_NM @ 00:07:37]. In the US, The Business Disputes Register quotes agencies at 20-25% of the amount collected for debts over $2,000, with no enforcement power but success often above 50 percent; small claims limits run $2,000 to $15,000 depending on the state, and larger claims mean an attorney costing thousands of dollars plus separate enforcement costs on top [bgQht-y6jWY @ 00:00:38]. Taurus Collections prices the fork directly: mediation fees split 50/50 at $1,500 to $5,000 per day for a total in the low thousands, against litigation retainers of $10k, $20k or $50k and a discovery phase billed at $400 to $600 an hour that runs into tens of thousands before expert witnesses are even hired [PQz21Mf4OZc @ 00:03:10].",
             "The UK court track is mapped step by step, and each step carries its own hard deadline. Thomas Higgins Limited files a county court claim form once the letter before action expires, giving the debtor 14 days to respond, and decides whether to accept an offered payment plan depending on the relationship with that customer [MxMjZqkhltA @ 00:02:02]. Ignore the claim and a county court judgment lands on the public register of judgments, orders and fines for 6 years, removable only if paid within one month, which hands the creditor a sharp reputational deadline to wave at the debtor [MxMjZqkhltA @ 00:02:19]. Enforcement splits by size: Thomas Higgins instructs the county court bailiff for debts under £600 and the High Court enforcement officer for anything larger, holding a winding-up order as the last resort against company debtors [MxMjZqkhltA @ 00:02:58]. Shergroup TV names the instrument as a writ of control, the document known as fieri facias until 2004, and runs it through a dedicated enforcement tier sitting behind its collection and legal tiers [aPUKKsyL_NM @ 00:06:24]. The operator takeaway is a calendar rather than a feeling: 7 days on the letter, 14 days on the claim, one month to clear the judgment, then bailiffs or enforcement officers at the door.",
-            "Inside the agency, the mechanics are people, scripts and data. Mike Martinez hires off a scripted Indeed ad through a three-stage interview, starts classes of at least five with a one-hour orientation, trains on the CRM, the script, rebuttals and call recordings, and has new hires on the phones by the end of day one with managers coaching; anyone who cannot figure it out in the first few days is not right for the role [3AJVt6F_pYQ @ 00:19:02]. Martinez treats speed as king, arguing that the operation that moves faster simply makes more money [3AJVt6F_pYQ @ 00:16:59]. Will Turner of TEC Services builds the skip-trace side as a data waterfall: exclusionary scrubs for deceased, bankruptcy and litigious debtors first, then recovery scores, then skip tracing, drawing on about 120 data sources connected to the platform [1M9DIxuxJGA @ 00:06:21]. Turner insists on keeping part of the inventory permanently in A/B testing and retesting no less than quarterly, because five vendors run in a different order produce very different outcomes and contact data decays fast enough that no strategy stays optimal for long [1M9DIxuxJGA @ 00:19:59]. The street version: hire fast, put collectors on live calls immediately, and never trust last quarter's data order."
+            "Inside the agency, the mechanics are people, scripts and data. Mike Martinez hires off a scripted Indeed ad through a three-stage interview, starts classes of at least five with a one-hour orientation, trains on the CRM, the script, rebuttals and call recordings, and has new hires on the phones by the end of day one with managers coaching; anyone who cannot figure it out in the first few days is not right for the role [3AJVt6F_pYQ @ 00:19:02]. Martinez treats speed as king, arguing that the operation that moves faster simply makes more money [3AJVt6F_pYQ @ 00:16:59]. Will Turner of TEC Services builds the skip-trace side as a data waterfall: exclusionary scrubs for deceased, bankruptcy and litigious debtors first, then recovery scores, then skip tracing, drawing on about 120 data sources connected to the platform [1M9DIxuxJGA @ 00:06:21]. Turner insists on keeping part of the inventory permanently in A/B testing and retesting no less than quarterly, because five vendors run in a different order produce very different outcomes and contact data decays fast enough that no strategy stays optimal for long [1M9DIxuxJGA @ 00:19:59]. The street version: hire fast, put collectors on live calls immediately, and never trust last quarter's data order. [1M9DIxuxJGA @ 00:08:38]"
           ],
           "table": {
             "caption": "Collection Levers, Stated Numbers and Tools",
@@ -6688,7 +6688,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Field Tactics From the Operators",
-            "body": "Small execution details the practitioners use to find money, keep data clean, and keep tools running.",
+            "body": "Small execution details the practitioners use to find money, keep data clean, and keep tools running. [Retrievables Collection Attorneys — YT8Fu3qHWM0 @ 00:02:23]",
             "items": [
               "Follow the tuition money: knowing which private school a debtor's kids attend, and how that tuition gets paid, can lead straight to a collectible account [Evanns Collection Law Firm — XOwPGudMeaY @ 00:01:32]",
               "Open the asset deposition with blunt questions, including 'how much money do you have on you today,' as part of a 12-question discovery run [The Tribe — r1sk4alg3RM @ 00:32:51]",
@@ -6728,7 +6728,7 @@
           "paragraphs": [
             "The sharpest split is over whether a third-party agency earns its cut. The Business Disputes Register puts agency fees at 20 to 25 percent of the amount collected on debts over $2,000, concedes agencies hold no enforcement power, and still reports success \"often above 50 percent\" [bgQht-y6jWY @ 00:00:38]. Zindo takes the opposite line: what agencies \"can do is harass,\" they \"don't work,\" and they ruin the creditor's name, so it pitches its own model of getting paid in 30 days with no upfront cost [Xpf-6IU1qtQ @ 00:00:35]. Mike Martinez, whose agency is licensed in every state, sets his own benchmark: assign him a million-dollar file and he expects to recover $170,000 to $350,000 in the first few months, and he tells businesses to place delinquent receivables with an agency after six months of delinquency [3AJVt6F_pYQ @ 00:10:08]. Shergroup competes on price instead, running a no collect, no fee tier at 15 percent plus VAT with no take-on fee, working the account through 30 days of emails, letters and calls before a free letter before action [aPUKKsyL_NM @ 00:01:38]. The real decision is when to hand off and at what percentage, weighed against how many months an operator is willing to keep chasing the same invoice alone.",
             "On escalation, the mediation camp and the court camp read the same debtor differently. Taurus Collections argues the threat of litigation is what draws evasive debtors to the table, prices mediation at $1,500 to $5,000 per day with the fee split 50/50, and sets that against litigation retainers of $10k, $20k or $50k, 12 to 18 months to judgment and roughly another year if there is an appeal [PQz21Mf4OZc @ 00:02:54]. Its core claim is that it sees \"a much higher rate of people voluntarily complying with a mediated settlement than with a court order that was forced on them\" [PQz21Mf4OZc @ 00:07:16]. The Business Disputes Register reserves mediation for quality disputes, notes some courts offer it free while otherwise it runs \"well over a thousand dollars,\" and points creditors toward small claims, where limits run $2,000 to $15,000 by state and the creditor self-represents [bgQht-y6jWY @ 00:00:20]. Thomas Higgins Limited lays out a straight UK court ladder instead: a seven-day letter before action, a county court claim with 14 days to respond, a CCJ, then a bailiff's warrant of control, with a winding-up order kept as the last resort [MxMjZqkhltA @ 00:02:58]. Mediation buys confidentiality and payment plans; court buys a public, binary result. [PQz21Mf4OZc @ 00:06:33]",
-            "Practitioners split hard on what a UCC filing is for. The Tribe treats collateral as the line between two collection worlds: an unsecured creditor grinds through judgment, asset discovery, paperwork, levy and sheriff sale, while a secured party can use self-help repossession and sale under 9-609 and 9-610, and exemptions do not defeat the security interest [r1sk4alg3RM @ 00:42:03]. Credit Commerce & Currency frames the UCC-1 from the same lender side: filed with the Secretary of State in the borrower's state, public record, valid five years though that varies by state, continuable, and able to choke new funding because lenders are reluctant to take second position [TEEr5IdEtHY @ 00:01:18]. R.E.A.D.Y. Nation runs a different playbook, calling the UCC-1 \"not about a loan,\" splitting the all-caps debtor \"strawman\" from the living secured party and trustee, and building filings around \"two planes of law\" [CPZ9XWAJAIY @ 00:05:17]. Even so, R.E.A.D.Y. Nation keeps the core mechanics conventional: the security agreement creates the interest, the UCC-1 perfects it, both are needed, and \"first in time, first in right\" sets priority [CPZ9XWAJAIY @ 00:07:07]. For a commercial creditor trying to move collateral, The Tribe and Credit Commerce treat the filing strictly as lender security for an obligation, not as a filing against one's own name."
+            "Practitioners split hard on what a UCC filing is for. The Tribe treats collateral as the line between two collection worlds: an unsecured creditor grinds through judgment, asset discovery, paperwork, levy and sheriff sale, while a secured party can use self-help repossession and sale under 9-609 and 9-610, and exemptions do not defeat the security interest [r1sk4alg3RM @ 00:42:03]. Credit Commerce & Currency frames the UCC-1 from the same lender side: filed with the Secretary of State in the borrower's state, public record, valid five years though that varies by state, continuable, and able to choke new funding because lenders are reluctant to take second position [TEEr5IdEtHY @ 00:01:18]. R.E.A.D.Y. Nation runs a different playbook, calling the UCC-1 \"not about a loan,\" splitting the all-caps debtor \"strawman\" from the living secured party and trustee, and building filings around \"two planes of law\" [CPZ9XWAJAIY @ 00:05:17]. Even so, R.E.A.D.Y. Nation keeps the core mechanics conventional: the security agreement creates the interest, the UCC-1 perfects it, both are needed, and \"first in time, first in right\" sets priority [CPZ9XWAJAIY @ 00:07:07]. For a commercial creditor trying to move collateral, The Tribe and Credit Commerce treat the filing strictly as lender security for an obligation, not as a filing against one's own name. [MM_dCPRf9LE @ 00:20:55] [Hanna Hasl-Kelchner — ha0J206Xt6k @ 00:19:04]"
           ],
           "table": {
             "caption": "Side-by-side playbooks where practitioners take different routes on the same commercial debt",
@@ -6847,11 +6847,11 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Any Escalation Step",
-            "body": "Each gate comes straight from a loss, reversal or exposure a practitioner reported firsthand. Clear all four before moving an account up the ladder.",
+            "body": "Each gate comes straight from a loss, reversal or exposure a practitioner reported firsthand. Clear all four before moving an account up the ladder. [Saul Ewing LLP — MM_dCPRf9LE @ 00:20:55] [Retrievables Collection Attorneys — YT8Fu3qHWM0 @ 00:02:23]",
             "items": [
               "Before filing suit, put the litigation threat on the table through mediation or a letter before action, because suing first cannot be undone [Taurus Collections (UK) Ltd — PQz21Mf4OZc @ 00:08:12].",
               "Do not lay hands on debtor property without a perfected security interest; an unsecured creditor who takes property commits conversion and must go through levy and sheriff sale [The Tribe — r1sk4alg3RM @ 00:09:38].",
-              "Process every representation letter the day it arrives; a two-week delay plus one unwanted letter was enough for standing in Sixty v. IQ Data [Saul Ewing LLP — MM_dCPRf9LE @ 00:32:32].",
+              "Process every representation letter the day it arrives; a two-week delay plus one unwanted letter was enough for standing in Sixty v. IQ Data [Saul Ewing LLP — MM_dCPRf9LE @ 00:32:32]. [3AJVt6F_pYQ @ 00:12:12]",
               "Refresh skip and contact data on at least a quarterly retest cycle and never trust creditor-provided data alone, since 60 to 70 percent is wrong after two years [Receivables Info | Debt Collection News — 1M9DIxuxJGA @ 00:24:47]."
             ]
           }
@@ -6865,7 +6865,7 @@
         "Assign delinquent receivables to a collection agency once they hit six months of delinquency [Danny Klein — 3AJVt6F_pYQ @ 00:10:27].",
         "Build the data waterfall in order: exclusionary scrubs for deceased, bankruptcy and litigious debtors, then recovery scores, then skip tracing [Receivables Info | Debt Collection News — 1M9DIxuxJGA @ 00:06:21].",
         "Trace lifestyle spending such as which private school the debtor's kids attend and how that tuition is paid [Evanns Collection Law Firm — XOwPGudMeaY @ 00:01:32].",
-        "Submit unpaid judgments up to six years old for an enforcement review and route judgments over £600 to the High Court [Shergroup TV — aPUKKsyL_NM @ 00:12:07]."
+        "Submit unpaid judgments up to six years old for an enforcement review and route judgments over £600 to the High Court [Shergroup TV — aPUKKsyL_NM @ 00:12:07]. [aPUKKsyL_NM @ 00:08:54]"
       ],
       "statutory_citations": [
         {
@@ -7179,7 +7179,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "dc041babd9191809"
+      "revision": "ab92dd3375df09b6"
     },
     {
       "id": "Q11",
@@ -7295,10 +7295,10 @@
           "paragraphs": [
             "Aaron Swift's bronze-tier case is the cleanest street workflow on record, the 'blocking and tackling' files that keep the lights on. Intake filters each consumer into litigation, disputes, or a credit-repair affiliate partner, then the firm sends third-party collectors a letter by fax or email [owpVxkqEbEk @ 00:03:10]. Swift stresses it is not a validation letter, which only matters inside the first 30 days; it is built on Reg F, restricts contact channels and times such as 5:00 to 8:00 p.m., and disputes the debt. The trap then springs on its own. The collector kept texting, and the credit reports never marked the account disputed. Loman confirms the second hook: when a collector tradeline such as LVNV or Portfolio Recovery is disputed, it must be marked disputed [n3SZjPQDSHc @ 00:14:16]. Swift's payout on those two technical violations: about $4,000 of debt forgiven, the tradeline deleted, $1,000 in statutory damages, roughly $4,500 in attorney fees, and about $450 to the affiliate as contract paralegal [owpVxkqEbEk @ 00:05:22]. Swift calls the result a debt almost completely erased like it never existed. The unit economics are the point. A low-dollar file with a fax letter and two missed obligations funds the attorney, the affiliate, and a near-total debt wipe for the client.",
             "Once a file goes to suit, John Watts lays out the procedural rhythm. He files in state court 99.9 percent of the time because of Spokeo standing arguments, and defendants, who get 30 days to answer or remove, remove 99.9 percent of the time [Ce0D7z4zJFo @ 00:00:30]. Motions to dismiss are often baseless because 'it makes the lawyers money,' so he usually amends the complaint as of right instead. Discovery then runs through interrogatories, document requests, requests for admission, and depositions, followed by summary judgment with damages usually left to the jury [Ce0D7z4zJFo @ 00:03:32]. At trial he calls the collector's own witnesses, and the collector's motion for judgment as a matter of law has always been denied in his trials. Swift tempers the trial math: the vast majority, 99 percent or more, never reach trial [owpVxkqEbEk @ 00:01:14]. Brian Parker shows what discovery can surface on the other side. Deposing collection attorney Bradley Johnson, he extracted that the firm files about 50 suits a week, roughly 10 a day, off a form complaint with an auto-generated summons, scrubbing through LexisNexis for deceased, new addresses, bankruptcy, and active military [RwXTJhX-rxo @ 00:21:52]. Volume filing on templates is exactly what deposition questioning is built to expose.",
-            "The balance itself is the next attack surface. Loman's hospital-debt workflow starts with a HIPAA request for medical records including billing, because the collector is not required to itemize under 'G' of the FDCPA, then pulls an insurance accounting of what was paid; he routinely finds double billing and code changes [n3SZjPQDSHc @ 00:41:14]. Host Hannah Locklear was charged $16 for one ibuprofen pill and got the debt lowered after demanding an itemized statement, and Loman has a client billed $6,000 for a $300 IV. Brian Parker hunts the same inflation through §1692f: every charge must sit inside the four corners of the contract, and an unauthorized 25% collection fee is a violation [YYdsx06msa0 @ 00:03:38]. He also stacks claims, since false credit reporting under §1692e8 supports an FCRA claim too, so 'you can hit them twice' [YYdsx06msa0 @ 00:01:13]. Parker frames these as strict-liability violations. None of this works without proof of delivery. Jermaine, drawing on his time working in debt collections, insists on copying every letter and sending it certified, not regular mail or email, for a 16-digit tracking number, because otherwise it is your word against the collector's [XSfDS_s1URg @ 00:06:09]. Many collectors, he warns, never fix errors after being called out, so the documented file is the weapon. [YYdsx06msa0 @ 00:07:04] [Solo – Resolve Your Debt — n3SZjPQDSHc @ 00:41:29]"
+            "The balance itself is the next attack surface. Loman's hospital-debt workflow starts with a HIPAA request for medical records including billing, because the collector is not required to itemize under 'G' of the FDCPA, then pulls an insurance accounting of what was paid; he routinely finds double billing and code changes [n3SZjPQDSHc @ 00:41:14]. Host Hannah Locklear was charged $16 for one ibuprofen pill and got the debt lowered after demanding an itemized statement, and Loman has a client billed $6,000 for a $300 IV. Brian Parker hunts the same inflation through §1692f: every charge must sit inside the four corners of the contract, and an unauthorized 25% collection fee is a violation [YYdsx06msa0 @ 00:03:38]. He also stacks claims, since false credit reporting under §1692e8 supports an FCRA claim too, so 'you can hit them twice' [YYdsx06msa0 @ 00:01:13]. Parker frames these as strict-liability violations. None of this works without proof of delivery. Jermaine, drawing on his time working in debt collections, insists on copying every letter and sending it certified, not regular mail or email, for a 16-digit tracking number, because otherwise it is your word against the collector's [XSfDS_s1URg @ 00:06:09]. Many collectors, he warns, never fix errors after being called out, so the documented file is the weapon. [Solo – Resolve Your Debt — n3SZjPQDSHc @ 00:44:11] [YYdsx06msa0 @ 00:07:04]"
           ],
           "table": {
-            "caption": "Street mechanics, tools, and hard numbers practitioners actually use [YYdsx06msa0 @ 00:07:04] [Solo – Resolve Your Debt — n3SZjPQDSHc @ 00:41:29]",
+            "caption": "Street mechanics, tools, and hard numbers practitioners actually use [Solo – Resolve Your Debt — n3SZjPQDSHc @ 00:44:11] [YYdsx06msa0 @ 00:07:04]",
             "headers": [
               "Mechanic",
               "Exact Number or Tool",
@@ -7353,7 +7353,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small Moves That Turn Contact Into Claims",
-            "body": "The practitioners repeatedly show that the claim is built in the small moments: what the consumer says on the phone, what gets preserved, and what the collector leaves in a voicemail.",
+            "body": "The practitioners repeatedly show that the claim is built in the small moments: what the consumer says on the phone, what gets preserved, and what the collector leaves in a voicemail. [SeniorLiving.Org — 9RtU4rpS3pw @ 00:05:51]",
             "items": [
               "Never say 'okay' to a collector's offer to call back; Jansen says that reply counts as consent to further contact [SeniorLiving.Org — 9RtU4rpS3pw @ 00:06:29]",
               "Screenshot and preserve every collector text, because contact continuing after a 'stop' reply is actionable [SeniorLiving.Org — 9RtU4rpS3pw @ 00:08:21]",
@@ -7393,7 +7393,7 @@
           "paragraphs": [
             "The sharpest split on call frequency is whether seven attempts in seven days is a wall or a tripwire. Kaiser Jansen, appearing on SeniorLiving.Org, frames it as absolute: \"now debt collectors can only attempt to call you seven times in seven days that's it,\" and adds that the count runs per account, so a consumer carrying five accounts can absorb up to 35 calls in a week [9RtU4rpS3pw @ 00:05:51]. Night Ferry reads the same rule as a presumption of violation rather than a hard cap, and notes that texts and emails are not counted toward it, though each must still offer a simple opt-out [7HVra7o-cZg @ 00:03:24]. Jeff Loman of Guardian Litigation Group pushes the frequency fight further, citing case law where 18 calls in a single day were not treated as harassing unless the collector actually spoke with the consumer [n3SZjPQDSHc @ 00:08:09]. Michael Stillman, past president of the NCBA, attacks the rule from the collection-bar side: after a right-party contact, no further contact is allowed within seven days without consent, which collides head-on with judges who order a hallway call, prompting the attorney to ask the bench, \"are you also going to indemnify me\" [9VNthZZ6JNk @ 00:08:37].",
             "Practitioners also split on how dangerous a single payment is on old paper. Jansen tells SeniorLiving.Org viewers that a payment resets the statute of limitations in \"almost every state,\" naming Texas as the exception, and pairs that with the ban on threatening suit over time-barred debt [9RtU4rpS3pw @ 00:17:58]. WealthCurve opens with a narrower warning that paying can restart the clock only \"in some states,\" puts typical limitation periods at three to six years, and points to a 2023 CFPB advisory barring suit threats on time-barred debt [cKYmFnf_o2Q @ 00:04:42]. Loman widens the trigger list beyond money: a payment, a payment plan, or even an admission can reset the clock, and the statute only limits lawsuits, so collection can continue \"forever\" while credit reporting runs seven years [n3SZjPQDSHc @ 00:29:22]. Brian Parker of KillDebt takes the most aggressive posture on threatened suits under section 1692e5, telling consumers to \"wait it out\" when a collector threatens litigation, and stressing that nobody can be garnished without a judgment [YYdsx06msa0 @ 00:07:04]. The playbook choice is stark: Jansen and Loman treat any engagement on stale debt as a reset risk, while Parker treats an empty threat of suit as a strict-liability violation in its own right.",
-            "The paperwork camp splits hardest on how much to demand from a collector. Meet Jermaine, drawing on time spent working in debt collections, hands out a free four-letter bundle covering pay to delete, goodwill, cease and desist, and debt validation [XSfDS_s1URg @ 00:00:19]. Loman flatly rejects the 28-item validation demands circulating online: \"That is absolutely not the law,\" explaining that only three items are required, and warning that a written pay-for-delete can get an attorney classed as a credit repair organization, so the safer route is getting deletion by email or informally [n3SZjPQDSHc @ 00:34:56]. Attorney Aaron Swift runs a third playbook, sending third-party collectors a letter by fax or email that is explicitly not a validation letter, because validation only matters inside the first 30 days; it is built on Reg F, restricts contact channels and times such as 5:00 to 8:00 p.m., and disputes the debt [owpVxkqEbEk @ 00:03:29]. Jermaine insists every letter go by certified mail for a 16-digit tracking number, because with regular mail it is \"your word against\" the collector's, while Swift reports that his letter, followed by two technical violations, wiped roughly $4,000 of debt for a bronze-tier client."
+            "The paperwork camp splits hardest on how much to demand from a collector. Meet Jermaine, drawing on time spent working in debt collections, hands out a free four-letter bundle covering pay to delete, goodwill, cease and desist, and debt validation [XSfDS_s1URg @ 00:00:19]. Loman flatly rejects the 28-item validation demands circulating online: \"That is absolutely not the law,\" explaining that only three items are required, and warning that a written pay-for-delete can get an attorney classed as a credit repair organization, so the safer route is getting deletion by email or informally [n3SZjPQDSHc @ 00:34:56]. Attorney Aaron Swift runs a third playbook, sending third-party collectors a letter by fax or email that is explicitly not a validation letter, because validation only matters inside the first 30 days; it is built on Reg F, restricts contact channels and times such as 5:00 to 8:00 p.m., and disputes the debt [owpVxkqEbEk @ 00:03:29]. Jermaine insists every letter go by certified mail for a 16-digit tracking number, because with regular mail it is \"your word against\" the collector's, while Swift reports that his letter, followed by two technical violations, wiped roughly $4,000 of debt for a bronze-tier client. [XSfDS_s1URg @ 00:06:09]"
           ],
           "table": {
             "caption": "Head-to-head practitioner splits on FDCPA and Regulation F tactics",
@@ -7512,7 +7512,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before engaging any collector",
-            "body": "Each check is drawn from losses, reversals, or traps the practitioners reported firsthand.",
+            "body": "Each check is drawn from losses, reversals, or traps the practitioners reported firsthand. [Solo – Resolve Your Debt — n3SZjPQDSHc @ 00:44:11]",
             "items": [
               "Send the written dispute early by certified mail with return receipt; never mail it on day 29 of the 30-day window [WealthCurve — cKYmFnf_o2Q @ 00:03:01].",
               "Do not answer okay to a collector's request to call back unless further contact is intended, because it counts as consent [SeniorLiving.Org — 9RtU4rpS3pw @ 00:06:29].",
@@ -7522,7 +7522,7 @@
           }
         }
       ],
-      "pull_quote": "\"So the lesson is no case is too small.\" — Consumer Law 101 by Attorney Aaron Swift (owpVxkqEbEk @ 00:06:30).",
+      "pull_quote": "\"So the lesson is no case is too small.\" — Consumer Law 101 by Attorney Aaron Swift (owpVxkqEbEk @ 00:06:30). [Alabama Consumer Protection Lawyers — z04uhB8lcJU @ 00:07:12]",
       "diagram_id": "diag-06-collection-compliance-desk",
       "action_checklist": [
         "Screenshot and preserve every collector text, reply stop to the opt-out, and treat any contact after that as actionable [SeniorLiving.Org — 9RtU4rpS3pw @ 00:08:21].",
@@ -7828,7 +7828,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "2d069192d5896a34"
+      "revision": "01f9a3d17090d521"
     },
     {
       "id": "Q12",
@@ -7944,7 +7944,7 @@
           "section_number": 2,
           "title": "Exact Street Mechanics, Tools & Numbers: Revival Audits, Arbitration Economics, and the IRS Clock",
           "paragraphs": [
-            "The sharpest street mechanic on the judgment side is the revival audit. Williams describes a booming business: collectors canvass the country for uncollected judgments, then buy them from the original creditor or another collector, or offer to collect by reviving them [4Mctc4AuqWA @ 00:00:19]. The buyer files the forms, pays any local court fee, and requests a hearing date to have the judgment revived [--FOsBTlu2E @ 00:02:37]. Williams' state-by-state revival read-through gives the deadlines to check first: Alabama 10 years, with revival required inside that 10; Florida a flat 20; Illinois seven; Kentucky 15; and Texas, startlingly, within two years [4Mctc4AuqWA @ 00:02:31]. The payoff comes when the dates do not line up. One Ohio caller faced a revival that Williams' team found sat under a 10-year revival window but was filed 12 years out, two years past the deadline. Williams says these collectors simply do not expect people to know [--FOsBTlu2E @ 00:04:17]. Williams read the list live and flagged Florida and New Hampshire for a re-check, so the figures are a starting map, not a final one. The workflow: pull the revival petition, match it to the state window, and appear to contest anything filed late.",
+            "The sharpest street mechanic on the judgment side is the revival audit. Williams describes a booming business: collectors canvass the country for uncollected judgments, then buy them from the original creditor or another collector, or offer to collect by reviving them [4Mctc4AuqWA @ 00:00:19]. The buyer files the forms, pays any local court fee, and requests a hearing date to have the judgment revived [--FOsBTlu2E @ 00:02:37]. Williams' state-by-state revival read-through gives the deadlines to check first: Alabama 10 years, with revival required inside that 10; Florida a flat 20; Illinois seven; Kentucky 15; and Texas, startlingly, within two years [4Mctc4AuqWA @ 00:02:31]. The payoff comes when the dates do not line up. One Ohio caller faced a revival that Williams' team found sat under a 10-year revival window but was filed 12 years out, two years past the deadline. Williams says these collectors simply do not expect people to know [--FOsBTlu2E @ 00:04:17]. Williams read the list live and flagged Florida and New Hampshire for a re-check, so the figures are a starting map, not a final one. The workflow: pull the revival petition, match it to the state window, and appear to contest anything filed late. [4Mctc4AuqWA @ 00:03:39]",
             "In the lawsuit phase, Skiba's highest-leverage move is forcing the case out of court and into private arbitration. The mechanics: answer the suit, get the card agreement, find the arbitration clause, and file a motion asking the court to move the case [fWHpyqQu_5M @ 00:05:34]. If the creditor has not produced the terms, Skiba points to the CFPB website's database of almost every credit card agreement ever issued, downloadable free [fWHpyqQu_5M @ 00:09:28]. The motion to compel attaches the clause and tells the judge that either party can request arbitration [7TbwIGMYgYE @ 00:05:27]. Skiba says creditors almost never invoke the clause themselves, because their model is a cheap judgment followed by garnishment. The economics are the weapon. The consumer's AAA filing fee runs about $200, while the creditor must front $2,500 to $5,000 depending on case size. That makes chasing a $3,500 claim pointless, so creditors usually dismiss or agree to a mutual walk-away [fWHpyqQu_5M @ 00:07:45]. Skiba's one condition is good faith: actually file with AAA, pay the fee, and be ready to proceed. If the creditor refuses to pay its share, AAA closes the case and the court will often dismiss. Arbitration rules are also relaxed enough for self-represented defendants; Skiba once faced an arbitrator in jeans and a T-shirt on Zoom.",
             "For tax debt the clock is federal and mechanical. Mike Sullivan, a former IRS agent, puts the collection statute at 10 years from the date of assessment. The IRS logs that as the 23C or TC 150 date, generally within six weeks of filing [go3rRhIEajA @ 00:00:56]. Bob Jablonsky, an enrolled agent in Richardson, Texas, says e-filed returns are typically assessed on the filing date. Paper returns and IRS substitute-for-return filings start the clock once processed [KU5hNE5Z2MU @ 00:01:21]. Tolling events stack on top. Sullivan lists an offer in compromise (a year plus its pending time), bankruptcy (the time spent in it), a taxpayer assistance order, and collection due process hearings that usually run three to five months. Long offers or bankruptcies can push the total to 12 years [0jHEJqFcgLA @ 00:01:41]. Jablonsky adds that bankruptcy tolls for its duration plus six months. Their tactical rule is to run the math before filing anything. At nine years and ten months past assessment, an offer only extends the clock, so letting the statute expire can be the smarter play. Repeated offers that will never be accepted just hand the IRS more time [KU5hNE5Z2MU @ 00:04:54]. At expiry, Sullivan says filed federal tax liens self-release."
           ],
@@ -8004,7 +8004,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Field Tricks the Collectors Count on You Missing",
-            "body": "Four moves practitioners use to read the collector's playbook and avoid handing them the case.",
+            "body": "Four moves practitioners use to read the collector's playbook and avoid handing them the case. [Alabama Consumer Protection Lawyers — xF2ZuR2-O4o @ 00:04:31] [xF2ZuR2-O4o @ 00:04:14]",
             "items": [
               "Never agree that you owe the debt buyer's client. A bill of sale is only part of the purchase and sale agreement, so you need the whole document to know what was bought; answer \"I do not know\" unless you have personal knowledge [Alabama Consumer Protection Lawyers — xF2ZuR2-O4o @ 00:05:45]",
               "Lawsuits that land all at once are often coordinated. Credit bureaus sell trigger reports that flag changes like buying a car or house, signaling to creditors that you may be collectible again [Consumer Warrior — fWHpyqQu_5M @ 00:11:57]",
@@ -8157,7 +8157,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Pre-Move Checks Before Touching an Old Judgment or Tax Clock",
-            "body": "Every loss reported here traces back to a missed appearance, an unverified clock, or an unforced admission. Clear these four checks before making any move on a judgment, revival notice, or IRS balance.",
+            "body": "Every loss reported here traces back to a missed appearance, an unverified clock, or an unforced admission. Clear these four checks before making any move on a judgment, revival notice, or IRS balance. [The Credit Repair Shop — 4Mctc4AuqWA @ 00:10:05]",
             "items": [
               "Calendar every answer deadline and hearing and arrive early; a missed answer ends the case, and courts handling this volume run tight ships [Consumer Warrior — fWHpyqQu_5M @ 00:02:11].",
               "On any revival notice, check the state revival window against the original judgment date before the hearing; one Ohio collector filed two years past a 10-year window [The Credit Repair Shop — --FOsBTlu2E @ 00:04:17].",
@@ -8457,11 +8457,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "fd9907d2359fd8bd"
+      "revision": "f7af1e2beeb727f2"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 74512,
+  "total_word_count": 74807,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol015_judgment_recovery_corpus.json.",
-  "updated_at": "2026-11-27T02:24:29Z"
+  "updated_at": "2026-11-27T06:24:02Z"
 }

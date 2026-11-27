@@ -72,7 +72,7 @@ On the call-booking route, Mathews adds an explicit button beneath the video tha
 
 > **INSIDER PRO-TIPS — Small execution details the operators actually use**
 > 
-> Make the requested action obvious, keep the page visually continuous, and give each visitor a relevant next step.
+> Make the requested action obvious, keep the page visually continuous, and give each visitor a relevant next step. [Ryan Mathews — mhUqtWNsZ8A @ 00:06:10]
 > - Put an explicit scroll-to-survey button below the video rather than assuming people will discover the application beneath it; Mathews reports 10–20% more applications from this change. [Ryan Mathews — mhUqtWNsZ8A @ 00:06:10]
 > - Repeat the opt-in CTA at the bottom of the supporting copy so readers do not have to scroll back up to request access. [Alex Cattoni — vC_LEc8pGp8 @ 00:07:32]
 > - Keep the button color consistent between the opt-in and pre-frame pages; Gill uses that continuity to reinforce that visitors have not been redirected to somebody else. [Joshua Gill - Bossnation Academy — lnRu8Ty8cuk @ 00:17:29]
@@ -118,7 +118,7 @@ A working entry funnel can still expose an offer problem. McAdam's earlier $1,50
 
 > **OPERATOR GATE — Check the failure that actually blocks the next sale**
 > 
-> Use the operators' observed breakdowns to inspect the handoff, the measurement, and the affordability of the offer.
+> Use the operators' observed breakdowns to inspect the handoff, the measurement, and the affordability of the offer. [Jay Neyer — sDHZObLqdzI @ 00:05:31]
 > - Open the booking page and watch the calendar load. If it leaves visitors waiting, add the explicit loading instruction McAdam introduced after watching people abandon that step. [Jamie McAdam — khf473ZL71w @ 00:05:33]
 > - Check that accepting the invitation puts the meeting and its link in the prospect's calendar; Mathews rejected the add-to-calendar implementation that omitted the meeting link. [Ryan Mathews — mhUqtWNsZ8A @ 00:15:27]
 > - Inspect conversion values and disconnected sales systems before moving budget. Neyer found $754 assigned to every phone call and a showroom system with no website linkage. [Jay Neyer — sDHZObLqdzI @ 00:02:05]

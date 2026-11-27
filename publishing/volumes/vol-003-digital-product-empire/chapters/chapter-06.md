@@ -72,7 +72,7 @@ Maik Kleinert connects the offer stack to Instagram comments rather than sending
 
 > **INSIDER PRO-TIPS — Small implementation details the builders actually use**
 > 
-> These are specific editor, workflow, and purchase-button moves demonstrated by the operators.
+> These are specific editor, workflow, and purchase-button moves demonstrated by the operators. [Marketing Mark — qUqLPLYblBI @ 00:03:11]
 > - Marketing Mark inserts a space before the first letter of the GoHighLevel bump sales-copy field because otherwise the displayed text runs into the preceding text. [Marketing Mark — qUqLPLYblBI @ 00:02:20]
 > - Marketing Mark puts wording near the upsell button explaining that the buyer will be charged upon clicking, and adds a separate refusal button. [Marketing Mark — 0u4Tmd6BlWA @ 00:02:08]
 > - Maik Kleinert checks whether the DM was already sent and whether the person already bought the product before continuing the promotional sequence. [Maik Kleinert | Content-to-Conversion Systems — pE2Z7vTYfSw @ 00:05:33]
@@ -118,7 +118,7 @@ The economics claims and headline totals are not uniform even within individual 
 
 > **OPERATOR GATE — Checks the practitioners put in front of a finished sequence**
 > 
-> Use the actual build failures and purchase-path checks shown by the operators.
+> Use the actual build failures and purchase-path checks shown by the operators. [Maik Kleinert | Content-to-Conversion Systems — pE2Z7vTYfSw @ 00:03:27]
 > - Check the physical step order after creating a Systeme.io upsell: Prompt On Fire finds it below thank-you and moves it directly after the order form. [Prompt On Fire — 2V0NDEQHG0I @ 00:01:15]
 > - Check the price copy throughout the next offer page: Social Nest Marketing's test reveals $27 in one place and $97 in another. [Social Nest Marketing — -xCVVPZu48k @ 00:14:49]
 > - Check that the strategy-call tag triggers an email with the booking link; the tag alone does not book the call. [Prompt On Fire — 2V0NDEQHG0I @ 00:03:18]

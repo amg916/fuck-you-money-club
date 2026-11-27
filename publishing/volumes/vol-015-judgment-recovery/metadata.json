@@ -60,7 +60,7 @@
   "title": "JUDGMENT RECOVERY",
   "subtitle": "Take the Assignment, Trace the Assets, Levy Every Bank, Record the Lien, and Keep the Judgment Alive Without Breaking Collection Rules",
   "chapter_count": 12,
-  "total_word_count": 74512,
+  "total_word_count": 74807,
   "expert_youtube_link_count": 212,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,25 +76,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:29Z",
+  "updated_at": "2026-11-27T06:24:02Z",
   "provenance_verification": {
     "volume_id": "vol-015-judgment-recovery",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "afe5b31414b04506e74b604421b10be424505b6650fba2995ea32863eb8ed538",
-    "content_sha256": "d6b6d2061cb5fa28c97ec69e5f37ab4b69b830eb35f3c862cb45ccbb10d973ba",
+    "content_sha256": "6197b81d851a10b449d7088e06f8e7650657d2b4e2a4157d27d0e0eeb3005cd2",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 686,
+    "total_verified_elements": 710,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "bd7bde74b408aa8a03cb7a2dacebe7d41adca847e73d5cc7decd1e51c421dc6f",
+    "claim_ledger_sha256": "a6558dc10462264fe1014242fec1c9499ec041f9b07567600a76ebc5fd44eab9",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -228,6 +228,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "43c06a34b31f04ee1c29ce77"
+    "builder_source_sha256": "46f55466b89b29c100950306"
   }
 }

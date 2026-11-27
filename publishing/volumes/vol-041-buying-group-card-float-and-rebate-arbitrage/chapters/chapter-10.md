@@ -12,7 +12,7 @@ Practitioners treat Rakuten as one layer in a stack, not a standalone income str
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Nike four-layer stack net cost | $141.10 on a $200 order (nearly 30% saved) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Everyday Money Heroes — HbZGYalSsyc @ 00:19:01] |
+| Nike four-layer stack net cost | $141.10 on a $200 order (nearly 30% saved) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Everyday Money Heroes — HbZGYalSsyc @ 00:19:01] [lfbv6SuAgRE @ 00:12:36] |
 | Points earned purely through shopping portals | ~405k points in under a year (two-player) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hoss the Points Boss — Rs3ocS_gBOI @ 00:09:06] |
 | Rakuten to Amex MR conversion | $1 = 100 Membership Rewards points | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Points Rookie — lfbv6SuAgRE @ 00:05:10] |
 | Hilton booking stack return | 23.28% back ($1,093.95 down to $839.27) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Spencer Johnson — v36IWeannUs @ 00:12:38] |
@@ -121,7 +121,7 @@ The last layer of failure is economic rather than technical. Itinerary Boss tell
 
 > **OPERATOR GATE — Four Checks Before Any Rakuten Stack Goes Live**
 > 
-> Every item below comes from a loss, reversal or warning a named practitioner reported firsthand. Clear all four before routing a large order through the portal.
+> Every item below comes from a loss, reversal or warning a named practitioner reported firsthand. Clear all four before routing a large order through the portal. [KaungFi — VAOuseYv0SI @ 00:10:07]
 > - No carried balance: Lane calls 10% back on unpaid card debt 'a loan with a coupon,' so the stack only pays if the statement is cleared in full [Points Rookie — lfbv6SuAgRE @ 00:06:03].
 > - Bilt status confirmed: without Silver status, do not set Rakuten to Bilt, because no-status accounts convert at 2:1, a 50% cut [Travel Hacking Tips WITHOUT Juggling Credit Cards — _xs_maW_2ZM @ 00:09:23].
 > - Rakuten-listed codes only: non-Rakuten coupons void the multiplier and Newegg gift cards earn nothing, so verify category terms before checkout [The BoldlyGo Podcast: Revolutionizing Your Journey — dXNdXw4A16A @ 00:33:06].

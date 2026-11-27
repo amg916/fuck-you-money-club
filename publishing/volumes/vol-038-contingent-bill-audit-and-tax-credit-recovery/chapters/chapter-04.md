@@ -74,7 +74,7 @@ Pricing is where the dollars get split. Puleo Energy, through National Utilities
 
 > **INSIDER PRO-TIPS — How the contingent auditors squeeze extra findings out of a file**
 > 
-> The working auditors win by going behind the face of the bill, pulling the full account universe, and re-checking items the client assumes were settled long ago.
+> The working auditors win by going behind the face of the bill, pulling the full account universe, and re-checking items the client assumes were settled long ago. [Daniel Burke — 4pb6YRGZx4s @ 00:06:16]
 > - Get signed authorization to download historical invoices straight from each utility rather than making the client dig up years of paper [Puleo Energy — a4dO2n1QfzQ @ 00:04:47]
 > - Comb the customer service records and the utility tariffs, not just the invoice, because that is where NUR says hidden billing errors are resolved [Vincent DiMaio — E0kxjgPAax0 @ 00:00:59]
 > - Re-verify tax exemptions every cycle, since accounts exempted from certain taxes or fees can find themselves opted back in [Daniel Burke — 4pb6YRGZx4s @ 00:04:30]
@@ -122,7 +122,7 @@ Classification and exemption drift are the slow-burn traps. Vert Energy Group sa
 
 > **OPERATOR GATE — Clear These Four Gates Before Signing or Disputing**
 > 
-> Every gate below comes from a trap a named practitioner hit or measured in the field. Clear all four before the engagement letter is signed or a dispute goes to the utility.
+> Every gate below comes from a trap a named practitioner hit or measured in the field. Clear all four before the engagement letter is signed or a dispute goes to the utility. [Oncor — yHlhF0nEJ14 @ 00:01:46] [4pb6YRGZx4s @ 00:12:20]
 > - Never approve a bill on its total alone; recalculate each line against the rate book, which is the source of truth, because internal reviews rarely go line by line [Daniel Burke — 4pb6YRGZx4s @ 00:08:21].
 > - Rebuild the demand ratchet yourself: confirm it equals 80 percent of the highest peak across the current and previous 11 months, and that months above the ratchet bill actual demand [Oncor — yHlhF0nEJ14 @ 00:01:46].
 > - Flag every estimated read, any meter that may connect to another property, and any meter broken or leaking for years before trusting the usage history [Ashokan Water Meter & Backflow — PRQE0XuoBbg @ 00:00:33].

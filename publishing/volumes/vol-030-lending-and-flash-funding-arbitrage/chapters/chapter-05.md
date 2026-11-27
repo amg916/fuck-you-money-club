@@ -74,7 +74,7 @@ The operators who play offense work the contract terms themselves. In One Percen
 
 > **INSIDER PRO-TIPS — Field moves that keep the deposit recoverable**
 > 
-> Four practitioner moves that keep the deposit on the buyer's side of the ledger.
+> Four practitioner moves that keep the deposit on the buyer's side of the ledger. [One Percent | Wholesaling Real Estate — YO8RBYT_lQ0 @ 00:02:05]
 > - Leave cosmetic items like paint and carpet at the door. Use the inspection contingency for water heater straps, HVAC, plumbing and electrical issues, so a seller refusal on real defects becomes a clean exit with the deposit [Andrew Finney Team — ND7J57hzroE @ 00:02:01]
 > - On a 10-day inspection period where the seller will not give credits or a price cut, make sure the contract is cancelled by day 9 or day 10 [Larry Mastropieri — CSHBzTZo3Yc @ 00:00:45]
 > - Only wire on instructions that came directly from the title company. When texts or emails arrive, call title yourself rather than waiting for a call [The Treasure Valley Home Show — 5lKK7iczAKk @ 00:38:18]
@@ -122,7 +122,7 @@ The last cluster of losses happens outside the contingency calendar entirely. Ch
 
 > **OPERATOR GATE — Four Checks Before Any Deposit Goes At Risk**
 > 
-> Every loss these operators reported traces back to a missed date, a stripped contingency, unsourced cash, or a hijacked wire. Clear all four before money moves.
+> Every loss these operators reported traces back to a missed date, a stripped contingency, unsourced cash, or a hijacked wire. Clear all four before money moves. [The Treasure Valley Home Show — 5lKK7iczAKk @ 00:37:58] [y9awo1XfRU4 @ 00:01:28]
 > - Calendar every contractual deadline at ratification and cancel in writing by day nine or ten of a 10-day inspection period; Mastropieri's team reads all deadlines aloud at an 8 a.m. operations call across roughly 40 live deals [Larry Mastropieri — CSHBzTZo3Yc @ 00:01:27].
 > - Never drop the loan contingency to win a multiple-bid fight, because without it the buyer is on the hook for the house whether they can afford it or not [Andrew Finney Team — ND7J57hzroE @ 00:03:18].
 > - Move any cash into a bank account 60 days before going under contract so the earnest money is sourceable and the closing credit is not backed out [The Treasure Valley Home Show — 5lKK7iczAKk @ 00:19:20].

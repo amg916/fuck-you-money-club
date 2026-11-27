@@ -67,11 +67,11 @@ These practitioners describe scale through structured data, reusable templates, 
    - The listing demonstration uses ACF field keys for dynamic display, while the article demonstration retains review before publication. [Hamida - Programmatic SEO Agency — FO1ASxHYnhE @ 00:04:44] [the digitalemania — ufTFZFvsEIM @ 00:01:42]
 4. Request links and inspect discovery
    - Provide the sitemap for internal-link suggestions and examine the site's Search Console indexing information.
-   - ClickMinded requests midfunnel linking opportunities and anchor suggestions; the digitalemania examines which pages Google has discovered and indexed. [ClickMinded — YN8hU1e3d-0 @ 00:05:30] [the digitalemania — ufTFZFvsEIM @ 00:02:34]
+   - ClickMinded requests midfunnel linking opportunities and anchor suggestions; the digitalemania examines which pages Google has discovered and indexed. [ClickMinded — YN8hU1e3d-0 @ 00:05:30] [the digitalemania — ufTFZFvsEIM @ 00:02:34] [Matt Diggity — 4DgWUgtZGqQ @ 00:03:52]
 
 > **INSIDER PRO-TIPS — Keep the data, template, and article workflows distinct**
 > 
-> These tips preserve the specific mechanics shown in the demonstrations: field mapping, formula generation, draft review, and location-specific inspection.
+> These tips preserve the specific mechanics shown in the demonstrations: field mapping, formula generation, draft review, and location-specific inspection. [the digitalemania — ufTFZFvsEIM @ 00:01:42]
 > - Copy the correct ACF field name or key into the dynamic template so the displayed listing draws from the intended property field. [Hamida - Programmatic SEO Agency — FO1ASxHYnhE @ 00:04:44]
 > - Use ChatGPT to supply spreadsheet formulas for assembling dataset-based sentences and metadata, as in the demonstrated content sheet. [Matt Diggity — 4DgWUgtZGqQ @ 00:06:57]
 > - Send the prepared article and image to WordPress as a draft and review the content there before publishing. [the digitalemania — ufTFZFvsEIM @ 00:01:42]
@@ -117,7 +117,7 @@ These practitioners describe scale through structured data, reusable templates, 
 
 > **OPERATOR GATE — Four checks drawn from the practitioners' cautions**
 > 
-> The checks below retain the speakers' stated concerns about repetition, input quality, maintenance, and expansion rather than introducing outside requirements.
+> The checks below retain the speakers' stated concerns about repetition, input quality, maintenance, and expansion rather than introducing outside requirements. [B2BSEOio — uI61LP8Ue30 @ 00:02:47]
 > - Check whether each page addresses a particular question, concern, or pain point instead of relying on a reused template with a few keyword changes. [B2BSEOio — uI61LP8Ue30 @ 00:04:48]
 > - Inspect the input data and any nuanced internal-linking opportunities that the automation may overlook. [Matt Diggity — 4DgWUgtZGqQ @ 00:04:06]
 > - Include monitoring, maintenance, updates, QA, and developer time when evaluating the generated page set. [Lorraine Pawell - SEO AEO & Content Strategy — HYZv8hDMBvw @ 00:11:11]

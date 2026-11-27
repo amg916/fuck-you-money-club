@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Operators running corporate housing from two units to 290+ agree the money sits in business-to-business demand: guests whose employer or insurer pays, staying 30 days to six months, at roughly double market rent or 30-40% above unfurnished leases. Angela Healy underwrites only units she expects to rent 80% of the time; Tim Touchette holds about 85-92%; Gabriel Wacker runs about 95%. Street mechanics center on the three-edges location rule (hospitals, highways, hotels), Wi-Fi, blackout curtains, desks and full kitchens, a one-page PDF, domain email, and a short question-led pitch to relocation managers, HR and adjusters. The splits: Healy and Touchette share vacancy with owners under management agreements, while Dr Chau and Wacker arbitrage leases; Noelle Randall starts on Airbnb first, Dr Chau abandons vacation rentals, and Jorge Garcia lines up demand before signing any lease. [Jorge Garcia | Roadmap Lodging — Ewazlh6zOLM @ 00:01:21] [ZJwE-gL3Y20 @ 00:34:26] [Noelle Randall — cJJUHWNqI-I @ 00:02:52] [Vivian Yip — DNkNK6FNKog @ 00:20:45]
+Operators running corporate housing from two units to 290+ agree the money sits in business-to-business demand: guests whose employer or insurer pays, staying 30 days to six months, at roughly double market rent or 30-40% above unfurnished leases. Angela Healy underwrites only units she expects to rent 80% of the time; Tim Touchette holds about 85-92%; Gabriel Wacker runs about 95%. Street mechanics center on the three-edges location rule (hospitals, highways, hotels), Wi-Fi, blackout curtains, desks and full kitchens, a one-page PDF, domain email, and a short question-led pitch to relocation managers, HR and adjusters. The splits: Healy and Touchette share vacancy with owners under management agreements, while Dr Chau and Wacker arbitrage leases; Noelle Randall starts on Airbnb first, Dr Chau abandons vacation rentals, and Jorge Garcia lines up demand before signing any lease. [Jorge Garcia | Roadmap Lodging — Ewazlh6zOLM @ 00:01:21] [ZJwE-gL3Y20 @ 00:34:26] [Noelle Randall — cJJUHWNqI-I @ 00:02:52] [Vivian Yip — DNkNK6FNKog @ 00:20:45] [ZJwE-gL3Y20 @ 00:14:49]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ Pricing and sales run on scripts. Dr Chau prices at double market rent, adjusted
 
 > **INSIDER PRO-TIPS — Moves the Operators Actually Use**
 > 
-> Small, specific habits that separate booked units from empty ones, taken straight from operators running live inventory.
+> Small, specific habits that separate booked units from empty ones, taken straight from operators running live inventory. [Jorge Garcia | Roadmap Lodging — Ewazlh6zOLM @ 00:01:21]
 > - Never say 'budget' on a corporate or insurance call; ask for a price range, because whoever gives out the first number loses, and insurance carriers will also cover admin and pet fees [Landlord Diaries - The Monthly Rentals Podcast — yo5DDACarw0 @ 00:32:52]
 > - Photograph the work trucks parked at Extended Stay America and Holiday Inn Express, then pitch those companies on cost savings versus their current hotel spend [Jesse Vasquez — ypZmx1qTnpY @ 00:02:47]
 > - Keep an owner retainer on file for urgent repairs, since a corporate guest cannot wait 3-4 days on a broken oven and home warranties 'don't move fast' [LaShaun Shanae — nZd4KYLOZDw @ 00:24:05]
@@ -122,7 +122,7 @@ The last set of traps is operational speed and cash recovery. Sheree Hill says a
 
 > **OPERATOR GATE — Four checks before the next lease or booking**
 > 
-> Every item below comes from a loss, a near miss, or a hard rule an operator built after getting burned. Clear all four before committing capital to another unit.
+> Every item below comes from a loss, a near miss, or a hard rule an operator built after getting burned. Clear all four before committing capital to another unit. [Noelle Randall — cJJUHWNqI-I @ 00:02:52]
 > - Do not sign, furnish and hope: lock at least one relocation, adjuster or HR relationship before taking a lease, because demand first eliminates 90% of the risk [Jorge Garcia | Roadmap Lodging — Ewazlh6zOLM @ 00:01:21].
 > - Underwrite every property at 80% occupancy; Avenue West will not bring a property into its program unless it can rent it more than 80% of the time [RPOAM Real Estate Investor Podcast — f2vS4cnBnoI @ 00:14:33].
 > - Verify the employer and background-check every occupant for evictions and fraud before move-in, with the employer paying by credit card [LaShaun Shanae — nZd4KYLOZDw @ 00:14:56].

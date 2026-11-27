@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners agree on the split that drives every tax and inheritance decision. Royalty owners pay no drilling costs and shelter 15% of gross royalties through percentage depletion. Working interest owners fund wells and write off 65-85% of the ticket as intangible drilling costs against ordinary income. The street mechanics run through Schedule E depletion lines, a tax ID on file with every operator to stop roughly 30% withholding, cost-depletion appraisals costing a couple thousand dollars, and Texas affidavits of heirship recorded in every county to release suspended royalties. The disagreements are sharp. IDC percentages range from 65-80% up to 100%, royalty 1031 eligibility is contested, and working interest reporting splits between K-1 and Schedule C. Troy Eckard calls drilling mandatory above $300-500K of income, while Tracy Lenz says non-op owners are stuck in the middle. [Tracy Lenz — mHolW0RfGQ0 @ 00:08:06] [TfG5auc0OXc @ 00:04:31] [z9gHz7FYvRk @ 00:14:19]
+Practitioners agree on the split that drives every tax and inheritance decision. Royalty owners pay no drilling costs and shelter 15% of gross royalties through percentage depletion. Working interest owners fund wells and write off 65-85% of the ticket as intangible drilling costs against ordinary income. The street mechanics run through Schedule E depletion lines, a tax ID on file with every operator to stop roughly 30% withholding, cost-depletion appraisals costing a couple thousand dollars, and Texas affidavits of heirship recorded in every county to release suspended royalties. The disagreements are sharp. IDC percentages range from 65-80% up to 100%, royalty 1031 eligibility is contested, and working interest reporting splits between K-1 and Schedule C. Troy Eckard calls drilling mandatory above $300-500K of income, while Tracy Lenz says non-op owners are stuck in the middle. [Tracy Lenz — mHolW0RfGQ0 @ 00:08:06] [TfG5auc0OXc @ 00:04:31] [z9gHz7FYvRk @ 00:14:19] [41VgsNOdrto @ 00:24:04]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ The heir-side execution is a paperwork sprint. Royalty Clerk lays out the Texas 
 
 > **INSIDER PRO-TIPS — Depletion and filing moves the practitioners use**
 > 
-> Four execution edges, drawn from the speakers' own filing and depletion workflows, that most owners leave on the table.
+> Four execution edges, drawn from the speakers' own filing and depletion workflows, that most owners leave on the table. [Tracy Lenz — NYvxAlVlAmQ @ 00:22:40] [NYvxAlVlAmQ @ 00:32:53]
 > - Mix depletion methods property by property. Lenz says you do not have to use the same method for each property, so you can run cost depletion on a freshly inherited asset with newly drilled wells and percentage depletion elsewhere [Tracy Lenz — NYvxAlVlAmQ @ 00:22:40].
 > - Percentage depletion keeps running after basis hits zero ('It doesn't stop when your basis is gone'), while cost depletion stops at zero [Tracy Lenz — NYvxAlVlAmQ @ 00:46:35].
 > - Deduct the paper chase. Attorney deed filings, landman research and consulting fees are deductible, so keep every receipt [Matt Sands — z9gHz7FYvRk @ 00:09:45].
@@ -122,7 +122,7 @@ The tax traps hit cash flow before they hit the return. Matt Sands and Justin Wi
 
 > **OPERATOR GATE — Four checks before cash moves**
 > 
-> Each gate below comes from a loss, freeze, or penalty a named practitioner reported firsthand. Clear all four before you sign, sell, or wait on a check.
+> Each gate below comes from a loss, freeze, or penalty a named practitioner reported firsthand. Clear all four before you sign, sell, or wait on a check. [Passive Income MD — 41VgsNOdrto @ 00:24:04]
 > - Confirm a W-9 and tax ID are on file with every operator before the first check, or expect roughly 30% withheld [Matt Sands — _MHogbd2xzU @ 00:16:53].
 > - Before taking on any non-op working interest, price plugging and abandonment at $30,000 to $40,000 per well and the roughly 300% non-consent penalty [Tracy Lenz — mHolW0RfGQ0 @ 00:09:41]. [Tracy Lenz — mHolW0RfGQ0 @ 00:08:06]
 > - Reject sponsors without a 5 to 10 year track record, their own money in the deal, and disclosed terms, because 4x to 5x markups shrink $100,000 to $20,000 of real interest [Passive Income MD — 41VgsNOdrto @ 00:17:03].

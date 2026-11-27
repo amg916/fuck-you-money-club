@@ -73,7 +73,7 @@ Net royalty acres is the normalizing tool buyers and owners use to compare offer
 
 > **INSIDER PRO-TIPS — How Operators Squeeze the Numbers**
 > 
-> Four moves the practitioners use to avoid getting priced on the wrong number or sold at the wrong time.
+> Four moves the practitioners use to avoid getting priced on the wrong number or sold at the wrong time. [Matt Sands — 3AnqzZSRGtg @ 00:11:29] [3AnqzZSRGtg @ 00:04:23]
 > - On unleased minerals, ask the buyer which royalty rate the offer assumes; if the going rate is 15-20% against their 12.5%, there is negotiation room [Matt Sands — iVFjOPF8JW0 @ 00:14:51]
 > - Run the sum check on every tract: Ann plus Bob plus Carl has to equal the lease royalty, and if it doesn't, go back to the deeds [LMJ Land Services — IBxLIQjDNto @ 00:02:02]
 > - Many ORRIs are sold in the first two or three months of production, at peak volumes and before anyone knows how the well will settle, which usually generates more cash [Blue Mesa Minerals — PR8LyKmo8S4 @ 00:00:37]
@@ -121,7 +121,7 @@ The third trap is the counterparty, or the paperwork, quietly reshaping the deal
 
 > **OPERATOR GATE — Do not price, sign, or sell until these four checks clear**
 > 
-> Every gate below comes from a loss, reversal, or bottleneck the practitioners hit in live deals and title work.
+> Every gate below comes from a loss, reversal, or bottleneck the practitioners hit in live deals and title work. [Steven Hatcher | Minerals Guy — WZxmCcTgeWk @ 00:03:16]
 > - Reconcile every owner's decimal back to the lease royalty, and pull the deeds whenever the sum misses [LMJ Land Services — IBxLIQjDNto @ 00:02:02].
 > - Convert every offer to dollars per net royalty acre and ask which royalty rate the buyer assumed [Matt Sands — iVFjOPF8JW0 @ 00:14:51].
 > - Confirm the lease is alive and the wells are economic before paying for an ORRI, because release kills the override [Blue Mesa Minerals — PR8LyKmo8S4 @ 00:00:37].

@@ -70,7 +70,7 @@ On wages, the numbers vary sharply by state. Jeffrey Kelly says Georgia creditor
    - Creditors often request writs of garnishment other than wages for all bank accounts in a geographic area to make sure they find at least one account [Steiner Law Group, LLC — RAT4YjdyfEo @ 00:02:11]
 4. Apply funds and file the satisfaction
    - Credit turned-over funds against the judgment and file a partial or full satisfaction.
-   - The bank turns funds over to the sheriff, who passes them to the creditor. The creditor applies the money to the judgment and issues a partial or full satisfaction [Bobby Benjy — a13Ojjc6ruw @ 00:05:11]
+   - The bank turns funds over to the sheriff, who passes them to the creditor. The creditor applies the money to the judgment and issues a partial or full satisfaction [Bobby Benjy — a13Ojjc6ruw @ 00:05:11] [Verdict — aWnv0AR52jY @ 00:17:03]
 
 > **INSIDER PRO-TIPS — Where the Money Actually Gets Found**
 > 
@@ -122,7 +122,7 @@ The last group of traps rewards the operator who moves first. Verdict cites Pew 
 
 > **OPERATOR GATE — Pre-Levy Operator Gate**
 > 
-> Run these four checks before committing filing fees and sheriff time to a garnishment or levy, because each one is a place the practitioners watched collections stall or reverse.
+> Run these four checks before committing filing fees and sheriff time to a garnishment or levy, because each one is a place the practitioners watched collections stall or reverse. [Consumer Warrior — YmCEqLCbD3s @ 00:04:40] [Verdict — aWnv0AR52jY @ 00:17:03]
 > - Run the interest math before relying on a 10 percent garnishment; at 28 to 30 percent contract interest the balance can grow every month and the garnishment never ends [Consumer Warrior — YmCEqLCbD3s @ 00:04:40].
 > - Confirm the employer computes the withholding correctly; in Georgia a botched amount by any small sum can make the employer liable for the entire debt [Law Office of Jeffrey B. Kelly — cHsptp1ujiI @ 00:02:54].
 > - Expect exemption fights right after the freeze: all-Social Security accounts, the Arizona roughly $5,600 single-account exemption that doubles for married couples, and joint accounts holding an adult child's money [Consumer Warrior — YmCEqLCbD3s @ 00:07:38].

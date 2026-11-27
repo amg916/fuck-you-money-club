@@ -74,7 +74,7 @@ When negotiation stalls, the appeal is short and exhibit-driven. Force builds Ex
 
 > **INSIDER PRO-TIPS — Street-Level Moves From the OON Collectors**
 > 
-> Small habits that separate OON desks that recover charges from desks that post whatever the repricer sends.
+> Small habits that separate OON desks that recover charges from desks that post whatever the repricer sends. [Collect Rx — jW7NdP3R2Lc @ 00:16:58]
 > - Call to confirm claim receipt within 10 days, ask how the allowance was determined, start reconsideration on that same call, and request an itemization from the repricer [Plano Texas — w387XkK0lkk @ 00:08:56].
 > - Write 'max allowable' on negotiation forms so the signed document itself proves the agreed number, and always bill implants [Plano Texas — w387XkK0lkk @ 00:28:40].
 > - Build a plan database like Patriot's roughly 4,000-plan spreadsheet maintained by an SPD reviewer; lists of good plans, bad plans, and high payments become appeal leverage [Patriot Group — dUdxVBDLf5w @ 00:09:18].
@@ -122,7 +122,7 @@ Economics checks separate real operators from hopefuls. The Auctus Group warns t
 
 > **OPERATOR GATE — Four Checks Before Booking OON Revenue as Collected**
 > 
-> Every item below comes from a loss, recoupment, or clawback a practitioner saw firsthand. Clear all four before treating an out-of-network payment as money in the bank.
+> Every item below comes from a loss, recoupment, or clawback a practitioner saw firsthand. Clear all four before treating an out-of-network payment as money in the bank. [Patriot Group — dUdxVBDLf5w @ 00:06:10]
 > - Before relying on any single case agreement, document that no in-network facility sits within 50 miles by calling competitors yourself, and calendar the 180-day OON appeal window from the EOB date [AR Specialist — OLFRzRe0L2A @ 00:06:34].
 > - Do not treat a signed settlement as final cash: signed settlement offers are not binding on the payer, and accepting one ends balance billing and appeal rights [Becker's Hospital Review — 7h4H8g1S01E @ 00:22:53].
 > - Send cost-share letters and keep the OON disclosure and financial agreement on file for every patient, or face fee-forgiveness clawbacks like the Cigna exposure in the millions [Patriot Group — dUdxVBDLf5w @ 00:11:30].

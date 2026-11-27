@@ -72,7 +72,7 @@ Platform selection follows the support experience being sold. Wealthy Coaches ce
 
 > **INSIDER PRO-TIPS — Reuse the assets; change the rhythm**
 > 
-> The practical shortcuts are milestone spacing, proven launch assets, cohort-specific copies, and a focused source of evergreen traffic.
+> The practical shortcuts are milestone spacing, proven launch assets, cohort-specific copies, and a focused source of evergreen traffic. [Lydia Martin | Your Online Business Mentor — vGWZU-6bK0Y @ 00:03:02]
 > - Put an implementation week in week four of an eight-week cohort. Martin uses that week without new material or live sessions so students can catch up; it can also coincide with travel, family commitments, or a holiday. [Lydia Martin | Your Online Business Mentor — vGWZU-6bK0Y @ 00:03:42]
 > - Take the videos and emails from a converting live launch, scrub their dates, and turn them into an automated introduction and follow-up sequence. [Brittany Darrington — LhSL-O1SNLs @ 00:04:18]
 > - Copy the previous Kajabi cohort and build the next iteration while the current group is still running; Bernhard uses this to make changes without affecting the active cohort. [Chelsey Bernhard — WizI3fDvSXQ @ 00:18:46]
@@ -118,7 +118,7 @@ The workload reversal cuts both ways. Moore says their team puts everything into
 
 > **OPERATOR GATE — Check demand, workload, access, and economics**
 > 
-> Use the checks the operators tie to their own businesses and walkthroughs before expanding the delivery commitment.
+> Use the checks the operators tie to their own businesses and walkthroughs before expanding the delivery commitment. [Jessica Lackey — he4Uj-EhNfI @ 00:01:52]
 > - Size the cohort against recent audience growth, not the total audience accumulated over years. Lackey asks what enrollment would look like at a 1% to 3% capture of new audience growth and how expenses should match that expected cohort. [Jessica Lackey — he4Uj-EhNfI @ 00:20:01]
 > - Check the price response instead of treating every increase as an upgrade in revenue. Moore reports lower enrollment after moving tuition to $3,000 and says price elasticity remains a learning process. [Creator Debates: Make Smart Decisions — k6ZAJQVLTGc @ 00:11:33]
 > - Inspect Kajabi's actual student access and the upgrade costs. Bernhard says administrator previews bypass locks and describes an additional third-party processing fee on the upgraded plans when Kajabi Payments is not used. [Chelsey Bernhard — WizI3fDvSXQ @ 00:13:35] [Chelsey Bernhard — WizI3fDvSXQ @ 00:20:56]

@@ -72,7 +72,7 @@ Connect the sale to access and connect the nonbuyer to follow-up. Montoya uses a
 
 > **INSIDER PRO-TIPS — Small execution details the operators actually emphasize**
 > 
-> Product presentation, practical delivery, and purchase routing receive explicit attention in these builds.
+> Product presentation, practical delivery, and purchase routing receive explicit attention in these builds. [Max Auren — kmRwEjvxk-w @ 00:05:47]
 > - Show the product in action with screenshots or mockups instead of leaving the visitor to imagine the tools. [Pete McPherson DYEB — wYKYVjEiqLY @ 00:09:26]
 > - Package an expanded lesson with extra downloads and existing bonuses: Max's $7 offer grew out of a more deeply prepared YouTube recording. [Max Auren — kmRwEjvxk-w @ 00:05:14]
 > - Route an accepted upsell to the next different upsell, not to the discounted version of the product the customer just bought. [Jonathan Montoya — g9_sJ3XLyHs @ 00:33:59]
@@ -118,7 +118,7 @@ Scaling exposes numbers that a cheap opt-in or successful checkout can hide. In 
 
 > **OPERATOR GATE — Checks before calling the machine self-liquidating**
 > 
-> Use the practitioners' own failure checks: consumption, payment connections, intentional purchases, and acquisition economics.
+> Use the practitioners' own failure checks: consumption, payment connections, intentional purchases, and acquisition economics. [Jonathan Montoya — lJzDn-Qma9o @ 00:11:00]
 > - Check whether the opening product delivers a quickly consumable result; Mateo's client struggled to ascend buyers from a thirty-day challenge. [Mateo | M31 — Q4J9fiMh3C0 @ 00:01:52]
 > - Connect the payment processor before relying on the checkout bump; the system.io demonstration's bump did not work while that connection was missing. [Solo Marketer Funnels — gba265EaF2g @ 00:11:02]
 > - Make the one-click charge explicit and provide yes-or-no choices; Montoya warns that charging people for something they did not intend to buy leads to chargebacks. [Jonathan Montoya — g9_sJ3XLyHs @ 00:33:31]

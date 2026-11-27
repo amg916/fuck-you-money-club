@@ -74,7 +74,7 @@ The newer formats sell the face by the day, the slot or the six-second play. Bli
 
 > **INSIDER PRO-TIPS — Close faster, fill deeper**
 > 
-> Four moves the sellers use to win the contract, win the auction and keep every face sold.
+> Four moves the sellers use to win the contract, win the auction and keep every face sold. [The Money Mindset HQ — JCnJw5eFyEE @ 00:09:44]
 > - Put a spec ad in front of every prospect and every renewal before the contract comes out; reps who arrive with only a contract, map and photos are selling a car nobody has seen [Tasty Ad — ivfNhpDax7I @ 00:00:53].
 > - On Blip, bid above the $0.35 default; Bart Bradshaw runs $0.50 per blip because "our algorithm favors the higher" bid [Local Marketing Institute — uoJvU0CyoBY @ 00:48:29].
 > - Get the board's daily effective circulation Geopath-certified; a certified 80K DEC commands 40-60% more than uncertified boards [The Money Mindset HQ — JCnJw5eFyEE @ 00:01:32].
@@ -122,7 +122,7 @@ On the street, deals die from sloppy execution. Tasty Ad says reps walk in with 
 
 > **OPERATOR GATE — Four Hard Stops Before Signing Ground, Steel or Screens**
 > 
-> Each stop below maps to a loss or trap a named practitioner reported. If any one fails, the deal waits.
+> Each stop below maps to a loss or trap a named practitioner reported. If any one fails, the deal waits. [How They Make Money — eVhqvVbf0rA @ 00:02:51]
 > - No long ground lease until approvals clear and permits are verified transferable; otherwise you pay rent where you are legally unable to build [The Mister Finance — g_IGLl-xq-I @ 00:03:41].
 > - No leveraged acquisition without modeling lease renewals at double rent, the exact scenario that bankrupted a 300-board, 75%-debt roll-up in 2021 [Behind The Billions — Bb-6A1zEJAc @ 00:07:54].
 > - No digital conversion until the face works at realistic fill: three of six slots sold at $1,500 halves gross from $9,000 to $4,500 [Finpulse — WCGRAxsks5U @ 00:07:13].

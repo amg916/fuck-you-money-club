@@ -74,7 +74,7 @@ Collection itself is a contract-and-paper game. Jay wrote an interest clause int
 
 > **INSIDER PRO-TIPS — Small contract and paperwork moves that protect the payout**
 > 
-> These are the moves the closers credit with turning signed agreements into collected checks: wording the contract to capture growth, filing lean, adapting to clients who avoid computers, and applying pressure before filing suit.
+> These are the moves the closers credit with turning signed agreements into collected checks: wording the contract to capture growth, filing lean, adapting to clients who avoid computers, and applying pressure before filing suit. [Unclaimed CEO — pZG8hK4VPVM @ 00:01:55]
 > - Write an interest clause into the agreement so the percentage applies to accrued treasury interest; it turned an $18,000 cut into $31,000 [Money Making Juggernaut — ZvJ4yCc9em4 @ 00:04:00].
 > - Send only the documents the county filing instructions ask for; extras slow processing and delay both paydays [Unclaimed CEO — pZG8hK4VPVM @ 00:02:23].
 > - When a client isn't computer literate, physically mail the documents and schedule the notary instead of waiting on an e-signature that never comes [Surplus Institute / David Church / Unclaimed Funds — V_ycS3i_CMY @ 00:04:12].
@@ -122,7 +122,7 @@ Trust and fraud cut both ways. Jay's New Jersey client had had personal informat
 
 > **OPERATOR GATE — Clear These Before You File or Invoice**
 > 
-> Every gate below comes from a loss, stall, or near-miss a practitioner hit firsthand at the close-and-collect stage.
+> Every gate below comes from a loss, stall, or near-miss a practitioner hit firsthand at the close-and-collect stage. [Money Making Juggernaut — ZvJ4yCc9em4 @ 00:04:00]
 > - Signed contract, invoice, and every email saved before the claim is filed, because Spring Porter had to attach all three as lawsuit exhibits and works inside a three-year Maryland window to sue on a contract [Spring Solutions, LLC — 2Q7vcVR_cDs @ 00:02:50].
 > - State registration confirmed before the first cold call, because Joe Green warns against closing deals and then finding out at filing that registration was skipped [Unclaimed CEO — bAARnig4bT4 @ 00:05:03].
 > - Contract wording covers accrued interest on the held funds, because Jay's interest clause raised one fee from $18,000 to $31,000 [Money Making Juggernaut — ZvJ4yCc9em4 @ 00:04:22].

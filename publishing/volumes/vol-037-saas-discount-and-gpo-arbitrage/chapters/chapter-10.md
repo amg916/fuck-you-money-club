@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Buy-side SaaS operators converge on one rule: renewals are won before the vendor's clock runs out. Tropic starts 60 to 90 days ahead, Marcus Harris sets a 60-day floor, and The Negotiator Guru plans Salesforce six months out with the real negotiation landing three months prior. The usage baseline is the weapon: 8 out of 10 Negotiator Guru clients are over-licensed, and fynk's case shows 40 seats renewed at €19,200 with only 12 actual users. Street mechanics include flat renewal quotes, scenario pricing, low anchors, 3 to 5% uplift caps, 40% benchmark discounts on Oracle ERP cloud, and Microsoft seat-reduction rights traded for new spend. The fights are in the fine print: UpperEdge exposes caps multiplied by term length, Harris dissects volume, spend, and term conditions on caps, and Zylo argues value concessions beat beating vendors up on price. [Tropic — veu6EUBTdBE @ 00:04:24] [fynk — QLqtDhk3PoI @ 00:03:27]
+Buy-side SaaS operators converge on one rule: renewals are won before the vendor's clock runs out. Tropic starts 60 to 90 days ahead, Marcus Harris sets a 60-day floor, and The Negotiator Guru plans Salesforce six months out with the real negotiation landing three months prior. The usage baseline is the weapon: 8 out of 10 Negotiator Guru clients are over-licensed, and fynk's case shows 40 seats renewed at €19,200 with only 12 actual users. Street mechanics include flat renewal quotes, scenario pricing, low anchors, 3 to 5% uplift caps, 40% benchmark discounts on Oracle ERP cloud, and Microsoft seat-reduction rights traded for new spend. The fights are in the fine print: UpperEdge exposes caps multiplied by term length, Harris dissects volume, spend, and term conditions on caps, and Zylo argues value concessions beat beating vendors up on price. [Tropic — veu6EUBTdBE @ 00:04:24] [fynk — QLqtDhk3PoI @ 00:03:27] [fynk — QLqtDhk3PoI @ 00:00:53]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ Downsizing rights and non-cash currency are the last lever set. Redress Complian
 
 > **INSIDER PRO-TIPS — Leverage Moves Reps Hope You Skip**
 > 
-> Small procedural moves that shift leverage back to the buyer before and during the renewal cycle.
+> Small procedural moves that shift leverage back to the buyer before and during the renewal cycle. [Tropic — veu6EUBTdBE @ 00:04:24]
 > - Keep the final approver off discovery calls: vendors negotiate differently without the decision-maker in the room, and you keep the 'I need to run this by my team' buffer [Tropic — veu6EUBTdBE @ 00:02:57]
 > - Salesforce renewal dates are very easy to extend by 30, 60, or 90 days even when reps say they cannot [The Negotiator Guru — dOTg4A37x5g @ 00:03:37]
 > - Read notice periods literally: 60 days before December 31 is November 1, two months before is October 31, and one day can decide the outcome [fynk — QLqtDhk3PoI @ 00:02:19]
@@ -122,7 +122,7 @@ The third failure class is paying for capacity that cannot be shed. The Negotiat
 
 > **OPERATOR GATE — Four Checks Before The Notice Date Passes**
 > 
-> Every renewal file clears these four checks before the opt-out window closes; each one traces to a loss a named practitioner watched happen.
+> Every renewal file clears these four checks before the opt-out window closes; each one traces to a loss a named practitioner watched happen. [fynk — QLqtDhk3PoI @ 00:03:07]
 > - Calendar the notice deadline, not the renewal date, and route the reminder to both the owner and a backup so a departed buyer cannot orphan the tool [fynk — QLqtDhk3PoI @ 00:02:44].
 > - Send written notice to the address the contract specifies and keep proof it arrived, because a friendly chat with the account manager may not count and deleting accounts does not end the commitment [fynk — QLqtDhk3PoI @ 00:04:10].
 > - Confirm every change agreed on a phone call by email and lock next year's price in writing early, since HubSpot can raise a customer to full list price with 30 days notice [Yusuf Young — O6H36x0A6_g @ 00:05:30].

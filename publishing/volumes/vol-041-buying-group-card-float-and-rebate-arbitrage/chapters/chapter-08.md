@@ -74,7 +74,7 @@ Application mechanics and limit engineering get specific. Credit4CEO's says the 
 
 > **INSIDER PRO-TIPS — Running the Ink Cash Gift Card and Redemption Loop Clean**
 > 
-> Execution details the practitioners use to keep the 5x bucket producing and to squeeze more than one cent out of no-fee Ink points.
+> Execution details the practitioners use to keep the 5x bucket producing and to squeeze more than one cent out of no-fee Ink points. [Leen on Travel — zK3uQ4upb_4 @ 00:01:15]
 > - Never let a gift card purchase total end in 000; throw a soda or pack of gum on the order because round numbers look like manufactured spending to the issuer [Leen on Travel — zK3uQ4upb_4 @ 00:01:15]
 > - Branded gift cards like Chewy or Amazon bought on staples.com still earn 5x, while the other office-store website codes as a third party instead of an office supply store [Leen on Travel — zK3uQ4upb_4 @ 00:02:10]
 > - Type giftcardmall.com in fully rather than clicking the suggested URL, since a known spam lookalike steals card numbers; save receipts and photograph both sides of every card, as the claim replacement took about 6 weeks [Leen on Travel — zK3uQ4upb_4 @ 00:02:59]
@@ -122,7 +122,7 @@ The gift-card lane carries its own operational landmines, and Leen on Travel rep
 
 > **OPERATOR GATE — Four Checks Before You Apply or Load Gift Cards**
 > 
-> Every item below is a trap a practitioner hit or watched someone hit. Clear all four before submitting an Ink application or running gift card volume through the 5x office category.
+> Every item below is a trap a practitioner hit or watched someone hit. Clear all four before submitting an Ink application or running gift card volume through the 5x office category. [Jake's Tech Lab — W3nb-AdwMck @ 00:02:03] [oH1xNl2vB28 @ 00:04:30]
 > - Count every card opened in the last 24 months from any issuer, including authorized-user accounts, and stay under five before applying [Just Money Ish — 04bDgAQcsYs @ 00:02:03].
 > - Confirm the product is the Ink Cash, Unlimited or Preferred, not the $195 Ink Premier whose rewards cannot combine or transfer [The Rewards Master — j9y58XP66lw @ 00:06:15].
 > - Set a PIN and verify the balance on every gift card, never let a total end in 000, and type the gift card mall address fully [Leen on Travel — zK3uQ4upb_4 @ 00:01:28].

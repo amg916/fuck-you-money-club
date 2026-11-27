@@ -122,7 +122,7 @@ On the points side, the traps are rule changes and irreversible clicks. Cal Bart
 
 > **OPERATOR GATE — Lock the Reward Before a Dollar Moves**
 > 
-> Every check below comes from a loss, a reversal, or a voided payout that practitioners hit themselves. Clear all four before activating an offer or moving points.
+> Every check below comes from a loss, a reversal, or a voided payout that practitioners hit themselves. Clear all four before activating an offer or moving points. [Michael Martinez — CDTjD80PdZk @ 00:12:30] [Eli — L5V4-qjpKSw @ 00:02:52]
 > - Screenshot every targeted offer with the amount, expiration date, and current date before activating, and file a reward request with those screenshots if it has not posted within 30 days [Michael Martinez — CDTjD80PdZk @ 00:12:03].
 > - Read the offer terms for excluded items such as Apple products and run a small test purchase at the store before the big one [Twin Finances — OxMh5dpHvJk @ 00:03:13].
 > - For the $80 bonus, sign up only through a referral link, install within seven days on a device that never had the extension, spend $10 within 30 days, and keep it installed, because a broken rule on either side pays nobody [Eli — L5V4-qjpKSw @ 00:01:59].

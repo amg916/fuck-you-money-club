@@ -61,7 +61,7 @@
   "title": "DIGITAL PRODUCT EMPIRE",
   "subtitle": "Solve One Buyer Problem, Build AI-Assisted Products, and Sell Through Templates, Offer Stacks, Newsletters, Communities, and Faceless Content",
   "chapter_count": 12,
-  "total_word_count": 67282,
+  "total_word_count": 67467,
   "expert_youtube_link_count": 192,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:27Z",
+  "updated_at": "2026-11-27T06:23:59Z",
   "provenance_verification": {
     "volume_id": "vol-003-digital-product-empire",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "1921594cae4766168f465044030d32f3cd4f1a63ade51aa4ec19130b73ac407e",
-    "content_sha256": "850ef02a9f6dce5575f0ee2942c1eef0d29545d66e300701b202a9cc3af9742a",
+    "content_sha256": "49654e735ae1294e98a4df7115a8fdf6aa47b772c2741a8bb7708a914d35a2d2",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 676,
+    "total_verified_elements": 700,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "167809c5706d1e5778ea6026775417bdcac2eb1dd6797219643200aee5e961df",
+    "claim_ledger_sha256": "b2a1864e29034cdf17afd101624dca2100fa8f2266248ff13021ab78f64bbb2e",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -225,6 +225,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "63e858da562a9a0f505385aa"
+    "builder_source_sha256": "39c9f9b0fc575eb5b423c2c6"
   }
 }

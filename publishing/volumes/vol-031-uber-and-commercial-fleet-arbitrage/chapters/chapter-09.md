@@ -74,7 +74,7 @@ The paperwork is where speakers say coverage and deductions are won or lost. Fin
 
 > **INSIDER PRO-TIPS — Street-Level Moves That Cut Premiums and Protect Claims**
 > 
-> Four moves the practitioners used firsthand to lower cost, recover premium, or keep a claim payable.
+> Four moves the practitioners used firsthand to lower cost, recover premium, or keep a claim payable. [Mike_Thebusinessman — XGJGK0LyMno @ 00:13:30]
 > - Refuse premium financing: paying the $8,161 Uber Black premium upfront on a 0 percent APR card cost a $340 card fee but earned $170 cash back, saving about $441 versus the 23.8 percent APR loan [Khushnud Numonov — IqvMzwtwzrI @ 00:10:07]. [Khushnud Numonov — IqvMzwtwzrI @ 00:08:18]
 > - Before buying a fleet car, have the Lula underwriters run the VIN on their Black Book database, because Carfax and AutoCheck can miss salvage titles; Mike was sold a supposedly clean car that turned out salvage and forced the dealer to refund [Mike_Thebusinessman — XGJGK0LyMno @ 00:15:12].
 > - Pass the fleet premium straight to renters: Mike's mentees charge renters $30 per day for insurance coverage, turning a roughly $130 monthly per-car cost into a profit line [Mike_Thebusinessman — XGJGK0LyMno @ 00:13:47].
@@ -122,7 +122,7 @@ Two more traps hit the wallet after the policy is bought. Freelancer's Wealth Bl
 
 > **OPERATOR GATE — Clear these four checks before a car earns a dollar**
 > 
-> Each gate comes straight from a loss, denial, or near-miss an operator reported on camera.
+> Each gate comes straight from a loss, denial, or near-miss an operator reported on camera. [DGOTEXOTICS — 7d0XER3HAlQ @ 00:08:17]
 > - Run every candidate car past the insurer's underwriters before buying, because salvage and rebuilt titles get rejected and sellers hide title history [Mike_Thebusinessman — XGJGK0LyMno @ 00:15:12].
 > - Hold a $2,000-$3,000 out-of-pocket reserve for small accidents so a thin fleet never files the early claim that gets it dropped [DGOTEXOTICS — 7d0XER3HAlQ @ 00:08:33]. [Mike_Thebusinessman — XGJGK0LyMno @ 00:09:51]
 > - Confirm the policy reports insurance to the DMV, since HyreCar coverage alone does not and registration can be suspended [Conrad Layn — ePOpmhuk-EQ @ 00:10:35].

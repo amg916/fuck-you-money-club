@@ -70,12 +70,12 @@ On the commercial side, Max Revenue's Micah lays out how a producer earns a BOR 
    - The review answers whether you are overpaying, overexposed, and how to look more attractive to underwriters, with no time suck and no ruffled feathers with the current agent [Max Revenue — vTPBeVqiUY4 @ 00:23:23].
 4. Execute the BOR With Eyes Open
    - Confirm the carrier's BOR rules, sign on letterhead, and plan for the transition period.
-   - Some carriers refuse midterm BORs or any BOR at all [Rob Freeman | Insuring The Built Environment — C_YjzkmKog0 @ 00:01:17]; the outgoing agent keeps commission through the end of that year while the new agent effectively works for free until the new policy [Beyond Business Insurance — rnj58CEkGiE @ 00:03:34].
+   - Some carriers refuse midterm BORs or any BOR at all [Rob Freeman | Insuring The Built Environment — C_YjzkmKog0 @ 00:01:17]; the outgoing agent keeps commission through the end of that year while the new agent effectively works for free until the new policy [Beyond Business Insurance — rnj58CEkGiE @ 00:03:34]. [m68BBrL5G18 @ 00:12:51]
 
 > **INSIDER PRO-TIPS — How Practitioners Pressure-Test a Broker Before Firing One**
 > 
-> These are the moves brokers themselves use to expose what a broker earns and to keep a BOR from blowing up mid-switch.
-> - Request the 408(b)(2) compensation statement in named dollar figures and watch the response: a confident broker sends it the same week, while stalling, defensiveness, or a summary instead of figures tells you something [Benefits Blake — m68BBrL5G18 @ 00:19:46].
+> These are the moves brokers themselves use to expose what a broker earns and to keep a BOR from blowing up mid-switch. [Benefits Blake — m68BBrL5G18 @ 00:06:46]
+> - Request the 408(b)(2) compensation statement in named dollar figures and watch the response: a confident broker sends it the same week, while stalling, defensiveness, or a summary instead of figures tells you something [Benefits Blake — m68BBrL5G18 @ 00:19:46]. [m68BBrL5G18 @ 00:12:51]
 > - Pull a few Form 5500 filings from companies your size in your area on EFAST2; every employer's Schedule A is public, so you can see what peers pay their brokers [Benefits Blake — m68BBrL5G18 @ 00:16:12].
 > - Never sign a BOR because an agent claims it is needed to get quotes; you do not need to sign anything but applications, and only sign to fire the incumbent or move market access [Beyond Business Insurance — rnj58CEkGiE @ 00:02:47].
 > - Expect the incumbent to call within the five-day hold window asking you to rescind, and be ready to either ignore the call or have the difficult conversation [Strategic Builders-Dev Insurance & Risk Solutions — 79EPdRvCp3A @ 00:01:50].
@@ -122,7 +122,7 @@ BOR execution carries its own landmines. BWI Aviation Insurance warns that when 
 
 > **OPERATOR GATE — Kill Switches Before You Sign, Switch, or Self-Fund**
 > 
-> Every item below comes from a loss, reversal, or bottleneck practitioners reported firsthand. Clear all four before a renewal signature, a BOR, or a funding change.
+> Every item below comes from a loss, reversal, or bottleneck practitioners reported firsthand. Clear all four before a renewal signature, a BOR, or a funding change. [rodneymattos — bmIls2hM4uk @ 00:06:27] [Benefits Blake — m68BBrL5G18 @ 00:02:31]
 > - Demand the written compensation disclosure with named dollar figures for direct and indirect pay; a broker who stalls, gets defensive, or sends a summary instead of figures has told you something [Benefits Blake — m68BBrL5G18 @ 00:20:01].
 > - Never sign a BOR just to get quotes; sign only to fire your current agent or to change who has access to a specific market [Beyond Business Insurance — rnj58CEkGiE @ 00:03:02].
 > - Confirm the carrier accepts midterm BORs at all, and budget for the five-to-ten day window the incumbent gets to talk you into rescinding [Rob Freeman | Insuring The Built Environment — C_YjzkmKog0 @ 00:01:37] [eQuoteMD — IeLvLNXVKEo @ 00:02:12].
@@ -134,7 +134,7 @@ BOR execution carries its own landmines. BWI Aviation Insurance warns that when 
 
 ## Action Checklist
 
-- [ ] Request the 408(b)(2) compensation statement from your broker with named dollar figures for direct and indirect pay, and ask for the last three years if you never received it [Benefits Blake — m68BBrL5G18 @ 00:19:09].
+- [ ] Request the 408(b)(2) compensation statement from your broker with named dollar figures for direct and indirect pay, and ask for the last three years if you never received it [Benefits Blake — m68BBrL5G18 @ 00:19:09]. [m68BBrL5G18 @ 00:12:51]
 - [ ] Pull your own Form 5500 Schedule A on EFAST2, then pull filings from similar-sized employers in your area to benchmark broker commissions, treating the number as a floor [Benefits Blake — m68BBrL5G18 @ 00:16:12].
 - [ ] Multiply your monthly premium by 5% and then by 12 to see roughly what a commission broker earns on your plan each year [Benefits On The Fly — 50kdf1lBaO8 @ 00:01:01].
 - [ ] Ask your advisor exactly how their pay changes if you stay, cut, or switch, and request your own cost and claims information in writing [rodneymattos — bmIls2hM4uk @ 00:06:27].

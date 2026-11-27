@@ -74,7 +74,7 @@ The agent's paycheck runs on an activity engine. Krause sets the baseline at 100
 
 > **INSIDER PRO-TIPS — Street-level edges for the agent-vs-broker decision**
 > 
-> These are the moves practitioners say separate agents who keep their margin and their book from agents who end up building someone else's business.
+> These are the moves practitioners say separate agents who keep their margin and their book from agents who end up building someone else's business. [Matt Krause — xe6QTceV_JE @ 00:02:46]
 > - Before signing, ask exactly what the brokerage deducts before and after the split: load board, software and insurance. The headline percentage is not what you keep. [Matt Krause — hhT4X32MspU @ 00:04:19]
 > - Read a “100% commission” offer closely. Eagle Express charges a 5% admin fee on gross, while other practitioners insist compensation should only come off margin. [Eagle Express — 952lbvkEVvM @ 00:01:19]
 > - Never give a load back to a shipper. Carl will eat a $500 loss rather than hand back freight and lose the account. [Matt Krause — EJYdmoWKsmw @ 00:08:07]
@@ -122,7 +122,7 @@ The agent-side failure is usually quiet attrition. Connor Harutyunyan lost custo
 
 > **OPERATOR GATE — Four checks before you sign an agent agreement or move a load**
 > 
-> Every item below comes from a trap a working agent or broker hit or warned about directly. Clear all four before the first load moves under a new brokerage.
+> Every item below comes from a trap a working agent or broker hit or warned about directly. Clear all four before the first load moves under a new brokerage. [Matt Krause — hhT4X32MspU @ 00:03:28]
 > - Get shipper ownership in writing, check for a 1-to-2-year non-compete, and run the walk-away test before signing [Matt Krause — hhT4X32MspU @ 00:06:43].
 > - Ask exactly what comes out before and after the split, including load board, software, and insurance [Matt Krause — hhT4X32MspU @ 00:04:54].
 > - Only run credit through Dun & Bradstreet or Ansonia on customers who have actually given you an order [FreightBrokers — wOYj-TrF9aI @ 00:18:23].

@@ -6,14 +6,14 @@
 
 ## Executive Summary
 
-Merchant-services operators describe card acceptance as a fee-splitting machine: issuing banks collect interchange, Visa and Mastercard charge dues and assessments, processors and sponsoring banks move and settle funds, and ISOs hand agents the terminals, onboarding, and support so the agent only has to sell. Mario of Residual Builders runs the math: a $20,000-per-month cafe at 2.80% throws off $560 in fees, $280 goes to card costs, and an 80/20 split pays the agent $224 every month. Interchange-plus is the transparent default, while cash discounting and dual pricing reshaped the pitch after roughly 2016. On debit regulation, the Durbin cap of 21 cents plus 0.05% for banks over $10 billion split the room: James Shepherd and Transaction Expert say processors pocketed the windfall and small-ticket merchants got squeezed, while Cornerstone Advisors flags a further cut toward 14.4 cents. [Joe Wagner | Merchant Services & Passive Income — N58l9UMrKHY @ 00:00:33] [lubvPaxm55o @ 00:03:06] [All Things Money — F87ku5Df-mA @ 00:01:01]
+Merchant-services operators describe card acceptance as a fee-splitting machine: issuing banks collect interchange, Visa and Mastercard charge dues and assessments, processors and sponsoring banks move and settle funds, and ISOs hand agents the terminals, onboarding, and support so the agent only has to sell. Mario of Residual Builders runs the math: a $20,000-per-month cafe at 2.80% throws off $560 in fees, $280 goes to card costs, and an 80/20 split pays the agent $224 every month. Interchange-plus is the transparent default, while cash discounting and dual pricing reshaped the pitch after roughly 2016. On debit regulation, the Durbin cap of 21 cents plus 0.05% for banks over $10 billion split the room: James Shepherd and Transaction Expert say processors pocketed the windfall and small-ticket merchants got squeezed, while Cornerstone Advisors flags a further cut toward 14.4 cents. [Joe Wagner | Merchant Services & Passive Income — N58l9UMrKHY @ 00:00:33] [lubvPaxm55o @ 00:03:06] [All Things Money — F87ku5Df-mA @ 00:01:01] [Cornerstone Advisors — FwB1KshUr5A @ 00:01:15]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Agent Residual on a $20,000-per-Month Merchant | $224 per month ($2,688 per year, $26,880 over 10 years) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Residual Builders — lubvPaxm55o @ 00:04:25] |
-| Durbin Regulated Debit Interchange Cap | 0.05% of the transaction plus 21 cents plus 1 cent for fraud protection | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [All Things Money — F87ku5Df-mA @ 00:01:01] |
+| Durbin Regulated Debit Interchange Cap | 0.05% of the transaction plus 21 cents plus 1 cent for fraud protection | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [All Things Money — F87ku5Df-mA @ 00:01:01] [UMy8ceQ1bm4 @ 00:04:48] |
 | Proposed Fed Cut to the Debit Cap | 21 cents down to 14.4 cents, a 31% revenue hit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cornerstone Advisors — FwB1KshUr5A @ 00:01:15] |
 | Card-Present vs Card-Not-Present Rate Bands | About 1.25% to 2% card-present; about 2% to 3.5% card-not-present | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [BancardSales — nLfsn6tUZh4 @ 00:04:44] |
 
@@ -25,7 +25,7 @@ Every practitioner who sells for a living agrees the agent should not become the
 
 On debit regulation, the speakers line up on the baseline numbers even when they fight over the politics. All Things Money says the Durbin Amendment, passed in 2010 inside Dodd-Frank, capped debit interchange at 0.05% of the transaction plus 21 cents and an extra penny for fraud protection, applied only to banks with $10 billion or more in assets, and required issuing banks to use at least two unaffiliated networks so merchants can choose the most cost-effective path [F87ku5Df-mA @ 00:01:01]. CenturyPayments puts the before-and-after in plain terms: banks were charging retailers an average of 44 cents per debit transaction, collecting nearly $16 billion a year, and the cap that hit in October 2011 cut that to 21 cents [Jn1CXq7YPYs @ 00:00:50]. Kevin Von Holten at Cornerstone Advisors confirms the cliff from the issuer side, saying a bank crossing $10 billion watches blended debit interchange drop from roughly 38 or 39 cents to 21 cents [FwB1KshUr5A @ 00:00:19]. James Shepherd, an agent of North American Bank Card, frames the same math from the processor's ledger: the bank used to bill the processor about 1% plus 15 to 20 cents on a check card, and Durbin forced that down to 0.05% plus 21 cents [_5A2a4Vu7A8 @ 00:06:21].
 
-**The card-acceptance roster: who does what and where the money goes**
+**The card-acceptance roster: who does what and where the money goes [Residual Builders — lubvPaxm55o @ 00:04:25]**
 
 | Player or Principle | Role Practitioners Describe | Money It Takes or Moves | Expert Source |
 | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ The Durbin math is where agents find their sharpest pitch. Shepherd walks a $100
 
 > **INSIDER PRO-TIPS — Where the margin hides and how operators grab it**
 > 
-> Four moves practitioners lean on to win accounts, protect residuals, and keep merchants out of trouble.
+> Four moves practitioners lean on to win accounts, protect residuals, and keep merchants out of trouble. [NMI — WxBDVPgeUYI @ 00:01:43]
 > - Convert flat-rate and tiered debit-heavy merchants to interchange-plus; Shepherd boards every new client at interchange plus 0.25% so Durbin cost drops pass through automatically [durbinamendment — _5A2a4Vu7A8 @ 00:09:27]
 > - Open with a free cost analysis; Transaction Expert says any merchant without one in the last 12 months may still be funding a processor's Durbin windfall [Transaction Expert — cL-wn0WX_PA @ 00:04:53]
 > - Chase failed gateway billing fast: NMI moves past-due merchants to delinquent and locks them out, and after 6 months of uncollected fees the balance is debited from the affiliate account [NMI — WxBDVPgeUYI @ 00:01:43]
@@ -122,7 +122,7 @@ The back-office traps are less dramatic but cost real money. NMI warns that a pa
 
 > **OPERATOR GATE — Four Checks Before You Promise a Merchant Debit Savings**
 > 
-> Every item below comes from a loss, lockout, or overcharge a practitioner saw firsthand. Clear all four before quoting savings or boarding the account.
+> Every item below comes from a loss, lockout, or overcharge a practitioner saw firsthand. Clear all four before quoting savings or boarding the account. [BestCardProcessing — UMy8ceQ1bm4 @ 00:11:55] [cL-wn0WX_PA @ 00:04:13]
 > - Confirm the merchant is on interchange plus, because a processor holding a flat-rate contract is not going to hand over the Durbin windfall on its own [durbinamendment — _5A2a4Vu7A8 @ 00:10:36].
 > - Pull the average ticket first: under $10 the 22-cent per-item fee raises costs, while around $30 and above the cap actually saves money [Transaction Expert — cL-wn0WX_PA @ 00:02:41].
 > - Resolve any past-due gateway account immediately so it never goes delinquent and the balance is never debited from your affiliate account [NMI — WxBDVPgeUYI @ 00:05:02].

@@ -73,7 +73,7 @@ Engine Auction ran the residential math line by line: a $1,100 winning bid plus 
 
 > **INSIDER PRO-TIPS — Pickup-Day Moves That Separate Mechanics From Scrap Bidders**
 > 
-> These are the field moves the practitioners use to turn a scrap-coded or non-running listing into a working machine without destroying it on the first crank.
+> These are the field moves the practitioners use to turn a scrap-coded or non-running listing into a working machine without destroying it on the first crank. [Vantor Surplus — VKFtBFmCW4U @ 00:03:56]
 > - Bar preserved engines over by hand first: put a 3/4-inch breaker bar on the front crankshaft damper bolt for two full revolutions, then work the manual primer for 5 minutes, because pooled preservative oil lets a 24-volt starter bend a forged rod on the first turn [Vantor Surplus — xwqMdeMDNSg @ 00:16:01]
 > - Never hit a long-parked tactical diesel with aerosol starting fluid; drain the fuel cell and flush the lines before turning the key or risk cracked piston rings and bent connecting rods [Vantor Surplus — VKFtBFmCW4U @ 00:13:00]
 > - Fire-truck compartment generators that will not crank on a pallet are usually the NFPA 1901 parking-brake interlock: flip the internal toggle from remote to local or place a jumper between pin 4 of the J2 Deutsch connector and chassis ground [Engine Auction — TCWzENE_0pw @ 00:16:13]
@@ -121,7 +121,7 @@ Economics checks come down to reading what the listing hides. Vantor Insider's h
 
 > **OPERATOR GATE — Stop-Bid Checks Before the Paddle Goes Up**
 > 
-> Every item below is a loss the practitioners watched buyers take after winning. Clear all four on the listing and data plate before committing a dollar.
+> Every item below is a loss the practitioners watched buyers take after winning. Clear all four on the listing and data plate before committing a dollar. [Vantor Surplus — VKFtBFmCW4U @ 00:03:56] [vkoGZ6Y4EhU @ 00:02:26]
 > - Do not bid on any MEP unit until the data plate middle digit reads zero for 60 Hz output and the analog hour counter matches the preservation tag [Vantor Surplus — VA8oRw7jQuQ @ 00:20:09].
 > - Do not bid on any tactical truck until the lot confirms its demilitarization code and an original standard form 97 issued at the time of sale [Vantor Insider — vkoGZ6Y4EhU @ 00:03:00].
 > - Do not bid on a $25 to $100 transformer, communication shelter or skid chiller until the environmental rider on PCBs and asbestos is read [Vantor Insider — vkoGZ6Y4EhU @ 00:15:04].

@@ -74,7 +74,7 @@ When a dispute lands, Flying Start Online's evidence packet is four or five scre
 
 > **INSIDER PRO-TIPS — Street-Level Plays Operators Use to Shrink the Refund Bill**
 > 
-> Four tactics practitioners run to cut refund payouts, keep revenue inside the store, and catch problems before they become chargebacks.
+> Four tactics practitioners run to cut refund payouts, keep revenue inside the store, and catch problems before they become chargebacks. [ZIK Analytics — 7GY4PPBU0GY @ 00:03:37] [7GY4PPBU0GY @ 00:03:54]
 > - Answer refund demands with a template: the order is on its way, and once it arrives ship it to a virtual US address (about 10 bucks a month) for an instant refund; of 10 who ask, only a couple actually ship it back [Flying Start Online — rhATJAycfEU @ 00:11:03]
 > - Offer 50% back with no shipping required on higher-value items the supplier will not take; most customers prefer some money now over packaging and a post office trip [Shopify Mastery — EjZsqaOIDsc @ 00:07:07]
 > - Tick continue selling when out of stock so Loop lets customers swap into a pre-order size, then let PreProduct place a fulfillment hold so the 3PL does not ship stock that does not exist yet [PreProduct — ZXDpWj-RfOQ @ 00:01:41]
@@ -122,7 +122,7 @@ Most of the remaining losses are self-inflicted communication and setup failures
 
 > **OPERATOR GATE — Clear These Before the Next Ad Budget Increase**
 > 
-> Every item below comes from a loss, freeze, or forced refund that a practitioner took firsthand. Do not scale a product past test spend until all four are in place.
+> Every item below comes from a loss, freeze, or forced refund that a practitioner took firsthand. Do not scale a product past test spend until all four are in place. [Dropshipping Deep Dive — 1L4TNDjsICQ @ 00:13:07]
 > - Supplier sends real photo and video of the actual unit before purchase volume rises; a supplier that refuses gets dropped [Anatoliy Labinskiy | E-com business encyclopedia — XED26wvEepA @ 00:04:09].
 > - Every order ships tracked and the tracking number is entered in Shopify so both the buyer and the payment provider can see delivery [ZIK Analytics — 7GY4PPBU0GY @ 00:03:37].
 > - A chargeback evidence pack is ready: Shopify order export, AliExpress tracking, carrier screenshot, Stripe or PayPal transaction, and copies of customer emails, about 10 to 15 minutes per dispute [Flying Start Online — rhATJAycfEU @ 00:13:15].

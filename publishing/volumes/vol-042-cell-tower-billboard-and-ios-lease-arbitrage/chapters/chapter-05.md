@@ -74,7 +74,7 @@ The landowner side runs on entirely different math. Mr. Money documents one owne
 
 > **INSIDER PRO-TIPS — Moves the Operators Swear By**
 > 
-> Four field-tested moves from the people who price, build, and sell towers and the ground under them.
+> Four field-tested moves from the people who price, build, and sell towers and the ground under them. [Orbital Ledger — G3zZhjoRDUg @ 00:14:41]
 > - Ask "How many tenants?" before anything else; returns run about 6.5% with one tenant, about 13% with two, and approach 20% with three [Mr. Money — jQ79QHMZWQE @ 00:07:36].
 > - Write capacity limits and amendment fee schedules into every lease; 4G-to-5G amendment revenue is a major growth source and cheap capital lets the giants outbid everyone else [GTA Spark — SnuS5ZZX2qA @ 00:12:48].
 > - Never sell a ground lease five years before renewal; the buyout approach is designed to land soft, and as the warning goes, "The letter is friendly" [Selina Gonzales — x2ZfqDSKoOI @ 00:09:24].
@@ -122,7 +122,7 @@ The third trap sits under the steel and inside the balance sheet. Economic Oddit
 
 > **OPERATOR GATE — Four Gates Before Steel, Signature, or Sale**
 > 
-> Clear every gate below before committing capital to a build, a tower purchase, or a ground-lease sale; each one comes straight from the losses and traps the operators measured.
+> Clear every gate below before committing capital to a build, a tower purchase, or a ground-lease sale; each one comes straight from the losses and traps the operators measured. [Holly Lane Radio — RRrHddpY1pU @ 00:24:22]
 > - No signed anchor, no build: building before a signed tenant is trap number one, and a single-tenant tower is "a coin flip with a lease" [Economic Oddities — QdFbgvbJJ-M @ 00:09:49].
 > - Underwrite to two signed tenants, not three hoped-for ones: "Two tenants is the line," and a price built on three future tenants is "speculation dressed as infrastructure" [Economic Oddities — QdFbgvbJJ-M @ 00:08:28] [Holly Lane Radio — RRrHddpY1pU @ 00:24:22].
 > - Match land control to the payback: mismatched land-lease terms are a named trap, and an 11-year remaining ground lease under a producing tower is live exposure [Economic Oddities — QdFbgvbJJ-M @ 00:10:56] [Holly Lane Radio — RRrHddpY1pU @ 00:17:58].
@@ -137,7 +137,7 @@ The third trap sits under the steel and inside the balance sheet. Economic Oddit
 - [ ] Before signing or selling, pin down the escalator and the tenant count and get an independent valuation; investors should open with "How many tenants?" [Mr. Money — jQ79QHMZWQE @ 00:08:45].
 - [ ] Price the ground lease on the site's value to the tower company and its cost to relocate or build elsewhere, not on market rents [Vertical Consultants — l6LQZL7XYPk @ 00:00:21].
 - [ ] Trade time, space, and use: give enough term but not too much, retain space beyond the 2,000 to 3,000 sq ft actually needed, and refuse unrestricted use [Vertical Consultants — l6LQZL7XYPk @ 00:01:38].
-- [ ] Write capacity limits and amendment fee schedules into every lease so 4G-to-5G upgrades generate amendment revenue [GTA Spark — SnuS5ZZX2qA @ 00:09:11].
+- [ ] Write capacity limits and amendment fee schedules into every lease so 4G-to-5G upgrades generate amendment revenue [GTA Spark — SnuS5ZZX2qA @ 00:09:11]. [GTA Spark — SnuS5ZZX2qA @ 00:12:48]
 - [ ] Read the cancellation clauses before signing any carrier or ground lease running 25 to 50+ years [Selina Gonzales — x2ZfqDSKoOI @ 00:05:49].
 - [ ] Market sites proactively to carriers instead of waiting on inbound demand, since the proactive operator sells at a premium [GTA Spark — SnuS5ZZX2qA @ 00:13:54].
 

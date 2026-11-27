@@ -25,7 +25,7 @@ On the due-on-sale clause, the consensus is that enforcement is rare but not zer
 
 The second consensus risk is a seller bankruptcy, and the lawyers agree on the 90-day line. Jeff Hampton cites section 547 of the Federal Bankruptcy Code. If the seller files within 90 days of the transaction, the trustee can treat it as an avoidable preference and unwind the whole deal. The buyer loses title and possibly the money sunk into improvements [nAfkFrw2mTU @ 00:01:00]. The In Rem Podcast attorney gives the same window. After 90 days, they add, the trustee generally cannot set aside a straight arm's-length deal unless there was insider dealing, fraud, or impropriety [2ZZq6UibGDE @ 00:02:29]. Kelly Zitlow asked what happens to a buyer's $100,000 cash in a seller bankruptcy. Patrick McQueen's answer is 'probably gone,' because that money may need to go to the seller's creditors, and the buyer will be dragged into the case either way [pYujIjfIOkE @ 00:07:38]. The shared prescription is having the capacity to absorb a blowup. Speed says the savvy operators doing sub-to can write a check and pay off the underlying mortgage if something goes wrong. Speed also says a first deal probably should not be a sub-to [coT9sTaZqQg @ 00:04:59]. McQueen likewise steers buyers toward a short time frame and a fix-and-flip exit, with enough runway to finish the flip if the lender calls the loan.
 
-**Where Sub-To and Wrap Practitioners Agree on Structure and Breakpoints**
+**Where Sub-To and Wrap Practitioners Agree on Structure and Breakpoints [nAfkFrw2mTU @ 00:05:44]**
 
 | Consensus Point | What Practitioners Report | Operator Implication | Expert Source |
 | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ Insurance is where operators get most specific, because it is the most cited tri
 
 > **INSIDER PRO-TIPS — How Operators Keep a Sideways Sub-To Deal Alive**
 > 
-> These are field-tested moves from operators who had a due-on-sale scare, insurance confusion, or trust-structure questions land on their desk.
+> These are field-tested moves from operators who had a due-on-sale scare, insurance confusion, or trust-structure questions land on their desk. [Evan Ragsdale — m8scT0nPuzY @ 00:01:16]
 > - When the due-on-sale clause was called on a PennyMac loan with current payments, Evan Ragsdale's team deeded the property back to the original borrower to resolve the lender's concern. They then restructured as a contract for deed, keeping control, cash flow, and upside on the same economics [Evan Ragsdale — m8scT0nPuzY @ 00:02:08].
 > - Hans's mobile notary mailed the full closing packet to Freedom Mortgage instead of the title company: deed, settlement statement, trust documents, and the title exception sheet. Nothing happened, and the loan modification still went through. Hans's mentor's read was that there is no due-on-sale department at the mortgage company [Sub2Investor — WxPHAXmQ-j4 @ 00:09:36].
 > - Get the seller to switch to a landlord policy early in the conversation, right at closing. Keep the relationship with the seller clean, because you may need their help on insurance later [James Bealer — Y7CyY8gLd3U @ 00:05:47].
@@ -122,7 +122,7 @@ The economics check runs both directions. Tim Harrison of Straight Up Mortgage T
 
 > **OPERATOR GATE — Four Kill-Switches Before You Fund a Subject-To or Wrap**
 > 
-> Each gate below comes from a loss, a scare, or a called loan the practitioners lived through. If any gate fails, the deal does not fund until it is fixed.
+> Each gate below comes from a loss, a scare, or a called loan the practitioners lived through. If any gate fails, the deal does not fund until it is fixed. [Sub2Investor — WxPHAXmQ-j4 @ 00:08:54]
 > - Ask the seller point-blank whether they are in or considering bankruptcy, and scan for multiple judgments, tax liens, collections or pending evictions before closing [William Tingle — D8NZHrMYpSE @ 00:06:02].
 > - Lock down insurance at closing: seller switches to a landlord policy with the investor added as additional insured, because the declarations page is the trigger 90% of the time [James Bealer — Y7CyY8gLd3U @ 00:03:10]. [coT9sTaZqQg @ 00:15:06]
 > - Route the executed closing packet only to the title company and track the envelope, since a misdirected FedEx put the deed and trust documents on the lender's desk [Sub2Investor — WxPHAXmQ-j4 @ 00:05:08].

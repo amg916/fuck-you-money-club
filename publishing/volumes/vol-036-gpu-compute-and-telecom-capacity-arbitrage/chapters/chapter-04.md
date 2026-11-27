@@ -74,7 +74,7 @@ Network plumbing is where operators cut the most cost with config rather than ca
 
 > **INSIDER PRO-TIPS — Field-Tested Shortcuts From the Cage and the Warehouse**
 > 
-> Small operational habits decide whether a remote rack is cheap to run or bleeds remote-hands hours and emergency drives across town.
+> Small operational habits decide whether a remote rack is cheap to run or bleeds remote-hands hours and emergency drives across town. [IPTP Networks — 3EnjHW-36GI @ 00:02:34]
 > - Standardize identical servers and document serial numbers and disk positions so you can order parts before the drive to the facility [Techno Tim — zbkqRPIUYAo @ 00:02:20]
 > - Lean on the colo parts room: Deft stocks common drive sizes because an 800 GB versus 960 GB mismatch can ruin your day, plus DAC cables and spare PDUs, with staff on site 24x7 to rack gear [Lawrence Systems — gsN_CJJDy_o @ 00:24:30]
 > - Buy a PDU chassis whose behavior is set by a multi-pin cable, so one unit runs as a 20 amp 208 volt 3 kW PDU or a 17 kW monster by swapping only the cable [Lawrence Systems — gsN_CJJDy_o @ 00:27:05]
@@ -122,7 +122,7 @@ The recurring bill is where colo budgets leak. IPTP Networks puts every cross-co
 
 > **OPERATOR GATE — Four Checks Before You Sign a Colo Quote or Light Up a Warehouse**
 > 
-> Every item below is a loss, near-miss, or hidden bill a practitioner hit firsthand. Clear all four before committing GPUs to a room.
+> Every item below is a loss, near-miss, or hidden bill a practitioner hit firsthand. Clear all four before committing GPUs to a room. [IPTP Networks — 3EnjHW-36GI @ 00:02:34]
 > - Price power both ways, provisioned versus metered, and refuse to pay monthly for a full 6 kW circuit your GPUs only use at 20% to 30% [Alec Glover — TZp1yBea0o4 @ 00:01:30].
 > - Read humidity the day you fire up non-data-center air conditioning; at 5% you risk a static shock that destroys a ton of hardware [Alec Glover — TZp1yBea0o4 @ 00:09:43].
 > - Count cross-connects into the quote before signing: four of them alone run $2,000 to $6,000 upfront before monthly charges [IPTP Networks — 3EnjHW-36GI @ 00:02:34].

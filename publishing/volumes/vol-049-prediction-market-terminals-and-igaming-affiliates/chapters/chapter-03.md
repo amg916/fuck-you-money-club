@@ -6,13 +6,13 @@
 
 ## Executive Summary
 
-Pro prediction-market desks agree the edge is structural: retail buys emotional YES longshots, makers harvest them, and exchanges do not limit winners. Becker's 72M-trade Kalshi dataset shows 5-cent contracts winning 4.18% of the time and makers earning about +2.5% per trade, while only 22% of markets resolve YES. Street mechanics run from Clay's fully manual first-touchdown quoting at about $3K per primetime game and roughly 10% ROI on $60M volume, to Steven's RFQ combo desk where 40-plus NFL makers make five milliseconds decisive. InGenius by Veritasium finds market makers averaging $11,831 versus $3,243 for skilled winners. Disagreements center on taking versus making, with Steven still earning 7-8% taking against 2-3% making, on whether copying RFQ quotes works, and on whether competition has flipped the edge toward YES. [OddsJam: Sports Betting Strategy & Education — zMU9NWt0gdE @ 00:01:19] [CTUqmUHvd2Y @ 00:20:52] [Part Time Larry — vT0qMNgOkxo @ 00:05:36] [tM5MKtoBoZ0 @ 00:18:24] [APN3zwcwPdQ @ 00:01:52]
+Pro prediction-market desks agree the edge is structural: retail buys emotional YES longshots, makers harvest them, and exchanges do not limit winners. Becker's 72M-trade Kalshi dataset shows 5-cent contracts winning 4.18% of the time and makers earning about +2.5% per trade, while only 22% of markets resolve YES. Street mechanics run from Clay's fully manual first-touchdown quoting at about $3K per primetime game and roughly 10% ROI on $60M volume, to Steven's RFQ combo desk where 40-plus NFL makers make five milliseconds decisive. InGenius by Veritasium finds market makers averaging $11,831 versus $3,243 for skilled winners. Disagreements center on taking versus making, with Steven still earning 7-8% taking against 2-3% making, on whether copying RFQ quotes works, and on whether competition has flipped the edge toward YES. [OddsJam: Sports Betting Strategy & Education — zMU9NWt0gdE @ 00:01:19] [CTUqmUHvd2Y @ 00:20:52] [Part Time Larry — vT0qMNgOkxo @ 00:04:34] [tM5MKtoBoZ0 @ 00:18:24] [Part Time Larry — vT0qMNgOkxo @ 00:05:36] [APN3zwcwPdQ @ 00:01:52] [Part Time Larry — vT0qMNgOkxo @ 00:01:09]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Five-Cent Longshot Win Rate | 4.18% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Part Time Larry — vT0qMNgOkxo @ 00:04:34] |
+| Five-Cent Longshot Win Rate | 4.18% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Part Time Larry — vT0qMNgOkxo @ 00:04:34] [vT0qMNgOkxo @ 00:16:37] |
 | Maker Excess Return Per Trade | About +2.5% for makers, about -2.5% for takers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Part Time Larry — vT0qMNgOkxo @ 00:05:36] |
 | Manual Trader Volume and ROI | About $60M volume at roughly 10% ROI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Inside Prediction Markets — tM5MKtoBoZ0 @ 00:19:59] [tM5MKtoBoZ0 @ 00:12:30] |
 | Market Maker vs Skilled Winner Profit | $11,831 average for market makers vs $3,243 for skilled winners | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [InGenius by Veritasium — CTUqmUHvd2Y @ 00:22:13] |
@@ -25,7 +25,7 @@ Second consensus point: live on the maker side of the book. Becker's data shows 
 
 The third pillar is venue logic: sharps migrated because prediction markets take their action instead of cutting them off. Troy Cooks of OddsJam, a pro for two to three years who made over $250K in 2025, puts it simply: sportsbooks hate winners, while peer-to-peer exchanges like Novig charge fees and could care less how much you profit [zMU9NWt0gdE @ 00:02:38]. Cooks also pitches these as the newest and least efficient markets, with insider flow visible because every portfolio is public, and reports about $20K in 30 days from arbitrage, +EV and the tool. Steven adds that offshore books are in a slow death of limits, slow pay and 15-second timers [ieRL4BXtMGA @ 00:12:00]. NBC News frames the structural driver: CFTC federal oversight lets users in even where sports gambling is illegal, while sportsbooks carry large capital reserves and tight regulation, and the segment's critic warns the regulatory gate is completely down [APN3zwcwPdQ @ 00:01:52]. Where to hunt is also agreed: Becker's data flags entertainment, crypto and sports as inefficient and finance as efficient [vT0qMNgOkxo @ 00:12:34]. The baseline prerequisite is cultural as much as technical: think like the casino, diversify across a large number of bets, and accept that longshots sometimes hit. [zMU9NWt0gdE @ 00:04:45]
 
-**Where the pro desk agrees: structural edges and baseline prerequisites**
+**Where the pro desk agrees: structural edges and baseline prerequisites [Part Time Larry — vT0qMNgOkxo @ 00:15:33]**
 
 | Consensus Point | What the Practitioner Reported | Desk Application | Expert Source |
 | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ The contract math is simple. Event contracts pay $1 or $0, so YES at 67 cents pl
 
 > **INSIDER PRO-TIPS — Where the desk actually finds and keeps its edge**
 > 
-> Four moves the practitioners single out: go where liquidity is thin, trade the minutes when recreational flow is most confused, hire people already beating your venue, and flatten book balances before the calendar closes.
+> Four moves the practitioners single out: go where liquidity is thin, trade the minutes when recreational flow is most confused, hire people already beating your venue, and flatten book balances before the calendar closes. [Inside Prediction Markets — 4UVkZUKEmPI @ 00:09:20]
 > - Run a market-making strategy in the most illiquid markets available; InGenius by Veritasium's interviewed expert says they would 100% do exactly that [InGenius by Veritasium — CTUqmUHvd2Y @ 00:26:55].
 > - Concentrate on end-of-game football, which Clay calls very good because people have no idea what they're doing [Inside Prediction Markets — tM5MKtoBoZ0 @ 00:34:37].
 > - Recruit traders who already win on your own platform, which the team calls a really good hiring strategy [Inside Prediction Markets — xM4qzY2FKFw @ 00:30:55].
@@ -122,7 +122,7 @@ The back office is where profitable traders quietly bleed. Gary Conler stresses 
 
 > **OPERATOR GATE — Four Checks Before Scaling Size**
 > 
-> Every one of these gates comes from a loss a working trader or CPA took or watched a client take. Clear all four before adding contracts.
+> Every one of these gates comes from a loss a working trader or CPA took or watched a client take. Clear all four before adding contracts. [Inside Prediction Markets — ieRL4BXtMGA @ 00:06:55] [ieRL4BXtMGA @ 00:26:47]
 > - Rules read on every venue: Steven's $35K NASCAR pole loss came from resolution wording, and Clay lost on a misread cricket line [Inside Prediction Markets — ieRL4BXtMGA @ 00:38:21].
 > - Live proof over backtests: Joe hit data leakage in an MLB backtest and had a big downswing, so new traders must prove results live in the desk's own system [Inside Prediction Markets — xM4qzY2FKFw @ 00:33:14].
 > - Tax tie-out: reconcile against IRS wage and income totals before filing, because extending does not stop penalties and interest [SharpMoney — O3v0_n4fZLQ @ 00:13:25].

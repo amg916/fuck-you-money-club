@@ -74,7 +74,7 @@ Posting is where the decoding becomes cash control, and the speakers want proof 
 
 > **INSIDER PRO-TIPS — Posting-Desk Moves That Stop Money Leaking**
 > 
-> Street-level reads the speakers use to separate routine adjustments from recoverable dollars before anything hits the ledger.
+> Street-level reads the speakers use to separate routine adjustments from recoverable dollars before anything hits the ledger. [The Claim Game X Practice Solutions — FE6Ns41GFH0 @ 00:08:18]
 > - Never read a zero paid amount as a denial: if the allowed amount equals the deductible column and the line carries PR1, post it to the patient [Inlera University — -zx82Gn2h04 @ 00:04:18]
 > - Read the allowed amount, not just the paid amount; if the contractual adjustment is off, either your fee schedule is wrong or the payer is underpaying you [The Claim Game X Practice Solutions — FE6Ns41GFH0 @ 00:05:40]
 > - Track which reason codes recur; when the same one keeps showing up, the fix is the upstream cause, not more resubmitting [Health Weave RCM LLC — bPFE9F4Y_Y4 @ 00:09:51]
@@ -122,7 +122,7 @@ Upstream, the failures are structural and the economics compound. RCMOpsPro repo
 
 > **OPERATOR GATE — No Batch Closes Until The Money Proves Out**
 > 
-> Do not close a payment batch or post a single dollar to a patient balance until these four checks clear on every remittance.
+> Do not close a payment batch or post a single dollar to a patient balance until these four checks clear on every remittance. [Health Weave RCM LLC — bPFE9F4Y_Y4 @ 00:08:25]
 > - Match the total deposited to the total on the remittance and work every PLB recoupment line before closing the batch [Health Weave RCM LLC — bPFE9F4Y_Y4 @ 00:09:19].
 > - Run the balance check on each claim: charged minus contractual equals allowed, and paid plus patient share equals allowed, or stop and investigate [Michael Roberts — HolIPG8-TV8 @ 00:01:39].
 > - Never post an EFT that arrived without its remittance; pull the PDF remittance from the payer portal and match it to the cash first [The Claim Game X Practice Solutions — FE6Ns41GFH0 @ 00:11:04].

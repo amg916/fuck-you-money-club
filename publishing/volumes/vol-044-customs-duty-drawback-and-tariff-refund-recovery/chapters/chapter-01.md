@@ -74,7 +74,7 @@ Building the claim is a data job before it is a filing job. Nogueiras says ACE s
 
 > **INSIDER PRO-TIPS — How Specialists Squeeze Extra Recovery Out of the Same Paperwork**
 > 
-> The operators who recover the most treat drawback as a supply-chain play, not just a filing exercise: they size the backlog first, then build bridges to importers and exporters who hold the other half of the match.
+> The operators who recover the most treat drawback as a supply-chain play, not just a filing exercise: they size the backlog first, then build bridges to importers and exporters who hold the other half of the match. [CITTA Brokerage — fzs6ZIUot2s @ 00:05:41]
 > - Run the five-year lookback test before pitching leadership; mid-sized companies that assume drawback is only for big companies find the number gets their CFO's attention [Evana — 6bp1bi4-zH4 @ 00:03:47]
 > - Commodity players without an organic relationship can insert an outside trading company between an unrelated importer and exporter sharing one HTS number, an arrangement confirmed by a favorable 2003 customs ruling, while selling unused drawback credits on a secondary market is not compliant [International Trade Council — O5a8FOALaXk @ 00:37:47]
 > - When a domestic supplier will not reveal import pricing, route the data through an intermediary under secrecy agreements so the importer keeps prices confidential and the exporter still captures the drawback rights [Connecticut District Export Council — bOFLeOBOaF0 @ 00:18:33]
@@ -122,7 +122,7 @@ The economics traps hide inside the matching rules. Alliance Duty Drawback Servi
 
 > **OPERATOR GATE — Four Kill Switches Before the First Claim Hits ACE**
 > 
-> Clear all four before filing. Scarbrough Global's attorney says filing drawback does not by itself raise a red flag; playing classification games and getting caught is what brings the scrutiny.
+> Clear all four before filing. Scarbrough Global's attorney says filing drawback does not by itself raise a red flag; playing classification games and getting caught is what brings the scrutiny. [Scarbrough Global — GDJSfFVXx1M @ 00:01:28] [Pso0Iq3i3Xk @ 00:04:01]
 > - Run a one-shipment trace from purchase order to import, through inventory, to export before applying for waiver of prior notice, because Customs grants the privilege off that trace [Connecticut District Export Council — bOFLeOBOaF0 @ 00:31:30].
 > - Stage a mock audit of your own documentation so you know where every record and data element lives before Customs asks for it in a desk review [KPMG US — uQ6wwWd5plE @ 00:01:31].
 > - Test the export database against hard-copy export documents and scrub foreign-to-foreign moves, cancelled orders and short shipments before filing [International Trade Council — O5a8FOALaXk @ 00:52:22].

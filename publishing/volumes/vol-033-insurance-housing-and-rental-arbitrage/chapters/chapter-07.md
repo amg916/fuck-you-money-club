@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Midterm rental operators agree the play is a furnished, lease-based stay of roughly 28 nights to six months aimed at travel nurses, insurance-displaced families, corporate relocators and remote workers. Crossing the 30-day line moves the unit under landlord-tenant law and out of most STR rules, so leases, deposits and screening become the core product. The numbers cluster tightly: furnishing at $7 to $15 per square foot, rent at 1.5 to 2 times long-term rates or 30 to 65% above them, 80 to 92% occupancy, and furniture paid back in 6 to 12 months. Street mechanics include 28-night default minimums with last-minute step-downs, 72-hour lease deadlines, dedicated deposit accounts and banning Zelle-style payments. The splits: Sean Rakidzich says prioritizing monthly stays unforced is the wrong bias, Midterm Rental Consulting says Airbnb is mandatory, and Furnished Finder pitches its commission-free lead model. [The Furnished Rental Strategist — iMXOGF4Engc @ 00:03:50] [Midterm Rental Consulting — GC5LW4scQwo @ 00:06:24] [Midterm Rental Consulting — GC5LW4scQwo @ 00:00:55] [Jesse Vasquez — VtuboLMzJj0 @ 00:11:05]
+Midterm rental operators agree the play is a furnished, lease-based stay of roughly 28 nights to six months aimed at travel nurses, insurance-displaced families, corporate relocators and remote workers. Crossing the 30-day line moves the unit under landlord-tenant law and out of most STR rules, so leases, deposits and screening become the core product. The numbers cluster tightly: furnishing at $7 to $15 per square foot, rent at 1.5 to 2 times long-term rates or 30 to 65% above them, 80 to 92% occupancy, and furniture paid back in 6 to 12 months. Street mechanics include 28-night default minimums with last-minute step-downs, 72-hour lease deadlines, dedicated deposit accounts and banning Zelle-style payments. The splits: Sean Rakidzich says prioritizing monthly stays unforced is the wrong bias, Midterm Rental Consulting says Airbnb is mandatory, and Furnished Finder pitches its commission-free lead model. [The Furnished Rental Strategist — iMXOGF4Engc @ 00:03:50] [Midterm Rental Consulting — GC5LW4scQwo @ 00:06:24] [PLf1d4djjZw @ 00:13:30] [Jesse Vasquez — VtuboLMzJj0 @ 00:11:05]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ The paperwork and payment stack is just as prescriptive. Jesse Vasquez keeps lea
 
 > **INSIDER PRO-TIPS — Street-level moves that fill midterm calendars faster**
 > 
-> These are the small operator habits the speakers credit with faster lease-ups, cleaner setups and fewer dead nights between monthly stays.
+> These are the small operator habits the speakers credit with faster lease-ups, cleaner setups and fewer dead nights between monthly stays. [Sean Rakidzich — pjQc-j6P4_0 @ 00:02:09]
 > - Put your email address as a bullet in the first line of the Furnished Finder description and write in bullets, not flowery prose; past wins came from direct one-to-one emails with nurses [Midterm Rental Consulting — kaZB8y5juss @ 00:00:51].
 > - Put a UPS/FedEx vacation hold on the property so the whole furniture order lands in a one to two-day window, then rent a dumpster for a couple hundred bucks instead of hauling boxes [Bailey Kramer — De_DgYIghMo @ 00:04:43].
 > - Prospect offline with yard signs and by looking for work vans parked at Extended Stay America, which signals crews who need longer housing [Short Term Rental Secrets — etWVAe5zZDc @ 00:29:27].
@@ -122,7 +122,7 @@ The economics checks are where optimistic pro formas get corrected fast. Cynthia
 
 > **OPERATOR GATE — Four Kill Switches Before Any Key Leaves Your Hand**
 > 
-> Each gate below traces to a loss, chargeback, court risk, or vacancy hit a practitioner absorbed or warned about firsthand. Clear all four before handing over access.
+> Each gate below traces to a loss, chargeback, court risk, or vacancy hit a practitioner absorbed or warned about firsthand. Clear all four before handing over access. [Midterm Rental Consulting — PLf1d4djjZw @ 00:13:30] [Mindful Rental Pros — rIPWQCsi2z8 @ 00:07:22]
 > - No keys until first month's rent clears through an automated channel, never Zelle, Venmo, or Cash App [Jesse Vasquez — VtuboLMzJj0 @ 00:11:05].
 > - Deposit goes into a dedicated per-property savings account with every deduction documented, and the Furnished Finder damage waiver is skipped [Midterm Rental Consulting — PLf1d4djjZw @ 00:05:14].
 > - Underwriting runs at 80 to 85% occupancy with about two vacant months a year and a three-month cash reserve in place [Real Life Planning with Cynthia Meyer — icpm0fFsk6Y @ 00:07:54].

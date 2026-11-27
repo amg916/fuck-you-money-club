@@ -74,7 +74,7 @@ The refund math comes from Rez's breakdown of how Ticketmaster rewrote its polic
 
 > **INSIDER PRO-TIPS — Delivery Desk Pro-Tips**
 > 
-> Small moves practitioners use to send faster, confirm delivery and keep postponed inventory working.
+> Small moves practitioners use to send faster, confirm delivery and keep postponed inventory working. [thumbsuprun — MP1aH4hgG70 @ 00:05:39]
 > - Run bulk sends from the Ticketmaster website on your phone, not the app: the site multi-selects several tickets to one email instead of sending them one at a time [Poolarity - Life Hacks — IENQeieAOCo @ 00:00:00].
 > - On mobile transfers, paste the recipient's email into the Last Name field so the confirmation screen shows exactly which address received the seats, since mobile sends no confirmation email [thumbsuprun — MP1aH4hgG70 @ 00:04:41].
 > - When a pass refuses to load into Apple Wallet, log in to Ticketmaster through Safari on the iPhone instead of the app and tap Add to Apple Wallet from there [Patchwave Tutorials — Wqb02oxLDJ0 @ 00:00:00].
@@ -122,7 +122,7 @@ Cash-flow traps dominate the refund side. thumbsuprun walked through Ticketmaste
 
 > **OPERATOR GATE — Four Kill Switches Before Any Ticket Changes Hands**
 > 
-> Each gate below comes from a transfer, wallet or refund failure the practitioners hit firsthand; clear all four before a buyer is told the tickets are on the way.
+> Each gate below comes from a transfer, wallet or refund failure the practitioners hit firsthand; clear all four before a buyer is told the tickets are on the way. [thumbsuprun — MP1aH4hgG70 @ 00:05:39] [VBj60jqiycw @ 00:01:24]
 > - Do not promise delivery until the transfer button is live on the order, since an unlifted delivery delay or hard stock and will call tickets block transfers [thumbsuprun — MP1aH4hgG70 @ 00:01:35].
 > - On mobile, confirm the recipient address by pasting the email into the Last Name field before hitting transfer, because no confirmation email is sent [thumbsuprun — MP1aH4hgG70 @ 00:04:28].
 > - Never deliver screenshots or Apple Wallet copies; dynamic barcodes refresh every few seconds and entry scanners reject copies, so move tickets only through Ticketmaster [Nexustech — lBLVmAx5wkQ @ 00:02:13].

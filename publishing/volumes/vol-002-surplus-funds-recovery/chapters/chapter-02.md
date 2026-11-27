@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Alfred Taren, Eric Richardson, and Nakia describe the same operating chain: find surplus, locate the entitled person, earn their trust, and move the claim. Richardson teaches free county lists and free skip tracing, with contingency fees commonly described as 15%–30%. Sean reports roughly $300,000 recovered and $80,000 in fees across 12 deals; Matthew reports eight contracts and approximately $60,000 expected, not collected. Their playbooks diverge on preparation, marketing, staffing, and payment control. BizMove builds around AI and a website; Taren puts calls ahead of branding. Deceased-owner work ranges from deed-and-death-date analysis to attorney-led probate. Anthony's missing-ID problem, Fullmer's late-arriving first-year income, and Shawn Bougie's 46-email probate case show why signed agreements, recovery totals, and spendable earnings are different milestones. [Money Making Juggernaut — lLLfdrFLXFA @ 00:09:53] [Money Making Juggernaut — 1uIxpXmBzuU @ 00:04:24] [8-8koApqnYA @ 00:01:59] [Nick Fullmer- Overage Syndicate — vd__NHmQYgM @ 00:03:28]
+Alfred Taren, Eric Richardson, and Nakia describe the same operating chain: find surplus, locate the entitled person, earn their trust, and move the claim. Richardson teaches free county lists and free skip tracing, with contingency fees commonly described as 15%–30%. Sean reports roughly $300,000 recovered and $80,000 in fees across 12 deals; Matthew reports eight contracts and approximately $60,000 expected, not collected. Their playbooks diverge on preparation, marketing, staffing, and payment control. BizMove builds around AI and a website; Taren puts calls ahead of branding. Deceased-owner work ranges from deed-and-death-date analysis to attorney-led probate. Anthony's missing-ID problem, Fullmer's late-arriving first-year income, and Shawn Bougie's 46-email probate case show why signed agreements, recovery totals, and spendable earnings are different milestones. [Money Making Juggernaut — lLLfdrFLXFA @ 00:09:53] [Money Making Juggernaut — 1uIxpXmBzuU @ 00:04:24] [8-8koApqnYA @ 00:01:59] [Nick Fullmer- Overage Syndicate — vd__NHmQYgM @ 00:03:28] [SurplusFundsRiches — fzvvdAGwCBM @ 00:01:45]
 
 ### Key Metrics
 
@@ -72,7 +72,7 @@ Price the fee and the work separately, as Richardson does in their $100,000 surp
 
 > **INSIDER PRO-TIPS — Small moves the practitioners actually use**
 > 
-> Keep the research, contact, and payment details attached to the individual case.
+> Keep the research, contact, and payment details attached to the individual case. [Overage Acquisition — bpxSOg1_xbE @ 00:02:05]
 > - Search both 'surplus funds list' and 'excess proceeds list' with the county name; Taren says county terminology determines which search finds the list. [Alfred Taren — 8-8koApqnYA @ 00:08:18]
 > - Richardson tests returned phone numbers through iMessage and WhatsApp as clues to whether a number is active before continuing outreach. [Money Making Juggernaut — R8B06ovsDXI @ 00:32:47]
 > - Matthew moves each file through Evernote sections so a returned call can be matched to prior calls, texts, and letters immediately. [Nick Fullmer- Overage Syndicate — vd__NHmQYgM @ 00:14:56]
@@ -118,7 +118,7 @@ Growth exposes coordination work that the headline deal count leaves out. Sean r
 
 > **OPERATOR GATE — Checks drawn from the practitioners' actual sticking points**
 > 
-> Use the file facts and expense structure the speakers check before counting the recovery as income.
+> Use the file facts and expense structure the speakers check before counting the recovery as income. [Overage Acquisition — bpxSOg1_xbE @ 00:02:05]
 > - Check for an existing claim before signing the owner: Matthew withdrew a deal after discovering another person was already working it, and Overage Acquisition recommends checking the portal or county office. [Nick Fullmer- Overage Syndicate — vd__NHmQYgM @ 00:04:06] [Overage Acquisition — bpxSOg1_xbE @ 00:02:05]
 > - Read the county's originals and notarization requirements and establish whether identification is available; Anthony's missing-ID case required family assistance and DMV paperwork before submission. [Alfred Taren — 8-8koApqnYA @ 00:08:00] [Money Making Juggernaut — gB8lD75eL5I @ 00:10:44]
 > - For a deceased owner, read the deed and compare the death date with the foreclosure date; SurplusFundsRiches uses that sequence to distinguish their survivorship example from an heirship case. [SurplusFundsRiches — 1N1Z99kUvRw @ 00:03:38]

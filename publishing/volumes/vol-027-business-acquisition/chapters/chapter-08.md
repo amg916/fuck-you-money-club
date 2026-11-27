@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners from Acquira's TreeWalk QoE desk, John Colley, Elliott Holland, CandiMentor, and lender-focused QoE shops agree that the purchase price is a multiple of EBITDA, so the QoE exists to prove which earnings are real, recurring, and transferable. Every add-back needs an invoice, payroll record, or genuine one-time event, and a cost recurring three years running gets rejected. Street mechanics start with proof of cash tied to bank statements and tax returns, run a three-column bridge from reported to normalized EBITDA, and set a debt-free, cash-free working capital peg from monthly data. Colley's Summit case shows a $2.3 million gap becoming $23 million at 10x; TreeWalk reports roughly half of QoEs come back clean and 20 to 25% kill the deal. Practitioners split on cost and scope, from $12,000 fixed-fee reports to $500,000 Big Four engagements. [John Colley | The Investment Banking Practitioner — zQE4R-z6Yww @ 00:05:50] [zQE4R-z6Yww @ 00:04:50] [xgCInPpZDiQ @ 00:06:06] [36OTOiIXSrk @ 00:02:23]
+Practitioners from Acquira's TreeWalk QoE desk, John Colley, Elliott Holland, CandiMentor, and lender-focused QoE shops agree that the purchase price is a multiple of EBITDA, so the QoE exists to prove which earnings are real, recurring, and transferable. Every add-back needs an invoice, payroll record, or genuine one-time event, and a cost recurring three years running gets rejected. Street mechanics start with proof of cash tied to bank statements and tax returns, run a three-column bridge from reported to normalized EBITDA, and set a debt-free, cash-free working capital peg from monthly data. Colley's Summit case shows a $2.3 million gap becoming $23 million at 10x; TreeWalk reports roughly half of QoEs come back clean and 20 to 25% kill the deal. Practitioners split on cost and scope, from $12,000 fixed-fee reports to $500,000 Big Four engagements. [John Colley | The Investment Banking Practitioner — zQE4R-z6Yww @ 00:05:50] [g_fy5eeJpHE @ 00:33:42] [zQE4R-z6Yww @ 00:04:50] [36OTOiIXSrk @ 00:02:23]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ Working capital is where the TreeWalk lead says deals die, ranking the peg a top
 
 > **INSIDER PRO-TIPS — Moves The Pros Use To Lock The Numbers Down**
 > 
-> These are the small procedural habits practitioners say separate a defensible QoE from a closing-table fight.
+> These are the small procedural habits practitioners say separate a defensible QoE from a closing-table fight. [Acquira — g_fy5eeJpHE @ 00:37:48]
 > - After any working capital meeting, send the seller a written email with the number in bold stating exactly how much stays in the business; one seller agreed to $750,000 in a presentation, then insisted two days before closing they were only leaving $150,000 [Acquira — g_fy5eeJpHE @ 00:38:03]
 > - Net every owner compensation add-back against the replacement hire: a $500,000 owner salary with a $350,000 replacement CEO is a $150,000 add-back, not $500,000 [John Colley | The Investment Banking Practitioner — zQE4R-z6Yww @ 00:03:51]
 > - Leave account names in the databook exactly as they appear in the source financials; renaming them breaks the auto-populated outputs [Verified Metrics — EzOFN-69wBU @ 00:01:09]
@@ -122,7 +122,7 @@ Acquira says roughly half of its 50-plus QoEs last year came back clean, 20 to 2
 
 > **OPERATOR GATE — OPERATOR GATE: Clear These Four Traps Before Closing**
 > 
-> Each check below comes from a deal that died, repriced or nearly blew up at the closing table.
+> Each check below comes from a deal that died, repriced or nearly blew up at the closing table. [QoE and Financial Modeling Practice — SBILxsNgW-o @ 00:00:22]
 > - Run proof of cash first: tie bank deposits and disbursements to the P&L and the P&L to tax returns; businesses where cash does not match are ones to run from [Acquira — g_fy5eeJpHE @ 00:06:16].
 > - Put the working capital peg and what it means in a bolded written email to the seller well before closing week; a verbal yes on $750,000 turned into $150,000 two days out [Acquira — g_fy5eeJpHE @ 00:37:48].
 > - Strike every add-back that lacks an invoice, payroll record or truly one-time event; the lender tosses it overboard anyway, boat included [QoE and Financial Modeling Practice — yP7oBq_gKbw @ 00:00:23].

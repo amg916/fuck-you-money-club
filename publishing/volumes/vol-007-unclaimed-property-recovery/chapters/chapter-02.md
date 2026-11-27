@@ -74,11 +74,11 @@ Closing the file is where state mechanics diverge most. Church says California p
 
 > **INSIDER PRO-TIPS — Small Edges That Separate Paid Operators from List Collectors**
 > 
-> These are the specific moves working operators use to get more contacts, more dollars per file, and access to states others write off.
+> These are the specific moves working operators use to get more contacts, more dollars per file, and access to states others write off. [Surplus Institute / David Church / Unclaimed Funds — IIBKDdChS-k @ 00:02:24]
 > - Call on Saturdays and Sundays because contact rates run high, and cap the daily prospecting block at about a three-hour window, which Wilkerson treats as most people's mental limit for cold calling [Surplus Funds 101 — PGvJEv9Y_Go @ 00:05:58].
 > - Run every surplus funds client through the state unclaimed property search as well; Richardson pulled 12,000 dollars more from the state treasury for one foreclosure client who had a forgotten savings account [Money Making Juggernaut — kuCEYN64vtQ @ 00:04:56].
 > - In states like New York that only report claims as under or over 100 dollars, Church says if you work them at all, target Roth IRAs and IRA accounts because those carry the higher payouts [Surplus Institute / David Church / Unclaimed Funds — IIBKDdChS-k @ 00:02:24].
-> - For Florida, where you must work under a licensed party, Church is partnering with his tax overage lawyer on a 50/50 fee split and plans to push it toward 70/30 by feeding three or four claims a week [Surplus Institute / David Church / Unclaimed Funds — RjCjrBjQF7Y @ 00:14:54].
+> - For Florida, where you must work under a licensed party, Church is partnering with his tax overage lawyer on a 50/50 fee split and plans to push it toward 70/30 by feeding three or four claims a week [Surplus Institute / David Church / Unclaimed Funds — RjCjrBjQF7Y @ 00:14:54]. [IIBKDdChS-k @ 00:03:17]
 
 ## Section 3: Where Practitioners Disagree & Alternative Playbooks
 
@@ -122,7 +122,7 @@ The economics checks are blunt. Under California's 10 percent cap, Church's $20,
 
 > **OPERATOR GATE — Clear These Four Gates Before Scaling Dial Volume**
 > 
-> Each gate comes straight from a pipeline the practitioners watched break; clear all four before buying more data or adding callers.
+> Each gate comes straight from a pipeline the practitioners watched break; clear all four before buying more data or adding callers. [Surplus Funds 101 — PGvJEv9Y_Go @ 00:12:49] [Money Making Juggernaut — _vsvjD8JvgU @ 00:02:55]
 > - Do not dial until you have pulled the state's registration requirements, fee cap, agreement form and claim-package instructions, and call the state office if anything is unclear [Surplus Funds 101 — PGvJEv9Y_Go @ 00:11:19].
 > - Commit to three to five follow-up calls per prospect, because most competitors never make a second call [Surplus Funds 101 — qyRWV76TgwE @ 00:08:00].
 > - Track calls-to-pickups for two to three weeks before doubling volume, so you do not cut the channel that actually works [Unclaimed CEO — i84F9CVghTA @ 00:09:25].

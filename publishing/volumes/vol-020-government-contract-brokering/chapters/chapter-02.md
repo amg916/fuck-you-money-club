@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners agree the registration stack is sequential and free: Login.gov sign-in, SAM.gov entity validation for a 12-character UEI, then a five-character CAGE code that DLA assigns after submission, never something the operator requests or buys. Kizzy Parks pulled a UEI roughly three minutes into the flow and pushes speed over perfection: one NAICS such as 541611, a $1 receipts placeholder, personal checking if no business account, and yes to credit cards, disaster response, and DoD work, then fix everything once the CAGE lands. Neil McDonnell treats the UEI as a mask for the EIN and expects DLA to take three days to three weeks. Disagreements center on virtual addresses, paid registration help, and whether HUBZone status is worth chasing when governmentwide HUBZone spend reportedly sat at 0.44%. [FedOpp — 2Bp78kNCVGI @ 00:04:20] [wNMt73DArFc @ 00:06:21] [oSSAuniLuDI @ 00:01:05]
+Practitioners agree the registration stack is sequential and free: Login.gov sign-in, SAM.gov entity validation for a 12-character UEI, then a five-character CAGE code that DLA assigns after submission, never something the operator requests or buys. Kizzy Parks pulled a UEI roughly three minutes into the flow and pushes speed over perfection: one NAICS such as 541611, a $1 receipts placeholder, personal checking if no business account, and yes to credit cards, disaster response, and DoD work, then fix everything once the CAGE lands. Neil McDonnell treats the UEI as a mask for the EIN and expects DLA to take three days to three weeks. Disagreements center on virtual addresses, paid registration help, and whether HUBZone status is worth chasing when governmentwide HUBZone spend reportedly sat at 0.44%. [FedOpp — 2Bp78kNCVGI @ 00:04:20] [wNMt73DArFc @ 00:06:21] [oSSAuniLuDI @ 00:01:05] [wNMt73DArFc @ 00:15:33]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ The back half of the form is reps and certs, and the practitioners answer them t
 
 > **INSIDER PRO-TIPS — Registration Moves the Operators Actually Use**
 > 
-> Small field-level choices that keep the record moving, make the firm findable, and stop the CAGE from stalling.
+> Small field-level choices that keep the record moving, make the firm findable, and stop the CAGE from stalling. [Kizzy Parks — FWfV2m3K4jY @ 00:23:47]
 > - Self-select woman-owned, minority-owned or veteran status on the SAM form, but know that WOSB and EDWOSB set-asides still require formal SBA certification [Kizzy Parks — FWfV2m3K4jY @ 00:11:44].
 > - Opt into public search so primes and agencies looking for partners can find the firm in the Dynamic Small Business Search [Kizzy Parks — eIFlVzfusWo @ 00:06:08].
 > - Several businesses and joint ventures can share one physical address as long as each has a lease or you have evidence the address is your home [Kizzy Parks — eIFlVzfusWo @ 00:05:26].
@@ -122,7 +122,7 @@ Certification traps hit after approval as often as before. GovKidMethod warns th
 
 > **OPERATOR GATE — Clear these four checkpoints before you treat yourself as bid-ready**
 > 
-> Each checkpoint comes from a mistake or warning these operators reported firsthand. Clear all four before you start chasing awards.
+> Each checkpoint comes from a mistake or warning these operators reported firsthand. Clear all four before you start chasing awards. [Kizzy Parks — K_zNUytFOQo @ 00:09:12] [2Bp78kNCVGI @ 00:02:10]
 > - Match the taxpayer name, start date, and state of incorporation to the IRS-issued document character for character before you open SAM.gov, because a stray period broke Kizzy's passcode verification [Kizzy Parks — wNMt73DArFc @ 00:07:15].
 > - Control who can touch the registration: it holds the bank account every prime payment goes to, and anyone you list as a point of contact can obtain access to all of it [Kizzy Parks — wNMt73DArFc @ 00:25:07].
 > - Never pay a private website for the CAGE code; it is assigned at no charge after you submit, and the registration must be renewed every 365 days [FedOpp — 2Bp78kNCVGI @ 00:04:20].

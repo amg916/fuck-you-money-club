@@ -74,7 +74,7 @@ Digital changes the inventory math because one structure is sold many times over
 
 > **INSIDER PRO-TIPS — Margin Levers the Operators Actually Pull**
 > 
-> These four moves came up repeatedly as the difference between a board that pays and a board that bleeds slowly.
+> These four moves came up repeatedly as the difference between a board that pays and a board that bleeds slowly. [Profit Mechanics — chCNj5IEUZw @ 00:17:00]
 > - Watch the discount trap. A one-off $1,500 deal still contributes $1,350, but if discounting becomes the norm the board needs roughly 87% fill to hold its economics [Econometrics — q9ejuh31AvI @ 00:05:16].
 > - Cap lease escalators at 2-3% when negotiating ground leases of 10 to 25 years, and stagger lease expirations across the portfolio so they do not all reset at once [Felix Finance — Zfn3IARm5no @ 00:05:04].
 > - Day-part digital slots: coffee in the morning, restaurants in the evening. With 6-10 slots on an 8-second rotation, this drives a 4-10x gross multiplier [Hidden Economics — XlZ7pkhH2fM @ 00:02:17].
@@ -122,11 +122,11 @@ Debt and ad cycles are the traps that hit the biggest names hardest. Profit Mech
 
 > **OPERATOR GATE — Four Checks Before Any Billboard Deal Closes**
 > 
-> Every check below comes from a loss an operator actually reported: steel without a permit, rate-card fantasy, lease creep, and debt that outran the boards.
+> Every check below comes from a loss an operator actually reported: steel without a permit, rate-card fantasy, lease creep, and debt that outran the boards. [ledgerandland — 6oamhwKj2wU @ 00:16:54]
 > - Confirm the permit before any steel goes up; building first is how beginners end up with 'a very expensive pole' [Global Finance Desk — AkX52_z30r4 @ 00:09:45].
 > - Underwrite occupancy at the 85% rule, roughly 44 sold weeks, never at full rate card [Walt Runs The Numbers — 9d5MJAQGDk8 @ 00:06:58].
 > - Read the ground lease for right-of-first-refusal and tear-down clauses before pricing the board [ledgerandland — 6oamhwKj2wU @ 00:10:33].
-> - Stress-test interest at 6% versus 9% and refuse to enter undercapitalized at $20K [Money Mechanics — PIQPl5zhm5s @ 00:21:27]. [Follow the Fee — lQ0ni5KmJiE @ 00:09:42] [Money Mechanics — PIQPl5zhm5s @ 00:23:23]
+> - Stress-test interest at 6% versus 9% and refuse to enter undercapitalized at $20K . [Follow the Fee — lQ0ni5KmJiE @ 00:09:42] [Money Mechanics — PIQPl5zhm5s @ 00:23:23]
 
 ---
 

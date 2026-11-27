@@ -74,7 +74,7 @@ Specialty capital equipment carries its own care economics. Joe, clinical operat
 
 > **INSIDER PRO-TIPS — Closing Clinic Buyers on Sterile Processing and Per-Case Cost**
 > 
-> The operators who sell and run these clinics win on the back room and on the line item, not on the showroom floor.
+> The operators who sell and run these clinics win on the back room and on the line item, not on the showroom floor. [Henry Schein Medical — VMonxNBLqE4 @ 00:04:27]
 > - Lead with Central Sterile: many ASC owners do not realize the same vendor can sell autoclaves, instrument washers, processing sinks, prep-and-pack areas, and cassettes [Henry Schein Medical — VMonxNBLqE4 @ 00:05:23].
 > - Arm the surgeon with a line-item comparison: once costs were shown per surgeon, the question became why a blade costs 85 dollars when it could be bought for 45 [American Association of Hip and Knee Surgeons — AQIyPCz9bJM @ 00:26:08].
 > - Work the dental referral web: dentists refer tightly to oral surgeons, orthodontists, and periodontists, so one relationship compounds into several accounts [Nuronus — iAwNQ3QON9c @ 00:02:30].
@@ -118,11 +118,11 @@ The money traps sit in compliance, contracts, and cost-per-case math. Brett Coff
 | Rusted instruments after an abandoned cycle | Instruments left in the ultrasonic cleaner or milk overnight can rust | Drain the basket, give it about a minute of milk, then rinse and dry fully | [Vet Candy \| Veterinary Education, CE & News — Zb4YYmRy5x0 @ 00:10:28] |
 | Curved instrument punching through a pouch | Curved tips loaded downward, like mosquitoes, poke straight through the paper side | Load handle first, curve toward the plastic, and double pouch sharp delicate items | [Vet Candy \| Veterinary Education, CE & News — Zb4YYmRy5x0 @ 00:11:55] |
 | Completely wrong rectal temperature reading | Pushing the thermometer straight into feces gives a completely wrong temperature | Use a little lube and press the thermometer against the side of the rectum | [Jess Cliffe — lIY2sYTUh2Y @ 00:02:12] |
-| Contaminated airway during monitoring setup | An esophageal stethoscope can accidentally end up in the trachea during placement | Pre-lubricate the correctly sized stethoscope with sterile lube before the patient arrives | [Vet Tech - Beyond the Books:  Hands-on Skills — PWqUy0mJWYw @ 00:02:48] |
+| Contaminated airway during monitoring setup | An esophageal stethoscope can accidentally end up in the trachea during placement | Pre-lubricate the correctly sized stethoscope with sterile lube before the patient arrives | [Vet Tech - Beyond the Books: Hands-on Skills — PWqUy0mJWYw @ 00:02:48] |
 
 > **OPERATOR GATE — Four Checks Before Any Clinic Deal Closes**
 > 
-> Each gate below is a failure a named practitioner reported firsthand or warned about. Clear all four before quoting, shipping, or onboarding a clinic buyer.
+> Each gate below is a failure a named practitioner reported firsthand or warned about. Clear all four before quoting, shipping, or onboarding a clinic buyer. [AI Training Data Broker — p2c6HcivkAA @ 00:03:24]
 > - Scope intake: inspect the distal end and bending rubber for floor-impact damage and tooth or instrument cuts, then pressure-test before any immersion [Surgical Direct (Surgical Direct) — DrTCjk0roNk @ 00:01:04].
 > - Pack release: confirm the outer indicator tape shows black stripes and the inner indicator strip changed before any pack leaves processing [Four Paws Animal Hospital & Wellness Center — PlDJXzo7cN4 @ 00:03:52].
 > - Records clock: dental clients must answer patient record requests inside HIPAA's deadline, since Gums Dental Care was fined seventy thousand dollars with no breach [Nuronus — iAwNQ3QON9c @ 00:00:24].

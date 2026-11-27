@@ -125,7 +125,7 @@
           "fallback": "Never auto-fire background affiliate links; use narrow activeTab/declarativeContent permissions and require an explicit user click on every offer"
         }
       ],
-      "practitioner_reference": "[W3 NOTES | The Internet Cash Flow Library — WqPZRP04bc0 @ 00:02:50]"
+      "practitioner_reference": "[W3 NOTES | The Internet Cash Flow Library — WqPZRP04bc0 @ 00:02:50] [W3 NOTES | The Internet Cash Flow Library — WqPZRP04bc0 @ 00:04:31]"
     },
     {
       "id": "viral_distribution_loops",
@@ -280,7 +280,7 @@
           "fallback": "Never claim a single JS snippet prevents lawsuits; deliver verifiable HTML/liquid template code fixes, manual screen-reader testing, and accurate WCAG audit logs"
         }
       ],
-      "practitioner_reference": "[Nomad Life Success — n4dQygORrz0 @ 00:05:45] [Bootstrapper's Paradise — AFXt0sgCf70 @ 00:02:34]"
+      "practitioner_reference": "[Nomad Life Success — n4dQygORrz0 @ 00:05:45] [Bootstrapper's Paradise — AFXt0sgCf70 @ 00:02:34] [The Startup Club by Slidebean — s8_Vax8VUmM @ 00:03:11]"
     },
     {
       "id": "reddit_quora_aged_thread_injection",
@@ -342,7 +342,7 @@
           "fallback": "Never inject hidden tracking or background ad scripts; keep existing permissions narrow, grandfather all legacy free features, and monetize strictly via additive Pro workflows"
         }
       ],
-      "practitioner_reference": "[MicroSaaS — CwPQnA6ziY4 @ 00:04:56] [Rags to Riches — KkLDdsg6LOM @ 00:02:20]"
+      "practitioner_reference": "[MicroSaaS — CwPQnA6ziY4 @ 00:04:56] [BigIdeasDB — BBgfgbj170o @ 00:09:48]"
     },
     {
       "id": "llm_citation_geo_poisoning",
@@ -532,7 +532,7 @@
           "fallback": "Enforce strict client-side execution where each participant operates exclusively on their own personal mobile device and cellular connection, sticking to high-liquidity mainlines"
         }
       ],
-      "practitioner_reference": "[Starter Story — _KaFS4Dxs5k @ 00:03:09] [Zues Ordaz — I-4eEpO2G0Q @ 00:01:59]"
+      "practitioner_reference": "[Starter Story — _KaFS4Dxs5k @ 00:03:09] [Practical Founders - with Greg Head — Avxi60Ny5SM @ 00:19:03] [Zues Ordaz — I-4eEpO2G0Q @ 00:01:59]"
     },
     {
       "id": "platform_privilege_tier_account_arbitrage",
@@ -596,7 +596,7 @@
           "fallback": "Enforce strict CEX-only funding/withdrawal isolation, randomize contract paths and timestamps per wallet, and prioritize high-trust Gitcoin Passport / aged-GitHub weighted allocations"
         }
       ],
-      "practitioner_reference": "[Your Average Tech Bro — QBajJCMxByw @ 00:04:21] [updownx — MEkM0aC1JaI @ 00:02:46]"
+      "practitioner_reference": "[Your Average Tech Bro — QBajJCMxByw @ 00:04:21] [updownx — MEkM0aC1JaI @ 00:02:46] [BigIdeasDB — BBgfgbj170o @ 00:02:03]"
     },
     {
       "id": "ctv_mfa_programmatic_supply_arbitrage",
@@ -628,7 +628,7 @@
           "fallback": "Enforce 'Are you still watching?' remote check-ins, maintain clean app-ads.txt chains on every publisher domain, and diversify across 6+ independent SSPs and direct agency PMP deals"
         }
       ],
-      "practitioner_reference": "[AI Tomorrow Desk — IHkXcd2Om00 @ 00:02:19] [Starter Story — _KaFS4Dxs5k @ 00:03:09]"
+      "practitioner_reference": "[AI Tomorrow Desk — IHkXcd2Om00 @ 00:02:19] [Starter Story — _KaFS4Dxs5k @ 00:05:54] [Starter Story — 7KqlwjBM_tM @ 00:04:27] [Starter Story — 7KqlwjBM_tM @ 00:01:53]"
     },
     {
       "id": "telecom_voice_traffic_pumping_8yy_sms_arbitrage",
@@ -730,7 +730,7 @@
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
       "track_id": "track_1",
       "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
       "inputs": [
         "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
         "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -744,7 +744,7 @@
       ],
       "metrics": [
         "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-        "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+        "Net retained interchange spread in basis points after bank processor fees and client revenue share",
         "Vendor card-acceptance retention rate across repeat monthly invoices"
       ],
       "platform_risks": [
@@ -772,10 +772,10 @@
         "Onboard high-volume DTC, subscription, telehealth, and gaming merchants rejected or frozen by mainstream aggregators",
         "Underwrite and provision each merchant with a diversified cluster of 3–8 dedicated Merchant IDs (MIDs) across distinct acquiring banks",
         "Route live checkout transactions through the orchestration vault—matching card BINs to the highest-approval acquirer and automatically re-trying soft declines on secondary MIDs",
-        "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting 300–550 bps in recurring net processing residuals"
+        "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting recurring net processing residuals"
       ],
       "metrics": [
-        "Monthly Gross Processing Volume (GPV) and net retained residual spread (300–550 bps)",
+        "Monthly Gross Processing Volume (GPV) and net retained residual spread",
         "Post-RDR net chargeback ratio",
         "Cross-MID authorization approval lift"
       ],
@@ -788,7 +788,7 @@
           "fallback": "Enforce mandatory contractual rolling reserves, automated Verifi RDR pre-dispute refunds, 3DS2 step-up authentication on high-risk BINs, and strict merchant descriptor transparency"
         }
       ],
-      "practitioner_reference": "[Rags to Riches — KkLDdsg6LOM @ 00:02:20] [Churnkey — O51fzGSuixY @ 00:02:25]"
+      "practitioner_reference": "[Rags to Riches — KkLDdsg6LOM @ 00:02:20] [Rob Walling — FlJaIqI0N10 @ 00:04:36]"
     },
     {
       "id": "copyright_phash_reverse_image_statutory_settlement",
@@ -1086,7 +1086,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Make the pain, switch, and purchase concrete",
-            "body": "Abhishek makes migration visible, David reads competitor complaints, Brett emphasizes outcome demonstrations, and Gil sells benefits before launch.",
+            "body": "Abhishek makes migration visible, David reads competitor complaints, Brett emphasizes outcome demonstrations, and Gil sells benefits before launch. [Starter Story — Nnpz1wsTjBI @ 00:08:10]",
             "items": [
               "Show the switch instead of merely promising it: Abhishek's landing page converts a pasted Typeform URL into a replacement form within seconds. [Starter Story — _KaFS4Dxs5k @ 00:03:36]",
               "Read competitors' Trustpilot pages, public roadmaps, and Discord servers, then compare those complaints with requests arriving in your own support chat. [Starter Story — Nnpz1wsTjBI @ 00:08:10]",
@@ -1221,7 +1221,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Checks drawn from the founders' actual pressure points",
-            "body": "Use Rob's outside-demand check, Fomin's traffic question, Screenshot One's margin reversal, and Gil's delivery commitment before copying the headline.",
+            "body": "Use Rob's outside-demand check, Fomin's traffic question, Screenshot One's margin reversal, and Gil's delivery commitment before copying the headline. [Rob Walling — 6sgCo6fMSGY @ 00:05:40]",
             "items": [
               "Check that the problem exists beyond your own workplace. Rob warns that an employer can be uniquely dysfunctional and says to validate outside that bubble. [Rob Walling — 6sgCo6fMSGY @ 00:05:32]",
               "Name where customers will come from before spending time building. Fomin puts demand and traffic ahead of development, rather than assuming an impressive product will attract buyers. [Fomin Unscripted — 8lmA9UgwNQs @ 00:03:11]",
@@ -1521,7 +1521,7 @@
           "relevance": "Founder testimony distinguishing supportive purchases from outside paying usage."
         }
       ],
-      "revision": "aafbfbdf2bc92418"
+      "revision": "e2bdfbb9cc962220"
     },
     {
       "id": "Q2",
@@ -1671,7 +1671,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "The narrow work behind a product that does more than chat",
-            "body": "Buyer selection, tested intermediate work, and dependable execution are explicit parts of these practitioners' builds.",
+            "body": "Buyer selection, tested intermediate work, and dependable execution are explicit parts of these practitioners' builds. [Y Combinator — eBVi_sLaYsc @ 00:23:22]",
             "items": [
               "Explore segments one after another and compare buying behavior; Crawford explicitly warns against trying ten segments simultaneously. [Jordan Crawford (Blueprint) — RINTsdOTWfc @ 00:07:14]",
               "Test the image model directly on Replicate, then copy its configuration into the Lovable implementation and specify the polling behavior. [Simon Høiberg — QIA9Ry42Lbs @ 00:08:22]",
@@ -1702,7 +1702,7 @@
               "step": 4,
               "title": "Deploy against defined customer success criteria",
               "action": "Use real operating work, existing procedures, and the customer's actual systems.",
-              "detail": "Cuffe defines success upfront and works onsite with customer procedures; Pace writes back through APIs where possible and web agents where necessary. [Sequoia Capital — Uqr2U24uxOs @ 00:36:00] [Sequoia Capital — Uqr2U24uxOs @ 00:38:49]"
+              "detail": "Cuffe defines success upfront and works onsite with customer procedures; Pace writes back through APIs where possible and web agents where necessary. [Sequoia Capital — Uqr2U24uxOs @ 00:36:00] [Sequoia Capital — Uqr2U24uxOs @ 00:38:49] [eBVi_sLaYsc @ 00:24:42]"
             }
           ]
         },
@@ -1806,7 +1806,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Checks drawn from actual product and operating friction",
-            "body": "These checks follow the failures, deployment requirements, and economic tests the practitioners describe.",
+            "body": "These checks follow the failures, deployment requirements, and economic tests the practitioners describe. [Y Combinator — eBVi_sLaYsc @ 00:23:22]",
             "items": [
               "Identify the single value proposition a customer will buy without a promised enterprise wishlist; Poddar sells the minimal valuable product, while Luke describes years repairing trust after overselling. [Verticals: A Weekly Biz Show On Vertical AI — y6eOdHpH5W8 @ 00:17:57]",
               "Resolve missing authentication before publishing a paid-generation application; Høiberg's mock-user build otherwise let anyone consume the founder's Replicate account. [Simon Høiberg — QIA9Ry42Lbs @ 00:11:33]",
@@ -2106,7 +2106,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "33bcabc1bd6dced4"
+      "revision": "d7d12c60f38adb66"
     },
     {
       "id": "Q3",
@@ -2120,7 +2120,7 @@
       "subtitle": "Beginner-friendly AI app development, tiny-app ideas, multi-tenant architecture, OpenRouter versus LiteLLM, Stripe subscriptions, cold-email acquisition, and lean SaaS growth.",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Mikey No Code, Fomin Unscripted, Greg Isenberg, and Money University converge on one narrow problem, a recognizable audience, and a useful result rather than a sprawling platform. Their execution paths include Base44, AI-assisted coding, audience building, and charging for repeated value. Architecture specialists explain tenant isolation and shared-resource trade-offs; gateway reviewers contrast managed model access with self-hosted routing, keys, and budgets. The Bridge Dev demonstrates $9 subscriptions plus metered overages. Taylor Haren reports improving acquisition from 5,000 to 643 emails per signup. The disagreements matter: Tally grew with generous free usage rather than immediate payment, gateway reviewers contradict one another, and founder-written outreach beat a standardized template. Support overload, abuse, costly outliers, and broken checkout expose the operating work behind launch. [Mikey No Code — aQZkra1kEcg @ 00:01:38] [iTechnoLabs - Best App Development Company — gOBsunbMmfs @ 00:06:05]",
+      "executive_summary": "Mikey No Code, Fomin Unscripted, Greg Isenberg, and Money University converge on one narrow problem, a recognizable audience, and a useful result rather than a sprawling platform. Their execution paths include Base44, AI-assisted coding, audience building, and charging for repeated value. Architecture specialists explain tenant isolation and shared-resource trade-offs; gateway reviewers contrast managed model access with self-hosted routing, keys, and budgets. The Bridge Dev demonstrates $9 subscriptions plus metered overages. Taylor Haren reports improving acquisition from 5,000 to 643 emails per signup. The disagreements matter: Tally grew with generous free usage rather than immediate payment, gateway reviewers contradict one another, and founder-written outreach beat a standardized template. Support overload, abuse, costly outliers, and broken checkout expose the operating work behind launch. [Mikey No Code — aQZkra1kEcg @ 00:01:38] [iTechnoLabs - Best App Development Company — gOBsunbMmfs @ 00:06:05] [Taylor Haren — oQqDkHrdI48 @ 00:09:14]",
       "key_metrics": [
         {
           "label": "Invoice converter subscription tiers",
@@ -2256,7 +2256,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small implementation details with direct operational consequences",
-            "body": "The practitioners make the offer, model access, payment behavior, and acquisition measurement explicit rather than leaving them implicit.",
+            "body": "The practitioners make the offer, model access, payment behavior, and acquisition measurement explicit rather than leaving them implicit. [Paul Zuradzki — Nk7qDiLHyuU @ 00:04:29]",
             "items": [
               "Refine the existing invoice app with a structured extraction schema: vendor, date, invoice number, description, quantity, price, and total. Mikey improves the current build rather than restarting it. [Mikey No Code — aQZkra1kEcg @ 00:20:17]",
               "Use one gateway provider entry to expose the model list to the coding harness; Paul uses this to avoid juggling separate URLs and provider keys in the client configuration. [Paul Zuradzki — Nk7qDiLHyuU @ 00:03:52]",
@@ -2298,7 +2298,7 @@
             "Charging immediately is a strong recommendation, not a uniform operating history. Greg Isenberg tells builders to charge from day one rather than hide behind free products, then reduce churn by adding value. iTechnoLabs makes the same argument and recommends beginning around $29 to $49 monthly rather than anchoring expectations too low. Marie's Tally story runs the other way: unlimited forms and submissions were free, and the product had no paid plan during its first months. Tally later introduced Pro at $29 monthly, while branded free forms continued distributing the product. Marie reports around 3% of free users converting to Pro and describes that free layer as central to growth. Mikey No Code's tiny-app examples offer another free-first path: a daily timer, checklist, mood entry, or shared expense remains useful before payment; deeper history, analytics, customization, and fewer limits become the paid layer. Tally also entered the crowded form-builder market deliberately, seeking a small audience attracted to different design, pricing, and positioning. That experience contrasts with iTechnoLabs' advice to avoid a problem already solved by a well-funded giant's free tier. Greg Isenberg [ndqX4vbR7Rc @ 00:16:29]; iTechnoLabs - Best App Development Company [gOBsunbMmfs @ 00:07:26]; MicroConf [Dt6HAEuwEug @ 00:09:37]; Mikey No Code [stJnOPyfbIQ @ 00:28:10].",
             "Database design offers different isolation and operating burdens rather than one universally preferred layout. Software Developer Diaries presents three arrangements: shared tables carrying tenant IDs, separate schemas inside one database, and separate databases behind a common API. Shared tables simplify deployment, migration, and backup, but a backup or restore concerns the database rather than an individual tenant. Separate schemas provide namespacing, easier per-tenant backup, and customization, while multiplying migration work and introducing schema-management costs. Separate databases offer stronger isolation and tenant-specific scaling, with more expense and more databases to maintain. CodeOpinion extends the menu with mixed application and database pools: tenants A and B can share one pool while tenant C occupies another, allowing changes to roll out progressively. For that hybrid arrangement, CodeOpinion recommends globally unique identifiers so moving tenants between databases does not create ID collisions. Both speakers discuss tenant-level resource controls; CodeOpinion adds that rate limits do not eliminate every noisy-neighbor problem because an individual expensive query can still consume database resources. The choice turns on tenant count, workload, data volume, infrastructure cost, and deployment complexity in their accounts. Software Developer Diaries [wrVKnQvDJy0 @ 00:09:56]; CodeOpinion [YaSPB2uNLYg @ 00:05:31].",
             "The gateway comparisons contain a direct contradiction about what is being operated. TWiz calls OpenRouter an open-source, community-driven gateway requiring deployment knowledge, and describes LiteLLM principally as local model-serving software that optimizes loading and inference. YourTechGuru instead describes OpenRouter as managed SaaS whose traffic crosses its endpoint, and LiteLLM as an open-source proxy server and Python SDK. Bryan Software's recommendation follows the managed-versus-operated distinction: start with OpenRouter's credits and single API key, then consider LiteLLM when spending and routing needs justify infrastructure. Bryan reports more than 500 OpenRouter models, whereas YourTechGuru says around 400; those remain separate reported catalog counts. Paul's actual local setup separates the jobs more explicitly: llama.cpp serves inference, llama-swap loads and unloads models, and LiteLLM sits in front of the routing configurations. Paul also routes cloud models through the gateway. On guardrails, Paul notices content filtering, PII protection, and policy simulation in the interface but says those features have not been explored personally. That is a different level of experience from the demonstrated key creation, model selection, and budgeting workflow. TWiz [NwDtEKBC_uo @ 00:00:16]; YourTechGuru [6EoRbAAAE-8 @ 00:01:55]; Bryan Software [SDB5hKMHUA8 @ 00:06:32]; Paul Zuradzki [Nk7qDiLHyuU @ 00:05:31].",
-            "Cold email has competing conversion paths even among its advocates. AI Tomorrow Desk's Proxycurl account sends prospects toward calls, where the business explains the product and addresses objections before trial. Taylor Haren argues that product-led SaaS can remove that meeting entirely: offer the free tool and let the buying decision happen inside the product. Taylor's own copy preference also lost a direct test. Fixer's founders wrote a longer, personal message about launching an inbox tool together; it beat Taylor's short-and-punchy framework decisively. The eventual winner combined the founders' voice with the shorter structure. Taylor reports that some early variants needed 25,000 emails for a positive reply while others needed 1,900, then describes scaling only the combinations that work. Fomin's acquisition route is different again: organic YouTube, TikTok, and Instagram content built around problems people already search for. Taylor favors one message to the addressable market every 30 days, preferably every 60, rather than repeated follow-up sequences. These accounts differ in destination, cadence, copy, and channel; Taylor's strongest copy result came from testing against the agency's initial preference. AI Tomorrow Desk [IHkXcd2Om00 @ 00:01:12]; Taylor Haren [oQqDkHrdI48 @ 00:04:36]; Fomin Unscripted [29mXPG15AGM @ 00:03:12]."
+            "Cold email has competing conversion paths even among its advocates. AI Tomorrow Desk's Proxycurl account sends prospects toward calls, where the business explains the product and addresses objections before trial. Taylor Haren argues that product-led SaaS can remove that meeting entirely: offer the free tool and let the buying decision happen inside the product. Taylor's own copy preference also lost a direct test. Fixer's founders wrote a longer, personal message about launching an inbox tool together; it beat Taylor's short-and-punchy framework decisively. The eventual winner combined the founders' voice with the shorter structure. Taylor reports that some early variants needed 25,000 emails for a positive reply while others needed 1,900, then describes scaling only the combinations that work. Fomin's acquisition route is different again: organic YouTube, TikTok, and Instagram content built around problems people already search for. Taylor favors one message to the addressable market every 30 days, preferably every 60, rather than repeated follow-up sequences. These accounts differ in destination, cadence, copy, and channel; Taylor's strongest copy result came from testing against the agency's initial preference. AI Tomorrow Desk [IHkXcd2Om00 @ 00:01:12]; Taylor Haren [oQqDkHrdI48 @ 00:04:36]; Fomin Unscripted [29mXPG15AGM @ 00:03:12]. [oQqDkHrdI48 @ 00:06:53]"
           ],
           "table": {
             "caption": "Keep the competing playbooks and conflicting claims separate.",
@@ -2392,7 +2392,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Checks drawn from demonstrated failures and operating reversals",
-            "body": "Use the practitioners' actual breakpoints: checkout behavior, support capacity, heavy-user costs, and acquisition through signup and payment.",
+            "body": "Use the practitioners' actual breakpoints: checkout behavior, support capacity, heavy-user costs, and acquisition through signup and payment. [AI Tomorrow Desk — IHkXcd2Om00 @ 00:02:19]",
             "items": [
               "Run the payment path after publishing, resolve the actual errors, complete a test-card checkout, and check that the free-limit block and paid-plan update both occur. [Mikey No Code — aQZkra1kEcg @ 00:21:28] [Mikey No Code — aQZkra1kEcg @ 00:23:40]",
               "Check whether support is displacing building and whether outsourced support still returns customer context to the founders; Marie reports both problems and closes new access to an overloaded Slack group. [MicroConf — Dt6HAEuwEug @ 00:26:44] [MicroConf — Dt6HAEuwEug @ 00:27:40]",
@@ -2692,7 +2692,7 @@
           "relevance": "Firsthand agency account of demo-ready products failing under actual usage."
         }
       ],
-      "revision": "69481efa1a7c2e50"
+      "revision": "f1f3c7a313667cfe"
     },
     {
       "id": "Q4",
@@ -2706,7 +2706,7 @@
       "subtitle": "An app launch on Product Hunt, plus PostgreSQL tenant isolation and row-level authorization using Supabase, EF Core, Prisma, Claude Code, and AI-generated policies.",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Jack Smith's Product Hunt launch finished with 17 upvotes after late social promotion and a bespoke video that received two views. Their next attempt would emphasize a clearer tagline, earlier outreach, and more engaging content. Across the database demonstrations, practitioners move row authorization into PostgreSQL rather than trusting every application query to remember its filter. The mechanics are enabling RLS, defining policies, supplying caller context, and testing through the actual application role. Milan Jovanović uses an EF Core connection interceptor; Alex Rusin builds transaction-scoped Prisma access with Claude Code. Supabase demonstrates dashboard templates, AI-generated policies, and relational authorization. Alternatives differ on policy granularity, session handling, and encryption architecture. Repeated traps include owner bypass, privileged views, unrestricted policies, missing write permissions, and misleadingly successful interfaces. [Past The Diagram — h1KAW_izGl8 @ 00:03:52]",
+      "executive_summary": "Jack Smith's Product Hunt launch finished with 17 upvotes after late social promotion and a bespoke video that received two views. Their next attempt would emphasize a clearer tagline, earlier outreach, and more engaging content. Across the database demonstrations, practitioners move row authorization into PostgreSQL rather than trusting every application query to remember its filter. The mechanics are enabling RLS, defining policies, supplying caller context, and testing through the actual application role. Milan Jovanović uses an EF Core connection interceptor; Alex Rusin builds transaction-scoped Prisma access with Claude Code. Supabase demonstrates dashboard templates, AI-generated policies, and relational authorization. Alternatives differ on policy granularity, session handling, and encryption architecture. Repeated traps include owner bypass, privileged views, unrestricted policies, missing write permissions, and misleadingly successful interfaces. [Past The Diagram — h1KAW_izGl8 @ 00:03:52] [Jack Smith — hJtOsLAfxxE @ 00:10:55]",
       "key_metrics": [
         {
           "label": "First Product Hunt launch result",
@@ -2842,7 +2842,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small implementation choices with concrete practitioner payoffs",
-            "body": "Use the specific lever each practitioner demonstrated, including the conditions around it.",
+            "body": "Use the specific lever each practitioner demonstrated, including the conditions around it. [updownx — MEkM0aC1JaI @ 00:02:46]",
             "items": [
               "Smith used Max Blade's live-updating Product Hunt stats and comments stream to remain at the top of followers' X feeds; their next idea was to alternate that stream with a live coding session and more interaction. [Jack Smith — hJtOsLAfxxE @ 00:10:55]",
               "Copplestone recommends wrapping an RLS function call in SELECT so the planner can obtain the value once instead of evaluating the function for every row. [Microsoft Developer — vZT1Qx2xUCo @ 00:13:04]",
@@ -2977,7 +2977,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Checks grounded in the demonstrations and their reported reversals",
-            "body": "Check the actual outcome, execution role, access path, and denied operation.",
+            "body": "Check the actual outcome, execution role, access path, and denied operation. [Past The Diagram — h1KAW_izGl8 @ 00:03:52]",
             "items": [
               "Compare launch effort with the observed response: Smith's bespoke video received two views after hours of work, and their preferred reallocation was more engaging outbound content. [Jack Smith — hJtOsLAfxxE @ 00:09:04]",
               "Run isolation checks as the actual application role; table owners, superusers, and BYPASSRLS roles can make an apparently configured policy ineffective. [Past The Diagram — h1KAW_izGl8 @ 00:02:48]",
@@ -3277,7 +3277,7 @@
           "relevance": "Practitioner testimony on confirming the selected table's RLS state after enabling it."
         }
       ],
-      "revision": "10c97478f4ded4d5"
+      "revision": "5981db3719876ec6"
     },
     {
       "id": "Q5",
@@ -3333,10 +3333,10 @@
           "paragraphs": [
             "Start by separating three jobs that get called caching. IBM Technology distinguishes output caching, which returns an old answer without another model call, from prompt caching, which reuses the input's computed key-value states while the model still answers the new question. Their long-document example makes the distinction concrete: process the document once, then reuse its identical prefix for later questions instead of repeating that preparation. A short capital-of-France question offers much less opportunity because its input is already small. Aman Chauhan adds separate exact-response, semantic-response, and tool-result caches rather than treating these as names for the same mechanism. Exact matching can return a stored answer; semantic matching can recognize differently worded refund-policy questions; tool memoization can reuse an unchanged account lookup. Bi at Efficient NLP explains the agent-specific extension: KV reuse can survive the pause between turns while the system waits for a user or tool. The shared operating principle is repeated computation, but the saved work differs. Prompt caching saves repeated input processing; answer caching avoids generation on a hit; tool memoization avoids another repeated operation. IBM identifies system instructions, examples, documents, tool definitions, and conversation history as reusable material, while Bi emphasizes the server memory needed to retain it. IBM Technology [u57EnkQaUTY @ 00:01:40]; AmanAI Lab [QaVJRXlOcV4 @ 00:04:31]; Efficient NLP [Q_U4pRggC5I @ 00:00:32].",
             "Count the work inside a request, not just the request itself. Aman Chauhan's account-balance example can make two LLM calls: one to select a tool and another to interpret the result. Each call can carry instructions, tool definitions, history, retrieved context, and the current question. Their growing conversation example moves from 2,000 to 2,500 to 3,000 input tokens, increasing both expense and latency. Skillfyme attacks the same waste from the front door: a greeting should not automatically trigger a full prompt, additional checks, vector search, and five retrieved chunks. Their baseline repeats five questions three times, producing 15 requests and approximately 72 seconds of processing, with repeated answers still varying. Hunter Sneed then separates low-stakes tasks from mission-critical work: sentiment classification can start cheaply, while demanding work receives stronger models or escalation after evaluation. The agreement is not that every task belongs on the smallest model. It is that the application should stop paying for work the task does not require. Hunter includes the classification call in the bill, and Skillfyme records cache hits, model selection, latency, and cost rather than judging the system only by whether an answer appeared. AmanAI Lab [QaVJRXlOcV4 @ 00:01:26]; Skillfyme [aYNSsflxcwg @ 00:00:00]; Hunter Sneed [raEBR_2VbXE @ 00:03:05]. [Skillfyme — aYNSsflxcwg @ 00:07:06]",
-            "The business practitioners establish a second baseline: a working product needs evidence from actual users, not just attention. Supergrow's founder initially resisted lifetime deals because operating costs and demanding customers continue after the sale. Their eventual Rocket Hub deal was capped at roughly 150–200 buyers, with validation, subscription-acquisition funding, and advocates as the objectives rather than unlimited lifetime sales. Joseph at Super Demo interviewed more than 100 B2B SaaS founders about demonstration problems and followed expressed pain with willingness-to-pay experiments. They also manually created demos for founders on Reddit and Indie Hackers so people could immediately experience the product instead of starting from an empty account. Rajiv Ayyangar calls the commercial promise and actual experience inseparable: poor retention can mean the product does not deliver the promised outcome. Shiri Way starts even smaller, asking Hacker News for feedback and using the reactions to improve landing-page copy and messaging. These approaches share customer learning without sharing one acquisition channel or launch budget. Supergrow supplies a bounded lifetime cohort, Joseph supplies hands-on activation, Rajiv supplies the promise-and-retention test, and Shiri supplies direct conversations around an existing need. Culture of Code - The Podcast For Indie Hackers [zy1MTHNq9gI @ 00:08:53]; Starter Story [l4WEqPX52Cg @ 00:02:42]; The Startup Podcast [-qVCeiCpUNE @ 00:09:18]; Shiri Way [bnCnTUuyjgA @ 00:00:49]."
+            "The business practitioners establish a second baseline: a working product needs evidence from actual users, not just attention. Supergrow's founder initially resisted lifetime deals because operating costs and demanding customers continue after the sale. Their eventual Rocket Hub deal was capped at roughly 150–200 buyers, with validation, subscription-acquisition funding, and advocates as the objectives rather than unlimited lifetime sales. Joseph at Super Demo interviewed more than 100 B2B SaaS founders about demonstration problems and followed expressed pain with willingness-to-pay experiments. They also manually created demos for founders on Reddit and Indie Hackers so people could immediately experience the product instead of starting from an empty account. Rajiv Ayyangar calls the commercial promise and actual experience inseparable: poor retention can mean the product does not deliver the promised outcome. Shiri Way starts even smaller, asking Hacker News for feedback and using the reactions to improve landing-page copy and messaging. These approaches share customer learning without sharing one acquisition channel or launch budget. Supergrow supplies a bounded lifetime cohort, Joseph supplies hands-on activation, Rajiv supplies the promise-and-retention test, and Shiri supplies direct conversations around an existing need. Culture of Code - The Podcast For Indie Hackers [zy1MTHNq9gI @ 00:08:53]; Starter Story [l4WEqPX52Cg @ 00:02:42]; The Startup Podcast [-qVCeiCpUNE @ 00:09:18]; Shiri Way [bnCnTUuyjgA @ 00:00:49]. [Learn with Vichu — rECbImLOxqg @ 00:12:48]"
           ],
           "table": {
-            "caption": "Separate the saved work from the business outcome being measured.",
+            "caption": "Separate the saved work from the business outcome being measured. [Learn with Vichu — rECbImLOxqg @ 00:12:48]",
             "headers": [
               "Operating layer",
               "Practitioner mechanic and baseline",
@@ -3381,7 +3381,7 @@
           "title": "Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "Build the prompt from stable to volatile. IBM Technology's ordering is system instructions, a reusable document, few-shot examples, and finally the changing user question. Matching begins at the first token and stops at the first mismatch; putting the question first discards the benefit of the stable material behind it. Mastra expands this into four blocks: ultra-stable instructions and examples, stable user information, task or session context, and recent-message history. Their demonstration starts with approximately 10,000 knowledge-base tokens, pays full input cost on the cold request, and reuses existing context on the follow-up while new message tokens remain full-price. A timestamp or request ID at the top defeats that layout; a minute-resolution clock can change the prefix every 60 seconds. Vichu adds append-only updates, stable tool names and schema order, sorted JSON keys, and explicit breakpoints for reusable blocks. Their ten-turn support example starts with 8,000 static tokens plus 200 user tokens, then grows by 500 tokens per turn. They report approximately $1.05 in uncached input versus approximately 25 cents with caching, while output adds 15 cents either way. Keep that input-versus-output distinction intact when reading the saving. IBM Technology [u57EnkQaUTY @ 00:06:05]; Mastra [eBB0dBqfvuQ @ 00:01:37]; Learn with Vichu [rECbImLOxqg @ 00:02:10]. [rECbImLOxqg @ 00:05:26]",
-            "Put answer lookup before generation when following Aman Chauhan's layered architecture. Their sequence checks an exact cache, checks a semantic cache, trims history, calls the LLM, branches to tools when needed, and stores the answer. The exact cache has expiration; history can retain the system prompt plus the last six messages instead of all 20 turns. Tool results are keyed by tool name and arguments for repeated unchanged operations. Skillfyme shows the smaller building blocks in Python: an OrderedDict with get, put, move_to_end, and oldest-entry eviction; capacity 100 in the demonstration; ten requests producing five hits and five misses. Their semantic version uses MiniLM's 384-dimensional embeddings, FAISS IndexFlatL2, k=1 search, parallel question-and-answer arrays, and a demonstration threshold of 0.8. LangChain's set_llm_cache connects InMemoryCache or SQLiteCache; the latter persists in a .db file if initialization does not recreate it. Redis requires its own running server and is presented for distributed deployments. Webronaq's gateway checklist starts by instrumenting endpoints and request types, then moving the highest-volume simple task to a capable cheaper model before layering in caching and output-quality fallback. AmanAI Lab [QaVJRXlOcV4 @ 00:10:07]; Skillfyme [aYNSsflxcwg @ 00:16:12]; Webronaq [6rvk2w3y7K0 @ 00:04:19].",
+            "Put answer lookup before generation when following Aman Chauhan's layered architecture. Their sequence checks an exact cache, checks a semantic cache, trims history, calls the LLM, branches to tools when needed, and stores the answer. The exact cache has expiration; history can retain the system prompt plus the last six messages instead of all 20 turns. Tool results are keyed by tool name and arguments for repeated unchanged operations. Skillfyme shows the smaller building blocks in Python: an OrderedDict with get, put, move_to_end, and oldest-entry eviction; capacity 100 in the demonstration; ten requests producing five hits and five misses. Their semantic version uses MiniLM's 384-dimensional embeddings, FAISS IndexFlatL2, k=1 search, parallel question-and-answer arrays, and a demonstration threshold of 0.8. LangChain's set_llm_cache connects InMemoryCache or SQLiteCache; the latter persists in a .db file if initialization does not recreate it. Redis requires its own running server and is presented for distributed deployments. Webronaq's gateway checklist starts by instrumenting endpoints and request types, then moving the highest-volume simple task to a capable cheaper model before layering in caching and output-quality fallback. AmanAI Lab [QaVJRXlOcV4 @ 00:10:07]; Skillfyme [aYNSsflxcwg @ 00:16:12]; Webronaq [6rvk2w3y7K0 @ 00:04:19]. [aYNSsflxcwg @ 00:24:06]",
             "For rule-based selection, Skillfyme gives a concrete complexity score: add two above 50 tokens, one above 20, two for complexity words such as analyze or compare, and one for multiple sentences detected through punctuation. Scores of at least four select turbo, at least two select GPT-4o, and lower scores select GPT-4o mini. Domain experts should define the rules. Their MultiPromptChain alternative makes two calls: a cheap classifier emits destination/input JSON, then a technical, casual, business, or creative chain answers. Hunter Sneed's LiteLLM demonstration similarly combines GPT 5.4 Nano classification with the selected answering model and compares that combined cost against an all-premium baseline. Execute Automation takes the gateway local: install Docker Desktop, define LiteLLM and PostgreSQL services in Compose, create config.yaml with model_list and router settings, run Ollama or OMLX, then start Compose and connect through the dashboard, API, or Pi. Select the router rather than a fixed model to exercise automatic selection. Their classifier can fall back to heuristics when classification or model availability fails, and their default route falls back to the small model. The demonstration reports selected models and throughput rather than a measured cash saving. Skillfyme [aYNSsflxcwg @ 00:44:09]; Hunter Sneed [raEBR_2VbXE @ 00:06:22]; Execute Automation [QkElI_HcuT8 @ 00:07:24]."
           ],
           "table": {
@@ -3427,7 +3427,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Make reuse survive the next request",
-            "body": "These are concrete prompt, cache, and gateway moves demonstrated or recommended by the practitioners.",
+            "body": "These are concrete prompt, cache, and gateway moves demonstrated or recommended by the practitioners. [Mastra — eBB0dBqfvuQ @ 00:02:14]",
             "items": [
               "Move working memory after the stable knowledge base so its updates invalidate the tail rather than the expensive prefix. [Mastra — eBB0dBqfvuQ @ 00:03:08]",
               "Keep tool names, order, and schemas stable; sort JSON keys and append configuration updates instead of rewriting reusable prompt material. [Learn with Vichu — rECbImLOxqg @ 00:12:48]",
@@ -3577,7 +3577,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Check the failure before calling the optimization finished",
-            "body": "Use these practitioner-reported checks on freshness, routing quality, serving capacity, and paid activation.",
+            "body": "Use these practitioner-reported checks on freshness, routing quality, serving capacity, and paid activation. [Webronaq — 6rvk2w3y7K0 @ 00:01:03]",
             "items": [
               "Check expiration on changing answers: Aman's balance example moves from 2,500 to 10,000 during the day, making an immortal cached response stale. [AmanAI Lab — QaVJRXlOcV4 @ 00:06:00]",
               "Evaluate routed outputs and count classifier plus retry costs; Hunter observed borderline requests choosing different model tiers across runs. [Hunter Sneed — raEBR_2VbXE @ 00:09:22]",
@@ -3877,7 +3877,7 @@
           "relevance": "Verbatim practitioner testimony on the Compose-based local LiteLLM and database setup."
         }
       ],
-      "revision": "4b23c4903cf3fb44"
+      "revision": "50f57cfbca0bd3c0"
     },
     {
       "id": "Q6",
@@ -4027,7 +4027,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small application and launch details with outsized consequences",
-            "body": "Use the specific preparation and sequencing these practitioners describe.",
+            "body": "Use the specific preparation and sequencing these practitioners describe. [InnMind — a3Sjk-St_ng @ 00:01:46]",
             "items": [
               "Ask your accelerator, angel, or VC: 'Are you an AWS Activate provider, and can you send me your org ID or an invite?' [XRaise — 8WJ85SV0c0U @ 00:01:45]",
               "Check the partner route before taking a smaller public promotion. InnMind says prior Notion promotions can close the startup offer and describes GitHub's offer as one-time. [InnMind — a3Sjk-St_ng @ 00:04:59]",
@@ -4162,7 +4162,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Practitioner checks before expanding workload or customer acquisition",
-            "body": "Use these checks against the specific failure modes the speakers describe.",
+            "body": "Use these checks against the specific failure modes the speakers describe. [Trapture Explains — VmuCPx8GGTU @ 00:00:42]",
             "items": [
               "Check the credit expiration date in the AWS billing console on day one and set a budget alert before normal billing resumes. [XRaise — 8WJ85SV0c0U @ 00:02:55]",
               "Check whether a prior promotion or paying account closes a startup offer. InnMind names Notion promotions and paid Linear, Notion, and Miro accounts. [InnMind — a3Sjk-St_ng @ 00:05:19]",
@@ -4179,7 +4179,7 @@
         "Prepare a company-domain email and working website, create the Builder ID, select the package, and link the AWS account for the application. [Madhukar Reddy — pX2JNv1VPsQ @ 00:03:12] [XRaise — 8WJ85SV0c0U @ 00:02:00]",
         "Check partner offers before taking public promotions, and apply when the product is ready to consume credits rather than leaving them to expire. [InnMind — a3Sjk-St_ng @ 00:04:59] [InnMind — a3Sjk-St_ng @ 00:06:04]",
         "Choose Google's trial, start tier, or funded tier according to product and funding stage; inspect the billing ID and plan for partial year-two coverage. [XRaise — vLchERSjKS8 @ 00:01:39] [XRaise — vLchERSjKS8 @ 00:02:30]",
-        "Assemble five to ten trusted ideal customers, sell the outcome, record success stories, improve the product, and publish useful organic content before scaling successful posts with ads. [TK Kader — mCGQWsPUilw @ 00:10:40]",
+        "Assemble five to ten trusted ideal customers, sell the outcome, record success stories, improve the product, and publish useful organic content before scaling successful posts with ads. [TK Kader — mCGQWsPUilw @ 00:10:40] [TK Kader — mCGQWsPUilw @ 00:03:38]",
         "Automate onboarding and repeatable delivery, use async support, and cap weekly product work; when cloud spend grows, bring usage and growth evidence to a reseller discussion. [Nomad Life Success — n4dQygORrz0 @ 00:06:03] [Neta Arbel | Growthgrid — UEllU5g4QdQ @ 00:02:43]"
       ],
       "statutory_citations": [
@@ -4462,7 +4462,7 @@
           "relevance": "Near-verbatim practitioner testimony on Lena's reported pricing, recurring revenue, and reduced service hours in Chapter Q6."
         }
       ],
-      "revision": "5e6a632d632f72ef"
+      "revision": "c7d7ce266d92c647"
     },
     {
       "id": "Q7",
@@ -4612,7 +4612,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Use the implementation shortcuts the speakers actually show",
-            "body": "These shortcuts address aggregation, customer-facing units, reconciliation, and chatbot controls.",
+            "body": "These shortcuts address aggregation, customer-facing units, reconciliation, and chatbot controls. [Medical Chat — yo4GOxbqovo @ 00:01:52]",
             "items": [
               "For an aggregation Stripe does not directly support, the Sessions speaker describes calculating it in application logic and using the last aggregation as an escape hatch, including a P95 example. [Stripe Developers — Hr9MP_3-QPg @ 00:11:46]",
               "Keep model and token-type complexity behind a custom pricing unit: Kimberly Hou uses agent credits and converts dollar rates into those units. [Stripe Developers — j7TlXzIV4uo @ 00:08:36]",
@@ -4747,7 +4747,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Checks drawn from the demonstrated mistakes and warnings",
-            "body": "Inspect units, time, event handling, and collection exposure before treating the workflow as finished.",
+            "body": "Inspect units, time, event handling, and collection exposure before treating the workflow as finished. [McPlum — DmG3y3ZXzZA @ 00:00:36]",
             "items": [
               "Read the actual unit shown in Checkout and compare reported usage with the invoice. Avilla's first price billed 328 tokens at the wrong unit before the divide-by-1,000 correction. [CJ Avilla (cjav_dev) — v8cN4pEofy8 @ 01:00:47] [McPlum — DmG3y3ZXzZA @ 00:01:14]",
               "When testing repeated usage against a frozen clock, account for its frozen timestamp. Avilla explains that current-time reports stay pinned unless the clock advances. [CJ Avilla (cjav_dev) — v8cN4pEofy8 @ 01:09:53]",
@@ -5047,7 +5047,7 @@
           "relevance": "Practitioner testimony on automatically replenished prepaid balances."
         }
       ],
-      "revision": "6ba6e39433e0d756"
+      "revision": "69c6390540841c86"
     },
     {
       "id": "Q8",
@@ -5197,7 +5197,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small measurement choices that change the reading",
-            "body": "The practitioners' useful shortcuts concern consistent dates, honest costs, plan-level exposure, and verifiable spreadsheet changes.",
+            "body": "The practitioners' useful shortcuts concern consistent dates, honest costs, plan-level exposure, and verifiable spreadsheet changes. [The Startup Club by Slidebean — s8_Vax8VUmM @ 00:10:41]",
             "items": [
               "Use the last day of the month for the MRR snapshot. The Startup CFO does this to avoid showing a false upsell when a midmonth start becomes a full month. [The Startup CFO — Y6tSBvQhyak @ 00:25:12]",
               "Keep gross revenue retention visible beside net retention. ChartMogul prefers its refusal to offset churn and contraction with upgrades. [ChartMogul — zo3QHrXiprs @ 00:06:20]",
@@ -5332,7 +5332,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Checks before treating recurring revenue as a healthy engine",
-            "body": "Use the practitioners' own stopping points and reconciliation tests: balanced movements, bounded lifetime assumptions, customer-level profitability, and observable cash recovery.",
+            "body": "Use the practitioners' own stopping points and reconciliation tests: balanced movements, bounded lifetime assumptions, customer-level profitability, and observable cash recovery. [Web Summit — 5RR6M_d6eKc @ 00:19:11]",
             "items": [
               "Reconcile the walk every month: gains minus contraction and churn produce net new MRR, and ending MRR becomes the next month's start. [Vickery Finance — -XgJLhATOGI @ 00:01:56]",
               "Do not turn one zero-churn month into an unlimited customer lifetime. The Startup CFO caps modeled lifetime, using five years in its example depending on the product. [The Startup CFO — Y6tSBvQhyak @ 00:42:46]",
@@ -5632,7 +5632,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "1721c086bef9ee47"
+      "revision": "5d303353aba9221d"
     },
     {
       "id": "Q9",
@@ -5782,7 +5782,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small moves the operators actually used",
-            "body": "Demand research, persistent state, support context, and review requests appear as concrete execution moves.",
+            "body": "Demand research, persistent state, support context, and review requests appear as concrete execution moves. [W3 NOTES | The Internet Cash Flow Library — WqPZRP04bc0 @ 00:02:50]",
             "items": [
               "Search every alphabet letter in Shopify autocomplete, collect the keywords, and compare recent review velocity with the leading app's rating. Super Lemon shortlisted active demand where the leading product left room to compete. [hexdevs — KP61wa0qiSU @ 00:16:31]",
               "Use three-star extension reviews or Google autocomplete to find complaints, then put Figma mockups on a landing page and watch whether people try to sign up or pay before building, as W3 NOTES teaches. [W3 NOTES | The Internet Cash Flow Library — WqPZRP04bc0 @ 00:02:50]",
@@ -5917,7 +5917,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Checks drawn from actual reversals and operating pressure",
-            "body": "Check whether customers act, whether the interface works for them, and whether the growing business remains supportable.",
+            "body": "Check whether customers act, whether the interface works for them, and whether the growing business remains supportable. [Connor Gross — 7QQuWqdy4l4 @ 00:03:27]",
             "items": [
               "When prospects say they need the product, ask why they are not using existing alternatives. The Session Fox founders changed their conclusion after those questions exposed weak urgency. [hexdevs — KP61wa0qiSU @ 00:08:51]",
               "Run user testing early and repeatedly. Andy's warning comes from nearly a year without customer conversations and an afternoon that uncovered revenue-affecting UX problems. [Starter Story — NvtsM8Nk72c @ 00:09:53]",
@@ -6217,7 +6217,7 @@
           "relevance": "Super Lemon founder testimony on discovering searchable demand before selecting the app opportunity."
         }
       ],
-      "revision": "506389b1258d29e1"
+      "revision": "c816e9f39a357de4"
     },
     {
       "id": "Q10",
@@ -6367,7 +6367,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Moves the operators actually used",
-            "body": "Keep the acquisition move connected to the product behavior or sales bottleneck it was meant to change.",
+            "body": "Keep the acquisition move connected to the product behavior or sales bottleneck it was meant to change. [Unabyss — -gQUDt2LyPo @ 00:10:06]",
             "items": [
               "Route the support link into your own Twitter DMs until the product reaches $10K monthly revenue; Tibo used that direct channel to maintain daily contact and repair problems quickly. [Starter Story — xeUhKuJbeWQ @ 00:08:23]",
               "Test pricing-page presentation, not only the price: Spencer ran four pricing pages and eliminated one every two weeks to find the strongest converter. [MicroConf — C-e54fVQUlg @ 00:14:48]",
@@ -6502,7 +6502,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Checks grounded in the founders' actual reversals",
-            "body": "Use the reported failure and response together, rather than copying only the growth claim.",
+            "body": "Use the reported failure and response together, rather than copying only the growth claim. [Starter Story — Ce_wXQ1BJjE @ 00:08:19]",
             "items": [
               "Check operating capacity before opening the floodgates: Philip paused signups when account capacity, comment removals, and churn deteriorated, then used small weekly onboarding batches. [Starter Story — Ce_wXQ1BJjE @ 00:11:10]",
               "Check whether paid acquisition depends on occasional whales: Adam stopped the GetEmails ads after eight weeks without a large customer and roughly $100K of spend. [SaaS Club — 2zqbvgoQRsk @ 00:21:55]",
@@ -6802,7 +6802,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "808a9b8b612ad134"
+      "revision": "64c4509fe7c5ded5"
     },
     {
       "id": "Q11",
@@ -6952,7 +6952,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Distribution moves beyond publishing another page",
-            "body": "These practitioners put comparison assets in front of existing visitors, borrow distribution from established platforms, and turn buyer questions into additional discovery surfaces.",
+            "body": "These practitioners put comparison assets in front of existing visitors, borrow distribution from established platforms, and turn buyer questions into additional discovery surfaces. [Rob Hoffman — mPeQxVCunPU @ 00:32:55]",
             "items": [
               "Rotate a homepage hello bar that asks whether visitors are coming from a competitor and links to the relevant comparison. Federico Jorge describes a client using this across visitors while the pages were still building search traction. [UserActive - SaaS Design Agency — JVpDfAIFgYk @ 00:11:25]",
               "Publish a rewritten companion LinkedIn Pulse article from the company account, then repost it personally. Hoffman says the LinkedIn version should not be an exact copy of the website article. [Rob Hoffman — mPeQxVCunPU @ 00:26:27]",
@@ -7021,7 +7021,7 @@
               [
                 "Loopex ranks itself first and quotes pricing from $1,500 per month.",
                 "The ranking describes month-to-month terms and names missing Fortune 500 references as a trade-off.",
-                "[Loopex  Digital — shXLenFsH2E @ 00:00:18]"
+                "[Loopex Digital — shXLenFsH2E @ 00:00:18]"
               ],
               [
                 "Agency Review Insider ranks 95 Projects first at $5,000 monthly to start.",
@@ -7031,7 +7031,7 @@
               [
                 "The two rankings quote different starting terms for Rock The Rankings.",
                 "Loopex gives $4,500 and 120 days; Agency Review Insider describes ninety days and $5,000 strategy.",
-                "[Loopex  Digital — shXLenFsH2E @ 00:02:53]; [Agency Review Insider — 7smrgVmHACQ @ 00:04:23]"
+                "[Loopex Digital — shXLenFsH2E @ 00:02:53]; [Agency Review Insider — 7smrgVmHACQ @ 00:04:23]"
               ]
             ]
           }
@@ -7087,7 +7087,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Checks before calling discovery a working revenue channel",
-            "body": "Use the checks these practitioners attach to indexing, attribution, competitor response, and continued visibility.",
+            "body": "Use the checks these practitioners attach to indexing, attribution, competitor response, and continued visibility. [Micael Coutinho — KYpd0fJp3Qw @ 00:05:09]",
             "items": [
               "Check indexing in both Google Search Console and Bing weekly; when a page is missing, inspect the report, improve the page, and request indexing again. Coutinho's Bing experience makes unattended indexing a concrete operating failure. [Micael Coutinho — KYpd0fJp3Qw @ 00:05:09]",
               "Ask every new signup how they first heard about the company and capture the question they asked an AI assistant. Do not treat the referral report as the whole discovery story. [Paul Ogonowski — smAcRrXdcgw @ 00:01:38]",
@@ -7387,7 +7387,7 @@
           "relevance": "Practitioner testimony describing the Claude Code research output used before automated page production."
         }
       ],
-      "revision": "5d7dc7bf7f5f4302"
+      "revision": "3e0e6b905cbdd541"
     },
     {
       "id": "Q12",
@@ -7542,7 +7542,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Small recovery details the practitioners explicitly use",
-            "body": "Churnkey emphasizes attention and fewer unnecessary messages; RonBuilds adds a profitability check to retargeting.",
+            "body": "Churnkey emphasizes attention and fewer unnecessary messages; RonBuilds adds a profitability check to retargeting. [Churnkey — O51fzGSuixY @ 00:02:25]",
             "items": [
               "Enable the pre-email payment attempt on later Churnkey messages: a successful charge suppresses the unnecessary email. The immediate first email cannot use this option. [Churnkey — B-tr3MgFk_s @ 00:10:19]",
               "Churnkey suggests two or three sender names and explicitly allows fictitious names, while reporting that recognizable founders, CEOs, or marketing personalities produce the strongest opens and clicks. [Churnkey — B-tr3MgFk_s @ 00:15:22]",
@@ -7687,7 +7687,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Checks that keep the recovery work tied to the actual problem",
-            "body": "Use the practitioners' own failure checks for activation, automation, prediction, and customer economics.",
+            "body": "Use the practitioners' own failure checks for activation, automation, prediction, and customer economics. [Business Beast Mode — iGqudu6WmHs @ 00:05:09]",
             "items": [
               "Check whether the proposed activation event distinguishes retained users from departing users; RonBuilds warns that an event everyone performs is not proof of activation. [RonBuilds — FtbQGH3sZ3c @ 00:16:11]",
               "Inspect the generated payment-status condition and unsuccessful branch; Ecom Mastery describes the AI-built workflow as a skeleton with configuration still needed. [Ecom Mastery — op7llsNLoJQ @ 00:10:54]",
@@ -7987,11 +7987,11 @@
           "relevance": "Practitioner testimony on comparing churn prediction with an existing operational rule."
         }
       ],
-      "revision": "9390897fa3dcae1f"
+      "revision": "f5a6009771dd63a0"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 68588,
+  "total_word_count": 68780,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol004_ai_micro_saas_corpus.json.",
-  "updated_at": "2026-11-27T02:24:27Z"
+  "updated_at": "2026-11-27T06:23:59Z"
 }

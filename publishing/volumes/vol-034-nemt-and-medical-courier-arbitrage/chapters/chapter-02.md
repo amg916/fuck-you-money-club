@@ -74,7 +74,7 @@ Pricing is where the numbers get specific. Giganomic Era sets a $35 minimum per 
 
 > **INSIDER PRO-TIPS — Insider Pro-Tips From the Field**
 > 
-> Small timing, wording and targeting moves the practitioners use to get past gatekeepers and spot the better-paying contract holders.
+> Small timing, wording and targeting moves the practitioners use to get past gatekeepers and spot the better-paying contract holders. [Leelah The Entrepreneur — UUrhf6VurIA @ 00:08:38]
 > - Dial direct department lines, never the main hospital number, between 9:00 and 11:00 a.m. on a Tuesday or Wednesday, when decision-makers are at their desks [Giganomic Era — jv40GZPfRSc @ 00:01:44].
 > - Open with 'I already work with a couple of clinics in the area'; even one client counts, because that is positioning, not lying [Giganomic Era — qn8Dw9iCYck @ 00:04:17].
 > - Read pay as a tell: companies holding government contracts must follow wage determination, so noticeably better pay flags a government-backed holder like Crosstown Courier [Leelah The Entrepreneur — UUrhf6VurIA @ 00:09:24].
@@ -122,7 +122,7 @@ Single-client dependence, bad outreach, and bad timing finish off the rest. Ello
 
 > **OPERATOR GATE — Four checks before committing vehicle time or cash**
 > 
-> Clear each of these practitioner-reported pitfalls before signing or spending on any medical courier contract.
+> Clear each of these practitioner-reported pitfalls before signing or spending on any medical courier contract. [Ello Hunny Bun — QxvapgKdXHI @ 00:08:14]
 > - Ask the company which liability limit it requires, $300,000 or $1 million, before buying insurance so no money is spent unnecessarily [STICK WITH US DELIVERY 🚚 📦 — gvxg69CITsE @ 00:04:22].
 > - Before signing, check pay structure, deadhead miles, waiting time, stop count, hours, exclusivity, uniform, equipment, availability, and whether they control too much for too little money [Sarah Davis | The D&G Way — BMVHyfV5TC8 @ 00:17:56].
 > - Pass on $17-an-hour employee medical courier listings unless you need the company's vehicle to get started [Ello Hunny Bun — QxvapgKdXHI @ 00:08:14].
@@ -134,7 +134,7 @@ Single-client dependence, bad outreach, and bad timing finish off the rest. Ello
 
 ## Action Checklist
 
-- [ ] Open Indeed, widen the radius to at least 100 miles, set keyword alerts for medical courier and courier, upload your resume, and apply to at least 25 listings a day [Leelah The Entrepreneur — UUrhf6VurIA @ 00:02:42].
+- [ ] Open Indeed, widen the radius to at least 100 miles, set keyword alerts for medical courier and courier, upload your resume, and apply to at least 25 listings a day [Leelah The Entrepreneur — UUrhf6VurIA @ 00:02:42]. [Leelah The Entrepreneur — UUrhf6VurIA @ 00:05:24]
 - [ ] Create a free CB Driver profile and activate an Indeed job alert for the keyword independent contractor driver so new contracts land in your email daily [Daeron Myers — Fjeey4SU-pE @ 00:12:06].
 - [ ] Pull 10 pharmacies, labs, or urgent clinics from Google Maps by zip code, call the main line asking who handles deliveries, and call back asking for that person by name [Giganomic Era — qn8Dw9iCYck @ 00:01:30].
 - [ ] Call hospital department direct lines between 9:00 a.m. and 11:00 a.m. on a Tuesday or Wednesday, targeting the lab director, pharmacy manager, or materials management [Giganomic Era — jv40GZPfRSc @ 00:01:44].

@@ -342,7 +342,7 @@
           "name": "true_count_cleanup",
           "type": "textarea",
           "prompt": "Before negotiating price, establish the true license quantity. Strip inactive, blocked, stale, and contractor accounts, audit supposedly decommissioned servers still on the network, and state your data confidence percentage compared with the vendor's likely confidence level.",
-          "example": "MetrixData 360 found a client holding 10,000 E3 seats but needing 6,800; the 15% discount saved about $570,000 while 3,200 inactive licenses cost roughly $1.9 million [MetrixData 360 — ViSmcebdPlM @ 00:13:36]. Our cleanup removed 410 stale accounts and 60 misclassified contractor seats before negotiation, lifting our data confidence from 55% toward the vendor's 95%."
+          "example": "MetrixData 360 found a client holding 10,000 E3 seats but needing 6,800; the 15% discount saved about $570,000 while 3,200 inactive licenses cost roughly $1.9 million [MetrixData 360 — ViSmcebdPlM @ 00:13:36]. Removing inactive, blocked, stale, and misclassified contractor seats before negotiation lifts internal data confidence from 55% toward the vendor's 95%."
         },
         {
           "name": "seat_change_evidence",
@@ -393,7 +393,7 @@
       "worksheet_id": "ws-06",
       "number": 6,
       "title": "Public Sector Vehicles, Vendor Risk, and Audit Defense Plan",
-      "purpose": "Build the public sector contract discipline and vendor risk controls that protect schedule pricing and cash, then prepare negotiation and audit defenses that preserve leverage before signature and margin after it. [LGgw20GtaDQ @ 00:09:23] [LGgw20GtaDQ @ 00:05:42] [-5y55BOFAKA @ 00:04:35] [SAMexpert TV – Microsoft Licensing and Cloud — 7shzxv1SUFc @ 00:34:43] [mR8B4VcLNjU @ 00:19:47]",
+      "purpose": "Build the public sector contract discipline and vendor risk controls that protect schedule pricing and cash, then prepare negotiation and audit defenses that preserve leverage before signature and margin after it. [LGgw20GtaDQ @ 00:05:42] [-5y55BOFAKA @ 00:04:35] [SAMexpert TV – Microsoft Licensing and Cloud — 7shzxv1SUFc @ 00:34:43] [mR8B4VcLNjU @ 00:19:47]",
       "chapter_ref": "Q11-Q12",
       "instructions": [
         "List every public sector vehicle and multi-year commercial agreement, with current sales and expiration data.",
@@ -437,7 +437,7 @@
           "name": "obligation_tracker",
           "type": "textarea",
           "prompt": "Load every cancellation window, auto-renewal date, and notice obligation from public sector and commercial contracts into one owned tracker. Record, for each contract, the owner, the reminder cadence, and the financial exposure if a window is missed.",
-          "example": "One company missed a cancellation window, the agreement auto-renewed, and it was held liable for 75% of the cost of the remaining contract [Leegality — DeATzRK3azc @ 00:03:22]. Our tracker lists 38 obligations, each with a named owner and reminders at 90, 45, and 15 days; the largest exposure is a $480,000 security platform renewal."
+          "example": "One company missed a cancellation window, the agreement auto-renewed, and it was held liable for 75% of the cost of the remaining contract [Leegality — DeATzRK3azc @ 00:03:22]. Every contract obligation in the central tracker carries a named owner and advance reminders at 90, 45, and 15 days before renewal."
         },
         {
           "name": "walk_away_position",

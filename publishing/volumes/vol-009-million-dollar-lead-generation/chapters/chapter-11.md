@@ -14,7 +14,7 @@ Operators building CRM-driven attribution converge on one rule: pick a model, st
 | --- | --- | --- | --- |
 | Average B2B Sales Cycle Versus Click Window | 84 days; a 30-day click window captures only 5-15% of revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GrowthSpree - AI Native B2B Marketing Agency — fdPFLXFJlwo @ 00:00:18] |
 | Target Closed-Won Share of Pipeline | About 30% (51% or 70-80% signals opportunities opened too late) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SalesLabX — JkmlKUCHcmA @ 00:21:55] |
-| Goldilocks HubSpot Pro Model Scope | 12 baseline channels (26 in one custom build); 7 workflows and 80-some fields | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Value-First — NZUqq5BtQuU @ 00:14:17] [NZUqq5BtQuU @ 00:10:58] |
+| Goldilocks HubSpot Pro Model Scope | 12 baseline channels (26 in one custom build); 7 workflows and 80-some fields | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Value-First — NZUqq5BtQuU @ 00:14:17] [NZUqq5BtQuU @ 00:10:58] [NZUqq5BtQuU @ 00:31:28] |
 | Last-Touch Sales Cycle at PatientPop | About nine days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Chris Walker — wkcuqfylydw @ 00:01:29] |
 
 ## The Practitioner Consensus: Pick a Model, Discipline the CRM, Treat Credit as Directional
@@ -73,7 +73,7 @@ The stack numbers are concrete. VerifiedShortlist prices HubSpot at free for up 
 
 > **INSIDER PRO-TIPS — Wiring Moves the Operators Actually Run**
 > 
-> Small plumbing choices decide whether credit lands on the right campaign or disappears into a black hole.
+> Small plumbing choices decide whether credit lands on the right campaign or disappears into a black hole. [SalesLabX — JkmlKUCHcmA @ 00:18:25]
 > - Append the Salesforce campaign ID to every UTM, capture it in a hidden 'SF campaign' form field, and let a Flow create the campaign member so no rep ever touches it [SalesLabX — JkmlKUCHcmA @ 00:56:16]
 > - Schedule a Monday exception report of opportunities with no contact roles, grouped by rep, and question any $60k-$100k deal carrying a single contact [SalesLabX — JkmlKUCHcmA @ 00:28:18]
 > - Audit workflows that auto-move non-deal contacts such as an IT signup to Customer, because they fire false customer conversions in branded and retargeting campaigns [Cole Furrh | B2B SaaS PPC Pro — WOpqbZNyqNE @ 00:03:29]
@@ -121,7 +121,7 @@ AI tooling and startup economics produce their own firsthand reversals. Shashank
 
 > **OPERATOR GATE — Four Checks Before Trusting the Pipeline Number**
 > 
-> Run these checks before any attribution report or AI-drafted proposal reaches a board, a budget meeting or a customer.
+> Run these checks before any attribution report or AI-drafted proposal reaches a board, a budget meeting or a customer. [Ambilio — oWWC4Sj-SjA @ 00:06:19]
 > - Run a Monday exception report of opportunities with no contact roles, grouped by rep, and challenge any $60k-$100k deal carrying a single contact [SalesLabX — JkmlKUCHcmA @ 00:28:18].
 > - If 90 percent of revenue shows as organic while you are spending on events, find the missing channel before presenting the numbers [Value-First — NZUqq5BtQuU @ 00:30:29].
 > - Audit every HubSpot workflow that sets lifecycle stage to Customer so non-deal signups never fire as customer conversions [Cole Furrh | B2B SaaS PPC Pro — WOpqbZNyqNE @ 00:03:29].

@@ -72,7 +72,7 @@ Traffic execution ranges from a single offer page to a stream of tested creative
 
 > **INSIDER PRO-TIPS — Small operational details the practitioners emphasize**
 > 
-> These are specific execution choices, not interchangeable traffic formulas.
+> These are specific execution choices, not interchangeable traffic formulas. [ExclusiveLiveCall — XKj8PVuNBOs @ 00:09:33]
 > - Search the category buyers already purchase: WordsAtScale moves from hoarding cleanup into junk removal, cleanouts, or biohazard cleanup when searching demand. [WordsAtScale — DJFaYJ3O7aU @ 00:00:47]
 > - Ask for a pay bump after about ten paid calls: Ben reports JayKay's suggestion to request twenty percent, with fifteen percent described as a normal result. [Bens Review Videos — eqw-Rqw7PNY @ 00:02:12]
 > - Listen to call recordings for neighborhood and micro-service research; Sood also downloads recordings for AI transcription and further analysis. [Automate & Chill By Abhishek Sood — g7SAWXINXDo @ 00:02:59]
@@ -118,7 +118,7 @@ The recurring breakdowns sit between traffic arrival and a paid conversation. Me
 
 > **OPERATOR GATE — Checks before turning up volume**
 > 
-> Use the checks attached to the practitioners' own operating problems.
+> Use the checks attached to the practitioners' own operating problems. [WordsAtScale — DJFaYJ3O7aU @ 00:00:47]
 > - Check the number, tracking, IO, caps, filters, and restrictions before launching paid traffic; Melissa Lai reports beginners losing visibility after skipping those checks. [OfferVault — rsmZ9FBIPks @ 00:18:33]
 > - Keep call recordings and start small with a new network; WordsAtScale says not to scale until the network has paid twice. [WordsAtScale — DJFaYJ3O7aU @ 00:03:47]
 > - Build alternatives for buyer downtime and capacity problems; Soto suggests at least three buyers in almost all circumstances. [Ringba — a4Aa0kexuh8 @ 00:04:37]

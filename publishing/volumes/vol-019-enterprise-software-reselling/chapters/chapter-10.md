@@ -74,7 +74,7 @@ Downstream, the practitioners push error-catching onto the supplier and negotiat
 
 > **INSIDER PRO-TIPS — Speed Moves the Operators Actually Use**
 > 
-> Small process choices compress time-to-contract and time-to-pay more than any single tool. These are the moves the practitioners call out by name.
+> Small process choices compress time-to-contract and time-to-pay more than any single tool. These are the moves the practitioners call out by name. [Bridgepoint Consulting — KL4guXcGWDU @ 00:00:30]
 > - Keep RFQ bid open and close dates strict to force quick vendor turnaround. You can always extend the close date or add more vendors to the RFQ later [Bridgepoint Consulting — KL4guXcGWDU @ 00:00:30].
 > - Have legal start negotiating contract terms while vendor checks are still running. If the checks fail, the review time is wasted, but done in parallel the two tracks massively speed up time-to-contract [Gatekeeper Vendor & Contract Lifecycle Management — -L_45dSkyaE @ 00:03:02].
 > - Cut field KYC turnaround by capturing details progressively across meetings and running OCR on document snaps. The OCR auto-extracts name, phone and email and flags unclear images [LeadSquared — mR8B4VcLNjU @ 00:50:02].
@@ -122,7 +122,7 @@ The economics traps sit on both sides of the table. 10 Min For Supply Chain runs
 
 > **OPERATOR GATE — Four stops before a vendor gets paid or a master gets merged**
 > 
-> Each stop below is lifted from a loss, reversal or bottleneck a practitioner reported firsthand. Clear all four before releasing payment, extending terms or cutting over a vendor master.
+> Each stop below is lifted from a loss, reversal or bottleneck a practitioner reported firsthand. Clear all four before releasing payment, extending terms or cutting over a vendor master. [10 Min For Supply Chain — vdxHe8A6Tkk @ 00:02:11] [JEqCIJmR4Mg @ 00:04:46]
 > - Do not jump straight from upfront payment to net 60 with a supplier that has little experience working with your business; earn the terms in phases and price any discount removal against the cash benefit [10 Min For Supply Chain — vdxHe8A6Tkk @ 00:02:56].
 > - Hold ACH payment release until the routing and account numbers pass validation and the submitted changes are reviewed, because one fat-fingered digit returns the payment and delays it [Charted (formerly SquareWorks) — 1wlmLTmDAfc @ 00:07:23].
 > - Before consolidating vendor masters, rehearse on a copy of production until execution starts with zero known exceptions, and keep a point-in-time restore as the fallback [AVC-Licensing — 8S2AXmoUSJY @ 00:02:21].

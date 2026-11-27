@@ -73,7 +73,7 @@ Run discovery, promotion, and payment management as separate pieces of work. Khr
 
 > **INSIDER PRO-TIPS — Make the partnership useful beyond its default link**
 > 
-> Specific moves the practitioners use to improve discovery, presentation, and partner support.
+> Specific moves the practitioners use to improve discovery, presentation, and partner support. [AI Affiliator — zDC4zO_iL1A @ 00:00:18]
 > - Use Google's product-name-plus-versus suggestions, then competitor alternatives and pricing searches, to develop commercial content ideas. [Khris Steven — -C4gk3OAfmk @ 00:06:13]
 > - Send voice-changing tutorial traffic to the ElevenLabs voice changer page by selecting that destination in a custom PartnerStack link. [AI Affiliator — zDC4zO_iL1A @ 00:00:56]
 > - Ask engaged partners for campaign materials or a distinctive discount code rather than relying only on the standard offer. Kris gives a 20% code as an example. [Kris the Entrepreneur — C-RMQqTVMOE @ 00:07:06]
@@ -122,7 +122,7 @@ Read the duration and payment conditions attached to the headline number. Mr. Mo
 
 > **OPERATOR GATE — Checks before committing content and production time**
 > 
-> Use the practitioners' reported friction points to inspect the next partnership.
+> Use the practitioners' reported friction points to inspect the next partnership. [Kris the Entrepreneur — JFjxGPpUYBk @ 00:04:21]
 > - Enter application details accurately, including location. Kris's United States entry while in Mexico led to repeated rejection and roughly ten emails before acceptance. [Kris the Entrepreneur — JFjxGPpUYBk @ 00:04:21]
 > - Compare the company's own affiliate page with the PartnerStack listing because Mr. Money reports that the offers can differ. [Mr. Money — VHaXNPiHd6Q @ 00:06:45]
 > - Check whether people search for the product and what content you could actually create. Marcus warns that an attractive offer can accompany a product nobody is searching for. [ToThePoint Guide — fAqhUrhwABs @ 00:02:19]

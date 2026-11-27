@@ -74,9 +74,9 @@ Wholesale numbers have moved, and the panel tracks them closely. Rosener's old $
 
 > **INSIDER PRO-TIPS — How the Valuation Room panel wins deals on the margin**
 > 
-> These are small, repeatable moves practitioners reported using to close at better numbers or win the right buyer.
+> These are small, repeatable moves practitioners reported using to close at better numbers or win the right buyer. [SkyInclude — 0-ax0cEcuZk @ 00:21:39]
 > - Put the number in the subject line. Rosener writes '$10,000 purchase offer' in outreach subjects and pushes buyers to make offers, because nobody wants to publicly offer their domain at a low price, 'because then that becomes the ceiling' [domainsherpa — KZqosumnXfg @ 00:33:43]. [KZqosumnXfg @ 00:09:20]
-> - Get on the phone. Tradesman.com closed at about 150K after the deal came in by phone, and Rosener said many domainers are afraid to pick up the phone [domainsherpa — P7O7_GHUYb0 @ 00:37:26].
+> - Get on the phone. Tradesman.com closed at about 150K after the deal came in by phone, and Rosener said many domainers are afraid to pick up the phone [domainsherpa — P7O7_GHUYb0 @ 00:37:26]. [P7O7_GHUYb0 @ 00:39:03]
 > - Bid high early to thin the field. Dicker bumped groomers.com from $1,600 to $3K early in the auction 'because it scares some people away' [domainsherpa — 4a5oAIneDaA @ 00:33:50].
 > - Answer a cheap appraisal with a comp, then give a small win. On BainbridgeBuilders.com, Cyger countered a $1,655 GoDaddy valuation with NameBio comps, cut $200 so the buyer felt they won, and closed on Dan.com at a 5% fee [domainsherpa — R695oEH1bvA @ 00:13:08]. [P7O7_GHUYb0 @ 01:08:36]
 
@@ -122,7 +122,7 @@ The wholesale squeeze and carrying costs are the quieter traps. Shane Cultra sai
 
 > **OPERATOR GATE — Deal-Killer Checks Before You Close**
 > 
-> Run these four checks before signing a payment plan, quoting a premium price or bidding on a trademark-adjacent name. Each one comes from a loss or near-miss a practitioner reported firsthand.
+> Run these four checks before signing a payment plan, quoting a premium price or bidding on a trademark-adjacent name. Each one comes from a loss or near-miss a practitioner reported firsthand. [domainsherpa — KYAHTsYNIPI @ 00:42:11]
 > - Require money down on every lease-to-own: Shane now puts a down payment on all Atom deals after a meme-coin buyer defaulted, at 20 to 30% down [domainsherpa — OzWsYhxMiCE @ 00:41:29].
 > - Write the default penalty into the terms upfront: Drew now charges two monthly payments on top after waiving the penalty once and regretting it [domainsherpa — CKvIo_PJEQI @ 00:36:11].
 > - Do not anchor mid-tier buyers with mega-deal talk: Miller reported that citing eight-figure deals scared off buyers of $1.5M to $2M names [domainsherpa — DLZJeUWhf3I @ 00:50:50]. [domainsherpa — sekhN8zuNlU @ 00:59:52]

@@ -74,7 +74,7 @@ The buying platforms and performance standards are where the unit economics get 
 
 > **INSIDER PRO-TIPS — Insider Pro-Tips From the Phones**
 > 
-> Four moves the closers and buyers use to squeeze more issued premium out of every paid call.
+> Four moves the closers and buyers use to squeeze more issued premium out of every paid call. [Ryan Clogg — 7Q7WzSONnX4 @ 00:17:55] [7Q7WzSONnX4 @ 00:04:54]
 > - Swap the passive how does that sound for have you heard enough to be able to make a decision today, and run Derek Maybin's three questions (the opener, the if everything lines up commitment, then Visa Mastercard or American Express), which Derek finished in 4.5 minutes [Cody Askins — lRuXMEO6hbI @ 00:19:22]. [lRuXMEO6hbI @ 00:15:28]
 > - When a prospect wants to think about it, Adeline submits for approval first so the numbers are real, because only about 20% buy on follow-up and you'll go broke relying on it [FFL Success Zone | Integrity Connect Inbounds — -YRrdoKG1xs @ 00:25:29].
 > - If the prospect pays through Direct Express, Melissa eliminates Americo, which takes neither Direct Express nor credit cards, and pivots to Transamerica or Corebridge [FFL Success Zone | Integrity Connect Inbounds — XaPPDdvtCAA @ 00:33:25].
@@ -122,7 +122,7 @@ John Henson, the TCPA lawyer on Henson Legal, quantifies the downside for agents
 
 > **OPERATOR GATE — Clear These Four Before Taking Or Selling Paid Inbound Calls**
 > 
-> Each check traces to a missed-call loss, a billing dispute, a platform removal, or a lawsuit that practitioners saw firsthand.
+> Each check traces to a missed-call loss, a billing dispute, a platform removal, or a lawsuit that practitioners saw firsthand. [PRiMeCalls — B5upgjqvbi4 @ 00:02:34]
 > - Audit routing and buyer coverage before scaling spend: Corona's incomplete Google setup produced hundreds of missed calls, and poor routing, not creative, is the biggest mistake [Ryan Clogg — 7Q7WzSONnX4 @ 00:11:35].
 > - Hold the price until the buffer clears and the four qualifiers are answered, because a price quoted inside the buffer makes the call billable and disputes past the buffer are usually denied [PRiMeCalls — B5upgjqvbi4 @ 00:02:34].
 > - Track RPC on a 50-call running total and stay above the $5 to $8 floor by taking at least three of every ten calls past 90 seconds [FFL Success Zone | Integrity Connect Inbounds — N3imbfBa8rI @ 00:26:38].

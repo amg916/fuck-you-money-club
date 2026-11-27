@@ -44,7 +44,7 @@ For inherited real estate, Al Nicoletti starts with the vesting deed rather than
 
 Extract kinship through distributions as well as names. O’Neill’s Elizabeth Morey Slough example uses settlement arithmetic: the children’s combined distribution equals the portion of each of Elizabeth’s siblings, establishing the grandchildren relationship where baptism and probate traces were missing. Hudson Passi builds a different evidence trail from Edmund Price’s son’s petition, the named bond participants, signatures, and estate purchasers. She compares signatures to distinguish same-name people and researches purchasers through neighbors, census records, and the friends-associates-neighbors network. Finley follows inherited land into deeds indexed under collective sellers such as and others; her Kirkpatrick example identifies relatives as they divide inherited property. Nicoletti adds current transaction costs to this documentary work: approximately $4,000–$4,500 for one probate, with additional proceedings multiplying expense. He describes a contract allocation in which the buyer pays the first $3,000–$4,000 and the seller carries the excess, and prefers quoting four to eight weeks for the uncontested matters discussed. His firm can defer fees until closing. Those figures belong to his operating model; the historical settlement amounts belong to relationship reconstruction. Keep both uses of arithmetic attached to the particular estate and transaction being examined. [NYz_-ZkJbBE @ 00:05:03] [Gv4Mibtn8CM @ 00:05:40] [fCvgh_QabMY @ 00:15:36] [Dutmzc9gb30 @ 00:57:30] [Five-minute genealogy — pGyFJ46jwTE @ 00:01:54]
 
-**Concrete reading, retrieval, and transaction mechanics**
+**Concrete reading, retrieval, and transaction mechanics [Dutmzc9gb30 @ 00:43:44]**
 
 | Working task | Exact method or attributed number | Expert Source |
 | --- | --- | --- |
@@ -72,7 +72,7 @@ Extract kinship through distributions as well as names. O’Neill’s Elizabeth 
 
 > **INSIDER PRO-TIPS — Read the evidence other people skip**
 > 
-> The useful detail may sit on the reverse, in a receipt, inside a collective deed, or under an alternate name.
+> The useful detail may sit on the reverse, in a receipt, inside a collective deed, or under an alternate name. [BYU Library Family History Center — 07zaZ3sQwi8 @ 00:01:47]
 > - Inspect both sides of petitions: Finley finds additional Chapman information on the reverse. [FamilySearch — fCvgh_QabMY @ 00:08:48]
 > - Keep the cover sheet and read the last filing first; Tanner uses both to orient the Utah estate. [BYU Library Family History Center — 07zaZ3sQwi8 @ 00:01:47]
 > - Compare signatures on bonds and related papers to distinguish people sharing a name. [FamilySearch — Gv4Mibtn8CM @ 00:06:44]
@@ -118,7 +118,7 @@ Economics checks must include the evidence behind the numbers. Bruce recounts a 
 
 > **OPERATOR GATE — Four checks drawn from deals and files that went wrong**
 > 
-> Use the specific failure as the check: property economics, signing authority, family interpretation, and file completeness.
+> Use the specific failure as the check: property economics, signing authority, family interpretation, and file completeness. [Texas Probate Real Estate — n8jP0gweIR4 @ 00:29:19]
 > - Before authorizing paid probate work, finish the title and property investigation that Nicoletti’s four-probate wetlands deal lacked. [Courtney Fricke — Dutmzc9gb30 @ 00:01:29]
 > - Physically inspect letters and determine whether dependent administration requires a sale order; Krit describes a roughly two-week order delay affecting transaction timing. [Texas Probate Real Estate — n8jP0gweIR4 @ 00:23:34] [Five-minute genealogy — pGyFJ46jwTE @ 00:01:54]
 > - Do not convert a guardian appointment into a custody story: O’Neill’s Slough correction identifies precisely that mistaken inference. [Five-minute genealogy — 7_oRhXnhlag @ 00:04:06]

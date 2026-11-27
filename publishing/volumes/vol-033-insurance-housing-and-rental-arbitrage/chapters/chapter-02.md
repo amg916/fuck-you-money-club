@@ -74,7 +74,7 @@ Fee stacking and payment terms separate professionals from hobbyists. Shona char
 
 > **INSIDER PRO-TIPS — Field Moves That Win Placements Before Competitors Know a Claim Exists**
 > 
-> Four plays named operators use to source claims, protect the calendar, anchor price and hold units while adjusters decide.
+> Four plays named operators use to source claims, protect the calendar, anchor price and hold units while adjusters decide. [Temporary Accommodations — lXiREzZ0FPo @ 00:00:24] [fofW0XVB9fA @ 00:13:24]
 > - Follow local fire departments on Instagram and reach out by block or address. Will Dotson closed 11 claims this way, and about 95% of homeowners do not understand their own coverage [Landlord Diaries - The Monthly Rentals Podcast — fofW0XVB9fA @ 00:08:22].
 > - Anchor price against the hotel. $180-200 a night plus an $80-a-day kennel runs about $17-18K for 30 days, which makes a house a discount for the insurer [Rich Somers — g075AOuQIwk @ 00:28:22].
 > - Open the STR window no more than 30 days out, and never accept Fourth of July bookings in May, so short stays never block a months-long claim [Landlord Diaries - The Monthly Rentals Podcast — vbHlGVZKjvg @ 00:35:03].
@@ -122,7 +122,7 @@ Operational leaks show up in collections and counterparties. Jamie Banks found a
 
 > **OPERATOR GATE — Four checks before a unit goes live for insurance placements**
 > 
-> Each gate comes straight from a loss, reversal, or warning a named operator reported. Clear all four before quoting an adjuster or signing a placement lease.
+> Each gate comes straight from a loss, reversal, or warning a named operator reported. Clear all four before quoting an adjuster or signing a placement lease. [pinefinancial — zFdoBfVEFUU @ 00:03:47]
 > - Strip land value from the purchase price before quoting a Coverage D budget; the Smyrna math used a cost segregation study showing about 10% land [Landlord Diaries - The Monthly Rentals Podcast — vbHlGVZKjvg @ 00:45:27].
 > - Hold a 2-3 month cash cushion before betting a unit on claim leads, because lead timing cannot be predicted [Real Estate Pros Show — -OpbvAckfkQ @ 00:23:37].
 > - Keep the insurance-facing listing calendar open and never let random weekend STR bookings bury it in search [She's Got Assets — pWVHjrvUQkc @ 00:22:25].

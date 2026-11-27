@@ -74,7 +74,7 @@ The day-to-day motion runs on fast qualification, joint deals and adoption follo
 
 > **INSIDER PRO-TIPS — Margin and Pipeline Moves Operators Actually Run**
 > 
-> Small levers the practitioners pull to protect margin, qualify vendors fast and turn happy customers into sales assets.
+> Small levers the practitioners pull to protect margin, qualify vendors fast and turn happy customers into sales assets. [Eye on Tech — WEqXH4PuF8c @ 00:02:13]
 > - Force every VAR quote to break out whatever is lumped under 'taxes'; Fox has seen importation and customs fees disguised as taxes, and logistics and tax variance between VARs can exceed markup variance [Staying Connected — BJPNVL1CIiM @ 00:08:17].
 > - Charge a minimum monthly amount so a subscriber whose usage fees fall below the cost of cutting an invoice still pays its way [Stuart Sutton — yasPH-UlTQo @ 00:08:10].
 > - If a vendor refuses a budgetary number until it talks to the client, do not present it; a $50,000 surprise on a $5,000 buyer embarrasses the VAR [Channel Marketing Academy — vLO0gA3TgxE @ 00:02:14].
@@ -122,7 +122,7 @@ Adoption is where renewals die. Atlassian's customer success team, presented by 
 
 > **OPERATOR GATE — Four Kill Switches Before You Scale the Channel**
 > 
-> Each gate comes straight from a practitioner-reported loss; fail any one and the channel bleeds margin, presentations, or renewals.
+> Each gate comes straight from a practitioner-reported loss; fail any one and the channel bleeds margin, presentations, or renewals. [Phil Morettini — L1YsH5QkIus @ 00:03:16]
 > - Do not launch a VAR channel until the product sells direct, because no one can sell your product if you cannot [Phil Morettini — L1YsH5QkIus @ 00:02:18].
 > - Publish entry, medium and heavy implementation ballparks, such as a month and a half, six months and two years, or VARs will not put you in front of clients [Channel Marketing Academy — vLO0gA3TgxE @ 00:01:38].
 > - Demand a written markup definition and a broken-out tax line on every quote so customs and import fees cannot hide under taxes [Staying Connected — BJPNVL1CIiM @ 00:08:32].

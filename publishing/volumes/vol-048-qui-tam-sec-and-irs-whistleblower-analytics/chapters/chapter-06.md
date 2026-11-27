@@ -74,7 +74,7 @@ The penalty arithmetic is what turns a single referral deal into a qui tam payda
 
 > **INSIDER PRO-TIPS — What the defense bar watches before a relator does**
 > 
-> These are the moves practitioners say separate a defensible referral arrangement from a settlement file, drawn from the cases and drafting habits they described.
+> These are the moves practitioners say separate a defensible referral arrangement from a settlement file, drawn from the cases and drafting habits they described. [Dallas-Fort Worth Hospital Council — _1_drZryqm4 @ 00:48:58]
 > - Firewall the referral data: K&L Gates tells hospitals to either not keep spreadsheets that track physician referrals against pay, or wall them off from compensation decisions, which is the gap that surfaced in Wheeling Hospital [KLGatesLaw — MMcEwUD0PNo @ 00:08:56].
 > - Scrub the paper trail for intent: Hall Render's Alyssa James warns that board comments, emails, or texts can be read as improper intent, with '800 pages' of good purposes undone by 'one sentence' [Dallas-Fort Worth Hospital Council — _1_drZryqm4 @ 00:07:29].
 > - Run fair market value work through counsel: James says a third-party appraisal is optional, appraisers should have healthcare experience, engaging them through counsel preserves attorney-client privilege, and FMV is a range where the high and low ends are equally compliant [Dallas-Fort Worth Hospital Council — _1_drZryqm4 @ 00:36:13].
@@ -122,7 +122,7 @@ Run the exposure math before signing anything. Holland & Hart puts the Stark pen
 
 > **OPERATOR GATE — Stop-Ship Checks Before Any Referral-Linked Deal Goes Live**
 > 
-> Each gate below comes straight from a practitioner-reported failure. Clear all four before money, space or services change hands.
+> Each gate below comes straight from a practitioner-reported failure. Clear all four before money, space or services change hands. [KLGatesLaw — MMcEwUD0PNo @ 00:19:36] [OIGatHHS — a4KhqqeAaUg @ 00:02:30]
 > - Wall referral and technical-fee data off from anyone setting physician pay; the Wheeling lesson is either don't keep those spreadsheets or firewall them [KLGatesLaw — MMcEwUD0PNo @ 00:08:56].
 > - No physician moves into space before signature and no email-only changes; schedule drift and escalator changes need a written amendment [Dallas-Fort Worth Hospital Council — _1_drZryqm4 @ 00:33:55].
 > - Calendar at least annual monitoring for value-based arrangements; an ineffective activity gets 30 days to wind down or 90 days to modify, which Amber Ellis calls pretty short [Holland & Hart LLP — wODno0XW8l4 @ 00:57:26].

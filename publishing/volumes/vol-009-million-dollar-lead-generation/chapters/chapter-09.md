@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners across three lanes agree the money sits below the surface. Data-center land brokers and engineers price power before acreage. AECOM defines powered land as a deliverable path to energization. Saunders Real Estate wants a 230 kV line at minimum and says a utility megawatt letter moves a site to the top of the list. The Industrial Real Estate Show cites roughly $1M-per-acre values against a couple grand as farmland. Flat-roof hail specialists at Jansen/Adjusters International and Digital Roofing Innovations core or cut the membrane to prove cracked ISO and split backing. They use 10x10 test squares, and about 20 hits in one square bought a roof. UCC speakers treat liens as public notice that blocks financing. The disagreements run hot: the Industrial Real Estate Show puts site qualification at a roughly 1% success rate and warns of obsolescence, while BizNick dismantles UCC-1 self-filing schemes. [Saunders Real Estate — j0rQ27ZfIcU @ 00:36:22] [j0rQ27ZfIcU @ 00:26:44]
+Practitioners across three lanes agree the money sits below the surface. Data-center land brokers and engineers price power before acreage. AECOM defines powered land as a deliverable path to energization. Saunders Real Estate wants a 230 kV line at minimum and says a utility megawatt letter moves a site to the top of the list. The Industrial Real Estate Show cites roughly $1M-per-acre values against a couple grand as farmland. Flat-roof hail specialists at Jansen/Adjusters International and Digital Roofing Innovations core or cut the membrane to prove cracked ISO and split backing. They use 10x10 test squares, and about 20 hits in one square bought a roof. UCC speakers treat liens as public notice that blocks financing. The disagreements run hot: the Industrial Real Estate Show puts site qualification at a roughly 1% success rate and warns of obsolescence, while BizNick dismantles UCC-1 self-filing schemes. [Saunders Real Estate — j0rQ27ZfIcU @ 00:36:22] [j0rQ27ZfIcU @ 00:26:44] [Saunders Real Estate — j0rQ27ZfIcU @ 00:11:32]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ The money math on the claim side is unforgiving. Policy & Property's breakdown o
 
 > **INSIDER PRO-TIPS — Field Edges the Practitioners Swear By**
 > 
-> Small, cheap moves that the speakers say change how adjusters, buyers, and lenders read the file.
+> Small, cheap moves that the speakers say change how adjusters, buyers, and lenders read the file. [Applecation Lab — Qa47WMCz55k @ 00:01:54]
 > - Bring Windex or solvent to clean aging PVC before the inspection so the carrier cannot write the surface off as deterioration [Jansen/Adjusters International — oAK4wMoYcMA @ 00:18:52].
 > - Carry a $9.99 magnifying glass: gray in the divot reads older, black like tar reads newer, and older ISO facing turns yellow or orange [Jansen/Adjusters International — oAK4wMoYcMA @ 00:13:18].
 > - Watch for bird droppings on TPO and PVC, which mimic hail the way blisters do on shingles. The Sky Guard team recommends a roughly week-long certification [Digital Roofing Innovations — GciwM0T3IPE @ 00:04:58].
@@ -122,7 +122,7 @@ Roof-claim money leaks through missed damage, voided warranties, and deductible 
 
 > **OPERATOR GATE — Kill Criteria Before You Commit Capital or File a Claim**
 > 
-> Do not advance a land deal, lien play, or roof claim until each of these practitioner-reported traps has been cleared.
+> Do not advance a land deal, lien play, or roof claim until each of these practitioner-reported traps has been cleared. [Applecation Lab — Qa47WMCz55k @ 00:01:54]
 > - Confirm re-use demand before touching a data-center building or site: Richmond, Virginia has it, remote sites do not [Industrial Real Estate Show — jak1MCZd_UQ @ 00:11:46].
 > - Run a UCC search on yourself and on any seller before an acquisition, and read every security agreement for all-assets language [BizNick — 22cx7DJjhTY @ 00:22:54].
 > - Bring the manufacturer rep out before coring a membrane and use a licensed roofer for a bonafide patch they will warranty [Jansen/Adjusters International — oAK4wMoYcMA @ 00:08:16].

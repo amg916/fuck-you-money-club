@@ -13,7 +13,7 @@ Gator lending, as Pace Morby teaches it, means funding the small, fast checks bi
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | EMD Chunk Return on a Small Advance | $5,000 earned on a $1,500 EMD advance | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pace Morby — -9RSC5hpr9o @ 00:04:29] |
-| Wholesalers Without EMD Cash | 85% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pace Morby — iVg9EsSij2c @ 00:00:00] |
+| Wholesalers Without EMD Cash | 85% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pace Morby — iVg9EsSij2c @ 00:00:00] [iVg9EsSij2c @ 00:00:46] |
 | Transactional Funding Day-Rate | 2% for the first 24 hours ($2,000 minimum) plus 0.2% per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Abdiel Garcia Rodriguez — min0RpX32uc @ 00:07:09] |
 | Ten-Day EMD Loan Payout | $3,000 return on a $5,000, 10-day loan ($8,000 wired back) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pace Morby — qbBAO0ozP-0 @ 00:20:35] |
 
@@ -74,7 +74,7 @@ Sourcing is a phone game. Pace's line is 'call a title company,' backed by Faceb
 
 > **INSIDER PRO-TIPS — Lock the Release Before You Wire**
 > 
-> The money is made at contracting and at title, not at closing. These are the moves practitioners use to make sure the deposit comes back to the gator.
+> The money is made at contracting and at title, not at closing. These are the moves practitioners use to make sure the deposit comes back to the gator. [Pace Morby — 7yVZPbb03bc @ 00:12:40]
 > - Have the seller pre-sign the title company's EMD release form at contracting and leave it in the file with a sticky note, because title policy can demand signed authorization even when the contract already allows the return [Pace Morby — qbBAO0ozP-0 @ 00:14:54].
 > - In mutual release states such as Texas and Utah the seller must consent to release EMD, so Pace's contract has the seller waive that consent up front [Pace Morby — A3l3Dg0cJLk @ 00:03:40].
 > - Before lending, ask the borrower how many deals they have completed; 25 completed deals is the signal Pace flags as worth funding [Pace Morby — OBl7C-hFLY4 @ 00:07:13].

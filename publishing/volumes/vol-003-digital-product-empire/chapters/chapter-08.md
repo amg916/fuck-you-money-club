@@ -15,7 +15,7 @@ Maria Wendt, Jan Pole, and Sam O'Halloran put acquisition cost against customer 
 | Wendt's average first order | $160 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Maria Wendt — zQQZEPMxT6U @ 00:10:53] |
 | Pole's acquisition cost | Around $30 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jan Pole — J5lslxUECxE @ 00:02:29] |
 | Tynan's six-week funnel revenue | $46K revenue; about $6K on ads | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sarah Tynan — fLmxcn5iXmY @ 00:06:41] |
-| Leon's creator-partnership sales | Over $700,000 in two days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Talk With Leon — Qqjup9J9CdI @ 00:04:33] |
+| Leon's creator-partnership sales | Over $700,000 in two days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Talk With Leon — Qqjup9J9CdI @ 00:04:33] [Qqjup9J9CdI @ 00:11:02] |
 
 ## The Practitioner Consensus
 
@@ -72,7 +72,7 @@ Creator partnerships provide another concrete acquisition route. Money Talk With
 
 > **INSIDER PRO-TIPS — Small execution choices the operators explicitly teach**
 > 
-> Product clarity, fair creative tests, complementary offers, and a tailored partnership pitch.
+> Product clarity, fair creative tests, complementary offers, and a tailored partnership pitch. [Money Talk With Leon — Qqjup9J9CdI @ 00:12:15]
 > - Show the product mockup and state the price in short ad copy when testing O'Halloran's direct-purchase approach; the winning version used the same sales page. [Sam O'Halloran — V9kZuGEUra8 @ 00:06:21]
 > - Give each advertising angle its own test budget rather than letting campaign allocation leave an angle barely tested. [Sam O'Halloran — xglFE-qJgUY @ 00:03:06]
 > - Start with one good order bump and two upsells, then add more rather than building the longest possible sequence first. [Maria Wendt — zQQZEPMxT6U @ 00:08:35]
@@ -118,7 +118,7 @@ The economics checks are specific to what each operator counts. O'Halloran's sca
 
 > **OPERATOR GATE — Checks before treating a working entry offer as a scaling machine**
 > 
-> Use the checks attached to the practitioners' own reversals and operating decisions.
+> Use the checks attached to the practitioners' own reversals and operating decisions. [Sam O'Halloran — V9kZuGEUra8 @ 00:12:38]
 > - Check what the purchase pixel actually records before judging the displayed ROAS; O'Halloran's pixel captured only the $17 entry sale, not the order-bump value. [Sam O'Halloran — xglFE-qJgUY @ 00:16:12]
 > - Judge an entry-price test by downstream purchases too; McAdam's $47 entry collected more cash upfront but lost upsell participation compared with $27. [Jamie McAdam — Ck6CfmXv244 @ 00:03:46]
 > - Ask whether extra ad spending still brings extra money back as acquisition costs rise with colder audiences. [Jan Pole — J5lslxUECxE @ 00:05:05]

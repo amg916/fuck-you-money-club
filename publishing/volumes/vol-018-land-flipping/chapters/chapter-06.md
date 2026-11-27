@@ -74,7 +74,7 @@ The money side is where operators get blindsided. Seth at REtipster pays the cou
 
 > **INSIDER PRO-TIPS — Squeezing more signal out of every pit, drone flight, and soil map**
 > 
-> These are the small operational moves practitioners use to catch soil and site problems early and turn diligence spend into marketing and pricing leverage.
+> These are the small operational moves practitioners use to catch soil and site problems early and turn diligence spend into marketing and pricing leverage. [Florida Land Facts — zWTn3NY8wqc @ 00:02:14]
 > - Give your drone pilot or realtor exact orders, such as walking the first couple hundred feet back to check how wet it gets, and reuse the shots as listing photos [Apke Brothers — j3-xqUjgb7k @ 00:21:01]
 > - Copy the health department reviewer's habit: John Dixon skips the consultant's existing pits and digs where nobody has studied yet to catch bedrock, ledge, or a perched water table [Soils Inc. & VA Septic — vTDxU1jKGSI @ 00:02:40]
 > - On a big parcel, one failed hole is not the verdict: Seth had a 12-acre tract fail in several spots and pass in one corner [REtipster — yp6qPMTkjgE @ 00:05:17]
@@ -122,7 +122,7 @@ The quieter traps sit in paperwork and calendars. Neil Clements of REtipster ord
 
 > **OPERATOR GATE — Four Soil and Septic Kill Switches Before Money Goes Hard**
 > 
-> Kill, reprice, or retest the deal if any of these checks comes back wrong before closing.
+> Kill, reprice, or retest the deal if any of these checks comes back wrong before closing. [Florida Land Facts — zWTn3NY8wqc @ 00:02:14]
 > - Do not close until the soil evaluation is back while you can still walk away, and start it early because evaluator scheduling can eat weeks [Florida Land Facts — zWTn3NY8wqc @ 00:02:14].
 > - Price the system the soil actually demands against the end buyer's build budget; a $30,000 to $50,000 alternative system kills a $5,000 lot meant for a $30,000 mobile home [Jack Bosch — nVJMPjUWdZw @ 00:09:46].
 > - If one spot fails, test other areas before declaring the parcel dead; a 12-acre tract failed several spots and still passed in one corner [REtipster — yp6qPMTkjgE @ 00:05:17].

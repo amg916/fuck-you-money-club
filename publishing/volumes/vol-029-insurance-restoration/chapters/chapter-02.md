@@ -74,7 +74,7 @@ For shops still estimating in Xactimate, the mechanics are specific. Shane O'Daz
 
 > **INSIDER PRO-TIPS — Operator shortcuts that protect the bottom line**
 > 
-> Four field-tested moves for writing faster and defending numbers without arguing line by line.
+> Four field-tested moves for writing faster and defending numbers without arguing line by line. [Shane O'Dazier | RestorationProfits — NyqgMvKRX14 @ 00:09:03]
 > - Name saved estimates 'template_job type_amount_description' (for example, template water 7K two drying chamber). Typing 'template' then pulls every template, which ends the 10-15 minute code hunts and the forgotten air scrubbers. [Shane O'Dazier | RestorationProfits — roHp-ZzbYvs @ 00:01:23]
 > - Bill the truck mount at $189 to $289 an hour for every hour the truck is committed, not just the hour spent extracting. That adds $300 to $400 per job. [Shane O'Dazier | RestorationProfits — roHp-ZzbYvs @ 00:10:41]
 > - Stop negotiating line by line. Have the adjuster tally the attempted reductions and offer a 'streamline' discount capped at 10 percent in exchange for immediate payment. [Shane O'Dazier | RestorationProfits — roHp-ZzbYvs @ 00:11:38]
@@ -122,7 +122,7 @@ ReconSmart flags the field-to-file gaps that sink estimates: pulling equipment b
 
 > **OPERATOR GATE — Clear These Four Gates Before You Start or Submit**
 > 
-> Every gate below comes from a loss, a cut, or a court threat the practitioners lived through. Run them on every water job before equipment leaves the truck or an estimate leaves the office.
+> Every gate below comes from a loss, a cut, or a court threat the practitioners lived through. Run them on every water job before equipment leaves the truck or an estimate leaves the office. [Shane O'Dazier | RestorationProfits — SK7KHGnvQ6Y @ 00:07:21]
 > - No self-pay mitigation starts without a deposit, a thirds payment schedule, and contract late fees of 5 percent at 30 days escalating to an attorney letter at 120 days [On The Job with Jason Peters — h3bbJRR6ceA @ 00:17:06].
 > - Lock one naming, bundling and pricing protocol and run it the same way on every claim; doing it sometimes makes you the hypocrite and destroys the pattern evidence that carriers paid it before [Shane O'Dazier | RestorationProfits — NyqgMvKRX14 @ 00:12:01].
 > - Change your pricing, never your scope: do not write two days on site when the crew was there an hour, and do not write work you did not do [Shane O'Dazier | RestorationProfits — NyqgMvKRX14 @ 00:17:01].

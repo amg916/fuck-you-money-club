@@ -74,7 +74,7 @@ Cash logistics and banking are the mechanics that break routes. The Business Guy
 
 > **INSIDER PRO-TIPS — Small Moves Operators Use to Protect Margin and Close Placements**
 > 
-> These are tactical edges that working operators use while setting up and pitching their machines.
+> These are tactical edges that working operators use while setting up and pitching their machines. [Lines & Gains — -6VRYcYBnSA @ 00:07:45]
 > - Keep the word 'ATM' out of your LLC name when forming the entity, because ATMs are treated as high-risk by major banks [Juan Jeronimo — eSIQwH_sArI @ 00:02:16]
 > - Pitch merchants around the Square fees they already pay on card sales, so the ATM reads as a cost-saver rather than a favor [Juan Jeronimo — eSIQwH_sArI @ 00:21:16]
 > - Project volume from foot traffic: roughly 4% to 8% of a venue's foot traffic uses the ATM, which lets you sanity-check a spot before signing [The Business Guy | Asset Protection Planners — gaNeKJoK-74 @ 00:11:20]
@@ -122,7 +122,7 @@ The budget blowups come from line items nobody prices in. Philip Webb's student 
 
 > **OPERATOR GATE — Do Not Ship a Machine Until These Clear**
 > 
-> Every gate below comes from a loss, freeze or empty-machine cycle a practitioner reported firsthand.
+> Every gate below comes from a loss, freeze or empty-machine cycle a practitioner reported firsthand. [MASTER FINANCE TV — pxfdlwdIz2E @ 00:01:28]
 > - Order hardware only after a signed location contract is in hand [The Business Guy | Asset Protection Planners — gaNeKJoK-74 @ 00:07:20].
 > - Never park vault cash in a retail checking account; move it to an ATM-friendly bank before the route scales [Lines & Gains — -6VRYcYBnSA @ 00:07:45].
 > - Spend 2 weeks counting traffic at the site before committing a machine to it [CAPITAL COACH — R1wscXZLkbw @ 00:12:27].

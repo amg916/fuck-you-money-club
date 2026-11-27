@@ -73,7 +73,7 @@ David Church of Surplus Institute works the same databases from the opposite cha
 
 > **INSIDER PRO-TIPS — Search Hacks That Surface Hidden Business Balances**
 > 
-> Operators who only type the current legal name into one state portal leave money behind. These four moves pull up records that standard searches miss.
+> Operators who only type the current legal name into one state portal leave money behind. These four moves pull up records that standard searches miss. [Как се прави — M3F5IgHI7Ow @ 00:02:51]
 > - Search Tennessee's claimittn.gov by FEIN rather than name where possible; the federal employer identification number is called an even better match key than the precise business name [GardenShop.Pro — bUxdjo_bs0g @ 00:02:18]
 > - Run the zip codes of every former office location; if a vendor misspelled the company name on a refund check 10 years ago, that old zip code may be the only way to spot it [GardenShop.Pro — rOaTjN9BoFE @ 00:04:31]
 > - In South Carolina hit three portals, not one: the primary database, the outstanding state-issued checks database for uncashed government checks over two years old, and the SC Vendor Electronic Payment Search by federal EIN for missing ACH deposits [Как се прави — KJU4iu_xIgw @ 00:03:10]
@@ -121,7 +121,7 @@ Even approved claims die on the back end. Как се прави's South Carolin
 
 > **OPERATOR GATE — Four checks before a business-name claim goes out the door**
 > 
-> Every one of these stalls came straight from practitioners who watched claims die, checks void, or contracts get voided. Clear all four before filing or pitching.
+> Every one of these stalls came straight from practitioners who watched claims die, checks void, or contracts get voided. Clear all four before filing or pitching. [Как се прави — NPH35-KUMjQ @ 00:03:36]
 > - Confirm the state's locator timing window and fee cap before pitching: Missouri voids deals in the first 12 months and Colorado in the first 24 months, with Colorado capping fees at 10% [Как се прави — 2_XKdBsmJ5c @ 00:07:20].
 > - Assemble the full ownership chain before filing on any merged or dissolved entity, because those claims run a 6 to 12-month audit of the legal lineage [Как се прави — 2_XKdBsmJ5c @ 00:04:15].
 > - Calendar the payout window the day the check is printed: South Carolina checks void at 90 days and force a full refile from scratch [Как се прави — KJU4iu_xIgw @ 00:05:43].

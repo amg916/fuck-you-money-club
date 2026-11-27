@@ -74,7 +74,7 @@ Once an award is won, the collection stack is manual and escalating. Trotter's s
 
 > **INSIDER PRO-TIPS — How the operators squeeze more out of every award**
 > 
-> These are the moves that IDR shops, IONM billers and collectors use to win bigger and get paid faster.
+> These are the moves that IDR shops, IONM billers and collectors use to win bigger and get paid faster. [The Doctors Lounge — QITUqT322Iw @ 00:41:32]
 > - Run the TIN lookup before you file. Gaines pulls transparency allowed-amount data by plan, zip, CPT and TIN to show market rates such as 250% of Medicare against the 120% a plan paid [The Doctors Lounge — QITUqT322Iw @ 00:41:15].
 > - Use the threat before the filing. Randy says the threat of IDR by itself works as leverage with payers [About The Rest — WdSfoeegaaI @ 00:26:55].
 > - Go bulk, not one-off. Trotter files bulk complaints with the departments of insurance and treats them as pre-litigation, instead of relying on single CMS tickets that go nowhere [Apex IONM Solutions — gbhlBlDLViQ @ 00:05:45].
@@ -122,7 +122,7 @@ The third trap is payer retaliation and eligibility blowback. Randy of North Sta
 
 > **OPERATOR GATE — Four Checks Before You Scale IDR Filings**
 > 
-> Every item below comes from a loss, stall, or reversal practitioners hit firsthand. Clear all four before treating IDR wins as revenue.
+> Every item below comes from a loss, stall, or reversal practitioners hit firsthand. Clear all four before treating IDR wins as revenue. [Bethel Law — q3heX6QnFfo @ 00:05:17] [Long Reads, Explained — nJ5Tz7G_LA8 @ 00:12:00]
 > - Do not book an award as cash until it lands: about 30 percent of HaloMD's 400,000 awards were unpaid, with Anthem at 74 percent [Long Reads, Explained — nJ5Tz7G_LA8 @ 00:04:46].
 > - Price every dispute before filing: a $50 unit QPA against $1,000 per dispute means a 50 to 60 percent win rate loses money [About The Rest — WdSfoeegaaI @ 00:20:44].
 > - Screen eligibility up front: deadlines, Medicare and Medicaid exclusions, and contracted providers are the grounds insurers use to refuse payment [Long Reads, Explained — nJ5Tz7G_LA8 @ 00:08:37].

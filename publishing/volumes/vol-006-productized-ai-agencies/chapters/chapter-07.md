@@ -74,7 +74,7 @@ The AI Blueprint packages the build around business outcomes: saving time, cutti
 
 > **INSIDER PRO-TIPS — Small configuration choices that change the build**
 > 
-> Use the specific shortcuts and structural choices these builders demonstrate.
+> Use the specific shortcuts and structural choices these builders demonstrate. [Whizz AI — Pz3jLYQwsX4 @ 00:04:57]
 > - Map first name, last name, company, and email dynamically. Marc explains that typing the example person's name directly would repeat it on every run. [Automate with Marc | AI Automation — syCqaV7N73s @ 00:08:38]
 > - Keep most processing in ordinary workflow steps and call the model where needed. SaaS Master places a DeepSeek step inside Product Radar and estimates roughly eight or nine cents to run that complex workflow. [SaaS Master — TdMeBa69Y8Y @ 00:04:50]
 > - Label workflows prod, test, and draft. Jonas uses those labels to keep a dashboard of over 100 workflows organized. [Jonas | AI Tools & Automation — 4imOFZeP7nk @ 00:06:53]
@@ -120,7 +120,7 @@ ProfitPilot's sharpest economics check is the AI dropdown, not the subscription 
 
 > **OPERATOR GATE — The checks these operators perform before calling a workflow dependable**
 > 
-> Check the destination, the failure path, the retained credentials, and the billing configuration.
+> Check the destination, the failure path, the retained credentials, and the billing configuration. [12_5 Tech — 0EeWohGy6RM @ 00:02:35]
 > - Run normal, emergency, blank-message, and discount-manipulation cases; inspect actual emails and spreadsheet fields. Owner's Bot Lab's stress test found repeated discount wording, and its column-change test exposed a blank summary without an emailed alert. [Owner's Bot Lab — EtiRX0GduSI @ 00:03:44] [Owner's Bot Lab — EtiRX0GduSI @ 00:04:25]
 > - Make the workflow duplicate-safe, add a separate failure-notification workflow, and check connections. Jonas reports hourly checks because connections disconnect quietly. [Jonas | AI Tools & Automation — 4imOFZeP7nk @ 00:07:20] [Jonas | AI Tools & Automation — 4imOFZeP7nk @ 00:07:34]
 > - Preserve and back up the fixed encryption key, retain workflow data, and prune execution history after seven days in the deployment taught by 12_5 Tech. [12_5 Tech — 0EeWohGy6RM @ 00:02:15] [12_5 Tech — 0EeWohGy6RM @ 00:02:35]

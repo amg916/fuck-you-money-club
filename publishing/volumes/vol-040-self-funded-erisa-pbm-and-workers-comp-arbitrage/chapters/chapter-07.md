@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners agree reference-based pricing is just a different way to pay a claim inside a self-funded or level-funded plan: build up from Medicare instead of discounting down from a hospital chargemaster. Quoted savings run 20 to 40 percent, and ClaimDOC reports a 300-employee agricultural group cutting plan spend 41.4 percent, from $819 to $480 per employee per month, with zero known balance bills. The street mechanics: pay facilities the greater of Medicare plus 25 or cost plus 20, clinically audit every inpatient bill, pre-sign physicians through outreach that wins 95 percent acceptance, and cut single-case agreements on the rest. Operators split on posture, from Montana's arm-twisting that cut hospital pay to 200-220 percent of Medicare, to pay-and-defend versus negotiate-and-settle, while one producer reverted a client to PPO within months over balance-bill complaints. [The General Agency — FPcS3pupwwA @ 00:06:08] [Dysrupt Healthcare Podcast — mPaz9R2yMrs @ 00:45:10] [A__ZFq9k8Ds @ 00:38:40] [gpm3vtKEf5U @ 00:01:24]
+Practitioners agree reference-based pricing is just a different way to pay a claim inside a self-funded or level-funded plan: build up from Medicare instead of discounting down from a hospital chargemaster. Quoted savings run 20 to 40 percent, and ClaimDOC reports a 300-employee agricultural group cutting plan spend 41.4 percent, from $819 to $480 per employee per month, with zero known balance bills. The street mechanics: pay facilities the greater of Medicare plus 25 or cost plus 20, clinically audit every inpatient bill, pre-sign physicians through outreach that wins 95 percent acceptance, and cut single-case agreements on the rest. Operators split on posture, from Montana's arm-twisting that cut hospital pay to 200-220 percent of Medicare, to pay-and-defend versus negotiate-and-settle, while one producer reverted a client to PPO within months over balance-bill complaints. [The General Agency — FPcS3pupwwA @ 00:06:08] [Dysrupt Healthcare Podcast — mPaz9R2yMrs @ 00:45:10] [8begy-typh4 @ 00:01:24] [gpm3vtKEf5U @ 00:01:24] [A__ZFq9k8Ds @ 00:38:40]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ The back end is a claims-defense machine. Arif relays the ClaimDOC CEO's estimat
 
 > **INSIDER PRO-TIPS — Leverage Plays the Operators Actually Use**
 > 
-> These are the specific pressure points practitioners pulled to get hospitals, physicians, and members to accept a Medicare-anchored price.
+> These are the specific pressure points practitioners pulled to get hospitals, physicians, and members to accept a Medicare-anchored price. [AHealthcareZ - Healthcare Finance Explained — xcu6bvj22fc @ 00:01:02]
 > - Rational analysis alone did not close Montana; the deal closed after threats to publish commercial payment rates and the personal emails and cell numbers of hospital board members, CEOs and CFOs, plus union pressure and an offer to ship members out of state with free transportation [AHealthcareZ - Healthcare Finance Explained — gpm3vtKEf5U @ 00:03:19].
 > - Target reimbursement sandwiched between government and commercial payers so a nonprofit system cannot credibly call the payment unfair when it beats their biggest payer [Dysrupt Healthcare Podcast — mPaz9R2yMrs @ 00:27:32].
 > - Run a dual option on the UMR and United network: ClaimDOC's first case offered a $2,000 deductible at $130 a month versus $200 a month for United, and 350 enrolled with ClaimDOC while six picked United [Self-Funded — A__ZFq9k8Ds @ 00:55:41].
@@ -122,7 +122,7 @@ The economics checks start with the bill itself. Arif describes hospitals unbund
 
 > **OPERATOR GATE — Kill-Switch Checks Before Pulling the Network Off the ID Card**
 > 
-> Every one of these gates maps to a failure an operator lived through: a PPO unwind, a slam-in rollout that went sideways, a dominant system shutting the door, or fees quietly eating the spread. Clear all four before the effective date.
+> Every one of these gates maps to a failure an operator lived through: a PPO unwind, a slam-in rollout that went sideways, a dominant system shutting the door, or fees quietly eating the spread. Clear all four before the effective date. [Partners MGU — YEFRBSmT3IE @ 00:00:29]
 > - Lock in access to HR and rank-and-file employees for education before go-live, because deals without that access went sideways [Dysrupt Healthcare Podcast — mPaz9R2yMrs @ 00:08:26].
 > - Map dominant-system and rural markets and contract freestanding ambulatory surgery centers as plan B before members need surgery [Self-Funded — A__ZFq9k8Ds @ 00:38:56].
 > - Stand up balance-bill advocates before employees face cash-upfront demands, the complaints that forced one client back to a conventional PPO within months [Partners MGU — YEFRBSmT3IE @ 00:00:29].

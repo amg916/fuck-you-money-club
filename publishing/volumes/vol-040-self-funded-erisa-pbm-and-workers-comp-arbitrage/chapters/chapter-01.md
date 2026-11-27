@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Practitioners across benefits brokerages, stop-loss carriers and healthcare finance channels converge on one architecture map: fully insured is guaranteed cost where the carrier keeps every unspent claims dollar, self-funded is pay-as-you-go with stop-loss backstops, and level-funded is the hybrid that bills a fixed monthly amount split into admin, stop-loss and a claims fund with surplus refunds. Street numbers include 60-70% of self-funded spend landing in claims, carriers loading level-funded rates roughly 25% above expected cost, surplus splits of 50-80%, and level-funded penetration jumping from 10% to 45% of lives in 50-500 employee groups. Disagreements center on where the size cutoffs sit (25, 30, 45, 100 lives), whether carriers quietly keep level-funded surpluses, and how hard medical underwriting, lasers and renewal spikes bite after a bad claims year. [Tyler Dutchover — ExcUj28jzzc @ 00:03:47] [D23XjGg7o_g @ 00:04:09] [wshiRRBh4Gs @ 00:04:09] [Self-Funded — VPeObJ32l7M @ 00:03:36]
+Practitioners across benefits brokerages, stop-loss carriers and healthcare finance channels converge on one architecture map: fully insured is guaranteed cost where the carrier keeps every unspent claims dollar, self-funded is pay-as-you-go with stop-loss backstops, and level-funded is the hybrid that bills a fixed monthly amount split into admin, stop-loss and a claims fund with surplus refunds. Street numbers include 60-70% of self-funded spend landing in claims, carriers loading level-funded rates roughly 25% above expected cost, surplus splits of 50-80%, and level-funded penetration jumping from 10% to 45% of lives in 50-500 employee groups. Disagreements center on where the size cutoffs sit (25, 30, 45, 100 lives), whether carriers quietly keep level-funded surpluses, and how hard medical underwriting, lasers and renewal spikes bite after a bad claims year. [Tyler Dutchover — ExcUj28jzzc @ 00:03:47] [wshiRRBh4Gs @ 00:04:09] [Self-Funded — VPeObJ32l7M @ 00:03:36]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ The vendor stack is where level-funded and self-funded split hardest. Bricker sa
 
 > **INSIDER PRO-TIPS — Moves the Renewal Broker Will Not Volunteer**
 > 
-> These are the leverage plays the practitioners use to stop the carrier from quietly pocketing a healthy group's claims margin and to move up the funding ladder on their own terms.
+> These are the leverage plays the practitioners use to stop the carrier from quietly pocketing a healthy group's claims margin and to move up the funding ladder on their own terms. [AHealthcareZ - Healthcare Finance Explained — wshiRRBh4Gs @ 00:01:32]
 > - Run the loss-ratio math on your own renewal: a 120-employee Dallas group at a 60% loss ratio got a flat renewal and no refund, leaving roughly $560,000 of about $1.4 million in premium with the carrier [AHealthcareZ - Healthcare Finance Explained — wshiRRBh4Gs @ 00:03:45]
 > - Use a level-funded year as a data harvest: Allstate will look at traditional self-funding for groups under 100 lives when they arrive with level-funded claims data proving they run well [Maximize Asset Protection — hqPZ5l67B4A @ 00:09:05]
 > - Convert broker pay from roughly 5% commission to a fee you can see, paid like an accountant or attorney for known work [Self Insured Reporting — 5PxkF9WUCd0 @ 00:05:13] [5PxkF9WUCd0 @ 00:01:28]
@@ -122,7 +122,7 @@ The structural failure is the fully insured death spiral. Bricker says brokers n
 
 > **OPERATOR GATE — Four Kill Switches Before Moving a Group Off Fully Insured**
 > 
-> Every gate below comes from a loss, a laser, or a cash squeeze a practitioner described firsthand. Clear all four before signing a level-funded or self-funded contract.
+> Every gate below comes from a loss, a laser, or a cash squeeze a practitioner described firsthand. Clear all four before signing a level-funded or self-funded contract. [Blue Ocean Benefits & Consulting — D23XjGg7o_g @ 00:05:15]
 > - Get the surplus-split and renewal language in writing before signing, because a 120-employee group with a 60 percent loss ratio still got no credit, no refund, and a flat renewal [AHealthcareZ - Healthcare Finance Explained — wshiRRBh4Gs @ 00:04:09].
 > - Model the year-two downside: a renewal laser that pushes one employee's specific attachment to $200,000, plus the 10 percent or higher fully insured fallback rate [Tyler Dutchover — m5BLhBDIZZ4 @ 00:06:25].
 > - On traditional self-funded, prove the business can write a check for the full aggregate amount within a couple of months if big claims hit early [Maximize Asset Protection — hqPZ5l67B4A @ 00:17:42].

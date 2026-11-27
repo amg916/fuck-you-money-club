@@ -280,7 +280,7 @@
           "fallback": "Enforce token-bucket rate limiting at 5 req/sec and mirror SEC nightly bulk zip archives for historical lookbacks"
         }
       ],
-      "practitioner_reference": "[Zach Siegel — w-ETPb-Trek @ 00:03:16] [Beverly Hills Bar Association — Wd7RTVzg5yU @ 00:36:26] [Financial Regulation Courses — qptR4ByTPDw @ 00:01:54]"
+      "practitioner_reference": "[Zach Siegel — w-ETPb-Trek @ 00:03:16] [Beverly Hills Bar Association — Wd7RTVzg5yU @ 00:36:26] [Financial Regulation Courses — qptR4ByTPDw @ 00:01:54] [Commercial Loan Broker Institute — dIwbKzTxcQk @ 00:10:59]"
     },
     {
       "id": "hospital_lien_medical_receivables_arbitrage",
@@ -349,14 +349,14 @@
       "id": "erisa_self_funded_specialty_drug_importation_arbitrage",
       "track_id": "track_1",
       "name": "Employer Self-Funded ERISA Plan International Specialty-Drug Importation Arbitrage",
-      "mechanism": "Contracting with mid-market US employers (100–5,000 employees) operating self-funded ERISA health plans to carve out high-cost specialty biologics and GLP-1s and source the identical manufacturer-sealed drugs from licensed Tier-1 pharmacies in Canada, the UK, Australia, and New Zealand at steep international wholesale discounts—waiving the employee's copay while taking a shared-savings percentage of the employer's verified per-patient savings.",
+      "mechanism": "Contracting with small and mid-market US employers operating self-funded ERISA health plans to carve out high-cost specialty biologics and GLP-1s and source the identical manufacturer-sealed drugs from licensed Tier-1 pharmacies in Canada, the UK, Australia, and New Zealand at steep international wholesale discounts—waiving the employee's copay while taking a shared-savings percentage of the employer's verified per-patient savings.",
       "inputs": [
         "Department of Labor (DOL) Form 5500 Schedule A/C database identifying self-funded ERISA employers by broker, TPA, and stop-loss carrier",
         "Licensed international pharmacy dispensation network across Tier-1 jurisdictions (Canada, UK, Australia, New Zealand) with cold-chain courier logistics",
         "Turnkey ERISA Summary Plan Description (SPD) 'Specialty Drug Carve-Out Amendment' and zero-copay patient concierge portal"
       ],
       "workflow": [
-        "Mine DOL Form 5500 filings to target CFOs and benefits directors of self-funded companies with 150–3,000 covered lives",
+        "Mine DOL Form 5500 filings to target CFOs and benefits directors of self-funded employer health plans",
         "Audit the employer's anonymized pharmacy claims file to flag the small fraction of members driving the majority of total drug spend (Humira, Stelara, Skyrizi, Dupixent, Enbrel, Ozempic)",
         "Plug in a voluntary zero-copay international personal-importation program alongside the existing TPA, fulfilling multi-month cold-chain prescriptions well below US PBM prices",
         "Bill the self-funded employer plan a shared-savings contingency fee equal to a contracted share of verified net claim reduction"
@@ -375,7 +375,7 @@
           "fallback": "Target independent TPAs and transparent pass-through PBMs first, combine international sourcing with US Manufacturer Patient Assistance Program (PAP) optimization, and maintain domestic bridge-fill coverage"
         }
       ],
-      "practitioner_reference": "[Equipment Finance Academy — 3PLddU0NhiQ @ 00:04:26] [Insightful Accountant — TEwsEYj6XTI @ 00:46:11]"
+      "practitioner_reference": "[Brian M. Hazel Quotes — e3NbWehFdJs @ 00:02:25]"
     },
     {
       "id": "section_340b_contract_pharmacy_spread_arbitrage",
@@ -477,7 +477,7 @@
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
       "track_id": "track_1",
       "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
-      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing 140–195 basis points in uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
       "inputs": [
         "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
         "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
@@ -491,7 +491,7 @@
       ],
       "metrics": [
         "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
-        "Net retained interchange spread in basis points (110–145 bps) after bank processor fees and client revenue share",
+        "Net retained interchange spread in basis points after bank processor fees and client revenue share",
         "Vendor card-acceptance retention rate across repeat monthly invoices"
       ],
       "platform_risks": [
@@ -519,10 +519,10 @@
         "Onboard high-volume DTC, subscription, telehealth, and gaming merchants rejected or frozen by mainstream aggregators",
         "Underwrite and provision each merchant with a diversified cluster of 3–8 dedicated Merchant IDs (MIDs) across distinct acquiring banks",
         "Route live checkout transactions through the orchestration vault—matching card BINs to the highest-approval acquirer and automatically re-trying soft declines on secondary MIDs",
-        "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting 300–550 bps in recurring net processing residuals"
+        "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting recurring net processing residuals"
       ],
       "metrics": [
-        "Monthly Gross Processing Volume (GPV) and net retained residual spread (300–550 bps)",
+        "Monthly Gross Processing Volume (GPV) and net retained residual spread",
         "Post-RDR net chargeback ratio",
         "Cross-MID authorization approval lift"
       ],
@@ -535,7 +535,7 @@
           "fallback": "Enforce mandatory contractual rolling reserves, automated Verifi RDR pre-dispute refunds, 3DS2 step-up authentication on high-risk BINs, and strict merchant descriptor transparency"
         }
       ],
-      "practitioner_reference": "[Vanijja | Trade Insights — RcVypdN4SHs @ 00:04:08] [Texas Office of Consumer Credit Commissioner — rhDEWGC8KqM @ 00:14:45] [AD Mortgage — -j6-Ev4L24c @ 00:12:43]"
+      "practitioner_reference": "[Vanijja | Trade Insights — RcVypdN4SHs @ 00:04:08] [The Lab: Mortgage & Real Estate Business Academy — SulpxqBYams @ 00:02:10] [Texas Office of Consumer Credit Commissioner — rhDEWGC8KqM @ 00:14:45] [CFM (Commercial Financing Mastery) — QmriETtG_oE @ 00:00:40] [AD Mortgage — -j6-Ev4L24c @ 00:12:43]"
     },
     {
       "id": "transferable_tax_credit_brokerage_syndication",
@@ -567,7 +567,7 @@
           "fallback": "Never take unhedged balance-sheet inventory risk; close strictly via simultaneous back-to-back escrow funded by the buyer's wire and backed by non-cancelable tax-credit insurance"
         }
       ],
-      "practitioner_reference": "[Tax Alpha Insider — TQ86awlkdKw @ 00:00:00]"
+      "practitioner_reference": "[Tax Alpha Insider — TQ86awlkdKw @ 00:00:00] [I Am Andrew Russell — SExreBEJY5Q @ 00:12:25]"
     },
     {
       "id": "litigation_finance_mass_tort_docket_securitization",
@@ -599,7 +599,7 @@
           "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload a portion of tranche cost basis early to institutional litigation funders"
         }
       ],
-      "practitioner_reference": "[ThinkSBA - SBA 504 and 7a Loan Brokerage — WAbZuTa6KEg @ 00:02:37] [Commercial Loan Broker Institute — SrGiDqgbdf8 @ 00:09:17]"
+      "practitioner_reference": "[ThinkSBA - SBA 504 and 7a Loan Brokerage — WAbZuTa6KEg @ 00:02:37] [John Neufer — uqs40-CCDSc @ 00:11:03] [The National Law Review — qdVNgYCTgzU @ 00:04:42]"
     },
     {
       "id": "cipa_vppa_wiretap_pixel_settlement_arbitrage",
@@ -1012,7 +1012,7 @@
       "subtitle": "Bridging Borrowers and Lenders, Why Banks Decline Deals and Lender Capacity Limits, Front-End Points vs. Back-End Splits, Origination Fee Pricing, $30K-per-Deal Math, the Real Day-to-Day, Market Shifts, and CRE Loan Marketplace Platforms",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one model: the commercial loan broker never lends a dollar of their own money, matches borrowers to the lender whose credit box fits, packages the file, and gets paid when the deal funds. Shane Walton of the Commercial Loan Broker Institute frames the math as funded amount times points, with most products paying 1% to 6% and outliers reaching 15%, so a $2 million loan at 1.5 points pays $30,000. Pay stacks beyond points: upfront packaging deposits, back-end yield spread, correspondent premiums, factoring residuals, and repeat financing events per client. John Neufer prices points on deal size, complexity, borrower hair, and urgency, and targets $5,000 to $10,000 per deal. Sua Truong pushes relationship lending with bank commercial managers, while Bill Rapp sells a 700-lender marketplace as the fix for thin lender benches. [Commercial Loan Broker Institute — v3GnrXphwvM @ 00:01:57] [3V8HTzwHS90 @ 00:07:03]",
+      "executive_summary": "Practitioners converge on one model: the commercial loan broker never lends a dollar of their own money, matches borrowers to the lender whose credit box fits, packages the file, and gets paid when the deal funds. Shane Walton of the Commercial Loan Broker Institute frames the math as funded amount times points, with most products paying 1% to 6% and outliers reaching 15%, so a $2 million loan at 1.5 points pays $30,000. Pay stacks beyond points: upfront packaging deposits, back-end yield spread, correspondent premiums, factoring residuals, and repeat financing events per client. John Neufer prices points on deal size, complexity, borrower hair, and urgency, and targets $5,000 to $10,000 per deal. Sua Truong pushes relationship lending with bank commercial managers, while Bill Rapp sells a 700-lender marketplace as the fix for thin lender benches. [Commercial Loan Broker Institute — v3GnrXphwvM @ 00:01:57] [3V8HTzwHS90 @ 00:07:03] [WqF62XF9lk4 @ 00:01:33]",
       "key_metrics": [
         {
           "label": "Typical broker fee range across most products",
@@ -1114,7 +1114,7 @@
           "paragraphs": [
             "Walton's product rate card, delivered as the Institute's commission ranges by financing type, is the street baseline. Traditional commercial mortgages sit around 1% to 2%, with many traditional CRE plays closer to 1 to 1.5; bridge, private credit, and hard money on the same real estate commonly run 2% to 3%; SBA 7A and 504 loans pay 1% to 2%; and equipment finance commonly lands at 3% to 5% [3V8HTzwHS90 @ 00:05:24]. In the Institute's points-and-splits breakdown the bands widen: conventional bank CRE pays one to two points with one most common, SBA one to three, bridge and hard money two to four, equipment two to six, and short working capital and business term loans anywhere from one to ten points [7OHPVFeEmD4 @ 00:02:49]. Walton defends using 2% in their strip-mall math because it sits at the low end for bridge and the high end for conventional real estate, while equipment can earn 3% and MCAs 10% or more [408PWyXwwrI @ 00:01:13]. Factoring breaks the one-time pattern: the brokerage fee is typically 10% to 15% of the monthly factor fees, paid every time the client pulls on the line, so one placement can pay month after month for the next five years [3V8HTzwHS90 @ 00:07:38].",
             "Lender selection moves the check more than the borrower does. Walton's example is a $1 million revolving line: a bank pays 1%, or $10,000, while private lenders in the Institute's network serving non-bankable clients pay 10% on the same facility, or $100,000 [3V8HTzwHS90 @ 00:07:03]. Yet the Institute warns against chasing headline rates: a clean, bankable $5 million deal at one point pays $50,000, more than three times a riskier $500,000 bridge loan at three points paying $15,000, so the target is total commission dollars [7OHPVFeEmD4 @ 00:04:11]. Front-end money comes before the file is worked. The same breakdown describes a packaging or processing deposit, something like $2,500 on a million-dollar deal, credited against fees at closing, and used as a filter on price-shopping tire kickers; some brokers drop it to $250 or attach a refund clause if they cannot deliver a comparable LOI within 45 days [7OHPVFeEmD4 @ 00:06:29]. A second Institute explainer lays out client-facing commission set by agreement before or at the start of engagement, exclusive or non-exclusive, or an engagement fee such as $10,000 to work the loan plus two points on the financed amount when it funds; in practice it is paid out of escrow at the closing desk [qkeq6lhotvM @ 00:02:02].",
-            "The back end is where seasoned brokers double up. The Institute describes lender-facing commission, or yield spread, as negotiated directly between broker and lender, often without the client knowing, and typically wired or sent by ACH a few days after closing as a thank-you for another loan on the books [qkeq6lhotvM @ 00:03:55]. Once a track record proves clean files and performing borrowers, a broker can become a correspondent, get near-wholesale pricing, place borrowers a quarter to a half percent above the lender's par rate, and collect a premium of another one to two points, roughly $20,000 on a million-dollar deal, without charging the borrower more out of pocket [7OHPVFeEmD4 @ 00:09:08]. Splits only leave the independent owner's pocket when someone hands over a deal: on a CPA-referred $600,000 equipment loan at three points, the $18,000 commission pays the CPA a 10% fee of $1,800 and the broker keeps $16,200, which Walton calls the cheapest, highest-quality lead source available [7OHPVFeEmD4 @ 00:07:39]. Sua Truong of CFM adds that on the commercial side, especially unsecured financing, brokers are not regulated like residential mortgage brokers, collect retainer fees, and can get paid on unsecured deals before most people get a townhouse funded [QmriETtG_oE @ 00:14:00]."
+            "The back end is where seasoned brokers double up. The Institute describes lender-facing commission, or yield spread, as negotiated directly between broker and lender, often without the client knowing, and typically wired or sent by ACH a few days after closing as a thank-you for another loan on the books [qkeq6lhotvM @ 00:03:55]. Once a track record proves clean files and performing borrowers, a broker can become a correspondent, get near-wholesale pricing, place borrowers a quarter to a half percent above the lender's par rate, and collect a premium of another one to two points, roughly $20,000 on a million-dollar deal, without charging the borrower more out of pocket [7OHPVFeEmD4 @ 00:09:08]. Splits only leave the independent owner's pocket when someone hands over a deal: on a CPA-referred $600,000 equipment loan at three points, the $18,000 commission pays the CPA a 10% fee of $1,800 and the broker keeps $16,200, which Walton calls the cheapest, highest-quality lead source available [7OHPVFeEmD4 @ 00:07:39]. Sua Truong of CFM adds that on the commercial side, especially unsecured financing, brokers are not regulated like residential mortgage brokers, collect retainer fees, and can get paid on unsecured deals before most people get a townhouse funded [QmriETtG_oE @ 00:14:00]. [Commercial Loan Broker Institute — 7OHPVFeEmD4 @ 00:05:31]"
           ],
           "table": {
             "caption": "Street rate card: points, fee levers, and worked commission examples by product",
@@ -1172,7 +1172,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "How working brokers protect and multiply the check",
-            "body": "These are the pricing and relationship moves practitioners describe using on live files to hold their points, surface hidden deal flow, and turn one client into several paydays.",
+            "body": "These are the pricing and relationship moves practitioners describe using on live files to hold their points, surface hidden deal flow, and turn one client into several paydays. [Commercial Loan Broker Institute — 7OHPVFeEmD4 @ 00:05:31]",
             "items": [
               "Never cut points on a promise of future business: run the first deal as quoted and only consider reducing fees once more business actually shows up, because Neufer says the promised deals almost never come [John Neufer — uqs40-CCDSc @ 00:02:44].",
               "Set the hair clause at the start: tell the borrower that if the deal turns complex or messy, more points get added at the end, and walk away if they refuse [John Neufer — uqs40-CCDSc @ 00:04:38].",
@@ -1333,7 +1333,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before a File Gets Your Hours",
-            "body": "Every check below comes from a loss, a declined deal or a wasted pipeline the speakers report firsthand. Run them before you put serious packaging hours into a file.",
+            "body": "Every check below comes from a loss, a declined deal or a wasted pipeline the speakers report firsthand. Run them before you put serious packaging hours into a file. [Commercial Loan Broker Institute — 7OHPVFeEmD4 @ 00:04:32]",
             "items": [
               "Score the file on deal size, deal type, borrower constraints and time pressure before quoting points. If it is small and messy and the borrower keeps talking you down, walk away and use fear of loss as leverage [John Neufer — uqs40-CCDSc @ 00:11:38].",
               "Confirm the lender's current appetite before you submit. Call commercial managers on Monday or Tuesday and ask where the money is going this week, because portfolios fill up by asset type [CFM (Commercial Financing Mastery) — cqOh0arlXGU @ 00:04:41].",
@@ -1665,7 +1665,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "448d3efe53a14bcc"
+      "revision": "614251dd1dab232e"
     },
     {
       "id": "Q2",
@@ -1839,12 +1839,12 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Street-level edges the practitioners actually use",
-            "body": "Small operational moves that separate brokers lenders trust from brokers lenders ignore.",
+            "body": "Small operational moves that separate brokers lenders trust from brokers lenders ignore. [Commercial Loan Broker Institute — svRIdayYOLo @ 00:08:50]",
             "items": [
               "Answer every borrower and referral within 24 to 48 hours; Eric Johnson's rule is 'there's no excuse not to' [Commercial Capital Training Group, LLC — UBxQzlMJT7k @ 00:22:52].",
               "Run the USDA population map first (towns at or under 50,000) because 'you'll know in two seconds whether it's eligible'; one $10M Reno project was relocated 5 miles to qualify [Commercial Capital Training Group, LLC — UBxQzlMJT7k @ 00:10:32] [Commercial Capital Training Group, LLC — UBxQzlMJT7k @ 00:28:22].",
               "Kevin Smith puts 'advisor' in the firm name to sidestep broker stigma and refuses to operate from a Gmail or Yahoo address when asking clients for financials [Commercial Capital Training Group, LLC — nxxklr3VSSo @ 00:09:39] [Commercial Capital Training Group, LLC — nxxklr3VSSo @ 00:29:27].",
-              "When a rental's DSCR lands at 0.97-0.99, Mark Glazer suggests a 40-year term, and interest-only payments also raise the ratio [AD Mortgage — -j6-Ev4L24c @ 01:09:49]."
+              "When a rental's DSCR lands at 0.97-0.99, Mark Glazer suggests a 40-year term, and interest-only payments also raise the ratio [AD Mortgage — -j6-Ev4L24c @ 01:09:49]. [Commercial Capital Training Group, LLC — UBxQzlMJT7k @ 00:33:01]"
             ]
           },
           "sop_steps": [
@@ -1998,7 +1998,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before any file leaves your desk",
-            "body": "Each gate is built from a loss, dead deal, or underwriting kickback a working practitioner reported firsthand. Clear all four before a lender ever sees the file.",
+            "body": "Each gate is built from a loss, dead deal, or underwriting kickback a working practitioner reported firsthand. Clear all four before a lender ever sees the file. [Commercial Loan Broker Institute — dIwbKzTxcQk @ 00:11:29]",
             "items": [
               "Place the file with one lender whose credit box fits it; spraying deals burns credibility with lenders already wary of unknown brokers [Commercial Loan Broker Institute — dIwbKzTxcQk @ 00:06:19].",
               "Check that what the prospect tells you lines up with the actual bank statements and balance sheet before you package anything [The Loan Broker Academy — 4AAOQcVDMIo @ 00:06:16].",
@@ -2330,7 +2330,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "006a73878cc1562b"
+      "revision": "054f0a208561a895"
     },
     {
       "id": "Q3",
@@ -2344,7 +2344,7 @@
       "subtitle": "California Broker Licensing and MLO Law, Texas Sales-Based Financing Rules, FinCEN Customer Due Diligence, TRID Disclosures, Broker-Dealer Exclusions, Form U4, Reg BI and FINRA 2210, Starting an Advisory Business, Building a Lender Network, Why Lenders Ignore New Brokers, and Ranking Client Acquisition Channels",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Commercial loan brokers still operate unlicensed in most states, but practitioners agree the gap is closing. Jonathan Mills Patrick brokered from Tennessee unlicensed and routes licensing-state deals through a licensed associate for a referral fee. Funder Intel tracks a California bill requiring a $500 to $1,000 license and $25,000 net worth by July 2028, and the Texas OCCC sets NMLS registration for sales-based financing by December 31, 2026. Securities lawyers draw a hard line at selling someone else's security, where a $25,000 fee on a $1 million raise can become a $1 million rescission judgment. Commercial Loan Broker Institute frames positioning as lender trust: build the network first, add two new lenders a month, and pass five lender screens. Practitioners split on which Texas auto-debit rule version to adopt and on whether a 50-state patchwork stifles innovation. [Funder Intel — jCWdtQmKTiU @ 00:00:14] [Texas Office of Consumer Credit Commissioner — rhDEWGC8KqM @ 00:05:26]",
+      "executive_summary": "Commercial loan brokers still operate unlicensed in most states, but practitioners agree the gap is closing. Jonathan Mills Patrick brokered from Tennessee unlicensed and routes licensing-state deals through a licensed associate for a referral fee. Funder Intel tracks a California bill requiring a $500 to $1,000 license and $25,000 net worth by July 2028, and the Texas OCCC sets NMLS registration for sales-based financing by December 31, 2026. Securities lawyers draw a hard line at selling someone else's security, where a $25,000 fee on a $1 million raise can become a $1 million rescission judgment. Commercial Loan Broker Institute frames positioning as lender trust: build the network first, add two new lenders a month, and pass five lender screens. Practitioners split on which Texas auto-debit rule version to adopt and on whether a 50-state patchwork stifles innovation. [Funder Intel — jCWdtQmKTiU @ 00:00:14] [Texas Office of Consumer Credit Commissioner — rhDEWGC8KqM @ 00:05:26] [jCWdtQmKTiU @ 00:02:54]",
       "key_metrics": [
         {
           "label": "California Commercial Finance License Cost",
@@ -2498,7 +2498,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Street-Level Moves From Brokers, Lawyers and Lender-Network Operators",
-            "body": "Four plays practitioners use to stay positioned with lenders and clear of the licensing tripwires that end careers.",
+            "body": "Four plays practitioners use to stay positioned with lenders and clear of the licensing tripwires that end careers. [Jonathan Mills Patrick — gfK-oOi-TuI @ 00:00:16] [tgEHrpyZE9U @ 00:08:28]",
             "items": [
               "In a licensing state, run the associate play: partner with a licensed local, refer the deal and collect a referral fee instead of brokering it yourself [Jonathan Mills Patrick — gfK-oOi-TuI @ 00:05:56]",
               "Book the next step before you leave an event room, because follow-up jumps 80 percent when it is scheduled on the spot [Commercial Loan Broker Institute — tgEHrpyZE9U @ 00:05:26]",
@@ -2657,7 +2657,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before You Take a Fee",
-            "body": "Run every deal through these practitioner-reported trip wires before money changes hands.",
+            "body": "Run every deal through these practitioner-reported trip wires before money changes hands. [Josh Olfert, CFP — skWLJwzq_fc @ 00:09:15]",
             "items": [
               "Confirm whether the borrower's state licenses or registers commercial financing by calling the state department; most people treat borrower location as controlling [Jonathan Mills Patrick — gfK-oOi-TuI @ 00:04:44].",
               "If the product is a security, do not take a fee for selling it; rescission turns a $25,000 fee into $1M judgment exposure [Trowbridge Law Group — 8p8VFFvdliQ @ 00:07:22].",
@@ -2675,7 +2675,7 @@
         "Line up California entry items ahead of the July 2028 deadline: $500 to $1,000, fingerprint background check, $25,000 net worth and proper insurance [Funder Intel — jCWdtQmKTiU @ 00:00:34].",
         "Collect beneficial-ownership certification on every corporation and LLC covering all 25 percent equity owners plus one controller [Compliance Connection — gnx32nNbVfU @ 00:05:01].",
         "Build lender submissions with the AAA framework: anticipate DSCR and LTV, arrange the package, advocate with a cover letter [Commercial Loan Broker Institute — tgEHrpyZE9U @ 00:09:49].",
-        "Add about two new lenders a month by targeting the BDO with a specific subject line such as '7A program for car washes' and locking next steps [Commercial Loan Broker Institute — tgEHrpyZE9U @ 00:12:02]."
+        "Add about two new lenders a month by targeting the BDO with a specific subject line such as '7A program for car washes' and locking next steps [Commercial Loan Broker Institute — tgEHrpyZE9U @ 00:12:02]. [tgEHrpyZE9U @ 00:08:28]"
       ],
       "statutory_citations": [
         {
@@ -2973,7 +2973,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "146e3f66c8841777"
+      "revision": "3311ffb4a2f9834b"
     },
     {
       "id": "Q4",
@@ -3088,7 +3088,7 @@
           "title": "Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "Execution starts with the qualifying question. ION Capital's Ryan says to ask outright whether the client wants financing to purchase equipment or wants to borrow against existing equipment, or the deal goes down a 'rabbit hole' [4TvufjZUMp8 @ 00:01:45]. After the intake form, asset list, and purpose question, the call runs a funding survey covering business type, seasonality, ownership, and cash flow, and used-equipment asset lists go to 'our equipment guys' before anything is shopped [4TvufjZUMp8 @ 00:13:17]. Equipment Finance Academy's lead-system video spells out the lender-ready package: legal business name, owner info, time in business, the equipment, the vendor, exact cost, and a signed credit authorization. A complete file can get a decision in 4 hours; anything less lands in the 'more information needed' pile, because 'lenders do not fund conversations' [dc0_7D431kI @ 00:03:08]. Josh Feinberg on Leads For Locals pushes the application onto the live call: taking it by phone converts about 50% of prospects versus about 20% by email, and on MCA deals he stays on the line until the bank statements arrive [Oq4y-D6sylo @ 00:44:42]. Follow-up runs in a CRM on a fixed cadence: day 1 thank-you and checklist, day 3 vendor invoice, day 7 lock in pre-approval, because 'this business rewards persistence' [dc0_7D431kI @ 00:04:35].",
-            "Commission sizing is where speakers publish hard numbers. Jermane Cheathem builds up to 20 points into the payment, so a $100 payment becomes $120, and says a $100k deal pays $20k for under 30 minutes of work. His rule is 'I can always take money out of a deal I can't add money to a deal' [L2-ax8GoKVw @ 00:19:49]. He claims Section 179 leaves clients with little rate sensitivity, gets cut a check as soon as the client signs, and reports roughly 1,500 deals with only two clawbacks, which trigger on a first-payment default or inside 90 days [L2-ax8GoKVw @ 00:24:08]. Josh Feinberg reports average points of 7.5-8%, consistent across 10 years within a 3-15 range, and his Equipment Broker School drills buy-rate math of 0.05672 plus 15 points alongside operating versus capital leases [Oq4y-D6sylo @ 00:16:47]. Equipment Finance Academy quotes 'typically, 1 to 5%' and models $500k at 3% for a $15k check [dc0_7D431kI @ 00:07:20]. Its loan-officer pitch cites Michael Chen earning $4,200 on a $180K excavator in 60 days, which it also gives as the average time to a first deal, and Sam's own deals landing between $2,000 and $5,000 each [zolXG9LvowA @ 00:03:41].",
+            "Commission sizing is where speakers publish hard numbers. Jermane Cheathem builds up to 20 points into the payment, so a $100 payment becomes $120, and says a $100k deal pays $20k for under 30 minutes of work. His rule is 'I can always take money out of a deal I can't add money to a deal' [L2-ax8GoKVw @ 00:19:49]. He claims Section 179 leaves clients with little rate sensitivity, gets cut a check as soon as the client signs, and reports roughly 1,500 deals with only two clawbacks, which trigger on a first-payment default or inside 90 days [L2-ax8GoKVw @ 00:24:08]. Josh Feinberg reports average points of 7.5-8%, consistent across 10 years within a 3-15 range, and his Equipment Broker School drills buy-rate math of 0.05672 plus 15 points alongside operating versus capital leases [Oq4y-D6sylo @ 00:16:47]. Equipment Finance Academy quotes 'typically, 1 to 5%' and models $500k at 3% for a $15k check [dc0_7D431kI @ 00:07:20]. Its loan-officer pitch cites Michael Chen earning $4,200 on a $180K excavator in 60 days, which it also gives as the average time to a first deal, and Sam's own deals landing between $2,000 and $5,000 each [zolXG9LvowA @ 00:03:41]. [Leads For Locals — Oq4y-D6sylo @ 00:37:51]",
             "Lead economics are where the math gets explicit. Equipment Finance Academy calls bought shared leads 'a treadmill': $40-80 each, worked by 5 brokers at once, so $800 for 20 leads might close one deal. Its Path A nets about $1,700 after 20 hours, while Path B uses one page, 3 inbound leads, 2 packages, and 1 funding for $2,500 with zero lead cost [dc0_7D431kI @ 00:05:37]. The same video quotes $50,000 at 5% as '$2,550' and then works the math with $2,500. Josh Feinberg's program sells 100% exclusive, round-robin leads with no aged leads and no buckets, live within 24 hours, at $50 each with a 30-lead monthly minimum, $1,500 a month on a 3-month commitment, capped at 500 per brokerage [Oq4y-D6sylo @ 00:21:25]. He reports an 80% contact rate and a 3-5% close rate, sometimes 6%, meaning 1-2 deals per 30 leads [Oq4y-D6sylo @ 00:26:35], climbing from 1.5-2% in the first two months to 6-7% by month 12 through follow-up [Oq4y-D6sylo @ 00:09:14]. Jermane Cheathem's dealer channel runs 10 applications a week with four or five funding, and a 73% approval ratio for scores over 610 with an operating business [L2-ax8GoKVw @ 00:16:04]. [Oq4y-D6sylo @ 00:30:29] [L2-ax8GoKVw @ 00:17:42]"
           ],
           "table": {
@@ -3147,7 +3147,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Close-room and channel tactics from working brokers",
-            "body": "Four field-tested moves from brokers who report funded volume: how they open vendors, frame the payment, handle the close, and keep old leads alive.",
+            "body": "Four field-tested moves from brokers who report funded volume: how they open vendors, frame the payment, handle the close, and keep old leads alive. [Leads For Locals — Oq4y-D6sylo @ 00:37:51]",
             "items": [
               "Open vendors with one question, 'do you use financing to sell more equipment,' and run outreach on LinkedIn plus automation instead of 300 cold calls; one rep leads to whole teams and to new companies when reps move [Credit Suite — L2-ax8GoKVw @ 00:12:09]",
               "Hand dealers a payment calculator so they sell the monthly number, framed as '$800/month, 100% tax deductible,' rather than the sticker price [Credit Suite — L2-ax8GoKVw @ 00:15:20]",
@@ -3306,7 +3306,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before any file leaves your desk",
-            "body": "Each check comes from a failure a named practitioner hit or watched happen. Clear all four before submitting to a lender.",
+            "body": "Each check comes from a failure a named practitioner hit or watched happen. Clear all four before submitting to a lender. [Credit Suite — L2-ax8GoKVw @ 00:16:04]",
             "items": [
               "Resale test passed: vehicles are recent models with VINs, equipment is recent, and the lender can resell every listed asset [ION Capital - Loan Broker University — 2BqGahVBgUs @ 00:02:16].",
               "No existing UCC filing on the equipment, because lenders will not take second position on an asset [ION Capital - Loan Broker University — wt92Utt7o6I @ 00:04:07].",
@@ -3638,7 +3638,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "39de5d8e8019d8a4"
+      "revision": "24c053203f6a6e1e"
     },
     {
       "id": "Q5",
@@ -3806,7 +3806,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Deal-Flow and Structuring Edges From the Desk",
-            "body": "Four moves practitioners use to close faster, source more files, and protect margin on every ticket.",
+            "body": "Four moves practitioners use to close faster, source more files, and protect margin on every ticket. [ROK Financial — EelcRfosnt8 @ 00:34:13]",
             "items": [
               "Take over all vendor communication yourself: ROK Financial's desk contacts every new vendor, handles title adjustments and GPS units on titled trucks, speeds closing, and turns each vendor into a referral source because roughly 80 percent of a vendor's buyers ask for financing [ROK Financial — EelcRfosnt8 @ 00:36:18].",
               "Work the captive-finance declines: Tony Samino says manufacturer programs like John Deere Finance or Kubota behave like a local bank, and with 94 percent of businesses unable to get local bank funding, most buyers crossing that desk become broker deals [ROK Financial — EelcRfosnt8 @ 00:37:38].",
@@ -3845,7 +3845,7 @@
           "section_number": 3,
           "heading": "Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
-            "Credit is the loudest split on the street. Finimpact tells borrowers flatly that with equipment financing 'your credit rating is not a deciding factor,' pitching the machine itself as the guarantee so even a poor rating can get a business started [3FBxbLj0PQQ @ 00:02:29]. The Banking Podcast runs the opposite playbook: equipment money only works with good credit, the stated target is a 700 score, and the file still has to carry a real invoice from a verifiable seller [bvVqx_kVIj8 @ 00:07:52]. ROK Financial sits in the middle. Ryan Vehey says sub-$250K approvals are driven by the owner's personal and business credit rather than bank balances, but when the score is weak he pulls bank statements upfront and uses them as a compensating factor to steer the client into whatever program fits on the first pass [EelcRfosnt8 @ 00:13:12]. Joe Camberato quotes the lowest hard floor of the group: application-only programs up to about $100K to $150K at 620 or better, with files under the 620 to 640 band rerouted into money down or supporting financials instead of a flat decline [H6xXORaU7Jo @ 00:04:01]. The operator takeaway is not one magic score; it is knowing which of these four lanes a given file actually fits before submitting it.",
+            "Credit is the loudest split on the street. Finimpact tells borrowers flatly that with equipment financing 'your credit rating is not a deciding factor,' pitching the machine itself as the guarantee so even a poor rating can get a business started [3FBxbLj0PQQ @ 00:02:29]. The Banking Podcast runs the opposite playbook: equipment money only works with good credit, the stated target is a 700 score, and the file still has to carry a real invoice from a verifiable seller [bvVqx_kVIj8 @ 00:07:52]. ROK Financial sits in the middle. Ryan Vehey says sub-$250K approvals are driven by the owner's personal and business credit rather than bank balances, but when the score is weak he pulls bank statements upfront and uses them as a compensating factor to steer the client into whatever program fits on the first pass [EelcRfosnt8 @ 00:13:12]. Joe Camberato quotes the lowest hard floor of the group: application-only programs up to about $100K to $150K at 620 or better, with files under the 620 to 640 band rerouted into money down or supporting financials instead of a flat decline [H6xXORaU7Jo @ 00:04:01]. The operator takeaway is not one magic score; it is knowing which of these four lanes a given file actually fits before submitting it. [Neil.Finance — ks8OR72QJF0 @ 00:02:47]",
             "Deal structure is the second fault line. Biz2Credit's gas station walkthrough treats a 20 percent down payment and a six-month payback plus interest as the normal shape of a small equipment purchase, with the supplier taking the pump back on default [vIqzq5xwqtA @ 00:01:17]. ROK Financial argues brokers leave money on the table with that framing: when the sale price matches the equipment's valuation, a qualified client can get 100 percent through a single note, the 20 to 30 percent down payments only show up when price runs well above value, and stacking a line of credit on top of the equipment note pushes the package past 100 percent [EelcRfosnt8 @ 00:39:03]. BizMoney Explained warns that chasing the lowest cash-in can backfire, describing an owner who picked the near-zero-down offer at a higher rate and discovered six months later that extra fees and restrictive terms made it significantly more expensive than the low-rate, bigger-down alternative [Q4yDbzFte3g @ 00:18:26]. On lease paper, Joe Camberato tells clients to stick with a dollar buyout rather than a fair market value lease because it is simple, easy to understand, and ends with ownership for one dollar [H6xXORaU7Jo @ 00:01:47]. Operators choosing between these camps are really choosing between preserved liquidity and total cost.",
             "The third split is where to send the file and how hard to push it. Neil Chauhan, who has spent a decade reviewing broker submissions from the lender chair, says the biggest mistake is sending the right deal to the wrong lender: some love trucking, construction, or startups, others hate startups, and the top brokers learn the lenders as well as the client [ks8OR72QJF0 @ 00:03:08]. ROK Financial plays the gray zone on top of that. Tony Samino states startup trucking is a no for equipment financing, then walks through a startup trucking private-party deal they closed anyway because the driver had years under another carrier's authority and the CDL was accepted as time in business [EelcRfosnt8 @ 00:32:29]. Ryan Vehey adds that banks restrict used equipment and private-party sales because of how they value assets, while alternative lenders welcome used gear [EelcRfosnt8 @ 00:31:04]. The Banking Podcast takes a more bank-centric view, pitching equipment financing as a stackable layer beside SBA 7A loans, microloans, credit lines, and invoice financing because they are not mutually exclusive, so the borrower keeps going back to multiple banks as they grow [bvVqx_kVIj8 @ 00:06:51]. That flexibility only exists when the file lands with a lender whose appetite already matches the deal."
           ],
@@ -3967,7 +3967,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill-Switch Checks Before Any Equipment, PO, or Bond File Goes Out",
-            "body": "Every item below is a loss, decline, or clawback a named practitioner watched happen. If a file fails any one of them, restructure it or route it to a different product before it reaches a lender or surety.",
+            "body": "Every item below is a loss, decline, or clawback a named practitioner watched happen. If a file fails any one of them, restructure it or route it to a different product before it reaches a lender or surety. [Neil.Finance — ks8OR72QJF0 @ 00:03:08]",
             "items": [
               "Run the weak-demand case: if incremental cash drops to $900 against a $1,500 payment, the $600 monthly shortfall comes out of reserves, so restructure the term or walk [BizMoney Explained — Q4yDbzFte3g @ 00:13:05].",
               "Screen out extremely high revolving utilization, active collections, and auction-house purchases; push files with under 50 percent utilization, on-time payments, and a real vendor [ROK Financial — EelcRfosnt8 @ 00:46:37].",
@@ -4315,7 +4315,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "6f13aba8adc828e7"
+      "revision": "9cc6d2c1dc82fb17"
     },
     {
       "id": "Q6",
@@ -4489,7 +4489,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Practitioner tips for pricing and structuring factoring deals",
-            "body": "Small habits practitioners use to protect margin, keep the client's customer relationships intact, and avoid sticker shock.",
+            "body": "Small habits practitioners use to protect margin, keep the client's customer relationships intact, and avoid sticker shock. [CPA Financial Exchange Group — LWEWnYj0IZ4 @ 00:08:30]",
             "items": [
               "Track the prime rate alongside the factor's effective rate to confirm the client is getting a good rate [Ian Johnson — Lu16E6BvvDE @ 00:02:55]",
               "Quote the discount per invoice batch and never annualize it, because annualized figures put sticker shock into clients [CPA Financial Exchange Group — LWEWnYj0IZ4 @ 00:08:30]",
@@ -4590,12 +4590,12 @@
           "section_number": 4,
           "heading": "Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
-            "The first economics check is the honest cost gap. Ian Johnson's own worksheet shows bank financing on $10,000 of cost of goods sold at 6% for 45 days costing $73.97, while factoring a $15,000 receivable with an 80% advance of $12,000 runs a $150 administration fee plus $88.77 of daily charges, roughly $237 total [Lu16E6BvvDE @ 00:03:47]. Johnson admits people see that higher cost and get apprehensive, and the answer offered is to use the cash to win prompt payment discounts and lower purchasing, freight, and inventory costs. The worse trap sits outside factoring entirely: the Invoice Loan vs Invoice Advance channel runs the math on a $100,000 cash advance loan for a business doing $1 million in revenue, where $125,000 comes back out after six months, an annual rate of 109% [wAd9ru9HoI8 @ 00:00:34]. Inside factoring, LetsLearn Global flags the arithmetic error that skews net proceeds: when the factor advances only 80% and holds 20% as margin, interest runs on the $800,000 advanced, not the $1 million face, and fee plus interest are two separate deductions, never one [qEKcL_abQ9c @ 00:10:47]. Quotes that skip either deduction are not comparable.",
+            "The first economics check is the honest cost gap. Ian Johnson's own worksheet shows bank financing on $10,000 of cost of goods sold at 6% for 45 days costing $73.97, while factoring a $15,000 receivable with an 80% advance of $12,000 runs a $150 administration fee plus $88.77 of daily charges, roughly $237 total [Lu16E6BvvDE @ 00:03:47]. Johnson admits people see that higher cost and get apprehensive, and the answer offered is to use the cash to win prompt payment discounts and lower purchasing, freight, and inventory costs. The worse trap sits outside factoring entirely: the Invoice Loan vs Invoice Advance channel runs the math on a $100,000 cash advance loan for a business doing $1 million in revenue, where $125,000 comes back out after six months, an annual rate of 109% [wAd9ru9HoI8 @ 00:00:34]. Inside factoring, LetsLearn Global flags the arithmetic error that skews net proceeds: when the factor advances only 80% and holds 20% as margin, interest runs on the $800,000 advanced, not the $1 million face, and fee plus interest are two separate deductions, never one [qEKcL_abQ9c @ 00:10:47]. Quotes that skip either deduction are not comparable. [Ian Johnson — Lu16E6BvvDE @ 00:02:55]",
             "The second trap is concentration in a debtor everyone assumes is safe. CPA Financial Exchange Group reports that several factoring clients sold to Kodak back when its credit looked unquestionable; the factor's credit team spotted trouble through continuous monitoring and told clients to limit and then stop their exposure, one client answered that the factor was crazy, and not long after Kodak became unable to pay, catching the people who ignored the warning [LWEWnYj0IZ4 @ 00:06:16]. The same group treats the aging report as the tell: a good report tapers from 0-30 days down through 31-60 and 61-90, while a poor one bounces up and down and never reaches zero before the next invoices go out, and invoices past 120 days are rarely considered at all [LWEWnYj0IZ4 @ 00:14:26]. SouthStar Capital, LLC sets the early-warning tripwire: if a net 30 invoice is hitting day 45, SouthStar calls the client first and asks the client to chase the customer [_VD-lBSeoEw @ 00:02:01]. Ben Van Zee's contractor example shows why owners miss it: the largest account pays slowly, but the owner cannot afford to lose them and never presses the issue [EcXwTRCJH-8 @ 00:00:19].",
-            "The third set of traps lives in the paperwork. Joe Camberato tells owners to pin down whether the facility carries a personal guarantee, a performance guarantee, or a bad guy clause that only triggers if the owner does something really bad or unethical, and to ask up front whether the standard 12-month agreement carries fees to get out, because typically it does [qWXtw52gtTw @ 00:05:38]. Trifecta Business Group names the mistakes to avoid: submitting disputed invoices and letting financing mask fundamentally unprofitable contracts, with explicit terms, timestamped deliveries, and signed proof of acceptance as the prevention [lkbt0MYbQeI @ 00:01:20]. Kevin Kermeen of 75BizLoans rules out consumer billing and work that is not finished or delivered, and says how fast a deal funds mostly depends on how quickly the borrower sends the documents, with files normally approved in 4 hours to 3 days once everything is in [PH6WLL7kMUM @ 00:04:02]. CPA Financial Exchange Group adds a use-of-funds filter: the factor wants proof the money drives business activity forward, and a purchase meant to settle existing balance-sheet debt is something it will never pay out for [LWEWnYj0IZ4 @ 00:21:11]. Every one of these is screenable before submission. [PH6WLL7kMUM @ 00:06:01]"
+            "The third set of traps lives in the paperwork. Joe Camberato tells owners to pin down whether the facility carries a personal guarantee, a performance guarantee, or a bad guy clause that only triggers if the owner does something really bad or unethical, and to ask up front whether the standard 12-month agreement carries fees to get out, because typically it does [qWXtw52gtTw @ 00:05:38]. Trifecta Business Group names the mistakes to avoid: submitting disputed invoices and letting financing mask fundamentally unprofitable contracts, with explicit terms, timestamped deliveries, and signed proof of acceptance as the prevention [lkbt0MYbQeI @ 00:01:20]. Kevin Kermeen of 75BizLoans rules out consumer billing and work that is not finished or delivered, and says how fast a deal funds mostly depends on how quickly the borrower sends the documents, with files normally approved in 4 hours to 3 days once everything is in [PH6WLL7kMUM @ 00:04:02]. CPA Financial Exchange Group adds a use-of-funds filter: the factor wants proof the money drives business activity forward, and a purchase meant to settle existing balance-sheet debt is something it will never pay out for [LWEWnYj0IZ4 @ 00:21:11]. Every one of these is screenable before submission. [PH6WLL7kMUM @ 00:06:01] [LWEWnYj0IZ4 @ 00:02:32]"
           ],
           "table": {
-            "caption": "Firsthand traps and the economics check each one demands",
+            "caption": "Firsthand traps and the economics check each one demands [Ian Johnson — Lu16E6BvvDE @ 00:02:55]",
             "headers": [
               "Trap",
               "What Went Wrong",
@@ -4650,7 +4650,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Clear these four checks before any file goes out",
-            "body": "Each check traces to a loss, stall, or cost surprise practitioners reported firsthand.",
+            "body": "Each check traces to a loss, stall, or cost surprise practitioners reported firsthand. [Trifecta Business Group — lkbt0MYbQeI @ 00:01:20]",
             "items": [
               "Audit the aging report and separate pristine commercial clients from habitual late payers before any invoice is offered to a factor [Trifecta Business Group — lkbt0MYbQeI @ 00:00:18].",
               "Get answers on notified versus non-notified, all-or-none versus spot, recourse versus non-recourse, personal guarantee, and the cost to exit any 12-month agreement [Joe Camberato — qWXtw52gtTw @ 00:03:15].",
@@ -4660,7 +4660,7 @@
           }
         }
       ],
-      "pull_quote": "\"Banks hand out umbrellas when the sun is shining, not when you are weathering the storm.\" — Kevin Kermeen, 75BizLoans and Commercial Real Estate Loans (PH6WLL7kMUM @ 00:04:22).",
+      "pull_quote": "\"Banks hand out umbrellas when the sun is shining, not when you are weathering the storm.\" — Kevin Kermeen, 75BizLoans and Commercial Real Estate Loans (PH6WLL7kMUM @ 00:04:22). [PH6WLL7kMUM @ 00:01:43]",
       "diagram_id": "diag-02-factoring-invoice-funnel",
       "action_checklist": [
         "Audit the accounts receivable aging report and separate pristine commercial clients from habitual late payers before choosing which invoices to finance [Trifecta Business Group — lkbt0MYbQeI @ 00:00:18].",
@@ -4966,7 +4966,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "523346972c2bf9c3"
+      "revision": "8f666a24cc95d5a6"
     },
     {
       "id": "Q7",
@@ -5019,7 +5019,7 @@
         {
           "heading": "Section 1: The Practitioner Consensus",
           "paragraphs": [
-            "Every practitioner starts from the same wound: the business is profitable on paper and broke at the bank. Financely Group frames it bluntly, cash goes out upfront for operations while revenue sits trapped in receivables, and asset-based lending exists to monetize receivables and inventory before customers pay [xY3rD_awSEg @ 00:00:13]. Vanijja calls the belief that profit equals cash a classic mistake and teaches the cash conversion cycle as the real scoreboard [kMiyyMuSUDU @ 00:01:21]. Natasha Condon of JPMorgan, with roughly two decades in the business, reduces the whole supply chain finance industry to one tension: somebody wants to pay as late as possible and somebody wants to get paid as quick as possible [ltw4tGEw31o @ 00:01:25]. Shane Walton of the Commercial Loan Broker Institute, whose firm has supported more than 400 brokerages, names the same gap the cash clock, the stretch between paying cash out and collecting it back, and trains brokers to hunt it [4fxpQTB_spA @ 00:04:21]. The consensus prerequisite follows directly: the client must have real receivables, real inventory, or a creditworthy buyer whose obligations can be financed. Lenders and factors are not funding the founder's story; they are buying or lending against the timing gap itself, and they price that gap off whoever is most likely to pay.",
+            "Every practitioner starts from the same wound: the business is profitable on paper and broke at the bank. Financely Group frames it bluntly, cash goes out upfront for operations while revenue sits trapped in receivables, and asset-based lending exists to monetize receivables and inventory before customers pay [xY3rD_awSEg @ 00:00:13]. Vanijja calls the belief that profit equals cash a classic mistake and teaches the cash conversion cycle as the real scoreboard [kMiyyMuSUDU @ 00:01:21]. Natasha Condon of JPMorgan, with roughly two decades in the business, reduces the whole supply chain finance industry to one tension: somebody wants to pay as late as possible and somebody wants to get paid as quick as possible [ltw4tGEw31o @ 00:01:25]. Shane Walton of the Commercial Loan Broker Institute, whose firm has supported more than 400 brokerages, names the same gap the cash clock, the stretch between paying cash out and collecting it back, and trains brokers to hunt it [4fxpQTB_spA @ 00:04:21]. The consensus prerequisite follows directly: the client must have real receivables, real inventory, or a creditworthy buyer whose obligations can be financed. Lenders and factors are not funding the founder's story; they are buying or lending against the timing gap itself, and they price that gap off whoever is most likely to pay. [Commercial Loan Broker Institute — 4fxpQTB_spA @ 00:01:55]",
             "On asset-based lending specifically, the speakers agree that collateral, not the income statement, drives the deal. Financely Group contrasts the ABL revolver, collateral-focused with formula-driven availability that fluctuates, against the cash-flow loan built on enterprise value and EBITDA with a fixed commitment and periodic tests, and says lenders underwrite collectibility rather than face value by tracking aging, dilution and cross-aging [xY3rD_awSEg @ 00:00:26]. Evan Wagner of SG Credit Partners, a family-office lender to high-growth consumer brands, puts it harder: asset-based lenders are underwriting to a liquidation, to a worst-case scenario [oobK7A-p9-U @ 00:34:49]. FinanceKid draws the usage boundary: ABL is working-capital money for companies too leveraged or too small for more bank debt in cyclical sectors like steel, retail and transportation, it is usually closed within twelve months, and it is not used to finance long-term operations [u5hujmtiiaY @ 00:01:32]. On controls, Wagner says every asset-based lender will require a collections-account sweep or lockbox, and his stack adds a CPA-run field exam and an NOLV appraisal on inventory [oobK7A-p9-U @ 00:51:11]. Financely lists the same machinery: the borrowing base certificate as the primary control document, blocked accounts with active or triggered dominion, and field exams to catch fraud. Financely sets the disqualifier: weak asset quality or reporting the borrower cannot support makes ABL the wrong tool.",
             "The supply chain finance camp agrees on a different engine: the buyer's credit does the heavy lifting. Supply Chain Finance Academy builds the whole technique on the buyer's irrevocable payment undertaking, contrasting it with letters of credit and export credit insurance that are complex, multi-party and may demand collateral [Db19fMNKoJY @ 00:01:17]. Vanijja's credit-arbitrage example shows the payoff: a supplier stuck with a 12% bank loan funds itself at the 2% rate its strong buyer enjoys, which the speaker likens to co-signing [RcVypdN4SHs @ 00:04:08]. The same channel's cash-flow episode lays out the two-sided trade: the buyer stretches terms from 30 to 60, 90 or 120 days and improves DPO, while the supplier gets paid on day one or two, priced off the buyer's rating [kMiyyMuSUDU @ 00:05:56]. Eslatainment walks a four-step reverse factoring flow through Liberte: the supplier submits an electronic invoice, the buyer approves online, the supplier receives a significant portion often within 24 hours, and the buyer repays on the agreed date while Liberte handles collections [3Y7TjakDREI @ 00:02:05]. Vanijja also separates the instruments: trade finance underwrites one shipment at a time and can fund pre-shipment, while supply chain finance funds a continuous flow of approved invoices after shipment."
           ],
@@ -5140,7 +5140,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "What the operators do before the lender ever sees the file",
-            "body": "Four moves the practitioners use to protect availability, price the deal off the strongest credit, and get paid on the referral.",
+            "body": "Four moves the practitioners use to protect availability, price the deal off the strongest credit, and get paid on the referral. [Mar T — PPTyFBcPTUw @ 00:00:57] [4fxpQTB_spA @ 00:11:24]",
             "items": [
               "Scrub the aging report before the lender does: AR more than 30 days past due killed 9% of Wagner's pool and the concentration cap took about 11% more [Naturally New York — oobK7A-p9-U @ 00:33:19]",
               "Pitch PO and factoring advances off the end customer's certainty of payment, not the borrower's credit, because that is what sets the 90% versus 70-80% advance [FinanceKid — u5hujmtiiaY @ 00:08:59]",
@@ -5241,7 +5241,7 @@
           "number": 4,
           "heading": "Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
-            "The borrowing base is where deal sizes collapse, and the haircut math is firsthand. Financely Group warns that lenders underwrite collectibility, not face value, tracking aging, dilution, and cross-aging [xY3rD_awSEg @ 00:01:08]. Evan Wagner walks the Michael Scott Paper Co. book through the knife: AR more than 30 days past due is ineligible, stripping 9%, and a concentration cap, where most lenders implement a 25% threshold, strips about 11% more [oobK7A-p9-U @ 00:33:19]. Net eligible AR of 586 advanced at 85 cents yields 498. Inventory gets cut harder: finished goods advance at the lesser of 65 cents or 85% of NOLV, raw materials up to about 50%, WIP and packaging are excluded, and stock sitting at small locations like Nashua and Utica is ineligible. Stack it up and a $1M facility shows a borrowing base of $832K, less a $42K AP reserve, for $790K available and only $162K of excess availability [oobK7A-p9-U @ 00:45:24]. Wagner's reason is blunt: asset-based lenders are underwriting to a liquidation, to a worst case scenario [oobK7A-p9-U @ 00:34:49]. The economics check follows from Financely's formula that net availability is the lesser of the borrowing base or total commitments: model eligible collateral after aging, concentration, location, and reserve cuts before promising a client any number. [oobK7A-p9-U @ 00:43:00]",
+            "The borrowing base is where deal sizes collapse, and the haircut math is firsthand. Financely Group warns that lenders underwrite collectibility, not face value, tracking aging, dilution, and cross-aging [xY3rD_awSEg @ 00:01:08]. Evan Wagner walks the Michael Scott Paper Co. book through the knife: AR more than 30 days past due is ineligible, stripping 9%, and a concentration cap, where most lenders implement a 25% threshold, strips about 11% more [oobK7A-p9-U @ 00:33:19]. Net eligible AR of 586 advanced at 85 cents yields 498. Inventory gets cut harder: finished goods advance at the lesser of 65 cents or 85% of NOLV, raw materials up to about 50%, WIP and packaging are excluded, and stock sitting at small locations like Nashua and Utica is ineligible. Stack it up and a $1M facility shows a borrowing base of $832K, less a $42K AP reserve, for $790K available and only $162K of excess availability [oobK7A-p9-U @ 00:45:24]. Wagner's reason is blunt: asset-based lenders are underwriting to a liquidation, to a worst case scenario [oobK7A-p9-U @ 00:34:49]. The economics check follows from Financely's formula that net availability is the lesser of the borrowing base or total commitments: model eligible collateral after aging, concentration, location, and reserve cuts before promising a client any number. [oobK7A-p9-U @ 00:43:00] [Naturally New York — oobK7A-p9-U @ 00:37:36]",
             "Inventory-heavy and burn-heavy borrowers are the second trap. FinanceKid says many people call inventory financing the last alternative among ABL options because of the double fees [u5hujmtiiaY @ 00:16:25]. The stack he lists: Prime+4-6%, plus warehousing costs, audits every 3-6 months, and a high DIO that is risky and can lead to default [u5hujmtiiaY @ 00:18:04]. The positive case he allows is narrow: building stock in June for December demand. Wagner adds the liquidity test lenders actually run: excess availability plus cash, measured against burn, where three months of coverage is a tough call and most lenders prefer enough liquidity to cover at least 12 months of historical burn [oobK7A-p9-U @ 00:48:23]. He also flags that later-stage equity investors resist using their dollars to buy inventory, which is why the paper company leaned on roughly $628,000 of ABL after Staples slowed to 45 days and Hammermill demanded net 10. Financely Group draws the hard exit line: ABL is unsuitable when asset quality is weak or reporting can't be supported [xY3rD_awSEg @ 00:02:30]. Financely lists the controls that police it: the borrowing base certificate as the primary control document, lockboxes and blocked accounts with dominion active or triggered, and field exams and appraisals that detect fraud, with Wagner adding seasonal paydown to zero. [Naturally New York — oobK7A-p9-U @ 00:24:27]",
             "The broker-side economics check comes from Bob McMahon of Aegis Factors, and his numbers arrive as monthly trickles rather than lump sums. Typical factoring runs about 2.5% per 30 days; in his example, a $3,000 monthly factoring fee pays the broker $300 to $450 a month on a 10-15% sliding grid [G9RrpSanefM @ 00:31:01]. Six figures takes roughly $2 million a month in volume spread across 10-20 small clients [G9RrpSanefM @ 00:32:13]; a janitorial deal paid about $200 a month, and one good deal a year adds about $5,000. He also warns against paying $5,000-$15,000 for broker courses, pointing to ICFB training under $200, and notes California alone requires a lender license with a bond. The friction is paperwork. Shane Walton's factoring package demands the aging report, invoices, concentration, proof of delivery, and disputes, while PO deals need the PO, quotes, margins, and plan [4fxpQTB_spA @ 00:13:58]. Peter Nicolao of Peak Capital warns that applications are extensive, covering business plan, stakeholders, sector, assets, and debts, and that terms vary by lender [J-guTckEVMA @ 00:03:57]. Operator check: weigh trailing commission against packaging hours, and qualify on documents before chasing volume. [Simon White (SEO, AEO & Digital & Marketing) — G9RrpSanefM @ 00:19:09]"
           ],
@@ -5301,7 +5301,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four kill-switch checks before a borrowing base deal goes to a lender",
-            "body": "Each gate comes straight from a pitfall a practitioner hit or flagged; a deal that fails any one of them gets restructured or rerouted before submission.",
+            "body": "Each gate comes straight from a pitfall a practitioner hit or flagged; a deal that fails any one of them gets restructured or rerouted before submission. [Naturally New York — oobK7A-p9-U @ 00:39:00]",
             "items": [
               "Strip AR more than 30 days past due and anything above a 25% customer concentration threshold before sizing the line [Naturally New York — oobK7A-p9-U @ 00:33:42].",
               "Confirm excess availability plus cash covers at least 12 months of historical burn; three months is a tough call [Naturally New York — oobK7A-p9-U @ 00:48:23].",
@@ -5633,7 +5633,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "2d397be8e8cd7878"
+      "revision": "4e5d4ccd9c81edb6"
     },
     {
       "id": "Q8",
@@ -5807,7 +5807,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Desk-Level Moves That Speed SBA Files",
-            "body": "Four moves practitioners use to triage deals fast, protect credibility with lenders, and size loans before anyone over-promises.",
+            "body": "Four moves practitioners use to triage deals fast, protect credibility with lenders, and size loans before anyone over-promises. [Beau Eckstein, Business Ownership Coach — aBEJBn_bUA0 @ 00:01:28] [jaczYsctbgs @ 00:10:14]",
             "items": [
               "Triage any owner-user deal with three items only: use of proceeds and amount, the business website, and the property address, then call lender fit in about three minutes [My SBA Loan Pro Podcast — XKIBsDDkBUI @ 00:30:41]",
               "Send complete packages so the file lands in the lender's A bucket; a top producer sees seven or eight new deals a day and the C bucket never gets touched [Commercial Loan Broker Institute — 8-4I4VOIIqg @ 00:52:04]",
@@ -5966,7 +5966,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill-switch checks before a file goes to credit",
-            "body": "Each check below targets a failure that practitioners watched kill or stall a real SBA 7(a) or 504 deal. Clear all four before committing any time to a lender.",
+            "body": "Each check below targets a failure that practitioners watched kill or stall a real SBA 7(a) or 504 deal. Clear all four before committing any time to a lender. [Commercial Loan Broker Institute — CvS7BttXuu0 @ 00:07:35] [CvS7BttXuu0 @ 00:24:02]",
             "items": [
               "Before the LOI, confirm the seller's returns were actually filed and that cash-heavy revenue appears on the tax return, because underwriting reconciles returns to IRS transcripts [Commercial Loan Broker Institute — 8-4I4VOIIqg @ 00:38:11].",
               "Make sure the seller's most recent returns will be received by June 30 and not left on an October extension, or the SBA loan money waits [Commercial Loan Broker Institute — CvS7BttXuu0 @ 00:15:04].",
@@ -6298,7 +6298,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "810b2e861f463364"
+      "revision": "4abcaf57ad84e917"
     },
     {
       "id": "Q9",
@@ -6474,7 +6474,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Moves the Restructure Desks and Honest ISOs Actually Run",
-            "body": "Four field-level moves that change the outcome of an MCA exit file before a single payoff letter is requested.",
+            "body": "Four field-level moves that change the outcome of an MCA exit file before a single payoff letter is requested. [Zach Siegel — w-ETPb-Trek @ 00:03:16] [Zach Siegel — w-ETPb-Trek @ 00:10:22]",
             "items": [
               "Never ask the MCA funder for a copy of the agreement, because that tips them off. Pull the originals from the client's own records and work around the funder if needed [Zeus Commercial Capital | Business & RE Loans — OccRWwWbI2M @ 00:02:10].",
               "Audit the UCC-1 itself. One typo in the business name, or a DBA used instead of the legal entity, can invalidate the lien. If the deal was framed as a sale, the funder may have had no right to file a security interest at all [Berkshire Financial Services LLC — V8S0sywozwU @ 00:00:47].",
@@ -6633,7 +6633,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Gate Before Any MCA Exit Move Goes Live",
-            "body": "Four checks the practitioners run before a restructure, refinance, settlement, or default strategy touches a single funder.",
+            "body": "Four checks the practitioners run before a restructure, refinance, settlement, or default strategy touches a single funder. [Gap Funding | 100% Real Estate Financing — OWlnOeMGBkg @ 00:04:41]",
             "items": [
               "Build a written debt schedule from the funder contracts, not broker summaries. List every position, the remaining balance, the daily or weekly pull, and the true payback [Zach Siegel — w-ETPb-Trek @ 00:03:56].",
               "Route any active UCC enforcement action, confession of judgment, or lawsuit to an attorney rather than a non-attorney relief company [Gap Funding | 100% Real Estate Financing — OWlnOeMGBkg @ 00:02:53].",
@@ -6965,7 +6965,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "d51f763a16b12ec1"
+      "revision": "b9e62f5c42d6eb1f"
     },
     {
       "id": "Q10",
@@ -6979,7 +6979,7 @@
       "subtitle": "Working Capital Loans vs. RBF, Soft-Pull Lines of Credit, Red and Green Flags in Alternative Offers, Debt vs. Equity vs. Revenue-Based Funding, Raising Capital from Family Offices and Investors, Fractional CFO Support, B2B Card Fees, Visa Level 3 and Virtual Cards, and AI-Automated Fintech Referral Programs",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "The funding-side practitioners agree that banks have shut out most small operators. Today Capital Group puts bank approval rates below 14%, and Alex Shvarts says the real bank requirements are a 700-plus personal score, two profitable years and 20-25% collateral. Revenue-based financing fills the gap by buying future receivables at a discount. Lenders underwrite it from three to six months of bank statements instead of FICO. Joe Camberato sizes advances at 100-150% of monthly gross revenue, at factor rates like 1.10 plus 1-3% origination. Holdbacks run 4-8% according to Today Capital and 5-16% according to Zach Siegel. Bootstrapp shows the same 6% fee turning into a 44% APR when revenue spikes. Practitioners split on three points: daily debits, merchant cash advance versus true RBF, and whether speed is worth the cost compared with refinancing into SBA loans. [Joe Camberato — U1zLsMRu1ig @ 00:02:05] [6tGMlJx13g8 @ 00:02:03] [U0fB6ZY7Cpo @ 00:04:16] [Yq5OojmQIac @ 00:02:08]",
+      "executive_summary": "The funding-side practitioners agree that banks have shut out most small operators. Today Capital Group puts bank approval rates below 14%, and Alex Shvarts says the real bank requirements are a 700-plus personal score, two profitable years and 20-25% collateral. Revenue-based financing fills the gap by buying future receivables at a discount. Lenders underwrite it from three to six months of bank statements instead of FICO. Joe Camberato sizes advances at 100-150% of monthly gross revenue, at factor rates like 1.10 plus 1-3% origination. Holdbacks run 4-8% according to Today Capital and 5-16% according to Zach Siegel. Bootstrapp shows the same 6% fee turning into a 44% APR when revenue spikes. Practitioners split on three points: daily debits, merchant cash advance versus true RBF, and whether speed is worth the cost compared with refinancing into SBA loans. [Joe Camberato — U1zLsMRu1ig @ 00:02:05] [6tGMlJx13g8 @ 00:02:03] [U0fB6ZY7Cpo @ 00:04:16] [Yq5OojmQIac @ 00:02:08] [MNdDLiTLoNY @ 00:01:39]",
       "key_metrics": [
         {
           "label": "Traditional Bank Small Business Approval Rate",
@@ -7141,7 +7141,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Squeezing Cost Out of a Revenue-Based Deal",
-            "body": "These are the levers practitioners pull to make fast money cheaper and safer to carry once the file is approved.",
+            "body": "These are the levers practitioners pull to make fast money cheaper and safer to carry once the file is approved. [Joe Camberato — GwPGzetluZM @ 00:02:14]",
             "items": [
               "Demand prepayment incentives. Some funders forgive as much as 100% of interest, others take 5-20% off the remaining fees, and an offer with no incentive at all is an instant red flag [Zach Siegel — Yq5OojmQIac @ 00:02:26].",
               "Use a revenue-based revolving line as a receivables bridge. Simple-interest, unsecured lines can cost as little as 1% a month: draw to start a job, then pay off the draw when receivables arrive [Zach Siegel — Yq5OojmQIac @ 00:03:37].",
@@ -7184,7 +7184,7 @@
             "The widest disagreement is whether to raise outside money at all. Kevin O'Leary and Mark Cuban answer a founder without a wealthy network with the line that sweat equity is the best equity, claiming at least 90 to 95% of small business startups can start without raising any capital, and they tell the founder to keep the day job, drive Uber nights and weekends, and get revenue in before quitting [HKB_cwWcRaE @ 00:00:20]. Taber Small of Prominence Strategic Capital pushes the opposite end: anything under $20 million is barely a private equity deal to family offices, and a $10 million deal takes the same time as a $100 million one, so Small chases bigger structures and bigger investors [2_gq6XRm47I @ 00:23:25]. Today Capital Group frames venture money as selling a permanent 25% slice that shrinks with every round, while RBF leaves the pie 100% yours and adds no new voice to the board [6tGMlJx13g8 @ 00:03:33]. Enterprise Industry Network refuses to crown a winner: debt protects ownership but demands repayment discipline, equity is a control decision as much as a capital decision, and revenue-based funding adds flexibility but can squeeze cash flow if structured carelessly [mXnUmcIc8Ek @ 00:01:33]. Capital has to match the stage."
           ],
           "table": {
-            "caption": "Competing playbooks on working capital, revenue-based financing and capital raising",
+            "caption": "Competing playbooks on working capital, revenue-based financing and capital raising [L3n2zgxag4E @ 00:04:25]",
             "headers": [
               "Decision Point",
               "Playbook A",
@@ -7300,7 +7300,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Kill Switches Before Any Signature or Draw",
-            "body": "Every item below comes from a loss, downgrade or decline the practitioners watched happen. Clear all four before an offer gets signed or a card program gets switched.",
+            "body": "Every item below comes from a loss, downgrade or decline the practitioners watched happen. Clear all four before an offer gets signed or a card program gets switched. [Brian M. Hazel Quotes — e3NbWehFdJs @ 00:02:25]",
             "items": [
               "Refuse a first funding quoted at a 1.499 factor or with origination above 10% of the advance [Zach Siegel — Yq5OojmQIac @ 00:01:47].",
               "Clear negative days to four or fewer per month and hold a $3,000 average daily balance before connecting Plaid [Business Credit — L3n2zgxag4E @ 00:06:10].",
@@ -7616,7 +7616,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "d817774e00ffc26b"
+      "revision": "129dda3631b824a9"
     },
     {
       "id": "Q11",
@@ -7630,7 +7630,7 @@
       "subtitle": "Calculating DSCR Correctly, Typical 1.25x Minimums, LTV, Debt Yield and the Loan Constant, DSCR Loans for Rentals and 5+ Unit or Commercial Property, Interest-Only Options, and BRRRR with Hard Money and DSCR Refinances",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Brokers and lenders across the field agree that DSCR is the gatekeeper metric: divide what the property earns by what the debt costs, and if the answer clears the lender's bar, personal income, W-2s and tax returns stop mattering. Small-balance DSCR lenders like Ryan Marks, Andrew Russell and Brandon Turner qualify on gross market rent against full PITI, with a 1.0 floor at SEI Mortgage and a 1.2 target at Turner's shop, while commercial underwriters such as Trevor Calton, Tactica RES and Chalkboard Real Estate size loans off NOI at 1.2 to 1.25x. Once a deal crosses five units, Marks reports 680 credit, 25% down and six months reserves. The sharpest split is debt yield: Academy For Commercial Lending argues it, not DSCR, separated CMBS loans that refinanced cleanly (13.3% to 14.4%) from sub-10% failures. [Eli the DSCR Pro — 6P1p0e_NBxs @ 00:04:29] [SExreBEJY5Q @ 00:02:56] [Academy For Commercial Lending — NHfs2vBPCys @ 00:03:06]",
+      "executive_summary": "Brokers and lenders across the field agree that DSCR is the gatekeeper metric: divide what the property earns by what the debt costs, and if the answer clears the lender's bar, personal income, W-2s and tax returns stop mattering. Small-balance DSCR lenders like Ryan Marks, Andrew Russell and Brandon Turner qualify on gross market rent against full PITI, with a 1.0 floor at SEI Mortgage and a 1.2 target at Turner's shop, while commercial underwriters such as Trevor Calton, Tactica RES and Chalkboard Real Estate size loans off NOI at 1.2 to 1.25x. Once a deal crosses five units, Marks reports 680 credit, 25% down and six months reserves. The sharpest split is debt yield: Academy For Commercial Lending argues it, not DSCR, separated CMBS loans that refinanced cleanly (13.3% to 14.4%) from sub-10% failures. [Eli the DSCR Pro — 6P1p0e_NBxs @ 00:04:29] [SExreBEJY5Q @ 00:02:56] [Academy For Commercial Lending — NHfs2vBPCys @ 00:03:06] [OOFsomPO_Mc @ 00:03:41]",
       "key_metrics": [
         {
           "label": "Five-Plus Unit DSCR Entry Box",
@@ -7792,7 +7792,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "What the closers do before the appraisal lands",
-            "body": "The operators who close DSCR deals cleanly front-load the rent number, the reserve proof, the concession structure and the debt yield check before the file ever reaches underwriting.",
+            "body": "The operators who close DSCR deals cleanly front-load the rent number, the reserve proof, the concession structure and the debt yield check before the file ever reaches underwriting. [Eli the DSCR Pro — 6P1p0e_NBxs @ 00:04:29]",
             "items": [
               "Pull your own rent comps before going under contract and run the DSCR twice, once at your rent and once at market rent, because the lender uses the appraiser's rent schedule, not your lease or pro forma [Brandon Turner | Real Estate Investor — -W2ThDxeu-o @ 00:15:28].",
               "Reserves do not have to move: 401k, brokerage, business checking, personal checking and savings all count toward the six-month requirement, but tell the lender the asset type up front since not every account is credited at 100% of balance [SEI Mortgage - Ryan Marks — OOFsomPO_Mc @ 00:07:48].",
@@ -7951,7 +7951,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before a DSCR file goes under contract",
-            "body": "Every one of these checks comes from a deal a practitioner watched fail, shrink, or get repriced. Clear all four before earnest money goes out.",
+            "body": "Every one of these checks comes from a deal a practitioner watched fail, shrink, or get repriced. Clear all four before earnest money goes out. [Brandon Turner | Real Estate Investor — -W2ThDxeu-o @ 00:14:00]",
             "items": [
               "Run DSCR twice, once at your rent and once at market rent; if it only works at your higher number you have a hope of a deal, not a deal [Brandon Turner | Real Estate Investor — -W2ThDxeu-o @ 00:15:28].",
               "Underwrite the deal, not just the loan: set aside about 3% vacancy, 5-10% repairs, 5-10% capex and 10% management, because a 1.2 approval leaves only 20% of buffer [Brandon Turner | Real Estate Investor — -W2ThDxeu-o @ 00:11:42].",
@@ -7967,7 +7967,7 @@
         "Pull your own rent comps before going under contract and run DSCR at both your rent and market rent, because the lender uses the appraiser's number [Brandon Turner | Real Estate Investor — -W2ThDxeu-o @ 00:15:28].",
         "Size the maximum loan by dividing NOI by the lender minimum DSCR, then plug the capped payment into a loan calculator like bankrate.com until the payment matches [Chalkboard Real Estate — F8RMxGMNHtM @ 00:03:47].",
         "Ask the loan officer whether there is a prepayment penalty and what the rate pricing or closing cost is for less than five years [I Am Andrew Russell — SExreBEJY5Q @ 00:14:44].",
-        "Document six months of PITI reserves for five-plus units from liquid accounts such as 401k, brokerage or checking, and tell the lender the asset types up front [SEI Mortgage - Ryan Marks — OOFsomPO_Mc @ 00:08:18].",
+        "Document six months of PITI reserves for five-plus units from liquid accounts such as 401k, brokerage or checking, and tell the lender the asset types up front [SEI Mortgage - Ryan Marks — OOFsomPO_Mc @ 00:08:18]. [OOFsomPO_Mc @ 00:07:05]",
         "Structure up to 6% seller concessions before going under contract so they can cover closing costs or buy down the rate [SEI Mortgage - Ryan Marks — OOFsomPO_Mc @ 00:05:14].",
         "Calculate debt yield and the loan constant against the cap rate, and pay less for the asset when the loan constant exceeds the cap rate [Tactica RES — ZgYmvPS5gJY @ 00:07:43]."
       ],
@@ -8251,7 +8251,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "8d3f85af97beb8ae"
+      "revision": "0a81f84fed52bea7"
     },
     {
       "id": "Q12",
@@ -8273,7 +8273,7 @@
           "value": "About 85 cents on the dollar; about 92 cents with insurance, parent guarantees, and Big-4 memos; about 80 cents for risk-takers",
           "confidence": "attributed_practitioner_claim",
           "context": "Jason Prince of Giraffe Financial on what buyers pay for transferred clean energy credits under the transfer market",
-          "source": "[Tax Alpha Insider — TQ86awlkdKw @ 00:16:11]"
+          "source": "[Tax Alpha Insider — TQ86awlkdKw @ 00:16:11] [TQ86awlkdKw @ 00:00:00]"
         },
         {
           "label": "Tax Equity Required IRR",
@@ -8425,7 +8425,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Levers the practitioners actually pull to get better terms",
-            "body": "Four moves named directly by the operators and funders themselves, each aimed at cheaper capital, faster closes, or a cleaner underwriting file.",
+            "body": "Four moves named directly by the operators and funders themselves, each aimed at cheaper capital, faster closes, or a cleaner underwriting file. [The National Law Review — qdVNgYCTgzU @ 00:04:42] [qdVNgYCTgzU @ 00:36:02]",
             "items": [
               "Ask the bridge lender to fund your capex and request a 12-month interest reserve so your own liquidity stays intact through the business plan [Jeremiah Boucher — KFtBrowO6pc @ 00:09:36]",
               "Wrap credits in insurance, parent guarantees, and Big-4 memos to sell near 92 cents instead of the roughly 80 cents risk-taking buyers pay [Tax Alpha Insider — TQ86awlkdKw @ 00:16:11]",
@@ -8456,7 +8456,7 @@
               "step": 4,
               "title": "Approach litigation funders prepared and targeted",
               "action": "Show up with an NDA, a budget, a timeline, and a case outline, and pitch a short list of funders rather than shopping the case scattershot.",
-              "detail": "Statera's panel lists those four documents as the entry kit and warns that scattershot shopping creates adverse-selection risk [The National Law Review — cBxujqoCcbY @ 00:39:26] [Break Into CRE — b-6L1d2Ozk4 @ 00:06:25]"
+              "detail": "Statera's panel lists those four documents as the entry kit and warns that scattershot shopping creates adverse-selection risk [The National Law Review — cBxujqoCcbY @ 00:39:26] [Break Into CRE — b-6L1d2Ozk4 @ 00:06:25] [b-6L1d2Ozk4 @ 00:05:32]"
             }
           ]
         },
@@ -8525,8 +8525,8 @@
           "heading": "Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
             "On the residential side, The Money Side documents how the credit moved to lessors while the costs stayed with homeowners: the homeowner's 30% is gone, Sunrun's credit averages about 43% with adders, and roughly 86% of its million-plus customers do not own their systems [1_YV2DUgR-g @ 00:03:02]. The escalator trap compounds quietly, since $150 a month at 2.99% becomes $196 by year 10 and $304 by year 25, about $65.5K in total against $45K flat, and buyer guides flag anything at 3% or higher; dealer fees then add 30% or more, so a 3.99% loan on $40K is really about 6.7% on the $30.7K system, or $211 a month [1_YV2DUgR-g @ 00:14:46]. Counterparty collapse is the final trap: Sunnova, Mosaic and SunPower went bankrupt and SunStrong took over Sunnova systems, which is why the channel tells buyers to check four lines, the escalator, the production guarantee, buyout terms, and what happens if the company fails [1_YV2DUgR-g @ 00:12:51]. Transform Solar's two-bucket pitch for a $100K W-2 earner shows the mechanical limit: the IRS draws from the credit bucket first and the refund is whatever withholding is left over [U8Ynw0oqocY @ 00:00:57]. [1_YV2DUgR-g @ 00:05:54] [qdVNgYCTgzU @ 00:04:42]",
-            "On commercial credits, the failure modes are deadlines and paperwork. Bart at Lumen Energy warns against two mistakes, chasing bad properties out of urgency and quitting after the sunset, and spells out the clock: begin construction by July 4 for a four-year completion window or be operating by end of 2027, with begin construction meaning physical work, typically a custom transformer, and roofs over 250K square feet needing signatures by about April 1 [WiG6N_co0Eo @ 00:24:06]. Paradise Energy Solutions flags that projects over 1 MWac lose the 30% base without prevailing wage and apprenticeships, that the 1.8 GW low-income adder is likely oversubscribed, and that direct pay without domestic content falls from 90% in 2024 to 85% in 2025 and 0% from 2026 [LltieIq1Eq0 @ 00:09:38]. Jason Prince prices the risk directly: about 92 cents with insurance, parent guarantees and Big-4 memos, about 80 cents for buyers who take the risk, and diligence that checks wages against Davis-Bacon on sam.gov plus apprenticeship records to produce an audit-ready underwriting package [TQ86awlkdKw @ 00:19:34]. Individual buyers hit a hidden wall, since they can only offset passive income while corporations offset active income [TQ86awlkdKw @ 00:06:19]. [Katya Mizin — WiG6N_co0Eo @ 00:21:12]",
-            "The debt and litigation traps are about exits and counterparties. Jeremiah Boucher warns that some bridge lenders lend to take the property back through hidden default provisions, that a broker adds another origination point, and that exit pressure is the biggest risk, so an attorney should redline documents that are negotiable [KFtBrowO6pc @ 00:07:15]. The 2024 National Law Review panel flags duration risk from interlocutory appeals in the New York Commercial Division and warns that shopping a case scattershot creates adverse selection [cBxujqoCcbY @ 00:44:50]; the 2025 panel adds that litigators advising the fundee on the funding deal is a bad idea [qdVNgYCTgzU @ 00:09:22]. The retail pitch from Richard Lowe's channel shows the sharpest mismatch: an 18% bullet note on a fixed term whose payout depends on UK motor-finance claims settling after a regulatory pause lifts, with acquisition costs on Meta, Google and Instagram expected to skyrocket and the claims-per-claimant and client counts shifting between 2.3 and 2.15 claims and 60,000 and 55,000 clients mid-webinar [5d2yaSz0ius @ 00:41:14]. Investors are repaid first out of HSL's 28% success fee on an average 1,100-pound quantum, so the whole return rides on that slice."
+            "On commercial credits, the failure modes are deadlines and paperwork. Bart at Lumen Energy warns against two mistakes, chasing bad properties out of urgency and quitting after the sunset, and spells out the clock: begin construction by July 4 for a four-year completion window or be operating by end of 2027, with begin construction meaning physical work, typically a custom transformer, and roofs over 250K square feet needing signatures by about April 1 [WiG6N_co0Eo @ 00:24:06]. Paradise Energy Solutions flags that projects over 1 MWac lose the 30% base without prevailing wage and apprenticeships, that the 1.8 GW low-income adder is likely oversubscribed, and that direct pay without domestic content falls from 90% in 2024 to 85% in 2025 and 0% from 2026 [LltieIq1Eq0 @ 00:09:38]. Jason Prince prices the risk directly: about 92 cents with insurance, parent guarantees and Big-4 memos, about 80 cents for buyers who take the risk, and diligence that checks wages against Davis-Bacon on sam.gov plus apprenticeship records to produce an audit-ready underwriting package [TQ86awlkdKw @ 00:19:34]. Individual buyers hit a hidden wall, since they can only offset passive income while corporations offset active income [TQ86awlkdKw @ 00:06:19]. [Katya Mizin — WiG6N_co0Eo @ 00:21:12] [Tax Alpha Insider — TQ86awlkdKw @ 00:16:11]",
+            "The debt and litigation traps are about exits and counterparties. Jeremiah Boucher warns that some bridge lenders lend to take the property back through hidden default provisions, that a broker adds another origination point, and that exit pressure is the biggest risk, so an attorney should redline documents that are negotiable [KFtBrowO6pc @ 00:07:15]. The 2024 National Law Review panel flags duration risk from interlocutory appeals in the New York Commercial Division and warns that shopping a case scattershot creates adverse selection [cBxujqoCcbY @ 00:44:50]; the 2025 panel adds that litigators advising the fundee on the funding deal is a bad idea [qdVNgYCTgzU @ 00:09:22]. The retail pitch from Richard Lowe's channel shows the sharpest mismatch: an 18% bullet note on a fixed term whose payout depends on UK motor-finance claims settling after a regulatory pause lifts, with acquisition costs on Meta, Google and Instagram expected to skyrocket and the claims-per-claimant and client counts shifting between 2.3 and 2.15 claims and 60,000 and 55,000 clients mid-webinar [5d2yaSz0ius @ 00:41:14]. Investors are repaid first out of HSL's 28% success fee on an average 1,100-pound quantum, so the whole return rides on that slice. [Turn-Keyinvestments by Richard Lowe — 5d2yaSz0ius @ 00:20:23]"
           ],
           "table": {
             "caption": "Firsthand traps and the economics checks practitioners run against them",
@@ -8584,10 +8584,10 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before capital moves",
-            "body": "Each gate below comes straight from a trap a practitioner named on the record.",
+            "body": "Each gate below comes straight from a trap a practitioner named on the record. [Tax Alpha Insider — TQ86awlkdKw @ 00:15:46]",
             "items": [
               "Do not sign a bridge loan until the exit is mapped and an attorney has redlined the default provisions [Jeremiah Boucher — KFtBrowO6pc @ 00:07:15].",
-              "Verify prevailing wage against Davis-Bacon on sam.gov plus apprenticeship records before paying above the 80-cent risk-taker tier for a transferred credit [Tax Alpha Insider — TQ86awlkdKw @ 00:19:34].",
+              "Verify prevailing wage against Davis-Bacon on sam.gov plus apprenticeship records before paying above the 80-cent risk-taker tier for a transferred credit [Tax Alpha Insider — TQ86awlkdKw @ 00:19:34]. [Tax Alpha Insider — TQ86awlkdKw @ 00:16:11]",
               "Read the escalator, production guarantee, buyout terms, and company-failure clause before any residential lease or PPA [The Money Side — 1_YV2DUgR-g @ 00:10:24].",
               "Never shop a claim scattershot; approach targeted funders with an NDA, budget, timeline, and case outline [The National Law Review — cBxujqoCcbY @ 00:44:50]."
             ]
@@ -8900,11 +8900,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "418f2b26f78e416f"
+      "revision": "bc7d4f019bbebc18"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 75966,
+  "total_word_count": 76293,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol014_specialty_finance_brokerage_corpus.json.",
-  "updated_at": "2026-11-27T02:24:29Z"
+  "updated_at": "2026-11-27T06:24:02Z"
 }

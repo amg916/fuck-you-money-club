@@ -74,7 +74,7 @@ Closing is where OTC beats the auction floor: there is no clock and no bidding w
 
 > **INSIDER PRO-TIPS — Cheap Edges the OTC Operators Actually Use**
 > 
-> Small, low-cost moves that separate a disciplined leftover-list buyer from someone mailing a check on a guess.
+> Small, low-cost moves that separate a disciplined leftover-list buyer from someone mailing a check on a guess. [Tax Sale Support — 5t3VbtPlElc @ 00:50:20]
 > - Get eyes on a remote parcel for pocket change: send someone through wegowlook.com for $20 to $50 in pictures, or hire a Craigslist gig driver, after a first pass on Google Earth [Dustin Hahn — uiH28IFKgC4 @ 00:06:06].
 > - Pay for the list nobody else bothers to buy: hidden or paid lists at 15 cents a page, roughly $30 total, are the better hunting ground [Dustin Hahn — YVYW5E5cTUI @ 00:16:14].
 > - Skip the site visit on deeds under $1,000 and run desk diligence instead: county records, tax records, maps, Google Maps, and sold and for-sale comps [Tax Sale Support — 5t3VbtPlElc @ 00:50:20].
@@ -122,7 +122,7 @@ The economics failures come from bad roll-ups, over-buying, and blown clocks. Ta
 
 > **OPERATOR GATE — Four kill-checks before any OTC check clears**
 > 
-> Every item below is a loss or near-miss practitioners reported firsthand. A parcel that fails any one of them gets dropped, no matter how low the county price is.
+> Every item below is a loss or near-miss practitioners reported firsthand. A parcel that fails any one of them gets dropped, no matter how low the county price is. [Tax Deed Wolf — sY8o7KeLptY @ 00:02:13]
 > - Confirm power, sewer, and access before paying; a $1,500 lot needed $20,000 just to bring power from the end of the street [Saen Higgins — nbHUraglUQo @ 00:07:11].
 > - Match every parcel by parcel ID, never the street address, and kill any minimum bid that doesn't make sense against value [Dustin Hahn — YVYW5E5cTUI @ 00:03:22].
 > - Screen for IRS liens, buried gas tanks, and chain-of-title notification failures before money moves [Dustin Hahn — uiH28IFKgC4 @ 00:04:31].

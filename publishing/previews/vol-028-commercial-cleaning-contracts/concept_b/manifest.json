@@ -5,23 +5,23 @@
   "edition_status": "approved_master",
   "preview_only": true,
   "renderer_revision": "d1b19de3702076d7",
-  "source_inputs_sha256": "aeef4795f885d45dde2e416044036f53b174caa0f39de12e56449a6238005969",
+  "source_inputs_sha256": "093959f98059cb2113e81c4bd59a735d49369df8298c415764104cbe47278a8c",
   "files": {
     "digital_pdf.pdf": {
-      "bytes": 1608619,
-      "sha256": "8cd801caf75afac580ca1d6c8b0c1a9cb56800e399e4791378e819363e1f6403"
+      "bytes": 1611525,
+      "sha256": "4052325069b221c6e723ab77115c50e5456c8ac19b96bfeb16d7748cd0b06d1c"
     },
     "print_6x9_pdf.pdf": {
-      "bytes": 2027076,
-      "sha256": "bc5f3cf5584adbd04d957a0669a3bc3a71e41b64b7db46c93e4ea0caf3a76483"
+      "bytes": 2029665,
+      "sha256": "eea6b65290e4b22fda6982e0d093914766d4a161bb65db6a1cfdfe665e9d566b"
     },
     "workbook_pdf.pdf": {
-      "bytes": 499866,
-      "sha256": "8926d407ccdf90779d3f8eb0a438f09fbb674268face59cd52ed4cc3feca3a20"
+      "bytes": 499841,
+      "sha256": "beaeeef00cd2a62686b8b2cc84de29e51029c318a4f141d914e0afc57ce5a088"
     },
     "book.epub": {
-      "bytes": 207373,
-      "sha256": "152ed7736ba0bd94a8aa432bcf0fe2a1358f9519e7aa9d098378d0ed09788998"
+      "bytes": 207593,
+      "sha256": "6874eb03eb89565a30e392dd11e5fa9f3166ad4f10eefed561bc439327542f51"
     },
     "art/cover.svg": {
       "bytes": 4242,
@@ -32,8 +32,8 @@
       "sha256": "81cca0aed550192e5f4a8a09d955793832e10b1647154fbce63d95e5d0920a38"
     },
     "art/diag_01.svg": {
-      "bytes": 8723,
-      "sha256": "2bebe9571f16f9e2e8cac4d223cd43b3487c36a0535fb7e86b596213ab6878ed"
+      "bytes": 8748,
+      "sha256": "9c07853dd5053b5d78ead7dcc8baed31305f8cddd0b09ed6b757c10d70b26be8"
     },
     "art/diag_02.svg": {
       "bytes": 6694,
@@ -49,7 +49,7 @@
     },
     "art/diag_05.svg": {
       "bytes": 7089,
-      "sha256": "245a6470c77eaad25a368e386dc56f2c557918de96e50c6bbaf004e20a3039d0"
+      "sha256": "b4cfbac8a459d022da67d2097515f7ba896ebc12c1a7e8841c365dde806c2ce5"
     },
     "art/diag_06.svg": {
       "bytes": 4055,

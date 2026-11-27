@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Restoration practitioners agree the deductible is withheld from the insurer's payout and handed by the homeowner to the contractor, and that a roofer who 'waives' or 'eats' it is usually inflating the estimate or cutting roof quality. Percentage deductibles blindside owners: 2% on a $500,000 dwelling is $10,000, and wind/hail riders can reach 5%. Mortgage-named checks run through a loss draft department demanding W-9s, lien waivers, contracts and inspections, with one lender releasing claims under $10,000 without holds. Chad Michael teaches legal deductible coverage by mining ACV-only other-structures money or subcontracting trades back to the owner, while calling invoice-lying a felony. Disagreement centers on assignment of benefits: Florida law honors post-loss AOBs, but carriers, public adjusters and regulators tie them to $40,000 water claims, liens and lawsuits. [AnnePullen — tLwSSUZ6Awc @ 00:01:39] [A4K6Yt2bnWk @ 00:06:14] [DS9xGSJEQ-k @ 00:01:39]
+Restoration practitioners agree the deductible is withheld from the insurer's payout and handed by the homeowner to the contractor, and that a roofer who 'waives' or 'eats' it is usually inflating the estimate or cutting roof quality. Percentage deductibles blindside owners: 2% on a $500,000 dwelling is $10,000, and wind/hail riders can reach 5%. Mortgage-named checks run through a loss draft department demanding W-9s, lien waivers, contracts and inspections, with one lender releasing claims under $10,000 without holds. Chad Michael teaches legal deductible coverage by mining ACV-only other-structures money or subcontracting trades back to the owner, while calling invoice-lying a felony. Disagreement centers on assignment of benefits: Florida law honors post-loss AOBs, but carriers, public adjusters and regulators tie them to $40,000 water claims, liens and lawsuits. [AnnePullen — tLwSSUZ6Awc @ 00:01:39] [A4K6Yt2bnWk @ 00:06:14] [DS9xGSJEQ-k @ 00:01:39] [DmesIP8hcak @ 00:27:55]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ Two filters decide whether a claim or a refund is worth chasing. The Deductible 
 
 > **INSIDER PRO-TIPS — Moves the field operators use to protect the check and the scope**
 > 
-> These are the specific plays practitioners run to keep the adjuster, the lender, and the contract working in the contractor's favor.
+> These are the specific plays practitioners run to keep the adjuster, the lender, and the contract working in the contractor's favor. [Richard Levisee — VFWDHse67ws @ 00:08:30]
 > - Never hand the adjuster your estimate at the meeting; tell them you were hired to perform all repairs they prescribe and you are there for your marching orders, so they show their cards first [Chad Michael - The Practitioner — DmesIP8hcak @ 00:39:21].
 > - When your number is far from theirs, send an Xactimate photo report with no line items instead of the estimate; Chad's ran 172 pages with two photos each to force a reinspection aimed at full siding replacement [Chad Michael - The Practitioner — DmesIP8hcak @ 00:41:19].
 > - Write the lender contract precisely, because a vague contract leaves the mortgage claim handler to interpret what is owed and stalls the money in a communication breakdown [Richard Levisee — VFWDHse67ws @ 00:03:44].
@@ -122,7 +122,7 @@ Assignment and paperwork failures are where claims stall or die. Holmes Drafting
 
 > **OPERATOR GATE — Four Checks Before Money or Signatures Move**
 > 
-> Each gate below comes from a loss, stall, or legal trap a practitioner hit or watched happen on a live claim.
+> Each gate below comes from a loss, stall, or legal trap a practitioner hit or watched happen on a live claim. [Accountancy Students Hub — -mzjb7XSisY @ 00:05:53]
 > - Before agreeing to a deductible-only scope, pull which coverages are ACV only with bracketed non-recoverable depreciation, or expect to eat the shortfall [Chad Michael - The Practitioner — DmesIP8hcak @ 00:22:33].
 > - Kill any deductible deal that requires billing the carrier a number the client was never charged; Chad calls that a felony in every state [Chad Michael - The Practitioner — DmesIP8hcak @ 00:32:12].
 > - Before relying on an AOB, confirm it is a true assignment and not a direction to pay, and that every named insured signed it [Butler Legal — rxahzd6qaCw @ 00:06:17].

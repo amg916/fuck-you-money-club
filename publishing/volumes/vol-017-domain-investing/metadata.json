@@ -60,7 +60,7 @@
   "title": "DOMAIN INVESTING",
   "subtitle": "Buy Low on Comps, Vet Expired Names on Links and Archive History, List Wide on Afternic and Atom, Close Through Escrow or Lease-to-Own, Defend Against UDRP, and Survive the Renewal Bill",
   "chapter_count": 12,
-  "total_word_count": 72596,
+  "total_word_count": 72850,
   "expert_youtube_link_count": 210,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,25 +76,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:30Z",
+  "updated_at": "2026-11-27T06:24:03Z",
   "provenance_verification": {
     "volume_id": "vol-017-domain-investing",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "0378365ee491dcea37bb7054c4f6f9a20fd3f382c9487812357f595ee40c6c42",
-    "content_sha256": "c2c6ad69509f99a8c09fe061bec785a0753341c3d9139178d8a94fc28690d8b7",
+    "content_sha256": "6f05957fdab4d18d4b80182e2ddfe8a998f3710fb885b98453f5dc1f371209cf",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 677,
+    "total_verified_elements": 701,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 144,
       "bullets": 0,
       "tables": 48,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "f8e94f44b28badfd65fb30bcc7c7665a74fa8113a85e0f6187fa6e8f4012cf1c",
+    "claim_ledger_sha256": "239d6ea573362de18cd0bfd7385ce4ce19db2f630fd2ffe05885116fbd6c9819",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -228,6 +228,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "84a1e43f0bcd903bc7f882d7"
+    "builder_source_sha256": "fd0e529693545616532fb709"
   }
 }

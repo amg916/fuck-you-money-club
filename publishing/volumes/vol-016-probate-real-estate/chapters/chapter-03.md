@@ -74,7 +74,7 @@ Three exit routes get taught with real mechanics. In California, the agent behin
 
 > **INSIDER PRO-TIPS — Field moves that separate prepared executors from stuck heirs**
 > 
-> Small operational moves practitioners say protect basis, block squatters, cut beneficiary friction and stop wasted repair spend before the listing.
+> Small operational moves practitioners say protect basis, block squatters, cut beneficiary friction and stop wasted repair spend before the listing. [Sell That Wreck! With Stephanie Burt — 6xUa7KjeSSY @ 00:01:35]
 > - Order the professional date-of-death appraisal within the first 60 days; Zillow and Redfin estimates do not count, and Garcia says this step alone saved clients over $40,000 [Tricia Garcia Real Estate — qNeCeQehzRg @ 00:03:38] [qNeCeQehzRg @ 00:08:34]
 > - Secure the crawl space, not just doors and windows, because Burt has seen squatters move in there; many police departments will also add a vacant home to patrol routes for free [Sell That Wreck! With Stephanie Burt — 6xUa7KjeSSY @ 00:02:08]
 > - Send beneficiaries a two- or three-minute email or text on a weekly or every-other-week schedule to head off 15- to 20-minute calls from an upset heir, and pull a weekly agent update to feed it [Horizon Real Estate & Probate and Trust Help — lo2f0qbkjaQ @ 00:06:15]
@@ -122,7 +122,7 @@ Pricing and tax errors are where the biggest numbers move. Kim Ward of ProbateBi
 
 > **OPERATOR GATE — Clear These Four Before Listing, Contracting, or Promising a Sibling Anything**
 > 
-> Every item below comes from a loss or delay a practitioner watched happen on an inherited house. Nothing moves to market until all four are cleared.
+> Every item below comes from a loss or delay a practitioner watched happen on an inherited house. Nothing moves to market until all four are cleared. [Sell That Wreck! With Stephanie Burt — 6xUa7KjeSSY @ 00:01:35]
 > - No listing agreement or purchase contract until Letters Testamentary or Letters of Administration are in hand; a will that says 'sell the house and split the money' grants no authority on its own [Alix — McUc7Xu_MHo @ 00:01:52].
 > - The insurance carrier is told the house is vacant and the right policy is bound before the 30-to-60-day window when standard coverage quietly lapses [Sell That Wreck! With Stephanie Burt — 6xUa7KjeSSY @ 00:01:35].
 > - A title search is ordered through the probate attorney to surface liens, unpaid taxes, judgments, and HOA special assessments before any plan is built on the numbers [Sell That Wreck! With Stephanie Burt — 6xUa7KjeSSY @ 00:03:32].

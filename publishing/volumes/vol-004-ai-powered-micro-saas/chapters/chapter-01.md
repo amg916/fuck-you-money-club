@@ -72,7 +72,7 @@ Gil's Subscribr sequence begins before checkout: open an X account, follow peopl
 
 > **INSIDER PRO-TIPS — Make the pain, switch, and purchase concrete**
 > 
-> Abhishek makes migration visible, David reads competitor complaints, Brett emphasizes outcome demonstrations, and Gil sells benefits before launch.
+> Abhishek makes migration visible, David reads competitor complaints, Brett emphasizes outcome demonstrations, and Gil sells benefits before launch. [Starter Story — Nnpz1wsTjBI @ 00:08:10]
 > - Show the switch instead of merely promising it: Abhishek's landing page converts a pasted Typeform URL into a replacement form within seconds. [Starter Story — _KaFS4Dxs5k @ 00:03:36]
 > - Read competitors' Trustpilot pages, public roadmaps, and Discord servers, then compare those complaints with requests arriving in your own support chat. [Starter Story — Nnpz1wsTjBI @ 00:08:10]
 > - Demonstrate the customer's desired outcome rather than making only a product tutorial: Brett describes Castmagic appearing inside videos about creating content across platforms. [Brett Malinowski — 7MpAQeeep-U @ 00:08:24]
@@ -118,7 +118,7 @@ Customer fit and platform dependence can reverse an apparently working opportuni
 
 > **OPERATOR GATE — Checks drawn from the founders' actual pressure points**
 > 
-> Use Rob's outside-demand check, Fomin's traffic question, Screenshot One's margin reversal, and Gil's delivery commitment before copying the headline.
+> Use Rob's outside-demand check, Fomin's traffic question, Screenshot One's margin reversal, and Gil's delivery commitment before copying the headline. [Rob Walling — 6sgCo6fMSGY @ 00:05:40]
 > - Check that the problem exists beyond your own workplace. Rob warns that an employer can be uniquely dysfunctional and says to validate outside that bubble. [Rob Walling — 6sgCo6fMSGY @ 00:05:32]
 > - Name where customers will come from before spending time building. Fomin puts demand and traffic ahead of development, rather than assuming an impressive product will attract buyers. [Fomin Unscripted — 8lmA9UgwNQs @ 00:03:11]
 > - Check the price against the delivery economics. Screenshot One's founder reduced the free plan and raised prices after the early $7 offer left almost zero margins. [Starter Story — TCGXT7ySco8 @ 00:09:04]

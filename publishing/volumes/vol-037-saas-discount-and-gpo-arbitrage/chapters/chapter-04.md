@@ -74,7 +74,7 @@ Once a customer is live on the marketplace, every clock gets shorter. New licens
 
 > **INSIDER PRO-TIPS — What the Adobe channel operators actually do**
 > 
-> Four moves the distributors and platform providers use to keep Adobe marketplace accounts clean and renewing.
+> Four moves the distributors and platform providers use to keep Adobe marketplace accounts clean and renewing. [TD SYNNEX Spain — 824bcq4wI-Q @ 00:21:40] [GDHnAQ3r53A @ 00:01:15]
 > - Move set-and-forget accounts first: Villanueva advises putting long-standing VIP plans, such as a customer renewing the same seats since 2016, and single-unit customers onto auto-renewal so nobody chases expiry dates again [TD SYNNEX Spain — 824bcq4wI-Q @ 00:23:03].
 > - Register the admin under a corporate domain: AppXite says the VIPMP admin email can only be one per account and Gmail, Outlook and other private addresses sit on Adobe's blacklisted domain list [AppXite — GDHnAQ3r53A @ 00:05:08].
 > - Stage renewal increases in advance: AppXite scheduled a jump from 2 to 10 licenses on the renewal date, then overwrote it in the history tab to five extra, noting the final price follows Adobe's price list on that day [AppXite — GDHnAQ3r53A @ 00:10:18].
@@ -122,7 +122,7 @@ The operational bottlenecks sit outside the order screen. Adobe Care spells out 
 
 > **OPERATOR GATE — Four checks before any VIP Marketplace order or migration goes out**
 > 
-> Every gate below maps to a loss, error, or lockout that a practitioner hit or warned about directly; clear all four before submitting.
+> Every gate below maps to a loss, error, or lockout that a practitioner hit or warned about directly; clear all four before submitting. [Bechtle UK — v3ZCe1YINus @ 00:03:46]
 > - Block any new order for a customer who already holds a VIP plan until the inbound transfer has been run, or you spawn a second console and plan [TD SYNNEX Spain — 824bcq4wI-Q @ 00:18:14].
 > - Check the anniversary date first; inside 30 days either side, renew on the old VIP route and park the migration until the window closes [TD SYNNEX Spain — 824bcq4wI-Q @ 00:21:40].
 > - Lock all downsizes and auto-renewal changes at least two days before the anniversary so time-zone drift cannot renew the wrong quantity [SoftwareOne Platform — sNCywL0bfVI @ 00:01:11].

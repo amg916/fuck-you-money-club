@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Eric Richardson and David Wilkerson put jurisdiction knowledge, understandable paperwork, organized follow-up, and calm conversations ahead of elaborate branding. Richardson builds county expertise around sale results, claim instructions, existing claims, and liens; Wilkerson explains distinct California, Delaware, and New Mexico operating requirements. Their execution includes number validation, proof packets, CRM reminders, local notary coverage, and measured assistant performance. Wilkerson reports a 10% Delaware commission cap, recommends weekly notary recruiting, and evaluates cancellations against an eight-week sales average. Their approaches differ on first-call objectives, fee presentation, and how quickly to invest in software. Heir Hunters adds the competitive Norman Hunt search, Cambridge college-servant history, and Mary Jean Gurnie's labor-intensive estate: 15 heirs sharing an estate valued at £13,000. [Surplus Funds 101 — ASO1JUOWTjA @ 00:06:17] [Money Making Juggernaut — DMdtmrWAO6c @ 00:03:51]
+Eric Richardson and David Wilkerson put jurisdiction knowledge, understandable paperwork, organized follow-up, and calm conversations ahead of elaborate branding. Richardson builds county expertise around sale results, claim instructions, existing claims, and liens; Wilkerson explains distinct California, Delaware, and New Mexico operating requirements. Their execution includes number validation, proof packets, CRM reminders, local notary coverage, and measured assistant performance. Wilkerson reports a 10% Delaware commission cap, recommends weekly notary recruiting, and evaluates cancellations against an eight-week sales average. Their approaches differ on first-call objectives, fee presentation, and how quickly to invest in software. Heir Hunters adds the competitive Norman Hunt search, Cambridge college-servant history, and Mary Jean Gurnie's labor-intensive estate: 15 heirs sharing an estate valued at £13,000. [Surplus Funds 101 — ASO1JUOWTjA @ 00:06:17] [Money Making Juggernaut — DMdtmrWAO6c @ 00:03:51] [Heir Hunters — rvjn6936-aM @ 00:32:51]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ Wilkerson's basic CRM routine is deliberately manual: take handwritten notes dur
 
 > **INSIDER PRO-TIPS — Small execution details the practitioners deliberately use**
 > 
-> Richardson emphasizes proof delivery and rehearsal; Wilkerson emphasizes quick document collection and nearby signing coverage.
+> Richardson emphasizes proof delivery and rehearsal; Wilkerson emphasizes quick document collection and nearby signing coverage. [Money Making Juggernaut — DMdtmrWAO6c @ 00:07:39]
 > - Keep money out of Richardson's voicemail: leave your name, company, property address, and callback request, then pair the voicemail with a call and text. [Money Making Juggernaut — DMdtmrWAO6c @ 00:03:51]
 > - Rehearse with ChatGPT or Claude acting as a skeptical homeowner before calling real leads; Richardson specifically asks the AI to give hard rebuttals. [Money Making Juggernaut — DMdtmrWAO6c @ 00:15:41]
 > - When the claimant says they lack a scanner, Wilkerson walks them through the iPhone Notes camera menu and Scan Documents, then has them email the document. [Surplus Funds 101 — _RTcaTMOwlY @ 00:13:44]
@@ -123,7 +123,7 @@ Heir Hunters supplies both research reversals and disappointing economics. In No
 
 > **OPERATOR GATE — Checks tied to the practitioners' actual bottlenecks**
 > 
-> Richardson checks claims and liens; Wilkerson checks lead ownership, staff performance, and signing coverage before treating activity as progress.
+> Richardson checks claims and liens; Wilkerson checks lead ownership, staff performance, and signing coverage before treating activity as progress. [Money Making Juggernaut — FNbqvZGEzeE @ 00:00:38]
 > - Check whether a claim is already filed and whether liens reduce or eliminate the surplus; Richardson says beginners often omit this research. [Money Making Juggernaut — FNbqvZGEzeE @ 00:02:48]
 > - Distinguish a dislike of home visits from a signed agreement with another investigator: Wilkerson treats the former as a complaint and ended the conversation over the latter. [Surplus Funds 101 — t4w_wFimZ9A @ 00:02:54] [Surplus Funds 101 — t4w_wFimZ9A @ 00:04:00]
 > - Establish personal and assistant KPIs before judging the assistant's results; Wilkerson warns that firing after a week or two may precede the second or third lead contact. [Surplus Funds 101 — ASO1JUOWTjA @ 00:06:17]

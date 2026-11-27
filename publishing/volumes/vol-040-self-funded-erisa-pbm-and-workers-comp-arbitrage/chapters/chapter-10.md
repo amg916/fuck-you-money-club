@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Litigators, benefits attorneys and PBM reformers agree that the 401(k) fee-suit playbook is being ported onto self-funded health plans. The Johnson & Johnson complaint is the template: loyalty and prudence claims built on PBM pricing data that CAA disclosures now expose. The street numbers are stark. Teriflunomide cost $81 to acquire, the plan paid $10,239, and Cost Plus sold it for $28.40. Generics are relabeled as specialty to move reimbursement from AWP minus 87 percent to AWP minus 12 percent. Settlements run $8-15M before fees. Operators answer with documented RFPs, liability caps, short lock-ins, item-level data and claimant-level analytics. Practitioners split on how rigid that process must be. Seyfarth's defense bench calls the steps options, says a committee is not required, and rejects pass-through pricing as the legal standard. Compliance advisors push committees, insurance, bonding and attestations. [Justin Burgess — Bq89alxy8qQ @ 00:02:13] [jpLEKhmPpLs @ 00:09:14] [Total Control Health Plans — FvXAV4cqPRg @ 00:02:29] [Multnomah Group, Inc. — _QhwEj0_Hrg @ 00:01:39] [jpLEKhmPpLs @ 00:24:16]
+Litigators, benefits attorneys and PBM reformers agree that the 401(k) fee-suit playbook is being ported onto self-funded health plans. The Johnson & Johnson complaint is the template: loyalty and prudence claims built on PBM pricing data that CAA disclosures now expose. The street numbers are stark. Teriflunomide cost $81 to acquire, the plan paid $10,239, and Cost Plus sold it for $28.40. Generics are relabeled as specialty to move reimbursement from AWP minus 87 percent to AWP minus 12 percent. Settlements run $8-15M before fees. Operators answer with documented RFPs, liability caps, short lock-ins, item-level data and claimant-level analytics. Practitioners split on how rigid that process must be. Seyfarth's defense bench calls the steps options, says a committee is not required, and rejects pass-through pricing as the legal standard. Compliance advisors push committees, insurance, bonding and attestations. [Justin Burgess — Bq89alxy8qQ @ 00:02:13] [jpLEKhmPpLs @ 00:09:14] [Total Control Health Plans — FvXAV4cqPRg @ 00:02:29] [Multnomah Group, Inc. — _QhwEj0_Hrg @ 00:01:39] [jpLEKhmPpLs @ 00:27:15]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ The third mechanic is data, and the speakers agree that sponsors work blind with
 
 > **INSIDER PRO-TIPS — Leverage points the speakers actually use**
 > 
-> These four moves separate operators who control their vendors from sponsors who discover the pricing in a complaint.
+> These four moves separate operators who control their vendors from sponsors who discover the pricing in a complaint. [Frier Levitt — jpLEKhmPpLs @ 00:18:50] [Frier Levitt — jpLEKhmPpLs @ 00:58:47]
 > - Read your PBM contract's definitions before you read its price guarantees: 'You should be looking at terms like generic drug or brand name drug and what the definitions are.' [Total Control Health Plans — FvXAV4cqPRg @ 00:03:16]
 > - Load every must-have term into the RFP itself, including limitation of liability, indemnification and data access. 'Once the vendor knows that it won the RFP, employers lose a lot of that leverage.' [theallianceorg — 2VQyGj0Z_oY @ 00:40:26]
 > - Stop negotiating on discount guarantees. The Frier Levitt panel calls them the wrong metric, citing the Anthony Schiavo / 3 Axis Advisors study, and says 'those are the wrong questions to be asking.' [Frier Levitt — jpLEKhmPpLs @ 00:54:25]
@@ -122,7 +122,7 @@ The administrative failures are quieter but just as expensive. In the Goodyear c
 
 > **OPERATOR GATE — Pre-Renewal Kill Switches**
 > 
-> These four checks map directly to the spots where practitioners watched plans leak money or land in a complaint. Clear all four before signing or renewing a PBM or TPA contract.
+> These four checks map directly to the spots where practitioners watched plans leak money or land in a complaint. Clear all four before signing or renewing a PBM or TPA contract. [theallianceorg — 2VQyGj0Z_oY @ 00:40:26]
 > - Audit every contract definition of generic, brand and specialty drug before renewal, because the J&J teriflunomide markup hid inside a definition [Total Control Health Plans — FvXAV4cqPRg @ 00:03:16].
 > - Lock liability caps, indemnification and data access into the RFP before vendors respond, since leverage drops once the vendor knows it won [theallianceorg — 2VQyGj0Z_oY @ 00:40:26].
 > - Audit retained rebates and spread at the line level, such as $1 charged to the plan versus $0.80 paid to the pharmacy [Frier Levitt — jpLEKhmPpLs @ 00:58:47].
@@ -136,7 +136,7 @@ The administrative failures are quieter but just as expensive. In the Goodyear c
 
 - [ ] Send a CAA letter demanding disclosure of consultant compensation, then audit rebates, spread pricing, the formulary and MAC pricing [Frier Levitt — jpLEKhmPpLs @ 00:44:54].
 - [ ] Map every ERISA duty to a named owner, including who prepares, files, fixes and monitors the Form 5500, SPDs, SARs and SMMs [theallianceorg — 2VQyGj0Z_oY @ 00:11:14].
-- [ ] Run the RFP to 3 to 6 vendors with about a month to respond, score finalists 1 to 10, and document why the winner was chosen [theallianceorg — 2VQyGj0Z_oY @ 00:37:33].
+- [ ] Run the RFP to 3 to 6 vendors with about a month to respond, score finalists 1 to 10, and document why the winner was chosen [theallianceorg — 2VQyGj0Z_oY @ 00:37:33]. [AHealthcareZ - Healthcare Finance Explained — UQkzQUPP8JE @ 00:02:00]
 - [ ] Get item-level pricing, allow fills at Cost Plus and other pharmacies, hire a non-conflicted consultant and explore transparent models [Frier Levitt — jpLEKhmPpLs @ 00:48:19].
 - [ ] Require that appeals and medical necessity reviews are done by a human, because AI can be inconsistent in deciding claims [theallianceorg — 2VQyGj0Z_oY @ 00:45:28].
 - [ ] Pull claimant-level reports by quarter or year and aim intervention at the $20,000 to $100,000 claimant band [AHealthcareZ - Healthcare Finance Explained — UQkzQUPP8JE @ 00:02:33].

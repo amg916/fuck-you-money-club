@@ -48,7 +48,7 @@ Getting onto a broker panel is a paperwork grind with a sales layer on top. MJ B
 1. Are you accepting providers, and what is the trip volume?
 2. What vehicle types do you need?
 3. What are the insurance requirements?
-On the application, list a routing or dispatch software and present your driving experience competitively, though Jay says not to lie. Have a website ready, because half of brokers require one. Plan for a long timeline. Jay budgets about 3 months to get in. In one Florida case, a provider with 2 ambulatory vehicles was asked for 4 wheelchair vehicles after waiting 4 months. Only half of applicants get a contract at all [rLXiXIWHxIA @ 00:11:48]. Brokers mostly add providers when enrollment rises. A provider exit creating a vacuum is a "1%" case, and 80-85% of applicants are first-time owners competing against established taxi fleets. [WholeRoute — rLXiXIWHxIA @ 00:08:27]
+On the application, list a routing or dispatch software and present your driving experience competitively, though Jay says not to lie. Have a website ready, because half of brokers require one. Plan for a long timeline. Jay budgets about 3 months to get in. In one Florida case, a provider with 2 ambulatory vehicles was asked for 4 wheelchair vehicles after waiting 4 months. Only half of applicants get a contract at all [rLXiXIWHxIA @ 00:11:48]. Brokers mostly add providers when enrollment rises. A provider exit creating a vacuum is a "1%" case, and 80-85% of applicants are first-time owners competing against established taxi fleets. [WholeRoute — rLXiXIWHxIA @ 00:02:01] [WholeRoute — rLXiXIWHxIA @ 00:08:27]
 
 Rates are where, in MJ Business Academy's words, "the battle starts." Never accept the first offer, and keep pushing until the broker says "final final offer" [KSSO5Igfn2Y @ 00:05:52]. Broker pay comes in mileage buckets. Trips of 0-3 miles start around $12, rates climb to $26-27 on longer buckets, and an ambulatory 5-mile round trip lands around "30 something 40." Wheelchair pays more than ambulatory. The low end is brutal. The Southeast Trans sheet Joel Davis reviewed set ambulatory at a $7.23 base with 6 miles included and $1.32 a mile after, and wheelchair at a $17 base with 6 miles included and $1.48 a mile after [v-IpSBjauKY @ 00:03:12]. A ModivCare holdout in the same video was paid a 14 base and $1.65 a mile ambulatory, and an 18 base and $1.85 a mile wheelchair, with no increase since 2019. Georgia under Verida pays more. Ambulatory runs $28-35 base plus $1.35-1.85 a mile, and wheelchair $55-70 base plus $2.75 a mile. Private facility rates there are $65 ambulatory and $95 wheelchair. Verida pays net 21 to net 30 and audits heavily in the first 90 days [zXw7440bths @ 00:11:35]. For rate reviews, Nemiton's leverage list is an on-time rate above 95%, a low no-show rate, a review request at 6 months, and a push for multi-year terms [LjAb-IUYxbM @ 00:14:39]. [zXw7440bths @ 00:15:25]
 
@@ -58,7 +58,7 @@ How you behave inside a broker relationship matters as much as the rate. Davis a
 - More than 5 complaints a month triggers a call.
 - Turn-backs are reviewed daily, and capacity is cut.
 - High numbers for over 2 months lead to a corrective action plan, then termination.
-Davis also warns never to depend on broker software, because brokers eventually lose their contracts. [xx3dHh731rY @ 00:20:18]
+Davis also warns never to depend on broker software, because brokers eventually lose their contracts. [xx3dHh731rY @ 00:20:18] [United Medical Transportation Providers Group — 0Z6CsGngipI @ 00:06:21]
 
 **Broker onboarding steps, rate sheets and negotiation levers with exact figures**
 
@@ -89,7 +89,7 @@ Davis also warns never to depend on broker software, because brokers eventually 
 
 > **INSIDER PRO-TIPS — How the Veterans Work the Broker Without Getting Eaten**
 > 
-> These moves come straight from operators who have negotiated, declined, or worked outside broker contracts. Each one protects margin, leverage, or the paper trail.
+> These moves come straight from operators who have negotiated, declined, or worked outside broker contracts. Each one protects margin, leverage, or the paper trail. [Nemiton — LjAb-IUYxbM @ 00:13:47]
 > - Keep every broker exchange in writing. Brokers push for phone calls because it is part of their training, so stay off the phones and correspond by email [United Medical Transportation Providers Group — 0Z6CsGngipI @ 00:04:36].
 > - If the broker reaches out first, you are "in the driver's seat." Play hard to get over email and work out of network unless the margin is good [United Medical Transportation Providers Group — 0Z6CsGngipI @ 00:06:21].
 > - Pick software that integrates with brokers instead of running on theirs. RouteGenie integrates with MTM, ModivCare and Access2Care [Nemiton — LjAb-IUYxbM @ 00:16:01].
@@ -137,7 +137,7 @@ The third cluster is launch and operating mistakes that kill new entrants. Whole
 
 > **OPERATOR GATE — Before You Sign or Renew With a Broker**
 > 
-> Every item below comes from a provider who already paid for skipping it. Clear all four before the signature goes on a broker agreement or renewal.
+> Every item below comes from a provider who already paid for skipping it. Clear all four before the signature goes on a broker agreement or renewal. [Nemt University — zXw7440bths @ 00:06:26]
 > - Broker share check: if one broker is 100 percent of revenue, you are in the same seat as the clients who lost about $185K and faced a $75K MTM audit claim [United Medical Transportation Providers Group — A2vs7pLblSk @ 00:12:13]. [United Medical Transportation Providers Group — A2vs7pLblSk @ 00:26:58]
 > - Paper trail check: every broker exchange on rates, renewals, and disputes goes by email, never phone, so you have a paper trail [United Medical Transportation Providers Group — 0Z6CsGngipI @ 00:22:59].
 > - Re-credential check: the moment a broker switch is announced, start credentialing, because about 30 percent of providers miss the window [Nemt University — zXw7440bths @ 00:06:26].

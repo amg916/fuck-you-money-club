@@ -67,11 +67,11 @@ For competitor advertising, Analytics Playbook separates campaign targeting from
    - Ostheimer describes providing guidance, monitoring endorsers, and remedying problems. Heidelberger recommends relationship terms allowing changes or removal when creators fail to disclose. [Find Your Influence — Hq1UDKzazVQ @ 00:13:09] [Brian Heidelberger — 1g3rmmIH9VM @ 00:05:33]
 4. Separate competitor testing from brand-name disputes
    - Use the relevant paid-search playbook for the situation.
-   - For competitor testing, use a separate campaign and comparison page. When another advertiser displays your brand in its copy, Grow My Ads starts with a screenshot-backed removal request. [Analytics Playbook: Learn Marketing Analytics — HMW_yXXlRPs @ 00:01:48] [Grow My Ads — PQ6b58aTlas @ 00:01:44]
+   - For competitor testing, use a separate campaign and comparison page. When another advertiser displays your brand in its copy, Grow My Ads starts with a screenshot-backed removal request. [Analytics Playbook: Learn Marketing Analytics — HMW_yXXlRPs @ 00:01:48] [Grow My Ads — PQ6b58aTlas @ 00:01:44] [Hustle Audit — 3FcVWGZ_SGY @ 00:04:12]
 
 > **INSIDER PRO-TIPS — Small execution details the presenters emphasize**
 > 
-> These are specific placement, wording, and automation choices described by the named presenters.
+> These are specific placement, wording, and automation choices described by the named presenters. [Analytics Playbook: Learn Marketing Analytics — HMW_yXXlRPs @ 00:01:48]
 > - Keep the link explanation compact when needed: Ostheimer says 'paid link' right next to the affiliate link describes its nature in two words. [Find Your Influence — Hq1UDKzazVQ @ 00:28:18]
 > - For a video reviewing several free products, identify the connection for each product rather than leaving viewers to guess which item came from a company. [Lawyer Explains - Erika Kullberg — 723U5nGxhTU @ 00:03:50]
 > - Carmen puts a dedicated disclosure section in Linktree so visitors can read the affiliate information before clicking through to the links. [eternalsoulwriter — 5myKyThXemw @ 00:08:36]
@@ -117,7 +117,7 @@ The harder economics check is whether the business can support the claim it want
 
 > **OPERATOR GATE — Practitioner checks before the next promotion**
 > 
-> Use the presenters' own failure checks: evidence, actual visibility, automated copy, and support for outcome claims.
+> Use the presenters' own failure checks: evidence, actual visibility, automated copy, and support for outcome claims. [Grow My Ads — PQ6b58aTlas @ 00:01:44]
 > - Check that testimonials, before-and-after pictures, and product claims are real and documented; Cohen says not to assume advertiser or network copy already has the necessary support. [AM Days — 0ELJUfzzK1M @ 00:06:27]
 > - Check the smartphone presentation, not only the desktop version. Ostheimer says a disclosure that is clear on a computer is insufficient when it is not clear on a phone. [Find Your Influence — Hq1UDKzazVQ @ 00:11:57]
 > - Check whether dynamic search ads have inserted competitor names into visible copy; Grow My Ads reports correcting that exact mistake after competitors complained to clients. [Grow My Ads — PQ6b58aTlas @ 00:04:15]

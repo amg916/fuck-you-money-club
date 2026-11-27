@@ -6,14 +6,14 @@
 
 ## Executive Summary
 
-Practitioners converge on a blunt reality: roughly 90% of commercial prospects already have a cleaner, so the first contract is won on dependability, pain diagnosis and follow-through rather than the lowest bid. AJ Simmons runs a phone-first machine of 100 calls a day, projecting 10-20 appointments and 1-2 closes a month, while Mike Mak and Commercial Cleaning CEO lean on power-base referrals, BNI and free proof cleans. Pricing runs on production rates, not square footage: Joseph D Adams uses 3,500-4,000 sq ft per hour for offices and targets a 30% margin. OctoClean Media pushes a pain-decision-budget qualification and floats a number 25-30% higher when budgets stall. The splits: AJ's relentless 'wearsome' follow-up versus Clean Ops Guide's respect for the client's timeline, and whether a website and Google profile matter at all. [AJ SIMMONS — ZDdd0TDbbFo @ 00:03:56] [Xvc-7yo1lng @ 00:03:35]
+Practitioners converge on a blunt reality: roughly 90% of commercial prospects already have a cleaner, so the first contract is won on dependability, pain diagnosis and follow-through rather than the lowest bid. AJ Simmons runs a phone-first machine of 100 calls a day, projecting 10-20 appointments and 1-2 closes a month, while Mike Mak and Commercial Cleaning CEO lean on power-base referrals, BNI and free proof cleans. Pricing runs on production rates, not square footage: Joseph D Adams uses 3,500-4,000 sq ft per hour for offices and targets a 30% margin. OctoClean Media pushes a pain-decision-budget qualification and floats a number 25-30% higher when budgets stall. The splits: AJ's relentless 'wearsome' follow-up versus Clean Ops Guide's respect for the client's timeline, and whether a website and Google profile matter at all. [AJ SIMMONS — ZDdd0TDbbFo @ 00:03:56] [Xvc-7yo1lng @ 00:03:35] [Channel Zero Marketing — Ey7iPjW1uZQ @ 00:05:46]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Cold-Call Funnel Output | 100 calls/day = 2,000/month -> 10-20 appointments -> at least 1-2 closes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AJ SIMMONS — ZDdd0TDbbFo @ 00:03:56] [o6xwPfuhTI4 @ 00:05:50] [AJ SIMMONS — VrlDbQP4iQI @ 00:07:06] |
-| Office Production Rate | 3,500-4,000 sq ft per hour | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ONLY MAIDS PODCAST — aQj7G__L-iE @ 00:05:57] |
+| Office Production Rate | 3,500-4,000 sq ft per hour | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ONLY MAIDS PODCAST — aQj7G__L-iE @ 00:05:57] [The Janitorial Store — baQYWkWt7lQ @ 00:04:37] |
 | Target Contract Margin | 30% ($2,100 cost -> $3,000 price -> $900 profit) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ONLY MAIDS PODCAST — aQj7G__L-iE @ 00:07:34] |
 | Closing Rate Lift | From 10% to 25-35% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cleaning Launch — V84a_KWRYU4 @ 00:01:22] |
 
@@ -70,7 +70,7 @@ The close runs on qualification scripts and speed. OctoClean Media never asks 'w
    - Use 3,500-4,000 sq ft per hour for offices to get hours [ONLY MAIDS PODCAST — aQj7G__L-iE @ 00:05:57], then price so a $2,100 cost becomes $3,000 with $900 profit [ONLY MAIDS PODCAST — aQj7G__L-iE @ 00:07:34].
 4. Send Fast and Follow Up on a Schedule
    - Deliver the proposal within 24 hours and run a fixed follow-up sequence.
-   - Send within 24 hours of the walkthrough [ONLY MAIDS PODCAST — aQj7G__L-iE @ 00:09:17], then follow up same or next day, again a few days later referencing the walkthrough, and directly by end of week [OctoClean Media — OzSRs5osKKI @ 00:07:05].
+   - Send within 24 hours of the walkthrough [ONLY MAIDS PODCAST — aQj7G__L-iE @ 00:09:17], then follow up same or next day, again a few days later referencing the walkthrough, and directly by end of week [OctoClean Media — OzSRs5osKKI @ 00:07:05]. [Channel Zero Marketing — Ey7iPjW1uZQ @ 00:05:46]
 
 > **INSIDER PRO-TIPS — Walkthrough and Close Moves From the Field**
 > 
@@ -122,7 +122,7 @@ After the signature, the traps shift to operations and labor. Steve Hansen of Th
 
 > **OPERATOR GATE — Four Checks Before the First Contract Goes Live**
 > 
-> Every item below comes from a loss, a reversal, or a hard warning a named practitioner reported. Clear all four before you sign, staff, or expand.
+> Every item below comes from a loss, a reversal, or a hard warning a named practitioner reported. Clear all four before you sign, staff, or expand. [Dylan Marma — uJmpWtXEuyg @ 00:17:58] [j_wLBMK7Flk @ 00:02:25]
 > - Run the bid through production rates and a margin floor before it leaves your hands; Adams targets 30 percent and only goes to about 25 percent for strategic accounts [ONLY MAIDS PODCAST — aQj7G__L-iE @ 00:08:41].
 > - Write alarm, locks, lights and calling-security procedures into the proposal, because silence on security cost a $50,000-a-year account [Cleaning Launch — V84a_KWRYU4 @ 00:07:28].
 > - Set the work-order and additional-billing rule during the prospect conversation, not after extras have already piled up [The Janitorial Store — EL4NN_-rX7o @ 00:11:09].
@@ -135,7 +135,7 @@ After the signature, the traps shift to operations and labor. Steve Hansen of Th
 ## Action Checklist
 
 - [ ] Build a list of 50 qualified prospects from Google Maps, logging name, address, phone, website, contact and date, and go after the office, property, facility or operations manager rather than the receptionist [Janitorial Empire — 8ireVJkHvoo @ 00:01:48].
-- [ ] Run the six-question pain funnel in order: tell me more, how long has this been a problem, what have you tried, did it work, has it cost you time or money, have you given up [OctoClean Media — 1tf8JMWxi98 @ 00:01:40].
+- [ ] Run the six-question pain funnel in order: tell me more, how long has this been a problem, what have you tried, did it work, has it cost you time or money, have you given up [OctoClean Media — 1tf8JMWxi98 @ 00:01:40]. [AJ SIMMONS — ZDdd0TDbbFo @ 00:03:56]
 - [ ] Arrive 20 minutes early with written questions and a laser measure, and use the lobby wait to scan for cobwebs, ledge dust, floor smudges and window fingerprints [AJ SIMMONS — IMsJ1NxKfUk @ 00:02:41].
 - [ ] Send the proposal within 24 hours of the walkthrough [ONLY MAIDS PODCAST — aQj7G__L-iE @ 00:09:17].
 - [ ] Follow up the same or next day, again a few days later referencing the walkthrough, then directly by end of week [OctoClean Media — OzSRs5osKKI @ 00:07:05].

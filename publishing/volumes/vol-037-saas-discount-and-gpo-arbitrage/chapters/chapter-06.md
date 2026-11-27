@@ -74,7 +74,7 @@ Execution comes down to a few repeatable plays. The AeroCom demo describes contr
 
 > **INSIDER PRO-TIPS — Where the Channel Margin Actually Hides**
 > 
-> The practitioners make their money on the gap between list and street pricing, on fee stripping, and on stacking vendor incentives on top of add-on upsells.
+> The practitioners make their money on the gap between list and street pricing, on fee stripping, and on stacking vendor incentives on top of add-on upsells. [AeroCom Inc — auYElw4sYi8 @ 00:22:49]
 > - Never let a 100-plus-user buyer go direct; the broker route promises better-than-direct pricing and the provider pays the fee [AeroCom Inc — auYElw4sYi8 @ 00:02:36].
 > - Negotiate idle DIDs from the $5 list toward $1 and push high-volume toll-free from 3.7 cents down to 1.5 to 2 cents per inbound minute [AeroCom Inc — viRtp8k9GAo @ 00:08:22].
 > - Pivot UC deals stuck on complex analytics requirements into RingCX to capture the 15x SPIFF and increased residuals before year-end [Telarus — 8ge4I4KL5kQ @ 00:12:58].
@@ -122,7 +122,7 @@ Integration gaps kill UCaaS and CCaaS deals before pricing even matters. WeAreVo
 
 > **OPERATOR GATE — Four checks before a UCaaS or CCaaS quote goes out**
 > 
-> Each gate below comes straight from a pitfall a practitioner reported losing deals, money, or customers to.
+> Each gate below comes straight from a pitfall a practitioner reported losing deals, money, or customers to. [WeAreVoxFlo — Zbk_QOoXQ_M @ 00:00:47]
 > - Confirm the CRM integration path before pricing, and run the free 14-day trial for five users on deals previously lost to integration gaps [WeAreVoxFlo — Zbk_QOoXQ_M @ 00:02:08].
 > - Check exit terms and headcount volatility, since Zoom rarely releases customers early and is not month-to-month [AeroCom Inc — auYElw4sYi8 @ 00:24:32].
 > - Verify the support tier the customer will actually get, because chat needs over $10 a month and phone support over $200 a month [LONDON FILM — ZHjObNVm5_Y @ 00:02:11].

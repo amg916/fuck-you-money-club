@@ -13,7 +13,7 @@ Probate practitioners agree attorneys are a referral channel agents barely work:
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Probates Involving Real Estate | 80-90% (attorney goes as far as 90%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brandon Mulrenin — tHKQUQ1PDts @ 00:20:37] [Probate Mastery — hBucLBjJpwg @ 00:22:46] |
-| Attorney Nurture Runway | About 1 year; roughly 10 visits before the first lead | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Probate Mastery — evd32pAim5s @ 00:27:30] |
+| Attorney Nurture Runway | About 1 year; roughly 10 visits before the first lead | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Probate Mastery — evd32pAim5s @ 00:27:30] [evd32pAim5s @ 00:22:07] |
 | Quarterly Probate Lunch Sponsorship | $600 per quarter for 5 minutes in front of 150+ attorneys | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Probate Mastery — hBucLBjJpwg @ 00:33:23] |
 | Single-Attorney Deal Flow | 6 deals worth over $100K from one attorney | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Probate Mastery — hBucLBjJpwg @ 00:22:46] |
 
@@ -74,7 +74,7 @@ Once inside, the mechanics are service, cadence and content. Brandon Mulrenin's 
 
 > **INSIDER PRO-TIPS — Small moves the practitioners say flip attorneys from polite to referring**
 > 
-> These are the specific phrases, favors and outreach ratios the speakers credit with turning attorney contacts into repeat referral sources.
+> These are the specific phrases, favors and outreach ratios the speakers credit with turning attorney contacts into repeat referral sources. [Probate Mastery — hBucLBjJpwg @ 00:38:12]
 > - Rewrite letters around the phrase “fair market value” and lead with “licensed broker,” “no babysitting” and “no long-term listing agreements”; David rewrote about 100 letters and found “that seems to be a key word for attorneys to give referrals” [Probate Mastery — -lMVLigkZQI @ 00:28:54].
 > - Offer an overloaded solo attorney your time as a gopher: fill out, drop off and file forms, and get documents signed or notarized; it costs your own hours, but the coach says that approach “led to a number of great referrals for me for a few years” [Probate Mastery — g3dWuQ30j4Y @ 00:04:04].
 > - Make most outreach an invitation, not a request: Bruce says “I want 75% of my outreaches to you to be me inviting you to something,” such as coffee for five minutes, a 30-minute drink, a small-group dinner or a Carolina Hurricanes game [Probate Mastery — evd32pAim5s @ 00:36:30]. [hBucLBjJpwg @ 00:26:12]
@@ -122,7 +122,7 @@ The cash math bites both sides of the referral. Central Florida attorney Bridget
 
 > **OPERATOR GATE — Kill-Switch Checks Before Scaling Attorney Outreach**
 > 
-> Clear these four practitioner-reported traps before adding new attorneys to the rotation.
+> Clear these four practitioner-reported traps before adding new attorneys to the rotation. [Probate Mastery — -lMVLigkZQI @ 00:37:32]
 > - Never pause outreach: Sarah's six-month follow-up gap left half the leads with another agent or already sold [Probate Mastery — -lMVLigkZQI @ 00:09:15].
 > - Cap email cadence and drop any sense of entitlement; Sylvana names five or six emails a day and favors without value as relationship killers [Probate Mastery — kOa87jAYRNs @ 00:19:39].
 > - Treat attorneys like your TCs and send them every addendum and update, because Michelle's missed concession addendum forced a return to court [Probate Mastery — lA-S6Qgcqwo @ 00:25:37].

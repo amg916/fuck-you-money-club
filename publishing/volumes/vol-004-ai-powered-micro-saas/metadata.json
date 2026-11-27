@@ -61,7 +61,7 @@
   "title": "AI-POWERED MICRO SAAS",
   "subtitle": "Find Paid Pain, Build Narrow AI Tools, Secure Access, Meter Usage, and Keep Customers",
   "chapter_count": 12,
-  "total_word_count": 68588,
+  "total_word_count": 68780,
   "expert_youtube_link_count": 192,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,25 +77,25 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T02:24:28Z",
+  "updated_at": "2026-11-27T06:24:00Z",
   "provenance_verification": {
     "volume_id": "vol-004-ai-powered-micro-saas",
     "passed": true,
-    "verifier_revision": "55f7793977880c52",
+    "verifier_revision": "32e1f3b225047757",
     "corpus_sha256": "79028699a609bbd36212ce172705e3730fc8fc78a0d58ae29d0c353c3ddf2e99",
-    "content_sha256": "4a30fad4e86f27fadcdda5f6d29b7ef1677fce1d7a62f6ea55625a310593aac5",
+    "content_sha256": "5763485ba0dd3b70d6c1ded47ae00e41a7b99d58b940f9d704ca6c681926af6a",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
     "window_margin_sec": 120.0,
     "ledger_file": "provenance_ledger.json",
-    "total_verified_elements": 679,
+    "total_verified_elements": 703,
     "verified_counts": {
       "executive_summary": 12,
       "pull_quotes": 12,
       "key_metrics": 48,
       "action_checklist": 72,
-      "callouts": 96,
+      "callouts": 120,
       "paragraphs": 145,
       "bullets": 0,
       "tables": 48,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "faba6bc1e81ea1bfd1e61a145b5ee0b3e288f8356242b715fcc92246bea74312",
+    "claim_ledger_sha256": "e10f33b73f3c04052cd18bc708ff3c32436099d17700eeb19d7fa3d20226b31d",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "4f6738f12f03a653432dce6c"
+    "builder_source_sha256": "a635f001511597624da50bbb"
   }
 }

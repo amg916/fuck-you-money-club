@@ -342,7 +342,7 @@
           "name": "cold_email_copy",
           "type": "textarea",
           "prompt": "Draft the first cold email exactly as it will be sent. Keep it plain text, count the words, and state the single yes-or-no question you end on, plus the guide, prospectus, or valuation you are offering instead of asking to buy.",
-          "example": "Plain text, 48 words, no links, no images, no name or firm in the copy, ending with one question: would a short guide on what businesses like yours sell for be useful? [Wolf of Main Street — FZ98S2zrji0 @ 00:04:05]. Valuation offer saved for the follow-up, the opener Nick Abraham favors, never 'are you looking to sell' [Paul Macaluso — Cn4V6pWhbMk @ 00:02:44]."
+          "example": "Plain text, under 60 words, no links, no images, no name or firm in the copy, ending with one question: would a short guide on what businesses like yours sell for be useful? [Wolf of Main Street — FZ98S2zrji0 @ 00:04:05]. Valuation offer saved for the follow-up, the opener Nick Abraham favors, never 'are you looking to sell' [Paul Macaluso — Cn4V6pWhbMk @ 00:02:44]."
         },
         {
           "name": "seven_touch_sequence",

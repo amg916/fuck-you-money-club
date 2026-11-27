@@ -74,7 +74,7 @@ Scaling spend is its own set of mechanics. Callinan models ad budgets on a negat
 
 > **INSIDER PRO-TIPS — Moves the scaling operators actually run**
 > 
-> These are the specific plays practitioners use to lift conversion, AOV and creative volume without simply buying more traffic.
+> These are the specific plays practitioners use to lift conversion, AOV and creative volume without simply buying more traffic. [Davie Fogarty Mentors — A-7pTamjBIw @ 00:01:26]
 > - Mine objections from Amazon, TikTok and Reddit, feed them into the PDP, ad copy and pinned comments, and feature reviews written as 'At first I thought X, but actually...' [Davie Fogarty Mentors — A-7pTamjBIw @ 00:11:02]
 > - Run a pre-purchase pop-up upsell plus post-purchase upsells and downsells on the thank-you page, because the CAC on that buyer is already paid [Davie Fogarty Mentors — A-7pTamjBIw @ 00:06:41]
 > - Gift product to aesthetic-fit lifestyle creators 'without expectations,' move responsive ones to a retainer, pay-per-video or discount code, and run Spark Ads from their accounts [Justin Lalonde — la7VuqSuHHE @ 00:08:01]

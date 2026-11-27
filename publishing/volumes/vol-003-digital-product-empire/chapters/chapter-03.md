@@ -72,7 +72,7 @@ Build the selling surface around what the template does, who uses it, and what i
 
 > **INSIDER PRO-TIPS — Small execution details the practitioners actually demonstrate**
 > 
-> Use the named creator's specific shortcut, packaging move, or delivery instruction.
+> Use the named creator's specific shortcut, packaging move, or delivery instruction. [Extreme How To's — SK_-uXSKE88 @ 00:00:31]
 > - Use slash commands instead of opening the plus menu when adding columns, headings, and to-do blocks; Bree and Steve calls the slash route quicker. [Bree and Steve — zmw7OXf39rQ @ 00:02:43]
 > - Replace the Smart Object screens in a Mockupworld Photoshop mockup with template screenshots; Typedream then uses Shift-drag and Cmd + K in Mac Preview to crop square. [Typedream — HXQD-vJDPyU @ 00:01:47]
 > - Ask Claude to ask you questions about the intended planner; Money With Mak says this gets the build closer to the actual goal. [Money With Mak — V6xU-P9FHJA @ 00:05:50]
@@ -118,7 +118,7 @@ Keep the economics attached to the operator and the kind of number they actually
 
 > **OPERATOR GATE — Checks tied to actual reversals and demonstrated delivery problems**
 > 
-> Run the checks these operators connect to refunds, inaccessible templates, unfinished builds, and publishing interruptions.
+> Run the checks these operators connect to refunds, inaccessible templates, unfinished builds, and publishing interruptions. [Mike and Matty — keOebOEv-Oc @ 00:05:06]
 > - Treat the buyer as brand new to Notion: cut features outside the problem-solving framework and provide clear instructions, following the changes Mike and Matty made after the first refund request. [Mike and Matty — keOebOEv-Oc @ 00:05:06]
 > - Open the delivered Notion link, confirm duplication remains available, and remove private notes, internal planning sections, and placeholder text from the published page. [Tutorials At Desk — VEFf-FR0dxw @ 00:05:09]
 > - If Gumroad stops publication for missing payout setup, complete the country, account type, supported payment connection, and requested verification before returning to publish. [Tutorials At Desk — VEFf-FR0dxw @ 00:03:20]

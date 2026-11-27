@@ -74,7 +74,7 @@ The unit economics come down to financing, resale friction, and recouping costs 
 
 > **INSIDER PRO-TIPS — How the buyers actually beat the listing price**
 > 
-> The TicketWire crew and the Bills secondary market dealer agree on a few moves: never anchor to asking, pay for transaction security on big deals, and sell off games to work the cost basis down.
+> The TicketWire crew and the Bills secondary market dealer agree on a few moves: never anchor to asking, pay for transaction security on big deals, and sell off games to work the cost basis down. [News 5 Cleveland — -zd2mlj0u8U @ 00:02:20]
 > - Never pay asking: Shawn suggests answering a $3,500 two-seat ask with an offer of $2,800 and expecting a counter near $3,100 [TicketWire — hlfwsoMBQS0 @ 00:02:11]
 > - Send lowball offers to several sellers: a rejected offer costs nothing, so move on to the next seller. The lowball route saved roughly $3,000 to $4,000 [TicketWire — M80btlo7xJc @ 00:01:48]
 > - Pay the platform fee on big purchases: the marketplace fee buys security in the purchase, while Facebook deals require checking that sellers are real people with legit offers [TicketWire — M80btlo7xJc @ 00:03:36]
@@ -122,7 +122,7 @@ Upgrade math blows up long-held positions when a team moves into a new building.
 
 > **OPERATOR GATE — Four Checks Before Any License Buy or Flip**
 > 
-> Every item below comes from a loss, scare, or forced exit that practitioners reported firsthand. Clear all four before wiring money for a PSL or listing one for sale.
+> Every item below comes from a loss, scare, or forced exit that practitioners reported firsthand. Clear all four before wiring money for a PSL or listing one for sale. [9NEWS — w0cU0-OiMB8 @ 00:03:41]
 > - Confirm you can cover every future season ticket bill, because the Bills contract forfeits the PSL on non-payment [9NEWS — w0cU0-OiMB8 @ 00:03:26].
 > - Net out both marketplace fees and any outstanding loan payoff before pricing a flip, since a $10,000 Raiders sale nets the seller $8,800 [THE MARKUP FILES — rT4gQkoEVDI @ 00:13:14].
 > - Verify Facebook counterparties are real people making legit offers, because scams happen every day in those groups [TicketWire — M80btlo7xJc @ 00:03:13].

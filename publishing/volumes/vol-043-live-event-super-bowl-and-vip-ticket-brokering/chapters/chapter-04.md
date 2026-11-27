@@ -13,13 +13,13 @@ F1 Paddock Club and its peers are sponsor-funded corporate rooms first and retai
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
 | Paddock Club seat price ceiling | Up to $15,000 per single race weekend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pit Stop Lab — qjr3BHunOxo @ 00:00:00] |
-| Networking score out of 10 | 1 out of 10 (68/100 overall) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kayvan Goes — 2UDtC8EP8GA @ 00:24:42] |
+| Networking score out of 10 | 1 out of 10 (68/100 overall) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kayvan Goes — 2UDtC8EP8GA @ 00:24:42] [XhaS3MGZL-o @ 00:03:26] [Kayvan Goes — 2UDtC8EP8GA @ 00:33:17] |
 | Share of guests who do not pay | About 30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kayvan Goes — 2UDtC8EP8GA @ 00:21:38] |
 | Cross-border ticket arbitrage spread | $5,000 in the US vs about $1,000 in Paris (5x) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tickets To Travel Podcast — pugjl3jzpWU @ 00:11:14] |
 
 ## Section 1: The Practitioner Consensus
 
-Every operator who has worked or walked the Paddock Club agrees on one thing: this is a sponsor-funded corporate product that happens to sell some retail seats, not a fan ticket with extras bolted on. Pit Stop Lab puts the ceiling at up to $15,000 for a single race weekend, across 65,000 guests and over $450M in revenue, and says most of those guests are company-paid, with a $100M sponsorship bundling access and a $7,500 out-of-pocket buyer as the exception [qjr3BHunOxo @ 00:00:19]. Kayvan Goes, an event organizer with 20 years and over 4,000 events on the resume, estimates about 30% of the guests in the room never paid for their badge [2UDtC8EP8GA @ 00:21:38]. Martin Bursatil got in free because a brand brought them, and frames the whole room as a networking engine where sponsorship buys spots scaled by contribution and sponsor type, and where sponsors chase awareness and reach rather than direct profit [S5_EsejwubY @ 00:03:18]. Mercedes-AMG PETRONAS confirms the seller side: hospitality is integral to its sponsorship platform for C-level guests, customers, A-listers and influencers, and the stated goal is getting partners to resign and join again [fl-tIcZO3u4 @ 00:02:22]. For a broker, the buyer to underwrite is the corporate host, not the fan. [ePgxCdmE8o8 @ 00:14:58]
+Every operator who has worked or walked the Paddock Club agrees on one thing: this is a sponsor-funded corporate product that happens to sell some retail seats, not a fan ticket with extras bolted on. Pit Stop Lab puts the ceiling at up to $15,000 for a single race weekend, across 65,000 guests and over $450M in revenue, and says most of those guests are company-paid, with a $100M sponsorship bundling access and a $7,500 out-of-pocket buyer as the exception [qjr3BHunOxo @ 00:00:19]. Kayvan Goes, an event organizer with 20 years and over 4,000 events on the resume, estimates about 30% of the guests in the room never paid for their badge [2UDtC8EP8GA @ 00:21:38]. Martin Bursatil got in free because a brand brought them, and frames the whole room as a networking engine where sponsorship buys spots scaled by contribution and sponsor type, and where sponsors chase awareness and reach rather than direct profit [S5_EsejwubY @ 00:03:18]. Mercedes-AMG PETRONAS confirms the seller side: hospitality is integral to its sponsorship platform for C-level guests, customers, A-listers and influencers, and the stated goal is getting partners to resign and join again [fl-tIcZO3u4 @ 00:02:22]. For a broker, the buyer to underwrite is the corporate host, not the fan. [ePgxCdmE8o8 @ 00:14:58] [2UDtC8EP8GA @ 00:19:00]
 
 The deliverable stack is remarkably consistent from Abu Dhabi and Shanghai to Montreal and Singapore. Only Scrans describes Abu Dhabi as upwards of 2 grand for a day ticket that bundles a pit lane walk, unlimited food and free drinks, with tiered packages where the more you pay the more access you get [XhaS3MGZL-o @ 00:00:15]. Katarina Mogus, hosted by IBM and Ferrari in Montreal, got the same core: a garage tour with no filming, a pit lane walk, second-level seating directly above the garage and a provided photographer [ouFzQnXDzjU @ 00:00:32]. At Singapore, Luxury Travel Professional was escorted into the garage under a strict no-photos rule because of classified information [6CYg2Av2xS4 @ 00:06:44], while Live The Dash in Shanghai logged unlimited food and drink, Champagne, a hair and nail salon and rooftop balconies covering five corners plus the start/finish line [emvC24ZLBWo @ 00:13:53]. Across these accounts, three anchors recur and function as the baseline any resold package must carry: escorted garage access, a pit lane walk, and all-inclusive catering positioned over the pit lane. Escort and no-camera rules come with the territory, so set client expectations before arrival.
 
@@ -74,7 +74,7 @@ Packaging is where the margin lives. John Allen of tkt defines the value-add lay
 
 > **INSIDER PRO-TIPS — Small edges practitioners actually used**
 > 
-> Low-cost moves that changed access, cost or time on the ground at race weekends.
+> Low-cost moves that changed access, cost or time on the ground at race weekends. [Live The Dash — emvC24ZLBWo @ 00:12:30]
 > - Skip the paid ticket for pit lane access where you can: going on Thursday gets a free pit lane walk at Monaco, with Japan and Bahrain testing listed as other free options [Live The Dash — emvC24ZLBWo @ 00:12:30].
 > - Re-request the ride: an Uber quoted at $78 on Saturday came back at about $35 on re-request in the Black tier [Global Nomads — ePgxCdmE8o8 @ 00:29:57].
 > - When rideshare collapses, switch modes: a bike ride took 13 minutes versus a 45-minute walk because Ubers were overloaded [Katarina Mogus — ouFzQnXDzjU @ 00:09:20].
@@ -122,7 +122,7 @@ Then come the leaks that quietly inflate the true cost per head. Global Nomads t
 
 > **OPERATOR GATE — Gate Before Quoting Any Ultra-Premium Hospitality Package**
 > 
-> Every one of these failures was hit firsthand by a paying or hosted guest. Clear all four checks before a client's money moves.
+> Every one of these failures was hit firsthand by a paying or hosted guest. Clear all four checks before a client's money moves. [LawVS — 0KKYkQr1SBk @ 00:10:22]
 > - Map the exit before the entry: a one-gate funnel ran a Silverstone McLaren hospitality day to about 12 hours door to door [LawVS — 0KKYkQr1SBk @ 00:15:22].
 > - Confirm stand opening time against track opening time: an 8:30 track with a 9:30 stand cost a race on a premium ticket [Global Nomads — ePgxCdmE8o8 @ 00:14:58].
 > - Verify the seat count behind the ticket: about $6,000 per person bought a run at roughly 40 available seats [Global Nomads — ePgxCdmE8o8 @ 00:31:34].

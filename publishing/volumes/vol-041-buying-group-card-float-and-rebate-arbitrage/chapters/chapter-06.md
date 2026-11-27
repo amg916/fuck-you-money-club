@@ -74,7 +74,7 @@ Hitting thresholds and scaling spend is its own skill set. Daily Drop admits the
 
 > **INSIDER PRO-TIPS — Squeezing more out of the Capital One business stack**
 > 
-> Small operational moves the practitioners use to pull extra value, control exposure, and reach thresholds faster.
+> Small operational moves the practitioners use to pull extra value, control exposure, and reach thresholds faster. [Ryan Maya — bQr7v1bOiXo @ 00:01:50]
 > - Work the assigned personal banker directly: Ryan Maya keeps his Capital One banker's cell number, reached her at 9:30 at night to fix a card problem, and uses the relationship for new credit lines and loans [Ryan Maya — bQr7v1bOiXo @ 00:02:27].
 > - Generate single-use virtual cards for specific online sites and set a separate limit for each employee card so low spenders carry less at risk [Ask Sebby Business — x9-GMvg8lPA @ 00:03:12].
 > - Spend the $120 Venture X Business credit on Global Entry rather than TSA PreCheck, since Global Entry comes with PreCheck anyway [Daily Drop — aO-QS7hMLE0 @ 00:02:17].
@@ -122,7 +122,7 @@ Economics checks separate operators who profit from those who subsidize the card
 
 > **OPERATOR GATE — Four Checks Before a Spark or Venture X Business Application Goes In**
 > 
-> Each check comes from a loss, a burned approval, or a cash-flow hit the practitioners reported firsthand.
+> Each check comes from a loss, a burned approval, or a cash-flow hit the practitioners reported firsthand. [Just Money Ish — Zu5102EGxLc @ 00:03:44]
 > - Count your Chase 5/24 slots and stacking plans before applying, because Spark pulls all three personal bureaus and its personal reporting adds the card to the 5/24 tally [Just Money Ish — Zu5102EGxLc @ 00:03:20].
 > - Do not swipe what cannot be cleared before the balance reports: a $5,000 charge on a $10,000 line reads as 50% utilization and drops the personal score even with the minimum paid [HowToCredit — NhkTWTt1RKI @ 00:03:46].
 > - Pressure-test the business and write an exit strategy before deploying Spark capital; the $100,000 TikTok-live case failed on both counts and sat at roughly 20% interest [Wholesome Financials — IaYI1caam3s @ 00:07:59].

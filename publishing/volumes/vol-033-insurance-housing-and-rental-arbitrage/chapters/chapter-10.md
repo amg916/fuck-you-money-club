@@ -74,7 +74,7 @@ Insurance compliance runs on paper the operator can produce on demand. Darren Gr
 
 > **INSIDER PRO-TIPS — Leverage Moves From Operators In The Field**
 > 
-> Timing, wording, and sequencing decide whether a landlord signs the addendum or walks away. These are the moves operators say they actually used.
+> Timing, wording, and sequencing decide whether a landlord signs the addendum or walks away. These are the moves operators say they actually used. [LoCasa — VFt0XueZxpE @ 00:06:51]
 > - Send the addendum during the opening negotiation, not at signing, so the owner knows what to expect and never feels pushed into a corner at the closing table [LoCasa — VFt0XueZxpE @ 00:10:50].
 > - If you pitch only traveling nurses and contractors, the clause must say exactly that and you must stand by it, or broaden it to all traveler types so the landlord cannot turn the tables later [LoCasa — VFt0XueZxpE @ 00:01:56].
 > - Line up the subtenant first, then give the owner reasons: Medawar talked an 8,000 ask down to 6,000 with 90 days free rent, tenant improvements at their own cost, and the right to sublease [Cherif Medawar — enwvqXWa1Wk @ 00:02:10].
@@ -122,7 +122,7 @@ The insurance checks are where money is recovered or lost. Envy Property Managem
 
 > **OPERATOR GATE — No Listing Goes Live Until These Four Clear**
 > 
-> Each gate is built from a loss or near-loss the practitioners reported on their own units and files.
+> Each gate is built from a loss or near-loss the practitioners reported on their own units and files. [Short Term Sage - Airbnb, Vacation Rental Host — Z-l9YSGM49I @ 00:05:00]
 > - Written sublease, under-30-day, and platform-listing permission is signed before the first listing goes live; a verbal yes forced LoCasa into a midterm pivot [LoCasa — VFt0XueZxpE @ 00:00:00].
 > - Permission survives a management change: archive the email or signed addendum, because a swapped management company nearly cost two units [Short Term Sage - Airbnb, Vacation Rental Host — Z-l9YSGM49I @ 00:05:20].
 > - Subtenant default is priced in: master rent stays payable and the landlord can evict both parties if the subtenant stops paying [The Real Estate Classroom — 5XzcoZ5NWj4 @ 00:05:41].

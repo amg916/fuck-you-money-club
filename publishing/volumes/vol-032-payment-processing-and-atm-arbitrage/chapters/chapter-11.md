@@ -74,9 +74,9 @@ The enforcement clauses are where the economics get protected. Philip Webb's bre
 
 > **INSIDER PRO-TIPS — Street Leverage Moves**
 > 
-> Small wording, timing and incumbent-displacement plays the operators use to close sites and protect margin.
+> Small wording, timing and incumbent-displacement plays the operators use to close sites and protect margin. [Austin Zaback — gvvB3u1AMMI @ 00:18:24]
 > - Never say 'contract' or 'sign' to an owner; ask them to 'verify the agreement' instead, which Webb says works like a charm [Philip Webb — OHndNgTdq3Y @ 00:01:17]
-> - Announce surcharge raises on the monthly statement with 30 to 60 days notice; across 100 machines only about five push back, and an owner who wants a slice of the raise (say 50 cents to 55) signs a fresh five-year agreement [Philip Webb — FhOgcbeefS0 @ 00:01:33]
+> - Announce surcharge raises on the monthly statement with 30 to 60 days notice; across 100 machines only about five push back, and an owner who wants a slice of the raise (say 50 cents to 55) signs a fresh five-year agreement [Philip Webb — FhOgcbeefS0 @ 00:01:33] [Practical Ecommerce — LjfmC9EATic @ 00:07:15]
 > - Spot an existing machine marked out of service; Otsuji used that non-service sticker as the main selling point to swap in their own box [Chad Otsuji ATM Business — pxCV1SkPnK4 @ 00:04:09]
 > - When a strong site already has a machine, ask what the owner gets per transaction, offer two dollars against their one, then call the incumbent and pay five to ten grand for them to walk before signing a five-year deal [Austin Zaback — gvvB3u1AMMI @ 00:18:24]
 
@@ -122,7 +122,7 @@ Operating economics bite after signing. Zaback's example of a $4 surcharge with 
 
 > **OPERATOR GATE — Kill-Switch Checks Before Any Placement**
 > 
-> Every item below comes from a deal that went sideways for a working operator. Clear all four before a machine leaves the warehouse.
+> Every item below comes from a deal that went sideways for a working operator. Clear all four before a machine leaves the warehouse. [Chad Otsuji ATM Business — pxCV1SkPnK4 @ 00:05:22] [Philip Webb — cH26OWh_YDI @ 00:04:26]
 > - No signed location agreement, no machine: handshake deals leave zero leverage when an owner changes the terms or tells you to get out [Philip Webb — c9guz0-WUZQ @ 00:05:25].
 > - Confirm the real decision maker face to face before pitching terms; an employee or family member relaying messages forces a full restart [Philip Webb — cH26OWh_YDI @ 00:01:40].
 > - Fix your minimum take per transaction before negotiating; Chad Otsuji held at $2 on a $3 surcharge and refused the owner's 50/50 offer [Chad Otsuji ATM Business — pxCV1SkPnK4 @ 00:04:46].

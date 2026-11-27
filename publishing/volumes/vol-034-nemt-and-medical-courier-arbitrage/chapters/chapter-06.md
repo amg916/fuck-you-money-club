@@ -74,7 +74,7 @@ The last mechanic is surviving the gap between applying and getting paid. Geoff 
 
 > **INSIDER PRO-TIPS — Moves that cut quotes, bounces, and wait time**
 > 
-> Four plays practitioners use to keep premiums sane, keep packets moving, and turn insurance and paperwork into leverage.
+> Four plays practitioners use to keep premiums sane, keep packets moving, and turn insurance and paperwork into leverage. [Nemiton — qijT2a0o9VE @ 00:01:10] [Nemiton — qijT2a0o9VE @ 00:03:44]
 > - Never tell an insurance agent you do 'medical transportation' if you only move prescriptions or sealed specimens; the agent hears passengers and wheelchairs and the quote goes through the roof, so spell out cargo, radius, and no passengers [Giganomic Era — wJcNFJjkNwA @ 00:03:53].
 > - Build the entire document folder before submitting anything and check every name, address, and number for exact matches; one afternoon of checking saves a month of waiting [Nemiton — qijT2a0o9VE @ 00:03:44].
 > - Buy errors and omissions before the lab asks, then sit down with the client and explain how it protects them and their patients, using it as a sales tool instead of a line item [Medical Courier Connection — 0eV-OzFHmX8 @ 00:27:25].
@@ -122,11 +122,11 @@ On the courier side, the losses come from uninsured exposure. Brian Jungeberg ex
 
 > **OPERATOR GATE — Four Checks Before The First Paid Trip Or Delivery**
 > 
-> Each check below traces to a loss or near-loss a practitioner reported firsthand. Clear all four before a vehicle rolls on paid work.
+> Each check below traces to a loss or near-loss a practitioner reported firsthand. Clear all four before a vehicle rolls on paid work. [Geoff Cole — dLgmDQavyEU @ 00:05:01]
 > - Medicaid enrollment is confirmed in writing before any trip you expect to bill; trips run before confirmation never get paid [Geoff Cole — dLgmDQavyEU @ 00:00:31].
 > - State transportation authority registration such as CPUC is filed and active, because the Medicaid office and the transport authority are separate doors and skipping one means shutdown and 5,000 to 25,000 dollar fines [Nemiton — qijT2a0o9VE @ 00:05:15].
 > - Commercial auto is bound and any hired and non-owned policy keeps defense outside the limits, so a costly defense does not cut a 1 million dollar limit in half [Medical Courier Connection — 0eV-OzFHmX8 @ 00:23:41].
-> - Billing software is set up and the state and broker submission windows are understood before the first trip, since 50 to 100 unbilled trips pile up fast once you hit go [MJ Business Academy — OH1QaUPvJ8k @ 00:06:57].
+> - Billing software is set up and the state and broker submission windows are understood before the first trip, since 50 to 100 unbilled trips pile up fast once you hit go [MJ Business Academy — OH1QaUPvJ8k @ 00:06:57]. [Motivational Charles — pFLQ24hu-Ac @ 00:00:35]
 
 ---
 

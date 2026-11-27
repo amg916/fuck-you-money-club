@@ -73,7 +73,7 @@ Make the recovery message easy to recognize and the payment update easy to finis
 
 > **INSIDER PRO-TIPS — Small recovery details the practitioners explicitly use**
 > 
-> Churnkey emphasizes attention and fewer unnecessary messages; RonBuilds adds a profitability check to retargeting.
+> Churnkey emphasizes attention and fewer unnecessary messages; RonBuilds adds a profitability check to retargeting. [Churnkey — O51fzGSuixY @ 00:02:25]
 > - Enable the pre-email payment attempt on later Churnkey messages: a successful charge suppresses the unnecessary email. The immediate first email cannot use this option. [Churnkey — B-tr3MgFk_s @ 00:10:19]
 > - Churnkey suggests two or three sender names and explicitly allows fictitious names, while reporting that recognizable founders, CEOs, or marketing personalities produce the strongest opens and clicks. [Churnkey — B-tr3MgFk_s @ 00:15:22]
 > - Keep recovery email copy to two or three sentences, make the payment button prominent, and place later-message discounts in the subject line when using them. [Churnkey — B-tr3MgFk_s @ 00:12:28]
@@ -121,7 +121,7 @@ Keep the economics and evidence checks attached to the recovery work. Ryan Floyd
 
 > **OPERATOR GATE — Checks that keep the recovery work tied to the actual problem**
 > 
-> Use the practitioners' own failure checks for activation, automation, prediction, and customer economics.
+> Use the practitioners' own failure checks for activation, automation, prediction, and customer economics. [Business Beast Mode — iGqudu6WmHs @ 00:05:09]
 > - Check whether the proposed activation event distinguishes retained users from departing users; RonBuilds warns that an event everyone performs is not proof of activation. [RonBuilds — FtbQGH3sZ3c @ 00:16:11]
 > - Inspect the generated payment-status condition and unsuccessful branch; Ecom Mastery describes the AI-built workflow as a skeleton with configuration still needed. [Ecom Mastery — op7llsNLoJQ @ 00:10:54]
 > - Keep future cancellation information out of prediction inputs, test on later renewals, and retain the existing usage rule if the model cannot beat it. [Gamify Data — SFcHnbb87E8 @ 00:00:31] [Gamify Data — SFcHnbb87E8 @ 00:01:01]

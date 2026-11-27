@@ -68,11 +68,11 @@ For Delaware County's live estate index, Rachel Ezzell Berry teaches a separate 
    - Five-minute genealogy follows Jacob Slough's handwritten index entry to book A, page 204, and distinguishes that book-and-page route from Belmont County's case-number organization. [Five-minute genealogy — hsFQHg-SMN4 @ 00:02:08]
 4. Inspect adjacent pages and preserve the return path
    - Read around the hit and save the document with its source information.
-   - Knox downloads the image and transcription with the source citation, retains the hyperlink, and reminds researchers to move both forward and backward through the surrounding pages. [Genealogy TV — zIOhXZZxDDM @ 00:12:28]
+   - Knox downloads the image and transcription with the source citation, retains the hyperlink, and reminds researchers to move both forward and backward through the surrounding pages. [Genealogy TV — zIOhXZZxDDM @ 00:12:28] [GenealogyMagazine — DjxOkXDU2cY @ 00:02:54]
 
 > **INSIDER PRO-TIPS — Use the index as a set of directions**
 > 
-> These are the practitioners' small retrieval moves: preserve results, change record books, retain citations, and inspect the names around the target.
+> These are the practitioners' small retrieval moves: preserve results, change record books, retain citations, and inspect the names around the target. [Genealogy TV — zIOhXZZxDDM @ 00:11:08]
 > - Open promising results in new tabs so the original result list remains available while you inspect documents. [Genealogy TV — zIOhXZZxDDM @ 00:06:36]
 > - Use the breadcrumb above an Ancestry image to expose other record types in the same county collection, including referenced dockets and journals. [Ancestry — lOmly79G2Tk @ 00:02:41]
 > - Copy FamilySearch's Information-tab citation into the image description when bringing an image into Ancestry; the saved URL avoids another browse. [Five-minute genealogy — hsFQHg-SMN4 @ 00:03:31]
@@ -118,7 +118,7 @@ Retrieval has a price and a clock, while a thick estate file need not contain mo
 
 > **OPERATOR GATE — Checks before calling the search finished**
 > 
-> The practitioners' stopping checks concern surviving records, search coverage, actual images, and retrieval timing—not the appearance of a single name hit.
+> The practitioners' stopping checks concern surviving records, search coverage, actual images, and retrieval timing—not the appearance of a single name hit. [BYU Library Family History Center — Gwcf300h1sA @ 00:04:47]
 > - Check the collection's scope and date range before interpreting absence; Brown explicitly warns that record sets are not necessarily complete. [BYU Library Family History Center — Gwcf300h1sA @ 00:34:12]
 > - Verify office hours, lunch closures, and special genealogy inquiry times before traveling; GenealogyMagazine recounts a friend's unsuccessful long-distance visit caused by restricted research hours. [GenealogyMagazine — DjxOkXDU2cY @ 00:02:54]
 > - Check both the packet and the separate will book in the Jackson County arrangement described by the Midwest Genealogy Center presenter. [Mid-Continent Public Library — uAcku9kesK4 @ 00:32:38]

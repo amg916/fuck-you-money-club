@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-AXS and back-office ticketing operators converge on hard rules: the phone app holds the entry credential, the purchase email controls whether inventory appears, and any trustworthy transfer voids the old QR code. AXS cannot push tickets straight into Ticketmaster, so practitioners list on StubHub or SeatGeek or sell and rebuy, and delivery-method changes go only through live chat. PromoTix runs shared inventory caps, daisy-chained price tiers, will-call comps, and a 5% or 10% organizer fee hidden inside the service fee line. Logitix One pushes inventory to marketplaces through mass edit, mass apply, and one-click activation, while s-ticket and Zippykind cover door scans, refunds, and 1,000-row imports. The split: Guide Gurus describes an AXS-to-SeatGeek claim-code transfer, while AidensGotGuides treats cross-platform moves as resale workarounds. [AidensGotGuides — xEM0K5YLBZk @ 00:02:09] [PromoTix — IdHpcPxQTfU @ 00:10:46]
+AXS and back-office ticketing operators converge on hard rules: the phone app holds the entry credential, the purchase email controls whether inventory appears, and any trustworthy transfer voids the old QR code. AXS cannot push tickets straight into Ticketmaster, so practitioners list on StubHub or SeatGeek or sell and rebuy, and delivery-method changes go only through live chat. PromoTix runs shared inventory caps, daisy-chained price tiers, will-call comps, and a 5% or 10% organizer fee hidden inside the service fee line. Logitix One pushes inventory to marketplaces through mass edit, mass apply, and one-click activation, while s-ticket and Zippykind cover door scans, refunds, and 1,000-row imports. The split: Guide Gurus describes an AXS-to-SeatGeek claim-code transfer, while AidensGotGuides treats cross-platform moves as resale workarounds. [AidensGotGuides — xEM0K5YLBZk @ 00:02:09] [PromoTix — IdHpcPxQTfU @ 00:10:46] [Zippykind — OaCa2-zmCe8 @ 00:00:51]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ For brokers running inventory across marketplaces, Logitix product manager Marty
 
 > **INSIDER PRO-TIPS — Box Office, Comp, and Broadcast Moves the Operators Actually Use**
 > 
-> Small configuration choices decide whether free tickets leak onto the market, whether door lines move, and whether inventory ever reaches buyers on the marketplaces.
+> Small configuration choices decide whether free tickets leak onto the market, whether door lines move, and whether inventory ever reaches buyers on the marketplaces. [PromoTix — IdHpcPxQTfU @ 00:33:47]
 > - Issue guest-list comps and contest-winner tickets as will call so the guest gets notified without a QR code and must show ID at the door, which Royall says stops free tickets being resold and flooding the market against your own sales [PromoTix — IdHpcPxQTfU @ 00:33:47]
 > - On a box office sale, answer no to the check-in prompt when the buyer is entering later so the items stay checked out and can be scanned at arrival; answer yes only when they walk straight in [PromoTix — IdHpcPxQTfU @ 00:29:26]
 > - For a split party, tap the missing seat to leave it out and admit the rest; the rescan shows amber for the remaining seat, and every door phone stays in step because the list updates every few seconds [Brian Jones — 4Ddm_7kF3nc @ 00:04:26]
@@ -122,7 +122,7 @@ Inside the back office, the traps are small interface states that cost money if 
 
 > **OPERATOR GATE — Pre-Sale and Pre-Event Fulfillment Gate**
 > 
-> Run these four checks before committing AXS inventory to a buyer or a marketplace. Each one comes straight from a failure the practitioners hit or warned about: blocked cross-platform moves, locked delivery methods, duplicated barcodes, and edits that never went live.
+> Run these four checks before committing AXS inventory to a buyer or a marketplace. Each one comes straight from a failure the practitioners hit or warned about: blocked cross-platform moves, locked delivery methods, duplicated barcodes, and edits that never went live. [Fastweigh — SqgRdPpIv_I @ 00:01:21] [IdHpcPxQTfU @ 00:22:35]
 > - Confirm the exit route before selling AXS seats to a Ticketmaster-bound buyer, because direct cross-platform transfers between AXS and Ticketmaster are generally not supported [AidensGotGuides — xEM0K5YLBZk @ 00:02:09].
 > - Lock the delivery method early, since it is predetermined by the venue and changes only happen through a live chat agent who takes a while to respond [Simply Finance — s7E1Yc3RoQc @ 00:00:19].
 > - Move tickets by platform transfer, never by emailed PDF, so the original QR code is canceled and a new one is issued to the new registered owner [PromoTix — IdHpcPxQTfU @ 00:22:09].

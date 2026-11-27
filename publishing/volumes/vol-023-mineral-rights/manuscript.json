@@ -412,7 +412,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "How Operators Squeeze the Numbers",
-            "body": "Four moves the practitioners use to avoid getting priced on the wrong number or sold at the wrong time.",
+            "body": "Four moves the practitioners use to avoid getting priced on the wrong number or sold at the wrong time. [Matt Sands — 3AnqzZSRGtg @ 00:11:29] [3AnqzZSRGtg @ 00:04:23]",
             "items": [
               "On unleased minerals, ask the buyer which royalty rate the offer assumes; if the going rate is 15-20% against their 12.5%, there is negotiation room [Matt Sands — iVFjOPF8JW0 @ 00:14:51]",
               "Run the sum check on every tract: Ann plus Bob plus Carl has to equal the lease royalty, and if it doesn't, go back to the deeds [LMJ Land Services — IBxLIQjDNto @ 00:02:02]",
@@ -579,7 +579,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Do not price, sign, or sell until these four checks clear",
-            "body": "Every gate below comes from a loss, reversal, or bottleneck the practitioners hit in live deals and title work.",
+            "body": "Every gate below comes from a loss, reversal, or bottleneck the practitioners hit in live deals and title work. [Steven Hatcher | Minerals Guy — WZxmCcTgeWk @ 00:03:16]",
             "items": [
               "Reconcile every owner's decimal back to the lease royalty, and pull the deeds whenever the sum misses [LMJ Land Services — IBxLIQjDNto @ 00:02:02].",
               "Convert every offer to dollars per net royalty acre and ask which royalty rate the buyer assumed [Matt Sands — iVFjOPF8JW0 @ 00:14:51].",
@@ -911,7 +911,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "26fefba6130c54d1"
+      "revision": "8cc26bb5efd4ff0e"
     },
     {
       "id": "Q2",
@@ -1026,7 +1026,7 @@
           "heading": "Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "In Texas the workhorse is the Railroad Commission GIS viewer. Sands says to Google 'Texas rrc GIS' or open it from rc.texas.gov, ignore the district regions, then either zoom down to block and section or hit the magnifying-glass search and choose Surveys [gFgW6n9nb-c @ 00:03:38]. Inputs are county plus survey name, block and section, or the abstract number; most deeds omit the abstract, so once you find it, write it down (A112 in the demo) for faster repeat searches. The legend reads: a line through the symbol is a plugged oil well, a solid green dot is producing, a red starburst is gas, and a hollow blue circle is a permit. For API lookups, drop the leading '42' and enter the 3-digit county code plus the 5-digit well ID, 8 digits total [gFgW6n9nb-c @ 00:08:29]. Blue Mesa runs the same viewer on Glascock County abstract 792 with no block or section needed, flags an 'H' suffix as a horizontal well, and warns production data runs a couple of months behind [PAfHHmByY2I @ 00:02:09]. Tracy Lenz, a petroleum engineer and certified mineral appraiser, stresses Texas is not a PLSS state, so tracts read survey, block, section; quarter calls like SW/4 of SE/4 are read backwards, and appraisal-district maps confirm which way is north [yEKUUQ-zkaU @ 00:10:43].",
-            "Oklahoma and North Dakota take more clicks. Williams calls Oklahoma 'trickier'; the path is OCC, Divisions, Oil & Gas Conservation, then the OCC Well Data Finder map, searched by section in STR format such as '01 11N 02W' [GS_N0TTrBPY @ 00:05:27]. On the demo tract the NW/4 of Sec 1-11N-2W has no surface location, yet the Roller 1-36H bottom hole sits in Sec 1, and the 480-acre horizontal unit yields a decimal of net mineral acres divided by 480 times the lease royalty rate. Official production lives in the Oklahoma Tax Commission OkTAP PUN search, the severance-tax record: drop state code '35,' use county 109, oil product code 1 and gas code 5; the demo pulls 1,343.43 bbl for September 2023 [GS_N0TTrBPY @ 00:13:44]. North Dakota paywalls its data through dmr.nd.gov: the GIS viewer is free, Basic adds permits, plats, well files, and production for $50 a year, and Advanced adds pooling and spacing orders, downloads, and hearing audio [1HDBzjGoDdc @ 00:16:47]. Sands' free workaround is a WellDatabase account, which shows production view-only a couple of days behind, and co-founder John Farrell says the free Lite plan carries well headers, production, permits, completions, frac, construction, and formations [EDD6HaFdEzE @ 00:20:59].",
+            "Oklahoma and North Dakota take more clicks. Williams calls Oklahoma 'trickier'; the path is OCC, Divisions, Oil & Gas Conservation, then the OCC Well Data Finder map, searched by section in STR format such as '01 11N 02W' [GS_N0TTrBPY @ 00:05:27]. On the demo tract the NW/4 of Sec 1-11N-2W has no surface location, yet the Roller 1-36H bottom hole sits in Sec 1, and the 480-acre horizontal unit yields a decimal of net mineral acres divided by 480 times the lease royalty rate. Official production lives in the Oklahoma Tax Commission OkTAP PUN search, the severance-tax record: drop state code '35,' use county 109, oil product code 1 and gas code 5; the demo pulls 1,343.43 bbl for September 2023 [GS_N0TTrBPY @ 00:13:44]. North Dakota paywalls its data through dmr.nd.gov: the GIS viewer is free, Basic adds permits, plats, well files, and production for $50 a year, and Advanced adds pooling and spacing orders, downloads, and hearing audio [1HDBzjGoDdc @ 00:16:47]. Sands' free workaround is a WellDatabase account, which shows production view-only a couple of days behind, and co-founder John Farrell says the free Lite plan carries well headers, production, permits, completions, frac, construction, and formations [EDD6HaFdEzE @ 00:20:59]. [Matt Sands — GS_N0TTrBPY @ 00:08:36]",
             "Paid research gets rationed hard. Sands and Williams say county services charge per download or per page, so search for free and buy only chain-of-title instruments: mineral, quitclaim and warranty deeds, leases, assignments, ratifications, and memoranda, skipping mortgages and refinances as noise [u4xA0UNrxQs @ 00:12:41]. When the work goes to a professional, a landman starts around $600 a day and a limited title search runs about a week and roughly $3,000. Sands' WellDatabase play is to pay one month of Essential at $250 for decline curve analysis, then downgrade, replacing a $600 to $800 consultant; Farrell adds that Essential exports up to 10,000 wells and that an owner facing a buyer should upgrade for just that month [EDD6HaFdEzE @ 00:03:52]. For digitizing old paper, Sands converted a 50-year-old Exhibit A into Excel with AI, computing fractions like 1/12 times 1/160, but insists on spot-checking because early ChatGPT invented case law that 'didn't exist' [NkT15qxxGYM @ 00:14:34]. Hatcher's map recipe on the free Louisiana GIS stacks townships, sections, roads, Haynesville units, wells without busy serial labels, then bottom holes and bores, which on the 120-acre FJ tract exposed 6 wells in Sec 1 and 4 in Sec 2 [5hXDw_OFeQc @ 00:08:12]."
           ],
           "table": {
@@ -1085,7 +1085,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Reading the public data like an auditor",
-            "body": "The state sites hand you raw numbers that do not match a royalty statement line for line. These are the adjustments and checks the practitioners run before trusting any figure.",
+            "body": "The state sites hand you raw numbers that do not match a royalty statement line for line. These are the adjustments and checks the practitioners run before trusting any figure. [Matt Sands — gFgW6n9nb-c @ 00:25:08]",
             "items": [
               "RRC gas volumes are wet gas while royalty statements show dry gas plus NGLs after shrinkage, so treat the commission figure as an approximation and expect paid volume to be lower [Matt Sands — gFgW6n9nb-c @ 00:27:03].",
               "Texas reports production at the lease level, so add up the wells yourself and read the disposition column for sold volume; April 2012 showed 1,990 bbl produced but 1,905 sold [Matt Sands — gFgW6n9nb-c @ 00:25:22].",
@@ -1244,7 +1244,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before you sign, upload or trust a number",
-            "body": "Each gate comes straight from a loss, near-miss or warning the practitioners hit firsthand while locating and inventorying minerals.",
+            "body": "Each gate comes straight from a loss, near-miss or warning the practitioners hit firsthand while locating and inventorying minerals. [National Association of Royalty Owners — o8FqhVu6MNM @ 00:04:48]",
             "items": [
               "Before signing anything, verify which rights the document affects and who the contact actually represents; leasing is not selling [National Association of Royalty Owners — o8FqhVu6MNM @ 00:00:33].",
               "Before trusting an alert or a nearby pad, pull the permit and plat and confirm the first take point and lateral footage fall inside your tract [Matt Sands — gFgW6n9nb-c @ 00:13:20].",
@@ -1560,7 +1560,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "e5233c3dcd533f46"
+      "revision": "65adee09836ca125"
     },
     {
       "id": "Q3",
@@ -1598,7 +1598,7 @@
           "value": "3/16 x 5/40 = .0234375 ('really 2% rather than 18%')",
           "confidence": "attributed_practitioner_claim",
           "context": "Allocation math showing what a 3/16 royalty owner with 5 acres in a 40-acre pooled unit actually receives.",
-          "source": "[behoge13 — le24nqd0H0M @ 00:13:55]"
+          "source": "[behoge13 — le24nqd0H0M @ 00:13:55] [W5PjbHVyvWU @ 00:21:28]"
         },
         {
           "label": "Haynesville Peak Lease Bonus",
@@ -1734,10 +1734,10 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "What the lease paper hides",
-            "body": "Practitioners repeatedly found the real terms in strike-outs, addenda and clause wording that owners skim past.",
+            "body": "Practitioners repeatedly found the real terms in strike-outs, addenda and clause wording that owners skim past. [Steven Hatcher | Minerals Guy — hZZNvuvGfkc @ 00:02:04]",
             "items": [
-              "On a post-1990 lease that shows 1/8, check for strike-outs and addenda; a 1998 Jim Wells County lease had 1/8 struck and replaced with 1/5, and a 2012 Ohio addendum's 19% overrode the printed 12.5% [Tracy Lenz — HGUBxgz_6Ak @ 00:22:21]",
-              "A recorded memorandum of lease hides the terms; ask the operator or back-calculate the royalty from 3 of the 4 variables on the check [Tracy Lenz — HGUBxgz_6Ak @ 00:13:01]",
+              "On a post-1990 lease that shows 1/8, check for strike-outs and addenda; a 1998 Jim Wells County lease had 1/8 struck and replaced with 1/5, and a 2012 Ohio addendum's 19% overrode the printed 12.5% [Tracy Lenz — HGUBxgz_6Ak @ 00:22:21] [Tracy Lenz — HGUBxgz_6Ak @ 00:13:01]",
+              "A recorded memorandum of lease hides the terms; ask the operator or back-calculate the royalty from 3 of the 4 variables on the check [Tracy Lenz — HGUBxgz_6Ak @ 00:13:01] [HGUBxgz_6Ak @ 00:08:05]",
               "Compare competing offers through the Lease Price Report, discounted for NARO members, and the Mineral Rights Forum; county clerk records show royalty rates but a memorandum does not [Matt Sands — xiP5PiaaYKE @ 00:09:06]",
               "A 'gas well' or 'gas only' shut-in clause does not cover oil wells or low oil prices: 'If it's actually an oil well, no, you can't shut it in' [Energy Law Professor — 7sPTlHr4F7A @ 00:12:56]"
             ]
@@ -1774,7 +1774,7 @@
           "heading": "Section 3: Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
             "The sharpest split on lease economics is how hard to push bonus versus royalty. Energy Law Professor models a $1.5M bonus stacked on a 25% royalty for a $16.5M landowner take, and flags that a zero or low bonus signals the company is not serious about drilling [WBGDgooXnq8 @ 00:22:32]. Matt Sands comes at it from the other direction: target a bonus of roughly the mineral value divided by 2 or 3, so $3,000 per net mineral acre in value points to about $1,000 an acre in bonus, but never trade royalty rate away to fatten that check [xiP5PiaaYKE @ 00:06:17]. Sands calls that swap short-sighted because mineral value moves in direct proportion to the royalty rate, and ranks no post-production deduction, marketable-product language as the biggest single win, especially in gas plays [xiP5PiaaYKE @ 00:06:37]. Steven Hatcher | Minerals Guy sets the ceiling for big blocks: on roughly 5,000 acres, a 1/4 gross, cost-free royalty is about as good as it gets, paired with top-of-market bonus, depth severance, a well commitment, and possibly a continuous drilling clause [hZZNvuvGfkc @ 00:00:23]. The operator read: bonus is a seriousness signal and a one-time payday, while royalty rate and deduction language compound for the life of the wells.",
-            "Leverage depends on tract size, and practitioners disagree on whether holding out pays. Steven Hatcher | Minerals Guy says an 800lb gorilla can sit tight and wait for the landman to come back, but a 5-acre owner inside a 1,280-acre unit has little leverage because the operator can force pool the tract or exclude it, so that owner should benchmark terms against neighbors [hZZNvuvGfkc @ 00:01:50]. Energy Law Professor reads Texas law as tilted toward the small owner: in Carson v. Railroad Commission, the Texas Supreme Court judged fairness from the standpoint of the offeree at the time of the offer, favored small tracts, and allowed more than an acreage share [W5PjbHVyvWU @ 00:08:46]. Other states run zoning-like pooling with no small-tract exception, which strips that edge away [W5PjbHVyvWU @ 00:12:47]. Alice Hog of behoge13 counts 39 of 50 states with force pooling, notes Texas applies it very rarely, and flips the leasing math: an unleased owner who stands in as the fourth working-interest owner gets 25% versus 18% as a lessor [le24nqd0H0M @ 00:38:59]. The alternative playbook is to skip the lease entirely, but that only works for an owner who can carry well costs or swallow the penalty that comes with being carried.",
+            "Leverage depends on tract size, and practitioners disagree on whether holding out pays. Steven Hatcher | Minerals Guy says an 800lb gorilla can sit tight and wait for the landman to come back, but a 5-acre owner inside a 1,280-acre unit has little leverage because the operator can force pool the tract or exclude it, so that owner should benchmark terms against neighbors [hZZNvuvGfkc @ 00:01:50]. Energy Law Professor reads Texas law as tilted toward the small owner: in Carson v. Railroad Commission, the Texas Supreme Court judged fairness from the standpoint of the offeree at the time of the offer, favored small tracts, and allowed more than an acreage share [W5PjbHVyvWU @ 00:08:46]. Other states run zoning-like pooling with no small-tract exception, which strips that edge away [W5PjbHVyvWU @ 00:12:47]. Alice Hog of behoge13 counts 39 of 50 states with force pooling, notes Texas applies it very rarely, and flips the leasing math: an unleased owner who stands in as the fourth working-interest owner gets 25% versus 18% as a lessor [le24nqd0H0M @ 00:38:59]. The alternative playbook is to skip the lease entirely, but that only works for an owner who can carry well costs or swallow the penalty that comes with being carried. [le24nqd0H0M @ 00:28:31]",
             "Where the royalty is measured is the next fault line. Steven Hatcher | Minerals Guy separates at-the-well royalties, which let the lessee deduct processing, treating, marketing, and transportation, from a cost-free royalty that bars gathering, processing, and transportation deductions [b97Q2qy5uEo @ 00:10:30]. Tracy Lenz shows the old-form version in a 1970 Weld County, Colorado lease from Beaver Mesa: 1/8 at the mouth of the well, with post-production costs applied [HGUBxgz_6Ak @ 00:08:05]. Energy Law Professor shows that even the value base splits by state: in a 2001 Texas case the contract price was $8 per mcf, market value was $2, and the landowner got $2; Kansas, Montana, North Dakota, and West Virginia follow that majority rule while Oklahoma's Tara (1981) sits in the minority [dM8LufO_Emg @ 00:16:19]. The same professor maps a parallel split on what holds a lease: Oklahoma lets capability of production hold it so the shut-in payment is for the lessor's benefit, Louisiana keeps it alive pending written notice, and Texas under Stanolind says capability alone does not hold [7sPTlHr4F7A @ 00:09:00]. Read the state and the measuring point together before comparing any two royalty rates."
           ],
           "table": {
@@ -1836,7 +1836,7 @@
           "heading": "Section 4: Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
             "Termination traps are the costliest failures. Energy Law Professor walks through Freeman v. Magnolia (Texas, 1943), where a late shut-in payment killed the lease because the words 'while royalty is so paid' created a condition, and a 'covenants aren't conditions' clause did not rescue the lessee: 'because the royalty wasn't paid, that condition's not met, the lease expires' [7sPTlHr4F7A @ 00:07:22]. The same professor warns that gas-well or gas-only shut-in language does not cover oil wells or low oil prices: 'If it's actually an oil well, no, you can't shut it in' [7sPTlHr4F7A @ 00:12:56]. In Rogers v. Osborne (Texas 1953), a well that never produced and was not a dry hole fell between both savings clauses, could not carry shut-in royalty because it was not capable of production, and the second well failed because the end-of-term sentence lacked the word 'additional'; the professor adds that courts read these clauses literally and harshly [aPa6sCIUG-M @ 00:04:46]. Alex Ottewell puts the field version bluntly: production must continue monthly, and after 90 days without paying quantities the lease can be lost and the wells must be plugged [VTx53sL4jRk @ 00:00:39]. Check the calendar before the lessee does.",
-            "Pooling arithmetic burns owners who read only the royalty fraction. Alice Hog of behoge13 runs it: a 3/16 royalty (.1875) times a 5/40 tract share (.125) yields .0234375, 'really 2% rather than 18%' [le24nqd0H0M @ 00:13:55]. Hog also flags how pooling breaks: in Amoco v. Underwood (1977), carving a sliver of a 2,252-acre lease into a 643-acre unit was bad faith, a lease without a pooling clause does not hold, and when Sunoco pooled for gas and found oil the lease was not held [le24nqd0H0M @ 00:24:00]. The force-pooled owner who sits on the election paper gets the default, a deemed lease at $300 per acre and 1/8, while choosing to be carried means a 300% penalty, $18M of production on a $6M well before payout, with reworks resetting the clock [le24nqd0H0M @ 00:37:31]. Michele Johnson of LMJ Land Services catches the reverse trap in acquisitions: a Pugh clause limits what a well or unit can hold, so lease three covering the S/2 SE/4 of Section 59, 80 acres, may keep only the 40 acres inside the unit, because 'a lease can be alive and still be much smaller than the lease form says' [sLCs9xQypFE @ 00:00:40]. Buyers assuming the whole lease is held are pricing acreage that may already be released.",
+            "Pooling arithmetic burns owners who read only the royalty fraction. Alice Hog of behoge13 runs it: a 3/16 royalty (.1875) times a 5/40 tract share (.125) yields .0234375, 'really 2% rather than 18%' [le24nqd0H0M @ 00:13:55]. Hog also flags how pooling breaks: in Amoco v. Underwood (1977), carving a sliver of a 2,252-acre lease into a 643-acre unit was bad faith, a lease without a pooling clause does not hold, and when Sunoco pooled for gas and found oil the lease was not held [le24nqd0H0M @ 00:24:00]. The force-pooled owner who sits on the election paper gets the default, a deemed lease at $300 per acre and 1/8, while choosing to be carried means a 300% penalty, $18M of production on a $6M well before payout, with reworks resetting the clock [le24nqd0H0M @ 00:37:31]. Michele Johnson of LMJ Land Services catches the reverse trap in acquisitions: a Pugh clause limits what a well or unit can hold, so lease three covering the S/2 SE/4 of Section 59, 80 acres, may keep only the 40 acres inside the unit, because 'a lease can be alive and still be much smaller than the lease form says' [sLCs9xQypFE @ 00:00:40]. Buyers assuming the whole lease is held are pricing acreage that may already be released. [behoge13 — le24nqd0H0M @ 00:20:31]",
             "Paper traps and outright scams round out the failures. Steven Hatcher | Minerals Guy warns against just signing the landman's form because leases can run 20, 30, or 50 years and your kids may live with the document [b97Q2qy5uEo @ 00:02:33]. Tracy Lenz shows why the paper matters: a 1999 memorandum of lease hides the terms, a 2012 Monroe County, Ohio addendum at 19% overrides the printed 12.5%, and any post-1990 lease showing 1/8 needs a check for strike-outs and addenda [HGUBxgz_6Ak @ 00:22:21]. Matt Sands fields a caller whose number traced to a hospital and warns of fake term royalty deeds that convey all future royalties just before wells are drilled, at cents on the dollar, such as $3,000 offered against $50 a year in checks: 'if it seems too good to be true, it probably is' [xiP5PiaaYKE @ 00:12:49]. On the operator side, Sands describes a landman fraud case where the operator kept title to elderly investors' interests and paid only distribution reports; the fix was a litigator rather than a general oil and gas attorney, often on contingency at a 30% cut of recovered damages, with 'trust but verify' as the standing rule [5Cx7zTkAJdw @ 00:11:11]. Every one of these losses started with paper nobody pulled and read. [xiP5PiaaYKE @ 00:15:00]"
           ],
           "table": {
@@ -1895,10 +1895,10 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before the lease, the election, or the sale",
-            "body": "Each gate below maps to a loss a practitioner watched happen: a lease expiring on a late payment, a pooled decimal far below the headline fraction, a default election, and a cents-on-the-dollar deed.",
+            "body": "Each gate below maps to a loss a practitioner watched happen: a lease expiring on a late payment, a pooled decimal far below the headline fraction, a default election, and a cents-on-the-dollar deed. [Energy Law Professor — 7sPTlHr4F7A @ 00:07:22]",
             "items": [
               "Confirm every shut-in royalty payment lands on time, because a late payment under 'while royalty is so paid' language terminated the lease in Freeman v. Magnolia [Energy Law Professor — 7sPTlHr4F7A @ 00:07:22].",
-              "Run royalty rate times tract share before valuing a pooled interest; 3/16 on a 5/40 tract is really 2% rather than 18% [behoge13 — le24nqd0H0M @ 00:13:55].",
+              "Run royalty rate times tract share before valuing a pooled interest; 3/16 on a 5/40 tract is really 2% rather than 18% [behoge13 — le24nqd0H0M @ 00:13:55]. [W5PjbHVyvWU @ 00:21:28]",
               "Make the force-pooling election in writing before the deadline, or default into a deemed lease at $300 per acre and 1/8 [behoge13 — le24nqd0H0M @ 00:37:31].",
               "Pull deeds, leases, and assignments before answering any unsolicited term royalty deed offer, since these convey all future royalties just before drilling at cents on the dollar [Matt Sands — xiP5PiaaYKE @ 00:12:49]."
             ]
@@ -2227,7 +2227,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "ffa73f1c850212dc"
+      "revision": "0ef5ae5465043b5e"
     },
     {
       "id": "Q4",
@@ -2241,7 +2241,7 @@
       "subtitle": "Three-step NRI calculation, gross working interest, operator NRI after royalties and overrides, AAPL study-guide situations with NPRIs, pooled-unit acreage problems, and undivided co-tenant interests with different royalties",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Landmen and mineral owners working these numbers agree on one spine: before a lease the mineral owner holds 100% working interest and 100% net revenue interest; after the lease the lessee takes 100% of the WI and the lessor keeps only the royalty fraction. From there every division-order decimal is built by multiplication: royalty times mineral interest times tract acres over unit acres. Matt Sands turns 16 net acres in a 1,280-acre DSU at a 15% royalty into .001875 and a roughly $937 three-month check estimate. Alyce Hoge and the Land Training drills show 1/8 leaving the operator 0.875 and 3/16 leaving 0.8125, with overrides and NPRIs carved out further. UHD's instructor insists on a lease-level check-and-balance, while Land Training leans on Excel fill-down and summing back to the tract share. [Matt Sands — Yy7az5T7_vs @ 00:11:24] [wUqopw4hh2o @ 00:04:21] [Yy7az5T7_vs @ 00:18:14]",
+      "executive_summary": "Landmen and mineral owners working these numbers agree on one spine: before a lease the mineral owner holds 100% working interest and 100% net revenue interest; after the lease the lessee takes 100% of the WI and the lessor keeps only the royalty fraction. From there every division-order decimal is built by multiplication: royalty times mineral interest times tract acres over unit acres. Matt Sands turns 16 net acres in a 1,280-acre DSU at a 15% royalty into .001875 and a roughly $937 three-month check estimate. Alyce Hoge and the Land Training drills show 1/8 leaving the operator 0.875 and 3/16 leaving 0.8125, with overrides and NPRIs carved out further. UHD's instructor insists on a lease-level check-and-balance, while Land Training leans on Excel fill-down and summing back to the tract share. [Matt Sands — Yy7az5T7_vs @ 00:11:24] [wUqopw4hh2o @ 00:04:21] [Yy7az5T7_vs @ 00:18:14] [eZU5hvGcngg @ 00:12:21]",
       "key_metrics": [
         {
           "label": "Owner NRI in Bakken DSU example",
@@ -2257,7 +2257,7 @@
           "value": "About $937",
           "confidence": "attributed_practitioner_claim",
           "context": "10,000 barrels in the first three months, based on averaging nearby Bakken wells, at $50 per barrel times the .001875 NRI.",
-          "source": "[Matt Sands — Yy7az5T7_vs @ 00:15:38]"
+          "source": "[Matt Sands — Yy7az5T7_vs @ 00:15:38] [Yy7az5T7_vs @ 00:13:41]"
         },
         {
           "label": "Going-rate well cost carried by the lessee",
@@ -2401,7 +2401,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Shortcuts and tells the practitioners lean on",
-            "body": "Small habits that keep a division-order decimal honest before anyone signs or cashes a check.",
+            "body": "Small habits that keep a division-order decimal honest before anyone signs or cashes a check. [Matt Sands — Yy7az5T7_vs @ 00:11:24]",
             "items": [
               "Watch for 'produced and saved' in any conveyance: it signals a royalty, not minerals, so the grantee is an NPRI holder and the mineral owner's NRI shrinks once a lease is signed [Land Training www.landtraining.net — JVbDAxk_YTU @ 00:01:03].",
               "Do not answer 9.5% when no lease exists yet: David simply owns 100% of the minerals subject to Charlie's 3% NPRI until a lease royalty is set [Land Training www.landtraining.net — HkEK5QVZAJ0 @ 00:04:30].",
@@ -2560,7 +2560,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Do not release a decimal to the pay deck until these four clear",
-            "body": "Every gate below comes from a mistake or warning a practitioner reported while working live WI and NRI numbers.",
+            "body": "Every gate below comes from a mistake or warning a practitioner reported while working live WI and NRI numbers. [UHD Continuing and Professional Education — oHKF06pFkh0 @ 00:08:28]",
             "items": [
               "Recompute every division order decimal from NMA, DSU acres, and royalty rate, and challenge the operator if your number does not match [Matt Sands — Yy7az5T7_vs @ 00:12:22].",
               "Never take mineral interest from the face of the lease; confirm it on the lease purchase report [Land Training www.landtraining.net — wUqopw4hh2o @ 00:02:40].",
@@ -2575,10 +2575,10 @@
       "action_checklist": [
         "Multiply gross tract acreage by your decimal interest to get net mineral acres, and order a title search if the decimal is unknown [Matt Sands — Yy7az5T7_vs @ 00:06:19].",
         "Pull the drilling spacing unit size from the state oil and gas commission GIS map by turning on the DSU layer for your section [Matt Sands — Yy7az5T7_vs @ 00:07:46].",
-        "Read the royalty clause on the first page of the lease and convert fractions like 1/8 or 1/5 to decimals [Matt Sands — Yy7az5T7_vs @ 00:10:11].",
+        "Read the royalty clause on the first page of the lease and convert fractions like 1/8 or 1/5 to decimals [Matt Sands — Yy7az5T7_vs @ 00:10:11]. [Yy7az5T7_vs @ 00:01:35]",
         "Build an Excel sheet with royalty, mineral interest, tract acres, and unit acres columns, then drag the formula down every owner row [Land Training www.landtraining.net — wUqopw4hh2o @ 00:10:21].",
         "Subtract any override from the operator's 0.875 before reporting its NRI, as in 0.875 minus 0.03 equals 0.845 [Land Training www.landtraining.net — B5fBIyi1-hw @ 00:05:00].",
-        "Estimate the royalty check as barrels times price times NRI, as in 10,000 barrels times 50 dollars times .001875 equals about 937 dollars, and dig deeper if the actual check differs significantly [Matt Sands — Yy7az5T7_vs @ 00:15:38]."
+        "Estimate the royalty check as barrels times price times NRI, as in 10,000 barrels times 50 dollars times .001875 equals about 937 dollars, and dig deeper if the actual check differs significantly [Matt Sands — Yy7az5T7_vs @ 00:15:38]. [Matt Sands — Yy7az5T7_vs @ 00:12:22]"
       ],
       "statutory_citations": [
         {
@@ -2892,7 +2892,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "621f01b1edd2678e"
+      "revision": "26c8afe60a76336f"
     },
     {
       "id": "Q5",
@@ -2906,7 +2906,7 @@
       "subtitle": "What division orders may contain and what you can strike (Texas and Oklahoma), checking the decimal before signing, converting royalty fractions to decimals, the money decimal, and barrel-to-check royalty math",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Mineral-rights practitioners treat the division order as the operator's statement of your decimal interest, not a lease amendment, and agree that the decimal gets rebuilt before anything is signed: net mineral acres divided by unit acres times lease royalty rate. Matt Sands runs 160/1280 x 18.75% to 0.0234375; Royalty Clerk, NARO, Steven Hatcher and Mineral View run parallel checks and tell owners to demand the operator's working in writing when numbers diverge. The W-9 goes back no matter what to dodge roughly 28% backup withholding. The split is over the paper itself: Blue Mesa Minerals swaps in the NADOA model form, which nearly all of about 130 operators accept, while Oklahoma attorney Richard Winblad says never sign even that form, citing Hull v. Sun Refining, attorney fees, and 12% compounded interest on late pay. [Royalty Clerk — blbomhUd0sA @ 00:02:22] [UHD Continuing and Professional Education — QKj_eILAG2k @ 00:10:24] [W3POOsq6ka0 @ 00:01:31]",
+      "executive_summary": "Mineral-rights practitioners treat the division order as the operator's statement of your decimal interest, not a lease amendment, and agree that the decimal gets rebuilt before anything is signed: net mineral acres divided by unit acres times lease royalty rate. Matt Sands runs 160/1280 x 18.75% to 0.0234375; Royalty Clerk, NARO, Steven Hatcher and Mineral View run parallel checks and tell owners to demand the operator's working in writing when numbers diverge. The W-9 goes back no matter what to dodge roughly 28% backup withholding. The split is over the paper itself: Blue Mesa Minerals swaps in the NADOA model form, which nearly all of about 130 operators accept, while Oklahoma attorney Richard Winblad says never sign even that form, citing Hull v. Sun Refining, attorney fees, and 12% compounded interest on late pay. [Royalty Clerk — blbomhUd0sA @ 00:02:22] [UHD Continuing and Professional Education — QKj_eILAG2k @ 00:10:24] [W3POOsq6ka0 @ 00:01:31] [Land Training www.landtraining.net — wUqopw4hh2o @ 00:08:57]",
       "key_metrics": [
         {
           "label": "Pooled-Unit Decimal Benchmark",
@@ -2914,7 +2914,7 @@
           "value": "0.0234375 (160 net mineral acres / 1,280-acre unit x 18.75% royalty)",
           "confidence": "attributed_practitioner_claim",
           "context": "Worked example of the exact number that should appear on the division order for every well in a two-section horizontal spacing unit under a 3/16 lease.",
-          "source": "[Matt Sands — tJr4jiz31fw @ 00:15:50]"
+          "source": "[Matt Sands — tJr4jiz31fw @ 00:15:50] [Royalty Clerk — blbomhUd0sA @ 00:02:22]"
         },
         {
           "label": "Cost of a Half-Size Decimal",
@@ -3011,7 +3011,7 @@
             "The dollar stakes justify the drill. Mineral View models a well grossing $100,000 a month: a correct 0.015625 decimal is worth $1,562.50 before taxes and deductions, while an order showing roughly half, 0.0078125, pays about $781.25, a gap of $9,375 a year and $187,500 over a simplified 20-year illustration [KYu7M4t5LAk @ 00:02:08]. Royalty Clerk shows how small errors compound: on 10,000 barrels at $70, the right 0.0097656 decimal pays $683.59, but a decimal 2.7 percent low pays $665, leaving the owner $18.59 short every month on oil alone [blbomhUd0sA @ 00:02:22]. Payment timing is the other negotiable lever. Sands says Oklahoma owners can elect a $25 minimum threshold so small or declining wells keep producing regular checks instead of one annual payment once a $100 threshold is hit [tJr4jiz31fw @ 00:03:59]. Richard Winblad goes further, saying Oklahoma owners with proceeds between $25 and $100 can request monthly payment. Royalty Clerk lays out the Texas clock: first payment from a new well within 120 days after the end of the month of first sale, then oil within 60 days and gas within 90, late-pay interest at two points above the New York Fed lending rate, and once-a-year payment allowed when $100 or less is owed [SAMqfyu0Ovo @ 00:05:23]."
           ],
           "table": {
-            "caption": "Formulas, conversions and checkpoints the practitioners run [Land Training www.landtraining.net — 6w9YvetItDc @ 00:08:46]",
+            "caption": "Formulas, conversions and checkpoints the practitioners run",
             "headers": [
               "Mechanic or Input",
               "Exact Figure or Method",
@@ -3066,7 +3066,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Shortcuts the Pros Use on the Decimal",
-            "body": "Fast moves that surface a wrong decimal or a bad clause before the order goes back in the mail.",
+            "body": "Fast moves that surface a wrong decimal or a bad clause before the order goes back in the mail. [Steven Hatcher | Minerals Guy — Z_HlEDh8-rw @ 00:07:42]",
             "items": [
               "When your number misses, ask the operator for the one or two redacted title opinion pages that mention your interest; Sands says operators sometimes share them and they show exactly how the decimal was built [Matt Sands — tJr4jiz31fw @ 00:24:58].",
               "Run the math backward: if the reverse calculation credits you with 20 acres instead of 40, call the operator's land department and work it out before signing [Steven Hatcher | Minerals Guy — Z_HlEDh8-rw @ 00:08:30].",
@@ -3225,7 +3225,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Hard Checks Before the Division Order Goes Back in the Mail",
-            "body": "Practitioners who have been burned by clawbacks, deduction clauses, withholding and pay deck errors run these four checks before any signature leaves the house.",
+            "body": "Practitioners who have been burned by clawbacks, deduction clauses, withholding and pay deck errors run these four checks before any signature leaves the house. [Richard Winblad — iD4uCjptCXM @ 00:03:22] [DN-VIoSmyF0 @ 00:02:14]",
             "items": [
               "Do not sign until your rebuilt decimal matches; if it does not, call the division order department and tell them they made a mistake or convince you that you are wrong [NARO — W3POOsq6ka0 @ 00:02:47].",
               "Kill any clause that makes you liable for the operator's errors or its legal fees, and any cost-deduction language that contradicts a cost-free lease [Blue Mesa Minerals — SfX6ycoYg24 @ 00:03:12].",
@@ -3557,7 +3557,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "48eec8b82b3be48c"
+      "revision": "27aee635efb86620"
     },
     {
       "id": "Q6",
@@ -3673,7 +3673,7 @@
           "paragraphs": [
             "Reading land starts with the survey grid. The Landman Class instructor teaches Oklahoma off an initial point about 6 miles west of Davis, with townships of 6 by 6 miles holding 36 sections of about 640 acres each, numbered from the northeast corner [ibeQr-rDmZ4 @ 00:05:47]. To locate T14N R13E, count 14 times 6 miles north and 13 times 6 miles east, and always convert to feet at 5,280 per mile because \"they want feet always.\" In a legal description, two directional modifiers mean a quarter and one means a half [ibeQr-rDmZ4 @ 00:13:48]. The northern and western correction rows (sections 1-6, 18, 19, 30, 31) hold lots of roughly 40 acres plus or minus, Section 6 is a double correction, and lot acreage should always be checked against the 1870s BLM survey. Plot descriptions right-to-left, largest unit first, and treat a semicolon as the break between tracts [ibeQr-rDmZ4 @ 00:38:40]; deliverables go out as Excel plats. On conveyances, Cosme's worked example is the one to memorize: if John Smith owns 1/6 of the NW quarter and deeds \"an undivided one half interest\" to Kevin Baker, Smith is left with nothing and Baker takes the full 1/6, but \"one half of my interest\" leaves each with 1/12 [-fWjBQtg9r4 @ 00:00:46].",
             "For records, Paul Cones of Courthouse Direct in Houston walks through a paid stack with hard prices. A Reeves County legal-description search returned 439 results for $63.90, built as a $20 base plus $0.10 per record, and Cones admits that a zero-result screen \"typically means you probably entered the information in the wrong box and that's what I did\" [822U1_i8V5Q @ 00:20:42]. Party-name searches are free, indexes are free to view, and charges run per image view rather than per page. File Viewer runs $100 a month for 300 views and $0.50 per view after that, or a $50 daily pass covering 100 records or 24 hours, whichever comes first; heavy users pulling more than 200 documents a month can take Texas Volume Plus at $0.50 per document against a $200 monthly minimum [822U1_i8V5Q @ 00:55:28]. Title plants cost $500 a month plus $50 per user, with Reeves County at $1,000 a month. The free Lease Alert sends 2-3 emails a week, and a spike of 500 leases marks where the action is [822U1_i8V5Q @ 00:43:31]. Beyond Texas, Clint Gust points to the paid Weld County online recorder, okcountyrecords.com for a fee, and a plain Google search of \"county, state, property records\" [zoP-dgL5D7M @ 00:37:41].",
-            "Curative runs on a clock and a price list. Clint Gust quotes about 1-2 weeks for clean title and 3-5 weeks for nasty chains reaching back to the early 1900s, with a working ballpark of \"two weeks to four weeks\" [zoP-dgL5D7M @ 00:11:42]. Ambiguous instruments get a corrective instrument, or alternatively a stipulation of interest and cross-conveyance [zoP-dgL5D7M @ 00:16:22]. Affidavits of heirship will not pass marketable title on their own in Colorado or Wyoming, yet in hot areas operators lease the heirs anyway, carry the risk, and demand probate or a heirship determination before paying. Matt Sands prices the alternative: a simple probate runs about $3,000-4,000, which can exceed the value of a 0.1 net-acre interest [sB8BNPnN_Os @ 00:14:16]. State rules swing the math. A Texas affidavit becomes definitive evidence 5 years after recording, not after death; Oklahoma wants 10 years on file and no will for marketable title; Colorado wants 20 years on record; and Texas-only muniment of title requires no unpaid debts and a filing within 4 years of death. The shortcut both Sands and Williams endorse is the \"cheat code\": ask the operator or division order analyst exactly what document and language they will accept before drafting anything [sB8BNPnN_Os @ 00:16:13]."
+            "Curative runs on a clock and a price list. Clint Gust quotes about 1-2 weeks for clean title and 3-5 weeks for nasty chains reaching back to the early 1900s, with a working ballpark of \"two weeks to four weeks\" [zoP-dgL5D7M @ 00:11:42]. Ambiguous instruments get a corrective instrument, or alternatively a stipulation of interest and cross-conveyance [zoP-dgL5D7M @ 00:16:22]. Affidavits of heirship will not pass marketable title on their own in Colorado or Wyoming, yet in hot areas operators lease the heirs anyway, carry the risk, and demand probate or a heirship determination before paying. Matt Sands prices the alternative: a simple probate runs about $3,000-4,000, which can exceed the value of a 0.1 net-acre interest [sB8BNPnN_Os @ 00:14:16]. State rules swing the math. A Texas affidavit becomes definitive evidence 5 years after recording, not after death; Oklahoma wants 10 years on file and no will for marketable title; Colorado wants 20 years on record; and Texas-only muniment of title requires no unpaid debts and a filing within 4 years of death. The shortcut both Sands and Williams endorse is the \"cheat code\": ask the operator or division order analyst exactly what document and language they will accept before drafting anything [sB8BNPnN_Os @ 00:16:13]. [ibeQr-rDmZ4 @ 00:32:13]"
           ],
           "table": {
             "caption": "Street-level tools, prices, and rules practitioners quote for running and curing title",
@@ -3725,7 +3725,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Desk-Level Edges From the Title Room",
-            "body": "Small habits the speakers use to avoid wasted search fees, missed tracts, and rejected curative.",
+            "body": "Small habits the speakers use to avoid wasted search fees, missed tracts, and rejected curative. [Matt Sands — sB8BNPnN_Os @ 00:22:57]",
             "items": [
               "Treat a zero-result search as an input error first; Cones hit exactly that by typing data into the wrong box [CourthouseAcademy — 822U1_i8V5Q @ 00:20:42].",
               "Scan every deed for the words \"of my interest\" before computing fractions, because a grantor can only deed out what they have [Sebastian Cosme — -fWjBQtg9r4 @ 00:01:35].",
@@ -3884,11 +3884,11 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Stop-checks before a run sheet, lease or check goes out the door",
-            "body": "Every gate below comes from a loss, reversal or near-miss the practitioners lived through. Clear all four before committing money, signatures or a division order decimal.",
+            "body": "Every gate below comes from a loss, reversal or near-miss the practitioners lived through. Clear all four before committing money, signatures or a division order decimal. [Steven Hatcher | Minerals Guy — ifwy0MQE0b4 @ 00:00:21] [Steven Hatcher | Minerals Guy — p0bOEBxdOFs @ 00:02:38]",
             "items": [
               "No fraction leaves the desk as a guess; work every interest in fractions and verify it, because the firm has watched four hundred thousand and half-million dollar mistakes cost clients [Landman Class — ibeQr-rDmZ4 @ 00:35:50].",
               "Confirm mineral owner permission on every tract in the drilling unit before the bit turns, because drilling through unleased tracts is trespass and the operator must know whom to pay [Steven Hatcher | Minerals Guy — ifwy0MQE0b4 @ 00:01:36].",
-              "Price curative against the interest before filing anything: a simple probate at about $3,000 to $4,000 can exceed the value of a 0.1 net-acre interest [Matt Sands — sB8BNPnN_Os @ 00:14:16].",
+              "Price curative against the interest before filing anything: a simple probate at about $3,000 to $4,000 can exceed the value of a 0.1 net-acre interest [Matt Sands — sB8BNPnN_Os @ 00:14:16]. [CourthouseAcademy — 822U1_i8V5Q @ 00:21:12]",
               "Never edit a signed instrument to fix a missing capacity; go back and re-obtain the signature, as Jessup did on a missing trustee capacity [Susan Jessup — sldaaowniGM @ 00:32:23]."
             ]
           }
@@ -4216,7 +4216,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "20ee30fe6c87b7d3"
+      "revision": "7037e809af270a64"
     },
     {
       "id": "Q7",
@@ -4390,7 +4390,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Cost and surveillance moves operators actually use",
-            "body": "Four field-tested edges pulled from rig floors, frac sites, pilot surveillance and core libraries.",
+            "body": "Four field-tested edges pulled from rig floors, frac sites, pilot surveillance and core libraries. [Hart Energy — KynEhshipEg @ 00:07:34]",
             "items": [
               "Run a cheaper air rig for every vertical section on the pad and save the big horizontal rig for the laterals; Range calls the vertical rigs more cost efficient than the larger rigs that drill the horizontals [Range Resources Corporation — 8M30VzyjEpk @ 00:11:39]",
               "Reverse an existing pipeline to power the rig on field gas: scrub liquids out in wet gas areas, run it through a conversion kit in place of diesel, and cut fuel cost because the gas is cheaper [Range Resources Corporation — 8M30VzyjEpk @ 00:19:26]",
@@ -4549,7 +4549,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Capital Goes Downhole",
-            "body": "Each gate below comes from a loss, near-miss, or blind spot practitioners hit in the field. Clear all four before committing rig days, frac spreads, or compressor horsepower.",
+            "body": "Each gate below comes from a loss, near-miss, or blind spot practitioners hit in the field. Clear all four before committing rig days, frac spreads, or compressor horsepower. [Energy Window Insights — aY0LJMEZzZo @ 00:00:58] [Whitson Academy — r0aIro_ccSI @ 00:18:12]",
             "items": [
               "Freeze the decline-curve baseline before the first injection cycle touches any connected well, then measure uplift at the tank level instead of the single well [Whitson Academy — r0aIro_ccSI @ 00:14:03].",
               "Monitor intermediate casing pressure through every injection cycle, because heat and conduction can push it up and lead to casing failure [Whitson Academy — r0aIro_ccSI @ 00:18:50].",
@@ -4881,7 +4881,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "1844f125805eda64"
+      "revision": "c3017ab02b14afd0"
     },
     {
       "id": "Q8",
@@ -4996,7 +4996,7 @@
           "heading": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
             "The fitting work is done in software, within set constraints. Matt Sands describes the two levers: initial decline sets the steepness, and the b-factor sets the bend, usually between 0 and 2. A b of 1 is harmonic decline, and a b of 0 is exponential [VYytHJ0lMVw @ 00:19:57]. For a DIY run he points to Well Database on a one-month subscription. He caps b below 1.3 and sets an 8% terminal decline, then exports to Excel and multiplies by the owner's decimal interest. He calls 8% 'a good conservative number for most wells.' Danomics applies a similar constraint set in its Flows tool: Di left open, b bounded at 0-1.3, and a qi factor of 2x the maximum observed rate. On the 1.3 bound, the presenter adds, 'I'm not saying that is the correct value.' The tool declines roughly 4,000 wells in seconds and exports qi, Di, and b to CSV [gleafhkBQWg @ 00:03:45]. The choice of start method matters. Max is the default, First decline handles capacity-limited, choked gas wells, and Best fit suits late-time PDP packages. KAPPA Engineering's CITRINE excludes early flowback before fitting and weights rate against cumulative production in the regression objective. It then compares hyperbolic, Duong, and power-law exponential fits side by side to bracket an EUR range and exports the results in an Aries-compatible format [tPB4O0ryZww @ 00:03:47].",
-            "Where the curve ends is an economics question, not a geology one. TopDogEngineer defines breakeven as oil rate times oil price, plus oil rate times GOR times gas price, minus operating cost, equals zero. He derives GOR from the derivative of cumulative gas with respect to cumulative oil, substitutes the Arps cumulative equation, and solves with Excel Solver [4mzbNb16NQc @ 00:03:24]. He starts from a $3.35 gas price, multiplies it by a 7/8 NRI, and subtracts severance and ad valorem taxes, for a net of about $2.067 per Mcf. The run lands on an economic rate of 140.3 bbl/month; below that rate, in his words, 'we're losing money' [4mzbNb16NQc @ 00:08:25]. Mergers & Inquisitions builds the forward model in Excel. Inputs are a 10 MMcfe/d IP, a 60% initial decline, and a hyperbolic formula with a log-based D factor. Decline is set to MAX(formula, terminal) so it never drops below 5%. Production is set to MIN(prior production times one minus decline, EUR minus cumulative), for a total of 14.25 Bcfe [2tJpxiIqFSM @ 00:06:44]. With $4.7M of D&C capex, his version produced a 113% IRR and a $15M NPV10. The company's own figures were 124% and $6.3M, and he attributes the gap to a different curve shape [2tJpxiIqFSM @ 00:15:17]. A different bend gives a very different answer. [2tJpxiIqFSM @ 00:18:02]",
+            "Where the curve ends is an economics question, not a geology one. TopDogEngineer defines breakeven as oil rate times oil price, plus oil rate times GOR times gas price, minus operating cost, equals zero. He derives GOR from the derivative of cumulative gas with respect to cumulative oil, substitutes the Arps cumulative equation, and solves with Excel Solver [4mzbNb16NQc @ 00:03:24]. He starts from a $3.35 gas price, multiplies it by a 7/8 NRI, and subtracts severance and ad valorem taxes, for a net of about $2.067 per Mcf. The run lands on an economic rate of 140.3 bbl/month; below that rate, in his words, 'we're losing money' [4mzbNb16NQc @ 00:08:25]. Mergers & Inquisitions builds the forward model in Excel. Inputs are a 10 MMcfe/d IP, a 60% initial decline, and a hyperbolic formula with a log-based D factor. Decline is set to MAX(formula, terminal) so it never drops below 5%. Production is set to MIN(prior production times one minus decline, EUR minus cumulative), for a total of 14.25 Bcfe [2tJpxiIqFSM @ 00:06:44]. With $4.7M of D&C capex, his version produced a 113% IRR and a $15M NPV10. The company's own figures were 124% and $6.3M, and he attributes the gap to a different curve shape [2tJpxiIqFSM @ 00:15:17]. A different bend gives a very different answer. [2tJpxiIqFSM @ 00:18:02] [nn1juJ3_-WA @ 00:05:58]",
             "The royalty-side arithmetic is just as mechanical. Mr. Business walks through a check. Ten net mineral acres in a 640-acre unit is 1.5625%; at a 20% royalty, that gives a 0.3125% NRI. Ninety thousand barrels at $70 grosses $6.3M, so the owner receives about $19,700, or roughly $18,500 after an assumed 5-6% in combined taxes [8gaFGCKNpnk @ 00:07:11]. Applying his decline of 90k, 48k, 35k, 28k, and 24k barrels, five years total about $49k gross, with more than 40% of it in year one. Matt Sands gives a shortcut for mature producing assets: average the last three months of royalty and multiply by 50-70x, or up to 100x in hot areas. He prices a full engineering valuation at 2-4 hours of work, about $400-800 [86mQK92f7Bg @ 00:29:36]. In his example, a $10-15k per acre offer on 5 acres might really be worth $20-30k per acre. ComboCurve screened the Haynesville down to 2,022 wells that passed its vintage, lateral, proppant, and production filters. The medians were a b of 0.94, a Di of 59, payout in 19 months at flat $70/$3.25, an NPV10 of $5.8 million, and an IRR of 52% [k4f-XlIpXZU @ 00:19:20]. Those medians are benchmarks a buyer's offer can be measured against before anyone signs. [8gaFGCKNpnk @ 00:12:28] [nn1juJ3_-WA @ 00:05:58] [VYytHJ0lMVw @ 00:19:57] [hIerB5MQ52U @ 00:10:06] [Mergers & Inquisitions / Breaking Into Wall Street — 2tJpxiIqFSM @ 00:05:28]"
           ],
           "table": {
@@ -5055,7 +5055,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Clean the Fit Before You Trust Any Number",
-            "body": "The curve is only as good as the data window and constraints behind it. These are the settings and checks the practitioners apply before a forecast reaches a valuation.",
+            "body": "The curve is only as good as the data window and constraints behind it. These are the settings and checks the practitioners apply before a forecast reaches a valuation. [Francis Ramos II — u3kTgNXLIGI @ 00:02:28]",
             "items": [
               "Use the First decline start method for capacity-limited, choked gas wells instead of the default Max start [Danomics — gleafhkBQWg @ 00:03:04]",
               "Move the start-time marker to exclude early flowback data before running any hyperbolic regression [KAPPA Engineering — tPB4O0ryZww @ 00:01:54]",
@@ -5214,7 +5214,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Checks Before Pricing, Budgeting or Selling a Royalty",
-            "body": "Every gate below comes from a trap practitioners hit or watched owners hit: inflated first checks, curves fit to bad data, garbage inputs, and irreversible sales.",
+            "body": "Every gate below comes from a trap practitioners hit or watched owners hit: inflated first checks, curves fit to bad data, garbage inputs, and irreversible sales. [Matt Sands — VYytHJ0lMVw @ 00:38:39]",
             "items": [
               "Do not budget off the first check: it covers one to five months of production, and the next single-month check can run a third or a sixth of it [Eckard Enterprises | Oil & Gas Investing — nn1juJ3_-WA @ 00:08:21].",
               "No forecast without 18 to 24 months of unrestricted production; curtailed, waterflooded or CO2 wells break standard decline curve analysis [Matt Sands — VYytHJ0lMVw @ 00:35:19].",
@@ -5546,7 +5546,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "5b84a56cc518db24"
+      "revision": "d44082b1d1eeeef8"
     },
     {
       "id": "Q9",
@@ -5720,7 +5720,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Moves the operators use to protect margin",
-            "body": "Small sequencing and timing choices that the buyers and advisors say move the final number.",
+            "body": "Small sequencing and timing choices that the buyers and advisors say move the final number. [Matt Sands — y5etlsUEcO0 @ 00:25:18]",
             "items": [
               "Hire the landman only after a signed purchase and sale agreement, then adjust the price to the net acres actually found [Cashflow Ninja — uhffuS4DlLQ @ 00:34:38].",
               "Pull mineral deeds recorded in the past 6-12 months to identify active end buyers and research each one's model, such as PE-backed funds [Matt Sands — y5etlsUEcO0 @ 00:32:43].",
@@ -5819,7 +5819,7 @@
         {
           "heading": "Section 4: Firsthand Failure Modes, Traps & Economics Checks",
           "paragraphs": [
-            "Title is where practitioners have already watched real money disappear. The Modern Land Investor host spent roughly $3,000 to $4,000 on a mineral-rights attorney to learn severance, parked the severed minerals in a separate entity without researching them, and never earned a dime from them [1c2UBDuXhrk @ 00:02:33]. Matt Sands spells out why diligence is non-negotiable on that same episode: no title company will insure minerals, title runs from patent to present, 640 gross acres can shrink to a quarter net acre, and a $6,000 quiet-title suit on a quarter NMA means pass or pay very little [1c2UBDuXhrk @ 00:57:36]. On Cashflow Ninja, Sands adds fraudulent deeds to the threat list and corroborates every claimed ownership interest against operator title opinions and actual royalty checks [uhffuS4DlLQ @ 00:30:04]. For sellers, the same defects cut the other way: in MRP 310 Sands reports that defects lower offers, cures such as a determination of heirship or reopened probate sit on the critical path to closing, and sellers can negotiate a split of the curative cost [y5etlsUEcO0 @ 00:20:51]. Run title before money moves, or price every defect directly into the offer.",
+            "Title is where practitioners have already watched real money disappear. The Modern Land Investor host spent roughly $3,000 to $4,000 on a mineral-rights attorney to learn severance, parked the severed minerals in a separate entity without researching them, and never earned a dime from them [1c2UBDuXhrk @ 00:02:33]. Matt Sands spells out why diligence is non-negotiable on that same episode: no title company will insure minerals, title runs from patent to present, 640 gross acres can shrink to a quarter net acre, and a $6,000 quiet-title suit on a quarter NMA means pass or pay very little [1c2UBDuXhrk @ 00:57:36]. On Cashflow Ninja, Sands adds fraudulent deeds to the threat list and corroborates every claimed ownership interest against operator title opinions and actual royalty checks [uhffuS4DlLQ @ 00:30:04]. For sellers, the same defects cut the other way: in MRP 310 Sands reports that defects lower offers, cures such as a determination of heirship or reopened probate sit on the critical path to closing, and sellers can negotiate a split of the curative cost [y5etlsUEcO0 @ 00:20:51]. Run title before money moves, or price every defect directly into the offer. [1c2UBDuXhrk @ 00:16:39]",
             "The second failure cluster is development that never arrives or decays faster than modeled. Troy Eckard warns that a single-zone position leaves no residual value once it depletes, and that an undercapitalized 'Johnny come lately' operator may wait about two years for each well to pay out, stretching four to twelve analog wells across 10 to 20 years [S-yENwSQhi0 @ 00:02:19]. Matt Sands flags that operators may never drill permitted wells and that new wells can underperform the analogs used to price them, so the fix is diversification across states, basins and commodities [uhffuS4DlLQ @ 00:27:16]. On Modern Land Investor, Sands adds that an oil-price crash can cancel drilling plans outright, that a property where nothing will happen is a 'goat pasture,' and that one winner has to pay for three or four duds [1c2UBDuXhrk @ 00:31:45]. Blue Mesa Minerals quantifies the decline trap from the auction desk: a new well's revenue can fall to maybe 10% within a year, and $1,000 a month can become $200 a year later [vogFrTHuYiY @ 00:07:40]. Any buyer underwriting off a first-month check without a decline curve is paying peak price for a fading stream.",
             "The final cluster is the paper itself. Steven Hatcher tells owners to throw away unsolicited mail resembling a check, legal agreement or deed, notes that sending deed-like mailers is illegal in several jurisdictions, and lists evasive identity, no online presence and high-pressure tactics as red flags [WIqkczvqoz0 @ 00:06:12]. The MRP 70 episode with Justin Williams warns that buyers forced to make assumptions will make them in their own favor, which is why an independent consultant or engineer at $600 to $800 per property is pitched as the way to level the playing field [RR2BlQf14H8 @ 00:06:55]. MRP 310 puts the PSA risk bluntly, 'it takes one sentence, Matt, to sign away far more than what you were anticipating,' with royalties in suspense the named target, and Sands adds that leasing at 12% instead of 25% in Reeves, Lea or Eddy counties halves the property's value before any sale [y5etlsUEcO0 @ 00:21:04]. Blue Mesa Minerals closes the loop: no escrow companies will go near mineral rights, so the sale is a signed deed against a wire in a 'Wild Wild West' market, and Sands separately insists on getting paid before handing over the deed [vogFrTHuYiY @ 00:02:21]. [y5etlsUEcO0 @ 00:27:04]"
           ],
@@ -5879,7 +5879,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Pre-Close Kill Switches",
-            "body": "Stop the deal if any of these practitioner-reported traps is live on either side of the table.",
+            "body": "Stop the deal if any of these practitioner-reported traps is live on either side of the table. [Steven Hatcher | Minerals Guy — ehsvjfRcJIM @ 00:05:33]",
             "items": [
               "Do not spend on a landman until a signed purchase and sale agreement is in hand, then adjust price to the net acres actually found [Cashflow Ninja — uhffuS4DlLQ @ 00:34:38].",
               "Trash unsolicited mail that looks like a check, legal agreement or deed, and walk from any buyer who is evasive, invisible online or using high-pressure tactics [Steven Hatcher | Minerals Guy — WIqkczvqoz0 @ 00:05:35].",
@@ -6195,7 +6195,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "52805ab22dfea615"
+      "revision": "4e284e1ad9481863"
     },
     {
       "id": "Q10",
@@ -6209,7 +6209,7 @@
       "subtitle": "Percentage and cost depletion, intangible drilling cost deductions, working vs. royalty interest risk and tax treatment, property taxes on minerals, tax strategies for royalty owners, inheritance issues, affidavits of heirship, and family wealth transfer",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree on the split that drives every tax and inheritance decision. Royalty owners pay no drilling costs and shelter 15% of gross royalties through percentage depletion. Working interest owners fund wells and write off 65-85% of the ticket as intangible drilling costs against ordinary income. The street mechanics run through Schedule E depletion lines, a tax ID on file with every operator to stop roughly 30% withholding, cost-depletion appraisals costing a couple thousand dollars, and Texas affidavits of heirship recorded in every county to release suspended royalties. The disagreements are sharp. IDC percentages range from 65-80% up to 100%, royalty 1031 eligibility is contested, and working interest reporting splits between K-1 and Schedule C. Troy Eckard calls drilling mandatory above $300-500K of income, while Tracy Lenz says non-op owners are stuck in the middle. [Tracy Lenz — mHolW0RfGQ0 @ 00:08:06] [TfG5auc0OXc @ 00:04:31] [z9gHz7FYvRk @ 00:14:19]",
+      "executive_summary": "Practitioners agree on the split that drives every tax and inheritance decision. Royalty owners pay no drilling costs and shelter 15% of gross royalties through percentage depletion. Working interest owners fund wells and write off 65-85% of the ticket as intangible drilling costs against ordinary income. The street mechanics run through Schedule E depletion lines, a tax ID on file with every operator to stop roughly 30% withholding, cost-depletion appraisals costing a couple thousand dollars, and Texas affidavits of heirship recorded in every county to release suspended royalties. The disagreements are sharp. IDC percentages range from 65-80% up to 100%, royalty 1031 eligibility is contested, and working interest reporting splits between K-1 and Schedule C. Troy Eckard calls drilling mandatory above $300-500K of income, while Tracy Lenz says non-op owners are stuck in the middle. [Tracy Lenz — mHolW0RfGQ0 @ 00:08:06] [TfG5auc0OXc @ 00:04:31] [z9gHz7FYvRk @ 00:14:19] [41VgsNOdrto @ 00:24:04]",
       "key_metrics": [
         {
           "label": "Percentage Depletion Rate on Gross Royalties",
@@ -6369,7 +6369,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Depletion and filing moves the practitioners use",
-            "body": "Four execution edges, drawn from the speakers' own filing and depletion workflows, that most owners leave on the table.",
+            "body": "Four execution edges, drawn from the speakers' own filing and depletion workflows, that most owners leave on the table. [Tracy Lenz — NYvxAlVlAmQ @ 00:22:40] [NYvxAlVlAmQ @ 00:32:53]",
             "items": [
               "Mix depletion methods property by property. Lenz says you do not have to use the same method for each property, so you can run cost depletion on a freshly inherited asset with newly drilled wells and percentage depletion elsewhere [Tracy Lenz — NYvxAlVlAmQ @ 00:22:40].",
               "Percentage depletion keeps running after basis hits zero ('It doesn't stop when your basis is gone'), while cost depletion stops at zero [Tracy Lenz — NYvxAlVlAmQ @ 00:46:35].",
@@ -6528,7 +6528,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four checks before cash moves",
-            "body": "Each gate below comes from a loss, freeze, or penalty a named practitioner reported firsthand. Clear all four before you sign, sell, or wait on a check.",
+            "body": "Each gate below comes from a loss, freeze, or penalty a named practitioner reported firsthand. Clear all four before you sign, sell, or wait on a check. [Passive Income MD — 41VgsNOdrto @ 00:24:04]",
             "items": [
               "Confirm a W-9 and tax ID are on file with every operator before the first check, or expect roughly 30% withheld [Matt Sands — _MHogbd2xzU @ 00:16:53].",
               "Before taking on any non-op working interest, price plugging and abandonment at $30,000 to $40,000 per well and the roughly 300% non-consent penalty [Tracy Lenz — mHolW0RfGQ0 @ 00:09:41]. [Tracy Lenz — mHolW0RfGQ0 @ 00:08:06]",
@@ -6860,7 +6860,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "a5d1843cfdc49101"
+      "revision": "fade40d8dad65a03"
     },
     {
       "id": "Q11",
@@ -6906,7 +6906,7 @@
           "value": "About $350,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Alpha Seven Energy's estimate of the cost avoided by tying new permitted horizontals into existing surface facilities on its Roberts County acreage.",
-          "source": "[Alpha Seven Energy — gjm7ZmMazmc @ 00:07:02]"
+          "source": "[Alpha Seven Energy — gjm7ZmMazmc @ 00:07:02] [gjm7ZmMazmc @ 00:08:39]"
         }
       ],
       "sections": [
@@ -6974,9 +6974,9 @@
         {
           "title": "2. Exact Street Mechanics, Tools & Numbers: Dockets, Permit Files, and Hard Permit Conditions",
           "paragraphs": [
-            "Hearings are won or lost in the filing layer before anyone testifies. The RRC CASES portal handles hearing requests, pre-hearing requests, appearance slips, and e-consent. Users can search by the last 4 digits of a docket number, the 8-digit case number, the operator, or the district. Dockets route to Legal Enforcement and Hearings, and the help line is 512-463-7158 [dgKvg8N8xd8 @ 00:00:41]. Missing a deadline is not always fatal. Fox moved to exclude Sporich's rebuttal because NMOGA filed it September 19 against a September 15 deadline and identified no direct testimony, yet the hearing officer declined to exclude it [gfqoliQ78bk @ 01:27:18]. Examiners do police scope hard. In the Devon versus Perian special docket, the examiner limited further Third Bone Spring testimony and denied a bid to recall Curry as 'not rebuttal.' The examiner then set a notice update for November 5, amended exhibits for the 12th to 14th, and closing arguments for the 25th [Gyi9ijeMNgA @ 01:29:20]. On appeal the clock tightens further. The Texas First Court of Appeals gave Oasis Pipeline and Penn Virginia 20 minutes each, with the appellant reserving 5 for rebuttal. The argument turned on whether 'seller's gas supply' covered frozen wellheads during Winter Storm Uri [oigm_h7P_sc @ 00:06:46].",
-            "Alpha Seven Energy's walk-through is the cleanest street-level permit audit taught. First, pull the W-1 drilling permit and its API number, then locate the well and its offsets on the RRC GIS viewer [gjm7ZmMazmc @ 00:04:22]. Their Roberts County design on the Mesa Vista Ranch kicks off around 2,800 feet, goes to about 8,500 feet, and runs a 5,000-foot lateral with a multi-stage frac. Alongside the permits, they pitch roughly 24,000 acres with room for up to 60 pads. Over 60 wells have been drilled and about 47 produce from the Granite Wash [gjm7ZmMazmc @ 00:08:39]. On the title side, Stump verified the Penrose-to-Perian chain of title during rebuttal. The landman witness warned that Lee County's online records run about 2 months behind, so recent conveyances may not show up in a remote search [Gyi9ijeMNgA @ 01:16:29]. For spacing exhibits, Enverus markets the spacing analytic inside Prism. It shows wells per section across the Lower Spraberry, Wolfcamp A, and Wolfcamp B, with a dynamic gun barrel viewer, and splits zone-specific spacing from multi-bench 'wine rack' spacing. It also bins type curves by boundedness and parent or child status, and its type curves show child wells are 'significantly impacted' [2rbY0Lt22CU @ 00:02:50].",
-            "The hard numbers sit in the permit conditions on injection and storage. After the Blackbuck revocation, Commission Shift reported that the Railroad Commission expanded the area of review from a quarter mile to a half mile plus a 2-mile review. It also cut maximum injection pressure where orphan or inactive wells sit nearby [fqz-wQBuZ2A @ 00:10:33]. In New Mexico's Class 6 primacy hearing, Dr. Helm Clark proposed a 10-mile radius and said the mean area of review in the permits reviewed was 8 miles. Clark also pushed for a 0.5-mile buffer around schools and hospitals, a cement temperature log run before the cement cures, through-casing resistivity logging, and at least one year of soil-gas baseline [_pyC_AisrQA @ 00:36:56]. Under questioning, Clark conceded that the director already has case-by-case authority to lower the pressure limit, as Ohio did on the Redbird #4 well. That undercuts a blanket cut from 90% to 80% [_pyC_AisrQA @ 00:31:02]. Sovas described New York's review as starting with casing and cementing, followed by an on-site visit. Aquifer wells need three strings, with DEC staff witnessing cement returns. The 2008 law set 330-foot setbacks and requires a 640-acre unit to be fully drilled within 3 years [_C039ie8UHw @ 00:19:40]. [UBCFA - University at Buffalo Center for the Arts — _C039ie8UHw @ 00:29:48]"
+            "Hearings are won or lost in the filing layer before anyone testifies. The RRC CASES portal handles hearing requests, pre-hearing requests, appearance slips, and e-consent. Users can search by the last 4 digits of a docket number, the 8-digit case number, the operator, or the district. Dockets route to Legal Enforcement and Hearings, and the help line is 512-463-7158 [dgKvg8N8xd8 @ 00:00:41]. Missing a deadline is not always fatal. Fox moved to exclude Sporich's rebuttal because NMOGA filed it September 19 against a September 15 deadline and identified no direct testimony, yet the hearing officer declined to exclude it [gfqoliQ78bk @ 01:27:18]. Examiners do police scope hard. In the Devon versus Perian special docket, the examiner limited further Third Bone Spring testimony and denied a bid to recall Curry as 'not rebuttal.' The examiner then set a notice update for November 5, amended exhibits for the 12th to 14th, and closing arguments for the 25th [Gyi9ijeMNgA @ 01:29:20]. On appeal the clock tightens further. The Texas First Court of Appeals gave Oasis Pipeline and Penn Virginia 20 minutes each, with the appellant reserving 5 for rebuttal. The argument turned on whether 'seller's gas supply' covered frozen wellheads during Winter Storm Uri [oigm_h7P_sc @ 00:06:46]. [Gyi9ijeMNgA @ 00:25:33]",
+            "Alpha Seven Energy's walk-through is the cleanest street-level permit audit taught. First, pull the W-1 drilling permit and its API number, then locate the well and its offsets on the RRC GIS viewer [gjm7ZmMazmc @ 00:04:22]. Their Roberts County design on the Mesa Vista Ranch kicks off around 2,800 feet, goes to about 8,500 feet, and runs a 5,000-foot lateral with a multi-stage frac. Alongside the permits, they pitch roughly 24,000 acres with room for up to 60 pads. Over 60 wells have been drilled and about 47 produce from the Granite Wash [gjm7ZmMazmc @ 00:08:39]. On the title side, Stump verified the Penrose-to-Perian chain of title during rebuttal. The landman witness warned that Lee County's online records run about 2 months behind, so recent conveyances may not show up in a remote search [Gyi9ijeMNgA @ 01:16:29]. For spacing exhibits, Enverus markets the spacing analytic inside Prism. It shows wells per section across the Lower Spraberry, Wolfcamp A, and Wolfcamp B, with a dynamic gun barrel viewer, and splits zone-specific spacing from multi-bench 'wine rack' spacing. It also bins type curves by boundedness and parent or child status, and its type curves show child wells are 'significantly impacted' [2rbY0Lt22CU @ 00:02:50]. [Alpha Seven Energy — gjm7ZmMazmc @ 00:03:03]",
+            "The hard numbers sit in the permit conditions on injection and storage. After the Blackbuck revocation, Commission Shift reported that the Railroad Commission expanded the area of review from a quarter mile to a half mile plus a 2-mile review. It also cut maximum injection pressure where orphan or inactive wells sit nearby [fqz-wQBuZ2A @ 00:10:33]. In New Mexico's Class 6 primacy hearing, Dr. Helm Clark proposed a 10-mile radius and said the mean area of review in the permits reviewed was 8 miles. Clark also pushed for a 0.5-mile buffer around schools and hospitals, a cement temperature log run before the cement cures, through-casing resistivity logging, and at least one year of soil-gas baseline [_pyC_AisrQA @ 00:36:56]. Under questioning, Clark conceded that the director already has case-by-case authority to lower the pressure limit, as Ohio did on the Redbird #4 well. That undercuts a blanket cut from 90% to 80% [_pyC_AisrQA @ 00:31:02]. Sovas described New York's review as starting with casing and cementing, followed by an on-site visit. Aquifer wells need three strings, with DEC staff witnessing cement returns. The 2008 law set 330-foot setbacks and requires a 640-acre unit to be fully drilled within 3 years [_C039ie8UHw @ 00:19:40]. [UBCFA - University at Buffalo Center for the Arts — _C039ie8UHw @ 00:29:48] [UBCFA - University at Buffalo Center for the Arts — _C039ie8UHw @ 00:40:18]"
           ],
           "table": {
             "caption": "Exact mechanics, numbers, and tools practitioners put on the record",
@@ -7034,7 +7034,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Docket Leverage Operators Actually Used",
-            "body": "Moves witnesses and advocates put on the record to buy time, cut exposure, or keep wells running while a permit fight plays out.",
+            "body": "Moves witnesses and advocates put on the record to buy time, cut exposure, or keep wells running while a permit fight plays out. [New Mexico Oil Conservation Commission — gfqoliQ78bk @ 01:00:05]",
             "items": [
               "Lead with the existing tiered schedule of $150,000 for 1-5 wells up to $1 million for 26+ wells as the fallback when a regulator proposes $150,000 per-well bonding [New Mexico Oil Conservation Commission — gfqoliQ78bk @ 01:53:30]",
               "Push to exclude midstream-shutdown days from the marginal-well production test as force majeure, citing Snowmageddon, high-pressure line switching, and compressor scrambles [New Mexico Oil Conservation Commission — gfqoliQ78bk @ 01:05:23]",
@@ -7065,7 +7065,7 @@
               "step": 4,
               "title": "Build a Risk-Ranked Bonding Exhibit",
               "action": "Replace well-count bonding arguments with a point-based risk ranking tied to well age and fluid system.",
-              "detail": "McGowan proposed point-based risk ranking with correlation, R-squared, and a decision tree on age and fluid system, while Sporich could not explain how bonding by well count is risk-based [New Mexico Oil Conservation Commission — gfqoliQ78bk @ 00:41:14]"
+              "detail": "McGowan proposed point-based risk ranking with correlation, R-squared, and a decision tree on age and fluid system, while Sporich could not explain how bonding by well count is risk-based [New Mexico Oil Conservation Commission — gfqoliQ78bk @ 00:41:14] [Gyi9ijeMNgA @ 00:25:33]"
             }
           ]
         },
@@ -7135,7 +7135,7 @@
           "paragraphs": [
             "The most expensive failure McGowan described is not a blowout; it is a balance-sheet event. Under the 15% trigger, an operator with 100 wells and 15 marginal or inactive ones sees the blanket bond become \"$15 million overnight,\" and McGowan warned operators may simply \"hand you the keys and walk off\" rather than post it [gfqoliQ78bk @ 00:55:11]. Concentration compounds the problem: McGowan could not borrow against a single well, described \"a million and a half barrel well,\" and put the exposure at \"$50 million for one operator\" [gfqoliQ78bk @ 00:57:44]. Public commenters documented where those keys end up. Sheely of Gallup said about 95% of wells are plugged properly but estimated 5,000 at-risk wells at $163,000 each, roughly $815 million against the LFC range of $700 million to $1.6 billion, and said sellers dump marginal wells on \"poorly funded companies\" [-7pNwWErBfk @ 00:13:27]. Jones of Citizens Caring for the Future pointed to the Carlsbad brine-well sinkhole: 14 years to fix, with the company bankrupt two years in [-7pNwWErBfk @ 00:09:23]. The economics check is blunt: a buyer picking up a marginal-heavy package inherits the bond step-up and the plugging tail at once, and the weakest buyers are exactly where commenters say those packages land.",
             "Several witnesses lost ground on cross-examination through their own paperwork. Under questioning by applicants' counsel Tisdale, NMOGA's Clayton Sporich conceded that the trade group's redline used a five-year no-production presumption while Sporich's own direct testimony defended the existing 15-month standard, answering simply \"they do conflict\" [gfqoliQ78bk @ 03:21:28]. Minutes later Sporich admitted misreading the $200,000 bond figure, an admission that undercut the bonding critique built on it [gfqoliQ78bk @ 03:36:18]. In the Devon–Perian pooling fight, the Devon reservoir engineer had to walk the examiner through a tangle of facility costs: $3.15 million per well if only two wells are drilled, $2.21 million in the updated AFE, a $1.27 million figure that was a \"clerical error\" for the $1.3 million full credit back, and a $2.56 million average, insisting these were three values, not six [Gyi9ijeMNgA @ 00:25:33]. Later in the same docket, a request to recall Curry was denied outright as \"not rebuttal,\" closing off a chance to repair the record [Gyi9ijeMNgA @ 01:22:04]. Every one of these slips came from numbers or positions already on file, and every one handed opposing counsel a clean impeachment line in front of the examiner or the commission.",
-            "Winter Storm Uri produced the costliest contract trap on the record. Oasis Pipeline told the First Court of Appeals that Penn Virginia shut in all 500 wells, and quoted PVA's own summary-judgment brief conceding \"frozen equipment and frozen wellheads certainly were the central cause\" of the non-delivery [oigm_h7P_sc @ 00:09:36]. Because the parties struck the NAESB safe-harbor language and added \"other failure of production,\" Oasis argued the contract never required PVA to deliver \"a single molecule\" of gas, and that \"the consequence under this contract is financial, not operational\" [oigm_h7P_sc @ 00:51:19]. A force majeure declaration riding on transporter declarations is only as strong as the clause it sits in. Saltwater disposal carries its own reversal risk. Blackbuck's True Blue well in the North Culberson-Reeves seismic response area sat amid quakes over magnitude 3 with injection deeper than 9,000 feet; Blackbuck had relinquished six permits, injected 30,000 barrels a day in 2022, was suspended in January 2024, and lost the permit with a fault inside a quarter mile [fqz-wQBuZ2A @ 00:03:32]. Helm Clark's Ohio case showed the CO2 version: four undocumented 1930s wells led to brine damage in 28 wells after Redbird #4 began operating around 2017 [_pyC_AisrQA @ 01:36:32]."
+            "Winter Storm Uri produced the costliest contract trap on the record. Oasis Pipeline told the First Court of Appeals that Penn Virginia shut in all 500 wells, and quoted PVA's own summary-judgment brief conceding \"frozen equipment and frozen wellheads certainly were the central cause\" of the non-delivery [oigm_h7P_sc @ 00:09:36]. Because the parties struck the NAESB safe-harbor language and added \"other failure of production,\" Oasis argued the contract never required PVA to deliver \"a single molecule\" of gas, and that \"the consequence under this contract is financial, not operational\" [oigm_h7P_sc @ 00:51:19]. A force majeure declaration riding on transporter declarations is only as strong as the clause it sits in. Saltwater disposal carries its own reversal risk. Blackbuck's True Blue well in the North Culberson-Reeves seismic response area sat amid quakes over magnitude 3 with injection deeper than 9,000 feet; Blackbuck had relinquished six permits, injected 30,000 barrels a day in 2022, was suspended in January 2024, and lost the permit with a fault inside a quarter mile [fqz-wQBuZ2A @ 00:03:32]. Helm Clark's Ohio case showed the CO2 version: four undocumented 1930s wells led to brine damage in 28 wells after Redbird #4 began operating around 2017 [_pyC_AisrQA @ 01:36:32]. [Commission Shift — fqz-wQBuZ2A @ 00:05:52]"
           ],
           "table": {
             "caption": "Firsthand failure modes with the economics or operating check each one demands",
@@ -7193,7 +7193,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Gates Before You Buy, Testify or Inject",
-            "body": "Each gate comes straight from a loss, reversal or impeachment a practitioner lived through on the record. Clear all four before committing capital or walking into a hearing room.",
+            "body": "Each gate comes straight from a loss, reversal or impeachment a practitioner lived through on the record. Clear all four before committing capital or walking into a hearing room. [New Mexico Oil Conservation Commission — gfqoliQ78bk @ 01:00:05] [gfqoliQ78bk @ 01:01:06]",
             "items": [
               "Run the marginal-and-inactive share of any acquisition package against the 15% bonding trigger before signing; McGowan's 100-well example hit $15 million overnight and operators may hand over the keys and walk off [New Mexico Oil Conservation Commission — gfqoliQ78bk @ 00:54:15].",
               "Reconcile your redline with your direct testimony before filing; Sporich conceded the five-year redline and the 15-month testimony \"do conflict\" on cross [New Mexico Oil Conservation Commission — gfqoliQ78bk @ 03:21:28]. [gfqoliQ78bk @ 01:01:06]",
@@ -7525,7 +7525,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "79775cfab3bceed8"
+      "revision": "2dddef1bf6b5cf4d"
     },
     {
       "id": "Q12",
@@ -7571,7 +7571,7 @@
           "value": "0.5% to 1.5% helium, 3 to 6 MMcf/d, 10 to 20 locations",
           "confidence": "attributed_practitioner_claim",
           "context": "Tim Rynott's screening threshold for helium prospects, compared against big fields running 0.4% to 0.65% helium.",
-          "source": "[Matt Sands — ptrz57qzl54 @ 00:20:57]"
+          "source": "[Matt Sands — ptrz57qzl54 @ 00:20:57] [ptrz57qzl54 @ 00:24:15]"
         }
       ],
       "sections": [
@@ -7643,7 +7643,7 @@
           "paragraphs": [
             "Deductions are where royalty owners bleed quietly. Matt Sands reports North Dakota owners seeing 20% to 35% post-production deductions after a 2009 change moved royalty valuation “at the well,” with deductions surging by 2015 because gas must be compressed, processed and stripped of NGLs before sale [IrkmOVOU8E8 @ 00:01:04]. One owner, Diana Scarpole, lost about 35% of the expected payment. Sands' remedy ladder: pay an attorney for one to two hours to review the lease, claim reimbursement plus interest, or join a class action such as Iverson v. Hess, which sought $10B; at signing, negotiate a cost-free lease even if that means a slightly lower royalty rate [IrkmOVOU8E8 @ 00:06:07]. The Arkansas appeals court backed lease language: Flywheel had deducted post-production costs since 2019 under the net-proceeds statute despite gross-proceeds leases, and the court held the operator cannot use a competing statute as a backdoor to take deductions the lease does not authorize, while silent leases stay unaffected [n2MrqKJ_h80 @ 00:08:33]. Sands adds that even in states with more owner protection, such as Oklahoma, Sands' own overrides are still heavily deducted. When checking statements, remember they reflect a monthly weighted average price, not intraday spikes like Henry Hub's $30.565 spot record [M3eFdVkW_mY @ 00:03:56].",
             "Pipeline easements are a one-shot negotiation. Sands lays out the standard terms: a right-of-way about 40 feet wide, paid once by the foot, with the owner able to demand burial below plow depth, and common-carrier lines able to use eminent domain [FDXztudBSFk @ 00:06:13]. The outlier case: Artemis Ranch, a 4,000-acre Lampasas County property crossed for half a mile by Matterhorn Express, turned down a final offer of about $21,000, litigated about four years, and won a jury award near $7M, roughly 330 times the offer; Matterhorn had offered $3M plus a second line to settle, was refused, and is appealing [FDXztudBSFk @ 00:08:21]. Sands is blunt that the typical protester wins only 10% to 20% above the final offer and says to hire a landman or attorney; easements are perpetual, and on corridors like one McCulloch County ranch now carrying four lines, each added line pays less [FDXztudBSFk @ 00:10:24]. Midstream bottlenecks hit the royalty side too. The Byte-Size Brief notes producers literally paying midstream operators to take gas away at Waha, which went as low as negative $9.52 per MCF, while Sands counts six pipeline projects due by 2029 to relieve West Texas gas [fqGTqf-VpBc @ 00:01:18].",
-            "The emerging plays come with specific screens. Tim Rynott, the helium CEO on Sands' show, says the market is in its fifth shortage in 22 years, with shortages lasting two to two and a half years, after shocks like the 2022 Amur fire that cut 12% of global supply [ptrz57qzl54 @ 00:06:42]. Prices ran from $80 to $90 per MCF in 2018-19 to $500 to $700 on contract, with spot at $1,000 to $2,000. Rynott's prospect target is 0.5% to 1.5% helium, 3 to 6 MMcf/d and 10 to 20 locations, against big fields running 0.4% to 0.65% [ptrz57qzl54 @ 00:20:57]. For owners, Rynott's leasing playbook is to insist on “all gases” royalty language, secure 3D seismic options, and start with a low bonus paired with an escalating royalty [ptrz57qzl54 @ 00:46:59]. CO2 is the parallel bet. Sands explains that after primary production and waterflood, CO2 injection lowers oil viscosity and restores reservoir pressure, producing a flat production curve that benefits royalty owners on mature wells, especially in West Texas, and cites a University of Houston study finding 137B barrels technically recoverable via EOR [FDXztudBSFk @ 00:03:08]. Rynott also points out that CO2 found alongside helium can earn through EOR or 45Q credits."
+            "The emerging plays come with specific screens. Tim Rynott, the helium CEO on Sands' show, says the market is in its fifth shortage in 22 years, with shortages lasting two to two and a half years, after shocks like the 2022 Amur fire that cut 12% of global supply [ptrz57qzl54 @ 00:06:42]. Prices ran from $80 to $90 per MCF in 2018-19 to $500 to $700 on contract, with spot at $1,000 to $2,000. Rynott's prospect target is 0.5% to 1.5% helium, 3 to 6 MMcf/d and 10 to 20 locations, against big fields running 0.4% to 0.65% [ptrz57qzl54 @ 00:20:57]. For owners, Rynott's leasing playbook is to insist on “all gases” royalty language, secure 3D seismic options, and start with a low bonus paired with an escalating royalty [ptrz57qzl54 @ 00:46:59]. CO2 is the parallel bet. Sands explains that after primary production and waterflood, CO2 injection lowers oil viscosity and restores reservoir pressure, producing a flat production curve that benefits royalty owners on mature wells, especially in West Texas, and cites a University of Houston study finding 137B barrels technically recoverable via EOR [FDXztudBSFk @ 00:03:08]. Rynott also points out that CO2 found alongside helium can earn through EOR or 45Q credits. [FDXztudBSFk @ 00:06:13]"
           ],
           "table": {
             "caption": "Street mechanics, thresholds and numbers the practitioners actually use",
@@ -7701,7 +7701,7 @@
           "callout": {
             "kind": "INSIDER PRO-TIPS",
             "title": "Field-Level Moves From the Practitioners",
-            "body": "Small, repeatable habits the speakers use to spot opportunity, protect production and time acquisitions while capital chases the same assets.",
+            "body": "Small, repeatable habits the speakers use to spot opportunity, protect production and time acquisitions while capital chases the same assets. [Minerals & Royalties Authority LLC — 9p4KYSjq9r0 @ 00:01:08]",
             "items": [
               "Scan scout cards for “non-flammable gas” entries to find overlooked helium and CO2 potential on your acreage [Matt Sands — ptrz57qzl54 @ 00:35:35]",
               "If you see anomalies on a well pad, call the operator number posted on the well-pad sign; a Texas/Oklahoma theft ring saw 6 arrests and $12M+ in assets seized [Matt Sands — yFLZSA3QGGI @ 00:15:21] [Matt Sands — yFLZSA3QGGI @ 00:13:41]",
@@ -7864,7 +7864,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Four Hard Stops Before Cash, Acreage or Signatures Move",
-            "body": "Each stop below comes straight from a loss, lawsuit or near-miss the practitioners reported. Clear all four before you sign a lease, an easement or a deal with a promoter.",
+            "body": "Each stop below comes straight from a loss, lawsuit or near-miss the practitioners reported. Clear all four before you sign a lease, an easement or a deal with a promoter. [Matt Sands — FDXztudBSFk @ 00:10:24]",
             "items": [
               "Check deduction language before signing: Flywheel deducted post-production costs since 2019 under the net-proceeds statute despite gross proceeds leases, and only a court ruling stopped it [Matt Sands — n2MrqKJ_h80 @ 00:07:01].",
               "Never accept a pipeline final offer blind: Matterhorn's $21,000 offer became a $7M jury award, yet typical protesters win only 10% to 20% above the final offer, so bring a landman or attorney [Matt Sands — FDXztudBSFk @ 00:10:24].",
@@ -7881,7 +7881,7 @@
         "Read your operator's investor presentation to see whether free cash flow is headed to buybacks, dividends or drilling [Matt Sands — n2MrqKJ_h80 @ 00:18:14].",
         "Pay an attorney for 1 to 2 hours of lease review on deductions, then claim reimbursement plus interest or join a class action [Matt Sands — IrkmOVOU8E8 @ 00:04:51].",
         "Negotiate a cost-free lease even if it means accepting a slightly lower royalty rate [Matt Sands — IrkmOVOU8E8 @ 00:06:07].",
-        "Insist on all gases royalty language and secure 3D seismic options when leasing in helium country [Matt Sands — ptrz57qzl54 @ 00:46:59].",
+        "Insist on all gases royalty language and secure 3D seismic options when leasing in helium country [Matt Sands — ptrz57qzl54 @ 00:46:59]. [ptrz57qzl54 @ 00:06:42]",
         "Scan scout cards for non-flammable gas to flag helium and CO2 potential on your acreage [Matt Sands — ptrz57qzl54 @ 00:35:35]."
       ],
       "statutory_citations": [
@@ -8180,11 +8180,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "ca8f2f669c5ddd5a"
+      "revision": "55b29dc96cfa8a7b"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 74808,
+  "total_word_count": 75137,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol023_mineral_rights_corpus.json.",
-  "updated_at": "2026-11-27T02:24:30Z"
+  "updated_at": "2026-11-27T06:24:04Z"
 }

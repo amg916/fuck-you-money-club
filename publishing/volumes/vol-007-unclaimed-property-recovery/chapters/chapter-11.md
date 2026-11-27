@@ -73,7 +73,7 @@ Insurance hunts run on identifiers, not names alone. Garden Shop Pro says the NA
 
 > **INSIDER PRO-TIPS — Moves the Practitioners Actually Use**
 > 
-> Small operational moves that the practitioners report turn a one-time recovery into an ongoing payout, or stop a transfer before it happens.
+> Small operational moves that the practitioners report turn a one-time recovery into an ongoing payout, or stop a transfer before it happens. [Как се прави — oUFeGA0MPoM @ 00:07:27]
 > - After claiming escheated royalties, write to the operator to redirect future checks, as the heirs did in the 'Holly's Me estate' case [Royalty Clerk — 8RccEFzRtl8 @ 00:03:17].
 > - Only the specific unpaid year's dividend transfers, so encashing a later year's dividend stops that year's transfer to the IEPFA [Mint — Y4d3T6BNtEg @ 00:02:24].
 > - Get the amount due from the registrar, not the broker, before spending on recovery. 'Taking two naira to collect one naira' is unwise [Broadstreet Radio — ykLXSnb1CRE @ 00:45:47].
@@ -121,7 +121,7 @@ Holders fail too, and their failures explain why money keeps landing at the stat
 
 > **OPERATOR GATE — Four Checks Before Filing Or Pitching A Recovery**
 > 
-> Each gate comes straight from a loss, stall, or rejection the practitioners reported firsthand.
+> Each gate comes straight from a loss, stall, or rejection the practitioners reported firsthand. [Broadstreet Radio — ykLXSnb1CRE @ 00:11:10]
 > - Confirm the letter of administration or will names every share, royalty, or policy being claimed, or secure an addendum first [Broadstreet Radio — ykLXSnb1CRE @ 00:11:10].
 > - Size the Texas claim against the $10,000 affidavit-of-heirship ceiling before choosing between an affidavit and probate paperwork [Royalty Clerk — 8RccEFzRtl8 @ 00:03:50].
 > - Log every request ID, run free searches across every state of residence or work, and refuse anyone demanding fees up front [Garden Shop Pro — HMzGGSvJ104 @ 00:05:43].

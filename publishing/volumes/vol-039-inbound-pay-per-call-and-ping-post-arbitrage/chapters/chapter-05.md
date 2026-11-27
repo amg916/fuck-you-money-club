@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-boberdoo's Scott Hoffman, Brett and the Lead Prosper team describe ping post as an exclusionary auction: a non-contact ping is fired simultaneously to every buyer with an active account, funds and a matching filter set, the best bid minus your margin goes back to the seller, and the PII post only lands after the buyer returns success. Street numbers recur: $10 bid minus $2 margin returns $8; variable margin tiers of 10-50%; 15s/30s or 20s/60s ping/post timeouts; a 15% refund cap over 30 days; call minutes at 10 cents down to 6 cents. Operators split on 'yes' versus 'yes but sold non-exclusively' fallback and on exclusive versus shared scenarios, and the call desk warns that a $50 duration-gated buyer can lose on earnings per call to a $30 no-duration buyer. [boberdoo.com — W03nRhCi63A @ 00:31:46] [boberdoo.com — IG4BgI8XMPA @ 00:25:28] [I3MdV-IDLRk @ 00:22:50]
+boberdoo's Scott Hoffman, Brett and the Lead Prosper team describe ping post as an exclusionary auction: a non-contact ping is fired simultaneously to every buyer with an active account, funds and a matching filter set, the best bid minus your margin goes back to the seller, and the PII post only lands after the buyer returns success. Street numbers recur: $10 bid minus $2 margin returns $8; variable margin tiers of 10-50%; 15s/30s or 20s/60s ping/post timeouts; a 15% refund cap over 30 days; call minutes at 10 cents down to 6 cents. Operators split on 'yes' versus 'yes but sold non-exclusively' fallback and on exclusive versus shared scenarios, and the call desk warns that a $50 duration-gated buyer can lose on earnings per call to a $30 no-duration buyer. [boberdoo.com — W03nRhCi63A @ 00:31:46] [boberdoo.com — IG4BgI8XMPA @ 00:25:28] [I3MdV-IDLRk @ 00:22:50] [yCAVYNpSdZI @ 00:16:56]
 
 ### Key Metrics
 
@@ -74,7 +74,7 @@ Clock and billing settings decide whether the auction actually clears. The recom
 
 > **INSIDER PRO-TIPS — Desk-level moves the boberdoo trainers flag on live builds**
 > 
-> Small configuration choices the trainers single out for cutting cost, catching broken pings and testing bids without torching volume.
+> Small configuration choices the trainers single out for cutting cost, catching broken pings and testing bids without torching volume. [boberdoo.com — CSGuZ-Sping @ 00:29:22]
 > - Order local numbers when dealing with a ping post call vendor, because they are cheaper on both the monthly and the per-minute cost [boberdoo.com — CSGuZ-Sping @ 00:06:49]
 > - Treat Show Lead Log as your best friend on the leads page: read it bottom-up to see raw buyer responses and run down 'price is missing' errors [boberdoo.com — EKrBDZYFq2A @ 00:27:08]
 > - Use JavaScript number display to hide the phone number when no buyer is available, such as at 1 a.m., and let the phone duplicity check route repeat callers back to the original buyer [boberdoo.com — I3MdV-IDLRk @ 00:12:24]
