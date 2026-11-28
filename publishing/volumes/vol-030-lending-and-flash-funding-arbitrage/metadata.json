@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:06Z",
+  "updated_at": "2026-11-28T15:21:17Z",
   "provenance_verification": {
     "volume_id": "vol-030-lending-and-flash-funding-arbitrage",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "ab132da845036892ad1c38907fc6532030c8eed3ef052a9d94517e123ca7cb22",
-    "content_sha256": "f575df2c461f7ea65cbd395272e077a7066818da0a137d9f4125aa20ed3deb22",
+    "content_sha256": "ef99b8af347f281b9354e336350b62f345c04e8a597068c214198c6603acba1b",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "d85dc1576623384a293be7883f56e081d439069a385ec3539620bcfde35b5c7a",
+    "claim_ledger_sha256": "c5a69980f78926c9451e4d71202029db1d49f60934b46fa9105ff20e5f2d3bfb",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -228,6 +228,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "87e768c768682634ca6b8407"
+    "builder_source_sha256": "230a780f547fedf2e2e342e2"
   }
 }

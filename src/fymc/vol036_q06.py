@@ -394,8 +394,8 @@ CHAPTER_6 = {'id': 'Q6',
                                   ['Which cost metric should drive GPU procurement decisions',
                                    'Market rate cards from $1 to $5 per GPU-hour set pricing',
                                    'Track cost per training run, per token and per request instead',
-                                   'Caleb Writes Code ([9u2hCf8FlW0 @ 00:00:32]); The gpuMaster '
-                                   '([_tV0Elv_jIk @ 00:07:32])']]}},
+                                   'Caleb Writes Code ([9u2hCf8FlW0 @ 00:00:32]); [The gpuMaster — '
+                                   '_tV0Elv_jIk @ 00:07:32]']]}},
               {'heading': 'Firsthand Failure Modes, Traps & Economics Checks',
                'paragraphs': ['The most expensive trap is cheap spot capacity run without discipline. The '
                               'Code Notebook simulated a 100-hour job with interruptions every eight '

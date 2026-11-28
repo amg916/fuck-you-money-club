@@ -61,7 +61,7 @@
   "title": "INBOUND PAY-PER-CALL & RTB PING-POST ARBITRAGE",
   "subtitle": "Own the Tracking Layer, Gate Every Caller with IVR, Bid in Milliseconds, Prove One-to-One Consent, and Broker the Spread from Network Offers to Direct Buyers Who Pay Up Front",
   "chapter_count": 12,
-  "total_word_count": 73080,
+  "total_word_count": 73048,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:08Z",
+  "updated_at": "2026-11-28T15:31:08Z",
   "provenance_verification": {
     "volume_id": "vol-039-inbound-pay-per-call-and-ping-post-arbitrage",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "421e29194eaff2ff0706eaffb0443940c26c3252e2ecdfb8fbd94b5fb3d89cd4",
-    "content_sha256": "0fc48ff2a5289ee70a183b24a7f2ec3fc93f748de1d56f813485b0332658cb4d",
+    "content_sha256": "5c960473aae3ee9af2555b43ad4873df418891f4b46aea598fe847e1024a0801",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "277f1341c4d54888d2b6e6440b68626f07f585200af2e8907677a79662247b5d",
+    "claim_ledger_sha256": "8d5951811e37428e17f7e0f13472d50d63f8f67d6960b3de52a34a29bfb362a5",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "6c326381a4c25d44e251fc28"
+    "builder_source_sha256": "aab86709802f3a3e10e6fdee"
   }
 }

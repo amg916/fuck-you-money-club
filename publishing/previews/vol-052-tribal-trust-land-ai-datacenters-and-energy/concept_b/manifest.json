@@ -1,0 +1,67 @@
+{
+  "concept_id": "concept_b",
+  "volume_id": "vol-052-tribal-trust-land-ai-datacenters-and-energy",
+  "approved": true,
+  "edition_status": "approved_master",
+  "preview_only": true,
+  "renderer_revision": "9e68bd23f8daf3b7",
+  "source_inputs_sha256": "580e759d6e8994974ab24e271a4522d6924d17022cca57d6699bf9fcb1cf3732",
+  "files": {
+    "digital_pdf.pdf": {
+      "bytes": 1707776,
+      "sha256": "1bd5cad22181408fcb320888cd53cdd51df5b4b034e272a22289d7df0ae1e36d"
+    },
+    "print_6x9_pdf.pdf": {
+      "bytes": 2112213,
+      "sha256": "05605595c0a91a011cbb762a9d9001d6f4ac653ba297482eb1a0514ec89d997f"
+    },
+    "workbook_pdf.pdf": {
+      "bytes": 607068,
+      "sha256": "ccc72b5bcc8359a3f02deca7c592ac9263a7f734c22a1b34c56b6b76e93f060f"
+    },
+    "book.epub": {
+      "bytes": 215244,
+      "sha256": "dec3bae8a93f008dfd7240838f29f6e06d42897a7789081e1dc9784b3e4d1593"
+    },
+    "art/cover.svg": {
+      "bytes": 4325,
+      "sha256": "809bb00e611f9c15ba305c0f193b28600804ba5fb565fe582c3d7d42af432324"
+    },
+    "art/scorecard.svg": {
+      "bytes": 74656,
+      "sha256": "fde8a5c06a47995c6a6956f7697278b0079b236c754b6a57d07298abe094c856"
+    },
+    "art/diag_01.svg": {
+      "bytes": 12360,
+      "sha256": "d6e7307c37370af5816f681456eeced7fef706ae84527757bf09ba8047df3d1e"
+    },
+    "art/diag_02.svg": {
+      "bytes": 8701,
+      "sha256": "0ab2e6ad3886bc10e76767e72ba176f830e9b22687d1707f5eb8bc47d3d7e76b"
+    },
+    "art/diag_03.svg": {
+      "bytes": 9806,
+      "sha256": "7ad613211e224bf874185dd2a80628d18bd01c47c4e7ff6eb96589358bd9d4ac"
+    },
+    "art/diag_04.svg": {
+      "bytes": 7631,
+      "sha256": "b7497b9e4ee00afa0b5f0027606c1d8dff5e31d74ab4c6e5d2f26bf0c4f7148d"
+    },
+    "art/diag_05.svg": {
+      "bytes": 9309,
+      "sha256": "67a984c1adb234b0f3320c354736dbd75d971a90af5e2bfa236d0a4ac8656b38"
+    },
+    "art/diag_06.svg": {
+      "bytes": 5354,
+      "sha256": "4dd5ba051ba182d8e468e11107f104f96c28f2f86e3a4f6c73460fdf0eb3b3c4"
+    },
+    "art/diag_07.svg": {
+      "bytes": 4912,
+      "sha256": "013bc8baeffd2d90f6623247a9cbce0122f5a041206ffd1cc97e39e83983e8b0"
+    },
+    "art/diag_08.svg": {
+      "bytes": 5539,
+      "sha256": "8d0c13c9e5fc12ab6d09269418a689b99f409d7c2ab538de3a4955778a9611c6"
+    }
+  }
+}

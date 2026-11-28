@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-014-specialty-finance-brokerage",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "32233ea62cf4db4d25a30c483fd2c6b5193dcbf9547bd620cc221c2d45163c21",
-  "content_sha256": "6aa8b284cbd9267d43926c8ba002921ed1fa792ade3520873a9dcad954386a44",
-  "claim_ledger_sha256": "cac23dd52f89682df112179bb8b23cc7e949204ebb849d8ecb226438be2df3dc",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "32233ea62cf4db4d25a30c483fd2c6b5193dcbf9547bd620cc221c2d45163c21",
+  "content_sha256": "633f4c01299278ca3847c47ecc49ef0dc72b80281e68936112ace0e61f1b6bb2",
+  "claim_ledger_sha256": "ea596454eb5c7af8ff3a12250f69d2ff357a707a7ccf78e638f4c970aab46fa1",
   "total_verified_elements": 728,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 216,
-    "operator_plays": 29,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -19136,7 +19119,7 @@
       "claim_excerpt": "The first economics check is the honest cost gap. Ian Johnson's own worksheet shows bank financing on $10,000 of cost of goods sold at 6% for 45 days costing $7",
       "claim_token_count": 129,
       "max_lexical_overlap": 47,
-      "distinct_lexical_overlap": 77,
+      "distinct_lexical_overlap": 76,
       "claim_dollars": [
         "10000",
         "100000",
@@ -19210,23 +19193,6 @@
             "advances",
             "after",
             "annual"
-          ]
-        },
-        {
-          "channel": "Ian Johnson",
-          "video_id": "Lu16E6BvvDE",
-          "cited_sec": 175,
-          "ceil_bound": 398,
-          "lexical_overlap": 37,
-          "supported_tokens": [
-            "000",
-            "150",
-            "237",
-            "administration",
-            "apprehensive",
-            "bank",
-            "charg",
-            "charge"
           ]
         }
       ]
@@ -20547,8 +20513,8 @@
       "index": 336,
       "category": "tables",
       "chapter_number": 6,
-      "claim_sha256": "01bc4e0e2dfb4340",
-      "claim_excerpt": "Firsthand traps and the economics check each one demands  ; Trap; What Went Wrong; Economics Check; Expert Source; Concentration in a blue-chip debtor; Clients ",
+      "claim_sha256": "c17c6e0461554b9b",
+      "claim_excerpt": "Firsthand traps and the economics check each one demands; Trap; What Went Wrong; Economics Check; Expert Source; Concentration in a blue-chip debtor; Clients ke",
       "claim_token_count": 184,
       "max_lexical_overlap": 54,
       "distinct_lexical_overlap": 133,
@@ -20571,23 +20537,6 @@
         "12 month"
       ],
       "references": [
-        {
-          "channel": "Ian Johnson",
-          "video_id": "Lu16E6BvvDE",
-          "cited_sec": 175,
-          "ceil_bound": 398,
-          "lexical_overlap": 31,
-          "supported_tokens": [
-            "000",
-            "237",
-            "against",
-            "alone",
-            "bank",
-            "check",
-            "cost",
-            "days"
-          ]
-        },
         {
           "channel": "CPA Financial Exchange Group",
           "video_id": "LWEWnYj0IZ4",
@@ -42039,11 +41988,11 @@
       "index": 692,
       "category": "diagrams",
       "chapter_number": 12,
-      "claim_sha256": "0c3e344a2c4c8154",
+      "claim_sha256": "21a4ab97e63fd407",
       "claim_excerpt": "Layering the Stack From Cheapest Money to Risk Capital; Senior debt, bridge, tax credits, and litigation funding; Cheapest senior money goes in first; expensive",
       "claim_token_count": 167,
       "max_lexical_overlap": 32,
-      "distinct_lexical_overlap": 65,
+      "distinct_lexical_overlap": 57,
       "claim_dollars": [],
       "claim_pcts": [
         "1",
@@ -42109,23 +42058,6 @@
             "days",
             "dollar",
             "equity"
-          ]
-        },
-        {
-          "channel": "Naturally New York",
-          "video_id": "oobK7A-p9-U",
-          "cited_sec": 2340,
-          "ceil_bound": 4023,
-          "lexical_overlap": 18,
-          "supported_tokens": [
-            "before",
-            "case",
-            "cent",
-            "cente",
-            "cents",
-            "days",
-            "first",
-            "goes"
           ]
         }
       ]

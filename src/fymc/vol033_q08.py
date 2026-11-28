@@ -522,7 +522,7 @@ CHAPTER_8 = {'id': 'Q8',
  'action_checklist': ['Calculate trailing 6-12 month net after cleaning, utilities, supplies, management, '
                       'and maintenance before comparing it against a realistic MTR scenario (The Furnished '
                       'Rental Strategist, P52IQsnqFe0 @ 00:04:27).',
-                      'Run a 60-90 day MTR trial before committing the property permanently (The Furnished '
+                      'Run a 60-90 day mid-term trial before making the property permanent (The Furnished '
                       'Rental Strategist, P52IQsnqFe0 @ 00:06:34).',
                       'Pull Furnished Finder comps, Airbnb monthly pricing, demand drivers, ordinances, '
                       'and HOA rules, then run the numbers (John Racine, iNwc9csMvTA @ 00:11:23).',

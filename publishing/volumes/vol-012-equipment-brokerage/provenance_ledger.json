@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-012-equipment-brokerage",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "39a164659ceaf6b17b59c253caf762803e8a0138a150ac48bade69acc21e8526",
-  "content_sha256": "ab0bd63159e5e1fc8a84d43b0886e060cf4dcbff851365d00ede95fe00edcfe4",
-  "claim_ledger_sha256": "2eb1a076b0698186c43dd187e31ba78a73503f4ac490a2851cefe310bba0cbe6",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "39a164659ceaf6b17b59c253caf762803e8a0138a150ac48bade69acc21e8526",
+  "content_sha256": "8c28e3f53af6b7fe4d9110a4609fda64608c6c372ba5f5b007d46fa2919ba3f4",
+  "claim_ledger_sha256": "8a00a708136f6002c4f1316742e738ceb268dc4ff9071dd57dd6c2cdd10c2ed1",
   "total_verified_elements": 701,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 211,
-    "operator_plays": 7,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -1340,7 +1323,7 @@
       "claim_excerpt": "Consign-only versus own-the-iron is the deepest split. Charles Petrov of Equipment Broker Academy insists you never buy a machine: you consign it under a listin",
       "claim_token_count": 166,
       "max_lexical_overlap": 46,
-      "distinct_lexical_overlap": 96,
+      "distinct_lexical_overlap": 94,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [
@@ -1413,23 +1396,6 @@
             "heavy",
             "insurance",
             "investment"
-          ]
-        },
-        {
-          "channel": "Find it Fix it Farm it",
-          "video_id": "8CoH6zx1FWE",
-          "cited_sec": 82,
-          "ceil_bound": 1100,
-          "lexical_overlap": 32,
-          "supported_tokens": [
-            "000",
-            "auction",
-            "auctione",
-            "auctions",
-            "before",
-            "buy",
-            "buying",
-            "come"
           ]
         }
       ]
@@ -8837,23 +8803,6 @@
           ]
         },
         {
-          "channel": "Make Everything",
-          "video_id": "x7M1QNicFvc",
-          "cited_sec": 288,
-          "ceil_bound": 967,
-          "lexical_overlap": 17,
-          "supported_tokens": [
-            "auction",
-            "before",
-            "bid",
-            "buy",
-            "buyer",
-            "buyere",
-            "buyers",
-            "buying"
-          ]
-        },
-        {
           "channel": "ET Transport",
           "video_id": "UnNSCtlW-0k",
           "cited_sec": 1376,
@@ -8884,6 +8833,23 @@
             "credit",
             "fee",
             "hit"
+          ]
+        },
+        {
+          "channel": "Make Everything",
+          "video_id": "x7M1QNicFvc",
+          "cited_sec": 288,
+          "ceil_bound": 967,
+          "lexical_overlap": 17,
+          "supported_tokens": [
+            "auction",
+            "before",
+            "bid",
+            "buy",
+            "buyer",
+            "buyere",
+            "buyers",
+            "buying"
           ]
         }
       ]
@@ -10085,23 +10051,6 @@
       ],
       "references": [
         {
-          "channel": "Make Everything",
-          "video_id": "x7M1QNicFvc",
-          "cited_sec": 288,
-          "ceil_bound": 967,
-          "lexical_overlap": 30,
-          "supported_tokens": [
-            "add",
-            "auction",
-            "before",
-            "budget",
-            "buyer",
-            "cheap",
-            "cost",
-            "day"
-          ]
-        },
-        {
           "channel": "ET Transport",
           "video_id": "PHnFlcmti2s",
           "cited_sec": 502,
@@ -10116,6 +10065,23 @@
             "cost",
             "day",
             "expect"
+          ]
+        },
+        {
+          "channel": "Make Everything",
+          "video_id": "x7M1QNicFvc",
+          "cited_sec": 288,
+          "ceil_bound": 967,
+          "lexical_overlap": 30,
+          "supported_tokens": [
+            "add",
+            "auction",
+            "before",
+            "budget",
+            "buyer",
+            "cheap",
+            "cost",
+            "day"
           ]
         },
         {
@@ -12456,9 +12422,9 @@
       "chapter_number": 4,
       "claim_sha256": "5ee1e432fb27ae42",
       "claim_excerpt": "Undercarriage and fluids are where used tracked machines hide the most money, and the practitioners agree on how to expose it. Volvo's inspector puts undercarri",
-      "claim_token_count": 136,
+      "claim_token_count": 137,
       "max_lexical_overlap": 29,
-      "distinct_lexical_overlap": 69,
+      "distinct_lexical_overlap": 61,
       "claim_dollars": [
         "10"
       ],
@@ -12539,23 +12505,6 @@
             "houre",
             "hours",
             "machine"
-          ]
-        },
-        {
-          "channel": "Volvo Construction Equipment – North America",
-          "video_id": "L3kAdkTSgI4",
-          "cited_sec": 1,
-          "ceil_bound": 474,
-          "lexical_overlap": 28,
-          "supported_tokens": [
-            "000",
-            "bushing",
-            "bushinge",
-            "bushings",
-            "grand",
-            "idler",
-            "idlere",
-            "idlers"
           ]
         }
       ]
@@ -29660,11 +29609,11 @@
       "index": 496,
       "category": "tables",
       "chapter_number": 9,
-      "claim_sha256": "8bc684d89d6cb76c",
-      "claim_excerpt": "Street mechanics, tools, and hard numbers for broker and carrier compliance checks  ; Mechanic or Tool; Exact Number or Rule; How Operators Use It; Expert Sourc",
+      "claim_sha256": "b32eb78c4805d621",
+      "claim_excerpt": "Street mechanics, tools, and hard numbers for broker and carrier compliance checks; Mechanic or Tool; Exact Number or Rule; How Operators Use It; Expert Source;",
       "claim_token_count": 228,
       "max_lexical_overlap": 71,
-      "distinct_lexical_overlap": 169,
+      "distinct_lexical_overlap": 168,
       "claim_dollars": [
         "75000"
       ],
@@ -29677,23 +29626,6 @@
         "17 day"
       ],
       "references": [
-        {
-          "channel": "Freight Profits",
-          "video_id": "qHs0sXdzamw",
-          "cited_sec": 1058,
-          "ceil_bound": 1262,
-          "lexical_overlap": 22,
-          "supported_tokens": [
-            "000",
-            "888",
-            "actually",
-            "ask",
-            "before",
-            "broker",
-            "brokere",
-            "brokers"
-          ]
-        },
         {
           "channel": "Trucking Made Successful",
           "video_id": "iwQkqbEBCrM",
@@ -33021,19 +32953,6 @@
             "terme",
             "terms",
             "tool"
-          ]
-        },
-        {
-          "channel": "TITANS of CNC MACHINING",
-          "video_id": "bqSGI0L8zm0",
-          "cited_sec": 1337,
-          "ceil_bound": 2394,
-          "lexical_overlap": 4,
-          "supported_tokens": [
-            "out",
-            "term",
-            "tool",
-            "way"
           ]
         }
       ]
@@ -41384,23 +41303,6 @@
           ]
         },
         {
-          "channel": "the funny farm",
-          "video_id": "t1CJB1XA9y0",
-          "cited_sec": 275,
-          "ceil_bound": 415,
-          "lexical_overlap": 14,
-          "supported_tokens": [
-            "000",
-            "500",
-            "below",
-            "clos",
-            "close",
-            "closed",
-            "plus",
-            "price"
-          ]
-        },
-        {
           "channel": "ET Transport",
           "video_id": "wzN9KKrhTBo",
           "cited_sec": 2948,
@@ -41415,6 +41317,23 @@
             "cascadia",
             "clos",
             "close"
+          ]
+        },
+        {
+          "channel": "the funny farm",
+          "video_id": "t1CJB1XA9y0",
+          "cited_sec": 275,
+          "ceil_bound": 415,
+          "lexical_overlap": 14,
+          "supported_tokens": [
+            "000",
+            "500",
+            "below",
+            "clos",
+            "close",
+            "closed",
+            "plus",
+            "price"
           ]
         },
         {
@@ -44874,7 +44793,7 @@
       "claim_excerpt": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus  . ",
       "claim_token_count": 67,
       "max_lexical_overlap": 17,
-      "distinct_lexical_overlap": 26,
+      "distinct_lexical_overlap": 27,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -44931,20 +44850,20 @@
           ]
         },
         {
-          "channel": "Beiing Human",
-          "video_id": "sNcACw9iXI0",
-          "cited_sec": 847,
-          "ceil_bound": 1774,
-          "lexical_overlap": 10,
+          "channel": "George Hedley | HardHat BIZCOACH",
+          "video_id": "60uc8gnDCiY",
+          "cited_sec": 202,
+          "ceil_bound": 410,
+          "lexical_overlap": 12,
           "supported_tokens": [
-            "100",
+            "000",
+            "800",
+            "around",
             "contractor",
             "contractore",
             "contractors",
-            "first",
-            "model",
-            "modele",
-            "point"
+            "factor",
+            "first"
           ]
         },
         {

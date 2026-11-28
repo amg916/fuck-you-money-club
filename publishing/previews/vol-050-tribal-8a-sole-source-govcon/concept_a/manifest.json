@@ -1,0 +1,67 @@
+{
+  "concept_id": "concept_a",
+  "volume_id": "vol-050-tribal-8a-sole-source-govcon",
+  "approved": false,
+  "edition_status": "concept_preview",
+  "preview_only": true,
+  "renderer_revision": "9e68bd23f8daf3b7",
+  "source_inputs_sha256": "31eab78fe92276de312c69135b61d16ff3b448284c9a53d97f86e37be937bfe6",
+  "files": {
+    "digital_pdf.pdf": {
+      "bytes": 1624488,
+      "sha256": "232a357d50952e5a0547388817321ab422b5faecbd081434895006f35f137e8e"
+    },
+    "print_6x9_pdf.pdf": {
+      "bytes": 2005381,
+      "sha256": "6b432d518212375e521f08fca26603633378a81a87e73cb37677e1981a80e959"
+    },
+    "workbook_pdf.pdf": {
+      "bytes": 584784,
+      "sha256": "969cfb48c79306be08b30e9591ab2bdbe67af28128cd86569259352dc712ac37"
+    },
+    "book.epub": {
+      "bytes": 212205,
+      "sha256": "57d115553e70111d3f943df4affee712fad77c2c89a9f72191e1598f7b43e8c4"
+    },
+    "art/cover.svg": {
+      "bytes": 4458,
+      "sha256": "29bbfa730db38fe8aaa732a047ae362ebfd05b3cc81400e47aa917458aca8494"
+    },
+    "art/scorecard.svg": {
+      "bytes": 62348,
+      "sha256": "81f6ca57ed0af9c67408af01d8c5c86cff69821c7a6dc065793680463df47174"
+    },
+    "art/diag_01.svg": {
+      "bytes": 12555,
+      "sha256": "412cd99b471e0d54904432b7ab2b9c9736b57d5d2a95ff4cbf3d8258a4d71d1d"
+    },
+    "art/diag_02.svg": {
+      "bytes": 8881,
+      "sha256": "0e50d81e6e5d26e59a4759ad8b9777dd98e9ef2be432e45d87fc1e6ceb6d8831"
+    },
+    "art/diag_03.svg": {
+      "bytes": 10711,
+      "sha256": "ee2dff38328b6b4c2a75fc82186a88167fd3ad4e43b9b3dab5c09d14bebf2886"
+    },
+    "art/diag_04.svg": {
+      "bytes": 8035,
+      "sha256": "28db194b5772d08e7ac3c3fdf6c6cf79d00aec4c03cc8663c7088a449ab8baa0"
+    },
+    "art/diag_05.svg": {
+      "bytes": 10126,
+      "sha256": "b8763ca669356369cb4f2088082e2f31aeac2085e5065a68810d9357e7d63586"
+    },
+    "art/diag_06.svg": {
+      "bytes": 5675,
+      "sha256": "bb8ef13d00c1510efcd058fccbf88f9ac94047836ca258082ad60ae17f108f48"
+    },
+    "art/diag_07.svg": {
+      "bytes": 5825,
+      "sha256": "33138c0c2790bb94314ffe2d75a7409712cf0a6d63bffc8d624ad884debbd8e6"
+    },
+    "art/diag_08.svg": {
+      "bytes": 6499,
+      "sha256": "a05c7d636469c3843621905b827682df0710f2d8e2c56755edc3483daf52cab5"
+    }
+  }
+}

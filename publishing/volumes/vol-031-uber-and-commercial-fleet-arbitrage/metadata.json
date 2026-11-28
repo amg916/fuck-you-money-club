@@ -61,7 +61,7 @@
   "title": "UBER & COMMERCIAL FLEET ARBITRAGE",
   "subtitle": "Uber Fleet Partner SUVs at $600 a Week, Black-Car Private Clienteles at $100 an Hour, $350-$450 Weekly Gig Rentals, Co-Hosting Off the Gross, and the Plate, Insurance, Kill-Switch, and Booking-Software Gates That Guard the Margin",
   "chapter_count": 12,
-  "total_word_count": 73573,
+  "total_word_count": 73562,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:06Z",
+  "updated_at": "2026-11-28T15:22:50Z",
   "provenance_verification": {
     "volume_id": "vol-031-uber-and-commercial-fleet-arbitrage",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "8ae43b5cfd970bb79e9ea2775ca945e06a1eafcfcfcea8a0117b1dfac8e74748",
-    "content_sha256": "dc4a59401e2da53dd308aa8885e9a0a99a46a09ea976a5ff91b86b7d3306b58d",
+    "content_sha256": "04b548119bb96f1b9a2dfdc97f8ccf04671b919886db41fcce820ec352611f23",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "3162239b91ba8bb594be27621ec681385cc5efb584d41be47b00cb5b3aa159e2",
+    "claim_ledger_sha256": "5adf3f40062a22c4edfc975795ba548489f4c214994e1db111e2963486460146",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "4dba844575454c2b343fd64e"
+    "builder_source_sha256": "b1ac1fed3fbd488e0f06664d"
   }
 }

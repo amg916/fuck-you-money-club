@@ -1,0 +1,234 @@
+{
+  "volume_id": "vol-053-tribal-638-healthcare-340b-and-fmap",
+  "volume_slug": "vol-053-tribal-638-healthcare-340b-and-fmap",
+  "volume_number": 53,
+  "site_ui": {
+    "cover": [
+      "TRIBAL 638",
+      "100% FMAP &",
+      "340B MSOS"
+    ],
+    "deck": [
+      "192 PRACTITIONERS TEST 638 COMPACTS, 105(L) LEASES, CONTRACT SUPPORT COSTS ON THIRD-PARTY REVENUE, AND 100% FMAP ENCOUNTER-RATE BILLING",
+      "THEY BUILD 340B COVERED-ENTITY AND CONTRACT PHARMACY MSOS, FQHC AND RHC SERVICE LINES, PAYER ENROLLMENT, AND END-TO-END REVENUE CYCLE"
+    ],
+    "lead": "Twelve chapters of practitioner testimony on how tribes assume IHS programs under 638 contracts and compacts, fund them through 105(l) leases, contract support costs, and encounter-rate Medicaid, and run 340B pharmacy and revenue cycle operations that turn third-party collections into net patient service revenue.",
+    "summary": "All 12 chapters synthesize 192 verbatim YouTube practitioner testimonies, each carried with timestamped inline attribution to the speaking operator, counsel, or agency witness. Nothing is paraphrased away from its source: every metric, pro-tip, and operator gate is traceable to the channel, video ID, and timestamp where the practitioner said it.",
+    "chapters": [
+      "Self-Determination Contracting at IHS: 638 Compacts, 105(l) Leases, and Purchased/Referred Care",
+      "Becerra v. San Carlos Apache: Contract Support Costs on Third-Party Revenue",
+      "CMS Tribal Consultation: Four Walls, Encounter Rates, and Traditional Health Care Coverage",
+      "Medicaid Financing, Reform, and Payer Rules the Operator Has to Live With",
+      "340B Foundations: Covered Entity Eligibility and the Economics of the Discount",
+      "340B Contract Pharmacy Under Pressure: Manufacturer Restrictions, TPA Management, and the PBM Dollar",
+      "The Rebate Model, MFP Overlap, and Duplicate Discount Prevention",
+      "HRSA Audits, Self-Audit Discipline, and Compliant Entity-Owned and Specialty Pharmacy",
+      "FQHC and RHC Service Lines: Encounter Payment, Clinic Pharmacy, and Remote Monitoring",
+      "Billing, Coverage, and Care Coordination for Urban Indian and Tribal Behavioral Health Programs",
+      "AHCCCS and Payer Enrollment: Getting Registered, Credentialed, and Paid in State Medicaid",
+      "Revenue Cycle Management End to End: Payer Mix, Denials, and Telehealth Reimbursement"
+    ],
+    "flow": [
+      [
+        "ASSUME",
+        "Secure upfront technical assistance, a staff detail, planning funds, grants, consultants, and site visits to best-practice tribes before signing; confirm the area office has both the capacity and the willingness, since the first tribe to assume a hospital in the Great Plains area found it lacked both."
+      ],
+      [
+        "MIGRATE",
+        "Budget the records migration as its own project: RPMS systems that could not reliably communicate crippled pharmacy operations, third-party billing, and referrals after assumption, and delayed transfer of complete patient records into the new system."
+      ],
+      [
+        "LEASE",
+        "Build an internal 105(l) team of budget and finance, facilities, the tribal leadership executive office, and the tribal council office behind one strong point of contact; default to fair market rental value because it needs no direct cost documentation, never restate a cost already inside the compact, and submit early rather than trusting the 90-day target against several hundred queued proposals and one approving officer."
+      ],
+      [
+        "CLAIM",
+        "Pursue contract support costs on third-party Medicare, Medicaid, and private-insurance collections by quoting the scope of work back at the agency, enumerating the program list and living inside it, and pre-discounting the cost base the way IHS already does under the Indian Health Manual methodology."
+      ],
+      [
+        "BILL",
+        "Live with the payer rules the operator inherits: four walls, encounter rates, traditional health care coverage, 100% FMAP, FQHC and RHC encounter payment, urban Indian and behavioral health coverage, and AHCCCS registration and credentialing before any dollar posts."
+      ],
+      [
+        "DISPENSE AND COLLECT",
+        "Run 340B covered entity eligibility, contract pharmacy and TPA management against manufacturer restrictions and the PBM dollar, prevent duplicate discounts across the rebate model and MFP overlap, hold self-audit discipline ahead of HRSA audits, and close the revenue cycle end to end on payer mix, denials, and telehealth reimbursement."
+      ]
+    ]
+  },
+  "parent_brand": "THE FUCK YOU MONEY CLUB",
+  "book_series": "THE BIG MONEY PLAYBOOKS",
+  "tagline": "Big Money. Small Teams. No Bullshit.",
+  "title": "TRIBAL 638 HEALTHCARE, 100% FMAP & 340B PHARMACY MSOS",
+  "subtitle": "Assume the 638 agreement with real technical assistance, price the 105(l) lease at fair market rental value, defend contract support costs on third-party collections, bill the encounter rate inside the four walls, and run 340B contract pharmacy, the rebate model, audit discipline, payer enrollment and the revenue cycle as one machine.",
+  "chapter_count": 12,
+  "total_word_count": 80240,
+  "expert_youtube_link_count": 255,
+  "min_expert_youtube_links_required": 150,
+  "target_expert_youtube_links": "150-200+",
+  "min_expert_youtube_links_per_chapter": 12,
+  "rating_system": "Money-to-Manpower Score",
+  "composite_score": 88,
+  "formats": [
+    "8.5×11 Executive Digital PDF",
+    "6×9 Print Edition",
+    "Reflowable EPUB 3.0"
+  ],
+  "isbn": null,
+  "publication_status": "approved_master",
+  "public_deploy_approved": false,
+  "paid_sales_approved": false,
+  "updated_at": "2026-11-28T15:44:48Z",
+  "provenance_verification": {
+    "volume_id": "vol-053-tribal-638-healthcare-340b-and-fmap",
+    "passed": true,
+    "verifier_revision": "21acdb21992419b4",
+    "corpus_sha256": "07247a32b52f2315263f33f1239d7565e3f4233acabc98683461a4d01425f76d",
+    "content_sha256": "b3d19d345a40d91504280b6c83da52dc4aeb0ff13155a0c883d18856e184b9b7",
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 755,
+    "verified_counts": {
+      "executive_summary": 12,
+      "pull_quotes": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 120,
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 13,
+      "source_citations": 261,
+      "operator_plays": 10,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
+    },
+    "claim_ledger_sha256": "f52cc15da8b66e5ebc404b9759de43b1a787bdadd722723a624d6bf9e03ce8e5",
+    "sample_claim_records": [
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "UM, TO GIVE YOU AN EXAMPLE, UH, WITH OUR SECTION 105 L LEASES, WE'RE MANAGING OVER 1200 LEASES ANNUALLY, AND YOU MIGHT F",
+        "references": [
+          {
+            "channel": "House Committee on Natural Resources GOP",
+            "video_id": "TdLkJeBHgWQ",
+            "cited_sec": 2698,
+            "ceil_bound": 7438,
+            "lexical_overlap": 25,
+            "supported_tokens": [
+              "105",
+              "1200",
+              "annually",
+              "dedicat",
+              "dedicate",
+              "dedicated",
+              "doing",
+              "example"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "THIS DISRUPTED PATIENT CARE BY CRIPPLING OUR PHARMACY OPERATIONS, THIRD PARTY BILLING AND REFERRALS, AND DELAYING TO TRA",
+        "references": [
+          {
+            "channel": "House Committee on Natural Resources GOP",
+            "video_id": "TdLkJeBHgWQ",
+            "cited_sec": 4786,
+            "ceil_bound": 7438,
+            "lexical_overlap": 31,
+            "supported_tokens": [
+              "bill",
+              "bille",
+              "billing",
+              "care",
+              "complete",
+              "crippl",
+              "cripple",
+              "crippling"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "SOME OF THE EXAMPLES INCLUDE 2020 NET REVENUE FOR PATIENT SERVICES WERE $6 MILLION.",
+        "references": [
+          {
+            "channel": "House Committee on Natural Resources GOP",
+            "video_id": "TdLkJeBHgWQ",
+            "cited_sec": 5285,
+            "ceil_bound": 7438,
+            "lexical_overlap": 13,
+            "supported_tokens": [
+              "2020",
+              "exampl",
+              "example",
+              "examples",
+              "include",
+              "million",
+              "net",
+              "patient"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "so FSA recommends kind of the fair market rental value approach simply because it's easier and quicker to calculate you ",
+        "references": [
+          {
+            "channel": "FSA Advisory Group",
+            "video_id": "6KchbI64ZWo",
+            "cited_sec": 1438,
+            "ceil_bound": 2482,
+            "lexical_overlap": 18,
+            "supported_tokens": [
+              "approach",
+              "calculate",
+              "cost",
+              "direct",
+              "documentation",
+              "don",
+              "easier",
+              "fair"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "spoke to them was they had several hundred applications or proposals in queue and one approving officer so I'm not sure ",
+        "references": [
+          {
+            "channel": "FSA Advisory Group",
+            "video_id": "6KchbI64ZWo",
+            "cited_sec": 2134,
+            "ceil_bound": 2482,
+            "lexical_overlap": 21,
+            "supported_tokens": [
+              "accurate",
+              "actually",
+              "application",
+              "applicatione",
+              "applications",
+              "approv",
+              "approve",
+              "approving"
+            ]
+          }
+        ]
+      }
+    ],
+    "builder_source_sha256": "9f8238f712b5b4695f7ed919"
+  }
+}

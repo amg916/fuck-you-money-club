@@ -1,0 +1,67 @@
+{
+  "concept_id": "concept_a",
+  "volume_id": "vol-051-sovereign-lending-fintech-and-captives",
+  "approved": false,
+  "edition_status": "concept_preview",
+  "preview_only": true,
+  "renderer_revision": "9e68bd23f8daf3b7",
+  "source_inputs_sha256": "7ca132d3373c7f608dddab67c8a4c560475ebdcf018c3f2548185edb85d47033",
+  "files": {
+    "digital_pdf.pdf": {
+      "bytes": 1594102,
+      "sha256": "95c9de94a9c0ba68a3cdf6437a6f7c5f7cd7c3fbf0d63835cd170b2f56e4805d"
+    },
+    "print_6x9_pdf.pdf": {
+      "bytes": 1943318,
+      "sha256": "95baa4f65b649e9f2599e9e9d457e0c3ff343efde73879b847b961a1bb3900eb"
+    },
+    "workbook_pdf.pdf": {
+      "bytes": 612516,
+      "sha256": "f5690ad54c137d3f3a2c23afb6b9c4099c8ebe107160dc5fd7ab07cb6e23b285"
+    },
+    "book.epub": {
+      "bytes": 215076,
+      "sha256": "017e78d2f704ac3677cc67d0f624ad1dac45696a70edf9f8b37fd17b02a111cf"
+    },
+    "art/cover.svg": {
+      "bytes": 4452,
+      "sha256": "83a18d46043322c511ce41685d3b1a3f737c086651cd4f5f8fa5c70a77ea5531"
+    },
+    "art/scorecard.svg": {
+      "bytes": 59155,
+      "sha256": "ea03486fea2e6266de676b26b5e00c171f2a8f4da73bcd60bd81cb478c14ae54"
+    },
+    "art/diag_01.svg": {
+      "bytes": 11374,
+      "sha256": "036516d81196575d2262570dfe922db540eb4c3809f5327ba35eaf6a793c1845"
+    },
+    "art/diag_02.svg": {
+      "bytes": 8971,
+      "sha256": "da813a518a64c0c0b1ef3c8303da6f68827b9d3cb6abad5027b362f6359d30c8"
+    },
+    "art/diag_03.svg": {
+      "bytes": 10102,
+      "sha256": "d81af0320be5768fbf13dd92d4b1b4e20c04cc76d638a57e674c8fec11a9cc18"
+    },
+    "art/diag_04.svg": {
+      "bytes": 7181,
+      "sha256": "e7d6d4d4a4fece095c1ce72643c758835b8b2af24053539bc64d65e9c0077217"
+    },
+    "art/diag_05.svg": {
+      "bytes": 9067,
+      "sha256": "703bcc8f390e7ded89f6a94619456fe5ba43836637018e30d4d306de370ac254"
+    },
+    "art/diag_06.svg": {
+      "bytes": 5181,
+      "sha256": "452e1fced5a9a4610163bff7e0083e5c8577bc2b22bd0c3603ee434be7ae428e"
+    },
+    "art/diag_07.svg": {
+      "bytes": 5396,
+      "sha256": "747d721fe905268d4ddbe7e904430e5c1afae11a3aeffdcdb7d8a889c4c89530"
+    },
+    "art/diag_08.svg": {
+      "bytes": 5748,
+      "sha256": "96d89a06c14eabe214b1415591b5e0cd1df2d442c25389dd645a85d7c00b6c07"
+    }
+  }
+}

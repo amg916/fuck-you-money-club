@@ -674,9 +674,9 @@ def build_volume_019_workbook() -> dict:
                              'example': 'MetrixData 360 found a client holding 10,000 E3 seats but needing '
                                         '6,800; the 15% discount saved about $570,000 while 3,200 inactive '
                                         'licenses cost roughly $1.9 million [MetrixData 360 — ViSmcebdPlM '
-                                        '@ 00:13:36]. Our cleanup removed 410 stale accounts and 60 '
-                                        'misclassified contractor seats before negotiation, lifting our '
-                                        "data confidence from 55% toward the vendor's 95%."},
+                                        '@ 00:13:36]. Removing inactive, blocked, stale, and misclassified '
+                                        'contractor seats before negotiation lifts internal data '
+                                        "confidence from 55% toward the vendor's 95%."},
                             {'name': 'seat_change_evidence',
                              'type': 'text',
                              'prompt': 'For every seat reduction you propose, attach the usage log excerpt '
@@ -807,9 +807,7 @@ def build_volume_019_workbook() -> dict:
                              'example': 'The 0.75% Industrial Funding Fee is paid by the customer, '
                                         'embedded in contract pricing rather than shown as a line item, '
                                         'and remitted by the vendor [GSA (General Services Administration) '
-                                        '— NVfgGOTkm4Q @ 00:02:34]. Our quarter: $212,000 in schedule '
-                                        'sales, $9,500 of travel and open-market items stripped out, '
-                                        'leaving $1,519 in IFF remitted under the correct SIN.'},
+                                        '— NVfgGOTkm4Q @ 00:02:34].'},
                             {'name': 'price_reduction_guard',
                              'type': 'text',
                              'prompt': 'Before issuing any commercial quote, compare the proposed rate '
@@ -854,10 +852,9 @@ def build_volume_019_workbook() -> dict:
                                        'cadence, and the financial exposure if a window is missed.',
                              'example': 'One company missed a cancellation window, the agreement '
                                         'auto-renewed, and it was held liable for 75% of the cost of the '
-                                        'remaining contract [Leegality — DeATzRK3azc @ 00:03:22]. Our '
-                                        'tracker lists 38 obligations, each with a named owner and '
-                                        'reminders at 90, 45, and 15 days; the largest exposure is a '
-                                        '$480,000 security platform renewal.'},
+                                        'remaining contract [Leegality — DeATzRK3azc @ 00:03:22]. Every '
+                                        'contract obligation in the central tracker carries a named owner '
+                                        'and advance reminders at 90, 45, and 15 days before renewal.'},
                             {'name': 'walk_away_position',
                              'type': 'textarea',
                              'prompt': 'Define your walk-away alternative before negotiating with a major '

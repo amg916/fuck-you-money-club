@@ -25,7 +25,7 @@ On the due-on-sale clause, the consensus is that enforcement is rare but not zer
 
 The second consensus risk is a seller bankruptcy, and the lawyers agree on the 90-day line. Jeff Hampton cites section 547 of the Federal Bankruptcy Code. If the seller files within 90 days of the transaction, the trustee can treat it as an avoidable preference and unwind the whole deal. The buyer loses title and possibly the money sunk into improvements [nAfkFrw2mTU @ 00:01:00]. The In Rem Podcast attorney gives the same window. After 90 days, they add, the trustee generally cannot set aside a straight arm's-length deal unless there was insider dealing, fraud, or impropriety [2ZZq6UibGDE @ 00:02:29]. Kelly Zitlow asked what happens to a buyer's $100,000 cash in a seller bankruptcy. Patrick McQueen's answer is 'probably gone,' because that money may need to go to the seller's creditors, and the buyer will be dragged into the case either way [pYujIjfIOkE @ 00:07:38]. The shared prescription is having the capacity to absorb a blowup. Speed says the savvy operators doing sub-to can write a check and pay off the underlying mortgage if something goes wrong. Speed also says a first deal probably should not be a sub-to [coT9sTaZqQg @ 00:04:59]. McQueen likewise steers buyers toward a short time frame and a fix-and-flip exit, with enough runway to finish the flip if the lender calls the loan.
 
-**Where Sub-To and Wrap Practitioners Agree on Structure and Breakpoints [nAfkFrw2mTU @ 00:05:44]**
+**Where Sub-To and Wrap Practitioners Agree on Structure and Breakpoints**
 
 | Consensus Point | What Practitioners Report | Operator Implication | Expert Source |
 | --- | --- | --- | --- |

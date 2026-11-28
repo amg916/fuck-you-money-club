@@ -4,32 +4,32 @@
   "approved": true,
   "edition_status": "approved_master",
   "preview_only": true,
-  "renderer_revision": "d1b19de3702076d7",
-  "source_inputs_sha256": "6335f2085eed92cea70ebfabbaa6721e3961943d0c8fc8eea9d11db151ab8e37",
+  "renderer_revision": "9e68bd23f8daf3b7",
+  "source_inputs_sha256": "e455e6bcaf56f07e48e29c6b9b9aebc1a0d14d61fbf16f437cee441da23ddfcc",
   "files": {
     "digital_pdf.pdf": {
-      "bytes": 1660290,
-      "sha256": "18e25ac97ed2b62eba088905ca6288a0d1d53f87ad3b4a9340f43dcec43feda5"
+      "bytes": 1660162,
+      "sha256": "ff846070870144168f0d2738d54dc612ea0d4efc0592d23e475336a641f163fb"
     },
     "print_6x9_pdf.pdf": {
-      "bytes": 2107519,
-      "sha256": "6f31e4c7786396e0d227a366cf4594076a6a9187e26fe21db0875b8191bcaa3f"
+      "bytes": 2107328,
+      "sha256": "45e148592efefb72625ac4ceb291cd218be0973ca2708f1c27b75ce173fdb854"
     },
     "workbook_pdf.pdf": {
       "bytes": 515826,
       "sha256": "8ccf0a5feb55313ebf0393996b64c1ba8811d7595df6dadd3f7977af92470983"
     },
     "book.epub": {
-      "bytes": 217438,
-      "sha256": "9b5bbc964ee7fac801eade3205fcca14ec7735528b0f506bac19a48a062a4cd9"
+      "bytes": 217431,
+      "sha256": "123efa73809e2667c15d7f43b79616faa9d0cd3833213a5637c9979d632b6de2"
     },
     "art/cover.svg": {
       "bytes": 4322,
       "sha256": "1c42c93e14306bc06224b520a34f173dd2945643440cac9b8f4b09cc33cfe3b8"
     },
     "art/scorecard.svg": {
-      "bytes": 79864,
-      "sha256": "9589253d3f8cf79788512dcea6ef3420fea76c005b7c958937687bf8885a4bc8"
+      "bytes": 79850,
+      "sha256": "07326f3945b8a65497e0ec9955a168b4359c0af071bbc33a4cafdebe3535dd2e"
     },
     "art/diag_01.svg": {
       "bytes": 10599,
@@ -60,8 +60,8 @@
       "sha256": "402e699b0150029abd717068ecfb76d9039c65f252489ed00e36f8eb3d1c5405"
     },
     "art/diag_08.svg": {
-      "bytes": 4666,
-      "sha256": "1a90a67bbca77846ccdc15ff6d7fd386ca804b6fb39110c8acb18edba73f126b"
+      "bytes": 4665,
+      "sha256": "49ec02a80e906613a3af0a6da2f947d933ab5f7c3a43bc026deabd518a254214"
     }
   }
 }

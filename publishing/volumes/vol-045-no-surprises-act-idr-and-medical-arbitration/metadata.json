@@ -61,7 +61,7 @@
   "title": "NO SURPRISES ACT (IDR) MEDICAL ARBITRATION & OUT-OF-NETWORK RECOVERY",
   "subtitle": "Screen eligibility before filing, hard-calendar the 30-business-day negotiation and 4-business-day IDR windows, price every final offer against the QPA and the fee load, collect the award before booking it, and reconcile every remittance to the deposit",
   "chapter_count": 12,
-  "total_word_count": 74879,
+  "total_word_count": 74856,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:09Z",
+  "updated_at": "2026-11-28T15:37:32Z",
   "provenance_verification": {
     "volume_id": "vol-045-no-surprises-act-idr-and-medical-arbitration",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "3b3919c9c98db65c921f2043e3b9c4b1cf025b42a8138d12396e7af169675558",
-    "content_sha256": "8386d5207e9c4ad79b6a682c18c3e5dd45e29df7a806ec0f5927abf325521482",
+    "content_sha256": "6817efa18b3b1ac5b40c09c077c6f44814d5623c09ca3e372ad28029d9d7c2f6",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "61d78e658847049d16a507e3c9c37f3953a98fe7489b6e2f3436422d02a0937f",
+    "claim_ledger_sha256": "a188cbbc4a30394b19f3187f88caf3b5adf04bc3b66be75ec5c5a546277e3641",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -222,6 +222,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "c73ce0e5d04bf75710219bb9"
+    "builder_source_sha256": "70e13d48fdfa081f1442d109"
   }
 }

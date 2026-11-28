@@ -61,7 +61,7 @@
   "title": "GOVERNMENT SURPLUS AUCTIONS",
   "subtitle": "Fee-stacked bid ceilings, in-person inspections, SF-97 title paperwork, hammer-to-landed cost math, pallet freight traps, and resale-certificate discipline from the operators who buy at the government block",
   "chapter_count": 12,
-  "total_word_count": 74867,
+  "total_word_count": 74841,
   "expert_youtube_link_count": 212,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:05Z",
+  "updated_at": "2026-11-28T15:15:49Z",
   "provenance_verification": {
     "volume_id": "vol-026-government-surplus-auctions",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "0f1cd82d0a4bd002c37d1d61a1be7a90b6f2b8994c8489b840cf5c1c8d893aa5",
-    "content_sha256": "6ccc3545ec5c756e82577dc3f28e86f7f116a205de48861e2fee928e0d55a138",
+    "content_sha256": "88511bae3db13d2191fb65a285a4045755911c2c4a757b2215e6747ba0621486",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "a1f4ccd751d7be04623c0d6bc06a7328e70fc5429ed66b123c54ac82941b6a28",
+    "claim_ledger_sha256": "68a73f00215e5932c8508a21b58a2ffa87b1d10f8da83c821d185a55d6d8243f",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "9ce7d70d13f2ff0d8d5e757e"
+    "builder_source_sha256": "79cc730eb65ea66d3846410a"
   }
 }

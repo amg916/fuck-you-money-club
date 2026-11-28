@@ -1,0 +1,230 @@
+{
+  "volume_id": "vol-052-tribal-trust-land-ai-datacenters-and-energy",
+  "volume_slug": "vol-052-tribal-trust-land-ai-datacenters-and-energy",
+  "volume_number": 52,
+  "site_ui": {
+    "cover": [
+      "TRUST-LAND AI",
+      "DATA CENTERS",
+      "& MICROGRIDS"
+    ],
+    "deck": [
+      "ISLANDED SOLAR-PLUS-STORAGE MICROGRIDS, BEHIND-THE-METER AI DATA CENTER LOAD, AND TRIBAL UTILITY OWNERSHIP TESTED IN THE FIELD",
+      "TRUST-LAND LEASING, SECTION 106 REVIEW, SOVEREIGN DATA, LOAN GUARANTEES, ELECTIVE PAY, AND ITC ADDERS WORKED THROUGH FILING"
+    ],
+    "lead": "From Colusa's fourteen-plus years without a single interruption to Bad River's 500 kilowatts of solar and over a thousand kilowatt hours of storage at three critical facilities, 192 practitioners walk through how tribal nations island their own power, site AI data center load behind the meter, lease trust land, and collect the credits.",
+    "summary": "All 12 chapters synthesize 192 verbatim YouTube practitioner testimonies, each carried with timestamped inline attribution to the speaker, channel and video. Nothing is paraphrased away from the record: outage counts, demand-charge shares, dollar-per-kilowatt-hour system budgets, depth-of-discharge rules, ownership-flip timelines and leasing and filing mechanics all stay tied to the practitioner who said them and the minute they said it.",
+    "chapters": [
+      "Tribal Microgrids and Energy Sovereignty",
+      "Microgrid Architecture and Battery Energy Storage Systems",
+      "Powering AI Data Centers Behind the Meter",
+      "Siting Fights, Zoning Rules, and the Wires That Decide",
+      "Section 106 Rewrite, Sovereign Data, and Tribal Economic Power",
+      "Leasing Tribal Land: HEARTH Act, Trust Status, and Energy Agreements",
+      "Leasing Land for Wind and Solar Development",
+      "Light Up Navajo and Off-Grid Household Electrification",
+      "Loan Guarantees and Grant Programs for Tribal Energy Projects",
+      "Elective Pay in Practice for Tax-Exempt and Tribal Entities",
+      "Commercial Investment Tax Credits, Adders, and Transferability",
+      "Residential Credits and IRS Filing and Payment Mechanics"
+    ],
+    "flow": [
+      [
+        "METER THE LOAD",
+        "Pull a full year of interval data before specifying anything, ideally in 15-minute increments, to find where and when peak use actually occurs, and read the demand charge that can run up to 50 to 60 percent of a commercial utility bill."
+      ],
+      [
+        "TRIM BEFORE YOU SIZE",
+        "Cut load instead of oversizing storage: a 10 percent load cut is reported as a tremendous improvement and a 20 percent cut approaches indefinite year-round operation at Bad River."
+      ],
+      [
+        "ARCHITECT THE ISLAND",
+        "Pair generation with a battery and a controller that senses grid loss and forms an island, using grid-forming inverters and transfer switches, because grid-tied solar alone goes dark with the neighbor's; budget roughly $500 a kilowatt hour for inverters, batteries and transformer."
+      ],
+      [
+        "COMMISSION AND GATE",
+        "Confirm the controllers actually reach all three charging stages of bulk, absorbent and float before accepting commissioning, write the depth-of-discharge rule in up front at sixty to seventy percent before a generator starts, and price the export and interconnection ceiling early."
+      ],
+      [
+        "LEASE, REVIEW, AND FUND",
+        "Move the project through trust-land leasing and energy agreements, Section 106 review and sovereign data terms, then stack loan guarantees and grant programs against the stated resiliency-first priority of keeping the buildings on."
+      ],
+      [
+        "MONETIZE AND FLIP",
+        "Use elective pay for tax-exempt and tribal entities or third-party tax-equity ownership with ITC and adders and transferability, then flip on a clock to full tribal ownership in about six to seven years while staffing daily check-ins rather than a 24/7 control room."
+      ]
+    ]
+  },
+  "parent_brand": "THE FUCK YOU MONEY CLUB",
+  "book_series": "THE BIG MONEY PLAYBOOKS",
+  "tagline": "Big Money. Small Teams. No Bullshit.",
+  "title": "TRIBAL TRUST-LAND AI DATA CENTERS & DIRECT-PAY MICROGRIDS",
+  "subtitle": "Resilience-First Microgrids, Behind-the-Meter Gas Bridges, HEARTH Act Leasing Codes, and Direct-Pay Credit Stacks: What Tribal Energy Operators, Land-Use Organizers, and Loan-Desk Practitioners Actually Testify To",
+  "chapter_count": 12,
+  "total_word_count": 81006,
+  "expert_youtube_link_count": 260,
+  "min_expert_youtube_links_required": 150,
+  "target_expert_youtube_links": "150-200+",
+  "min_expert_youtube_links_per_chapter": 12,
+  "rating_system": "Money-to-Manpower Score",
+  "composite_score": 88,
+  "formats": [
+    "8.5×11 Executive Digital PDF",
+    "6×9 Print Edition",
+    "Reflowable EPUB 3.0"
+  ],
+  "isbn": null,
+  "publication_status": "approved_master",
+  "public_deploy_approved": false,
+  "paid_sales_approved": false,
+  "updated_at": "2026-11-28T15:43:56Z",
+  "provenance_verification": {
+    "volume_id": "vol-052-tribal-trust-land-ai-datacenters-and-energy",
+    "passed": true,
+    "verifier_revision": "21acdb21992419b4",
+    "corpus_sha256": "bfe5c0a91be11d8a66987008cc81d3b31c4200302c2acd0ffe8ac71e9ea52a50",
+    "content_sha256": "7d2db017dcbc180ff84c423467f8788ead3001f45416427979f1ed2435f210e6",
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 775,
+    "verified_counts": {
+      "executive_summary": 12,
+      "pull_quotes": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 130,
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 15,
+      "source_citations": 269,
+      "operator_plays": 10,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
+    },
+    "claim_ledger_sha256": "945a182046ab606637d5bcb3541b42a6d68341b21db815447fa986a56ff73b30",
+    "sample_claim_records": [
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "But um what I think is really fascinating about this project is that micro grids are not like an easy starting point for",
+        "references": [
+          {
+            "channel": "OATI",
+            "video_id": "-K8WHNTrg6g",
+            "cited_sec": 236,
+            "ceil_bound": 1355,
+            "lexical_overlap": 18,
+            "supported_tokens": [
+              "anyone",
+              "easy",
+              "fascinat",
+              "fascinate",
+              "fascinating",
+              "grid",
+              "gride",
+              "grids"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "We had some of our elders $500, $600 a month in the winter for electrical bill.",
+        "references": [
+          {
+            "channel": "OATI",
+            "video_id": "-K8WHNTrg6g",
+            "cited_sec": 364,
+            "ceil_bound": 1355,
+            "lexical_overlap": 11,
+            "supported_tokens": [
+              "500",
+              "600",
+              "bill",
+              "elder",
+              "eldere",
+              "elders",
+              "electrical",
+              "month"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "On Robben Island, the former apartheid prison and now World Heritage Site, diesel use has been cut by 75%, while Kodiak ",
+        "references": [
+          {
+            "channel": "Hitachi Energy",
+            "video_id": "wevWfRjzwFw",
+            "cited_sec": 69,
+            "ceil_bound": 133,
+            "lexical_overlap": 21,
+            "supported_tokens": [
+              "apartheid",
+              "been",
+              "cut",
+              "diesel",
+              "former",
+              "gets",
+              "heritage",
+              "island"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "For us it's a 450 kilometer round trip.",
+        "references": [
+          {
+            "channel": "Hitachi Energy",
+            "video_id": "wevWfRjzwFw",
+            "cited_sec": 54,
+            "ceil_bound": 133,
+            "lexical_overlap": 4,
+            "supported_tokens": [
+              "450",
+              "kilometer",
+              "round",
+              "trip"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "In business as usual we're reducing our pollution typically on an annual basis the microgrid will provide 40 to 50 perce",
+        "references": [
+          {
+            "channel": "Blue Lake Rancheria",
+            "video_id": "6AsRfFOAnhs",
+            "cited_sec": 87,
+            "ceil_bound": 157,
+            "lexical_overlap": 28,
+            "supported_tokens": [
+              "amount",
+              "annual",
+              "basi",
+              "basie",
+              "basis",
+              "business",
+              "condition",
+              "conditione"
+            ]
+          }
+        ]
+      }
+    ],
+    "builder_source_sha256": "ae5a2acd21c3b8101f3c4765"
+  }
+}

@@ -156,8 +156,8 @@ CHAPTER_4 = {'id': 'Q4',
                               'the app is soft. His hack for hard-pull issuers is to freeze all three '
                               'bureaus first [6KiaTyIQOCQ @ 00:08:30] [6KiaTyIQOCQ @ 00:08:45]. Cal '
                               "Barton's data from 100+ points refines the timing. Amex is the most "
-                              'reliable at three months, with a Blue Cash Preferred going 3x at about 94 '
-                              'days, and other issuers median six months. Discover granted increases 30 '
+                              'reliable at three months, with a Blue Cash Preferred going 3x from January 7 '
+                              'to April 11, and other issuers median six months. Discover granted increases 30 '
                               'days apart three of five times once usage ran over 50%. NFCU needs 190–195 '
                               'days, not 181 [D6bPd67bgps @ 00:05:12] [D6bPd67bgps @ 00:07:26]. Stephen '
                               'Smith reports Barclays has since moved to soft pulls, which conflicts with '

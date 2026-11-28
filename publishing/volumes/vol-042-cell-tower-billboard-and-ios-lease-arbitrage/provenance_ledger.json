@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-042-cell-tower-billboard-and-ios-lease-arbitrage",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "12a2bd74106fd075d737a4e9a832d46d97d6e07439c9ffe346ee5d33c27d5968",
-  "content_sha256": "0ad49249e8185c89ff18888e98eab3971b51769b338d46b94adcd7a859f08fe6",
-  "claim_ledger_sha256": "25af88258924ff2a05ef88b7d82421ad0701087206a65479fd079f185ede705b",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "12a2bd74106fd075d737a4e9a832d46d97d6e07439c9ffe346ee5d33c27d5968",
+  "content_sha256": "1f86e38977709526bd908703e4c4354a10a48a316ff19840b70ba8cc1f9175e8",
+  "claim_ledger_sha256": "4bf315eadd5f6ec30a170301ae3afc32805f84f8f98377b1dbd951a0679b29a2",
   "total_verified_elements": 714,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 220,
-    "operator_plays": 11,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -31509,7 +31492,7 @@
       "claim_excerpt": "Site-Work Cost per Acre $75K-$125K light work; $175K-$300K heavy work Ned of 9606 Capital's per-acre improvement ranges, with Jacksonville near $225K and Chicag",
       "claim_token_count": 21,
       "max_lexical_overlap": 6,
-      "distinct_lexical_overlap": 9,
+      "distinct_lexical_overlap": 6,
       "claim_dollars": [
         "125000",
         "175000",
@@ -31533,18 +31516,6 @@
             "light",
             "site",
             "work"
-          ]
-        },
-        {
-          "channel": "Industrial Real Estate Show",
-          "video_id": "LftC_mcL69E",
-          "cited_sec": 34,
-          "ceil_bound": 2784,
-          "lexical_overlap": 3,
-          "supported_tokens": [
-            "9606",
-            "capital",
-            "ned"
           ]
         }
       ]
@@ -31913,7 +31884,7 @@
       "claim_excerpt": "The physical spec is tight and numeric. Edison Basquez says the perfect site for most users is under 5 acres, ideally 1 to 3, with a 10,000 to 20,000 SF buildin",
       "claim_token_count": 130,
       "max_lexical_overlap": 45,
-      "distinct_lexical_overlap": 95,
+      "distinct_lexical_overlap": 94,
       "claim_dollars": [
         "125000",
         "175000",
@@ -32007,23 +31978,6 @@
             "acres",
             "actually",
             "area",
-            "build",
-            "builde",
-            "building"
-          ]
-        },
-        {
-          "channel": "Industrial Real Estate Show",
-          "video_id": "LftC_mcL69E",
-          "cited_sec": 2547,
-          "ceil_bound": 2784,
-          "lexical_overlap": 16,
-          "supported_tokens": [
-            "000",
-            "acr",
-            "acres",
-            "actually",
-            "before",
             "build",
             "builde",
             "building"

@@ -671,7 +671,7 @@ def build_volume_015_workbook() -> dict:
                                         'infirmity [The National Law Review — aQwpKSW3PEA @ 00:03:10]. The '
                                         'Woodbridge ruling held an anti-assignment clause can void the '
                                         'claim [The National Law Review — dGbPfDmUGhk @ 00:33:07]. Sample '
-                                        'entry: 85-day pre-petition payment found; refund remedy added.'},
+                                        'entry: 90-day pre-petition payment found; refund remedy added.'},
                             {'name': 'claim_pricing_spread',
                              'type': 'textarea',
                              'prompt': "Record the claim's face value, the bid price in cents on the "

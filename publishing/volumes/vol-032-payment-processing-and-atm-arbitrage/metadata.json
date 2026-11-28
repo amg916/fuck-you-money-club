@@ -61,7 +61,7 @@
   "title": "ISO PAYMENT PROCESSING & ATM ARBITRAGE",
   "subtitle": "Board Merchants on Interchange Plus, Capture Level 3 Savings, Pass Fees Through Compliant Dual Pricing, Protect a Vested Residual Book, Defend High-Risk Accounts with Chargeback Alerts, and Build Location-First ATM Routes on Signed Agreements and Disciplined Vault Cash",
   "chapter_count": 12,
-  "total_word_count": 78012,
+  "total_word_count": 78010,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:06Z",
+  "updated_at": "2026-11-28T15:23:52Z",
   "provenance_verification": {
     "volume_id": "vol-032-payment-processing-and-atm-arbitrage",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "7944a80d8cc89f9173e4fd2b689bdbd287ed332ed2b6667b96ae0e34dedb3d75",
-    "content_sha256": "fb8f691bccd6ae7e8e013169569b7cdcf6d5ad1fa81bd47412a3badc8bd28bec",
+    "content_sha256": "abc864ed6dfe14f628873b3cf1fe64daea89be129cb076bf00317e3887e04bb8",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "b35c9a5d37b2367eab74d8ff527bcf02217d9c867efef14775b4817d40b76088",
+    "claim_ledger_sha256": "333ac9c5913b86d05b79b42fc956707c9faf8fbde1a4f50809426f23677b6add",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "1d186ff736192d29bf008305"
+    "builder_source_sha256": "eb1d3da6ac528b943adce372"
   }
 }

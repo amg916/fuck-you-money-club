@@ -619,8 +619,14 @@ CHAPTER_7 = {'id': 'Q7',
                        'title': 'HTSUS Classification Webinar',
                        'channel': 'Star USA, Inc.',
                        'author': 'Star USA, Inc.',
-                       'text': "Don't take the first CROSS hit.",
-                       'tip': "Don't take the first CROSS hit.",
+                       'text': 'In the Customs Rulings Online Search System, if you just search for an '
+                               'article by a general name you may just take the first one, and I would '
+                               'caution against that — read the ruling and identify how the '
+                               'characteristics align with your item.',
+                       'tip': 'In the Customs Rulings Online Search System, if you just search for an '
+                              'article by a general name you may just take the first one, and I would '
+                              'caution against that — read the ruling and identify how the '
+                              'characteristics align with your item.',
                        'timestamp': 3617,
                        'timestamp_seconds': 3617,
                        'timestamp_label': '[01:00:17]',

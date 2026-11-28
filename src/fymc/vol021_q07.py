@@ -178,7 +178,7 @@ CHAPTER_7 = {'id': 'Q7',
                               'for that business [088tKYu7kKY @ 00:07:07]. SHIPHYPE Fulfillment agrees '
                               'that the headline pick fee never shows the real invoice. Multi-line orders, '
                               'bundles, inserts, returns, pallet and bin storage, and manual edits all '
-                              'change the number [CB8e30IUILU @ 00:26:00]. The rule that follows is to '
+                              'change the number [SHIPHYPE Fulfillment — CB8e30IUILU @ 00:00:35]. The rule that follows is to '
                               'model your own order profile, not the headline rate.',
                               'Onboarding follows a fixed sequence across the shops. Chris at Einstein '
                               'Fulfillment lays out five steps. First is discovery and planning, ending in '

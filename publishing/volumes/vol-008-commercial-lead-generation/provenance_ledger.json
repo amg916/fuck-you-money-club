@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-008-commercial-lead-generation",
-  "verifier_revision": "32e1f3b225047757",
+  "passed": true,
+  "verifier_revision": "21acdb21992419b4",
   "corpus_sha256": "7ee66891d52ef11b9d6df5a594c419dfb20611be829788ca3fac37141fbd625f",
   "content_sha256": "525a53329ac2a630f01223a53b15b5c2ff0219b58ddc7e56a9fc32d976030fc0",
   "claim_ledger_sha256": "d49dca3c9770d7fb4b924ea766477dccbb27fdc4ab19fbc1826b49b058c899b3",
-  "passed": true,
   "total_verified_elements": 745,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 208,
-    "operator_plays": 54,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,

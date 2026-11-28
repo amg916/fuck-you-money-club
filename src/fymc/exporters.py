@@ -6,6 +6,7 @@ import hashlib
 import html
 import io
 import json
+import math
 import os
 from pathlib import Path
 import re
@@ -349,6 +350,420 @@ def _fmt_vol_number(raw: object) -> str:
     return s or '001'
 
 
+DEFAULT_PUBLIC_ORIGIN = 'http://127.0.0.1:8765'
+
+
+def _public_origin() -> str:
+    raw = str(__import__('os').environ.get('FYMC_PUBLIC_ORIGIN', '') or '').strip().rstrip('/')
+    if re.fullmatch(r'https?://[A-Za-z0-9.-]+(?::\d{1,5})?', raw):
+        return raw
+    return DEFAULT_PUBLIC_ORIGIN
+
+
+YT_VIDEO_ID_RE = re.compile(r'^[A-Za-z0-9_-]{11}$')
+YT_HMS_RE = re.compile(r'^(?:(\d{1,2}):([0-5]\d):([0-5]\d)|([0-5]?\d):([0-5]\d))$')
+
+
+def _fmt_citation_hms(seconds: int) -> str:
+    sec = max(0, int(seconds))
+    hh, rem = divmod(sec, 3600)
+    mm, ss = divmod(rem, 60)
+    return f'{hh:02d}:{mm:02d}:{ss:02d}'
+
+
+def _canonical_youtube_url(
+    video_id: str,
+    ts_label: str = '',
+    raw_url: str = '',
+    ts_sec: object = None,
+    *,
+    strict: bool = False,
+) -> str:
+    vid = str(video_id or '').strip()
+    valid_vid = bool(YT_VIDEO_ID_RE.fullmatch(vid))
+    if strict and not valid_vid:
+        raise ValueError(f'Invalid YouTube video_id (expected 11-char [A-Za-z0-9_-]): {vid!r}')
+    sec: int | None = None
+    has_ts_sec = ts_sec is not None and ts_sec != ''
+    if has_ts_sec:
+        if isinstance(ts_sec, bool) or not isinstance(ts_sec, (int, float)) or not math.isfinite(ts_sec) or ts_sec < 0:
+            if strict:
+                raise ValueError(f'Invalid timestamp_seconds: {ts_sec!r}')
+            return ''
+        sec = int(ts_sec)
+    label_sec: int | None = None
+    if ts_label is not None and not isinstance(ts_label, bool) and isinstance(ts_label, (int, float)):
+        if not math.isfinite(ts_label) or ts_label < 0:
+            if strict:
+                raise ValueError(f'Invalid numeric timestamp: {ts_label!r}')
+            return ''
+        label_sec = int(ts_label)
+    elif ts_label is not None and str(ts_label).strip() != '':
+        from .provenance_normalizer import parse_hms_label_sec
+
+        label_sec = parse_hms_label_sec(str(ts_label))
+        if label_sec is None:
+            if strict:
+                raise ValueError(f'Malformed timestamp label: {ts_label!r}')
+            return ''
+    if sec is not None and label_sec is not None and sec != label_sec:
+        if strict:
+            raise ValueError(
+                f'Conflicting timestamp_label {ts_label!r} ({label_sec}s) vs timestamp_seconds ({sec}s)'
+            )
+        return ''
+    if sec is None:
+        sec = label_sec
+    if strict and sec is None:
+        raise ValueError(f'Missing timestamp for YouTube video_id {vid!r}')
+    if valid_vid:
+        if sec is None:
+            return ''
+        return f'https://www.youtube.com/watch?v={vid}&t={sec}s'
+    if vid:
+        return ''
+    cleaned_raw = str(raw_url or '').strip()
+    if re.fullmatch(r'https?://[^\s<>"\']+', cleaned_raw, re.IGNORECASE):
+        return cleaned_raw
+    return ''
+
+
+ALLOWED_CHAPTER_READER_KEYS = (
+    'question_prompt', 'subtitle', 'summary', 'opening_hook', 'introduction',
+    'executive_summary', 'body', 'content', 'key_takeaways', 'demand_signals',
+    'key_metrics', 'sections', 'steps', 'sop_steps', 'sops', 'sop', 'procedures',
+    'tables', 'table', 'comparison', 'financials', 'case_study', 'expert_insights',
+    'legal_notes', 'resources', 'callouts', 'callout', 'pull_quote',
+    'action_checklist', 'checklist', 'action_items', 'action_steps',
+    'thirty_day_plan', 'statutory_citations', 'source_citations', 'citations',
+    'sources', 'notes', 'editorial_notes', 'verification_status',
+)
+ALLOWED_SECTION_READER_KEYS = (
+    'heading', 'title', 'name', 'body', 'text', 'content', 'paragraphs',
+    'bullets', 'points', 'takeaways', 'table', 'tables', 'sop_steps', 'sop',
+    'sops', 'procedures', 'callout', 'callouts', 'notes',
+)
+INTERNAL_META_DENY_KEYS = {
+    'id', 'chapter_id', 'section_id', 'chapter_number', 'number',
+    'question_number', 'slug', 'kicker', 'layout_template',
+    'reading_time_minutes', 'epistemic_status', 'epistemic', 'confidence',
+    'status', 'source_type', 'markdown', 'revision', 'diagram_id',
+    'figure_id', 'graphic_id',
+}
+ALLOWED_NESTED_RECORD_KEYS: dict[str, tuple[str, ...]] = {
+    'callout': ('kind', 'title', 'heading', 'label', 'body', 'text', 'content', 'items'),
+    'callouts': ('kind', 'title', 'heading', 'label', 'body', 'text', 'content', 'items'),
+    'sop_steps': ('step', 'title', 'name', 'action', 'detail', 'acceptance_criteria', 'steps'),
+    'sops': ('step', 'title', 'name', 'action', 'detail', 'acceptance_criteria', 'steps'),
+    'sop': ('step', 'title', 'name', 'action', 'detail', 'acceptance_criteria', 'steps'),
+    'procedures': ('step', 'title', 'name', 'action', 'detail', 'acceptance_criteria', 'steps'),
+    'steps': ('step', 'title', 'name', 'action', 'detail', 'acceptance_criteria', 'steps'),
+    'key_metrics': ('label', 'metric', 'value', 'context', 'note', 'source'),
+    'resources': ('name', 'title', 'category', 'description', 'note', 'url'),
+    'pull_quote': ('text', 'quote', 'author', 'channel', 'source', 'video_id', 'timestamp_label'),
+    'statutory_citations': ('title', 'statute', 'citation', 'authority', 'jurisdiction', 'relevance', 'summary', 'url'),
+    'source_citations': (
+        'author', 'channel', 'video_id', 'timestamp_label', 'timestamp',
+        'timestamp_seconds', 'start', 'title', 'video_title', 'text', 'tip', 'relevance', 'url',
+    ),
+    'citations': (
+        'author', 'channel', 'video_id', 'timestamp_label', 'timestamp',
+        'timestamp_seconds', 'start', 'title', 'video_title', 'text', 'tip', 'relevance', 'url',
+    ),
+    'sources': (
+        'author', 'channel', 'video_id', 'timestamp_label', 'timestamp',
+        'timestamp_seconds', 'start', 'title', 'video_title', 'text', 'tip', 'relevance', 'url',
+    ),
+    'table': ('title', 'caption', 'headers', 'columns', 'header', 'keys', 'rows'),
+    'tables': ('title', 'caption', 'headers', 'columns', 'header', 'keys', 'rows'),
+    'comparison': ('title', 'caption', 'headers', 'columns', 'header', 'keys', 'rows'),
+}
+DEFAULT_STRUCTURED_RECORD_KEYS = (
+    'title', 'name', 'heading', 'label', 'summary', 'body', 'text', 'content',
+    'context', 'detail', 'value', 'note', 'items', 'steps', 'url', 'source',
+)
+_CHAPTER_META_SKIP = INTERNAL_META_DENY_KEYS | {'title', 'name'}
+_SECTION_META_SKIP = INTERNAL_META_DENY_KEYS
+
+
+def _norm_col_token(name: object) -> str:
+    return re.sub(r'[^a-z0-9]+', '_', str(name or '').lower()).strip('_')
+
+
+STRICT_TABLE_INTERNAL_KEYS = frozenset({
+    'chapter_id', 'section_id', 'question_number', 'slug', 'layout_template',
+    'epistemic_status', 'revision', 'diagram_id', 'figure_id', 'graphic_id',
+})
+ALLOWED_HEADERLESS_ROW_KEYS = frozenset({
+    'label', 'metric', 'metricname', 'metric_name', 'metricval', 'metric_val',
+    'metric_value', 'name', 'title', 'item', 'step', 'stage', 'category',
+    'action', 'detail', 'description', 'summary', 'body', 'text', 'value',
+    'context', 'note', 'url', 'source', 'rate', 'amount', 'cost', 'price',
+    'margin', 'range', 'target', 'benchmark',
+})
+
+
+def _clean_table_record(table_obj: object) -> object:
+    if isinstance(table_obj, str):
+        return table_obj
+    if not isinstance(table_obj, dict):
+        return ''
+    allowed_tkeys = ALLOWED_NESTED_RECORD_KEYS['table']
+    out: dict = {}
+    for k in allowed_tkeys:
+        if k in table_obj and k not in INTERNAL_META_DENY_KEYS and k != 'rows':
+            val = table_obj[k]
+            if isinstance(val, (list, tuple)):
+                out[k] = [str(x) for x in val if not isinstance(x, dict)]
+            elif not isinstance(val, dict):
+                out[k] = val
+    declared_cols = out.get('keys') or out.get('headers') or out.get('columns') or out.get('header') or []
+    allowed_row_norms = {_norm_col_token(c) for c in declared_cols if str(c).strip()}
+    raw_rows = table_obj.get('rows')
+    if isinstance(raw_rows, (list, tuple)):
+        cleaned_rows = []
+        for r in raw_rows:
+            if isinstance(r, (list, tuple)):
+                cleaned_rows.append([c for c in r if not isinstance(c, dict)])
+            elif isinstance(r, dict):
+                cleaned_r = {}
+                for rk, rv in r.items():
+                    if isinstance(rv, dict):
+                        continue
+                    rk_norm = _norm_col_token(rk)
+                    if allowed_row_norms:
+                        if rk in STRICT_TABLE_INTERNAL_KEYS or rk_norm not in allowed_row_norms:
+                            continue
+                    else:
+                        if rk in INTERNAL_META_DENY_KEYS or rk_norm not in ALLOWED_HEADERLESS_ROW_KEYS:
+                            continue
+                    cleaned_r[rk] = rv
+                if cleaned_r:
+                    cleaned_rows.append(cleaned_r)
+            elif r is not None:
+                cleaned_rows.append([r])
+        out['rows'] = cleaned_rows
+    return out
+
+
+def _strip_internal_nested(value: object, field_key: str = '') -> object:
+    if field_key in ('table', 'tables', 'comparison'):
+        if isinstance(value, (list, tuple)):
+            return [_clean_table_record(item) for item in value]
+        return _clean_table_record(value)
+    if isinstance(value, list):
+        return [_strip_internal_nested(item, field_key) for item in value]
+    if isinstance(value, tuple):
+        return [_strip_internal_nested(item, field_key) for item in value]
+    if isinstance(value, dict):
+        allowed_nested = ALLOWED_NESTED_RECORD_KEYS.get(field_key, DEFAULT_STRUCTURED_RECORD_KEYS)
+        out: dict = {}
+        for k in allowed_nested:
+            if k in value and k not in INTERNAL_META_DENY_KEYS:
+                out[k] = _strip_internal_nested(value[k], k)
+        return out
+    return value
+
+
+def _clean_section_for_export(section: object) -> object:
+    normalized = _normalize_section(section)
+    if not isinstance(normalized, dict):
+        return normalized
+    allowed_set = set(ALLOWED_SECTION_READER_KEYS)
+    out: dict = {}
+    for key in ALLOWED_SECTION_READER_KEYS:
+        if key in normalized and key not in _SECTION_META_SKIP:
+            out[key] = _strip_internal_nested(normalized[key], key)
+    for key, val in normalized.items():
+        if key in allowed_set and key not in out and key not in _SECTION_META_SKIP:
+            out[key] = _strip_internal_nested(val, key)
+    return out
+
+
+def project_chapter_for_reader(chapter: object) -> dict:
+    """Shared schema-allowlisted chapter projection across PDF, EPUB, Sample, and Studio."""
+    if not isinstance(chapter, dict):
+        return {}
+    out: dict = {}
+    for key in ALLOWED_CHAPTER_READER_KEYS:
+        if key not in chapter or key in _CHAPTER_META_SKIP:
+            continue
+        val = chapter[key]
+        if key == 'sections' and isinstance(val, list):
+            out[key] = [_clean_section_for_export(sec) for sec in val]
+        else:
+            out[key] = _strip_internal_nested(val, key)
+    return out
+
+
+def _valid_factor_score(raw: object, maximum: float) -> float | None:
+    if isinstance(raw, bool) or not isinstance(raw, (int, float)) or not math.isfinite(raw):
+        return None
+    val = float(raw)
+    return val if 0.0 <= val <= float(maximum) else None
+
+
+def _format_scorecard_for_export(scorecard: object) -> dict:
+    if not isinstance(scorecard, dict):
+        return {'summary': 'Scorecard data not supplied.'}
+    scores = scorecard.get('scores')
+    metrics = scores if isinstance(scores, dict) else (scorecard.get('metrics') if isinstance(scorecard.get('metrics'), dict) else {})
+    factors = [('Revenue potential', 25), ('Profit margin potential', 25),
+               ('Team efficiency', 20), ('Startup accessibility', 15),
+               ('Automation potential', 15)] if isinstance(scores, dict) else [
+                   (label, 100) for label in ['Capital efficiency', 'Operator workload',
+                                            'Speed to cash', 'Scalability', 'Risk control']]
+    factor_summary = {}
+    for label, maximum in factors:
+        raw = metrics.get(label, metrics.get(label.lower().replace(' ', '_'))) if isinstance(metrics, dict) else None
+        val = _valid_factor_score(raw, maximum)
+        factor_summary[label] = f'{val:g} / {maximum}' if val is not None else 'Not assessed'
+    total_val = _valid_factor_score(scorecard.get('total_score', scorecard.get('composite_score')), 100)
+    out: dict = {
+        'composite_score': f'{total_val:g} / 100' if total_val is not None else 'Not assessed',
+        'factor_breakdown': factor_summary,
+    }
+    if scorecard.get('tier_label'):
+        out['tier'] = scorecard['tier_label']
+    if scorecard.get('uncertainty_band'):
+        out['range_band'] = scorecard['uncertainty_band']
+    if scorecard.get('uncertainty_note'):
+        out['corpus_provenance'] = scorecard['uncertainty_note']
+    if isinstance(scorecard.get('score_rationale'), dict) and scorecard['score_rationale']:
+        out['dimension_inputs'] = scorecard['score_rationale']
+    econ = scorecard.get('economics') if isinstance(scorecard.get('economics'), dict) else {}
+    if econ:
+        out['operating_inputs'] = {
+            k: econ[k] for k in (
+                'startup_capital_range', 'time_to_first_deal',
+                'retained_profit_margin_range', 'typical_team_size',
+            ) if econ.get(k) is not None
+        }
+    if scorecard.get('scenarios'):
+        out['operating_scenarios'] = scorecard['scenarios']
+    return out
+
+
+def _is_placeholder_appendix(value: object) -> bool:
+    blob = json.dumps(value, ensure_ascii=False).lower()
+    return any(tok in blob for tok in (
+        'owner review required', 'placeholder', 'todo', 'tbd',
+    ))
+
+
+def _extract_citation_ts_fields(cit: dict) -> tuple[str, object]:
+    raw_lbl = cit.get('timestamp_label')
+    ts_val = cit.get('timestamp')
+    if raw_lbl not in (None, ''):
+        raw_ts = str(raw_lbl).strip().strip('[]').strip()
+    elif isinstance(ts_val, str) and ts_val.strip():
+        raw_ts = ts_val.strip().strip('[]').strip()
+    else:
+        raw_ts = ''
+    ts_sec: object = None
+    for k in ('timestamp_seconds', 'timestamp', 'start'):
+        if k not in cit or cit[k] is None or cit[k] == '':
+            continue
+        v = cit[k]
+        if k == 'timestamp' and isinstance(v, str):
+            continue
+        ts_sec = v
+        break
+    return raw_ts, ts_sec
+
+
+def _resolve_supplementary_sources(state: object, volume_id: object = None) -> object:
+    if not isinstance(state, dict):
+        return None
+    raw = None
+    if volume_id is not None:
+        slug = resolve_volume_slug(volume_id)
+        if isinstance(state.get('volumes'), dict) and isinstance(state['volumes'].get(slug), dict):
+            raw = state['volumes'][slug].get('sources')
+        elif isinstance(state.get('volume'), dict) and state['volume'].get('metadata', {}).get('volume_slug') == slug:
+            raw = state['volume'].get('sources')
+    else:
+        if isinstance(state.get('volume'), dict) and 'sources' in state['volume']:
+            raw = state['volume'].get('sources')
+        elif isinstance(state.get('volumes'), dict):
+            inferred = _resolve_state_volume_slug(state, None)
+            if isinstance(state['volumes'].get(inferred), dict):
+                raw = state['volumes'][inferred].get('sources')
+    if raw in (None, ''):
+        raw = state.get('sources')
+    if raw in (None, '') or _is_placeholder_appendix(raw):
+        return None
+    return _strip_internal_nested(raw, 'sources')
+
+
+def _build_practitioner_appendix(metadata: dict, manuscript: dict, state: dict, volume_id: object = None) -> dict:
+    slug = _resolve_state_volume_slug(state, volume_id)
+    origin = _public_origin()
+    chapters = manuscript.get('chapters') if isinstance(manuscript, dict) and isinstance(manuscript.get('chapters'), list) else []
+    pver = metadata.get('provenance_verification') if isinstance(metadata, dict) else None
+    is_unverified_draft = isinstance(pver, dict) and pver.get('passed') is False
+    strict_cit = not is_unverified_draft
+    channels: list[str] = []
+    seen_channels: set[str] = set()
+    video_ids: set[str] = set()
+    chapter_refs: list[str] = []
+    exported_ref_count = 0
+    for idx, ch in enumerate(chapters, 1):
+        if not isinstance(ch, dict):
+            continue
+        cits = ch.get('source_citations') if isinstance(ch.get('source_citations'), list) else []
+        ch_entries: list[str] = []
+        for cit in cits:
+            if not isinstance(cit, dict):
+                if strict_cit:
+                    raise ValueError(f'Malformed non-dict source_citation in chapter {idx}')
+                continue
+            vid = str(cit.get('video_id') or '').strip()
+            chan = str(cit.get('channel') or cit.get('author') or '').strip()
+            raw_ts, ts_sec = _extract_citation_ts_fields(cit)
+            raw_url = str(cit.get('url') or '').strip()
+            has_ext_only_url = bool(not vid and re.fullmatch(r'https?://[^\s<>"\']+', raw_url, re.IGNORECASE))
+            url = _canonical_youtube_url(vid, raw_ts, raw_url, ts_sec, strict=(strict_cit and not has_ext_only_url))
+            is_yt = bool(YT_VIDEO_ID_RE.fullmatch(vid)) and bool(url)
+            if is_yt:
+                video_ids.add(vid)
+            if chan and chan not in seen_channels:
+                seen_channels.add(chan)
+                channels.append(chan)
+            m_t = re.search(r'[?&]t=(\d+)s\b', url)
+            disp_ts = _fmt_citation_hms(int(m_t.group(1))) if m_t else raw_ts
+            if chan or vid or url:
+                if chan and is_yt and disp_ts:
+                    label = f'{chan} [{vid} @ {disp_ts}]'
+                elif is_yt and disp_ts:
+                    label = f'[{vid} @ {disp_ts}]'
+                elif chan and raw_ts:
+                    label = f'{chan} [{vid} @ {raw_ts}]' if vid else f'{chan} [{raw_ts}]'
+                else:
+                    label = vid or chan or 'Reference'
+                ch_entries.append(f'{label} {url}'.strip())
+                exported_ref_count += 1
+        if ch_entries:
+            chapter_refs.append(f"Chapter {idx:02d} ({ch.get('title', '')}) [{len(ch_entries)} refs]: " + ' | '.join(ch_entries))
+    out: dict = {
+        'practitioner_corpus_summary': (
+            f"Volume {_fmt_vol_number(metadata.get('volume_number', '001'))} ({metadata.get('title', 'Playbook')}) "
+            f"cites {exported_ref_count} timestamped practitioner references across {len(video_ids)} distinct YouTube videos "
+            f"and {len(channels)} operator channels."
+        ),
+        'interactive_companion_url': f'{origin}/site#volume/{slug}',
+        'cited_practitioner_channels': ', '.join(channels) if channels else 'See chapter source citations.',
+        'complete_chapter_reference_register': chapter_refs or ['See per-chapter source citations above.'],
+    }
+    explicit = manuscript.get('appendix') if isinstance(manuscript, dict) else None
+    if explicit not in (None, '') and not _is_placeholder_appendix(explicit):
+        out['supplementary_appendix'] = _strip_internal_nested(explicit, 'notes') if isinstance(explicit, (dict, list)) else str(explicit)
+    supp_sources = _resolve_supplementary_sources(state, volume_id)
+    if supp_sources is not None:
+        out['supplementary_sources'] = supp_sources
+    return out
+
+
 def _records(state, group, key, count):
     records = state.get(group, {}).get(key, [])
     records = list(records.values()) if isinstance(records, dict) else list(records)
@@ -400,28 +815,32 @@ def render_fymc_pdf_bytes(state: dict, concept_id: str = 'concept_a', fmt: str =
                                                 'Speed to cash', 'Scalability', 'Risk control']]
         for label, maximum in factors:
             raw = metrics.get(label, metrics.get(label.lower().replace(' ', '_'))) if isinstance(metrics, dict) else None
-            assessed = isinstance(raw, (int, float)) and raw == raw and abs(raw) != float('inf')
-            val = max(0, min(maximum, float(raw))) if assessed else 0
+            valid_val = _valid_factor_score(raw, maximum)
+            assessed = valid_val is not None
+            val = valid_val if assessed else 0
             pdf.paragraph(label + (f' - {val:g}/{maximum}' if assessed else ' - not assessed'))
             pdf.box(pdf.left, pdf.y - 14, pdf.usable, 12)
             pdf.box(pdf.left, pdf.y - 14, pdf.usable * val / maximum, 12, True)
             pdf.y -= 35
         pdf.heading('Three operating scenarios')
-        pdf.paragraph(scorecard.get('scenarios', ['Solo operator: validate one lead before scaling.', 'Small team: separate research and outreach.', 'Scaled operation: audit quality and cash conversion.']) if isinstance(scorecard, dict) else '')
+        pdf.paragraph(scorecard.get('scenarios') if (isinstance(scorecard, dict) and scorecard.get('scenarios')) else 'Operating scenarios not supplied.')
+    pdf_dedicated_keys = {
+        'executive_summary', 'summary', 'action_checklist', 'checklist',
+        'source_citations', 'statutory_citations', 'citations', 'sources', 'diagram',
+    }
     for index, record in enumerate(records, 1):
         title = str(record.get('title', record.get('name', f'{"Worksheet" if workbook else "Chapter"} {index}')))
         pdf.new(title)
         pdf.toc.append((title, len(pdf.pages)))
         pdf.heading(f'{index:02d} / {title}')
         pdf.paragraph(record.get('executive_summary', record.get('summary', 'Executive summary not supplied.')), boxed=True)
-        for key, value in record.items():
-            if key in {'title', 'name', 'executive_summary', 'summary', 'action_checklist', 'checklist',
-                       'source_citations', 'statutory_citations', 'citations', 'sources', 'diagram', 'diagram_id'}:
+        projected_record = record if workbook else project_chapter_for_reader(record)
+        for key, value in projected_record.items():
+            if key in pdf_dedicated_keys or key in _CHAPTER_META_SKIP:
                 continue
             pdf.heading(key.replace('_', ' ').title())
             if key == 'sections':
                 for section in value:
-                    section = _normalize_section(section)
                     if not isinstance(section, dict):
                         pdf.paragraph(section)
                         continue
@@ -440,7 +859,7 @@ def render_fymc_pdf_bytes(state: dict, concept_id: str = 'concept_a', fmt: str =
             else:
                 pdf.paragraph(value)
         pdf.heading('Operator checklist')
-        for item in record.get('action_checklist') or record.get('checklist') or ['Review assumptions', 'Record next action']:
+        for item in record.get('action_checklist') or record.get('checklist') or ['Action checklist not supplied.']:
             pdf.paragraph('[ ] ' + _text(item))
         if workbook:
             pdf.heading('Write-in workspace')
@@ -488,8 +907,8 @@ def render_fymc_pdf_bytes(state: dict, concept_id: str = 'concept_a', fmt: str =
                 pdf.paragraph(ch.get('source_citations'), 8.5)
     if not workbook:
         pdf.new('Appendix')
-        pdf.heading('Appendix / source and operating notes')
-        pdf.paragraph(manuscript.get('appendix', state.get('sources', 'Owner review required before publication.')))
+        pdf.heading('Appendix / practitioner source directory')
+        pdf.paragraph(_build_practitioner_appendix(metadata, manuscript, state, volume_id=volume_id))
         # Fill the reserved TOC without creating pages or changing chapter numbers.
         saved_pages = pdf.pages
         pdf.pages = [saved_pages[toc_page]]
@@ -572,6 +991,25 @@ def _xhtml(title, body):
             '<body>' + body + '</body></html>')
 
 
+_INLINE_HTTP_URL_RE = re.compile(r'(https?://[^\s<>"\'|)\]]+)', re.IGNORECASE)
+
+
+def _linkify_escaped_line(line: str) -> str:
+    parts = _INLINE_HTTP_URL_RE.split(line)
+    if len(parts) == 1:
+        return _escape(line)
+    out = []
+    for idx, part in enumerate(parts):
+        if idx % 2 == 1:
+            clean_url = part.rstrip('.,;:')
+            trailing = part[len(clean_url):]
+            esc_url = _escape(clean_url)
+            out.append('<a href="' + esc_url + '">' + esc_url + '</a>' + _escape(trailing))
+        else:
+            out.append(_escape(part))
+    return ''.join(out)
+
+
 def _markup(value):
     if isinstance(value, dict):
         if 'rows' in value:
@@ -594,19 +1032,18 @@ def _markup(value):
                 cells = _aligned_row_cells(row, headers, value.get('keys'))
                 rows.append('<tr>' + ''.join('<td>' + _markup(c) + '</td>' for c in cells) + '</tr>')
             return '<table>' + cap + head + '<tbody>' + ''.join(rows) + '</tbody></table>'
-        return '<dl>' + ''.join('<dt>' + _escape(str(k).replace('_', ' ').title()) + '</dt><dd>' + _markup(v) + '</dd>' for k, v in value.items()) + '</dl>'
+        return '<dl>' + ''.join(
+            '<dt>' + _escape(str(k).replace('_', ' ').title()) + '</dt><dd>' + _markup(v) + '</dd>'
+            for k, v in value.items()
+            if k not in INTERNAL_META_DENY_KEYS
+        ) + '</dl>'
     if isinstance(value, (list, tuple)):
         return '<ul>' + ''.join('<li>' + _markup(item) + '</li>' for item in value) + '</ul>'
     if value is None:
         return ''
     out_lines = []
     for line in str(value).splitlines():
-        stripped = line.strip()
-        if re.fullmatch(r'https?://[^\s<>"\']+', stripped, re.IGNORECASE):
-            esc_url = _escape(stripped)
-            out_lines.append('<p><a href="' + esc_url + '">' + esc_url + '</a></p>')
-        else:
-            out_lines.append('<p>' + _escape(line) + '</p>')
+        out_lines.append('<p>' + _linkify_escaped_line(line) + '</p>')
     return ''.join(out_lines)
 
 
@@ -639,15 +1076,12 @@ def render_fymc_epub_bytes(state: dict, concept_id: str = 'concept_a', _art=None
     else:
         edition = '<p>CONCEPT PREVIEW EDITION - AWAITING OWNER DESIGN APPROVAL</p>'
     pages[0] = (pages[0][0], pages[0][1], pages[0][2] + edition)
-    pages.append(('scorecard.xhtml', 'Money-to-Manpower Scorecard', '<h1>Money-to-Manpower Scorecard</h1><img src="images/scorecard.svg" alt="Five-factor Money-to-Manpower Scorecard and three operating scenarios"/>' + _markup(scorecard)))
+    pages.append(('scorecard.xhtml', 'Money-to-Manpower Scorecard', '<h1>Money-to-Manpower Scorecard</h1><img src="images/scorecard.svg" alt="Five-factor Money-to-Manpower Scorecard and three operating scenarios"/>' + _markup(_format_scorecard_for_export(scorecard))))
     for index, chapter in enumerate(chapters, 1):
         heading = str(chapter.get('title', f'Chapter {index}'))
         body = '<h1>' + _escape(heading) + '</h1>'
-        for key, value in chapter.items():
-            if key not in {'title', 'diagram_id'}:
-                if key == 'sections' and isinstance(value, list):
-                    value = [_normalize_section(section) for section in value]
-                body += '<section><h2>' + _escape(key.replace('_', ' ').title()) + '</h2>' + _markup(value) + '</section>'
+        for key, value in project_chapter_for_reader(chapter).items():
+            body += '<section><h2>' + _escape(key.replace('_', ' ').title()) + '</h2>' + _markup(value) + '</section>'
         raw_diagram = chapter.get('diagram_id')
         if raw_diagram is None or raw_diagram == '':
             number = (index - 1) % 8 + 1
@@ -657,8 +1091,8 @@ def render_fymc_epub_bytes(state: dict, concept_id: str = 'concept_a', _art=None
             raise ValueError('Chapter diagram reference must identify diagram 01 through 08')
         body += f'<figure><img src="images/diag_{number:02d}.svg" alt="Chapter {index} operating diagram"/><figcaption>Exhibit {index}: operating diagram</figcaption></figure>'
         pages.append((f'chapter_{index:02d}.xhtml', heading, body))
-    appendix = manuscript.get('appendix', state.get('sources', 'Review all sources before publication.'))
-    pages.append(('appendix.xhtml', 'Appendix', '<h1>Appendix</h1>' + _markup(appendix)))
+    appendix = _build_practitioner_appendix(metadata, manuscript, state, volume_id=volume_id)
+    pages.append(('appendix.xhtml', 'Appendix', '<h1>Appendix: Practitioner YouTube Reference Directory</h1>' + _markup(appendix)))
     links = ''.join('<li><a href="' + name + '">' + _escape(label) + '</a></li>' for name, label, _ in pages)
     nav = _xhtml('Contents', '<nav epub:type="toc" id="toc"><h1>Contents</h1><ol>' + links + '</ol></nav>')
     ncx = ('<?xml version="1.0" encoding="utf-8"?><ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="en">'
@@ -692,6 +1126,42 @@ def render_fymc_epub_bytes(state: dict, concept_id: str = 'concept_a', _art=None
     return output.getvalue()
 
 
+def compute_export_inputs_sha256(
+    metadata: object,
+    manuscript: object,
+    workbook: object,
+    diagrams: object,
+    scorecard: object,
+    concept_id: str,
+    sources: object = None,
+) -> str:
+    meta_d = metadata if isinstance(metadata, dict) else {}
+    ms_d = manuscript if isinstance(manuscript, dict) else {}
+    wb_d = workbook if isinstance(workbook, dict) else {}
+    sc_d = scorecard if isinstance(scorecard, dict) else {}
+    diag_list = diagrams.get('diagrams') if isinstance(diagrams, dict) else (list(diagrams) if isinstance(diagrams, (list, tuple)) else [])
+    ms_clean = {k: v for k, v in ms_d.items() if k not in ('updated_at', 'generated_at')}
+    wb_clean = {k: v for k, v in wb_d.items() if k not in ('updated_at', 'generated_at')}
+    sc_clean = {k: v for k, v in sc_d.items() if k not in ('updated_at', 'generated_at')}
+    supp_sources = None
+    if sources not in (None, '') and not _is_placeholder_appendix(sources):
+        supp_sources = _strip_internal_nested(sources, 'sources')
+    payload = {
+        'concept_id': str(concept_id or ''),
+        'public_origin': _public_origin(),
+        'volume_id': str(meta_d.get('volume_id') or meta_d.get('volume_slug') or FLAGSHIP_VOLUME_ID),
+        'volume_number': _fmt_vol_number(meta_d.get('volume_number', '001')),
+        'title': str(meta_d.get('title') or ''),
+        'subtitle': str(meta_d.get('subtitle') or ''),
+        'manuscript': ms_clean,
+        'workbook': wb_clean,
+        'diagrams': diag_list,
+        'scorecard': sc_clean,
+        'supplementary_sources': supp_sources,
+    }
+    return hashlib.sha256(json.dumps(payload, sort_keys=True, ensure_ascii=False, default=str).encode('utf-8', errors='surrogatepass')).hexdigest()
+
+
 def _package_files(state, concept_id, volume_id=None):
     metadata, manuscript, workbook, diagrams, scorecard, approved = _unpack_state(state, volume_id=volume_id)
     files = {fmt + '.pdf': render_fymc_pdf_bytes(state, concept_id, fmt, volume_id=volume_id)
@@ -700,11 +1170,17 @@ def _package_files(state, concept_id, volume_id=None):
     files['book.epub'] = render_fymc_epub_bytes(state, concept_id, _art=art, volume_id=volume_id)
     for name, svg in art.items():
         files['art/' + name] = svg.encode('utf-8')
+    supp_sources = _resolve_supplementary_sources(state, volume_id)
+    source_inputs_sha = compute_export_inputs_sha256(
+        metadata, manuscript, workbook, diagrams, scorecard, concept_id, sources=supp_sources
+    )
     manifest = {'concept_id': concept_id,
                 'volume_id': str(metadata.get('volume_id') or metadata.get('volume_slug') or FLAGSHIP_VOLUME_ID),
                 'approved': approved == concept_id,
                 'edition_status': 'approved_master' if approved == concept_id else 'concept_preview',
                 'preview_only': not bool(isinstance(state.get('gates'), dict) and state['gates'].get('public_deploy_approved')),
+                'renderer_revision': EXPORT_RENDERER_REVISION,
+                'source_inputs_sha256': source_inputs_sha,
                 'files': {name: {'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest()} for name, data in files.items()}}
     files['manifest.json'] = json.dumps(manifest, indent=2).encode('utf-8')
     return files
@@ -880,4 +1356,7 @@ def export_concept_package(root_dir: Path, state: dict, concept_id: str = 'conce
         return {'concept_id': concept_id, 'output_dir': str(directory),
                 'files': {name: str(directory / name) for name in files},
                 'preview_only': json.loads(files['manifest.json'])['preview_only']}
+
+
+EXPORT_RENDERER_REVISION = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()[:16]
 

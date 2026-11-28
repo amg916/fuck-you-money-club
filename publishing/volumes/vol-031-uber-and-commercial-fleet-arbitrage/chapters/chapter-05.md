@@ -121,7 +121,7 @@ The quietest failures happen in the booking and dispatch layer. The Luxury Trans
 
 > **OPERATOR GATE — Clear These Four Before Taking Private Work**
 > 
-> Every one of these gates comes from a loss or near-miss an operator reported firsthand. Do not quote a private client until all four are closed. [My Chauffeur Life — Y-1AudoR8JA @ 00:05:13] [_UpXw8QDal8 @ 00:02:03]
+> Every one of these gates comes from a loss or near-miss an operator reported firsthand. Do not quote a private client until all four are closed. [My Chauffeur Life — Y-1AudoR8JA @ 00:05:13] [BgQ493l7UuE @ 00:18:54]
 > - Price for the day, not the ride: Black Truck Mick needed $300 a day to cover a rented SUV and admits $40 for six riders was too little [Black Truck Mick — uODRGjORQF4 @ 00:10:28]. [uODRGjORQF4 @ 00:03:21]
 > - Fund a weekly reserve and track every expense before a luxury repair costing thousands parks the car for weeks [My Chauffeur Life — Y-1AudoR8JA @ 00:04:09].
 > - Lock permits and airport credentials first, because the wrong airport permit or credential means lost bookings [Fares and Frustrations — _UpXw8QDal8 @ 00:06:26].

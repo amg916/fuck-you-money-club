@@ -61,7 +61,7 @@
   "title": "INTELLECTUAL PROPERTY LICENSING",
   "subtitle": "Keep Title, Rent the Rights: Perceived Ownership on a $65 Provisional, 5% Royalty Anchors, 20-30 Company Outreach, Half-Projection Minimum Guarantees, Claim-Charted Portfolios, Audit Clauses and AI-Data Deletion Terms",
   "chapter_count": 12,
-  "total_word_count": 72881,
+  "total_word_count": 72846,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:02Z",
+  "updated_at": "2026-11-28T15:01:36Z",
   "provenance_verification": {
     "volume_id": "vol-013-intellectual-property-licensing",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "aaf19a35d1fdab9cdb7c2a76d17f21357f350dc18a32427e75532a6cacf1f82d",
-    "content_sha256": "a7f9b042e970b98ba010c6718b5109f2e7b73ce4c588f61a946bf974005b5e0a",
+    "content_sha256": "3cdfbb5c800a5205cc9a2df3b3a1804d4a1fe568dbb41616b704b05bd70e6889",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "8f1c5d171e52c37ddabe7302695c4f5e151cec175584e6f8db804d61818410c1",
+    "claim_ledger_sha256": "a734edd5eb10c467ef3cb670cd08f5d7250605e63b757d3b8e5bd1fc0c130396",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "9f0f30e6be63c618d470e99e"
+    "builder_source_sha256": "32a766a6e17610d6774c9b65"
   }
 }

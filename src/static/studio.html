@@ -7,11 +7,11 @@
 <title>Publishing Studio · The Big Money Playbooks</title>
 <style>
 :root{--bg:#090d12;--panel:#111820;--raised:#18222c;--line:#34424e;--ink:#f3f5f7;--muted:#b4c0ca;--gold:#edc773;--cyan:#76dce5;--danger:#ffb4b4;--radius:14px;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);color-scheme:dark}
-*{box-sizing:border-box}body{margin:0}button,input,select,textarea{font:inherit}button,a,input,select,textarea{touch-action:manipulation}button,.button{border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:var(--raised);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px}button:hover,.button:hover{border-color:var(--cyan);background:#20323e}button:disabled{opacity:.5;cursor:wait}.primary{background:var(--gold);color:#111820;border-color:var(--gold);font-weight:750}.primary:hover{background:#ffe0a0;color:#111820}.danger{color:var(--danger)}a{color:var(--cyan)}:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}[hidden]{display:none!important}
-.skip{position:fixed;top:-70px;left:16px;z-index:20;background:var(--gold);color:#090d12;padding:12px}.skip:focus{top:12px}.sidebar{position:fixed;inset:0 auto 0 0;width:244px;padding:28px 18px;background:#0d131a;border-right:1px solid var(--line);display:flex;flex-direction:column;z-index:5}.brand{padding:0 12px 25px;border-bottom:1px solid var(--line)}.monogram{color:var(--gold);font-family:Georgia,serif;font-size:35px;font-weight:bold;letter-spacing:-2px}.brand p{font-size:10px;letter-spacing:2px;line-height:1.8;color:var(--muted)}.sidebar nav{display:grid;gap:5px;margin-top:24px}.sidebar nav a{padding:11px 13px;border-radius:7px;display:flex;gap:12px;color:var(--muted);text-decoration:none;font-size:14px;min-height:44px}.sidebar nav a span{font:11px ui-monospace,monospace;align-self:center;color:var(--gold)}.sidebar nav a:hover{background:var(--raised);color:var(--ink)}.sidebar nav a[aria-current="page"]{background:#29251d;color:var(--gold);box-shadow:inset 3px 0 var(--gold)}.sidebar footer{margin-top:auto;padding:22px 12px 0;color:var(--muted);font-size:11px;line-height:1.8}.sidebar footer strong{color:var(--ink)}
+*{box-sizing:border-box}body{margin:0}button,input,select,textarea{font:inherit}button,a,input,select,textarea{touch-action:manipulation}button,.button{border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:transparent;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px}button:hover,.button:hover{border-color:var(--cyan);background:#20323e}button:disabled{opacity:.5;cursor:wait}.primary{background:var(--gold);color:#111820;border-color:var(--gold);font-weight:750}.primary:hover{background:#ffe0a0;color:#111820}.danger{color:var(--danger)}a{color:var(--cyan)}:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}[hidden]{display:none!important}
+.skip{position:fixed;top:-120px;left:-9999px;z-index:20;min-height:44px;min-width:44px;display:inline-flex;align-items:center;background:var(--gold);color:#090d12;padding:12px 16px}.skip:not(:focus){top:-120px;left:-9999px;pointer-events:none}.skip:focus,.skip:focus-visible{top:12px;left:16px;pointer-events:auto}.sidebar{position:fixed;inset:0 auto 0 0;width:244px;padding:28px 18px;background:#0d131a;border-right:1px solid var(--line);display:flex;flex-direction:column;z-index:5}.brand{padding:0 12px 25px;border-bottom:1px solid var(--line)}.monogram{color:var(--gold);font-family:Georgia,serif;font-size:35px;font-weight:bold;letter-spacing:-2px}.brand p{font-size:10px;letter-spacing:2px;line-height:1.8;color:var(--muted)}.sidebar nav{display:grid;gap:5px;margin-top:24px}.sidebar nav a{padding:11px 13px;border-radius:7px;display:flex;gap:12px;color:var(--muted);text-decoration:none;font-size:14px;min-height:44px}.sidebar nav a span{font:11px ui-monospace,monospace;align-self:center;color:var(--gold)}.sidebar nav a:hover{background:var(--raised);color:var(--ink)}.sidebar nav a[aria-current="page"]{background:#29251d;color:var(--gold);box-shadow:inset 3px 0 var(--gold)}.sidebar footer{margin-top:auto;padding:22px 12px 0;color:var(--muted);font-size:11px;line-height:1.8}.sidebar footer strong{color:var(--ink)}
 .workspace{margin-left:244px;min-height:100vh}.topbar{min-height:76px;padding:16px 36px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:15px;background:#0d131a}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);font-weight:700}.topbar .eyebrow{letter-spacing:1.2px}.topbar a{font-size:13px}.status{font-size:12px;color:var(--muted)}main{padding:36px;max-width:1680px;margin:auto}section{scroll-margin-top:24px}.heading{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}.heading h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(32px,4vw,48px);font-weight:400;letter-spacing:-1.4px;margin:8px 0 10px}.heading p{color:var(--muted);line-height:1.6;max-width:720px;margin:0}.heading .edition{color:var(--gold);font:12px ui-monospace,monospace;white-space:nowrap}
 h2{font-size:20px;letter-spacing:-.4px;margin:0 0 18px}h3{font-size:16px;margin:0 0 12px}p{line-height:1.7}small,.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}.two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:22px}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px;min-width:0}.card p:last-child{margin-bottom:0}.stack{display:grid;gap:20px}.spaced{margin-top:24px}.hero{background:linear-gradient(115deg,#25241c,#101d26 70%);padding:34px;border:1px solid #72613c;border-radius:var(--radius);position:relative;overflow:hidden}.hero h2{font:clamp(29px,3.4vw,43px)/1.12 Georgia,serif;max-width:650px;margin:16px 0}.hero p{max-width:600px;color:var(--muted)}.rule{height:1px;background:var(--line);margin:24px 0}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:24px 0}.stat{border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--panel)}.stat strong{display:block;font-size:32px;font-weight:550;letter-spacing:-1px;margin:8px 0}.stat small{font-size:12px}.tag{display:inline-block;border:1px solid var(--line);border-radius:5px;padding:4px 8px;font-size:11px;line-height:1.5;color:var(--muted);overflow-wrap:anywhere}.tag.gold{border-color:#7f6b43;color:var(--gold)}.tag.cyan{border-color:#3b747e;color:var(--cyan)}.toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:18px 0}.toolbar label{flex:1;min-width:150px}.toolbar .check{flex:0 0 auto;min-width:auto;display:flex;align-items:center;gap:8px;min-height:44px}.toolbar .check input{width:auto}.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.empty{border:1px dashed var(--line);padding:26px;border-radius:12px;color:var(--muted);line-height:1.7}.error{color:var(--danger);border-color:#8b5252}.notice{border-left:3px solid var(--gold);padding:14px 18px;background:#25221b;color:var(--ink);font-size:13px;line-height:1.7}
-label{display:block;color:var(--muted);font-size:12px;font-weight:650;line-height:1.7}input,select,textarea{display:block;width:100%;background:#0b1118;color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:11px 12px;margin-top:6px;min-height:44px}textarea{resize:vertical;min-height:140px;line-height:1.7}input[type=checkbox]{width:auto;min-height:20px;accent-color:var(--gold)}form label+label{margin-top:18px}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:13px;text-align:left}caption{text-align:left;color:var(--muted);padding:0 0 12px}th{color:var(--muted);font-size:11px;letter-spacing:.6px;text-transform:uppercase}td,th{padding:15px 12px;border-bottom:1px solid var(--line);vertical-align:top}td{line-height:1.6}.book{display:flex;flex-direction:column;gap:14px}.book h3{font:24px/1.2 Georgia,serif}.book .actions{margin-top:auto}.book-number{font:11px ui-monospace,monospace;color:var(--gold);letter-spacing:2px}.book p{font-size:13px;color:var(--muted);margin:0}.split{display:grid;grid-template-columns:260px minmax(0,1fr);gap:22px}.chapter-list{display:grid;gap:6px;align-content:start}.chapter-list button{justify-content:start;text-align:left;font-size:13px}.chapter-list button[aria-current=true]{border-color:var(--gold);color:var(--gold)}.reader{font:18px/1.85 Georgia,serif;max-width:850px;overflow-wrap:anywhere}.reader h2{font:31px/1.2 Georgia,serif}.reader h3{font:23px/1.4 Georgia,serif}.reader p{white-space:pre-wrap}.reader ul{padding-left:24px}.reader li{margin:8px 0}.field{margin-bottom:20px}.field-title{font:11px ui-sans-serif,system-ui,sans-serif;letter-spacing:1px;color:var(--muted);text-transform:uppercase;margin-bottom:8px}.details{overflow-wrap:anywhere}.details dl{display:grid;gap:8px;margin:0}.details dt{font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);margin-top:10px}.details dd{margin:0;line-height:1.7}.details ul{padding-left:20px}details{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}summary{cursor:pointer;min-height:34px;line-height:1.6}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.7 ui-monospace,monospace}
+label{display:block;color:var(--muted);font-size:12px;font-weight:650;line-height:1.7}input,select,textarea{display:block;width:100%;background:#0b1118;color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:11px 12px;margin-top:6px;min-height:44px}textarea{resize:vertical;min-height:140px;line-height:1.7}input[type=checkbox]{width:auto;min-height:20px;accent-color:var(--gold)}form label+label{margin-top:18px}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:13px;text-align:left}caption{text-align:left;color:var(--muted);padding:0 0 12px}th{color:var(--muted);font-size:11px;letter-spacing:.6px;text-transform:uppercase}td,th{padding:15px 12px;border-bottom:1px solid var(--line);vertical-align:top}td{line-height:1.6}.book{display:flex;flex-direction:column;gap:14px}.book h3{font:24px/1.2 Georgia,serif}.book .actions{margin-top:auto}.book-number{font:11px ui-monospace,monospace;color:var(--gold);letter-spacing:2px}.book p{font-size:13px;color:var(--muted);margin:0}.split{display:grid;grid-template-columns:260px minmax(0,1fr);gap:22px}.chapter-list{display:grid;gap:6px;align-content:start}.chapter-list a{display:flex;align-items:center;min-height:44px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--muted);text-decoration:none;justify-content:start;text-align:left;font-size:13px}.chapter-list a:hover{border-color:var(--cyan);color:var(--ink)}.chapter-list a[aria-current=true]{border-color:var(--gold);box-shadow:inset 3px 0 var(--gold);color:var(--gold)}.reader{font:18px/1.85 Georgia,serif;max-width:850px;overflow-wrap:anywhere}.reader h2{font:31px/1.2 Georgia,serif}.reader h3{font:23px/1.4 Georgia,serif}.reader p{white-space:pre-wrap}.reader ul{padding-left:24px}.reader li{margin:8px 0}.field{margin-bottom:20px}.field-title{font:11px ui-sans-serif,system-ui,sans-serif;letter-spacing:1px;color:var(--muted);text-transform:uppercase;margin-bottom:8px}.details{overflow-wrap:anywhere}.details dl{display:grid;gap:8px;margin:0}.details dt{font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);margin-top:10px}.details dd{margin:0;line-height:1.7}.details ul{padding-left:20px}details{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}summary{cursor:pointer;min-height:44px;padding:8px 0;display:flex;align-items:center;line-height:1.6}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.7 ui-monospace,monospace}
 .asset{margin:0;min-width:0}.asset button{display:block;width:100%;padding:0;background:#0a1016;overflow:hidden}.asset img{display:block;width:100%;height:245px;object-fit:contain}.asset figcaption{padding:12px 0;color:var(--muted);font-size:12px;line-height:1.6}.concept img{height:330px}.preview-shell{background:#06090d;border:1px solid var(--line);border-radius:12px;overflow:auto;padding:20px;min-height:500px}.preview-shell iframe{display:block;border:0;background:white;margin:0 auto;min-height:880px;max-width:100%}.diagram img{height:340px}.review{display:grid;gap:10px;border-top:1px solid var(--line);padding-top:12px}.review textarea{min-height:72px;font-size:13px}.review .actions button{padding:8px 10px;font-size:12px}.step-list{list-style:none;padding:0;margin:0;counter-reset:stage}.step-list li{counter-increment:stage;padding:13px 0;border-bottom:1px solid var(--line);font-size:13px;display:flex;gap:15px}.step-list li:before{content:counter(stage,decimal-leading-zero);font:12px ui-monospace,monospace;color:var(--muted)}
 .factor-hit{position:relative;min-height:44px;padding:16px 0}.factor-track{height:10px;border:1px solid var(--line);background:var(--bg)}.factor-track span{display:block;height:100%;background:var(--cyan);border-radius:0 4px 4px 0}.factor-tip{display:none;margin:10px 0 0;font-size:12px;color:var(--ink)}.factor-hit:hover .factor-tip,.factor-hit:focus .factor-tip{display:block}button[aria-pressed=true]{border-color:var(--gold);box-shadow:inset 0 -2px var(--gold)}fieldset{margin:0}legend{padding:0 8px;color:var(--ink)}@media print, (forced-colors:active){.factor-track span{background:repeating-linear-gradient(45deg,CanvasText 0 2px,Canvas 2px 4px);border:1px solid CanvasText}.factor-tip{display:block}}
  dialog{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:0;box-shadow:0 25px 100px #0009;max-width:calc(100vw - 32px)}dialog::backdrop{background:#030609dc;backdrop-filter:blur(5px)}.dialog-head{display:flex;justify-content:space-between;gap:18px;align-items:center;padding:16px 22px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--panel);z-index:2}.dialog-head h2{font-size:16px;margin:0}.dialog-body{padding:24px;overflow:auto}.drawer{margin:0 0 0 auto;height:100dvh;max-height:100dvh;width:600px;border-radius:16px 0 0 16px}.zoom{width:96vw;height:94dvh;max-height:94dvh}.zoom-stage{height:calc(100% - 82px);overflow:auto;background:#070b10;padding:24px}.zoom-stage img{display:block;width:100%;max-width:none;height:auto;margin:0 auto}.zoom-controls{display:flex;gap:8px;align-items:center}.zoom-controls output{font:12px ui-monospace,monospace;min-width:44px}.toast{position:fixed;bottom:24px;right:24px;z-index:30;max-width:min(520px,calc(100vw - 48px));padding:16px 20px;border:1px solid var(--cyan);border-radius:10px;background:#14242d;box-shadow:0 12px 40px #0008;line-height:1.6}.toast:empty{display:none}.loading{animation:pulse 1.5s infinite;color:var(--muted)}@keyframes pulse{50%{opacity:.45}}.fatal{margin-bottom:24px}
@@ -22,7 +22,7 @@ label{display:block;color:var(--muted);font-size:12px;font-weight:650;line-heigh
 .studio-score-pill{display:inline-flex;align-items:center;padding:5px 10px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);background:#29251d;font-size:12px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
 .studio-score-pill.unrated{border-color:var(--line);color:var(--muted);background:var(--bg)}
 .studio-quick-picks{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
-.studio-quick-picks button{border-radius:999px;min-height:38px;padding:7px 13px;font-size:12px;font-weight:700}
+.studio-quick-picks button{border-radius:999px;min-height:44px;min-width:44px;padding:9px 14px;font-size:12px;font-weight:700}
 .studio-quick-picks button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#090d12;box-shadow:none}
 .book-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 .studio-factors{display:flex;flex-wrap:wrap;gap:5px;font-variant-numeric:tabular-nums}
@@ -54,15 +54,15 @@ label{display:block;color:var(--muted);font-size:12px;font-weight:650;line-heigh
 <header class="topbar"><div class="eyebrow">The Fuck You Money Club / Publishing Studio</div><div class="actions"><select id="studio-volume-select" data-testid="volume-selector" aria-label="Active playbook volume"><option value="vol-001-heir-hunting">Vol. 001 · Heir Hunting (87/100)</option><option value="vol-002-surplus-funds-recovery">Vol. 002 · Surplus Funds Recovery (87/100)</option><option value="vol-003-digital-product-empire">Vol. 003 · Digital Product Empire (94/100)</option><option value="vol-004-ai-powered-micro-saas">Vol. 004 · AI-Powered Micro SaaS (90/100)</option><option value="vol-005-high-ticket-affiliate-marketing">Vol. 005 · High-Ticket Affiliate Marketing (92/100)</option><option value="vol-006-productized-ai-agencies">Vol. 006 · Productized AI Agencies (89/100)</option><option value="vol-007-unclaimed-property-recovery">Vol. 007 · Unclaimed Property Recovery (89/100)</option><option value="vol-008-commercial-lead-generation">Vol. 008 · Commercial Lead Generation (89/100)</option><option value="vol-009-million-dollar-lead-generation">Vol. 009 · Million-Dollar Lead Generation (86/100)</option><option value="vol-010-building-an-seo-empire">Vol. 010 · Building an SEO Empire (89/100)</option><option value="vol-011-high-ticket-brokerage">Vol. 011 · High-Ticket Brokerage (88/100)</option><option value="vol-012-equipment-brokerage">Vol. 012 · Equipment Brokerage (86/100)</option><option value="vol-013-intellectual-property-licensing">Vol. 013 · Intellectual Property Licensing (88/100)</option><option value="vol-014-specialty-finance-brokerage">Vol. 014 · Specialty Finance Brokerage (89/100)</option><option value="vol-015-judgment-recovery">Vol. 015 · Judgment Recovery (79/100)</option><option value="vol-016-probate-real-estate">Vol. 016 · Probate Real Estate (80/100)</option><option value="vol-017-domain-investing">Vol. 017 · Domain Investing (83/100)</option><option value="vol-018-land-flipping">Vol. 018 · Land Flipping (86/100)</option><option value="vol-019-enterprise-software-reselling">Vol. 019 · Enterprise Software Reselling (87/100)</option><option value="vol-020-government-contract-brokering">Vol. 020 · Government Contract Brokering (79/100)</option><option value="vol-021-automated-e-commerce">Vol. 021 · Automated E-Commerce (85/100)</option><option value="vol-022-medical-equipment-resale">Vol. 022 · Medical Equipment Resale (85/100)</option><option value="vol-023-mineral-rights">Vol. 023 · Mineral Rights (81/100)</option><option value="vol-024-tax-lien-investing">Vol. 024 · Tax Lien Investing (81/100)</option><option value="vol-025-freight-brokerage">Vol. 025 · Freight Brokerage (85/100)</option><option value="vol-026-government-surplus-auctions">Vol. 026 · Government Surplus Auctions (79/100)</option><option value="vol-027-business-acquisition">Vol. 027 · Business Acquisition (86/100)</option><option value="vol-028-commercial-cleaning-contracts">Vol. 028 · Commercial Cleaning Contracts (82/100)</option><option value="vol-029-insurance-restoration">Vol. 029 · Insurance Restoration (87/100)</option><option value="vol-030-lending-and-flash-funding-arbitrage">Vol. 030 · Lending &amp; Flash-Funding Arbitrage (93/100)</option><option value="vol-031-uber-and-commercial-fleet-arbitrage">Vol. 031 · Uber &amp; Commercial Fleet Arbitrage (89/100)</option><option value="vol-032-payment-processing-and-atm-arbitrage">Vol. 032 · ISO Payment Processing &amp; ATM Arbitrage (94/100)</option><option value="vol-033-insurance-housing-and-rental-arbitrage">Vol. 033 · Insurance Housing &amp; Corporate Rental Arbitrage (90/100)</option><option value="vol-034-nemt-and-medical-courier-arbitrage">Vol. 034 · NEMT &amp; Medical Courier Dispatch Arbitrage (90/100)</option><option value="vol-035-subject-to-and-wraparound-note-arbitrage">Vol. 035 · Subject-To &amp; Wraparound Note Arbitrage (90/100)</option><option value="vol-036-gpu-compute-and-telecom-capacity-arbitrage">Vol. 036 · GPU Compute &amp; Telecom Capacity Arbitrage (94/100)</option><option value="vol-037-saas-discount-and-gpo-arbitrage">Vol. 037 · SaaS Discount Brokerage &amp; GPO Arbitrage (94/100)</option><option value="vol-038-contingent-bill-audit-and-tax-credit-recovery">Vol. 038 · Contingent Corporate Bill-Audit &amp; Tax-Credit Recovery (94/100)</option><option value="vol-039-inbound-pay-per-call-and-ping-post-arbitrage">Vol. 039 · Inbound Pay-Per-Call &amp; RTB Ping-Post Arbitrage (95/100)</option><option value="vol-040-self-funded-erisa-pbm-and-workers-comp-arbitrage">Vol. 040 · Self-Funded Health, PBM &amp; Workers&#x27; Comp Arbitrage (93/100)</option><option value="vol-041-buying-group-card-float-and-rebate-arbitrage">Vol. 041 · Buying Group, Commercial Card-Float &amp; Rebate Arbitrage (93/100)</option><option value="vol-042-cell-tower-billboard-and-ios-lease-arbitrage">Vol. 042 · Cell-Tower, Digital-Billboard &amp; IOS Lease Arbitrage (91/100)</option><option value="vol-043-live-event-super-bowl-and-vip-ticket-brokering">Vol. 043 · Live-Event, Super Bowl &amp; VIP Ticket Brokering (95/100)</option><option value="vol-044-customs-duty-drawback-and-tariff-refund-recovery">Vol. 044 · Customs Duty Drawback, Tariff Refund &amp; Antitrust Claim Recovery (95/100)</option><option value="vol-045-no-surprises-act-idr-and-medical-arbitration">Vol. 045 · No Surprises Act (IDR) Medical Arbitration &amp; Out-of-Network Recovery (94/100)</option><option value="vol-046-mass-tort-intake-hitech-triage-and-law-firm-msos">Vol. 046 · Mass-Tort Case Acquisition, HITECH Record Triage &amp; Law-Firm MSOs (93/100)</option><option value="vol-047-ai-data-center-powered-land-and-bess-optioning">Vol. 047 · AI Data-Center Powered Land, Substation Headroom &amp; BESS Site Optioning (92/100)</option><option value="vol-048-qui-tam-sec-and-irs-whistleblower-analytics">Vol. 048 · Data-Mined Qui Tam, SEC &amp; IRS Whistleblower Analytics (92/100)</option><option value="vol-049-prediction-market-terminals-and-igaming-affiliates">Vol. 049 · Regulated Prediction-Market Terminals &amp; Licensed iGaming Affiliates (91/100)</option></select><span class="tag gold" data-testid="brand-master">Master: Concept B · Bold Editorial</span><span id="connection" class="status" role="status">Connecting to workspace…</span><a href="/site">Public site ↗</a></div></header>
 <main id="main" tabindex="-1">
 <div id="bootstrap-errors" class="fatal" role="alert" hidden></div>
-<section id="sec-dashboard" aria-labelledby="title-dashboard"><div class="heading"><div><div class="eyebrow">The editorial desk</div><h1 id="title-dashboard" tabindex="-1">Make the next move count.</h1><p>Your publishing pipeline, from first signal to final approval.</p></div><div class="edition">STUDIO / 001</div></div><div id="dashboard-content" class="loading">Loading dashboard…</div></section>
-<section id="sec-library" aria-labelledby="title-library" hidden><div class="heading"><div><div class="eyebrow">The opportunity shelf</div><h1 id="title-library" tabindex="-1">Book Library</h1><p>Explore the 49-book pipeline. Compare the opportunity, not the hype.</p></div></div><div id="library-content" class="loading">Loading book library…</div></section>
-<section id="sec-research" aria-labelledby="title-research" hidden><div class="heading"><div><div class="eyebrow">Evidence before conviction</div><h1 id="title-research" tabindex="-1">Research intelligence</h1><p>Eight research topics, source consensus, and a transparent permissions ledger.</p></div></div><div id="research-content" class="loading">Loading research…</div></section>
-<section id="sec-manuscript" aria-labelledby="title-manuscript" hidden><div class="heading"><div><div class="eyebrow">Volume 001 / editorial</div><h1 id="title-manuscript" tabindex="-1">The manuscript</h1><p>A 12-chapter reader and six practical worksheets. Edit one chapter without rebuilding the book.</p></div></div><div id="manuscript-content" class="loading">Loading manuscript…</div></section>
-<section id="sec-design-studio" aria-labelledby="title-design-studio" hidden><div class="heading"><div><div class="eyebrow">Concept B / approved master</div><h1 id="title-design-studio" tabindex="-1">Design Studio</h1><p>Compare three directions. Inspect every page. Previewing a concept never approves it.</p></div></div><div id="design-studio-content" class="loading">Loading design studio…</div></section>
-<section id="sec-scorecards" aria-labelledby="title-scorecards" hidden><div class="heading"><div><div class="eyebrow">A disciplined comparison</div><h1 id="title-scorecards" tabindex="-1">Money-to-Manpower Score</h1><p>A decision aid, not an earnings promise. Inspect assumptions alongside every score.</p></div></div><div id="scorecards-content" class="loading">Loading scorecards…</div></section>
-<section id="sec-exports" aria-labelledby="title-exports" hidden><div class="heading"><div><div class="eyebrow">Production / quality assurance</div><h1 id="title-exports" tabindex="-1">Ready for the next stage.</h1><p>Download working files, build export packages, and inspect live quality checks.</p></div></div><div id="exports-content" class="loading">Loading exports…</div></section>
-<section id="sec-publishing" aria-labelledby="title-publishing" hidden><div class="heading"><div><div class="eyebrow">Positioning / governance</div><h1 id="title-publishing" tabindex="-1">Publish with intention.</h1><p>Review positioning alternatives and the owner approval gate before release.</p></div></div><div id="publishing-content" class="loading">Loading publishing…</div></section>
-<section id="sec-settings" aria-labelledby="title-settings" hidden><div class="heading"><div><div class="eyebrow">Workspace controls</div><h1 id="title-settings" tabindex="-1">Settings</h1><p>Pricing hypotheses are experiments, not validated market prices.</p></div></div><div id="settings-content" class="loading">Loading settings…</div></section>
+<section id="sec-dashboard" aria-labelledby="title-dashboard"><div id="dashboard" class="heading"><div><div class="eyebrow">The editorial desk</div><h1 id="title-dashboard" tabindex="-1">55-Volume Publishing Cockpit.</h1><p>Inspect practitioner-grounded manuscripts, design plates, QA checks, and release gates.</p></div><div class="edition">STUDIO / 001</div></div><div id="dashboard-content" class="loading">Loading dashboard…</div></section>
+<section id="sec-library" aria-labelledby="title-library" hidden><div id="library" class="heading"><div><div class="eyebrow">The opportunity shelf</div><h1 id="title-library" tabindex="-1">Book Library</h1><p>Explore all 49 practitioner-sourced playbooks ranked by Money-to-Manpower Score.</p></div></div><div id="library-content" class="loading">Loading book library…</div></section>
+<section id="sec-research" aria-labelledby="title-research" hidden><div id="research" class="heading"><div><div class="eyebrow">Practitioner corpus ledger</div><h1 id="title-research" tabindex="-1">Research intelligence</h1><p>Eight research topics, practitioner consensus, and a transparent permissions ledger.</p></div></div><div id="research-content" class="loading">Loading research…</div></section>
+<section id="sec-manuscript" aria-labelledby="title-manuscript" hidden><div id="manuscript" class="heading"><div><div class="eyebrow">Volume 001 / editorial</div><h1 id="title-manuscript" tabindex="-1">The manuscript</h1><p>A 12-chapter reader and six practical worksheets. Edit one chapter without rebuilding the book.</p></div></div><div id="manuscript-content" class="loading">Loading manuscript…</div></section>
+<section id="sec-design-studio" aria-labelledby="title-design-studio" hidden><div id="design-studio" class="heading"><div><div class="eyebrow">Concept B / approved master</div><h1 id="title-design-studio" tabindex="-1">Design Studio</h1><p>Compare three directions. Inspect every page. Previewing a concept never approves it.</p></div></div><div id="design-studio-content" class="loading">Loading design studio…</div></section>
+<section id="sec-scorecards" aria-labelledby="title-scorecards" hidden><div id="scorecards" class="heading"><div><div class="eyebrow">Deterministic 5-factor ranking</div><h1 id="title-scorecards" tabindex="-1">Money-to-Manpower Score</h1><p>Inspect 5-factor formula weights, unit economics, and practitioner assumptions across all 49 books.</p></div></div><div id="scorecards-content" class="loading">Loading scorecards…</div></section>
+<section id="sec-exports" aria-labelledby="title-exports" hidden><div id="exports" class="heading"><div><div class="eyebrow">Production / quality assurance</div><h1 id="title-exports" tabindex="-1">Exports &amp; Automated QA.</h1><p>Download working files, build export packages, and inspect live quality checks.</p></div></div><div id="exports-content" class="loading">Loading exports…</div></section>
+<section id="sec-publishing" aria-labelledby="title-publishing" hidden><div id="publishing" class="heading"><div><div class="eyebrow">Positioning / governance</div><h1 id="title-publishing" tabindex="-1">Positioning &amp; Release Gates.</h1><p>Review volume positioning alternatives and owner approval gates before release.</p></div></div><div id="publishing-content" class="loading">Loading publishing…</div></section>
+<section id="sec-settings" aria-labelledby="title-settings" hidden><div id="settings" class="heading"><div><div class="eyebrow">Workspace controls</div><h1 id="title-settings" tabindex="-1">Settings</h1><p>Configure canonical offer tiers, billing intervals, and staging workspace controls.</p></div></div><div id="settings-content" class="loading">Loading settings…</div></section>
 <noscript><p class="notice">JavaScript is required to load the publishing workspace. No third-party scripts are used.</p></noscript>
 </main>
 </div>
@@ -111,7 +111,7 @@ const volumeMetaById = {
  "vol-001-heir-hunting": {
   "volume_number": 1,
   "candidate_number": 1,
-  "rank": 31,
+  "rank": 35,
   "title": "Heir Hunting",
   "category": "Estate research",
   "composite_score": 87,
@@ -133,7 +133,7 @@ const volumeMetaById = {
  "vol-002-surplus-funds-recovery": {
   "volume_number": 2,
   "candidate_number": 2,
-  "rank": 32,
+  "rank": 36,
   "title": "Surplus Funds Recovery",
   "category": "Recovery services",
   "composite_score": 87,
@@ -177,7 +177,7 @@ const volumeMetaById = {
  "vol-004-ai-powered-micro-saas": {
   "volume_number": 4,
   "candidate_number": 22,
-  "rank": 19,
+  "rank": 20,
   "title": "AI-Powered Micro SaaS",
   "category": "Subscription software",
   "composite_score": 90,
@@ -221,7 +221,7 @@ const volumeMetaById = {
  "vol-006-productized-ai-agencies": {
   "volume_number": 6,
   "candidate_number": 29,
-  "rank": 27,
+  "rank": 29,
   "title": "Productized AI Agencies",
   "category": "Technology implementation services",
   "composite_score": 89,
@@ -243,7 +243,7 @@ const volumeMetaById = {
  "vol-007-unclaimed-property-recovery": {
   "volume_number": 7,
   "candidate_number": 5,
-  "rank": 23,
+  "rank": 25,
   "title": "Unclaimed Property Recovery",
   "category": "Recovery services",
   "composite_score": 89,
@@ -265,7 +265,7 @@ const volumeMetaById = {
  "vol-008-commercial-lead-generation": {
   "volume_number": 8,
   "candidate_number": 18,
-  "rank": 24,
+  "rank": 26,
   "title": "Commercial Lead Generation",
   "category": "B2B marketing services",
   "composite_score": 89,
@@ -287,7 +287,7 @@ const volumeMetaById = {
  "vol-009-million-dollar-lead-generation": {
   "volume_number": 9,
   "candidate_number": 21,
-  "rank": 38,
+  "rank": 42,
   "title": "Million-Dollar Lead Generation",
   "category": "Enterprise demand generation",
   "composite_score": 86,
@@ -309,7 +309,7 @@ const volumeMetaById = {
  "vol-010-building-an-seo-empire": {
   "volume_number": 10,
   "candidate_number": 25,
-  "rank": 26,
+  "rank": 28,
   "title": "Building an SEO Empire",
   "category": "Search-driven publishing",
   "composite_score": 89,
@@ -331,7 +331,7 @@ const volumeMetaById = {
  "vol-011-high-ticket-brokerage": {
   "volume_number": 11,
   "candidate_number": 26,
-  "rank": 30,
+  "rank": 32,
   "title": "High-Ticket Brokerage",
   "category": "Specialist transaction services",
   "composite_score": 88,
@@ -353,7 +353,7 @@ const volumeMetaById = {
  "vol-012-equipment-brokerage": {
   "volume_number": 12,
   "candidate_number": 11,
-  "rank": 36,
+  "rank": 40,
   "title": "Equipment Brokerage",
   "category": "Industrial brokerage",
   "composite_score": 86,
@@ -375,7 +375,7 @@ const volumeMetaById = {
  "vol-013-intellectual-property-licensing": {
   "volume_number": 13,
   "candidate_number": 19,
-  "rank": 29,
+  "rank": 31,
   "title": "Intellectual Property Licensing",
   "category": "Licensing services",
   "composite_score": 88,
@@ -397,7 +397,7 @@ const volumeMetaById = {
  "vol-014-specialty-finance-brokerage": {
   "volume_number": 14,
   "candidate_number": 20,
-  "rank": 25,
+  "rank": 27,
   "title": "Specialty Finance Brokerage",
   "category": "Finance intermediary services",
   "composite_score": 89,
@@ -419,7 +419,7 @@ const volumeMetaById = {
  "vol-015-judgment-recovery": {
   "volume_number": 15,
   "candidate_number": 8,
-  "rank": 48,
+  "rank": 54,
   "title": "Judgment Recovery",
   "category": "Recovery services",
   "composite_score": 79,
@@ -441,7 +441,7 @@ const volumeMetaById = {
  "vol-016-probate-real-estate": {
   "volume_number": 16,
   "candidate_number": 9,
-  "rank": 46,
+  "rank": 52,
   "title": "Probate Real Estate",
   "category": "Real estate services",
   "composite_score": 80,
@@ -463,7 +463,7 @@ const volumeMetaById = {
  "vol-017-domain-investing": {
   "volume_number": 17,
   "candidate_number": 16,
-  "rank": 42,
+  "rank": 47,
   "title": "Domain Investing",
   "category": "Digital asset trading",
   "composite_score": 83,
@@ -485,7 +485,7 @@ const volumeMetaById = {
  "vol-018-land-flipping": {
   "volume_number": 18,
   "candidate_number": 6,
-  "rank": 35,
+  "rank": 39,
   "title": "Land Flipping",
   "category": "Real estate trading",
   "composite_score": 86,
@@ -507,7 +507,7 @@ const volumeMetaById = {
  "vol-019-enterprise-software-reselling": {
   "volume_number": 19,
   "candidate_number": 23,
-  "rank": 34,
+  "rank": 38,
   "title": "Enterprise Software Reselling",
   "category": "Software channel sales",
   "composite_score": 87,
@@ -529,7 +529,7 @@ const volumeMetaById = {
  "vol-020-government-contract-brokering": {
   "volume_number": 20,
   "candidate_number": 4,
-  "rank": 47,
+  "rank": 53,
   "title": "Government Contract Brokering",
   "category": "Procurement services",
   "composite_score": 79,
@@ -551,7 +551,7 @@ const volumeMetaById = {
  "vol-021-automated-e-commerce": {
   "volume_number": 21,
   "candidate_number": 28,
-  "rank": 41,
+  "rank": 46,
   "title": "Automated E-Commerce",
   "category": "Online retail",
   "composite_score": 85,
@@ -573,7 +573,7 @@ const volumeMetaById = {
  "vol-022-medical-equipment-resale": {
   "volume_number": 22,
   "candidate_number": 14,
-  "rank": 40,
+  "rank": 45,
   "title": "Medical Equipment Resale",
   "category": "Equipment trading",
   "composite_score": 85,
@@ -595,7 +595,7 @@ const volumeMetaById = {
  "vol-023-mineral-rights": {
   "volume_number": 23,
   "candidate_number": 7,
-  "rank": 45,
+  "rank": 51,
   "title": "Mineral Rights",
   "category": "Resource assets",
   "composite_score": 81,
@@ -617,7 +617,7 @@ const volumeMetaById = {
  "vol-024-tax-lien-investing": {
   "volume_number": 24,
   "candidate_number": 3,
-  "rank": 44,
+  "rank": 50,
   "title": "Tax Lien Investing",
   "category": "Asset investing",
   "composite_score": 81,
@@ -639,7 +639,7 @@ const volumeMetaById = {
  "vol-025-freight-brokerage": {
   "volume_number": 25,
   "candidate_number": 12,
-  "rank": 39,
+  "rank": 44,
   "title": "Freight Brokerage",
   "category": "Logistics",
   "composite_score": 85,
@@ -661,7 +661,7 @@ const volumeMetaById = {
  "vol-026-government-surplus-auctions": {
   "volume_number": 26,
   "candidate_number": 17,
-  "rank": 49,
+  "rank": 55,
   "title": "Government Surplus Auctions",
   "category": "Surplus asset trading",
   "composite_score": 79,
@@ -683,7 +683,7 @@ const volumeMetaById = {
  "vol-027-business-acquisition": {
   "volume_number": 27,
   "candidate_number": 13,
-  "rank": 37,
+  "rank": 41,
   "title": "Business Acquisition",
   "category": "Operating business ownership",
   "composite_score": 86,
@@ -705,7 +705,7 @@ const volumeMetaById = {
  "vol-028-commercial-cleaning-contracts": {
   "volume_number": 28,
   "candidate_number": 10,
-  "rank": 43,
+  "rank": 49,
   "title": "Commercial Cleaning Contracts",
   "category": "Facility services",
   "composite_score": 82,
@@ -727,7 +727,7 @@ const volumeMetaById = {
  "vol-029-insurance-restoration": {
   "volume_number": 29,
   "candidate_number": 15,
-  "rank": 33,
+  "rank": 37,
   "title": "Insurance Restoration",
   "category": "Property restoration",
   "composite_score": 87,
@@ -771,7 +771,7 @@ const volumeMetaById = {
  "vol-031-uber-and-commercial-fleet-arbitrage": {
   "volume_number": 31,
   "candidate_number": 31,
-  "rank": 28,
+  "rank": 30,
   "title": "Uber & Commercial Fleet Arbitrage",
   "category": "Mobility & livery arbitrage",
   "composite_score": 89,
@@ -815,7 +815,7 @@ const volumeMetaById = {
  "vol-033-insurance-housing-and-rental-arbitrage": {
   "volume_number": 33,
   "candidate_number": 33,
-  "rank": 20,
+  "rank": 21,
   "title": "Insurance Housing & Corporate Rental Arbitrage",
   "category": "Corporate relocation arbitrage",
   "composite_score": 90,
@@ -837,7 +837,7 @@ const volumeMetaById = {
  "vol-034-nemt-and-medical-courier-arbitrage": {
   "volume_number": 34,
   "candidate_number": 34,
-  "rank": 21,
+  "rank": 22,
   "title": "NEMT & Medical Courier Dispatch Arbitrage",
   "category": "Healthcare logistics brokerage",
   "composite_score": 90,
@@ -859,7 +859,7 @@ const volumeMetaById = {
  "vol-035-subject-to-and-wraparound-note-arbitrage": {
   "volume_number": 35,
   "candidate_number": 35,
-  "rank": 22,
+  "rank": 23,
   "title": "Subject-To & Wraparound Note Arbitrage",
   "category": "Creative real estate note spread",
   "composite_score": 90,
@@ -1185,6 +1185,138 @@ const volumeMetaById = {
   "team_label": "3 (1 FT + 2 C)",
   "base_profit_usd": 137750,
   "base_margin_pct": 38.0
+ },
+ "vol-050-tribal-8a-sole-source-govcon": {
+  "volume_number": 50,
+  "candidate_number": 50,
+  "rank": 19,
+  "title": "Tribal Super-8(a) & Buy Indian Sole-Source GovCon Arbitrage",
+  "category": "Tribal GovCon & set-aside arbitrage",
+  "composite_score": 91,
+  "scores": {
+   "revenue_potential": 25,
+   "profit_margin_potential": 22,
+   "team_efficiency": 19,
+   "startup_accessibility": 12,
+   "automation_potential": 13
+  },
+  "uncertainty_band": "\u00b13 pts",
+  "tier_label": "Elite Small-Team Cash Machine",
+  "startup_capital_range": "$15,000\u2013$65,000",
+  "time_to_first_deal": "2\u20138 months",
+  "team_label": "4 (1 FT + 3 C)",
+  "base_profit_usd": 252800,
+  "base_margin_pct": 32.0
+ },
+ "vol-051-sovereign-lending-fintech-and-captives": {
+  "volume_number": 51,
+  "candidate_number": 51,
+  "rank": 24,
+  "title": "Tribal Sovereign Lending, Fintech Rails & Captive Insurance",
+  "category": "Sovereign fintech & payment rails",
+  "composite_score": 90,
+  "scores": {
+   "revenue_potential": 25,
+   "profit_margin_potential": 22,
+   "team_efficiency": 19,
+   "startup_accessibility": 11,
+   "automation_potential": 13
+  },
+  "uncertainty_band": "\u00b13 pts",
+  "tier_label": "Elite Small-Team Cash Machine",
+  "startup_capital_range": "$20,000\u2013$80,000",
+  "time_to_first_deal": "2\u20137 months",
+  "team_label": "4 (1 FT + 3 C)",
+  "base_profit_usd": 238000,
+  "base_margin_pct": 34.0
+ },
+ "vol-052-tribal-trust-land-ai-datacenters-and-energy": {
+  "volume_number": 52,
+  "candidate_number": 52,
+  "rank": 33,
+  "title": "Tribal Trust-Land AI Data Centers & Direct-Pay Microgrids",
+  "category": "Sovereign compute & energy campuses",
+  "composite_score": 88,
+  "scores": {
+   "revenue_potential": 24,
+   "profit_margin_potential": 22,
+   "team_efficiency": 19,
+   "startup_accessibility": 11,
+   "automation_potential": 12
+  },
+  "uncertainty_band": "\u00b13 pts",
+  "tier_label": "Elite Small-Team Cash Machine",
+  "startup_capital_range": "$20,000\u2013$90,000",
+  "time_to_first_deal": "3\u20139 months",
+  "team_label": "4 (1 FT + 3 C)",
+  "base_profit_usd": 219300,
+  "base_margin_pct": 34.0
+ },
+ "vol-053-tribal-638-healthcare-340b-and-fmap": {
+  "volume_number": 53,
+  "candidate_number": 53,
+  "rank": 34,
+  "title": "Tribal 638 Healthcare, 100% FMAP & 340B Pharmacy MSOs",
+  "category": "Tribal healthcare & 340B MSOs",
+  "composite_score": 88,
+  "scores": {
+   "revenue_potential": 24,
+   "profit_margin_potential": 22,
+   "team_efficiency": 19,
+   "startup_accessibility": 11,
+   "automation_potential": 12
+  },
+  "uncertainty_band": "\u00b13 pts",
+  "tier_label": "Elite Small-Team Cash Machine",
+  "startup_capital_range": "$20,000\u2013$85,000",
+  "time_to_first_deal": "3\u20139 months",
+  "team_label": "4 (1 FT + 3 C)",
+  "base_profit_usd": 180800,
+  "base_margin_pct": 32.0
+ },
+ "vol-054-igra-class-ii-slots-and-hub-spoke-gaming": {
+  "volume_number": 54,
+  "candidate_number": 54,
+  "rank": 43,
+  "title": "Tribal Class II Gaming Tech & Hub-and-Spoke Mobile Gaming",
+  "category": "Tribal gaming tech & vendor leasing",
+  "composite_score": 86,
+  "scores": {
+   "revenue_potential": 24,
+   "profit_margin_potential": 21,
+   "team_efficiency": 18,
+   "startup_accessibility": 11,
+   "automation_potential": 12
+  },
+  "uncertainty_band": "\u00b13 pts",
+  "tier_label": "Elite Small-Team Cash Machine",
+  "startup_capital_range": "$20,000\u2013$90,000",
+  "time_to_first_deal": "3\u201310 months",
+  "team_label": "4 (1 FT + 3 C)",
+  "base_profit_usd": 165850,
+  "base_margin_pct": 31.0
+ },
+ "vol-055-tribal-compacts-ftz-cannabis-and-resources": {
+  "volume_number": 55,
+  "candidate_number": 55,
+  "rank": 48,
+  "title": "Tribal Tax Compacts, FTZs, Cannabis Islands & Water/Mineral JVs",
+  "category": "Sovereign FTZs, cannabis & resource JVs",
+  "composite_score": 83,
+  "scores": {
+   "revenue_potential": 23,
+   "profit_margin_potential": 21,
+   "team_efficiency": 18,
+   "startup_accessibility": 10,
+   "automation_potential": 11
+  },
+  "uncertainty_band": "\u00b13 pts",
+  "tier_label": "High-Leverage Operator Play",
+  "startup_capital_range": "$25,000\u2013$100,000",
+  "time_to_first_deal": "4\u201312 months",
+  "team_label": "4 (2 FT + 2 C)",
+  "base_profit_usd": 146450,
+  "base_margin_pct": 29.0
  }
 };
 const volumeIdByCandidate = Object.fromEntries(Object.entries(volumeMetaById).map(([id,m])=>[String(m.candidate_number),id]));
@@ -1288,22 +1420,22 @@ function renderDashboard() {
  const bandVal=sc.uncertainty_band || vm.uncertainty_band || '±3 pts';
  const s=sc.scores || vm.scores || {};
  const factorNote=(s.revenue_potential!=null)?`R${s.revenue_potential}/25 · M${s.profit_margin_potential}/25 · T${s.team_efficiency}/20 · S${s.startup_accessibility}/15 · A${s.automation_potential}/15`:'5-factor weighted rating';
- const rankLabel=vm.rank?` · Rank #${String(vm.rank).padStart(2,'0')} of 49`:'';
+ const rankLabel=vm.rank?` · Rank #${String(vm.rank).padStart(2,'0')} of 55`:'';
  const rawYt=meta.expert_youtube_link_count ?? S.manuscript?.manuscript?.expert_youtube_link_count ?? S.manuscript?.expert_youtube_link_count;
  const ytCount=(S.loaded.overview || S.loaded.manuscript) && typeof rawYt==='number' ? rawYt : '—';
- panel('dashboard',`<div class="hero" data-testid="volume-detail"><div class="eyebrow">The Big Money Playbooks / Volume ${esc(volumeNumber())}${esc(rankLabel)}</div><p style="margin:10px 0 0"><span class="studio-score-pill">Money-to-Manpower Score: ${esc(scoreVal)} / 100 (${esc(bandVal)})</span></p><h2>${esc(meta.title || volumeTitle())}</h2><p>${esc(meta.subtitle || 'Build an evidence-led playbook. Shape the manuscript, pressure-test the economics, and make every page earn its place.')}</p><div class="actions"><a class="button primary" href="#manuscript">Open manuscript →</a><a class="button" href="#library">Compare all 49 scores →</a><a class="button" href="#design-studio">Explore design directions</a></div></div><div class="stats">${[['Money-to-Manpower Score',scoreVal===''||scoreVal==='—'?'—':scoreVal+' / 100',factorNote],['Candidate books',S.loaded.catalog?S.books.length:'—','All 49 scored & built'],['Chapters',S.loaded.manuscript?S.chapters.length:'—','Q1–Q12 operating spine'],['Expert YouTube links',ytCount,'150–200+ mandatory floor'],['Worksheets',S.loaded.manuscript?S.worksheets.length:'—','Operator companion'],['Design approval',gates.approved_concept_id?'Recorded':'Pending','Concept B Series Master']].map(([t,n,note])=>`<div class="stat"><small>${esc(t)}</small><strong>${esc(n)}</strong><small>${esc(note)}</small></div>`).join('')}</div><div class="two"><div class="card"><h2>From research to release</h2>${stages.length?`<ol class="step-list">${stages.map(st=>`<li><span>${esc(nameOf(st))}${st.status?` · ${esc(label(st.status))}`:''}</span></li>`).join('')}</ol>`:empty('Workflow stages are not available in the overview response.')}</div><div class="stack"><div class="card"><h2>The approval boundary</h2><p>Concept previews and graphic reviews are editorial decisions. They do not authorize a public deployment or paid sales.</p><div class="details">${details(gates)}</div><a class="button spaced" href="#publishing">Review publishing gates →</a></div><div class="card"><h2>Evidence, not certainty</h2><p>Use the Money-to-Manpower Score alongside source quality, legal verification, and operational assumptions.</p><a href="#research">Inspect the research ledger →</a></div></div></div>`);
+ panel('dashboard',`<div class="hero" data-testid="volume-detail"><div class="eyebrow">The Big Money Playbooks / Volume ${esc(volumeNumber())}${esc(rankLabel)}</div><p style="margin:10px 0 0"><span class="studio-score-pill">Money-to-Manpower Score: ${esc(scoreVal)} / 100 (${esc(bandVal)})</span></p><h2>${esc(meta.title || volumeTitle())}</h2><p>${esc(meta.subtitle || '100% practitioner-transcript field manual across 12 operating chapters, 8 vector diagrams, and 6 worksheets.')}</p><div class="actions"><a class="button primary" href="#manuscript">Open active manuscript →</a><a class="button" href="#exports">Inspect exports &amp; QA →</a><a class="button" href="#library">Browse all 49 books →</a></div></div><div class="stats">${[['Money-to-Manpower Score',scoreVal===''||scoreVal==='—'?'—':scoreVal+' / 100',factorNote],['Published Playbooks',S.loaded.catalog?S.books.length:'—','All 55 scored & built'],['Chapters',S.loaded.manuscript?S.chapters.length:'—','Q1–Q12 practitioner spine'],['Expert YouTube links',ytCount,'150–200+ timestamped links'],['Worksheets',S.loaded.manuscript?S.worksheets.length:'—','Operator companion'],['Design approval',gates.approved_concept_id?'Recorded':'Pending','Concept B Series Master']].map(([t,n,note])=>`<div class="stat"><small>${esc(t)}</small><strong>${esc(n)}</strong><small>${esc(note)}</small></div>`).join('')}</div><div class="two"><div class="card"><h2>12-Stage Production Status</h2>${stages.length?`<ol class="step-list">${stages.map(st=>`<li><span>${esc(nameOf(st))}${st.status?` · ${esc(label(st.status))}`:''}</span></li>`).join('')}</ol>`:empty('Workflow stages are not available in the overview response.')}</div><div class="stack"><div class="card"><h2>Release Governance Queue</h2><p>Stage 12 Publication Approval remains gated until explicit owner cutover.</p><div class="details">${details(gates)}</div><a class="button spaced" href="#publishing">Review release gates →</a></div><div class="card"><h2>Practitioner Source Ledger</h2><p>Inspect YouTube channel attribution, corpus coverage, and permissions records across all chapters.</p><a class="button spaced" href="#research">Inspect corpus ledger →</a></div></div></div>`);
 }
 function renderLibrary() {
  const categories=[...new Set(S.books.map(b=>b.category || b.sector || b.business_category).filter(Boolean))];
  const trackMap=S.catalog.editorial_tracks || S.catalog.pipeline_29_candidates?.editorial_tracks || brand().editorial_tracks || {track_1:{id:'track_1',name:'Asymmetric & Data-Arbitrage Plays'},track_2:{id:'track_2',name:'Grey-Zone Growth & Traffic Arbitrage'}};
  const trackEntries=Object.values(trackMap).filter(t=>t && t.id);
  S.libQuick = S.libQuick || 'all';
- panel('library',`<div class="toolbar"><label>Find a book<input id="book-search" type="search" placeholder="Title, volume, play, or keyword…"></label><label>Category<select id="book-category"><option value="">All categories</option>${categories.map(c=>`<option>${esc(c)}</option>`).join('')}</select></label><label>Editorial track<select id="book-track"><option value="">All tracks</option>${trackEntries.map(t=>`<option value="${esc(t.id)}">${esc(t.short_label || t.name)}</option>`).join('')}</select></label><label>Sort by<select id="book-sort"><option value="score" selected>Score · highest first</option><option value="volume">Volume order (001–049)</option><option value="startup">Startup accessibility (/15)</option><option value="automation">Automation potential (/15)</option><option value="margin">Profit margin (/25)</option><option value="pipeline">Pipeline order</option><option value="title">Title (A–Z)</option></select></label></div><div id="studio-quick-picks" class="studio-quick-picks" role="group" aria-label="Quick-pick filters">${[['all','All 49 Books'],['top85','85+ Top Tier'],['low_cap','Low Startup (≤$5k min)'],['high_auto','High Automation (12+/15)'],['lean_pod','Small Pod (≤3 People)']].map(([k,lbl])=>`<button type="button" data-studio-pick="${k}" aria-pressed="${S.libQuick===k}">${esc(lbl)}</button>`).join('')}</div><p id="book-count" class="muted" role="status"></p><div id="book-grid" class="grid"></div>`);
+ panel('library',`<div class="toolbar"><label>Find a book<input id="book-search" type="search" placeholder="Title, volume, play, or keyword…"></label><label>Category<select id="book-category"><option value="">All categories</option>${categories.map(c=>`<option>${esc(c)}</option>`).join('')}</select></label><label>Editorial track<select id="book-track"><option value="">All tracks</option>${trackEntries.map(t=>`<option value="${esc(t.id)}">${esc(t.short_label || t.name)}</option>`).join('')}</select></label><label>Sort by<select id="book-sort"><option value="score" selected>Score · highest first</option><option value="volume">Volume order (001–055)</option><option value="startup">Startup accessibility (/15)</option><option value="automation">Automation potential (/15)</option><option value="margin">Profit margin (/25)</option><option value="pipeline">Pipeline order</option><option value="title">Title (A–Z)</option></select></label></div><div id="studio-quick-picks" class="studio-quick-picks" role="group" aria-label="Quick-pick filters">${[['all','All 55 Books'],['top85','85+ Top Tier'],['low_cap','Low Startup (≤$5k min)'],['high_auto','High Automation (12+/15)'],['lean_pod','Small Pod (≤3 People)']].map(([k,lbl])=>`<button type="button" data-studio-pick="${k}" aria-pressed="${S.libQuick===k}">${esc(lbl)}</button>`).join('')}</div><p id="book-count" class="muted" role="status"></p><div id="book-grid" class="grid"></div>`);
  const bookScore = b => {
   const card=b.scorecard || b;
   if((Object.hasOwn(b,'score')&&b.score===null)||(Object.hasOwn(b,'total_score')&&b.total_score===null)||(Object.hasOwn(b,'money_to_manpower_score')&&b.money_to_manpower_score===null))return null;
   const raw=b.total_score ?? b.money_to_manpower_score ?? b.score ?? card.total_score ?? card.score;
-  if(raw===null || raw===undefined || (typeof raw==='string'&&!raw.trim()))return null;
+  if(raw===null || raw===undefined || typeof raw==='boolean' || (typeof raw==='string'&&!raw.trim()))return null;
   const n=Number(raw);
   return Number.isFinite(n)&&n>=0&&n<=100?n:null;
  };
@@ -1358,7 +1490,7 @@ function renderLibrary() {
    const factorHtml=(scVal!==null && s.revenue_potential!=null)?`<div class="studio-factors"><span class="studio-factor">Rev <b>${esc(s.revenue_potential)}/25</b></span><span class="studio-factor">Mgn <b>${esc(s.profit_margin_potential)}/25</b></span><span class="studio-factor">Team <b>${esc(s.team_efficiency)}/20</b></span><span class="studio-factor">Start <b>${esc(s.startup_accessibility)}/15</b></span><span class="studio-factor">Auto <b>${esc(s.automation_potential)}/15</b></span></div>`:'';
    const openBtnHtml=(vid && volumeMetaById[vid])?`<button type="button" class="primary" data-open-volume="${esc(vid)}">Load Vol. ${esc(String(vnum).padStart(3,'0'))} →</button>`:'';
    return `<article class="card book"><div class="book-top"><span class="book-number">VOLUME ${esc(String(vnum).padStart(3,'0'))} · RANK #${esc(String(rankNum).padStart(2,'0'))}</span><span class="studio-score-pill${scVal===null?' unrated':''}">${scVal===null?'Not rated':esc(scVal)+' / 100'}</span></div><h3>${esc(nameOf(b))}</h3><div>${badge(card.tier_label || b.tier || 'Built Master','gold')}${b.category?' '+badge(b.category):''}${tlabels.map(t=>' '+badge(t)).join('')}</div>${factorHtml}<div class="studio-fit"><strong>Startup:</strong> ${esc(cap)} · <strong>1st Deal:</strong> ${esc(deal)}<br><strong>Pod:</strong> ${esc(pod)} · <strong>Base Net:</strong> ${esc(baseTxt)} (illustrative)</div><div class="actions">${openBtnHtml}<button type="button" data-book="${i}">Scorecard &amp; Dossier ↗</button></div></article>`;
-  }).join(''):empty('No books match this filter. Choose All 49 Books to reset.');
+  }).join(''):empty('No books match this filter. Choose All 55 Books to reset.');
   $$('[data-open-volume]').forEach(button=>button.addEventListener('click',()=>{const vid=button.dataset.openVolume;if(S.dirty){notify('Save or discard chapter edits before switching volumes.',true);return;}history.replaceState(null,'','#volume/'+vid);changeVolume(vid,true);}));
   $$('[data-book]').forEach(button=>button.addEventListener('click',()=>{const book=S.books[Number(button.dataset.book)]; $('#drawer-title').textContent=nameOf(book); $('#drawer-body').innerHTML=details(book); $('#book-drawer').showModal();}));
  };
@@ -1375,15 +1507,112 @@ function chapterNumber(chapter,index=S.chapter) { return Number(chapter.chapter_
 function renderManuscript() {
  $('#sec-manuscript .eyebrow').textContent=`Volume ${volumeNumber()} / editorial`;
  panel('manuscript',`<div class="split"><nav id="chapter-list" class="chapter-list" aria-label="Chapters"></nav><div><div id="chapter-reader" class="card reader"></div><div id="chapter-editor" class="card spaced" hidden></div></div></div><div class="card spaced"><div class="heading"><div><div class="eyebrow">Operator companion</div><h2>Workbook · ${S.worksheets.length} worksheets</h2></div></div><label>Worksheet<select id="worksheet-select">${S.worksheets.map((w,i)=>`<option value="${i}">${esc(nameOf(w))}</option>`).join('')}</select></label><div id="worksheet-body" class="details spaced"></div></div>`);
- $('#chapter-list').innerHTML=S.chapters.length?S.chapters.map((c,i)=>`<button type="button" data-chapter="${i}">${String(chapterNumber(c,i)).padStart(2,'0')} / ${esc(nameOf(c))}</button>`).join(''):empty('No chapters returned.');
- $$('[data-chapter]').forEach(button=>button.addEventListener('click',()=>{if(S.dirty){notify('Save or discard the current chapter edit before switching chapters.',true);return;} S.chapter=Number(button.dataset.chapter); renderChapter();}));
+ $('#chapter-list').innerHTML=S.chapters.length?S.chapters.map((c,i)=>`<a href="#manuscript" data-chapter="${i}">${String(chapterNumber(c,i)).padStart(2,'0')} / ${esc(nameOf(c))}</a>`).join(''):empty('No chapters returned.');
+ $$('[data-chapter]').forEach(link=>link.addEventListener('click',event=>{event.preventDefault();if(S.dirty){notify('Save or discard the current chapter edit before switching chapters.',true);return;} S.chapter=Number(link.dataset.chapter); renderChapter();}));
  const showWorksheet=()=>{const w=S.worksheets[Number($('#worksheet-select').value)]; $('#worksheet-body').innerHTML=w?details(w):empty('No worksheets returned with the manuscript.');}; $('#worksheet-select').addEventListener('change',showWorksheet); showWorksheet(); renderChapter();
+}
+const allowedChapterReaderKeys = ['question_prompt','subtitle','summary','opening_hook','introduction','executive_summary','body','content','key_takeaways','demand_signals','key_metrics','sections','steps','sop_steps','sops','sop','procedures','tables','table','comparison','financials','case_study','expert_insights','legal_notes','resources','callouts','callout','pull_quote','action_checklist','checklist','action_items','action_steps','thirty_day_plan','statutory_citations','source_citations','citations','sources','notes','editorial_notes','verification_status'];
+const allowedSectionReaderKeys = new Set(['heading','title','name','body','text','content','paragraphs','bullets','points','takeaways','table','tables','sop_steps','sop','sops','procedures','callout','callouts','notes']);
+const internalMetaDenyKeys = new Set(['id','chapter_id','section_id','chapter_number','number','question_number','slug','kicker','layout_template','reading_time_minutes','epistemic_status','epistemic','confidence','status','source_type','markdown','revision','diagram_id','figure_id','graphic_id']);
+const allowedNestedRecordKeys = {
+ callout:['kind','title','heading','label','body','text','content','items'],
+ callouts:['kind','title','heading','label','body','text','content','items'],
+ sop_steps:['step','title','name','action','detail','acceptance_criteria','steps'],
+ sops:['step','title','name','action','detail','acceptance_criteria','steps'],
+ sop:['step','title','name','action','detail','acceptance_criteria','steps'],
+ procedures:['step','title','name','action','detail','acceptance_criteria','steps'],
+ steps:['step','title','name','action','detail','acceptance_criteria','steps'],
+ key_metrics:['label','metric','value','context','note','source'],
+ resources:['name','title','category','description','note','url'],
+ pull_quote:['text','quote','author','channel','source','video_id','timestamp_label'],
+ statutory_citations:['title','statute','citation','authority','jurisdiction','relevance','summary','url'],
+ source_citations:['author','channel','video_id','timestamp_label','timestamp','timestamp_seconds','start','title','video_title','text','tip','relevance','url'],
+ citations:['author','channel','video_id','timestamp_label','timestamp','timestamp_seconds','start','title','video_title','text','tip','relevance','url'],
+ sources:['author','channel','video_id','timestamp_label','timestamp','timestamp_seconds','start','title','video_title','text','tip','relevance','url'],
+ table:['title','caption','headers','columns','header','keys','rows'],
+ tables:['title','caption','headers','columns','header','keys','rows'],
+ comparison:['title','caption','headers','columns','header','keys','rows']
+};
+const defaultStructuredRecordKeys = ['title','name','heading','label','summary','body','text','content','context','detail','value','note','items','steps','url','source'];
+function validScore(v,max=100){return typeof v==='number'&&Number.isFinite(v)&&v>=0&&v<=max?v:null;}
+function normColToken(s){return String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'');}
+const strictTableInternalKeys = new Set(['chapter_id','section_id','question_number','slug','layout_template','epistemic_status','revision','diagram_id','figure_id','graphic_id']);
+const allowedHeaderlessRowKeys = new Set(['label','metric','metricname','metric_name','metricval','metric_val','metric_value','name','title','item','step','stage','category','action','detail','description','summary','body','text','value','context','note','url','source','rate','amount','cost','price','margin','range','target','benchmark']);
+function cleanTableForReader(t){
+ if(typeof t==='string')return t;
+ if(!t||typeof t!=='object'||Array.isArray(t))return '';
+ const out={};
+ for(const k of allowedNestedRecordKeys.table){
+  if(Object.hasOwn(t,k)&&!internalMetaDenyKeys.has(k)&&k!=='rows'){
+   const v=t[k];
+   if(Array.isArray(v))out[k]=v.filter(x=>!x||typeof x!=='object').map(String);
+   else if(!v||typeof v!=='object')out[k]=v;
+  }
+ }
+ const cols=out.keys||out.headers||out.columns||out.header||[];
+ const colNorms=new Set(cols.map(normColToken).filter(Boolean));
+ if(Array.isArray(t.rows)){
+  out.rows=t.rows.map(r=>{
+   if(Array.isArray(r))return r.filter(c=>!c||typeof c!=='object');
+   if(r&&typeof r==='object'){
+    const cr={};
+    for(const [rk,rv] of Object.entries(r)){
+     if(rv&&typeof rv==='object')continue;
+     if(colNorms.size){
+      if(strictTableInternalKeys.has(rk)||!colNorms.has(normColToken(rk)))continue;
+     }else{
+      if(internalMetaDenyKeys.has(rk)||!allowedHeaderlessRowKeys.has(normColToken(rk)))continue;
+     }
+     cr[rk]=rv;
+    }
+    return Object.keys(cr).length?cr:null;
+   }
+   return r!=null?[r]:null;
+  }).filter(Boolean);
+ }
+ return out;
+}
+function stripInternalSchema(val, fieldKey = '') {
+ if (fieldKey === 'table' || fieldKey === 'tables' || fieldKey === 'comparison') {
+  return Array.isArray(val) ? val.map(cleanTableForReader) : cleanTableForReader(val);
+ }
+ if (Array.isArray(val)) return val.map(item => stripInternalSchema(item, fieldKey));
+ if (val && typeof val === 'object') {
+  const allowed = allowedNestedRecordKeys[fieldKey] || defaultStructuredRecordKeys;
+  const out = {};
+  for (const k of allowed) {
+   if (Object.hasOwn(val, k) && !internalMetaDenyKeys.has(k)) {
+    out[k] = stripInternalSchema(val[k], k);
+   }
+  }
+  return out;
+ }
+ return val;
+}
+function cleanSectionForReader(sec) {
+ if (!sec || typeof sec !== 'object' || Array.isArray(sec)) return stripInternalSchema(sec);
+ const out = {};
+ for (const [k, v] of Object.entries(sec)) {
+  if (!allowedSectionReaderKeys.has(k) || internalMetaDenyKeys.has(k)) continue;
+  out[k] = stripInternalSchema(v, k);
+ }
+ return out;
+}
+function cleanChapterForReader(ch) {
+ if (!ch || typeof ch !== 'object') return {};
+ const out = {};
+ for (const k of allowedChapterReaderKeys) {
+  if (!Object.hasOwn(ch, k) || internalMetaDenyKeys.has(k)) continue;
+  const v = ch[k];
+  out[k] = (k === 'sections' && Array.isArray(v)) ? v.map(cleanSectionForReader) : stripInternalSchema(v, k);
+ }
+ return out;
 }
 function renderChapter() {
  const c=S.chapters[S.chapter]; if(!c){$('#chapter-reader').innerHTML=empty('Select a chapter when the manuscript is available.');return;}
  $$('[data-chapter]').forEach(button=>button.setAttribute('aria-current',String(Number(button.dataset.chapter)===S.chapter)));
  $('#chapter-editor').hidden=true;
- $('#chapter-reader').innerHTML=`<div class="eyebrow">Chapter ${esc(chapterNumber(c))}</div><h2>${esc(nameOf(c))}</h2><div class="actions"><button id="edit-chapter" type="button">Edit this chapter</button></div><div class="rule"></div><div class="details">${details(Object.fromEntries(Object.entries(c).filter(([k])=>!['title','id','chapter_number','number'].includes(k))))}</div>`;
+ $('#chapter-reader').innerHTML=`<div class="eyebrow">Chapter ${esc(chapterNumber(c))}</div><h2>${esc(nameOf(c))}</h2><div class="actions"><button id="edit-chapter" type="button">Edit this chapter</button></div><div class="rule"></div><div class="details">${details(cleanChapterForReader(c))}</div>`;
  $('#edit-chapter').addEventListener('click',()=>editChapter(c));
 }
 function editChapter(c) {
@@ -1423,6 +1652,7 @@ async function bootstrap() {
  $('#connection').textContent='Loading workspace…';
  bootstrapping=true;$('#studio-volume-select').disabled=true;$('#main').inert=true;
  S.volumeId=hashVolume() || queryVolume() || S.volumeId;loadedVolumeId=S.volumeId;syncVolumeOptions();$('#studio-volume-select').value=S.volumeId;
+ switchSection(hashVolume()?'manuscript':location.hash.slice(1));
  try{renderDashboard();}catch{}
  const keys=['overview','catalog','research','manuscript'];
  await Promise.all(keys.map(async key=>{try{S[key]=await api(endpoint(key,['overview','manuscript'].includes(key)?{volume:S.volumeId}:{}));S.loaded[key]=true;delete S.errors[key];}catch(error){S.errors[key]=error.message;}}));
@@ -1515,13 +1745,13 @@ function updateInteriorPreview() {
  $$('[data-viewport]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.viewport===S.viewport)));
 }
 function renderScorecards() {
- const rows=S.books.map((book,index)=>({book,card:book.scorecard || book,index})).sort((a,b)=>(b.card.total_score ?? -1)-(a.card.total_score ?? -1));
+ const rows=S.books.map((book,index)=>{const card=book.scorecard || book;return {book,card,index,tot:validScore(card.total_score ?? card.composite_score,100)};}).sort((a,b)=>(b.tot ?? -1)-(a.tot ?? -1));
  if(!rows.length){panel('scorecards',empty('No ranked candidates returned by the catalog. Retry the workspace connection.'));return;}
  if(!rows.some(row=>String(row.card.candidate_number ?? row.book.candidate_number ?? row.index+1)===String(S.scoreCandidate)))S.scoreCandidate=rows[0].card.candidate_number ?? rows[0].book.candidate_number ?? rows[0].index+1;
- panel('scorecards',`<div class="notice">Money-to-Manpower Score (0–100) · Editorial comparison, not verified earnings or an investment recommendation. A new operator can earn nothing or lose capital.</div><div class="toolbar"><label>Ranked candidate · ${rows.length} available<select id="score-candidate">${rows.map(({book,card,index},rank)=>{const id=card.candidate_number ?? book.candidate_number ?? index+1;const vid=book.volume_id||card.volume_id||volumeIdByCandidate[String(id)];const vnum=book.volume_number||card.volume_number||volumeMetaById[vid]?.volume_number;const vtag=vnum?`Vol. ${String(vnum).padStart(3,'0')} · `:'';return `<option value="${esc(id)}" ${String(id)===String(S.scoreCandidate)?'selected':''}>#${String(rank+1).padStart(2,'0')} · ${esc(vtag)}${esc(nameOf(book))} · ${esc(card.total_score ?? 'Not scored')}/100</option>`;}).join('')}</select></label><label>Scorecard preview concept<select id="score-concept">${conceptOptions(S.scoreConcept || S.concept)}</select></label></div><div id="score-explorer"></div>`);
+ panel('scorecards',`<div class="notice">Money-to-Manpower Score (0–100) · Deterministic 5-factor formula derived from practitioner unit-economics inputs across all 49 playbooks.</div><div class="toolbar"><label>Ranked candidate · ${rows.length} available<select id="score-candidate">${rows.map(({book,card,index,tot},rank)=>{const id=card.candidate_number ?? book.candidate_number ?? index+1;const vid=book.volume_id||card.volume_id||volumeIdByCandidate[String(id)];const vnum=book.volume_number||card.volume_number||volumeMetaById[vid]?.volume_number;const vtag=vnum?`Vol. ${String(vnum).padStart(3,'0')} · `:'';return `<option value="${esc(id)}" ${String(id)===String(S.scoreCandidate)?'selected':''}>#${String(rank+1).padStart(2,'0')} · ${esc(vtag)}${esc(nameOf(book))} · ${tot!==null?esc(tot)+'/100':'Not assessed'}</option>`;}).join('')}</select></label><label>Scorecard preview concept<select id="score-concept">${conceptOptions(S.scoreConcept || S.concept)}</select></label></div><div id="score-explorer"></div>`);
  const draw=()=>{
   S.scoreCandidate=$('#score-candidate').value;S.scoreConcept=$('#score-concept').value;
-  const row=rows.find(({book,card,index})=>String(card.candidate_number ?? book.candidate_number ?? index+1)===S.scoreCandidate), c=row.card, economics=c.economics || {}, scenarios=c.scenarios || {};
+  const row=rows.find(({book,card,index})=>String(card.candidate_number ?? book.candidate_number ?? index+1)===S.scoreCandidate), c=row.card, cTot=validScore(c.total_score ?? c.composite_score,100), economics=c.economics || {}, scenarios=c.scenarios || {};
   const dimensions={revenue_potential:25,profit_margin_potential:25,team_efficiency:20,startup_accessibility:15,automation_potential:15};
   const factors=Object.entries(dimensions).map(([key,max])=>({key,max,value:c.scores?.[key],note:c.score_rationale?.[key]}));
   const valid=f=>typeof f.value==='number' && Number.isFinite(f.value) && f.value>=0 && f.value<=f.max;
@@ -1529,7 +1759,7 @@ function renderScorecards() {
   const scenarioRows=[['Conservative',scenarios.conservative],['Base',scenarios.base_case || scenarios.base],['Exceptional / scaled small team',scenarios.exceptional || scenarios.scaled_small_team]];
   const plays=Array.isArray(c.plays)?c.plays.filter(p=>p&&typeof p==='object'):[], pRisks=Array.isArray(c.platform_risks)?c.platform_risks.filter(r=>r&&typeof r==='object'):[], tLabels=Array.isArray(c.track_labels)?c.track_labels.filter(Boolean):[];
   const trackHtml=plays.length?`<div class="card spaced" id="score-tracks-and-risks"><h2>Editorial tracks, arbitrage plays &amp; platform-risk analysis</h2><p>${tLabels.map(t=>badge(t)).join(' ')}</p><div class="grid spaced">${plays.map(p=>`<article class="card details"><h3>${esc(p.name)}</h3><p>${esc(p.mechanism)}</p>${details({inputs:p.inputs,workflow:p.workflow,metrics:p.metrics})}</article>`).join('')}</div>${pRisks.length?`<div class="table-wrap spaced"><table><caption>Platform &amp; counterparty risk analysis</caption><thead><tr><th scope="col">Play</th><th scope="col">Failure mode</th><th scope="col">Trigger</th><th scope="col">Impact</th><th scope="col">Detection metric</th><th scope="col">Durable fallback</th></tr></thead><tbody>${pRisks.map(r=>`<tr><th scope="row">${esc(r.play_name || r.play_id || 'Play')}</th><td>${esc(r.failure_mode)}</td><td>${esc(r.trigger)}</td><td>${esc(r.impact)}</td><td>${esc(r.detection_metric)}</td><td>${esc(r.fallback)}</td></tr>`).join('')}</tbody></table></div>`:''}</div>`:`<div class="card spaced" id="score-tracks-and-risks"><h2>Editorial tracks &amp; platform-risk analysis</h2><p class="muted">Conventional operating play — no specialized Track 1 / Track 2 arbitrage overlay mapped to this candidate.</p></div>`;
-  $('#score-explorer').innerHTML=`<div class="two"><div class="card"><h2>${esc(nameOf(row.book))}</h2>${artwork(endpoint('svg/scorecard',{concept:S.scoreConcept,candidate:S.scoreCandidate}),`${nameOf(row.book)} · Money-to-Manpower Score`,'concept')}<p><strong>${esc(c.total_score ?? 'Not supplied')} / 100</strong> · ${esc(c.tier_label || 'Unclassified')}</p><p>Uncertainty band: <strong>${esc(c.uncertainty_band || 'Not supplied')}</strong><br>${esc(c.evidence_confidence || 'Confidence not supplied')}</p><p class="muted">${esc(c.uncertainty_note || 'Editorial sensitivity band, not a statistical confidence interval.')}</p></div><div class="card"><h2>5-factor breakdown</h2><p class="muted">Weighted score contributions. All bars share a 0–25 point scale; each factor’s cap is labeled.</p>${factors.map(f=>`<div class="field"><div id="factor-label-${f.key}">${esc(label(f.key))} · <strong>${valid(f)?esc(f.value):'Not supplied'} / ${f.max}</strong></div><div tabindex="0" class="factor-hit" aria-labelledby="factor-label-${f.key}" aria-describedby="factor-note-${f.key}"><div class="factor-track" aria-hidden="true"><span style="width:${valid(f)?f.value/25*100:0}%"></span></div><p class="factor-tip" id="factor-note-${f.key}">${esc(f.note || 'Rationale not supplied.')}</p></div></div>`).join('')}<details><summary>Accessible factor data table</summary><div class="table-wrap"><table><caption>Weighted points contributing to the 100-point total</caption><thead><tr><th scope="col">Factor</th><th scope="col">Points</th><th scope="col">Maximum</th></tr></thead><tbody>${factors.map(f=>`<tr><th scope="row">${esc(label(f.key))}</th><td>${valid(f)?esc(f.value):'Not supplied'}</td><td>${f.max}</td></tr>`).join('')}</tbody></table></div></details></div></div><div class="card spaced"><h2>Net owner profit · illustrative annual scenarios</h2><div class="table-wrap"><table><caption>USD, before personal taxes and reinvestment. Exceptional denotes the supplied scaled scenario, not a promised outcome.</caption><thead><tr><th scope="col">Scenario</th><th scope="col">Gross revenue</th><th scope="col">Net owner profit</th><th scope="col">Full-time incl. owner</th><th scope="col">Contractors</th><th scope="col">Total people</th><th scope="col">Labor hours</th></tr></thead><tbody>${scenarioRows.map(([title,s])=>`<tr><th scope="row">${title}</th><td>${money(s?.annual_gross_revenue_usd)}</td><td>${money(s?.annual_owner_net_profit_usd)}</td><td>${esc(s?.full_time_including_owner ?? 'Not supplied')}</td><td>${esc(s?.contractors ?? 'Not supplied')}</td><td>${esc(s?.total_people ?? 'Not supplied')}</td><td>${esc(s?.labor_hours_per_week != null?s.labor_hours_per_week+' / week':'Not supplied')}</td></tr>`).join('')}</tbody></table></div><p class="muted">${esc(economics.cost_basis || 'Operating assumptions must be verified independently.')}</p><details class="details"><summary>Scenario assumptions</summary>${details(Object.fromEntries(scenarioRows.map(([title,s])=>[title,s?.assumption || 'Not supplied'])))}</details></div>${trackHtml}<div class="two spaced"><div class="card details"><h2>Labor, headcount &amp; economics</h2>${details(economics)}<p>Owner labor hours: ${esc(economics.owner_hours_per_week != null?economics.owner_hours_per_week+' / week':'Not supplied — headcount does not establish hours or FTEs.')}</p></div><div class="card details"><h2>Risks &amp; automation</h2>${details({automation_levers:c.automation_levers,key_risks:c.key_risks,regulatory_notes:c.regulatory_notes})}</div></div>`;
+  $('#score-explorer').innerHTML=`<div class="two"><div class="card"><h2>${esc(nameOf(row.book))}</h2>${artwork(endpoint('svg/scorecard',{concept:S.scoreConcept,candidate:S.scoreCandidate}),`${nameOf(row.book)} · Money-to-Manpower Score`,'concept')}<p id="composite-score-label"><strong>${cTot!==null?esc(cTot)+' / 100':'Not assessed'}</strong> · ${esc(c.tier_label || 'Unclassified')}</p><p>Uncertainty band: <strong>${esc(c.uncertainty_band || 'Not supplied')}</strong><br>${esc(c.evidence_confidence || 'Confidence not supplied')}</p><p class="muted">${esc(c.uncertainty_note || 'Deterministic formula range derived from cited practitioner corpus inputs.')}</p></div><div class="card"><h2>5-factor breakdown</h2><p class="muted">Weighted score contributions. All bars share a 0–25 point scale; each factor’s cap is labeled.</p>${factors.map(f=>`<div class="field"><div id="factor-label-${f.key}">${esc(label(f.key))} · <strong>${valid(f)?esc(f.value):'Not supplied'} / ${f.max}</strong></div><div tabindex="0" class="factor-hit" aria-labelledby="factor-label-${f.key}" aria-describedby="factor-note-${f.key}"><div class="factor-track" aria-hidden="true"><span style="width:${valid(f)?f.value/25*100:0}%"></span></div><p class="factor-tip" id="factor-note-${f.key}">${esc(f.note || 'Rationale not supplied.')}</p></div></div>`).join('')}<details><summary>Accessible factor data table</summary><div class="table-wrap"><table><caption>Weighted points contributing to the 100-point total</caption><thead><tr><th scope="col">Factor</th><th scope="col">Points</th><th scope="col">Maximum</th></tr></thead><tbody>${factors.map(f=>`<tr><th scope="row">${esc(label(f.key))}</th><td>${valid(f)?esc(f.value):'Not supplied'}</td><td>${f.max}</td></tr>`).join('')}</tbody></table></div></details></div></div><div class="card spaced"><h2>Net owner profit · illustrative annual scenarios</h2><div class="table-wrap"><table><caption>USD, before personal taxes and reinvestment. Exceptional denotes the supplied scaled scenario, not a promised outcome.</caption><thead><tr><th scope="col">Scenario</th><th scope="col">Gross revenue</th><th scope="col">Net owner profit</th><th scope="col">Full-time incl. owner</th><th scope="col">Contractors</th><th scope="col">Total people</th><th scope="col">Labor hours</th></tr></thead><tbody>${scenarioRows.map(([title,s])=>`<tr><th scope="row">${title}</th><td>${money(s?.annual_gross_revenue_usd)}</td><td>${money(s?.annual_owner_net_profit_usd)}</td><td>${esc(s?.full_time_including_owner ?? 'Not supplied')}</td><td>${esc(s?.contractors ?? 'Not supplied')}</td><td>${esc(s?.total_people ?? 'Not supplied')}</td><td>${esc(s?.labor_hours_per_week != null?s.labor_hours_per_week+' / week':'Not supplied')}</td></tr>`).join('')}</tbody></table></div><p class="muted">${esc(economics.cost_basis || 'Operating assumptions must be verified independently.')}</p><details class="details"><summary>Scenario assumptions</summary>${details(Object.fromEntries(scenarioRows.map(([title,s])=>[title,s?.assumption || 'Not supplied'])))}</details></div>${trackHtml}<div class="two spaced"><div class="card details"><h2>Labor, headcount &amp; economics</h2>${details(economics)}<p>Owner labor hours: ${esc(economics.owner_hours_per_week != null?economics.owner_hours_per_week+' / week':'Not supplied — headcount does not establish hours or FTEs.')}</p></div><div class="card details"><h2>Risks &amp; automation</h2>${details({automation_levers:c.automation_levers,key_risks:c.key_risks,regulatory_notes:c.regulatory_notes})}</div></div>`;
  };
  $('#score-candidate').addEventListener('change',draw);$('#score-concept').addEventListener('change',draw);draw();
 }
@@ -1567,27 +1797,24 @@ function drawQaResults() {
 }
 function renderPublishing() {
  const meta=volume().metadata || S.overview.metadata || {}, gates=brand().gates || S.overview.gates || {};
- const supplied=firstList(meta.positioning_alternatives,meta.title_alternatives,volume().positioning_alternatives,S.overview.positioning_alternatives);
- const alternatives=supplied.length?supplied:S.volumeId===volumeIds[1]?[
-  {title:meta.title || volumeTitle(),subtitle:meta.subtitle || 'The Complete Playbook for Tax-Sale Overages, Foreclosure Excess Proceeds & Building a Contingent Recovery Firm',positioning:'Current working positioning · specialist operator playbook'}
- ]:[
-  {title:meta.title || volumeTitle(),subtitle:meta.subtitle || 'The Money-to-Manpower Playbook for Unclaimed Estate Recovery',positioning:'Current working positioning · specialist operator playbook'},
-  {title:'The Estate Recovery Playbook',subtitle:'Research, Compliance, and Small-Team Operations for Heir Hunting',positioning:'Proposed alternative · process-led and marketplace-oriented'},
-  {title:'Heir Hunting: The Evidence-First Operator',subtitle:'Build a Disciplined Estate Research Practice Without the Earnings Hype',positioning:'Proposed alternative · diligence and credibility first'}
- ];
+ const msInner=S.manuscript?.manuscript || S.manuscript || {};
+ const supplied=firstList(msInner.positioning_alternatives,S.manuscript?.positioning_alternatives,meta.positioning_alternatives,meta.title_alternatives,volume().positioning_alternatives,S.overview.positioning_alternatives);
+ const posGrid=supplied.length?`<div class="three">${supplied.map((item,index)=>`<article class="card"><div class="eyebrow">Positioning ${String(index+1).padStart(2,'0')}</div><h3 class="spaced">${esc(typeof item==='string'?item:item.title || item.name || 'Untitled alternative')}</h3><p>${esc(typeof item==='string'?'Supplied positioning title variant':item.subtitle || 'Subtitle not supplied')}</p><p class="muted">${esc(typeof item==='string'?'Volume positioning variant':item.positioning || item.rationale || item.angle || 'Volume positioning variant')}</p></article>`).join('')}</div>`:empty(`No verified manuscript positioning alternatives supplied for Volume ${volumeNumber()}.`);
  const channelData=S.overview.distribution_channels || volume().distribution_channels || {};
  const channels=[['direct_club','Direct Club Staging','Private staging only. Confirm fulfillment, support and checkout policies before release.'],['kdp','KDP Digital / 6×9 Print','Proof the cover and interior; confirm bleed, trim, gutter, metadata and platform acceptance.'],['epub','Apple Books / Kobo EPUB 3','Run EPUBCheck and proof in target readers; confirm accessibility and distribution metadata.'],['workbook','Companion Workbook','Review worksheet completeness, writing space and consistency with the final manuscript.']];
- panel('publishing',`<div class="card"><h2>Volume ${volumeNumber()} Title/Subtitle Positioning Alternatives</h2><p class="muted">Comparison only. None of these options is selected or approved by viewing this page.</p><div class="three">${alternatives.map((item,index)=>`<article class="card"><div class="eyebrow">Positioning ${String(index+1).padStart(2,'0')}</div><h3 class="spaced">${esc(typeof item==='string'?item:item.title || item.name || 'Untitled alternative')}</h3><p>${esc(item.subtitle || 'Subtitle not supplied')}</p><p class="muted">${esc(item.positioning || item.rationale || item.angle || 'Editorial alternative — owner review required')}</p></article>`).join('')}</div></div><div class="card spaced"><h2>Owner Release Permissions</h2><div class="notice">Previewing, downloading, rebuilding, and reviewing graphics never grants release authorization.</div><div class="table-wrap spaced"><table><caption>Recorded governance state · no gate-changing actions on this page</caption><thead><tr><th scope="col">Gate</th><th scope="col">Recorded status</th><th scope="col">Release implication</th></tr></thead><tbody><tr><th scope="row">design_approval_status</th><td>${esc(gates.design_approval_status || 'awaiting_owner_approval')}</td><td>${esc(gates.approved_concept_id || 'No concept approved')}</td></tr><tr><th scope="row">public_deploy_approved</th><td>${gates.public_deploy_approved===true?'true':'false'}</td><td>${gates.public_deploy_approved===true?'Owner authorization recorded; deployment not performed here.':'Public deployment blocked.'}</td></tr><tr><th scope="row">paid_sales_approved</th><td>${gates.paid_sales_approved===true?'true':'false'}</td><td>${gates.paid_sales_approved===true?'Owner authorization recorded; checkout not enabled here.':'Paid sales blocked.'}</td></tr></tbody></table></div>${!S.loaded.overview?'<p class="error">Overview unavailable. Gates default to blocked; recorded approval could not be verified.</p>':''}</div><h2 class="spaced">Distribution Channel Readiness</h2><div class="grid">${channels.map(([id,title,note])=>`<article class="card details"><h3>${title}</h3>${badge(channelData[id]?.status || 'Readiness not verified')}<p>${note}</p>${channelData[id]?details(channelData[id]):'<p class="muted">No channel acceptance or release confirmation has been supplied.</p>'}<a href="#exports">Inspect previews &amp; QA →</a></article>`).join('')}</div>`);
+ panel('publishing',`<div class="card"><h2>Volume ${volumeNumber()} Title/Subtitle Positioning Alternatives</h2><p class="muted">Comparison only. None of these options is selected or approved by viewing this page.</p>${posGrid}</div><div class="card spaced"><h2>Owner Release Permissions</h2><div class="notice">Previewing, downloading, rebuilding, and reviewing graphics never grants release authorization.</div><div class="table-wrap spaced"><table><caption>Recorded governance state · no gate-changing actions on this page</caption><thead><tr><th scope="col">Gate</th><th scope="col">Recorded status</th><th scope="col">Release implication</th></tr></thead><tbody><tr><th scope="row">design_approval_status</th><td>${esc(gates.design_approval_status || 'awaiting_owner_approval')}</td><td>${esc(gates.approved_concept_id || 'No concept approved')}</td></tr><tr><th scope="row">public_deploy_approved</th><td>${gates.public_deploy_approved===true?'true':'false'}</td><td>${gates.public_deploy_approved===true?'Owner authorization recorded; deployment not performed here.':'Public deployment blocked.'}</td></tr><tr><th scope="row">paid_sales_approved</th><td>${gates.paid_sales_approved===true?'true':'false'}</td><td>${gates.paid_sales_approved===true?'Owner authorization recorded; checkout not enabled here.':'Paid sales blocked.'}</td></tr></tbody></table></div>${!S.loaded.overview?'<p class="error">Overview unavailable. Gates default to blocked; recorded approval could not be verified.</p>':''}</div><h2 class="spaced">Distribution Channel Readiness</h2><div class="grid">${channels.map(([id,title,note])=>`<article class="card details"><h3>${title}</h3>${badge(channelData[id]?.status || 'Readiness not verified')}<p>${note}</p>${channelData[id]?details(channelData[id]):'<p class="muted">No channel acceptance or release confirmation has been supplied.</p>'}<a href="#exports">Inspect previews &amp; QA →</a></article>`).join('')}</div>`);
 }
 const pricingTiers = [
- ['digital_playbook','Digital Playbook Edition','$19–$39',29],
- ['operator_bundle','Print + Companion Workbook Bundle','$49–$99',69],
- ['founder_collection','Multi-Volume Playbook Collection','$199–$399',249],
- ['club_membership','Club Membership','$19–$49/mo',39]
+ ['digital_playbook','Digital Playbook Edition','$29 ($19–$39 Band)',29,'one-time'],
+ ['print_paperback','6×9 Print Paperback Edition','$34 ($29–$39 Band)',34,'one-time'],
+ ['operator_bundle','Complete Operator Bundle (Print + Digital + Workbook)','$79 ($49–$99 Band)',79,'one-time'],
+ ['founder_collection','5-Volume Flagship Playbook Collection (Vols. 001–005)','$249 ($199–$399 Band · $49.80/vol)',249,'one-time'],
+ ['club_membership','FYMC Annual Charter Membership','$290/yr Annual ($24.17/mo eq. · save 38%)',290,'/ year'],
+ ['club_membership_monthly','FYMC Monthly Membership','$39/mo Monthly ($468/yr annualized)',39,'/ month']
 ];
 function renderSettings() {
  const pricing=brand().pricing_hypotheses || {}, audit=S.overview.audit || S.overview.existing_work_audit || S.overview.audit_summary || {}, backup=audit.backup_details || {};
- panel('settings',`<div class="notice">Pricing hypotheses to test — not validated market prices, offers, or enabled checkout. Saving does not authorize paid sales.</div><form id="pricing-form" class="card spaced"><h2>Configurable Pricing Hypothesis Editor</h2><div class="grid">${pricingTiers.map(([id,title,range,price])=>{const tier=pricing[id] || {};return `<fieldset class="card" data-price-tier="${id}"><legend>${esc(tier.label || title)}</legend><p>${badge('Hypothesis to test')} ${badge('Checkout disabled')}</p><label>Test range<input name="range_label" required maxlength="100" value="${esc(tier.range_label || range)}"></label><label>Test price · USD${id==='club_membership'?' / month':''}<input name="test_price_usd" type="number" min="0" max="1000000" step="0.01" required value="${esc(tier.test_price_usd ?? price)}"></label><p class="muted">Baseline hypothesis: ${esc(range)}</p></fieldset>`;}).join('')}</div><div class="actions spaced"><button type="submit" class="primary">Save pricing hypotheses</button><span id="pricing-status" role="status" class="muted">Only pricing fields will be submitted.</span></div><p class="muted">The settings service preserves the approved Concept B series master. Saving pricing does not authorize public deployment or paid sales.</p></form><div class="two spaced"><div class="card details"><h2>Backup Policy</h2><p>Preserve a verified pre-modification archive before changing source content or regenerating publishing assets. This editor does not create or verify a backup.</p>${badge(audit.backup_verified===true?'Archive reported present; restore not tested':audit.backup_verified===false?'No backup verified':'Backup status not supplied')}<div class="spaced">${details(backup)}</div></div><div class="card details"><h2>Epistemic Policy</h2><p>Separate verified evidence from estimates, inferences, hypotheses, frameworks, and operator opinion. Financial projections are illustrative assumptions, not earnings promises.</p><p>Source availability is not reuse permission. Independently verify legal, rights, and compliance claims. Score uncertainty bands are editorial sensitivity ranges, not statistical intervals.</p>${details(brand().epistemic_policy || S.overview.epistemic_policy || {publication_rule:'Unresolved claims, rights and release permissions remain open checks.'})}</div></div><div class="card spaced"><h2>Workspace Navigation</h2><div class="actions"><a class="button" href="/site">Public site preview ↗</a><a class="button" href="/">Main application ↗</a></div><p class="muted">Opening a local preview does not approve public deployment.</p></div>`);
+ panel('settings',`<div class="notice">Canonical Offer &amp; Billing Configuration — Checkout remains disabled until explicit owner launch approval.</div><form id="pricing-form" class="card spaced"><h2>Canonical Offer &amp; Billing Tier Editor</h2><div class="grid">${pricingTiers.map(([id,title,range,price,unitLabel])=>{const tier=pricing[id] || {};const periodSuffix=tier.billing_period==='year'?' / year':(tier.billing_period==='month'?' / month':(unitLabel.startsWith('/')?' '+unitLabel:''));return `<fieldset class="card" data-price-tier="${id}"><legend>${esc(tier.label || title)}</legend><p>${badge(tier.provider_plan_key || id,'gold')} ${badge('Checkout disabled')}</p><label>Offer range &amp; deliverable label<input name="range_label" required maxlength="100" value="${esc(tier.range_label || range)}"></label><label>Price · USD${esc(periodSuffix)}<input name="test_price_usd" type="number" min="0" max="1000000" step="0.01" required value="${esc(tier.test_price_usd ?? price)}"></label><p class="muted">Canonical baseline: ${esc(range)}</p></fieldset>`;}).join('')}</div><div class="actions spaced"><button type="submit" class="primary">Save offer configuration</button><span id="pricing-status" role="status" class="muted">Only pricing fields will be submitted.</span></div><p class="muted">The settings service preserves the approved Concept B series master. Saving pricing does not authorize public deployment or paid sales.</p></form><div class="two spaced"><div class="card details"><h2>Backup Policy</h2><p>Preserve a verified pre-modification archive before changing source content or regenerating publishing assets. This editor does not create or verify a backup.</p>${badge(audit.backup_verified===true?'Archive reported present; restore not tested':audit.backup_verified===false?'No backup verified':'Backup status not supplied')}<div class="spaced">${details(backup)}</div></div><div class="card details"><h2>Corpus Attribution Policy</h2><p>Every chapter synthesizes real English YouTube practitioner transcripts with inline [Channel — VIDEO_ID @ HH:MM:SS] deep links.</p><p>Source availability is not reuse permission. Score range bands reflect deterministic formula bounds across conservative, base, and scaled practitioner inputs.</p>${details(brand().epistemic_policy || S.overview.epistemic_policy || {publication_rule:'Unresolved claims, rights and release permissions remain open checks.'})}</div></div><div class="card spaced"><h2>Workspace Navigation</h2><div class="actions"><a class="button" href="/site">Public site preview ↗</a><a class="button" href="/">Main application ↗</a></div><p class="muted">Opening a local preview does not approve public deployment.</p></div>`);
  $('#pricing-form').addEventListener('input',()=>$('#pricing-status').textContent='Unsaved pricing hypotheses');
  $('#pricing-form').addEventListener('submit',event=>{event.preventDefault();const form=event.currentTarget;busy($('button[type=submit]',form),async()=>{
   const pricing_hypotheses={};

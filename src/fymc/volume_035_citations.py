@@ -486,18 +486,18 @@ BASELINE_EXPERT_CITATIONS_BY_CHAPTER: dict[int, list[dict]] = {1: [{'author': 'k
      {'author': 'Flipping Mastery TV',
       'channel': 'Flipping Mastery TV',
       'epistemic_status': 'attributed_practitioner_claim',
-      'markdown': '[00:02:27](https://www.youtube.com/watch?v=rYMNGajRMfo&t=147s)',
+      'markdown': '[00:05:58](https://www.youtube.com/watch?v=rYMNGajRMfo&t=358s)',
       'relevance': 'Verbatim practitioner testimony from Chapter Q2.',
       'source_type': 'video_pro_tip',
-      'text': 'That is $32,000 cash out of $192,000, a 16 percent entry fee, and anything under 25 '
-              'percent is a high score.',
-      'timestamp': 147,
-      'timestamp_label': '[00:02:27]',
-      'timestamp_seconds': 147,
-      'tip': 'That is $32,000 cash out of $192,000, a 16 percent entry fee, and anything under 25 '
-             'percent is a high score.',
+      'text': 'Your total cost for this deal is $192,000, with $32,000 in cash on top of '
+              '$160,000.',
+      'timestamp': 358,
+      'timestamp_label': '[00:05:58]',
+      'timestamp_seconds': 358,
+      'tip': 'Your total cost for this deal is $192,000, with $32,000 in cash on top of '
+             '$160,000.',
       'title': 'How To Explain A Subject To Offer to A Real Estate Agent',
-      'url': 'https://www.youtube.com/watch?v=rYMNGajRMfo&t=147s',
+      'url': 'https://www.youtube.com/watch?v=rYMNGajRMfo&t=358s',
       'video_id': 'rYMNGajRMfo'},
      {'author': 'kris haskins',
       'channel': 'kris haskins',
@@ -3135,13 +3135,13 @@ BASELINE_EXPERT_CITATIONS_BY_CHAPTER: dict[int, list[dict]] = {1: [{'author': 'k
        'markdown': '[00:28:05](https://www.youtube.com/watch?v=UwiEQOh84Y4&t=1685s)',
        'relevance': 'Verbatim practitioner testimony from Chapter Q12.',
        'source_type': 'video_pro_tip',
-       'text': 'We bought the $54,000 note at 11.5% for $47,500, sold the next 279 payments for '
-               '$51,000, netted $3,500, and kept 79 payments.',
+       'text': 'We bought the $54,000 note for $47,500, sold the next 279 payments for '
+               '$51,000 at an 11.7% investor return, netted $3,500, and kept 79 payments.',
        'timestamp': 1685,
        'timestamp_label': '[00:28:05]',
        'timestamp_seconds': 1685,
-       'tip': 'We bought the $54,000 note at 11.5% for $47,500, sold the next 279 payments for '
-              '$51,000, netted $3,500, and kept 79 payments.',
+       'tip': 'We bought the $54,000 note for $47,500, sold the next 279 payments for '
+              '$51,000 at an 11.7% investor return, netted $3,500, and kept 79 payments.',
        'title': 'Partial Mortgage Note Training with Fred & Tracy Rewey',
        'url': 'https://www.youtube.com/watch?v=UwiEQOh84Y4&t=1685s',
        'video_id': 'UwiEQOh84Y4'},

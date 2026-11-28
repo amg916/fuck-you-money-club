@@ -212,9 +212,10 @@ CHAPTER_2 = {'id': 'Q2',
                               '80 million dollars in uncashed checks [10ygaMXLKfM @ 00:33:40]. Peter adds '
                               "that getting fees paid only after final approval deters objectors. Mayer's "
                               "defense metric is cost of defense, telling clients to 'pony that up... "
-                              "nothing more' when that number is the benchmark, because these claims "
-                              "'don't go away for zero and they don't all go away for a billions of "
-                              "dollars' [fMKPM7zg2OI @ 00:14:31]."],
+                              "nothing more' when that number is the benchmark [fMKPM7zg2OI @ 00:14:31], "
+                              "while the Federalist Society panel notes these claims 'don't go away for "
+                              "zero and they don't all go away for a billions of dollars' [vk0M8TfTG9g @ "
+                              "00:16:43]."],
                'table': {'caption': 'Hard clocks, funnels, and dollar figures practitioners use to run and '
                                     'price an MDL',
                          'headers': ['Mechanic',
@@ -621,10 +622,10 @@ CHAPTER_2 = {'id': 'Q2',
                                 'Plaintiffs',
                        'channel': 'Logan Mayer LLP',
                        'author': 'Logan Mayer LLP',
-                       'text': "They don't go away for zero and they don't all go away for a billions of "
-                               'dollars.',
-                       'tip': "They don't go away for zero and they don't all go away for a billions of "
-                              'dollars.',
+                       'text': 'If they lose their market or a substantial portion of their market, that '
+                               'can be an existential event for the company.',
+                       'tip': 'If they lose their market or a substantial portion of their market, that '
+                              'can be an existential event for the company.',
                        'timestamp': 998,
                        'timestamp_seconds': 998,
                        'timestamp_label': '[00:16:38]',

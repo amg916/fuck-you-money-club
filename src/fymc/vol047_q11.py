@@ -545,7 +545,8 @@ CHAPTER_11 = {'id': 'Q11',
                       'year or more for utility approval [ALL4 Environmental Consultants — -B0ACVnCSu0 @ '
                       '00:20:16].',
                       'Size bridge power so it transitions into permanent service without being ripped out '
-                      'later, and stop buying the cheapest [The POWER Podcast — Ic-Cuo3Xdfo @ 00:25:16].',
+                      'later [The POWER Podcast — Ic-Cuo3Xdfo @ 00:26:19], and stop buying the cheapest '
+                      '[Chris Heasley — oHZCEiu2Vc8 @ 00:25:20].',
                       'Target upstream breaker opening times below half a second so the grid-forming BESS '
                       'can pick up full load within 20 milliseconds [Digital Infrastructure Network — '
                       'U2apRbTTZuE @ 00:09:02].',
@@ -812,8 +813,10 @@ CHAPTER_11 = {'id': 'Q11',
                        'title': '219. Spiky AI Loads Are Forcing a Rethink of Data Center Power',
                        'channel': 'The POWER Podcast',
                        'author': 'The POWER Podcast',
-                       'text': 'Stop buying the cheapest.',
-                       'tip': 'Stop buying the cheapest.',
+                       'text': 'One of the biggest challenges is to work out an agreement with the utility '
+                               'that is actually actionable and deliverable.',
+                       'tip': 'One of the biggest challenges is to work out an agreement with the utility '
+                              'that is actually actionable and deliverable.',
                        'timestamp': 1517,
                        'timestamp_seconds': 1517,
                        'timestamp_label': '[00:25:17]',

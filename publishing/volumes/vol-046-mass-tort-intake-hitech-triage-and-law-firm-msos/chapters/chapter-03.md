@@ -70,7 +70,7 @@ The unit economics come from the buying desk. On Profit with Law, leads were quo
    - Leads near $5,000 against $50K-$250K typical payouts, Tier 1 over $1M, and an example $108K docket average with 10% Tier 1 [Profit with Law (Moshe Amsel) — tjuCUb5CKVY @ 00:15:45]
 4. Verify before funding or filing
    - Confirm each claimant in person and keep them on a contact cadence after signing.
-   - Belly-to-belly checks by mobile notaries, then red/yellow/green status by contact at one, two and three weeks [Moore Injury Funding — hZFw0Dvtfuk @ 00:16:51] [tjuCUb5CKVY @ 00:22:13]
+   - Belly-to-belly checks by mobile notaries, then red/yellow/green status by contact at one, two and three weeks [Moore Injury Funding — hZFw0Dvtfuk @ 00:16:51]
 
 > **INSIDER PRO-TIPS — Intake Edges Dropped Inside the Power Rankings**
 > 

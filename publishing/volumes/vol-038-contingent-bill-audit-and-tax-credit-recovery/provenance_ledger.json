@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-038-contingent-bill-audit-and-tax-credit-recovery",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "73f4f3dfcaea91af5fb5a766a4703d7f9630f4dd3f0ba4e0367ccb52c6390e4e",
-  "content_sha256": "962edb6ae2407a0a504d1fea61fcb61df89d56ae78cc89d36d3c42e9df6bec4e",
-  "claim_ledger_sha256": "5d709f47fe6f0137b42734007e80494a0a852effc641e072dbed7b44d9dd19f6",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "73f4f3dfcaea91af5fb5a766a4703d7f9630f4dd3f0ba4e0367ccb52c6390e4e",
+  "content_sha256": "7b18ebe81f4b4a25a3513e7d55471c35a64a10b75ed5bd395532a299e0c7a01a",
+  "claim_ledger_sha256": "d668e15770ecea216e554f0f699196778591ff81cdd7dd05383a2c3e0b38ac1d",
   "total_verified_elements": 704,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 209,
-    "operator_plays": 12,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -7284,7 +7267,7 @@
       "claim_excerpt": "Every operator on the circuit opens from the same premise: the carrier's paper is a starting bid, not a fixed tariff. Refund Retriever's Brian walks UPS agreeme",
       "claim_token_count": 138,
       "max_lexical_overlap": 36,
-      "distinct_lexical_overlap": 67,
+      "distinct_lexical_overlap": 64,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [
@@ -7361,23 +7344,6 @@
             "behind",
             "biggest",
             "carrier"
-          ]
-        },
-        {
-          "channel": "LJM",
-          "video_id": "56winzXYmPA",
-          "cited_sec": 206,
-          "ceil_bound": 3235,
-          "lexical_overlap": 24,
-          "supported_tokens": [
-            "150",
-            "agreement",
-            "agreemente",
-            "agreements",
-            "carrier",
-            "contract",
-            "contracte",
-            "contracts"
           ]
         }
       ]
@@ -8392,9 +8358,9 @@
       "chapter_number": 3,
       "claim_sha256": "4824549be3f89810",
       "claim_excerpt": "Carrier-contract practitioners from Refund Retriever, LJM, Shipware, Scarbrough Global and Good Citizens Society converge on one rule: every line of a UPS or Fe",
-      "claim_token_count": 104,
+      "claim_token_count": 109,
       "max_lexical_overlap": 32,
-      "distinct_lexical_overlap": 47,
+      "distinct_lexical_overlap": 39,
       "claim_dollars": [],
       "claim_pcts": [
         "2",
@@ -8437,23 +8403,6 @@
             "charge",
             "charges",
             "contract"
-          ]
-        },
-        {
-          "channel": "Good Citizens Society",
-          "video_id": "72KTU2Th6eY",
-          "cited_sec": 162,
-          "ceil_bound": 555,
-          "lexical_overlap": 27,
-          "supported_tokens": [
-            "away",
-            "back",
-            "charg",
-            "charge",
-            "contract",
-            "discount",
-            "divisor",
-            "fedex"
           ]
         }
       ]
@@ -15180,7 +15129,7 @@
       "claim_excerpt": "Telecom, shipping, waste and workers' comp recovery operators sell the same deal: no savings, no fee, with the auditor carrying the dry-hole risk. Schooley Mitc",
       "claim_token_count": 127,
       "max_lexical_overlap": 32,
-      "distinct_lexical_overlap": 60,
+      "distinct_lexical_overlap": 50,
       "claim_dollars": [
         "25",
         "370000",
@@ -15229,23 +15178,6 @@
             "back",
             "call",
             "credit"
-          ]
-        },
-        {
-          "channel": "RiverForest Connections",
-          "video_id": "VvAP-sQig0I",
-          "cited_sec": 0,
-          "ceil_bound": 123,
-          "lexical_overlap": 22,
-          "supported_tokens": [
-            "average",
-            "baseline",
-            "call",
-            "change",
-            "deal",
-            "does",
-            "implement",
-            "mitchell"
           ]
         },
         {
@@ -16033,23 +15965,6 @@
             "commodity",
             "compactor",
             "compactore"
-          ]
-        },
-        {
-          "channel": "Busch Systems",
-          "video_id": "LoP7CFupHr8",
-          "cited_sec": 1549,
-          "ceil_bound": 5156,
-          "lexical_overlap": 8,
-          "supported_tokens": [
-            "audit",
-            "cost",
-            "going",
-            "know",
-            "lot",
-            "make",
-            "money",
-            "really"
           ]
         }
       ]
@@ -21430,7 +21345,7 @@
       "claim_excerpt": "The defense file is built before the IRS ever asks. Chris Streit puts land value at the top of the red-flag list because 'it is the easiest thing for the IRS to",
       "claim_token_count": 135,
       "max_lexical_overlap": 49,
-      "distinct_lexical_overlap": 83,
+      "distinct_lexical_overlap": 81,
       "claim_dollars": [],
       "claim_pcts": [
         "10",
@@ -21510,23 +21425,6 @@
             "building",
             "circumstanc",
             "circumstance"
-          ]
-        },
-        {
-          "channel": "Toby Mathis Esq | Tax Planning & Asset Protection",
-          "video_id": "beMOZDrXOJ8",
-          "cited_sec": 1124,
-          "ceil_bound": 1755,
-          "lexical_overlap": 33,
-          "supported_tokens": [
-            "000",
-            "audit",
-            "audite",
-            "audits",
-            "back",
-            "before",
-            "client",
-            "cost"
           ]
         }
       ]
@@ -22041,7 +21939,7 @@
       "claim_excerpt": "Audit exposure clusters in a few predictable spots. Chris Streit says land value \"is the easiest thing for the IRS to deny,\" because the examiner reaches for th",
       "claim_token_count": 129,
       "max_lexical_overlap": 43,
-      "distinct_lexical_overlap": 82,
+      "distinct_lexical_overlap": 80,
       "claim_dollars": [],
       "claim_pcts": [
         "10",
@@ -22120,23 +22018,6 @@
             "filter",
             "got"
           ]
-        },
-        {
-          "channel": "Toby Mathis Esq | Tax Planning & Asset Protection",
-          "video_id": "beMOZDrXOJ8",
-          "cited_sec": 1124,
-          "ceil_bound": 1755,
-          "lexical_overlap": 30,
-          "supported_tokens": [
-            "000",
-            "audit",
-            "audite",
-            "audits",
-            "claim",
-            "cost",
-            "does",
-            "firm"
-          ]
         }
       ]
     },
@@ -22147,8 +22028,8 @@
       "claim_sha256": "ec37d52cb54f033d",
       "claim_excerpt": "CPAs, tax attorneys and engineering-led study shops agree cost segregation is a timing weapon: carve 25-40% of a building's basis into 5-, 7- and 15-year bucket",
       "claim_token_count": 116,
-      "max_lexical_overlap": 31,
-      "distinct_lexical_overlap": 70,
+      "max_lexical_overlap": 37,
+      "distinct_lexical_overlap": 67,
       "claim_dollars": [
         "15000",
         "2500000",
@@ -22191,23 +22072,6 @@
           ]
         },
         {
-          "channel": "BizCpas Accountants & Advisors",
-          "video_id": "mKOnV6RitlA",
-          "cited_sec": 364,
-          "ceil_bound": 502,
-          "lexical_overlap": 25,
-          "supported_tokens": [
-            "100",
-            "2026",
-            "analysi",
-            "analysie",
-            "analysis",
-            "bonu",
-            "bonue",
-            "bonus"
-          ]
-        },
-        {
           "channel": "Engineered Tax Services",
           "video_id": "qEFJIGNNOkw",
           "cited_sec": 792,
@@ -22225,23 +22089,6 @@
           ]
         },
         {
-          "channel": "Mark Perlberg, CPA",
-          "video_id": "3bjz5YCldWA",
-          "cited_sec": 1325,
-          "ceil_bound": 1550,
-          "lexical_overlap": 27,
-          "supported_tokens": [
-            "500",
-            "average",
-            "back",
-            "bonu",
-            "bonue",
-            "bonus",
-            "build",
-            "builde"
-          ]
-        },
-        {
           "channel": "CostSegRx",
           "video_id": "IFbN2m1Gw3Y",
           "cited_sec": 104,
@@ -22256,6 +22103,40 @@
             "basie",
             "basis",
             "benefit"
+          ]
+        },
+        {
+          "channel": "Engineered Tax Services",
+          "video_id": "qEFJIGNNOkw",
+          "cited_sec": 1251,
+          "ceil_bound": 3289,
+          "lexical_overlap": 37,
+          "supported_tokens": [
+            "100",
+            "analysi",
+            "analysie",
+            "analysis",
+            "average",
+            "back",
+            "basi",
+            "basie"
+          ]
+        },
+        {
+          "channel": "Mark Perlberg, CPA",
+          "video_id": "3bjz5YCldWA",
+          "cited_sec": 1325,
+          "ceil_bound": 1550,
+          "lexical_overlap": 27,
+          "supported_tokens": [
+            "500",
+            "average",
+            "back",
+            "bonu",
+            "bonue",
+            "bonus",
+            "build",
+            "builde"
           ]
         },
         {
@@ -25783,9 +25664,9 @@
       "chapter_number": 8,
       "claim_sha256": "5a620dc948019c2c",
       "claim_excerpt": "Practitioners converge on two retroactive money levers: catch-up depreciation through a Form 3115 accounting-method change that lands a negative 481A adjustment",
-      "claim_token_count": 118,
-      "max_lexical_overlap": 40,
-      "distinct_lexical_overlap": 66,
+      "claim_token_count": 121,
+      "max_lexical_overlap": 41,
+      "distinct_lexical_overlap": 62,
       "claim_dollars": [
         "1.80",
         "5"
@@ -25801,7 +25682,7 @@
           "video_id": "Exr84oxoKzc",
           "cited_sec": 174,
           "ceil_bound": 349,
-          "lexical_overlap": 40,
+          "lexical_overlap": 41,
           "supported_tokens": [
             "179d",
             "2026",
@@ -25818,7 +25699,7 @@
           "video_id": "zU4xMPqHWY0",
           "cited_sec": 228,
           "ceil_bound": 785,
-          "lexical_overlap": 36,
+          "lexical_overlap": 37,
           "supported_tokens": [
             "179d",
             "2007",
@@ -25831,37 +25712,20 @@
           ]
         },
         {
-          "channel": "PorterKinney",
-          "video_id": "G6l9WU9XBgI",
-          "cited_sec": 116,
-          "ceil_bound": 575,
-          "lexical_overlap": 18,
+          "channel": "Cherry Bekaert",
+          "video_id": "0wGT1LCIPkY",
+          "cited_sec": 915,
+          "ceil_bound": 1584,
+          "lexical_overlap": 28,
           "supported_tokens": [
-            "bonu",
-            "bonue",
-            "bonus",
+            "179d",
+            "2007",
+            "3115",
+            "act",
+            "amend",
             "build",
             "builde",
-            "building",
-            "current",
-            "deduction"
-          ]
-        },
-        {
-          "channel": "Tax Modern",
-          "video_id": "hjpQzDqWetI",
-          "cited_sec": 1215,
-          "ceil_bound": 1705,
-          "lexical_overlap": 20,
-          "supported_tokens": [
-            "3115",
-            "481a",
-            "adjustment",
-            "bonu",
-            "bonue",
-            "bonus",
-            "chang",
-            "change"
+            "building"
           ]
         }
       ]
@@ -32669,23 +32533,6 @@
           ]
         },
         {
-          "channel": "Jason D. Knott",
-          "video_id": "RmnPUe0eO7s",
-          "cited_sec": 184,
-          "ceil_bound": 781,
-          "lexical_overlap": 19,
-          "supported_tokens": [
-            "before",
-            "claim",
-            "claime",
-            "credit",
-            "fall",
-            "falle",
-            "falls",
-            "important"
-          ]
-        },
-        {
           "channel": "Cherry Bekaert",
           "video_id": "nR3lgfqRNqg",
           "cited_sec": 2950,
@@ -36330,23 +36177,6 @@
           ]
         },
         {
-          "channel": "Fredrikson",
-          "video_id": "VMuMGmjYplc",
-          "cited_sec": 1379,
-          "ceil_bound": 4402,
-          "lexical_overlap": 21,
-          "supported_tokens": [
-            "after",
-            "clear",
-            "get",
-            "measur",
-            "measure",
-            "model",
-            "near",
-            "no"
-          ]
-        },
-        {
           "channel": "Health Affairs",
           "video_id": "Zzb5OKFwcbg",
           "cited_sec": 688,
@@ -36378,6 +36208,23 @@
             "get",
             "healthcare",
             "look"
+          ]
+        },
+        {
+          "channel": "Fredrikson",
+          "video_id": "VMuMGmjYplc",
+          "cited_sec": 1379,
+          "ceil_bound": 4402,
+          "lexical_overlap": 21,
+          "supported_tokens": [
+            "after",
+            "clear",
+            "get",
+            "measur",
+            "measure",
+            "model",
+            "near",
+            "no"
           ]
         }
       ]
@@ -41270,9 +41117,9 @@
       "chapter_number": 3,
       "claim_sha256": "ba9c69a14b27f013",
       "claim_excerpt": "How Minimum Net Charges Erode Headline Discounts; Two worked carrier-contract examples, in discount percentage points; Shipware Headline Discount; 50; 50% off; ",
-      "claim_token_count": 100,
-      "max_lexical_overlap": 29,
-      "distinct_lexical_overlap": 55,
+      "claim_token_count": 102,
+      "max_lexical_overlap": 33,
+      "distinct_lexical_overlap": 60,
       "claim_dollars": [
         "13.27",
         "6.64",
@@ -41346,20 +41193,20 @@
           ]
         },
         {
-          "channel": "Scarbrough Global",
-          "video_id": "jEjymzbOEFQ",
-          "cited_sec": 2719,
-          "ceil_bound": 3588,
-          "lexical_overlap": 22,
+          "channel": "Cerasis , now part of GlobalTranz",
+          "video_id": "nGN0KikmdVk",
+          "cited_sec": 254,
+          "ceil_bound": 430,
+          "lexical_overlap": 33,
           "supported_tokens": [
             "audit",
             "carrier",
-            "contract",
-            "engineer",
-            "engineere",
-            "engineering",
-            "mak",
-            "negotiation"
+            "charg",
+            "charge",
+            "charges",
+            "effective",
+            "example",
+            "full"
           ]
         }
       ]
@@ -41562,7 +41409,7 @@
       "claim_excerpt": "MSSP Shared-Savings Architecture; Who the ACO answers to, and the number each party is measured on; Medicare Shared Savings Program ACO; 541 ACOs in MSSP (2019)",
       "claim_token_count": 149,
       "max_lexical_overlap": 33,
-      "distinct_lexical_overlap": 80,
+      "distinct_lexical_overlap": 82,
       "claim_dollars": [
         "100000",
         "171",
@@ -41601,18 +41448,18 @@
         {
           "channel": "Fredrikson",
           "video_id": "VMuMGmjYplc",
-          "cited_sec": 1379,
+          "cited_sec": 1234,
           "ceil_bound": 4402,
-          "lexical_overlap": 28,
+          "lexical_overlap": 32,
           "supported_tokens": [
+            "000",
+            "100",
+            "answer",
             "before",
-            "clear",
-            "generate",
-            "get",
-            "gets",
-            "got",
-            "let",
-            "measur"
+            "bonu",
+            "bonue",
+            "bonus",
+            "clear"
           ]
         },
         {
@@ -41635,18 +41482,35 @@
         {
           "channel": "Fredrikson",
           "video_id": "VMuMGmjYplc",
-          "cited_sec": 2597,
+          "cited_sec": 1379,
           "ceil_bound": 4402,
-          "lexical_overlap": 21,
+          "lexical_overlap": 28,
           "supported_tokens": [
-            "000",
             "before",
-            "figure",
+            "clear",
+            "generate",
             "get",
             "gets",
+            "got",
             "let",
-            "medicare",
-            "participat"
+            "measur"
+          ]
+        },
+        {
+          "channel": "Mingle Health",
+          "video_id": "BVWc_qDwmOo",
+          "cited_sec": 563,
+          "ceil_bound": 1135,
+          "lexical_overlap": 29,
+          "supported_tokens": [
+            "aco",
+            "acos",
+            "benchmark",
+            "bill",
+            "get",
+            "measur",
+            "measure",
+            "medicare"
           ]
         },
         {
@@ -42318,7 +42182,7 @@
       "claim_excerpt": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure; Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 deve",
       "claim_token_count": 244,
       "max_lexical_overlap": 21,
-      "distinct_lexical_overlap": 33,
+      "distinct_lexical_overlap": 46,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -42358,20 +42222,52 @@
           ]
         },
         {
-          "channel": "Commercial Property Advisors",
-          "video_id": "lJFBf789ODI",
-          "cited_sec": 193,
-          "ceil_bound": 1184,
-          "lexical_overlap": 13,
+          "channel": "Empact Parcel",
+          "video_id": "frD9iyAvyds",
+          "cited_sec": 38,
+          "ceil_bound": 82,
+          "lexical_overlap": 6,
+          "supported_tokens": [
+            "completely",
+            "deliver",
+            "delivere",
+            "free",
+            "link",
+            "send"
+          ]
+        },
+        {
+          "channel": "Share a Refund",
+          "video_id": "eTB0fyueR5A",
+          "cited_sec": 39,
+          "ceil_bound": 543,
+          "lexical_overlap": 9,
+          "supported_tokens": [
+            "100",
+            "automat",
+            "automate",
+            "automated",
+            "bit",
+            "cost",
+            "keep",
+            "open"
+          ]
+        },
+        {
+          "channel": "Cerasis , now part of GlobalTranz",
+          "video_id": "GnXmnbxCZ-A",
+          "cited_sec": 279,
+          "ceil_bound": 397,
+          "lexical_overlap": 14,
           "supported_tokens": [
             "000",
-            "300",
-            "call",
-            "calle",
-            "cost",
-            "day",
-            "free",
-            "hundred"
+            "automat",
+            "automate",
+            "before",
+            "click",
+            "contact",
+            "conversation",
+            "cost"
           ]
         }
       ]
@@ -44452,23 +44348,6 @@
       ],
       "references": [
         {
-          "channel": "Fredrikson",
-          "video_id": "VMuMGmjYplc",
-          "cited_sec": 1379,
-          "ceil_bound": 4402,
-          "lexical_overlap": 70,
-          "supported_tokens": [
-            "after",
-            "anesthesia",
-            "arrangement",
-            "ask",
-            "before",
-            "big",
-            "clear",
-            "control"
-          ]
-        },
-        {
           "channel": "USA Senior Laws Guide",
           "video_id": "LopTSxbolHY",
           "cited_sec": 708,
@@ -44483,6 +44362,23 @@
             "back",
             "basi",
             "basie"
+          ]
+        },
+        {
+          "channel": "Fredrikson",
+          "video_id": "VMuMGmjYplc",
+          "cited_sec": 1379,
+          "ceil_bound": 4402,
+          "lexical_overlap": 70,
+          "supported_tokens": [
+            "after",
+            "anesthesia",
+            "arrangement",
+            "ask",
+            "before",
+            "big",
+            "clear",
+            "control"
           ]
         },
         {

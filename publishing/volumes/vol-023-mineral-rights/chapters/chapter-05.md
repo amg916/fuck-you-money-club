@@ -45,7 +45,7 @@ The base formula breaks in predictable places, and practitioners name each one. 
 
 The dollar stakes justify the drill. Mineral View models a well grossing $100,000 a month: a correct 0.015625 decimal is worth $1,562.50 before taxes and deductions, while an order showing roughly half, 0.0078125, pays about $781.25, a gap of $9,375 a year and $187,500 over a simplified 20-year illustration [KYu7M4t5LAk @ 00:02:08]. Royalty Clerk shows how small errors compound: on 10,000 barrels at $70, the right 0.0097656 decimal pays $683.59, but a decimal 2.7 percent low pays $665, leaving the owner $18.59 short every month on oil alone [blbomhUd0sA @ 00:02:22]. Payment timing is the other negotiable lever. Sands says Oklahoma owners can elect a $25 minimum threshold so small or declining wells keep producing regular checks instead of one annual payment once a $100 threshold is hit [tJr4jiz31fw @ 00:03:59]. Richard Winblad goes further, saying Oklahoma owners with proceeds between $25 and $100 can request monthly payment. Royalty Clerk lays out the Texas clock: first payment from a new well within 120 days after the end of the month of first sale, then oil within 60 days and gas within 90, late-pay interest at two points above the New York Fed lending rate, and once-a-year payment allowed when $100 or less is owed [SAMqfyu0Ovo @ 00:05:23].
 
-**Formulas, conversions and checkpoints the practitioners run**
+**Formulas, conversions and checkpoints the practitioners run [Land Training www.landtraining.net — 6w9YvetItDc @ 00:08:46]**
 
 | Mechanic or Input | Exact Figure or Method | Where to Get It | Expert Source |
 | --- | --- | --- | --- |

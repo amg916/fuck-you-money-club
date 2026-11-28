@@ -147,7 +147,7 @@ def build_volume_014_workbook() -> dict:
                                        'confirm your launch basics: corporate identity, professional email '
                                        'domain, firm name, and E&O coverage for commercial and unsecured '
                                        'files.',
-                             'example': 'Credit report pulled 72 days ago: re-pulled. LLC status: '
+                             'example': 'Credit report pulled over 60 days ago: re-pulled. LLC status: '
                                         'reinstated before submission [AD Mortgage — -j6-Ev4L24c @ '
                                         "00:49:12]. Firm name carries 'advisor' and all financial requests "
                                         'go from a company domain, never Gmail or Yahoo [Commercial '
@@ -353,7 +353,7 @@ def build_volume_014_workbook() -> dict:
                                        'utilization, payment history, collections, comparable past debt as '
                                        'a percentage of the request, and whether the purchase is from a '
                                        'real vendor or an auction house.',
-                             'example': 'Startup owner: 724 score, 38% utilization, no collections, prior '
+                             'example': 'Startup owner: 700-plus score, 38% utilization, no collections, prior '
                                         'auto and equipment debt about 65% of the $140,000 request, buying '
                                         "from a real dealer. That fits ROK's startup ceiling of up to "
                                         '$150,000 with 700-plus credit and comparable debt at 60 to 70 '
@@ -679,7 +679,7 @@ def build_volume_014_workbook() -> dict:
                                         'following the rule that any UCC enforcement, confession of '
                                         'judgment, or lawsuit goes to counsel rather than a non-attorney '
                                         'relief company [Gap Funding | 100% Real Estate Financing — '
-                                        'OccRWwWbI2M @ 00:02:53]. Settlement-company talks are paused.'},
+                                        'OWlnOeMGBkg @ 00:02:53]. Settlement-company talks are paused.'},
                             {'name': 'takeout_ladder',
                              'type': 'textarea',
                              'prompt': 'Place the client on the takeout ladder: conventional or SBA '

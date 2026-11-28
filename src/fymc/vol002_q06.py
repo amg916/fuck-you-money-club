@@ -664,7 +664,7 @@ CHAPTER_6 = {
             "[Money Making Juggernaut — WEohyFOyk2M @ 00:02:19]"
         ),
         (
-            "Review the obligations ahead of heirs and distinguish pending signatures "
+            "Review the obligations ahead of heirs and distinguish unsigned documents "
             "from paid commissions before counting the file's economics. "
             "[Overages Overflow — XTbc1Dz6dxY @ 00:02:09] "
             "[Surplus Institute / David Church / Unclaimed Funds — V_ycS3i_CMY @ 00:04:25]"

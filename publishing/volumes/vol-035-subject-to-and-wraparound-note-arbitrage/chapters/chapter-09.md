@@ -12,7 +12,7 @@ Operators selling on owner carry agree Dodd-Frank only bites when a seller carri
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Originator Fee Per Seller-Carry File | $500 for roughly 40 minutes of originator work | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [William Bronchick — ZGvGq-_10yA @ 00:32:42] [William Bronchick — MNznbFmtOwI @ 00:25:41] |
+| Originator Fee Per Seller-Carry File | $500 for roughly 40 minutes of originator work | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [William Bronchick — ZGvGq-_10yA @ 00:32:42] |
 | Dodd-Frank Back-End DTI Line | 43% back-end debt-to-income | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [William Bronchick — MNznbFmtOwI @ 00:19:24] |
 | Call the Underwriter Compliance DTI Ceiling | 57% compliance threshold; 50% or lower when lending personally | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sub2Investor — 1oenw8zc-5s @ 00:23:38] |
 | Borrower Damages Window | 3 years from origination; foreclosure defense for the life of the loan | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brian Gibbons — r0FyiCHdxVU @ 00:02:15] |

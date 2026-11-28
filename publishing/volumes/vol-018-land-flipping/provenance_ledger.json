@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-018-land-flipping",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "9fc6388d388e4e1f356ec323f96618eda09e51d3d6bec62ccfe3e75265cc4af0",
-  "content_sha256": "f041db90a8e5c9116f92426d648c6b2198f342e86f7eaf3cc7738f22d57d3440",
-  "claim_ledger_sha256": "981bfee315bbdf199b4be465b53c7e127715711c58ce4326c1098edf1f1113cb",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "9fc6388d388e4e1f356ec323f96618eda09e51d3d6bec62ccfe3e75265cc4af0",
+  "content_sha256": "6b9d961680da717f5a182853bb708cd09519494bacc1ca0338f40e0039dd4fe1",
+  "claim_ledger_sha256": "717541e3ffb8e3a1bc9ed6a5a0bc6bdcf939829a6bfe11b048f4c8e4dbc20e99",
   "total_verified_elements": 699,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 210,
-    "operator_plays": 6,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -1471,7 +1454,7 @@
       "claim_excerpt": "Practitioners split hardest on how deep to buy. Ron Apke has moved to a project model, buying at about 80% of market value and then manufacturing the margin by ",
       "claim_token_count": 128,
       "max_lexical_overlap": 35,
-      "distinct_lexical_overlap": 74,
+      "distinct_lexical_overlap": 76,
       "claim_dollars": [
         "18000",
         "25000",
@@ -1563,20 +1546,20 @@
           ]
         },
         {
-          "channel": "DealMachine Podcast",
-          "video_id": "HE45qWS8txg",
-          "cited_sec": 562,
-          "ceil_bound": 889,
-          "lexical_overlap": 27,
+          "channel": "Hidden Money",
+          "video_id": "hWcjM0400as",
+          "cited_sec": 343,
+          "ceil_bound": 509,
+          "lexical_overlap": 35,
           "supported_tokens": [
-            "25k",
+            "add",
             "around",
-            "average",
-            "before",
             "buy",
             "buying",
+            "cash",
             "close",
-            "deal"
+            "cover",
+            "covere"
           ]
         },
         {
@@ -5086,7 +5069,7 @@
       "claim_excerpt": "The sharpest split in land mail is whether the letter carries a number. Land Academy draws a hard line: without a price it is 'a letter of interest,' not an off",
       "claim_token_count": 138,
       "max_lexical_overlap": 40,
-      "distinct_lexical_overlap": 77,
+      "distinct_lexical_overlap": 75,
       "claim_dollars": [],
       "claim_pcts": [
         "2.1"
@@ -5193,23 +5176,6 @@
             "calls",
             "commercial",
             "conversation"
-          ]
-        },
-        {
-          "channel": "Land Academy",
-          "video_id": "qBNi7kpsYC4",
-          "cited_sec": 489,
-          "ceil_bound": 662,
-          "lexical_overlap": 33,
-          "supported_tokens": [
-            "000",
-            "back",
-            "call",
-            "calle",
-            "calls",
-            "conversation",
-            "deal",
-            "easier"
           ]
         }
       ]
@@ -8979,7 +8945,7 @@
       "claim_excerpt": "Legal exposure is the sharpest fault line. Zach of Flip With Rick reads Jantz v. Home Run Offer as a green light for unlicensed wholesalers, “Neither definition",
       "claim_token_count": 189,
       "max_lexical_overlap": 47,
-      "distinct_lexical_overlap": 110,
+      "distinct_lexical_overlap": 100,
       "claim_dollars": [
         "5000"
       ],
@@ -9053,23 +9019,6 @@
             "calling",
             "cold",
             "court",
-            "demand"
-          ]
-        },
-        {
-          "channel": "Ryan Dossey",
-          "video_id": "hzDGK6PCjPg",
-          "cited_sec": 161,
-          "ceil_bound": 477,
-          "lexical_overlap": 32,
-          "supported_tokens": [
-            "240",
-            "been",
-            "call",
-            "calle",
-            "calling",
-            "cold",
-            "community",
             "demand"
           ]
         }
@@ -9434,9 +9383,9 @@
       "chapter_number": 3,
       "claim_sha256": "f208725d0c90b173",
       "claim_excerpt": "Land operators agree that outbound volume plus fast offers drives contracts: Michael Bull says calling, texting and mail all profit and reach different sellers ",
-      "claim_token_count": 109,
-      "max_lexical_overlap": 32,
-      "distinct_lexical_overlap": 59,
+      "claim_token_count": 111,
+      "max_lexical_overlap": 31,
+      "distinct_lexical_overlap": 45,
       "claim_dollars": [
         "4",
         "8"
@@ -9478,23 +9427,6 @@
             "day",
             "days",
             "deal"
-          ]
-        },
-        {
-          "channel": "Clay Hepler",
-          "video_id": "c8ekY72VGy0",
-          "cited_sec": 557,
-          "ceil_bound": 745,
-          "lexical_overlap": 32,
-          "supported_tokens": [
-            "000",
-            "250",
-            "better",
-            "call",
-            "calle",
-            "caller",
-            "callere",
-            "callers"
           ]
         }
       ]
@@ -11651,7 +11583,7 @@
       "claim_excerpt": "Every paid list tool in this chapter is a front end on the same raw material: the county tax roll. DataTree by First American lays out the backbone. Each of 3,1",
       "claim_token_count": 160,
       "max_lexical_overlap": 38,
-      "distinct_lexical_overlap": 82,
+      "distinct_lexical_overlap": 77,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -11722,23 +11654,6 @@
             "featur",
             "feature",
             "find"
-          ]
-        },
-        {
-          "channel": "PRYCD",
-          "video_id": "7jGQIvwqBwc",
-          "cited_sec": 609,
-          "ceil_bound": 1609,
-          "lexical_overlap": 34,
-          "supported_tokens": [
-            "acreage",
-            "address",
-            "apn",
-            "buy",
-            "counti",
-            "countie",
-            "counties",
-            "county"
           ]
         }
       ]
@@ -25870,9 +25785,9 @@
       "chapter_number": 8,
       "claim_sha256": "b7136ff8654a21f6",
       "claim_excerpt": "The most repeated trap is access. Clay Hepler names not checking road access as the biggest subdivision mistake  , and Dr. Dirt warns that without physical acce",
-      "claim_token_count": 126,
+      "claim_token_count": 128,
       "max_lexical_overlap": 47,
-      "distinct_lexical_overlap": 74,
+      "distinct_lexical_overlap": 70,
       "claim_dollars": [],
       "claim_pcts": [
         "50"
@@ -25945,23 +25860,6 @@
             "four",
             "frontage",
             "going"
-          ]
-        },
-        {
-          "channel": "Sumner Healey",
-          "video_id": "pWQCNBiSpUY",
-          "cited_sec": 263,
-          "ceil_bound": 1072,
-          "lexical_overlap": 38,
-          "supported_tokens": [
-            "access",
-            "build",
-            "buyer",
-            "buyere",
-            "buyers",
-            "cuts",
-            "deal",
-            "divide"
           ]
         }
       ]
@@ -41681,11 +41579,11 @@
       "index": 683,
       "category": "diagrams",
       "chapter_number": 5,
-      "claim_sha256": "49290b19d4bd4e62",
+      "claim_sha256": "193a968082b5bee7",
       "claim_excerpt": "Four Gates Before a Land Offer; Sold comps, site layers, disclosure status, and the max-buy cap; Operators value vacant land off sold, land-only comps, pull wet",
-      "claim_token_count": 164,
+      "claim_token_count": 167,
       "max_lexical_overlap": 44,
-      "distinct_lexical_overlap": 80,
+      "distinct_lexical_overlap": 74,
       "claim_dollars": [
         "20000",
         "35000",
@@ -41738,23 +41636,6 @@
             "before",
             "buy",
             "call"
-          ]
-        },
-        {
-          "channel": "Sumner Advanced",
-          "video_id": "8pB5HoHJ4Bk",
-          "cited_sec": 317,
-          "ceil_bound": 444,
-          "lexical_overlap": 41,
-          "supported_tokens": [
-            "active",
-            "been",
-            "buy",
-            "com",
-            "comp",
-            "compe",
-            "comping",
-            "county"
           ]
         },
         {
@@ -44453,11 +44334,11 @@
       "index": 699,
       "category": "scorecard",
       "chapter_number": 0,
-      "claim_sha256": "a9844d8a143ccef0",
+      "claim_sha256": "89133cb86d5f0177",
       "claim_excerpt": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus  . ",
       "claim_token_count": 70,
-      "max_lexical_overlap": 18,
-      "distinct_lexical_overlap": 35,
+      "max_lexical_overlap": 19,
+      "distinct_lexical_overlap": 34,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -44480,20 +44361,20 @@
           ]
         },
         {
-          "channel": "Apke Brothers",
-          "video_id": "72e1idlc19Q",
-          "cited_sec": 588,
-          "ceil_bound": 1301,
-          "lexical_overlap": 14,
+          "channel": "REtipster",
+          "video_id": "Uaqe67xWZN0",
+          "cited_sec": 4080,
+          "ceil_bound": 4431,
+          "lexical_overlap": 19,
           "supported_tokens": [
             "000",
             "100",
             "500",
             "around",
+            "conservative",
             "deal",
             "first",
-            "ground",
-            "month"
+            "gross"
           ]
         },
         {
@@ -44514,37 +44395,20 @@
           ]
         },
         {
-          "channel": "Thomas | Land Flipping",
-          "video_id": "ZfyoS572Kbk",
-          "cited_sec": 665,
-          "ceil_bound": 18369,
-          "lexical_overlap": 14,
-          "supported_tokens": [
-            "000",
-            "100",
-            "around",
-            "capital",
-            "deal",
-            "first",
-            "model",
-            "modele"
-          ]
-        },
-        {
-          "channel": "Real Estate Pros Show",
-          "video_id": "Z_ZynszdCFo",
-          "cited_sec": 36,
-          "ceil_bound": 917,
+          "channel": "REtipster",
+          "video_id": "Uaqe67xWZN0",
+          "cited_sec": 1356,
+          "ceil_bound": 4431,
           "lexical_overlap": 12,
           "supported_tokens": [
             "000",
             "100",
-            "around",
+            "500",
+            "coverage",
             "deal",
             "first",
-            "model",
-            "profit",
-            "scal"
+            "month",
+            "monthe"
           ]
         },
         {

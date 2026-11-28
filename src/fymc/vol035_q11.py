@@ -329,7 +329,7 @@ CHAPTER_11 = {'id': 'Q11',
                               'passive and $100K active [EdBetMgLDeQ @ 00:15:35]. 7e Investments sells the '
                               'passive side directly, quoting a $5K Reg A+ minimum at 7 percent for one '
                               'year or 8 percent for four years, and an accredited-only Reg D Class E5 '
-                              'bond paying 11 percent monthly on a $500K minimum [El1w73FgjM0 @ 00:03:15]. '
+                              'bond paying 11 percent annually, paid monthly, on a $500K minimum [El1w73FgjM0 @ 00:03:15]. '
                               'Kevin Shortle, running a personal book after 30-plus years, reports an 11.5 '
                               'percent average yield at 86 percent investment-to-balance and under 60 '
                               'percent investment-to-value [VrGeElvxk5E @ 00:17:02]. The operator read: a '
@@ -600,7 +600,7 @@ CHAPTER_11 = {'id': 'Q11',
                       'and confirm insurance is in place and taxes are current [Colin Whitenack | Real '
                       'Estate & Investing — gxiK62dzE34 @ 00:00:16].',
                       'Close with an assignment and allonge, then board the loan with a licensed servicer '
-                      '[Sierra Davis — UimgP_cJydU @ 00:33:40].',
+                      '[Sierra Davis — UimgP_cJydU @ 00:37:13].',
                       'Open borrower calls to build rapport and gather intel using the script: What '
                       'happened? Where are you now? What do you want to do? [FIXnotes | Non-Performing '
                       'Note Investing — lxjMbDIOEGw @ 00:06:48].',

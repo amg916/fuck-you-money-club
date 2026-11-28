@@ -70,7 +70,7 @@ Aircraft brokerage runs on a tighter cost stack and a sliding fee. Alex Bengoech
    - David screens buyers with Google, proof of funds, KYC, and AML, then checks names on World-Check before access to the yacht [Yachts For Sale — FpmvbD9-7yc @ 00:28:46].
 4. Close Through Escrow and Binding Paper
    - Move from non-binding LOI to binding APA with a lawyer on retainer, and close through escrow.
-   - Bengoechea always uses escrow via AIC Title or Aerospace Reports, usually splitting the fee, and says there is a way without escrow but does not recommend it [Alex Bengoechea — p6XXGAWrnB8 @ 00:21:23]. [Hudson Cosper — 4HgyBCSnkLE @ 00:14:53]
+   - Bengoechea always uses escrow via AIC Title or Aerospace Reports, usually splitting the fee, and says there is a way without escrow but does not recommend it [Alex Bengoechea — p6XXGAWrnB8 @ 00:21:23].
 
 > **INSIDER PRO-TIPS — Street Moves That Protect the Commission**
 > 

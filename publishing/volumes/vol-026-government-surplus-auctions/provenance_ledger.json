@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-026-government-surplus-auctions",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "0f1cd82d0a4bd002c37d1d61a1be7a90b6f2b8994c8489b840cf5c1c8d893aa5",
-  "content_sha256": "6ccc3545ec5c756e82577dc3f28e86f7f116a205de48861e2fee928e0d55a138",
-  "claim_ledger_sha256": "a1f4ccd751d7be04623c0d6bc06a7328e70fc5429ed66b123c54ac82941b6a28",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "0f1cd82d0a4bd002c37d1d61a1be7a90b6f2b8994c8489b840cf5c1c8d893aa5",
+  "content_sha256": "88511bae3db13d2191fb65a285a4045755911c2c4a757b2215e6747ba0621486",
+  "claim_ledger_sha256": "68a73f00215e5932c8508a21b58a2ffa87b1d10f8da83c821d185a55d6d8243f",
   "total_verified_elements": 701,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 212,
-    "operator_plays": 6,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -19125,9 +19108,9 @@
       "chapter_number": 6,
       "claim_sha256": "5d976d5d75301fd1",
       "claim_excerpt": "Operators buying government surplus agree that paperwork decides value. Kevin24Seven and Dirt Legal treat the SF-97 as the key to a clean title on GovPlanet Hum",
-      "claim_token_count": 126,
+      "claim_token_count": 131,
       "max_lexical_overlap": 36,
-      "distinct_lexical_overlap": 73,
+      "distinct_lexical_overlap": 70,
       "claim_dollars": [
         "12500",
         "14800",
@@ -19184,7 +19167,7 @@
           "video_id": "Vl0TRUioSn0",
           "cited_sec": 523,
           "ceil_bound": 673,
-          "lexical_overlap": 22,
+          "lexical_overlap": 23,
           "supported_tokens": [
             "547",
             "800",
@@ -19214,28 +19197,11 @@
           ]
         },
         {
-          "channel": "Flying Wheels",
-          "video_id": "SEESfrbGoLY",
-          "cited_sec": 506,
-          "ceil_bound": 1235,
-          "lexical_overlap": 25,
-          "supported_tokens": [
-            "alone",
-            "auction",
-            "bon",
-            "buy",
-            "buying",
-            "four",
-            "hampshire",
-            "man"
-          ]
-        },
-        {
           "channel": "Kevin24Seven",
           "video_id": "d2qrhLbKEbI",
           "cited_sec": 1179,
           "ceil_bound": 1227,
-          "lexical_overlap": 13,
+          "lexical_overlap": 14,
           "supported_tokens": [
             "335",
             "another",
@@ -24713,7 +24679,7 @@
       "claim_excerpt": "Pallet Landed Cost Stack £190 hammer becomes £375 landed John Pye pallet: £190 hammer + £38 VAT + £47.50 premium + £75 delivery; resold for £427 on Whatnot",
       "claim_token_count": 20,
       "max_lexical_overlap": 9,
-      "distinct_lexical_overlap": 12,
+      "distinct_lexical_overlap": 9,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -24733,23 +24699,6 @@
             "premium",
             "pye",
             "vat"
-          ]
-        },
-        {
-          "channel": "Shifting Stock | Matthew Wright",
-          "video_id": "Oe4lvXbQ80I",
-          "cited_sec": 872,
-          "ceil_bound": 1086,
-          "lexical_overlap": 8,
-          "supported_tokens": [
-            "190",
-            "375",
-            "427",
-            "cost",
-            "delivery",
-            "john",
-            "pallet",
-            "whatnot"
           ]
         }
       ]
@@ -25152,7 +25101,7 @@
       "claim_excerpt": "Landed cost is the number the operators actually trade on. Shifting Stock's John Pye pallet shows the stack: a £190 hammer plus £38 VAT, £47.50 premium and £75 ",
       "claim_token_count": 120,
       "max_lexical_overlap": 34,
-      "distinct_lexical_overlap": 70,
+      "distinct_lexical_overlap": 67,
       "claim_dollars": [
         "10990",
         "200",
@@ -25232,23 +25181,6 @@
             "cost",
             "coste",
             "costs"
-          ]
-        },
-        {
-          "channel": "Shifting Stock | Matthew Wright",
-          "video_id": "Oe4lvXbQ80I",
-          "cited_sec": 24,
-          "ceil_bound": 1086,
-          "lexical_overlap": 26,
-          "supported_tokens": [
-            "190",
-            "375",
-            "actually",
-            "buy",
-            "buying",
-            "collect",
-            "collecte",
-            "few"
           ]
         }
       ]
@@ -26038,23 +25970,6 @@
           ]
         },
         {
-          "channel": "Shannon Jean",
-          "video_id": "i3yWMCnu2ac",
-          "cited_sec": 733,
-          "ceil_bound": 1358,
-          "lexical_overlap": 23,
-          "supported_tokens": [
-            "below",
-            "buy",
-            "call",
-            "calle",
-            "day",
-            "know",
-            "live",
-            "low"
-          ]
-        },
-        {
           "channel": "Liquidation Motivation",
           "video_id": "PyTXQNvVkKc",
           "cited_sec": 353,
@@ -26069,6 +25984,23 @@
             "far",
             "four",
             "item"
+          ]
+        },
+        {
+          "channel": "Shannon Jean",
+          "video_id": "i3yWMCnu2ac",
+          "cited_sec": 733,
+          "ceil_bound": 1358,
+          "lexical_overlap": 23,
+          "supported_tokens": [
+            "below",
+            "buy",
+            "call",
+            "calle",
+            "day",
+            "know",
+            "live",
+            "low"
           ]
         }
       ]
@@ -26569,7 +26501,7 @@
       "claim_excerpt": "1; Set the hunting radius; Run GovDeals location search by zip inside the distance you can physically collect from.; Set the radius to fit your market (250 mile",
       "claim_token_count": 127,
       "max_lexical_overlap": 37,
-      "distinct_lexical_overlap": 65,
+      "distinct_lexical_overlap": 64,
       "claim_dollars": [
         "200",
         "5"
@@ -26648,20 +26580,20 @@
           ]
         },
         {
-          "channel": "dylanknowsball.",
-          "video_id": "doO2y672wlk",
-          "cited_sec": 107,
-          "ceil_bound": 784,
-          "lexical_overlap": 21,
+          "channel": "Chase Thrifts",
+          "video_id": "aKiF3bLLJJ4",
+          "cited_sec": 112,
+          "ceil_bound": 428,
+          "lexical_overlap": 24,
           "supported_tokens": [
             "after",
+            "anyth",
+            "anythe",
+            "anything",
             "auction",
-            "before",
-            "bid",
             "bidd",
             "bidde",
-            "bidding",
-            "buy"
+            "bidding"
           ]
         }
       ]
@@ -29394,7 +29326,7 @@
       "claim_excerpt": "The last traps sit at the source and at the platform. Jona Shone warns there are a lot of scams in Facebook 'Amazon pallet return' groups and sticks with truste",
       "claim_token_count": 162,
       "max_lexical_overlap": 29,
-      "distinct_lexical_overlap": 81,
+      "distinct_lexical_overlap": 63,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -29466,23 +29398,6 @@
             "deals",
             "know"
           ]
-        },
-        {
-          "channel": "Jona Shone",
-          "video_id": "WG6vp4_R0nc",
-          "cited_sec": 904,
-          "ceil_bound": 2631,
-          "lexical_overlap": 28,
-          "supported_tokens": [
-            "250",
-            "booster",
-            "broken",
-            "charge",
-            "counterfeit",
-            "gem",
-            "hole",
-            "keyless"
-          ]
         }
       ]
     },
@@ -29492,9 +29407,9 @@
       "chapter_number": 9,
       "claim_sha256": "eb5f32d411561d74",
       "claim_excerpt": "Operators who actually cut open returns pallets agree on three things: start local, buy at a fraction of retail, and treat freight as the line between profit an",
-      "claim_token_count": 103,
+      "claim_token_count": 108,
       "max_lexical_overlap": 21,
-      "distinct_lexical_overlap": 48,
+      "distinct_lexical_overlap": 42,
       "claim_dollars": [
         "1000",
         "280",
@@ -29562,23 +29477,6 @@
             "good",
             "out",
             "pallet"
-          ]
-        },
-        {
-          "channel": "Matt Goldberg | The Surplus Hunter",
-          "video_id": "gRoLw2uovek",
-          "cited_sec": 165,
-          "ceil_bound": 1369,
-          "lexical_overlap": 17,
-          "supported_tokens": [
-            "actually",
-            "back",
-            "beginner",
-            "beginnere",
-            "beginners",
-            "buy",
-            "finder",
-            "good"
           ]
         },
         {
@@ -39007,23 +38905,6 @@
           ]
         },
         {
-          "channel": "Secureframe",
-          "video_id": "v7nJCLRc0uo",
-          "cited_sec": 2283,
-          "ceil_bound": 3411,
-          "lexical_overlap": 18,
-          "supported_tokens": [
-            "after",
-            "answer",
-            "award",
-            "awarde",
-            "awards",
-            "bids",
-            "cost",
-            "dollar"
-          ]
-        },
-        {
           "channel": "Tris10 @ MeND",
           "video_id": "Y895jCYSE5A",
           "cited_sec": 118,
@@ -39038,6 +38919,23 @@
             "breakdowne",
             "breakdowns",
             "close"
+          ]
+        },
+        {
+          "channel": "Secureframe",
+          "video_id": "v7nJCLRc0uo",
+          "cited_sec": 2283,
+          "ceil_bound": 3411,
+          "lexical_overlap": 18,
+          "supported_tokens": [
+            "after",
+            "answer",
+            "award",
+            "awarde",
+            "awards",
+            "bids",
+            "cost",
+            "dollar"
           ]
         }
       ]
@@ -41083,7 +40981,7 @@
       "claim_excerpt": "Contracts and Claims: The File Wins; Reading, pricing, answering, and documenting DLA awards and tax-free sales; Week 1; Decode the solicitation; PR number read",
       "claim_token_count": 163,
       "max_lexical_overlap": 47,
-      "distinct_lexical_overlap": 93,
+      "distinct_lexical_overlap": 85,
       "claim_dollars": [
         "261",
         "4"
@@ -41184,23 +41082,6 @@
             "days",
             "document"
           ]
-        },
-        {
-          "channel": "Tris10 @ MeND",
-          "video_id": "sG-wAF0b7kQ",
-          "cited_sec": 916,
-          "ceil_bound": 1233,
-          "lexical_overlap": 42,
-          "supported_tokens": [
-            "090",
-            "700",
-            "award",
-            "awarde",
-            "awards",
-            "bid",
-            "box",
-            "complete"
-          ]
         }
       ]
     },
@@ -41295,7 +41176,7 @@
       "claim_excerpt": "SAM.gov / Municipal RFP Scraping & Prime-Subcontractor Spread Arbitrage; Scrape federal SAM.gov, state procurement portals, and municipal bid boards for low-bid",
       "claim_token_count": 209,
       "max_lexical_overlap": 39,
-      "distinct_lexical_overlap": 64,
+      "distinct_lexical_overlap": 66,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -41337,18 +41218,18 @@
         {
           "channel": "Top 5 Autos",
           "video_id": "WFVGJDWST7I",
-          "cited_sec": 589,
+          "cited_sec": 509,
           "ceil_bound": 671,
-          "lexical_overlap": 29,
+          "lexical_overlap": 35,
           "supported_tokens": [
             "back",
             "bid",
+            "bidd",
+            "bidde",
+            "bidding",
             "bill",
-            "business",
             "clear",
-            "cost",
-            "federal",
-            "insurance"
+            "cost"
           ]
         }
       ]
@@ -41425,7 +41306,7 @@
       "claim_excerpt": "Section 321 \"De Minimis\" & Border Bonded-Warehouse Tariff Split-Shipping Arbitrage; Routing bulk sea/air container imports for high-tariff DTC and marketplace b",
       "claim_token_count": 252,
       "max_lexical_overlap": 23,
-      "distinct_lexical_overlap": 53,
+      "distinct_lexical_overlap": 41,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -41462,23 +41343,6 @@
             "good",
             "goode",
             "goods"
-          ]
-        },
-        {
-          "channel": "Top 5 Autos",
-          "video_id": "WFVGJDWST7I",
-          "cited_sec": 200,
-          "ceil_bound": 671,
-          "lexical_overlap": 20,
-          "supported_tokens": [
-            "before",
-            "book",
-            "border",
-            "data",
-            "directly",
-            "free",
-            "legally",
-            "mil"
           ]
         }
       ]
@@ -43822,11 +43686,11 @@
       "index": 701,
       "category": "scorecard",
       "chapter_number": 0,
-      "claim_sha256": "7279e08330ed739b",
+      "claim_sha256": "f3c824f6cd0ff748",
       "claim_excerpt": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus  . ",
       "claim_token_count": 68,
       "max_lexical_overlap": 13,
-      "distinct_lexical_overlap": 33,
+      "distinct_lexical_overlap": 31,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -43849,23 +43713,6 @@
           ]
         },
         {
-          "channel": "Vantor Surplus",
-          "video_id": "xwqMdeMDNSg",
-          "cited_sec": 429,
-          "ceil_bound": 1018,
-          "lexical_overlap": 12,
-          "supported_tokens": [
-            "000",
-            "150",
-            "500",
-            "around",
-            "base",
-            "capital",
-            "first",
-            "month"
-          ]
-        },
-        {
           "channel": "FlatBroke Garage",
           "video_id": "pN1E-KA7qxw",
           "cited_sec": 2115,
@@ -43880,23 +43727,6 @@
             "first",
             "month",
             "monthe"
-          ]
-        },
-        {
-          "channel": "Engine Auction",
-          "video_id": "TCWzENE_0pw",
-          "cited_sec": 280,
-          "ceil_bound": 1239,
-          "lexical_overlap": 13,
-          "supported_tokens": [
-            "000",
-            "around",
-            "capital",
-            "first",
-            "month",
-            "monthe",
-            "months",
-            "operat"
           ]
         },
         {
@@ -43917,20 +43747,37 @@
           ]
         },
         {
-          "channel": "Data Center MEP System",
-          "video_id": "SQ3IcEPrZ9g",
-          "cited_sec": 2094,
-          "ceil_bound": 6681,
-          "lexical_overlap": 11,
+          "channel": "Engine Auction",
+          "video_id": "TCWzENE_0pw",
+          "cited_sec": 280,
+          "ceil_bound": 1239,
+          "lexical_overlap": 13,
           "supported_tokens": [
-            "bound",
-            "efficiency",
-            "net",
-            "operat",
-            "operate",
-            "operating",
-            "point",
-            "pointe"
+            "000",
+            "around",
+            "capital",
+            "first",
+            "month",
+            "monthe",
+            "months",
+            "operat"
+          ]
+        },
+        {
+          "channel": "Vantor Surplus",
+          "video_id": "xwqMdeMDNSg",
+          "cited_sec": 429,
+          "ceil_bound": 1018,
+          "lexical_overlap": 12,
+          "supported_tokens": [
+            "000",
+            "150",
+            "500",
+            "around",
+            "base",
+            "capital",
+            "first",
+            "month"
           ]
         }
       ]

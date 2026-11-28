@@ -61,7 +61,7 @@
   "title": "LIVE-EVENT, SUPER BOWL & VIP TICKET BROKERING",
   "subtitle": "Allotment Sourcing, 48-to-72-Hour Resale Timing, PSL Fee Math, Paddock Club and Suite Hospitality, Ticketmaster and AXS Transfer Custody, BOTS Act Limits and the 25% Margin Flipping Playbook",
   "chapter_count": 12,
-  "total_word_count": 75573,
+  "total_word_count": 75569,
   "expert_youtube_link_count": 212,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:09Z",
+  "updated_at": "2026-11-28T15:35:34Z",
   "provenance_verification": {
     "volume_id": "vol-043-live-event-super-bowl-and-vip-ticket-brokering",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "1553f44254fbd7ee7dd7fc4cf1ecf89cd0d5d81e33f72c433258a9826093d008",
-    "content_sha256": "0d1bde6c43e07bc2c8f419fb7fe4d92bbda2214412968c843a64c549595b95ad",
+    "content_sha256": "6050e2ecda6f1fe5c8fdc63a262e2675cd8bf8513b5848d53ced6e092b7e3940",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "6a3273762810c082de33112e6cc3e4236ddcb04152af91d5f0dda00cdbf0518d",
+    "claim_ledger_sha256": "81a1ad992c4149a1734e2bf636418cec79015619f81c3858e1b5e3c5451a1449",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "bc791eaf5a86e1c9e7f112d5"
+    "builder_source_sha256": "29168cf4480a27954b439a96"
   }
 }

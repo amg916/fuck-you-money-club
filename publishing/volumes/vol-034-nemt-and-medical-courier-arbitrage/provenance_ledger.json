@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-034-nemt-and-medical-courier-arbitrage",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "025e4d102360c3951b3ac16baa676c21186da29eb94c1ddfae40e02fbdfe625b",
-  "content_sha256": "8ecaa3b9827859a759ed49a9d89d8da71a1f322519e0e06a76a4e1d38fba0815",
-  "claim_ledger_sha256": "1190d71d5e4a65231a5ffd97d0d7bf244246c50729cbd8619fed04f963d5ecee",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "025e4d102360c3951b3ac16baa676c21186da29eb94c1ddfae40e02fbdfe625b",
+  "content_sha256": "60db4a23a92314f38af5790af32357c2ab45cfd661624ea400d383e40c44c759",
+  "claim_ledger_sha256": "6740705505c9d1bdc8b7dabe5627c8bbf0ce752a81630b5b2748898671c1263b",
   "total_verified_elements": 703,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 211,
-    "operator_plays": 9,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -3627,7 +3610,7 @@
       "claim_excerpt": "Each gate below comes straight from a loss, reversal or near-miss the practitioners lived through. Clear all four before buying a vehicle, signing a direct clie",
       "claim_token_count": 31,
       "max_lexical_overlap": 8,
-      "distinct_lexical_overlap": 10,
+      "distinct_lexical_overlap": 8,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -3647,22 +3630,6 @@
             "route",
             "sign",
             "signe"
-          ]
-        },
-        {
-          "channel": "Medical Courier Connection",
-          "video_id": "o1VRiVMJTpY",
-          "cited_sec": 840,
-          "ceil_bound": 4312,
-          "lexical_overlap": 7,
-          "supported_tokens": [
-            "before",
-            "client",
-            "com",
-            "driver",
-            "four",
-            "route",
-            "sign"
           ]
         }
       ]
@@ -12610,7 +12577,7 @@
       "claim_excerpt": "1; Load the credential stack; Buy and complete the core HIPAA, bloodborne pathogen, OSHA, and specimen transport certificates before applying for specialized wo",
       "claim_token_count": 184,
       "max_lexical_overlap": 79,
-      "distinct_lexical_overlap": 142,
+      "distinct_lexical_overlap": 140,
       "claim_dollars": [
         "90"
       ],
@@ -12686,20 +12653,20 @@
           ]
         },
         {
-          "channel": "MONEY CENTRAL",
-          "video_id": "GN6voRihdrc",
-          "cited_sec": 198,
-          "ceil_bound": 400,
-          "lexical_overlap": 29,
+          "channel": "HIPAA Training",
+          "video_id": "zLJq8PlUMDQ",
+          "cited_sec": 385,
+          "ceil_bound": 454,
+          "lexical_overlap": 24,
           "supported_tokens": [
-            "air",
-            "already",
-            "bas",
-            "based",
-            "before",
-            "build",
-            "carry",
-            "check"
+            "accept",
+            "accepte",
+            "ask",
+            "buy",
+            "certificat",
+            "certificate",
+            "certificates",
+            "complete"
           ]
         }
       ]
@@ -21522,23 +21489,6 @@
           ]
         },
         {
-          "channel": "NEMT Launch Blueprint",
-          "video_id": "4_YiCCE47fY",
-          "cited_sec": 294,
-          "ceil_bound": 470,
-          "lexical_overlap": 41,
-          "supported_tokens": [
-            "156",
-            "base",
-            "bill",
-            "bille",
-            "broker",
-            "brokere",
-            "brokers",
-            "call"
-          ]
-        },
-        {
           "channel": "ThatNEMTGirl",
           "video_id": "5gdeSbLFdzk",
           "cited_sec": 960,
@@ -21696,7 +21646,7 @@
       "claim_excerpt": "Sequencing the first trips is the second open fight. Nemiton tells operators to apply to every broker at once, since Medicaid approval alone takes 30 to 90 days",
       "claim_token_count": 156,
       "max_lexical_overlap": 54,
-      "distinct_lexical_overlap": 108,
+      "distinct_lexical_overlap": 107,
       "claim_dollars": [
         "1000"
       ],
@@ -21781,20 +21731,20 @@
           ]
         },
         {
-          "channel": "MJ Business Academy",
-          "video_id": "r-1ofTEk2SU",
-          "cited_sec": 4172,
-          "ceil_bound": 4573,
-          "lexical_overlap": 24,
+          "channel": "Nemiton",
+          "video_id": "w246jND2Ahw",
+          "cited_sec": 945,
+          "ceil_bound": 1108,
+          "lexical_overlap": 48,
           "supported_tokens": [
             "bill",
             "bille",
             "billing",
-            "day",
-            "days",
-            "facility",
-            "first",
-            "goes"
+            "broker",
+            "build",
+            "builde",
+            "building",
+            "capacity"
           ]
         },
         {
@@ -28084,7 +28034,7 @@
       "claim_excerpt": "Getting onto a broker panel is a paperwork grind with a sales layer on top. MJ Business Academy's workflow is simple. Go to each broker's website, click the inq",
       "claim_token_count": 151,
       "max_lexical_overlap": 65,
-      "distinct_lexical_overlap": 105,
+      "distinct_lexical_overlap": 103,
       "claim_dollars": [],
       "claim_pcts": [
         "1",
@@ -28163,23 +28113,6 @@
             "apply",
             "ask",
             "back"
-          ]
-        },
-        {
-          "channel": "WholeRoute",
-          "video_id": "rLXiXIWHxIA",
-          "cited_sec": 121,
-          "ceil_bound": 1403,
-          "lexical_overlap": 34,
-          "supported_tokens": [
-            "application",
-            "apply",
-            "broker",
-            "brokere",
-            "brokers",
-            "call",
-            "contract",
-            "first"
           ]
         },
         {
@@ -31820,23 +31753,6 @@
           ]
         },
         {
-          "channel": "United Medical Transportation Providers Group",
-          "video_id": "FKvCovIVs3Q",
-          "cited_sec": 313,
-          "ceil_bound": 2167,
-          "lexical_overlap": 40,
-          "supported_tokens": [
-            "agreement",
-            "back",
-            "before",
-            "client",
-            "contract",
-            "corporate",
-            "couple",
-            "did"
-          ]
-        },
-        {
           "channel": "Bambi",
           "video_id": "bGYVSmlvo90",
           "cited_sec": 881,
@@ -31851,6 +31767,23 @@
             "ambulance",
             "back",
             "cannot"
+          ]
+        },
+        {
+          "channel": "United Medical Transportation Providers Group",
+          "video_id": "FKvCovIVs3Q",
+          "cited_sec": 313,
+          "ceil_bound": 2167,
+          "lexical_overlap": 40,
+          "supported_tokens": [
+            "agreement",
+            "back",
+            "before",
+            "client",
+            "contract",
+            "corporate",
+            "couple",
+            "did"
           ]
         }
       ]
@@ -41810,18 +41743,18 @@
         {
           "channel": "Giganomic Era",
           "video_id": "7Mz5ctFZBX0",
-          "cited_sec": 510,
+          "cited_sec": 193,
           "ceil_bound": 642,
           "lexical_overlap": 30,
           "supported_tokens": [
-            "back",
+            "bill",
+            "bille",
             "business",
-            "businesse",
-            "businesses",
-            "clear",
+            "claim",
+            "claime",
+            "commercial",
             "contract",
-            "contracte",
-            "contracts"
+            "contracte"
           ]
         }
       ]
@@ -44859,11 +44792,11 @@
       "index": 703,
       "category": "scorecard",
       "chapter_number": 0,
-      "claim_sha256": "9aef67e9baf3f7e5",
+      "claim_sha256": "a7db6f5bf02cf238",
       "claim_excerpt": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus  . ",
       "claim_token_count": 71,
-      "max_lexical_overlap": 20,
-      "distinct_lexical_overlap": 35,
+      "max_lexical_overlap": 22,
+      "distinct_lexical_overlap": 37,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -44888,35 +44821,18 @@
         {
           "channel": "Nemiton",
           "video_id": "w246jND2Ahw",
-          "cited_sec": 212,
+          "cited_sec": 396,
           "ceil_bound": 1108,
-          "lexical_overlap": 17,
+          "lexical_overlap": 22,
           "supported_tokens": [
             "000",
             "250",
             "500",
+            "600",
+            "around",
             "capital",
             "coverage",
-            "first",
-            "month",
-            "monthe"
-          ]
-        },
-        {
-          "channel": "MediRoutes NEMT Software",
-          "video_id": "g6k_yncRR8o",
-          "cited_sec": 910,
-          "ceil_bound": 1770,
-          "lexical_overlap": 10,
-          "supported_tokens": [
-            "000",
-            "capital",
-            "deal",
-            "first",
-            "month",
-            "monthe",
-            "months",
-            "point"
+            "first"
           ]
         },
         {
@@ -44937,6 +44853,23 @@
           ]
         },
         {
+          "channel": "United Medical Transportation Providers Group",
+          "video_id": "v-IpSBjauKY",
+          "cited_sec": 664,
+          "ceil_bound": 2544,
+          "lexical_overlap": 11,
+          "supported_tokens": [
+            "deal",
+            "first",
+            "month",
+            "monthe",
+            "months",
+            "point",
+            "retain",
+            "retaine"
+          ]
+        },
+        {
           "channel": "MICHAEL PACHECO",
           "video_id": "QWuDUoAMiQU",
           "cited_sec": 119,
@@ -44951,22 +44884,6 @@
             "operating",
             "potential",
             "revenue"
-          ]
-        },
-        {
-          "channel": "MJ Business Academy",
-          "video_id": "KSSO5Igfn2Y",
-          "cited_sec": 356,
-          "ceil_bound": 709,
-          "lexical_overlap": 7,
-          "supported_tokens": [
-            "around",
-            "factor",
-            "first",
-            "month",
-            "monthe",
-            "months",
-            "time"
           ]
         }
       ]

@@ -1,0 +1,67 @@
+{
+  "concept_id": "concept_a",
+  "volume_id": "vol-055-tribal-compacts-ftz-cannabis-and-resources",
+  "approved": false,
+  "edition_status": "concept_preview",
+  "preview_only": true,
+  "renderer_revision": "9e68bd23f8daf3b7",
+  "source_inputs_sha256": "09865e91f9e1f4ab3ee4f28822bda500a88baea577038f142b3330f10af18509",
+  "files": {
+    "digital_pdf.pdf": {
+      "bytes": 1642198,
+      "sha256": "c3275e0b286db70aa1e883810254548cfda3c91e67b8dcf83585b2a9e65fd3d7"
+    },
+    "print_6x9_pdf.pdf": {
+      "bytes": 2007090,
+      "sha256": "a9db23e0080954fd7aa37d5902af1e4611100db22e3312bc8b53c4324ecf0bed"
+    },
+    "workbook_pdf.pdf": {
+      "bytes": 626015,
+      "sha256": "14d60a9e3fccd3af34897d232ab8a2adbe3ba25d33236d4e86c576ed1531435f"
+    },
+    "book.epub": {
+      "bytes": 220346,
+      "sha256": "12344bafc979984046cb3212c9325136d8757d4ee1c4bd5c0c1e14a3cc7d35ec"
+    },
+    "art/cover.svg": {
+      "bytes": 4466,
+      "sha256": "bfb573cee24f2973792b24d64601023d12f915714f3dd188e46d2788e783e846"
+    },
+    "art/scorecard.svg": {
+      "bytes": 60731,
+      "sha256": "fbe749d5a153fcde56aa908340603fdfae7d97741e21c3cca976a79baebdd33e"
+    },
+    "art/diag_01.svg": {
+      "bytes": 12228,
+      "sha256": "bd5bc053546f006cd8856d98de7c66c7d794407127bec695c77fc71ec21f4576"
+    },
+    "art/diag_02.svg": {
+      "bytes": 9223,
+      "sha256": "e3f9c5dbc523fe7dfefc6ab8c90b701a11f204b42e2db13e79d8d45c5d9027a4"
+    },
+    "art/diag_03.svg": {
+      "bytes": 10447,
+      "sha256": "8c70efba982604f9c760dca3bd2cb5c2adc4a9c127a3591836782ca6441f6e83"
+    },
+    "art/diag_04.svg": {
+      "bytes": 7814,
+      "sha256": "82c2a838e45367125d60db3effc0c45e93cf5c95ba5985e4d20545dc59450d32"
+    },
+    "art/diag_05.svg": {
+      "bytes": 9457,
+      "sha256": "3955684c5abdc0448d48ec6cff0e1394f3953e88d89802cfac21e6094606432e"
+    },
+    "art/diag_06.svg": {
+      "bytes": 5709,
+      "sha256": "1b79040344711ca6982b6544efcb14bca9789fcfddc5d9d5a9ce68ecd7db06ad"
+    },
+    "art/diag_07.svg": {
+      "bytes": 5400,
+      "sha256": "134e78cae4ec689f02798fd3cf08e428d79919850a46d3a64493161c2cd27157"
+    },
+    "art/diag_08.svg": {
+      "bytes": 6328,
+      "sha256": "8701c75a8dc0ceac55b06bda071a42dfaab7d752f592d2139666f9c4c047f13c"
+    }
+  }
+}

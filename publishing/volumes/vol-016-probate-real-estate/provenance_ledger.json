@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-016-probate-real-estate",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "ff5ea6d1e972fb9ae54cb6b8ad7b0ef7db7f95586175b0a3b05a90b74003347a",
-  "content_sha256": "f0eda39441f4f44763c206c39979e3b3f167f13352ef5382dfb87181dedabf45",
-  "claim_ledger_sha256": "7faa543a14ce0b7d44bb284b9da33fd7ff87ca2a58f4d71fb263ebc63b603aa6",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "ff5ea6d1e972fb9ae54cb6b8ad7b0ef7db7f95586175b0a3b05a90b74003347a",
+  "content_sha256": "0bccba003e7ac26643532b9a9ebdaabe46de6f6e5a1acd88d7f31ed1d64881ec",
+  "claim_ledger_sha256": "7349fb43361dade134ca7c4033b9b9b4f8b85166e66d8f187afbd64a44874c19",
   "total_verified_elements": 702,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 208,
-    "operator_plays": 11,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -15281,9 +15264,9 @@
       "chapter_number": 5,
       "claim_sha256": "6b64ba50a28d0c39",
       "claim_excerpt": "Probate realtors, junk haulers, liquidators and preservation contractors converge on one sequence: secure the house, confirm who holds signing authority, photog",
-      "claim_token_count": 117,
+      "claim_token_count": 118,
       "max_lexical_overlap": 29,
-      "distinct_lexical_overlap": 58,
+      "distinct_lexical_overlap": 50,
       "claim_dollars": [
         "1000",
         "10000",
@@ -15327,23 +15310,6 @@
             "everythe",
             "everything",
             "expens"
-          ]
-        },
-        {
-          "channel": "At Home with Jody",
-          "video_id": "eQ9rTXDlJQM",
-          "cited_sec": 624,
-          "ceil_bound": 762,
-          "lexical_overlap": 28,
-          "supported_tokens": [
-            "after",
-            "base",
-            "before",
-            "cleanout",
-            "compani",
-            "companie",
-            "companies",
-            "company"
           ]
         },
         {
@@ -16825,8 +16791,8 @@
       "claim_sha256": "1cb7e9fd64fcb992",
       "claim_excerpt": "Every item below comes from a loss, near-miss, or hard rule practitioners reported in the field. Clear all four before the first load rolls.",
       "claim_token_count": 24,
-      "max_lexical_overlap": 10,
-      "distinct_lexical_overlap": 12,
+      "max_lexical_overlap": 8,
+      "distinct_lexical_overlap": 8,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -16846,23 +16812,6 @@
             "report",
             "reporte",
             "reported"
-          ]
-        },
-        {
-          "channel": "JunkRemovalWeb",
-          "video_id": "L8fzGwXd_kk",
-          "cited_sec": 166,
-          "ceil_bound": 844,
-          "lexical_overlap": 10,
-          "supported_tokens": [
-            "clear",
-            "com",
-            "comes",
-            "first",
-            "four",
-            "item",
-            "loss",
-            "report"
           ]
         }
       ]
@@ -18403,7 +18352,7 @@
       "claim_excerpt": "Who to chase is contested too. Castillo calls the personal representative, not the attorney  , while David at Probate Mastery spent about a year and a half reac",
       "claim_token_count": 160,
       "max_lexical_overlap": 47,
-      "distinct_lexical_overlap": 105,
+      "distinct_lexical_overlap": 101,
       "claim_dollars": [],
       "claim_pcts": [
         "20",
@@ -18500,20 +18449,20 @@
           ]
         },
         {
-          "channel": "All The Leads",
-          "video_id": "9eNkvtVoeao",
-          "cited_sec": 2792,
-          "ceil_bound": 3607,
-          "lexical_overlap": 33,
+          "channel": "Probate Mastery",
+          "video_id": "QU_nb_NyIhU",
+          "cited_sec": 741,
+          "ceil_bound": 4161,
+          "lexical_overlap": 27,
           "supported_tokens": [
             "agent",
             "agente",
             "agents",
+            "ask",
             "attorney",
             "attorneye",
             "attorneys",
-            "call",
-            "calle"
+            "best"
           ]
         }
       ]
@@ -28063,7 +28012,7 @@
       "claim_excerpt": "Tone is the third point of agreement. Andy at PRINTgenie never opens with 'I'm sorry you're going through' and positions every piece as an authority and a helpi",
       "claim_token_count": 146,
       "max_lexical_overlap": 39,
-      "distinct_lexical_overlap": 81,
+      "distinct_lexical_overlap": 83,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [
@@ -28156,19 +28105,19 @@
           ]
         },
         {
-          "channel": "Probate Mastery",
-          "video_id": "IRtAt7-sQHc",
-          "cited_sec": 2547,
-          "ceil_bound": 5276,
-          "lexical_overlap": 33,
+          "channel": "All The Leads",
+          "video_id": "D2NGOVJ2s6U",
+          "cited_sec": 160,
+          "ceil_bound": 392,
+          "lexical_overlap": 38,
           "supported_tokens": [
-            "active",
             "alway",
             "alwaye",
             "always",
-            "andy",
-            "bruce",
             "built",
+            "buy",
+            "commission",
+            "could",
             "day"
           ]
         }
@@ -28859,7 +28808,7 @@
       "claim_excerpt": "The second trap is judging mail too early. Andy of Print Genie says dropping one postcard is not really going to cut it, and the PRINTgenie beta's 8.9% first-to",
       "claim_token_count": 107,
       "max_lexical_overlap": 28,
-      "distinct_lexical_overlap": 61,
+      "distinct_lexical_overlap": 62,
       "claim_dollars": [
         "1000",
         "30000",
@@ -28966,20 +28915,20 @@
           ]
         },
         {
-          "channel": "PRINTgenie",
-          "video_id": "FfQ1DIK5kHE",
-          "cited_sec": 357,
-          "ceil_bound": 3429,
-          "lexical_overlap": 17,
+          "channel": "California Probate Real Estate Made Simple",
+          "video_id": "lrpGu0nZK1E",
+          "cited_sec": 471,
+          "ceil_bound": 656,
+          "lexical_overlap": 23,
           "supported_tokens": [
-            "andy",
-            "beta",
-            "first",
-            "going",
-            "industry",
-            "like",
-            "list",
-            "mail"
+            "after",
+            "bill",
+            "bille",
+            "call",
+            "calle",
+            "days",
+            "early",
+            "expect"
           ]
         }
       ]
@@ -29085,9 +29034,9 @@
       "chapter_number": 9,
       "claim_sha256": "07bdf908638f54bb",
       "claim_excerpt": "Probate mail operators converge on three rules: hit the lead first, stay in front of it for five to six touches or longer, and open with help rather than condol",
-      "claim_token_count": 112,
+      "claim_token_count": 113,
       "max_lexical_overlap": 31,
-      "distinct_lexical_overlap": 56,
+      "distinct_lexical_overlap": 51,
       "claim_dollars": [
         "2200",
         "5"
@@ -29150,23 +29099,6 @@
             "calling",
             "class",
             "dalla"
-          ]
-        },
-        {
-          "channel": "PRINTgenie",
-          "video_id": "FfQ1DIK5kHE",
-          "cited_sec": 357,
-          "ceil_bound": 3429,
-          "lexical_overlap": 14,
-          "supported_tokens": [
-            "beta",
-            "first",
-            "front",
-            "industry",
-            "mail",
-            "month",
-            "out",
-            "postcard"
           ]
         }
       ]
@@ -31838,7 +31770,7 @@
       "claim_excerpt": "Bruce Hill and colleague David run opposite sequences on the same probate list. David mails first. Bruce calls first and does the math out loud. On 100 leads, r",
       "claim_token_count": 137,
       "max_lexical_overlap": 43,
-      "distinct_lexical_overlap": 89,
+      "distinct_lexical_overlap": 82,
       "claim_dollars": [
         "1.50",
         "400",
@@ -31923,23 +31855,6 @@
             "called",
             "calling",
             "campaign"
-          ]
-        },
-        {
-          "channel": "Probate Mastery",
-          "video_id": "AAF69oF79DU",
-          "cited_sec": 2338,
-          "ceil_bound": 3175,
-          "lexical_overlap": 32,
-          "supported_tokens": [
-            "both",
-            "build",
-            "call",
-            "calle",
-            "called",
-            "calling",
-            "calls",
-            "conversation"
           ]
         }
       ]
@@ -32478,7 +32393,7 @@
       "claim_excerpt": "Probate callers across Probate Mastery, All The Leads, and the wholesale camp converge on one playbook: dial first, lead with the family's hardest problem, and ",
       "claim_token_count": 101,
       "max_lexical_overlap": 27,
-      "distinct_lexical_overlap": 45,
+      "distinct_lexical_overlap": 50,
       "claim_dollars": [
         "400",
         "900"
@@ -32526,19 +32441,19 @@
         },
         {
           "channel": "Probate Mastery",
-          "video_id": "6EHNu72T83s",
-          "cited_sec": 579,
-          "ceil_bound": 4781,
-          "lexical_overlap": 16,
+          "video_id": "3UwWnM4igSY",
+          "cited_sec": 567,
+          "ceil_bound": 4080,
+          "lexical_overlap": 25,
           "supported_tokens": [
             "ask",
-            "before",
             "bruce",
             "call",
             "calle",
-            "concierge",
+            "calls",
+            "camp",
             "day",
-            "family"
+            "first"
           ]
         },
         {
@@ -40790,11 +40705,11 @@
       "index": 681,
       "category": "diagrams",
       "chapter_number": 5,
-      "claim_sha256": "e5aacfb2d28a50b5",
+      "claim_sha256": "34bf1f5b231aad2a",
       "claim_excerpt": "Cleanout Gates Before Anything Leaves the House; Secure, authorize, document and search before disposal; Throw nothing away until a professional has looked; the",
-      "claim_token_count": 171,
+      "claim_token_count": 180,
       "max_lexical_overlap": 41,
-      "distinct_lexical_overlap": 80,
+      "distinct_lexical_overlap": 68,
       "claim_dollars": [
         "10000",
         "30000",
@@ -40811,7 +40726,7 @@
           "video_id": "rnWBVJVgbTw",
           "cited_sec": 60,
           "ceil_bound": 512,
-          "lexical_overlap": 31,
+          "lexical_overlap": 33,
           "supported_tokens": [
             "anyth",
             "anythe",
@@ -40821,6 +40736,23 @@
             "before",
             "cleanout",
             "decid"
+          ]
+        },
+        {
+          "channel": "Smile Abroad with Sam & Spencer",
+          "video_id": "q0NbvHAFXsA",
+          "cited_sec": 97,
+          "ceil_bound": 1012,
+          "lexical_overlap": 32,
+          "supported_tokens": [
+            "anyth",
+            "anythe",
+            "anything",
+            "away",
+            "been",
+            "both",
+            "cash",
+            "company"
           ]
         },
         {
@@ -40838,40 +40770,6 @@
             "away",
             "been",
             "expens"
-          ]
-        },
-        {
-          "channel": "Illinois Probate Solutions",
-          "video_id": "dHEXFlygm_8",
-          "cited_sec": 127,
-          "ceil_bound": 255,
-          "lexical_overlap": 33,
-          "supported_tokens": [
-            "anyth",
-            "anythe",
-            "anything",
-            "away",
-            "been",
-            "before",
-            "cash",
-            "company"
-          ]
-        },
-        {
-          "channel": "At Home with Jody",
-          "video_id": "eQ9rTXDlJQM",
-          "cited_sec": 624,
-          "ceil_bound": 762,
-          "lexical_overlap": 35,
-          "supported_tokens": [
-            "base",
-            "before",
-            "choose",
-            "cleanout",
-            "company",
-            "content",
-            "contente",
-            "contents"
           ]
         }
       ]
@@ -44149,11 +44047,11 @@
       "index": 702,
       "category": "scorecard",
       "chapter_number": 0,
-      "claim_sha256": "2a6fea04fba4d8c5",
+      "claim_sha256": "899be4c2246333f3",
       "claim_excerpt": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus  . ",
       "claim_token_count": 68,
-      "max_lexical_overlap": 14,
-      "distinct_lexical_overlap": 33,
+      "max_lexical_overlap": 13,
+      "distinct_lexical_overlap": 31,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -44193,37 +44091,20 @@
           ]
         },
         {
-          "channel": "Probate Mastery",
-          "video_id": "NH2VGynt0Wk",
-          "cited_sec": 121,
-          "ceil_bound": 826,
-          "lexical_overlap": 14,
-          "supported_tokens": [
-            "000",
-            "deal",
-            "efficiency",
-            "first",
-            "month",
-            "net",
-            "operat",
-            "operate"
-          ]
-        },
-        {
           "channel": "Bill Gross, the LA Probate Expert",
-          "video_id": "4hp5f-_boUM",
-          "cited_sec": 3168,
-          "ceil_bound": 3811,
+          "video_id": "sy23pOWuMEU",
+          "cited_sec": 2068,
+          "ceil_bound": 3853,
           "lexical_overlap": 13,
           "supported_tokens": [
-            "000",
             "around",
+            "contractor",
+            "contractore",
+            "contractors",
             "deal",
+            "first",
             "month",
-            "monthe",
-            "months",
-            "net",
-            "revenue"
+            "monthe"
           ]
         },
         {

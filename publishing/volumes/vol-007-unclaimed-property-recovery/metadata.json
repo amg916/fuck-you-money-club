@@ -61,7 +61,7 @@
   "title": "UNCLAIMED PROPERTY RECOVERY",
   "subtitle": "Free State Searches, Capped Finder Fees, Skip-Traced Heirs, Licensed Claim Filing, Bankruptcy and Royalty Recoveries, and Holder Audit Defense",
   "chapter_count": 12,
-  "total_word_count": 75830,
+  "total_word_count": 75820,
   "expert_youtube_link_count": 205,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:00Z",
+  "updated_at": "2026-11-28T14:55:15Z",
   "provenance_verification": {
     "volume_id": "vol-007-unclaimed-property-recovery",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "eb21e3dc6cb6fbb773282d1d9166b02148bd790858ea6ce35ccb28e8b9bfeb0a",
-    "content_sha256": "1129003d6b0f0356b610fb56768586a58deb582bb5c9a01353c802e404c96094",
+    "content_sha256": "de10e4736bdfa3a35a37ccac677f19dfd49c7a5c27b69659452519e6507fb63d",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "43730036fcd28367addce71c740cfa200d34ea271f3b9d630918408a7fdc846a",
+    "claim_ledger_sha256": "20f0131a795a205da9e9d58ff8c13601e1309d7c1328ad5a01fa7b5193b40316",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "0926cca5539ad4035036bc6a"
+    "builder_source_sha256": "b22d11b37c374b38511e7510"
   }
 }

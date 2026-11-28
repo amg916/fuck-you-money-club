@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-023-mineral-rights",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "aeaf577dfce24da9231d4151e299b7be745c72cca46aab0a69b1140b9c7375e3",
-  "content_sha256": "12aadc595df3cdb875bfd5a9d6fd39f7101918a633f6fa9779c31cfe471e0fa8",
-  "claim_ledger_sha256": "39599af8cf5a0f46cefa2af8db75a81c087db602df5818138b539fb1b7a80fa6",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "aeaf577dfce24da9231d4151e299b7be745c72cca46aab0a69b1140b9c7375e3",
+  "content_sha256": "f6574445434a44bf213bc04c9d8ce241205776c751da4ee82e88e5c37c9080f6",
+  "claim_ledger_sha256": "d0241507e0e94e64d2324f74f8faed03a6dc7b52e6e84ee68bd601e10a08a50a",
   "total_verified_elements": 701,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 213,
-    "operator_plays": 5,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -15414,11 +15397,11 @@
       "index": 271,
       "category": "tables",
       "chapter_number": 5,
-      "claim_sha256": "5240778d4b93202c",
-      "claim_excerpt": "Formulas, conversions and checkpoints the practitioners run; Mechanic or Input; Exact Figure or Method; Where to Get It; Expert Source; Base decimal formula for",
+      "claim_sha256": "79358cf8a22071ac",
+      "claim_excerpt": "Formulas, conversions and checkpoints the practitioners run  ; Mechanic or Input; Exact Figure or Method; Where to Get It; Expert Source; Base decimal formula f",
       "claim_token_count": 141,
       "max_lexical_overlap": 44,
-      "distinct_lexical_overlap": 102,
+      "distinct_lexical_overlap": 103,
       "claim_dollars": [
         "1000",
         "125",
@@ -15434,6 +15417,23 @@
         "60 day"
       ],
       "references": [
+        {
+          "channel": "Land Training www.landtraining.net",
+          "video_id": "6w9YvetItDc",
+          "cited_sec": 526,
+          "ceil_bound": 652,
+          "lexical_overlap": 33,
+          "supported_tokens": [
+            "000",
+            "125",
+            "160",
+            "187",
+            "1875",
+            "200",
+            "640",
+            "acr"
+          ]
+        },
         {
           "channel": "Matt Sands",
           "video_id": "tJr4jiz31fw",

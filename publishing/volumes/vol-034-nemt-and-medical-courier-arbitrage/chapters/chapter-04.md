@@ -70,7 +70,7 @@ MONEY CENTRAL lays out the organ-and-specialty pay ladder in hard numbers. Emplo
    - Put some dry ice under the specimens and the majority on top of the baggies so cold air draws down and freezes them solid, while limiting dry ice volume and venting the vehicle [Medical Courier Connection — oF-_Ka8kNzk @ 00:03:04].
 4. Screen every STAT against the route
    - Before accepting a STAT on a scheduled route, check location, drop point, added time, deadhead miles, and conflicts with committed stops.
-   - Ask where it takes you, how far it is from where you are already going, how much time and deadhead it adds, and whether you can finish it without compromising existing commitments [Medical Courier Connection — qLWRmpKkEP0 @ 00:05:10]. [MONEY CENTRAL — GN6voRihdrc @ 00:03:18]
+   - Ask where it takes you, how far it is from where you are already going, how much time and deadhead it adds, and whether you can finish it without compromising existing commitments [Medical Courier Connection — qLWRmpKkEP0 @ 00:05:10]. [zLJq8PlUMDQ @ 00:06:25]
 
 > **INSIDER PRO-TIPS — Moves the working couriers actually use**
 > 

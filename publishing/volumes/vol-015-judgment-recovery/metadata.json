@@ -60,7 +60,7 @@
   "title": "JUDGMENT RECOVERY",
   "subtitle": "Take the Assignment, Trace the Assets, Levy Every Bank, Record the Lien, and Keep the Judgment Alive Without Breaking Collection Rules",
   "chapter_count": 12,
-  "total_word_count": 74807,
+  "total_word_count": 74792,
   "expert_youtube_link_count": 212,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,13 +76,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:02Z",
+  "updated_at": "2026-11-28T15:03:44Z",
   "provenance_verification": {
     "volume_id": "vol-015-judgment-recovery",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "afe5b31414b04506e74b604421b10be424505b6650fba2995ea32863eb8ed538",
-    "content_sha256": "6197b81d851a10b449d7088e06f8e7650657d2b4e2a4157d27d0e0eeb3005cd2",
+    "content_sha256": "1ce18074856e2bd62e1dcb5e9ddcc5e4581db2174d29f20b4a249ec2e8d14aff",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "a6558dc10462264fe1014242fec1c9499ec041f9b07567600a76ebc5fd44eab9",
+    "claim_ledger_sha256": "f42788f8642952c2fe7f446538a9f06d7a8a7ff6e0be670011bbb1f4002d0cde",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -228,6 +228,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "46f55466b89b29c100950306"
+    "builder_source_sha256": "0a2cd89dd92555541758eede"
   }
 }

@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-022-medical-equipment-resale",
-  "verifier_revision": "32e1f3b225047757",
+  "passed": true,
+  "verifier_revision": "21acdb21992419b4",
   "corpus_sha256": "8a68485ea75b1e7475b1c62e4fd374249eeb23aa181f50e2397d19d498f52624",
   "content_sha256": "c4178077470a977acf2cd564dec3b9f6d8c4df8271a8ba433e905545df77de76",
   "claim_ledger_sha256": "608214ef7b61c11783c48416ade2e724d946766bda3e175edd86eadda7ee0fb4",
-  "passed": true,
   "total_verified_elements": 696,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 210,
-    "operator_plays": 3,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,

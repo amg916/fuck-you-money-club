@@ -61,7 +61,7 @@
   "title": "COMMERCIAL CLEANING CONTRACTS",
   "subtitle": "From a sub-$1,000 launch and 100 calls a day to production-rate bids, loaded-wage margins, porter and medical accounts, public bids, QR-verified quality, BBP-ready teams, W2 control, and the franchise fee traps that turn owners into glorified employees",
   "chapter_count": 12,
-  "total_word_count": 74978,
+  "total_word_count": 74983,
   "expert_youtube_link_count": 210,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:05Z",
+  "updated_at": "2026-11-28T15:19:00Z",
   "provenance_verification": {
     "volume_id": "vol-028-commercial-cleaning-contracts",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "15f0a87c5d03eccd62b01c3d0372170aa05d49cab396867688855f5d55141d4f",
-    "content_sha256": "bc81b41600b5370c7e689cc7c9ee61cc06b92b5c8f9f440b73a6318df0f33577",
+    "content_sha256": "aa3fa78ac8b6647a7597eb61ec82a632d7ffb9241d2f326f59d2cdc66b4e3ea4",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "62be04b709953a9dae25c56ff3f7b00f0207def7ae7febfdd5dbb0ee409d7bd2",
+    "claim_ledger_sha256": "a7eab4a29eaaa0fe85653173894340d816aa7bbb89af222a3f6bb8e11d191a42",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -226,6 +226,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "e04848531937e32d3c906f81"
+    "builder_source_sha256": "c34a689652e4c87a6ba66400"
   }
 }

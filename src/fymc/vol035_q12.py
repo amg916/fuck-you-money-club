@@ -25,9 +25,9 @@ CHAPTER_12 = {'id': 'Q12',
                       'auctions, and an AI price predictor. Disagreements center on leverage: Justin '
                       'Roberts hypothecates notes with local banks at about 80%, the JKP host doubts a 10x '
                       'leverage claim, and Paperstac calls partials on wraps potentially sticky.',
- 'key_metrics': [{'label': 'Rewey partial buyer yield',
-                  'metric': 'Rewey partial buyer yield',
-                  'value': '13.3% on the next 96 of 176 payments bought for $47,615',
+ 'key_metrics': [{'label': 'Rewey partial sale vs seller reassignment',
+                  'metric': 'Rewey partial sale vs seller reassignment',
+                  'value': 'Next 96 of 176 payments bought for $47,615; $47,249 owed at reassignment',
                   'confidence': 'attributed_practitioner_claim',
                   'context': 'Partial carved from an $86,900 note at 9.5%; the seller is owed $47,249 when '
                              'the note reassigns.',
@@ -61,7 +61,7 @@ CHAPTER_12 = {'id': 'Q12',
                               'steps back in if the borrower defaults, and only certain servicers are set '
                               'up to handle the split [XRyBErGyKgQ @ 00:06:24]. Fred and Tracy Rewey run '
                               'the classic version on an $86,900 note at 9.5%. An investor buys the next '
-                              '96 of 176 payments for $47,615 at a 13.3% yield, and the seller is owed '
+                              '96 of 176 payments for $47,615, and the seller is owed '
                               '$47,249 when the note reassigns. Partial size is dictated by how much cash '
                               'the seller actually needs [UwiEQOh84Y4 @ 00:17:14]. Cal Ewing used the same '
                               'move on a Laredo-area mobile-home note when a private lender needed repair '
@@ -111,7 +111,7 @@ CHAPTER_12 = {'id': 'Q12',
                                      'Operator Takeaway',
                                      'Expert Source'],
                          'rows': [['Partials are the go-to liquidity lever for performing notes',
-                                   'Investor buys the next 96 of 176 payments for $47,615 at 13.3% yield',
+                                   'Investor buys the next 96 of 176 payments for $47,615; $47,249 owed at reassignment',
                                    'Seller raises cash and still holds the reassigned back-end payments',
                                    'Paperstac ([UwiEQOh84Y4 @ 00:17:14])'],
                                   ["Partial size is driven by the seller's actual cash need",
@@ -299,8 +299,8 @@ CHAPTER_12 = {'id': 'Q12',
                               'but the private lender on the deal needed repair cash. So an IRA investor '
                               'paid 55,000 for the next 120 payments at a 10.48% IRR, while Cal kept a '
                               'tail of 130-plus payments worth 95,402 at full term [LCY-eZOK6gw @ '
-                              '00:09:12]. Buy-side yield expectations diverge hard. The Reweys priced '
-                              "their partial at 13.3%. Paperstac's hosts pitch whole-loan yields of 12 or "
+                              '00:09:12]. Buy-side yield expectations diverge hard. The Reweys show a 9.5% '
+                              "note yielding 11.36% over 176 payments while selling the front 96 payments for $47,615 [UwiEQOh84Y4 @ 00:15:03]. Paperstac's hosts pitch whole-loan yields of 12 or "
                               "13 percent becoming '30 35' through partial structuring, and call the 10 to "
                               '20 percent buyers target expensive money for the seller [XRyBErGyKgQ @ '
                               "00:09:02]. The Paperstac guests on Patrick Franz's show quote partial "
@@ -571,10 +571,10 @@ CHAPTER_12 = {'id': 'Q12',
                        'title': 'Partial Mortgage Note Training with Fred & Tracy Rewey',
                        'channel': 'Paperstac',
                        'author': 'Paperstac',
-                       'text': 'We bought the $54,000 note at 11.5% for $47,500, sold the next 279 '
-                               'payments for $51,000, netted $3,500, and kept 79 payments.',
-                       'tip': 'We bought the $54,000 note at 11.5% for $47,500, sold the next 279 payments '
-                              'for $51,000, netted $3,500, and kept 79 payments.',
+                       'text': 'We bought the $54,000 note for $47,500, sold the next 279 payments for '
+                               '$51,000 at an 11.7% investor return, netted $3,500, and kept 79 payments.',
+                       'tip': 'We bought the $54,000 note for $47,500, sold the next 279 payments for '
+                              '$51,000 at an 11.7% investor return, netted $3,500, and kept 79 payments.',
                        'timestamp': 1685,
                        'timestamp_seconds': 1685,
                        'timestamp_label': '[00:28:05]',

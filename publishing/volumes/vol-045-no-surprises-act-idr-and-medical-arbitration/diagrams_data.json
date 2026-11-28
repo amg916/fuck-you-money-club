@@ -40,7 +40,7 @@
       ],
       "caption": "Protection check, deadline discipline, negotiation, evidence, and offer pricing form the entry path into federal IDR.",
       "assumptions_note": "Step order reflects the sequence of operator gates and pro-tips as reported; dollar figures come from a single self-funded anesthesia case and are not presented as typical.",
-      "note": "Attributed to CMSHHSgov (aQ87InetyaA), PYA, PC (j1DGgPw1__E), and Jentry Harris (LNSPlo2_U3c). [Jentry Harris — LNSPlo2_U3c @ 00:02:13] [c7whA-tTpq4 @ 00:04:30] [PVUGwjJg-VI @ 00:06:14]"
+      "note": "Attributed to CMSHHSgov (aQ87InetyaA), PYA, PC (j1DGgPw1__E), and Jentry Harris (LNSPlo2_U3c). [Jentry Harris — LNSPlo2_U3c @ 00:02:13] [c7whA-tTpq4 @ 00:04:30]"
     },
     {
       "diagram_id": "diag-02-idr-volume-vs-expectation",
@@ -87,7 +87,7 @@
       ],
       "caption": "Actual IDR filings ran orders of magnitude above the annual case count regulators planned for.",
       "assumptions_note": "Stages are a descending ladder of separately reported counts, not a single cohort flowing between stages; the 5M figure is one operator's run rate.",
-      "note": "Attributed to Long Reads, Explained (cSaC2n-3r9o) for 2025 filings and to employer, payer-analytics, and provider-filer practitioners including Zelis Healthcare (lhoUoQSpOCg) and HaloMD. [Top Hospitals USA — eDCqqjk5fqk @ 00:02:35] [wJkWOgxZj6k @ 00:12:03] [Paragon Health Institute — PpfXacIXrAc @ 00:26:13]"
+      "note": "Attributed to Long Reads, Explained (cSaC2n-3r9o) for 2025 filings and to employer, payer-analytics, and provider-filer practitioners including Zelis Healthcare (lhoUoQSpOCg) and HaloMD. [Top Hospitals USA — eDCqqjk5fqk @ 00:02:35] [wJkWOgxZj6k @ 00:59:11] [Staffingly, Inc — ASHyX7v13Eo @ 00:01:25]"
     },
     {
       "diagram_id": "diag-03-ppdr-eligibility-waterfall",
@@ -219,7 +219,7 @@
       ],
       "caption": "The May 28, 2026 operations final rule changes the plumbing, and each gate guards against an expired or rejected case.",
       "assumptions_note": "The batch cap applies to open negotiations starting on or after November 1, 2026; practitioners split on whether the prior cap was 25 or unlimited.",
-      "note": "Attributed to The Phia Group, LLC (ksxW878eWWk), Xpert Billing Talk (g3C-DoM_9CI), and HaloMD (of6CD7esHY0). [HaloMD — of6CD7esHY0 @ 00:30:03] [Xpert Billing Talk — g3C-DoM_9CI @ 00:02:36] [VoQc5Oh8ot4 @ 00:04:54]"
+      "note": "Attributed to The Phia Group, LLC (ksxW878eWWk), Xpert Billing Talk (g3C-DoM_9CI), and HaloMD (of6CD7esHY0). [HaloMD — of6CD7esHY0 @ 00:30:03] [Xpert Billing Talk — g3C-DoM_9CI @ 00:02:36]"
     },
     {
       "diagram_id": "diag-06-remittance-posting-cell",
@@ -256,7 +256,7 @@
       ],
       "caption": "The operator who reads group codes, CARCs, and RARCs controls cash, and no EFT is posted without its remittance.",
       "assumptions_note": "Role split is an editorial grouping of reported tasks; the $200 billed, $80 CO45, $100 PR1, $20 paid example illustrates the balance check.",
-      "note": "Attributed to Health Weave RCM LLC (bPFE9F4Y_Y4), The Claim Game X Practice Solutions (FE6Ns41GFH0), AarkNine Healthcare (3HP5mg0UdCw), and EDI PowerTools by EMS Healthcare Informatics (JfPjIRaIz-o). [InfiMed Health — uO7nW5fy5Y4 @ 00:02:06] [bPFE9F4Y_Y4 @ 00:05:13] [b2mkUKtTWnE @ 00:13:53] [AarkNine Healthcare — 3HP5mg0UdCw @ 00:09:24]"
+      "note": "Attributed to Health Weave RCM LLC (bPFE9F4Y_Y4), The Claim Game X Practice Solutions (FE6Ns41GFH0), AarkNine Healthcare (3HP5mg0UdCw), and EDI PowerTools by EMS Healthcare Informatics (JfPjIRaIz-o). [InfiMed Health — uO7nW5fy5Y4 @ 00:02:06] [bPFE9F4Y_Y4 @ 00:05:13] [YlcvgGZT9eQ @ 00:11:34] [bPFE9F4Y_Y4 @ 00:01:12]"
     },
     {
       "diagram_id": "diag-07-oon-payment-bands",

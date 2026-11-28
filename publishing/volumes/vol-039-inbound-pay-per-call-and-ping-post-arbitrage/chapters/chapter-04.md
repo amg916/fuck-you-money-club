@@ -122,7 +122,7 @@ Capacity lies and loose caps are the final economics check. Adam's rule is blunt
 
 > **OPERATOR GATE — Four checks before you scale call flow to any buyer**
 > 
-> Each gate below comes straight from losses and buyer games the practitioners reported. Clear all four before raising volume or concurrency on a buyer, network or routing plan. [Ringba — ojcbZuG798w @ 00:41:53] [Ringba — ojcbZuG798w @ 00:16:51]
+> Each gate below comes straight from losses and buyer games the practitioners reported. Clear all four before raising volume or concurrency on a buyer, network or routing plan. [Ringba — ojcbZuG798w @ 00:41:53]
 > - Reject any buyer or network claiming unlimited concurrency, and treat 500 CC funneled into one giant buyer as fishy until they explain their buyer network [Ringba — ojcbZuG798w @ 00:55:36].
 > - Cap every new buyer at a hard dollar exposure, such as $2,000 for the first two weeks, until they pay [Ringba — yFkULiyenzk @ 00:01:44].
 > - Never run simultaneous dial when payouts diverge like $10, $22 and $6 or when buyers split East Coast and West Coast geographies [Ringba — ojcbZuG798w @ 00:11:41].

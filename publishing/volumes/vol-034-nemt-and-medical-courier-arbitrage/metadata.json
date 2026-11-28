@@ -61,7 +61,7 @@
   "title": "NEMT & MEDICAL COURIER DISPATCH ARBITRAGE",
   "subtitle": "Land the contract before the van, price every route on miles, hours and deadhead, stack STAT and direct facility work over gig apps, enroll before you bill, diversify off broker dependence, and prove every trip",
   "chapter_count": 12,
-  "total_word_count": 75772,
+  "total_word_count": 75751,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:07Z",
+  "updated_at": "2026-11-28T15:26:05Z",
   "provenance_verification": {
     "volume_id": "vol-034-nemt-and-medical-courier-arbitrage",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "025e4d102360c3951b3ac16baa676c21186da29eb94c1ddfae40e02fbdfe625b",
-    "content_sha256": "8ecaa3b9827859a759ed49a9d89d8da71a1f322519e0e06a76a4e1d38fba0815",
+    "content_sha256": "60db4a23a92314f38af5790af32357c2ab45cfd661624ea400d383e40c44c759",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "1190d71d5e4a65231a5ffd97d0d7bf244246c50729cbd8619fed04f963d5ecee",
+    "claim_ledger_sha256": "6740705505c9d1bdc8b7dabe5627c8bbf0ce752a81630b5b2748898671c1263b",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -225,6 +225,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "8370d0ce15e1be44e803f1a9"
+    "builder_source_sha256": "6d5870ac8350199aa72dd2f7"
   }
 }

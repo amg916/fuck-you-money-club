@@ -696,16 +696,17 @@ CHAPTER_9 = {'id': 'Q9',
                        'title': 'Foreign Trade Zone training',
                        'channel': 'Montana World Trade Center',
                        'author': 'Montana World Trade Center',
-                       'text': 'On $50M of imports with a $2M baseline duty, inverted tariff saves $800K, '
-                               'one-time deferral $460K, weekly entry $187K, exports $100K, and scrap '
-                               '$60K.',
-                       'tip': 'On $50M of imports with a $2M baseline duty, inverted tariff saves $800K, '
-                              'one-time deferral $460K, weekly entry $187K, exports $100K, and scrap $60K.',
-                       'timestamp': 2333,
-                       'timestamp_seconds': 2333,
-                       'timestamp_label': '[00:38:53]',
-                       'url': 'https://www.youtube.com/watch?v=xWFmdLRN9Ro&t=2333s',
-                       'markdown': '[00:38:53](https://www.youtube.com/watch?v=xWFmdLRN9Ro&t=2333s)',
+                       'text': 'In our hypothetical, the weekly entry benefit is generating about $187,000 '
+                               'worth of savings, and the first year includes the one-time cash flow '
+                               'benefit of $460,000.',
+                       'tip': 'In our hypothetical, the weekly entry benefit is generating about $187,000 '
+                              'worth of savings, and the first year includes the one-time cash flow '
+                              'benefit of $460,000.',
+                       'timestamp': 2684,
+                       'timestamp_seconds': 2684,
+                       'timestamp_label': '[00:44:44]',
+                       'url': 'https://www.youtube.com/watch?v=xWFmdLRN9Ro&t=2684s',
+                       'markdown': '[00:44:44](https://www.youtube.com/watch?v=xWFmdLRN9Ro&t=2684s)',
                        'epistemic_status': 'attributed_practitioner_claim',
                        'relevance': 'Verbatim practitioner testimony from Chapter Q9.'},
                       {'source_type': 'video_pro_tip',

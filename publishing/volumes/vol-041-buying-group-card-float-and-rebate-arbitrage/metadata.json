@@ -61,7 +61,7 @@
   "title": "BUYING GROUP, COMMERCIAL CARD-FLOAT & REBATE ARBITRAGE",
   "subtitle": "Buying-group spreads of 2-5 percent turned into points, $500-$1,000 orders that survive cancellation, liquidation fees of 5-6 percent netted against rewards, 0% intro stacks spaced six months apart, Plum 60-day float vs. the 1.5 percent early-pay discount, Spark and Ink flat-rate engines, Amex financial-review survival, and portal stacks that only pay when every statement is cleared in full",
   "chapter_count": 12,
-  "total_word_count": 73812,
+  "total_word_count": 73816,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:08Z",
+  "updated_at": "2026-11-28T15:33:35Z",
   "provenance_verification": {
     "volume_id": "vol-041-buying-group-card-float-and-rebate-arbitrage",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "55ddd5bd6332980591571963bdf1f53c3f99a13657aec90593b70cf0afb76677",
-    "content_sha256": "8af87b56b99e06c0295268eb225569ede5fe512d86d467ab79c58ec53fe1e206",
+    "content_sha256": "41de0d512956c7d279bf6a3af17869488fb4b7bea1538244db77bb0a32012732",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "ccb1a4c074a6970dbdbd444e98b95bab900c40d839590caf61028bf86d6dfdf6",
+    "claim_ledger_sha256": "538e9893f0c585f6505376cac2593becf66cf307941ec9e0696d3d3ce2d98311",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -226,6 +226,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "83c4fa3b18f216ed27be3ba9"
+    "builder_source_sha256": "cb3a1e1fe1ef61fdf177986b"
   }
 }

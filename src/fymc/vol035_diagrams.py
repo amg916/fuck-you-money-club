@@ -471,7 +471,7 @@ VOLUME_035_POSITIONING_ALTERNATIVES: List[Dict[str, Any]] = [
         "subtitle": "Servicer-boarded notes, partial sales and NPL resolutions that turn wraps into liquidity",
         "audience": "Note holders and buyers who want to recycle capital through partials and reperforming paper",
         "research_basis": (
-            "Scott Horne's servicer payment order, the Reweys' 13.3% partial yield, Cal Ewing's "
+            "Scott Horne's servicer payment order, the Reweys' 96-payment partial sale for $47,615, Cal Ewing's "
             "10.48% partial IRR, Paperstac's buy-full, sell-front-partial play, and 7e "
             "Investments' roughly 90% reperformance rate."
         ),

@@ -1,0 +1,526 @@
+{
+  "candidate_number": 53,
+  "slug": "tribal-638-healthcare,-100%-fmap-&-340b-pharmacy-msos",
+  "title": "Tribal 638 Healthcare, 100% FMAP & 340B Pharmacy MSOs",
+  "category": "Tribal healthcare & 340B MSOs",
+  "production_stage": "approved_master",
+  "scores": {
+    "revenue_potential": 24,
+    "profit_margin_potential": 22,
+    "team_efficiency": 19,
+    "startup_accessibility": 11,
+    "automation_potential": 12
+  },
+  "dimension_max": {
+    "revenue_potential": 25,
+    "profit_margin_potential": 25,
+    "team_efficiency": 20,
+    "startup_accessibility": 15,
+    "automation_potential": 15
+  },
+  "total_score": 88,
+  "tier_label": "Elite Small-Team Cash Machine",
+  "evidence_confidence": "High",
+  "uncertainty_band": "±3 pts",
+  "uncertainty_bounds": {
+    "low": 85,
+    "high": 91
+  },
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [House Committee on Natural Resources GOP — TdLkJeBHgWQ @ 01:28:05]. [FQHC 340B — TRV1nV67ZTk @ 00:10:01] [CMSHHSgov — 9FQkPrb2MeY @ 00:16:45] [Eide Bailly — 6WIYRLFmluE @ 01:29:05] [House Committee on Natural Resources GOP — TdLkJeBHgWQ @ 00:38:13] [AHealthcareZ - Healthcare Finance Explained — R34JZgVrWYU @ 00:09:45] [NCUIH — Bc7U2BqNOUE @ 00:48:56] [AIR340B — z64oeLsBNp4 @ 00:00:41]",
+  "score_rationale": {
+    "revenue_potential": "Revenue Potential: 24/25. Retained fee band $130,000–$1,000,000 USD/yr (gross $130,000–$1,000,000 USD/yr at 100% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 22/25. Net margin band 22–42% (22–42% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (1 FT + 3 contractors).",
+    "startup_accessibility": "Startup Accessibility: 11/15. Startup capital $20,000–$85,000 USD with 3–9 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 81%."
+  },
+  "economics": {
+    "gross_revenue_range": "$130,000–$1,000,000 USD annually",
+    "retained_revenue_range": "$130,000–$1,000,000 USD annually",
+    "retained_share": 1.0,
+    "net_profit_margin_range": "22–42%",
+    "retained_profit_margin_range": "22–42%",
+    "owner_net_profit_potential": "$28,600–$420,000 USD annually, before personal taxes and reinvestment",
+    "startup_capital_range": "$20,000–$85,000 USD",
+    "monthly_opex_range": "$2,500–$15,000 USD",
+    "time_to_first_deal": "3–9 months",
+    "automation_coverage": 0.81,
+    "typical_team_size": {
+      "full_time_including_owner": 1,
+      "contractors": 3,
+      "total_people": 4
+    },
+    "includes_contractors_note": "Headcount includes the working owner and recurring contractors as people, not FTE equivalents. Contractors may be part-time. Scaled scenario adds one employee and one contractor; external vendor workforces are not counted as internal team members.",
+    "revenue_basis": "Fair-market flat/cost-plus MSO administrative, telehealth staffing, RCM, and 340B TPA fees; excludes clinic Medicaid/commercial encounter collections",
+    "cost_basis": "Annual net margins include operating expenses and non-owner labor; monthly opex is fixed/semi-fixed overhead only. No owner salary is deducted. Capital needs may grow beyond startup range.",
+    "estimate_status": "Illustrative assumptions; not verified earnings data"
+  },
+  "scenarios": {
+    "conservative": {
+      "annual_gross_revenue_usd": 130000,
+      "annual_retained_revenue_usd": 130000,
+      "net_profit_margin_pct": 22,
+      "retained_profit_margin_pct": 22.0,
+      "annual_owner_net_profit_usd": 28600,
+      "full_time_including_owner": 1,
+      "contractors": 3,
+      "total_people": 4,
+      "assumption": "Illustrative established-operation run rate, not first-year earnings. Margin includes operating costs and non-owner labor; owner labor is not separately compensated. Scale requires additional demand, working capital and delivery capacity."
+    },
+    "base_case": {
+      "annual_gross_revenue_usd": 565000.0,
+      "annual_retained_revenue_usd": 565000,
+      "net_profit_margin_pct": 32.0,
+      "retained_profit_margin_pct": 32.0,
+      "annual_owner_net_profit_usd": 180800,
+      "full_time_including_owner": 1,
+      "contractors": 3,
+      "total_people": 4,
+      "assumption": "Illustrative established-operation run rate, not first-year earnings. Margin includes operating costs and non-owner labor; owner labor is not separately compensated. Scale requires additional demand, working capital and delivery capacity."
+    },
+    "scaled_small_team": {
+      "annual_gross_revenue_usd": 1000000,
+      "annual_retained_revenue_usd": 1000000,
+      "net_profit_margin_pct": 42,
+      "retained_profit_margin_pct": 42.0,
+      "annual_owner_net_profit_usd": 420000,
+      "full_time_including_owner": 2,
+      "contractors": 4,
+      "total_people": 6,
+      "assumption": "Illustrative established-operation run rate, not first-year earnings. Margin includes operating costs and non-owner labor; owner labor is not separately compensated. Scale requires additional demand, working capital and delivery capacity."
+    }
+  },
+  "automation_levers": [
+    "CMS SHO #16-002 care-coordination & OMB encounter RCM scrubber",
+    "HRSA 340B split-billing & duplicate-discount prevention ledger",
+    "Telehealth specialist credentialing & Section 105(l) lease tracker"
+  ],
+  "key_risks": [
+    "State Medicaid & OIG audits of improper non-638 sober-living or unestablished-patient billing",
+    "Drug-manufacturer 340B contract-pharmacy shipping restrictions",
+    "Anti-Kickback Statute exposure on volume-based MSO percentage fees"
+  ],
+  "regulatory_notes": [
+    "Operate exclusively with genuine IHS or P.L. 93-638 tribal facilities using documented CMS SHO #16-002 written care-coordination agreements, established tribal practitioner relationships, and flat fair-market-value MSO fees.",
+    "Maintain strict HIPAA / 42 CFR Part 2 compliance and HRSA Medicaid duplicate-discount carve-out controls."
+  ],
+  "track_ids": [
+    "track_1",
+    "track_2"
+  ],
+  "track_labels": [
+    "Asymmetric & Data-Arbitrage Plays",
+    "Grey-Zone Growth & Traffic Arbitrage"
+  ],
+  "plays": [
+    {
+      "id": "tribal_638_omb_encounter_fmap_and_340b_mso",
+      "inputs": [
+        "Executed administrative services agreement with a tribal health organization board, scoped to revenue-cycle, care-coordination, and pharmacy administration functions, with an independent fair-market-value opinion supporting the fee schedule",
+        "Credentialed remote staffing bench of certified coders, care-coordination nurses licensed in the relevant states, and pharmacy technicians, operating inside the tribal organization's electronic health record and practice management tenancy under signed privacy and security agreements",
+        "Payer enrollment and clearinghouse configuration covering state Medicaid, managed care plans, commercial payers, and the 340B contract pharmacy network, with a documented encounter-rate and alternate-payment-methodology reimbursement matrix maintained per state"
+      ],
+      "mechanism": "The desk operates as a management services organization for tribal health organizations running clinics under self-determination 638 compacting authority, supplying the full administrative back office: patient eligibility screening, encounter documentation integrity review, coding, claim submission, denial rework, and third-party payer follow-up. Clinical ownership, medical direction, provider credentialing decisions, and board governance remain entirely with the tribal health organization, while the desk staffs coders, care-coordination nurses, specialist telehealth scheduling coordinators, and 340B contract and mail-order pharmacy administrators. Realized revenue is fair-market administrative service fees invoiced against documented staffing, workload volumes, and defined service levels rather than any share of patient care collections.",
+      "metrics": [
+        "First-pass clean-claim acceptance rate and accounts-receivable aging distribution by payer class, tracked against the pre-engagement baseline",
+        "Documented reimbursable encounters per provider session and the share of encounters passing pre-submission documentation audit on initial review",
+        "340B program integrity score combining patient-definition audit findings, duplicate-discount exceptions, accumulator reconciliation variance, and prescription capture rate across contract and mail-order channels"
+      ],
+      "name": "Self-Determination Tribal Clinic, Medicaid Care-Coordination and 340B Pharmacy MSO Desk",
+      "platform_risks": [
+        {
+          "detection_metric": "Pre-submission documentation audit pass rate sampled per coder per review cycle, paired with the exception count from the standing patient-definition and duplicate-discount reconciliation",
+          "failure_mode": "Encounter documentation and service-location coding defects render submitted visits non-reimbursable and expose the tribal organization to payer recoupment and 340B duplicate-discount findings",
+          "fallback": "Hold the affected claim and prescription cohorts out of submission, escalate to the tribal health board and its outside counsel with a written findings memo, self-report and reprice affected encounters, retrain or rotate the responsible coders, and resume submission only after a clean audit cycle on a held sample",
+          "impact": "Retroactive payer takebacks and manufacturer rebate disputes against the tribal health organization, suspended contract pharmacy arrangements, remediation labor absorbed by the desk, and loss of board confidence that ends the administrative agreement",
+          "trigger": "Volume growth or coder turnover outpaces documentation audit capacity, so encounters ship with missing provider attestation, wrong place-of-service designation, or patient-definition ambiguity that only surfaces in a later payer or manufacturer audit"
+        }
+      ],
+      "track_id": "track_1",
+      "workflow": [
+        "1. Run a baseline diagnostic on the clinic's existing revenue cycle, sampling encounters for documentation completeness, service-location accuracy, eligibility verification, and missed third-party billing, then present the recoverable backlog and staffing plan to the tribal health board for approval.",
+        "2. Stand up the administrative desk inside the organization's own systems, migrating coding queues, denial worklists, eligibility checks, and prior-authorization tracking onto documented workflows with named owners, escalation paths, and audit logging retained under tribal data ownership.",
+        "3. Layer in care-coordination and specialist telehealth scheduling for chronic disease, behavioral health, and specialty referral populations, pairing each coordinated encounter with clean documentation so visits bill correctly and patients reach follow-up appointments.",
+        "4. Administer the 340B contract and mail-order pharmacy program with continuous patient-definition and duplicate-discount auditing, reconcile accumulators each cycle, and deliver the board a standing operating review covering collections, aging, denial causes, and pharmacy program integrity findings."
+      ]
+    },
+    {
+      "id": "section_340b_contract_pharmacy_spread_arbitrage",
+      "track_id": "track_1",
+      "name": "340B Contract-Pharmacy & Covered-Entity Drug Price Spread Arbitrage",
+      "mechanism": "Partnering with HRSA-qualified 340B Covered Entities (Federally Qualified Health Centers, Ryan White clinics, disproportionate-share rural hospitals) to provide turnkey Third-Party Administrator (TPA) split-billing software, specialty contract-pharmacy fulfillment, and tele-referral capture—buying outpatient specialty medications at statutory 340B Ceiling Price discounts while collecting full commercial insurance reimbursement and splitting the multi-thousand-dollar per-script margin via compliant flat administrative/dispensing fees.",
+      "inputs": [
+        "HRSA OPAIS (Office of Pharmacy Affairs Information System) database of Covered Entities and registered contract pharmacies",
+        "340B split-billing / virtual-inventory accumulator software tracking 11-digit NDCs, prescriber NPIs, and patient-eligibility encounters",
+        "Licensed specialty/mail-order contract pharmacy network and commercial payer PBMs"
+      ],
+      "workflow": [
+        "Identify under-monetized 340B Covered Entities (FQHCs, grantees, rural hospitals) with low specialty capture rates in the HRSA OPAIS registry",
+        "Deploy split-billing TPA software and mail-order specialty contract-pharmacy infrastructure that captures commercially insured prescriptions written or co-managed by clinic providers",
+        "Reimburse the pharmacy at full commercial payer rates while replenishing drug inventory via the clinic's 340B wholesaler account at discounted 340B acquisition pricing",
+        "Charge fixed fair-market-value per-dispense administrative, software, and clinical-management fees that capture a major share of the net spread while funding the clinic's safety-net mission"
+      ],
+      "metrics": [
+        "Captured commercially insured 340B scripts per month per Covered Entity",
+        "Gross commercial-to-340B acquisition spread per specialty fill",
+        "HRSA audit pass rate (zero duplicate Medicaid discount or diversion findings)"
+      ],
+      "platform_risks": [
+        {
+          "failure_mode": "Manufacturer contract-pharmacy restriction policies or HRSA 'patient definition' audit findings",
+          "trigger": "Drug manufacturers restricting 340B replenishment to a single contract pharmacy unless claims data is submitted, or filling scripts for patients without a documented clinic encounter",
+          "impact": "Loss of 340B ceiling price on specific NDCs or HRSA repayment liability",
+          "detection_metric": "mandatory EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
+          "fallback": "Operate an in-house entity-owned specialty pharmacy location alongside contract pharmacies, automate 340B ESP claims-data uploads to unlock restricted NDCs, and enforce strict EHR encounter gates"
+        }
+      ]
+    },
+    {
+      "id": "erisa_level_funded_transparent_pbm_bor_arbitrage",
+      "inputs": [
+        "Public Form 5500 filings and available Schedule A/C records, employer size and plan-year information, employer-confirmed renewal dates and appropriately obtained business contact details.",
+        "Employer authorization, incumbent fee disclosures, plan documents, aggregate claims and pharmacy reports, stop-loss terms, underwriting requirements and privacy-controlled access to necessary participant information.",
+        "Licensed broker and specialist relationships, TPA and stop-loss proposals, captive participation terms, PBM rebate and spread definitions, NADAC availability and fallback pricing rules, and a transparent flat-PEPM service proposal."
+      ],
+      "mechanism": "Use public Form 5500 Schedule A/C information, where filed and informative, to identify mid-market renewal and compensation-review opportunities, then offer an employer-authorized CAA 2021 service-provider fee-disclosure review. A properly licensed advisory team can seek broker-of-record appointments and compare bundled coverage with separately contracted TPA, stop-loss or suitable captive arrangements and a transparent pass-through PBM using an explicitly defined NADAC-based pricing methodology. Negotiate recurring flat-PEPM advisory fees where supported by scope and client agreement, with all commissions and indirect compensation disclosed and no assumption that unbundling automatically yields savings.",
+      "metrics": [
+        "Recurring advisory revenue: enrolled employees multiplied by the contracted PEPM fee, less servicing costs and disclosed fee offsets.",
+        "Risk-adjusted employer cost: claims, administration, stop-loss premiums, pharmacy costs, collateral and runout obligations minus realized rebates and recoveries.",
+        "Service and retention quality: renewal retention, disclosure completeness, pharmacy pricing-commitment reconciliation variance and unresolved participant access issues."
+      ],
+      "name": "Mid-Market Level-Funded Benefits and Transparent PBM Advisory Operator",
+      "platform_risks": [
+        {
+          "detection_metric": "Adverse-scenario funding gap, claims-to-budget variance, unrecovered stop-loss balances and unexplained differences between disclosed and received compensation.",
+          "failure_mode": "The proposed unbundled plan produces adverse claims exposure or undisclosed compensation despite appearing cheaper on headline premiums.",
+          "fallback": "Retain or competitively rebid the existing structure when risk-adjusted economics are unfavorable, obtain explicit pricing fallbacks and narrow the engagement to disclosed advisory work until implementation conditions are satisfied.",
+          "impact": "Employer costs exceed projections, coverage continuity deteriorates and advisory fees or the BOR relationship become disputed.",
+          "trigger": "Incomplete claims data, stop-loss lasers or exclusions, nonrefundable captive collateral, ambiguous PBM rebate definitions or unsupported NADAC pricing for uncovered products."
+        }
+      ],
+      "track_id": "track_1",
+      "workflow": [
+        "1. Analyze publicly available filings through permitted access methods, identify likely renewal opportunities and confirm current plan arrangements directly because filings are historical and may omit relevant compensation details.",
+        "2. Obtain employer authorization, review applicable CAA 2021 disclosures and existing termination terms, and define advisory deliverables and compensation before requesting any BOR appointment.",
+        "3. Compare fully insured and level-funded options using expected and adverse claims scenarios, stop-loss exclusions and lasers, captive collateral, TPA fees, pharmacy pricing commitments and rebates actually retained by the employer.",
+        "4. Implement the employer-selected structure with licensed parties, privacy safeguards and continuity planning; collect agreed PEPM fees and review total costs, disclosures and service performance at each renewal."
+      ]
+    },
+    {
+      "id": "nsa_federal_idr_batch_arbitration_contingency",
+      "inputs": [
+        "Provider-authorized 835 ERA and 837 claim data, initial-payment or denial receipt dates, payer explanations, QPA disclosures, service codes, facility status, network status, and patient cost-sharing allocations under appropriate privacy and security agreements.",
+        "Plan funding and ERISA information, applicable state payment-dispute rules, emergency or nonemergency NSA eligibility facts, notice-and-consent records where relevant, and existing negotiation, IDR, or settlement histories.",
+        "Authorized-representative and counsel arrangements, current CMS procedures and certified-entity fee schedules, permissible batching criteria, negotiation/filing calendar, and a collection-based contingency agreement defining QPA and initial-payment treatment."
+      ],
+      "mechanism": "Ingest commercial out-of-network 835 ERA remittances for emergency, anesthesia, radiology, and eligible specialty surgical services, then screen federal No Surprises Act eligibility under 42 U.S.C. § 300gg-111 and related provider provisions against specified state-law or All-Payer Model rules; ERISA status is relevant but does not alone resolve jurisdiction. An authorized representative, with counsel where legal representation requires it, starts open negotiation within the statutory open-negotiation initiation window, completes the mandatory negotiation period, and initiates federal IDR within the statutory post-negotiation window, batching only disputes that satisfy then-current federal criteria through a certified IDR entity. Charge a negotiated contingency fee only on incremental payer cash collected above the contractual QPA floor after nonreimbursed federal administrative and certified-entity fees, also excluding the initial payer payment from new recovery because QPA is a statutory benchmark rather than necessarily the initial payment; track evidence preparation and professional costs separately from submitted offers and awards.",
+      "metrics": [
+        "Collectible dispute base: federally eligible disputed dollars with timely negotiation and IDR rights, separated from billed charges, requested offers, and unpaid awards.",
+        "Realized economics: incremental cash above both the initial-payment baseline and contractual QPA floor, net unreimbursed process fees, contracted contingency receipts, and contribution after evidence and representative costs.",
+        "Process performance: timely initiation rate, eligible-batch acceptance rate, cost per resolved claim, days from determination to payment, and unpaid-award aging."
+      ],
+      "name": "Federal No Surprises Act Open-Negotiation and Certified-IDR Recovery Desk",
+      "platform_risks": [
+        {
+          "detection_metric": "Eligibility rejection rate, batch-separation rate, missed-deadline count, and nonreimbursed process cost as a percentage of incremental collections.",
+          "failure_mode": "Jurisdiction, batching, or timing defects make an apparently profitable federal IDR submission ineligible.",
+          "fallback": "Separate disputes only where still timely and permitted, use the applicable state process when available, continue permissible payer negotiation, and cease fee-generating submissions with negative expected net recovery.",
+          "impact": "Disputes are dismissed or delayed, administrative and preparation expenses are stranded, and an award forecast never becomes incremental provider cash.",
+          "trigger": "State-law review displaces federal IDR, services fail NSA eligibility, a batch violates current criteria, or negotiation and initiation timestamps miss applicable business-day deadlines."
+        }
+      ],
+      "track_id": "track_1",
+      "workflow": [
+        "1. Reconcile each ERA to its underlying claim and initial-payment or denial receipt date; exclude ineligible services, route disputes governed by applicable state processes appropriately, and verify federal jurisdiction without assuming every ERISA or specialty-surgery claim qualifies.",
+        "2. Send the required open-negotiation notice within the statutory window after receipt of initial payment or denial, run the mandatory open-negotiation period, and assemble permissible evidence without using billed charges or prohibited public-payer comparisons.",
+        "3. Initiate federal IDR within the statutory post-negotiation filing window, subject to applicable exceptions or extensions; form only currently permissible batches, select a certified entity, and meet offer, fee, and evidence deadlines rather than treating the initiation window as blanket batching authority.",
+        "4. Track settlements, determinations, payer payment deadlines, and actual deposits; calculate the fee base as max(0, cumulative comparable payer cash minus max(initial payer payment, contract-defined comparable QPA floor) minus nonreimbursed administrative and certified-entity fees), excluding patient collections and invoicing only after cash arrives."
+      ]
+    },
+    {
+      "id": "out_of_network_dme_telehealth_billing_arbitrage",
+      "track_id": "track_1",
+      "name": "Out-of-Network DME, CGM & Diagnostic Reference Lab Billing Arbitrage",
+      "mechanism": "Operating a healthcare Management Services Organization (MSO) and performance patient-acquisition engine that pairs targeted paid-social symptom funnels with independent telehealth physician groups and licensed Durable Medical Equipment (DME) / reference lab suppliers—acquiring insured patients at controlled paid-social CAC for high-margin HCPCS/CPT codes (Continuous Glucose Monitors, pneumatic compression devices, home sleep testing, custom orthotics) where allowed payer fee-schedule reimbursements substantially exceed hardware COGS.",
+      "inputs": [
+        "CMS DMEPOS Fee Schedule and commercial payer allowables matrix by HCPCS code and state MAC jurisdiction",
+        "Real-time insurance-eligibility and deductible verification API (Availity / Waystar / Stedi)",
+        "Compliant Management Services Organization (MSO) software + flat-fee marketing contracts with PECOS-enrolled DME suppliers and telehealth PCs"
+      ],
+      "workflow": [
+        "Run high-converting paid social and search funnels educating commercially insured and Medicare-eligible patients on covered at-home medical devices (CGMs, lymphedema pumps, sleep apnea monitors)",
+        "Perform instant real-time eligibility and remaining-deductible checks via EDI 270/271 before scheduling any clinical intake",
+        "Route qualified patients to an independent physician practice for a legitimate synchronous/asynchronous telehealth evaluation and medical-necessity chart documentation",
+        "Fulfill the prescribed hardware and recurring monthly supply refills through a licensed DME entity, collecting Recurring Rental / Resupply reimbursements on standard payer resupply cycles"
+      ],
+      "metrics": [
+        "Verified insurance-eligible patient CAC vs. annual LTV including recurring resupply fills",
+        "First-pass clean claim acceptance rate and days sales outstanding (DSO)",
+        "Physician medical-necessity chart audit pass rate (full LCD/NCD criteria match)"
+      ],
+      "platform_risks": [
+        {
+          "failure_mode": "Payer post-payment audit recoupment or Anti-Kickback Statute (AKS) per-referral fee scrutiny",
+          "trigger": "Paying per-lead commissions tied to federal healthcare volume or submitting claims without complete Local Coverage Determination (LCD) chart notes",
+          "impact": "MAC prepayment review hold or clawback of reimbursed claims",
+          "detection_metric": "automated LCD clinical-criteria checklist validation before claim EDI 837P submission and strict flat-fee MSO billing",
+          "fallback": "Structure all marketing and software agreements strictly under Safe-Harbor Personal Services / MSO flat fair-market-value retainers, prioritize commercial payers and recurring CGM resupply, and enforce third-party clinical chart review"
+        }
+      ]
+    },
+    {
+      "id": "hospital_lien_medical_receivables_arbitrage",
+      "track_id": "track_1",
+      "name": "Out-of-Network Medical Claim & ERISA Appeal Contingency Recovery",
+      "mechanism": "Partner with surgical centers, air/ground ambulance operators, and specialty clinics to ingest underpaid or denied commercial insurance claims, automating federal No Surprises Act IDR (Independent Dispute Resolution) and ERISA administrative appeals on a contingency-fee basis.",
+      "inputs": [
+        "Provider 835/837 EDI remittance & denial feeds (CO-45, CO-50, PR-96 codes)",
+        "Qualified Payment Amount (QPA) & regional FAIR Health benchmark database",
+        "Automated ERISA plan-document demand & Federal IDR portal filing workflow"
+      ],
+      "workflow": [
+        "Ingest denied and severely underpaid out-of-network commercial claims from specialty medical practices",
+        "Cross-reference payer remittances against statutory Open Negotiation windows under the No Surprises Act and ERISA SPD timelines",
+        "Generate evidence-backed arbitration briefs and ERISA appeals, collecting an agreed share of the incremental insurer payout above the initial remittance"
+      ],
+      "metrics": [
+        "Average incremental recovery per arbitrated claim",
+        "IDR / ERISA appeal win rate vs. initial payer offer",
+        "Contingency revenue per practice partner per month"
+      ],
+      "platform_risks": [
+        {
+          "failure_mode": "Missed statutory Open Negotiation or Federal IDR initiation deadlines or HIPAA breach",
+          "trigger": "Failing to file within strict federal No Surprises Act business-day windows or handling PHI without a signed Business Associate Agreement (BAA)",
+          "impact": "Permanent forfeiture of IDR arbitration eligibility on expired claims or HIPAA compliance penalties",
+          "detection_metric": "mandatory BAA execution before EDI ingestion and automated pre-deadline statutory alerts",
+          "fallback": "Enforce HIPAA-compliant encrypted EDI pipelines with signed BAAs and fall back to longer-window ERISA administrative appeals when IDR windows have lapsed"
+        }
+      ]
+    },
+    {
+      "id": "aba_compliant_law_firm_mso_and_hitech_emr_triage",
+      "inputs": [
+        "Executed MSO service agreements or verified Arizona ABS licensing documents, state-specific ethics review, fixed/cost-plus rate cards, approved advertising materials, vendor contracts, and an allocation of clinical, legal, and administrative responsibilities.",
+        "Documented claimant permission, minimum necessary identifying data, authorized Lexis access and permitted-purpose verification, restricted SSN matching where justified, existing-client indexes, and secure duplicate-review procedures.",
+        "Valid patient access requests or medical-record authorizations, provider and EHR inventories, delivery instructions, applicable record-fee rules, privacy/security agreements where required, and a cost ledger for retrieval, processing, and human review."
+      ],
+      "mechanism": "Operate a non-lawyer Management Services Organization furnishing fixed or documented cost-plus marketing, intake administration, duplicate-claimant screening, and medical-record retrieval, while the law firm retains client selection, legal advice, litigation judgment, and settlement control under applicable state versions of ABA Model Rule 5.4 and related advertising and solicitation rules. Alternatively, participate through an actually licensed Arizona Alternative Business Structure within its authorized scope, rather than assuming an Arizona license overrides restrictions in other jurisdictions; non-lawyer MSO compensation must not become impermissible legal-fee sharing or payment for recommendations. Retrieve electronic records under valid patient requests or authorizations and 45 CFR § 164.524 as applicable, distinguishing individual-access fee limits from third-party requests whose treatment differs under HITECH and subsequent case law; the collectible base is earned contractual service fees actually paid, not projected settlements, with record-copying, identity-verification, security, and professional-review costs separately accounted for.",
+      "metrics": [
+        "Collected service economics: paid fixed/cost-plus invoices, receivables aging, and contribution after record charges, identity checks, licensed data access, security, and review labor.",
+        "Triage quality: confirmed duplicate rate, false-positive rate after human review, source-linked record completeness, and percentage of files requiring additional patient authorization.",
+        "Operational integrity: request-to-record turnaround, overdue access requests, unauthorized-access incidents, and compensation exceptions linked to referrals, settlements, or legal-fee percentages."
+      ],
+      "name": "Rule 5.4-Aligned Law-Firm MSO and Patient-Directed Electronic-Records Triage Desk",
+      "platform_risks": [
+        {
+          "detection_metric": "Percentage of contracts with outcome-linked compensation, unauthorized legal-decision exceptions, jurisdictional licensing gaps, and record requests missing verified authority.",
+          "failure_mode": "An administrative services arrangement drifts into prohibited fee sharing, paid recommendations, unauthorized legal practice, or unauthorized health-record access.",
+          "fallback": "Suspend the affected activity, refer legal decisions to licensed counsel, correct pricing and marketing under ethics review, restrict improperly obtained records, and resume only services supported by valid contracts, permissions, and jurisdictional authority.",
+          "impact": "The law firm and operator face disciplinary, licensing, privacy, contractual, and collection exposure, while affected records and invoices may require remediation.",
+          "trigger": "Compensation becomes settlement-linked, marketing promises legal outcomes, staff make legal eligibility decisions, Arizona licensing is treated as nationwide permission, or records are requested without a valid authority pathway."
+        }
+      ],
+      "track_id": "track_1",
+      "workflow": [
+        "1. Choose and document the operating structure with qualified ethics counsel: use a fixed/cost-plus MSO without prohibited ownership or fee sharing, or obtain the required Arizona ABS license before operating as one; review every jurisdiction served and preserve lawyers' independent judgment.",
+        "2. Run approved marketing and administrative intake without selling legal recommendations or making merits determinations; match permitted claimant identifiers against authorized internal and Lexis records, minimize SSN exposure, and send possible duplicates or conflicts to the firm's designated reviewer.",
+        "3. Submit properly scoped patient requests or authorizations and distinguish patient access from third-party disclosure pathways; apply the relevant fee rules and, for requests governed by § 164.524, track its 30-calendar-day response period and permitted single extension with written notice, while checking shorter applicable state deadlines.",
+        "4. Deduplicate and organize received records into source-linked timelines for lawyer review, restrict access and retention, and invoice documented fixed or cost-plus services independently of settlement size, legal fees, or outcome; reconcile service payments against actual delivery costs."
+      ]
+    },
+    {
+      "id": "public_record_api_intelligence",
+      "track_id": "track_1",
+      "name": "Public-Record & API Intelligence",
+      "mechanism": "Ingest fragmented county dockets, probate registries, unclaimed property ledgers, and public APIs to surface uncontested claims or high-intent B2B triggers before manual competitors.",
+      "inputs": [
+        "Court & probate dockets",
+        "State controller ledgers",
+        "Public licensing & entity APIs"
+      ],
+      "workflow": [
+        "Poll and normalize county/state record releases on an automated cadence",
+        "Cross-match entity/kinship/lien records and filter by minimum net fee threshold",
+        "Route verified dossiers into compliant outreach and claim execution"
+      ],
+      "metrics": [
+        "Cost per verified lead",
+        "Docket-to-contact latency (hours)",
+        "Net recovery / conversion rate"
+      ],
+      "platform_risks": [
+        {
+          "failure_mode": "Portal rate-limiting or CAPTCHA gating",
+          "trigger": "High-frequency automated polling against county or agency web portals",
+          "impact": "Delayed lead ingestion or temporary IP block on target registry",
+          "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
+          "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues"
+        }
+      ]
+    },
+    {
+      "id": "multi_inbox_free_workspace_outbound_clusters",
+      "track_id": "track_2",
+      "name": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure",
+      "mechanism": "Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 developer/partner tenants, Cloudflare Email Routing, and low-cost SMTP relays—sending strictly 15–25 plain-text emails per inbox per day across 300+ free/subsidized mailboxes to deliver 150,000+ monthly B2B cold emails into primary inboxes without paying retail per-seat workspace pricing.",
+      "inputs": [
+        "Lookalike secondary domain portfolio with automated SPF, DKIM (2048-bit), DMARC (`p=quarantine`/`reject`), and custom tracking-free MX records",
+        "Subsidized M365 partner/developer tenants, Cloudflare Email Routing catch-alls, and distributed SMTP sending nodes",
+        "Automated peer-to-peer warmup network and master unibox reply-routing webhook"
+      ],
+      "workflow": [
+        "Provision 100–300 secondary sending domains and bind 2–3 mailboxes per domain via automated DNS and tenant scripts",
+        "Warm every mailbox across multi-stage ramp schedules with realistic thread-depth conversations before introducing live outbound prospects",
+        "Cap daily outbound volume at <=20 zero-link, zero-tracking-pixel plain-text messages per mailbox per day to stay completely beneath ESP volume heuristics",
+        "Aggregate all prospect replies into a single unified AI-triaged inbox that books qualified B2B sales calls on pay-per-show or retainer terms"
+      ],
+      "metrics": [
+        "Primary-inbox placement rate across Gmail and Microsoft 365 seed tests",
+        "All-in monthly infrastructure cost per 10,000 delivered plain-text emails",
+        "Positive reply rate and booked meetings per 1,000 prospects contacted"
+      ],
+      "platform_risks": [
+        {
+          "failure_mode": "Tenant-wide outbound throttling or domain-footprint blacklisting (Spamhaus DBL)",
+          "trigger": "Placing too many domains inside a single tenant, embedding tracking pixels, or exceeding 30 sends/day per mailbox",
+          "impact": "Tenant suspension or domain-level spam-folder routing",
+          "detection_metric": "Daily seed-list inbox placement and bounce rate",
+          "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
+        }
+      ]
+    },
+    {
+      "id": "competitor_intent_comparison_hijacking",
+      "track_id": "track_2",
+      "name": "Programmatic 'Alternative To / Pricing / Cancel' Intent Hijacking",
+      "mechanism": "Generate programmatic nominative-fair-use comparison matrices, live fee calculators, and migration guides targeting bottom-of-funnel '[Competitor] pricing', '[Competitor] cancel', and '[Competitor] vs [Offer]' queries to intercept high-intent switching buyers.",
+      "inputs": [
+        "Competitor pricing tiers, hidden-fee schedules, & cancellation friction data",
+        "Bottom-of-funnel '[Brand] pricing / alternative / vs' keyword taxonomy",
+        "Interactive side-by-side TCO (Total Cost of Ownership) switching calculator"
+      ],
+      "workflow": [
+        "Ingest verified public pricing, contract lock-in terms, and fee schedules across 100+ incumbent providers in the target vertical",
+        "Publish objective, factual side-by-side comparison matrices and switching calculators under nominative fair use",
+        "Offer a 1-click migration concierge or instant savings quote that routes high-intent switchers into owned SaaS, agency, or high-ticket affiliate offers"
+      ],
+      "metrics": [
+        "Bottom-of-funnel visitor-to-lead conversion rate",
+        "Earnings per click (EPC) on switching-intent queries",
+        "Organic top-3 SERP share across '[Competitor] pricing/alternative' clusters"
+      ],
+      "platform_risks": [
+        {
+          "failure_mode": "UDRP trademark complaint, DMCA notice, or false-advertising cease-and-desist",
+          "trigger": "Impersonating competitor login pages, using trademarked logos deceptively, or publishing fabricated competitor pricing",
+          "impact": "Page takedown demand or affiliate partner account review",
+          "detection_metric": "Quarterly pricing fact-check audit log and legal/compliance inbox alerts",
+          "fallback": "Rely strictly on nominative fair use (text-only brand names, timestamped public pricing citations, and zero logo spoofing)"
+        }
+      ]
+    }
+  ],
+  "platform_risks": [
+    {
+      "detection_metric": "Pre-submission documentation audit pass rate sampled per coder per review cycle, paired with the exception count from the standing patient-definition and duplicate-discount reconciliation",
+      "failure_mode": "Encounter documentation and service-location coding defects render submitted visits non-reimbursable and expose the tribal organization to payer recoupment and 340B duplicate-discount findings",
+      "fallback": "Hold the affected claim and prescription cohorts out of submission, escalate to the tribal health board and its outside counsel with a written findings memo, self-report and reprice affected encounters, retrain or rotate the responsible coders, and resume submission only after a clean audit cycle on a held sample",
+      "impact": "Retroactive payer takebacks and manufacturer rebate disputes against the tribal health organization, suspended contract pharmacy arrangements, remediation labor absorbed by the desk, and loss of board confidence that ends the administrative agreement",
+      "trigger": "Volume growth or coder turnover outpaces documentation audit capacity, so encounters ship with missing provider attestation, wrong place-of-service designation, or patient-definition ambiguity that only surfaces in a later payer or manufacturer audit",
+      "play_id": "tribal_638_omb_encounter_fmap_and_340b_mso",
+      "play_name": "Self-Determination Tribal Clinic, Medicaid Care-Coordination and 340B Pharmacy MSO Desk",
+      "track_id": "track_1"
+    },
+    {
+      "failure_mode": "Manufacturer contract-pharmacy restriction policies or HRSA 'patient definition' audit findings",
+      "trigger": "Drug manufacturers restricting 340B replenishment to a single contract pharmacy unless claims data is submitted, or filling scripts for patients without a documented clinic encounter",
+      "impact": "Loss of 340B ceiling price on specific NDCs or HRSA repayment liability",
+      "detection_metric": "mandatory EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
+      "fallback": "Operate an in-house entity-owned specialty pharmacy location alongside contract pharmacies, automate 340B ESP claims-data uploads to unlock restricted NDCs, and enforce strict EHR encounter gates",
+      "play_id": "section_340b_contract_pharmacy_spread_arbitrage",
+      "play_name": "340B Contract-Pharmacy & Covered-Entity Drug Price Spread Arbitrage",
+      "track_id": "track_1"
+    },
+    {
+      "detection_metric": "Adverse-scenario funding gap, claims-to-budget variance, unrecovered stop-loss balances and unexplained differences between disclosed and received compensation.",
+      "failure_mode": "The proposed unbundled plan produces adverse claims exposure or undisclosed compensation despite appearing cheaper on headline premiums.",
+      "fallback": "Retain or competitively rebid the existing structure when risk-adjusted economics are unfavorable, obtain explicit pricing fallbacks and narrow the engagement to disclosed advisory work until implementation conditions are satisfied.",
+      "impact": "Employer costs exceed projections, coverage continuity deteriorates and advisory fees or the BOR relationship become disputed.",
+      "trigger": "Incomplete claims data, stop-loss lasers or exclusions, nonrefundable captive collateral, ambiguous PBM rebate definitions or unsupported NADAC pricing for uncovered products.",
+      "play_id": "erisa_level_funded_transparent_pbm_bor_arbitrage",
+      "play_name": "Mid-Market Level-Funded Benefits and Transparent PBM Advisory Operator",
+      "track_id": "track_1"
+    },
+    {
+      "detection_metric": "Eligibility rejection rate, batch-separation rate, missed-deadline count, and nonreimbursed process cost as a percentage of incremental collections.",
+      "failure_mode": "Jurisdiction, batching, or timing defects make an apparently profitable federal IDR submission ineligible.",
+      "fallback": "Separate disputes only where still timely and permitted, use the applicable state process when available, continue permissible payer negotiation, and cease fee-generating submissions with negative expected net recovery.",
+      "impact": "Disputes are dismissed or delayed, administrative and preparation expenses are stranded, and an award forecast never becomes incremental provider cash.",
+      "trigger": "State-law review displaces federal IDR, services fail NSA eligibility, a batch violates current criteria, or negotiation and initiation timestamps miss applicable business-day deadlines.",
+      "play_id": "nsa_federal_idr_batch_arbitration_contingency",
+      "play_name": "Federal No Surprises Act Open-Negotiation and Certified-IDR Recovery Desk",
+      "track_id": "track_1"
+    },
+    {
+      "failure_mode": "Payer post-payment audit recoupment or Anti-Kickback Statute (AKS) per-referral fee scrutiny",
+      "trigger": "Paying per-lead commissions tied to federal healthcare volume or submitting claims without complete Local Coverage Determination (LCD) chart notes",
+      "impact": "MAC prepayment review hold or clawback of reimbursed claims",
+      "detection_metric": "automated LCD clinical-criteria checklist validation before claim EDI 837P submission and strict flat-fee MSO billing",
+      "fallback": "Structure all marketing and software agreements strictly under Safe-Harbor Personal Services / MSO flat fair-market-value retainers, prioritize commercial payers and recurring CGM resupply, and enforce third-party clinical chart review",
+      "play_id": "out_of_network_dme_telehealth_billing_arbitrage",
+      "play_name": "Out-of-Network DME, CGM & Diagnostic Reference Lab Billing Arbitrage",
+      "track_id": "track_1"
+    },
+    {
+      "failure_mode": "Missed statutory Open Negotiation or Federal IDR initiation deadlines or HIPAA breach",
+      "trigger": "Failing to file within strict federal No Surprises Act business-day windows or handling PHI without a signed Business Associate Agreement (BAA)",
+      "impact": "Permanent forfeiture of IDR arbitration eligibility on expired claims or HIPAA compliance penalties",
+      "detection_metric": "mandatory BAA execution before EDI ingestion and automated pre-deadline statutory alerts",
+      "fallback": "Enforce HIPAA-compliant encrypted EDI pipelines with signed BAAs and fall back to longer-window ERISA administrative appeals when IDR windows have lapsed",
+      "play_id": "hospital_lien_medical_receivables_arbitrage",
+      "play_name": "Out-of-Network Medical Claim & ERISA Appeal Contingency Recovery",
+      "track_id": "track_1"
+    },
+    {
+      "detection_metric": "Percentage of contracts with outcome-linked compensation, unauthorized legal-decision exceptions, jurisdictional licensing gaps, and record requests missing verified authority.",
+      "failure_mode": "An administrative services arrangement drifts into prohibited fee sharing, paid recommendations, unauthorized legal practice, or unauthorized health-record access.",
+      "fallback": "Suspend the affected activity, refer legal decisions to licensed counsel, correct pricing and marketing under ethics review, restrict improperly obtained records, and resume only services supported by valid contracts, permissions, and jurisdictional authority.",
+      "impact": "The law firm and operator face disciplinary, licensing, privacy, contractual, and collection exposure, while affected records and invoices may require remediation.",
+      "trigger": "Compensation becomes settlement-linked, marketing promises legal outcomes, staff make legal eligibility decisions, Arizona licensing is treated as nationwide permission, or records are requested without a valid authority pathway.",
+      "play_id": "aba_compliant_law_firm_mso_and_hitech_emr_triage",
+      "play_name": "Rule 5.4-Aligned Law-Firm MSO and Patient-Directed Electronic-Records Triage Desk",
+      "track_id": "track_1"
+    },
+    {
+      "failure_mode": "Portal rate-limiting or CAPTCHA gating",
+      "trigger": "High-frequency automated polling against county or agency web portals",
+      "impact": "Delayed lead ingestion or temporary IP block on target registry",
+      "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
+      "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues",
+      "play_id": "public_record_api_intelligence",
+      "play_name": "Public-Record & API Intelligence",
+      "track_id": "track_1"
+    },
+    {
+      "failure_mode": "Tenant-wide outbound throttling or domain-footprint blacklisting (Spamhaus DBL)",
+      "trigger": "Placing too many domains inside a single tenant, embedding tracking pixels, or exceeding 30 sends/day per mailbox",
+      "impact": "Tenant suspension or domain-level spam-folder routing",
+      "detection_metric": "Daily seed-list inbox placement and bounce rate",
+      "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap",
+      "play_id": "multi_inbox_free_workspace_outbound_clusters",
+      "play_name": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure",
+      "track_id": "track_2"
+    },
+    {
+      "failure_mode": "UDRP trademark complaint, DMCA notice, or false-advertising cease-and-desist",
+      "trigger": "Impersonating competitor login pages, using trademarked logos deceptively, or publishing fabricated competitor pricing",
+      "impact": "Page takedown demand or affiliate partner account review",
+      "detection_metric": "Quarterly pricing fact-check audit log and legal/compliance inbox alerts",
+      "fallback": "Rely strictly on nominative fair use (text-only brand names, timestamped public pricing citations, and zero logo spoofing)",
+      "play_id": "competitor_intent_comparison_hijacking",
+      "play_name": "Programmatic 'Alternative To / Pricing / Cancel' Intent Hijacking",
+      "track_id": "track_2"
+    }
+  ]
+}

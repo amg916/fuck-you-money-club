@@ -1,0 +1,232 @@
+{
+  "volume_id": "vol-050-tribal-8a-sole-source-govcon",
+  "volume_slug": "vol-050-tribal-8a-sole-source-govcon",
+  "volume_number": 50,
+  "site_ui": {
+    "cover": [
+      "TRIBAL 8(A)",
+      "& BUY INDIAN",
+      "SOLE-SOURCE"
+    ],
+    "deck": [
+      "HOW 192 PRACTITIONERS WIN UNCOMPETED 8(A) DIRECT AWARDS UNDER THE $4M GOODS AND SERVICES AND $6.5M MANUFACTURING CEILINGS",
+      "ELIGIBILITY SCREENS, TRIBAL AND ANC ENTERPRISE STRUCTURES, MENTOR-PROTEGE JOINT VENTURES, SUBCONTRACTING LIMITS, AND PROTEST DEFENSE"
+    ],
+    "lead": "Twelve chapters of verbatim practitioner testimony on getting through the 8(a) door, finding the contracting officers who actually sole source, and building the tribal, ANC, Native Hawaiian organization, and mentor-protege structures that carry uncompeted federal awards.",
+    "summary": "All twelve chapters synthesize 192 verbatim YouTube practitioner testimonies, each carried with timestamped inline attribution to the speaker and video that produced it. Nothing is paraphrased into authority: the net worth thresholds, the 90-day SBA decision clock, the $8.6 billion in FY22 8(a) sole source obligations, and the Q4 concentration patterns are all reported as attributed practitioner claims with the timestamp attached.",
+    "chapters": [
+      "Getting Through the 8(a) Door: Eligibility, Application, and Staying Compliant",
+      "Working the 8(a) Direct Award: Finding the Officers Who Sole Source",
+      "Justification and Approval: Building the Record for an Uncompeted Award",
+      "Alaska Native Corporations, Tribes, and Native Hawaiian Organizations",
+      "Buy Indian Act Preference and Tribal Enterprise Development",
+      "The SBA Mentor-Protégé Program: Agreement, Approval, and What It Buys You",
+      "Mentor-Protégé and Joint Ventures",
+      "Inside the Agreement: Control, Accounting, and Exit Terms for Partnerships",
+      "Limitations on Subcontracting and the Ostensible Subcontractor Trap",
+      "Protests, Audits, and Suspensions: When the Award Gets Challenged",
+      "Defense Contracting Rules: The DFARS Parts That Decide the Deal",
+      "NAICS Codes and the Capability Statement"
+    ],
+    "flow": [
+      [
+        "QUALIFY",
+        "Run the arithmetic before the narrative: majority unconditional direct ownership, a working owner rather than a figurehead, and both the social and economic case resting on the same shareholder, with personal net worth below $250,000 to obtain and $750,000 to maintain plus the income and total-asset ceilings."
+      ],
+      [
+        "FILE",
+        "Copy out 13 CFR part 124 and read it before paying any consultant, hire the application firm from outside Washington DC, Virginia and Maryland where rates run higher, scrub anything that reads as a shortcut, and budget for follow-up because reviewers come back with questions almost every time."
+      ],
+      [
+        "WAIT AND WORK",
+        "SBA holds up to 90 days to decide once the package is complete and the nine-year clock starts at approval, not submission, so knock on doors at agencies that buy your services while the file sits in the pipeline and aim the effort at the next fiscal year."
+      ],
+      [
+        "TARGET",
+        "Pull award history from USAspending and FPDS to find the officers who already sole sourced, read every FPDS help page rather than trusting a single filter, use keywords instead of fixating on codes, and reach the buyer before the requirement is written."
+      ],
+      [
+        "CAPTURE",
+        "Negotiate under the direct-award thresholds where no rule of two, no prior market research, no justification and approval, and no public posting apply, push the offer letter through the agency for SBA offer and acceptance, and answer sources sought and RFIs as the lighter lift that opens the conversation."
+      ],
+      [
+        "HOLD",
+        "Carry the structure through performance: limitations on subcontracting and ostensible subcontractor exposure, mentor-protege and joint venture control, accounting and exit terms, DFARS obligations, annual compliance filings, the six-month reporting of consultant payments, and readiness for protest, audit, or suspension."
+      ]
+    ]
+  },
+  "parent_brand": "THE FUCK YOU MONEY CLUB",
+  "book_series": "THE BIG MONEY PLAYBOOKS",
+  "tagline": "Big Money. Small Teams. No Bullshit.",
+  "title": "TRIBAL SUPER-8(A) & BUY INDIAN SOLE-SOURCE GOVCON ARBITRAGE",
+  "subtitle": "Certify once, then work the uncompeted lane - 8(a) direct awards with no rule of two, entity-owned tribal sole source with no dollar ceiling, Buy Indian preference that never expires, the Indian Incentive Program rebate for primes, mentor-protege joint ventures that exempt a large partner from the size standard, and the self-performance, justification, and data-call discipline that keeps the award after it is signed",
+  "chapter_count": 12,
+  "total_word_count": 80768,
+  "expert_youtube_link_count": 246,
+  "min_expert_youtube_links_required": 150,
+  "target_expert_youtube_links": "150-200+",
+  "min_expert_youtube_links_per_chapter": 12,
+  "rating_system": "Money-to-Manpower Score",
+  "composite_score": 91,
+  "formats": [
+    "8.5×11 Executive Digital PDF",
+    "6×9 Print Edition",
+    "Reflowable EPUB 3.0"
+  ],
+  "isbn": null,
+  "publication_status": "approved_master",
+  "public_deploy_approved": false,
+  "paid_sales_approved": false,
+  "updated_at": "2026-11-28T15:42:26Z",
+  "provenance_verification": {
+    "volume_id": "vol-050-tribal-8a-sole-source-govcon",
+    "passed": true,
+    "verifier_revision": "21acdb21992419b4",
+    "corpus_sha256": "43f22b650e1d0d46b2bf86f2356b6d39be67729e267737c1d1c20e78f3f237ff",
+    "content_sha256": "27887307ed2c2f55d5d7c16a54919628ceb969434fe5b4c2aee1189bf8374dd2",
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 752,
+    "verified_counts": {
+      "executive_summary": 12,
+      "pull_quotes": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 120,
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 50,
+      "sops": 13,
+      "source_citations": 254,
+      "operator_plays": 12,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
+    },
+    "claim_ledger_sha256": "c223b878e4981bd1f489968d11100739c1437abbd5420b7c0634211616a52982",
+    "sample_claim_records": [
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "I'm going to tell you that at least fifty or more percent probably much more than fifty percent has zero sales through t",
+        "references": [
+          {
+            "channel": "How To Sell To & Win Federal Government Contracts",
+            "video_id": "ULl9G3LwXTA",
+            "cited_sec": 775,
+            "ceil_bound": 1214,
+            "lexical_overlap": 11,
+            "supported_tokens": [
+              "business",
+              "fifty",
+              "going",
+              "least",
+              "much",
+              "percent",
+              "probably",
+              "sal"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "So you should apply for the 8(a) program in my opinion ideally once you have won your first one to three contracts and t",
+        "references": [
+          {
+            "channel": "GovKidMethod",
+            "video_id": "6r8OJJeJajY",
+            "cited_sec": 502,
+            "ceil_bound": 831,
+            "lexical_overlap": 15,
+            "supported_tokens": [
+              "against",
+              "apply",
+              "contract",
+              "contracte",
+              "contracts",
+              "first",
+              "ideally",
+              "once"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Marketing strategies entrepreneurs need to win government contracts with my SBA 8(a) and WOSB guide.",
+        "references": [
+          {
+            "channel": "Diamond Hunter Enterprises",
+            "video_id": "ccgO72TGJYU",
+            "cited_sec": 60,
+            "ceil_bound": 1333,
+            "lexical_overlap": 9,
+            "supported_tokens": [
+              "contract",
+              "contracte",
+              "contracts",
+              "government",
+              "market",
+              "markete",
+              "marketing",
+              "need"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Is the SBA 8(a) program race-based contracting? Here is a contracting officer's analysis.",
+        "references": [
+          {
+            "channel": "Acquisition Pro Tips",
+            "video_id": "xSjvvOsYJO8",
+            "cited_sec": 45,
+            "ceil_bound": 1603,
+            "lexical_overlap": 8,
+            "supported_tokens": [
+              "analysi",
+              "analysie",
+              "analysis",
+              "contract",
+              "contracte",
+              "contracting",
+              "officer",
+              "program"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Which is the best government small business certification: SDVOSB, WOSB, 8(a), or HUBZone?",
+        "references": [
+          {
+            "channel": "FedAccess",
+            "video_id": "LSP7O-6YuWs",
+            "cited_sec": 30,
+            "ceil_bound": 519,
+            "lexical_overlap": 6,
+            "supported_tokens": [
+              "best",
+              "business",
+              "certification",
+              "government",
+              "hubzone",
+              "small"
+            ]
+          }
+        ]
+      }
+    ],
+    "builder_source_sha256": "648dc5cc4f273e8f02e0d76e"
+  }
+}

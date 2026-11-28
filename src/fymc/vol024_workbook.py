@@ -495,9 +495,9 @@ def build_volume_024_workbook() -> dict:
                                        'status, and state plainly whether the parcel clears the '
                                        'minimum-size rule or should be eliminated before more research '
                                        'time is spent.',
-                             'example': 'Lot measures 0.08 acre, below the rule to skip anything under 0.1 '
+                             'example': 'Lot sits below the 0.1 acre floor, triggering the rule to skip anything under 0.1 '
                                         'acre and to call the HOA before bidding [Tax Sale Secrets — '
-                                        'GxMaS0YFT1Y @ 00:46:21]. A second candidate is landlocked, and '
+                                        'GxMaS0YFT1Y @ 00:48:20]. A second candidate is landlocked, and '
                                         'landlocked parcels are among the first eliminated even when cheap '
                                         'because of the use factor [Tax Sale Secrets — RgLErVu5_Kk @ '
                                         '00:29:54]. Both parcels are struck from the list.'},

@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-047-ai-data-center-powered-land-and-bess-optioning",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "d8c0c9a4a422e82da2c55e36b54bd21b8a145b9fcd640ad59d9abe263bec1f4d",
-  "content_sha256": "d4fe85b06373a0364266c08e4e7f34a7df79b4e56de4b84e89ea71da7fcadc36",
-  "claim_ledger_sha256": "678be86996a990286fa2cc0e71f8907bf06d68b29a3dfa1485fc1472896732a7",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "d8c0c9a4a422e82da2c55e36b54bd21b8a145b9fcd640ad59d9abe263bec1f4d",
+  "content_sha256": "a003af83b507dc23b8d00bb42b834673c656db417314a67d2d8402e89d19cb64",
+  "claim_ledger_sha256": "faf40abcf9083a09b037aade9e466e03312e1cee5a8b1cfd95e8a1b28e03817f",
   "total_verified_elements": 709,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 215,
-    "operator_plays": 11,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -1232,8 +1215,8 @@
       "claim_sha256": "68266b50cc337864",
       "claim_excerpt": "On the landowner side, the numbers are just as specific. LandBridge's Capobianco signed the first data center lease at about $4,000 per acre for 30 to 40 years ",
       "claim_token_count": 131,
-      "max_lexical_overlap": 50,
-      "distinct_lexical_overlap": 85,
+      "max_lexical_overlap": 49,
+      "distinct_lexical_overlap": 84,
       "claim_dollars": [
         "1000",
         "2000",
@@ -1339,23 +1322,6 @@
             "could",
             "data",
             "first"
-          ]
-        },
-        {
-          "channel": "US Energy Weekly",
-          "video_id": "JwCWz91cMQc",
-          "cited_sec": 82,
-          "ceil_bound": 349,
-          "lexical_overlap": 50,
-          "supported_tokens": [
-            "000",
-            "250",
-            "above",
-            "acr",
-            "acre",
-            "acres",
-            "against",
-            "annual"
           ]
         }
       ]
@@ -11673,7 +11639,7 @@
       "claim_excerpt": "Speed now comes from software and staffing. At the ESIG workshop, SPP's Swerzik credited the GridUnity-built SIMS with about 50% time savings and SUGAR 2 with a",
       "claim_token_count": 166,
       "max_lexical_overlap": 50,
-      "distinct_lexical_overlap": 106,
+      "distinct_lexical_overlap": 96,
       "claim_dollars": [],
       "claim_pcts": [
         "20",
@@ -11769,23 +11735,6 @@
             "benchmarke",
             "benchmarking",
             "both"
-          ]
-        },
-        {
-          "channel": "Keentel Engineering",
-          "video_id": "gGBYCEdn18o",
-          "cited_sec": 89,
-          "ceil_bound": 531,
-          "lexical_overlap": 31,
-          "supported_tokens": [
-            "200",
-            "agreement",
-            "before",
-            "cost",
-            "coste",
-            "costs",
-            "credit",
-            "credite"
           ]
         }
       ]
@@ -28892,7 +28841,7 @@
       "claim_excerpt": "On the medium-voltage side, BESS Engineer breaks the factory-built MV skid into five parts: the PCS, an LV cable link, a step-up transformer from roughly 400 to",
       "claim_token_count": 126,
       "max_lexical_overlap": 55,
-      "distinct_lexical_overlap": 90,
+      "distinct_lexical_overlap": 88,
       "claim_dollars": [],
       "claim_pcts": [
         "1",
@@ -28974,37 +28923,20 @@
           ]
         },
         {
-          "channel": "Inel Institute of Technology",
-          "video_id": "5K3HSEyhIng",
-          "cited_sec": 3239,
-          "ceil_bound": 4326,
-          "lexical_overlap": 22,
-          "supported_tokens": [
-            "batteri",
-            "batterie",
-            "batteries",
-            "battery",
-            "electronic",
-            "five",
-            "grid",
-            "no"
-          ]
-        },
-        {
-          "channel": "Inel Institute of Technology",
-          "video_id": "5K3HSEyhIng",
-          "cited_sec": 3610,
-          "ceil_bound": 4326,
-          "lexical_overlap": 27,
+          "channel": "Energy Institute, University of Texas at Austin",
+          "video_id": "HhLc8bnBSIo",
+          "cited_sec": 989,
+          "ceil_bound": 1728,
+          "lexical_overlap": 21,
           "supported_tokens": [
             "batteri",
             "batterie",
             "batteries",
             "battery",
             "cost",
-            "current",
-            "factory",
-            "grid"
+            "front",
+            "get",
+            "need"
           ]
         }
       ]
@@ -29017,7 +28949,7 @@
       "claim_excerpt": "The sharpest split runs straight through cell chemistry, and it is the first call a powered-land operator has to settle before ordering containers. Paul, speaki",
       "claim_token_count": 164,
       "max_lexical_overlap": 57,
-      "distinct_lexical_overlap": 96,
+      "distinct_lexical_overlap": 90,
       "claim_dollars": [],
       "claim_pcts": [
         "80"
@@ -29090,23 +29022,6 @@
             "currently",
             "cycle",
             "discharge"
-          ]
-        },
-        {
-          "channel": "US Energy Weekly",
-          "video_id": "sxulqIJRZrM",
-          "cited_sec": 133,
-          "ceil_bound": 299,
-          "lexical_overlap": 30,
-          "supported_tokens": [
-            "before",
-            "call",
-            "capacity",
-            "cost",
-            "currently",
-            "cycle",
-            "expensive",
-            "first"
           ]
         }
       ]
@@ -31696,18 +31611,19 @@
           ]
         },
         {
-          "channel": "The Land Department Podcast",
-          "video_id": "bWbMkkvRPWI",
-          "cited_sec": 1110,
-          "ceil_bound": 2933,
-          "lexical_overlap": 6,
+          "channel": "Solar Grid Check",
+          "video_id": "9mZg--94z1I",
+          "cited_sec": 258,
+          "ceil_bound": 411,
+          "lexical_overlap": 7,
           "supported_tokens": [
-            "built",
+            "cable",
+            "connection",
             "cost",
-            "coste",
-            "costs",
             "energy",
-            "project"
+            "project",
+            "sit",
+            "within"
           ]
         }
       ]
@@ -31786,7 +31702,7 @@
       "claim_excerpt": "Every developer who has actually built storage starts from the same place: distance to the point of connection decides the deal before anything else does. Franc",
       "claim_token_count": 148,
       "max_lexical_overlap": 41,
-      "distinct_lexical_overlap": 74,
+      "distinct_lexical_overlap": 71,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [
@@ -31859,23 +31775,6 @@
             "does",
             "five",
             "good"
-          ]
-        },
-        {
-          "channel": "Regen",
-          "video_id": "Zmu3gs7y51A",
-          "cited_sec": 1544,
-          "ceil_bound": 2731,
-          "lexical_overlap": 23,
-          "supported_tokens": [
-            "200",
-            "already",
-            "back",
-            "been",
-            "consent",
-            "consente",
-            "consented",
-            "deal"
           ]
         }
       ]
@@ -32066,7 +31965,7 @@
       "claim_excerpt": "The land math is tight and specific. Sean Daly's 850 MW / roughly 1.7 GWh Acacia project near Sydney sits on about 32 acres, around 50 MWh per acre, which Daly ",
       "claim_token_count": 119,
       "max_lexical_overlap": 40,
-      "distinct_lexical_overlap": 68,
+      "distinct_lexical_overlap": 64,
       "claim_dollars": [],
       "claim_pcts": [
         "5",
@@ -32161,23 +32060,6 @@
             "full",
             "project",
             "side"
-          ]
-        },
-        {
-          "channel": "The Land Department Podcast",
-          "video_id": "bWbMkkvRPWI",
-          "cited_sec": 595,
-          "ceil_bound": 2933,
-          "lexical_overlap": 26,
-          "supported_tokens": [
-            "100",
-            "acr",
-            "acre",
-            "acres",
-            "around",
-            "container",
-            "density",
-            "efficiency"
           ]
         }
       ]
@@ -32397,7 +32279,7 @@
       "claim_excerpt": "The sharpest split is where to plant the battery. Francis Nicholson of Harmony Energy runs a hard proximity rule: Harmony only pursues sites within about 1 km o",
       "claim_token_count": 157,
       "max_lexical_overlap": 45,
-      "distinct_lexical_overlap": 84,
+      "distinct_lexical_overlap": 88,
       "claim_dollars": [
         "1"
       ],
@@ -32476,20 +32358,20 @@
           ]
         },
         {
-          "channel": "The Land Department Podcast",
-          "video_id": "bWbMkkvRPWI",
-          "cited_sec": 1036,
-          "ceil_bound": 2933,
-          "lexical_overlap": 18,
+          "channel": "Solar Grid Check",
+          "video_id": "9mZg--94z1I",
+          "cited_sec": 192,
+          "ceil_bound": 411,
+          "lexical_overlap": 29,
           "supported_tokens": [
-            "around",
+            "batteri",
+            "batterie",
+            "batteries",
             "battery",
-            "built",
             "buy",
-            "charge",
-            "close",
-            "energy",
-            "number"
+            "cable",
+            "connection",
+            "developer"
           ]
         }
       ]
@@ -32987,7 +32869,7 @@
       "claim_excerpt": "Storage operators across the UK, ERCOT, Australia and Poland agree that grid distance decides the deal. Harmony Energy only chases sites within about 1 km of th",
       "claim_token_count": 116,
       "max_lexical_overlap": 36,
-      "distinct_lexical_overlap": 43,
+      "distinct_lexical_overlap": 36,
       "claim_dollars": [],
       "claim_pcts": [
         "30",
@@ -33012,23 +32894,6 @@
             "battery",
             "before",
             "call"
-          ]
-        },
-        {
-          "channel": "Solar Grid Check",
-          "video_id": "9mZg--94z1I",
-          "cited_sec": 86,
-          "ceil_bound": 411,
-          "lexical_overlap": 35,
-          "supported_tokens": [
-            "000",
-            "100",
-            "acre",
-            "ancillary",
-            "anyth",
-            "anythe",
-            "anything",
-            "arbitrage"
           ]
         }
       ]
@@ -35608,23 +35473,6 @@
             "controll",
             "controlle"
           ]
-        },
-        {
-          "channel": "Volta Foundation",
-          "video_id": "7h6DABJ_xgs",
-          "cited_sec": 351,
-          "ceil_bound": 1926,
-          "lexical_overlap": 22,
-          "supported_tokens": [
-            "battery",
-            "center",
-            "data",
-            "draw",
-            "fault",
-            "frequency",
-            "grid",
-            "heavy"
-          ]
         }
       ]
     },
@@ -36327,23 +36175,6 @@
         {
           "channel": "Volta Foundation",
           "video_id": "7h6DABJ_xgs",
-          "cited_sec": 371,
-          "ceil_bound": 1926,
-          "lexical_overlap": 24,
-          "supported_tokens": [
-            "diesel",
-            "dips",
-            "force",
-            "genset",
-            "grid",
-            "interconnection",
-            "its",
-            "jump"
-          ]
-        },
-        {
-          "channel": "Volta Foundation",
-          "video_id": "7h6DABJ_xgs",
           "cited_sec": 1088,
           "ceil_bound": 1926,
           "lexical_overlap": 27,
@@ -36356,6 +36187,23 @@
             "flatten",
             "flattene",
             "grid"
+          ]
+        },
+        {
+          "channel": "Volta Foundation",
+          "video_id": "7h6DABJ_xgs",
+          "cited_sec": 371,
+          "ceil_bound": 1926,
+          "lexical_overlap": 24,
+          "supported_tokens": [
+            "diesel",
+            "dips",
+            "force",
+            "genset",
+            "grid",
+            "interconnection",
+            "its",
+            "jump"
           ]
         },
         {
@@ -41282,11 +41130,11 @@
       "index": 688,
       "category": "diagrams",
       "chapter_number": 5,
-      "claim_sha256": "04df0ecf1e16b425",
+      "claim_sha256": "88e8dd8f6a8f7f4a",
       "claim_excerpt": "Cost-of-Waiting Gate Before Committing to a Queue Position; The plug, not the panel or the chip, sets the clock; Median 2025 builds waited 61 months from reques",
-      "claim_token_count": 162,
+      "claim_token_count": 166,
       "max_lexical_overlap": 49,
-      "distinct_lexical_overlap": 76,
+      "distinct_lexical_overlap": 62,
       "claim_dollars": [
         "11000",
         "598000000",
@@ -41308,7 +41156,7 @@
           "video_id": "v5uOMJOzPbk",
           "cited_sec": 295,
           "ceil_bound": 531,
-          "lexical_overlap": 48,
+          "lexical_overlap": 49,
           "supported_tokens": [
             "2000",
             "2008",
@@ -41325,7 +41173,7 @@
           "video_id": "CDd-hsI3tKQ",
           "cited_sec": 254,
           "ceil_bound": 586,
-          "lexical_overlap": 38,
+          "lexical_overlap": 39,
           "supported_tokens": [
             "ahead",
             "berkeley",
@@ -41336,23 +41184,6 @@
             "connect",
             "cost"
           ]
-        },
-        {
-          "channel": "The Pharos Project",
-          "video_id": "Br7K7fGD4uk",
-          "cited_sec": 348,
-          "ceil_bound": 830,
-          "lexical_overlap": 49,
-          "supported_tokens": [
-            "000",
-            "2025",
-            "advance",
-            "balanc",
-            "balance",
-            "balancing",
-            "build",
-            "builde"
-          ]
         }
       ]
     },
@@ -41360,11 +41191,11 @@
       "index": 689,
       "category": "diagrams",
       "chapter_number": 11,
-      "claim_sha256": "54758852bf791985",
+      "claim_sha256": "21f5cf62640ff4cf",
       "claim_excerpt": "BESS at the Data Center Integration Team; Grid-forming storage as the price of interconnection, not an add-on; AI training loads jump 30-60% in milliseconds and",
-      "claim_token_count": 177,
+      "claim_token_count": 179,
       "max_lexical_overlap": 36,
-      "distinct_lexical_overlap": 71,
+      "distinct_lexical_overlap": 63,
       "claim_dollars": [],
       "claim_pcts": [
         "30",
@@ -41423,23 +41254,6 @@
             "dips",
             "flatten"
           ]
-        },
-        {
-          "channel": "Rand Simulation",
-          "video_id": "LBt7MoTnFFQ",
-          "cited_sec": 1637,
-          "ceil_bound": 2324,
-          "lexical_overlap": 15,
-          "supported_tokens": [
-            "add",
-            "before",
-            "design",
-            "function",
-            "intake",
-            "island",
-            "islande",
-            "islanding"
-          ]
         }
       ]
     },
@@ -41451,7 +41265,7 @@
       "claim_excerpt": "Interconnection Cost per kW Across Cluster Studies; Cost follows impact, not MW, and your costs are coupled to your neighbors; $0 to $2,700/kW across cited inte",
       "claim_token_count": 123,
       "max_lexical_overlap": 44,
-      "distinct_lexical_overlap": 63,
+      "distinct_lexical_overlap": 73,
       "claim_dollars": [
         "0",
         "100",
@@ -41524,6 +41338,23 @@
           ]
         },
         {
+          "channel": "US Energy Weekly",
+          "video_id": "JwCWz91cMQc",
+          "cited_sec": 161,
+          "ceil_bound": 349,
+          "lexical_overlap": 31,
+          "supported_tokens": [
+            "000",
+            "100",
+            "200",
+            "400",
+            "above",
+            "against",
+            "before",
+            "benchmark"
+          ]
+        },
+        {
           "channel": "Wattlore",
           "video_id": "CDd-hsI3tKQ",
           "cited_sec": 328,
@@ -41538,23 +41369,6 @@
             "equal",
             "estimat",
             "estimate"
-          ]
-        },
-        {
-          "channel": "Wattlore",
-          "video_id": "CDd-hsI3tKQ",
-          "cited_sec": 171,
-          "ceil_bound": 586,
-          "lexical_overlap": 21,
-          "supported_tokens": [
-            "compare",
-            "cost",
-            "coste",
-            "costs",
-            "follow",
-            "high",
-            "interconnection",
-            "likely"
           ]
         }
       ]
@@ -44811,23 +44625,6 @@
           ]
         },
         {
-          "channel": "Rand Simulation",
-          "video_id": "LBt7MoTnFFQ",
-          "cited_sec": 1605,
-          "ceil_bound": 2324,
-          "lexical_overlap": 12,
-          "supported_tokens": [
-            "ground",
-            "month",
-            "monthe",
-            "months",
-            "operate",
-            "point",
-            "pointe",
-            "points"
-          ]
-        },
-        {
           "channel": "Behind the Ordinary",
           "video_id": "s-MjCamBeVI",
           "cited_sec": 355,
@@ -44859,6 +44656,23 @@
             "monthe",
             "months",
             "operat"
+          ]
+        },
+        {
+          "channel": "Rand Simulation",
+          "video_id": "LBt7MoTnFFQ",
+          "cited_sec": 1605,
+          "ceil_bound": 2324,
+          "lexical_overlap": 12,
+          "supported_tokens": [
+            "ground",
+            "month",
+            "monthe",
+            "months",
+            "operate",
+            "point",
+            "pointe",
+            "points"
           ]
         },
         {

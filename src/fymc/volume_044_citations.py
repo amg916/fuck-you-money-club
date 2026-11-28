@@ -1725,11 +1725,15 @@ BASELINE_EXPERT_CITATIONS_BY_CHAPTER: dict[int, list[dict]] = {1: [{'author': 'I
       'markdown': '[01:00:17](https://www.youtube.com/watch?v=BwGDeEGn1Wg&t=3617s)',
       'relevance': 'Verbatim practitioner testimony from Chapter Q7.',
       'source_type': 'video_pro_tip',
-      'text': "Don't take the first CROSS hit.",
+      'text': 'In the Customs Rulings Online Search System, if you just search for an article by '
+              'a general name you may just take the first one, and I would caution against that — '
+              'read the ruling and identify how the characteristics align with your item.',
       'timestamp': 3617,
       'timestamp_label': '[01:00:17]',
       'timestamp_seconds': 3617,
-      'tip': "Don't take the first CROSS hit.",
+      'tip': 'In the Customs Rulings Online Search System, if you just search for an article by a '
+             'general name you may just take the first one, and I would caution against that — '
+             'read the ruling and identify how the characteristics align with your item.',
       'title': 'HTSUS Classification Webinar',
       'url': 'https://www.youtube.com/watch?v=BwGDeEGn1Wg&t=3617s',
       'video_id': 'BwGDeEGn1Wg'},
@@ -2338,18 +2342,20 @@ BASELINE_EXPERT_CITATIONS_BY_CHAPTER: dict[int, list[dict]] = {1: [{'author': 'I
      {'author': 'Montana World Trade Center',
       'channel': 'Montana World Trade Center',
       'epistemic_status': 'attributed_practitioner_claim',
-      'markdown': '[00:38:53](https://www.youtube.com/watch?v=xWFmdLRN9Ro&t=2333s)',
+      'markdown': '[00:44:44](https://www.youtube.com/watch?v=xWFmdLRN9Ro&t=2684s)',
       'relevance': 'Verbatim practitioner testimony from Chapter Q9.',
       'source_type': 'video_pro_tip',
-      'text': 'On $50M of imports with a $2M baseline duty, inverted tariff saves $800K, one-time '
-              'deferral $460K, weekly entry $187K, exports $100K, and scrap $60K.',
-      'timestamp': 2333,
-      'timestamp_label': '[00:38:53]',
-      'timestamp_seconds': 2333,
-      'tip': 'On $50M of imports with a $2M baseline duty, inverted tariff saves $800K, one-time '
-             'deferral $460K, weekly entry $187K, exports $100K, and scrap $60K.',
+      'text': 'In our hypothetical, the weekly entry benefit is generating about $187,000 '
+              'worth of savings, and the first year includes the one-time cash flow benefit '
+              'of $460,000.',
+      'timestamp': 2684,
+      'timestamp_label': '[00:44:44]',
+      'timestamp_seconds': 2684,
+      'tip': 'In our hypothetical, the weekly entry benefit is generating about $187,000 '
+             'worth of savings, and the first year includes the one-time cash flow benefit '
+             'of $460,000.',
       'title': 'Foreign Trade Zone training',
-      'url': 'https://www.youtube.com/watch?v=xWFmdLRN9Ro&t=2333s',
+      'url': 'https://www.youtube.com/watch?v=xWFmdLRN9Ro&t=2684s',
       'video_id': 'xWFmdLRN9Ro'},
      {'author': 'Brandon M. Young',
       'channel': 'Brandon M. Young',

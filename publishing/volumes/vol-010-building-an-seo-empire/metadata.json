@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:01Z",
+  "updated_at": "2026-11-28T14:58:17Z",
   "provenance_verification": {
     "volume_id": "vol-010-building-an-seo-empire",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "39871d81097c2a76214e5ad700483523eaca5d4ac1784200f4ce39f77a9f459e",
-    "content_sha256": "8a467e9ea828d3ddbc820df6d57f3ca337c1af2d10b5369bd02d05b1533964ee",
+    "content_sha256": "cf21f2f95d159b5591183c44c0da8a310fd4e4cc5a8420853bf00b2aa8043d18",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "d755747d1ac1c5dc7e595f54144d82eadc6f9ddd5aad49e6a52c7a938b710354",
+    "claim_ledger_sha256": "ee77747f9fd9eab370028908483e0a1db03117ccd20bdd26dcd8acb3dfc60bb2",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -228,6 +228,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "64ebbf9766ebdd28b517998e"
+    "builder_source_sha256": "3f9f3522dcaf7c6babe39e48"
   }
 }

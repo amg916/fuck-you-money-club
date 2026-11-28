@@ -61,7 +61,7 @@
   "title": "SELF-FUNDED HEALTH, PBM & WORKERS' COMP ARBITRAGE",
   "subtitle": "Surplus Splits, Laser Counters, Captive Pools, PBM Spread Audits, Medicare-Plus Pricing, Broker Pay Disclosure, Gag-Clause Attestations, and Workers' Comp Mod and Lien Recovery",
   "chapter_count": 12,
-  "total_word_count": 75665,
+  "total_word_count": 75657,
   "expert_youtube_link_count": 214,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:08Z",
+  "updated_at": "2026-11-28T15:32:04Z",
   "provenance_verification": {
     "volume_id": "vol-040-self-funded-erisa-pbm-and-workers-comp-arbitrage",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "c7c72826aab41cd825e4150e1777f29e0dea9a0c6ce3a99c59a6b6a4cc3e86df",
-    "content_sha256": "1ba2e55dabebf77f848e81038604c59f7e29c380dac7ad752b5d208b6aa51a84",
+    "content_sha256": "2056ba8a538ace0e48db71f2af27aab4e4abfc5db19dd355f266c575fa6372d1",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "35d63343cb85c23f5dc07f5d6469c62cc3380750de3d652cee00c347a36ec4b5",
+    "claim_ledger_sha256": "146473a97f51f433b0499ec70def431c27aaf7b572665f7525b5db02af123d7d",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "8428013e49ae7385d83d25b1"
+    "builder_source_sha256": "41c1bafca1ab3dc67f0d77b8"
   }
 }

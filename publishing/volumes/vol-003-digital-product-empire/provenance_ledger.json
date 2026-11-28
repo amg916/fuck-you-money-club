@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-003-digital-product-empire",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "1921594cae4766168f465044030d32f3cd4f1a63ade51aa4ec19130b73ac407e",
-  "content_sha256": "49654e735ae1294e98a4df7115a8fdf6aa47b772c2741a8bb7708a914d35a2d2",
-  "claim_ledger_sha256": "b2a1864e29034cdf17afd101624dca2100fa8f2266248ff13021ab78f64bbb2e",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "1921594cae4766168f465044030d32f3cd4f1a63ade51aa4ec19130b73ac407e",
+  "content_sha256": "b21f67a9fe68cc5c52a18729cacecbdb48148270bf2db8147e1affd001b4f6e8",
+  "claim_ledger_sha256": "eeecbfcc95d8bfe5364a3e931ba1fc4a673a499faf27acd005c2f4d49288b48e",
   "total_verified_elements": 700,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 192,
-    "operator_plays": 25,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -34460,8 +34443,8 @@
       "claim_sha256": "28de515dae48aeaf",
       "claim_excerpt": "Clay's Instagram experiment exposes the gap between producing assets and getting traction. The first horoscope video received about 400 views, and it took 17 up",
       "claim_token_count": 140,
-      "max_lexical_overlap": 61,
-      "distinct_lexical_overlap": 79,
+      "max_lexical_overlap": 60,
+      "distinct_lexical_overlap": 78,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [
@@ -34517,23 +34500,6 @@
             "ask",
             "before",
             "carry"
-          ]
-        },
-        {
-          "channel": "DIGITAL INCOME PROJECT",
-          "video_id": "h_KMRUYNThE",
-          "cited_sec": 372,
-          "ceil_bound": 778,
-          "lexical_overlap": 61,
-          "supported_tokens": [
-            "000",
-            "200",
-            "400",
-            "500",
-            "account",
-            "accounte",
-            "accounts",
-            "ask"
           ]
         }
       ]
@@ -37243,8 +37209,8 @@
       "claim_sha256": "1936451e84347d0d",
       "claim_excerpt": "\"Done-For-You Free Setup\" Concierge Funded by Free-Trial CPA Bounties; Advertising a complimentary 'Done-For-You Store / Funnel / CRM / Website Setup' service w",
       "claim_token_count": 238,
-      "max_lexical_overlap": 50,
-      "distinct_lexical_overlap": 77,
+      "max_lexical_overlap": 36,
+      "distinct_lexical_overlap": 50,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -37282,23 +37248,6 @@
             "hoste",
             "hosting"
           ]
-        },
-        {
-          "channel": "Richard Yu",
-          "video_id": "kxg_sn2vJm8",
-          "cited_sec": 582,
-          "ceil_bound": 823,
-          "lexical_overlap": 50,
-          "supported_tokens": [
-            "automatically",
-            "base",
-            "before",
-            "bill",
-            "bille",
-            "build",
-            "built",
-            "convert"
-          ]
         }
       ]
     },
@@ -37309,8 +37258,8 @@
       "claim_sha256": "713c12f167d4ab63",
       "claim_excerpt": "Regulated Sportsbook & Sweepstakes Sign-Up Promo Conversion (Player-2 Arbitrage); Operating a mathematical promo-conversion platform and 'Player-2' split-profit",
       "claim_token_count": 241,
-      "max_lexical_overlap": 30,
-      "distinct_lexical_overlap": 46,
+      "max_lexical_overlap": 28,
+      "distinct_lexical_overlap": 41,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -37333,20 +37282,20 @@
           ]
         },
         {
-          "channel": "Richard Yu",
-          "video_id": "cv0y7oCllek",
-          "cited_sec": 508,
-          "ceil_bound": 1489,
-          "lexical_overlap": 30,
+          "channel": "Alek",
+          "video_id": "T-gfoXzz8k8",
+          "cited_sec": 353,
+          "ceil_bound": 2189,
+          "lexical_overlap": 21,
           "supported_tokens": [
-            "account",
-            "accounte",
-            "accounts",
-            "claim",
-            "client",
-            "contract",
-            "contracte",
-            "contracts"
+            "allow",
+            "first",
+            "free",
+            "high",
+            "lock",
+            "locke",
+            "match",
+            "matche"
           ]
         }
       ]
@@ -37606,7 +37555,7 @@
       "claim_excerpt": "Connected TV (CTV) & Mobile App \"Made-for-Advertising\" (MFA) Programmatic Supply Arbitrage; Building fleets of 50–200 free utility, ambient-screensaver, public-",
       "claim_token_count": 275,
       "max_lexical_overlap": 22,
-      "distinct_lexical_overlap": 56,
+      "distinct_lexical_overlap": 48,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -37660,23 +37609,6 @@
             "channele",
             "channels",
             "cost"
-          ]
-        },
-        {
-          "channel": "Neil Patel",
-          "video_id": "dU4rWLHAcoo",
-          "cited_sec": 2084,
-          "ceil_bound": 3007,
-          "lexical_overlap": 18,
-          "supported_tokens": [
-            "500",
-            "ads",
-            "audience",
-            "automat",
-            "automate",
-            "automated",
-            "build",
-            "builde"
           ]
         },
         {
@@ -39014,7 +38946,7 @@
       "claim_excerpt": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus  . ",
       "claim_token_count": 68,
       "max_lexical_overlap": 20,
-      "distinct_lexical_overlap": 32,
+      "distinct_lexical_overlap": 33,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -39039,18 +38971,18 @@
         {
           "channel": "Daniel Fazio",
           "video_id": "By4MPc6yyFA",
-          "cited_sec": 1604,
+          "cited_sec": 1758,
           "ceil_bound": 2699,
-          "lexical_overlap": 14,
+          "lexical_overlap": 15,
           "supported_tokens": [
             "000",
             "100",
             "fee",
+            "margin",
             "model",
+            "modele",
             "month",
-            "monthe",
-            "months",
-            "point"
+            "monthe"
           ]
         },
         {

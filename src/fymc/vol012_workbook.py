@@ -523,7 +523,7 @@ def build_volume_012_workbook() -> dict:
                              'example': 'Marginomics runs a Monday days-out check, sells any machine idle '
                                         'for a full quarter, and banks a $4K monthly wear reserve '
                                         '[Marginomics — Lx3Lqgr9q3w @ 00:07:04]. My compact track loader '
-                                        'sat 94 days with no contract, so it goes to sale. Mr. Margins '
+                                        'sat idle for a full quarter with no contract, so it goes to sale. Mr. Margins '
                                         'warns that price-slashing to reach 80 percent is a trap [Mr. '
                                         'Margins — YzDJ7sPjIt0 @ 00:13:21].'},
                             {'name': 'owned_equipment_hourly_cost',

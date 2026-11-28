@@ -4201,7 +4201,7 @@
               "step": 4,
               "title": "Close Through Escrow and Binding Paper",
               "action": "Move from non-binding LOI to binding APA with a lawyer on retainer, and close through escrow.",
-              "detail": "Bengoechea always uses escrow via AIC Title or Aerospace Reports, usually splitting the fee, and says there is a way without escrow but does not recommend it [Alex Bengoechea — p6XXGAWrnB8 @ 00:21:23]. [Hudson Cosper — 4HgyBCSnkLE @ 00:14:53]"
+              "detail": "Bengoechea always uses escrow via AIC Title or Aerospace Reports, usually splitting the fee, and says there is a way without escrow but does not recommend it [Alex Bengoechea — p6XXGAWrnB8 @ 00:21:23]."
             }
           ]
         },
@@ -4647,7 +4647,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "d17f7952aa714051"
+      "revision": "48f9f8153495c391"
     },
     {
       "id": "Q7",
@@ -8623,7 +8623,7 @@
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 74759,
+  "total_word_count": 74753,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol011_high_ticket_brokerage_corpus.json.",
-  "updated_at": "2026-11-27T06:24:01Z"
+  "updated_at": "2026-11-28T14:59:10Z"
 }

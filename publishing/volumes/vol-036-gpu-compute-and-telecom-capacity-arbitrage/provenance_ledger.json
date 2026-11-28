@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-036-gpu-compute-and-telecom-capacity-arbitrage",
-  "verifier_revision": "32e1f3b225047757",
+  "passed": true,
+  "verifier_revision": "21acdb21992419b4",
   "corpus_sha256": "c08b616b9ea1a25051a1d57264e35dafa6a3de9138bffa3822846e4b770bd73a",
   "content_sha256": "33e188233eeeb5d25a0e20d5c6d3909c76d01a27aaa137b7706514c87975cad6",
   "claim_ledger_sha256": "3e6ee0ef208564032fcf579c12a724f8a0642fb2d8746a2446c03756e55b26e3",
-  "passed": true,
   "total_verified_elements": 709,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 211,
-    "operator_plays": 15,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,

@@ -200,7 +200,7 @@ CHAPTER_10 = {'id': 'Q10',
                               'Tormach vises that cracked at $300-400, a 12x8x2 granite plate because 6x6 '
                               "is 'almost unusable,' a $95 indicator kit, a $189.99 quiet compressor, and "
                               'a heater [BoQ7bHu0IZE @ 00:03:02]. Fusion 360 costs $85 a month; skip the '
-                              '$1,300 tool kit, since a $45 .177 drill runs about $6 at MSC and HSS '
+                              '$1,300 tool kit, since a $45 drill (177 diameter) runs about $6 at MSC and HSS '
                               'tooling totals $100-300 [BoQ7bHu0IZE @ 00:09:21]. Revenue starts on '
                               'Xometry: pass a test part, link the bank, and log payouts like $2,786.18 '
                               "and $656.75; the premium group 'requires you to do 15 jobs with a score of "

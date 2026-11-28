@@ -29,7 +29,7 @@ CHAPTER_7 = {'id': 'Q7',
                   'confidence': 'attributed_practitioner_claim',
                   'context': 'Tax Sale Secrets names useless land as the biggest risk and pairs this land '
                              'rule with calling the HOA before bidding.',
-                  'source': 'Tax Sale Secrets ([GxMaS0YFT1Y @ 00:46:21])'},
+                  'source': 'Tax Sale Secrets ([GxMaS0YFT1Y @ 00:48:20])'},
                  {'label': 'Valuation Accuracy Tolerance',
                   'metric': 'Valuation Accuracy Tolerance',
                   'value': 'Within plus or minus 10%; 1,800 sq ft home with $105k-$110k comps = $55-$62 '
@@ -382,7 +382,7 @@ CHAPTER_7 = {'id': 'Q7',
                                    'about 3%',
                                    'Useless land is the biggest risk, so avoid any parcel under 0.1 acre',
                                    'Tax Sale Secrets ([dI48opW6bWQ @ 00:13:35]); Tax Sale Secrets '
-                                   '([GxMaS0YFT1Y @ 00:46:21])'],
+                                   '([GxMaS0YFT1Y @ 00:48:20])'],
                                   ['Which value number anchors the max bid',
                                    'Trust the $107k assessor value over a $3.156M sale that likely covers '
                                    'a golf course',
@@ -425,7 +425,7 @@ CHAPTER_7 = {'id': 'Q7',
                               'bids that looked worth $25,000 but sit underwater half the year, making '
                               'them worthless. Tax Sale Secrets [dI48opW6bWQ @ 00:23:09] calls a $36 lien '
                               'on a 0.7 foot strip of land junk, and the same channel [GxMaS0YFT1Y @ '
-                              '00:46:21] names useless land the biggest risk, avoids anything under 0.1 '
+                              '00:48:20] names useless land the biggest risk, avoids anything under 0.1 '
                               'acre, and says to call the HOA before buying. Dustin Hahn [eJhR4GkZ7Qo @ '
                               '00:05:11] floats a buy-for-about-$50k, build-for-about-$800k play on the '
                               'Coconino parcel, but only after verifying the land is buildable, its '
@@ -477,7 +477,7 @@ CHAPTER_7 = {'id': 'Q7',
                                    'Avoid parcels under 0.1 acre and pay 10 cents on the dollar or less '
                                    'for over-the-counter land',
                                    'Jason Porter ([bnQAJL9-zo0 @ 00:01:27]); Tax Sale Secrets '
-                                   '([GxMaS0YFT1Y @ 00:46:21])'],
+                                   '([GxMaS0YFT1Y @ 00:48:20])'],
                                   ['Redemption wiping out the research effort',
                                    'Properties redeem right before the sale and 95 plus percent of liens '
                                    'redeem',
@@ -519,7 +519,7 @@ CHAPTER_7 = {'id': 'Q7',
                                      '00:00:17].',
                                      'Land checked for flooding, buildability and minimum size, skipping '
                                      'anything under 0.1 acre and calling the HOA [Tax Sale Secrets — '
-                                     'GxMaS0YFT1Y @ 00:46:21].',
+                                     'GxMaS0YFT1Y @ 00:48:20].',
                                      'Parcel re-confirmed on the county list right before the sale, owner '
                                      'name run through court records for government liens, and max bid '
                                      'fixed [Tax Sale Secrets — GxMaS0YFT1Y @ 00:05:41].']}}],
@@ -692,11 +692,11 @@ CHAPTER_7 = {'id': 'Q7',
                                '10 cents on the dollar or less for over-the-counter land.',
                        'tip': 'The biggest risk is useless land, so avoid parcels under 0.1 acre and pay '
                               '10 cents on the dollar or less for over-the-counter land.',
-                       'timestamp': 2781,
-                       'timestamp_seconds': 2781,
-                       'timestamp_label': '[00:46:21]',
-                       'url': 'https://www.youtube.com/watch?v=GxMaS0YFT1Y&t=2781s',
-                       'markdown': '[00:46:21](https://www.youtube.com/watch?v=GxMaS0YFT1Y&t=2781s)',
+                       'timestamp': 2900,
+                       'timestamp_seconds': 2900,
+                       'timestamp_label': '[00:48:20]',
+                       'url': 'https://www.youtube.com/watch?v=GxMaS0YFT1Y&t=2900s',
+                       'markdown': '[00:48:20](https://www.youtube.com/watch?v=GxMaS0YFT1Y&t=2900s)',
                        'epistemic_status': 'attributed_practitioner_claim',
                        'relevance': 'Verbatim practitioner testimony from Chapter Q7.'},
                       {'source_type': 'video_pro_tip',

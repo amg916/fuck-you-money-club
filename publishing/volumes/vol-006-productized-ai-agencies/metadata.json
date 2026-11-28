@@ -77,11 +77,11 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:00Z",
+  "updated_at": "2026-11-28T14:54:27Z",
   "provenance_verification": {
     "volume_id": "vol-006-productized-ai-agencies",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "affc6964db5d6846d5e2dff1b99396e6d157631c78e127bb089848b2ca341a75",
     "content_sha256": "0c73185b40ef68b607758232ec4cdcce40dffab727f72eb9aa1e1fff8b29f978",
     "check_timestamp_window": true,
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "68cfa1747e9f025a7fdf5c5e"
+    "builder_source_sha256": "aabaad2a43a611fa4f3ffb2f"
   }
 }

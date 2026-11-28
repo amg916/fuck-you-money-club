@@ -274,8 +274,8 @@ def build_volume_031_workbook() -> dict:
                                         'Black candidate and treat transmissions past 100,000-120,000 '
                                         'miles as a pending bill [The Startup Hub — aykNFM9361U @ '
                                         '00:07:20]. Operators buy used vehicles under the seven-year age '
-                                        'limit to stay eligible. My candidate: 2021 Suburban, 88,000 '
-                                        'miles, inspection booked, transmission record requested from '
+                                        'limit to stay eligible. Candidate Suburban sits under 100,000 '
+                                        'miles, with mechanic inspection booked and transmission record requested from '
                                         'seller.'},
                             {'name': 'nyc_plate_strategy',
                              'type': 'textarea',

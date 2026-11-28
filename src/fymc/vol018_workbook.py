@@ -43,7 +43,7 @@ def build_volume_018_workbook() -> dict:
                                        'volume screen: annual land sales count, active listings versus '
                                        'sold listings, and days on market. Note which small counties must '
                                        'be bundled with neighbors before a campaign launches.',
-                             'example': 'Ocala-area target county: 412 land sales last year, fewer active '
+                             'example': 'Ocala-area target county: over 200 land sales last year, fewer active '
                                         'listings than sold listings, and median days on market of 74, so '
                                         'it clears the 200-sale floor Thomas uses [Thomas | Land Flipping '
                                         '— ZfyoS572Kbk @ 00:52:56]. A smaller neighbor produced only 780 '

@@ -1,0 +1,234 @@
+{
+  "volume_id": "vol-054-igra-class-ii-slots-and-hub-spoke-gaming",
+  "volume_slug": "vol-054-igra-class-ii-slots-and-hub-spoke-gaming",
+  "volume_number": 54,
+  "site_ui": {
+    "cover": [
+      "CLASS II SLOTS",
+      "& HUB-SPOKE",
+      "TRIBAL GAMING"
+    ],
+    "deck": [
+      "BINGO-SERVER CABINETS, RED-SCREEN PATTERN PLAY, HISTORIC HORSE RACING TERMINALS, AND THE COMPACT TERMS THAT DECIDE WHAT GOES ON A TRIBAL FLOOR",
+      "LAB CERTIFICATION, COMMISSION LICENSING, PAM AND KIOSK STACKS, AND HUB-AND-SPOKE MOBILE WAGERING ROUTED TO TRIBAL LANDS"
+    ],
+    "lead": "One hundred ninety-two tribal gaming practitioners walk through what actually separates a Class II bingo aid from a Class III slot, how compacts, commissions and test labs gate every device, and how hub-and-spoke apps route mobile bets back to tribal servers.",
+    "summary": "All 12 chapters synthesize 192 verbatim YouTube practitioner testimonies, each carried with timestamped inline attribution to the speaker and source video. Nothing is paraphrased away from the record: every metric, pro-tip and operator gate traces to a named practitioner at a specific timestamp.",
+    "chapters": [
+      "IGRA, Sovereignty, and the Legal Classes of Indian Gaming",
+      "Inside the Bingo Machine: Class II Mechanics and Historic Horse Racing",
+      "Red Screens and Pattern Play: VGT, Aristocrat, and the Tribal Game Floor",
+      "NIGC, Tribal Gaming Commissions, and the Compliance Floor",
+      "Labs, RNGs, and Licenses: Certifying Games and Getting Approved to Operate",
+      "Compacts and Courts: Negotiating and Defending Tribal Gaming Authority",
+      "Florida's Hub-and-Spoke Experiment: The Seminole Compact and the Hard Rock App",
+      "The Tradeshow Circuit: IGA, G2E, and How Tribal Operators Source Technology",
+      "Casino & Sportsbook Economics",
+      "Gaming Dollars at Work and Exclusivity Under Pressure",
+      "Taking the Bet: Platforms, PAM, Kiosks, and the Books Operators Compete With",
+      "Prediction Markets, Sweepstakes, and the App-Driven Betting Boom"
+    ],
+    "flow": [
+      [
+        "CLASSIFY",
+        "Establish which federal class the device sits in before anything else: Class I ceremonial, Class II bingo aided or not aided by electronics played against other players, Class III the casino-style catch-all [Professor Slots — azm_LQQp5sM @ 00:02:55]."
+      ],
+      [
+        "AUTHORIZE",
+        "Clear the Class III gate stack — the state must permit that form of gaming, the Secretary must approve the Tribal-State Compact or procedures, and the Commission Chairman must approve the tribal ordinance [Professor Slots — azm_LQQp5sM @ 00:02:55]."
+      ],
+      [
+        "CERTIFY",
+        "Push the game through the lab and the regulator: confirm whether an RNG is even present, since Dave opens a VGT terminal and reports there is no random number generator inside it and Exacta says HHR pays strictly parimutuel [Gamble Smart — YueIyS1DasM @ 00:00:21], [HHRPH — Inzt605vnSI @ 00:02:58]."
+      ],
+      [
+        "SOURCE",
+        "Work the IGA and G2E floors to select cabinets and platforms, noting that vendors now convert their top titles so a tribe could populate your floor probably 98% with all those manufacturers [Indian Nations Gaming & Governance Program — EzPlItolQqk @ 00:51:16]."
+      ],
+      [
+        "DEPLOY",
+        "Network the bank and verify it live: scan for bingo machines showing an active bingo screen having the same pattern, and match first-column yellow numbers with the player beside you to prove you are in the same game [Professor Slots — wIkZ9w_t0rM @ 00:01:49], [Jackpot Judo — tSVdwvlf6ys @ 00:02:29]."
+      ],
+      [
+        "OPERATE",
+        "Model and audit at floor scale, never per cabinet, because the payback percentage is going to be in unison with every machine on the floor and casino wide, and budget recurring compact obligations such as a responsible-gaming commitment of no less than one quarter of one percent of adjusted slot revenues [Cowboy Slots — BlYkW5Bc3Cs @ 00:06:51], [Angela Sanchez — zv7kkVCWfcU @ 00:15:35]."
+      ]
+    ]
+  },
+  "parent_brand": "THE FUCK YOU MONEY CLUB",
+  "book_series": "THE BIG MONEY PLAYBOOKS",
+  "tagline": "Big Money. Small Teams. No Bullshit.",
+  "title": "TRIBAL CLASS II GAMING TECH & HUB-AND-SPOKE MOBILE GAMING",
+  "subtitle": "How practitioners read the three federal gaming classes, open the bingo server behind the reels, price compacts and lab certification, and build hub-and-spoke mobile wagering before prediction markets take the handle",
+  "chapter_count": 12,
+  "total_word_count": 78964,
+  "expert_youtube_link_count": 246,
+  "min_expert_youtube_links_required": 150,
+  "target_expert_youtube_links": "150-200+",
+  "min_expert_youtube_links_per_chapter": 12,
+  "rating_system": "Money-to-Manpower Score",
+  "composite_score": 86,
+  "formats": [
+    "8.5×11 Executive Digital PDF",
+    "6×9 Print Edition",
+    "Reflowable EPUB 3.0"
+  ],
+  "isbn": null,
+  "publication_status": "approved_master",
+  "public_deploy_approved": false,
+  "paid_sales_approved": false,
+  "updated_at": "2026-11-28T15:45:30Z",
+  "provenance_verification": {
+    "volume_id": "vol-054-igra-class-ii-slots-and-hub-spoke-gaming",
+    "passed": true,
+    "verifier_revision": "21acdb21992419b4",
+    "corpus_sha256": "6a5826df9924edb96b6d2cfc80003dd944e6b8fd1a365811da00fea0d078a3a2",
+    "content_sha256": "94d43f8d6d8a12e3bfbf8cc131ea5adb29775f86daa8df30fc194101f75ff5cb",
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 740,
+    "verified_counts": {
+      "executive_summary": 12,
+      "pull_quotes": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 120,
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 13,
+      "source_citations": 246,
+      "operator_plays": 10,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
+    },
+    "claim_ledger_sha256": "5d4a3b9939d4e024bed027cc1f64497c876c35ba3a6400f42fdaa8f7828eb702",
+    "sample_claim_records": [
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "27 out of the 31 u.s states with tribal casinos can offer class 3 gaming machines but much depends on the terms of the c",
+        "references": [
+          {
+            "channel": "Professor Slots",
+            "video_id": "wIkZ9w_t0rM",
+            "cited_sec": 38,
+            "ceil_bound": 180,
+            "lexical_overlap": 23,
+            "supported_tokens": [
+              "casino",
+              "casinoe",
+              "casinos",
+              "class",
+              "compact",
+              "depend",
+              "depende",
+              "depends"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Watch for bingo machines showing an active bingo screen having the same pattern.",
+        "references": [
+          {
+            "channel": "Professor Slots",
+            "video_id": "wIkZ9w_t0rM",
+            "cited_sec": 109,
+            "ceil_bound": 180,
+            "lexical_overlap": 14,
+            "supported_tokens": [
+              "active",
+              "bingo",
+              "hav",
+              "having",
+              "machin",
+              "machine",
+              "machines",
+              "pattern"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Let me say it again, a state was entitled to no revenue from Indian Gaming.",
+        "references": [
+          {
+            "channel": "Let's Talk Native TV",
+            "video_id": "x7O0Twq8jvk",
+            "cited_sec": 219,
+            "ceil_bound": 718,
+            "lexical_overlap": 11,
+            "supported_tokens": [
+              "again",
+              "entitl",
+              "entitle",
+              "entitled",
+              "gam",
+              "gaming",
+              "indian",
+              "no"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "In the first few years they were paying 18% of their slot drop to the state, in the next five to seven years they paid 2",
+        "references": [
+          {
+            "channel": "Let's Talk Native TV",
+            "video_id": "x7O0Twq8jvk",
+            "cited_sec": 513,
+            "ceil_bound": 718,
+            "lexical_overlap": 14,
+            "supported_tokens": [
+              "drop",
+              "few",
+              "first",
+              "five",
+              "next",
+              "paid",
+              "pay",
+              "paying"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "The Indian Gaming Regulatory Act sets the federal framework for gaming conducted on Indian lands.",
+        "references": [
+          {
+            "channel": "Quimbee",
+            "video_id": "rxP8n0jaJTg",
+            "cited_sec": 35,
+            "ceil_bound": 147,
+            "lexical_overlap": 8,
+            "supported_tokens": [
+              "act",
+              "federal",
+              "framework",
+              "gam",
+              "gaming",
+              "indian",
+              "land",
+              "regulatory"
+            ]
+          }
+        ]
+      }
+    ],
+    "builder_source_sha256": "10bddb720c9a3f5302e99cdc"
+  }
+}

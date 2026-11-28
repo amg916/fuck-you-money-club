@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-033-insurance-housing-and-rental-arbitrage",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "49822580cdface3ab1b528297ba6e4b1ee26ba26467e25cf20db276e7a2e2a00",
-  "content_sha256": "51950706ee2dc4cd933c45744af8745bfcb65e39331f4f25b40645f89986091d",
-  "claim_ledger_sha256": "9017bb8a2abff0d554fc8c33cfe1b0737af25740f022908d6a3a281efa98f181",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "49822580cdface3ab1b528297ba6e4b1ee26ba26467e25cf20db276e7a2e2a00",
+  "content_sha256": "2982a90584a9f6ec19fbcef567369c29d1fa0e2f9c2d27e2b8a8b1e53484b354",
+  "claim_ledger_sha256": "f837e5fd4b83e4984291f4dc25e737fea01694ec08459d495e977cfb163b6284",
   "total_verified_elements": 710,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 215,
-    "operator_plays": 12,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -8706,9 +8689,9 @@
       "chapter_number": 3,
       "claim_sha256": "32febd407fa1cb79",
       "claim_excerpt": "Payer-side practitioners agree ALE only moves when a covered loss makes the home uninhabitable, and it only pays the increase over normal living costs. United P",
-      "claim_token_count": 107,
+      "claim_token_count": 110,
       "max_lexical_overlap": 39,
-      "distinct_lexical_overlap": 60,
+      "distinct_lexical_overlap": 62,
       "claim_dollars": [
         "150",
         "1500",
@@ -8769,7 +8752,7 @@
           "video_id": "bPQqrGrXfiI",
           "cited_sec": 885,
           "ceil_bound": 3761,
-          "lexical_overlap": 26,
+          "lexical_overlap": 27,
           "supported_tokens": [
             "000",
             "150",
@@ -8782,20 +8765,20 @@
           ]
         },
         {
-          "channel": "Public Adjuster Show with Vince Perri",
-          "video_id": "ZQjrOy75-Ow",
-          "cited_sec": 542,
-          "ceil_bound": 935,
-          "lexical_overlap": 14,
+          "channel": "Crowley Insurance Agency, Inc",
+          "video_id": "TkI2Qak3r34",
+          "cited_sec": 107,
+          "ceil_bound": 241,
+          "lexical_overlap": 32,
           "supported_tokens": [
-            "adjustere",
-            "adjusters",
+            "actual",
             "cost",
             "coste",
             "costs",
-            "cover",
-            "covere",
-            "month"
+            "dwell",
+            "dwelle",
+            "dwelling",
+            "home"
           ]
         }
       ]
@@ -14374,7 +14357,7 @@
       "claim_excerpt": "Once the vocabulary is fixed, the operators agree the pitch lives or dies on two landlord fears. 360 BNB Solutions boils it down bluntly: “most landlords care a",
       "claim_token_count": 155,
       "max_lexical_overlap": 53,
-      "distinct_lexical_overlap": 100,
+      "distinct_lexical_overlap": 92,
       "claim_dollars": [],
       "claim_pcts": [
         "100"
@@ -14467,23 +14450,6 @@
             "like",
             "make",
             "manager"
-          ]
-        },
-        {
-          "channel": "Aurelio Licata",
-          "video_id": "Q3hSpjquUTE",
-          "cited_sec": 893,
-          "ceil_bound": 1320,
-          "lexical_overlap": 41,
-          "supported_tokens": [
-            "aren",
-            "both",
-            "care",
-            "conversation",
-            "down",
-            "even",
-            "going",
-            "great"
           ]
         }
       ]
@@ -15010,7 +14976,7 @@
       "claim_excerpt": "Property type is the second fault line, and it splits operators with real door counts. Richie Matthews calls single-family arbitrage a bad bet: $40,000 to $50,0",
       "claim_token_count": 168,
       "max_lexical_overlap": 50,
-      "distinct_lexical_overlap": 102,
+      "distinct_lexical_overlap": 98,
       "claim_dollars": [
         "40000",
         "50000"
@@ -15105,23 +15071,6 @@
             "call",
             "calle",
             "calls"
-          ]
-        },
-        {
-          "channel": "Vicsmanor",
-          "video_id": "obnSO0EuoMk",
-          "cited_sec": 1120,
-          "ceil_bound": 2033,
-          "lexical_overlap": 33,
-          "supported_tokens": [
-            "better",
-            "call",
-            "citi",
-            "citie",
-            "cities",
-            "contact",
-            "furnish",
-            "handle"
           ]
         },
         {
@@ -15576,7 +15525,7 @@
       "claim_excerpt": "Landlord-pitching operators converge on one rule: never lead with “Airbnb.” Aurelio Licata, Jorge Contreras, 360 BNB Solutions and Rafa Loza all pitch a “corpor",
       "claim_token_count": 132,
       "max_lexical_overlap": 33,
-      "distinct_lexical_overlap": 55,
+      "distinct_lexical_overlap": 49,
       "claim_dollars": [
         "15000",
         "2000",
@@ -15622,23 +15571,6 @@
             "clean",
             "cleane",
             "cleaning"
-          ]
-        },
-        {
-          "channel": "Aurelio Licata",
-          "video_id": "Q3hSpjquUTE",
-          "cited_sec": 893,
-          "ceil_bound": 1320,
-          "lexical_overlap": 28,
-          "supported_tokens": [
-            "airbnb",
-            "apartment",
-            "apartmente",
-            "apartments",
-            "capital",
-            "clear",
-            "family",
-            "landlord"
           ]
         }
       ]
@@ -22372,19 +22304,19 @@
         },
         {
           "channel": "Midterm Rental Consulting",
-          "video_id": "PLf1d4djjZw",
-          "cited_sec": 810,
-          "ceil_bound": 914,
-          "lexical_overlap": 18,
+          "video_id": "GC5LW4scQwo",
+          "cited_sec": 55,
+          "ceil_bound": 534,
+          "lexical_overlap": 24,
           "supported_tokens": [
-            "down",
-            "finder",
-            "foot",
+            "above",
+            "hour",
+            "last",
             "long",
-            "model",
-            "monthly",
-            "number",
-            "numbere"
+            "month",
+            "monthe",
+            "months",
+            "number"
           ]
         },
         {
@@ -28867,9 +28799,9 @@
       "chapter_number": 9,
       "claim_sha256": "e815c546e3a01874",
       "claim_excerpt": "The first fault line is whether the travel-nurse wave is still worth building around. Katie and Kelly of Landlord Diaries call the decline story a myth. They ar",
-      "claim_token_count": 131,
-      "max_lexical_overlap": 50,
-      "distinct_lexical_overlap": 91,
+      "claim_token_count": 134,
+      "max_lexical_overlap": 53,
+      "distinct_lexical_overlap": 86,
       "claim_dollars": [],
       "claim_pcts": [
         "1",
@@ -28888,7 +28820,7 @@
           "video_id": "XTn3a_-I1Rg",
           "cited_sec": 796,
           "ceil_bound": 2049,
-          "lexical_overlap": 50,
+          "lexical_overlap": 53,
           "supported_tokens": [
             "000",
             "1970",
@@ -28905,7 +28837,7 @@
           "video_id": "M846PBAG924",
           "cited_sec": 480,
           "ceil_bound": 592,
-          "lexical_overlap": 24,
+          "lexical_overlap": 27,
           "supported_tokens": [
             "airbnb",
             "around",
@@ -28914,7 +28846,7 @@
             "during",
             "finder",
             "first",
-            "house"
+            "furnish"
           ]
         },
         {
@@ -28922,7 +28854,7 @@
           "video_id": "VbsbBFnJvik",
           "cited_sec": 149,
           "ceil_bound": 710,
-          "lexical_overlap": 48,
+          "lexical_overlap": 51,
           "supported_tokens": [
             "000",
             "2018",
@@ -28939,7 +28871,7 @@
           "video_id": "QgsQcoW1DLs",
           "cited_sec": 585,
           "ceil_bound": 675,
-          "lexical_overlap": 20,
+          "lexical_overlap": 21,
           "supported_tokens": [
             "actually",
             "build",
@@ -28947,42 +28879,8 @@
             "building",
             "call",
             "finder",
-            "host",
-            "hoste"
-          ]
-        },
-        {
-          "channel": "Landlord Diaries - The Monthly Rentals Podcast",
-          "video_id": "XTn3a_-I1Rg",
-          "cited_sec": 277,
-          "ceil_bound": 2049,
-          "lexical_overlap": 27,
-          "supported_tokens": [
-            "airbnb",
-            "assume",
-            "book",
-            "booke",
-            "demand",
-            "finder",
-            "first",
+            "furnish",
             "host"
-          ]
-        },
-        {
-          "channel": "The Furnished Rental Strategist",
-          "video_id": "iMXOGF4Engc",
-          "cited_sec": 590,
-          "ceil_bound": 734,
-          "lexical_overlap": 37,
-          "supported_tokens": [
-            "000",
-            "500",
-            "airbnb",
-            "around",
-            "budget",
-            "build",
-            "center",
-            "demand"
           ]
         }
       ]
@@ -29198,7 +29096,7 @@
       "claim_excerpt": "Most firsthand losses start before the lease is signed. The Scrub Society panel catalogs fake ads, spoof ads priced 30 to 35% under market, and identity theft. ",
       "claim_token_count": 160,
       "max_lexical_overlap": 44,
-      "distinct_lexical_overlap": 93,
+      "distinct_lexical_overlap": 90,
       "claim_dollars": [],
       "claim_pcts": [
         "35"
@@ -29274,23 +29172,6 @@
             "contract",
             "day",
             "finder"
-          ]
-        },
-        {
-          "channel": "Jesse Vasquez",
-          "video_id": "QgsQcoW1DLs",
-          "cited_sec": 267,
-          "ceil_bound": 675,
-          "lexical_overlap": 28,
-          "supported_tokens": [
-            "actually",
-            "anyth",
-            "anythe",
-            "anything",
-            "back",
-            "day",
-            "does",
-            "get"
           ]
         }
       ]
@@ -29392,23 +29273,6 @@
           ]
         },
         {
-          "channel": "Landlord Diaries - The Monthly Rentals Podcast",
-          "video_id": "utDX2blYFMk",
-          "cited_sec": 1296,
-          "ceil_bound": 1956,
-          "lexical_overlap": 34,
-          "supported_tokens": [
-            "100",
-            "airbnb",
-            "average",
-            "chase",
-            "finder",
-            "four",
-            "hopkin",
-            "hopkine"
-          ]
-        },
-        {
           "channel": "The Furnished Rental Strategist",
           "video_id": "QgmxJy8KlCc",
           "cited_sec": 94,
@@ -29423,6 +29287,23 @@
             "during",
             "finder",
             "leas"
+          ]
+        },
+        {
+          "channel": "Landlord Diaries - The Monthly Rentals Podcast",
+          "video_id": "utDX2blYFMk",
+          "cited_sec": 1296,
+          "ceil_bound": 1956,
+          "lexical_overlap": 34,
+          "supported_tokens": [
+            "100",
+            "airbnb",
+            "average",
+            "chase",
+            "finder",
+            "four",
+            "hopkin",
+            "hopkine"
           ]
         },
         {
@@ -35479,7 +35360,7 @@
       "claim_excerpt": "Negotiation is a paper game. 60SecondLaw's sequence: send more written notice than the minimum by certified mail or email if the lease allows, keep paying rent ",
       "claim_token_count": 144,
       "max_lexical_overlap": 67,
-      "distinct_lexical_overlap": 114,
+      "distinct_lexical_overlap": 113,
       "claim_dollars": [
         "5"
       ],
@@ -35552,23 +35433,6 @@
             "check",
             "cover",
             "covere"
-          ]
-        },
-        {
-          "channel": "readingDlaw",
-          "video_id": "9mr0xXwbasA",
-          "cited_sec": 149,
-          "ceil_bound": 441,
-          "lexical_overlap": 39,
-          "supported_tokens": [
-            "agreement",
-            "before",
-            "condition",
-            "cover",
-            "covere",
-            "date",
-            "exit",
-            "fee"
           ]
         }
       ]
@@ -35741,23 +35605,6 @@
             "cover",
             "covere"
           ]
-        },
-        {
-          "channel": "60SecondLaw",
-          "video_id": "X_XeyY10oQE",
-          "cited_sec": 158,
-          "ceil_bound": 499,
-          "lexical_overlap": 52,
-          "supported_tokens": [
-            "amount",
-            "break",
-            "buyout",
-            "california",
-            "charge",
-            "claus",
-            "clause",
-            "clauses"
-          ]
         }
       ]
     },
@@ -35857,7 +35704,7 @@
       "claim_excerpt": "The fastest way to turn a move into a money disaster is to stop paying and disappear. 60SecondLaw lays out the damage: the landlord can send the debt to collect",
       "claim_token_count": 134,
       "max_lexical_overlap": 74,
-      "distinct_lexical_overlap": 101,
+      "distinct_lexical_overlap": 100,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -35928,23 +35775,6 @@
             "apartment",
             "ask",
             "back"
-          ]
-        },
-        {
-          "channel": "60SecondLaw",
-          "video_id": "X_XeyY10oQE",
-          "cited_sec": 264,
-          "ceil_bound": 499,
-          "lexical_overlap": 44,
-          "supported_tokens": [
-            "after",
-            "allow",
-            "allowe",
-            "amount",
-            "back",
-            "break",
-            "civil",
-            "cover"
           ]
         }
       ]
@@ -44422,7 +44252,7 @@
       "chapter_number": 0,
       "claim_sha256": "0f8c84243f13c950",
       "claim_excerpt": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus  . ",
-      "claim_token_count": 68,
+      "claim_token_count": 69,
       "max_lexical_overlap": 17,
       "distinct_lexical_overlap": 35,
       "claim_dollars": [],
@@ -44447,54 +44277,54 @@
           ]
         },
         {
-          "channel": "Official Success Formula",
-          "video_id": "NSyEBVGX02o",
-          "cited_sec": 3379,
-          "ceil_bound": 3906,
-          "lexical_overlap": 12,
+          "channel": "Colin Wright",
+          "video_id": "iwB0c3u7Gpo",
+          "cited_sec": 194,
+          "ceil_bound": 708,
+          "lexical_overlap": 16,
           "supported_tokens": [
-            "deal",
-            "fee",
-            "first",
-            "model",
-            "month",
-            "monthe",
-            "months",
-            "point"
-          ]
-        },
-        {
-          "channel": "Jesse Vasquez",
-          "video_id": "NTumQCcmf3s",
-          "cited_sec": 1522,
-          "ceil_bound": 2239,
-          "lexical_overlap": 11,
-          "supported_tokens": [
-            "around",
-            "base",
-            "factor",
-            "first",
-            "month",
-            "monthe",
-            "months",
-            "point"
-          ]
-        },
-        {
-          "channel": "Short Term Rental Secrets",
-          "video_id": "D63ppvOFpvk",
-          "cited_sec": 1982,
-          "ceil_bound": 2809,
-          "lexical_overlap": 11,
-          "supported_tokens": [
+            "000",
             "around",
             "capital",
+            "deal",
+            "first",
+            "margin",
+            "model",
+            "month"
+          ]
+        },
+        {
+          "channel": "Richie Matthews",
+          "video_id": "VtVf0h80q0w",
+          "cited_sec": 351,
+          "ceil_bound": 764,
+          "lexical_overlap": 16,
+          "supported_tokens": [
+            "000",
+            "deal",
             "first",
             "model",
             "month",
             "monthe",
             "months",
-            "point"
+            "net"
+          ]
+        },
+        {
+          "channel": "Short Term Sage - Airbnb, Vacation Rental Host",
+          "video_id": "z5rgPmF_Dm4",
+          "cited_sec": 1069,
+          "ceil_bound": 3295,
+          "lexical_overlap": 11,
+          "supported_tokens": [
+            "000",
+            "around",
+            "first",
+            "month",
+            "monthe",
+            "months",
+            "point",
+            "scal"
           ]
         },
         {

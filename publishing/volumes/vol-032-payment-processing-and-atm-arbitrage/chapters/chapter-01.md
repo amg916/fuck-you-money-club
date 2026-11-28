@@ -25,7 +25,7 @@ Every practitioner who sells for a living agrees the agent should not become the
 
 On debit regulation, the speakers line up on the baseline numbers even when they fight over the politics. All Things Money says the Durbin Amendment, passed in 2010 inside Dodd-Frank, capped debit interchange at 0.05% of the transaction plus 21 cents and an extra penny for fraud protection, applied only to banks with $10 billion or more in assets, and required issuing banks to use at least two unaffiliated networks so merchants can choose the most cost-effective path [F87ku5Df-mA @ 00:01:01]. CenturyPayments puts the before-and-after in plain terms: banks were charging retailers an average of 44 cents per debit transaction, collecting nearly $16 billion a year, and the cap that hit in October 2011 cut that to 21 cents [Jn1CXq7YPYs @ 00:00:50]. Kevin Von Holten at Cornerstone Advisors confirms the cliff from the issuer side, saying a bank crossing $10 billion watches blended debit interchange drop from roughly 38 or 39 cents to 21 cents [FwB1KshUr5A @ 00:00:19]. James Shepherd, an agent of North American Bank Card, frames the same math from the processor's ledger: the bank used to bill the processor about 1% plus 15 to 20 cents on a check card, and Durbin forced that down to 0.05% plus 21 cents [_5A2a4Vu7A8 @ 00:06:21].
 
-**The card-acceptance roster: who does what and where the money goes [Residual Builders — lubvPaxm55o @ 00:04:25]**
+**The card-acceptance roster: who does what and where the money goes [lubvPaxm55o @ 00:03:06]**
 
 | Player or Principle | Role Practitioners Describe | Money It Takes or Moves | Expert Source |
 | --- | --- | --- | --- |

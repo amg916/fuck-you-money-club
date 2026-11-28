@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Restoration operators agree that third-party administrators now sit between contractors and carriers. Jon Schoen says very few adjusters still work for insurers, and The DYOJO host puts the TPA share at upwards of 80% of claims. Programs such as Contractor Connection bundle 30 to 40 carriers, each requiring separate approval. They charge contractors a 5 to 10% fee and impose a preset, discounted price list with no markup. The street mechanics are dictated: a day-stamped report sets dehu and air-mover counts, a 3-day drying cap applies, Xactimate is mandatory and documentation is uploaded twice. David Smith says he never lost a documented dispute and that a program can hand over a $250,000 fire nobody chased. Brian Close counters that guaranteed work is not always profitable, and public adjusters attack preferred vendors as volume shops that shortchange policyholders. [Chris Zimmerman — esg8I0BJFLM @ 00:02:22] [-0hAYhkhJaw @ 00:04:45] [onSDIprTeAU @ 00:19:10] [The DYOJO (The DYOJO) — onSDIprTeAU @ 00:11:17]
+Restoration operators agree that third-party administrators now sit between contractors and carriers. Jon Schoen says very few adjusters still work for insurers, and The DYOJO host puts the TPA share at upwards of 80% of claims. Programs such as Contractor Connection bundle 30 to 40 carriers, each requiring separate approval. They charge contractors a 5 to 10% fee and impose a preset, discounted price list with no markup. The street mechanics are dictated: a day-stamped report sets dehu and air-mover counts, a 3-day drying cap applies, Xactimate is mandatory and documentation is uploaded twice. David Smith says he never lost a documented dispute and that a program can hand over a $250,000 fire nobody chased. Brian Close counters that guaranteed work is not always profitable, and public adjusters attack preferred vendors as volume shops that shortchange policyholders. [Chris Zimmerman — esg8I0BJFLM @ 00:02:22] [The DYOJO (The DYOJO) — onSDIprTeAU @ 00:11:17] [onSDIprTeAU @ 00:19:10]
 
 ### Key Metrics
 
@@ -70,7 +70,7 @@ The economics reward speed and volume rather than per-job margin. Schoen describ
    - Xactimate is mandatory and a second software may be needed. Train admin staff or sub the paperwork out, and use a CRM that auto-uploads where possible [Water Damage Restoration Coach - Jon Schoen — -0hAYhkhJaw @ 00:06:42].
 4. Place equipment to the report and document everything
    - Match dehu and air-mover counts to the program report and log daily readings.
-   - Do not set 45 dehus and 75 fans in two rooms you will not get paid for. Document the reason for every repair step regardless of who the end user is [The DYOJO (The DYOJO) — onSDIprTeAU @ 00:48:01]. [Water Damage Restoration Coach - Jon Schoen — -0hAYhkhJaw @ 00:12:25] [The DYOJO (The DYOJO) — onSDIprTeAU @ 00:46:13]
+   - Do not set 45 dehus and 75 fans in two rooms you will not get paid for. Document the reason for every repair step regardless of who the end user is [The DYOJO (The DYOJO) — onSDIprTeAU @ 00:48:01]. [Water Damage Restoration Coach - Jon Schoen — -0hAYhkhJaw @ 00:12:25]
 
 > **INSIDER PRO-TIPS — How program contractors get placed and stay placed**
 > 

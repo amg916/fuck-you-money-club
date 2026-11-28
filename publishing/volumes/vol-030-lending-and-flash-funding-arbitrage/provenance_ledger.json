@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-030-lending-and-flash-funding-arbitrage",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "ab132da845036892ad1c38907fc6532030c8eed3ef052a9d94517e123ca7cb22",
-  "content_sha256": "f575df2c461f7ea65cbd395272e077a7066818da0a137d9f4125aa20ed3deb22",
-  "claim_ledger_sha256": "d85dc1576623384a293be7883f56e081d439069a385ec3539620bcfde35b5c7a",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "ab132da845036892ad1c38907fc6532030c8eed3ef052a9d94517e123ca7cb22",
+  "content_sha256": "ef99b8af347f281b9354e336350b62f345c04e8a597068c214198c6603acba1b",
+  "claim_ledger_sha256": "c5a69980f78926c9451e4d71202029db1d49f60934b46fa9105ff20e5f2d3bfb",
   "total_verified_elements": 705,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 208,
-    "operator_plays": 14,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -28706,9 +28689,9 @@
       "chapter_number": 9,
       "claim_sha256": "0fb5482df945d690",
       "claim_excerpt": "Scaling breaks operators faster than bad deals do. Tiffany High ran 40 flips, then 165, then 300 across three years. High then watched the closing team shrink f",
-      "claim_token_count": 147,
-      "max_lexical_overlap": 48,
-      "distinct_lexical_overlap": 80,
+      "claim_token_count": 146,
+      "max_lexical_overlap": 47,
+      "distinct_lexical_overlap": 79,
       "claim_dollars": [
         "10000",
         "300000",
@@ -28727,16 +28710,16 @@
           "video_id": "9g6lYN-Aei0",
           "cited_sec": 1516,
           "ceil_bound": 2355,
-          "lexical_overlap": 37,
+          "lexical_overlap": 36,
           "supported_tokens": [
             "000",
             "300",
-            "capital",
             "close",
             "deal",
             "deale",
             "deals",
-            "don"
+            "don",
+            "down"
           ]
         },
         {
@@ -28744,16 +28727,16 @@
           "video_id": "UlOFHwYtg7E",
           "cited_sec": 189,
           "ceil_bound": 467,
-          "lexical_overlap": 36,
+          "lexical_overlap": 35,
           "supported_tokens": [
             "000",
             "500",
             "acquisition",
-            "capital",
             "compensation",
             "cost",
             "days",
-            "deal"
+            "deal",
+            "deale"
           ]
         },
         {
@@ -28778,16 +28761,16 @@
           "video_id": "1UWrNExO1Ak",
           "cited_sec": 192,
           "ceil_bound": 1334,
-          "lexical_overlap": 35,
+          "lexical_overlap": 34,
           "supported_tokens": [
-            "capital",
             "close",
             "credit",
             "deal",
             "deale",
             "deals",
             "direct",
-            "don"
+            "don",
+            "down"
           ]
         },
         {
@@ -28795,33 +28778,33 @@
           "video_id": "UlOFHwYtg7E",
           "cited_sec": 309,
           "ceil_bound": 467,
-          "lexical_overlap": 48,
+          "lexical_overlap": 47,
           "supported_tokens": [
             "000",
             "500",
             "acquisition",
-            "capital",
             "clos",
             "close",
             "closing",
-            "comp"
+            "comp",
+            "compensation"
           ]
         },
         {
-          "channel": "Pace Morby",
-          "video_id": "UtlUmrdNU8Y",
-          "cited_sec": 212,
-          "ceil_bound": 485,
+          "channel": "Vertical Capital",
+          "video_id": "5a6OhvT6Dcw",
+          "cited_sec": 1086,
+          "ceil_bound": 1195,
           "lexical_overlap": 26,
           "supported_tokens": [
             "000",
-            "capital",
-            "days",
+            "500",
+            "clos",
+            "close",
+            "closing",
+            "cost",
             "deal",
-            "deale",
-            "deals",
-            "don",
-            "enough"
+            "deale"
           ]
         },
         {

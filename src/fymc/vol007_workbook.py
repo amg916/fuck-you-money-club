@@ -563,7 +563,7 @@ def build_volume_007_workbook() -> dict:
                                        'Keep the data sheet in front of you so you never land on the wrong '
                                        'name mid-call.',
                              'example': 'Opener: This is regarding a dormant account from First Valley '
-                                        'Bank tied to 412 Elm Street, dormant since 2016, about $1,158 '
+                                        'Bank tied to Elm Street, dormant since 2016, about $1,158 '
                                         'held by the state; the file was assigned to me, and it is 10% '
                                         'with no upfront cost. Church credits the data with saving every '
                                         'call [Surplus Institute / David Church / Unclaimed Funds — '

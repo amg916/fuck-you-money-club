@@ -1,0 +1,567 @@
+{
+  "candidate_number": 51,
+  "slug": "tribal-sovereign-lending,-fintech-rails-&-captive-insurance",
+  "title": "Tribal Sovereign Lending, Fintech Rails & Captive Insurance",
+  "category": "Sovereign fintech & payment rails",
+  "production_stage": "approved_master",
+  "scores": {
+    "revenue_potential": 25,
+    "profit_margin_potential": 22,
+    "team_efficiency": 19,
+    "startup_accessibility": 11,
+    "automation_potential": 13
+  },
+  "dimension_max": {
+    "revenue_potential": 25,
+    "profit_margin_potential": 25,
+    "team_efficiency": 20,
+    "startup_accessibility": 15,
+    "automation_potential": 15
+  },
+  "total_score": 90,
+  "tier_label": "Elite Small-Team Cash Machine",
+  "evidence_confidence": "High",
+  "uncertainty_band": "±3 pts",
+  "uncertainty_bounds": {
+    "low": 87,
+    "high": 93
+  },
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [CB Insights — AJ5sQzobiqs @ 00:04:27]. [Mr. Finance Insider — TMjGOWZDgY0 @ 00:04:34] [Canadian Lenders Association — v8LiuErO4go @ 00:28:07] [Toby Mathis Esq | Tax Planning & Asset Protection — Javsvxu4-9Y @ 00:18:59] [Plaid — EqDA5J4mM68 @ 00:04:48] [Custom Accounting CPA — kHunRhH725w @ 00:04:41]",
+  "score_rationale": {
+    "revenue_potential": "Revenue Potential: 25/25. Retained fee band $150,000–$1,250,000 USD/yr (gross $150,000–$1,250,000 USD/yr at 100% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 22/25. Net margin band 24–44% (24–44% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (1 FT + 3 contractors).",
+    "startup_accessibility": "Startup Accessibility: 11/15. Startup capital $20,000–$80,000 USD with 2–7 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 88%."
+  },
+  "economics": {
+    "gross_revenue_range": "$150,000–$1,250,000 USD annually",
+    "retained_revenue_range": "$150,000–$1,250,000 USD annually",
+    "retained_share": 1.0,
+    "net_profit_margin_range": "24–44%",
+    "retained_profit_margin_range": "24–44%",
+    "owner_net_profit_potential": "$36,000–$550,000 USD annually, before personal taxes and reinvestment",
+    "startup_capital_range": "$20,000–$80,000 USD",
+    "monthly_opex_range": "$2,500–$15,000 USD",
+    "time_to_first_deal": "2–7 months",
+    "automation_coverage": 0.88,
+    "typical_team_size": {
+      "full_time_including_owner": 1,
+      "contractors": 3,
+      "total_people": 4
+    },
+    "includes_contractors_note": "Headcount includes the working owner and recurring contractors as people, not FTE equivalents. Contractors may be part-time. Scaled scenario adds one employee and one contractor; external vendor workforces are not counted as internal team members.",
+    "revenue_basis": "B2B LOS/servicing SaaS fees, RTB lead-exchange spreads, payment-gateway basis points, and captive cell management fees; excludes borrower loan principal",
+    "cost_basis": "Annual net margins include operating expenses and non-owner labor; monthly opex is fixed/semi-fixed overhead only. No owner salary is deducted. Capital needs may grow beyond startup range.",
+    "estimate_status": "Illustrative assumptions; not verified earnings data"
+  },
+  "scenarios": {
+    "conservative": {
+      "annual_gross_revenue_usd": 150000,
+      "annual_retained_revenue_usd": 150000,
+      "net_profit_margin_pct": 24,
+      "retained_profit_margin_pct": 24.0,
+      "annual_owner_net_profit_usd": 36000,
+      "full_time_including_owner": 1,
+      "contractors": 3,
+      "total_people": 4,
+      "assumption": "Illustrative established-operation run rate, not first-year earnings. Margin includes operating costs and non-owner labor; owner labor is not separately compensated. Scale requires additional demand, working capital and delivery capacity."
+    },
+    "base_case": {
+      "annual_gross_revenue_usd": 700000.0,
+      "annual_retained_revenue_usd": 700000,
+      "net_profit_margin_pct": 34.0,
+      "retained_profit_margin_pct": 34.0,
+      "annual_owner_net_profit_usd": 238000,
+      "full_time_including_owner": 1,
+      "contractors": 3,
+      "total_people": 4,
+      "assumption": "Illustrative established-operation run rate, not first-year earnings. Margin includes operating costs and non-owner labor; owner labor is not separately compensated. Scale requires additional demand, working capital and delivery capacity."
+    },
+    "scaled_small_team": {
+      "annual_gross_revenue_usd": 1250000,
+      "annual_retained_revenue_usd": 1250000,
+      "net_profit_margin_pct": 44,
+      "retained_profit_margin_pct": 44.0,
+      "annual_owner_net_profit_usd": 550000,
+      "full_time_including_owner": 2,
+      "contractors": 4,
+      "total_people": 6,
+      "assumption": "Illustrative established-operation run rate, not first-year earnings. Margin includes operating costs and non-owner labor; owner labor is not separately compensated. Scale requires additional demand, working capital and delivery capacity."
+    }
+  },
+  "automation_levers": [
+    "Plaid / cash-flow underwriting & LOS servicing engine",
+    "Real-time NACHA R01/R10 return-rate & ODFI velocity circuit-breaker",
+    "Sponsored protected-cell captive actuarial & claims ledger"
+  ],
+  "key_risks": [
+    "Sponsor-bank ODFI termination from unauthorized return-rate spikes",
+    "True-lender / RICO recharacterization on sham non-tribal control structures",
+    "First-payment default & synthetic-identity fraud waves"
+  ],
+  "regulatory_notes": [
+    "Contract strictly as a B2B software, lead-exchange, payment-gateway, or actuarial captive manager—never exercising predominant economic share or underwriting control over a purported tribal lender.",
+    "Enforce NACHA unauthorized return thresholds (<0.50%), TCPA 1-to-1 consent, and real risk-distribution rules on captive cells."
+  ],
+  "track_ids": [
+    "track_1",
+    "track_2"
+  ],
+  "track_labels": [
+    "Asymmetric & Data-Arbitrage Plays",
+    "Grey-Zone Growth & Traffic Arbitrage"
+  ],
+  "plays": [
+    {
+      "id": "arm_of_tribe_sovereign_lending_los_and_captives",
+      "inputs": [
+        "Tribal lending ordinance, arm-of-the-tribe resolution, and servicer agreement package for each enterprise client",
+        "Originating depository sponsorship terms with documented return-rate tolerances and reserve requirements per payment rail",
+        "Captive cell formation documents, actuarial pricing memoranda, and fronting-carrier or reinsurance treaty terms"
+      ],
+      "mechanism": "The desk licenses loan-origination, cash-flow underwriting, and servicing software to tribally chartered lending enterprises structured as arms of the tribe, alongside commercial specialty finance operators. It layers high-risk ACH origination telemetry, originating-depository relationship management, and return-rate monitoring onto that stack, and administers sponsored captive reinsurance cells that absorb credit and ancillary product exposure. Revenue is realized as per-loan platform fees, servicing fees on the active book, payment-rail transaction fees, and captive cell administration fees.",
+      "metrics": [
+        "Platform and servicing fee revenue per active loan on the serviced book",
+        "ACH return and unauthorized-debit rate measured against sponsor-imposed tolerance",
+        "Captive cell loss ratio and reserve adequacy across reported periods"
+      ],
+      "name": "Arm-of-the-Tribe Sovereign Lending Software, ACH and ODFI Payment Rails, and Captive Cell Desk",
+      "platform_risks": [
+        {
+          "detection_metric": "Continuous return-rate and unauthorized-entry telemetry segmented by originator and batch window",
+          "failure_mode": "Originating depository terminates sponsorship for the high-risk ACH origination portfolio",
+          "fallback": "Fail over to a pre-contracted secondary sponsor bank and card-rail disbursement path while remediating the flagged originators",
+          "impact": "Payment rail shutdown halts disbursement and collection across the entire serviced book and stalls platform and servicing revenue",
+          "trigger": "Return and unauthorized-entry rates breach sponsor tolerance, or an examination flags the sponsored lending program"
+        }
+      ],
+      "track_id": "track_1",
+      "workflow": [
+        "1. Qualify the enterprise against the sovereign governance checklist and confirm the arm-of-the-tribe structure is documented in tribal law.",
+        "2. Deploy the origination, underwriting, and servicing stack and connect it to the sponsored payment rail with return monitoring active.",
+        "3. Stand up the captive cell, bind the fronting and reinsurance structure, and route ancillary premium into the cell ledger.",
+        "4. Run ongoing servicing, rail performance reviews, and cell solvency reporting, expanding licensed modules as the book seasons."
+      ]
+    },
+    {
+      "id": "high_risk_payfac_iso_mid_cascading_arbitrage",
+      "track_id": "track_2",
+      "name": "High-Risk Payment Orchestration, MID Cascading & Payfac ISO Spread Arbitrage",
+      "mechanism": "Operating a wholesale high-risk Independent Sales Organization (ISO) and smart payment-orchestration gateway across 25–60 domestic and offshore acquiring banks for verticals banned by Stripe/PayPal (telehealth GLP-1s/peptides, nutra subscriptions, sweepstakes gaming, high-ticket coaching, AI companions)—buying wholesale processing at institutional buy-rates and charging high-risk merchants risk-adjusted MDR spreads plus rolling reserves while automatically cascading declines and deflecting pre-dispute chargebacks.",
+      "inputs": [
+        "Wholesale ISO / Payfac sponsorship agreements across 20+ high-risk domestic and international acquiring banks and EMIs",
+        "Smart payment-orchestration router (NMI / Spreedly / proprietary vault) supporting multi-MID load balancing, BIN-based routing, and automatic decline cascading",
+        "Integrated Verifi CDRN / Ethoca / RDR (Rapid Dispute Resolution) pre-chargeback interception pipeline"
+      ],
+      "workflow": [
+        "Onboard high-volume DTC, subscription, telehealth, and gaming merchants rejected or frozen by mainstream aggregators",
+        "Underwrite and provision each merchant with a diversified cluster of 3–8 dedicated Merchant IDs (MIDs) across distinct acquiring banks",
+        "Route live checkout transactions through the orchestration vault—matching card BINs to the highest-approval acquirer and automatically re-trying soft declines on secondary MIDs",
+        "Auto-refund disputed transactions via Ethoca/Verifi RDR alerts before they register as formal Visa/Mastercard chargebacks, keeping every MID below card-network dispute monitoring thresholds while collecting recurring net processing residuals"
+      ],
+      "metrics": [
+        "Monthly Gross Processing Volume (GPV) and net retained residual spread",
+        "Post-RDR net chargeback ratio",
+        "Cross-MID authorization approval lift"
+      ],
+      "platform_risks": [
+        {
+          "failure_mode": "Acquiring bank MID termination or Visa VAMP / Mastercard ECM excessive-chargeback fine",
+          "trigger": "Merchant fulfillment failure or deceptive continuity billing spiking raw dispute ratios above network monitoring thresholds",
+          "impact": "Frozen merchant rolling reserve or MATCH-list placement of the offending merchant entity",
+          "detection_metric": "Real-time Early Fraud Warning (EFW / TC40 / SAFE) ratio and mandatory RDR auto-refund activation at early-warning dispute velocity thresholds",
+          "fallback": "Enforce mandatory contractual rolling reserves, automated Verifi RDR pre-dispute refunds, 3DS2 step-up authentication on high-risk BINs, and strict merchant descriptor transparency"
+        }
+      ]
+    },
+    {
+      "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
+      "track_id": "track_1",
+      "name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
+      "mechanism": "Embedding a 'Free Automated Accounts Payable (AP) / Instant Vendor Settlement' platform inside high-volume B2B verticals (freight brokerage, construction general contracting, medical supply, property management, media agencies) that converts checks and ACH payables into single-use Visa/Mastercard Commercial Virtual Credit Cards (VCCs)—capturing uncapped commercial interchange rebates on hundreds of millions in third-party invoice volume.",
+      "inputs": [
+        "BaaS / Commercial Card Issuing bank partnership (Marqeta, Lithic, Stripe Issuing, Highnote, Cross River) on uncapped Visa/Mastercard Large-Ticket & Purchasing interchange tiers",
+        "ERP/accounting connector (QuickBooks, NetSuite, Sage, McLeod/TMW freight TMS) ingesting open vendor AP ledgers",
+        "Automated vendor-enablement call/email engine pitching 'Day-1 Instant Payment via Virtual Card vs. Net-45 Check/ACH'"
+      ],
+      "workflow": [
+        "Onboard mid-market companies with large fragmented vendor payables onto a zero-fee AP automation and working-capital portal",
+        "Cross-reference their vendor master list against Visa/Mastercard supplier-acceptance networks to flag vendors that already accept card payments",
+        "Offer remaining vendors immediate Day-1 invoice settlement via single-use emailed/API virtual card in exchange for waiving Net-30/Net-60 wait times",
+        "Earn commercial card interchange rebates from the issuing bank on settled volume, sharing a revenue-share rebate with the corporate client while retaining the net platform spread"
+      ],
+      "metrics": [
+        "Total annualized Gross Payment Volume (GPV) converted from ACH/check to Virtual Card",
+        "Net retained interchange spread in basis points after bank processor fees and client revenue share",
+        "Vendor card-acceptance retention rate across repeat monthly invoices"
+      ],
+      "platform_risks": [
+        {
+          "failure_mode": "Vendor card-surcharging pushback or Visa/Mastercard Level-2/Level-3 large-ticket interchange downgrade",
+          "trigger": "Large vendors refusing card settlement or failing to pass Level-3 line-item tax/invoice metadata with the authorization",
+          "impact": "Shift of specific vendors back to low-margin ACH or interchange rate step-down",
+          "detection_metric": "Automated Level-2/Level-3 data-enrichment pass rate and per-vendor surcharge detection",
+          "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts for card-averse vendors, and focus on fragmented long-tail vendor bases"
+        }
+      ]
+    },
+    {
+      "id": "inbound_rtb_pay_per_call_ping_post_exchange",
+      "inputs": [
+        "Authorized inbound traffic sources, accurate ads and landing pages, versioned recipient-specific disclosures, TrustedForm or Jornaya evidence where applicable, suppression records and permitted recording notices.",
+        "Ringba or Retreaver configuration, documented buyer ping-post endpoints, buyer authorization or licensing checks, vertical-specific eligibility rules, capacities and payout terms including any minimum call-duration billing threshold.",
+        "Traffic cost data, call-detail records, transfer and consent events, buyer acceptance receipts, duplicate identifiers, dispute reason codes and restricted-access retention settings."
+      ],
+      "mechanism": "Use Ringba or Retreaver-supported routing and buyer integrations to auction qualified inbound calls through sub-second ping-post trees, earning the spread between accepted buyer payouts and traffic acquisition costs. Operate separate programs for ACA/Medicare, auto/home insurance, mass-tort legal intake and emergency home services, with recipient-specific consent where required, sector-specific transfer restrictions and privacy-minimized bid payloads. TrustedForm or Jornaya records can support evidence of the actual named-recipient disclosure but do not independently establish valid consent; negotiated call-duration triggers qualify payment only alongside genuine caller intent, buyer acceptance and applicable contract terms.",
+      "metrics": [
+        "Net contribution per qualified call: collected buyer revenue minus acquisition, telephony, routing, verification and refund costs.",
+        "Routing quality: p95 auction latency, accepted-connection rate, abandonment rate and buyer capacity rejection rate by vertical.",
+        "Evidence and dispute quality: percentage of transfers with required recipient-specific permission records, duplicate rate, complaint rate and payout reversal rate."
+      ],
+      "name": "Consent-Verified Inbound RTB Pay-Per-Call Exchange Operator",
+      "platform_risks": [
+        {
+          "detection_metric": "Consent-recipient mismatch count, complaint and reversal rates by source, and anomalous clustering of call endings immediately after the billing threshold.",
+          "failure_mode": "A buyer or routing platform rejects calls or suspends the program because consent, marketing representations or traffic quality fails applicable requirements.",
+          "fallback": "Stop affected sources and transfers, preserve evidence securely, refund invalid billings and resume only with corrected disclosures, permitted compensation structures and verified buyer acceptance.",
+          "impact": "Payout reversals, account suspension, consumer complaints and potential regulatory or contractual exposure.",
+          "trigger": "Recipient mismatches, misleading ACA/Medicare advertising, restricted legal-referral fee structures, excessive duplicates or calls padded to cross a duration threshold."
+        }
+      ],
+      "track_id": "track_1",
+      "workflow": [
+        "1. Approve legitimate traffic sources and buyer contracts, segregate verticals, and establish how each caller receives accurate recipient disclosures without misleading benefit claims or prohibited steering.",
+        "2. Screen intent, geography, duplicates and applicable transfer restrictions; obtain required permission before transmitting personal information and send only permitted minimal qualification metadata in bid requests.",
+        "3. Run the supported sub-second auction with timeouts and capacity checks, identify the selected recipient and obtain any required recipient-specific permission before transfer, then connect the caller without artificially extending duration.",
+        "4. Reconcile buyer acceptance and any minimum call-duration billing condition against call records, resolve disputes, suppress invalid sources and settle only genuine, contract-qualified calls."
+      ]
+    },
+    {
+      "id": "social_to_search_ping_post_arbitrage",
+      "track_id": "track_2",
+      "name": "Social-to-Search Ad Feed & Ping-Post Lead Arbitrage",
+      "mechanism": "Buy low-cost curiosity clicks on Meta, TikTok, NewsBreak, and native ad networks and route them through a 4-question qualification bridge—replacing fragile RSOC/AFD search-feed clicks with direct exclusive Ping-Post lead auctions.",
+      "inputs": [
+        "Low-CPC social/native ad hooks",
+        "Fast 4-question conditional qualification quiz + TCPA consent capture",
+        "Real-time Ping-Post lead distribution engine (Boberdoo / Leadspedia / Phonexa) + RSOC downsell feed"
+      ],
+      "workflow": [
+        "Acquire low-cost social and native clicks using compliant consumer-benefit hooks (tax appeals, solar rebates, insurance audits, surplus claims)",
+        "Pre-qualify zip code, homeowner/business status, and urgency inside a zero-friction 4-step quiz bridge",
+        "Auction verified exclusive leads in real time via Ping-Post to direct buyers and monetize non-qualifying traffic via compliant secondary search/affiliate offers"
+      ],
+      "metrics": [
+        "Effective media cost per qualified lead (CPL) vs. Ping-Post auction payout",
+        "Ping-to-Post acceptance rate and sub-500ms auction response time",
+        "Net arbitrage margin after ad spend and buyer returns"
+      ],
+      "platform_risks": [
+        {
+          "failure_mode": "Ad-account ban, RSOC/AFD feed termination, or TCPA consent challenge",
+          "trigger": "Using fake 'government stimulus' ad bait, forcing accidental ad clicks, or selling leads without one-to-one TCPA consent logs",
+          "impact": "Ad account suspension, feed clawbacks, or buyer lead rejections",
+          "detection_metric": "Ad disapproval rate, buyer return rate, and TrustedForm/Jornaya certificate match rate (strictly required)",
+          "fallback": "Enforce strictly factual ad hooks, log cryptographic TrustedForm/Jornaya session certificates on every form submit, and diversify across 5+ direct lead buyers"
+        }
+      ]
+    },
+    {
+      "id": "mca_ucc_stacking_default_restructure_brokerage",
+      "track_id": "track_2",
+      "name": "MCA UCC-1 Trigger Stacking & Dual-Sided Default-Restructure Brokerage",
+      "mechanism": "Use UCC filing changes to identify businesses that may need cash-flow review and consensual MCA restructuring, with verified obligations and disclosed compensation rather than encouraging undisclosed stacking.",
+      "inputs": [
+        "Public UCC filings and termination records",
+        "Merchant-authorized contracts and cash-flow statements",
+        "Broker licensing rules and disclosed creditor compensation terms"
+      ],
+      "workflow": [
+        "1. Treat UCC changes as outreach signals, not proof of default, and obtain merchant authorization",
+        "2. Reconcile advances, liens, repayment pulls, covenants, and sustainable payment capacity",
+        "3. Disclose dual-sided fees and conflicts; use independent counsel where representation would conflict",
+        "4. Coordinate documented creditor-approved modifications and monitor actual payment relief"
+      ],
+      "metrics": [
+        "Net merchant payment relief after fees",
+        "Creditor-approved modification rate",
+        "Post-restructure missed-payment rate"
+      ],
+      "platform_risks": [
+        {
+          "failure_mode": "Conflicted brokerage or prohibited stacking worsens default",
+          "trigger": "Hidden commissions, inaccurate balances, or new financing breaching existing contracts",
+          "impact": "Accelerated collections and broker liability",
+          "detection_metric": "Undisclosed fee exceptions and covenant breaches per engagement",
+          "fallback": "Stop placement, refund improper fees, and refer the merchant to independent licensed restructuring counsel"
+        }
+      ]
+    },
+    {
+      "id": "tcpa_litigator_scrub_honeypot_arbitrage",
+      "track_id": "track_2",
+      "name": "TCPA Serial-Plaintiff Docket Scraping & Real-Time Litigator-Scrub Firewall Tollbooth",
+      "mechanism": "Offer consent-first outbound compliance screening using lawful docket-derived risk signals alongside mandatory do-not-call and revocation checks; plaintiff matching neither authorizes contact nor replaces TCPA compliance.",
+      "inputs": [
+        "Permitted public docket data with identity confidence scores",
+        "Consent provenance, revocations, and suppression lists",
+        "Applicable calling rules and customer retention policies"
+      ],
+      "workflow": [
+        "1. Ingest permitted docket records with source dates, minimization, and human identity review",
+        "2. Check consent, do-not-call status, revocations, and calling restrictions before optional risk enrichment",
+        "3. Suppress noncompliant contacts and route uncertain matches to review without planting honeypots or provoking claims",
+        "4. Serve auditable screening decisions with correction, deletion, and retention controls"
+      ],
+      "metrics": [
+        "Contacts blocked for missing consent or suppression match",
+        "False-positive identity match rate",
+        "Screening latency and stale-record share"
+      ],
+      "platform_risks": [
+        {
+          "failure_mode": "False identity match or false assurance of permission to call",
+          "trigger": "Stale docket data or treating absence from a plaintiff list as consent",
+          "impact": "Unlawful outreach, privacy complaints, and customer liability",
+          "detection_metric": "Consent-audit failure rate and upheld identity correction requests",
+          "fallback": "Disable uncertain enrichment and require independently verified consent and authoritative suppression checks"
+        }
+      ]
+    },
+    {
+      "id": "free_llc_fintech_bounty_stacking",
+      "track_id": "track_1",
+      "name": "\"Free LLC / Free Setup\" Fintech Account Co-Registration Bounty Stacking",
+      "mechanism": "Offering a zero-service-fee LLC formation and business-launch concierge (borrower pays only mandatory state filing fees) that embeds a sequential post-formation 'Required Business Infrastructure Checklist' where every newly formed entity opens free business banking, corporate card, payroll, bookkeeping, and merchant accounts—yielding stacked B2B fintech CPA bounties per free formation.",
+      "inputs": [
+        "High-intent 'free LLC formation' and 'start a business in [State]' search, social, and creator traffic",
+        "Automated state SOS filing workflow, EIN retrieval assistant, and operating-agreement generator",
+        "Direct B2B partner/CPA agreements with neobank, corporate card, payroll, and registered-agent providers"
+      ],
+      "workflow": [
+        "Acquire first-time founders via a genuine zero-markup LLC formation funnel where the user pays only state statutory fees",
+        "Guide the founder through an automated EIN and corporate-resolution wizard immediately upon state filing submission",
+        "Present an integrated 1-click onboarding sequence for a free business checking account, corporate charge card, payroll/bookkeeping trial, and web/domain host",
+        "Provide automated compliance reminders and annual report tracking to capture recurring Year-2 registered-agent renewals"
+      ],
+      "metrics": [
+        "Stacked fintech CPA bounty revenue realized per 100 free LLC formations",
+        "Post-EIN bank-account funding conversion rate shortly after formation",
+        "Net customer acquisition margin after paid search/creator traffic spend"
+      ],
+      "platform_risks": [
+        {
+          "failure_mode": "Fintech partner CPA clawback or payout tier downgrade due to unfunded/dormant business bank accounts",
+          "trigger": "Sending low-intent formations that open free business bank accounts but never complete KYC or initial deposit funding",
+          "impact": "Reversal of unvested CPA bounties or shift from account-open CPA to funded-account CPA tiers",
+          "detection_metric": "Initial funded-account activation rate and average initial deposit balance across referred LLCs",
+          "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on near-term operating revenue intent"
+        }
+      ]
+    },
+    {
+      "id": "public_record_api_intelligence",
+      "track_id": "track_1",
+      "name": "Public-Record & API Intelligence",
+      "mechanism": "Ingest fragmented county dockets, probate registries, unclaimed property ledgers, and public APIs to surface uncontested claims or high-intent B2B triggers before manual competitors.",
+      "inputs": [
+        "Court & probate dockets",
+        "State controller ledgers",
+        "Public licensing & entity APIs"
+      ],
+      "workflow": [
+        "Poll and normalize county/state record releases on an automated cadence",
+        "Cross-match entity/kinship/lien records and filter by minimum net fee threshold",
+        "Route verified dossiers into compliant outreach and claim execution"
+      ],
+      "metrics": [
+        "Cost per verified lead",
+        "Docket-to-contact latency (hours)",
+        "Net recovery / conversion rate"
+      ],
+      "platform_risks": [
+        {
+          "failure_mode": "Portal rate-limiting or CAPTCHA gating",
+          "trigger": "High-frequency automated polling against county or agency web portals",
+          "impact": "Delayed lead ingestion or temporary IP block on target registry",
+          "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
+          "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues"
+        }
+      ]
+    },
+    {
+      "id": "identity_graph_pixel_arbitrage",
+      "track_id": "track_2",
+      "name": "Identity-Graph Pixel & Search-Intent Deanonymization",
+      "mechanism": "Deploy first-party CNAME identity-resolution pixels and pre-click search/bidstream intent feeds (syncing visitor IP/device hashes against publisher co-op SHA-256 rainbow tables and property/B2B graphs) to resolve a substantial share of anonymous bouncing search visitors into verified names, emails, LinkedIn profiles, and physical home addresses.",
+      "inputs": [
+        "First-party CNAME identity-resolution pixel & Google Ads ValueTrack ({keyword}) URL tags",
+        "Publisher co-op SHA-256 HEM spine + County Assessor / B2B LinkedIn enrichment graph",
+        "Automated physical postcard API (Lob / PostGrid), B2B Slack routing, & Custom Audience sync"
+      ],
+      "workflow": [
+        "Geo-fence pixel execution at the CDN edge (US-only, excluding EU/UK GDPR traffic) and capture exact referring search keywords via ValueTrack parameters",
+        "Resolve anonymous bouncing visitors against the identity spine within 200ms to append homeowner address, work email, and LinkedIn URL",
+        "Route resolved B2B executives to instant Slack/LinkedIn warm outreach, trigger physical next-day postcards to resolved homeowner addresses, and sync SHA-256 hashes into Meta/Google Custom Audiences"
+      ],
+      "metrics": [
+        "Anonymous visitor-to-identity match rate",
+        "Cost per resolved identity vs. net recovered revenue per 1,000 bounces",
+        "Postcard & B2B LinkedIn intercept conversion rate"
+      ],
+      "platform_risks": [
+        {
+          "failure_mode": "Primary email domain blacklisting or California CIPA / state privacy demand letters",
+          "trigger": "Blasting cold consumer Gmail addresses from primary brand domains saying 'we saw you on our site' or firing third-party pixels without geo-fencing/consent notice",
+          "impact": "Google Workspace / ESP domain suspension or statutory privacy settlement costs",
+          "detection_metric": "Postmaster Tools spam rate, bounce rate, and edge geo-fence block verification",
+          "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating"
+        }
+      ]
+    },
+    {
+      "id": "free_tier_api_waterfall_multiplexing",
+      "track_id": "track_1",
+      "name": "Multi-Provider Free-Tier API Router & B2B Data-Enrichment Reselling",
+      "mechanism": "Aggregating 30–60+ distinct B2B data, email-verification, firmographic, DNS, and SERP providers that each offer permanent 'Freemium / Developer Free Tiers' (50–1,000 free lookups/month per provider) behind an intelligent waterfall router with aggressive Postgres caching, selling unified B2B lead enrichment and verification on recurring plans with near-zero upstream API COGS.",
+      "inputs": [
+        "Catalog of 30–60+ B2B contact, firmographic, WHOIS, technographic, and email-verification APIs with recurring free quotas",
+        "Deterministic local Postgres/Redis entity cache indexed by domain, LinkedIn URL, and normalized company name",
+        "Quota-aware waterfall routing engine with per-provider rate-limit and credit-reset telemetry"
+      ],
+      "workflow": [
+        "Intercept every incoming B2B enrichment request against the local canonical cache first (eliminating most repeat domain/contact lookups at zero marginal cost)",
+        "Route cache misses dynamically across the pool of 30+ upstream providers ordered by remaining monthly free-tier quota and field-level accuracy",
+        "Normalize disparate provider JSON responses into a single high-confidence schema with verified SMTP handshakes and confidence scores",
+        "Persist every newly resolved record into the proprietary local graph so the dataset compounds daily while upstream API spend remains near zero"
+      ],
+      "metrics": [
+        "Local cache hit rate vs. upstream free-tier quota utilization",
+        "Effective upstream API cost per 1,000 enriched B2B records",
+        "Proprietary entity-graph growth rate (net new verified records cached per day)"
+      ],
+      "platform_risks": [
+        {
+          "failure_mode": "Upstream providers deprecating free developer tiers or tightening rate limits",
+          "trigger": "SaaS vendors eliminating free tiers during pricing overhauls or throttling high-concurrency burst requests",
+          "impact": "Reduced free lookup capacity requiring fallback to paid wholesale tiers or direct scraping",
+          "detection_metric": "Real-time HTTP 429/402 error rate per upstream provider and remaining monthly free-pool runway",
+          "fallback": "Maintain 40+ interchangeable upstream adapters, prioritize local graph cache hits, and fall back to direct public-web/DNS/MX extraction when free quotas tighten"
+        }
+      ]
+    }
+  ],
+  "platform_risks": [
+    {
+      "detection_metric": "Continuous return-rate and unauthorized-entry telemetry segmented by originator and batch window",
+      "failure_mode": "Originating depository terminates sponsorship for the high-risk ACH origination portfolio",
+      "fallback": "Fail over to a pre-contracted secondary sponsor bank and card-rail disbursement path while remediating the flagged originators",
+      "impact": "Payment rail shutdown halts disbursement and collection across the entire serviced book and stalls platform and servicing revenue",
+      "trigger": "Return and unauthorized-entry rates breach sponsor tolerance, or an examination flags the sponsored lending program",
+      "play_id": "arm_of_tribe_sovereign_lending_los_and_captives",
+      "play_name": "Arm-of-the-Tribe Sovereign Lending Software, ACH and ODFI Payment Rails, and Captive Cell Desk",
+      "track_id": "track_1"
+    },
+    {
+      "failure_mode": "Acquiring bank MID termination or Visa VAMP / Mastercard ECM excessive-chargeback fine",
+      "trigger": "Merchant fulfillment failure or deceptive continuity billing spiking raw dispute ratios above network monitoring thresholds",
+      "impact": "Frozen merchant rolling reserve or MATCH-list placement of the offending merchant entity",
+      "detection_metric": "Real-time Early Fraud Warning (EFW / TC40 / SAFE) ratio and mandatory RDR auto-refund activation at early-warning dispute velocity thresholds",
+      "fallback": "Enforce mandatory contractual rolling reserves, automated Verifi RDR pre-dispute refunds, 3DS2 step-up authentication on high-risk BINs, and strict merchant descriptor transparency",
+      "play_id": "high_risk_payfac_iso_mid_cascading_arbitrage",
+      "play_name": "High-Risk Payment Orchestration, MID Cascading & Payfac ISO Spread Arbitrage",
+      "track_id": "track_2"
+    },
+    {
+      "failure_mode": "Vendor card-surcharging pushback or Visa/Mastercard Level-2/Level-3 large-ticket interchange downgrade",
+      "trigger": "Large vendors refusing card settlement or failing to pass Level-3 line-item tax/invoice metadata with the authorization",
+      "impact": "Shift of specific vendors back to low-margin ACH or interchange rate step-down",
+      "detection_metric": "Automated Level-2/Level-3 data-enrichment pass rate and per-vendor surcharge detection",
+      "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts for card-averse vendors, and focus on fragmented long-tail vendor bases",
+      "play_id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
+      "play_name": "B2B Commercial Virtual Card (VCC) Interchange & AP Settlement Rebate Arbitrage",
+      "track_id": "track_1"
+    },
+    {
+      "detection_metric": "Consent-recipient mismatch count, complaint and reversal rates by source, and anomalous clustering of call endings immediately after the billing threshold.",
+      "failure_mode": "A buyer or routing platform rejects calls or suspends the program because consent, marketing representations or traffic quality fails applicable requirements.",
+      "fallback": "Stop affected sources and transfers, preserve evidence securely, refund invalid billings and resume only with corrected disclosures, permitted compensation structures and verified buyer acceptance.",
+      "impact": "Payout reversals, account suspension, consumer complaints and potential regulatory or contractual exposure.",
+      "trigger": "Recipient mismatches, misleading ACA/Medicare advertising, restricted legal-referral fee structures, excessive duplicates or calls padded to cross a duration threshold.",
+      "play_id": "inbound_rtb_pay_per_call_ping_post_exchange",
+      "play_name": "Consent-Verified Inbound RTB Pay-Per-Call Exchange Operator",
+      "track_id": "track_1"
+    },
+    {
+      "failure_mode": "Ad-account ban, RSOC/AFD feed termination, or TCPA consent challenge",
+      "trigger": "Using fake 'government stimulus' ad bait, forcing accidental ad clicks, or selling leads without one-to-one TCPA consent logs",
+      "impact": "Ad account suspension, feed clawbacks, or buyer lead rejections",
+      "detection_metric": "Ad disapproval rate, buyer return rate, and TrustedForm/Jornaya certificate match rate (strictly required)",
+      "fallback": "Enforce strictly factual ad hooks, log cryptographic TrustedForm/Jornaya session certificates on every form submit, and diversify across 5+ direct lead buyers",
+      "play_id": "social_to_search_ping_post_arbitrage",
+      "play_name": "Social-to-Search Ad Feed & Ping-Post Lead Arbitrage",
+      "track_id": "track_2"
+    },
+    {
+      "failure_mode": "Conflicted brokerage or prohibited stacking worsens default",
+      "trigger": "Hidden commissions, inaccurate balances, or new financing breaching existing contracts",
+      "impact": "Accelerated collections and broker liability",
+      "detection_metric": "Undisclosed fee exceptions and covenant breaches per engagement",
+      "fallback": "Stop placement, refund improper fees, and refer the merchant to independent licensed restructuring counsel",
+      "play_id": "mca_ucc_stacking_default_restructure_brokerage",
+      "play_name": "MCA UCC-1 Trigger Stacking & Dual-Sided Default-Restructure Brokerage",
+      "track_id": "track_2"
+    },
+    {
+      "failure_mode": "False identity match or false assurance of permission to call",
+      "trigger": "Stale docket data or treating absence from a plaintiff list as consent",
+      "impact": "Unlawful outreach, privacy complaints, and customer liability",
+      "detection_metric": "Consent-audit failure rate and upheld identity correction requests",
+      "fallback": "Disable uncertain enrichment and require independently verified consent and authoritative suppression checks",
+      "play_id": "tcpa_litigator_scrub_honeypot_arbitrage",
+      "play_name": "TCPA Serial-Plaintiff Docket Scraping & Real-Time Litigator-Scrub Firewall Tollbooth",
+      "track_id": "track_2"
+    },
+    {
+      "failure_mode": "Fintech partner CPA clawback or payout tier downgrade due to unfunded/dormant business bank accounts",
+      "trigger": "Sending low-intent formations that open free business bank accounts but never complete KYC or initial deposit funding",
+      "impact": "Reversal of unvested CPA bounties or shift from account-open CPA to funded-account CPA tiers",
+      "detection_metric": "Initial funded-account activation rate and average initial deposit balance across referred LLCs",
+      "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on near-term operating revenue intent",
+      "play_id": "free_llc_fintech_bounty_stacking",
+      "play_name": "\"Free LLC / Free Setup\" Fintech Account Co-Registration Bounty Stacking",
+      "track_id": "track_1"
+    },
+    {
+      "failure_mode": "Portal rate-limiting or CAPTCHA gating",
+      "trigger": "High-frequency automated polling against county or agency web portals",
+      "impact": "Delayed lead ingestion or temporary IP block on target registry",
+      "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
+      "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues",
+      "play_id": "public_record_api_intelligence",
+      "play_name": "Public-Record & API Intelligence",
+      "track_id": "track_1"
+    },
+    {
+      "failure_mode": "Primary email domain blacklisting or California CIPA / state privacy demand letters",
+      "trigger": "Blasting cold consumer Gmail addresses from primary brand domains saying 'we saw you on our site' or firing third-party pixels without geo-fencing/consent notice",
+      "impact": "Google Workspace / ESP domain suspension or statutory privacy settlement costs",
+      "detection_metric": "Postmaster Tools spam rate, bounce rate, and edge geo-fence block verification",
+      "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating",
+      "play_id": "identity_graph_pixel_arbitrage",
+      "play_name": "Identity-Graph Pixel & Search-Intent Deanonymization",
+      "track_id": "track_2"
+    },
+    {
+      "failure_mode": "Upstream providers deprecating free developer tiers or tightening rate limits",
+      "trigger": "SaaS vendors eliminating free tiers during pricing overhauls or throttling high-concurrency burst requests",
+      "impact": "Reduced free lookup capacity requiring fallback to paid wholesale tiers or direct scraping",
+      "detection_metric": "Real-time HTTP 429/402 error rate per upstream provider and remaining monthly free-pool runway",
+      "fallback": "Maintain 40+ interchangeable upstream adapters, prioritize local graph cache hits, and fall back to direct public-web/DNS/MX extraction when free quotas tighten",
+      "play_id": "free_tier_api_waterfall_multiplexing",
+      "play_name": "Multi-Provider Free-Tier API Router & B2B Data-Enrichment Reselling",
+      "track_id": "track_1"
+    }
+  ]
+}

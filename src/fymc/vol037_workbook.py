@@ -540,7 +540,7 @@ def build_volume_037_workbook() -> dict:
                                        'onboarding call: volume, locations, SKUs, and terms. Include the '
                                        'savings range you expect to see and how member-specific numbers '
                                        'will be confirmed during onboarding.',
-                             'example': 'Day-one sheet lists 12 locations, 340 SKUs, weekly delivery '
+                             'example': 'Day-one sheet lists each location, active SKUs, weekly delivery '
                                         'volume and net-30 terms, because unmet or undiscussed '
                                         'expectations cause the most frustration [Una — N9511Ln5CfE @ '
                                         '00:07:27]. Target food savings set at 18 to 22 percent with '

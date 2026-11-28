@@ -1,0 +1,67 @@
+{
+  "concept_id": "concept_b",
+  "volume_id": "vol-054-igra-class-ii-slots-and-hub-spoke-gaming",
+  "approved": true,
+  "edition_status": "approved_master",
+  "preview_only": true,
+  "renderer_revision": "9e68bd23f8daf3b7",
+  "source_inputs_sha256": "536db36e48e04a40a71599cb46a6ebfcda6427c21c8a2ecfa029a1894803f2da",
+  "files": {
+    "digital_pdf.pdf": {
+      "bytes": 1638804,
+      "sha256": "a0086790a4b024af9626f782c6ee2fdd52f131d968566eb0559632b2b6bb836d"
+    },
+    "print_6x9_pdf.pdf": {
+      "bytes": 2039894,
+      "sha256": "2f730c9312566332ec53e4b15568b44e92994f2079b57988f1e7ad85bfeb6c2e"
+    },
+    "workbook_pdf.pdf": {
+      "bytes": 582116,
+      "sha256": "b3a82d80adaf1bc6502e440edebb9e8d6ca198defd04c7b0f2a6a86e18037d8f"
+    },
+    "book.epub": {
+      "bytes": 212176,
+      "sha256": "f556ff15c0af9ad00e8cfc3d97add41001b4b0380a1a77d3f549274bf4e49ec8"
+    },
+    "art/cover.svg": {
+      "bytes": 4322,
+      "sha256": "a9423476c525f82aa4b0a136638c8f22facbd39108ef7880279b5295bc15212a"
+    },
+    "art/scorecard.svg": {
+      "bytes": 85887,
+      "sha256": "ee0dda5fb947aec4689186e9d7283207f5704aa48e02b95b3be0afbd6078d1f8"
+    },
+    "art/diag_01.svg": {
+      "bytes": 10799,
+      "sha256": "1733de731d3a74e68d37d0c55bb5e7408e823be10c6f139270c85458d7557a05"
+    },
+    "art/diag_02.svg": {
+      "bytes": 8500,
+      "sha256": "6edf144d0c70feb3d93803045ea8928db1d6c49f02dcc4dd158506f780a9c848"
+    },
+    "art/diag_03.svg": {
+      "bytes": 9472,
+      "sha256": "7c2cec73e8594004b22432eb9e014d4980819e856803ddc386e06a0968bfb946"
+    },
+    "art/diag_04.svg": {
+      "bytes": 7565,
+      "sha256": "13c1e886df2de4ad500e88a1f97aa628c93fb3a5ae5e9ac24ce294342b34957a"
+    },
+    "art/diag_05.svg": {
+      "bytes": 9734,
+      "sha256": "140810381766c6522e1b621b883dcf2dcdf8f7a4d0c4858fba6108e03206ef81"
+    },
+    "art/diag_06.svg": {
+      "bytes": 5128,
+      "sha256": "1e25e3adb8d201265855e4af050e82c618c910129dc30e3b004f2da32dfa44ac"
+    },
+    "art/diag_07.svg": {
+      "bytes": 5339,
+      "sha256": "df399acac4e81b900c71f3a30a9e7431b176ddca7a57f527009c0dc88958ebd8"
+    },
+    "art/diag_08.svg": {
+      "bytes": 5961,
+      "sha256": "21107240e639d343a21b0a2b9c7a7892964421f398bd68f7aa1659b03e65ae12"
+    }
+  }
+}

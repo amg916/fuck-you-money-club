@@ -114,7 +114,7 @@ def build_volume_046_workbook() -> dict:
                                        'catches inaccurate answers before signature.',
                              'example': 'Fact sheets are sworn with perjury exposure and late filings can '
                                         'lead to dismissal, so every deadline is calendared [LawShelf — '
-                                        'sozfq7mjvKE @ 00:12:39]. Our entry: 212 clients, deadlines '
+                                        'sozfq7mjvKE @ 00:12:39]. Our entry: 100 clients, deadlines '
                                         'staggered across three months, a paralegal owner per batch, and '
                                         'an attorney read-through comparing each answer against gathered '
                                         'records before the client signs.'},

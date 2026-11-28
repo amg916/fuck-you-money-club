@@ -4,32 +4,32 @@
   "approved": true,
   "edition_status": "approved_master",
   "preview_only": true,
-  "renderer_revision": "d1b19de3702076d7",
-  "source_inputs_sha256": "a96c01ec1f212317a93835ac3e32192e4745846b2116b2762fb18adbb0fb8441",
+  "renderer_revision": "9e68bd23f8daf3b7",
+  "source_inputs_sha256": "917cd8dba10e4bd850fbe98a12612437f74a956470c0153cd11aff92106839a6",
   "files": {
     "digital_pdf.pdf": {
-      "bytes": 1572739,
-      "sha256": "eadd01811c082786226de328c6e61791a02608f30898f4dcaf5725f6dbf245c8"
+      "bytes": 1572460,
+      "sha256": "7301774c45db413c83174fab7aee868f457ece7f72d195b56061311eb967d3b6"
     },
     "print_6x9_pdf.pdf": {
-      "bytes": 1980297,
-      "sha256": "8eb5b364c972cf9e0d4e7bddfc48de422cf9b679e96b9ad6a128db41d1ae5e22"
+      "bytes": 1979896,
+      "sha256": "397fc5ebb0a9ecf29c9540832c83a10fedfe3806fe55dd3fffbc238bd6366c24"
     },
     "workbook_pdf.pdf": {
       "bytes": 499543,
       "sha256": "f5adb0da1e943b2bb695472ac9b71cd899cde415a2c23fbc2b3c16a62d2f2a25"
     },
     "book.epub": {
-      "bytes": 211439,
-      "sha256": "1dc4c26a29ecc733d6aab6f4dae620a8254d11329f8012a28c3362fca567a200"
+      "bytes": 211378,
+      "sha256": "84421e0294e3dcce8999a0cea5334f6f4ebfd6f30e94c819f4eb152c061d9710"
     },
     "art/cover.svg": {
       "bytes": 4242,
       "sha256": "ac252bd6d126ad9be1e62055de4b68626c97833d113419cff15a612060796d94"
     },
     "art/scorecard.svg": {
-      "bytes": 61442,
-      "sha256": "50c7ddf6a81d758092477d0b3984191430d202bb596e3527a0f096a8732683d7"
+      "bytes": 61329,
+      "sha256": "b265c08922f4d6fd8ac4742035e732bd8c6c40dd9360428de65bb57d20e045a8"
     },
     "art/diag_01.svg": {
       "bytes": 9567,
@@ -60,8 +60,8 @@
       "sha256": "f07bcd34c7d0697f60d13a4dc73603060dbdb5246df30b2d1dce466d86f7d6b9"
     },
     "art/diag_08.svg": {
-      "bytes": 4209,
-      "sha256": "0c688359a1cb16c84ef36d816920b26ddbe8edbc0704fe3346de30ac3dc5f7ce"
+      "bytes": 4184,
+      "sha256": "0829892a20601636114e92234bcfe93d1b016c17db3dc17010620fe761a74d22"
     }
   }
 }

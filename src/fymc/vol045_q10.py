@@ -526,7 +526,8 @@ CHAPTER_10 = {'id': 'Q10',
                            'items': ["Read the AR report monthly against expected volume, because Chen's "
                                      'office lost many thousands of dollars before the AR lag exposed the '
                                      'payer-matrix shortcut and silent charge-offs [American Medical '
-                                     'Association (AMA) — Ie5ARcGEY1g @ 00:16:47].',
+                                     'Association (AMA) — Ie5ARcGEY1g @ 00:06:11] [American Medical '
+                                     'Association (AMA) — Ie5ARcGEY1g @ 00:16:51].',
                                      'Block all AR follow-up calls until payment posting is current to the '
                                      'EFT or bank-deposit date and reconciled with the bookkeeper [Inlera '
                                      'University — RvLjKE1S1eU @ 00:25:58].',
@@ -661,11 +662,11 @@ CHAPTER_10 = {'id': 'Q10',
                        'author': 'Inlera University',
                        'text': "I don't like going beyond 90 days.",
                        'tip': "I don't like going beyond 90 days.",
-                       'timestamp': 1326,
-                       'timestamp_seconds': 1326,
-                       'timestamp_label': '[00:22:06]',
-                       'url': 'https://www.youtube.com/watch?v=RvLjKE1S1eU&t=1326s',
-                       'markdown': '[00:22:06](https://www.youtube.com/watch?v=RvLjKE1S1eU&t=1326s)',
+                       'timestamp': 3339,
+                       'timestamp_seconds': 3339,
+                       'timestamp_label': '[00:55:39]',
+                       'url': 'https://www.youtube.com/watch?v=RvLjKE1S1eU&t=3339s',
+                       'markdown': '[00:55:39](https://www.youtube.com/watch?v=RvLjKE1S1eU&t=3339s)',
                        'epistemic_status': 'attributed_practitioner_claim',
                        'relevance': 'Verbatim practitioner testimony from Chapter Q10.'},
                       {'source_type': 'video_pro_tip',

@@ -1909,7 +1909,7 @@
             "The third failure cluster is getting stuck at approval and filing. Thee Freight Broker Report shopped the big names with credit that is not bad and got denied: Surety and Security turned the application down for not enough experience, and JW Surety Bonds said it was not taking on new brokers in 2025, with companies signaling they will not work with brokers inside their first 90 days or six months, before landing with PFA Protex, which works with new brokers [O1ZmR8X3CRg @ 00:05:19]. The same speaker reports bad credit more than likely forces annual payment instead of monthly or quarterly. Freight Broker TV calls filing authority before quoting the bond a mistake, because the quote may show the bond is not realistic, and warns that a botched self-filed FMCSA application gets kicked back, slows everything, and may cost an additional fee on top of the 21-day wait [wSNSmdThc6A @ 00:07:17]. On the filing side, the FMCSA Motus walkthrough warns that each authority under a USDOT number needs its own separate filing, the entity must be verified before submitting, and the BMC-84 and BMC-85 amount field is locked [B48yGdlbTbo @ 00:01:22]. Brandon Manney adds the renewal trap: the credit pull repeats every year, so a falling score means a higher premium [BKciSMvLpD8 @ 00:01:36]."
           ],
           "table": {
-            "caption": "Firsthand bond failure modes and the economics behind each one [Freight Broker TV — wSNSmdThc6A @ 00:04:11]",
+            "caption": "Firsthand bond failure modes and the economics behind each one",
             "headers": [
               "Failure Mode",
               "What The Practitioner Experienced",
@@ -2280,7 +2280,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "c68e850645a2e717"
+      "revision": "06b520b57cd110f4"
     },
     {
       "id": "Q4",
@@ -5156,7 +5156,7 @@
         {
           "heading": "Section 3: Where Practitioners Disagree & Alternative Playbooks",
           "paragraphs": [
-            "The sharpest split is whether to lock freight or chase the board. Sarah at Anderson Trucking Service sells contract as the shipper's safety play: a fixed price and volume commitment on a set lane, usually for a year, with predictable costs, negotiable fuel and accessorials, less admin time and capacity on each and every load [b2-QjzInPJo @ 00:01:05]. Dispatch Trucks flips the lens to the carrier side, arguing contract rates usually favor shippers while spot rates favor carriers, and that contract pays base plus fuel surcharge while spot is quoted all-in [5azQO8-P020 @ 00:08:40]. Miranda at Trucking Made Successful undercuts the whole idea of a lock, calling contracts really not legally binding at all, so-called paper rates. Yet the same breakdown shows contract carriers who bid reefer above $3 a mile in December 2021 out-earning spot carriers after the 2022 crash, because contract rates lag by a few months [ZlWGSiCM45c @ 00:03:09]. Guy in a Truck weighs a live offer: a floral nursery contract at $2.25 a mile plus $50 per stop, five to six stops on regional runs, grossing five to six grand a week with home time. They frame it as good stability versus the spot market, with the risk of losing out if in-season spot rates climb [6qAGWwbnmxA @ 00:04:02]. [fwtKyVFD-8o @ 00:01:53]",
+            "The sharpest split is whether to lock freight or chase the board. Sarah at Anderson Trucking Service sells contract as the shipper's safety play: a fixed price and volume commitment on a set lane, usually for a year, with predictable costs, negotiable fuel and accessorials, less admin time and capacity on each and every load [b2-QjzInPJo @ 00:01:05]. Dispatch Trucks flips the lens to the carrier side, arguing contract rates usually favor shippers while spot rates favor carriers, and that contract pays base plus fuel surcharge while spot is quoted all-in [5azQO8-P020 @ 00:08:40]. Miranda at Trucking Made Successful undercuts the whole idea of a lock, calling contracts really not legally binding at all, so-called paper rates. Yet the same breakdown shows contract carriers who bid reefer above $3 a mile in December 2021 out-earning spot carriers after the 2022 crash, because contract rates lag by a few months [ZlWGSiCM45c @ 00:03:09]. Guy in a Truck weighs a live offer: a floral nursery contract at $2.25 a mile plus $50 per stop, five to six stops on regional runs, grossing five to six grand a week with home time. They frame it as good stability versus the spot market, with the risk of losing out if in-season spot rates climb [6qAGWwbnmxA @ 00:04:02].",
             "Which screen to trust is the second fault line. Bobby Loads rates DAT best for dry van, reefer, flatbed, stepdeck and Conestoga on volume and analytics and calls its map similar to SONAR. Truckstop gets the edge only for double drops and RGNs; otherwise it carries the same loads with weaker analytics [s-t9YGcOJ8U @ 00:00:37]. Contract Fortune splits the job differently: DAT is the place to post, like McDonald's, while Truckstop wins on a rate calculator accurate within a couple hundred dollars and on its national fuel averages. DAT services ran about $300 against roughly $100 at Truckstop, and the recommendation is to hold both memberships [ocF4fny2uH8 @ 00:00:51]. Trucking Made Successful skips the board debate for forecasting and pays for FreightWaves SONAR, because the data they needed was locked behind SONAR or ACT Research [ZlWGSiCM45c @ 00:00:14]. Later they layered the SONAR app with Truckstop and FTR Intel after the daily register stopped showing new authorities [M0KZ3BZctSQ @ 00:00:15]. The practical read: Bobby Loads runs one platform plus the paid market-conditions package, Contract Fortune runs two boards for posting versus pricing, and Miranda treats tender-rejection data as the leading indicator that board volume only confirms three to five days later. [Bobby Loads — fwtKyVFD-8o @ 00:14:39] [Logistics Today — 5cyp2cCCUiA @ 00:02:10]",
             "Relationships and lane discipline split the field a third way. Bobby Loads plays pure geography: short runs bouncing between good markets beat stacking big miles into crappy areas. The daily target is $1,600 to $2,000 or more, with a standing refusal to run cheap inbound loads to California [2vUXF3RIbqg @ 00:04:45]. Dispatch Trucks pushes a blended book instead, rejecting the rates-are-crap, go-direct-to-shippers mindset and teaching six practices: assess risk tolerance, match operational capacity, analyze the market, diversify with contracts covering baseline costs and spot capturing peaks, build relationships, and review regularly [5azQO8-P020 @ 00:07:52]. On broker loyalty, Guy in a Truck invests deliberately. When a broker has $3,300 into a load and offers a $3,350 ceiling, they take $3,300 to build the relationship, figuring brokers make maybe a hundred bucks if they're lucky [6qAGWwbnmxA @ 00:12:59]. Miranda at Trucking Made Successful is colder, warning that relationships built during COVID didn't really mean anything and sticking to known, smaller brokers. They also insist posted rates are pre-negotiation and that the rates you can negotiate are going to make diesel not an issue [l6yFrAoUZ2M @ 00:05:22]. One camp spends margin to buy loyalty; the other treats every rate confirmation as a fresh fight."
           ],
@@ -5593,7 +5593,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "e0fa4cc8b65e81e5"
+      "revision": "b4d9688dacfafaf3"
     },
     {
       "id": "Q9",
@@ -8241,7 +8241,7 @@
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 73752,
+  "total_word_count": 73741,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol025_freight_brokerage_corpus.json.",
-  "updated_at": "2026-11-27T06:24:04Z"
+  "updated_at": "2026-11-28T15:14:44Z"
 }

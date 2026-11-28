@@ -443,7 +443,7 @@
       "subtitle": "Premium mechanics, claims funds, fixed admin costs, surplus refunds, and why double-digit renewals push small and mid-size employers off fully insured plans",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners across benefits brokerages, stop-loss carriers and healthcare finance channels converge on one architecture map: fully insured is guaranteed cost where the carrier keeps every unspent claims dollar, self-funded is pay-as-you-go with stop-loss backstops, and level-funded is the hybrid that bills a fixed monthly amount split into admin, stop-loss and a claims fund with surplus refunds. Street numbers include 60-70% of self-funded spend landing in claims, carriers loading level-funded rates roughly 25% above expected cost, surplus splits of 50-80%, and level-funded penetration jumping from 10% to 45% of lives in 50-500 employee groups. Disagreements center on where the size cutoffs sit (25, 30, 45, 100 lives), whether carriers quietly keep level-funded surpluses, and how hard medical underwriting, lasers and renewal spikes bite after a bad claims year. [Tyler Dutchover — ExcUj28jzzc @ 00:03:47] [wshiRRBh4Gs @ 00:04:09] [Self-Funded — VPeObJ32l7M @ 00:03:36]",
+      "executive_summary": "Practitioners across benefits brokerages, stop-loss carriers and healthcare finance channels converge on one architecture map: fully insured is guaranteed cost where the carrier keeps every unspent claims dollar, self-funded is pay-as-you-go with stop-loss backstops, and level-funded is the hybrid that bills a fixed monthly amount split into admin, stop-loss and a claims fund with surplus refunds. Street numbers include 60-70% of self-funded spend landing in claims, carriers loading level-funded rates roughly 25% above expected cost, surplus splits of 50-80%, and level-funded penetration jumping from 10% to 45% of lives in 50-500 employee groups. Disagreements center on where the size cutoffs sit (25, 30, 45, 100 lives), whether carriers quietly keep level-funded surpluses, and how hard medical underwriting, lasers and renewal spikes bite after a bad claims year. [Tyler Dutchover — ExcUj28jzzc @ 00:03:47] [D23XjGg7o_g @ 00:04:09] [wshiRRBh4Gs @ 00:04:09] [Self-Funded — VPeObJ32l7M @ 00:03:36]",
       "key_metrics": [
         {
           "label": "Level-Funded Share of Lives in 50-500 Employee Groups",
@@ -1078,7 +1078,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "2562779af4e89cf5"
+      "revision": "c519177604558cb4"
     },
     {
       "id": "Q2",
@@ -3718,7 +3718,7 @@
       "subtitle": "Generic spread pricing, rebate pass-through definitions, maximum allowable cost indexes, transparent and pass-through contract language, generic compliance ratios, continuous pricing improvement, specialty carve-outs, and PBM audit and network compliance",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one diagnosis: the PBM profits in the gap between what the plan is billed and what the pharmacy is paid, and percentage discounts off AWP hide that gap. Dr. Eric Bricker's amlodipine math shows a plan paying 48 cents for a drug acquired at 1.9 cents, roughly 25 times cost, while Jim Lodge cites an almost 500% markup in the Johnson & Johnson case. Rebate pass-through pledges leak through PBM-owned GPOs and rebate aggregators, and rebates fell from 48% to 13% of PBM profit. Operators fight back with absolute-price benchmarks, quarterly discount audits that recover 10 to 40%, five core contract clauses, and specialty carve-outs. Practitioners split on whether pass-through contracts fix the problem or simply move it: SmithRx and Cora Opsahl argue that fixed guarantees still trap sponsors inside pass-through deals. [PBM Insider — o57C9bK5ouI @ 00:00:59] [AHealthcareZ - Healthcare Finance Explained — yFJFnewKqw4 @ 00:08:25] [Cxvmh46o824 @ 00:44:25] [xHAyQelFkf8 @ 00:16:01]",
+      "executive_summary": "Practitioners converge on one diagnosis: the PBM profits in the gap between what the plan is billed and what the pharmacy is paid, and percentage discounts off AWP hide that gap. Dr. Eric Bricker's amlodipine math shows a plan paying 48 cents for a drug acquired at 1.9 cents, roughly 25 times cost, while Jim Lodge cites an almost 500% markup in the Johnson & Johnson case. Rebate pass-through pledges leak through PBM-owned GPOs and rebate aggregators, and rebates fell from 48% to 13% of PBM profit. Operators fight back with absolute-price benchmarks, quarterly discount audits that recover 10 to 40%, five core contract clauses, and specialty carve-outs. Practitioners split on whether pass-through contracts fix the problem or simply move it: SmithRx and Cora Opsahl argue that fixed guarantees still trap sponsors inside pass-through deals. [PBM Insider — o57C9bK5ouI @ 00:00:59] [AHealthcareZ - Healthcare Finance Explained — yFJFnewKqw4 @ 00:08:25] [xHAyQelFkf8 @ 00:16:01]",
       "key_metrics": [
         {
           "label": "Generic Spread Multiplier",
@@ -3750,7 +3750,7 @@
           "value": "30-40% overcharges",
           "confidence": "attributed_practitioner_claim",
           "context": "A jumbo plan sponsor reports that audits find 30 to 40% overcharges and that every audit the sponsor has run yielded money back; The Partners Group puts typical audit findings at 10 to 30%.",
-          "source": "[Relentless Health Value — xHAyQelFkf8 @ 00:16:37] [Cxvmh46o824 @ 00:43:34]"
+          "source": "[Relentless Health Value — xHAyQelFkf8 @ 00:16:37]"
         }
       ],
       "sections": [
@@ -4369,7 +4369,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "7ea6ab5821cc0d06"
+      "revision": "615030742ef82b3f"
     },
     {
       "id": "Q7",
@@ -4383,7 +4383,7 @@
       "subtitle": "RBP vs. PPO and commercial claims pricing, Medicare-plus pricing, chargemasters, negotiation best practices, surprise-billing interaction, member advocacy, RBP costs, and direct employer–provider contracts",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree reference-based pricing is just a different way to pay a claim inside a self-funded or level-funded plan: build up from Medicare instead of discounting down from a hospital chargemaster. Quoted savings run 20 to 40 percent, and ClaimDOC reports a 300-employee agricultural group cutting plan spend 41.4 percent, from $819 to $480 per employee per month, with zero known balance bills. The street mechanics: pay facilities the greater of Medicare plus 25 or cost plus 20, clinically audit every inpatient bill, pre-sign physicians through outreach that wins 95 percent acceptance, and cut single-case agreements on the rest. Operators split on posture, from Montana's arm-twisting that cut hospital pay to 200-220 percent of Medicare, to pay-and-defend versus negotiate-and-settle, while one producer reverted a client to PPO within months over balance-bill complaints. [The General Agency — FPcS3pupwwA @ 00:06:08] [Dysrupt Healthcare Podcast — mPaz9R2yMrs @ 00:45:10] [8begy-typh4 @ 00:01:24] [gpm3vtKEf5U @ 00:01:24] [A__ZFq9k8Ds @ 00:38:40]",
+      "executive_summary": "Practitioners agree reference-based pricing is just a different way to pay a claim inside a self-funded or level-funded plan: build up from Medicare instead of discounting down from a hospital chargemaster. Quoted savings run 20 to 40 percent, and ClaimDOC reports a 300-employee agricultural group cutting plan spend 41.4 percent, from $819 to $480 per employee per month, with zero known balance bills. The street mechanics: pay facilities the greater of Medicare plus 25 or cost plus 20, clinically audit every inpatient bill, pre-sign physicians through outreach that wins 95 percent acceptance, and cut single-case agreements on the rest. Operators split on posture, from Montana's arm-twisting that cut hospital pay to 200-220 percent of Medicare, to pay-and-defend versus negotiate-and-settle, while one producer reverted a client to PPO within months over balance-bill complaints. [The General Agency — FPcS3pupwwA @ 00:06:08] [Dysrupt Healthcare Podcast — mPaz9R2yMrs @ 00:45:10] [A__ZFq9k8Ds @ 00:38:40] [gpm3vtKEf5U @ 00:01:24]",
       "key_metrics": [
         {
           "label": "Year-One Plan Spend Reduction (300-Employee Agricultural Group)",
@@ -5034,7 +5034,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "67e9e890ae52794b"
+      "revision": "a3ab94e59f559ce1"
     },
     {
       "id": "Q8",
@@ -6400,7 +6400,7 @@
       "subtitle": "The J&J lawsuit, prescription fiduciary rules, pleading standards, tobacco surcharge class actions, ERISA/CAA compliance, the TPA role in claims processing, self-insured reporting, and reading employer claims reports",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Litigators, benefits attorneys and PBM reformers agree that the 401(k) fee-suit playbook is being ported onto self-funded health plans. The Johnson & Johnson complaint is the template: loyalty and prudence claims built on PBM pricing data that CAA disclosures now expose. The street numbers are stark. Teriflunomide cost $81 to acquire, the plan paid $10,239, and Cost Plus sold it for $28.40. Generics are relabeled as specialty to move reimbursement from AWP minus 87 percent to AWP minus 12 percent. Settlements run $8-15M before fees. Operators answer with documented RFPs, liability caps, short lock-ins, item-level data and claimant-level analytics. Practitioners split on how rigid that process must be. Seyfarth's defense bench calls the steps options, says a committee is not required, and rejects pass-through pricing as the legal standard. Compliance advisors push committees, insurance, bonding and attestations. [Justin Burgess — Bq89alxy8qQ @ 00:02:13] [jpLEKhmPpLs @ 00:09:14] [Total Control Health Plans — FvXAV4cqPRg @ 00:02:29] [Multnomah Group, Inc. — _QhwEj0_Hrg @ 00:01:39] [jpLEKhmPpLs @ 00:27:15]",
+      "executive_summary": "Litigators, benefits attorneys and PBM reformers agree that the 401(k) fee-suit playbook is being ported onto self-funded health plans. The Johnson & Johnson complaint is the template: loyalty and prudence claims built on PBM pricing data that CAA disclosures now expose. The street numbers are stark. Teriflunomide cost $81 to acquire, the plan paid $10,239, and Cost Plus sold it for $28.40. Generics are relabeled as specialty to move reimbursement from AWP minus 87 percent to AWP minus 12 percent. Settlements run $8-15M before fees. Operators answer with documented RFPs, liability caps, short lock-ins, item-level data and claimant-level analytics. Practitioners split on how rigid that process must be. Seyfarth's defense bench calls the steps options, says a committee is not required, and rejects pass-through pricing as the legal standard. Compliance advisors push committees, insurance, bonding and attestations. [Justin Burgess — Bq89alxy8qQ @ 00:02:13] [jpLEKhmPpLs @ 00:09:14] [Total Control Health Plans — FvXAV4cqPRg @ 00:02:29] [Multnomah Group, Inc. — _QhwEj0_Hrg @ 00:01:39] [jpLEKhmPpLs @ 00:24:16]",
       "key_metrics": [
         {
           "label": "Teriflunomide Markup Paid by J&J Plan",
@@ -7035,7 +7035,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "964d097862db7e35"
+      "revision": "edca1325f2312c3b"
     },
     {
       "id": "Q11",
@@ -8385,7 +8385,7 @@
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 75665,
+  "total_word_count": 75657,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol040_self_funded_erisa_pbm_and_workers_comp_arbitrage_corpus.json.",
-  "updated_at": "2026-11-27T06:24:08Z"
+  "updated_at": "2026-11-28T15:31:58Z"
 }

@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-020-government-contract-brokering",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "29d7452a8a2310c332b81f65700c23b4b76fc13d868dc1fddf7c7b67fd9b5a1e",
-  "content_sha256": "a46869ecc259a567c9845d30100c1007450e55782d428d0178b03be622c0dda3",
-  "claim_ledger_sha256": "0eb36d87db0d58953f24434c7287648c879609140e84e87d5d2e18e02b082471",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "29d7452a8a2310c332b81f65700c23b4b76fc13d868dc1fddf7c7b67fd9b5a1e",
+  "content_sha256": "31b277a2c322293208e4369c575031d2dfb4591428390dc69757cf1ef3bc2d79",
+  "claim_ledger_sha256": "6e3b6f63daed9e51aef9180472545a18dac752884cbe9a6b7eedac08d53530df",
   "total_verified_elements": 700,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 210,
-    "operator_plays": 7,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -11442,7 +11425,7 @@
       "claim_excerpt": "Every workflow starts in SAM with hard filters. Kizzy Parks's 2026 search goes to Search, then Contracting, and selects Solicitation plus Combined Solicitation,",
       "claim_token_count": 161,
       "max_lexical_overlap": 37,
-      "distinct_lexical_overlap": 92,
+      "distinct_lexical_overlap": 89,
       "claim_dollars": [],
       "claim_pcts": [
         "80"
@@ -11518,23 +11501,6 @@
             "clarifying",
             "communication",
             "federal"
-          ]
-        },
-        {
-          "channel": "Kizzy Parks",
-          "video_id": "WR8VA1o3VMU",
-          "cited_sec": 419,
-          "ceil_bound": 807,
-          "lexical_overlap": 27,
-          "supported_tokens": [
-            "000",
-            "aside",
-            "business",
-            "call",
-            "contracte",
-            "contracting",
-            "federal",
-            "hour"
           ]
         }
       ]
@@ -12076,8 +12042,8 @@
       "claim_sha256": "fedd0042c5fdd237",
       "claim_excerpt": "Mispricing is the most expensive firsthand failure. Robert Harvey III took a $15K plumbing quote for a Tennessee prison, stacked $20K on top, and watched the co",
       "claim_token_count": 156,
-      "max_lexical_overlap": 41,
-      "distinct_lexical_overlap": 92,
+      "max_lexical_overlap": 40,
+      "distinct_lexical_overlap": 85,
       "claim_dollars": [
         "1",
         "15000",
@@ -12184,23 +12150,6 @@
             "award",
             "bid",
             "bids"
-          ]
-        },
-        {
-          "channel": "Kizzy Parks",
-          "video_id": "etvo2gL7_Cs",
-          "cited_sec": 143,
-          "ceil_bound": 330,
-          "lexical_overlap": 41,
-          "supported_tokens": [
-            "000",
-            "add",
-            "adding",
-            "already",
-            "anyth",
-            "anythe",
-            "anything",
-            "ask"
           ]
         }
       ]
@@ -12318,8 +12267,8 @@
       "claim_sha256": "2abb6f8c6e88eddc",
       "claim_excerpt": "The broker's other exposure is getting cut out or blowing up. Kizzy Parks warns that a prime who fails to project-manage the sub will watch DHS go direct to Tam",
       "claim_token_count": 163,
-      "max_lexical_overlap": 50,
-      "distinct_lexical_overlap": 96,
+      "max_lexical_overlap": 32,
+      "distinct_lexical_overlap": 78,
       "claim_dollars": [
         "100000",
         "30000000",
@@ -12407,19 +12356,19 @@
         },
         {
           "channel": "Kizzy Parks",
-          "video_id": "RrDUfb8vNms",
-          "cited_sec": 1125,
-          "ceil_bound": 3552,
-          "lexical_overlap": 50,
+          "video_id": "etvo2gL7_Cs",
+          "cited_sec": 193,
+          "ceil_bound": 330,
+          "lexical_overlap": 19,
           "supported_tokens": [
             "after",
-            "agreement",
-            "aircraft",
-            "ammunition",
-            "army",
-            "chinese",
-            "court",
-            "delivery"
+            "being",
+            "government",
+            "knew",
+            "not",
+            "only",
+            "out",
+            "place"
           ]
         },
         {
@@ -12437,23 +12386,6 @@
             "gett",
             "gette",
             "getting"
-          ]
-        },
-        {
-          "channel": "Kizzy Parks",
-          "video_id": "AHQVro9N9HM",
-          "cited_sec": 1125,
-          "ceil_bound": 2319,
-          "lexical_overlap": 21,
-          "supported_tokens": [
-            "being",
-            "email",
-            "government",
-            "month",
-            "monthe",
-            "months",
-            "not",
-            "only"
           ]
         }
       ]
@@ -12500,20 +12432,20 @@
           ]
         },
         {
-          "channel": "Kizzy Parks",
-          "video_id": "etvo2gL7_Cs",
-          "cited_sec": 143,
-          "ceil_bound": 330,
-          "lexical_overlap": 23,
+          "channel": "Dr. Wes Fisher",
+          "video_id": "xH6KWT7x8Ac",
+          "cited_sec": 237,
+          "ceil_bound": 525,
+          "lexical_overlap": 29,
           "supported_tokens": [
-            "being",
             "bid",
-            "cash",
-            "contract",
-            "contracte",
-            "contracting",
+            "came",
+            "days",
             "five",
-            "get"
+            "get",
+            "hour",
+            "houre",
+            "hours"
           ]
         },
         {
@@ -12534,20 +12466,20 @@
           ]
         },
         {
-          "channel": "Dr. Wes Fisher",
-          "video_id": "xH6KWT7x8Ac",
-          "cited_sec": 237,
-          "ceil_bound": 525,
-          "lexical_overlap": 29,
+          "channel": "Kizzy Parks",
+          "video_id": "etvo2gL7_Cs",
+          "cited_sec": 143,
+          "ceil_bound": 330,
+          "lexical_overlap": 23,
           "supported_tokens": [
+            "being",
             "bid",
-            "came",
-            "days",
+            "cash",
+            "contract",
+            "contracte",
+            "contracting",
             "five",
-            "get",
-            "hour",
-            "houre",
-            "hours"
+            "get"
           ]
         }
       ]
@@ -14930,7 +14862,7 @@
       "claim_excerpt": "On cooperative contracts, suppliers, a dealer and Sourcewell itself tell one story: the solicitation work is already done. Wheelen bid and won a Sourcewell awar",
       "claim_token_count": 141,
       "max_lexical_overlap": 44,
-      "distinct_lexical_overlap": 84,
+      "distinct_lexical_overlap": 78,
       "claim_dollars": [],
       "claim_pcts": [
         "30"
@@ -15005,23 +14937,6 @@
             "cooperative",
             "deal",
             "done"
-          ]
-        },
-        {
-          "channel": "Neil McDonnell",
-          "video_id": "4poj2n7iLrs",
-          "cited_sec": 1436,
-          "ceil_bound": 1682,
-          "lexical_overlap": 26,
-          "supported_tokens": [
-            "agenci",
-            "agencie",
-            "agencies",
-            "already",
-            "board",
-            "contract",
-            "contracte",
-            "don"
           ]
         }
       ]
@@ -18838,7 +18753,7 @@
       "claim_excerpt": "Solvability's Jenny builds the burden in FOG order, fringe then overhead then G&A, with fringe equal to payroll costs over productive labor, overhead equal to o",
       "claim_token_count": 125,
       "max_lexical_overlap": 38,
-      "distinct_lexical_overlap": 92,
+      "distinct_lexical_overlap": 90,
       "claim_dollars": [
         "10",
         "100",
@@ -18946,23 +18861,6 @@
             "board",
             "call",
             "calle"
-          ]
-        },
-        {
-          "channel": "Solvability",
-          "video_id": "lOumu-Dk0Jw",
-          "cited_sec": 1777,
-          "ceil_bound": 2561,
-          "lexical_overlap": 31,
-          "supported_tokens": [
-            "100",
-            "add",
-            "added",
-            "bid",
-            "call",
-            "calle",
-            "corporate",
-            "cost"
           ]
         }
       ]
@@ -19745,18 +19643,18 @@
         {
           "channel": "Solvability",
           "video_id": "lOumu-Dk0Jw",
-          "cited_sec": 2109,
+          "cited_sec": 2451,
           "ceil_bound": 2561,
-          "lexical_overlap": 21,
+          "lexical_overlap": 22,
           "supported_tokens": [
-            "ask",
-            "asked",
             "bid",
             "contract",
             "contracte",
             "contracting",
             "cost",
-            "coste"
+            "coste",
+            "costs",
+            "direct"
           ]
         },
         {
@@ -36088,8 +35986,8 @@
       "claim_sha256": "24707dc42e9b85e1",
       "claim_excerpt": "Delivery promises and margin targets split the camp just as hard. On the wiper blades, The DLA Vendor Network faced a 284-day required delivery and bid 90 days,",
       "claim_token_count": 119,
-      "max_lexical_overlap": 27,
-      "distinct_lexical_overlap": 52,
+      "max_lexical_overlap": 29,
+      "distinct_lexical_overlap": 58,
       "claim_dollars": [
         "2",
         "23.31",
@@ -36172,6 +36070,23 @@
             "awarde",
             "awards",
             "back"
+          ]
+        },
+        {
+          "channel": "Humam Finding Sam",
+          "video_id": "wxZNfwOuung",
+          "cited_sec": 486,
+          "ceil_bound": 626,
+          "lexical_overlap": 29,
+          "supported_tokens": [
+            "after",
+            "amount",
+            "ask",
+            "asking",
+            "award",
+            "awarde",
+            "awards",
+            "bid"
           ]
         }
       ]
@@ -36555,7 +36470,7 @@
       "claim_excerpt": "DLA brokers on DIBBS agree the game is volume inside a narrow lane: register on SAM and DIBBS, pick three to five FSCs, screen each RFQ for approved-source rest",
       "claim_token_count": 115,
       "max_lexical_overlap": 32,
-      "distinct_lexical_overlap": 48,
+      "distinct_lexical_overlap": 46,
       "claim_dollars": [
         "100"
       ],
@@ -36609,23 +36524,6 @@
           "cited_sec": 343,
           "ceil_bound": 626,
           "lexical_overlap": 32,
-          "supported_tokens": [
-            "100",
-            "approv",
-            "approve",
-            "approved",
-            "award",
-            "awarde",
-            "awards",
-            "bid"
-          ]
-        },
-        {
-          "channel": "Humam Finding Sam",
-          "video_id": "wxZNfwOuung",
-          "cited_sec": 158,
-          "ceil_bound": 626,
-          "lexical_overlap": 26,
           "supported_tokens": [
             "100",
             "approv",
@@ -41945,11 +41843,11 @@
       "index": 684,
       "category": "diagrams",
       "chapter_number": 11,
-      "claim_sha256": "509d8c1a46ab8b30",
+      "claim_sha256": "c4ae8fd85d3c2550",
       "claim_excerpt": "DIBBS Parts Broker Architecture; One narrow FSC lane, quoted every day; DVN reports DLA posts 2,000 to 3,000 solicitations a day, and the active DIBBS vendor po",
-      "claim_token_count": 157,
-      "max_lexical_overlap": 41,
-      "distinct_lexical_overlap": 73,
+      "claim_token_count": 161,
+      "max_lexical_overlap": 42,
+      "distinct_lexical_overlap": 65,
       "claim_dollars": [
         "100"
       ],
@@ -41968,7 +41866,7 @@
           "video_id": "qmdunkO7mts",
           "cited_sec": 121,
           "ceil_bound": 240,
-          "lexical_overlap": 31,
+          "lexical_overlap": 32,
           "supported_tokens": [
             "approv",
             "approve",
@@ -42002,7 +41900,7 @@
           "video_id": "wxZNfwOuung",
           "cited_sec": 343,
           "ceil_bound": 626,
-          "lexical_overlap": 41,
+          "lexical_overlap": 42,
           "supported_tokens": [
             "100",
             "approv",
@@ -42012,40 +41910,6 @@
             "asking",
             "average",
             "award"
-          ]
-        },
-        {
-          "channel": "The Money Rules",
-          "video_id": "rlj1s_mZ7uo",
-          "cited_sec": 304,
-          "ceil_bound": 605,
-          "lexical_overlap": 31,
-          "supported_tokens": [
-            "000",
-            "100",
-            "approv",
-            "approve",
-            "approved",
-            "ask",
-            "before",
-            "call"
-          ]
-        },
-        {
-          "channel": "The DLA Vendor Network (DVN)",
-          "video_id": "MyfmHjDF9HI",
-          "cited_sec": 2109,
-          "ceil_bound": 3106,
-          "lexical_overlap": 23,
-          "supported_tokens": [
-            "000",
-            "500",
-            "ask",
-            "asking",
-            "bid",
-            "check",
-            "day",
-            "days"
           ]
         }
       ]
@@ -42058,7 +41922,7 @@
       "claim_excerpt": "Winning Markup Bands; Where first wins and nine-figure bids were actually priced; Dr. Wes Fisher compresses execution into five days, listing 15-20 opportunitie",
       "claim_token_count": 130,
       "max_lexical_overlap": 37,
-      "distinct_lexical_overlap": 65,
+      "distinct_lexical_overlap": 72,
       "claim_dollars": [
         "10000",
         "155000",
@@ -42095,6 +41959,40 @@
         },
         {
           "channel": "Kizzy Parks",
+          "video_id": "etvo2gL7_Cs",
+          "cited_sec": 143,
+          "ceil_bound": 330,
+          "lexical_overlap": 32,
+          "supported_tokens": [
+            "000",
+            "actually",
+            "being",
+            "bid",
+            "cash",
+            "contract",
+            "contracte",
+            "contracting"
+          ]
+        },
+        {
+          "channel": "Kizzy Parks",
+          "video_id": "RrDUfb8vNms",
+          "cited_sec": 646,
+          "ceil_bound": 3552,
+          "lexical_overlap": 25,
+          "supported_tokens": [
+            "actually",
+            "bid",
+            "bidder",
+            "contract",
+            "contracte",
+            "contracting",
+            "gett",
+            "gette"
+          ]
+        },
+        {
+          "channel": "Kizzy Parks",
           "video_id": "AHQVro9N9HM",
           "cited_sec": 576,
           "ceil_bound": 2319,
@@ -42108,40 +42006,6 @@
             "contracte",
             "contracting",
             "figure"
-          ]
-        },
-        {
-          "channel": "Neybor Consulting",
-          "video_id": "TFl20T0yyig",
-          "cited_sec": 950,
-          "ceil_bound": 1419,
-          "lexical_overlap": 22,
-          "supported_tokens": [
-            "bid",
-            "contract",
-            "contracte",
-            "contracting",
-            "days",
-            "first",
-            "five",
-            "market"
-          ]
-        },
-        {
-          "channel": "Secureframe",
-          "video_id": "v7nJCLRc0uo",
-          "cited_sec": 3016,
-          "ceil_bound": 3411,
-          "lexical_overlap": 28,
-          "supported_tokens": [
-            "000",
-            "actually",
-            "around",
-            "bid",
-            "bids",
-            "contract",
-            "contracte",
-            "contracting"
           ]
         },
         {

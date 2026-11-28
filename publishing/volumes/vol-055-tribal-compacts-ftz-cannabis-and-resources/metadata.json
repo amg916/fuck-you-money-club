@@ -1,0 +1,234 @@
+{
+  "volume_id": "vol-055-tribal-compacts-ftz-cannabis-and-resources",
+  "volume_slug": "vol-055-tribal-compacts-ftz-cannabis-and-resources",
+  "volume_number": 55,
+  "site_ui": {
+    "cover": [
+      "TRIBAL FTZS,",
+      "CANNABIS &",
+      "RESOURCE JVS"
+    ],
+    "deck": [
+      "192 PRACTITIONERS TEST SOVEREIGN LAWMAKING, CANNABIS COMPACTS, 280E COSTING, AND FOREIGN-TRADE ZONE DUTY MITIGATION",
+      "THEY BUILD DISPENSARIES, ZONE AND 3PL SYSTEMS, WATER-RIGHTS SETTLEMENTS, AND FOREST CARBON PROJECTS UNDER TRIBAL GOVERNANCE"
+    ],
+    "lead": "Tribal attorneys general, enterprise general managers, dispensary operators, zone and customs specialists, water-rights litigators, and carbon project developers testify on record about putting flower on a shelf under tribal ordinance, converting compacts into off-reservation retail, costing inventory against the federal deduction rules, mitigating duty inside a zone, settling paper water, and issuing forest carbon credits.",
+    "summary": "All 12 chapters synthesize 192 verbatim YouTube practitioner testimonies, each carried with timestamped inline attribution to the speaker, channel, and video so every metric and workflow traces back to the source clip. Coverage runs from the Qualla Boundary referendum, ordinance, and 20,000 square-foot dispensary buildout through Minnesota compacts and converted-factory cultivation, 280E litigation and amended returns, foreign-trade zone merchandise status and customs systems, Winters rights and Arizona settlements, and forest carbon credit integrity and tribal enterprise governance.",
+    "chapters": [
+      "Cannabis Under Tribal Law on the Qualla Boundary",
+      "Cannabis Compacts and Off-Reservation Tribal Retail in Minnesota",
+      "Opening the Store: Dispensary Buildout, Registration, and Margin Under the Federal Tax Rules",
+      "Litigating and Documenting 280E: Case Law, Inventory Costing, and Amended Returns",
+      "Sovereign Revenue Levers: Tax Compacts, Excise Spreads, Spectrum, and Tax-Code Fights",
+      "Foreign-Trade Zones as a Duty and Tariff Mitigation Tool",
+      "Running the Zone: Merchandise Status, Customs Compliance, Systems, and 3PL Partners",
+      "Winters Rights, Paper Water, and the Arizona v. Navajo Nation Ruling",
+      "Arizona Tribal Water Rights Settlements",
+      "Carbon Markets: Compliance Systems, Voluntary Demand, and Credit Integrity",
+      "Forest Carbon Projects on Tribal, Community, and Family Forestland",
+      "Land Back, River Restoration, and Tribal Enterprise Governance"
+    ],
+    "flow": [
+      [
+        "LEGISLATE",
+        "Act under sovereign authority rather than state permission: decriminalize possession, pass a tribal cannabis ordinance, run a referendum, stand up an in-house regulatory authority, and strip a state rulebook line by line down to the three or four pages that protect tribal liability and consumers."
+      ],
+      [
+        "SIZE",
+        "Hire an economist to size what the market actually supports before committing square footage, price cultivation, veg labs, and dispensary separately, know the math from the very beginning, and treat a 10, 20, or 30 million dollar consultant proposal as a trigger for a second opinion."
+      ],
+      [
+        "BUILD",
+        "Put capital in the ground ahead of the open market: convert existing structures such as a bingo hall or a potato chip factory into grow and retail space, sequence medical-first patient cards before adult-use sales, and hold the announced grand opening until seed-to-sale tracking and the compliance list are finished."
+      ],
+      [
+        "POSITION",
+        "Work the structural arbitrage and the tax stack: document inventory costing and amended returns against section 280E, model the profitability spread versus state-licensed operators, confirm city or local registration before paying, and negotiate compacts, excise spreads, and off-reservation store ceilings."
+      ],
+      [
+        "CLEAR",
+        "Move goods and resources through documented status: manage merchandise status and customs compliance inside a foreign-trade zone with systems and 3PL partners, hold a confident legal position with the U.S. attorney's office, and build the boundary message into every sale because transporting product off the Qualla Boundary is treated as a federal crime."
+      ],
+      [
+        "SETTLE",
+        "Convert claims and land into durable enterprise: litigate Winters rights and paper water, close Arizona settlements, develop forest carbon projects with credit integrity on tribal, community, and family forestland, and govern land back and river restoration through tribal enterprise structures."
+      ]
+    ]
+  },
+  "parent_brand": "THE FUCK YOU MONEY CLUB",
+  "book_series": "THE BIG MONEY PLAYBOOKS",
+  "tagline": "Big Money. Small Teams. No Bullshit.",
+  "title": "TRIBAL TAX COMPACTS, FTZS, CANNABIS ISLANDS & WATER/MINERAL JVS",
+  "subtitle": "Sovereign ordinances before state permission, compact spreads and excise arbitrage, duty-deferral zone mechanics, cost-of-goods-only tax discipline, water-settlement engineering over paper title, and tribal carbon, forestry and river-restoration enterprise — built strictly from practitioner testimony.",
+  "chapter_count": 12,
+  "total_word_count": 80715,
+  "expert_youtube_link_count": 273,
+  "min_expert_youtube_links_required": 150,
+  "target_expert_youtube_links": "150-200+",
+  "min_expert_youtube_links_per_chapter": 12,
+  "rating_system": "Money-to-Manpower Score",
+  "composite_score": 83,
+  "formats": [
+    "8.5×11 Executive Digital PDF",
+    "6×9 Print Edition",
+    "Reflowable EPUB 3.0"
+  ],
+  "isbn": null,
+  "publication_status": "approved_master",
+  "public_deploy_approved": false,
+  "paid_sales_approved": false,
+  "updated_at": "2026-11-28T15:46:17Z",
+  "provenance_verification": {
+    "volume_id": "vol-055-tribal-compacts-ftz-cannabis-and-resources",
+    "passed": true,
+    "verifier_revision": "21acdb21992419b4",
+    "corpus_sha256": "c9c5fca948eaf79c3f85ef3713ae8484f57f18b0209ebf220830e6fd54ca2eac",
+    "content_sha256": "00ca955258fc9d99a12518b74aa856efaddf4dfaff9e2445b6723c55f2235983",
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 774,
+    "verified_counts": {
+      "executive_summary": 12,
+      "pull_quotes": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 120,
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 281,
+      "operator_plays": 10,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
+    },
+    "claim_ledger_sha256": "991875fa559d02ce8d58327f6b359eee40c91fb2b012b6337594ed13bfc821fb",
+    "sample_claim_records": [
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Concerns about organized crime, concerns about under-regulation, real or imagined, being able to use that to influence C",
+        "references": [
+          {
+            "channel": "Oaksterdam University",
+            "video_id": "G_yqaoK1yO8",
+            "cited_sec": 37,
+            "ceil_bound": 118,
+            "lexical_overlap": 45,
+            "supported_tokens": [
+              "able",
+              "being",
+              "call",
+              "cannabi",
+              "cannabie",
+              "cannabis",
+              "concern",
+              "concerne"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Well, the best traps are not obvious, right? The best traps lay the the ground the foundation. They kind of lure you in.",
+        "references": [
+          {
+            "channel": "Oaksterdam University",
+            "video_id": "G_yqaoK1yO8",
+            "cited_sec": 76,
+            "ceil_bound": 118,
+            "lexical_overlap": 15,
+            "supported_tokens": [
+              "best",
+              "foundation",
+              "ground",
+              "kind",
+              "lay",
+              "lure",
+              "not",
+              "obviou"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Because the Eastern Band controls the supply chain, it's able to regulate products for safety, quality, and set prices w",
+        "references": [
+          {
+            "channel": "Knoxville News Sentinel",
+            "video_id": "y2V50izTcsM",
+            "cited_sec": 84,
+            "ceil_bound": 168,
+            "lexical_overlap": 21,
+            "supported_tokens": [
+              "able",
+              "band",
+              "chain",
+              "competition",
+              "control",
+              "controle",
+              "controls",
+              "eastern"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "The dispensary and farming operation transformed the economy, creating nearly 300 jobs.",
+        "references": [
+          {
+            "channel": "Knoxville News Sentinel",
+            "video_id": "y2V50izTcsM",
+            "cited_sec": 70,
+            "ceil_bound": 168,
+            "lexical_overlap": 15,
+            "supported_tokens": [
+              "300",
+              "creat",
+              "create",
+              "creating",
+              "dispensary",
+              "economy",
+              "farm",
+              "farme"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "I think there are some issues about whether, you know how far they can go in terms of a recreational, different legal au",
+        "references": [
+          {
+            "channel": "CBS 17",
+            "video_id": "8PjUTvhw7Uc",
+            "cited_sec": 64,
+            "ceil_bound": 113,
+            "lexical_overlap": 20,
+            "supported_tokens": [
+              "authoriti",
+              "authoritie",
+              "authorities",
+              "different",
+              "far",
+              "issu",
+              "issue",
+              "issues"
+            ]
+          }
+        ]
+      }
+    ],
+    "builder_source_sha256": "d188cbe7ac04cbb932f6460c"
+  }
+}

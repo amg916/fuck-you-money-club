@@ -840,7 +840,7 @@ def build_volume_035_workbook() -> dict:
                                        'block, the price paid, the resulting partial-buyer yield, and the '
                                        'tail you keep after reassignment.',
                              'example': 'From an $86,900 note at 9.5%, the next 96 of 176 payments were '
-                                        'sold for $47,615, giving the partial buyer a 13.3% yield. When '
+                                        'sold for $47,615 while keeping the reassignment tail. When '
                                         'the block is paid, the note reassigns and the seller is still '
                                         'owed $47,249, preserving the tail while raising cash today for '
                                         'the next acquisition [Paperstac — UwiEQOh84Y4 @ 00:17:14].'},

@@ -61,7 +61,7 @@
   "title": "DIGITAL PRODUCT EMPIRE",
   "subtitle": "Solve One Buyer Problem, Build AI-Assisted Products, and Sell Through Templates, Offer Stacks, Newsletters, Communities, and Faceless Content",
   "chapter_count": 12,
-  "total_word_count": 67467,
+  "total_word_count": 67460,
   "expert_youtube_link_count": 192,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:23:59Z",
+  "updated_at": "2026-11-28T14:52:08Z",
   "provenance_verification": {
     "volume_id": "vol-003-digital-product-empire",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "1921594cae4766168f465044030d32f3cd4f1a63ade51aa4ec19130b73ac407e",
-    "content_sha256": "49654e735ae1294e98a4df7115a8fdf6aa47b772c2741a8bb7708a914d35a2d2",
+    "content_sha256": "b21f67a9fe68cc5c52a18729cacecbdb48148270bf2db8147e1affd001b4f6e8",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "b2a1864e29034cdf17afd101624dca2100fa8f2266248ff13021ab78f64bbb2e",
+    "claim_ledger_sha256": "eeecbfcc95d8bfe5364a3e931ba1fc4a673a499faf27acd005c2f4d49288b48e",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -225,6 +225,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "39c9f9b0fc575eb5b423c2c6"
+    "builder_source_sha256": "b103219b783ebf30b4523d4f"
   }
 }

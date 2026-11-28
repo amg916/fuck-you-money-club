@@ -61,7 +61,7 @@
   "title": "MASS-TORT CASE ACQUISITION, HITECH RECORD TRIAGE & LAW-FIRM MSOS",
   "subtitle": "Pick the tort by timing, sign only records-backed claimants, price every source on cost per retained case, demand digital charts at the $6.50 HITECH cap, and wrap the firm in a fixed-fee or cost-plus MSO that keeps case selection and settlement with lawyers",
   "chapter_count": 12,
-  "total_word_count": 72892,
+  "total_word_count": 72859,
   "expert_youtube_link_count": 206,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:09Z",
+  "updated_at": "2026-11-28T15:38:32Z",
   "provenance_verification": {
     "volume_id": "vol-046-mass-tort-intake-hitech-triage-and-law-firm-msos",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "8e63d17b5b464575bc4814168d458b70873c902e19d7e808d9dcff1f747b096f",
-    "content_sha256": "b791a1d667070d9bf49d72a5a49279b02bc0c7d6c8cc0de97ecfa57f34a7d533",
+    "content_sha256": "29c59c5834abf8636348276286fa149116193bd78b8c0724176e9c290fee2ae5",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "a0d79424afb40b0b359b9432c0a1da06c73fbc54e55fcd5c088fdaac87efda07",
+    "claim_ledger_sha256": "0e2f814dc698fa7fbd2688ae67c6c8023e0ce7da8f5e8ece9ba9233698d6c462",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "edf829a29011a8fd03042a0a"
+    "builder_source_sha256": "11ddfe11dce6978324d1c0ee"
   }
 }

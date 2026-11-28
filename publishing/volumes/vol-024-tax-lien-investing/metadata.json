@@ -76,11 +76,11 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:04Z",
+  "updated_at": "2026-11-28T15:13:51Z",
   "provenance_verification": {
     "volume_id": "vol-024-tax-lien-investing",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "603db4297cfac44529ac4c10ef8fb3a1c5cfa1f3f9a059de646bcf9acf3460b5",
     "content_sha256": "a827834565e30112d4dc6819a41973d75929a26d78ca1a6e06372495308f6b76",
     "check_timestamp_window": true,
@@ -228,6 +228,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "854597de3f298f4cc974d8ec"
+    "builder_source_sha256": "fe3a4a6a7523b02b88c264b9"
   }
 }

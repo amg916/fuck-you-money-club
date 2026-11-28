@@ -639,7 +639,7 @@ def build_volume_011_workbook() -> dict:
                                        'plain text, count the words, and state the single yes-or-no '
                                        'question you end on, plus the guide, prospectus, or valuation you '
                                        'are offering instead of asking to buy.',
-                             'example': 'Plain text, 48 words, no links, no images, no name or firm in the '
+                             'example': 'Plain text, under 60 words, no links, no images, no name or firm in the '
                                         'copy, ending with one question: would a short guide on what '
                                         'businesses like yours sell for be useful? [Wolf of Main Street — '
                                         'FZ98S2zrji0 @ 00:04:05]. Valuation offer saved for the follow-up, '

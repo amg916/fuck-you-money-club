@@ -18,7 +18,7 @@ CHAPTER_10 = {'id': 'Q10',
                       'Circa, Bookmaker, and the Novig/ProphetX exchanges as the source of truth, then bet '
                       'the soft book that has not caught up. Main lines get devigged to Pinnacle with the '
                       'worst-case method; player props lean on FanDuel and Props Builder as the sharp '
-                      'reference. The numbers are concrete: a $6,748 month on props at a 13% ROI, 10.6% '
+                      'reference. The numbers are concrete: over $6,500 in September on props at a 13% ROI, 10.6% '
                       'returns on $84,222 of April arbitrage versus 8.5% on roughly $32,000 of +EV, and '
                       "Sharp Money entries only when exchange size clears the sharp book's limit by 3x. "
                       'Disagreements are real: worst-case versus power devig, tight odds bands versus '
@@ -26,7 +26,7 @@ CHAPTER_10 = {'id': 'Q10',
                       'parlay builder generates real edge or herd signals books can fingerprint.',
  'key_metrics': [{'label': 'Player-Prop Month Profit',
                   'metric': 'Player-Prop Month Profit',
-                  'value': '$6,748 in 30 days at a 13% ROI',
+                  'value': 'Over $6,500 in September at a 13% ROI',
                   'confidence': 'attributed_practitioner_claim',
                   'context': 'September player-prop results, with a large share credited to attacking '
                              "OddsJam's Sharp Money tool",

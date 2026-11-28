@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-049-prediction-market-terminals-and-igaming-affiliates",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "67f39c12a3a069bbfcf430a8b0a4704b24434eb4692f7e3859ecaae222f267f5",
-  "content_sha256": "ea57c6a827fe6c84ecf3540574b342ca243cd127591143f0fbcfd22eab08f9a5",
-  "claim_ledger_sha256": "d57d951c2c5672419684fa3a25453911cc532fd4fd28b8ccba71a9b1b235f871",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "67f39c12a3a069bbfcf430a8b0a4704b24434eb4692f7e3859ecaae222f267f5",
+  "content_sha256": "38c63809947f9acd121ea8fca3f8e6021177e84d52cb16e5f1c8d2dd4c18edae",
+  "claim_ledger_sha256": "782ab7f9c021bc9f2b0400775df063c920931561466c1964170dd7285b7afac2",
   "total_verified_elements": 708,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 213,
-    "operator_plays": 12,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -4210,8 +4193,8 @@
       "claim_sha256": "a9ab5b4aa7b6cfe1",
       "claim_excerpt": "The tool stack splits cleanly into paid terminals and do-it-yourself scanners. Quantitative Predictions ranked five arbitrage tools: EventHub as a free calculat",
       "claim_token_count": 161,
-      "max_lexical_overlap": 45,
-      "distinct_lexical_overlap": 113,
+      "max_lexical_overlap": 52,
+      "distinct_lexical_overlap": 114,
       "claim_dollars": [
         "149",
         "2",
@@ -4293,6 +4276,23 @@
             "book",
             "both",
             "built"
+          ]
+        },
+        {
+          "channel": "OngPredicts",
+          "video_id": "T6thRudYjsg",
+          "cited_sec": 355,
+          "ceil_bound": 499,
+          "lexical_overlap": 52,
+          "supported_tokens": [
+            "000",
+            "149",
+            "access",
+            "api",
+            "arbitrage",
+            "before",
+            "both",
+            "builder"
           ]
         },
         {
@@ -8534,7 +8534,7 @@
       "claim_sha256": "47dfdb2798c15a82",
       "claim_excerpt": "Pro prediction-market desks agree the edge is structural: retail buys emotional YES longshots, makers harvest them, and exchanges do not limit winners. Becker's",
       "claim_token_count": 113,
-      "max_lexical_overlap": 34,
+      "max_lexical_overlap": 32,
       "distinct_lexical_overlap": 57,
       "claim_dollars": [
         "11831",
@@ -8589,9 +8589,9 @@
         {
           "channel": "Part Time Larry",
           "video_id": "vT0qMNgOkxo",
-          "cited_sec": 274,
+          "cited_sec": 336,
           "ceil_bound": 1016,
-          "lexical_overlap": 34,
+          "lexical_overlap": 32,
           "supported_tokens": [
             "average",
             "cent",
@@ -8600,7 +8600,7 @@
             "emotional",
             "find",
             "finde",
-            "kalshi"
+            "first"
           ]
         },
         {
@@ -8618,23 +8618,6 @@
             "edge",
             "first",
             "game"
-          ]
-        },
-        {
-          "channel": "Part Time Larry",
-          "video_id": "vT0qMNgOkxo",
-          "cited_sec": 336,
-          "ceil_bound": 1016,
-          "lexical_overlap": 32,
-          "supported_tokens": [
-            "average",
-            "cent",
-            "contract",
-            "edge",
-            "emotional",
-            "find",
-            "finde",
-            "first"
           ]
         },
         {
@@ -21481,8 +21464,8 @@
       "claim_sha256": "1cccca4dfae269b1",
       "claim_excerpt": "The most expensive losses came from contract fine print, not traffic. Strutt describes negative carryover as a 10k player loss sitting against a 100k win, leavi",
       "claim_token_count": 142,
-      "max_lexical_overlap": 45,
-      "distinct_lexical_overlap": 73,
+      "max_lexical_overlap": 41,
+      "distinct_lexical_overlap": 70,
       "claim_dollars": [
         "20",
         "300",
@@ -21560,23 +21543,6 @@
             "agree",
             "bank",
             "baseline"
-          ]
-        },
-        {
-          "channel": "CASINOAFFMASTERY",
-          "video_id": "JUjTzv8yGw4",
-          "cited_sec": 364,
-          "ceil_bound": 1109,
-          "lexical_overlap": 45,
-          "supported_tokens": [
-            "000",
-            "200",
-            "400",
-            "500",
-            "actually",
-            "affiliate",
-            "after",
-            "agree"
           ]
         }
       ]
@@ -21788,8 +21754,8 @@
       "claim_sha256": "eed9b759dc5336a1",
       "claim_excerpt": "Practitioners from Trackdesk, Christian Strutt, CASINOAFFMASTERY, 15M iGaming and Anton Konvertov converge on one rule: the headline commission rate means nothi",
       "claim_token_count": 98,
-      "max_lexical_overlap": 39,
-      "distinct_lexical_overlap": 55,
+      "max_lexical_overlap": 34,
+      "distinct_lexical_overlap": 50,
       "claim_dollars": [
         "1000",
         "150",
@@ -21857,23 +21823,6 @@
             "down",
             "faster",
             "gross"
-          ]
-        },
-        {
-          "channel": "15M iGaming Media & Dealflow Platform",
-          "video_id": "WaWQNIAchz0",
-          "cited_sec": 427,
-          "ceil_bound": 559,
-          "lexical_overlap": 39,
-          "supported_tokens": [
-            "000",
-            "150",
-            "245",
-            "700",
-            "carryover",
-            "commission",
-            "contract",
-            "cpa"
           ]
         }
       ]
@@ -28264,9 +28213,9 @@
       "chapter_number": 9,
       "claim_sha256": "73f5b9b059185dc6",
       "claim_excerpt": "Practitioners across licensing, payments, platforms and tipster commerce converge on one rule: the license holder owns every partner's behavior. Bulgaria now li",
-      "claim_token_count": 111,
-      "max_lexical_overlap": 36,
-      "distinct_lexical_overlap": 79,
+      "claim_token_count": 112,
+      "max_lexical_overlap": 37,
+      "distinct_lexical_overlap": 65,
       "claim_dollars": [
         "10000",
         "14.99",
@@ -28287,7 +28236,7 @@
           "video_id": "3O-jguNKEvw",
           "cited_sec": 1256,
           "ceil_bound": 1601,
-          "lexical_overlap": 36,
+          "lexical_overlap": 37,
           "supported_tokens": [
             "000",
             "affiliate",
@@ -28317,23 +28266,6 @@
           ]
         },
         {
-          "channel": "License Gentlemen",
-          "video_id": "CmKMSqyx4r0",
-          "cited_sec": 298,
-          "ceil_bound": 1162,
-          "lexical_overlap": 17,
-          "supported_tokens": [
-            "000",
-            "affiliat",
-            "affiliate",
-            "affiliates",
-            "chase",
-            "cpa",
-            "deposit",
-            "face"
-          ]
-        },
-        {
           "channel": "Capperway",
           "video_id": "bvKrNXvCO3I",
           "cited_sec": 200,
@@ -28351,28 +28283,11 @@
           ]
         },
         {
-          "channel": "3SNET",
-          "video_id": "XUPjmWHBPq4",
-          "cited_sec": 206,
-          "ceil_bound": 380,
-          "lexical_overlap": 31,
-          "supported_tokens": [
-            "000",
-            "ads",
-            "affiliat",
-            "affiliate",
-            "affiliates",
-            "after",
-            "brazil",
-            "bulgaria"
-          ]
-        },
-        {
           "channel": "High-Risk Merchant Accounts | Adaptiv Payments",
           "video_id": "jerDG4rTmK8",
           "cited_sec": 146,
           "ceil_bound": 273,
-          "lexical_overlap": 28,
+          "lexical_overlap": 29,
           "supported_tokens": [
             "7801",
             "7995",
@@ -33818,7 +33733,7 @@
       "claim_excerpt": "The loudest point of agreement is that organic search still produces the best players in the business, even as it gets harder to win. The Big Pond Digital affil",
       "claim_token_count": 162,
       "max_lexical_overlap": 53,
-      "distinct_lexical_overlap": 84,
+      "distinct_lexical_overlap": 83,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [
@@ -33874,23 +33789,6 @@
             "chang",
             "change",
             "changed"
-          ]
-        },
-        {
-          "channel": "iGaming Marketing Agency Tips by Christian Strutt",
-          "video_id": "Ag1Beu0lxIM",
-          "cited_sec": 838,
-          "ceil_bound": 1311,
-          "lexical_overlap": 29,
-          "supported_tokens": [
-            "000",
-            "actually",
-            "business",
-            "content",
-            "domain",
-            "keyword",
-            "like",
-            "link"
           ]
         }
       ]
@@ -34074,7 +33972,7 @@
       "claim_excerpt": "The money mechanics start with the deal. Powerhouse Affiliate puts lifetime value per referred player at $500–$2,000, on revenue share of 25–50% for as long as ",
       "claim_token_count": 155,
       "max_lexical_overlap": 47,
-      "distinct_lexical_overlap": 100,
+      "distinct_lexical_overlap": 88,
       "claim_dollars": [
         "11000",
         "200",
@@ -34142,23 +34040,6 @@
           ]
         },
         {
-          "channel": "Big Pond Digital",
-          "video_id": "jWqa6ck6G3Y",
-          "cited_sec": 1260,
-          "ceil_bound": 3917,
-          "lexical_overlap": 38,
-          "supported_tokens": [
-            "000",
-            "800",
-            "900",
-            "affiliat",
-            "affiliates",
-            "after",
-            "ask",
-            "asking"
-          ]
-        },
-        {
           "channel": "Revpanda Group",
           "video_id": "OlzqNLFabLI",
           "cited_sec": 1391,
@@ -34185,7 +34066,7 @@
       "claim_excerpt": "On-page execution is spelled out in detail. Christian Strutt's checklist:\n- Score copy in Yoast or RankMath, because journalistic writing carries little SEO val",
       "claim_token_count": 172,
       "max_lexical_overlap": 44,
-      "distinct_lexical_overlap": 107,
+      "distinct_lexical_overlap": 98,
       "claim_dollars": [
         "20",
         "2000"
@@ -34297,23 +34178,6 @@
             "day",
             "days",
             "doubl"
-          ]
-        },
-        {
-          "channel": "Big Pond Digital",
-          "video_id": "0_KHkuMmtVQ",
-          "cited_sec": 687,
-          "ceil_bound": 3002,
-          "lexical_overlap": 31,
-          "supported_tokens": [
-            "backlink",
-            "backlinke",
-            "backlinks",
-            "casino",
-            "com",
-            "comes",
-            "content",
-            "cost"
           ]
         }
       ]
@@ -34941,9 +34805,9 @@
       "chapter_number": 11,
       "claim_sha256": "8845acec60ab2de7",
       "claim_excerpt": "Practitioners agree that SEO still delivers the highest-value players, but the content-only game is over. The winners now own a product, a tool, or an audience.",
-      "claim_token_count": 126,
-      "max_lexical_overlap": 29,
-      "distinct_lexical_overlap": 44,
+      "claim_token_count": 129,
+      "max_lexical_overlap": 30,
+      "distinct_lexical_overlap": 43,
       "claim_dollars": [],
       "claim_pcts": [
         "50",
@@ -34956,50 +34820,33 @@
           "video_id": "OlzqNLFabLI",
           "cited_sec": 861,
           "ceil_bound": 3885,
-          "lexical_overlap": 29,
+          "lexical_overlap": 30,
           "supported_tokens": [
             "agree",
             "app",
             "audience",
+            "big",
             "call",
             "calle",
             "capture",
-            "channel",
-            "click"
+            "channel"
           ]
         },
         {
-          "channel": "Powerhouse Affiliate",
-          "video_id": "pihR_hy7xRU",
-          "cited_sec": 15,
-          "ceil_bound": 1032,
-          "lexical_overlap": 20,
+          "channel": "Linkee ai",
+          "video_id": "PGdrtjIirPk",
+          "cited_sec": 192,
+          "ceil_bound": 313,
+          "lexical_overlap": 23,
           "supported_tokens": [
             "click",
             "content",
-            "get",
-            "gett",
-            "gette",
-            "getting",
-            "now",
-            "number"
-          ]
-        },
-        {
-          "channel": "Big Pond Digital",
-          "video_id": "jWqa6ck6G3Y",
-          "cited_sec": 1260,
-          "ceil_bound": 3917,
-          "lexical_overlap": 19,
-          "supported_tokens": [
-            "800",
-            "900",
-            "click",
+            "digital",
+            "domain",
             "first",
             "ftd",
-            "get",
-            "gett",
-            "gette"
+            "guarante",
+            "guarantee"
           ]
         }
       ]
@@ -36999,7 +36846,7 @@
       "claim_excerpt": "Perpetual Funding Rate Cap About 2% per 8 hours, up to 6% per 24 hours Liam Smith of Optiver on the cap applied to periodic funding payments, typically paid thr",
       "claim_token_count": 24,
       "max_lexical_overlap": 11,
-      "distinct_lexical_overlap": 13,
+      "distinct_lexical_overlap": 11,
       "claim_dollars": [],
       "claim_pcts": [
         "2",
@@ -37025,20 +36872,6 @@
             "houre",
             "hours",
             "payment"
-          ]
-        },
-        {
-          "channel": "Brokerchampion",
-          "video_id": "dvFmfWlkYq0",
-          "cited_sec": 238,
-          "ceil_bound": 567,
-          "lexical_overlap": 5,
-          "supported_tokens": [
-            "cap",
-            "fund",
-            "funde",
-            "tim",
-            "times"
           ]
         }
       ]
@@ -37617,7 +37450,7 @@
       "claim_excerpt": "The customer-collateral fight splits cleanly between clearing infrastructure and the buy side. Tim Dor of CME attacked the bankruptcy legal basis for extending ",
       "claim_token_count": 181,
       "max_lexical_overlap": 58,
-      "distinct_lexical_overlap": 102,
+      "distinct_lexical_overlap": 99,
       "claim_dollars": [
         "25000000000",
         "3000000000",
@@ -37711,23 +37544,6 @@
             "capital",
             "clear",
             "cleare"
-          ]
-        },
-        {
-          "channel": "CFTC",
-          "video_id": "yUqRhv7w9Vs",
-          "cited_sec": 765,
-          "ceil_bound": 10817,
-          "lexical_overlap": 42,
-          "supported_tokens": [
-            "account",
-            "accounte",
-            "accounts",
-            "basi",
-            "basie",
-            "basis",
-            "capital",
-            "clear"
           ]
         }
       ]
@@ -38672,11 +38488,11 @@
       "index": 668,
       "category": "tables",
       "chapter_number": 12,
-      "claim_sha256": "23bc9f9feb1d42f6",
-      "claim_excerpt": "Hard Numbers and Mechanics Operators Can Act On  ; Mechanic; Exact Number or Rule Stated; How Operators Use It; Expert Source; Retail forex leverage caps; 50:1 ",
+      "claim_sha256": "c5e418c789547ba9",
+      "claim_excerpt": "Hard Numbers and Mechanics Operators Can Act On; Mechanic; Exact Number or Rule Stated; How Operators Use It; Expert Source; Retail forex leverage caps; 50:1 on",
       "claim_token_count": 208,
       "max_lexical_overlap": 67,
-      "distinct_lexical_overlap": 150,
+      "distinct_lexical_overlap": 148,
       "claim_dollars": [
         "100",
         "10000",
@@ -38695,23 +38511,6 @@
         "6 month"
       ],
       "references": [
-        {
-          "channel": "CFTC",
-          "video_id": "yUqRhv7w9Vs",
-          "cited_sec": 1443,
-          "ceil_bound": 10817,
-          "lexical_overlap": 33,
-          "supported_tokens": [
-            "000",
-            "account",
-            "accounte",
-            "accounts",
-            "act",
-            "around",
-            "bank",
-            "call"
-          ]
-        },
         {
           "channel": "Brokerchampion",
           "video_id": "CIinXD9tbVo",
@@ -40164,9 +39963,9 @@
       "chapter_number": 11,
       "claim_sha256": "3231ee1257a5c922",
       "claim_excerpt": "Product-First Affiliate Traffic Architecture; Owning a product, a tool or an audience instead of renting vanity traffic; Product-first affiliate owner; Not repo",
-      "claim_token_count": 155,
-      "max_lexical_overlap": 25,
-      "distinct_lexical_overlap": 49,
+      "claim_token_count": 157,
+      "max_lexical_overlap": 33,
+      "distinct_lexical_overlap": 61,
       "claim_dollars": [
         "2000",
         "500"
@@ -40185,33 +39984,50 @@
           "video_id": "0_KHkuMmtVQ",
           "cited_sec": 2866,
           "ceil_bound": 3002,
-          "lexical_overlap": 23,
+          "lexical_overlap": 24,
           "supported_tokens": [
+            "affiliate",
             "deal",
             "deale",
             "deals",
             "ftds",
             "giga",
             "indexer",
-            "link",
-            "linke"
+            "link"
           ]
         },
         {
-          "channel": "Powerhouse Affiliate",
-          "video_id": "pihR_hy7xRU",
-          "cited_sec": 15,
-          "ceil_bound": 1032,
-          "lexical_overlap": 24,
+          "channel": "CASINOAFFMASTERY",
+          "video_id": "JUjTzv8yGw4",
+          "cited_sec": 205,
+          "ceil_bound": 1109,
+          "lexical_overlap": 30,
           "supported_tokens": [
             "000",
             "500",
+            "acquisition",
+            "add",
+            "affiliate",
             "before",
             "click",
-            "content",
+            "content"
+          ]
+        },
+        {
+          "channel": "Trackdesk",
+          "video_id": "zjkFJJ0rAJ0",
+          "cited_sec": 268,
+          "ceil_bound": 508,
+          "lexical_overlap": 33,
+          "supported_tokens": [
+            "add",
+            "affiliate",
+            "before",
+            "click",
             "conversion",
-            "deal",
-            "deale"
+            "disput",
+            "dispute",
+            "filter"
           ]
         },
         {
@@ -40219,16 +40035,16 @@
           "video_id": "WaWQNIAchz0",
           "cited_sec": 95,
           "ceil_bound": 559,
-          "lexical_overlap": 25,
+          "lexical_overlap": 26,
           "supported_tokens": [
             "000",
             "acquisition",
+            "affiliate",
             "click",
             "content",
             "deal",
             "deale",
-            "deals",
-            "first"
+            "deals"
           ]
         }
       ]
@@ -42863,7 +42679,7 @@
       "claim_excerpt": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus  . ",
       "claim_token_count": 68,
       "max_lexical_overlap": 16,
-      "distinct_lexical_overlap": 27,
+      "distinct_lexical_overlap": 29,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -42886,37 +42702,37 @@
           ]
         },
         {
-          "channel": "15M iGaming Media & Dealflow Platform",
-          "video_id": "WaWQNIAchz0",
-          "cited_sec": 116,
-          "ceil_bound": 559,
-          "lexical_overlap": 15,
-          "supported_tokens": [
-            "000",
-            "around",
-            "deal",
-            "first",
-            "gross",
-            "margin",
-            "model",
-            "modele"
-          ]
-        },
-        {
-          "channel": "Powerhouse Affiliate",
-          "video_id": "pihR_hy7xRU",
-          "cited_sec": 38,
-          "ceil_bound": 1032,
-          "lexical_overlap": 11,
+          "channel": "iGaming Marketing Agency Tips by Christian Strutt",
+          "video_id": "_puyhQJIomQ",
+          "cited_sec": 276,
+          "ceil_bound": 902,
+          "lexical_overlap": 16,
           "supported_tokens": [
             "000",
             "100",
             "around",
+            "base",
+            "fee",
+            "margin",
+            "model",
+            "month"
+          ]
+        },
+        {
+          "channel": "3SNET",
+          "video_id": "XUPjmWHBPq4",
+          "cited_sec": 196,
+          "ceil_bound": 380,
+          "lexical_overlap": 12,
+          "supported_tokens": [
+            "000",
+            "around",
             "deal",
-            "month",
-            "profit",
-            "revenue",
-            "scal"
+            "fee",
+            "model",
+            "modele",
+            "point",
+            "pointe"
           ]
         },
         {

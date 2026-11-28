@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-010-building-an-seo-empire",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "39871d81097c2a76214e5ad700483523eaca5d4ac1784200f4ce39f77a9f459e",
-  "content_sha256": "8a467e9ea828d3ddbc820df6d57f3ca337c1af2d10b5369bd02d05b1533964ee",
-  "claim_ledger_sha256": "d755747d1ac1c5dc7e595f54144d82eadc6f9ddd5aad49e6a52c7a938b710354",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "39871d81097c2a76214e5ad700483523eaca5d4ac1784200f4ce39f77a9f459e",
+  "content_sha256": "cf21f2f95d159b5591183c44c0da8a310fd4e4cc5a8420853bf00b2aa8043d18",
+  "claim_ledger_sha256": "ee77747f9fd9eab370028908483e0a1db03117ccd20bdd26dcd8acb3dfc60bb2",
   "total_verified_elements": 693,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 36,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 192,
-    "operator_plays": 30,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -35742,7 +35725,7 @@
       "claim_excerpt": "Newsletter Co-Registration (Co-Reg) & Paid-Recommendation Loop Arbitrage; Acquire targeted niche newsletter opt-ins at low subscriber acquisition cost using hig",
       "claim_token_count": 213,
       "max_lexical_overlap": 32,
-      "distinct_lexical_overlap": 45,
+      "distinct_lexical_overlap": 42,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -35779,23 +35762,6 @@
             "own",
             "pay",
             "paying"
-          ]
-        },
-        {
-          "channel": "Real Estate SEO & Web Design",
-          "video_id": "xDMs5FogvQ8",
-          "cited_sec": 282,
-          "ceil_bound": 1167,
-          "lexical_overlap": 11,
-          "supported_tokens": [
-            "high",
-            "intent",
-            "lead",
-            "low",
-            "month",
-            "page",
-            "pay",
-            "step"
           ]
         }
       ]
@@ -39253,7 +39219,7 @@
       "claim_excerpt": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus  . ",
       "claim_token_count": 68,
       "max_lexical_overlap": 12,
-      "distinct_lexical_overlap": 19,
+      "distinct_lexical_overlap": 21,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -39276,20 +39242,37 @@
           ]
         },
         {
-          "channel": "She Knows SEO",
-          "video_id": "dL9VBY-Gj0Y",
-          "cited_sec": 900,
-          "ceil_bound": 3485,
-          "lexical_overlap": 12,
+          "channel": "SEO Jesus",
+          "video_id": "AGcswUV4IEA",
+          "cited_sec": 425,
+          "ceil_bound": 877,
+          "lexical_overlap": 11,
           "supported_tokens": [
             "000",
             "100",
             "around",
             "deal",
+            "month",
+            "monthe",
+            "months",
+            "revenue"
+          ]
+        },
+        {
+          "channel": "Iron Goo",
+          "video_id": "Z5OwRBCX5ww",
+          "cited_sec": 508,
+          "ceil_bound": 761,
+          "lexical_overlap": 12,
+          "supported_tokens": [
+            "000",
+            "around",
+            "coverage",
             "first",
             "month",
             "monthe",
-            "months"
+            "months",
+            "point"
           ]
         },
         {
@@ -39307,23 +39290,6 @@
             "pointe",
             "points",
             "team"
-          ]
-        },
-        {
-          "channel": "David Kowalski",
-          "video_id": "OzPRqoG7brI",
-          "cited_sec": 350,
-          "ceil_bound": 695,
-          "lexical_overlap": 10,
-          "supported_tokens": [
-            "000",
-            "100",
-            "around",
-            "fee",
-            "first",
-            "month",
-            "monthe",
-            "months"
           ]
         },
         {

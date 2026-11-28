@@ -108,7 +108,7 @@ The second leak is overpaying for the premium itself. Brandon Scott had great cr
 
 The third failure cluster is getting stuck at approval and filing. Thee Freight Broker Report shopped the big names with credit that is not bad and got denied: Surety and Security turned the application down for not enough experience, and JW Surety Bonds said it was not taking on new brokers in 2025, with companies signaling they will not work with brokers inside their first 90 days or six months, before landing with PFA Protex, which works with new brokers [O1ZmR8X3CRg @ 00:05:19]. The same speaker reports bad credit more than likely forces annual payment instead of monthly or quarterly. Freight Broker TV calls filing authority before quoting the bond a mistake, because the quote may show the bond is not realistic, and warns that a botched self-filed FMCSA application gets kicked back, slows everything, and may cost an additional fee on top of the 21-day wait [wSNSmdThc6A @ 00:07:17]. On the filing side, the FMCSA Motus walkthrough warns that each authority under a USDOT number needs its own separate filing, the entity must be verified before submitting, and the BMC-84 and BMC-85 amount field is locked [B48yGdlbTbo @ 00:01:22]. Brandon Manney adds the renewal trap: the credit pull repeats every year, so a falling score means a higher premium [BKciSMvLpD8 @ 00:01:36].
 
-**Firsthand bond failure modes and the economics behind each one [Freight Broker TV — wSNSmdThc6A @ 00:04:11]**
+**Firsthand bond failure modes and the economics behind each one**
 
 | Failure Mode | What The Practitioner Experienced | Economics Check | Expert Source |
 | --- | --- | --- | --- |

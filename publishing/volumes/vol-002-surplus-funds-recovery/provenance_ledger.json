@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-002-surplus-funds-recovery",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "ef323b37e3c7ea08395049a21601ae442633e66ce222879953aa834d707b7eeb",
-  "content_sha256": "7203c4b8fcb96d1ac26b51f3bc40ba23c143caf94d120dd1d12f793831163f95",
-  "claim_ledger_sha256": "00b1ca03de5dc31782c251fd5bd0df07551d3ef6dee3265d3e76886bcc1362ce",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "ef323b37e3c7ea08395049a21601ae442633e66ce222879953aa834d707b7eeb",
+  "content_sha256": "a1f80a66461a1d2eee1639fe0d3fa80df362147407a89439b528c5f26c98cecf",
+  "claim_ledger_sha256": "a01cf66c49846a582cf3e229bac80a859c4c2e4b40d381d4849ab4dec8c2ce7f",
   "total_verified_elements": 688,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 195,
-    "operator_plays": 10,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -13299,8 +13282,8 @@
       "claim_sha256": "c61e9bf71f09ba71",
       "claim_excerpt": "There is no single payout clock in the practitioners' accounts. Diamond describes their mortgage recovery process as usually three or four months after the clie",
       "claim_token_count": 153,
-      "max_lexical_overlap": 38,
-      "distinct_lexical_overlap": 83,
+      "max_lexical_overlap": 35,
+      "distinct_lexical_overlap": 76,
       "claim_dollars": [],
       "claim_pcts": [
         "30",
@@ -13380,23 +13363,6 @@
             "higher",
             "mortgage",
             "not"
-          ]
-        },
-        {
-          "channel": "Money Making Juggernaut",
-          "video_id": "kYJAnAiPgvc",
-          "cited_sec": 184,
-          "ceil_bound": 243,
-          "lexical_overlap": 38,
-          "supported_tokens": [
-            "after",
-            "been",
-            "case",
-            "client",
-            "counti",
-            "countie",
-            "counties",
-            "court"
           ]
         }
       ]
@@ -13760,23 +13726,6 @@
           ]
         },
         {
-          "channel": "Bob Diamond - America's Tax Sale Attorney",
-          "video_id": "lzU09FRqmhg",
-          "cited_sec": 343,
-          "ceil_bound": 684,
-          "lexical_overlap": 17,
-          "supported_tokens": [
-            "cas",
-            "cases",
-            "charg",
-            "charge",
-            "charging",
-            "check",
-            "claim",
-            "county"
-          ]
-        },
-        {
           "channel": "Money Making Juggernaut",
           "video_id": "7AHHRIbWG80",
           "cited_sec": 189,
@@ -13791,6 +13740,23 @@
             "check",
             "claim",
             "com"
+          ]
+        },
+        {
+          "channel": "Bob Diamond - America's Tax Sale Attorney",
+          "video_id": "lzU09FRqmhg",
+          "cited_sec": 343,
+          "ceil_bound": 684,
+          "lexical_overlap": 17,
+          "supported_tokens": [
+            "cas",
+            "cases",
+            "charg",
+            "charge",
+            "charging",
+            "check",
+            "claim",
+            "county"
           ]
         }
       ]
@@ -19247,7 +19213,7 @@
       "claim_excerpt": "Joe Green's alternatives are letters, emails, social media, holiday cards, and local visits. Green handwrites envelopes, uses email subjects that feel conversat",
       "claim_token_count": 208,
       "max_lexical_overlap": 67,
-      "distinct_lexical_overlap": 120,
+      "distinct_lexical_overlap": 111,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [
@@ -19320,23 +19286,6 @@
             "business",
             "call",
             "calle"
-          ]
-        },
-        {
-          "channel": "Money Making Juggernaut",
-          "video_id": "rJjMD-YvK30",
-          "cited_sec": 313,
-          "ceil_bound": 886,
-          "lexical_overlap": 47,
-          "supported_tokens": [
-            "already",
-            "belong",
-            "belonge",
-            "belongs",
-            "business",
-            "call",
-            "calle",
-            "close"
           ]
         }
       ]
@@ -37269,7 +37218,7 @@
       "claim_excerpt": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus  . ",
       "claim_token_count": 68,
       "max_lexical_overlap": 13,
-      "distinct_lexical_overlap": 20,
+      "distinct_lexical_overlap": 24,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -37309,6 +37258,23 @@
           ]
         },
         {
+          "channel": "Bob Diamond - America's Tax Sale Attorney",
+          "video_id": "lzU09FRqmhg",
+          "cited_sec": 459,
+          "ceil_bound": 684,
+          "lexical_overlap": 12,
+          "supported_tokens": [
+            "000",
+            "100",
+            "around",
+            "contractor",
+            "contractore",
+            "contractors",
+            "deal",
+            "fee"
+          ]
+        },
+        {
           "channel": "Money Making Juggernaut",
           "video_id": "DK8BPV7WVvI",
           "cited_sec": 749,
@@ -37323,23 +37289,6 @@
             "first",
             "month",
             "monthe"
-          ]
-        },
-        {
-          "channel": "Nick Fullmer- Overage Syndicate",
-          "video_id": "vd__NHmQYgM",
-          "cited_sec": 276,
-          "ceil_bound": 1937,
-          "lexical_overlap": 9,
-          "supported_tokens": [
-            "000",
-            "100",
-            "deal",
-            "first",
-            "month",
-            "point",
-            "profit",
-            "share"
           ]
         },
         {

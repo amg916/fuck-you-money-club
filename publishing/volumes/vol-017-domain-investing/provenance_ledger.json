@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-017-domain-investing",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "0378365ee491dcea37bb7054c4f6f9a20fd3f382c9487812357f595ee40c6c42",
-  "content_sha256": "6f05957fdab4d18d4b80182e2ddfe8a998f3710fb885b98453f5dc1f371209cf",
-  "claim_ledger_sha256": "239d6ea573362de18cd0bfd7385ce4ce19db2f630fd2ffe05885116fbd6c9819",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "0378365ee491dcea37bb7054c4f6f9a20fd3f382c9487812357f595ee40c6c42",
+  "content_sha256": "8758bd6c19e25bc41753621433d5db472683f4683dd286bd351426b282a416ac",
+  "claim_ledger_sha256": "a2e018cc7dd2206a62652ca998d10293875be7289bc90ce4f098498f42573457",
   "total_verified_elements": 701,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 210,
-    "operator_plays": 8,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -7879,7 +7862,7 @@
       "claim_excerpt": "Closing mechanics decide who actually walks away with the name. The Time's Up panel pushes proxy bids: a $7,000 proxy facing bids of $10 and then $15 climbs onl",
       "claim_token_count": 129,
       "max_lexical_overlap": 32,
-      "distinct_lexical_overlap": 74,
+      "distinct_lexical_overlap": 72,
       "claim_dollars": [
         "10",
         "100",
@@ -8018,23 +8001,6 @@
             "change",
             "domain",
             "lead",
-            "name"
-          ]
-        },
-        {
-          "channel": "domainsherpa",
-          "video_id": "iiHOxt6I0u0",
-          "cited_sec": 1777,
-          "ceil_bound": 3774,
-          "lexical_overlap": 17,
-          "supported_tokens": [
-            "000",
-            "250",
-            "actually",
-            "auction",
-            "buy",
-            "domain",
-            "list",
             "name"
           ]
         }

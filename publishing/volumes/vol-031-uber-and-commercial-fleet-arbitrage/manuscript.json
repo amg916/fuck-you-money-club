@@ -412,7 +412,7 @@
       "subtitle": "Fleet account sign-up and business setup, adding drivers in the Fleet app, renting cars through the Fleet Partner Program, the ROI formula and per-car economics, vetting renters before hiring drivers, and eight-month owner truths on who should and shouldn't start an Uber Black fleet",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators who run Uber Fleet agree the program is the cheapest back office in the game: a free web dashboard and app that routes driver earnings into the owner's account, maps active cars, and feeds inbound renter leads. Rideshare Professor claims 58 vehicles and high six figures yearly; TJackk runs three Uber Black SUVs in Houston and warns finding drivers is 90% of the business. Street mechanics converge on starting with one vehicle, holding commercial insurance yourself, buying large black SUVs, and charging weekly: $450 to $800 per week flat, or a 50/50 earnings split. Payback claims range from moe.capital's five months on a $10,000 car to Rideshare Professor's 15 to 18 months on auction SUVs, while Owners Risk models just $225 net per car weekly and warns Uber's algorithm controls the margin. [Owners Risk — oDmpBy9CTek @ 00:08:42] [Rideshare Professor — 4Y5_eWf85tM @ 00:05:51] [7e3yD_HEDec @ 00:04:51] [tKKCFcEvdl4 @ 00:03:49]",
+      "executive_summary": "Operators who run Uber Fleet agree the program is the cheapest back office in the game: a free web dashboard and app that routes driver earnings into the owner's account, maps active cars, and feeds inbound renter leads. Rideshare Professor claims 58 vehicles and high six figures yearly; TJackk runs three Uber Black SUVs in Houston and warns finding drivers is 90% of the business. Street mechanics converge on starting with one vehicle, holding commercial insurance yourself, buying large black SUVs, and charging weekly: $450 to $800 per week flat, or a 50/50 earnings split. Payback claims range from moe.capital's five months on a $10,000 car to Rideshare Professor's 15 to 18 months on auction SUVs, while Owners Risk models just $225 net per car weekly and warns Uber's algorithm controls the margin. [Owners Risk — oDmpBy9CTek @ 00:08:42] [Rideshare Professor — 4Y5_eWf85tM @ 00:05:51] [7e3yD_HEDec @ 00:04:51]",
       "key_metrics": [
         {
           "label": "Weekly Suburban lease rate",
@@ -1025,7 +1025,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "c4265582de55909f"
+      "revision": "79c4dbe0efe62336"
     },
     {
       "id": "Q2",
@@ -3303,7 +3303,7 @@
           "callout": {
             "kind": "OPERATOR GATE",
             "title": "Clear These Four Before Taking Private Work",
-            "body": "Every one of these gates comes from a loss or near-miss an operator reported firsthand. Do not quote a private client until all four are closed. [My Chauffeur Life — Y-1AudoR8JA @ 00:05:13] [_UpXw8QDal8 @ 00:02:03]",
+            "body": "Every one of these gates comes from a loss or near-miss an operator reported firsthand. Do not quote a private client until all four are closed. [My Chauffeur Life — Y-1AudoR8JA @ 00:05:13] [BgQ493l7UuE @ 00:18:54]",
             "items": [
               "Price for the day, not the ride: Black Truck Mick needed $300 a day to cover a rented SUV and admits $40 for six riders was too little [Black Truck Mick — uODRGjORQF4 @ 00:10:28]. [uODRGjORQF4 @ 00:03:21]",
               "Fund a weekly reserve and track every expense before a luxury repair costing thousands parks the car for weeks [My Chauffeur Life — Y-1AudoR8JA @ 00:04:09].",
@@ -3635,7 +3635,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "91671fdd1b2f9a04"
+      "revision": "e665dedc26339297"
     },
     {
       "id": "Q6",
@@ -4965,7 +4965,7 @@
       "subtitle": "Co-hosting with zero cars or credit, recruiting passive car-owner investors, revenue splits, shipping partner cars in, the three partners needed to run a fleet, systems for managing 99 cars, lessons from 100–400+ car hosts, and co-hosting 101 Q&As",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Turo operators who scaled to 100-plus cars agree co-hosting is property management for cars: owners supply vehicles and pay expenses, the operator runs trips, claims, cleaning and guests, then splits revenue. Operator cuts run from Fleeteer's 15% fee and Delano Green's 30% to Max's tiered 35-45% and Demario Mccowan's 40%, with Brandon Bartron charging 30% of gross or $400, whichever is higher. Mccowan and Bartron insist the cut comes off gross, in a signed written agreement, never a handshake. The proof numbers are large: Green clears about $100k monthly profit near 99 cars, Alvin manages 90+ owner cars, and Peak Auto Academy shows a Yukon owner earning a 23% annualized return. The fights are over promising owners profit, which protection plan to run, and whether scale adds profit at all; Green warns more cars does not mean more profit. [Demario Mccowan — b4HG8nxaQlU @ 00:06:17] [Peak Auto Academy — 3kqux9OEEfY @ 00:02:47] [7IyNOkXwrsg @ 00:05:42] [Car Rental Coach — cp3QlVZWrog @ 00:09:15]",
+      "executive_summary": "Turo operators who scaled to 100-plus cars agree co-hosting is property management for cars: owners supply vehicles and pay expenses, the operator runs trips, claims, cleaning and guests, then splits revenue. Operator cuts run from Fleeteer's 15% fee and Delano Green's 30% to Max's tiered 35-45% and Demario Mccowan's 40%, with Brandon Bartron charging 30% of gross or $400, whichever is higher. Mccowan and Bartron insist the cut comes off gross, in a signed written agreement, never a handshake. The proof numbers are large: Green clears about $100k monthly profit near 99 cars, Alvin manages 90+ owner cars, and Peak Auto Academy shows a Yukon owner earning a 23% annualized return. The fights are over promising owners profit, which protection plan to run, and whether scale adds profit at all; Green warns more cars does not mean more profit. [Demario Mccowan — b4HG8nxaQlU @ 00:06:17] [Peak Auto Academy — 3kqux9OEEfY @ 00:02:47] [7IyNOkXwrsg @ 00:05:42]",
       "key_metrics": [
         {
           "label": "Co-Hosted Car Break-Even Cost",
@@ -5600,7 +5600,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "71d15c35f0e17c62"
+      "revision": "7c9553584c9c2246"
     },
     {
       "id": "Q9",
@@ -8250,7 +8250,7 @@
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 73573,
+  "total_word_count": 73562,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol031_uber_and_commercial_fleet_arbitrage_corpus.json.",
-  "updated_at": "2026-11-27T06:24:06Z"
+  "updated_at": "2026-11-28T15:22:41Z"
 }

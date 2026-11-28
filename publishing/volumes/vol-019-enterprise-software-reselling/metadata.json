@@ -77,11 +77,11 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:03Z",
+  "updated_at": "2026-11-28T15:08:21Z",
   "provenance_verification": {
     "volume_id": "vol-019-enterprise-software-reselling",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "35ce8c0f9b3ca6861cbf7f6496134175486de9adc5e1c21c2f0ba24ef4cd0e6a",
     "content_sha256": "b1dac15b2595d782f17e68b272938c8a67999ec21a7aaa66e8d293dfb1ed6266",
     "check_timestamp_window": true,
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "78468827f06b22db3c7a78dd"
+    "builder_source_sha256": "abfb7a45aff9dde27056bf35"
   }
 }

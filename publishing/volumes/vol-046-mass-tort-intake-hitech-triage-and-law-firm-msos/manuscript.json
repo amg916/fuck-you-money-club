@@ -508,7 +508,7 @@
       "subtitle": "Individual claims vs. representative classes, federal multidistrict consolidation, who qualifies, how filing works, and real examples of why payouts differ",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from Roberts & Roberts, ReelLawyers, Searcy Law and Dolman Law Group converge on one rule: a mass tort is the injury, while the class action and the MDL are the payout vehicles. Class actions run one case, one representative, uniform damages and automatic opt-out membership, and fit small monetary harms like Brandi's million-person, three-dollar overcharge. Serious injury and death claims go into MDLs, where each plaintiff keeps an individual lawsuit, attorney and verdict after consolidated pretrial work. Searcy puts the JPML trigger at 20 to 50 cases with hundreds or thousands expected, and describes leadership committees self-funding a common fund. Dolman describes 50 to 100 claims pulled into a bellwether pool that feeds a settlement matrix. The live tension: Roberts tells MDL clients they each get their own trial, while Dolman says very few cases are ever tried. [Randell C. Roberts — ErJCmvkCs0o @ 00:00:41] [yIQ0NYXRsmQ @ 00:04:07]",
+      "executive_summary": "Practitioners from Roberts & Roberts, ReelLawyers, Searcy Law and Dolman Law Group converge on one rule: a mass tort is the injury, while the class action and the MDL are the payout vehicles. Class actions run one case, one representative, uniform damages and automatic opt-out membership, and fit small monetary harms like Brandi's million-person, three-dollar overcharge. Serious injury and death claims go into MDLs, where each plaintiff keeps an individual lawsuit, attorney and verdict after consolidated pretrial work. Searcy puts the JPML trigger at 20 to 50 cases with hundreds or thousands expected, and describes leadership committees self-funding a common fund. Dolman describes 50 to 100 claims pulled into a bellwether pool that feeds a settlement matrix. The live tension: Roberts tells MDL clients they each get their own trial, while Dolman says very few cases are ever tried. [Randell C. Roberts — ErJCmvkCs0o @ 00:00:41] [N689ZxCIKNY @ 00:01:49]",
       "key_metrics": [
         {
           "label": "MDL creation threshold",
@@ -1129,7 +1129,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "095a1c10ab160cad"
+      "revision": "86378938876ce84a"
     },
     {
       "id": "Q2",
@@ -2001,7 +2001,7 @@
               "step": 4,
               "title": "Verify before funding or filing",
               "action": "Confirm each claimant in person and keep them on a contact cadence after signing.",
-              "detail": "Belly-to-belly checks by mobile notaries, then red/yellow/green status by contact at one, two and three weeks [Moore Injury Funding — hZFw0Dvtfuk @ 00:16:51] [tjuCUb5CKVY @ 00:22:13]"
+              "detail": "Belly-to-belly checks by mobile notaries, then red/yellow/green status by contact at one, two and three weeks [Moore Injury Funding — hZFw0Dvtfuk @ 00:16:51]"
             }
           ]
         },
@@ -2447,7 +2447,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "da313a77188c6678"
+      "revision": "e6e09f2f92f5b8f4"
     },
     {
       "id": "Q4",
@@ -3775,7 +3775,7 @@
       "subtitle": "Optimal moments to seek clients, CPSC research, AI-driven lead scoring, affiliate and SMS campaigns, Google Ads agency pitfalls, cost-per-acquisition breakdowns, vendor feedback loops, barratry risks, and building settlement-ready inventory",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Mass-tort operators agree that the signed retainer is the wrong finish line. The number that matters is cost per retained, settlement-ready case, and timing, audience size, filter alignment and the call center set it more than raw lead price does. Blue Sky Legal reports signed cases ranging from $300 early to six grand or more on crowded torts like Camp Lejeune. Devin Downey warns that a fully vetted $3,000 case is not the reality and that attrition runs 20-40%. John Casto works 3-4% raw-lead-to-retainer conversion against payouts swinging from $1,000 to $2,500, and JP Diaz runs SMS at $3-4 EPC. The disagreements are about three things: broad funnels versus narrow inverted funnels, buying vendor leads versus owning the ad account, and how strict brand and diagnosis criteria should be before signing. [Blue Sky Legal — n9AQhSIMkNg @ 00:01:24] [FlPOncTNHp0 @ 00:00:54] [My_I0OLHPXc @ 00:04:39] [Tt2FvNxVuCs @ 00:12:42]",
+      "executive_summary": "Mass-tort operators agree that the signed retainer is the wrong finish line. The number that matters is cost per retained, settlement-ready case, and timing, audience size, filter alignment and the call center set it more than raw lead price does. Blue Sky Legal reports signed cases ranging from $300 early to six grand or more on crowded torts like Camp Lejeune. Devin Downey warns that a fully vetted $3,000 case is not the reality and that attrition runs 20-40%. John Casto works 3-4% raw-lead-to-retainer conversion against payouts swinging from $1,000 to $2,500, and JP Diaz runs SMS at $3-4 EPC. The disagreements are about three things: broad funnels versus narrow inverted funnels, buying vendor leads versus owning the ad account, and how strict brand and diagnosis criteria should be before signing. [Blue Sky Legal — n9AQhSIMkNg @ 00:01:24] [Tt2FvNxVuCs @ 00:12:42] [My_I0OLHPXc @ 00:04:39]",
       "key_metrics": [
         {
           "label": "Signed Mass-Tort Case CPA Spread",
@@ -4410,7 +4410,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "8484f3b1a60173ef"
+      "revision": "f41ac3612a9885c8"
     },
     {
       "id": "Q7",
@@ -4464,7 +4464,7 @@
           "number": 1,
           "title": "The Practitioner Consensus",
           "paragraphs": [
-            "Every operator in this chapter lands on the same diagnosis: the money leaks at the phone, not the ad. Saad Khan prices one mass tort lead at up to $3,000 against a $4,000 signed retainer. Khan says missing a 60-second callback drops conversion by over 70%, so the problem is speed to lead, not bad ads [ZkN7hMCBwmQ @ 00:00:00]. Alert Communications runs a 425-seat intake floor and sets the bar at an outbound call within 1 to 3 minutes. Alert says the loss turns significant after 5 minutes, and that injured callers show a fivefold drop inside that window [PJEVefyQCxA @ 00:22:15]. K'Lee Terrazas backs the same point with a Google report showing 28% of Google Business Profile calls go unanswered on the first attempt [XcpDdsuGoEY @ 00:03:27]. Terrazas is blunt about what happens next: those callers are not going to leave a voicemail [j80F3HgdRAw @ 00:03:15]. All three treat round-the-clock coverage as the baseline prerequisite. Khan sells an always-on workflow that answers every channel, Alert staffs around the clock, and Terrazas pitches an agent that never burns out at 5 p.m. A firm that buys TV, radio, or paid search traffic without that coverage pays full price for leads it will never reach, and then blames the media vendor. [Alert Communications — PJEVefyQCxA @ 00:14:18]",
+            "Every operator in this chapter lands on the same diagnosis: the money leaks at the phone, not the ad. Saad Khan prices one mass tort lead at up to $3,000 against a $4,000 signed retainer. Khan says missing a 60-second callback drops conversion by over 70%, so the problem is speed to lead, not bad ads [ZkN7hMCBwmQ @ 00:00:00]. Alert Communications runs a 425-seat intake floor and sets the bar at an outbound call within 1 to 3 minutes. Alert says the loss turns significant after 5 minutes, and that injured callers show a fivefold drop inside that window [PJEVefyQCxA @ 00:22:15]. K'Lee Terrazas backs the same point with a Google report showing 28% of Google Business Profile calls go unanswered on the first attempt [XcpDdsuGoEY @ 00:03:27]. Terrazas is blunt about what happens next: those callers are not going to leave a voicemail [j80F3HgdRAw @ 00:03:15]. All three treat round-the-clock coverage as the baseline prerequisite. Khan sells an always-on workflow that answers every channel, Alert staffs around the clock, and Terrazas pitches an agent that never burns out at 5 p.m. A firm that buys TV, radio, or paid search traffic without that coverage pays full price for leads it will never reach, and then blames the media vendor.",
             "The second point of agreement is that intake is a sales function and should be judged like one. Tony Prito and Nick Worker of Answering Legal say marketers take the blame when the P&L shows no cases, even though intake is the real gap. They state flatly that the first consultation with a prospective client is a sales call, and that the motive is helping the caller, not chasing money [2az9KaozXKQ @ 00:16:30]. Alert Communications goes further. Alert says the intake manager is really a sales manager, and that firms with broken intake convert 20% to 40% of leads instead of the 70% to 80% a tuned operation delivers [PJEVefyQCxA @ 00:16:47]. Andrew Picket's Melbourne and Titusville firm has recovered about $38 million at a 95% settlement rate. Picket tells operators to record every call, honoring two-party consent where it applies, and to audit intake before spending another dollar on marketing [lW3uPdauQrA @ 00:29:07]. Host K'Lee Terrazas underlines the cost of skipping that audit with the story of a $500 click that could have been a million-dollar case, lost at intake [lW3uPdauQrA @ 00:30:22]. The shared rule: the intake desk is the conversion engine for the whole acquisition budget. Staff it with closers, script it like a sales floor, and measure it before blaming the media buy. [Legal Lead Sharks Podcast | K'Lee Terrazas — lW3uPdauQrA @ 00:10:58]",
             "The third consensus is that client communication does not stop at the signed retainer, because the long middle of a mass tort is where clients drift. Lawsuit Tracker explains that once the attorney submits the very detailed case information sheet, little happens on an individual MDL case until bellwethers, settlement, or remand. That is why the question asked most often is what is going on with my individual case [WmvLnQq2ZuY @ 00:00:29]. Chaffin Luhana answers it with a deliberate client journey. The firm assigns each client a team of lawyers, paralegals, and assistants, then walks the client through case development, record review, litigation, settlement, and an itemized disbursement of every penny, so there are no surprises [5cou1UWhrYw @ 00:00:02]. Maury Goldstein of Aylstock Witkin Kreis & Overholtz frames the stakes in money terms: staying connected through settlement is how clients get paid and how the firm earns a return on its acquisition spend [kjUaKK45Ahg @ 00:00:04]. Answering Legal adds that lack of communication is the number one bar complaint, and positions a 24/7 human answering service as the reassurance layer [2az9KaozXKQ @ 00:20:09]. Silence during the MDL is predictable, so operators agree the communication system has to be built before the silence starts."
           ],
@@ -5045,7 +5045,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "dbc7f9fdeb454b53"
+      "revision": "ecad9e20b3b7299e"
     },
     {
       "id": "Q8",
@@ -5971,7 +5971,7 @@
           "paragraphs": [
             "Record pulls bleed money and time at the request desk. The New York Injury & Malpractice Law Firm says the 30-day deadline is 'almost always' ignored and calls Syax and MRO charging 75 cents a page for digital records a 'total scam' that survives because nobody reports it; when stonewalled with a $5,000 quote, the fix is narrowing to the operative or imaging report, roughly 10 to 20 pages instead of 2,000 to 3,000 [uJITvDxd4jA @ 00:02:49]. The firm's own math: 2,000 pages in 24 hours on a CD, versus 75 cents a page, roughly $1,500, and months of waiting [JdDeicrkI-o @ 00:03:17]. On the vendor side, Jeannie Hennem of ChartFast reports a request sent to the wrong person sitting for weeks, 8 points of entry found in one case study, and SFTP deliveries corrupted by the vendor's own tech nearly triggering a takeback; lost requests mean lost revenue [Coka2u38__k @ 00:07:22]. Hennem also puts commingled patients from scanning errors in at least 2% of every project file, patched with NPIs plus OCR and actionable feedback to hospitals, while James Contes adds that systems switch ROI vendors unannounced and some centralize intake for 10 hospitals [Coka2u38__k @ 00:25:57].",
             "The penalty history is the cautionary tale for any MSO or firm holding PHI in bulk. Dr. Peter Polack and Mike Meikle (Hawkthorne Group) walk through Cignet Health of Prince George's County, Maryland, which denied 41 patients their records between September 2008 and October 2009, stonewalled HHS, then delivered a truck full of thousands of records and ate a $4.3 million civil monetary penalty [CuDhCaHyZnI @ 00:01:51]. Two days later Mass General paid $1 million after an employee left documents on the subway containing PHI for 192 HIV/AIDS patients, never recovered, plus a corrective action plan and policy retooling that added cost. Their fix is process, not technology: train staff, encrypt storage, run asset management, know the laptop count, and enable remote wipe and tracking. lawofmedicine adds that HITECH binds business associates directly to HIPAA, so BA agreements need HIPAA and breach-notification language plus safeguards [n3wWlYBSpfg @ 00:03:04]. Michelle Prince of LitPros carries that into the AI era, warning that open AI tools leak legal and health data [73xfuxsKsEM @ 00:21:01], and Cara Wall's line is flat: don't upload client documents or sensitive things because they are not secure [1O2RKMH06LU @ 00:26:20].",
-            "Inventory and payout traps hit later and harder. Cara Wall warns that lawyers who bring in cases and don't work them hand the defense its meritless-case narrative, that PFS forms went from roughly a 15-page exercise to 60 to 80 pages, and that the Taxotere-style defense pulls social media for every plaintiff through show-cause and deficiency processes; dual representation means losing clients or sharing fees unless the firm keeps up client touches [1O2RKMH06LU @ 00:07:05]. Gary Goldberg of Archer cites a $100,000 lien sitting against a $30,000 settlement, probate and bankruptcy-trustee claims stacking delay, and VA liens as the long poles, noting it's not like going to one central source [8CBO3CgHLvA @ 00:19:06]. The Jon and Marc hosts add that bad reviews from waiting mass tort claimants hurt local PI SEO across a 3-to-10-year relationship, and Paige Richardson of Milestone reports Facebook claimant groups forming mini classes that generate bar complaints, while nine of ten callers just need information [Y7FbfNp9_X4 @ 00:13:51]. Matt Francis notes the old labor-only model made every data point a cost, so firms skipped re-evaluation even as criteria shifted mid-litigation [_HuCGlH6Wyw @ 00:04:40]. Bernadette Catalana pegs a mass tort load at about 4,000 cases, where a missed deadline or disclosure day is the risk. [n2icO1gMkN8 @ 00:02:07]"
+            "Inventory and payout traps hit later and harder. Cara Wall warns that lawyers who bring in cases and don't work them hand the defense its meritless-case narrative, that PFS forms went from roughly a 15-page exercise to 60 to 80 pages, and that the Taxotere-style defense pulls social media for every plaintiff through show-cause and deficiency processes; dual representation means losing clients or sharing fees unless the firm keeps up client touches [1O2RKMH06LU @ 00:07:05]. Gary Goldberg of Archer cites a $100,000 lien sitting against a $30,000 settlement, probate and bankruptcy-trustee claims stacking delay, and VA liens as the long poles, noting it's not like going to one central source [8CBO3CgHLvA @ 00:19:06]. The Jon and Marc hosts add that bad reviews from waiting mass tort claimants hurt local PI SEO across a 3-to-10-year relationship, and Paige Richardson of Milestone reports Facebook claimant groups forming mini classes that generate bar complaints, while nine of ten callers just need information [Y7FbfNp9_X4 @ 00:13:51]. Matt Francis notes the old labor-only model made every data point a cost, so firms skipped re-evaluation even as criteria shifted mid-litigation [_HuCGlH6Wyw @ 00:04:40]. Bernadette Catalana pegs a mass tort load at about 4,000 cases, where a missed deadline or disclosure day is the risk."
           ],
           "table": {
             "caption": "Firsthand failure modes with the economics check practitioners run",
@@ -6345,7 +6345,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "f211b2d57236213f"
+      "revision": "7153aa9f217531f3"
     },
     {
       "id": "Q10",
@@ -6359,7 +6359,7 @@
       "subtitle": "How funding works, when litigation finance met mass torts, underwriting criteria, plaintiff vs. defendant funding, benefits to law firms, class-action funding, funder risk and returns, and mass-tort funding hot topics",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Mass-tort practitioners agree that funding has shifted from single-case bets to loan-like portfolio facilities lent to law firms, mostly to buy advertising and work up thousands of claims, with the funder paid from the lawyers' 20 to 40 percent fee rather than the plaintiff's share. Ted Farrell prices the workup at about $3,000 per case, or roughly $30 million for 10,000 clients; Bloomberg puts portfolio pricing around a 20 percent interest rate, and Rocade writes $10 million to $50 million facilities with a $10 million minimum. Funders say they take no control, select only 5 to 10 percent of deals, and underwrite by injury subtype because \"Data is everything.\" Disagreement runs through the mechanics: Bloomberg's sources call mass-tort deals win-or-lose repayment loans, while commercial funders sell non-recourse ratchets of 2x to 3x and a 10x value-to-commitment rule. [ResTech Solutions — fTOe5KR6QSE @ 00:04:31] [fTOe5KR6QSE @ 00:10:00] [Bloomberg Law — D9nqJXMXzRI @ 00:06:01] [TyGsfcYU1dw @ 00:04:45]",
+      "executive_summary": "Mass-tort practitioners agree that funding has shifted from single-case bets to loan-like portfolio facilities lent to law firms, mostly to buy advertising and work up thousands of claims, with the funder paid from the lawyers' 20 to 40 percent fee rather than the plaintiff's share. Ted Farrell prices the workup at about $3,000 per case, or roughly $30 million for 10,000 clients; Bloomberg puts portfolio pricing around a 20 percent interest rate, and Rocade writes $10 million to $50 million facilities with a $10 million minimum. Funders say they take no control, select only 5 to 10 percent of deals, and underwrite by injury subtype because \"Data is everything.\" Disagreement runs through the mechanics: Bloomberg's sources call mass-tort deals win-or-lose repayment loans, while commercial funders sell non-recourse ratchets of 2x to 3x and a 10x value-to-commitment rule. [ResTech Solutions — fTOe5KR6QSE @ 00:04:31] [fTOe5KR6QSE @ 00:10:00] [Bloomberg Law — D9nqJXMXzRI @ 00:06:01]",
       "key_metrics": [
         {
           "label": "Mass-Tort Portfolio Funding Rate",
@@ -7010,7 +7010,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "34197979293e4517"
+      "revision": "317ff56b36cf8aee"
     },
     {
       "id": "Q11",
@@ -7024,7 +7024,7 @@
       "subtitle": "Litigation as an asset class, funding market process, portfolio and law-firm financing, investor perspectives, ethics of non-lawyer capital, PE consolidation, and MSOs for contingency-fee firms",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Holland & Knight's Trisha Rich and Josh Port, Lucian Pera, Tim Mackey and the Esquire Bank panel converge on one blueprint. Spin non-lawyer staff, equipment, IP and founder likeness into a Delaware LLC MSO. Lease it back for a fixed monthly or cost-plus fee, with 10-15% markups, validated by a third-party fairness opinion. Keep lawyers, engagement letters, trust accounts, hiring, case selection and settlement inside the firm. Accounting trades near 15x EBITDA versus 4-8x for law firms, and Joe Prencipe pitches buying in at 5x to roll up PI firms running 35% margins. On the funding side, Burford funds 6-8% of reviewed cases at mid-20s IRRs, and 39 funders committed $2.8B in 2025. Disagreements center on mass-tort cash-flow unpredictability, the timing of Am Law deals, securitization, and whether portfolio deals are truly diversified. [Jon and Marc — U2xFBBUm_IU @ 00:08:35] [Confido Legal — 5TjsKzLtyc4 @ 00:25:36] [The National Law Review — 9teRv9eFpEc @ 00:02:07] [rQPZlRgHcfE @ 00:11:07] [The PE Podcast — R60PdSP1C24 @ 00:01:47]",
+      "executive_summary": "Holland & Knight's Trisha Rich and Josh Port, Lucian Pera, Tim Mackey and the Esquire Bank panel converge on one blueprint. Spin non-lawyer staff, equipment, IP and founder likeness into a Delaware LLC MSO. Lease it back for a fixed monthly or cost-plus fee, with 10-15% markups, validated by a third-party fairness opinion. Keep lawyers, engagement letters, trust accounts, hiring, case selection and settlement inside the firm. Accounting trades near 15x EBITDA versus 4-8x for law firms, and Joe Prencipe pitches buying in at 5x to roll up PI firms running 35% margins. On the funding side, Burford funds 6-8% of reviewed cases at mid-20s IRRs, and 39 funders committed $2.8B in 2025. Disagreements center on mass-tort cash-flow unpredictability, the timing of Am Law deals, securitization, and whether portfolio deals are truly diversified. [Jon and Marc — U2xFBBUm_IU @ 00:08:35] [Confido Legal — 5TjsKzLtyc4 @ 00:11:15] [The National Law Review — 9teRv9eFpEc @ 00:02:07] [The PE Podcast — R60PdSP1C24 @ 00:01:47]",
       "key_metrics": [
         {
           "label": "Typical MSO cost-plus markup",
@@ -7126,7 +7126,7 @@
           "paragraphs": [
             "The Mattern LLC walkthrough gives the build order. Step one is forming the MSO, 'typically just a Delaware LLC' [8wwcTCIWOXM @ 00:04:03]. Non-legal assets then move across, and the MSO licenses or leases them back under a business services agreement for a monthly fee, with an accounting firm validating fairness; the stated goal is to move as much economics as is defensible, net of attorney compensation [8wwcTCIWOXM @ 00:06:30]. Only then does the investor buy all or part of the MSO, either for partner liquidity or growth capital. Valuation is built vertical by vertical, marketing, HR and so on, and the rules do not require fair market value; it functions as a defense. On fee levels, Rich puts typical cost-plus markups at 10-15%, and says fee changes should be forward-looking only, with the fairness analysis refreshed; an annual cadence 'seems more or less sensible,' though there are no hard and fast rules [5TjsKzLtyc4 @ 00:25:36]. The Esquire Bank panel structures the agreement by defining the services, the MSO-owned IP and the resources used, then paying a fixed monthly amount like any vendor, re-evaluated as MSO headcount grows, usually yearly and sometimes sooner [epFmlanyChw @ 00:01:08]. Annual re-pricing is the shared default across both camps.",
             "Because lawyers cannot be bound by non-competes, even in an asset sale, and Josh Port warns there are 'no silver bullets,' the deal paper has to do the retention work. The Mattern walkthrough lists the levers: rollover equity, equity forfeiture, and five-year vesting of cash, for example returning 60% if a lawyer quits in year two [8wwcTCIWOXM @ 00:19:20]. Name, image and likeness licenses are another lever, and the Jon and Marc panel reports these run 'in perpetuity' and can permit AI versions of the founder [U2xFBBUm_IU @ 00:20:06]. Rich flags two drafting traps that show up in investor paper. First, personal liability for unpaid MSO fees should be rewritten as deferred fees [5TjsKzLtyc4 @ 00:42:21]. Second, non-solicitation covenants that reach lawyers or clients violate Rule 5.6 and have to come out. Plans cut both ways: an investor that arrives without a performance plan is a 'yellow flag,' and a firm that takes money without its own plan faces 'a tremendous amount of pressure' from equity partners to pay it out in compensation [8wwcTCIWOXM @ 00:42:49]. On the exit side, the Jon and Marc panelists say less founder reliance earns a higher EBITDA multiple and that a couple of years of track record matters.",
-            "Litigation funding has its own mechanics on the same capital map. Bentham's Dave Kirstine sets a $1-1.5M minimum with a $5-15M wheelhouse, wants case value at 8-10x the commitment, and runs intake, NDA, an in-person meeting, a non-binding term sheet within about a week, then binding 30-45 day exclusivity [rQPZlRgHcfE @ 00:11:07]. Much Shelist's Jonathan Friedland lays out the formal market process: rifled rather than shotgun outreach, an anonymized teaser, CA, CIM, term sheet, diligence, then the funding agreement [9teRv9eFpEc @ 00:26:04]. Selectivity is brutal: Hannah Sadler reports about 4 funded per hundreds reviewed, and Statera's Stewart Ackerly prices on a multiple of capital actually drawn, often less than the commitment. Burford's Chris Bogart says Burford funds only 6-8% of the cases it reviews and describes the default waterfall: capital back first, then a time-based multiple starting around 0.5x and rising, then a share of net recovery; on $10 million deployed, Burford looks for '$10 million back and then another $5 million' on the time-based leg [1kAfGIkF10g @ 00:27:53]. Bogart reports mid-20s IRRs, ROIC in the 80s and a per-case loss rate under 10%, with appeal-stage SDNY cases priced cheap and multi-jurisdiction arbitrations priced expensive. [TALKSONLAW — 1kAfGIkF10g @ 00:22:54]"
+            "Litigation funding has its own mechanics on the same capital map. Bentham's Dave Kirstine sets a $1-1.5M minimum with a $5-15M wheelhouse, wants case value at 8-10x the commitment, and runs intake, NDA, an in-person meeting, a non-binding term sheet within about a week, then binding 30-45 day exclusivity [rQPZlRgHcfE @ 00:11:07]. Much Shelist's Jonathan Friedland lays out the formal market process: rifled rather than shotgun outreach, an anonymized teaser, CA, CIM, term sheet, diligence, then the funding agreement [9teRv9eFpEc @ 00:26:04]. Selectivity is brutal: Hannah Sadler reports about 4 funded per hundreds reviewed, and Statera's Stewart Ackerly prices on a multiple of capital actually drawn, often less than the commitment. Burford's Chris Bogart says Burford funds only 6-8% of the cases it reviews and describes the default waterfall: capital back first, then a time-based multiple starting around 0.5x and rising, then a share of net recovery; on $10 million deployed, Burford looks for '$10 million back and then another $5 million' on the time-based leg [1kAfGIkF10g @ 00:27:53]. Bogart reports mid-20s IRRs, ROIC in the 80s and a per-case loss rate under 10%, with appeal-stage SDNY cases priced cheap and multi-jurisdiction arbitrations priced expensive."
           ],
           "table": {
             "caption": "Street-level numbers for MSO fees, retention, roll-ups and funding terms",
@@ -7288,7 +7288,7 @@
             "On the litigation finance side, the failures are pricing and duration errors. Judgment preservation insurance was born in 2021 and gone by 2023, mispriced because appellate risk runs about 50/50; 'So the product is now in my view gone,' says a National Law Review panelist, while Stewart Ackerly of Statera warns post-judgment collection is riskier than litigants assume [9teRv9eFpEc @ 01:01:19]. Josh Meltzer runs the IRR check: making two times your money over more than 10 years is 'less good on an irr basis' [l-KmnCtiBMg @ 00:09:32]. Chris Bogart of Burford flags low-but-positive outcomes, such as a $7M verdict or $11M settlement on a case expected to be worth $100M, as the problem case, and Burford's contracts carry worked payout examples at different outcome levels; Bogart also concedes $5M SME claims are effectively squeezed out [1kAfGIkF10g @ 00:55:54]. Sean Campbell of Valiant, selling 24-month notes at 15% per year secured at roughly 1.5x collateral against post-bellwether mass-tort fees, has not yet found a post-bellwether loss, but says that if one happens it is 'game over,' and investor statements simply rise 'a little over a percent' a month with no mark-to-market [FQLjhMdShl0 @ 00:24:22]. [Alt Funds Network — FQLjhMdShl0 @ 00:21:40]"
           ],
           "table": {
-            "caption": "Firsthand traps, reversals, and economics checks reported by named MSO and litigation finance practitioners. [Confido Legal — 5TjsKzLtyc4 @ 00:24:35]",
+            "caption": "Firsthand traps, reversals, and economics checks reported by named MSO and litigation finance practitioners. [FQLjhMdShl0 @ 00:12:03]",
             "headers": [
               "Failure Mode",
               "What Practitioners Reported",
@@ -7659,7 +7659,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "4b241be25356b73c"
+      "revision": "a52f3e5a6807458f"
     },
     {
       "id": "Q12",
@@ -8328,7 +8328,7 @@
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 72892,
+  "total_word_count": 72859,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol046_mass_tort_intake_hitech_triage_and_law_firm_msos_corpus.json.",
-  "updated_at": "2026-11-27T06:24:09Z"
+  "updated_at": "2026-11-28T15:38:27Z"
 }

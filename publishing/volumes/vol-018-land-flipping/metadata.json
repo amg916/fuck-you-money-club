@@ -60,7 +60,7 @@
   "title": "LAND FLIPPING",
   "subtitle": "Buy Deep, Scrub Hard, Sell on Terms: Practitioner Playbooks for Priced Mail and Texting, Per-Acre Comping, Perc and Access Checks, Subdivides and Double Closes, Seller Financing, and RV and Energy Land Plays",
   "chapter_count": 12,
-  "total_word_count": 73216,
+  "total_word_count": 73193,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,13 +76,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:03Z",
+  "updated_at": "2026-11-28T15:07:26Z",
   "provenance_verification": {
     "volume_id": "vol-018-land-flipping",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "9fc6388d388e4e1f356ec323f96618eda09e51d3d6bec62ccfe3e75265cc4af0",
-    "content_sha256": "f041db90a8e5c9116f92426d648c6b2198f342e86f7eaf3cc7738f22d57d3440",
+    "content_sha256": "6b9d961680da717f5a182853bb708cd09519494bacc1ca0338f40e0039dd4fe1",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "981bfee315bbdf199b4be465b53c7e127715711c58ce4326c1098edf1f1113cb",
+    "claim_ledger_sha256": "717541e3ffb8e3a1bc9ed6a5a0bc6bdcf939829a6bfe11b048f4c8e4dbc20e99",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -225,6 +225,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "f393660f91d5ffe98847382e"
+    "builder_source_sha256": "142ea7411abc33f12934f63a"
   }
 }

@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-046-mass-tort-intake-hitech-triage-and-law-firm-msos",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "8e63d17b5b464575bc4814168d458b70873c902e19d7e808d9dcff1f747b096f",
-  "content_sha256": "b791a1d667070d9bf49d72a5a49279b02bc0c7d6c8cc0de97ecfa57f34a7d533",
-  "claim_ledger_sha256": "a0d79424afb40b0b359b9432c0a1da06c73fbc54e55fcd5c088fdaac87efda07",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "8e63d17b5b464575bc4814168d458b70873c902e19d7e808d9dcff1f747b096f",
+  "content_sha256": "29c59c5834abf8636348276286fa149116193bd78b8c0724176e9c290fee2ae5",
+  "claim_ledger_sha256": "0e2f814dc698fa7fbd2688ae67c6c8023e0ce7da8f5e8ece9ba9233698d6c462",
   "total_verified_elements": 702,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 206,
-    "operator_plays": 13,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -1707,9 +1690,9 @@
       "chapter_number": 1,
       "claim_sha256": "58873e1abc337c1f",
       "claim_excerpt": "Practitioners from Roberts & Roberts, ReelLawyers, Searcy Law and Dolman Law Group converge on one rule: a mass tort is the injury, while the class action and t",
-      "claim_token_count": 121,
+      "claim_token_count": 123,
       "max_lexical_overlap": 44,
-      "distinct_lexical_overlap": 58,
+      "distinct_lexical_overlap": 56,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -1732,20 +1715,20 @@
           ]
         },
         {
-          "channel": "Searcy Law Video",
-          "video_id": "yIQ0NYXRsmQ",
-          "cited_sec": 247,
-          "ceil_bound": 395,
-          "lexical_overlap": 30,
+          "channel": "Dyer, Garofalo, Mann & Schultz",
+          "video_id": "N689ZxCIKNY",
+          "cited_sec": 109,
+          "ceil_bound": 238,
+          "lexical_overlap": 41,
           "supported_tokens": [
-            "after",
+            "action",
+            "actione",
+            "actions",
+            "attorney",
             "cas",
             "case",
             "cases",
-            "claim",
-            "claime",
-            "claims",
-            "client"
+            "claim"
           ]
         }
       ]
@@ -8917,7 +8900,7 @@
       "claim_excerpt": "1; Clock the tort; Place the target tort on the five-phase lifecycle and pick an entry stage by risk tolerance.; Triggering event, 6-9 month emerging phase, 1-2",
       "claim_token_count": 129,
       "max_lexical_overlap": 30,
-      "distinct_lexical_overlap": 70,
+      "distinct_lexical_overlap": 65,
       "claim_dollars": [
         "1000000",
         "108000",
@@ -9018,23 +9001,6 @@
             "cases",
             "claimant",
             "docket",
-            "like"
-          ]
-        },
-        {
-          "channel": "Profit with Law (Moshe Amsel)",
-          "video_id": "tjuCUb5CKVY",
-          "cited_sec": 1333,
-          "ceil_bound": 2694,
-          "lexical_overlap": 21,
-          "supported_tokens": [
-            "000",
-            "before",
-            "cas",
-            "case",
-            "cases",
-            "check",
-            "lead",
             "like"
           ]
         }
@@ -18297,9 +18263,9 @@
       "chapter_number": 6,
       "claim_sha256": "f6f4d33c494be166",
       "claim_excerpt": "Mass-tort operators agree that the signed retainer is the wrong finish line. The number that matters is cost per retained, settlement-ready case, and timing, au",
-      "claim_token_count": 115,
-      "max_lexical_overlap": 29,
-      "distinct_lexical_overlap": 58,
+      "claim_token_count": 118,
+      "max_lexical_overlap": 30,
+      "distinct_lexical_overlap": 54,
       "claim_dollars": [
         "1000",
         "2500",
@@ -18318,7 +18284,7 @@
           "video_id": "n9AQhSIMkNg",
           "cited_sec": 84,
           "ceil_bound": 200,
-          "lexical_overlap": 29,
+          "lexical_overlap": 30,
           "supported_tokens": [
             "300",
             "alignment",
@@ -18331,45 +18297,11 @@
           ]
         },
         {
-          "channel": "The Leads Warehouse",
-          "video_id": "FlPOncTNHp0",
-          "cited_sec": 54,
-          "ceil_bound": 206,
-          "lexical_overlap": 24,
-          "supported_tokens": [
-            "before",
-            "cas",
-            "cases",
-            "cost",
-            "criteria",
-            "diagnosi",
-            "diagnosie",
-            "diagnosis"
-          ]
-        },
-        {
-          "channel": "Case Works",
-          "video_id": "My_I0OLHPXc",
-          "cited_sec": 279,
-          "ceil_bound": 1557,
-          "lexical_overlap": 24,
-          "supported_tokens": [
-            "against",
-            "attrition",
-            "camp",
-            "cas",
-            "cases",
-            "cost",
-            "early",
-            "like"
-          ]
-        },
-        {
           "channel": "Advanced Affiliate",
           "video_id": "Tt2FvNxVuCs",
           "cited_sec": 762,
           "ceil_bound": 3046,
-          "lexical_overlap": 24,
+          "lexical_overlap": 25,
           "supported_tokens": [
             "500",
             "broad",
@@ -18379,6 +18311,23 @@
             "conversion",
             "cost",
             "criteria"
+          ]
+        },
+        {
+          "channel": "Case Works",
+          "video_id": "My_I0OLHPXc",
+          "cited_sec": 279,
+          "ceil_bound": 1557,
+          "lexical_overlap": 25,
+          "supported_tokens": [
+            "against",
+            "attrition",
+            "camp",
+            "cas",
+            "cases",
+            "cost",
+            "early",
+            "lead"
           ]
         }
       ]
@@ -20357,7 +20306,7 @@
       "claim_excerpt": "Every operator in this chapter lands on the same diagnosis: the money leaks at the phone, not the ad. Saad Khan prices one mass tort lead at up to $3,000 agains",
       "claim_token_count": 144,
       "max_lexical_overlap": 45,
-      "distinct_lexical_overlap": 83,
+      "distinct_lexical_overlap": 71,
       "claim_dollars": [
         "3000",
         "4000"
@@ -20439,23 +20388,6 @@
             "call",
             "calle",
             "calls"
-          ]
-        },
-        {
-          "channel": "Alert Communications",
-          "video_id": "PJEVefyQCxA",
-          "cited_sec": 858,
-          "ceil_bound": 3548,
-          "lexical_overlap": 40,
-          "supported_tokens": [
-            "000",
-            "425",
-            "ads",
-            "after",
-            "back",
-            "call",
-            "conversion",
-            "firm"
           ]
         }
       ]
@@ -28133,7 +28065,7 @@
       "claim_excerpt": "Inventory and payout traps hit later and harder. Cara Wall warns that lawyers who bring in cases and don't work them hand the defense its meritless-case narrati",
       "claim_token_count": 191,
       "max_lexical_overlap": 47,
-      "distinct_lexical_overlap": 96,
+      "distinct_lexical_overlap": 87,
       "claim_dollars": [
         "100000",
         "30000"
@@ -28207,23 +28139,6 @@
             "claime",
             "claims",
             "cost"
-          ]
-        },
-        {
-          "channel": "Consultwebs",
-          "video_id": "n2icO1gMkN8",
-          "cited_sec": 127,
-          "ceil_bound": 1388,
-          "lexical_overlap": 40,
-          "supported_tokens": [
-            "000",
-            "100",
-            "bernadette",
-            "cas",
-            "case",
-            "cases",
-            "catalana",
-            "claim"
           ]
         }
       ]
@@ -31584,7 +31499,7 @@
       "claim_excerpt": "Mass-tort practitioners agree that funding has shifted from single-case bets to loan-like portfolio facilities lent to law firms, mostly to buy advertising and ",
       "claim_token_count": 112,
       "max_lexical_overlap": 36,
-      "distinct_lexical_overlap": 54,
+      "distinct_lexical_overlap": 53,
       "claim_dollars": [
         "10000000",
         "3000",
@@ -31647,23 +31562,6 @@
             "firms",
             "fund",
             "funde"
-          ]
-        },
-        {
-          "channel": "Oregon Law Lab",
-          "video_id": "TyGsfcYU1dw",
-          "cited_sec": 285,
-          "ceil_bound": 558,
-          "lexical_overlap": 26,
-          "supported_tokens": [
-            "000",
-            "around",
-            "call",
-            "case",
-            "claim",
-            "claime",
-            "claims",
-            "client"
           ]
         }
       ]
@@ -34191,7 +34089,7 @@
       "claim_excerpt": "Litigation funding has its own mechanics on the same capital map. Bentham's Dave Kirstine sets a $1-1.5M minimum with a $5-15M wheelhouse, wants case value at 8",
       "claim_token_count": 147,
       "max_lexical_overlap": 42,
-      "distinct_lexical_overlap": 83,
+      "distinct_lexical_overlap": 73,
       "claim_dollars": [
         "1000000",
         "10000000",
@@ -34257,23 +34155,6 @@
             "capital",
             "cas",
             "case"
-          ]
-        },
-        {
-          "channel": "TALKSONLAW",
-          "video_id": "1kAfGIkF10g",
-          "cited_sec": 1374,
-          "ceil_bound": 4961,
-          "lexical_overlap": 27,
-          "supported_tokens": [
-            "actually",
-            "appeal",
-            "around",
-            "burford",
-            "capital",
-            "cas",
-            "case",
-            "cases"
           ]
         }
       ]
@@ -34865,8 +34746,8 @@
       "claim_sha256": "eddff97f90456e57",
       "claim_excerpt": "Holland & Knight's Trisha Rich and Josh Port, Lucian Pera, Tim Mackey and the Esquire Bank panel converge on one blueprint. Spin non-lawyer staff, equipment, IP",
       "claim_token_count": 127,
-      "max_lexical_overlap": 29,
-      "distinct_lexical_overlap": 65,
+      "max_lexical_overlap": 23,
+      "distinct_lexical_overlap": 52,
       "claim_dollars": [
         "2800000000"
       ],
@@ -34897,18 +34778,18 @@
         {
           "channel": "Confido Legal",
           "video_id": "5TjsKzLtyc4",
-          "cited_sec": 1536,
+          "cited_sec": 675,
           "ceil_bound": 2837,
-          "lexical_overlap": 29,
+          "lexical_overlap": 19,
           "supported_tokens": [
             "account",
             "accounte",
             "accounting",
-            "back",
-            "cost",
+            "case",
             "deal",
             "deale",
-            "deals"
+            "deals",
+            "ebitda"
           ]
         },
         {
@@ -34926,23 +34807,6 @@
             "committed",
             "cost",
             "deal"
-          ]
-        },
-        {
-          "channel": "OffshoreAlert",
-          "video_id": "rQPZlRgHcfE",
-          "cited_sec": 667,
-          "ceil_bound": 3504,
-          "lexical_overlap": 22,
-          "supported_tokens": [
-            "back",
-            "cas",
-            "case",
-            "cases",
-            "cost",
-            "deal",
-            "deale",
-            "deals"
           ]
         },
         {
@@ -35960,9 +35824,9 @@
       "chapter_number": 11,
       "claim_sha256": "ab9a17396d910558",
       "claim_excerpt": "Firsthand traps, reversals, and economics checks reported by named MSO and litigation finance practitioners.  ; Failure Mode; What Practitioners Reported; Econo",
-      "claim_token_count": 256,
-      "max_lexical_overlap": 57,
-      "distinct_lexical_overlap": 184,
+      "claim_token_count": 254,
+      "max_lexical_overlap": 55,
+      "distinct_lexical_overlap": 187,
       "claim_dollars": [
         "100000000",
         "11000000",
@@ -35977,20 +35841,20 @@
       ],
       "references": [
         {
-          "channel": "Confido Legal",
-          "video_id": "5TjsKzLtyc4",
-          "cited_sec": 1475,
-          "ceil_bound": 2837,
-          "lexical_overlap": 47,
+          "channel": "Alt Funds Network",
+          "video_id": "FQLjhMdShl0",
+          "cited_sec": 723,
+          "ceil_bound": 2594,
+          "lexical_overlap": 49,
           "supported_tokens": [
             "against",
+            "before",
+            "capital",
+            "case",
+            "chang",
             "change",
             "cost",
-            "deal",
-            "different",
-            "even",
-            "fairness",
-            "fee"
+            "could"
           ]
         },
         {
@@ -36134,7 +35998,7 @@
           "video_id": "l-KmnCtiBMg",
           "cited_sec": 792,
           "ceil_bound": 1363,
-          "lexical_overlap": 57,
+          "lexical_overlap": 55,
           "supported_tokens": [
             "asset",
             "cas",
@@ -36168,7 +36032,7 @@
           "video_id": "9teRv9eFpEc",
           "cited_sec": 3615,
           "ceil_bound": 3886,
-          "lexical_overlap": 49,
+          "lexical_overlap": 47,
           "supported_tokens": [
             "2021",
             "2023",
@@ -36185,7 +36049,7 @@
           "video_id": "9teRv9eFpEc",
           "cited_sec": 2638,
           "ceil_bound": 3886,
-          "lexical_overlap": 35,
+          "lexical_overlap": 34,
           "supported_tokens": [
             "asset",
             "before",
@@ -39787,18 +39651,18 @@
         {
           "channel": "Advanced Affiliate",
           "video_id": "Tt2FvNxVuCs",
-          "cited_sec": 893,
+          "cited_sec": 1034,
           "ceil_bound": 3046,
-          "lexical_overlap": 29,
+          "lexical_overlap": 31,
           "supported_tokens": [
+            "100",
             "best",
-            "cas",
-            "cases",
             "conversion",
             "convert",
             "converte",
             "converting",
-            "cost"
+            "cost",
+            "couple"
           ]
         }
       ]
@@ -39809,9 +39673,9 @@
       "chapter_number": 3,
       "claim_sha256": "2f8c75d5805ece51",
       "claim_excerpt": "Numerosity Math Behind a 10,000-Case Tort; Joe Fantini's come-forward rate and the Jon and Marc GLP-1 injury split; Injured people behind a 10,000-plus tort; 10",
-      "claim_token_count": 84,
-      "max_lexical_overlap": 23,
-      "distinct_lexical_overlap": 31,
+      "claim_token_count": 86,
+      "max_lexical_overlap": 17,
+      "distinct_lexical_overlap": 25,
       "claim_dollars": [],
       "claim_pcts": [
         "10"
@@ -39836,20 +39700,20 @@
           ]
         },
         {
-          "channel": "LexHive Podcast (Formerly- The Legal Growth Lab)",
-          "video_id": "jn6XvG1gC9w",
-          "cited_sec": 1290,
-          "ceil_bound": 2278,
-          "lexical_overlap": 23,
+          "channel": "Cut to the Chase Network",
+          "video_id": "IHvCfh-WJ6E",
+          "cited_sec": 219,
+          "ceil_bound": 1257,
+          "lexical_overlap": 17,
           "supported_tokens": [
             "000",
-            "100",
             "cas",
             "case",
             "cases",
             "claim",
             "claimant",
-            "claime"
+            "claimante",
+            "claimants"
           ]
         }
       ]
@@ -39999,9 +39863,9 @@
       "chapter_number": 11,
       "claim_sha256": "5443bab5ef5adb17",
       "claim_excerpt": "The Law-Firm MSO Blueprint; Non-lawyer operations spun out, legal judgment kept inside the firm; MSO (Delaware LLC); All non-lawyer staff, plus equipment, IP an",
-      "claim_token_count": 153,
-      "max_lexical_overlap": 26,
-      "distinct_lexical_overlap": 57,
+      "claim_token_count": 151,
+      "max_lexical_overlap": 25,
+      "distinct_lexical_overlap": 55,
       "claim_dollars": [
         "2800000000"
       ],
@@ -40017,7 +39881,7 @@
           "video_id": "1kAfGIkF10g",
           "cited_sec": 2120,
           "ceil_bound": 4961,
-          "lexical_overlap": 26,
+          "lexical_overlap": 25,
           "supported_tokens": [
             "back",
             "cas",
@@ -40030,37 +39894,20 @@
           ]
         },
         {
-          "channel": "Alert Communications",
-          "video_id": "PJEVefyQCxA",
-          "cited_sec": 1154,
-          "ceil_bound": 3548,
-          "lexical_overlap": 24,
+          "channel": "Confido Legal",
+          "video_id": "5TjsKzLtyc4",
+          "cited_sec": 675,
+          "ceil_bound": 2837,
+          "lexical_overlap": 23,
           "supported_tokens": [
-            "buy",
-            "cas",
+            "account",
+            "accounte",
+            "accounting",
             "case",
-            "cases",
-            "control",
-            "cost",
-            "firm",
-            "firme"
-          ]
-        },
-        {
-          "channel": "Alert Communications",
-          "video_id": "PJEVefyQCxA",
-          "cited_sec": 1686,
-          "ceil_bound": 3548,
-          "lexical_overlap": 20,
-          "supported_tokens": [
-            "case",
-            "control",
-            "find",
-            "firm",
-            "firme",
-            "firms",
-            "lawyer",
-            "lawyere"
+            "chri",
+            "chrie",
+            "chris",
+            "decision"
           ]
         },
         {
@@ -40068,7 +39915,7 @@
           "video_id": "9teRv9eFpEc",
           "cited_sec": 127,
           "ceil_bound": 3886,
-          "lexical_overlap": 22,
+          "lexical_overlap": 21,
           "supported_tokens": [
             "2025",
             "cas",
@@ -40078,6 +39925,23 @@
             "committed",
             "cost",
             "firm"
+          ]
+        },
+        {
+          "channel": "King Law",
+          "video_id": "aOm5hBG6t9s",
+          "cited_sec": 38,
+          "ceil_bound": 346,
+          "lexical_overlap": 20,
+          "supported_tokens": [
+            "2025",
+            "cas",
+            "case",
+            "cases",
+            "firm",
+            "firme",
+            "firms",
+            "forward"
           ]
         }
       ]
@@ -42685,11 +42549,11 @@
       "index": 701,
       "category": "workbook_worksheets",
       "chapter_number": 6,
-      "claim_sha256": "61833a69d63bf266",
+      "claim_sha256": "592e70a16fdf030d",
       "claim_excerpt": "ws-06; 6; Law-Firm MSO, Outside Capital & Arizona ABS Structuring; Design a management services organization or ABS path that brings in outside capital without ",
       "claim_token_count": 561,
       "max_lexical_overlap": 108,
-      "distinct_lexical_overlap": 375,
+      "distinct_lexical_overlap": 361,
       "claim_dollars": [
         "100000000",
         "2800000000",
@@ -42742,23 +42606,6 @@
             "buy",
             "close",
             "cost"
-          ]
-        },
-        {
-          "channel": "The National Law Review",
-          "video_id": "9teRv9eFpEc",
-          "cited_sec": 127,
-          "ceil_bound": 3886,
-          "lexical_overlap": 58,
-          "supported_tokens": [
-            "2025",
-            "346",
-            "analysi",
-            "analysie",
-            "analysis",
-            "attorney",
-            "before",
-            "capital"
           ]
         },
         {
@@ -43073,7 +42920,7 @@
       "index": 702,
       "category": "scorecard",
       "chapter_number": 0,
-      "claim_sha256": "06be74ba14583129",
+      "claim_sha256": "c102a1f230eb18c9",
       "claim_excerpt": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus  . ",
       "claim_token_count": 69,
       "max_lexical_overlap": 15,
@@ -43165,23 +43012,6 @@
             "point",
             "pointe",
             "points"
-          ]
-        },
-        {
-          "channel": "The Federalist Society",
-          "video_id": "LVcpWtomEvU",
-          "cited_sec": 4112,
-          "ceil_bound": 5327,
-          "lexical_overlap": 9,
-          "supported_tokens": [
-            "000",
-            "100",
-            "deal",
-            "first",
-            "point",
-            "pointe",
-            "points",
-            "share"
           ]
         }
       ]

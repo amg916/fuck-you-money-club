@@ -611,13 +611,15 @@ BASELINE_EXPERT_CITATIONS_BY_CHAPTER: dict[int, list[dict]] = {1: [{'author': 'S
       'markdown': '[00:02:33](https://www.youtube.com/watch?v=b97Q2qy5uEo&t=153s)',
       'relevance': 'Verbatim practitioner testimony from Chapter Q3.',
       'source_type': 'video_pro_tip',
-      'text': "Do not just sign the landman's form, because leases can last 20, 30, or 50 years "
-              'and your kids may live with the document.',
+      'text': 'Before you just sign the lease form that the landman hands you, burn a time out '
+              'and proceed with caution — leases can last 20, 30, or even 50 years and your kids '
+              'may have to live with this document for decades.',
       'timestamp': 153,
       'timestamp_label': '[00:02:33]',
       'timestamp_seconds': 153,
-      'tip': "Do not just sign the landman's form, because leases can last 20, 30, or 50 years and "
-             'your kids may live with the document.',
+      'tip': 'Before you just sign the lease form that the landman hands you, burn a time out and '
+             'proceed with caution — leases can last 20, 30, or even 50 years and your kids may '
+             'have to live with this document for decades.',
       'title': 'Mineral Rights Management 101: EP 3 | 4 Questions About Your Oil & Gas Lease',
       'url': 'https://www.youtube.com/watch?v=b97Q2qy5uEo&t=153s',
       'video_id': 'b97Q2qy5uEo'},
@@ -3014,11 +3016,15 @@ BASELINE_EXPERT_CITATIONS_BY_CHAPTER: dict[int, list[dict]] = {1: [{'author': 'S
        'markdown': '[00:01:54](https://www.youtube.com/watch?v=d7YKQPVyHYc&t=114s)',
        'relevance': 'Verbatim practitioner testimony from Chapter Q11.',
        'source_type': 'video_pro_tip',
-       'text': 'Railroad commissioners serve six-year staggered terms.',
+       'text': 'The winner will join the three-panel Railroad Commission, where members '
+               'serve staggered terms over six-term cycles — the longest of any statewide '
+               'position on the ballot.',
        'timestamp': 114,
        'timestamp_label': '[00:01:54]',
        'timestamp_seconds': 114,
-       'tip': 'Railroad commissioners serve six-year staggered terms.',
+       'tip': 'The winner will join the three-panel Railroad Commission, where members '
+              'serve staggered terms over six-term cycles — the longest of any statewide '
+              'position on the ballot.',
        'title': "What does the Texas Railroad Commissioner do, and who's running?",
        'url': 'https://www.youtube.com/watch?v=d7YKQPVyHYc&t=114s',
        'video_id': 'd7YKQPVyHYc'},

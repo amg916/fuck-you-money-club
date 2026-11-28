@@ -369,9 +369,8 @@ def build_volume_041_workbook() -> dict:
                              'example': 'One cardholder lost all nine cards and only kept value because '
                                         '580,000 points were moved out in time [Cal Barton — sVToTQaS_Dw @ '
                                         '00:04:50]. When Amex shuts accounts down, it takes all the '
-                                        'points. With 210,000 points on hand, the planned redemptions '
-                                        'transfer out now, leaving no more than 30,000 exposed while any '
-                                        'review remains possible.'},
+                                        'points. Planned partner redemptions transfer out ahead of any '
+                                        'potential review rather than sitting exposed inside issuer balances.'},
                             {'name': 'payment_bank_switch_checklist',
                              'type': 'text',
                              'prompt': 'If you are changing the bank account that pays your cards, list '

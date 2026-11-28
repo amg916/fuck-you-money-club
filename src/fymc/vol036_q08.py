@@ -701,10 +701,10 @@ CHAPTER_8 = {'id': 'Q8',
                        'title': "I Benchmarked vLLM vs SGLang So You Don't Have To Shocking Results!",
                        'channel': 'Lukasz Gawenda',
                        'author': 'Lukasz Gawenda',
-                       'text': 'vLLM and SGLang alternately broke across versions, CUDA 12.8 versus CUDA '
-                               '13.',
-                       'tip': 'vLLM and SGLang alternately broke across versions, CUDA 12.8 versus CUDA '
-                              '13.',
+                       'text': 'When I waited 2 weeks, SGLang started working and vLLM stopped working '
+                               'between version 12.8 and new version 13.',
+                       'tip': 'When I waited 2 weeks, SGLang started working and vLLM stopped working '
+                              'between version 12.8 and new version 13.',
                        'timestamp': 512,
                        'timestamp_seconds': 512,
                        'timestamp_label': '[00:08:32]',

@@ -554,7 +554,7 @@ CHAPTER_9 = {'id': 'Q9',
                                      '00:03:56].',
                                      'Route any active UCC enforcement action, confession of judgment, or '
                                      'lawsuit to an attorney rather than a non-attorney relief company '
-                                     '[Gap Funding | 100% Real Estate Financing — OccRWwWbI2M @ 00:02:53].',
+                                     '[Gap Funding | 100% Real Estate Financing — OWlnOeMGBkg @ 00:02:53].',
                                      'Collect the original MCA agreements, a current debt schedule, '
                                      "month-to-date and last-month bank statements, and the owner's "
                                      'license without alerting the funder [Zeus Commercial Capital | '

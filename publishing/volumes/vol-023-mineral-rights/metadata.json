@@ -60,7 +60,7 @@
   "title": "MINERAL RIGHTS",
   "subtitle": "Rebuild every decimal before you sign, convert every offer to net royalty acres, trade bonus for royalty, cure title before it costs you, and follow the drill bit from permit to payout.",
   "chapter_count": 12,
-  "total_word_count": 75137,
+  "total_word_count": 75146,
   "expert_youtube_link_count": 213,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,13 +76,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:04Z",
+  "updated_at": "2026-11-28T15:12:53Z",
   "provenance_verification": {
     "volume_id": "vol-023-mineral-rights",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "aeaf577dfce24da9231d4151e299b7be745c72cca46aab0a69b1140b9c7375e3",
-    "content_sha256": "12aadc595df3cdb875bfd5a9d6fd39f7101918a633f6fa9779c31cfe471e0fa8",
+    "content_sha256": "f6574445434a44bf213bc04c9d8ce241205776c751da4ee82e88e5c37c9080f6",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -105,7 +105,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "39599af8cf5a0f46cefa2af8db75a81c087db602df5818138b539fb1b7a80fa6",
+    "claim_ledger_sha256": "d0241507e0e94e64d2324f74f8faed03a6dc7b52e6e84ee68bd601e10a08a50a",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -227,6 +227,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "d803332e91da4d535f255c4c"
+    "builder_source_sha256": "dcfa7d37d30528b994996ac1"
   }
 }

@@ -608,10 +608,12 @@ CHAPTER_3 = {'id': 'Q3',
                                 'Lease',
                        'channel': 'Steven Hatcher | Minerals Guy',
                        'author': 'Steven Hatcher | Minerals Guy',
-                       'text': "Do not just sign the landman's form, because leases can last 20, 30, or 50 "
-                               'years and your kids may live with the document.',
-                       'tip': "Do not just sign the landman's form, because leases can last 20, 30, or 50 "
-                              'years and your kids may live with the document.',
+                       'text': 'Before you just sign the lease form that the landman hands you, burn a '
+                               'time out and proceed with caution — leases can last 20, 30, or even 50 '
+                               'years and your kids may have to live with this document for decades.',
+                       'tip': 'Before you just sign the lease form that the landman hands you, burn a '
+                              'time out and proceed with caution — leases can last 20, 30, or even 50 '
+                              'years and your kids may have to live with this document for decades.',
                        'timestamp': 153,
                        'timestamp_seconds': 153,
                        'timestamp_label': '[00:02:33]',

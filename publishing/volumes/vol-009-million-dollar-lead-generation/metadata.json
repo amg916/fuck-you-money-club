@@ -61,7 +61,7 @@
   "title": "MILLION-DOLLAR LEAD GENERATION",
   "subtitle": "Problem-led ICPs, tiered ABM, signal-triggered outbound, warm gifting, live-extracted thought leadership, proprietary deal sourcing, exclusive solar and legal lead engines, consistent CRM attribution, and risk-shared commercial models",
   "chapter_count": 12,
-  "total_word_count": 72993,
+  "total_word_count": 72968,
   "expert_youtube_link_count": 212,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:01Z",
+  "updated_at": "2026-11-28T14:57:35Z",
   "provenance_verification": {
     "volume_id": "vol-009-million-dollar-lead-generation",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "383c00823223f1d698d1baeda776b418756ac2757b444f70f0249af0595267c1",
-    "content_sha256": "770a37e806e3a44e2602209db7e1647dc36fa2710da6f4e48045b18f1f17445b",
+    "content_sha256": "87e5b40309e534eccb303905f5bb003293f1814dc7f6c7f4b5b8078ea590dcc1",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "00d0270d727235d543d8c241a855224d8c28882dab94e96312cee87d39054d2a",
+    "claim_ledger_sha256": "4fc4d30f590b78e5a25ce7dcdf57bd63af6a82cf82799f46d9fc7767d51707ed",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -217,6 +217,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "c909021e8759697dd2fc91f4"
+    "builder_source_sha256": "3f349c2505790ad8be00c791"
   }
 }

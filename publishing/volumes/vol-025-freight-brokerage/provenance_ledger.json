@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-025-freight-brokerage",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "d40a270b54e93f2e597e3d3bb5fb2b9a1fd0efc23d3502794d7c714bd60d1aa3",
-  "content_sha256": "a133af77aa3bb53c13628f5fd72ea0277cd78c3f958b1dbec909db23ea9c8b93",
-  "claim_ledger_sha256": "8f8c51d0cc9a9ab9b58bd807c7eec22efa5c7a2d239734e80ae8747283f622d4",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "d40a270b54e93f2e597e3d3bb5fb2b9a1fd0efc23d3502794d7c714bd60d1aa3",
+  "content_sha256": "75659a965419f84b5fa7e3c8b3ac8baa482b1305adcdcc7ce6a0bb0e8458d5f5",
+  "claim_ledger_sha256": "6733e6cb8262900c424dd4e00f305e78902c313aaa95ee4192dd42fc6873b84d",
   "total_verified_elements": 702,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 211,
-    "operator_plays": 8,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -10055,11 +10038,11 @@
       "index": 163,
       "category": "tables",
       "chapter_number": 3,
-      "claim_sha256": "7c1659487bd3400b",
-      "claim_excerpt": "Firsthand bond failure modes and the economics behind each one  ; Failure Mode; What The Practitioner Experienced; Economics Check; Expert Source; Accepting the",
+      "claim_sha256": "31e2382be87aec4a",
+      "claim_excerpt": "Firsthand bond failure modes and the economics behind each one; Failure Mode; What The Practitioner Experienced; Economics Check; Expert Source; Accepting the f",
       "claim_token_count": 202,
       "max_lexical_overlap": 58,
-      "distinct_lexical_overlap": 129,
+      "distinct_lexical_overlap": 128,
       "claim_dollars": [
         "10000",
         "1500",
@@ -10076,23 +10059,6 @@
         "7 day"
       ],
       "references": [
-        {
-          "channel": "Freight Broker TV",
-          "video_id": "wSNSmdThc6A",
-          "cited_sec": 251,
-          "ceil_bound": 704,
-          "lexical_overlap": 45,
-          "supported_tokens": [
-            "after",
-            "allow",
-            "anyth",
-            "anythe",
-            "anything",
-            "authority",
-            "back",
-            "before"
-          ]
-        },
         {
           "channel": "Brandon Scott",
           "video_id": "lzC0i5OReRU",
@@ -25318,9 +25284,9 @@
       "chapter_number": 8,
       "claim_sha256": "14e49dbd08c70985",
       "claim_excerpt": "The sharpest split is whether to lock freight or chase the board. Sarah at Anderson Trucking Service sells contract as the shipper's safety play: a fixed price ",
-      "claim_token_count": 136,
-      "max_lexical_overlap": 53,
-      "distinct_lexical_overlap": 87,
+      "claim_token_count": 137,
+      "max_lexical_overlap": 54,
+      "distinct_lexical_overlap": 88,
       "claim_dollars": [
         "2.25",
         "3",
@@ -25334,7 +25300,7 @@
           "video_id": "b2-QjzInPJo",
           "cited_sec": 65,
           "ceil_bound": 137,
-          "lexical_overlap": 37,
+          "lexical_overlap": 38,
           "supported_tokens": [
             "capacity",
             "carrier",
@@ -25351,7 +25317,7 @@
           "video_id": "5azQO8-P020",
           "cited_sec": 520,
           "ceil_bound": 773,
-          "lexical_overlap": 37,
+          "lexical_overlap": 38,
           "supported_tokens": [
             "2022",
             "after",
@@ -25368,7 +25334,7 @@
           "video_id": "ZlWGSiCM45c",
           "cited_sec": 189,
           "ceil_bound": 850,
-          "lexical_overlap": 53,
+          "lexical_overlap": 54,
           "supported_tokens": [
             "2021",
             "2022",
@@ -25385,7 +25351,7 @@
           "video_id": "6qAGWwbnmxA",
           "cited_sec": 242,
           "ceil_bound": 830,
-          "lexical_overlap": 36,
+          "lexical_overlap": 37,
           "supported_tokens": [
             "contract",
             "few",
@@ -25395,23 +25361,6 @@
             "good",
             "grand",
             "gross"
-          ]
-        },
-        {
-          "channel": "Bobby Loads",
-          "video_id": "fwtKyVFD-8o",
-          "cited_sec": 113,
-          "ceil_bound": 982,
-          "lexical_overlap": 23,
-          "supported_tokens": [
-            "board",
-            "capacity",
-            "cost",
-            "freight",
-            "fuel",
-            "good",
-            "less",
-            "market"
           ]
         }
       ]

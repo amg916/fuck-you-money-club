@@ -4,7 +4,7 @@
   "approved": true,
   "edition_status": "approved_master",
   "preview_only": true,
-  "renderer_revision": "d1b19de3702076d7",
+  "renderer_revision": "9e68bd23f8daf3b7",
   "source_inputs_sha256": "f73e173f85ca1af2ad28b8fdd204c73896e5a7de5967b3dde190c58950911063",
   "files": {
     "digital_pdf.pdf": {
@@ -20,8 +20,8 @@
       "sha256": "58cc0fbb9eccd35232ed79d4a593f2136ee92a638010e59babc2e634e51541b2"
     },
     "book.epub": {
-      "bytes": 216354,
-      "sha256": "4d59fab5cf8fb905fafed1a54254a89ec90177df41c9c65edf557935a1417009"
+      "bytes": 216352,
+      "sha256": "2d0b2ba510338716b000f65f1d696c4fd67e334d651959276ca9a4b7dbba06f9"
     },
     "art/cover.svg": {
       "bytes": 4243,

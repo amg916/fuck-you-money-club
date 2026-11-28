@@ -733,7 +733,7 @@ def build_volume_038_workbook() -> dict:
                                        'showing hours worked. Mark whether the hire cleared 120 hours for '
                                        'the 25 percent tier or 400 hours for the 40 percent tier on the '
                                        '$6,000 wage base.',
-                             'example': 'One certified hire worked 450 hours, clearing the 400-hour tier, '
+                             'example': 'One certified hire worked 400 hours, clearing the 400-hour tier, '
                                         'so 40 percent of $6,000 yields $2,400. Another worked only 20 '
                                         'hours in the year, which yields zero credit [Jason D. Knott — '
                                         'RmnPUe0eO7s @ 00:11:55]. W-2 wages and the payroll register for '

@@ -70,6 +70,7 @@ from .scorecard_engine import (
     resolve_score_value,
 )
 from .volume_registry import get_published_volume_ids, get_volume_spec, load_volume_builders
+_ORIG_LOAD_VOLUME_BUILDERS = load_volume_builders
 from .research_intelligence import audit_existing_workspace, build_research_database
 from .volume_001_manuscript import (
     build_volume_001_manuscript,
@@ -990,18 +991,24 @@ def build_default_brand_system() -> dict:
                 ],
                 "hypothesis": True,
                 "paid_checkout_enabled": False,
-                "notes": "8.5x11 Executive Digital PDF + Reflowable EPUB 3.0 + Clickable Source Index (97.1% direct net margin).",
+                "notes": (
+                    "8.5x11 Executive Digital PDF + Reflowable EPUB 3.0 + Clickable Source Index "
+                    "(v2026.11 model: $1.14 Stripe 2.9%+$0.30 fee -> $27.86 direct net, 96.1% estimated contribution)."
+                ),
             },
             "print_paperback": {
                 "label": "6×9 Print Paperback Edition (Concept B)",
-                "range_label": "$34 Approved ($2.99–$4.36 KDP COGS)",
+                "range_label": "$34 Approved ($29–$39 Band · $4.36–$4.96 KDP US B&W COGS)",
                 "test_price_usd": 34,
                 "includes": [
                     "6×9 Print Paperback Edition",
                     "14 Editorial Interior Templates",
                     "8 Structured Vector Diagrams",
                 ],
-                "notes": "Spec B (78pp Standard Color: $2.99 KDP COGS, +$17.41 KDP net, +$28.56 Direct net) & Spec D (280pp Expanded B&W: $4.36 KDP COGS, +$16.04 KDP net, +$27.11 Direct net).",
+                "notes": (
+                    "v2026.11 model: Amazon KDP US B&W paperback schedule ($1.00 + $0.012/page, 280-330pp = $4.36-$4.96 KDP print cost, "
+                    "~$15.55 estimated KDP royalty at ~321pp); Direct short-run POD + pack estimate ~$6.81 + $1.19 Stripe = ~$26.00 estimated direct net."
+                ),
                 "hypothesis": True,
                 "paid_checkout_enabled": False,
             },
@@ -1016,33 +1023,64 @@ def build_default_brand_system() -> dict:
                 ],
                 "hypothesis": True,
                 "paid_checkout_enabled": False,
-                "notes": "6x9 Print Paperback + 8.5x11 Digital PDF + EPUB 3.0 + 6-Worksheet Operator Companion Workbook.",
+                "notes": (
+                    "6x9 Print Paperback + 8.5x11 Digital PDF + EPUB 3.0 + 6-Worksheet Operator Companion Workbook "
+                    "(v2026.11 model: $2.59 Stripe + ~$8.10 short-run paperback+workbook POD estimate -> ~$68.31 estimated direct net, 86.5% estimated contribution)."
+                ),
             },
             "founder_collection": {
-                "label": "Multi-Volume Playbook Collection",
-                "range_label": "$199–$399",
+                "label": "5-Volume Flagship Playbook Collection",
+                "range_label": "$249 ($199–$399 Band · $49.80/vol)",
                 "test_price_usd": 249,
+                "billing_period": "one_time",
+                "interval_count": 1,
+                "provider_plan_key": "fymc_founder_5vol",
+                "included_volume_ids": [
+                    "vol-001-heir-hunting",
+                    "vol-002-surplus-funds-recovery",
+                    "vol-003-digital-product-empire",
+                    "vol-004-ai-powered-micro-saas",
+                    "vol-005-high-ticket-affiliate-marketing",
+                ],
                 "includes": [
-                    "5-Volume Flagship Boxed/Digital Set",
-                    "49-Business Money-to-Manpower Atlas",
-                    "All Companion Workbooks",
+                    "5-Volume Flagship Boxed/Digital Set (Vols. 001–005)",
+                    "55-Business Money-to-Manpower Atlas",
+                    "All 5 Flagship Companion Workbooks",
                 ],
                 "hypothesis": True,
                 "paid_checkout_enabled": False,
             },
             "club_membership": {
-                "label": "The Fuck You Money Club Charter Membership",
-                "range_label": "$290/yr ($39/mo Charter Tier)",
+                "label": "The Fuck You Money Club Annual Charter Membership",
+                "range_label": "$290/yr Annual ($24.17/mo eq. · save 38% vs monthly)",
                 "test_price_usd": 290,
-                "billing_period": "monthly",
+                "billing_period": "year",
+                "interval_count": 1,
+                "provider_plan_key": "fymc_charter_annual",
                 "includes": [
                     "New Playbook Releases",
                     "Live Money-to-Manpower Deal Scorecards",
-                    "Research Briefings & Operator Templates",
+                    "Practitioner Source Briefings & Operator Workbooks",
                 ],
                 "hypothesis": True,
                 "paid_checkout_enabled": False,
-                "notes": "All Big Money Playbook releases, live 49-business Money-to-Manpower deal scorecards, and operator templates.",
+                "notes": "Annual Charter billing ($290/yr = $24.17/mo effective, saving $178/yr or 38.03% vs $39/mo monthly billing).",
+            },
+            "club_membership_monthly": {
+                "label": "The Fuck You Money Club Monthly Membership",
+                "range_label": "$39/mo Monthly ($468/yr annualized)",
+                "test_price_usd": 39,
+                "billing_period": "month",
+                "interval_count": 1,
+                "provider_plan_key": "fymc_charter_monthly",
+                "includes": [
+                    "New Playbook Releases",
+                    "Live Money-to-Manpower Deal Scorecards",
+                    "Practitioner Source Briefings & Operator Workbooks",
+                ],
+                "hypothesis": True,
+                "paid_checkout_enabled": False,
+                "notes": "Flexible month-to-month access ($39/mo = $468/yr annualized; upgrade anytime to $290/yr Annual Charter).",
             },
         },
         "workflow_stages": _build_workflow_stages(),
@@ -1056,10 +1094,9 @@ def build_default_brand_system() -> dict:
         "editorial_tracks": deepcopy(TRACK_DEFINITIONS),
         "editorial_notes": (
             "OWNER APPROVED: (1) Concept B — Bold Editorial (#09090B / #FFD400 / #FFFFFF) locked as "
-            "Owner-Approved Series Master; (2) Volume 001 — Heir Hunting (87/100) and Volume 002 — "
-            "Surplus Funds Recovery (86/100) completed through Quality Assurance with 5-layer FYMC "
-            "content architecture; (3) Public deploy and paid checkout remain disabled pending final "
-            "Publication Approval."
+            "Owner-Approved Series Master; (2) All 55 Golden Standard Playbook Volumes (001–055) "
+            "completed through Quality Assurance strictly from attributed English YouTube practitioner "
+            "transcripts; (3) Public deploy and paid checkout remain disabled pending final Publication Approval."
         ),
     }
 
@@ -1624,11 +1661,19 @@ def _merge_brand_system(default: dict, existing: dict | None, force: bool) -> di
         merged["editorial_notes"] = existing["editorial_notes"]
     # Hard governance invariant: price tiers never silently enable checkout.
     prices = merged.get("pricing_hypotheses")
+    default_prices = default.get("pricing_hypotheses") if isinstance(default.get("pricing_hypotheses"), dict) else {}
     if isinstance(prices, dict):
-        for tier in prices.values():
+        for tier_id, tier in prices.items():
             if isinstance(tier, dict):
                 tier["hypothesis"] = True
                 tier["paid_checkout_enabled"] = False
+                def_tier = default_prices.get(tier_id) if isinstance(default_prices.get(tier_id), dict) else {}
+                note_str = str(tier.get("notes") or "")
+                if any(stale in note_str for stale in ("97.1%", "Spec B (78pp", "+$28.56")):
+                    if def_tier.get("notes"):
+                        tier["notes"] = def_tier["notes"]
+                if "2.99" in str(tier.get("range_label") or "") and def_tier.get("range_label"):
+                    tier["range_label"] = def_tier["range_label"]
     merged["gates"] = _normalize_gates(merged.get("gates"))
     merged["generated_at"] = existing.get("generated_at") or _now_iso()
     merged["updated_at"] = _now_iso()
@@ -1786,30 +1831,188 @@ def _abridged_fingerprint(abridged: list[dict]) -> tuple[int, str]:
     )
 
 
+_BUILDER_SOURCE_SHA_MEMO: dict[tuple[int, tuple[tuple[str, int, int], ...]], str] = {}
+_SNAP_REUSE_MEMO: dict[tuple[str, int, int, int, int, int, int, str, str, str], tuple[dict, list, dict | None]] = {}
+_VOLUME_BUILDERS_SNAPSHOT_KEYS: set[tuple[Any, ...]] = set()
+_SNAPSHOT_STORE_ROOT: Path | None = None
+
+
+def _compute_volume_builder_sha256(num: int) -> str:
+    pkg_dir = Path(__file__).resolve().parent
+    cands = [
+        pkg_dir / f"volume_{num:03d}_manuscript.py",
+        pkg_dir / f"volume_{num:03d}_citations.py",
+        *sorted(pkg_dir.glob(f"vol{num:03d}_*.py")),
+        pkg_dir / "scorecard_engine.py",
+    ]
+    sig: list[tuple[str, int, int]] = []
+    existing_paths: list[Path] = []
+    for p in cands:
+        try:
+            st = p.stat()
+        except OSError:
+            continue
+        sig.append((p.name, st.st_size, st.st_mtime_ns))
+        existing_paths.append(p)
+    mkey = (num, tuple(sig))
+    cached = _BUILDER_SOURCE_SHA_MEMO.get(mkey)
+    if cached is not None:
+        return cached
+    h = hashlib.sha256()
+    for p in existing_paths:
+        try:
+            h.update(p.name.encode("utf-8") + b"\0")
+            h.update(p.read_bytes())
+        except OSError:
+            continue
+    digest = h.hexdigest()[:24]
+    if len(_BUILDER_SOURCE_SHA_MEMO) >= 128:
+        _BUILDER_SOURCE_SHA_MEMO.clear()
+    _BUILDER_SOURCE_SHA_MEMO[mkey] = digest
+    return digest
+
+
+def _finalize_manuscript_derived_fields(ms: dict) -> None:
+    if not isinstance(ms, dict):
+        return
+    chs = ms.get("chapters")
+    if isinstance(chs, list):
+        for ch in chs:
+            if isinstance(ch, dict):
+                ch["revision"] = _chapter_revision(ch)
+        ms["chapter_count"] = len(chs)
+        ms["total_word_count"] = compute_manuscript_word_count(chs)
+        ms["expert_youtube_link_count"] = count_manuscript_youtube_links(chs)
+
+
 def _fresh_volume_builders(
     volume_slug: str,
     abridged: list[dict],
     *,
     _fingerprint: tuple[int, str] | None = None,
+    bypass_snapshot: bool = False,
 ) -> tuple[dict, dict, dict]:
+    from .provenance_normalizer import (
+        PROVENANCE_VERIFIER_REVISION,
+        ROOT as _PROV_ROOT,
+        _VERIFICATION_DIGEST_CACHE,
+        _VERIFICATION_RECORDS_CACHE,
+        compute_claim_records_ledger_sha256,
+        compute_provenance_content_digest,
+        compute_volume_corpus_sha256,
+        enforce_volume_provenance,
+    )
     spec = get_volume_spec(volume_slug)
     num = spec["volume_number"]
-    source_path = Path(__file__).with_name(f"volume_{num:03d}_manuscript.py")
+    b_sha = _compute_volume_builder_sha256(num)
+    corp_sha = compute_volume_corpus_sha256(_PROV_ROOT, spec["volume_id"])
     fingerprint = _abridged_fingerprint(abridged) if _fingerprint is None else _fingerprint
-    key = (spec["volume_id"], fingerprint, source_path.stat().st_mtime_ns)
+    uses_custom_abridged = bool(num == 1 and abridged and len(abridged) <= 5)
+    eff_fp = fingerprint if uses_custom_abridged else (0, "static")
+    key = (spec["volume_id"], eff_fp, b_sha, corp_sha, PROVENANCE_VERIFIER_REVISION)
     with _VOLUME_BUILDERS_CACHE_LOCK:
-        if key in _VOLUME_BUILDERS_CACHE:
+        if key in _VOLUME_BUILDERS_CACHE and not (bypass_snapshot and key in _VOLUME_BUILDERS_SNAPSHOT_KEYS):
             return deepcopy(_VOLUME_BUILDERS_CACHE[key])
+    if (
+        not bypass_snapshot
+        and load_volume_builders is _ORIG_LOAD_VOLUME_BUILDERS
+        and not uses_custom_abridged
+    ):
+        snap_base = _SNAPSHOT_STORE_ROOT or _PROV_ROOT
+        snap_dir = snap_base / "publishing" / "volumes" / spec["volume_id"]
+        meta_p = snap_dir / "metadata.json"
+        ms_p = snap_dir / "manuscript.json"
+        diags_p = snap_dir / "diagrams_data.json"
+        wb_p = snap_dir / "workbook.json"
+        sc_p = snap_dir / "scorecard.json"
+        led_p = snap_dir / "provenance_ledger.json"
+        if meta_p.is_file() and ms_p.is_file() and diags_p.is_file() and wb_p.is_file() and sc_p.is_file() and led_p.is_file():
+            try:
+                snap_meta = json.loads(meta_p.read_text(encoding="utf-8"))
+                snap_pver = snap_meta.get("provenance_verification") if isinstance(snap_meta, dict) else None
+                if (
+                    isinstance(snap_pver, dict)
+                    and snap_pver.get("passed") is True
+                    and snap_pver.get("verifier_revision") == PROVENANCE_VERIFIER_REVISION
+                    and snap_pver.get("builder_source_sha256") == b_sha
+                ):
+                    snap_corp_sha = compute_volume_corpus_sha256(snap_base, spec["volume_id"])
+                    if snap_pver.get("corpus_sha256") == snap_corp_sha:
+                        snap_diags = json.loads(diags_p.read_text(encoding="utf-8"))
+                        snap_wb = json.loads(wb_p.read_text(encoding="utf-8"))
+                        snap_ms = json.loads(ms_p.read_text(encoding="utf-8"))
+                        snap_sc = json.loads(sc_p.read_text(encoding="utf-8"))
+                        snap_led = json.loads(led_p.read_text(encoding="utf-8"))
+                        c_sha = compute_provenance_content_digest(snap_ms, snap_diags, snap_wb, snap_sc)
+                        led_recs = snap_led.get("records") if isinstance(snap_led, dict) else None
+                        if (
+                            snap_pver.get("content_sha256") == c_sha
+                            and isinstance(led_recs, list)
+                            and len(led_recs) == snap_pver.get("total_verified_elements")
+                            and compute_claim_records_ledger_sha256(led_recs) == snap_pver.get("claim_ledger_sha256")
+                        ):
+                            for volatile_k in ("updated_at", "generated_at"):
+                                if isinstance(snap_ms, dict):
+                                    snap_ms.pop(volatile_k, None)
+                                if isinstance(snap_wb, dict):
+                                    snap_wb.pop(volatile_k, None)
+                                if isinstance(snap_diags, dict):
+                                    snap_diags.pop(volatile_k, None)
+                            snap_res = (snap_diags, snap_wb, snap_ms)
+                            custom_dir = _PROV_ROOT / "data" / "custom"
+                            vkey = (
+                                str(custom_dir.resolve()) if custom_dir.is_dir() else "nocustom",
+                                spec["volume_id"],
+                                PROVENANCE_VERIFIER_REVISION,
+                                corp_sha,
+                                c_sha,
+                            )
+                            _VERIFICATION_DIGEST_CACHE[vkey] = deepcopy(snap_pver)
+                            _VERIFICATION_RECORDS_CACHE[vkey] = deepcopy(snap_led["records"])
+                            with _VOLUME_BUILDERS_CACHE_LOCK:
+                                _VOLUME_BUILDERS_CACHE[key] = deepcopy(snap_res)
+                                _VOLUME_BUILDERS_SNAPSHOT_KEYS.add(key)
+                            return snap_res
+            except (OSError, ValueError, TypeError, KeyError):
+                pass
     diagrams_builder, manuscript_builder, workbook_builder = load_volume_builders(volume_slug)
-    result = (
-        _as_dict(_invoke(diagrams_builder), "diagrams"),
-        _as_dict(_invoke(workbook_builder), "worksheets"),
-        _as_dict(_invoke(manuscript_builder, abridged), "chapters"),
+    built_diags = _as_dict(_invoke(diagrams_builder), "diagrams")
+    built_wb = _as_dict(_invoke(workbook_builder), "worksheets")
+    built_ms = _as_dict(_invoke(manuscript_builder, abridged), "chapters")
+    custom_extra = (
+        [v for v in abridged if isinstance(v, dict) and (v.get("transcript") or v.get("segments") or v.get("captions"))]
+        if uses_custom_abridged
+        else None
     )
+    enforce_volume_provenance(
+        _PROV_ROOT,
+        volume_slug,
+        built_ms,
+        built_diags,
+        None,
+        built_wb,
+        supplement_multi_span=True,
+        extra_videos=custom_extra,
+    )
+    enforce_volume_provenance(
+        _PROV_ROOT,
+        volume_slug,
+        built_ms,
+        built_diags,
+        None,
+        built_wb,
+        supplement_multi_span=True,
+        extra_videos=custom_extra,
+    )
+    _finalize_manuscript_derived_fields(built_ms)
+    result = (built_diags, built_wb, built_ms)
     with _VOLUME_BUILDERS_CACHE_LOCK:
         _VOLUME_BUILDERS_CACHE[key] = deepcopy(result)
-        while len(_VOLUME_BUILDERS_CACHE) > 96:
-            del _VOLUME_BUILDERS_CACHE[next(iter(_VOLUME_BUILDERS_CACHE))]
+        _VOLUME_BUILDERS_SNAPSHOT_KEYS.discard(key)
+        while len(_VOLUME_BUILDERS_CACHE) > 256:
+            evicted = next(iter(_VOLUME_BUILDERS_CACHE))
+            del _VOLUME_BUILDERS_CACHE[evicted]
+            _VOLUME_BUILDERS_SNAPSHOT_KEYS.discard(evicted)
     return result
 
 
@@ -1915,11 +2118,18 @@ def sync_publishing_store(
         flagship_chapter_files: list[str] = []
         flagship_graphics_reviews: dict = {}
         flagship_workbook: dict = {}
-        builder_kwargs = (
-            {"_fingerprint": abridged_fp}
-            if "_fingerprint" in inspect.signature(_fresh_volume_builders).parameters
-            else {}
+        from .provenance_normalizer import ROOT as _REPO_SNAP_ROOT
+        can_reuse_repo_snapshot = bool(
+            _SNAPSHOT_STORE_ROOT is None
+            and load_volume_builders is _ORIG_LOAD_VOLUME_BUILDERS
+            and Path(root).resolve() != _REPO_SNAP_ROOT.resolve()
         )
+        sig_params = inspect.signature(_fresh_volume_builders).parameters
+        builder_kwargs: dict = {}
+        if "_fingerprint" in sig_params:
+            builder_kwargs["_fingerprint"] = abridged_fp
+        if "bypass_snapshot" in sig_params:
+            builder_kwargs["bypass_snapshot"] = bool(force and not can_reuse_repo_snapshot)
 
         for vol_slug in published_slugs:
             vol_dir = _volume_dir(root, vol_slug)
@@ -1958,11 +2168,295 @@ def sync_publishing_store(
                 force,
                 volume_slug=vol_slug,
             )
+            from .provenance_normalizer import (
+                BRACKET_TAG_RE,
+                PROVENANCE_VERIFIER_REVISION,
+                ProvenanceRejectionError,
+                ROOT as _PROV_ROOT,
+                compute_claim_records_ledger_sha256,
+                compute_provenance_content_digest,
+                compute_volume_corpus_sha256,
+                enforce_volume_provenance,
+                verify_volume_span_correspondence,
+            )
+            is_fresh_build = bool(force or not isinstance(existing_manuscript, dict) or not existing_manuscript.get("chapters"))
+            if not is_fresh_build:
+                existing_diags = _read_json(vol_dir / "diagrams_data.json", None, strict=False)
+                if isinstance(existing_diags, (dict, list)) and existing_diags:
+                    vol_diagrams_data = existing_diags
+                existing_wb = _read_json(vol_dir / "workbook.json", None, strict=False)
+                if isinstance(existing_wb, dict) and existing_wb.get("worksheets"):
+                    vol_workbook = existing_wb
+            if not is_fresh_build and (vol_dir / "scorecard.json").is_file():
+                existing_sc = _read_json(vol_dir / "scorecard.json", None, strict=False)
+                if (
+                    isinstance(existing_sc, dict)
+                    and isinstance(existing_sc.get("uncertainty_note"), str)
+                    and BRACKET_TAG_RE.search(existing_sc["uncertainty_note"])
+                    and existing_sc.get("total_score") == vol_scorecard.get("total_score")
+                    and existing_sc.get("scores") == vol_scorecard.get("scores")
+                ):
+                    vol_scorecard["uncertainty_note"] = existing_sc["uncertainty_note"]
+            existing_meta = _read_json(vol_dir / "metadata.json", None, strict=False) if isinstance(existing_manuscript, dict) else None
+            existing_pver = (
+                existing_meta.get("provenance_verification")
+                if isinstance(existing_meta, dict) and isinstance(existing_meta.get("provenance_verification"), dict)
+                else None
+            )
+            corp_sha = compute_volume_corpus_sha256(root, vol_slug)
+            vol_ledger_path = vol_dir / "provenance_ledger.json"
+            _finalize_manuscript_derived_fields(vol_manuscript)
+            _finalize_manuscript_derived_fields(vol_fresh_manuscript)
+            pre_digest = compute_provenance_content_digest(
+                vol_manuscript, vol_diagrams_data, vol_workbook, vol_scorecard
+            )
+            def _valid_ledger_for_pver(ledger_obj: object, pver_obj: object) -> bool:
+                if not isinstance(ledger_obj, dict) or not isinstance(pver_obj, dict):
+                    return False
+                recs = ledger_obj.get("records")
+                exp_cnt = pver_obj.get("total_verified_elements")
+                exp_sha = pver_obj.get("claim_ledger_sha256")
+                if (
+                    not isinstance(recs, list)
+                    or isinstance(exp_cnt, bool)
+                    or not isinstance(exp_cnt, int)
+                    or len(recs) != exp_cnt
+                    or ledger_obj.get("total_verified_elements") != exp_cnt
+                    or not isinstance(exp_sha, str)
+                    or not exp_sha
+                    or ledger_obj.get("claim_ledger_sha256") != exp_sha
+                ):
+                    return False
+                try:
+                    return compute_claim_records_ledger_sha256(recs) == exp_sha
+                except (TypeError, ValueError):
+                    return False
+
+            existing_ledger = (
+                _read_json(vol_ledger_path, None, strict=False)
+                if (
+                    not is_fresh_build
+                    and existing_pver
+                    and existing_pver.get("passed") is True
+                    and existing_pver.get("verifier_revision") == PROVENANCE_VERIFIER_REVISION
+                    and existing_pver.get("corpus_sha256") == corp_sha
+                    and existing_pver.get("content_sha256") == pre_digest
+                    and vol_ledger_path.is_file()
+                )
+                else None
+            )
+            digest_matched = _valid_ledger_for_pver(existing_ledger, existing_pver)
+            snap_reusable_pver = None
+            snap_reusable_records = None
+            snap_base_dir = Path(_SNAPSHOT_STORE_ROOT or _PROV_ROOT)
+            cur_b_sha = _compute_volume_builder_sha256(get_volume_spec(vol_slug)["volume_number"])
+            if (
+                (not force or can_reuse_repo_snapshot)
+                and is_fresh_build
+                and load_volume_builders is _ORIG_LOAD_VOLUME_BUILDERS
+                and Path(root).resolve() != snap_base_dir.resolve()
+            ):
+                snap_vdir = snap_base_dir / PUBLISHING_DIRNAME / "volumes" / vol_slug
+                s_meta_p = snap_vdir / "metadata.json"
+                s_led_p = snap_vdir / "provenance_ledger.json"
+                s_sc_p = snap_vdir / "scorecard.json"
+                snap_memo_hit = None
+                try:
+                    mst = s_meta_p.stat()
+                    lst = s_led_p.stat()
+                    sst = s_sc_p.stat()
+                    sm_key = (
+                        str(snap_vdir.resolve()),
+                        mst.st_size,
+                        mst.st_mtime_ns,
+                        lst.st_size,
+                        lst.st_mtime_ns,
+                        sst.st_size,
+                        sst.st_mtime_ns,
+                        PROVENANCE_VERIFIER_REVISION,
+                        cur_b_sha,
+                        corp_sha,
+                    )
+                    snap_memo_hit = _SNAP_REUSE_MEMO.get(sm_key)
+                except OSError:
+                    sm_key = None
+                if snap_memo_hit is not None:
+                    snap_pver, snap_valid_recs, snap_sc = snap_memo_hit
+                    snap_ledger_valid = True
+                else:
+                    snap_meta = _read_json(s_meta_p, None, strict=False)
+                    snap_pver = snap_meta.get("provenance_verification") if isinstance(snap_meta, dict) else None
+                    snap_ledger = _read_json(s_led_p, None, strict=False)
+                    snap_sc = _read_json(s_sc_p, None, strict=False)
+                    snap_ledger_valid = (
+                        isinstance(snap_pver, dict)
+                        and snap_pver.get("passed") is True
+                        and snap_pver.get("verifier_revision") == PROVENANCE_VERIFIER_REVISION
+                        and snap_pver.get("builder_source_sha256") == cur_b_sha
+                        and snap_pver.get("corpus_sha256") == corp_sha
+                        and _valid_ledger_for_pver(snap_ledger, snap_pver)
+                    )
+                    snap_valid_recs = snap_ledger["records"] if snap_ledger_valid else None
+                    if snap_ledger_valid and sm_key is not None:
+                        if len(_SNAP_REUSE_MEMO) >= 128:
+                            _SNAP_REUSE_MEMO.clear()
+                        _SNAP_REUSE_MEMO[sm_key] = (dict(snap_pver), snap_valid_recs, snap_sc if isinstance(snap_sc, dict) else None)
+                snap_candidate_sc = dict(vol_scorecard)
+                if (
+                    isinstance(snap_sc, dict)
+                    and isinstance(snap_sc.get("uncertainty_note"), str)
+                    and snap_sc.get("total_score") == vol_scorecard.get("total_score")
+                    and snap_sc.get("scores") == vol_scorecard.get("scores")
+                ):
+                    snap_candidate_sc["uncertainty_note"] = snap_sc["uncertainty_note"]
+                snap_pre_digest = compute_provenance_content_digest(
+                    vol_manuscript, vol_diagrams_data, vol_workbook, snap_candidate_sc
+                )
+                if (
+                    snap_ledger_valid
+                    and isinstance(snap_pver, dict)
+                    and snap_pver.get("content_sha256") == snap_pre_digest
+                    and snap_valid_recs is not None
+                ):
+                    vol_scorecard = snap_candidate_sc
+                    pre_digest = snap_pre_digest
+                    snap_reusable_pver = dict(snap_pver)
+                    snap_reusable_records = snap_valid_recs
+            was_recorded_draft = bool(
+                not is_fresh_build
+                and existing_pver
+                and existing_pver.get("passed") is False
+            )
+            must_verify = bool((is_fresh_build and snap_reusable_pver is None) or (not is_fresh_build and not digest_matched))
+            raw_and_abridged_segs = [
+                v for v in [*raw, *abridged]
+                if isinstance(v, dict) and (v.get("transcript") or v.get("segments") or v.get("captions"))
+            ]
+            vol_extra_videos = raw_and_abridged_segs if (vol_slug == VOLUME_SLUG and raw_and_abridged_segs and len(abridged) <= 5) else None
+            seg_vids = {str(v.get("video_id") or v.get("id") or "").strip() for v in raw_and_abridged_segs}
+            has_transcriptless_abridged_tips = bool(
+                not force
+                and vol_slug == VOLUME_SLUG
+                and abridged
+                and len(abridged) <= 5
+                and any(
+                    isinstance(v, dict)
+                    and (v.get("tips") or v.get("key_points"))
+                    and not (v.get("transcript") or v.get("segments") or v.get("captions"))
+                    and str(v.get("video_id") or v.get("id") or "").strip() not in seg_vids
+                    for v in abridged
+                )
+            )
+            if not digest_matched and snap_reusable_pver is None:
+                enforce_volume_provenance(
+                    root,
+                    vol_slug,
+                    vol_manuscript,
+                    vol_diagrams_data,
+                    vol_scorecard,
+                    vol_workbook,
+                    verify_existing=False,
+                    supplement_multi_span=is_fresh_build,
+                    extra_videos=vol_extra_videos,
+                )
+                _finalize_manuscript_derived_fields(vol_manuscript)
             vol_metadata = _build_volume_metadata(
                 vol_scorecard, vol_manuscript, volume_slug=vol_slug
             )
-            for chapter in vol_manuscript.get("chapters", []):
-                chapter["revision"] = _chapter_revision(chapter)
+            post_digest = (
+                pre_digest
+                if (digest_matched or snap_reusable_pver is not None)
+                else compute_provenance_content_digest(
+                    vol_manuscript, vol_diagrams_data, vol_workbook, vol_scorecard
+                )
+            )
+            fresh_content_digest = compute_provenance_content_digest(
+                vol_fresh_manuscript, vol_diagrams_data, vol_workbook, vol_scorecard
+            )
+            b_sha_vol = _compute_volume_builder_sha256(get_volume_spec(vol_slug)["volume_number"])
+            ms_post_clean = (
+                {k: v for k, v in vol_manuscript.items() if k not in ("updated_at", "generated_at")}
+                if isinstance(vol_manuscript, dict)
+                else {}
+            )
+            ms_fresh_clean = (
+                {k: v for k, v in vol_fresh_manuscript.items() if k not in ("updated_at", "generated_at")}
+                if isinstance(vol_fresh_manuscript, dict)
+                else {}
+            )
+            generated_by_current_builders = bool(
+                is_fresh_build or (post_digest == fresh_content_digest and ms_post_clean == ms_fresh_clean)
+            )
+            prior_b_sha = existing_pver.get("builder_source_sha256") if isinstance(existing_pver, dict) else None
+
+            def _attach_generation_sha(pver_dict: dict) -> dict:
+                out = dict(pver_dict)
+                out.pop("claim_records", None)
+                if generated_by_current_builders:
+                    out["builder_source_sha256"] = b_sha_vol
+                elif digest_matched and prior_b_sha and prior_b_sha != b_sha_vol:
+                    out["builder_source_sha256"] = prior_b_sha
+                else:
+                    out.pop("builder_source_sha256", None)
+                return out
+
+            def _stage_ledger_from(pver_full: dict) -> None:
+                recs = pver_full.get("claim_records")
+                if isinstance(recs, list):
+                    stage_json(vol_ledger_path, {
+                        "volume_id": vol_slug,
+                        "passed": True,
+                        "verifier_revision": pver_full.get("verifier_revision"),
+                        "corpus_sha256": pver_full.get("corpus_sha256"),
+                        "content_sha256": pver_full.get("content_sha256"),
+                        "claim_ledger_sha256": pver_full.get("claim_ledger_sha256"),
+                        "total_verified_elements": pver_full.get("total_verified_elements"),
+                        "records": recs,
+                    })
+
+            if snap_reusable_pver is not None and snap_reusable_records is not None:
+                snap_full = dict(snap_reusable_pver)
+                snap_full["claim_records"] = snap_reusable_records
+                _stage_ledger_from(snap_full)
+                vol_metadata["provenance_verification"] = _attach_generation_sha(snap_reusable_pver)
+            elif not must_verify and post_digest == pre_digest and existing_pver is not None:
+                vol_metadata["provenance_verification"] = _attach_generation_sha(existing_pver)
+            elif was_recorded_draft or has_transcriptless_abridged_tips:
+                try:
+                    pver_full = verify_volume_span_correspondence(
+                        root, vol_slug, vol_manuscript, vol_diagrams_data,
+                        vol_workbook, vol_scorecard, include_records=True,
+                        extra_videos=vol_extra_videos,
+                    )
+                    _stage_ledger_from(pver_full)
+                    vol_metadata["provenance_verification"] = _attach_generation_sha(pver_full)
+                except ProvenanceRejectionError as exc:
+                    draft_rec = {
+                        "volume_id": vol_slug,
+                        "passed": False,
+                        "verifier_revision": PROVENANCE_VERIFIER_REVISION,
+                        "corpus_sha256": corp_sha,
+                        "content_sha256": post_digest,
+                        "error": str(exc),
+                    }
+                    vol_metadata["provenance_verification"] = _attach_generation_sha(draft_rec)
+                    stage_json(vol_ledger_path, {
+                        "volume_id": vol_slug,
+                        "passed": False,
+                        "verifier_revision": PROVENANCE_VERIFIER_REVISION,
+                        "corpus_sha256": corp_sha,
+                        "content_sha256": post_digest,
+                        "error": str(exc),
+                        "records": [],
+                    })
+            else:
+                pver_full = verify_volume_span_correspondence(
+                    root, vol_slug, vol_manuscript, vol_diagrams_data,
+                    vol_workbook, vol_scorecard, include_records=True,
+                    extra_videos=vol_extra_videos,
+                )
+                _stage_ledger_from(pver_full)
+                vol_metadata["provenance_verification"] = _attach_generation_sha(pver_full)
             stage_json(vol_dir / "metadata.json", vol_metadata)
             stage_json(vol_dir / "scorecard.json", vol_scorecard)
             stage_json(vol_dir / "diagrams_data.json", vol_diagrams_data)
@@ -2382,6 +2876,8 @@ def update_chapter_content(root_dir: Path, chapter_number: int | str, patch=None
         if expected_revision is not None and expected_revision != current_rev:
             return {"ok": False, "error": "revision_conflict", "chapter_number": target_number,
                     "expected_revision": expected_revision, "current_revision": current_rev}
+        pre_edit_manuscript = deepcopy(manuscript)
+        pre_edit_manuscript["chapters"] = [deepcopy(c) for c in chapters]
         updated = dict(chapters[index])
         updated.update(applied)
         if "sections" in applied:
@@ -2403,12 +2899,144 @@ def update_chapter_content(root_dir: Path, chapter_number: int | str, patch=None
         markdown_path = volume / "chapters" / _chapter_filename(target_number)
         json_writes = [(manuscript_path, manuscript)]
         metadata_path = volume / "metadata.json"
-        if "source_citations" in applied and metadata_path.is_file():
+        ledger_path = volume / "provenance_ledger.json"
+        provenance_fields = {
+            "executive_summary",
+            "pull_quote",
+            "key_metrics",
+            "action_checklist",
+            "sections",
+            "source_citations",
+            "summary",
+            "opening_hook",
+            "introduction",
+            "body",
+            "content",
+            "key_takeaways",
+            "demand_signals",
+            "steps",
+            "sop_steps",
+            "sops",
+            "sop",
+            "procedures",
+            "tables",
+            "table",
+            "comparison",
+            "financials",
+            "case_study",
+            "expert_insights",
+            "legal_notes",
+            "resources",
+            "callouts",
+            "callout",
+            "checklist",
+            "action_items",
+            "action_steps",
+            "thirty_day_plan",
+            "notes",
+            "editorial_notes",
+            "verification_status",
+            "diagram",
+        }
+        if metadata_path.is_file() and applied:
             metadata = _read_json(metadata_path, {}, strict=True)
             if isinstance(metadata, dict):
                 metadata = dict(metadata)
-                metadata["expert_youtube_link_count"] = manuscript["expert_youtube_link_count"]
+                if "source_citations" in applied:
+                    metadata["expert_youtube_link_count"] = manuscript["expert_youtube_link_count"]
                 metadata["updated_at"] = manuscript["updated_at"]
+                from .provenance_normalizer import (
+                    PROVENANCE_VERIFIER_REVISION,
+                    ProvenanceRejectionError,
+                    compute_claim_records_ledger_sha256,
+                    compute_provenance_content_digest,
+                    compute_volume_corpus_sha256,
+                    verify_volume_span_correspondence,
+                )
+                diagrams_data = _read_json(volume / "diagrams_data.json", {}, strict=False) or {}
+                workbook_data = _read_json(volume / "workbook.json", {}, strict=False) or {}
+                scorecard_data = _read_json(volume / "scorecard.json", {}, strict=False) or {}
+                pre_digest = compute_provenance_content_digest(
+                    pre_edit_manuscript, diagrams_data, workbook_data, scorecard_data
+                )
+                new_digest = compute_provenance_content_digest(manuscript, diagrams_data, workbook_data, scorecard_data)
+                curr_corp_sha = compute_volume_corpus_sha256(root, vol_slug)
+                prev_pver = metadata.get("provenance_verification")
+                prev_led = _read_json(ledger_path, None, strict=False) if ledger_path.is_file() else None
+                prev_recs = prev_led.get("records") if isinstance(prev_led, dict) else None
+                exp_cnt = prev_pver.get("total_verified_elements") if isinstance(prev_pver, dict) else None
+                exp_lsha = prev_pver.get("claim_ledger_sha256") if isinstance(prev_pver, dict) else None
+                ledger_matches_pre = False
+                if (
+                    isinstance(prev_led, dict)
+                    and isinstance(prev_recs, list)
+                    and isinstance(exp_cnt, int)
+                    and not isinstance(exp_cnt, bool)
+                    and len(prev_recs) == exp_cnt
+                    and prev_led.get("total_verified_elements") == exp_cnt
+                    and isinstance(exp_lsha, str)
+                    and bool(exp_lsha)
+                    and prev_led.get("claim_ledger_sha256") == exp_lsha
+                    and prev_led.get("content_sha256") == pre_digest
+                ):
+                    try:
+                        ledger_matches_pre = compute_claim_records_ledger_sha256(prev_recs) == exp_lsha
+                    except (TypeError, ValueError):
+                        ledger_matches_pre = False
+                prev_pver_current = (
+                    isinstance(prev_pver, dict)
+                    and prev_pver.get("passed") is True
+                    and prev_pver.get("verifier_revision") == PROVENANCE_VERIFIER_REVISION
+                    and prev_pver.get("corpus_sha256") == curr_corp_sha
+                    and prev_pver.get("content_sha256") == pre_digest
+                    and ledger_matches_pre
+                )
+                if not (provenance_fields & set(applied)) and prev_pver_current:
+                    upd_pver = dict(prev_pver)
+                    upd_pver["content_sha256"] = new_digest
+                    upd_pver.pop("builder_source_sha256", None)
+                    metadata["provenance_verification"] = upd_pver
+                    assert isinstance(prev_led, dict)
+                    upd_led = dict(prev_led)
+                    upd_led["content_sha256"] = new_digest
+                    json_writes.append((ledger_path, upd_led))
+                elif not (prev_pver_current and new_digest == pre_digest):
+                    try:
+                        pver_upd = verify_volume_span_correspondence(
+                            root, vol_slug, manuscript, diagrams_data,
+                            workbook_data, scorecard_data, include_records=True,
+                        )
+                        upd_recs = pver_upd.pop("claim_records", [])
+                        metadata["provenance_verification"] = pver_upd
+                        json_writes.append((ledger_path, {
+                            "volume_id": vol_slug,
+                            "passed": True,
+                            "verifier_revision": pver_upd.get("verifier_revision"),
+                            "corpus_sha256": pver_upd.get("corpus_sha256"),
+                            "content_sha256": pver_upd.get("content_sha256"),
+                            "claim_ledger_sha256": pver_upd.get("claim_ledger_sha256"),
+                            "total_verified_elements": pver_upd.get("total_verified_elements"),
+                            "records": upd_recs,
+                        }))
+                    except ProvenanceRejectionError as exc:
+                        corp_sha_upd = compute_volume_corpus_sha256(root, vol_slug)
+                        metadata["provenance_verification"] = {
+                            "volume_id": vol_slug,
+                            "passed": False,
+                            "verifier_revision": PROVENANCE_VERIFIER_REVISION,
+                            "corpus_sha256": corp_sha_upd,
+                            "content_sha256": new_digest,
+                            "error": str(exc),
+                        }
+                        json_writes.append((ledger_path, {
+                            "volume_id": vol_slug,
+                            "passed": False,
+                            "verifier_revision": PROVENANCE_VERIFIER_REVISION,
+                            "corpus_sha256": corp_sha_upd,
+                            "content_sha256": new_digest,
+                            "error": str(exc),
+                            "records": [],
+                        }))
                 json_writes.append((metadata_path, metadata))
         _commit_store_transaction(root, json_writes,
                                   [(markdown_path, rendered_md)])
@@ -2596,7 +3224,10 @@ def update_publishing_settings(root_dir: Path, patch: dict) -> dict:
                             continue
                         if isinstance(value, float) and not math.isfinite(value):
                             raise ValueError("Price must be finite")
-                    if key in ("label", "range_label", "notes", "currency") and not isinstance(value, str):
+                    if key in ("label", "range_label", "notes", "currency", "billing_period", "provider_plan_key") and not isinstance(value, str):
+                        rejected.append(f"pricing_hypotheses.{tier_id}.{key}")
+                        continue
+                    if key == "interval_count" and (isinstance(value, bool) or not isinstance(value, int) or value < 1):
                         rejected.append(f"pricing_hypotheses.{tier_id}.{key}")
                         continue
                     tier[key] = value

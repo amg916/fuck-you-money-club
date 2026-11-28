@@ -1,0 +1,234 @@
+{
+  "volume_id": "vol-051-sovereign-lending-fintech-and-captives",
+  "volume_slug": "vol-051-sovereign-lending-fintech-and-captives",
+  "volume_number": 51,
+  "site_ui": {
+    "cover": [
+      "SOVEREIGN",
+      "LENDING RAILS",
+      "& CAPTIVES"
+    ],
+    "deck": [
+      "TRIBAL IMMUNITY SHIELDS, SETTLEMENT FUNDS, HIGH-RATE LENDING PROSECUTIONS AND IRS MICRO-CAPTIVE EXAMS, TESTED AGAINST THE PAPERWORK THAT HOLDS THEM UP",
+      "CASH FLOW UNDERWRITING, ORIGINATION AND SERVICING STACKS, ACH AND ECHECK RAILS, PING POST LEAD FLOW, AND 831(b) CAPTIVE STRUCTURES BUILT AND AUDITED IN THE OPEN"
+    ],
+    "lead": "Inside the practitioner record where tribal lending settlements, cash flow underwriting stacks, ACH return discipline, ping post lead distribution, and 831(b) captive design are argued out by the operators, counsel, and engineers who run them.",
+    "summary": "All 12 chapters synthesize 192 verbatim YouTube practitioner testimonies, each carried with timestamped inline attribution to the speaker and the exact moment of the claim. Nothing is paraphrased into consensus: settlement operators, Plaid product leads, captive counsel, appellate advocates, and collections practitioners are quoted against one another where they disagree.",
+    "chapters": [
+      "Sovereign Shields and the Pushback: Tribal Lending Settlements, High-Rate Lending Prosecutions, and Micro-Captive Enforcement Letters",
+      "Cash Flow Underwriting and the Plaid Stack",
+      "Cash Flow and Bank Statement Underwriting, from Documents to Decisions",
+      "Building the Loan Origination and Loan Management Stack",
+      "Servicing the Book: Collections Workflows, Platform Demos, and Fraud Controls",
+      "ACH and eCheck Rails: Origination, Authorization, SEC Codes, and Returns",
+      "NACHA Risk Rules, Fraud Monitoring, and ACH Audits",
+      "Fintech Credit, Invisible Primes, and Banking-as-a-Service",
+      "Lead Flow and Ping Post: Distributing Loan Inquiries to Buyers",
+      "Captive Insurance and the 831(b) Election",
+      "Captive Structures, Protected Cells, and Domicile Selection",
+      "Underwriting Profit, Captive Taxation, and the IRS Micro-Captive Rules"
+    ],
+    "flow": [
+      [
+        "LEAD INTAKE",
+        "Loan inquiries are distributed to buyers through ping post, with the inquiry pinged for a bid before the full record is posted to the winning buyer."
+      ],
+      [
+        "PERMISSIONED DATA PULL",
+        "Consumer actively permissions bank access through Plaid Link, since without the consumer actively permissioning access this would be a non-starter; asset reports reach back two years with include_insights set to true so loan disbursements, loan payments and income surface in decisioning categories."
+      ],
+      [
+        "CASH FLOW DECISION",
+        "Bank statement and cash flow signals score the thin or no-file applicant, with income streams detected at 92% at 90% dollar-weighted precision and scores banded 1 to 99 with reason codes, cutting risk 10 to 20% without reducing originations."
+      ],
+      [
+        "LICENSE AND DISCLOSURE CHECK",
+        "Before signing, the lender license is verified with the state regulator and free NMLS Consumer Access in about a minute; triple-digit annual rates, auto-renewal clauses, and contracts saying your state law does not apply are walked away from, with the military cap cited at 36%."
+      ],
+      [
+        "ORIGINATION AND ACH DISBURSEMENT",
+        "The origination and loan management stack books the loan and moves money over ACH and eCheck rails, with authorization captured, the correct SEC code applied, and returns, NACHA risk rules, fraud monitoring and audit trails managed on the servicing side."
+      ],
+      [
+        "CAPTIVE RISK FINANCING",
+        "Retained risk is funded through an 831(b) captive or protected cell in a selected domicile, priced against the traditional market rather than the tax bill, built to look like a mini State Farm instead of 12 separate policies for esoteric risk, with no premium moved out December 31st and loaned back January 2nd."
+      ]
+    ]
+  },
+  "parent_brand": "THE FUCK YOU MONEY CLUB",
+  "book_series": "THE BIG MONEY PLAYBOOKS",
+  "tagline": "Big Money. Small Teams. No Bullshit.",
+  "title": "TRIBAL SOVEREIGN LENDING, FINTECH RAILS & CAPTIVE INSURANCE",
+  "subtitle": "Sovereign lending paperwork, cash-flow underwriting on permissioned bank feeds, origination and servicing stacks, ACH authorization and return discipline, ping-post lead auctions, and captive insurance structures built on real risk rather than the tax bill",
+  "chapter_count": 12,
+  "total_word_count": 79906,
+  "expert_youtube_link_count": 260,
+  "min_expert_youtube_links_required": 150,
+  "target_expert_youtube_links": "150-200+",
+  "min_expert_youtube_links_per_chapter": 12,
+  "rating_system": "Money-to-Manpower Score",
+  "composite_score": 90,
+  "formats": [
+    "8.5×11 Executive Digital PDF",
+    "6×9 Print Edition",
+    "Reflowable EPUB 3.0"
+  ],
+  "isbn": null,
+  "publication_status": "approved_master",
+  "public_deploy_approved": false,
+  "paid_sales_approved": false,
+  "updated_at": "2026-11-28T15:43:10Z",
+  "provenance_verification": {
+    "volume_id": "vol-051-sovereign-lending-fintech-and-captives",
+    "passed": true,
+    "verifier_revision": "21acdb21992419b4",
+    "corpus_sha256": "7c8f5d0ee640c69c50bb0514060e5092a4dbd8d2f8e980884d874cb1406ce73f",
+    "content_sha256": "45bcd65eefa8631eb2e39a3471e718a0062322dab0f65c9a0d30a0ce4399ebea",
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 755,
+    "verified_counts": {
+      "executive_summary": 12,
+      "pull_quotes": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 120,
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 13,
+      "source_citations": 260,
+      "operator_plays": 11,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
+    },
+    "claim_ledger_sha256": "9be761b1cda287c2c1bfd1e67599a43955a9b0932ee91b54cae14642ca7a2268",
+    "sample_claim_records": [
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "If the annual rate is in triple digits, walk away.",
+        "references": [
+          {
+            "channel": "Problem Solved Lab",
+            "video_id": "JU8ir8TXWZA",
+            "cited_sec": 513,
+            "ceil_bound": 649,
+            "lexical_overlap": 8,
+            "supported_tokens": [
+              "annual",
+              "away",
+              "digit",
+              "digite",
+              "digits",
+              "rate",
+              "triple",
+              "walk"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "You do not need to file a claim, and you do not need to prove anything.",
+        "references": [
+          {
+            "channel": "Problem Solved Lab",
+            "video_id": "JU8ir8TXWZA",
+            "cited_sec": 349,
+            "ceil_bound": 649,
+            "lexical_overlap": 8,
+            "supported_tokens": [
+              "anyth",
+              "anythe",
+              "anything",
+              "claim",
+              "file",
+              "need",
+              "not",
+              "prove"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Federally recognized tribes are indisputably governments.",
+        "references": [
+          {
+            "channel": "Uncivil Law",
+            "video_id": "awvdb18r-m0",
+            "cited_sec": 260,
+            "ceil_bound": 408,
+            "lexical_overlap": 11,
+            "supported_tokens": [
+              "federally",
+              "government",
+              "governmente",
+              "governments",
+              "indisputably",
+              "recogniz",
+              "recognize",
+              "recognized"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "So there were some tribes doing some very questionable lending at some very high interest rates.",
+        "references": [
+          {
+            "channel": "Uncivil Law",
+            "video_id": "awvdb18r-m0",
+            "cited_sec": 68,
+            "ceil_bound": 408,
+            "lexical_overlap": 15,
+            "supported_tokens": [
+              "doing",
+              "high",
+              "interest",
+              "lend",
+              "lende",
+              "lending",
+              "questionable",
+              "rat"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Now, these are tribal lenders, so please keep in mind because they're not regulated by the federal government, their int",
+        "references": [
+          {
+            "channel": "Business Credit News",
+            "video_id": "QfAQEZK_Qvw",
+            "cited_sec": 210,
+            "ceil_bound": 786,
+            "lexical_overlap": 27,
+            "supported_tokens": [
+              "approv",
+              "approve",
+              "approved",
+              "definitely",
+              "easier",
+              "federal",
+              "get",
+              "going"
+            ]
+          }
+        ]
+      }
+    ],
+    "builder_source_sha256": "b1ac63d8a53070852312868a"
+  }
+}

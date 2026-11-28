@@ -70,7 +70,7 @@ For operators raising money through an SPV, the All Things SPVs instructor walks
    - Use a tool like Lead Distro to capture, route, and sell leads, calls, and appointments so every new client adds inventory for other buyers [Rafael Hernandez — XPcFTfp7i8E @ 00:07:11]
 4. Lock introductions with non-circumvention
    - Put a non-circumvention provision in place before introducing any client, buyer, or capital relationship.
-   - Bar introduced parties from going directly around you to your client or potential buyer, making any bypass a contractual violation subject to damages [Pryderi Podcast — rnUvOWiFpDQ @ 00:01:35] [O1As2zxy0es @ 00:09:55]
+   - Bar introduced parties from going directly around you to your client or potential buyer, making any bypass a contractual violation subject to damages [Pryderi Podcast — rnUvOWiFpDQ @ 00:01:35] [bQCztTB4VbQ @ 00:06:40]
 
 > **INSIDER PRO-TIPS — Pricing and Filing Edges the Operators Actually Use**
 > 

@@ -61,7 +61,7 @@
   "title": "DATA-MINED QUI TAM, SEC & IRS WHISTLEBLOWER ANALYTICS",
   "subtitle": "Silence, Seal Discipline, and First-to-File Speed: How Relators, Data Miners, and Bounty Counsel Turn Lawfully Held Evidence Into 15 to 30 Percent Awards Across the False Claims Act, SEC, CFTC, and IRS Form 211 Programs",
   "chapter_count": 12,
-  "total_word_count": 76232,
+  "total_word_count": 76188,
   "expert_youtube_link_count": 213,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:10Z",
+  "updated_at": "2026-11-28T15:40:32Z",
   "provenance_verification": {
     "volume_id": "vol-048-qui-tam-sec-and-irs-whistleblower-analytics",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "4bc2132902ff8b4cdd885a2384d5c6da4d317605bae822df282910df93cc7421",
-    "content_sha256": "e3f65e5afc12c2381a7f80342023203a942d7d99c11991b424ec159c9327c40c",
+    "content_sha256": "999de20bd3637b6fe9a5ab7ca8b62b2aadee046ec338942f4625175799f2b934",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "1741e39a58f6ebdc8e62e384fe5f3001cd61ed4a23c68a5ac3c80e6205ac7036",
+    "claim_ledger_sha256": "af6dd8dfec9b07c67656662c7695357acb4636a0e71496b7d78018f97f242fc3",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "39d8876b3d2f82127048c3bc"
+    "builder_source_sha256": "34afa938005b110a024a56e8"
   }
 }

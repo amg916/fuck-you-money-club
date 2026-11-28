@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-048-qui-tam-sec-and-irs-whistleblower-analytics",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "4bc2132902ff8b4cdd885a2384d5c6da4d317605bae822df282910df93cc7421",
-  "content_sha256": "e3f65e5afc12c2381a7f80342023203a942d7d99c11991b424ec159c9327c40c",
-  "claim_ledger_sha256": "1741e39a58f6ebdc8e62e384fe5f3001cd61ed4a23c68a5ac3c80e6205ac7036",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "4bc2132902ff8b4cdd885a2384d5c6da4d317605bae822df282910df93cc7421",
+  "content_sha256": "999de20bd3637b6fe9a5ab7ca8b62b2aadee046ec338942f4625175799f2b934",
+  "claim_ledger_sha256": "af6dd8dfec9b07c67656662c7695357acb4636a0e71496b7d78018f97f242fc3",
   "total_verified_elements": 707,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 213,
-    "operator_plays": 11,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -1261,7 +1244,7 @@
       "claim_excerpt": "The money math is where the engine pays out. Hamilton and Newman quote 13 to $27,000 per claim on top of three times the value of the claim, note that defendant",
       "claim_token_count": 122,
       "max_lexical_overlap": 48,
-      "distinct_lexical_overlap": 80,
+      "distinct_lexical_overlap": 78,
       "claim_dollars": [
         "1",
         "1000000",
@@ -1367,23 +1350,6 @@
             "claim",
             "claime",
             "claims"
-          ]
-        },
-        {
-          "channel": "Justia",
-          "video_id": "HocnawRgrAA",
-          "cited_sec": 1642,
-          "ceil_bound": 3958,
-          "lexical_overlap": 31,
-          "supported_tokens": [
-            "000",
-            "attorney",
-            "case",
-            "count",
-            "damag",
-            "damage",
-            "damages",
-            "even"
           ]
         }
       ]
@@ -1746,9 +1712,9 @@
       "chapter_number": 1,
       "claim_sha256": "2e0098225249e730",
       "claim_excerpt": "Leaks and lost priority are the second cluster. Brown, LLC warns that a former biller approached as a co-relator may refuse and then file first. Collaborators t",
-      "claim_token_count": 155,
-      "max_lexical_overlap": 46,
-      "distinct_lexical_overlap": 88,
+      "claim_token_count": 157,
+      "max_lexical_overlap": 48,
+      "distinct_lexical_overlap": 85,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [
@@ -1760,7 +1726,7 @@
           "video_id": "3ugChIElhkM",
           "cited_sec": 617,
           "ceil_bound": 831,
-          "lexical_overlap": 36,
+          "lexical_overlap": 37,
           "supported_tokens": [
             "before",
             "call",
@@ -1777,16 +1743,16 @@
           "video_id": "7-9Z8vNWVFc",
           "cited_sec": 111,
           "ceil_bound": 280,
-          "lexical_overlap": 24,
+          "lexical_overlap": 26,
           "supported_tokens": [
+            "against",
             "broadcast",
             "broadcaste",
             "broadcasting",
             "call",
             "cas",
             "cases",
-            "chance",
-            "claim"
+            "chance"
           ]
         },
         {
@@ -1794,7 +1760,7 @@
           "video_id": "yN7NRjwYKFs",
           "cited_sec": 4867,
           "ceil_bound": 5599,
-          "lexical_overlap": 37,
+          "lexical_overlap": 38,
           "supported_tokens": [
             "ausa",
             "before",
@@ -1811,33 +1777,16 @@
           "video_id": "5-ptDaAQkvI",
           "cited_sec": 1117,
           "ceil_bound": 5353,
-          "lexical_overlap": 46,
+          "lexical_overlap": 48,
           "supported_tokens": [
+            "against",
             "another",
             "before",
             "camera",
             "cas",
             "cases",
             "civil",
-            "claim",
-            "complaint"
-          ]
-        },
-        {
-          "channel": "Against The Fraud",
-          "video_id": "QmB-gKtr0tc",
-          "cited_sec": 374,
-          "ceil_bound": 549,
-          "lexical_overlap": 37,
-          "supported_tokens": [
-            "another",
-            "before",
-            "call",
-            "cas",
-            "cases",
-            "claim",
-            "complaint",
-            "day"
+            "claim"
           ]
         }
       ]
@@ -7658,7 +7607,7 @@
       "claim_excerpt": "The unit economics start with the penalty stack. McGuireWoods' FCA Insider team prices each false claim at $11,665 to $22,331 on top of trebled damages, which m",
       "claim_token_count": 148,
       "max_lexical_overlap": 43,
-      "distinct_lexical_overlap": 91,
+      "distinct_lexical_overlap": 85,
       "claim_dollars": [
         "11665",
         "22331",
@@ -7754,23 +7703,6 @@
             "claime",
             "claims",
             "damag"
-          ]
-        },
-        {
-          "channel": "Phillips & Cohen LLP",
-          "video_id": "5twGfbHBnJs",
-          "cited_sec": 1173,
-          "ceil_bound": 3663,
-          "lexical_overlap": 31,
-          "supported_tokens": [
-            "against",
-            "cas",
-            "case",
-            "cases",
-            "claim",
-            "claime",
-            "claims",
-            "count"
           ]
         }
       ]
@@ -8610,40 +8542,6 @@
         {
           "channel": "McGuireWoods LLP",
           "video_id": "J3hHvouRce8",
-          "cited_sec": 547,
-          "ceil_bound": 3455,
-          "lexical_overlap": 21,
-          "supported_tokens": [
-            "before",
-            "cas",
-            "cases",
-            "claim",
-            "doj",
-            "five",
-            "government",
-            "interven"
-          ]
-        },
-        {
-          "channel": "ABA Criminal Justice Section",
-          "video_id": "kcNFrNC2BIg",
-          "cited_sec": 374,
-          "ceil_bound": 2912,
-          "lexical_overlap": 28,
-          "supported_tokens": [
-            "before",
-            "cas",
-            "cases",
-            "claim",
-            "cost",
-            "damag",
-            "damage",
-            "damages"
-          ]
-        },
-        {
-          "channel": "McGuireWoods LLP",
-          "video_id": "J3hHvouRce8",
           "cited_sec": 269,
           "ceil_bound": 3455,
           "lexical_overlap": 23,
@@ -8673,6 +8571,40 @@
             "days",
             "document",
             "five"
+          ]
+        },
+        {
+          "channel": "ABA Criminal Justice Section",
+          "video_id": "kcNFrNC2BIg",
+          "cited_sec": 374,
+          "ceil_bound": 2912,
+          "lexical_overlap": 28,
+          "supported_tokens": [
+            "before",
+            "cas",
+            "cases",
+            "claim",
+            "cost",
+            "damag",
+            "damage",
+            "damages"
+          ]
+        },
+        {
+          "channel": "McGuireWoods LLP",
+          "video_id": "J3hHvouRce8",
+          "cited_sec": 547,
+          "ceil_bound": 3455,
+          "lexical_overlap": 21,
+          "supported_tokens": [
+            "before",
+            "cas",
+            "cases",
+            "claim",
+            "doj",
+            "five",
+            "government",
+            "interven"
           ]
         }
       ]
@@ -10831,7 +10763,7 @@
       "claim_excerpt": "Every serious panel agrees the docket is being fed by data, not just insiders. Analysis Group's panel reports that almost all FCA cases historically came from i",
       "claim_token_count": 148,
       "max_lexical_overlap": 40,
-      "distinct_lexical_overlap": 91,
+      "distinct_lexical_overlap": 82,
       "claim_dollars": [
         "10",
         "188000000",
@@ -10911,23 +10843,6 @@
             "cas",
             "case",
             "cases"
-          ]
-        },
-        {
-          "channel": "Seyfarth Shaw LLP",
-          "video_id": "QLVKZRh_ArE",
-          "cited_sec": 1431,
-          "ceil_bound": 3536,
-          "lexical_overlap": 38,
-          "supported_tokens": [
-            "000",
-            "almost",
-            "being",
-            "came",
-            "cas",
-            "case",
-            "cases",
-            "claim"
           ]
         }
       ]
@@ -11192,7 +11107,7 @@
       "claim_excerpt": "The response numbers are where operators make or lose money. Michael Podberesky of McGuireWoods, ex-DOJ Civil Fraud, reads the signature first: a local U.S. Att",
       "claim_token_count": 143,
       "max_lexical_overlap": 40,
-      "distinct_lexical_overlap": 95,
+      "distinct_lexical_overlap": 98,
       "claim_dollars": [
         "10",
         "10000000",
@@ -11296,37 +11211,20 @@
           ]
         },
         {
-          "channel": "DarrowEverett LLP",
-          "video_id": "5LsJY2Ss1SI",
-          "cited_sec": 1268,
-          "ceil_bound": 1706,
-          "lexical_overlap": 20,
+          "channel": "Epstein Becker Green",
+          "video_id": "rxUll524o5w",
+          "cited_sec": 180,
+          "ceil_bound": 1876,
+          "lexical_overlap": 33,
           "supported_tokens": [
+            "april",
             "attorney",
-            "claim",
-            "claime",
-            "claims",
-            "come",
-            "doj",
-            "first",
-            "involv"
-          ]
-        },
-        {
-          "channel": "Analysis Group",
-          "video_id": "y9nEr_YUXBY",
-          "cited_sec": 1404,
-          "ceil_bound": 3304,
-          "lexical_overlap": 14,
-          "supported_tokens": [
+            "attorneye",
+            "attorneys",
             "before",
+            "civil",
             "claim",
-            "claime",
-            "claims",
-            "first",
-            "fraud",
-            "lot",
-            "make"
+            "claime"
           ]
         }
       ]
@@ -11748,7 +11646,7 @@
       "claim_excerpt": "Data-driven and sampling cases also fail in ways that cost the government and relators real money. The ABA Criminal Justice Section panel catalogs judgment reve",
       "claim_token_count": 160,
       "max_lexical_overlap": 40,
-      "distinct_lexical_overlap": 94,
+      "distinct_lexical_overlap": 90,
       "claim_dollars": [
         "1000000000",
         "347000000"
@@ -11826,23 +11724,6 @@
             "case",
             "cases",
             "circuit"
-          ]
-        },
-        {
-          "channel": "Seyfarth Shaw LLP",
-          "video_id": "QLVKZRh_ArE",
-          "cited_sec": 536,
-          "ceil_bound": 3536,
-          "lexical_overlap": 25,
-          "supported_tokens": [
-            "billion",
-            "call",
-            "calle",
-            "case",
-            "circuit",
-            "data",
-            "dismiss",
-            "dismisse"
           ]
         }
       ]
@@ -12499,7 +12380,7 @@
       "claim_excerpt": "1; Triage the Government Demand; Read the subpoena or CID, identify the signer, and calendar the 20-day and 7-day clocks.; Podberesky's sequence is read it, che",
       "claim_token_count": 138,
       "max_lexical_overlap": 26,
-      "distinct_lexical_overlap": 70,
+      "distinct_lexical_overlap": 66,
       "claim_dollars": [
         "10000000"
       ],
@@ -12574,23 +12455,6 @@
             "civil",
             "deadline",
             "disclosure",
-            "factor",
-            "factore",
-            "factors"
-          ]
-        },
-        {
-          "channel": "Seyfarth Shaw LLP",
-          "video_id": "QLVKZRh_ArE",
-          "cited_sec": 409,
-          "ceil_bound": 3536,
-          "lexical_overlap": 21,
-          "supported_tokens": [
-            "back",
-            "bring",
-            "control",
-            "data",
-            "decision",
             "factor",
             "factore",
             "factors"
@@ -12764,11 +12628,11 @@
       "index": 222,
       "category": "tables",
       "chapter_number": 4,
-      "claim_sha256": "22db6576d3646dba",
-      "claim_excerpt": "Contested Calls: Where Named FCA Practitioners Take Opposite Positions    ; Contested Question; Practitioner Position A; Practitioner Position B; Expert Source;",
+      "claim_sha256": "a3605ced144d5949",
+      "claim_excerpt": "Contested Calls: Where Named FCA Practitioners Take Opposite Positions  ; Contested Question; Practitioner Position A; Practitioner Position B; Expert Source; H",
       "claim_token_count": 259,
       "max_lexical_overlap": 58,
-      "distinct_lexical_overlap": 178,
+      "distinct_lexical_overlap": 177,
       "claim_dollars": [
         "20000000",
         "50000000",
@@ -12799,23 +12663,6 @@
             "cases",
             "claim",
             "claime"
-          ]
-        },
-        {
-          "channel": "Analysis Group",
-          "video_id": "y9nEr_YUXBY",
-          "cited_sec": 1404,
-          "ceil_bound": 3304,
-          "lexical_overlap": 27,
-          "supported_tokens": [
-            "actually",
-            "argument",
-            "before",
-            "call",
-            "calle",
-            "claim",
-            "claime",
-            "claims"
           ]
         },
         {
@@ -13324,7 +13171,7 @@
       "claim_excerpt": "Every item below comes from a trap a named practitioner watched a company or relator walk into. Clear all four before booking a matter as resolved or a risk as ",
       "claim_token_count": 28,
       "max_lexical_overlap": 7,
-      "distinct_lexical_overlap": 11,
+      "distinct_lexical_overlap": 9,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -13346,19 +13193,19 @@
           ]
         },
         {
-          "channel": "McGuireWoods LLP",
-          "video_id": "JXEl43HAAuo",
-          "cited_sec": 210,
-          "ceil_bound": 1423,
+          "channel": "Seyfarth Shaw LLP",
+          "video_id": "QLVKZRh_ArE",
+          "cited_sec": 1431,
+          "ceil_bound": 3536,
           "lexical_overlap": 7,
           "supported_tokens": [
-            "com",
-            "four",
+            "before",
+            "company",
             "matter",
-            "nam",
-            "named",
             "relator",
-            "risk"
+            "resolv",
+            "resolve",
+            "resolved"
           ]
         }
       ]
@@ -15207,8 +15054,8 @@
       "claim_sha256": "2d372db7755c110c",
       "claim_excerpt": "Whistleblower counsel, defense lawyers, investigators, and fraud educators converge on one playbook: systemic billing fraud by providers, not a neighbor misusin",
       "claim_token_count": 147,
-      "max_lexical_overlap": 39,
-      "distinct_lexical_overlap": 59,
+      "max_lexical_overlap": 46,
+      "distinct_lexical_overlap": 69,
       "claim_dollars": [
         "12",
         "13000000",
@@ -15241,18 +15088,18 @@
         {
           "channel": "Money vs. The System",
           "video_id": "QrUTZJlJrbQ",
-          "cited_sec": 746,
+          "cited_sec": 846,
           "ceil_bound": 1150,
-          "lexical_overlap": 36,
+          "lexical_overlap": 46,
           "supported_tokens": [
             "463",
             "bill",
             "bille",
             "call",
+            "cas",
+            "cases",
             "center",
-            "centere",
-            "centers",
-            "claim"
+            "centere"
           ]
         }
       ]
@@ -21814,23 +21661,6 @@
           ]
         },
         {
-          "channel": "UAP Legion",
-          "video_id": "Y9DOny35SW0",
-          "cited_sec": 789,
-          "ceil_bound": 1323,
-          "lexical_overlap": 33,
-          "supported_tokens": [
-            "attorney",
-            "cas",
-            "cases",
-            "claim",
-            "contract",
-            "contractor",
-            "damag",
-            "damage"
-          ]
-        },
-        {
           "channel": "Blue Ocean Law Group. innovative Counsel (iC)",
           "video_id": "4mXSodsYqr4",
           "cited_sec": 180,
@@ -21845,6 +21675,23 @@
             "cases",
             "civil",
             "claim"
+          ]
+        },
+        {
+          "channel": "UAP Legion",
+          "video_id": "Y9DOny35SW0",
+          "cited_sec": 789,
+          "ceil_bound": 1323,
+          "lexical_overlap": 33,
+          "supported_tokens": [
+            "attorney",
+            "cas",
+            "cases",
+            "claim",
+            "contract",
+            "contractor",
+            "damag",
+            "damage"
           ]
         },
         {
@@ -25248,7 +25095,7 @@
       "claim_excerpt": "Customs-fraud qui tam practitioners agree the False Claims Act squarely reaches tariff evasion, and that the attack surface is CBP Form 7501: origin, HTS code, ",
       "claim_token_count": 142,
       "max_lexical_overlap": 43,
-      "distinct_lexical_overlap": 72,
+      "distinct_lexical_overlap": 73,
       "claim_dollars": [
         "2000000",
         "6500000"
@@ -25301,20 +25148,20 @@
           ]
         },
         {
-          "channel": "Stephen Teller - Teller Law",
-          "video_id": "QNzd1e6e8UE",
-          "cited_sec": 820,
-          "ceil_bound": 1071,
-          "lexical_overlap": 17,
+          "channel": "Tycko & Zavareei LLP",
+          "video_id": "A2nRu5da_9k",
+          "cited_sec": 1233,
+          "ceil_bound": 2878,
+          "lexical_overlap": 33,
           "supported_tokens": [
             "act",
-            "against",
+            "average",
+            "become",
+            "cbp",
             "claim",
             "claime",
             "claims",
-            "custom",
-            "custome",
-            "customs"
+            "custom"
           ]
         },
         {
@@ -25337,18 +25184,18 @@
         {
           "channel": "Tycko & Zavareei LLP",
           "video_id": "A2nRu5da_9k",
-          "cited_sec": 1233,
+          "cited_sec": 1755,
           "ceil_bound": 2878,
-          "lexical_overlap": 33,
+          "lexical_overlap": 29,
           "supported_tokens": [
+            "301",
             "act",
             "average",
-            "become",
-            "cbp",
             "claim",
             "claime",
             "claims",
-            "custom"
+            "custom",
+            "custome"
           ]
         },
         {
@@ -38547,7 +38394,7 @@
       "claim_excerpt": "Inside the company, the traps are mostly data plumbing. Workman Forensics warns that if a payroll provider \"cannot export your information to excel,\" the fix is",
       "claim_token_count": 168,
       "max_lexical_overlap": 37,
-      "distinct_lexical_overlap": 102,
+      "distinct_lexical_overlap": 93,
       "claim_dollars": [],
       "claim_pcts": [
         "10",
@@ -38638,23 +38485,6 @@
             "bank",
             "creat",
             "create"
-          ]
-        },
-        {
-          "channel": "GRF CPAs & Advisors",
-          "video_id": "bPsS_B4v7Dw",
-          "cited_sec": 2306,
-          "ceil_bound": 3354,
-          "lexical_overlap": 34,
-          "supported_tokens": [
-            "27001",
-            "3000",
-            "breach",
-            "breache",
-            "breaches",
-            "company",
-            "data",
-            "demo"
           ]
         }
       ]
@@ -40580,11 +40410,11 @@
       "index": 686,
       "category": "diagrams",
       "chapter_number": 5,
-      "claim_sha256": "5c0f3fed9f627c2e",
+      "claim_sha256": "31653ff608124ac7",
       "claim_excerpt": "Medicare and Medicaid Billing Fraud Reporting Gates; Four checks before an insider files a False Claims Act case; Systemic provider fraud proven with knowing co",
-      "claim_token_count": 172,
+      "claim_token_count": 170,
       "max_lexical_overlap": 58,
-      "distinct_lexical_overlap": 71,
+      "distinct_lexical_overlap": 84,
       "claim_dollars": [
         "13000000",
         "3000000"
@@ -40612,20 +40442,37 @@
           ]
         },
         {
-          "channel": "Seyfarth Shaw LLP",
-          "video_id": "QLVKZRh_ArE",
-          "cited_sec": 536,
-          "ceil_bound": 3536,
+          "channel": "Andrew Jonathan Hillman",
+          "video_id": "AcMsQCQm5QI",
+          "cited_sec": 114,
+          "ceil_bound": 430,
           "lexical_overlap": 38,
           "supported_tokens": [
-            "access",
             "act",
-            "before",
-            "bill",
-            "bille",
-            "billing",
             "call",
-            "case"
+            "cas",
+            "case",
+            "cases",
+            "claim",
+            "claime",
+            "claims"
+          ]
+        },
+        {
+          "channel": "Baker Donelson",
+          "video_id": "-Vss5I_7dHM",
+          "cited_sec": 2480,
+          "ceil_bound": 3589,
+          "lexical_overlap": 37,
+          "supported_tokens": [
+            "act",
+            "against",
+            "call",
+            "case",
+            "claim",
+            "claime",
+            "claims",
+            "conduct"
           ]
         }
       ]
@@ -40760,9 +40607,9 @@
       "chapter_number": 12,
       "claim_sha256": "a7c769c8b72cef7a",
       "claim_excerpt": "Detection Starts With Records You Already Hold; A four-week build pairing bank-feed testing with a hotline; Hotline-only shops are already behind; Workman Foren",
-      "claim_token_count": 155,
+      "claim_token_count": 158,
       "max_lexical_overlap": 38,
-      "distinct_lexical_overlap": 59,
+      "distinct_lexical_overlap": 62,
       "claim_dollars": [],
       "claim_pcts": [
         "16"
@@ -40777,16 +40624,16 @@
           "video_id": "5LeNkCDistY",
           "cited_sec": 95,
           "ceil_bound": 332,
-          "lexical_overlap": 12,
+          "lexical_overlap": 14,
           "supported_tokens": [
+            "advisor",
+            "advisore",
+            "advisors",
             "before",
             "four",
             "investigation",
             "investigator",
-            "law",
-            "record",
-            "recorde",
-            "records"
+            "record"
           ]
         },
         {
@@ -40807,20 +40654,20 @@
           ]
         },
         {
-          "channel": "GRF CPAs & Advisors",
-          "video_id": "bPsS_B4v7Dw",
-          "cited_sec": 1078,
-          "ceil_bound": 3354,
-          "lexical_overlap": 22,
+          "channel": "Brown, LLC - A Premier Whistleblower Law Firm",
+          "video_id": "tQIkb01vCTw",
+          "cited_sec": 609,
+          "ceil_bound": 727,
+          "lexical_overlap": 21,
           "supported_tokens": [
-            "990",
-            "assign",
-            "assigne",
-            "before",
-            "check",
-            "hotline",
-            "no",
-            "not"
+            "audit",
+            "bank",
+            "business",
+            "four",
+            "good",
+            "investigation",
+            "may",
+            "no"
           ]
         }
       ]
@@ -40948,7 +40795,7 @@
       "claim_excerpt": "SEC Form 8-K, Form D & C-Suite Turnover Trigger Arbitrage; Parse SEC EDGAR real-time RSS/JSON feeds for Form D (private Reg D capital raises) and Form 8-K (Item",
       "claim_token_count": 189,
       "max_lexical_overlap": 13,
-      "distinct_lexical_overlap": 34,
+      "distinct_lexical_overlap": 30,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -40985,23 +40832,6 @@
             "lift",
             "material",
             "rais"
-          ]
-        },
-        {
-          "channel": "Dallas-Fort Worth Hospital Council",
-          "video_id": "_1_drZryqm4",
-          "cited_sec": 2084,
-          "ceil_bound": 3716,
-          "lexical_overlap": 13,
-          "supported_tokens": [
-            "agreement",
-            "agreemente",
-            "agreements",
-            "amount",
-            "before",
-            "commercial",
-            "compliant",
-            "deal"
           ]
         },
         {
@@ -41389,9 +41219,9 @@
       "chapter_number": 11,
       "claim_sha256": "b80fd40279cddd7b",
       "claim_excerpt": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure; Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 deve",
-      "claim_token_count": 244,
+      "claim_token_count": 243,
       "max_lexical_overlap": 19,
-      "distinct_lexical_overlap": 48,
+      "distinct_lexical_overlap": 44,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -41448,37 +41278,20 @@
           ]
         },
         {
-          "channel": "Justia",
-          "video_id": "HocnawRgrAA",
-          "cited_sec": 3327,
-          "ceil_bound": 3958,
+          "channel": "Compliance Podcast Network",
+          "video_id": "bFRmUwE-_F4",
+          "cited_sec": 1052,
+          "ceil_bound": 1271,
           "lexical_overlap": 11,
           "supported_tokens": [
             "100",
-            "bit",
-            "call",
-            "completely",
-            "live",
-            "place",
-            "provision",
-            "provisione"
-          ]
-        },
-        {
-          "channel": "Brown, LLC - A Premier Whistleblower Law Firm",
-          "video_id": "39Q-yYGWPVg",
-          "cited_sec": 590,
-          "ceil_bound": 742,
-          "lexical_overlap": 12,
-          "supported_tokens": [
-            "000",
-            "bit",
-            "call",
-            "cap",
-            "cost",
-            "custom",
-            "pay",
-            "paying"
+            "150",
+            "before",
+            "conversation",
+            "conversatione",
+            "conversations",
+            "message",
+            "route"
           ]
         }
       ]
@@ -43794,11 +43607,11 @@
       "index": 707,
       "category": "scorecard",
       "chapter_number": 0,
-      "claim_sha256": "6516b714b1cd972a",
+      "claim_sha256": "6e1b954db1fbedff",
       "claim_excerpt": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus  . ",
       "claim_token_count": 67,
       "max_lexical_overlap": 12,
-      "distinct_lexical_overlap": 27,
+      "distinct_lexical_overlap": 22,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -43853,21 +43666,6 @@
           ]
         },
         {
-          "channel": "PilieroMazza PLLC",
-          "video_id": "OqheRWaihEo",
-          "cited_sec": 986,
-          "ceil_bound": 4355,
-          "lexical_overlap": 6,
-          "supported_tokens": [
-            "contractor",
-            "point",
-            "profit",
-            "scenario",
-            "time",
-            "total"
-          ]
-        },
-        {
           "channel": "First Healthcare Compliance",
           "video_id": "SKjmFHwe2Rk",
           "cited_sec": 1689,
@@ -43877,23 +43675,6 @@
             "100",
             "point",
             "time"
-          ]
-        },
-        {
-          "channel": "ASI Education",
-          "video_id": "95bEAYfWTiY",
-          "cited_sec": 2152,
-          "ceil_bound": 3570,
-          "lexical_overlap": 11,
-          "supported_tokens": [
-            "000",
-            "100",
-            "contractor",
-            "coverage",
-            "deal",
-            "efficiency",
-            "point",
-            "scal"
           ]
         }
       ]

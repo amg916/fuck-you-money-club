@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-041-buying-group-card-float-and-rebate-arbitrage",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "55ddd5bd6332980591571963bdf1f53c3f99a13657aec90593b70cf0afb76677",
-  "content_sha256": "8af87b56b99e06c0295268eb225569ede5fe512d86d467ab79c58ec53fe1e206",
-  "claim_ledger_sha256": "ccb1a4c074a6970dbdbd444e98b95bab900c40d839590caf61028bf86d6dfdf6",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "55ddd5bd6332980591571963bdf1f53c3f99a13657aec90593b70cf0afb76677",
+  "content_sha256": "41de0d512956c7d279bf6a3af17869488fb4b7bea1538244db77bb0a32012732",
+  "claim_ledger_sha256": "538e9893f0c585f6505376cac2593becf66cf307941ec9e0696d3d3ce2d98311",
   "total_verified_elements": 704,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 210,
-    "operator_plays": 11,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -5523,7 +5506,7 @@
       "claim_excerpt": "The economics check kills thin plays before they start. Chris Hutchins ran federal taxes through pay1040.com at 1.87%: $10K cost $187 and earned $200 at 2%, a $",
       "claim_token_count": 126,
       "max_lexical_overlap": 33,
-      "distinct_lexical_overlap": 79,
+      "distinct_lexical_overlap": 76,
       "claim_dollars": [
         "10000",
         "100000",
@@ -5606,23 +5589,6 @@
             "don",
             "expens",
             "expense"
-          ]
-        },
-        {
-          "channel": "Mr. Will Roundtree",
-          "video_id": "a1MwAkYtYBE",
-          "cited_sec": 422,
-          "ceil_bound": 693,
-          "lexical_overlap": 22,
-          "supported_tokens": [
-            "200",
-            "clos",
-            "close",
-            "cost",
-            "don",
-            "even",
-            "good",
-            "least"
           ]
         }
       ]
@@ -28816,7 +28782,7 @@
       "claim_excerpt": "Practitioners harvest the monthly credit on a fixed schedule. Leen on Travel   buys a $20 Amazon gift card on Staples.com every month and avoids Office Depot.co",
       "claim_token_count": 146,
       "max_lexical_overlap": 47,
-      "distinct_lexical_overlap": 91,
+      "distinct_lexical_overlap": 92,
       "claim_dollars": [
         "0",
         "10.48",
@@ -28901,6 +28867,23 @@
             "business",
             "call",
             "card"
+          ]
+        },
+        {
+          "channel": "Daniel Shepherd",
+          "video_id": "9mXtEwhakHo",
+          "cited_sec": 810,
+          "ceil_bound": 1170,
+          "lexical_overlap": 35,
+          "supported_tokens": [
+            "amex",
+            "annual",
+            "before",
+            "both",
+            "business",
+            "card",
+            "carde",
+            "cards"
           ]
         },
         {
@@ -29943,11 +29926,11 @@
       "index": 497,
       "category": "tables",
       "chapter_number": 9,
-      "claim_sha256": "cbe0a49a6f4b9514",
-      "claim_excerpt": "Business Gold street mechanics with the exact numbers practitioners quote  ; Mechanic; Exact Numbers; Execution Detail; Expert Source; VPN browser offer surfaci",
+      "claim_sha256": "c5f98a715526e6af",
+      "claim_excerpt": "Business Gold street mechanics with the exact numbers practitioners quote    ; Mechanic; Exact Numbers; Execution Detail; Expert Source; VPN browser offer surfa",
       "claim_token_count": 171,
       "max_lexical_overlap": 52,
-      "distinct_lexical_overlap": 104,
+      "distinct_lexical_overlap": 109,
       "claim_dollars": [
         "10.48",
         "1190",
@@ -29968,6 +29951,23 @@
       ],
       "claim_durations": [],
       "references": [
+        {
+          "channel": "Daniel Shepherd",
+          "video_id": "9mXtEwhakHo",
+          "cited_sec": 900,
+          "ceil_bound": 1170,
+          "lexical_overlap": 40,
+          "supported_tokens": [
+            "000",
+            "appli",
+            "applie",
+            "back",
+            "before",
+            "bonus",
+            "business",
+            "cash"
+          ]
+        },
         {
           "channel": "Spencer Johnson",
           "video_id": "Fk75okyk2W4",

@@ -78,7 +78,7 @@ Closing the file is where state mechanics diverge most. Church says California p
 > - Call on Saturdays and Sundays because contact rates run high, and cap the daily prospecting block at about a three-hour window, which Wilkerson treats as most people's mental limit for cold calling [Surplus Funds 101 — PGvJEv9Y_Go @ 00:05:58].
 > - Run every surplus funds client through the state unclaimed property search as well; Richardson pulled 12,000 dollars more from the state treasury for one foreclosure client who had a forgotten savings account [Money Making Juggernaut — kuCEYN64vtQ @ 00:04:56].
 > - In states like New York that only report claims as under or over 100 dollars, Church says if you work them at all, target Roth IRAs and IRA accounts because those carry the higher payouts [Surplus Institute / David Church / Unclaimed Funds — IIBKDdChS-k @ 00:02:24].
-> - For Florida, where you must work under a licensed party, Church is partnering with his tax overage lawyer on a 50/50 fee split and plans to push it toward 70/30 by feeding three or four claims a week [Surplus Institute / David Church / Unclaimed Funds — RjCjrBjQF7Y @ 00:14:54]. [IIBKDdChS-k @ 00:03:17]
+> - For Florida, where you must work under a licensed party, Church is partnering with his tax overage lawyer on a 50/50 fee split and plans to push it toward 70/30 by feeding three or four claims a week [Surplus Institute / David Church / Unclaimed Funds — RjCjrBjQF7Y @ 00:14:54]. [IIBKDdChS-k @ 00:04:52]
 
 ## Section 3: Where Practitioners Disagree & Alternative Playbooks
 

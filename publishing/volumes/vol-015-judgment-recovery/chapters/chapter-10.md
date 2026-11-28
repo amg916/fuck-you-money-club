@@ -125,7 +125,7 @@ Back-office data rots on a clock. Will Turner of TEC Services puts consumer data
 > Each gate comes straight from a loss, reversal or exposure a practitioner reported firsthand. Clear all four before moving an account up the ladder. [Saul Ewing LLP — MM_dCPRf9LE @ 00:20:55] [Retrievables Collection Attorneys — YT8Fu3qHWM0 @ 00:02:23]
 > - Before filing suit, put the litigation threat on the table through mediation or a letter before action, because suing first cannot be undone [Taurus Collections (UK) Ltd — PQz21Mf4OZc @ 00:08:12].
 > - Do not lay hands on debtor property without a perfected security interest; an unsecured creditor who takes property commits conversion and must go through levy and sheriff sale [The Tribe — r1sk4alg3RM @ 00:09:38].
-> - Process every representation letter the day it arrives; a two-week delay plus one unwanted letter was enough for standing in Sixty v. IQ Data [Saul Ewing LLP — MM_dCPRf9LE @ 00:32:32]. [3AJVt6F_pYQ @ 00:12:12]
+> - Process every representation letter the day it arrives; a two-week delay plus one unwanted letter was enough for standing in Sixty v. IQ Data [Saul Ewing LLP — MM_dCPRf9LE @ 00:32:32]. [PQz21Mf4OZc @ 00:03:10]
 > - Refresh skip and contact data on at least a quarterly retest cycle and never trust creditor-provided data alone, since 60 to 70 percent is wrong after two years [Receivables Info | Debt Collection News — 1M9DIxuxJGA @ 00:24:47].
 
 ---

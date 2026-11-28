@@ -75,7 +75,7 @@ Intake is where the case is won or lost, and the operators script it tightly. Lo
 > **INSIDER PRO-TIPS — Edges the Operators Actually Use**
 > 
 > Four moves that cut cost per signed case or lift retainer pricing, straight from the operators running them. [Ana Leiman — ngCxldTE3UI @ 00:12:28]
-> - Build interest stacks in Facebook Audience Insights by keeping only interests where 70 to 80% of related page likes are military, then layer Fort Benning, USAA, Veterans Affairs, Veterans United Network, and We Are The Mighty [Lawyer Marketing and AI with Andrew Stickel — aAMJ5QeSrvU @ 00:10:46] [New Law Business Model — mDqUwOQyPnc @ 00:24:38] [gFY3JFigbao @ 00:18:15]
+> - Build interest stacks in Facebook Audience Insights by keeping only interests where 70 to 80% of related page likes are military, then layer Fort Benning, USAA, Veterans Affairs, Veterans United Network, and We Are The Mighty [Lawyer Marketing and AI with Andrew Stickel — aAMJ5QeSrvU @ 00:10:46] [New Law Business Model — mDqUwOQyPnc @ 00:24:38]
 > - Dispute unqualified LSA calls every cycle; Ryan disputes '10 and up to 50' of calls and recovers that spend in about a month and a half, while a backup call service keeps answer rates up because Google only gets paid when you answer [Local Service Ads — abdd1rgCZ90 @ 00:01:11]
 > - Demand a viability score with the reason on every signed file so nonviable cases get released on ingestion and the marketer can shut down the source producing them [IMG — dxqvZPB25eo @ 00:03:43]
 > - Price retainers at 10 to 20% of the value created over the next 12 months, never show hours, and recommend one option, changing scope rather than price [Ana Leiman — ngCxldTE3UI @ 00:05:08]

@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-029-insurance-restoration",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "22bd3fbabe4319df8a22b745c1c1e1a2ecf6d7cffd48b8f118e5750b33562b2f",
-  "content_sha256": "f82c7954e802268e730cfba645d27fd84919ad21bdc4d8e9e4ea7e5ffcb9007e",
-  "claim_ledger_sha256": "b4985c86bcb6f482a05d6cf81c477b240b23e9353bdf0426a572f69eb66a0e35",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "22bd3fbabe4319df8a22b745c1c1e1a2ecf6d7cffd48b8f118e5750b33562b2f",
+  "content_sha256": "d13b099ba3bca02943805bd6920d3bb038869ae34504bae299289c8619f8087b",
+  "claim_ledger_sha256": "2af0af628452b2419fb8718d8d87fafc4b4e0cc3bfc327c09cb4f3924855852d",
   "total_verified_elements": 698,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 210,
-    "operator_plays": 5,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -1193,7 +1176,7 @@
       "claim_excerpt": "Verification and hard measurement close the loop on every job. Nicole Bijlsma strongly recommends one air and one surface sample in every room suspected of elev",
       "claim_token_count": 161,
       "max_lexical_overlap": 45,
-      "distinct_lexical_overlap": 92,
+      "distinct_lexical_overlap": 93,
       "claim_dollars": [],
       "claim_pcts": [
         "10"
@@ -1269,20 +1252,20 @@
           ]
         },
         {
-          "channel": "James Poon",
-          "video_id": "r1JeD2hb2jM",
-          "cited_sec": 2789,
-          "ceil_bound": 2926,
-          "lexical_overlap": 23,
+          "channel": "APPALeadership",
+          "video_id": "cPAFOZbMKQE",
+          "cited_sec": 2542,
+          "ceil_bound": 3533,
+          "lexical_overlap": 31,
           "supported_tokens": [
+            "2015",
+            "air",
             "alway",
             "alwaye",
             "always",
-            "condition",
-            "count",
-            "elevat",
-            "elevate",
-            "elevated"
+            "back",
+            "call",
+            "calle"
           ]
         }
       ]
@@ -15024,7 +15007,7 @@
       "claim_excerpt": "Adjuster behavior and the money math create the rest of the losses. Chris Zimmerman reads an Auto-Owners demand for a city-inspector form across 64 townhouse un",
       "claim_token_count": 173,
       "max_lexical_overlap": 51,
-      "distinct_lexical_overlap": 131,
+      "distinct_lexical_overlap": 124,
       "claim_dollars": [
         "10000",
         "20000",
@@ -15123,23 +15106,6 @@
             "chimney",
             "city",
             "contractor"
-          ]
-        },
-        {
-          "channel": "Roofing Insights",
-          "video_id": "uykTx34p0Js",
-          "cited_sec": 1916,
-          "ceil_bound": 2843,
-          "lexical_overlap": 40,
-          "supported_tokens": [
-            "000",
-            "100",
-            "500",
-            "adjuster",
-            "agree",
-            "bill",
-            "charg",
-            "charge"
           ]
         }
       ]
@@ -18354,9 +18320,9 @@
       "chapter_number": 6,
       "claim_sha256": "73a8b8432f98d7e3",
       "claim_excerpt": "Restoration operators agree that third-party administrators now sit between contractors and carriers. Jon Schoen says very few adjusters still work for insurers",
-      "claim_token_count": 138,
-      "max_lexical_overlap": 42,
-      "distinct_lexical_overlap": 69,
+      "claim_token_count": 141,
+      "max_lexical_overlap": 31,
+      "distinct_lexical_overlap": 54,
       "claim_dollars": [
         "250000"
       ],
@@ -18386,45 +18352,11 @@
           ]
         },
         {
-          "channel": "Water Damage Restoration Coach - Jon Schoen",
-          "video_id": "-0hAYhkhJaw",
-          "cited_sec": 285,
-          "ceil_bound": 877,
-          "lexical_overlap": 42,
-          "supported_tokens": [
-            "adjuster",
-            "adjustere",
-            "adjusters",
-            "administrator",
-            "administratore",
-            "administrators",
-            "air",
-            "alway"
-          ]
-        },
-        {
-          "channel": "The DYOJO (The DYOJO)",
-          "video_id": "onSDIprTeAU",
-          "cited_sec": 1150,
-          "ceil_bound": 5006,
-          "lexical_overlap": 30,
-          "supported_tokens": [
-            "administrator",
-            "alway",
-            "alwaye",
-            "always",
-            "brian",
-            "carrier",
-            "carriere",
-            "carriers"
-          ]
-        },
-        {
           "channel": "The DYOJO (The DYOJO)",
           "video_id": "onSDIprTeAU",
           "cited_sec": 677,
           "ceil_bound": 5006,
-          "lexical_overlap": 19,
+          "lexical_overlap": 20,
           "supported_tokens": [
             "000",
             "250",
@@ -18434,6 +18366,23 @@
             "carriers",
             "chase",
             "david"
+          ]
+        },
+        {
+          "channel": "The DYOJO (The DYOJO)",
+          "video_id": "onSDIprTeAU",
+          "cited_sec": 1150,
+          "ceil_bound": 5006,
+          "lexical_overlap": 31,
+          "supported_tokens": [
+            "administrator",
+            "alway",
+            "alwaye",
+            "always",
+            "brian",
+            "carrier",
+            "carriere",
+            "carriers"
           ]
         }
       ]
@@ -18914,7 +18863,7 @@
       "claim_excerpt": "1; Apply to every program and pull the list; Submit applications to every TPA program, pay the fee, and get the TPA list.; Apply everywhere, expect a fee with n",
       "claim_token_count": 111,
       "max_lexical_overlap": 37,
-      "distinct_lexical_overlap": 65,
+      "distinct_lexical_overlap": 61,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [
@@ -19004,23 +18953,6 @@
             "end",
             "equipment",
             "facility"
-          ]
-        },
-        {
-          "channel": "The DYOJO (The DYOJO)",
-          "video_id": "onSDIprTeAU",
-          "cited_sec": 2773,
-          "ceil_bound": 5006,
-          "lexical_overlap": 27,
-          "supported_tokens": [
-            "directly",
-            "document",
-            "end",
-            "equipment",
-            "estimate",
-            "fans",
-            "get",
-            "need"
           ]
         }
       ]
@@ -20890,9 +20822,9 @@
       "chapter_number": 7,
       "claim_sha256": "9391c1f141268bca",
       "claim_excerpt": "The estimating pipeline is where the minutes get won. In Encircle's demo, the technician dictates a damage description by voice, adds photos, 360s, video, moist",
-      "claim_token_count": 156,
+      "claim_token_count": 157,
       "max_lexical_overlap": 49,
-      "distinct_lexical_overlap": 96,
+      "distinct_lexical_overlap": 95,
       "claim_dollars": [
         "100",
         "150",
@@ -20964,33 +20896,16 @@
           "video_id": "GK_Was-iK98",
           "cited_sec": 582,
           "ceil_bound": 689,
-          "lexical_overlap": 36,
+          "lexical_overlap": 37,
           "supported_tokens": [
             "100",
             "150",
+            "adjuster",
             "approv",
             "approve",
             "approved",
             "build",
-            "call",
-            "claim"
-          ]
-        },
-        {
-          "channel": "Adjuster TV",
-          "video_id": "86mEe0yHwiw",
-          "cited_sec": 247,
-          "ceil_bound": 1906,
-          "lexical_overlap": 27,
-          "supported_tokens": [
-            "back",
-            "call",
-            "calle",
-            "claim",
-            "estimat",
-            "estimate",
-            "estimating",
-            "first"
+            "call"
           ]
         }
       ]
@@ -21696,7 +21611,7 @@
       "claim_excerpt": "Fire and contents operators converge on one rule: you get paid for what you document. Encircle's Paul Donald, Octagon's Brendy Riley, and bootcamp instructor Ch",
       "claim_token_count": 127,
       "max_lexical_overlap": 22,
-      "distinct_lexical_overlap": 53,
+      "distinct_lexical_overlap": 51,
       "claim_dollars": [
         "20"
       ],
@@ -21757,23 +21672,6 @@
             "doing",
             "dollar",
             "dollare"
-          ]
-        },
-        {
-          "channel": "American Roof Supplements",
-          "video_id": "GK_Was-iK98",
-          "cited_sec": 15,
-          "ceil_bound": 689,
-          "lexical_overlap": 16,
-          "supported_tokens": [
-            "box",
-            "claim",
-            "claime",
-            "claims",
-            "document",
-            "doing",
-            "estimat",
-            "estimate"
           ]
         }
       ]
@@ -28320,9 +28218,9 @@
       "chapter_number": 9,
       "claim_sha256": "6b7cbc6b4f802705",
       "claim_excerpt": "Margin dies twice, once in the pricing math and again in the field. Roofing Insights shows a $10,000 price on $8,000 cost is a 20% margin but a 25% markup, and ",
-      "claim_token_count": 127,
+      "claim_token_count": 128,
       "max_lexical_overlap": 51,
-      "distinct_lexical_overlap": 82,
+      "distinct_lexical_overlap": 80,
       "claim_dollars": [
         "10000",
         "1255",
@@ -28403,7 +28301,7 @@
           "video_id": "evwV66xRf4I",
           "cited_sec": 2828,
           "ceil_bound": 5962,
-          "lexical_overlap": 24,
+          "lexical_overlap": 25,
           "supported_tokens": [
             "000",
             "after",
@@ -28412,24 +28310,24 @@
             "cost",
             "either",
             "fix",
-            "his"
+            "growth"
           ]
         },
         {
-          "channel": "Restoration Growth Co",
-          "video_id": "zkR_04H9hBQ",
-          "cited_sec": 461,
-          "ceil_bound": 635,
-          "lexical_overlap": 21,
+          "channel": "Restoration Success Strategies | Albi",
+          "video_id": "3PlUwHvZkxE",
+          "cited_sec": 308,
+          "ceil_bound": 949,
+          "lexical_overlap": 30,
           "supported_tokens": [
-            "account",
-            "change",
+            "000",
+            "again",
+            "budget",
+            "contract",
+            "contractor",
             "cost",
-            "his",
-            "job",
-            "money",
-            "month",
-            "not"
+            "dollar",
+            "dollare"
           ]
         }
       ]
@@ -38084,7 +37982,7 @@
       "claim_excerpt": "Pricing and labor models split operators into volume players and margin purists. RoofCoach teaches margin, not markup: overhead runs 20 to 35% of every job, net",
       "claim_token_count": 164,
       "max_lexical_overlap": 32,
-      "distinct_lexical_overlap": 77,
+      "distinct_lexical_overlap": 72,
       "claim_dollars": [
         "10000",
         "100000",
@@ -38228,23 +38126,6 @@
             "job",
             "jobs"
           ]
-        },
-        {
-          "channel": "ProLine",
-          "video_id": "g3I-8o2x140",
-          "cited_sec": 199,
-          "ceil_bound": 3185,
-          "lexical_overlap": 23,
-          "supported_tokens": [
-            "000",
-            "1099",
-            "change",
-            "clear",
-            "crew",
-            "crewe",
-            "crews",
-            "earn"
-          ]
         }
       ]
     },
@@ -38359,7 +38240,7 @@
       "claim_excerpt": "Crew economics break on two fronts: bad installs and unpaid invoices. Digital Roofing Innovations reports a crew shooting 2 nails per shingle on an Alabama job ",
       "claim_token_count": 147,
       "max_lexical_overlap": 52,
-      "distinct_lexical_overlap": 86,
+      "distinct_lexical_overlap": 82,
       "claim_dollars": [
         "1000",
         "100000",
@@ -38436,23 +38317,6 @@
             "employe",
             "employee",
             "employees"
-          ]
-        },
-        {
-          "channel": "ProLine",
-          "video_id": "g3I-8o2x140",
-          "cited_sec": 1264,
-          "ceil_bound": 3185,
-          "lexical_overlap": 22,
-          "supported_tokens": [
-            "break",
-            "doing",
-            "employe",
-            "employee",
-            "employees",
-            "estimate",
-            "first",
-            "follow"
           ]
         }
       ]
@@ -38556,9 +38420,9 @@
       "chapter_number": 12,
       "claim_sha256": "6cf1023accdaffec",
       "claim_excerpt": "Storm roofing operators across adjusting, sales, and crew management converge on one rule: the evidence wins the roof. Adjuster TV's Matt shoots 90 to 120 photo",
-      "claim_token_count": 112,
+      "claim_token_count": 113,
       "max_lexical_overlap": 26,
-      "distinct_lexical_overlap": 52,
+      "distinct_lexical_overlap": 50,
       "claim_dollars": [
         "190",
         "24.80",
@@ -38608,20 +38472,20 @@
           ]
         },
         {
-          "channel": "RoofCoach",
-          "video_id": "gLFs8l5O0j4",
-          "cited_sec": 137,
-          "ceil_bound": 391,
-          "lexical_overlap": 17,
+          "channel": "ProLine",
+          "video_id": "g3I-8o2x140",
+          "cited_sec": 2833,
+          "ceil_bound": 3185,
+          "lexical_overlap": 16,
           "supported_tokens": [
+            "bas",
+            "based",
             "cost",
-            "divide",
             "hard",
-            "labor",
             "margin",
             "markup",
-            "only",
-            "over"
+            "pric",
+            "price"
           ]
         },
         {
@@ -38639,23 +38503,6 @@
             "haag",
             "matt",
             "off"
-          ]
-        },
-        {
-          "channel": "ProLine",
-          "video_id": "g3I-8o2x140",
-          "cited_sec": 2833,
-          "ceil_bound": 3185,
-          "lexical_overlap": 16,
-          "supported_tokens": [
-            "bas",
-            "based",
-            "cost",
-            "hard",
-            "margin",
-            "markup",
-            "pric",
-            "price"
           ]
         },
         {
@@ -39721,11 +39568,11 @@
       "index": 673,
       "category": "tables",
       "chapter_number": 12,
-      "claim_sha256": "beb69f4f724300e0",
-      "claim_excerpt": "Firsthand losses, reversals and the economics check each one demands  ; Failure Mode; What Went Wrong Firsthand; Economics Check; Expert Source; Promising cover",
+      "claim_sha256": "a1affef69e1663d4",
+      "claim_excerpt": "Firsthand losses, reversals and the economics check each one demands; Failure Mode; What Went Wrong Firsthand; Economics Check; Expert Source; Promising coverag",
       "claim_token_count": 194,
       "max_lexical_overlap": 40,
-      "distinct_lexical_overlap": 127,
+      "distinct_lexical_overlap": 124,
       "claim_dollars": [
         "1000",
         "10000",
@@ -39743,23 +39590,6 @@
       ],
       "claim_durations": [],
       "references": [
-        {
-          "channel": "RoofCoach",
-          "video_id": "gLFs8l5O0j4",
-          "cited_sec": 137,
-          "ceil_bound": 391,
-          "lexical_overlap": 33,
-          "supported_tokens": [
-            "000",
-            "almost",
-            "before",
-            "clear",
-            "cost",
-            "coste",
-            "costs",
-            "equal"
-          ]
-        },
         {
           "channel": "Adjuster TV",
           "video_id": "6084H_VeZTA",
@@ -40645,23 +40475,6 @@
           ]
         },
         {
-          "channel": "Restoration Success Strategies | Albi",
-          "video_id": "mq8qI2hag0I",
-          "cited_sec": 638,
-          "ceil_bound": 882,
-          "lexical_overlap": 25,
-          "supported_tokens": [
-            "bas",
-            "based",
-            "before",
-            "build",
-            "built",
-            "cost",
-            "crew",
-            "estimate"
-          ]
-        },
-        {
           "channel": "The STRONG Roofer w/ Adam Bensman",
           "video_id": "-aZHNsY5qIY",
           "cited_sec": 156,
@@ -40676,6 +40489,23 @@
             "agreement",
             "approv",
             "approve"
+          ]
+        },
+        {
+          "channel": "Restoration Success Strategies | Albi",
+          "video_id": "mq8qI2hag0I",
+          "cited_sec": 638,
+          "ceil_bound": 882,
+          "lexical_overlap": 25,
+          "supported_tokens": [
+            "bas",
+            "based",
+            "before",
+            "build",
+            "built",
+            "cost",
+            "crew",
+            "estimate"
           ]
         },
         {
@@ -43177,11 +43007,11 @@
       "index": 698,
       "category": "scorecard",
       "chapter_number": 0,
-      "claim_sha256": "62f47fc4379fba9e",
+      "claim_sha256": "96d9eb83257c7eea",
       "claim_excerpt": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus  . ",
       "claim_token_count": 68,
       "max_lexical_overlap": 16,
-      "distinct_lexical_overlap": 31,
+      "distinct_lexical_overlap": 29,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -43221,6 +43051,23 @@
           ]
         },
         {
+          "channel": "Roof Sales Mastery",
+          "video_id": "q63afBPc6eY",
+          "cited_sec": 592,
+          "ceil_bound": 705,
+          "lexical_overlap": 9,
+          "supported_tokens": [
+            "500",
+            "conservative",
+            "contractor",
+            "deal",
+            "month",
+            "monthe",
+            "months",
+            "profit"
+          ]
+        },
+        {
           "channel": "Restoration Success Strategies | Albi",
           "video_id": "kSobDHWEZJE",
           "cited_sec": 507,
@@ -43235,40 +43082,6 @@
             "contractors",
             "first",
             "gross"
-          ]
-        },
-        {
-          "channel": "Restoration Success Strategies | Albi",
-          "video_id": "Fj9S8rNJ5d4",
-          "cited_sec": 583,
-          "ceil_bound": 1829,
-          "lexical_overlap": 15,
-          "supported_tokens": [
-            "500",
-            "around",
-            "capital",
-            "deal",
-            "first",
-            "month",
-            "monthe",
-            "months"
-          ]
-        },
-        {
-          "channel": "Adjuster TV",
-          "video_id": "6084H_VeZTA",
-          "cited_sec": 2546,
-          "ceil_bound": 9056,
-          "lexical_overlap": 8,
-          "supported_tokens": [
-            "around",
-            "contractor",
-            "contractore",
-            "contractors",
-            "first",
-            "point",
-            "time",
-            "window"
           ]
         }
       ]

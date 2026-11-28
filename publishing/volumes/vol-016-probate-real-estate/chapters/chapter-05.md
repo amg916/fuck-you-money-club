@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Probate realtors, junk haulers, liquidators and preservation contractors converge on one sequence: secure the house, confirm who holds signing authority, photograph everything, and throw nothing away until a professional has looked. Jody Whitehurst prices estate sale companies at a base minimum plus 25-50% or more of proceeds. Sam and Spencer of Smile Abroad skipped the company and turned $400 in expenses into more than $10,000 in one weekend. JM Junk Removers quotes cleanouts as load price plus a labor allocation of 4 man-hours per load, which added $400-500 on slow jobs. JunkRemovalWeb publishes $1,000-$2,500 for a 3BR. The fault lines are DIY sale versus hired liquidator, buyouts that move fast but pay pennies on the dollar, and whether the hauler belongs before or after the estate sale. [Cesar Espinoza - Houston Probate Realtor — l68yR0_4B4g @ 00:06:08] [Smile Abroad with Sam & Spencer — q0NbvHAFXsA @ 00:15:03] [eQ9rTXDlJQM @ 00:10:24] [L8fzGwXd_kk @ 00:02:46]
+Probate realtors, junk haulers, liquidators and preservation contractors converge on one sequence: secure the house, confirm who holds signing authority, photograph everything, and throw nothing away until a professional has looked. Jody Whitehurst prices estate sale companies at a base minimum plus 25-50% or more of proceeds. Sam and Spencer of Smile Abroad skipped the company and turned $400 in expenses into more than $10,000 in one weekend. JM Junk Removers quotes cleanouts as load price plus a labor allocation of 4 man-hours per load, which added $400-500 on slow jobs. JunkRemovalWeb publishes $1,000-$2,500 for a 3BR. The fault lines are DIY sale versus hired liquidator, buyouts that move fast but pay pennies on the dollar, and whether the hauler belongs before or after the estate sale. [Cesar Espinoza - Houston Probate Realtor — l68yR0_4B4g @ 00:06:08] [Smile Abroad with Sam & Spencer — q0NbvHAFXsA @ 00:15:03] [L8fzGwXd_kk @ 00:02:46]
 
 ### Key Metrics
 
@@ -149,7 +149,7 @@ The third trap is bad unit economics on the truck and in the field. JM Junk Remo
 
 > **OPERATOR GATE — Four Checks Before Anything Leaves the House**
 > 
-> Every item below comes from a loss, near-miss, or hard rule practitioners reported in the field. Clear all four before the first load rolls. [JunkRemovalWeb — L8fzGwXd_kk @ 00:06:32] [L8fzGwXd_kk @ 00:02:46]
+> Every item below comes from a loss, near-miss, or hard rule practitioners reported in the field. Clear all four before the first load rolls. [JunkRemovalWeb — L8fzGwXd_kk @ 00:06:32]
 > - Get the signature of the person with legal authority before a single item is loaded; nobody loads a truck until that person signs [JunkRemovalWeb — L8fzGwXd_kk @ 00:05:35].
 > - Search books, coat pockets, high shelves, tins, and shoeboxes before any disposal, because you only get one pass [Cesar Espinoza - Houston Probate Realtor — l68yR0_4B4g @ 00:02:32].
 > - Photograph or video every room, garage, shed, and closet as a preliminary inventory before contents move [Local Probate Help — Bggg_tJ_y2g @ 00:03:10].

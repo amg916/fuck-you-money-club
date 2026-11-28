@@ -136,7 +136,7 @@ Shop-floor failures are smaller per incident but compound fast across a year of 
 
 - [ ] Before bidding on a used machine, ask for maintenance history, material cut and hours, whether the dealer has seen it, and whether a second dealer is brokering it [Contend Capital — rLDoLaoEZ-A @ 00:02:53].
 - [ ] Hire an accountant and a payroll service from day one and pay taxes as you go [TITANS of CNC MACHINING — bqSGI0L8zm0 @ 00:30:09].
-- [ ] Negotiate supplier credit and 30/60/90 terms on big tooling buys, the way Western Tool extended a $50K credit line and a $20K comparator was termed out [TITANS of CNC MACHINING — bqSGI0L8zm0 @ 00:32:51]. [bqSGI0L8zm0 @ 00:22:17]
+- [ ] Negotiate supplier credit and 30/60/90 terms on big tooling buys, the way Western Tool extended a $50K credit line and a $20K comparator was termed out [TITANS of CNC MACHINING — bqSGI0L8zm0 @ 00:32:51].
 - [ ] Form the LLC and EIN through LegalZoom, then open a business bank account before taking paid work [MachineshopLaunchpad — BoQ7bHu0IZE @ 00:12:31].
 - [ ] Pass the Xometry test part, link the bank for payouts, and build toward the premium group's 15 jobs scored above 85% [MachineshopLaunchpad — BoQ7bHu0IZE @ 00:14:56].
 - [ ] Work tooling reps as referral sources for new customers, then run LinkedIn buyer searches [TITANS of CNC MACHINING — bqSGI0L8zm0 @ 00:25:29].

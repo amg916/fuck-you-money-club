@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-028-commercial-cleaning-contracts",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "15f0a87c5d03eccd62b01c3d0372170aa05d49cab396867688855f5d55141d4f",
-  "content_sha256": "bc81b41600b5370c7e689cc7c9ee61cc06b92b5c8f9f440b73a6318df0f33577",
-  "claim_ledger_sha256": "62be04b709953a9dae25c56ff3f7b00f0207def7ae7febfdd5dbb0ee409d7bd2",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "15f0a87c5d03eccd62b01c3d0372170aa05d49cab396867688855f5d55141d4f",
+  "content_sha256": "aa3fa78ac8b6647a7597eb61ec82a632d7ffb9241d2f326f59d2cdc66b4e3ea4",
+  "claim_ledger_sha256": "a7eab4a29eaaa0fe85653173894340d816aa7bbb89af222a3f6bb8e11d191a42",
   "total_verified_elements": 700,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 213,
-    "operator_plays": 4,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -21957,20 +21940,37 @@
           ]
         },
         {
-          "channel": "GovKidMethod",
-          "video_id": "dOj6rxt15uE",
-          "cited_sec": 1970,
-          "ceil_bound": 4067,
-          "lexical_overlap": 29,
+          "channel": "Kizzy Parks",
+          "video_id": "UVPaRFj3LDE",
+          "cited_sec": 319,
+          "ceil_bound": 1292,
+          "lexical_overlap": 28,
           "supported_tokens": [
-            "back",
+            "aside",
             "both",
-            "department",
-            "determination",
             "different",
-            "fica",
+            "divid",
+            "divide",
+            "federal",
             "follow",
-            "futa"
+            "government"
+          ]
+        },
+        {
+          "channel": "victoria menifee",
+          "video_id": "5htVyehKCRo",
+          "cited_sec": 4026,
+          "ceil_bound": 4685,
+          "lexical_overlap": 24,
+          "supported_tokens": [
+            "bid",
+            "determination",
+            "divid",
+            "divide",
+            "government",
+            "hour",
+            "houre",
+            "hours"
           ]
         }
       ]

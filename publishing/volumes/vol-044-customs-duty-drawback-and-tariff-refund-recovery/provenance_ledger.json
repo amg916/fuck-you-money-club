@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-044-customs-duty-drawback-and-tariff-refund-recovery",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "a508cbeba4cd0f15bbd2b9810e1a8c76bdcfaa0bab3613e7c9692aaedaa400d4",
-  "content_sha256": "7195f307ac6c2a136c105db8466b3ec637cb6b6765dc09ee5aadbb799c5a76f1",
-  "claim_ledger_sha256": "967f6e8f9db2edfadce44428f8378cc6ee39d0f074a2e8e08042ae2d66ed1115",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "a508cbeba4cd0f15bbd2b9810e1a8c76bdcfaa0bab3613e7c9692aaedaa400d4",
+  "content_sha256": "410c8846526cb656147db66e5cfd3afd7ff3bea545063d703cdfbed7c6510981",
+  "claim_ledger_sha256": "fb267f1b8b2bc7fd0517aec4be92e89354901d0a4cb336d02ea1b63f45bea6f6",
   "total_verified_elements": 721,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 226,
-    "operator_plays": 12,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -42584,9 +42567,9 @@
       "chapter_number": 4,
       "claim_sha256": "5896f6d004924cf8",
       "claim_excerpt": "Bond and AD/CVD Exposure Bands; From the $50K bond floor to $22M of stacked step-up exposure; A bond is a revenue guarantee, not insurance. Size it from rolling",
-      "claim_token_count": 96,
-      "max_lexical_overlap": 26,
-      "distinct_lexical_overlap": 48,
+      "claim_token_count": 95,
+      "max_lexical_overlap": 25,
+      "distinct_lexical_overlap": 43,
       "claim_dollars": [
         "10000000",
         "150000",
@@ -42658,20 +42641,20 @@
           ]
         },
         {
-          "channel": "Trade Risk Guaranty",
-          "video_id": "M68ZVWdgp9I",
-          "cited_sec": 667,
-          "ceil_bound": 3585,
-          "lexical_overlap": 26,
+          "channel": "Factory Floor Economics",
+          "video_id": "YhiuYAa1Byw",
+          "cited_sec": 240,
+          "ceil_bound": 873,
+          "lexical_overlap": 17,
           "supported_tokens": [
-            "bond",
-            "continuou",
-            "continuoue",
-            "continuous",
-            "cover",
-            "day",
             "duti",
-            "dutie"
+            "dutie",
+            "duties",
+            "fees",
+            "million",
+            "not",
+            "out",
+            "roll"
           ]
         }
       ]

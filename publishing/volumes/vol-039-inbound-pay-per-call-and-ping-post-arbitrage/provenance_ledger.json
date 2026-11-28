@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-039-inbound-pay-per-call-and-ping-post-arbitrage",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "421e29194eaff2ff0706eaffb0443940c26c3252e2ecdfb8fbd94b5fb3d89cd4",
-  "content_sha256": "0fc48ff2a5289ee70a183b24a7f2ec3fc93f748de1d56f813485b0332658cb4d",
-  "claim_ledger_sha256": "277f1341c4d54888d2b6e6440b68626f07f585200af2e8907677a79662247b5d",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "421e29194eaff2ff0706eaffb0443940c26c3252e2ecdfb8fbd94b5fb3d89cd4",
+  "content_sha256": "5c960473aae3ee9af2555b43ad4873df418891f4b46aea598fe847e1024a0801",
+  "claim_ledger_sha256": "8d5951811e37428e17f7e0f13472d50d63f8f67d6960b3de52a34a29bfb362a5",
   "total_verified_elements": 708,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 211,
-    "operator_plays": 14,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -7834,7 +7817,7 @@
       "claim_excerpt": "Ringba's node set is the toolkit most of these pay-per-call builds run on. The dial node routes to a target, and the menu node decides on the key pressed. The r",
       "claim_token_count": 152,
       "max_lexical_overlap": 66,
-      "distinct_lexical_overlap": 97,
+      "distinct_lexical_overlap": 95,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -7905,23 +7888,6 @@
             "collecte",
             "connect",
             "connecte"
-          ]
-        },
-        {
-          "channel": "Landerlab",
-          "video_id": "DMS29IlU8pE",
-          "cited_sec": 633,
-          "ceil_bound": 1034,
-          "lexical_overlap": 27,
-          "supported_tokens": [
-            "add",
-            "call",
-            "carrier",
-            "code",
-            "collect",
-            "collecte",
-            "create",
-            "data"
           ]
         }
       ]
@@ -12709,7 +12675,7 @@
       "claim_excerpt": "Each gate below comes straight from losses and buyer games the practitioners reported. Clear all four before raising volume or concurrency on a buyer, network o",
       "claim_token_count": 30,
       "max_lexical_overlap": 8,
-      "distinct_lexical_overlap": 9,
+      "distinct_lexical_overlap": 8,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -12729,23 +12695,6 @@
             "route",
             "routing",
             "volume"
-          ]
-        },
-        {
-          "channel": "Ringba",
-          "video_id": "ojcbZuG798w",
-          "cited_sec": 1011,
-          "ceil_bound": 3731,
-          "lexical_overlap": 8,
-          "supported_tokens": [
-            "before",
-            "buyer",
-            "four",
-            "network",
-            "plan",
-            "rout",
-            "route",
-            "routing"
           ]
         }
       ]
@@ -14618,7 +14567,7 @@
       "claim_excerpt": "boberdoo's Scott Hoffman, Brett and the Lead Prosper team describe ping post as an exclusionary auction: a non-contact ping is fired simultaneously to every buy",
       "claim_token_count": 104,
       "max_lexical_overlap": 31,
-      "distinct_lexical_overlap": 52,
+      "distinct_lexical_overlap": 47,
       "claim_dollars": [
         "10",
         "2",
@@ -14683,23 +14632,6 @@
             "exclusively",
             "filter",
             "fund"
-          ]
-        },
-        {
-          "channel": "boberdoo.com",
-          "video_id": "yCAVYNpSdZI",
-          "cited_sec": 1016,
-          "ceil_bound": 3299,
-          "lexical_overlap": 28,
-          "supported_tokens": [
-            "back",
-            "best",
-            "bid",
-            "buyer",
-            "call",
-            "cap",
-            "exclusive",
-            "exclusively"
           ]
         }
       ]
@@ -21798,23 +21730,6 @@
           ]
         },
         {
-          "channel": "Sabri Suby",
-          "video_id": "u57s5wmdl5s",
-          "cited_sec": 1009,
-          "ceil_bound": 1222,
-          "lexical_overlap": 18,
-          "supported_tokens": [
-            "000",
-            "allow",
-            "allowe",
-            "answer",
-            "answere",
-            "answers",
-            "buy",
-            "call"
-          ]
-        },
-        {
           "channel": "John Ventura",
           "video_id": "GV0ML_xytX8",
           "cited_sec": 616,
@@ -21830,6 +21745,23 @@
             "break",
             "call"
           ]
+        },
+        {
+          "channel": "Sabri Suby",
+          "video_id": "u57s5wmdl5s",
+          "cited_sec": 1009,
+          "ceil_bound": 1222,
+          "lexical_overlap": 18,
+          "supported_tokens": [
+            "000",
+            "allow",
+            "allowe",
+            "answer",
+            "answere",
+            "answers",
+            "buy",
+            "call"
+          ]
         }
       ]
     },
@@ -21840,8 +21772,8 @@
       "claim_sha256": "7093fb9c7ae07458",
       "claim_excerpt": "Pay-per-call operators running Google and Meta agree the scoreboard is the billable call, not the click or the lead. Search intent drives the cleanest calls: lo",
       "claim_token_count": 120,
-      "max_lexical_overlap": 32,
-      "distinct_lexical_overlap": 50,
+      "max_lexical_overlap": 30,
+      "distinct_lexical_overlap": 47,
       "claim_dollars": [
         "10",
         "15",
@@ -21880,18 +21812,18 @@
         {
           "channel": "John Ventura",
           "video_id": "GV0ML_xytX8",
-          "cited_sec": 616,
+          "cited_sec": 463,
           "ceil_bound": 981,
-          "lexical_overlap": 32,
+          "lexical_overlap": 23,
           "supported_tokens": [
+            "100",
             "ads",
+            "after",
             "answer",
-            "build",
-            "builde",
             "call",
             "calle",
             "calls",
-            "campaign"
+            "click"
           ]
         },
         {
@@ -24403,7 +24335,7 @@
       "claim_excerpt": "The call-only Google build is where the most granular numbers live. Dollar_Earn_with_us sets a phone-call conversion valued at $18 with a 120-second call length",
       "claim_token_count": 134,
       "max_lexical_overlap": 57,
-      "distinct_lexical_overlap": 92,
+      "distinct_lexical_overlap": 78,
       "claim_dollars": [
         "10",
         "18"
@@ -24488,23 +24420,6 @@
             "big",
             "budget",
             "call"
-          ]
-        },
-        {
-          "channel": "Marketcall",
-          "video_id": "g3sxn6A6bDc",
-          "cited_sec": 401,
-          "ceil_bound": 3058,
-          "lexical_overlap": 43,
-          "supported_tokens": [
-            "ads",
-            "before",
-            "bid",
-            "call",
-            "callout",
-            "calloute",
-            "callouts",
-            "click"
           ]
         }
       ]
@@ -25011,9 +24926,9 @@
       "chapter_number": 8,
       "claim_sha256": "8c6c1218de69f332",
       "claim_excerpt": "Fraud is the first tax on every call operation in home services. Mo of True Ring Leads told ceohec that in February a publisher Mo trusted pushed fake traffic; ",
-      "claim_token_count": 153,
-      "max_lexical_overlap": 39,
-      "distinct_lexical_overlap": 94,
+      "claim_token_count": 154,
+      "max_lexical_overlap": 35,
+      "distinct_lexical_overlap": 84,
       "claim_dollars": [
         "20000",
         "30000",
@@ -25088,23 +25003,6 @@
             "brokere",
             "brokers",
             "call"
-          ]
-        },
-        {
-          "channel": "Contractor Marketing Pros",
-          "video_id": "-dj0lXdjE3c",
-          "cited_sec": 135,
-          "ceil_bound": 708,
-          "lexical_overlap": 39,
-          "supported_tokens": [
-            "200",
-            "400",
-            "build",
-            "call",
-            "calle",
-            "calls",
-            "channel",
-            "click"
           ]
         }
       ]
@@ -25356,9 +25254,9 @@
       "chapter_number": 8,
       "claim_sha256": "8d0566fce366ecc1",
       "claim_excerpt": "Home-services call operators converge on emergency-intent search as the engine: pest control, plumbing, water damage and roofing calls are bought on duration bu",
-      "claim_token_count": 112,
+      "claim_token_count": 113,
       "max_lexical_overlap": 35,
-      "distinct_lexical_overlap": 54,
+      "distinct_lexical_overlap": 57,
       "claim_dollars": [
         "10",
         "1000",
@@ -25415,54 +25313,37 @@
           ]
         },
         {
-          "channel": "Shane O'Dazier | RestorationProfits",
-          "video_id": "nAr6UU57eZY",
-          "cited_sec": 801,
-          "ceil_bound": 1281,
-          "lexical_overlap": 13,
-          "supported_tokens": [
-            "ads",
-            "budget",
-            "first",
-            "google",
-            "guarante",
-            "guarantee",
-            "guaranteed",
-            "only"
-          ]
-        },
-        {
-          "channel": "Krstic SEO",
-          "video_id": "kZagPRepCcc",
-          "cited_sec": 164,
-          "ceil_bound": 878,
-          "lexical_overlap": 21,
-          "supported_tokens": [
-            "ads",
-            "converge",
-            "cost",
-            "damage",
-            "duration",
-            "emergency",
-            "end",
-            "generate"
-          ]
-        },
-        {
-          "channel": "Shane O'Dazier | RestorationProfits",
-          "video_id": "nAr6UU57eZY",
-          "cited_sec": 347,
-          "ceil_bound": 1281,
-          "lexical_overlap": 20,
+          "channel": "Lee Haight",
+          "video_id": "VYjafcPBU_0",
+          "cited_sec": 884,
+          "ceil_bound": 1169,
+          "lexical_overlap": 12,
           "supported_tokens": [
             "000",
-            "125",
             "350",
             "ads",
             "back",
-            "damage",
+            "cost",
             "done",
-            "google"
+            "end",
+            "first"
+          ]
+        },
+        {
+          "channel": "Marketcall",
+          "video_id": "g3sxn6A6bDc",
+          "cited_sec": 1143,
+          "ceil_bound": 3058,
+          "lexical_overlap": 21,
+          "supported_tokens": [
+            "120",
+            "ads",
+            "asset",
+            "budget",
+            "campaign",
+            "campaigne",
+            "campaigns",
+            "control"
           ]
         },
         {
@@ -25480,6 +25361,23 @@
             "first",
             "generate",
             "pay"
+          ]
+        },
+        {
+          "channel": "Shane O'Dazier | RestorationProfits",
+          "video_id": "nAr6UU57eZY",
+          "cited_sec": 801,
+          "ceil_bound": 1281,
+          "lexical_overlap": 14,
+          "supported_tokens": [
+            "ads",
+            "budget",
+            "first",
+            "google",
+            "guarante",
+            "guarantee",
+            "guaranteed",
+            "only"
           ]
         }
       ]
@@ -26026,7 +25924,7 @@
       "claim_excerpt": "1; Lock the Offer and the Geo; Join the pest call offer and pull the highest-paying zips before touching ads.; Marketcall lists offer ID 11558 at $20-$65 per ca",
       "claim_token_count": 133,
       "max_lexical_overlap": 46,
-      "distinct_lexical_overlap": 84,
+      "distinct_lexical_overlap": 80,
       "claim_dollars": [
         "10",
         "18",
@@ -26114,23 +26012,6 @@
             "budget",
             "call",
             "campaign"
-          ]
-        },
-        {
-          "channel": "Marketcall",
-          "video_id": "g3sxn6A6bDc",
-          "cited_sec": 401,
-          "ceil_bound": 3058,
-          "lexical_overlap": 43,
-          "supported_tokens": [
-            "125",
-            "ads",
-            "before",
-            "bid",
-            "call",
-            "callout",
-            "calloute",
-            "callouts"
           ]
         },
         {
@@ -26597,11 +26478,11 @@
       "index": 447,
       "category": "tables",
       "chapter_number": 8,
-      "claim_sha256": "4e2e0cb298a248f9",
-      "claim_excerpt": "Firsthand traps reported by home-services call operators and the economics behind them  ; Trap; What Happened Firsthand; Economics Check; Expert Source; Trusted",
+      "claim_sha256": "ff983a62e220b652",
+      "claim_excerpt": "Firsthand traps reported by home-services call operators and the economics behind them; Trap; What Happened Firsthand; Economics Check; Expert Source; Trusted p",
       "claim_token_count": 188,
       "max_lexical_overlap": 51,
-      "distinct_lexical_overlap": 130,
+      "distinct_lexical_overlap": 128,
       "claim_dollars": [
         "150",
         "2000",
@@ -26620,23 +26501,6 @@
         "1 month"
       ],
       "references": [
-        {
-          "channel": "Contractor Marketing Pros",
-          "video_id": "-dj0lXdjE3c",
-          "cited_sec": 225,
-          "ceil_bound": 708,
-          "lexical_overlap": 44,
-          "supported_tokens": [
-            "000",
-            "200",
-            "400",
-            "ads",
-            "campaign",
-            "campaigne",
-            "campaigns",
-            "check"
-          ]
-        },
         {
           "channel": "ceohec",
           "video_id": "o9MWZuQA_gY",
@@ -40776,7 +40640,7 @@
       "claim_excerpt": "From Offer Page to Hidden Spread; The five-step pay-per-call lane check practitioners run before buying traffic; A buyer pays a fixed price for a live inbound c",
       "claim_token_count": 147,
       "max_lexical_overlap": 54,
-      "distinct_lexical_overlap": 80,
+      "distinct_lexical_overlap": 77,
       "claim_dollars": [
         "15",
         "150",
@@ -40825,18 +40689,18 @@
         {
           "channel": "John Ventura",
           "video_id": "KAXRt_1Gm_4",
-          "cited_sec": 369,
+          "cited_sec": 120,
           "ceil_bound": 726,
-          "lexical_overlap": 35,
+          "lexical_overlap": 36,
           "supported_tokens": [
             "150",
             "before",
+            "business",
+            "buy",
             "buyer",
             "call",
             "calle",
-            "calls",
-            "campaign",
-            "claim"
+            "calls"
           ]
         }
       ]
@@ -41178,7 +41042,7 @@
       "claim_excerpt": "The Call Network Flywheel; Buyer coverage attracts publishers; owned tracking holds the margin; Start as an affiliate sending calls into networks, load-balance ",
       "claim_token_count": 124,
       "max_lexical_overlap": 44,
-      "distinct_lexical_overlap": 56,
+      "distinct_lexical_overlap": 59,
       "claim_dollars": [
         "10",
         "30",
@@ -41226,19 +41090,19 @@
         },
         {
           "channel": "Ringba",
-          "video_id": "20s5iGyl_MY",
-          "cited_sec": 1469,
-          "ceil_bound": 3414,
-          "lexical_overlap": 28,
+          "video_id": "AMwEMCOuhA0",
+          "cited_sec": 3229,
+          "ceil_bound": 4441,
+          "lexical_overlap": 32,
           "supported_tokens": [
+            "100",
+            "300",
+            "400",
             "affiliate",
-            "average",
+            "balance",
             "broker",
             "buyer",
-            "buyere",
-            "buyers",
-            "call",
-            "calle"
+            "buyere"
           ]
         }
       ]
@@ -44586,11 +44450,11 @@
       "index": 708,
       "category": "scorecard",
       "chapter_number": 0,
-      "claim_sha256": "2c861b2ee163e965",
+      "claim_sha256": "096d8de9431dbdb7",
       "claim_excerpt": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus  . ",
       "claim_token_count": 69,
       "max_lexical_overlap": 16,
-      "distinct_lexical_overlap": 31,
+      "distinct_lexical_overlap": 30,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -44695,23 +44559,6 @@
             "first",
             "month",
             "monthe"
-          ]
-        },
-        {
-          "channel": "Seasalt AI",
-          "video_id": "KBFaRW7QmVQ",
-          "cited_sec": 3112,
-          "ceil_bound": 3567,
-          "lexical_overlap": 8,
-          "supported_tokens": [
-            "base",
-            "first",
-            "operat",
-            "operate",
-            "point",
-            "potential",
-            "scale",
-            "time"
           ]
         },
         {

@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-045-no-surprises-act-idr-and-medical-arbitration",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "3b3919c9c98db65c921f2043e3b9c4b1cf025b42a8138d12396e7af169675558",
-  "content_sha256": "8386d5207e9c4ad79b6a682c18c3e5dd45e29df7a806ec0f5927abf325521482",
-  "claim_ledger_sha256": "61d78e658847049d16a507e3c9c37f3953a98fe7489b6e2f3436422d02a0937f",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "3b3919c9c98db65c921f2043e3b9c4b1cf025b42a8138d12396e7af169675558",
+  "content_sha256": "6817efa18b3b1ac5b40c09c077c6f44814d5623c09ca3e372ad28029d9d7c2f6",
+  "claim_ledger_sha256": "a188cbbc4a30394b19f3187f88caf3b5adf04bc3b66be75ec5c5a546277e3641",
   "total_verified_elements": 704,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 209,
-    "operator_plays": 12,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -8425,7 +8408,7 @@
       "claim_excerpt": "The economics checks raised by billing-side speakers are about leverage, not paperwork. Marc Eisenberg and Thomas Harold of Zotec, speaking on the Becker's pane",
       "claim_token_count": 167,
       "max_lexical_overlap": 51,
-      "distinct_lexical_overlap": 103,
+      "distinct_lexical_overlap": 99,
       "claim_dollars": [
         "20000"
       ],
@@ -8501,23 +8484,6 @@
             "contract",
             "cost",
             "end"
-          ]
-        },
-        {
-          "channel": "American Medical Association (AMA)",
-          "video_id": "6_ODgJ97UtA",
-          "cited_sec": 1213,
-          "ceil_bound": 3633,
-          "lexical_overlap": 27,
-          "supported_tokens": [
-            "after",
-            "bas",
-            "based",
-            "bill",
-            "bille",
-            "billing",
-            "claim",
-            "claime"
           ]
         },
         {
@@ -15236,8 +15202,8 @@
       "claim_sha256": "b88ba229fb14c3c2",
       "claim_excerpt": "Payer, provider, and policy practitioners agree that the No Surprises Act's patient protections work. IDR is where the system broke: 17,000 expected disputes be",
       "claim_token_count": 139,
-      "max_lexical_overlap": 46,
-      "distinct_lexical_overlap": 80,
+      "max_lexical_overlap": 49,
+      "distinct_lexical_overlap": 81,
       "claim_dollars": [
         "115",
         "15"
@@ -15265,23 +15231,6 @@
           ]
         },
         {
-          "channel": "Center on Health Insurance Reforms",
-          "video_id": "wJkWOgxZj6k",
-          "cited_sec": 723,
-          "ceil_bound": 3715,
-          "lexical_overlap": 44,
-          "supported_tokens": [
-            "000",
-            "act",
-            "administrative",
-            "day",
-            "disput",
-            "dispute",
-            "disputes",
-            "expect"
-          ]
-        },
-        {
           "channel": "The Phia Group, LLC",
           "video_id": "ksxW878eWWk",
           "cited_sec": 527,
@@ -15296,6 +15245,23 @@
             "chang",
             "change",
             "determination"
+          ]
+        },
+        {
+          "channel": "Center on Health Insurance Reforms",
+          "video_id": "wJkWOgxZj6k",
+          "cited_sec": 612,
+          "ceil_bound": 3715,
+          "lexical_overlap": 49,
+          "supported_tokens": [
+            "000",
+            "act",
+            "administrative",
+            "day",
+            "disput",
+            "dispute",
+            "disputes",
+            "expect"
           ]
         }
       ]
@@ -17794,7 +17760,7 @@
       "claim_excerpt": "The filer side runs IDR as a production line, and HaloMD's leadership walks through the engine. Alla Laro ranks win ratio only about fifth when choosing an IDR ",
       "claim_token_count": 147,
       "max_lexical_overlap": 39,
-      "distinct_lexical_overlap": 84,
+      "distinct_lexical_overlap": 81,
       "claim_dollars": [
         "1"
       ],
@@ -17878,23 +17844,6 @@
             "idr",
             "insurer",
             "less"
-          ]
-        },
-        {
-          "channel": "AHealthcareZ - Healthcare Finance Explained",
-          "video_id": "6E_HRECi-t8",
-          "cited_sec": 456,
-          "ceil_bound": 664,
-          "lexical_overlap": 22,
-          "supported_tokens": [
-            "before",
-            "choos",
-            "choose",
-            "choosing",
-            "good",
-            "health",
-            "hospital",
-            "hospitale"
           ]
         },
         {
@@ -18629,7 +18578,7 @@
       "claim_excerpt": "Practitioners across employer, payer-analytics, policy and provider-filer camps read the same IDR scoreboard. Volume blew far past the 17,000-22,000 annual case",
       "claim_token_count": 129,
       "max_lexical_overlap": 41,
-      "distinct_lexical_overlap": 74,
+      "distinct_lexical_overlap": 64,
       "claim_dollars": [
         "15"
       ],
@@ -18658,23 +18607,6 @@
           ]
         },
         {
-          "channel": "AHealthcareZ - Healthcare Finance Explained",
-          "video_id": "6E_HRECi-t8",
-          "cited_sec": 353,
-          "ceil_bound": 664,
-          "lexical_overlap": 26,
-          "supported_tokens": [
-            "000",
-            "assistant",
-            "average",
-            "budget",
-            "claim",
-            "claime",
-            "claims",
-            "employer"
-          ]
-        },
-        {
           "channel": "Texas Business group on Health",
           "video_id": "8zjJbZyS2j8",
           "cited_sec": 3119,
@@ -18693,19 +18625,19 @@
         },
         {
           "channel": "HaloMD",
-          "video_id": "oEWBNDsvXOQ",
-          "cited_sec": 1843,
-          "ceil_bound": 3690,
-          "lexical_overlap": 26,
+          "video_id": "g2udecJ21bI",
+          "cited_sec": 3093,
+          "ceil_bound": 3645,
+          "lexical_overlap": 11,
           "supported_tokens": [
-            "another",
-            "around",
             "claim",
-            "decision",
-            "default",
+            "disput",
             "dispute",
-            "drive",
-            "expect"
+            "disputes",
+            "idr",
+            "now",
+            "payer",
+            "provider"
           ]
         },
         {
@@ -19221,7 +19153,7 @@
       "claim_excerpt": "1; Pull and Flag the IDR Claims; Demand claims data with IDR claims flagged, then scan for reversed-and-repaid payments.; Request claims with IDR flags and expe",
       "claim_token_count": 113,
       "max_lexical_overlap": 31,
-      "distinct_lexical_overlap": 72,
+      "distinct_lexical_overlap": 76,
       "claim_dollars": [
         "1173",
         "173",
@@ -19342,20 +19274,20 @@
           ]
         },
         {
-          "channel": "AJR Radiology",
-          "video_id": "rYqWvbw_kGo",
-          "cited_sec": 294,
-          "ceil_bound": 370,
-          "lexical_overlap": 20,
+          "channel": "HaloMD",
+          "video_id": "g2udecJ21bI",
+          "cited_sec": 2640,
+          "ceil_bound": 3645,
+          "lexical_overlap": 27,
           "supported_tokens": [
-            "173",
-            "455",
-            "batch",
-            "batche",
-            "batching",
-            "claim",
-            "claime",
-            "claims"
+            "agree",
+            "answer",
+            "calendar",
+            "data",
+            "day",
+            "deadline",
+            "disput",
+            "dispute"
           ]
         }
       ]
@@ -29523,23 +29455,6 @@
           ]
         },
         {
-          "channel": "Ask The Biller",
-          "video_id": "SdYPzcQPWOw",
-          "cited_sec": 117,
-          "ceil_bound": 586,
-          "lexical_overlap": 21,
-          "supported_tokens": [
-            "agree",
-            "allow",
-            "allowe",
-            "allowed",
-            "amount",
-            "benefit",
-            "benefite",
-            "benefits"
-          ]
-        },
-        {
           "channel": "Alicia Murray | The Therapist HQ 🪩",
           "video_id": "eXrZnEwRRH4",
           "cited_sec": 1389,
@@ -29554,6 +29469,23 @@
             "calle",
             "calls",
             "check"
+          ]
+        },
+        {
+          "channel": "Ask The Biller",
+          "video_id": "SdYPzcQPWOw",
+          "cited_sec": 117,
+          "ceil_bound": 586,
+          "lexical_overlap": 21,
+          "supported_tokens": [
+            "agree",
+            "allow",
+            "allowe",
+            "allowed",
+            "amount",
+            "benefit",
+            "benefite",
+            "benefits"
           ]
         }
       ]
@@ -39139,7 +39071,7 @@
       "claim_excerpt": "Back-end recoveries can evaporate after posting. Meyer warns of PLB takebacks in which DRG downgrades from 2023 were clawed back two years later. Haney flags de",
       "claim_token_count": 169,
       "max_lexical_overlap": 34,
-      "distinct_lexical_overlap": 84,
+      "distinct_lexical_overlap": 83,
       "claim_dollars": [
         "5"
       ],
@@ -39253,23 +39185,6 @@
             "claim",
             "claime",
             "claims"
-          ]
-        },
-        {
-          "channel": "Practical Data Solutions - Healthcare Analytics",
-          "video_id": "4SW5Ihdk8ps",
-          "cited_sec": 1000,
-          "ceil_bound": 3352,
-          "lexical_overlap": 30,
-          "supported_tokens": [
-            "actually",
-            "back",
-            "check",
-            "claim",
-            "claime",
-            "claims",
-            "collect",
-            "denial"
           ]
         }
       ]
@@ -39635,7 +39550,7 @@
       "claim_excerpt": "Pilot agentic eligibility on one aggregator portal covering 30–80% of volume, with success criteria set and champions named up front  .",
       "claim_token_count": 18,
       "max_lexical_overlap": 4,
-      "distinct_lexical_overlap": 7,
+      "distinct_lexical_overlap": 5,
       "claim_dollars": [],
       "claim_pcts": [
         "80"
@@ -39665,18 +39580,6 @@
             "cover",
             "eligibility",
             "portal"
-          ]
-        },
-        {
-          "channel": "Innobot Health",
-          "video_id": "uMy2M4PPrMU",
-          "cited_sec": 553,
-          "ceil_bound": 1568,
-          "lexical_overlap": 3,
-          "supported_tokens": [
-            "criteria",
-            "eligibility",
-            "set"
           ]
         }
       ]
@@ -41094,7 +40997,7 @@
       "claim_excerpt": "From Protected Claim to Baseball-Style IDR; Five operator moves that carry a surprise-billing dispute into arbitration; 01; Bill the plan directly; Step 1; Bill",
       "claim_token_count": 149,
       "max_lexical_overlap": 48,
-      "distinct_lexical_overlap": 80,
+      "distinct_lexical_overlap": 67,
       "claim_dollars": [
         "18000",
         "21000",
@@ -41138,23 +41041,6 @@
             "challeng",
             "challenge"
           ]
-        },
-        {
-          "channel": "Capital Autopsy",
-          "video_id": "PVUGwjJg-VI",
-          "cited_sec": 374,
-          "ceil_bound": 720,
-          "lexical_overlap": 40,
-          "supported_tokens": [
-            "act",
-            "against",
-            "arbitration",
-            "bill",
-            "bille",
-            "billing",
-            "claim",
-            "cod"
-          ]
         }
       ]
     },
@@ -41166,7 +41052,7 @@
       "claim_excerpt": "IDR Volume Against Regulator Expectations; Reported dispute counts stepping down to the original annual forecast; Anesthesia operator run rate; 5000000; 5M run ",
       "claim_token_count": 136,
       "max_lexical_overlap": 36,
-      "distinct_lexical_overlap": 51,
+      "distinct_lexical_overlap": 59,
       "claim_dollars": [],
       "claim_pcts": [
         "90",
@@ -41194,35 +41080,35 @@
         {
           "channel": "Center on Health Insurance Reforms",
           "video_id": "wJkWOgxZj6k",
-          "cited_sec": 723,
+          "cited_sec": 3551,
           "ceil_bound": 3715,
-          "lexical_overlap": 28,
+          "lexical_overlap": 18,
           "supported_tokens": [
-            "000",
-            "2025",
-            "above",
-            "disput",
-            "dispute",
-            "disputes",
-            "expect",
-            "expecte"
-          ]
-        },
-        {
-          "channel": "Paragon Health Institute",
-          "video_id": "PpfXacIXrAc",
-          "cited_sec": 1573,
-          "ceil_bound": 4724,
-          "lexical_overlap": 27,
-          "supported_tokens": [
+            "actual",
             "cas",
             "case",
             "cases",
             "disput",
             "dispute",
             "disputes",
-            "end",
-            "expect"
+            "end"
+          ]
+        },
+        {
+          "channel": "Staffingly, Inc",
+          "video_id": "ASHyX7v13Eo",
+          "cited_sec": 85,
+          "ceil_bound": 360,
+          "lexical_overlap": 33,
+          "supported_tokens": [
+            "000",
+            "2025",
+            "annual",
+            "baseline",
+            "disput",
+            "dispute",
+            "disputes",
+            "fil"
           ]
         }
       ]
@@ -41422,7 +41308,7 @@
       "claim_excerpt": "Filing Gates Under the IDR Operations Final Rule; Four checks before a dispute reaches the portal; G1; For elective anesthesia, was the facility in-network?; G2",
       "claim_token_count": 160,
       "max_lexical_overlap": 71,
-      "distinct_lexical_overlap": 95,
+      "distinct_lexical_overlap": 84,
       "claim_dollars": [
         "15"
       ],
@@ -41462,23 +41348,6 @@
             "batch",
             "before"
           ]
-        },
-        {
-          "channel": "MBC RCM",
-          "video_id": "VoQc5Oh8ot4",
-          "cited_sec": 294,
-          "ceil_bound": 485,
-          "lexical_overlap": 33,
-          "supported_tokens": [
-            "admission",
-            "after",
-            "against",
-            "bas",
-            "based",
-            "before",
-            "calendar",
-            "case"
-          ]
         }
       ]
     },
@@ -41488,9 +41357,9 @@
       "chapter_number": 11,
       "claim_sha256": "796ba50514de80a9",
       "claim_excerpt": "The Remittance Control Cell; Roles that make every 835 dollar balance to the deposit; Payment Posting Lead; Not reported by the cited practitioners; Charged min",
-      "claim_token_count": 146,
-      "max_lexical_overlap": 50,
-      "distinct_lexical_overlap": 81,
+      "claim_token_count": 154,
+      "max_lexical_overlap": 51,
+      "distinct_lexical_overlap": 80,
       "claim_dollars": [
         "1",
         "100",
@@ -41513,7 +41382,7 @@
           "video_id": "uO7nW5fy5Y4",
           "cited_sec": 126,
           "ceil_bound": 173,
-          "lexical_overlap": 36,
+          "lexical_overlap": 37,
           "supported_tokens": [
             "835",
             "adjustment",
@@ -41522,7 +41391,7 @@
             "bille",
             "billed",
             "check",
-            "cod"
+            "claim"
           ]
         },
         {
@@ -41530,7 +41399,7 @@
           "video_id": "bPFE9F4Y_Y4",
           "cited_sec": 313,
           "ceil_bound": 705,
-          "lexical_overlap": 50,
+          "lexical_overlap": 51,
           "supported_tokens": [
             "100",
             "200",
@@ -41543,37 +41412,37 @@
           ]
         },
         {
-          "channel": "The Claim Game X Practice Solutions",
-          "video_id": "b2mkUKtTWnE",
-          "cited_sec": 833,
-          "ceil_bound": 1113,
-          "lexical_overlap": 34,
+          "channel": "MedConsults",
+          "video_id": "YlcvgGZT9eQ",
+          "cited_sec": 694,
+          "ceil_bound": 1374,
+          "lexical_overlap": 29,
           "supported_tokens": [
+            "adjustment",
+            "balance",
             "bill",
             "bille",
+            "billed",
             "cash",
-            "cent",
-            "cente",
-            "cents",
-            "check",
+            "claim",
             "cod"
           ]
         },
         {
-          "channel": "AarkNine Healthcare",
-          "video_id": "3HP5mg0UdCw",
-          "cited_sec": 564,
-          "ceil_bound": 2670,
-          "lexical_overlap": 21,
+          "channel": "Health Weave RCM LLC",
+          "video_id": "bPFE9F4Y_Y4",
+          "cited_sec": 72,
+          "ceil_bound": 705,
+          "lexical_overlap": 44,
           "supported_tokens": [
-            "100",
             "180",
+            "200",
+            "835",
             "adjustment",
-            "balance",
+            "adjustmente",
+            "adjustments",
             "bill",
-            "charg",
-            "charge",
-            "code"
+            "bille"
           ]
         }
       ]
@@ -43944,20 +43813,20 @@
           ]
         },
         {
-          "channel": "PayerWatch",
-          "video_id": "cePrn8Rhav8",
-          "cited_sec": 2401,
-          "ceil_bound": 3964,
-          "lexical_overlap": 75,
+          "channel": "Top Hospitals USA",
+          "video_id": "eDCqqjk5fqk",
+          "cited_sec": 295,
+          "ceil_bound": 457,
+          "lexical_overlap": 80,
           "supported_tokens": [
             "account",
+            "accounte",
             "actually",
-            "advantage",
             "after",
-            "balance",
-            "bucket",
-            "buckete",
-            "buckets"
+            "against",
+            "away",
+            "back",
+            "benchmark"
           ]
         },
         {
@@ -44614,11 +44483,11 @@
       "index": 704,
       "category": "scorecard",
       "chapter_number": 0,
-      "claim_sha256": "d4192ae82148efd2",
+      "claim_sha256": "68f9aa4bfff22682",
       "claim_excerpt": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus  . ",
       "claim_token_count": 69,
       "max_lexical_overlap": 16,
-      "distinct_lexical_overlap": 36,
+      "distinct_lexical_overlap": 34,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -44672,23 +44541,6 @@
             "operat",
             "operate",
             "retain"
-          ]
-        },
-        {
-          "channel": "Amazing Charts",
-          "video_id": "eKRUeJa5ZzQ",
-          "cited_sec": 748,
-          "ceil_bound": 2411,
-          "lexical_overlap": 16,
-          "supported_tokens": [
-            "000",
-            "around",
-            "factor",
-            "first",
-            "month",
-            "monthe",
-            "months",
-            "operat"
           ]
         },
         {

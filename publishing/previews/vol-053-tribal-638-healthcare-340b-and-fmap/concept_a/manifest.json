@@ -1,0 +1,67 @@
+{
+  "concept_id": "concept_a",
+  "volume_id": "vol-053-tribal-638-healthcare-340b-and-fmap",
+  "approved": false,
+  "edition_status": "concept_preview",
+  "preview_only": true,
+  "renderer_revision": "9e68bd23f8daf3b7",
+  "source_inputs_sha256": "21f755abf75b4894742cad35cadcec017390a1c2f710b8c60f4a4bbe5f530ee3",
+  "files": {
+    "digital_pdf.pdf": {
+      "bytes": 1655589,
+      "sha256": "404bac3a06165fafb0b62ef7a8f63cc2aabb34dbe7941107f730909f1c81a195"
+    },
+    "print_6x9_pdf.pdf": {
+      "bytes": 2041416,
+      "sha256": "6c47367da1bb831d979b27d2f5e234a7a4f913f5f7132b95b86e762b73c5329e"
+    },
+    "workbook_pdf.pdf": {
+      "bytes": 603760,
+      "sha256": "cfe379ed949ed9d153058740ef06b791fb5245367168771981b6f6729105d1eb"
+    },
+    "book.epub": {
+      "bytes": 219137,
+      "sha256": "4d7fc8060dce87eec1d46ff8e1de6d0d2b7a0dacd306a6d380f42620ee9d15a6"
+    },
+    "art/cover.svg": {
+      "bytes": 4454,
+      "sha256": "fa8eeab36159558ffbdc78346ae0a772c32af9e07aead98bdbfd79df63a0b55c"
+    },
+    "art/scorecard.svg": {
+      "bytes": 67040,
+      "sha256": "13ded328b4a650998927fc7c1be9e8f07bbec6fae1304fca6bcb9de7a6e55922"
+    },
+    "art/diag_01.svg": {
+      "bytes": 12511,
+      "sha256": "3289990040c6506778924092c171254911a0c25dbe5e23da3af09f45cae3d298"
+    },
+    "art/diag_02.svg": {
+      "bytes": 9402,
+      "sha256": "65d1c37835f1bd51f991a3c6e00a23fdeb1f45bd441ef818ac18530589d17690"
+    },
+    "art/diag_03.svg": {
+      "bytes": 10248,
+      "sha256": "f64a2ec994f591faeae59debf097010ecfc737cbb47274ee6cf189928fd9b372"
+    },
+    "art/diag_04.svg": {
+      "bytes": 8060,
+      "sha256": "fdefe50d42683482f088bea7278149c25791e8ace34a39c6cb8a83713e6145b6"
+    },
+    "art/diag_05.svg": {
+      "bytes": 9566,
+      "sha256": "2a7842599563dfda66a0c0758781a99724df8877272c027dd6899f4c8fbe7c99"
+    },
+    "art/diag_06.svg": {
+      "bytes": 5792,
+      "sha256": "0a5de2641a30dd37ca25f09bb9392cb0b4c4f10503fea7d2973c5cb09e0a98f0"
+    },
+    "art/diag_07.svg": {
+      "bytes": 4998,
+      "sha256": "156f642212820e57369482dd98de1571052b9629eeb1cc3a4e84263502c50339"
+    },
+    "art/diag_08.svg": {
+      "bytes": 6189,
+      "sha256": "38a75ba6c0733344cd26ec61c9533f29cb863634bc319fcd65c09d336358ae1a"
+    }
+  }
+}

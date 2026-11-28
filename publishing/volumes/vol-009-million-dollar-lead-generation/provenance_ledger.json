@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-009-million-dollar-lead-generation",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "383c00823223f1d698d1baeda776b418756ac2757b444f70f0249af0595267c1",
-  "content_sha256": "770a37e806e3a44e2602209db7e1647dc36fa2710da6f4e48045b18f1f17445b",
-  "claim_ledger_sha256": "00d0270d727235d543d8c241a855224d8c28882dab94e96312cee87d39054d2a",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "383c00823223f1d698d1baeda776b418756ac2757b444f70f0249af0595267c1",
+  "content_sha256": "87e5b40309e534eccb303905f5bb003293f1814dc7f6c7f4b5b8078ea590dcc1",
+  "claim_ledger_sha256": "4fc4d30f590b78e5a25ce7dcdf57bd63af6a82cf82799f46d9fc7767d51707ed",
   "total_verified_elements": 725,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 212,
-    "operator_plays": 30,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -14636,7 +14619,7 @@
       "claim_excerpt": "The organic engine runs on extraction, cadence and DM conversion. Social-Hire.com benchmarks the time cost: a highly efficient ghostwriter needs about a 45-minu",
       "claim_token_count": 139,
       "max_lexical_overlap": 49,
-      "distinct_lexical_overlap": 91,
+      "distinct_lexical_overlap": 88,
       "claim_dollars": [
         "2000",
         "6000"
@@ -14703,23 +14686,6 @@
             "calle",
             "calls",
             "case"
-          ]
-        },
-        {
-          "channel": "ZenPilot",
-          "video_id": "-zNdXXrY9lU",
-          "cited_sec": 1588,
-          "ceil_bound": 3290,
-          "lexical_overlap": 33,
-          "supported_tokens": [
-            "add",
-            "adding",
-            "after",
-            "ask",
-            "book",
-            "booke",
-            "booked",
-            "call"
           ]
         },
         {
@@ -15576,9 +15542,9 @@
       "chapter_number": 5,
       "claim_sha256": "20427dfb4d5dc7a4",
       "claim_excerpt": "LinkedIn and podcast operators agree that thought leadership only works when the principal's own point of view is extracted live and published consistently, bec",
-      "claim_token_count": 134,
-      "max_lexical_overlap": 29,
-      "distinct_lexical_overlap": 76,
+      "claim_token_count": 137,
+      "max_lexical_overlap": 30,
+      "distinct_lexical_overlap": 61,
       "claim_dollars": [],
       "claim_pcts": [
         "1",
@@ -15598,7 +15564,7 @@
           "video_id": "VesCkYBJkFA",
           "cited_sec": 161,
           "ceil_bound": 242,
-          "lexical_overlap": 29,
+          "lexical_overlap": 30,
           "supported_tokens": [
             "buyer",
             "buyere",
@@ -15611,54 +15577,20 @@
           ]
         },
         {
-          "channel": "Impactable - B2B LinkedIn Ads Agency",
-          "video_id": "s0wOPmHvpWM",
-          "cited_sec": 442,
-          "ceil_bound": 1668,
-          "lexical_overlap": 29,
-          "supported_tokens": [
-            "account",
-            "against",
-            "agree",
-            "ceo",
-            "deal",
-            "expos",
-            "expose",
-            "exposed"
-          ]
-        },
-        {
-          "channel": "Dylan Conroy",
-          "video_id": "yja0j6pWgP0",
-          "cited_sec": 1204,
-          "ceil_bound": 3031,
-          "lexical_overlap": 19,
-          "supported_tokens": [
-            "cold",
-            "control",
-            "email",
-            "human",
-            "only",
-            "podcast",
-            "pre",
-            "press"
-          ]
-        },
-        {
           "channel": "Adam Holmgren",
           "video_id": "eFSMGI_UK38",
-          "cited_sec": 659,
+          "cited_sec": 155,
           "ceil_bound": 784,
-          "lexical_overlap": 22,
+          "lexical_overlap": 24,
           "supported_tokens": [
-            "account",
-            "cold",
+            "ads",
+            "bas",
+            "based",
+            "buyer",
+            "buyere",
+            "buyers",
             "ctr",
-            "hitt",
-            "hitte",
-            "hitting",
-            "leader",
-            "live"
+            "hitt"
           ]
         },
         {
@@ -15676,6 +15608,23 @@
             "hidden",
             "horse",
             "human"
+          ]
+        },
+        {
+          "channel": "Dylan Conroy",
+          "video_id": "yja0j6pWgP0",
+          "cited_sec": 1204,
+          "ceil_bound": 3031,
+          "lexical_overlap": 19,
+          "supported_tokens": [
+            "cold",
+            "control",
+            "email",
+            "human",
+            "only",
+            "podcast",
+            "pre",
+            "press"
           ]
         }
       ]
@@ -25023,7 +24972,7 @@
       "claim_excerpt": "Paying outsiders for leads splits the room, and every camp brings its own math. David Sugrue warns that third-party vendors sell the same lead to many home impr",
       "claim_token_count": 148,
       "max_lexical_overlap": 44,
-      "distinct_lexical_overlap": 90,
+      "distinct_lexical_overlap": 88,
       "claim_dollars": [
         "100",
         "200",
@@ -25101,23 +25050,6 @@
             "buy",
             "buying",
             "client"
-          ]
-        },
-        {
-          "channel": "Roman Love",
-          "video_id": "oZ_jg6mmZEE",
-          "cited_sec": 153,
-          "ceil_bound": 520,
-          "lexical_overlap": 31,
-          "supported_tokens": [
-            "400",
-            "appointment",
-            "attend",
-            "attende",
-            "attended",
-            "bring",
-            "bringe",
-            "buy"
           ]
         }
       ]
@@ -25482,7 +25414,7 @@
       "claim_excerpt": "Solar lead operators agree the pipeline lives on exclusive, pre-qualified lead flow and that buying shared leads or cold calling is a margin leak: David Sugrue ",
       "claim_token_count": 119,
       "max_lexical_overlap": 39,
-      "distinct_lexical_overlap": 59,
+      "distinct_lexical_overlap": 52,
       "claim_dollars": [
         "10",
         "1000",
@@ -25548,23 +25480,6 @@
             "appointmente",
             "appointments",
             "book"
-          ]
-        },
-        {
-          "channel": "Roman Love",
-          "video_id": "oZ_jg6mmZEE",
-          "cited_sec": 99,
-          "ceil_bound": 520,
-          "lexical_overlap": 17,
-          "supported_tokens": [
-            "400",
-            "buy",
-            "buying",
-            "commercial",
-            "customer",
-            "lead",
-            "leade",
-            "leads"
           ]
         }
       ]
@@ -33007,19 +32922,6 @@
             "network",
             "only"
           ]
-        },
-        {
-          "channel": "Law Firm ROI with Awais",
-          "video_id": "gFY3JFigbao",
-          "cited_sec": 1095,
-          "ceil_bound": 3338,
-          "lexical_overlap": 4,
-          "supported_tokens": [
-            "build",
-            "keep",
-            "only",
-            "page"
-          ]
         }
       ]
     },
@@ -39898,7 +39800,7 @@
       "claim_excerpt": "1; Paper the hybrid deal before launch; Write ad-spend funding, account ownership, funnel and pixel data, payout triggers, and credit rules into the contract.; ",
       "claim_token_count": 137,
       "max_lexical_overlap": 55,
-      "distinct_lexical_overlap": 95,
+      "distinct_lexical_overlap": 92,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -39972,20 +39874,20 @@
           ]
         },
         {
-          "channel": "Alex Hormozi",
-          "video_id": "O1As2zxy0es",
-          "cited_sec": 595,
-          "ceil_bound": 871,
-          "lexical_overlap": 25,
+          "channel": "Daniel Fazio Highlights",
+          "video_id": "bQCztTB4VbQ",
+          "cited_sec": 400,
+          "ceil_bound": 492,
+          "lexical_overlap": 36,
           "supported_tokens": [
             "account",
+            "ads",
+            "around",
             "build",
-            "buy",
-            "capital",
-            "fees",
-            "first",
-            "going",
-            "launch"
+            "call",
+            "calle",
+            "calls",
+            "client"
           ]
         }
       ]
@@ -41098,9 +41000,9 @@
       "chapter_number": 5,
       "claim_sha256": "8143854a330b4805",
       "claim_excerpt": "Four Gates Before Thought Leadership Gets Budget; Live extraction, real metrics, ad thresholds, podcast vetting; Thought leadership pre-sells deals only when th",
-      "claim_token_count": 152,
-      "max_lexical_overlap": 48,
-      "distinct_lexical_overlap": 69,
+      "claim_token_count": 154,
+      "max_lexical_overlap": 40,
+      "distinct_lexical_overlap": 67,
       "claim_dollars": [],
       "claim_pcts": [
         "10",
@@ -41129,37 +41031,37 @@
           ]
         },
         {
-          "channel": "Business Solution",
-          "video_id": "gKpbSCZMPqM",
-          "cited_sec": 785,
-          "ceil_bound": 1210,
-          "lexical_overlap": 48,
+          "channel": "OGONJO Workbooks",
+          "video_id": "4S63IHiDhTk",
+          "cited_sec": 273,
+          "ceil_bound": 580,
+          "lexical_overlap": 22,
           "supported_tokens": [
-            "action",
-            "actione",
-            "actions",
-            "anyth",
-            "anythe",
-            "anything",
             "before",
-            "budget"
+            "built",
+            "call",
+            "com",
+            "deal",
+            "deale",
+            "deals",
+            "icp"
           ]
         },
         {
-          "channel": "Dylan Conroy",
-          "video_id": "yja0j6pWgP0",
-          "cited_sec": 1204,
-          "ceil_bound": 3031,
-          "lexical_overlap": 18,
+          "channel": "Exit Five",
+          "video_id": "q_PvrQsWu-E",
+          "cited_sec": 577,
+          "ceil_bound": 3110,
+          "lexical_overlap": 20,
           "supported_tokens": [
-            "cold",
-            "com",
+            "account",
+            "activity",
+            "before",
+            "click",
             "day",
-            "email",
-            "executive",
-            "guest",
-            "icp",
-            "market"
+            "does",
+            "drew",
+            "hold"
           ]
         }
       ]
@@ -41891,7 +41793,7 @@
       "claim_excerpt": "SAM.gov / Municipal RFP Scraping & Prime-Subcontractor Spread Arbitrage; Scrape federal SAM.gov, state procurement portals, and municipal bid boards for low-bid",
       "claim_token_count": 208,
       "max_lexical_overlap": 31,
-      "distinct_lexical_overlap": 50,
+      "distinct_lexical_overlap": 52,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -41914,20 +41816,20 @@
           ]
         },
         {
-          "channel": "Hunter",
-          "video_id": "35H3HVb8ymw",
-          "cited_sec": 1856,
-          "ceil_bound": 3617,
-          "lexical_overlap": 9,
+          "channel": "Connor Murray",
+          "video_id": "DBGq--oFsQ8",
+          "cited_sec": 741,
+          "ceil_bound": 1026,
+          "lexical_overlap": 13,
           "supported_tokens": [
-            "non",
-            "opportuniti",
-            "opportunitie",
-            "opportunities",
-            "rat",
-            "rate",
-            "rates",
-            "work"
+            "clear",
+            "commercial",
+            "contract",
+            "cost",
+            "entire",
+            "price",
+            "procurement",
+            "proposal"
           ]
         },
         {
@@ -42170,7 +42072,7 @@
       "claim_excerpt": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure; Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 deve",
       "claim_token_count": 244,
       "max_lexical_overlap": 28,
-      "distinct_lexical_overlap": 55,
+      "distinct_lexical_overlap": 49,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -42190,23 +42092,6 @@
             "day",
             "email",
             "emaile"
-          ]
-        },
-        {
-          "channel": "Senator We Run Ads",
-          "video_id": "Jx0muHw5NUY",
-          "cited_sec": 748,
-          "ceil_bound": 854,
-          "lexical_overlap": 14,
-          "supported_tokens": [
-            "b2b",
-            "check",
-            "click",
-            "email",
-            "free",
-            "list",
-            "peer",
-            "sal"
           ]
         },
         {
@@ -45281,7 +45166,7 @@
       "claim_excerpt": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus  . ",
       "claim_token_count": 69,
       "max_lexical_overlap": 17,
-      "distinct_lexical_overlap": 30,
+      "distinct_lexical_overlap": 28,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -45304,37 +45189,37 @@
           ]
         },
         {
-          "channel": "Misar AI",
-          "video_id": "giIGT_MMd5k",
-          "cited_sec": 276,
-          "ceil_bound": 719,
-          "lexical_overlap": 14,
+          "channel": "GrowthSpree - AI Native B2B Marketing Agency",
+          "video_id": "fdPFLXFJlwo",
+          "cited_sec": 117,
+          "ceil_bound": 362,
+          "lexical_overlap": 15,
           "supported_tokens": [
-            "100",
+            "000",
             "150",
             "200",
-            "automation",
-            "band",
+            "around",
+            "deal",
+            "fee",
             "first",
-            "model",
-            "point"
+            "model"
           ]
         },
         {
-          "channel": "Ronen Pessar",
-          "video_id": "dpDcjwreO8o",
-          "cited_sec": 347,
-          "ceil_bound": 741,
+          "channel": "M&A Science",
+          "video_id": "YxW3Kc2feRY",
+          "cited_sec": 1378,
+          "ceil_bound": 4434,
           "lexical_overlap": 11,
           "supported_tokens": [
-            "around",
+            "000",
+            "100",
+            "deal",
             "first",
+            "formula",
             "model",
-            "month",
-            "monthe",
-            "months",
-            "point",
-            "potential"
+            "operate",
+            "point"
           ]
         },
         {

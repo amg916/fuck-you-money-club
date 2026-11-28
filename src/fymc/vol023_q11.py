@@ -766,8 +766,12 @@ CHAPTER_11 = {'id': 'Q11',
                        'title': "What does the Texas Railroad Commissioner do, and who's running?",
                        'channel': 'KXAN',
                        'author': 'KXAN',
-                       'text': 'Railroad commissioners serve six-year staggered terms.',
-                       'tip': 'Railroad commissioners serve six-year staggered terms.',
+                       'text': 'The winner will join the three-panel Railroad Commission, where members '
+                               'serve staggered terms over six-term cycles — the longest of any statewide '
+                               'position on the ballot.',
+                       'tip': 'The winner will join the three-panel Railroad Commission, where members '
+                              'serve staggered terms over six-term cycles — the longest of any statewide '
+                              'position on the ballot.',
                        'timestamp': 114,
                        'timestamp_seconds': 114,
                        'timestamp_label': '[00:01:54]',

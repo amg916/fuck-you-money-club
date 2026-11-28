@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-013-intellectual-property-licensing",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "aaf19a35d1fdab9cdb7c2a76d17f21357f350dc18a32427e75532a6cacf1f82d",
-  "content_sha256": "a7f9b042e970b98ba010c6718b5109f2e7b73ce4c588f61a946bf974005b5e0a",
-  "claim_ledger_sha256": "8f1c5d171e52c37ddabe7302695c4f5e151cec175584e6f8db804d61818410c1",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "aaf19a35d1fdab9cdb7c2a76d17f21357f350dc18a32427e75532a6cacf1f82d",
+  "content_sha256": "3cdfbb5c800a5205cc9a2df3b3a1804d4a1fe568dbb41616b704b05bd70e6889",
+  "claim_ledger_sha256": "a734edd5eb10c467ef3cb670cd08f5d7250605e63b757d3b8e5bd1fc0c130396",
   "total_verified_elements": 698,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 211,
-    "operator_plays": 4,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -1832,7 +1815,7 @@
       "claim_excerpt": "Patent attorneys, licensing coaches and product founders converge on one fork: make it yourself, sell the rights outright through an assignment, or license them",
       "claim_token_count": 119,
       "max_lexical_overlap": 32,
-      "distinct_lexical_overlap": 60,
+      "distinct_lexical_overlap": 56,
       "claim_dollars": [
         "1000000"
       ],
@@ -1864,9 +1847,9 @@
         {
           "channel": "UpCounsel",
           "video_id": "wiI7fBL42Vg",
-          "cited_sec": 132,
+          "cited_sec": 147,
           "ceil_bound": 367,
-          "lexical_overlap": 27,
+          "lexical_overlap": 28,
           "supported_tokens": [
             "attorney",
             "buyer",
@@ -1876,23 +1859,6 @@
             "exclusive",
             "field",
             "grant"
-          ]
-        },
-        {
-          "channel": "Eric Hanscom (ICIP)",
-          "video_id": "yUPS-UISPnQ",
-          "cited_sec": 590,
-          "ceil_bound": 675,
-          "lexical_overlap": 25,
-          "supported_tokens": [
-            "deal",
-            "dollar",
-            "dollare",
-            "dollars",
-            "inventor",
-            "inventore",
-            "inventors",
-            "licens"
           ]
         },
         {
@@ -1915,18 +1881,18 @@
         {
           "channel": "Eric Hanscom (ICIP)",
           "video_id": "yUPS-UISPnQ",
-          "cited_sec": 339,
+          "cited_sec": 590,
           "ceil_bound": 675,
-          "lexical_overlap": 28,
+          "lexical_overlap": 25,
           "supported_tokens": [
-            "000",
-            "assignment",
             "deal",
             "dollar",
             "dollare",
             "dollars",
-            "five",
-            "inventor"
+            "inventor",
+            "inventore",
+            "inventors",
+            "licens"
           ]
         }
       ]
@@ -7901,7 +7867,7 @@
       "claim_excerpt": "The unit math is simple and brutal. Key's chart starts with the number of stores the licensee is in. Assume each store sells one unit a week, because anything s",
       "claim_token_count": 135,
       "max_lexical_overlap": 46,
-      "distinct_lexical_overlap": 96,
+      "distinct_lexical_overlap": 82,
       "claim_dollars": [
         "10000000",
         "180000",
@@ -7987,23 +7953,6 @@
             "agent",
             "anyth",
             "anythe"
-          ]
-        },
-        {
-          "channel": "inventRightTV",
-          "video_id": "gxeuCPaGeHY",
-          "cited_sec": 248,
-          "ceil_bound": 516,
-          "lexical_overlap": 44,
-          "supported_tokens": [
-            "000",
-            "anyth",
-            "anythe",
-            "anything",
-            "ball",
-            "beam",
-            "cash",
-            "cashe"
           ]
         }
       ]
@@ -10925,7 +10874,7 @@
       "claim_excerpt": "The third pillar of agreement is skin in the game before the pitch: a filed provisional, a works-like prototype, and a benefit you can say in one breath. Gatewa",
       "claim_token_count": 134,
       "max_lexical_overlap": 50,
-      "distinct_lexical_overlap": 77,
+      "distinct_lexical_overlap": 83,
       "claim_dollars": [
         "65"
       ],
@@ -11006,20 +10955,20 @@
           ]
         },
         {
-          "channel": "inventRightTV",
-          "video_id": "1w_iTE7ZNso",
-          "cited_sec": 2933,
-          "ceil_bound": 4146,
-          "lexical_overlap": 28,
+          "channel": "Mark Reyland",
+          "video_id": "71FE9YR_9no",
+          "cited_sec": 1923,
+          "ceil_bound": 2771,
+          "lexical_overlap": 36,
           "supported_tokens": [
-            "back",
+            "around",
+            "before",
+            "board",
             "call",
-            "done",
-            "even",
-            "five",
-            "important",
-            "license",
-            "like"
+            "calle",
+            "compani",
+            "companie",
+            "companies"
           ]
         }
       ]
@@ -12497,11 +12446,11 @@
       "index": 213,
       "category": "tables",
       "chapter_number": 4,
-      "claim_sha256": "c4fe0622e1ba6fa5",
-      "claim_excerpt": "Street-level numbers and tools for reaching and pitching licensees      ; Mechanic; Exact Number or Tool; How Operators Use It; Expert Source; LinkedIn connecti",
+      "claim_sha256": "a6b9c4085cd3064a",
+      "claim_excerpt": "Street-level numbers and tools for reaching and pitching licensees    ; Mechanic; Exact Number or Tool; How Operators Use It; Expert Source; LinkedIn connection",
       "claim_token_count": 169,
       "max_lexical_overlap": 38,
-      "distinct_lexical_overlap": 104,
+      "distinct_lexical_overlap": 91,
       "claim_dollars": [
         "199",
         "6000",
@@ -12549,23 +12498,6 @@
             "done",
             "expert",
             "fil"
-          ]
-        },
-        {
-          "channel": "Mark Reyland",
-          "video_id": "71FE9YR_9no",
-          "cited_sec": 2016,
-          "ceil_bound": 2771,
-          "lexical_overlap": 35,
-          "supported_tokens": [
-            "700",
-            "around",
-            "before",
-            "built",
-            "calculate",
-            "call",
-            "channel",
-            "channele"
           ]
         },
         {
@@ -28710,8 +28642,8 @@
       "claim_sha256": "291e137cce029e75",
       "claim_excerpt": "Photographers, IP litigators and patent analysts converge on one rule: without written permission or a license there is no right to use, and only the claims def",
       "claim_token_count": 133,
-      "max_lexical_overlap": 32,
-      "distinct_lexical_overlap": 53,
+      "max_lexical_overlap": 27,
+      "distinct_lexical_overlap": 46,
       "claim_dollars": [
         "150000",
         "35",
@@ -28771,23 +28703,6 @@
             "get",
             "imag",
             "image"
-          ]
-        },
-        {
-          "channel": "B&H Photo Video Pro Audio",
-          "video_id": "74bQUodJbWY",
-          "cited_sec": 4472,
-          "ceil_bound": 5487,
-          "lexical_overlap": 32,
-          "supported_tokens": [
-            "500",
-            "asmp",
-            "before",
-            "client",
-            "copyright",
-            "creat",
-            "create",
-            "damag"
           ]
         }
       ]
@@ -32026,7 +31941,7 @@
       "claim_excerpt": "Across music, publishing, brand, and patent licensing, practitioners agree royalty statements are wrong more often than not: Uncover Fraud cites up to 89% of au",
       "claim_token_count": 137,
       "max_lexical_overlap": 33,
-      "distinct_lexical_overlap": 69,
+      "distinct_lexical_overlap": 60,
       "claim_dollars": [
         "50"
       ],
@@ -32089,23 +32004,6 @@
             "check",
             "contract",
             "error"
-          ]
-        },
-        {
-          "channel": "Book Industry Study Group",
-          "video_id": "Xy0iIdZDIHk",
-          "cited_sec": 813,
-          "ceil_bound": 3764,
-          "lexical_overlap": 28,
-          "supported_tokens": [
-            "amount",
-            "back",
-            "bisg",
-            "contract",
-            "field",
-            "find",
-            "include",
-            "long"
           ]
         }
       ]
@@ -38501,9 +38399,9 @@
       "chapter_number": 12,
       "claim_sha256": "5b7fb18a7a63aee8",
       "claim_excerpt": "Practitioners licensing digital IP, AI data and software converge on one rule: you license copies, never the asset, and every category of data, output, embeddin",
-      "claim_token_count": 110,
-      "max_lexical_overlap": 25,
-      "distinct_lexical_overlap": 61,
+      "claim_token_count": 111,
+      "max_lexical_overlap": 23,
+      "distinct_lexical_overlap": 45,
       "claim_dollars": [
         "100000",
         "3000000"
@@ -38532,23 +38430,6 @@
             "license",
             "licensing",
             "like"
-          ]
-        },
-        {
-          "channel": "Gait Gain",
-          "video_id": "lvsa9U4qZJA",
-          "cited_sec": 522,
-          "ceil_bound": 930,
-          "lexical_overlap": 25,
-          "supported_tokens": [
-            "asset",
-            "assete",
-            "assets",
-            "contract",
-            "creative",
-            "digital",
-            "embedd",
-            "embedde"
           ]
         },
         {
@@ -38586,20 +38467,20 @@
           ]
         },
         {
-          "channel": "Jason Varner",
-          "video_id": "nKuxu_x-s6o",
-          "cited_sec": 367,
-          "ceil_bound": 495,
-          "lexical_overlap": 22,
+          "channel": "NVIDIA Developer",
+          "video_id": "7NRKyXl9j6U",
+          "cited_sec": 1453,
+          "ceil_bound": 1712,
+          "lexical_overlap": 10,
           "supported_tokens": [
-            "anonymize",
-            "category",
-            "data",
-            "days",
+            "lease",
             "licens",
             "license",
             "licensing",
-            "like"
+            "out",
+            "sit",
+            "sites",
+            "software"
           ]
         }
       ]
@@ -39652,11 +39533,11 @@
       "index": 674,
       "category": "tables",
       "chapter_number": 12,
-      "claim_sha256": "07e8261046e58606",
-      "claim_excerpt": "Firsthand traps in data, digital asset and software licensing        ; Failure Mode; What Went Wrong Firsthand; Economics Or Operational Check; Expert Source; D",
+      "claim_sha256": "388b88f942780560",
+      "claim_excerpt": "Firsthand traps in data, digital asset and software licensing      ; Failure Mode; What Went Wrong Firsthand; Economics Or Operational Check; Expert Source; Del",
       "claim_token_count": 262,
       "max_lexical_overlap": 81,
-      "distinct_lexical_overlap": 175,
+      "distinct_lexical_overlap": 173,
       "claim_dollars": [
         "1050000",
         "300000",
@@ -39719,23 +39600,6 @@
             "design",
             "directly",
             "licens"
-          ]
-        },
-        {
-          "channel": "The Linux Foundation",
-          "video_id": "bii4_gwgoBY",
-          "cited_sec": 283,
-          "ceil_bound": 1843,
-          "lexical_overlap": 30,
-          "supported_tokens": [
-            "allow",
-            "allowe",
-            "allowed",
-            "before",
-            "buy",
-            "check",
-            "data",
-            "directly"
           ]
         },
         {
@@ -40376,11 +40240,11 @@
       "index": 684,
       "category": "diagrams",
       "chapter_number": 5,
-      "claim_sha256": "72393ab9878f6272",
+      "claim_sha256": "1c6ceacf240f4c0b",
       "claim_excerpt": "Four Gates Before the Definitive License Closes; Scope, performance, indexation and reversion checks; Operators lock the commercial skeleton in a short term she",
       "claim_token_count": 148,
       "max_lexical_overlap": 35,
-      "distinct_lexical_overlap": 59,
+      "distinct_lexical_overlap": 56,
       "claim_dollars": [],
       "claim_pcts": [
         "25",
@@ -40438,23 +40302,6 @@
             "good",
             "grant",
             "licens"
-          ]
-        },
-        {
-          "channel": "UpCounsel",
-          "video_id": "cURFfKlt_Ek",
-          "cited_sec": 34,
-          "ceil_bound": 160,
-          "lexical_overlap": 17,
-          "supported_tokens": [
-            "commercial",
-            "exclusivity",
-            "industry",
-            "licens",
-            "license",
-            "licensing",
-            "market",
-            "operate"
           ]
         }
       ]
@@ -43123,11 +42970,11 @@
       "index": 698,
       "category": "scorecard",
       "chapter_number": 0,
-      "claim_sha256": "f77be270a71bfc08",
+      "claim_sha256": "ba14ccdf0fb99376",
       "claim_excerpt": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus  . ",
-      "claim_token_count": 67,
+      "claim_token_count": 68,
       "max_lexical_overlap": 15,
-      "distinct_lexical_overlap": 33,
+      "distinct_lexical_overlap": 26,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -43150,34 +42997,34 @@
           ]
         },
         {
-          "channel": "EUIPO",
-          "video_id": "IZLXSII8AZ8",
-          "cited_sec": 1500,
-          "ceil_bound": 1689,
-          "lexical_overlap": 9,
+          "channel": "Book Industry Study Group",
+          "video_id": "Xy0iIdZDIHk",
+          "cited_sec": 358,
+          "ceil_bound": 3764,
+          "lexical_overlap": 11,
           "supported_tokens": [
             "100",
             "around",
+            "deal",
             "first",
-            "potential",
-            "revenue",
-            "share",
-            "team",
-            "time"
+            "operat",
+            "operate",
+            "operating",
+            "point"
           ]
         },
         {
-          "channel": "USPTOvideo",
-          "video_id": "binARAl4AK8",
-          "cited_sec": 1846,
-          "ceil_bound": 2670,
-          "lexical_overlap": 8,
+          "channel": "Jobank CPA",
+          "video_id": "eoUe3NebB3E",
+          "cited_sec": 426,
+          "ceil_bound": 597,
+          "lexical_overlap": 14,
           "supported_tokens": [
             "000",
-            "bound",
-            "bounde",
-            "bounds",
+            "base",
+            "deal",
             "fee",
+            "first",
             "month",
             "monthe",
             "months"
@@ -43201,37 +43048,19 @@
           ]
         },
         {
-          "channel": "IN(C) TALK | Everything Has A Business Model",
-          "video_id": "TYLVikvshaE",
-          "cited_sec": 275,
-          "ceil_bound": 672,
-          "lexical_overlap": 12,
+          "channel": "IPWatchdog, Inc.",
+          "video_id": "pyi_x9MFGjs",
+          "cited_sec": 438,
+          "ceil_bound": 2154,
+          "lexical_overlap": 7,
           "supported_tokens": [
-            "000",
             "100",
-            "around",
-            "deal",
-            "first",
-            "gross",
-            "modele",
-            "profit"
-          ]
-        },
-        {
-          "channel": "Producer Royalty",
-          "video_id": "gN8CTjqp8lA",
-          "cited_sec": 1282,
-          "ceil_bound": 2443,
-          "lexical_overlap": 10,
-          "supported_tokens": [
-            "around",
-            "deal",
-            "formula",
-            "ground",
-            "net",
+            "capital",
+            "fee",
             "point",
             "pointe",
-            "points"
+            "points",
+            "time"
           ]
         },
         {

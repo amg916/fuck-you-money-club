@@ -437,11 +437,15 @@ BASELINE_EXPERT_CITATIONS_BY_CHAPTER: dict[int, list[dict]] = {1: [{'author': 'D
       'markdown': '[00:17:58](https://www.youtube.com/watch?v=uJmpWtXEuyg&t=1078s)',
       'relevance': 'Verbatim practitioner testimony from Chapter Q2.',
       'source_type': 'video_pro_tip',
-      'text': 'Keep a weekly pulse report running through the 90-day onboarding.',
+      'text': 'We recommend creating a dashboard or what we call the pulse report for the '
+              'property that gives us all the high-level information that we report on '
+              'each week to ensure we are executing to the business plan.',
       'timestamp': 1078,
       'timestamp_label': '[00:17:58]',
       'timestamp_seconds': 1078,
-      'tip': 'Keep a weekly pulse report running through the 90-day onboarding.',
+      'tip': 'We recommend creating a dashboard or what we call the pulse report for the '
+             'property that gives us all the high-level information that we report on '
+             'each week to ensure we are executing to the business plan.',
       'title': 'The Ultimate 90-day Property Onboarding Checklist in 2023 | RV Parks | Requity, '
                'Dylan Marma',
       'url': 'https://www.youtube.com/watch?v=uJmpWtXEuyg&t=1078s',

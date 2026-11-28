@@ -310,7 +310,7 @@ CHAPTER_3 = {'id': 'Q3',
                               'that smaller margin before aggregate pays [Dy4S9Ie5mEM @ 00:04:18]. Tyler '
                               'Dutchover models the aggregate attachment at 125% of expected claims, '
                               'sometimes slightly higher, so a 150-person group expecting 1.5 million in '
-                              'claims carries a 1.87 million aggregate cap, and a brutal 2.5 million year '
+                              'claims carries a $1.87 million aggregate cap, and a brutal $2.5 million year '
                               'triggers a 630,000 aggregate payout [b2StkpG4yOY @ 00:03:37]. The operator '
                               'takeaway: corridor width is a quoted variable, not a constant, and a '
                               'tighter corridor moves the point where the cheap aggregate layer actually '

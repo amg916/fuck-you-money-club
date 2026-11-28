@@ -31,11 +31,9 @@ CHAPTER_1 = {
             "value": "Over 95%",
             "confidence": "attributed_practitioner_claim",
             "context": (
-                "PBI reports finding at least one relative over 95% of the time. "
-                "The service emphasizes living relatives; this figure is not a claim "
-                "that every beneficiary or every entitlement has been established."
+                "PBI reports finding at least one relative over 95% of the time."
             ),
-            "source": "PBI Research Services ([rR4YCKGVNmg @ 00:11:55])",
+            "source": "[PBI Research Services — rR4YCKGVNmg @ 00:11:55]",
         },
         {
             "label": "Fraser and Fraser charging options",

@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-011-high-ticket-brokerage",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "45b90abf69d5c5b02e71eab555fd590438a9a2a5a850a2aad4590dc81ae9fd15",
-  "content_sha256": "af8c53be226440abfc95a06d232e82b37e7770436fc80b9f9d9e91f2c5f73ad9",
-  "claim_ledger_sha256": "77c2916122607814db4af347f4411f13a3364819476e8e167613c23aed8897db",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "45b90abf69d5c5b02e71eab555fd590438a9a2a5a850a2aad4590dc81ae9fd15",
+  "content_sha256": "28aba4cb4e368f095a373e5ad7b5dffcece723ca501f3c35644f74271c505001",
+  "claim_ledger_sha256": "31f4d908eb7ab6f57ffa3356db9fb534a83f4052930e087397bfa42d05a86d7d",
   "total_verified_elements": 713,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 209,
-    "operator_plays": 21,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -19460,7 +19443,7 @@
       "claim_excerpt": "1; Plant Yourself in a Yacht Hub; Relocate to Fort Lauderdale, Palma, or Antibes and take any yachting-associated job.; Brokerage work may not come immediately,",
       "claim_token_count": 136,
       "max_lexical_overlap": 32,
-      "distinct_lexical_overlap": 83,
+      "distinct_lexical_overlap": 74,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [
@@ -19551,23 +19534,6 @@
             "close",
             "collect",
             "come"
-          ]
-        },
-        {
-          "channel": "Hudson Cosper",
-          "video_id": "4HgyBCSnkLE",
-          "cited_sec": 893,
-          "ceil_bound": 1659,
-          "lexical_overlap": 32,
-          "supported_tokens": [
-            "000",
-            "advance",
-            "before",
-            "check",
-            "close",
-            "collect",
-            "come",
-            "does"
           ]
         }
       ]
@@ -41143,20 +41109,20 @@
           ]
         },
         {
-          "channel": "Greyson's Daily",
-          "video_id": "t49Ab42PNxE",
-          "cited_sec": 313,
-          "ceil_bound": 442,
-          "lexical_overlap": 20,
+          "channel": "Current Yachts",
+          "video_id": "wqPY1eV4vuQ",
+          "cited_sec": 1802,
+          "ceil_bound": 3595,
+          "lexical_overlap": 23,
           "supported_tokens": [
             "000",
-            "before",
-            "businesse",
-            "businesses",
-            "clos",
-            "close",
-            "first",
-            "hard"
+            "agreement",
+            "example",
+            "four",
+            "listing",
+            "market",
+            "month",
+            "monthe"
           ]
         }
       ]

@@ -493,7 +493,7 @@ CHAPTER_9 = {'id': 'Q9',
                                    'MP: Wired for HR ([tAf8rI1hwtc @ 00:25:25])'],
                                   ['Short-tenure hires who quit before the hours threshold',
                                    'A hire who works only 100 hours and then leaves produces no credit',
-                                   'Under 120 hours earns nothing; 120 to 399 hours earns only 25 percent',
+                                   'Under 120 hours earns nothing; 120 to under 400 hours earns only 25 percent',
                                    'Gift CPAs ([RzWkA9XcT7g @ 00:02:38])'],
                                   ['Finicky state reviewers rejecting clean-looking submissions',
                                    'States have denied certifications over punctuation and spelling errors '

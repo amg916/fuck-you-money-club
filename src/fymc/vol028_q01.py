@@ -304,7 +304,7 @@ CHAPTER_1 = {'id': 'Q1',
                               'gap with client references instead of a website and has clients order '
                               "Thomas's preferred supplies.",
                               'Whether the founder needs to have pushed a mop is the second live '
-                              'disagreement. The $15 million cleaning company owner interviewed by AJ '
+                              'disagreement. The commercial cleaning company owner interviewed by AJ '
                               'Simmons says new owners have to do everything themselves first, covering '
                               'cleaning, chemicals, equipment, supplies, training and hiring, and that '
                               'owners who have never cleaned are not going to make it that far '

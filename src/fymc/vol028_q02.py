@@ -702,8 +702,12 @@ CHAPTER_2 = {'id': 'Q2',
                                 'Requity, Dylan Marma',
                        'channel': 'Dylan Marma',
                        'author': 'Dylan Marma',
-                       'text': 'Keep a weekly pulse report running through the 90-day onboarding.',
-                       'tip': 'Keep a weekly pulse report running through the 90-day onboarding.',
+                       'text': 'We recommend creating a dashboard or what we call the pulse report for the '
+                               'property that gives us all the high-level information that we report on '
+                               'each week to ensure we are executing to the business plan.',
+                       'tip': 'We recommend creating a dashboard or what we call the pulse report for the '
+                              'property that gives us all the high-level information that we report on '
+                              'each week to ensure we are executing to the business plan.',
                        'timestamp': 1078,
                        'timestamp_seconds': 1078,
                        'timestamp_label': '[00:17:58]',

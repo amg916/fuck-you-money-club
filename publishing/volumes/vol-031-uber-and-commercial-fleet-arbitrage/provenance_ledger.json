@@ -1,28 +1,11 @@
 {
-  "schema_version": "1.0",
   "volume_id": "vol-031-uber-and-commercial-fleet-arbitrage",
-  "verifier_revision": "32e1f3b225047757",
-  "corpus_sha256": "8ae43b5cfd970bb79e9ea2775ca945e06a1eafcfcfcea8a0117b1dfac8e74748",
-  "content_sha256": "dc4a59401e2da53dd308aa8885e9a0a99a46a09ea976a5ff91b86b7d3306b58d",
-  "claim_ledger_sha256": "3162239b91ba8bb594be27621ec681385cc5efb584d41be47b00cb5b3aa159e2",
   "passed": true,
+  "verifier_revision": "21acdb21992419b4",
+  "corpus_sha256": "8ae43b5cfd970bb79e9ea2775ca945e06a1eafcfcfcea8a0117b1dfac8e74748",
+  "content_sha256": "04b548119bb96f1b9a2dfdc97f8ccf04671b919886db41fcce820ec352611f23",
+  "claim_ledger_sha256": "5adf3f40062a22c4edfc975795ba548489f4c214994e1db111e2963486460146",
   "total_verified_elements": 701,
-  "verified_counts": {
-    "executive_summary": 12,
-    "pull_quotes": 12,
-    "key_metrics": 48,
-    "action_checklist": 72,
-    "callouts": 120,
-    "paragraphs": 144,
-    "bullets": 0,
-    "tables": 48,
-    "sops": 12,
-    "source_citations": 208,
-    "operator_plays": 10,
-    "diagrams": 8,
-    "workbook_worksheets": 6,
-    "scorecard": 1
-  },
   "records": [
     {
       "index": 1,
@@ -1823,7 +1806,7 @@
       "claim_excerpt": "Operators who run Uber Fleet agree the program is the cheapest back office in the game: a free web dashboard and app that routes driver earnings into the owner'",
       "claim_token_count": 108,
       "max_lexical_overlap": 44,
-      "distinct_lexical_overlap": 67,
+      "distinct_lexical_overlap": 60,
       "claim_dollars": [
         "10000",
         "225",
@@ -1888,23 +1871,6 @@
             "business",
             "buy",
             "car"
-          ]
-        },
-        {
-          "channel": "Rideshare Professor",
-          "video_id": "tKKCFcEvdl4",
-          "cited_sec": 229,
-          "ceil_bound": 390,
-          "lexical_overlap": 34,
-          "supported_tokens": [
-            "000",
-            "account",
-            "back",
-            "business",
-            "buy",
-            "car",
-            "cars",
-            "dashboard"
           ]
         }
       ]
@@ -17306,7 +17272,7 @@
       "claim_excerpt": "Every one of these gates comes from a loss or near-miss an operator reported firsthand. Do not quote a private client until all four are closed.",
       "claim_token_count": 22,
       "max_lexical_overlap": 8,
-      "distinct_lexical_overlap": 10,
+      "distinct_lexical_overlap": 9,
       "claim_dollars": [],
       "claim_pcts": [],
       "claim_durations": [],
@@ -17328,19 +17294,19 @@
         },
         {
           "channel": "Fares and Frustrations",
-          "video_id": "_UpXw8QDal8",
-          "cited_sec": 123,
-          "ceil_bound": 687,
+          "video_id": "BgQ493l7UuE",
+          "cited_sec": 1134,
+          "ceil_bound": 1323,
           "lexical_overlap": 8,
           "supported_tokens": [
             "client",
             "com",
             "comes",
-            "four",
-            "miss",
             "not",
+            "operator",
             "private",
-            "these"
+            "report",
+            "reporte"
           ]
         }
       ]
@@ -26223,7 +26189,7 @@
       "claim_excerpt": "Turo operators who scaled to 100-plus cars agree co-hosting is property management for cars: owners supply vehicles and pay expenses, the operator runs trips, c",
       "claim_token_count": 119,
       "max_lexical_overlap": 37,
-      "distinct_lexical_overlap": 70,
+      "distinct_lexical_overlap": 56,
       "claim_dollars": [
         "100000",
         "400"
@@ -26286,23 +26252,6 @@
             "expenses",
             "guest",
             "gueste"
-          ]
-        },
-        {
-          "channel": "Car Rental Coach",
-          "video_id": "cp3QlVZWrog",
-          "cited_sec": 555,
-          "ceil_bound": 1385,
-          "lexical_overlap": 33,
-          "supported_tokens": [
-            "adds",
-            "cars",
-            "charg",
-            "charge",
-            "charging",
-            "clean",
-            "cleane",
-            "cleaning"
           ]
         }
       ]

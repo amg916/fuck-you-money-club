@@ -61,7 +61,7 @@
   "title": "SPECIALTY FINANCE BROKERAGE",
   "subtitle": "Score the File, Match the One Lender Whose Credit Box Fits, and Get Paid at Funding: Points and Packaging Deposits, Dealer-Channel Equipment Deals, Lifetime Factoring Residuals, SBA and DSCR Underwriting Math, MCA Takeout Ladders, and Capital-Stack Placement",
   "chapter_count": 12,
-  "total_word_count": 76293,
+  "total_word_count": 76281,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,13 +77,13 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-27T06:24:02Z",
+  "updated_at": "2026-11-28T15:02:53Z",
   "provenance_verification": {
     "volume_id": "vol-014-specialty-finance-brokerage",
     "passed": true,
-    "verifier_revision": "32e1f3b225047757",
+    "verifier_revision": "21acdb21992419b4",
     "corpus_sha256": "32233ea62cf4db4d25a30c483fd2c6b5193dcbf9547bd620cc221c2d45163c21",
-    "content_sha256": "6aa8b284cbd9267d43926c8ba002921ed1fa792ade3520873a9dcad954386a44",
+    "content_sha256": "633f4c01299278ca3847c47ecc49ef0dc72b80281e68936112ace0e61f1b6bb2",
     "check_timestamp_window": true,
     "check_polarity": true,
     "check_contradictory_numbers": true,
@@ -106,7 +106,7 @@
       "workbook_worksheets": 6,
       "scorecard": 1
     },
-    "claim_ledger_sha256": "cac23dd52f89682df112179bb8b23cc7e949204ebb849d8ecb226438be2df3dc",
+    "claim_ledger_sha256": "ea596454eb5c7af8ff3a12250f69d2ff357a707a7ccf78e638f4c970aab46fa1",
     "sample_claim_records": [
       {
         "category": "source_citations",
@@ -229,6 +229,6 @@
         ]
       }
     ],
-    "builder_source_sha256": "46e22e3e1e80852542a3496c"
+    "builder_source_sha256": "5fd58fd67df1611d901060a8"
   }
 }
