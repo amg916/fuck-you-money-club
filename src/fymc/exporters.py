@@ -32,6 +32,17 @@ from .brand_and_catalog import (
     _root_lock,
     _strip_xml_controls,
 )
+from .export_cover import draw_pdf_cover, get_palette
+from .export_editorial import (
+    fill_toc_pages,
+    render_appendix_pages,
+    render_chapter_pages,
+    render_scorecard_spread,
+    render_workbook_ref_index,
+    render_worksheet_pages,
+    reserve_toc_pages,
+)
+from .export_epub import build_epub_styles, render_epub_chapter_body, render_epub_nav_body
 
 
 def _resolve_state_volume_slug(state: dict, volume_id: object = None) -> str:
@@ -95,6 +106,7 @@ def _unpack_state(state: dict, volume_id: object = None) -> tuple[dict, dict, di
 def _ascii(value):
     replacements = {'‘': "'", '’': "'", '“': '"', '”': '"',
                     '–': '-', '—': ' - ', '…': '...', '•': '*',
+                    '±': '+/-', '×': 'x', '÷': '/', '≤': '<=', '≥': '>=', '≈': '~', '€': 'EUR ',
                     ' ': ' ', chr(0x2122): '', chr(0x00AE): '', 'é': 'e',
                     'è': 'e', 'à': 'a', 'ö': 'o', 'ü': 'u',
                     'ñ': 'n', 'ç': 'c', 'ß': 'ss', '£': 'GBP '}
@@ -201,6 +213,7 @@ def _aligned_row_cells(row, headers, keys=None):
 class _PDF:
     def __init__(self, concept_id, mode):
         get_concept(concept_id)
+        self.concept_id = concept_id
         self.print_mode = mode == 'print_6x9_pdf'
         self.w, self.h = (450, 666) if self.print_mode else (612, 792)
         self.fonts = {'concept_a': ('Times-Bold', 'Times-Roman', 'Courier'),
@@ -208,19 +221,37 @@ class _PDF:
                       'concept_c': ('Times-Bold', 'Times-Roman', 'Helvetica')}[concept_id]
         self.accent = {'concept_a': '.18 .27 .22', 'concept_b': '.13 .25 .40',
                        'concept_c': '.40 .22 .17'}[concept_id]
-        self.pages, self.annots, self.toc = [], [], []
+        self.bottom_limit = 54.0
+        self.vol_label = ''
+        self.pages, self.annots, self.toc, self.toc_items = [], [], [], []
+        self.cover_pages: set[int] = set()
 
-    def new(self, title=''):
+    def new(self, title='', *, chrome=True):
         self.pages.append([])
         self.annots.append([])
         self.left = (63 if len(self.pages) % 2 else 45) if self.print_mode else 54
         self.right = (45 if len(self.pages) % 2 else 63) if self.print_mode else 54
         self.usable = self.w - self.left - self.right
-        self.y = self.h - 76
+        self.y = self.h - 74
         self.title = title
+        if not chrome:
+            self.cover_pages.add(len(self.pages) - 1)
+            return
         if len(self.pages) > 1:
-            self.draw(str(BOOK_SERIES), self.left, self.h - 37, 8, 2)
-            self.line(self.left, self.h - 45, self.w - self.right, self.h - 45)
+            pal = get_palette(self.concept_id)
+            hdr_left = f"{BOOK_SERIES.upper()}  -  VOL. {self.vol_label}" if self.vol_label else str(BOOK_SERIES).upper()
+            self.draw_color(hdr_left[:48], self.left, self.h - 35, 7.2, 0, pal['sub_ink'])
+            if title:
+                raw_t = str(title).strip()
+                if len(raw_t) > 46:
+                    cut_t = raw_t[:43].rsplit(' ', 1)[0] if ' ' in raw_t[:43] else raw_t[:43]
+                    safe_t = cut_t.rstrip(' -:,;') + '...'
+                else:
+                    safe_t = raw_t
+                tw = _width(safe_t, self.fonts[0], 7.2)
+                self.draw_color(safe_t, max(self.left + 180, self.w - self.right - tw), self.h - 35, 7.2, 0, pal['dark_ink'])
+            self.line_styled(self.left, self.h - 43, self.w - self.right, self.h - 43, rgb=pal['border_light'], line_w=0.6)
+            self.rect(self.left, self.h - 43.8, 30.0, 1.8, fill_rgb=pal['accent'])
 
     def emit(self, command):
         self.pages[-1].append(command)
@@ -232,15 +263,42 @@ class _PDF:
         size_tok = f'{size:.4f}'.rstrip('0').rstrip('.') if isinstance(size, float) else str(size)
         self.emit(f'BT /F{font} {size_tok} Tf 1 0 0 1 {x:.2f} {y:.2f} Tm ({safe}) Tj ET')
 
+    def draw_color(self, text, x, y, size=10, font=1, rgb=(0.0, 0.0, 0.0)):
+        self.emit(f'q {rgb[0]:.3f} {rgb[1]:.3f} {rgb[2]:.3f} rg')
+        self.draw(text, x, y, size, font)
+        self.emit('Q')
+
     def line(self, x, y, x2, y2):
         self.emit(f'0.6 w {x:.2f} {y:.2f} m {x2:.2f} {y2:.2f} l S')
+
+    def line_styled(self, x, y, x2, y2, *, rgb=(0.0, 0.0, 0.0), line_w=0.6):
+        self.emit(f'q {rgb[0]:.3f} {rgb[1]:.3f} {rgb[2]:.3f} RG {line_w:.2f} w {x:.2f} {y:.2f} m {x2:.2f} {y2:.2f} l S Q')
+
+    def rect(self, x, y, w, h, *, fill_rgb=None, stroke_rgb=None, line_w=0.6):
+        if fill_rgb is None and stroke_rgb is None:
+            return
+        ops = ['q']
+        if fill_rgb is not None:
+            ops.append(f'{fill_rgb[0]:.3f} {fill_rgb[1]:.3f} {fill_rgb[2]:.3f} rg')
+        if stroke_rgb is not None:
+            ops.append(f'{stroke_rgb[0]:.3f} {stroke_rgb[1]:.3f} {stroke_rgb[2]:.3f} RG {line_w:.2f} w')
+        paint = 'B' if (fill_rgb is not None and stroke_rgb is not None) else ('f' if fill_rgb is not None else 'S')
+        ops.append(f'{x:.2f} {y:.2f} {w:.2f} {h:.2f} re {paint} Q')
+        self.emit(' '.join(ops))
+
+    def add_link(self, x1, y1, x2, y2, uri):
+        if self.annots and uri:
+            self.annots[-1].append((float(x1), float(y1), max(float(x1) + 4.0, float(x2)), max(float(y1) + 4.0, float(y2)), str(uri)))
+
+    def _wrap_plain(self, text, font, size, width):
+        return _wrap(text, self.fonts[font], size, width)
 
     def box(self, x, y, w, h, fill=False):
         self.emit(f'q {self.accent if fill else "0 0 0"} {"rg" if fill else "RG"} '
                   f'{x:.2f} {y:.2f} {w:.2f} {h:.2f} re {"f" if fill else "S"} Q')
 
     def need(self, height):
-        if self.y - height < 54:
+        if self.y - height < self.bottom_limit:
             self.new(self.title)
 
     def paragraph(self, value, size=10.5, font=1, boxed=False):
@@ -300,10 +358,32 @@ class _PDF:
 
     def finish(self):
         total = len(self.pages)
+        pal = get_palette(self.concept_id)
         for number in range(total):
             label = f'Page {number + 1} of {total}'
-            x = (self.w - _width(label, self.fonts[2], 8)) / 2
-            self.pages[number].append(f'BT /F2 8 Tf {x:.2f} 30 Td ({label}) Tj ET')
+            if number in self.cover_pages:
+                cx = (self.w - _width(label, self.fonts[0], 6.0)) / 2.0
+                cy = 7.5 if self.print_mode else 9.0
+                m_rgb = pal['muted']
+                self.pages[number].append(
+                    f'q {m_rgb[0]:.3f} {m_rgb[1]:.3f} {m_rgb[2]:.3f} rg BT /F0 6 Tf 1 0 0 1 {cx:.2f} {cy:.2f} Tm ({label}) Tj ET Q'
+                )
+            else:
+                p1 = number + 1
+                lx = (63.0 if p1 % 2 else 45.0) if self.print_mode else 54.0
+                rx = (45.0 if p1 % 2 else 63.0) if self.print_mode else 54.0
+                b_rgb, s_rgb, d_rgb = pal['border_light'], pal['sub_ink'], pal['dark_ink']
+                colophon = 'FYMC PRESS  -  THE BIG MONEY PLAYBOOKS'
+                lw = _width(label, self.fonts[0], 7.6)
+                self.pages[number].append(
+                    f'q {b_rgb[0]:.3f} {b_rgb[1]:.3f} {b_rgb[2]:.3f} RG 0.50 w {lx:.2f} 38.00 m {self.w - rx:.2f} 38.00 l S Q'
+                )
+                self.pages[number].append(
+                    f'q {s_rgb[0]:.3f} {s_rgb[1]:.3f} {s_rgb[2]:.3f} rg BT /F1 7.0 Tf 1 0 0 1 {lx:.2f} 26.50 Tm ({colophon}) Tj ET Q'
+                )
+                self.pages[number].append(
+                    f'q {d_rgb[0]:.3f} {d_rgb[1]:.3f} {d_rgb[2]:.3f} rg BT /F0 7.6 Tf 1 0 0 1 {self.w - rx - lw:.2f} 26.50 Tm ({label}) Tj ET Q'
+                )
         objects = [b'<< /Type /Catalog /Pages 2 0 R >>', b'']
         objects += [f'<< /Type /Font /Subtype /Type1 /BaseFont /{f} /Encoding /WinAnsiEncoding >>'.encode() for f in self.fonts]
         kids = []
@@ -782,150 +862,116 @@ def render_fymc_pdf_bytes(state: dict, concept_id: str = 'concept_a', fmt: str =
                        'workbook' if workbook else 'manuscript',
                        'worksheets' if workbook else 'chapters', 6 if workbook else 12)
     pdf = _PDF(concept_id, fmt)
-    pdf.new('Cover')
-    pdf.box(pdf.left, 130, pdf.usable, 160, True)
-    for n in range(6):
-        x = pdf.left + 15 + n * (pdf.usable - 30) / 6
-        pdf.emit('q 1 1 1 RG')
-        pdf.line(x, 145, x, 155 + n * 21)
-        pdf.emit('Q')
     vol_num_label = _fmt_vol_number(metadata.get('volume_number', '001'))
-    pdf.paragraph(BOOK_SERIES, 30, 0)
-    pdf.paragraph(metadata.get('title', 'HEIR HUNTING'), 23, 0)
-    pdf.paragraph('VOLUME ' + vol_num_label, 12, 2)
-    pdf.paragraph('OPERATOR WORKBOOK' if workbook else metadata.get('subtitle', 'The Complete Playbook'), 12)
-    pdf.draw('THE FUCK YOU MONEY CLUB', pdf.left, 85, 8, 2)
+    pdf.vol_label = vol_num_label
+
+    # 1. Page 1 — Full-Bleed Vector Book Cover
+    pdf.new('Cover', chrome=False)
+    draw_pdf_cover(
+        pdf,
+        concept_id=concept_id,
+        fmt=fmt,
+        metadata=metadata,
+        manuscript=manuscript,
+        workbook_data=workbook_data,
+        scorecard=scorecard,
+        is_approved_master=is_approved_master,
+        width_fn=_width,
+        wrap_fn=_wrap,
+        ascii_fn=_ascii,
+    )
+
+    # 2. Pages 2–3 (or Page 2 for Workbook) — Reserved Fancy Editorial TOC
+    toc_pages = reserve_toc_pages(pdf, workbook=workbook)
+
+    # 3. Money-to-Manpower Executive Scorecard & 3-Scenario Spread (books only)
     if not workbook:
-        pdf.new('Title / Contents')
-        pdf.heading(f"{metadata.get('title', 'HEIR HUNTING')} - VOLUME {vol_num_label}")
-        if is_approved_master:
-            pdf.paragraph('OWNER-APPROVED MASTER EDITION - ' + concept_id.upper().replace('_', ' '), 10, 2, True)
-        else:
-            pdf.paragraph('CONCEPT PREVIEW EDITION - AWAITING OWNER DESIGN APPROVAL', 10, 2, True)
-        toc_page = len(pdf.pages) - 1
-        pdf.new('Scorecard')
-        pdf.heading('Money-to-Manpower Scorecard')
-        pdf.paragraph(RATING_SYSTEM_NAME, 11, 2)
-        scores = scorecard.get('scores')
-        metrics = scores or scorecard.get('metrics', {})
-        factors = [('Revenue potential', 25), ('Profit margin potential', 25),
-                   ('Team efficiency', 20), ('Startup accessibility', 15),
-                   ('Automation potential', 15)] if scores else [
-                       (label, 100) for label in ['Capital efficiency', 'Operator workload',
-                                                'Speed to cash', 'Scalability', 'Risk control']]
-        for label, maximum in factors:
-            raw = metrics.get(label, metrics.get(label.lower().replace(' ', '_'))) if isinstance(metrics, dict) else None
-            valid_val = _valid_factor_score(raw, maximum)
-            assessed = valid_val is not None
-            val = valid_val if assessed else 0
-            pdf.paragraph(label + (f' - {val:g}/{maximum}' if assessed else ' - not assessed'))
-            pdf.box(pdf.left, pdf.y - 14, pdf.usable, 12)
-            pdf.box(pdf.left, pdf.y - 14, pdf.usable * val / maximum, 12, True)
-            pdf.y -= 35
-        pdf.heading('Three operating scenarios')
-        pdf.paragraph(scorecard.get('scenarios') if (isinstance(scorecard, dict) and scorecard.get('scenarios')) else 'Operating scenarios not supplied.')
-    pdf_dedicated_keys = {
-        'executive_summary', 'summary', 'action_checklist', 'checklist',
-        'source_citations', 'statutory_citations', 'citations', 'sources', 'diagram',
-    }
+        render_scorecard_spread(
+            pdf,
+            scorecard,
+            concept_id=concept_id,
+            rating_system_name=RATING_SYSTEM_NAME,
+            valid_factor_fn=_valid_factor_score,
+            text_fn=_text,
+            width_fn=_width,
+            wrap_fn=_wrap,
+            wrap_links_fn=_wrap_with_links,
+        )
+
+    # 4. Inner Chapters (1..12) or Fillable Worksheets (1..6)
     for index, record in enumerate(records, 1):
-        title = str(record.get('title', record.get('name', f'{"Worksheet" if workbook else "Chapter"} {index}')))
-        pdf.new(title)
-        pdf.toc.append((title, len(pdf.pages)))
-        pdf.heading(f'{index:02d} / {title}')
-        pdf.paragraph(record.get('executive_summary', record.get('summary', 'Executive summary not supplied.')), boxed=True)
-        projected_record = record if workbook else project_chapter_for_reader(record)
-        for key, value in projected_record.items():
-            if key in pdf_dedicated_keys or key in _CHAPTER_META_SKIP:
-                continue
-            pdf.heading(key.replace('_', ' ').title())
-            if key == 'sections':
-                for section in value:
-                    if not isinstance(section, dict):
-                        pdf.paragraph(section)
-                        continue
-                    for field, content in section.items():
-                        if field == 'tables':
-                            for table in content:
-                                pdf.table(table)
-                        elif field == 'bullets':
-                            for bullet in (content if isinstance(content, list) else [content]):
-                                pdf.paragraph('* ' + _text(bullet))
-                        else:
-                            pdf.paragraph(content)
-            elif key in ('tables', 'table'):
-                for table in value if isinstance(value, list) else [value]:
-                    pdf.table(table)
-            else:
-                pdf.paragraph(value)
-        pdf.heading('Operator checklist')
-        for item in record.get('action_checklist') or record.get('checklist') or ['Action checklist not supplied.']:
-            pdf.paragraph('[ ] ' + _text(item))
         if workbook:
-            pdf.heading('Write-in workspace')
-            pdf.need(150)
-            pdf.box(pdf.left, pdf.y - 140, pdf.usable, 140)
-            for offset in range(20, 140, 20):
-                pdf.line(pdf.left + 8, pdf.y - offset, pdf.w - pdf.right - 8, pdf.y - offset)
-            pdf.y -= 155
+            render_worksheet_pages(
+                pdf,
+                index,
+                record,
+                concept_id=concept_id,
+                aligned_cells_fn=_aligned_row_cells,
+                canonical_yt_fn=_canonical_youtube_url,
+                extract_ts_fn=_extract_citation_ts_fields,
+                fmt_hms_fn=_fmt_citation_hms,
+                text_fn=_text,
+                width_fn=_width,
+                wrap_fn=_wrap,
+                wrap_links_fn=_wrap_with_links,
+            )
         else:
-            pdf.heading('Exhibit - operating sequence')
-            pdf.paragraph(record.get('diagram', record.get('diagram_id', 'Chapter workflow')), boxed=True)
-            diagram_id = record.get('diagram_id')
-            diagram = next((d for d in diagrams if diagram_id is not None
-                            and diagram_id in (d.get('diagram_id'), d.get('id'))), {})
-            stages = (diagram.get('stages') or [
-                {'label': label, 'value': ''} for label in ['RESEARCH', 'VERIFY', 'ACT']])[:5]
-            cell_width = pdf.usable / len(stages)
-            labels = [_wrap(_text(stage.get('label', '')), pdf.fonts[2], 8, cell_width - 18)
-                      + _wrap(_text(stage.get('value', '')), pdf.fonts[2], 8, cell_width - 18)
-                      for stage in stages]
-            height = max(32, max(len(lines) for lines in labels) * 11 + 12)
-            pdf.need(height + 20)
-            for step, lines in enumerate(labels):
-                x = pdf.left + step * cell_width
-                pdf.box(x, pdf.y - height, cell_width - 8, height)
-                for line_index, line in enumerate(lines):
-                    pdf.draw(line, x + 5, pdf.y - 14 - line_index * 11, 8, 2)
-                if step < len(stages) - 1:
-                    pdf.line(x + cell_width - 8, pdf.y - height / 2,
-                             x + cell_width, pdf.y - height / 2)
-            pdf.y -= height + 20
-        combined_citations = []
-        for ckey in ('statutory_citations', 'source_citations', 'citations', 'sources'):
-            cval = record.get(ckey)
-            if cval:
-                combined_citations.extend(cval if isinstance(cval, (list, tuple)) else [cval])
-        pdf.paragraph('Statutory & source citations', 10, 0)
-        pdf.paragraph(combined_citations or 'No source timestamps supplied; verify before publication.', 9)
+            projected_record = project_chapter_for_reader(record)
+            render_chapter_pages(
+                pdf,
+                index,
+                record,
+                projected_record,
+                diagrams,
+                concept_id=concept_id,
+                aligned_cells_fn=_aligned_row_cells,
+                canonical_yt_fn=_canonical_youtube_url,
+                extract_ts_fn=_extract_citation_ts_fields,
+                fmt_hms_fn=_fmt_citation_hms,
+                text_fn=_text,
+                width_fn=_width,
+                wrap_fn=_wrap,
+                wrap_links_fn=_wrap_with_links,
+            )
+
+    # 5. Workbook Reference Index or Practitioner Source Appendix
     if workbook and isinstance(manuscript.get('chapters'), list) and manuscript['chapters']:
-        pdf.new('Expert YouTube Reference Index')
-        pdf.heading('Expert YouTube Deep-Link Reference Index')
-        for ch_idx, ch in enumerate(manuscript['chapters'], 1):
-            if isinstance(ch, dict) and ch.get('source_citations'):
-                pdf.paragraph(f"Chapter {ch_idx:02d}: {ch.get('title', '')}", 10, 0)
-                pdf.paragraph(ch.get('source_citations'), 8.5)
+        render_workbook_ref_index(
+            pdf,
+            manuscript['chapters'],
+            concept_id=concept_id,
+            canonical_yt_fn=_canonical_youtube_url,
+            extract_ts_fn=_extract_citation_ts_fields,
+            fmt_hms_fn=_fmt_citation_hms,
+            text_fn=_text,
+            width_fn=_width,
+            wrap_links_fn=_wrap_with_links,
+        )
     if not workbook:
-        pdf.new('Appendix')
-        pdf.heading('Appendix / practitioner source directory')
-        pdf.paragraph(_build_practitioner_appendix(metadata, manuscript, state, volume_id=volume_id))
-        # Fill the reserved TOC without creating pages or changing chapter numbers.
-        saved_pages = pdf.pages
-        pdf.pages = [saved_pages[toc_page]]
-        toc_left = 45 if pdf.print_mode else 54
-        toc_width = pdf.w - (108 if pdf.print_mode else 108)
-        size = 10.0
-        while True:
-            lines = [line for title, page in pdf.toc
-                     for line in _wrap(f'{page:02d}  {title}', pdf.fonts[1], size, toc_width)]
-            if len(lines) * size * 1.5 <= pdf.h - 250:
-                break
-            size *= 0.9
-        y = pdf.h - 195
-        for line in lines:
-            pdf.draw(line, toc_left, y, size)
-            y -= size * 1.5
-        pdf.pages = saved_pages
+        appendix_data = _build_practitioner_appendix(metadata, manuscript, state, volume_id=volume_id)
+        render_appendix_pages(
+            pdf,
+            appendix_data,
+            concept_id=concept_id,
+            aligned_cells_fn=_aligned_row_cells,
+            text_fn=_text,
+            width_fn=_width,
+            wrap_links_fn=_wrap_with_links,
+        )
+
+    # 6. Populate Reserved Fancy TOC Pages with Final Page Numbers
+    fill_toc_pages(
+        pdf,
+        toc_pages,
+        pdf.toc_items,
+        concept_id=concept_id,
+        metadata=metadata,
+        manuscript=manuscript,
+        is_approved_master=is_approved_master,
+        workbook=workbook,
+        width_fn=_width,
+        wrap_fn=_wrap,
+    )
     return pdf.finish()
 
 
@@ -1070,18 +1116,28 @@ def render_fymc_epub_bytes(state: dict, concept_id: str = 'concept_a', _art=None
         resolve_volume_slug(volume_id) if volume_id is not None else metadata.get('volume_number', '001'))
     identifier_data = json.dumps([concept_id, digest, str(metadata.get('volume_id', '')), str(volume_identity)])
     identifier = 'urn:sha256:' + hashlib.sha256(identifier_data.encode()).hexdigest()
-    pages = [('cover.xhtml', 'Cover', '<h1>' + _escape(title) + '</h1><img src="images/cover.svg" alt="Original concept cover"/>')]
+    cover_body = (
+        '<div class="cover-wrap"><h1>' + _escape(title) + '</h1>'
+        '<img src="images/cover.svg" alt="Original concept cover"/>'
+    )
     if is_approved_master:
-        edition = '<p>OWNER-APPROVED MASTER EDITION - ' + _escape(concept_id.upper().replace('_', ' ')) + '</p>'
+        edition = '<p class="imprint-badge">OWNER-APPROVED MASTER EDITION - ' + _escape(concept_id.upper().replace('_', ' ')) + '</p></div>'
     else:
-        edition = '<p>CONCEPT PREVIEW EDITION - AWAITING OWNER DESIGN APPROVAL</p>'
-    pages[0] = (pages[0][0], pages[0][1], pages[0][2] + edition)
-    pages.append(('scorecard.xhtml', 'Money-to-Manpower Scorecard', '<h1>Money-to-Manpower Scorecard</h1><img src="images/scorecard.svg" alt="Five-factor Money-to-Manpower Scorecard and three operating scenarios"/>' + _markup(_format_scorecard_for_export(scorecard))))
+        edition = '<p class="imprint-badge">CONCEPT PREVIEW EDITION - AWAITING OWNER DESIGN APPROVAL</p></div>'
+    pages = [('cover.xhtml', 'Cover', cover_body + edition)]
+    scorecard_body = (
+        '<header class="ch-banner"><p class="ch-kicker">' + _escape(RATING_SYSTEM_NAME) + '</p>'
+        '<h1>Money-to-Manpower Scorecard</h1></header>'
+        '<img src="images/scorecard.svg" alt="Five-factor Money-to-Manpower Scorecard and three operating scenarios"/>'
+        + _markup(_format_scorecard_for_export(scorecard))
+    )
+    pages.append(('scorecard.xhtml', 'Money-to-Manpower Scorecard', scorecard_body))
+    toc_entries = [
+        {'href': 'cover.xhtml', 'badge': 'CV', 'label': 'Cover', 'subtitle': ''},
+        {'href': 'scorecard.xhtml', 'badge': 'SC', 'label': 'Money-to-Manpower Scorecard', 'subtitle': ''},
+    ]
     for index, chapter in enumerate(chapters, 1):
         heading = str(chapter.get('title', f'Chapter {index}'))
-        body = '<h1>' + _escape(heading) + '</h1>'
-        for key, value in project_chapter_for_reader(chapter).items():
-            body += '<section><h2>' + _escape(key.replace('_', ' ').title()) + '</h2>' + _markup(value) + '</section>'
         raw_diagram = chapter.get('diagram_id')
         if raw_diagram is None or raw_diagram == '':
             number = (index - 1) % 8 + 1
@@ -1089,12 +1145,35 @@ def render_fymc_epub_bytes(state: dict, concept_id: str = 'concept_a', _art=None
             number = diagram_map.get(str(raw_diagram), 0)
         if not 1 <= number <= 8:
             raise ValueError('Chapter diagram reference must identify diagram 01 through 08')
-        body += f'<figure><img src="images/diag_{number:02d}.svg" alt="Chapter {index} operating diagram"/><figcaption>Exhibit {index}: operating diagram</figcaption></figure>'
+        projected_ch = project_chapter_for_reader(chapter)
+        body = render_epub_chapter_body(
+            index,
+            chapter,
+            projected_ch,
+            number,
+            _escape,
+            _linkify_escaped_line,
+            _markup,
+            _canonical_youtube_url,
+            _extract_citation_ts_fields,
+            _fmt_citation_hms,
+        )
         pages.append((f'chapter_{index:02d}.xhtml', heading, body))
+        toc_entries.append({
+            'href': f'chapter_{index:02d}.xhtml',
+            'badge': f'{index:02d}',
+            'label': heading,
+            'subtitle': str(projected_ch.get('subtitle') or ''),
+        })
     appendix = _build_practitioner_appendix(metadata, manuscript, state, volume_id=volume_id)
-    pages.append(('appendix.xhtml', 'Appendix', '<h1>Appendix: Practitioner YouTube Reference Directory</h1>' + _markup(appendix)))
-    links = ''.join('<li><a href="' + name + '">' + _escape(label) + '</a></li>' for name, label, _ in pages)
-    nav = _xhtml('Contents', '<nav epub:type="toc" id="toc"><h1>Contents</h1><ol>' + links + '</ol></nav>')
+    appendix_body = (
+        '<header class="ch-banner"><p class="ch-kicker">APPENDIX</p>'
+        '<h1>Appendix: Practitioner YouTube Reference Directory</h1></header>'
+        + _markup(appendix)
+    )
+    pages.append(('appendix.xhtml', 'Appendix', appendix_body))
+    toc_entries.append({'href': 'appendix.xhtml', 'badge': 'AP', 'label': 'Appendix', 'subtitle': ''})
+    nav = _xhtml('Contents', render_epub_nav_body(toc_entries, metadata, _escape))
     ncx = ('<?xml version="1.0" encoding="utf-8"?><ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="en">'
            '<head><meta name="dtb:uid" content="' + identifier + '"/><meta name="dtb:depth" content="1"/><meta name="dtb:totalPageCount" content="0"/><meta name="dtb:maxPageNumber" content="0"/></head><docTitle><text>' + _escape(title) + '</text></docTitle><navMap>')
     for index, (name, label, _) in enumerate(pages, 1):
@@ -1113,7 +1192,7 @@ def render_fymc_epub_bytes(state: dict, concept_id: str = 'concept_a', _art=None
            '<metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="book-id">' + identifier + '</dc:identifier><dc:title>' + _escape(title) + '</dc:title><dc:language>en</dc:language><dc:creator>' + _escape(PARENT_BRAND) + '</dc:creator><meta property="dcterms:modified">' + modified + '</meta></metadata><manifest>' + manifest + '</manifest><spine toc="ncx">' + spine + '</spine></package>')
     files = {'META-INF/container.xml': '<?xml version="1.0"?><container xmlns="urn:oasis:names:tc:opendocument:xmlns:container" version="1.0"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>',
              'OEBPS/content.opf': opf, 'OEBPS/nav.xhtml': nav, 'OEBPS/toc.ncx': ncx,
-             'OEBPS/styles.css': 'body{font-family:serif;line-height:1.5;margin:5%;color:#171717;background:#fff}h1,h2{line-height:1.2}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%}td,th{border:1px solid #555;padding:.4em;overflow-wrap:anywhere}dt{font-weight:bold}figure{margin:1em 0}a{color:#164574}'}
+             'OEBPS/styles.css': build_epub_styles(concept_id)}
     files.update({'OEBPS/' + name: _xhtml(label, body) for name, label, body in pages})
     files.update({'OEBPS/images/' + name: svg for name, svg in art.items()})
     output = io.BytesIO()
@@ -1358,5 +1437,15 @@ def export_concept_package(root_dir: Path, state: dict, concept_id: str = 'conce
                 'preview_only': json.loads(files['manifest.json'])['preview_only']}
 
 
-EXPORT_RENDERER_REVISION = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()[:16]
+def _compute_renderer_revision() -> str:
+    h = hashlib.sha256()
+    base = Path(__file__).parent
+    for fname in ('exporters.py', 'export_cover.py', 'export_editorial.py', 'export_epub.py'):
+        fpath = base / fname
+        if fpath.is_file():
+            h.update(fname.encode('utf-8') + b'\0' + fpath.read_bytes() + b'\0')
+    return h.hexdigest()[:16]
+
+
+EXPORT_RENDERER_REVISION = _compute_renderer_revision()
 
