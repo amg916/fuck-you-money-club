@@ -37,12 +37,18 @@ from .export_editorial import (
     fill_toc_pages,
     render_appendix_pages,
     render_chapter_pages,
+    render_colophon_page,
     render_scorecard_spread,
     render_workbook_ref_index,
     render_worksheet_pages,
     reserve_toc_pages,
 )
-from .export_epub import build_epub_styles, render_epub_chapter_body, render_epub_nav_body
+from .export_epub import (
+    build_epub_styles,
+    render_epub_chapter_body,
+    render_epub_nav_body,
+    render_epub_scorecard_body,
+)
 
 
 def _resolve_state_volume_slug(state: dict, volume_id: object = None) -> str:
@@ -221,37 +227,54 @@ class _PDF:
                       'concept_c': ('Times-Bold', 'Times-Roman', 'Helvetica')}[concept_id]
         self.accent = {'concept_a': '.18 .27 .22', 'concept_b': '.13 .25 .40',
                        'concept_c': '.40 .22 .17'}[concept_id]
-        self.bottom_limit = 54.0
+        self.bottom_limit = 58.0 if self.print_mode else 54.0
         self.vol_label = ''
-        self.pages, self.annots, self.toc, self.toc_items = [], [], [], []
+        self.pages, self.annots, self.page_dests, self.toc, self.toc_items = [], [], [], [], []
+        self.outline_items: list[tuple[str, int]] = []
         self.cover_pages: set[int] = set()
 
     def new(self, title='', *, chrome=True):
         self.pages.append([])
         self.annots.append([])
-        self.left = (63 if len(self.pages) % 2 else 45) if self.print_mode else 54
-        self.right = (45 if len(self.pages) % 2 else 63) if self.print_mode else 54
+        self.page_dests.append([])
+        p1 = len(self.pages)
+        is_recto = (p1 % 2 == 1)
+        self.left = (63 if is_recto else 45) if self.print_mode else 54
+        self.right = (45 if is_recto else 63) if self.print_mode else 54
         self.usable = self.w - self.left - self.right
         self.y = self.h - 74
         self.title = title
         if not chrome:
-            self.cover_pages.add(len(self.pages) - 1)
+            self.cover_pages.add(p1 - 1)
             return
-        if len(self.pages) > 1:
+        if p1 > 1:
             pal = get_palette(self.concept_id)
-            hdr_left = f"{BOOK_SERIES.upper()}  -  VOL. {self.vol_label}" if self.vol_label else str(BOOK_SERIES).upper()
-            self.draw_color(hdr_left[:48], self.left, self.h - 35, 7.2, 0, pal['sub_ink'])
+            hdr_series = (f"{BOOK_SERIES.upper()}  -  VOL. {self.vol_label}" if self.vol_label else str(BOOK_SERIES).upper())[:46]
+            safe_t = ''
             if title:
                 raw_t = str(title).strip()
-                if len(raw_t) > 46:
-                    cut_t = raw_t[:43].rsplit(' ', 1)[0] if ' ' in raw_t[:43] else raw_t[:43]
+                if len(raw_t) > 44:
+                    cut_t = raw_t[:41].rsplit(' ', 1)[0] if ' ' in raw_t[:41] else raw_t[:41]
                     safe_t = cut_t.rstrip(' -:,;') + '...'
                 else:
                     safe_t = raw_t
-                tw = _width(safe_t, self.fonts[0], 7.2)
-                self.draw_color(safe_t, max(self.left + 180, self.w - self.right - tw), self.h - 35, 7.2, 0, pal['dark_ink'])
-            self.line_styled(self.left, self.h - 43, self.w - self.right, self.h - 43, rgb=pal['border_light'], line_w=0.6)
-            self.rect(self.left, self.h - 43.8, 30.0, 1.8, fill_rgb=pal['accent'])
+            if self.print_mode and not is_recto:
+                # Verso (even left-hand page): active section + gold tick on outer left; series label on inner right
+                if safe_t:
+                    self.draw_color(safe_t, self.left, self.h - 35, 7.2, 0, pal['dark_ink'])
+                sw = _width(hdr_series, self.fonts[0], 7.0)
+                self.draw_color(hdr_series, max(self.left + 140, self.w - self.right - sw), self.h - 35, 7.0, 0, pal['sub_ink'])
+                self.line_styled(self.left, self.h - 43, self.w - self.right, self.h - 43, rgb=pal['border_light'], line_w=0.6)
+                self.rect(self.left, self.h - 43.8, 30.0, 1.8, fill_rgb=pal['accent'])
+            else:
+                # Recto (odd right-hand page) or Digital: series on left; active section on outer right
+                self.draw_color(hdr_series, self.left, self.h - 35, 7.2, 0, pal['sub_ink'])
+                if safe_t:
+                    tw = _width(safe_t, self.fonts[0], 7.2)
+                    self.draw_color(safe_t, max(self.left + 160, self.w - self.right - tw), self.h - 35, 7.2, 0, pal['dark_ink'])
+                self.line_styled(self.left, self.h - 43, self.w - self.right, self.h - 43, rgb=pal['border_light'], line_w=0.6)
+                tick_x = (self.w - self.right - 30.0) if self.print_mode else self.left
+                self.rect(tick_x, self.h - 43.8, 30.0, 1.8, fill_rgb=pal['accent'])
 
     def emit(self, command):
         self.pages[-1].append(command)
@@ -289,6 +312,13 @@ class _PDF:
     def add_link(self, x1, y1, x2, y2, uri):
         if self.annots and uri:
             self.annots[-1].append((float(x1), float(y1), max(float(x1) + 4.0, float(x2)), max(float(y1) + 4.0, float(y2)), str(uri)))
+
+    def add_page_link(self, x1, y1, x2, y2, target_page_1based: int):
+        if self.page_dests and target_page_1based >= 1:
+            self.page_dests[-1].append((
+                float(x1), float(y1), max(float(x1) + 4.0, float(x2)), max(float(y1) + 4.0, float(y2)),
+                int(target_page_1based) - 1,
+            ))
 
     def _wrap_plain(self, text, font, size, width):
         return _wrap(text, self.fonts[font], size, width)
@@ -360,35 +390,58 @@ class _PDF:
         total = len(self.pages)
         pal = get_palette(self.concept_id)
         for number in range(total):
-            label = f'Page {number + 1} of {total}'
+            p1 = number + 1
+            label = f'Page {p1} of {total}'
             if number in self.cover_pages:
                 cx = (self.w - _width(label, self.fonts[0], 6.0)) / 2.0
-                cy = 7.5 if self.print_mode else 9.0
+                cy = 31.0 if self.print_mode else 10.5
                 m_rgb = pal['muted']
                 self.pages[number].append(
                     f'q {m_rgb[0]:.3f} {m_rgb[1]:.3f} {m_rgb[2]:.3f} rg BT /F0 6 Tf 1 0 0 1 {cx:.2f} {cy:.2f} Tm ({label}) Tj ET Q'
                 )
             else:
-                p1 = number + 1
-                lx = (63.0 if p1 % 2 else 45.0) if self.print_mode else 54.0
-                rx = (45.0 if p1 % 2 else 63.0) if self.print_mode else 54.0
+                is_recto = (p1 % 2 == 1)
+                lx = (63.0 if is_recto else 45.0) if self.print_mode else 54.0
+                rx = (45.0 if is_recto else 63.0) if self.print_mode else 54.0
                 b_rgb, s_rgb, d_rgb = pal['border_light'], pal['sub_ink'], pal['dark_ink']
                 colophon = 'FYMC PRESS  -  THE BIG MONEY PLAYBOOKS'
                 lw = _width(label, self.fonts[0], 7.6)
+                cw_col = _width(colophon, self.fonts[1], 7.0)
+                ry = 42.0 if self.print_mode else 38.0
+                fy = 31.0 if self.print_mode else 26.5
                 self.pages[number].append(
-                    f'q {b_rgb[0]:.3f} {b_rgb[1]:.3f} {b_rgb[2]:.3f} RG 0.50 w {lx:.2f} 38.00 m {self.w - rx:.2f} 38.00 l S Q'
+                    f'q {b_rgb[0]:.3f} {b_rgb[1]:.3f} {b_rgb[2]:.3f} RG 0.50 w {lx:.2f} {ry:.2f} m {self.w - rx:.2f} {ry:.2f} l S Q'
                 )
-                self.pages[number].append(
-                    f'q {s_rgb[0]:.3f} {s_rgb[1]:.3f} {s_rgb[2]:.3f} rg BT /F1 7.0 Tf 1 0 0 1 {lx:.2f} 26.50 Tm ({colophon}) Tj ET Q'
-                )
-                self.pages[number].append(
-                    f'q {d_rgb[0]:.3f} {d_rgb[1]:.3f} {d_rgb[2]:.3f} rg BT /F0 7.6 Tf 1 0 0 1 {self.w - rx - lw:.2f} 26.50 Tm ({label}) Tj ET Q'
-                )
+                if self.print_mode and not is_recto:
+                    # Verso (even page): folio on outer left; imprint on inner right
+                    self.pages[number].append(
+                        f'q {d_rgb[0]:.3f} {d_rgb[1]:.3f} {d_rgb[2]:.3f} rg BT /F0 7.6 Tf 1 0 0 1 {lx:.2f} {fy:.2f} Tm ({label}) Tj ET Q'
+                    )
+                    self.pages[number].append(
+                        f'q {s_rgb[0]:.3f} {s_rgb[1]:.3f} {s_rgb[2]:.3f} rg BT /F1 7.0 Tf 1 0 0 1 {self.w - rx - cw_col:.2f} {fy:.2f} Tm ({colophon}) Tj ET Q'
+                    )
+                else:
+                    self.pages[number].append(
+                        f'q {s_rgb[0]:.3f} {s_rgb[1]:.3f} {s_rgb[2]:.3f} rg BT /F1 7.0 Tf 1 0 0 1 {lx:.2f} {fy:.2f} Tm ({colophon}) Tj ET Q'
+                    )
+                    self.pages[number].append(
+                        f'q {d_rgb[0]:.3f} {d_rgb[1]:.3f} {d_rgb[2]:.3f} rg BT /F0 7.6 Tf 1 0 0 1 {self.w - rx - lw:.2f} {fy:.2f} Tm ({label}) Tj ET Q'
+                    )
         objects = [b'<< /Type /Catalog /Pages 2 0 R >>', b'']
         objects += [f'<< /Type /Font /Subtype /Type1 /BaseFont /{f} /Encoding /WinAnsiEncoding >>'.encode() for f in self.fonts]
+        # Pre-compute exact object ID of every Page (0..total-1) so internal /Dest & /Outlines resolve in one pass
+        page_obj_ids = []
+        next_obj_id = len(objects) + 1
+        for page_idx in range(total):
+            n_uri = len(self.annots[page_idx]) if page_idx < len(self.annots) else 0
+            n_dst = len([d for d in (self.page_dests[page_idx] if page_idx < len(self.page_dests) else []) if 0 <= d[4] < total])
+            page_obj_ids.append(next_obj_id + n_uri + n_dst)
+            next_obj_id += n_uri + n_dst + 2
+
         kids = []
         for page_idx, commands in enumerate(self.pages):
             page_annots = self.annots[page_idx] if page_idx < len(self.annots) else []
+            page_jumps = [d for d in (self.page_dests[page_idx] if page_idx < len(self.page_dests) else []) if 0 <= d[4] < total]
             annot_refs = []
             for x1, y1, x2, y2, uri in page_annots:
                 safe_uri = ''.join(c for c in _ascii(uri) if 32 <= ord(c) <= 126)
@@ -399,6 +452,14 @@ class _PDF:
                     f'<< /Type /Annot /Subtype /Link /Rect [{x1:.2f} {y1:.2f} {x2:.2f} {y2:.2f}] '
                     f'/Border [0 0 0] /A << /S /URI /URI ({safe_uri}) >> >>'.encode()
                 )
+            for x1, y1, x2, y2, target_idx in page_jumps:
+                annot_id = len(objects) + 1
+                annot_refs.append(f'{annot_id} 0 R')
+                target_pid = page_obj_ids[target_idx]
+                objects.append(
+                    f'<< /Type /Annot /Subtype /Link /Rect [{x1:.2f} {y1:.2f} {x2:.2f} {y2:.2f}] '
+                    f'/Border [0 0 0] /Dest [{target_pid} 0 R /XYZ null null null] >>'.encode()
+                )
             page_id = len(objects) + 1
             kids.append(f'{page_id} 0 R')
             trim = ' /TrimBox [9 9 441 657]' if self.print_mode else ''
@@ -408,6 +469,28 @@ class _PDF:
                             f'/Contents {page_id + 1} 0 R >>').encode())
             stream = '\n'.join(commands).encode('ascii')
             objects.append(f'<< /Length {len(stream)} >>\nstream\n'.encode() + stream + b'\nendstream')
+
+        # Emit interactive PDF /Outlines bookmark hierarchy when outline_items are recorded
+        valid_outlines = [(t, p_1b - 1) for t, p_1b in self.outline_items if str(t).strip() and 1 <= int(p_1b) <= total]
+        if valid_outlines:
+            outlines_root_id = len(objects) + 1
+            first_id = outlines_root_id + 1
+            last_id = outlines_root_id + len(valid_outlines)
+            objects.append(
+                f'<< /Type /Outlines /First {first_id} 0 R /Last {last_id} 0 R /Count {len(valid_outlines)} >>'.encode()
+            )
+            for idx_o, (o_title, t_idx) in enumerate(valid_outlines):
+                item_id = first_id + idx_o
+                safe_ot = ''.join(c for c in _ascii(o_title) if 32 <= ord(c) <= 126)
+                safe_ot = safe_ot.replace('\\', '\\\\').replace('(', '\\(').replace(')', '\\)').replace('!"', '!\\042')
+                prev_part = f' /Prev {item_id - 1} 0 R' if idx_o > 0 else ''
+                next_part = f' /Next {item_id + 1} 0 R' if idx_o < len(valid_outlines) - 1 else ''
+                objects.append(
+                    f'<< /Title ({safe_ot}) /Parent {outlines_root_id} 0 R{prev_part}{next_part} '
+                    f'/Dest [{page_obj_ids[t_idx]} 0 R /XYZ null null null] >>'.encode()
+                )
+            objects[0] = f'<< /Type /Catalog /Pages 2 0 R /Outlines {outlines_root_id} 0 R /PageMode /UseOutlines >>'.encode()
+
         objects[1] = f'<< /Type /Pages /Count {total} /Kids [{" ".join(kids)}] >>'.encode()
         out, offsets = bytearray(b'%PDF-1.4\n%\xe2\xe3\xcf\xd3\n'), [0]
         for index, obj in enumerate(objects, 1):
@@ -959,7 +1042,19 @@ def render_fymc_pdf_bytes(state: dict, concept_id: str = 'concept_a', fmt: str =
             wrap_links_fn=_wrap_with_links,
         )
 
-    # 6. Populate Reserved Fancy TOC Pages with Final Page Numbers
+    # 6. Closing Interior Edition Colophon Page + Populate Reserved TOC & PDF Outlines
+    render_colophon_page(
+        pdf,
+        concept_id=concept_id,
+        fmt=fmt,
+        metadata=metadata,
+        manuscript=manuscript,
+        workbook_data=workbook_data,
+        scorecard=scorecard,
+        is_approved_master=is_approved_master,
+        width_fn=_width,
+        wrap_fn=_wrap,
+    )
     fill_toc_pages(
         pdf,
         toc_pages,
@@ -972,6 +1067,10 @@ def render_fymc_pdf_bytes(state: dict, concept_id: str = 'concept_a', fmt: str =
         width_fn=_width,
         wrap_fn=_wrap,
     )
+    pdf.outline_items = [('Cover', 1), ('Table of Contents', toc_pages[0] + 1)] + [
+        (f"[{it.get('badge', '')}] {it.get('title', '')}".strip(), int(it.get('page', 1)))
+        for it in pdf.toc_items
+    ]
     return pdf.finish()
 
 
@@ -1125,11 +1224,12 @@ def render_fymc_epub_bytes(state: dict, concept_id: str = 'concept_a', _art=None
     else:
         edition = '<p class="imprint-badge">CONCEPT PREVIEW EDITION - AWAITING OWNER DESIGN APPROVAL</p></div>'
     pages = [('cover.xhtml', 'Cover', cover_body + edition)]
-    scorecard_body = (
-        '<header class="ch-banner"><p class="ch-kicker">' + _escape(RATING_SYSTEM_NAME) + '</p>'
-        '<h1>Money-to-Manpower Scorecard</h1></header>'
-        '<img src="images/scorecard.svg" alt="Five-factor Money-to-Manpower Scorecard and three operating scenarios"/>'
-        + _markup(_format_scorecard_for_export(scorecard))
+    scorecard_body = render_epub_scorecard_body(
+        scorecard,
+        RATING_SYSTEM_NAME,
+        _format_scorecard_for_export(scorecard),
+        _escape,
+        _markup,
     )
     pages.append(('scorecard.xhtml', 'Money-to-Manpower Scorecard', scorecard_body))
     toc_entries = [
@@ -1181,8 +1281,12 @@ def render_fymc_epub_bytes(state: dict, concept_id: str = 'concept_a', _art=None
     ncx += '</navMap></ncx>'
     manifest = '<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/><item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/><item id="css" href="styles.css" media-type="text/css"/>'
     spine = ''
-    for index, (name, _, _) in enumerate(pages):
-        manifest += f'<item id="p{index}" href="{name}" media-type="application/xhtml+xml"/>'
+    rendered_xhtml_pages = [(name, label, _xhtml(label, body)) for name, label, body in pages]
+    for index, (name, _, xhtml_doc) in enumerate(rendered_xhtml_pages):
+        doc_root = ET.fromstring(xhtml_doc)
+        has_inline_svg = any(el.tag == '{http://www.w3.org/2000/svg}svg' for el in doc_root.iter())
+        item_props = ' properties="svg"' if has_inline_svg else ''
+        manifest += f'<item id="p{index}" href="{name}" media-type="application/xhtml+xml"{item_props}/>'
         spine += f'<itemref idref="p{index}"/>'
     for index, name in enumerate(art):
         prop = ' properties="cover-image"' if name == 'cover.svg' else ''
@@ -1193,7 +1297,7 @@ def render_fymc_epub_bytes(state: dict, concept_id: str = 'concept_a', _art=None
     files = {'META-INF/container.xml': '<?xml version="1.0"?><container xmlns="urn:oasis:names:tc:opendocument:xmlns:container" version="1.0"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>',
              'OEBPS/content.opf': opf, 'OEBPS/nav.xhtml': nav, 'OEBPS/toc.ncx': ncx,
              'OEBPS/styles.css': build_epub_styles(concept_id)}
-    files.update({'OEBPS/' + name: _xhtml(label, body) for name, label, body in pages})
+    files.update({'OEBPS/' + name: xhtml_doc for name, _, xhtml_doc in rendered_xhtml_pages})
     files.update({'OEBPS/images/' + name: svg for name, svg in art.items()})
     output = io.BytesIO()
     with zipfile.ZipFile(output, 'w', compression=zipfile.ZIP_DEFLATED) as archive:

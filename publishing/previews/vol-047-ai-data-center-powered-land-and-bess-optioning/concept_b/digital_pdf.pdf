@@ -4,7 +4,7 @@
 << /Type /Catalog /Pages 2 0 R /Outlines 792 0 R /PageMode /UseOutlines >>
 endobj
 2 0 obj
-<< /Type /Pages /Count 146 /Kids [6 0 R 16 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R 37 0 R 39 0 R 41 0 R 43 0 R 53 0 R 66 0 R 71 0 R 73 0 R 75 0 R 77 0 R 79 0 R 81 0 R 83 0 R 85 0 R 87 0 R 95 0 R 107 0 R 115 0 R 117 0 R 119 0 R 121 0 R 123 0 R 125 0 R 127 0 R 129 0 R 131 0 R 133 0 R 146 0 R 158 0 R 161 0 R 163 0 R 165 0 R 167 0 R 169 0 R 171 0 R 173 0 R 175 0 R 177 0 R 184 0 R 196 0 R 205 0 R 207 0 R 209 0 R 211 0 R 213 0 R 215 0 R 217 0 R 219 0 R 221 0 R 230 0 R 241 0 R 249 0 R 251 0 R 253 0 R 255 0 R 257 0 R 259 0 R 261 0 R 263 0 R 265 0 R 267 0 R 279 0 R 291 0 R 295 0 R 297 0 R 299 0 R 301 0 R 303 0 R 305 0 R 307 0 R 309 0 R 311 0 R 322 0 R 334 0 R 338 0 R 340 0 R 342 0 R 344 0 R 346 0 R 348 0 R 350 0 R 352 0 R 354 0 R 357 0 R 369 0 R 381 0 R 384 0 R 386 0 R 388 0 R 390 0 R 392 0 R 394 0 R 396 0 R 398 0 R 400 0 R 407 0 R 418 0 R 428 0 R 430 0 R 432 0 R 434 0 R 436 0 R 438 0 R 440 0 R 442 0 R 444 0 R 454 0 R 466 0 R 472 0 R 474 0 R 476 0 R 478 0 R 480 0 R 482 0 R 484 0 R 486 0 R 488 0 R 496 0 R 508 0 R 516 0 R 518 0 R 520 0 R 522 0 R 524 0 R 526 0 R 528 0 R 530 0 R 532 0 R 541 0 R 554 0 R 560 0 R 574 0 R 626 0 R 678 0 R 730 0 R 781 0 R 788 0 R 790 0 R] >>
+<< /Type /Pages /Count 146 /Kids [6 0 R 16 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R 37 0 R 39 0 R 41 0 R 43 0 R 53 0 R 66 0 R 71 0 R 73 0 R 75 0 R 77 0 R 79 0 R 81 0 R 83 0 R 85 0 R 87 0 R 95 0 R 107 0 R 115 0 R 117 0 R 119 0 R 121 0 R 123 0 R 125 0 R 127 0 R 129 0 R 131 0 R 133 0 R 146 0 R 158 0 R 161 0 R 163 0 R 165 0 R 167 0 R 169 0 R 171 0 R 173 0 R 175 0 R 177 0 R 184 0 R 196 0 R 205 0 R 207 0 R 209 0 R 211 0 R 213 0 R 215 0 R 217 0 R 219 0 R 221 0 R 229 0 R 240 0 R 249 0 R 251 0 R 253 0 R 255 0 R 257 0 R 259 0 R 261 0 R 263 0 R 265 0 R 267 0 R 279 0 R 291 0 R 295 0 R 297 0 R 299 0 R 301 0 R 303 0 R 305 0 R 307 0 R 309 0 R 311 0 R 322 0 R 334 0 R 338 0 R 340 0 R 342 0 R 344 0 R 346 0 R 348 0 R 350 0 R 352 0 R 354 0 R 357 0 R 369 0 R 381 0 R 384 0 R 386 0 R 388 0 R 390 0 R 392 0 R 394 0 R 396 0 R 398 0 R 400 0 R 407 0 R 418 0 R 428 0 R 430 0 R 432 0 R 434 0 R 436 0 R 438 0 R 440 0 R 442 0 R 444 0 R 454 0 R 466 0 R 472 0 R 474 0 R 476 0 R 478 0 R 480 0 R 482 0 R 484 0 R 486 0 R 488 0 R 496 0 R 508 0 R 516 0 R 518 0 R 520 0 R 522 0 R 524 0 R 526 0 R 528 0 R 530 0 R 532 0 R 541 0 R 554 0 R 560 0 R 574 0 R 626 0 R 678 0 R 730 0 R 781 0 R 788 0 R 790 0 R] >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
@@ -5604,7 +5604,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [89 0 R 90 0 R 91 0 R 92 0 R 93 0 R 94 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 96 0 R >>
 endobj
 96 0 obj
-<< /Length 8483 >>
+<< /Length 8538 >>
 stream
 q 0.360 0.370 0.420 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 047) Tj ET
@@ -5640,36 +5640,36 @@ q 1.000 0.831 0.000 rg 54.00 607.38 4.00 21.00 re f Q
 q 1.000 0.831 0.000 rg
 BT /F0 7.9 Tf 1 0 0 1 64.00 614.18 Tm (EXHIBIT 02  -  CHART: HORIZONTAL BARS  -  HYPERSCALE LEAD TIMES, BUILDINGS VER) Tj ET
 Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.50 w 63.00 581.38 486.00 16.00 re B Q
+q 1.000 0.831 0.000 rg 63.00 581.38 3.20 16.00 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.4 Tf 1 0 0 1 64.00 585.88 Tm (Building construction) Tj ET
+BT /F0 7.4 Tf 1 0 0 1 70.00 585.88 Tm (01. Building construction) Tj ET
 Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 582.88 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 582.88 294.56 13.00 re f Q
-q 1.000 0.831 0.000 rg 538.00 582.88 4.00 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.60 w 243.44 583.38 m 243.44 595.38 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.50 w 63.00 557.38 486.00 16.00 re B Q
+q 1.000 0.831 0.000 rg 63.00 557.38 3.20 16.00 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.4 Tf 1 0 0 1 64.00 561.88 Tm (Grid gear delivery) Tj ET
+BT /F0 7.4 Tf 1 0 0 1 70.00 561.88 Tm (02. Grid gear delivery) Tj ET
 Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 558.88 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 558.88 253.32 13.00 re f Q
-q 1.000 0.831 0.000 rg 496.76 558.88 4.00 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.60 w 243.44 559.38 m 243.44 571.38 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.50 w 63.00 533.38 486.00 16.00 re B Q
+q 1.000 0.831 0.000 rg 63.00 533.38 3.20 16.00 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.4 Tf 1 0 0 1 64.00 537.88 Tm (Gas turbine wait) Tj ET
+BT /F0 7.4 Tf 1 0 0 1 70.00 537.88 Tm (03. Gas turbine wait) Tj ET
 Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 534.88 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 534.88 212.08 13.00 re f Q
-q 1.000 0.831 0.000 rg 455.52 534.88 4.00 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.60 w 243.44 535.38 m 243.44 547.38 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.50 w 63.00 509.38 486.00 16.00 re B Q
+q 1.000 0.831 0.000 rg 63.00 509.38 3.20 16.00 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.4 Tf 1 0 0 1 64.00 513.88 Tm (Large transformer lead time) Tj ET
+BT /F0 7.4 Tf 1 0 0 1 70.00 513.88 Tm (04. Large transformer lead time) Tj ET
 Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 510.88 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 510.88 170.84 13.00 re f Q
-q 1.000 0.831 0.000 rg 414.28 510.88 4.00 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.60 w 243.44 511.38 m 243.44 523.38 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.50 w 63.00 485.38 486.00 16.00 re B Q
+q 1.000 0.831 0.000 rg 63.00 485.38 3.20 16.00 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.4 Tf 1 0 0 1 64.00 489.88 Tm (Grid connection wait) Tj ET
+BT /F0 7.4 Tf 1 0 0 1 70.00 489.88 Tm (05. Grid connection wait) Tj ET
 Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 486.88 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 486.88 129.61 13.00 re f Q
-q 1.000 0.831 0.000 rg 373.05 486.88 4.00 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.60 w 243.44 487.38 m 243.44 499.38 l S Q
 q 0.360 0.370 0.420 rg
 BT /F1 7.6 Tf 1 0 0 1 64.00 468.38 Tm (Buildings rise faster than the grid, transformers and turbines can arrive) Tj ET
 Q
@@ -8269,7 +8269,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 134 0 R >>
 endobj
 134 0 obj
-<< /Length 8974 >>
+<< /Length 9300 >>
 stream
 q 0.360 0.370 0.420 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 047) Tj ET
@@ -8380,54 +8380,59 @@ q 0.055 0.055 0.068 rg
 BT /F0 7.4 Tf 1 0 0 1 64.00 282.21 Tm (ERCOT large-load requests through 2032) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 279.21 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 279.21 294.56 13.00 re f Q
-q 1.000 0.831 0.000 rg 538.00 279.21 4.00 13.00 re f Q
-q 1.000 1.000 1.000 rg
+q 0.075 0.078 0.098 rg 247.44 279.21 93.22 13.00 re f Q
+q 1.000 0.831 0.000 rg 337.16 279.21 3.50 13.00 re f Q
+q 1.000 0.831 0.000 rg
 BT /F0 7.1 Tf 1 0 0 1 252.44 282.21 Tm (438) Tj ET
 Q
 q 0.055 0.055 0.068 rg
 BT /F0 7.4 Tf 1 0 0 1 64.00 258.21 Tm (Outside TSP letters, contracts or forecasts) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 255.21 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 255.21 147.95 13.00 re f Q
-q 1.000 0.831 0.000 rg 391.39 255.21 4.00 13.00 re f Q
-q 1.000 1.000 1.000 rg
+q 0.075 0.078 0.098 rg 340.66 255.21 46.82 13.00 re f Q
+q 1.000 0.831 0.000 rg 383.98 255.21 3.50 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.75 w 340.66 272.21 m 340.66 268.21 l S Q
+q 1.000 0.831 0.000 rg
 BT /F0 7.1 Tf 1 0 0 1 252.44 258.21 Tm (220) Tj ET
 Q
 q 0.055 0.055 0.068 rg
 BT /F0 7.4 Tf 1 0 0 1 64.00 234.21 Tm (Submitted to forecasters) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 231.21 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 231.21 146.61 13.00 re f Q
-q 1.000 0.831 0.000 rg 390.05 231.21 4.00 13.00 re f Q
-q 1.000 1.000 1.000 rg
+q 0.075 0.078 0.098 rg 387.48 231.21 46.40 13.00 re f Q
+q 1.000 0.831 0.000 rg 430.38 231.21 3.50 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.75 w 387.48 248.21 m 387.48 244.21 l S Q
+q 1.000 0.831 0.000 rg
 BT /F0 7.1 Tf 1 0 0 1 252.44 234.21 Tm (218) Tj ET
 Q
 q 0.055 0.055 0.068 rg
 BT /F0 7.4 Tf 1 0 0 1 64.00 210.21 Tm (Haircut for historical energization delay) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 207.21 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 207.21 47.08 13.00 re f Q
-q 1.000 0.831 0.000 rg 290.52 207.21 4.00 13.00 re f Q
-q 1.000 1.000 1.000 rg
+q 0.075 0.078 0.098 rg 433.88 207.21 14.90 13.00 re f Q
+q 1.000 0.831 0.000 rg 445.28 207.21 3.50 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.75 w 433.88 224.21 m 433.88 220.21 l S Q
+q 0.055 0.055 0.068 rg
 BT /F0 7.1 Tf 1 0 0 1 252.44 210.21 Tm (70) Tj ET
 Q
 q 0.055 0.055 0.068 rg
 BT /F0 7.4 Tf 1 0 0 1 64.00 186.21 Tm (Adjusted large-load forecast, about 2032) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 183.21 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 183.21 99.53 13.00 re f Q
-q 1.000 0.831 0.000 rg 342.97 183.21 4.00 13.00 re f Q
-q 1.000 1.000 1.000 rg
+q 0.075 0.078 0.098 rg 448.78 183.21 31.50 13.00 re f Q
+q 1.000 0.831 0.000 rg 476.78 183.21 3.50 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.75 w 448.78 200.21 m 448.78 196.21 l S Q
+q 1.000 0.831 0.000 rg
 BT /F0 7.1 Tf 1 0 0 1 252.44 186.21 Tm (148) Tj ET
 Q
 q 0.055 0.055 0.068 rg
 BT /F0 7.4 Tf 1 0 0 1 64.00 162.21 Tm (Headline-to-forecast gap) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 159.21 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 159.21 195.03 13.00 re f Q
-q 1.000 0.831 0.000 rg 438.47 159.21 4.00 13.00 re f Q
-q 1.000 1.000 1.000 rg
+q 0.075 0.078 0.098 rg 480.28 159.21 61.72 13.00 re f Q
+q 1.000 0.831 0.000 rg 538.50 159.21 3.50 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.75 w 480.28 176.21 m 480.28 172.21 l S Q
+q 1.000 0.831 0.000 rg
 BT /F0 7.1 Tf 1 0 0 1 252.44 162.21 Tm (290) Tj ET
 Q
 q 0.360 0.370 0.420 rg
@@ -11131,7 +11136,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [179 0 R 180 0 R 181 0 R 182 0 R 183 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 185 0 R >>
 endobj
 185 0 obj
-<< /Length 8412 >>
+<< /Length 8456 >>
 stream
 q 0.360 0.370 0.420 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 047) Tj ET
@@ -11188,30 +11193,30 @@ q 1.000 0.831 0.000 rg 54.00 521.76 4.00 21.00 re f Q
 q 1.000 0.831 0.000 rg
 BT /F0 7.9 Tf 1 0 0 1 64.00 528.56 Tm (EXHIBIT 04  -  CHART: STACKED COMPARISON  -  INTERCONNECTION COST PER KW ACROS) Tj ET
 Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.50 w 63.00 495.76 486.00 16.00 re B Q
+q 1.000 0.831 0.000 rg 63.00 495.76 3.20 16.00 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.4 Tf 1 0 0 1 64.00 500.26 Tm (PJM cost, median to 90th percentile) Tj ET
+BT /F0 7.4 Tf 1 0 0 1 70.00 500.26 Tm (01. PJM cost, median to 90th percentile) Tj ET
 Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 497.26 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 497.26 294.56 13.00 re f Q
-q 1.000 0.831 0.000 rg 538.00 497.26 4.00 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.60 w 243.44 497.76 m 243.44 509.76 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.50 w 63.00 471.76 486.00 16.00 re B Q
+q 1.000 0.831 0.000 rg 63.00 471.76 3.20 16.00 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.4 Tf 1 0 0 1 64.00 476.26 Tm (Kill-risk flag line) Tj ET
+BT /F0 7.4 Tf 1 0 0 1 70.00 476.26 Tm (02. Kill-risk flag line) Tj ET
 Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 473.26 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 473.26 253.32 13.00 re f Q
-q 1.000 0.831 0.000 rg 496.76 473.26 4.00 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.60 w 243.44 473.76 m 243.44 485.76 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.50 w 63.00 447.76 486.00 16.00 re B Q
+q 1.000 0.831 0.000 rg 63.00 447.76 3.20 16.00 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.4 Tf 1 0 0 1 64.00 452.26 Tm (ISO-NE transitional cluster allocation) Tj ET
+BT /F0 7.4 Tf 1 0 0 1 70.00 452.26 Tm (03. ISO-NE transitional cluster allocation) Tj ET
 Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 449.26 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 449.26 212.08 13.00 re f Q
-q 1.000 0.831 0.000 rg 455.52 449.26 4.00 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.60 w 243.44 449.76 m 243.44 461.76 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.50 w 63.00 423.76 486.00 16.00 re B Q
+q 1.000 0.831 0.000 rg 63.00 423.76 3.20 16.00 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.4 Tf 1 0 0 1 64.00 428.26 Tm (Install cost reference) Tj ET
+BT /F0 7.4 Tf 1 0 0 1 70.00 428.26 Tm (04. Install cost reference) Tj ET
 Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 425.26 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 425.26 170.84 13.00 re f Q
-q 1.000 0.831 0.000 rg 414.28 425.26 4.00 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.60 w 243.44 425.76 m 243.44 437.76 l S Q
 q 0.360 0.370 0.420 rg
 BT /F1 7.6 Tf 1 0 0 1 64.00 406.76 Tm (Cost follows impact, not MW, and your costs are coupled to your neighbors) Tj ET
 Q
@@ -13851,31 +13856,28 @@ q 0.055 0.055 0.068 rg BT /F0 7.6 Tf 1 0 0 1 505.20 26.50 Tm (Page 57 of 146) Tj
 endstream
 endobj
 223 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 453.62 202.39 467.12] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=CDd-hsI3tKQ&t=254s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 441.62 202.39 455.12] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=CDd-hsI3tKQ&t=254s) >> >>
 endobj
 224 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 397.25 202.39 410.75] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=DzkVggOvJGs&t=192s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 385.25 202.39 398.75] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=DzkVggOvJGs&t=192s) >> >>
 endobj
 225 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 340.88 202.39 354.38] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=sxulqIJRZrM&t=111s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 328.88 202.39 342.38] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=sxulqIJRZrM&t=111s) >> >>
 endobj
 226 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 284.52 202.39 298.02] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Br7K7fGD4uk&t=205s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 272.52 202.39 286.02] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Br7K7fGD4uk&t=205s) >> >>
 endobj
 227 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 216.35 202.39 229.85] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=T_Y5rMNtBVs&t=43s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 204.35 202.39 217.85] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=T_Y5rMNtBVs&t=43s) >> >>
 endobj
 228 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 148.19 202.39 161.69] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=T_Y5rMNtBVs&t=123s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 136.19 202.39 149.69] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=T_Y5rMNtBVs&t=123s) >> >>
 endobj
 229 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 80.02 202.39 93.52] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=ulpPgF6UT1E&t=23s) >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [223 0 R 224 0 R 225 0 R 226 0 R 227 0 R 228 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 230 0 R >>
 endobj
 230 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [223 0 R 224 0 R 225 0 R 226 0 R 227 0 R 228 0 R 229 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 231 0 R >>
-endobj
-231 0 obj
-<< /Length 8876 >>
+<< /Length 8472 >>
 stream
 q 0.360 0.370 0.420 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 047) Tj ET
@@ -13902,7 +13904,7 @@ Q
 q 0.090 0.090 0.110 rg
 BT /F1 9.3 Tf 1 0 0 1 69.00 660.92 Tm (percent of estimated network upgrade costs [The Pharos Project - Br7K7fGD4uk @ 00:05:30].) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.70 w 54.00 518.40 504.00 123.00 re B Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.70 w 54.00 506.40 504.00 135.00 re B Q
 q 0.075 0.078 0.098 rg 54.00 620.40 504.00 21.00 re f Q
 q 1.000 0.831 0.000 rg 54.00 620.40 4.00 21.00 re f Q
 q 1.000 0.831 0.000 rg
@@ -13912,178 +13914,170 @@ q 0.075 0.078 0.098 rg 1.000 0.831 0.000 RG 0.85 w 176.00 592.40 260.00 22.00 re
 q 1.000 0.831 0.000 rg
 BT /F0 7.5 Tf 1 0 0 1 289.95 599.60 Tm (STAGE 1) Tj ET
 Q
-q 0.831 0.686 0.216 RG 1.00 w 306.00 592.40 m 306.00 584.40 l S Q
-q 0.831 0.686 0.216 RG 1.00 w 141.67 584.40 m 470.33 584.40 l S Q
-q 0.831 0.686 0.216 RG 1.00 w 141.67 584.40 m 141.67 576.40 l S Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.60 w 63.00 538.40 157.33 38.00 re B Q
-q 1.000 0.831 0.000 rg 63.00 574.00 157.33 2.40 re f Q
+q 0.831 0.686 0.216 RG 1.00 w 306.00 592.40 m 306.00 585.40 l S Q
+q 0.831 0.686 0.216 RG 1.00 w 141.67 585.40 m 470.33 585.40 l S Q
+q 0.831 0.686 0.216 RG 1.00 w 141.67 585.40 m 141.67 578.40 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.60 w 63.00 540.40 157.33 38.00 re B Q
+q 1.000 0.831 0.000 rg 63.00 576.00 157.33 2.40 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.2 Tf 1 0 0 1 67.50 565.40 Tm (STAGE 2) Tj ET
+BT /F0 7.2 Tf 1 0 0 1 67.50 567.40 Tm (STAGE 2) Tj ET
 Q
-q 0.831 0.686 0.216 RG 1.00 w 306.00 584.40 m 306.00 576.40 l S Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.60 w 227.33 538.40 157.33 38.00 re B Q
-q 1.000 0.831 0.000 rg 227.33 574.00 157.33 2.40 re f Q
+q 0.831 0.686 0.216 RG 1.00 w 306.00 585.40 m 306.00 578.40 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.60 w 227.33 540.40 157.33 38.00 re B Q
+q 1.000 0.831 0.000 rg 227.33 576.00 157.33 2.40 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.2 Tf 1 0 0 1 231.83 565.40 Tm (STAGE 3) Tj ET
+BT /F0 7.2 Tf 1 0 0 1 231.83 567.40 Tm (STAGE 3) Tj ET
 Q
-q 0.831 0.686 0.216 RG 1.00 w 470.33 584.40 m 470.33 576.40 l S Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.60 w 391.67 538.40 157.33 38.00 re B Q
-q 1.000 0.831 0.000 rg 391.67 574.00 157.33 2.40 re f Q
+q 0.831 0.686 0.216 RG 1.00 w 470.33 585.40 m 470.33 578.40 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.60 w 391.67 540.40 157.33 38.00 re B Q
+q 1.000 0.831 0.000 rg 391.67 576.00 157.33 2.40 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.2 Tf 1 0 0 1 396.17 565.40 Tm (STAGE 4) Tj ET
+BT /F0 7.2 Tf 1 0 0 1 396.17 567.40 Tm (STAGE 4) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 7.6 Tf 1 0 0 1 64.00 527.40 Tm (The plug, not the panel or the chip, sets the clock) Tj ET
+BT /F1 7.6 Tf 1 0 0 1 64.00 515.40 Tm (The plug, not the panel or the chip, sets the clock) Tj ET
 Q
-q 0.075 0.078 0.098 rg 54.00 503.90 504.00 16.00 re f Q
-q 1.000 0.831 0.000 rg 54.00 503.90 3.50 16.00 re f Q
+q 0.075 0.078 0.098 rg 54.00 491.90 504.00 16.00 re f Q
+q 1.000 0.831 0.000 rg 54.00 491.90 3.50 16.00 re f Q
 q 1.000 0.831 0.000 rg
-BT /F0 7.8 Tf 1 0 0 1 63.00 508.60 Tm (PRACTITIONER & STATUTORY SOURCE REGISTER) Tj ET
+BT /F0 7.8 Tf 1 0 0 1 63.00 496.60 Tm (PRACTITIONER & STATUTORY SOURCE REGISTER) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 486.40 Tm ([01] - "Wattlore - One solar farm was handed a $598 million bill to plug in [00:04:14]" - [00:04:14]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 474.40 Tm ([01] - "Wattlore - One solar farm was handed a $598 million bill to plug in [00:04:14]" - [00:04:14]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 473.81 Tm (Primary practitioner testimony on network upgrade cost per kilowatt, restudy cascades, and Order 2023 penalties.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 461.81 Tm (Primary practitioner testimony on network upgrade cost per kilowatt, restudy cascades, and Order 2023 penalties.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 453.62 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 453.62 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 441.62 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 441.62 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 457.42 Tm (Watch Verified Clip @ 00:04:14 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 445.42 Tm (Watch Verified Clip @ 00:04:14 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 441.12 Tm ([02] - "US Energy Weekly - A 5-Year Wait to Connect? ERCOT Queue Explained | US Energy ESSENTIALS [00:03:12]" -) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 429.12 Tm ([02] - "US Energy Weekly - A 5-Year Wait to Connect? ERCOT Queue Explained | US Energy ESSENTIALS [00:03:12]" -) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 430.03 Tm ([00:03:12]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 418.03 Tm ([00:03:12]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 417.44 Tm (Primary practitioner testimony on ERCOT sequential studies, security posting, and connect-and-manage curtailment.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 405.44 Tm (Primary practitioner testimony on ERCOT sequential studies, security posting, and connect-and-manage curtailment.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 397.25 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 397.25 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 385.25 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 385.25 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 401.05 Tm (Watch Verified Clip @ 00:03:12 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 389.05 Tm (Watch Verified Clip @ 00:03:12 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 384.75 Tm ([03] - "US Energy Weekly - Why No Capacity Market? ERCOT Market Explained | US Energy ESSENTIALS [00:01:51]" -) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 372.75 Tm ([03] - "US Energy Weekly - Why No Capacity Market? ERCOT Market Explained | US Energy ESSENTIALS [00:01:51]" -) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 373.66 Tm ([00:01:51]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 361.66 Tm ([00:01:51]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 361.08 Tm (Primary practitioner testimony on energy-only scarcity pricing, the Uri retail bankruptcies, and the ORDC.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 349.08 Tm (Primary practitioner testimony on energy-only scarcity pricing, the Uri retail bankruptcies, and the ORDC.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 340.88 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 340.88 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 328.88 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 328.88 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 344.68 Tm (Watch Verified Clip @ 00:01:51 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 332.68 Tm (Watch Verified Clip @ 00:01:51 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 328.38 Tm ([04] - "The Pharos Project - Waiting for Power Why New Electricity Gets Stuck Before It Reaches the Grid [00:03:25]" -) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 316.38 Tm ([04] - "The Pharos Project - Waiting for Power Why New Electricity Gets Stuck Before It Reaches the Grid [00:03:25]" -) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 317.30 Tm ([00:03:25]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 305.30 Tm ([00:03:25]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 304.71 Tm (Primary practitioner testimony on regional upgrade cost allocation, withdrawal rates, and the PJM fast track.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 292.71 Tm (Primary practitioner testimony on regional upgrade cost allocation, withdrawal rates, and the PJM fast track.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 284.52 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 284.52 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 272.52 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 272.52 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 288.32 Tm (Watch Verified Clip @ 00:03:25 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 276.32 Tm (Watch Verified Clip @ 00:03:25 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 272.02 Tm ([05] - Avangrid Renewables - "PJM Interconnection: U.S. Energy Markets" - [T_Y5rMNtBVs @ 00:00:43]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 260.02 Tm ([05] - Avangrid Renewables - "PJM Interconnection: U.S. Energy Markets" - [T_Y5rMNtBVs @ 00:00:43]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 259.43 Tm (For the less sophisticated and experienced developers, this balkanization is an obstacle to business, as each project from California to) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 247.43 Tm (For the less sophisticated and experienced developers, this balkanization is an obstacle to business, as each project from California to) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 248.74 Tm (New England, from North Dakota to Texas, requires a unique assessment of rules and regulations to operate successfully.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 236.74 Tm (New England, from North Dakota to Texas, requires a unique assessment of rules and regulations to operate successfully.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 236.54 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 224.54 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 216.35 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 216.35 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 204.35 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 204.35 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 220.15 Tm (Watch Verified Clip @ 00:00:43 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 208.15 Tm (Watch Verified Clip @ 00:00:43 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 203.85 Tm ([06] - Avangrid Renewables - "PJM Interconnection: U.S. Energy Markets" - [T_Y5rMNtBVs @ 00:02:03]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 191.85 Tm ([06] - Avangrid Renewables - "PJM Interconnection: U.S. Energy Markets" - [T_Y5rMNtBVs @ 00:02:03]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 191.26 Tm (Organized competitive markets operated by independent system operators or regional transmission organizations are generally more) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 179.26 Tm (Organized competitive markets operated by independent system operators or regional transmission organizations are generally more) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 180.57 Tm (attractive to renewable power developers.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 168.57 Tm (attractive to renewable power developers.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 168.38 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 156.38 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 148.19 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 148.19 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 136.19 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 136.19 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 151.99 Tm (Watch Verified Clip @ 00:02:03 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 139.99 Tm (Watch Verified Clip @ 00:02:03 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 135.69 Tm ([07] - pjminterconnection - "Markets In A Minute: A Brief Overview of PJM Markets" - [ulpPgF6UT1E @ 00:00:23]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 123.69 Tm ([07] - pjminterconnection - "Markets In A Minute: A Brief Overview of PJM Markets" - [ulpPgF6UT1E @ 00:00:23]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 123.10 Tm (PJM's capacity market provides longer-term reliability by securing enough power to meet the needs of electricity consumers three years) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 111.10 Tm (PJM's capacity market provides longer-term reliability by securing enough power to meet the needs of electricity consumers three years) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 112.41 Tm (in the future.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 100.41 Tm (in the future.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 100.22 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
-Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 80.02 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 80.02 2.80 13.50 re f Q
-q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 83.82 Tm (Watch Verified Clip @ 00:00:23 ->) Tj ET
-Q
-q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 67.52 Tm ([08] - Infrastructure explained - "Every US Power Grid Explained" - [Cym8njcfsfQ @ 00:08:46]) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 88.22 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
 Q
 q 0.820 0.830 0.860 RG 0.50 w 54.00 38.00 m 558.00 38.00 l S Q
 q 0.360 0.370 0.420 rg BT /F1 7.0 Tf 1 0 0 1 54.00 26.50 Tm (FYMC PRESS  -  THE BIG MONEY PLAYBOOKS) Tj ET Q
 q 0.055 0.055 0.068 rg BT /F0 7.6 Tf 1 0 0 1 505.20 26.50 Tm (Page 58 of 146) Tj ET Q
 endstream
 endobj
+231 0 obj
+<< /Type /Annot /Subtype /Link /Rect [68.00 710.00 202.39 723.50] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=ulpPgF6UT1E&t=23s) >> >>
+endobj
 232 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 674.92 202.39 688.42] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Cym8njcfsfQ&t=526s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 641.84 202.39 655.34] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Cym8njcfsfQ&t=526s) >> >>
 endobj
 233 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 606.76 202.39 620.26] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Cym8njcfsfQ&t=469s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 573.67 202.39 587.17] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Cym8njcfsfQ&t=469s) >> >>
 endobj
 234 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 538.60 202.39 552.10] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=dYvEG3uQzsQ&t=175s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 505.51 202.39 519.01] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=dYvEG3uQzsQ&t=175s) >> >>
 endobj
 235 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 470.43 202.39 483.93] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=OIAK1RATT9M&t=126s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 437.34 202.39 450.84] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=OIAK1RATT9M&t=126s) >> >>
 endobj
 236 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 391.18 202.39 404.68] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=DzkVggOvJGs&t=192s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 358.09 202.39 371.59] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=DzkVggOvJGs&t=192s) >> >>
 endobj
 237 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 311.93 202.39 325.43] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=DzkVggOvJGs&t=295s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 278.84 202.39 292.34] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=DzkVggOvJGs&t=295s) >> >>
 endobj
 238 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 232.68 202.39 246.18] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=ijPF1Cwm0wA&t=110s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 199.59 202.39 213.09] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=ijPF1Cwm0wA&t=110s) >> >>
 endobj
 239 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 153.42 202.39 166.92] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=AgfRaZtdbh8&t=82s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 120.34 202.39 133.84] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=AgfRaZtdbh8&t=82s) >> >>
 endobj
 240 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 74.17 202.39 87.67] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=sxulqIJRZrM&t=61s) >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [231 0 R 232 0 R 233 0 R 234 0 R 235 0 R 236 0 R 237 0 R 238 0 R 239 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 241 0 R >>
 endobj
 241 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [232 0 R 233 0 R 234 0 R 235 0 R 236 0 R 237 0 R 238 0 R 239 0 R 240 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 242 0 R >>
-endobj
-242 0 obj
-<< /Length 8737 >>
+<< /Length 8782 >>
 stream
 q 0.360 0.370 0.420 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 047) Tj ET
@@ -14093,199 +14087,202 @@ BT /F0 7.2 Tf 1 0 0 1 433.16 757.00 Tm (Ch. 05 - Grid Operators, Wholesale...) T
 Q
 q 0.820 0.830 0.860 RG 0.60 w 54.00 749.00 m 558.00 749.00 l S Q
 q 1.000 0.831 0.000 rg 54.00 748.20 30.00 1.80 re f Q
-q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 718.00 Tm (High voltage transformers, the critical equipment that steps power up for long-distance transmission, take 12 to 18 months to) Tj ET
-Q
-q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 707.31 Tm (manufacture and can't be quickly replaced.) Tj ET
-Q
-q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 695.12 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
-Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 674.92 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 674.92 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 710.00 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 710.00 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 678.72 Tm (Watch Verified Clip @ 00:08:46 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 713.80 Tm (Watch Verified Clip @ 00:00:23 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 662.42 Tm ([09] - Infrastructure explained - "Every US Power Grid Explained" - [Cym8njcfsfQ @ 00:07:49]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 697.50 Tm ([08] - Infrastructure explained - "Every US Power Grid Explained" - [Cym8njcfsfQ @ 00:08:46]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 649.84 Tm (This older model has advantages, stability and long-term planning, and it has disadvantages too: less price competition, slower) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 684.91 Tm (High voltage transformers, the critical equipment that steps power up for long-distance transmission, take 12 to 18 months to) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 639.14 Tm (integration of new energy sources, and a grid that is less interconnected with its neighbors.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 674.22 Tm (manufacture and can't be quickly replaced.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 626.95 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 662.03 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 606.76 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 606.76 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 641.84 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 641.84 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 610.56 Tm (Watch Verified Clip @ 00:07:49 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 645.64 Tm (Watch Verified Clip @ 00:08:46 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 594.26 Tm ([10] - CME Group - "Understanding Basics of the Power Market" - [dYvEG3uQzsQ @ 00:02:55]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 629.34 Tm ([09] - Infrastructure explained - "Every US Power Grid Explained" - [Cym8njcfsfQ @ 00:07:49]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 581.67 Tm (This market incentivizes long term capital investment in generation resources, and revenues are paid to the capacity providers) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 616.75 Tm (This older model has advantages, stability and long-term planning, and it has disadvantages too: less price competition, slower) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 570.98 Tm (regardless of whether energy is produced or not.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 606.06 Tm (integration of new energy sources, and a grid that is less interconnected with its neighbors.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 558.79 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 593.86 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 538.60 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 538.60 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 573.67 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 573.67 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 542.40 Tm (Watch Verified Clip @ 00:02:55 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 577.47 Tm (Watch Verified Clip @ 00:07:49 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 526.10 Tm ([11] - Modo Energy - "Megawatts \(MW\) vs. megawatt hours \(MWh\): what's the difference?" - [OIAK1RATT9M @ 00:02:06]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 561.17 Tm ([10] - CME Group - "Understanding Basics of the Power Market" - [dYvEG3uQzsQ @ 00:02:55]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 513.51 Tm (10 megawatt refers to the rated power of the site, the highest rate at which the battery can import or export electrical energy, and 20) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 548.58 Tm (This market incentivizes long term capital investment in generation resources, and revenues are paid to the capacity providers) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 502.82 Tm (megawatt hours refer to the amount of energy the battery can store.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 537.89 Tm (regardless of whether energy is produced or not.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 490.62 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 525.70 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 470.43 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 470.43 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 505.51 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 505.51 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 474.23 Tm (Watch Verified Clip @ 00:02:06 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 509.31 Tm (Watch Verified Clip @ 00:02:55 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 457.93 Tm ([12] - US Energy Weekly - "A 5-Year Wait to Connect? ERCOT Queue Explained | US Energy ESSENTIALS" - [DzkVggOvJGs @) Tj ET
-Q
-q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 446.84 Tm (00:03:12]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 493.01 Tm ([11] - Modo Energy - "Megawatts \(MW\) vs. megawatt hours \(MWh\): what's the difference?" - [OIAK1RATT9M @ 00:02:06]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 434.26 Tm (ERCOT studies first, then sets the deposit amount; once the study lands, you post security to move forward, and if you can't, you're out) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 480.42 Tm (10 megawatt refers to the rated power of the site, the highest rate at which the battery can import or export electrical energy, and 20) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 423.56 Tm (of the line.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 469.73 Tm (megawatt hours refer to the amount of energy the battery can store.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 411.37 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 457.54 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 391.18 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 391.18 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 437.34 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 437.34 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 394.98 Tm (Watch Verified Clip @ 00:03:12 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 441.14 Tm (Watch Verified Clip @ 00:02:06 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 378.68 Tm ([13] - US Energy Weekly - "A 5-Year Wait to Connect? ERCOT Queue Explained | US Energy ESSENTIALS" - [DzkVggOvJGs @) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 424.84 Tm ([12] - US Energy Weekly - "A 5-Year Wait to Connect? ERCOT Queue Explained | US Energy ESSENTIALS" - [DzkVggOvJGs @) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 367.59 Tm (00:04:55]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 413.76 Tm (00:03:12]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 355.00 Tm (ERCOT leans toward letting projects connect and managing congestion operationally; connection may be fast, but your output can be) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 401.17 Tm (ERCOT studies first, then sets the deposit amount; once the study lands, you post security to move forward, and if you can't, you're out) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 344.31 Tm (curtailed when the wires are full, and that hits revenue directly.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 390.48 Tm (of the line.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 332.12 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 378.28 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 311.93 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 311.93 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 358.09 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 358.09 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 315.73 Tm (Watch Verified Clip @ 00:04:55 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 361.89 Tm (Watch Verified Clip @ 00:03:12 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 299.43 Tm ([14] - Modo Energy - "Understanding the Basics of the Power System \(The Energy Academy: ERCOT - E1\)" - [ijPF1Cwm0wA @) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 345.59 Tm ([13] - US Energy Weekly - "A 5-Year Wait to Connect? ERCOT Queue Explained | US Energy ESSENTIALS" - [DzkVggOvJGs @) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 288.34 Tm (00:01:50]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 334.50 Tm (00:04:55]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 275.75 Tm (ERCOT has no synchronous AC ties to the Eastern and Western interconnections, so it is overseen by the Public Utility Commission of) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 321.92 Tm (ERCOT leans toward letting projects connect and managing congestion operationally; connection may be fast, but your output can be) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 265.06 Tm (Texas, which has final say on changes to ERCOT's rules and protocols.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 311.22 Tm (curtailed when the wires are full, and that hits revenue directly.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 252.87 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 299.03 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 232.68 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 232.68 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 278.84 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 278.84 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 236.48 Tm (Watch Verified Clip @ 00:01:50 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 282.64 Tm (Watch Verified Clip @ 00:04:55 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 220.18 Tm ([15] - Keentel Engineering - "ERCOT Explained: How the Texas Power Grid Actually Works \(LMP, SCED & Markets\)" -) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 266.34 Tm ([14] - Modo Energy - "Understanding the Basics of the Power System \(The Energy Academy: ERCOT - E1\)" - [ijPF1Cwm0wA @) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 209.09 Tm ([AgfRaZtdbh8 @ 00:01:22]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 255.25 Tm (00:01:50]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 196.50 Tm (The price is made up of three components: system lambda, a congestion component that adjusts for transmission bottlenecks, and a) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 242.66 Tm (ERCOT has no synchronous AC ties to the Eastern and Western interconnections, so it is overseen by the Public Utility Commission of) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 185.81 Tm (price adder that kicks in when reserves get tight.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 231.97 Tm (Texas, which has final say on changes to ERCOT's rules and protocols.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 173.62 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 219.78 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 153.42 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 153.42 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 199.59 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 199.59 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 157.22 Tm (Watch Verified Clip @ 00:01:22 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 203.39 Tm (Watch Verified Clip @ 00:01:50 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 140.92 Tm ([16] - US Energy Weekly - "Why No Capacity Market? ERCOT Market Explained | US Energy ESSENTIALS" - [sxulqIJRZrM @) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 187.09 Tm ([15] - Keentel Engineering - "ERCOT Explained: How the Texas Power Grid Actually Works \(LMP, SCED & Markets\)" -) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 129.84 Tm (00:01:01]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 176.00 Tm ([AgfRaZtdbh8 @ 00:01:22]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 117.25 Tm (Texas generators earn money only when they actually produce electricity, and a study of 2019 found that simple-cycle gas peakers) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 163.41 Tm (The price is made up of three components: system lambda, a congestion component that adjusts for transmission bottlenecks, and a) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 106.56 Tm (earned about ninety percent of their real-time market value in just one percent of the hours that year.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 152.72 Tm (price adder that kicks in when reserves get tight.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 94.36 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 140.53 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 74.17 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 74.17 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 120.34 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 120.34 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 77.97 Tm (Watch Verified Clip @ 00:01:01 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 124.14 Tm (Watch Verified Clip @ 00:01:22 ->) Tj ET
+Q
+q 0.055 0.055 0.068 rg
+BT /F0 8.4 Tf 1 0 0 1 54.00 107.84 Tm ([16] - US Energy Weekly - "Why No Capacity Market? ERCOT Market Explained | US Energy ESSENTIALS" - [sxulqIJRZrM @) Tj ET
+Q
+q 0.055 0.055 0.068 rg
+BT /F0 8.4 Tf 1 0 0 1 54.00 96.75 Tm (00:01:01]) Tj ET
+Q
+q 0.360 0.370 0.420 rg
+BT /F1 8.1 Tf 1 0 0 1 68.00 84.16 Tm (Texas generators earn money only when they actually produce electricity, and a study of 2019 found that simple-cycle gas peakers) Tj ET
+Q
+q 0.360 0.370 0.420 rg
+BT /F1 8.1 Tf 1 0 0 1 68.00 73.47 Tm (earned about ninety percent of their real-time market value in just one percent of the hours that year.) Tj ET
 Q
 q 0.820 0.830 0.860 RG 0.50 w 54.00 38.00 m 558.00 38.00 l S Q
 q 0.360 0.370 0.420 rg BT /F1 7.0 Tf 1 0 0 1 54.00 26.50 Tm (FYMC PRESS  -  THE BIG MONEY PLAYBOOKS) Tj ET Q
 q 0.055 0.055 0.068 rg BT /F0 7.6 Tf 1 0 0 1 505.20 26.50 Tm (Page 59 of 146) Tj ET Q
 endstream
 endobj
+242 0 obj
+<< /Type /Annot /Subtype /Link /Rect [68.00 697.81 202.39 711.31] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=sxulqIJRZrM&t=61s) >> >>
+endobj
 243 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 661.94 202.39 675.44] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=sxulqIJRZrM&t=111s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 629.25 202.39 642.75] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=sxulqIJRZrM&t=111s) >> >>
 endobj
 244 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 593.38 202.39 606.88] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=xZ1P-4F8Jf8&t=23s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 560.69 202.39 574.19] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=xZ1P-4F8Jf8&t=23s) >> >>
 endobj
 245 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 525.22 202.39 538.72] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=v5uOMJOzPbk&t=295s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 492.52 202.39 506.02] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=v5uOMJOzPbk&t=295s) >> >>
 endobj
 246 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 445.96 202.39 459.46] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Br7K7fGD4uk&t=205s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 413.27 202.39 426.77] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Br7K7fGD4uk&t=205s) >> >>
 endobj
 247 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 388.49 202.39 401.99] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=CDd-hsI3tKQ&t=254s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 355.80 202.39 369.30] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=CDd-hsI3tKQ&t=254s) >> >>
 endobj
 248 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 309.24 202.39 322.74] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=m0yVO4ZOmdc&t=121s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 276.55 202.39 290.05] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=m0yVO4ZOmdc&t=121s) >> >>
 endobj
 249 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [243 0 R 244 0 R 245 0 R 246 0 R 247 0 R 248 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 250 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [242 0 R 243 0 R 244 0 R 245 0 R 246 0 R 247 0 R 248 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 250 0 R >>
 endobj
 250 0 obj
-<< /Length 5688 >>
+<< /Length 6051 >>
 stream
 q 0.360 0.370 0.420 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 047) Tj ET
@@ -14295,110 +14292,118 @@ BT /F0 7.2 Tf 1 0 0 1 433.16 757.00 Tm (Ch. 05 - Grid Operators, Wholesale...) T
 Q
 q 0.820 0.830 0.860 RG 0.60 w 54.00 749.00 m 558.00 749.00 l S Q
 q 1.000 0.831 0.000 rg 54.00 748.20 30.00 1.80 re f Q
-q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 718.00 Tm ([17] - US Energy Weekly - "Why No Capacity Market? ERCOT Market Explained | US Energy ESSENTIALS" - [sxulqIJRZrM @) Tj ET
-Q
-q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 706.91 Tm (00:01:51]) Tj ET
-Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 694.32 Tm (Retail providers were buying power at nine thousand dollars a megawatt-hour and selling it to customers at around ninety dollars.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 718.00 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
 Q
-q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 682.13 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
-Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 661.94 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 661.94 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 697.81 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 697.81 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 665.74 Tm (Watch Verified Clip @ 00:01:51 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 701.61 Tm (Watch Verified Clip @ 00:01:01 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 649.44 Tm ([18] - Modo Energy - "Price formation in ERCOT - System Lambda \(The Energy Academy: ERCOT - E5\)" - [xZ1P-4F8Jf8 @) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 685.31 Tm ([17] - US Energy Weekly - "Why No Capacity Market? ERCOT Market Explained | US Energy ESSENTIALS" - [sxulqIJRZrM @) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 638.35 Tm (00:00:23]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 674.22 Tm (00:01:51]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 625.76 Tm (As of early 2024, there are around 17,000 nodes in ERCOT, and just under 900 of these have a unique LMP.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 661.63 Tm (Retail providers were buying power at nine thousand dollars a megawatt-hour and selling it to customers at around ninety dollars.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 613.57 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 649.44 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 593.38 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 593.38 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 629.25 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 629.25 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 597.18 Tm (Watch Verified Clip @ 00:00:23 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 633.05 Tm (Watch Verified Clip @ 00:01:51 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 580.88 Tm ([19] - THE PHYSICAL LAYER - "The 5-Year Queue Behind Your Chatbot" - [v5uOMJOzPbk @ 00:04:55]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 616.75 Tm ([18] - Modo Energy - "Price formation in ERCOT - System Lambda \(The Energy Academy: ERCOT - E5\)" - [xZ1P-4F8Jf8 @) Tj ET
+Q
+q 0.055 0.055 0.068 rg
+BT /F0 8.4 Tf 1 0 0 1 54.00 605.66 Tm (00:00:23]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 568.29 Tm (Never add up queue capacity and call it future supply; it is a pipeline with a very high dropout rate, not a warehouse waiting to be) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 593.07 Tm (As of early 2024, there are around 17,000 nodes in ERCOT, and just under 900 of these have a unique LMP.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 557.60 Tm (switched on.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 580.88 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
 Q
-q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 545.41 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
-Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 525.22 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 525.22 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 560.69 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 560.69 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 529.02 Tm (Watch Verified Clip @ 00:04:55 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 564.49 Tm (Watch Verified Clip @ 00:00:23 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 512.72 Tm ([20] - The Pharos Project - "Waiting for Power Why New Electricity Gets Stuck Before It Reaches the Grid" - [Br7K7fGD4uk @) Tj ET
-Q
-q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 501.63 Tm (00:03:25]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 548.19 Tm ([19] - THE PHYSICAL LAYER - "The 5-Year Queue Behind Your Chatbot" - [v5uOMJOzPbk @ 00:04:55]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 489.04 Tm (In MISO, PJM, ISO New England, the New York ISO, and the Southwest Power Pool, the generator pays for network upgrades, while in) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 535.60 Tm (Never add up queue capacity and call it future supply; it is a pipeline with a very high dropout rate, not a warehouse waiting to be) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 478.35 Tm (Texas, under a connect and manage approach, generators do not pay for network upgrades.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 524.91 Tm (switched on.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 466.16 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 512.72 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 445.96 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 445.96 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 492.52 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 492.52 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 449.76 Tm (Watch Verified Clip @ 00:03:25 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 496.32 Tm (Watch Verified Clip @ 00:04:55 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 433.46 Tm ([21] - Wattlore - "One solar farm was handed a $598 million bill to plug in" - [CDd-hsI3tKQ @ 00:04:14]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 480.02 Tm ([20] - The Pharos Project - "Waiting for Power Why New Electricity Gets Stuck Before It Reaches the Grid" - [Br7K7fGD4uk @) Tj ET
+Q
+q 0.055 0.055 0.068 rg
+BT /F0 8.4 Tf 1 0 0 1 54.00 468.94 Tm (00:03:25]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 420.88 Tm (Split the bill over the farm's size and it comes to more than eleven thousand dollars for every kilowatt.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 456.35 Tm (In MISO, PJM, ISO New England, the New York ISO, and the Southwest Power Pool, the generator pays for network upgrades, while in) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 408.68 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 445.66 Tm (Texas, under a connect and manage approach, generators do not pay for network upgrades.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 388.49 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 388.49 2.80 13.50 re f Q
+q 0.360 0.370 0.420 rg
+BT /F1 8.1 Tf 1 0 0 1 68.00 433.46 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
+Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 413.27 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 413.27 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 392.29 Tm (Watch Verified Clip @ 00:04:14 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 417.07 Tm (Watch Verified Clip @ 00:03:25 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 375.99 Tm ([22] - learnBESS - "How Battery Storage Makes Money in EU Electricity Markets - BESS Explained" - [m0yVO4ZOmdc @) Tj ET
-Q
-q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 364.90 Tm (00:02:01]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 400.77 Tm ([21] - Wattlore - "One solar farm was handed a $598 million bill to plug in" - [CDd-hsI3tKQ @ 00:04:14]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 352.32 Tm (A single stream rarely justifies the investment on its own; arbitrage, balancing, and capacity are stacked, and the RTM provider is the) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 388.18 Tm (Split the bill over the farm's size and it comes to more than eleven thousand dollars for every kilowatt.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 341.62 Tm (one that executes it.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 375.99 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
 Q
-q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 329.43 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
-Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 309.24 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 309.24 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 355.80 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 355.80 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 313.04 Tm (Watch Verified Clip @ 00:02:01 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 359.60 Tm (Watch Verified Clip @ 00:04:14 ->) Tj ET
+Q
+q 0.055 0.055 0.068 rg
+BT /F0 8.4 Tf 1 0 0 1 54.00 343.30 Tm ([22] - learnBESS - "How Battery Storage Makes Money in EU Electricity Markets - BESS Explained" - [m0yVO4ZOmdc @) Tj ET
+Q
+q 0.055 0.055 0.068 rg
+BT /F0 8.4 Tf 1 0 0 1 54.00 332.21 Tm (00:02:01]) Tj ET
+Q
+q 0.360 0.370 0.420 rg
+BT /F1 8.1 Tf 1 0 0 1 68.00 319.62 Tm (A single stream rarely justifies the investment on its own; arbitrage, balancing, and capacity are stacked, and the RTM provider is the) Tj ET
+Q
+q 0.360 0.370 0.420 rg
+BT /F1 8.1 Tf 1 0 0 1 68.00 308.93 Tm (one that executes it.) Tj ET
+Q
+q 0.360 0.370 0.420 rg
+BT /F1 8.1 Tf 1 0 0 1 68.00 296.74 Tm (Verbatim practitioner testimony from Chapter Q5.) Tj ET
+Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 276.55 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 276.55 2.80 13.50 re f Q
+q 0.080 0.280 0.560 rg
+BT /F0 7.6 Tf 1 0 0 1 74.50 280.35 Tm (Watch Verified Clip @ 00:02:01 ->) Tj ET
 Q
 q 0.820 0.830 0.860 RG 0.50 w 54.00 38.00 m 558.00 38.00 l S Q
 q 0.360 0.370 0.420 rg BT /F1 7.0 Tf 1 0 0 1 54.00 26.50 Tm (FYMC PRESS  -  THE BIG MONEY PLAYBOOKS) Tj ET Q
@@ -22101,7 +22106,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [356 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 358 0 R >>
 endobj
 358 0 obj
-<< /Length 8578 >>
+<< /Length 8633 >>
 stream
 q 0.360 0.370 0.420 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 047) Tj ET
@@ -22202,36 +22207,36 @@ q 1.000 0.831 0.000 rg 54.00 329.10 4.00 21.00 re f Q
 q 1.000 0.831 0.000 rg
 BT /F0 7.9 Tf 1 0 0 1 64.00 335.90 Tm (EXHIBIT 08  -  CHART: HORIZONTAL BARS  -  HYPERSCALE LEAD TIMES, BUILDINGS VER) Tj ET
 Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.50 w 63.00 303.10 486.00 16.00 re B Q
+q 1.000 0.831 0.000 rg 63.00 303.10 3.20 16.00 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.4 Tf 1 0 0 1 64.00 307.60 Tm (Building construction) Tj ET
+BT /F0 7.4 Tf 1 0 0 1 70.00 307.60 Tm (01. Building construction) Tj ET
 Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 304.60 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 304.60 294.56 13.00 re f Q
-q 1.000 0.831 0.000 rg 538.00 304.60 4.00 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.60 w 243.44 305.10 m 243.44 317.10 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.50 w 63.00 279.10 486.00 16.00 re B Q
+q 1.000 0.831 0.000 rg 63.00 279.10 3.20 16.00 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.4 Tf 1 0 0 1 64.00 283.60 Tm (Grid gear delivery) Tj ET
+BT /F0 7.4 Tf 1 0 0 1 70.00 283.60 Tm (02. Grid gear delivery) Tj ET
 Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 280.60 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 280.60 253.32 13.00 re f Q
-q 1.000 0.831 0.000 rg 496.76 280.60 4.00 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.60 w 243.44 281.10 m 243.44 293.10 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.50 w 63.00 255.10 486.00 16.00 re B Q
+q 1.000 0.831 0.000 rg 63.00 255.10 3.20 16.00 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.4 Tf 1 0 0 1 64.00 259.60 Tm (Gas turbine wait) Tj ET
+BT /F0 7.4 Tf 1 0 0 1 70.00 259.60 Tm (03. Gas turbine wait) Tj ET
 Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 256.60 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 256.60 212.08 13.00 re f Q
-q 1.000 0.831 0.000 rg 455.52 256.60 4.00 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.60 w 243.44 257.10 m 243.44 269.10 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.50 w 63.00 231.10 486.00 16.00 re B Q
+q 1.000 0.831 0.000 rg 63.00 231.10 3.20 16.00 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.4 Tf 1 0 0 1 64.00 235.60 Tm (Large transformer lead time) Tj ET
+BT /F0 7.4 Tf 1 0 0 1 70.00 235.60 Tm (04. Large transformer lead time) Tj ET
 Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 232.60 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 232.60 170.84 13.00 re f Q
-q 1.000 0.831 0.000 rg 414.28 232.60 4.00 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.60 w 243.44 233.10 m 243.44 245.10 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.50 w 63.00 207.10 486.00 16.00 re B Q
+q 1.000 0.831 0.000 rg 63.00 207.10 3.20 16.00 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.4 Tf 1 0 0 1 64.00 211.60 Tm (Grid connection wait) Tj ET
+BT /F0 7.4 Tf 1 0 0 1 70.00 211.60 Tm (05. Grid connection wait) Tj ET
 Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.45 w 247.44 208.60 294.56 13.00 re B Q
-q 0.075 0.078 0.098 rg 247.44 208.60 129.61 13.00 re f Q
-q 1.000 0.831 0.000 rg 373.05 208.60 4.00 13.00 re f Q
+q 0.831 0.686 0.216 RG 0.60 w 243.44 209.10 m 243.44 221.10 l S Q
 q 0.360 0.370 0.420 rg
 BT /F1 7.6 Tf 1 0 0 1 64.00 190.10 Tm (Buildings rise faster than the grid, transformers and turbines can arrive) Tj ET
 Q
@@ -24859,25 +24864,25 @@ q 0.055 0.055 0.068 rg BT /F0 7.6 Tf 1 0 0 1 500.97 26.50 Tm (Page 103 of 146) T
 endstream
 endobj
 402 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 346.22 202.39 359.72] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=7tln9f5Ak7M&t=468s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 334.22 202.39 347.72] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=7tln9f5Ak7M&t=468s) >> >>
 endobj
 403 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 289.85 202.39 303.35] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=HhLc8bnBSIo&t=1394s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 277.85 202.39 291.35] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=HhLc8bnBSIo&t=1394s) >> >>
 endobj
 404 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 233.48 202.39 246.98] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Bg-6ClEVMSU&t=654s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 221.48 202.39 234.98] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Bg-6ClEVMSU&t=654s) >> >>
 endobj
 405 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 177.12 202.39 190.62] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=5K3HSEyhIng&t=3778s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 165.12 202.39 178.62] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=5K3HSEyhIng&t=3778s) >> >>
 endobj
 406 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 97.86 202.39 111.36] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=HhLc8bnBSIo&t=598s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 85.86 202.39 99.36] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=HhLc8bnBSIo&t=598s) >> >>
 endobj
 407 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [402 0 R 403 0 R 404 0 R 405 0 R 406 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 408 0 R >>
 endobj
 408 0 obj
-<< /Length 8852 >>
+<< /Length 8769 >>
 stream
 q 0.360 0.370 0.420 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 047) Tj ET
@@ -24925,7 +24930,7 @@ Q
 q 0.090 0.090 0.110 rg
 BT /F1 9.3 Tf 1 0 0 1 69.00 575.30 Tm (delay commercial operation by months [Keentel Engineering - M2z-pv6j-N4 @ 00:07:55].) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.70 w 54.00 432.78 504.00 123.00 re B Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.70 w 54.00 420.78 504.00 135.00 re B Q
 q 0.075 0.078 0.098 rg 54.00 534.78 504.00 21.00 re f Q
 q 1.000 0.831 0.000 rg 54.00 534.78 4.00 21.00 re f Q
 q 1.000 0.831 0.000 rg
@@ -24935,118 +24940,115 @@ q 0.075 0.078 0.098 rg 1.000 0.831 0.000 RG 0.85 w 176.00 506.78 260.00 22.00 re
 q 1.000 0.831 0.000 rg
 BT /F0 7.5 Tf 1 0 0 1 289.95 513.98 Tm (STAGE 1) Tj ET
 Q
-q 0.831 0.686 0.216 RG 1.00 w 306.00 506.78 m 306.00 498.78 l S Q
-q 0.831 0.686 0.216 RG 1.00 w 141.67 498.78 m 470.33 498.78 l S Q
-q 0.831 0.686 0.216 RG 1.00 w 141.67 498.78 m 141.67 490.78 l S Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.60 w 63.00 452.78 157.33 38.00 re B Q
-q 1.000 0.831 0.000 rg 63.00 488.38 157.33 2.40 re f Q
+q 0.831 0.686 0.216 RG 1.00 w 306.00 506.78 m 306.00 499.78 l S Q
+q 0.831 0.686 0.216 RG 1.00 w 141.67 499.78 m 470.33 499.78 l S Q
+q 0.831 0.686 0.216 RG 1.00 w 141.67 499.78 m 141.67 492.78 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.60 w 63.00 454.78 157.33 38.00 re B Q
+q 1.000 0.831 0.000 rg 63.00 490.38 157.33 2.40 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.2 Tf 1 0 0 1 67.50 479.78 Tm (STAGE 2) Tj ET
+BT /F0 7.2 Tf 1 0 0 1 67.50 481.78 Tm (STAGE 2) Tj ET
 Q
-q 0.831 0.686 0.216 RG 1.00 w 306.00 498.78 m 306.00 490.78 l S Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.60 w 227.33 452.78 157.33 38.00 re B Q
-q 1.000 0.831 0.000 rg 227.33 488.38 157.33 2.40 re f Q
+q 0.831 0.686 0.216 RG 1.00 w 306.00 499.78 m 306.00 492.78 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.60 w 227.33 454.78 157.33 38.00 re B Q
+q 1.000 0.831 0.000 rg 227.33 490.38 157.33 2.40 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.2 Tf 1 0 0 1 231.83 479.78 Tm (STAGE 3) Tj ET
+BT /F0 7.2 Tf 1 0 0 1 231.83 481.78 Tm (STAGE 3) Tj ET
 Q
-q 0.831 0.686 0.216 RG 1.00 w 470.33 498.78 m 470.33 490.78 l S Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.60 w 391.67 452.78 157.33 38.00 re B Q
-q 1.000 0.831 0.000 rg 391.67 488.38 157.33 2.40 re f Q
+q 0.831 0.686 0.216 RG 1.00 w 470.33 499.78 m 470.33 492.78 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.60 w 391.67 454.78 157.33 38.00 re B Q
+q 1.000 0.831 0.000 rg 391.67 490.38 157.33 2.40 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.2 Tf 1 0 0 1 396.17 479.78 Tm (STAGE 4) Tj ET
+BT /F0 7.2 Tf 1 0 0 1 396.17 481.78 Tm (STAGE 4) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 7.6 Tf 1 0 0 1 64.00 441.78 Tm (The plug, not the panel or the chip, sets the clock) Tj ET
+BT /F1 7.6 Tf 1 0 0 1 64.00 429.78 Tm (The plug, not the panel or the chip, sets the clock) Tj ET
 Q
-q 0.075 0.078 0.098 rg 54.00 418.28 504.00 16.00 re f Q
-q 1.000 0.831 0.000 rg 54.00 418.28 3.50 16.00 re f Q
+q 0.075 0.078 0.098 rg 54.00 406.28 504.00 16.00 re f Q
+q 1.000 0.831 0.000 rg 54.00 406.28 3.50 16.00 re f Q
 q 1.000 0.831 0.000 rg
-BT /F0 7.8 Tf 1 0 0 1 63.00 422.98 Tm (PRACTITIONER & STATUTORY SOURCE REGISTER) Tj ET
+BT /F0 7.8 Tf 1 0 0 1 63.00 410.98 Tm (PRACTITIONER & STATUTORY SOURCE REGISTER) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 400.78 Tm ([01] - "Power System Operation Slides - BESS Operational Projects Worldwide | Grid Scale Utility BESS Overview | Europe's) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 388.78 Tm ([01] - "Power System Operation Slides - BESS Operational Projects Worldwide | Grid Scale Utility BESS Overview | Europe's) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 389.69 Tm (Largest BESS [00:07:48]" - [00:07:48]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 377.69 Tm (Largest BESS [00:07:48]" - [00:07:48]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 377.10 Tm (Primary practitioner testimony on BESS failure root causes, Moss Landing water ingress, unescalated insulation alarms and) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 365.10 Tm (Primary practitioner testimony on BESS failure root causes, Moss Landing water ingress, unescalated insulation alarms and) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 366.41 Tm (commissioning-phase incidents.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 354.41 Tm (commissioning-phase incidents.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 346.22 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 346.22 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 334.22 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 334.22 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 350.02 Tm (Watch Verified Clip @ 00:07:48 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 338.02 Tm (Watch Verified Clip @ 00:07:48 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 333.72 Tm ([02] - "Energy Institute, University of Texas at Austin - Insights on Battery Energy Storage Systems \(BESS\) [00:23:14]" -) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 321.72 Tm ([02] - "Energy Institute, University of Texas at Austin - Insights on Battery Energy Storage Systems \(BESS\) [00:23:14]" -) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 322.63 Tm ([00:23:14]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 310.63 Tm ([00:23:14]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 310.04 Tm (Primary practitioner testimony on power-versus-capacity pricing, LTO versus LFP economics and data-center GPU load smoothing.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 298.04 Tm (Primary practitioner testimony on power-versus-capacity pricing, LTO versus LFP economics and data-center GPU load smoothing.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 289.85 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 289.85 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 277.85 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 277.85 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 293.65 Tm (Watch Verified Clip @ 00:23:14 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 281.65 Tm (Watch Verified Clip @ 00:23:14 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 277.35 Tm ([03] - "Gaurav J - TheElectricalGuy - BESS Explained by a Manufacturer: Applications, Lifecycle & Industry Trends [00:10:54]") Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 265.35 Tm ([03] - "Gaurav J - TheElectricalGuy - BESS Explained by a Manufacturer: Applications, Lifecycle & Industry Trends [00:10:54]") Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 266.26 Tm (- [00:10:54]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 254.26 Tm (- [00:10:54]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 253.68 Tm (Primary practitioner testimony on application-specific EMS, PCS and thermal design and the cell damage from abrupt cycling.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 241.68 Tm (Primary practitioner testimony on application-specific EMS, PCS and thermal design and the cell damage from abrupt cycling.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 233.48 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 233.48 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 221.48 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 221.48 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 237.28 Tm (Watch Verified Clip @ 00:10:54 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 225.28 Tm (Watch Verified Clip @ 00:10:54 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 220.98 Tm ([04] - "Inel Institute of Technology - FREE VIRTUAL MASTERCLASS: Applied case study of designing a Battery Energy) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 208.98 Tm ([04] - "Inel Institute of Technology - FREE VIRTUAL MASTERCLASS: Applied case study of designing a Battery Energy) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 209.90 Tm (Storage System \(BESS\) [01:02:58]" - [01:02:58]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 197.90 Tm (Storage System \(BESS\) [01:02:58]" - [01:02:58]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 197.31 Tm (Primary practitioner testimony on turnkey versus multi-vendor BESS procurement, derating, fuse sizing and transformer requirements.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 185.31 Tm (Primary practitioner testimony on turnkey versus multi-vendor BESS procurement, derating, fuse sizing and transformer requirements.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 177.12 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 177.12 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 165.12 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 165.12 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 180.92 Tm (Watch Verified Clip @ 01:02:58 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 168.92 Tm (Watch Verified Clip @ 01:02:58 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 164.62 Tm ([05] - Energy Institute, University of Texas at Austin - "Insights on Battery Energy Storage Systems \(BESS\)" - [HhLc8bnBSIo) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 152.62 Tm ([05] - Energy Institute, University of Texas at Austin - "Insights on Battery Energy Storage Systems \(BESS\)" - [HhLc8bnBSIo) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 153.53 Tm (@ 00:09:58]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 141.53 Tm (@ 00:09:58]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 140.94 Tm (That could be 700 MW difference, and in a very short period of time you might see a load shed in the neighborhood of 500-600 MW of) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 128.94 Tm (That could be 700 MW difference, and in a very short period of time you might see a load shed in the neighborhood of 500-600 MW of) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 130.25 Tm (power, and the grid just cannot support that type of variability.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 118.25 Tm (power, and the grid just cannot support that type of variability.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 118.06 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 106.06 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 97.86 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 97.86 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 85.86 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 85.86 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 101.66 Tm (Watch Verified Clip @ 00:09:58 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 89.66 Tm (Watch Verified Clip @ 00:09:58 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 85.36 Tm ([06] - Energy Institute, University of Texas at Austin - "Insights on Battery Energy Storage Systems \(BESS\)" - [HhLc8bnBSIo) Tj ET
-Q
-q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 74.28 Tm (@ 00:23:14]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 73.36 Tm ([06] - Energy Institute, University of Texas at Austin - "Insights on Battery Energy Storage Systems \(BESS\)" - [HhLc8bnBSIo) Tj ET
 Q
 q 0.820 0.830 0.860 RG 0.50 w 54.00 38.00 m 558.00 38.00 l S Q
 q 0.360 0.370 0.420 rg BT /F1 7.0 Tf 1 0 0 1 54.00 26.50 Tm (FYMC PRESS  -  THE BIG MONEY PLAYBOOKS) Tj ET Q
@@ -25054,37 +25056,37 @@ q 0.055 0.055 0.068 rg BT /F0 7.6 Tf 1 0 0 1 500.97 26.50 Tm (Page 104 of 146) T
 endstream
 endobj
 409 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 674.92 202.39 688.42] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=HhLc8bnBSIo&t=1394s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 662.34 202.39 675.84] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=HhLc8bnBSIo&t=1394s) >> >>
 endobj
 410 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 595.67 202.39 609.17] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=5K3HSEyhIng&t=3778s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 583.08 202.39 596.58] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=5K3HSEyhIng&t=3778s) >> >>
 endobj
 411 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 527.11 202.39 540.61] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=5K3HSEyhIng&t=3610s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 514.52 202.39 528.02] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=5K3HSEyhIng&t=3610s) >> >>
 endobj
 412 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 458.55 202.39 472.05] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=RRbdgfTqeTA&t=196s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 445.96 202.39 459.46] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=RRbdgfTqeTA&t=196s) >> >>
 endobj
 413 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 389.99 202.39 403.49] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Wc1MU3K4OEc&t=253s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 377.40 202.39 390.90] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Wc1MU3K4OEc&t=253s) >> >>
 endobj
 414 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 321.43 202.39 334.93] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=H7C34V05QQw&t=147s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 308.84 202.39 322.34] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=H7C34V05QQw&t=147s) >> >>
 endobj
 415 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 242.18 202.39 255.68] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Xys0DmLCtVk&t=128s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 229.59 202.39 243.09] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Xys0DmLCtVk&t=128s) >> >>
 endobj
 416 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 173.62 202.39 187.12] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=KpCBra3viO8&t=34s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 161.03 202.39 174.53] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=KpCBra3viO8&t=34s) >> >>
 endobj
 417 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 105.06 202.39 118.56] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=M2z-pv6j-N4&t=496s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 92.47 202.39 105.97] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=M2z-pv6j-N4&t=496s) >> >>
 endobj
 418 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [409 0 R 410 0 R 411 0 R 412 0 R 413 0 R 414 0 R 415 0 R 416 0 R 417 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 419 0 R >>
 endobj
 419 0 obj
-<< /Length 8776 >>
+<< /Length 8692 >>
 stream
 q 0.360 0.370 0.420 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 047) Tj ET
@@ -25094,170 +25096,170 @@ BT /F0 7.2 Tf 1 0 0 1 405.17 757.00 Tm (Ch. 09 - BESS Fundamentals: Components..
 Q
 q 0.820 0.830 0.860 RG 0.60 w 54.00 749.00 m 558.00 749.00 l S Q
 q 1.000 0.831 0.000 rg 54.00 748.20 30.00 1.80 re f Q
-q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 718.00 Tm (A Tesla Megapack is right around $550 a kilowatt, 270 or so dollars a kilowatt hour; my system, I'm about $3,500 a kilowatt hour, but I'm) Tj ET
+q 0.055 0.055 0.068 rg
+BT /F0 8.4 Tf 1 0 0 1 54.00 718.00 Tm (@ 00:23:14]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 707.31 Tm (down at $600 a kilowatt.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 705.41 Tm (A Tesla Megapack is right around $550 a kilowatt, 270 or so dollars a kilowatt hour; my system, I'm about $3,500 a kilowatt hour, but I'm) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 695.12 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 694.72 Tm (down at $600 a kilowatt.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 674.92 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 674.92 2.80 13.50 re f Q
+q 0.360 0.370 0.420 rg
+BT /F1 8.1 Tf 1 0 0 1 68.00 682.53 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 662.34 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 662.34 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 678.72 Tm (Watch Verified Clip @ 00:23:14 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 666.14 Tm (Watch Verified Clip @ 00:23:14 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 662.42 Tm ([07] - Inel Institute of Technology - "FREE VIRTUAL MASTERCLASS: Applied case study of designing a Battery Energy) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 649.84 Tm ([07] - Inel Institute of Technology - "FREE VIRTUAL MASTERCLASS: Applied case study of designing a Battery Energy) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 651.34 Tm (Storage System \(BESS\)" - [5K3HSEyhIng @ 01:02:58]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 638.75 Tm (Storage System \(BESS\)" - [5K3HSEyhIng @ 01:02:58]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 638.75 Tm (Whenever I go with the turnkey solution it costed me a lot, but whenever I go for integrated solution, I select the PCS from a different) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 626.16 Tm (Whenever I go with the turnkey solution it costed me a lot, but whenever I go for integrated solution, I select the PCS from a different) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 628.06 Tm (vendor, I select the battery from a different vendor.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 615.47 Tm (vendor, I select the battery from a different vendor.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 615.86 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 603.28 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 595.67 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 595.67 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 583.08 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 583.08 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 599.47 Tm (Watch Verified Clip @ 01:02:58 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 586.88 Tm (Watch Verified Clip @ 01:02:58 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 583.17 Tm ([08] - Inel Institute of Technology - "FREE VIRTUAL MASTERCLASS: Applied case study of designing a Battery Energy) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 570.58 Tm ([08] - Inel Institute of Technology - "FREE VIRTUAL MASTERCLASS: Applied case study of designing a Battery Energy) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 572.08 Tm (Storage System \(BESS\)" - [5K3HSEyhIng @ 01:00:10]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 559.50 Tm (Storage System \(BESS\)" - [5K3HSEyhIng @ 01:00:10]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 559.50 Tm (For the fuse protection usually 1.25, means we use 25% additional, the 25% oversized protection.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 546.91 Tm (For the fuse protection usually 1.25, means we use 25% additional, the 25% oversized protection.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 547.30 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 534.72 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 527.11 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 527.11 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 514.52 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 514.52 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 530.91 Tm (Watch Verified Clip @ 01:00:10 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 518.32 Tm (Watch Verified Clip @ 01:00:10 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 514.61 Tm ([09] - Cummins - "Cummins Power Generation Battery Energy Storage Systems \(BESS\) launch unveil" - [RRbdgfTqeTA @) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 502.02 Tm ([09] - Cummins - "Cummins Power Generation Battery Energy Storage Systems \(BESS\) launch unveil" - [RRbdgfTqeTA @) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 503.52 Tm (00:03:16]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 490.94 Tm (00:03:16]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 490.94 Tm (Our system is designed with 0.5C rate or 2-hour charge discharge rate to meet the demands of wide range of applications.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 478.35 Tm (Our system is designed with 0.5C rate or 2-hour charge discharge rate to meet the demands of wide range of applications.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 478.74 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 466.16 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 458.55 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 458.55 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 445.96 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 445.96 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 462.35 Tm (Watch Verified Clip @ 00:03:16 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 449.76 Tm (Watch Verified Clip @ 00:03:16 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 446.05 Tm ([10] - Learn Solar & BESS - "Battery Energy Storage System \(BESS\) Explained | Complete Beginner to Expert Guide \(2026\)" -) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 433.46 Tm ([10] - Learn Solar & BESS - "Battery Energy Storage System \(BESS\) Explained | Complete Beginner to Expert Guide \(2026\)" -) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 434.96 Tm ([Wc1MU3K4OEc @ 00:04:13]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 422.38 Tm ([Wc1MU3K4OEc @ 00:04:13]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 422.38 Tm (It absolutely dominates the market, making up over 80% of new utility-scale projects.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 409.79 Tm (It absolutely dominates the market, making up over 80% of new utility-scale projects.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 410.18 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 397.60 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 389.99 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 389.99 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 377.40 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 377.40 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 393.79 Tm (Watch Verified Clip @ 00:04:13 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 381.20 Tm (Watch Verified Clip @ 00:04:13 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 377.49 Tm ([11] - BESS Engineer - "BESS MV Skid Explained: PCS, Transformer, Switchgear & Cost Breakdown" - [H7C34V05QQw @) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 364.90 Tm ([11] - BESS Engineer - "BESS MV Skid Explained: PCS, Transformer, Switchgear & Cost Breakdown" - [H7C34V05QQw @) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 366.40 Tm (00:02:27]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 353.82 Tm (00:02:27]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 353.82 Tm (The inverters, the PCS, represents roughly like 40 to 50% of the skid cost; that's the most expensive equipment.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 341.23 Tm (The inverters, the PCS, represents roughly like 40 to 50% of the skid cost; that's the most expensive equipment.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 341.62 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 329.04 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 321.43 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 321.43 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 308.84 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 308.84 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 325.23 Tm (Watch Verified Clip @ 00:02:27 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 312.64 Tm (Watch Verified Clip @ 00:02:27 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 308.93 Tm ([12] - Power System Operation Slides - "BESS Operational Projects Worldwide | Grid Scale Utility BESS Overview | Europe's) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 296.34 Tm ([12] - Power System Operation Slides - "BESS Operational Projects Worldwide | Grid Scale Utility BESS Overview | Europe's) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 297.84 Tm (Largest BESS" - [Xys0DmLCtVk @ 00:02:08]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 285.26 Tm (Largest BESS" - [Xys0DmLCtVk @ 00:02:08]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 285.26 Tm (Integration, assembly, and construction emerges as the most common root cause of BESS failures, accounting for approximately 65% of) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 272.67 Tm (Integration, assembly, and construction emerges as the most common root cause of BESS failures, accounting for approximately 65% of) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 274.56 Tm (all identified faults.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 261.98 Tm (all identified faults.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 262.37 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 249.78 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 242.18 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 242.18 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 229.59 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 229.59 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 245.98 Tm (Watch Verified Clip @ 00:02:08 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 233.39 Tm (Watch Verified Clip @ 00:02:08 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 229.68 Tm ([13] - HeatSpring - "Inside AC Block Architecture: A Technical Walkthrough of Utility-Scale Energy Storage Systems Design" -) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 217.09 Tm ([13] - HeatSpring - "Inside AC Block Architecture: A Technical Walkthrough of Utility-Scale Energy Storage Systems Design" -) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 218.59 Tm ([KpCBra3viO8 @ 00:00:34]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 206.00 Tm ([KpCBra3viO8 @ 00:00:34]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 206.00 Tm (This AC block is made up of four energy storage containers, and in this case each of these has five megawatt hours of energy storage.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 193.42 Tm (This AC block is made up of four energy storage containers, and in this case each of these has five megawatt hours of energy storage.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 193.81 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 181.22 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 173.62 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 173.62 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 161.03 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 161.03 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 177.42 Tm (Watch Verified Clip @ 00:00:34 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 164.83 Tm (Watch Verified Clip @ 00:00:34 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 161.12 Tm ([14] - Keentel Engineering - "Inside a Battery Energy Storage System \(BESS\): Components Explained | BMS, PCS, EMS &) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 148.53 Tm ([14] - Keentel Engineering - "Inside a Battery Energy Storage System \(BESS\): Components Explained | BMS, PCS, EMS &) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 150.03 Tm (More" - [M2z-pv6j-N4 @ 00:08:16]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 137.44 Tm (More" - [M2z-pv6j-N4 @ 00:08:16]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 137.44 Tm (Because every step depends on accurate engineering models, errors introduced early can delay commercial operation by months.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 124.86 Tm (Because every step depends on accurate engineering models, errors introduced early can delay commercial operation by months.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 125.25 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 112.66 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 105.06 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 105.06 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 92.47 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 92.47 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 108.86 Tm (Watch Verified Clip @ 00:08:16 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 96.27 Tm (Watch Verified Clip @ 00:08:16 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 92.56 Tm ([15] - Moxa - "Decoding BESS: What is Battery Energy Storage Systems | Moxa" - [NqAAt_iYj9w @ 00:00:19]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 79.97 Tm ([15] - Moxa - "Decoding BESS: What is Battery Energy Storage Systems | Moxa" - [NqAAt_iYj9w @ 00:00:19]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 79.97 Tm (Energy storage systems for the power grid can be broadly classified into two categories: grid connected services, often referred to as) Tj ET
-Q
-q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 69.28 Tm (front of the meter, and customer centric energy applications, mostly called behind the meter.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 67.38 Tm (Energy storage systems for the power grid can be broadly classified into two categories: grid connected services, often referred to as) Tj ET
 Q
 q 0.820 0.830 0.860 RG 0.50 w 54.00 38.00 m 558.00 38.00 l S Q
 q 0.360 0.370 0.420 rg BT /F1 7.0 Tf 1 0 0 1 54.00 26.50 Tm (FYMC PRESS  -  THE BIG MONEY PLAYBOOKS) Tj ET Q
@@ -25265,34 +25267,34 @@ q 0.055 0.055 0.068 rg BT /F0 7.6 Tf 1 0 0 1 500.97 26.50 Tm (Page 105 of 146) T
 endstream
 endobj
 420 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 697.81 202.39 711.31] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=NqAAt_iYj9w&t=19s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 685.62 202.39 699.12] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=NqAAt_iYj9w&t=19s) >> >>
 endobj
 421 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 640.34 202.39 653.84] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=7n-ba9KN-Uc&t=176s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 628.14 202.39 641.64] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=7n-ba9KN-Uc&t=176s) >> >>
 endobj
 422 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 571.78 202.39 585.28] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=zphURkyhD-c&t=306s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 559.58 202.39 573.08] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=zphURkyhD-c&t=306s) >> >>
 endobj
 423 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 503.22 202.39 516.72] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Bg-6ClEVMSU&t=654s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 491.02 202.39 504.52] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Bg-6ClEVMSU&t=654s) >> >>
 endobj
 424 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 423.96 202.39 437.46] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Bg-6ClEVMSU&t=2162s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 411.77 202.39 425.27] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Bg-6ClEVMSU&t=2162s) >> >>
 endobj
 425 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 344.71 202.39 358.21] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=7tln9f5Ak7M&t=468s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 332.52 202.39 346.02] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=7tln9f5Ak7M&t=468s) >> >>
 endobj
 426 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 276.15 202.39 289.65] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=7tln9f5Ak7M&t=505s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 263.96 202.39 277.46] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=7tln9f5Ak7M&t=505s) >> >>
 endobj
 427 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 196.90 202.39 210.40] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=NZa3fz23P5Q&t=266s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 184.71 202.39 198.21] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=NZa3fz23P5Q&t=266s) >> >>
 endobj
 428 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [420 0 R 421 0 R 422 0 R 423 0 R 424 0 R 425 0 R 426 0 R 427 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 429 0 R >>
 endobj
 429 0 obj
-<< /Length 7047 >>
+<< /Length 7212 >>
 stream
 q 0.360 0.370 0.420 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 047) Tj ET
@@ -25303,137 +25305,140 @@ Q
 q 0.820 0.830 0.860 RG 0.60 w 54.00 749.00 m 558.00 749.00 l S Q
 q 1.000 0.831 0.000 rg 54.00 748.20 30.00 1.80 re f Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 718.00 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 718.00 Tm (front of the meter, and customer centric energy applications, mostly called behind the meter.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 697.81 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 697.81 2.80 13.50 re f Q
+q 0.360 0.370 0.420 rg
+BT /F1 8.1 Tf 1 0 0 1 68.00 705.81 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 685.62 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 685.62 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 701.61 Tm (Watch Verified Clip @ 00:00:19 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 689.42 Tm (Watch Verified Clip @ 00:00:19 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 685.31 Tm ([16] - Owl WiS - "Battery Energy Storage System | BESS Explained" - [7n-ba9KN-Uc @ 00:02:56]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 673.12 Tm ([16] - Owl WiS - "Battery Energy Storage System | BESS Explained" - [7n-ba9KN-Uc @ 00:02:56]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 672.72 Tm (It uses real-time data like weather, energy prices, and load demand to decide when to charge, discharge, or send power back to the grid.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 660.53 Tm (It uses real-time data like weather, energy prices, and load demand to decide when to charge, discharge, or send power back to the grid.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 660.53 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 648.34 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 640.34 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 640.34 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 628.14 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 628.14 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 644.14 Tm (Watch Verified Clip @ 00:02:56 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 631.94 Tm (Watch Verified Clip @ 00:02:56 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 627.84 Tm ([17] - Gaurav J - TheElectricalGuy - "BESS Components Explained: Every Part You Need to Know!\042 - [zphURkyhD-c @) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 615.64 Tm ([17] - Gaurav J - TheElectricalGuy - "BESS Components Explained: Every Part You Need to Know!\042 - [zphURkyhD-c @) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 616.75 Tm (00:05:06]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 604.56 Tm (00:05:06]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 604.16 Tm (For example, a 480 volt BESS might require transformation to 11 kV or 33 kV for grid connection.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 591.97 Tm (For example, a 480 volt BESS might require transformation to 11 kV or 33 kV for grid connection.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 591.97 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 579.78 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 571.78 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 571.78 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 559.58 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 559.58 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 575.58 Tm (Watch Verified Clip @ 00:05:06 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 563.38 Tm (Watch Verified Clip @ 00:05:06 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 559.28 Tm ([18] - Gaurav J - TheElectricalGuy - "BESS Explained by a Manufacturer: Applications, Lifecycle & Industry Trends" -) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 547.08 Tm ([18] - Gaurav J - TheElectricalGuy - "BESS Explained by a Manufacturer: Applications, Lifecycle & Industry Trends" -) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 548.19 Tm ([Bg-6ClEVMSU @ 00:10:54]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 536.00 Tm ([Bg-6ClEVMSU @ 00:10:54]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 535.60 Tm (And this will happen without any warning also, and these abrupt charge and discharge may create intercalation sometime also.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 523.41 Tm (And this will happen without any warning also, and these abrupt charge and discharge may create intercalation sometime also.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 523.41 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 511.22 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 503.22 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 503.22 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 491.02 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 491.02 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 507.02 Tm (Watch Verified Clip @ 00:10:54 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 494.82 Tm (Watch Verified Clip @ 00:10:54 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 490.72 Tm ([19] - Gaurav J - TheElectricalGuy - "BESS Explained by a Manufacturer: Applications, Lifecycle & Industry Trends" -) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 478.52 Tm ([19] - Gaurav J - TheElectricalGuy - "BESS Explained by a Manufacturer: Applications, Lifecycle & Industry Trends" -) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 479.63 Tm ([Bg-6ClEVMSU @ 00:36:02]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 467.44 Tm ([Bg-6ClEVMSU @ 00:36:02]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 467.04 Tm (You will lose upon the penalties which will be given to you because of missing a slot, so EMS is very critical part for monetizing the real) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 454.85 Tm (You will lose upon the penalties which will be given to you because of missing a slot, so EMS is very critical part for monetizing the real) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 456.35 Tm (value out of BESS.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 444.16 Tm (value out of BESS.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 444.16 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 431.96 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 423.96 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 423.96 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 411.77 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 411.77 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 427.76 Tm (Watch Verified Clip @ 00:36:02 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 415.57 Tm (Watch Verified Clip @ 00:36:02 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 411.46 Tm ([20] - Power System Operation Slides - "BESS Operational Projects Worldwide | Grid Scale Utility BESS Overview | Europe's) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 399.27 Tm ([20] - Power System Operation Slides - "BESS Operational Projects Worldwide | Grid Scale Utility BESS Overview | Europe's) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 400.38 Tm (Largest BESS" - [7tln9f5Ak7M @ 00:07:48]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 388.18 Tm (Largest BESS" - [7tln9f5Ak7M @ 00:07:48]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 387.79 Tm (Insulation loss alarms were not properly escalated to the operator, and two days after the initial insulation alarms were recorded, smoke) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 375.60 Tm (Insulation loss alarms were not properly escalated to the operator, and two days after the initial insulation alarms were recorded, smoke) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 377.10 Tm (and fire were reported to the fire department.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 364.90 Tm (and fire were reported to the fire department.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 364.90 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 352.71 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 344.71 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 344.71 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 332.52 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 332.52 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 348.51 Tm (Watch Verified Clip @ 00:07:48 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 336.32 Tm (Watch Verified Clip @ 00:07:48 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 332.21 Tm ([21] - Power System Operation Slides - "BESS Operational Projects Worldwide | Grid Scale Utility BESS Overview | Europe's) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 320.02 Tm ([21] - Power System Operation Slides - "BESS Operational Projects Worldwide | Grid Scale Utility BESS Overview | Europe's) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 321.12 Tm (Largest BESS" - [7tln9f5Ak7M @ 00:08:25]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 308.93 Tm (Largest BESS" - [7tln9f5Ak7M @ 00:08:25]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 308.54 Tm (During commissioning, a leak in the coolant system led to a fire that spread across two BESS units.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 296.34 Tm (During commissioning, a leak in the coolant system led to a fire that spread across two BESS units.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 296.34 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 284.15 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 276.15 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 276.15 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 263.96 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 263.96 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 279.95 Tm (Watch Verified Clip @ 00:08:25 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 267.76 Tm (Watch Verified Clip @ 00:08:25 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 263.65 Tm ([22] - ELFBULB Battery - "Bellie Breaks Down the 3.6MWh BESS: Your Key to Sustainable Energy!\042 - [NZa3fz23P5Q @) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 251.46 Tm ([22] - ELFBULB Battery - "Bellie Breaks Down the 3.6MWh BESS: Your Key to Sustainable Energy!\042 - [NZa3fz23P5Q @) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 252.56 Tm (00:04:26]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 240.37 Tm (00:04:26]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 239.98 Tm (For one C charging and discharging, definitely we use liquid cooling, because when the cells work at one C discharging too fast, the cells) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 227.78 Tm (For one C charging and discharging, definitely we use liquid cooling, because when the cells work at one C discharging too fast, the cells) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 229.28 Tm (easily get hot.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 217.09 Tm (easily get hot.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 217.09 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 204.90 Tm (Verbatim practitioner testimony from Chapter Q9.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 196.90 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 196.90 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 184.71 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 184.71 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 200.70 Tm (Watch Verified Clip @ 00:04:26 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 188.51 Tm (Watch Verified Clip @ 00:04:26 ->) Tj ET
 Q
 q 0.820 0.830 0.860 RG 0.50 w 54.00 38.00 m 558.00 38.00 l S Q
 q 0.360 0.370 0.420 rg BT /F1 7.0 Tf 1 0 0 1 54.00 26.50 Tm (FYMC PRESS  -  THE BIG MONEY PLAYBOOKS) Tj ET Q
@@ -30172,28 +30177,28 @@ q 0.055 0.055 0.068 rg BT /F0 7.6 Tf 1 0 0 1 500.97 26.50 Tm (Page 125 of 146) T
 endstream
 endobj
 490 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 390.28 202.39 403.78] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=7h6DABJ_xgs&t=351s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 378.28 202.39 391.78] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=7h6DABJ_xgs&t=351s) >> >>
 endobj
 491 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 345.00 202.39 358.50] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=TtbHyJ6xzNg&t=553s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 333.00 202.39 346.50] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=TtbHyJ6xzNg&t=553s) >> >>
 endobj
 492 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 288.63 202.39 302.13] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=-B0ACVnCSu0&t=2654s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 276.63 202.39 290.13] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=-B0ACVnCSu0&t=2654s) >> >>
 endobj
 493 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 243.35 202.39 256.85] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=LBt7MoTnFFQ&t=1295s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 231.35 202.39 244.85] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=LBt7MoTnFFQ&t=1295s) >> >>
 endobj
 494 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 164.10 202.39 177.60] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=U2apRbTTZuE&t=309s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 152.10 202.39 165.60] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=U2apRbTTZuE&t=309s) >> >>
 endobj
 495 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 95.54 202.39 109.04] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=U2apRbTTZuE&t=525s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 83.54 202.39 97.04] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=U2apRbTTZuE&t=525s) >> >>
 endobj
 496 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [490 0 R 491 0 R 492 0 R 493 0 R 494 0 R 495 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 497 0 R >>
 endobj
 497 0 obj
-<< /Length 8867 >>
+<< /Length 8772 >>
 stream
 q 0.360 0.370 0.420 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 047) Tj ET
@@ -30231,7 +30236,7 @@ Q
 q 0.090 0.090 0.110 rg
 BT /F1 9.3 Tf 1 0 0 1 69.00 619.36 Tm (earlier [FlexGen - LhqvSN3OdlI @ 00:02:44].) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.70 w 54.00 476.84 504.00 123.00 re B Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.70 w 54.00 464.84 504.00 135.00 re B Q
 q 0.075 0.078 0.098 rg 54.00 578.84 504.00 21.00 re f Q
 q 1.000 0.831 0.000 rg 54.00 578.84 4.00 21.00 re f Q
 q 1.000 0.831 0.000 rg
@@ -30241,129 +30246,126 @@ q 0.075 0.078 0.098 rg 1.000 0.831 0.000 RG 0.85 w 176.00 550.84 260.00 22.00 re
 q 1.000 0.831 0.000 rg
 BT /F0 7.5 Tf 1 0 0 1 289.95 558.04 Tm (STAGE 1) Tj ET
 Q
-q 0.831 0.686 0.216 RG 1.00 w 306.00 550.84 m 306.00 542.84 l S Q
-q 0.831 0.686 0.216 RG 1.00 w 141.67 542.84 m 470.33 542.84 l S Q
-q 0.831 0.686 0.216 RG 1.00 w 141.67 542.84 m 141.67 534.84 l S Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.60 w 63.00 496.84 157.33 38.00 re B Q
-q 1.000 0.831 0.000 rg 63.00 532.44 157.33 2.40 re f Q
+q 0.831 0.686 0.216 RG 1.00 w 306.00 550.84 m 306.00 543.84 l S Q
+q 0.831 0.686 0.216 RG 1.00 w 141.67 543.84 m 470.33 543.84 l S Q
+q 0.831 0.686 0.216 RG 1.00 w 141.67 543.84 m 141.67 536.84 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.60 w 63.00 498.84 157.33 38.00 re B Q
+q 1.000 0.831 0.000 rg 63.00 534.44 157.33 2.40 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.2 Tf 1 0 0 1 67.50 523.84 Tm (STAGE 2) Tj ET
+BT /F0 7.2 Tf 1 0 0 1 67.50 525.84 Tm (STAGE 2) Tj ET
 Q
-q 0.831 0.686 0.216 RG 1.00 w 306.00 542.84 m 306.00 534.84 l S Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.60 w 227.33 496.84 157.33 38.00 re B Q
-q 1.000 0.831 0.000 rg 227.33 532.44 157.33 2.40 re f Q
+q 0.831 0.686 0.216 RG 1.00 w 306.00 543.84 m 306.00 536.84 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.60 w 227.33 498.84 157.33 38.00 re B Q
+q 1.000 0.831 0.000 rg 227.33 534.44 157.33 2.40 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.2 Tf 1 0 0 1 231.83 523.84 Tm (STAGE 3) Tj ET
+BT /F0 7.2 Tf 1 0 0 1 231.83 525.84 Tm (STAGE 3) Tj ET
 Q
-q 0.831 0.686 0.216 RG 1.00 w 470.33 542.84 m 470.33 534.84 l S Q
-q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.60 w 391.67 496.84 157.33 38.00 re B Q
-q 1.000 0.831 0.000 rg 391.67 532.44 157.33 2.40 re f Q
+q 0.831 0.686 0.216 RG 1.00 w 470.33 543.84 m 470.33 536.84 l S Q
+q 1.000 1.000 1.000 rg 0.820 0.830 0.860 RG 0.60 w 391.67 498.84 157.33 38.00 re B Q
+q 1.000 0.831 0.000 rg 391.67 534.44 157.33 2.40 re f Q
 q 0.055 0.055 0.068 rg
-BT /F0 7.2 Tf 1 0 0 1 396.17 523.84 Tm (STAGE 4) Tj ET
+BT /F0 7.2 Tf 1 0 0 1 396.17 525.84 Tm (STAGE 4) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 7.6 Tf 1 0 0 1 64.00 485.84 Tm (Grid-forming storage as the price of interconnection, not an add-on) Tj ET
+BT /F1 7.6 Tf 1 0 0 1 64.00 473.84 Tm (Grid-forming storage as the price of interconnection, not an add-on) Tj ET
 Q
-q 0.075 0.078 0.098 rg 54.00 462.34 504.00 16.00 re f Q
-q 1.000 0.831 0.000 rg 54.00 462.34 3.50 16.00 re f Q
+q 0.075 0.078 0.098 rg 54.00 450.34 504.00 16.00 re f Q
+q 1.000 0.831 0.000 rg 54.00 450.34 3.50 16.00 re f Q
 q 1.000 0.831 0.000 rg
-BT /F0 7.8 Tf 1 0 0 1 63.00 467.04 Tm (PRACTITIONER & STATUTORY SOURCE REGISTER) Tj ET
+BT /F0 7.8 Tf 1 0 0 1 63.00 455.04 Tm (PRACTITIONER & STATUTORY SOURCE REGISTER) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 444.84 Tm ([01] - "Volta Foundation - Battery Forum: Grid-Forming BESS Architectures for AI Data Center Power Quality with Lyten) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 432.84 Tm ([01] - "Volta Foundation - Battery Forum: Grid-Forming BESS Architectures for AI Data Center Power Quality with Lyten) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 433.75 Tm ([00:05:51]" - [00:05:51]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 421.75 Tm ([00:05:51]" - [00:05:51]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 421.16 Tm (Primary practitioner testimony on mass ride-through trips of data center load and on grid-forming BESS smoothing at the) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 409.16 Tm (Primary practitioner testimony on mass ride-through trips of data center load and on grid-forming BESS smoothing at the) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 410.47 Tm (interconnection.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 398.47 Tm (interconnection.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 390.28 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 390.28 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 378.28 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 378.28 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 394.08 Tm (Watch Verified Clip @ 00:05:51 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 382.08 Tm (Watch Verified Clip @ 00:05:51 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 377.78 Tm ([02] - "UL Solutions - Understanding BESS Fire Testing for Data Centers | TCA 18 [00:09:13]" - [00:09:13]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 365.78 Tm ([02] - "UL Solutions - Understanding BESS Fire Testing for Data Centers | TCA 18 [00:09:13]" - [00:09:13]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 365.19 Tm (Primary practitioner testimony on UL 9540A 6th edition installation-level testing with fully populated live-cell enclosures.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 353.19 Tm (Primary practitioner testimony on UL 9540A 6th edition installation-level testing with fully populated live-cell enclosures.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 345.00 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 345.00 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 333.00 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 333.00 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 348.80 Tm (Watch Verified Clip @ 00:09:13 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 336.80 Tm (Watch Verified Clip @ 00:09:13 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 332.50 Tm ([03] - "ALL4 Environmental Consultants - Battery Energy Storage Systems BESS Considerations for Data Centers [00:44:14]" -) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 320.50 Tm ([03] - "ALL4 Environmental Consultants - Battery Energy Storage Systems BESS Considerations for Data Centers [00:44:14]" -) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 321.41 Tm ([00:44:14]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 309.41 Tm ([00:44:14]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 308.82 Tm (Primary practitioner testimony on post-incident costs, stranded-energy reignition and fire authority release conditions.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 296.82 Tm (Primary practitioner testimony on post-incident costs, stranded-energy reignition and fire authority release conditions.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 288.63 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 288.63 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 276.63 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 276.63 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 292.43 Tm (Watch Verified Clip @ 00:44:14 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 280.43 Tm (Watch Verified Clip @ 00:44:14 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 276.13 Tm ([04] - "Rand Simulation - Leveraging Simulation for BESS & Data Center Sites [00:21:35]" - [00:21:35]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 264.13 Tm ([04] - "Rand Simulation - Leveraging Simulation for BESS & Data Center Sites [00:21:35]" - [00:21:35]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 263.54 Tm (Primary practitioner testimony on exhaust reingestion, derating and the thermal runaway loop across BESS container fields.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 251.54 Tm (Primary practitioner testimony on exhaust reingestion, derating and the thermal runaway loop across BESS container fields.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 243.35 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 243.35 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 231.35 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 231.35 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 247.15 Tm (Watch Verified Clip @ 00:21:35 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 235.15 Tm (Watch Verified Clip @ 00:21:35 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 230.85 Tm ([05] - Digital Infrastructure Network - "Sustainable Data Centers: microgrid-enabled and battery energy storage powered) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 218.85 Tm ([05] - Digital Infrastructure Network - "Sustainable Data Centers: microgrid-enabled and battery energy storage powered) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 219.76 Tm (systems" - [U2apRbTTZuE @ 00:05:09]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 207.76 Tm (systems" - [U2apRbTTZuE @ 00:05:09]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 207.18 Tm (One of the key values of the BESS is that, opposite to a genset which stands idle 99% of the time, the BESS can provide additional) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 195.18 Tm (One of the key values of the BESS is that, opposite to a genset which stands idle 99% of the time, the BESS can provide additional) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 196.48 Tm (services for the grid.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 184.48 Tm (services for the grid.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 184.29 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 172.29 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 164.10 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 164.10 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 152.10 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 152.10 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 167.90 Tm (Watch Verified Clip @ 00:05:09 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 155.90 Tm (Watch Verified Clip @ 00:05:09 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 151.60 Tm ([06] - Digital Infrastructure Network - "Sustainable Data Centers: microgrid-enabled and battery energy storage powered) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 139.60 Tm ([06] - Digital Infrastructure Network - "Sustainable Data Centers: microgrid-enabled and battery energy storage powered) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 140.51 Tm (systems" - [U2apRbTTZuE @ 00:08:45]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 128.51 Tm (systems" - [U2apRbTTZuE @ 00:08:45]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 127.92 Tm (So the energy storage can pick up a load within 20 milliseconds at full load.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 115.92 Tm (So the energy storage can pick up a load within 20 milliseconds at full load.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 115.73 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 103.73 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 95.54 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 95.54 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 83.54 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 83.54 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 99.34 Tm (Watch Verified Clip @ 00:08:45 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 87.34 Tm (Watch Verified Clip @ 00:08:45 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 83.04 Tm ([07] - Volta Foundation - "Battery Forum: Grid-Forming BESS Architectures for AI Data Center Power Quality with Lyten" -) Tj ET
-Q
-q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 71.95 Tm ([7h6DABJ_xgs @ 00:05:51]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 71.04 Tm ([07] - Volta Foundation - "Battery Forum: Grid-Forming BESS Architectures for AI Data Center Power Quality with Lyten" -) Tj ET
 Q
 q 0.820 0.830 0.860 RG 0.50 w 54.00 38.00 m 558.00 38.00 l S Q
 q 0.360 0.370 0.420 rg BT /F1 7.0 Tf 1 0 0 1 54.00 26.50 Tm (FYMC PRESS  -  THE BIG MONEY PLAYBOOKS) Tj ET Q
@@ -30371,40 +30373,40 @@ q 0.055 0.055 0.068 rg BT /F0 7.6 Tf 1 0 0 1 500.97 26.50 Tm (Page 126 of 146) T
 endstream
 endobj
 498 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 685.62 202.39 699.12] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=7h6DABJ_xgs&t=351s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 673.03 202.39 686.53] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=7h6DABJ_xgs&t=351s) >> >>
 endobj
 499 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 617.06 202.39 630.56] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=7h6DABJ_xgs&t=1267s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 604.47 202.39 617.97] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=7h6DABJ_xgs&t=1267s) >> >>
 endobj
 500 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 548.89 202.39 562.39] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=TtbHyJ6xzNg&t=178s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 536.30 202.39 549.80] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=TtbHyJ6xzNg&t=178s) >> >>
 endobj
 501 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 491.42 202.39 504.92] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=TtbHyJ6xzNg&t=737s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 478.83 202.39 492.33] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=TtbHyJ6xzNg&t=737s) >> >>
 endobj
 502 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 422.86 202.39 436.36] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=-B0ACVnCSu0&t=2440s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 410.27 202.39 423.77] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=-B0ACVnCSu0&t=2440s) >> >>
 endobj
 503 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 354.30 202.39 367.80] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=935Rt3dBZso&t=190s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 341.71 202.39 355.21] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=935Rt3dBZso&t=190s) >> >>
 endobj
 504 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 285.74 202.39 299.24] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=935Rt3dBZso&t=464s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 273.15 202.39 286.65] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=935Rt3dBZso&t=464s) >> >>
 endobj
 505 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 217.58 202.39 231.08] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=LBt7MoTnFFQ&t=1295s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 204.99 202.39 218.49] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=LBt7MoTnFFQ&t=1295s) >> >>
 endobj
 506 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 149.02 202.39 162.52] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=8eadjA6Pqyo&t=70s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 136.43 202.39 149.93] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=8eadjA6Pqyo&t=70s) >> >>
 endobj
 507 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 91.54 202.39 105.04] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=WnjqDbowqy0&t=36s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 78.96 202.39 92.46] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=WnjqDbowqy0&t=36s) >> >>
 endobj
 508 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [498 0 R 499 0 R 500 0 R 501 0 R 502 0 R 503 0 R 504 0 R 505 0 R 506 0 R 507 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 509 0 R >>
 endobj
 509 0 obj
-<< /Length 8428 >>
+<< /Length 8345 >>
 stream
 q 0.360 0.370 0.420 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 047) Tj ET
@@ -30414,166 +30416,166 @@ BT /F0 7.2 Tf 1 0 0 1 414.76 757.00 Tm (Ch. 11 - BESS at the Data Center: Power.
 Q
 q 0.820 0.830 0.860 RG 0.60 w 54.00 749.00 m 558.00 749.00 l S Q
 q 1.000 0.831 0.000 rg 54.00 748.20 30.00 1.80 re f Q
-q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 718.00 Tm (So the key idea is that protection that makes sense inside the building can create a risk for everyone outside of it.) Tj ET
+q 0.055 0.055 0.068 rg
+BT /F0 8.4 Tf 1 0 0 1 54.00 718.00 Tm ([7h6DABJ_xgs @ 00:05:51]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 705.81 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 705.41 Tm (So the key idea is that protection that makes sense inside the building can create a risk for everyone outside of it.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 685.62 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 685.62 2.80 13.50 re f Q
+q 0.360 0.370 0.420 rg
+BT /F1 8.1 Tf 1 0 0 1 68.00 693.22 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 673.03 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 673.03 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 689.42 Tm (Watch Verified Clip @ 00:05:51 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 676.83 Tm (Watch Verified Clip @ 00:05:51 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 673.12 Tm ([08] - Volta Foundation - "Battery Forum: Grid-Forming BESS Architectures for AI Data Center Power Quality with Lyten" -) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 660.53 Tm ([08] - Volta Foundation - "Battery Forum: Grid-Forming BESS Architectures for AI Data Center Power Quality with Lyten" -) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 662.03 Tm ([7h6DABJ_xgs @ 00:21:07]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 649.44 Tm ([7h6DABJ_xgs @ 00:21:07]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 649.44 Tm (So they can only be solved at the grid interconnection.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 636.85 Tm (So they can only be solved at the grid interconnection.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 637.25 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 624.66 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 617.06 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 617.06 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 604.47 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 604.47 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 620.86 Tm (Watch Verified Clip @ 00:21:07 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 608.27 Tm (Watch Verified Clip @ 00:21:07 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 604.56 Tm ([09] - UL Solutions - "Understanding BESS Fire Testing for Data Centers | TCA 18" - [TtbHyJ6xzNg @ 00:02:58]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 591.97 Tm ([09] - UL Solutions - "Understanding BESS Fire Testing for Data Centers | TCA 18" - [TtbHyJ6xzNg @ 00:02:58]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 591.97 Tm (And the large-scale fire test involves the intentional ignition of gases that are vented from lithium-ion batteries during a thermal runaway) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 579.38 Tm (And the large-scale fire test involves the intentional ignition of gases that are vented from lithium-ion batteries during a thermal runaway) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 581.28 Tm (event.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 568.69 Tm (event.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 569.08 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 556.50 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 548.89 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 548.89 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 536.30 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 536.30 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 552.69 Tm (Watch Verified Clip @ 00:02:58 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 540.10 Tm (Watch Verified Clip @ 00:02:58 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 536.39 Tm ([10] - UL Solutions - "Understanding BESS Fire Testing for Data Centers | TCA 18" - [TtbHyJ6xzNg @ 00:12:17]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 523.80 Tm ([10] - UL Solutions - "Understanding BESS Fire Testing for Data Centers | TCA 18" - [TtbHyJ6xzNg @ 00:12:17]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 523.80 Tm (All of your safeguards have failed and there is a fire that is happening in the BESS.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 511.22 Tm (All of your safeguards have failed and there is a fire that is happening in the BESS.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 511.61 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 499.02 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 491.42 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 491.42 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 478.83 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 478.83 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 495.22 Tm (Watch Verified Clip @ 00:12:17 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 482.63 Tm (Watch Verified Clip @ 00:12:17 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 478.92 Tm ([11] - ALL4 Environmental Consultants - "Battery Energy Storage Systems BESS Considerations for Data Centers" -) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 466.33 Tm ([11] - ALL4 Environmental Consultants - "Battery Energy Storage Systems BESS Considerations for Data Centers" -) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 467.83 Tm ([-B0ACVnCSu0 @ 00:40:40]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 455.24 Tm ([-B0ACVnCSu0 @ 00:40:40]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 455.24 Tm (But firefighters are not going to go into a burning building to save a BESS unit.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 442.66 Tm (But firefighters are not going to go into a burning building to save a BESS unit.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 443.05 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 430.46 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 422.86 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 422.86 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 410.27 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 410.27 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 426.66 Tm (Watch Verified Clip @ 00:40:40 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 414.07 Tm (Watch Verified Clip @ 00:40:40 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 410.36 Tm ([12] - Civil and Structural Engineer - "Civil Engineering Design for Battery Energy Storage Systems \(BESS\) in Australia" -) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 397.77 Tm ([12] - Civil and Structural Engineer - "Civil Engineering Design for Battery Energy Storage Systems \(BESS\) in Australia" -) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 399.27 Tm ([935Rt3dBZso @ 00:03:10]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 386.68 Tm ([935Rt3dBZso @ 00:03:10]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 386.68 Tm (If water gathers beneath high voltage equipment, the facility fails.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 374.10 Tm (If water gathers beneath high voltage equipment, the facility fails.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 374.49 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 361.90 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 354.30 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 354.30 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 341.71 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 341.71 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 358.10 Tm (Watch Verified Clip @ 00:03:10 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 345.51 Tm (Watch Verified Clip @ 00:03:10 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 341.80 Tm ([13] - Civil and Structural Engineer - "Civil Engineering Design for Battery Energy Storage Systems \(BESS\) in Australia" -) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 329.21 Tm ([13] - Civil and Structural Engineer - "Civil Engineering Design for Battery Energy Storage Systems \(BESS\) in Australia" -) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 330.71 Tm ([935Rt3dBZso @ 00:07:44]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 318.12 Tm ([935Rt3dBZso @ 00:07:44]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 318.12 Tm (The absolute maximum structural stress inflicted on the ground occurs during the temporary construction phase.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 305.54 Tm (The absolute maximum structural stress inflicted on the ground occurs during the temporary construction phase.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 305.93 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 293.34 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 285.74 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 285.74 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 273.15 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 273.15 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 289.54 Tm (Watch Verified Clip @ 00:07:44 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 276.95 Tm (Watch Verified Clip @ 00:07:44 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 273.24 Tm ([14] - Rand Simulation - "Leveraging Simulation for BESS & Data Center Sites" - [LBt7MoTnFFQ @ 00:21:35]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 260.65 Tm ([14] - Rand Simulation - "Leveraging Simulation for BESS & Data Center Sites" - [LBt7MoTnFFQ @ 00:21:35]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 260.65 Tm (A 45 degree intake produces 55 degree exhaust, and at 50% reingestion the intake reaches 50 and the exhaust 60, which leads to) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 248.06 Tm (A 45 degree intake produces 55 degree exhaust, and at 50% reingestion the intake reaches 50 and the exhaust 60, which leads to) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 249.96 Tm (derate, then thermal runaway and fire.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 237.37 Tm (derate, then thermal runaway and fire.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 237.77 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 225.18 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 217.58 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 217.58 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 204.99 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 204.99 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 221.38 Tm (Watch Verified Clip @ 00:21:35 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 208.79 Tm (Watch Verified Clip @ 00:21:35 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 205.08 Tm ([15] - Australian Control Engineering | Smart Utilities - "BESS Site Visit: SCADA Integration & Delivery Lessons" -) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 192.49 Tm ([15] - Australian Control Engineering | Smart Utilities - "BESS Site Visit: SCADA Integration & Delivery Lessons" -) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 193.99 Tm ([8eadjA6Pqyo @ 00:01:10]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 181.40 Tm ([8eadjA6Pqyo @ 00:01:10]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 181.40 Tm (Consult early to eliminate risks early.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 168.81 Tm (Consult early to eliminate risks early.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 169.21 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 156.62 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 149.02 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 149.02 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 136.43 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 136.43 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 152.82 Tm (Watch Verified Clip @ 00:01:10 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 140.23 Tm (Watch Verified Clip @ 00:01:10 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 136.52 Tm ([16] - IVY Press Room - "Phinergy and Rosendin Unlock New Grid Capacity for Data Centers" - [WnjqDbowqy0 @ 00:00:36]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 123.93 Tm ([16] - IVY Press Room - "Phinergy and Rosendin Unlock New Grid Capacity for Data Centers" - [WnjqDbowqy0 @ 00:00:36]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 123.93 Tm (If data centers reduced grid demand for just 1% of annual hours, the grid could add up to 70 GW without a single grid upgrade.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 111.34 Tm (If data centers reduced grid demand for just 1% of annual hours, the grid could add up to 70 GW without a single grid upgrade.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 111.74 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 99.15 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 91.54 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 91.54 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 78.96 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 78.96 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 95.34 Tm (Watch Verified Clip @ 00:00:36 ->) Tj ET
-Q
-q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 79.04 Tm ([17] - FlexGen - "Powering the AI Boom: Co-locating Batteries with Data Centers" - [LhqvSN3OdlI @ 00:01:32]) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 82.76 Tm (Watch Verified Clip @ 00:00:36 ->) Tj ET
 Q
 q 0.820 0.830 0.860 RG 0.50 w 54.00 38.00 m 558.00 38.00 l S Q
 q 0.360 0.370 0.420 rg BT /F1 7.0 Tf 1 0 0 1 54.00 26.50 Tm (FYMC PRESS  -  THE BIG MONEY PLAYBOOKS) Tj ET Q
@@ -30581,28 +30583,28 @@ q 0.055 0.055 0.068 rg BT /F0 7.6 Tf 1 0 0 1 500.97 26.50 Tm (Page 127 of 146) T
 endstream
 endobj
 510 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 685.62 202.39 699.12] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=LhqvSN3OdlI&t=92s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 673.03 202.39 686.53] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=LhqvSN3OdlI&t=92s) >> >>
 endobj
 511 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 617.06 202.39 630.56] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=BTkszCEW7nY&t=137s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 604.47 202.39 617.97] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=BTkszCEW7nY&t=137s) >> >>
 endobj
 512 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 559.58 202.39 573.08] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Ic-Cuo3Xdfo&t=1517s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 547.00 202.39 560.50] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=Ic-Cuo3Xdfo&t=1517s) >> >>
 endobj
 513 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 502.11 202.39 515.61] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=oHZCEiu2Vc8&t=1732s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 489.52 202.39 503.02] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=oHZCEiu2Vc8&t=1732s) >> >>
 endobj
 514 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 433.55 202.39 447.05] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=eynQ4qifTao&t=3378s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 420.96 202.39 434.46] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=eynQ4qifTao&t=3378s) >> >>
 endobj
 515 0 obj
-<< /Type /Annot /Subtype /Link /Rect [68.00 364.99 202.39 378.49] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=biJIJcXR5mE&t=2240s) >> >>
+<< /Type /Annot /Subtype /Link /Rect [68.00 352.40 202.39 365.90] /Border [0 0 0] /A << /S /URI /URI (https://www.youtube.com/watch?v=biJIJcXR5mE&t=2240s) >> >>
 endobj
 516 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [510 0 R 511 0 R 512 0 R 513 0 R 514 0 R 515 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 517 0 R >>
 endobj
 517 0 obj
-<< /Length 4862 >>
+<< /Length 5041 >>
 stream
 q 0.360 0.370 0.420 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 047) Tj ET
@@ -30612,95 +30614,98 @@ BT /F0 7.2 Tf 1 0 0 1 414.76 757.00 Tm (Ch. 11 - BESS at the Data Center: Power.
 Q
 q 0.820 0.830 0.860 RG 0.60 w 54.00 749.00 m 558.00 749.00 l S Q
 q 1.000 0.831 0.000 rg 54.00 748.20 30.00 1.80 re f Q
-q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 718.00 Tm (These are power demands that spike from zero to 100% and back again in milliseconds.) Tj ET
+q 0.055 0.055 0.068 rg
+BT /F0 8.4 Tf 1 0 0 1 54.00 718.00 Tm ([17] - FlexGen - "Powering the AI Boom: Co-locating Batteries with Data Centers" - [LhqvSN3OdlI @ 00:01:32]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 705.81 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 705.41 Tm (These are power demands that spike from zero to 100% and back again in milliseconds.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 685.62 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 685.62 2.80 13.50 re f Q
+q 0.360 0.370 0.420 rg
+BT /F1 8.1 Tf 1 0 0 1 68.00 693.22 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 673.03 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 673.03 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 689.42 Tm (Watch Verified Clip @ 00:01:32 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 676.83 Tm (Watch Verified Clip @ 00:01:32 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 673.12 Tm ([18] - Keentel Engineering - "BESS for Data Centers: Power Quality, Harmonics & Grid Stability Explained | Keentel) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 660.53 Tm ([18] - Keentel Engineering - "BESS for Data Centers: Power Quality, Harmonics & Grid Stability Explained | Keentel) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 662.03 Tm (Engineering" - [BTkszCEW7nY @ 00:02:17]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 649.44 Tm (Engineering" - [BTkszCEW7nY @ 00:02:17]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 649.44 Tm (A blindly placed filter might just push the resonance to a worse frequency.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 636.85 Tm (A blindly placed filter might just push the resonance to a worse frequency.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 637.25 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 624.66 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 617.06 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 617.06 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 604.47 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 604.47 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 620.86 Tm (Watch Verified Clip @ 00:02:17 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 608.27 Tm (Watch Verified Clip @ 00:02:17 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 604.56 Tm ([19] - The POWER Podcast - "219. Spiky AI Loads Are Forcing a Rethink of Data Center Power" - [Ic-Cuo3Xdfo @ 00:25:17]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 591.97 Tm ([19] - The POWER Podcast - "219. Spiky AI Loads Are Forcing a Rethink of Data Center Power" - [Ic-Cuo3Xdfo @ 00:25:17]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 591.97 Tm (One of the biggest challenges is to work out an agreement with the utility that is actually actionable and deliverable.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 579.38 Tm (One of the biggest challenges is to work out an agreement with the utility that is actually actionable and deliverable.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 579.78 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 567.19 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 559.58 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 559.58 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 547.00 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 547.00 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 563.38 Tm (Watch Verified Clip @ 00:25:17 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 550.80 Tm (Watch Verified Clip @ 00:25:17 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 547.08 Tm ([20] - Chris Heasley - "B E S S Battery Energy Storage Systems and the Grid" - [oHZCEiu2Vc8 @ 00:28:52]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 534.50 Tm ([20] - Chris Heasley - "B E S S Battery Energy Storage Systems and the Grid" - [oHZCEiu2Vc8 @ 00:28:52]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 534.50 Tm (Seventy-two percent of failures occur at interconnection.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 521.91 Tm (Seventy-two percent of failures occur at interconnection.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 522.30 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 509.72 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 502.11 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 502.11 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 489.52 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 489.52 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 505.91 Tm (Watch Verified Clip @ 00:28:52 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 493.32 Tm (Watch Verified Clip @ 00:28:52 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 489.61 Tm ([21] - SunCast Media - "Required Reading For Battery Technology? The BESS Book: Utility-Scale Battery Energy Storage) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 477.02 Tm ([21] - SunCast Media - "Required Reading For Battery Technology? The BESS Book: Utility-Scale Battery Energy Storage) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 478.52 Tm (Systems" - [eynQ4qifTao @ 00:56:18]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 465.94 Tm (Systems" - [eynQ4qifTao @ 00:56:18]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 465.94 Tm (We've broken the $100 kilowatt hour at the cell level.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 453.35 Tm (We've broken the $100 kilowatt hour at the cell level.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 453.74 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 441.16 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 433.55 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 433.55 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 420.96 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 420.96 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 437.35 Tm (Watch Verified Clip @ 00:56:18 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 424.76 Tm (Watch Verified Clip @ 00:56:18 ->) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 421.05 Tm ([22] - Fire Protection Engineering Podcast - "BESS Design-Build Best Practices with Daniel Hudson" - [biJIJcXR5mE @) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 408.46 Tm ([22] - Fire Protection Engineering Podcast - "BESS Design-Build Best Practices with Daniel Hudson" - [biJIJcXR5mE @) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.4 Tf 1 0 0 1 54.00 409.96 Tm (00:37:20]) Tj ET
+BT /F0 8.4 Tf 1 0 0 1 54.00 397.38 Tm (00:37:20]) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 397.38 Tm (I mean, the smoke is very toxic.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 384.79 Tm (I mean, the smoke is very toxic.) Tj ET
 Q
 q 0.360 0.370 0.420 rg
-BT /F1 8.1 Tf 1 0 0 1 68.00 385.18 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
+BT /F1 8.1 Tf 1 0 0 1 68.00 372.60 Tm (Verbatim practitioner testimony from Chapter Q11.) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 364.99 134.39 13.50 re B Q
-q 1.000 0.831 0.000 rg 68.00 364.99 2.80 13.50 re f Q
+q 0.965 0.968 0.980 rg 0.831 0.686 0.216 RG 0.60 w 68.00 352.40 134.39 13.50 re B Q
+q 1.000 0.831 0.000 rg 68.00 352.40 2.80 13.50 re f Q
 q 0.080 0.280 0.560 rg
-BT /F0 7.6 Tf 1 0 0 1 74.50 368.79 Tm (Watch Verified Clip @ 00:37:20 ->) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 74.50 356.20 Tm (Watch Verified Clip @ 00:37:20 ->) Tj ET
 Q
 q 0.820 0.830 0.860 RG 0.50 w 54.00 38.00 m 558.00 38.00 l S Q
 q 0.360 0.370 0.420 rg BT /F1 7.0 Tf 1 0 0 1 54.00 26.50 Tm (FYMC PRESS  -  THE BIG MONEY PLAYBOOKS) Tj ET Q
@@ -34927,7 +34932,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 791 0 R >>
 endobj
 791 0 obj
-<< /Length 3189 >>
+<< /Length 3281 >>
 stream
 q 0.360 0.370 0.420 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 047) Tj ET
@@ -34948,62 +34953,65 @@ Q
 q 0.740 0.740 0.780 rg
 BT /F1 8.2 Tf 1 0 0 1 68.00 685.00 Tm (FYMC Press  -  The Big Money Playbooks) Tj ET
 Q
-q 0.965 0.968 0.980 rg 0.820 0.830 0.860 RG 0.70 w 54.00 458.00 504.00 202.00 re B Q
-q 1.000 0.831 0.000 rg 54.00 458.00 4.00 202.00 re f Q
+q 0.965 0.968 0.980 rg 0.820 0.830 0.860 RG 0.70 w 54.00 459.24 504.00 200.76 re B Q
+q 1.000 0.831 0.000 rg 54.00 459.24 4.00 200.76 re f Q
 q 0.360 0.370 0.420 rg
-BT /F0 7.6 Tf 1 0 0 1 66.00 643.00 Tm (VOLUME TITLE) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 66.00 642.50 Tm (VOLUME TITLE) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.5 Tf 1 0 0 1 225.36 643.00 Tm (Vol. 047: AI DATA-CENTER POWERED LAND, SUBSTATION HEADROOM &) Tj ET
-Q
-q 0.820 0.830 0.860 RG 0.45 w 66.00 636.50 m 546.00 636.50 l S Q
-q 0.360 0.370 0.420 rg
-BT /F0 7.6 Tf 1 0 0 1 66.00 620.00 Tm (SERIES & IMPRINT) Tj ET
+BT /F0 8.5 Tf 1 0 0 1 225.36 642.50 Tm (Vol. 047: AI DATA-CENTER POWERED LAND, SUBSTATION HEADROOM &) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.5 Tf 1 0 0 1 225.36 620.00 Tm (The Big Money Playbooks - FYMC Press) Tj ET
+BT /F0 8.5 Tf 1 0 0 1 225.36 631.62 Tm (BESS SITE OPTIONING) Tj ET
 Q
-q 0.820 0.830 0.860 RG 0.45 w 66.00 613.50 m 546.00 613.50 l S Q
+q 0.820 0.830 0.860 RG 0.45 w 66.00 623.24 m 546.00 623.24 l S Q
 q 0.360 0.370 0.420 rg
-BT /F0 7.6 Tf 1 0 0 1 66.00 597.00 Tm (EDITION FORMAT) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 66.00 609.74 Tm (SERIES & IMPRINT) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.5 Tf 1 0 0 1 225.36 597.00 Tm (8.5 x 11 in Executive Digital Edition \(Interactive Outlines & TOC\)) Tj ET
+BT /F0 8.5 Tf 1 0 0 1 225.36 609.74 Tm (The Big Money Playbooks - FYMC Press) Tj ET
 Q
-q 0.820 0.830 0.860 RG 0.45 w 66.00 590.50 m 546.00 590.50 l S Q
+q 0.820 0.830 0.860 RG 0.45 w 66.00 601.24 m 546.00 601.24 l S Q
 q 0.360 0.370 0.420 rg
-BT /F0 7.6 Tf 1 0 0 1 66.00 574.00 Tm (EDITION STATUS) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 66.00 587.74 Tm (EDITION FORMAT) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.5 Tf 1 0 0 1 225.36 574.00 Tm (Owner-Approved Master \(CONCEPT B\)) Tj ET
+BT /F0 8.5 Tf 1 0 0 1 225.36 587.74 Tm (8.5 x 11 in Executive Digital Edition \(Interactive Outlines & TOC\)) Tj ET
 Q
-q 0.820 0.830 0.860 RG 0.45 w 66.00 567.50 m 546.00 567.50 l S Q
+q 0.820 0.830 0.860 RG 0.45 w 66.00 579.24 m 546.00 579.24 l S Q
 q 0.360 0.370 0.420 rg
-BT /F0 7.6 Tf 1 0 0 1 66.00 551.00 Tm (STRUCTURE) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 66.00 565.74 Tm (EDITION STATUS) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.5 Tf 1 0 0 1 225.36 551.00 Tm (12 Q1-Q12 Chapters) Tj ET
+BT /F0 8.5 Tf 1 0 0 1 225.36 565.74 Tm (Owner-Approved Master \(CONCEPT B\)) Tj ET
 Q
-q 0.820 0.830 0.860 RG 0.45 w 66.00 544.50 m 546.00 544.50 l S Q
+q 0.820 0.830 0.860 RG 0.45 w 66.00 557.24 m 546.00 557.24 l S Q
 q 0.360 0.370 0.420 rg
-BT /F0 7.6 Tf 1 0 0 1 66.00 528.00 Tm (MANUSCRIPT LENGTH) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 66.00 543.74 Tm (STRUCTURE) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.5 Tf 1 0 0 1 225.36 528.00 Tm (74,570 Words) Tj ET
+BT /F0 8.5 Tf 1 0 0 1 225.36 543.74 Tm (12 Q1-Q12 Chapters) Tj ET
 Q
-q 0.820 0.830 0.860 RG 0.45 w 66.00 521.50 m 546.00 521.50 l S Q
+q 0.820 0.830 0.860 RG 0.45 w 66.00 535.24 m 546.00 535.24 l S Q
 q 0.360 0.370 0.420 rg
-BT /F0 7.6 Tf 1 0 0 1 66.00 505.00 Tm (PRACTITIONER PROVENANCE) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 66.00 521.74 Tm (MANUSCRIPT LENGTH) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.5 Tf 1 0 0 1 225.36 505.00 Tm (215 Timestamped Receipts across 171 Videos & 139 Channels) Tj ET
+BT /F0 8.5 Tf 1 0 0 1 225.36 521.74 Tm (74,570 Words) Tj ET
 Q
-q 0.820 0.830 0.860 RG 0.45 w 66.00 498.50 m 546.00 498.50 l S Q
+q 0.820 0.830 0.860 RG 0.45 w 66.00 513.24 m 546.00 513.24 l S Q
 q 0.360 0.370 0.420 rg
-BT /F0 7.6 Tf 1 0 0 1 66.00 482.00 Tm (MONEY-TO-MANPOWER SCORE) Tj ET
+BT /F0 7.6 Tf 1 0 0 1 66.00 499.74 Tm (PRACTITIONER PROVENANCE) Tj ET
 Q
 q 0.055 0.055 0.068 rg
-BT /F0 8.5 Tf 1 0 0 1 225.36 482.00 Tm (92 / 100) Tj ET
+BT /F0 8.5 Tf 1 0 0 1 225.36 499.74 Tm (215 Timestamped Receipts across 171 Videos & 139 Channels) Tj ET
+Q
+q 0.820 0.830 0.860 RG 0.45 w 66.00 491.24 m 546.00 491.24 l S Q
+q 0.360 0.370 0.420 rg
+BT /F0 7.6 Tf 1 0 0 1 66.00 477.74 Tm (MONEY-TO-MANPOWER SCORE) Tj ET
+Q
+q 0.055 0.055 0.068 rg
+BT /F0 8.5 Tf 1 0 0 1 225.36 477.74 Tm (92 / 100) Tj ET
 Q
 q 0.820 0.830 0.860 RG 0.50 w 54.00 38.00 m 558.00 38.00 l S Q
 q 0.360 0.370 0.420 rg BT /F1 7.0 Tf 1 0 0 1 54.00 26.50 Tm (FYMC PRESS  -  THE BIG MONEY PLAYBOOKS) Tj ET Q
@@ -35163,721 +35171,721 @@ xref
 0000251020 00000 n 
 0000251195 00000 n 
 0000251395 00000 n 
-0000259931 00000 n 
-0000260107 00000 n 
-0000260283 00000 n 
-0000260459 00000 n 
-0000260637 00000 n 
-0000260814 00000 n 
-0000260991 00000 n 
-0000261167 00000 n 
-0000261344 00000 n 
-0000261522 00000 n 
-0000261699 00000 n 
-0000261936 00000 n 
-0000270222 00000 n 
-0000270399 00000 n 
-0000270576 00000 n 
-0000270753 00000 n 
-0000270931 00000 n 
-0000271106 00000 n 
-0000271284 00000 n 
-0000271492 00000 n 
-0000275847 00000 n 
-0000275997 00000 n 
-0000283927 00000 n 
-0000284077 00000 n 
-0000293579 00000 n 
-0000293729 00000 n 
-0000308000 00000 n 
-0000308150 00000 n 
-0000322574 00000 n 
-0000322724 00000 n 
-0000331604 00000 n 
-0000331754 00000 n 
-0000342387 00000 n 
-0000342537 00000 n 
-0000356557 00000 n 
-0000356707 00000 n 
-0000371294 00000 n 
-0000371444 00000 n 
-0000380472 00000 n 
-0000380650 00000 n 
-0000380827 00000 n 
-0000381004 00000 n 
-0000381179 00000 n 
-0000381356 00000 n 
-0000381533 00000 n 
-0000381710 00000 n 
-0000381886 00000 n 
-0000382064 00000 n 
-0000382242 00000 n 
-0000382419 00000 n 
-0000382667 00000 n 
-0000391191 00000 n 
-0000391369 00000 n 
-0000391546 00000 n 
-0000391723 00000 n 
-0000391900 00000 n 
-0000392077 00000 n 
-0000392254 00000 n 
-0000392430 00000 n 
-0000392607 00000 n 
-0000392785 00000 n 
-0000392963 00000 n 
-0000393203 00000 n 
-0000401686 00000 n 
-0000401863 00000 n 
-0000402031 00000 n 
-0000403198 00000 n 
-0000403348 00000 n 
-0000411504 00000 n 
-0000411654 00000 n 
-0000422101 00000 n 
-0000422251 00000 n 
-0000435504 00000 n 
-0000435654 00000 n 
-0000450042 00000 n 
-0000450192 00000 n 
-0000458657 00000 n 
-0000458807 00000 n 
-0000473541 00000 n 
-0000473691 00000 n 
-0000483614 00000 n 
-0000483764 00000 n 
-0000499651 00000 n 
-0000499828 00000 n 
-0000500005 00000 n 
-0000500182 00000 n 
-0000500360 00000 n 
-0000500534 00000 n 
-0000500734 00000 n 
-0000509200 00000 n 
-0000509378 00000 n 
-0000509555 00000 n 
-0000509732 00000 n 
-0000509909 00000 n 
-0000510085 00000 n 
-0000510262 00000 n 
-0000510440 00000 n 
-0000510618 00000 n 
-0000510793 00000 n 
-0000510969 00000 n 
-0000511209 00000 n 
-0000519247 00000 n 
-0000519425 00000 n 
-0000519603 00000 n 
-0000519780 00000 n 
-0000519957 00000 n 
-0000520134 00000 n 
-0000520312 00000 n 
-0000520489 00000 n 
-0000520705 00000 n 
-0000526124 00000 n 
-0000526274 00000 n 
-0000534553 00000 n 
-0000534703 00000 n 
-0000545425 00000 n 
-0000545575 00000 n 
-0000558930 00000 n 
-0000559080 00000 n 
-0000573929 00000 n 
-0000574079 00000 n 
-0000582433 00000 n 
-0000582583 00000 n 
-0000596221 00000 n 
-0000596371 00000 n 
-0000607385 00000 n 
-0000607535 00000 n 
-0000622742 00000 n 
-0000622919 00000 n 
-0000623096 00000 n 
-0000623273 00000 n 
-0000623450 00000 n 
-0000623626 00000 n 
-0000623803 00000 n 
-0000623977 00000 n 
-0000624193 00000 n 
-0000633123 00000 n 
-0000633300 00000 n 
-0000633477 00000 n 
-0000633654 00000 n 
-0000633831 00000 n 
-0000634008 00000 n 
-0000634185 00000 n 
-0000634362 00000 n 
-0000634538 00000 n 
-0000634712 00000 n 
-0000634944 00000 n 
-0000643735 00000 n 
-0000643912 00000 n 
-0000644088 00000 n 
-0000644265 00000 n 
-0000644442 00000 n 
-0000644619 00000 n 
-0000644796 00000 n 
-0000645004 00000 n 
-0000650746 00000 n 
-0000650896 00000 n 
-0000659284 00000 n 
-0000659434 00000 n 
-0000670157 00000 n 
-0000670307 00000 n 
-0000683850 00000 n 
-0000684000 00000 n 
-0000698002 00000 n 
-0000698152 00000 n 
-0000706795 00000 n 
-0000706945 00000 n 
-0000718441 00000 n 
-0000718591 00000 n 
-0000731585 00000 n 
-0000731735 00000 n 
-0000746098 00000 n 
-0000746248 00000 n 
-0000754319 00000 n 
-0000754496 00000 n 
-0000754673 00000 n 
-0000754849 00000 n 
-0000755027 00000 n 
-0000755204 00000 n 
-0000755382 00000 n 
-0000755559 00000 n 
-0000755736 00000 n 
-0000755913 00000 n 
-0000756091 00000 n 
-0000756331 00000 n 
-0000764805 00000 n 
-0000764982 00000 n 
-0000765160 00000 n 
-0000765336 00000 n 
-0000765513 00000 n 
-0000765690 00000 n 
-0000765867 00000 n 
-0000766043 00000 n 
-0000766219 00000 n 
-0000766396 00000 n 
-0000766574 00000 n 
-0000766814 00000 n 
-0000775628 00000 n 
-0000775806 00000 n 
-0000775984 00000 n 
-0000776160 00000 n 
-0000778066 00000 n 
-0000778216 00000 n 
-0000786251 00000 n 
-0000786401 00000 n 
-0000796822 00000 n 
-0000796972 00000 n 
-0000810414 00000 n 
-0000810564 00000 n 
-0000825477 00000 n 
-0000825627 00000 n 
-0000834210 00000 n 
-0000834360 00000 n 
-0000849813 00000 n 
-0000849963 00000 n 
-0000860454 00000 n 
-0000860604 00000 n 
-0000874920 00000 n 
-0000875097 00000 n 
-0000875274 00000 n 
-0000875450 00000 n 
-0000875628 00000 n 
-0000875805 00000 n 
-0000875983 00000 n 
-0000876160 00000 n 
-0000876337 00000 n 
-0000876511 00000 n 
-0000876743 00000 n 
-0000887010 00000 n 
-0000887187 00000 n 
-0000887364 00000 n 
-0000887541 00000 n 
-0000887718 00000 n 
-0000887895 00000 n 
-0000888072 00000 n 
-0000888249 00000 n 
-0000888426 00000 n 
-0000888603 00000 n 
-0000888780 00000 n 
-0000889020 00000 n 
-0000897540 00000 n 
-0000897717 00000 n 
-0000897894 00000 n 
-0000898070 00000 n 
-0000899707 00000 n 
-0000899857 00000 n 
-0000908265 00000 n 
-0000908415 00000 n 
-0000919665 00000 n 
-0000919815 00000 n 
-0000932184 00000 n 
-0000932334 00000 n 
-0000946846 00000 n 
-0000946996 00000 n 
-0000955636 00000 n 
-0000955786 00000 n 
-0000967981 00000 n 
-0000968131 00000 n 
-0000979800 00000 n 
-0000979950 00000 n 
-0000994070 00000 n 
-0000994248 00000 n 
-0000994416 00000 n 
-0001003048 00000 n 
-0001003225 00000 n 
-0001003403 00000 n 
-0001003580 00000 n 
-0001003757 00000 n 
-0001003933 00000 n 
-0001004110 00000 n 
-0001004288 00000 n 
-0001004465 00000 n 
-0001004643 00000 n 
-0001004821 00000 n 
-0001005061 00000 n 
-0001013737 00000 n 
-0001013915 00000 n 
-0001014092 00000 n 
-0001014269 00000 n 
-0001014445 00000 n 
-0001014621 00000 n 
-0001014798 00000 n 
-0001014975 00000 n 
-0001015152 00000 n 
-0001015329 00000 n 
-0001015506 00000 n 
-0001015746 00000 n 
-0001024540 00000 n 
-0001024715 00000 n 
-0001024883 00000 n 
-0001025890 00000 n 
-0001026040 00000 n 
-0001034178 00000 n 
-0001034328 00000 n 
-0001043904 00000 n 
-0001044054 00000 n 
-0001057883 00000 n 
-0001058033 00000 n 
-0001072333 00000 n 
-0001072483 00000 n 
-0001081009 00000 n 
-0001081159 00000 n 
-0001095739 00000 n 
-0001095889 00000 n 
-0001105584 00000 n 
-0001105734 00000 n 
-0001121261 00000 n 
-0001121438 00000 n 
-0001121616 00000 n 
-0001121793 00000 n 
-0001121971 00000 n 
-0001122147 00000 n 
-0001122347 00000 n 
-0001131253 00000 n 
-0001131431 00000 n 
-0001131609 00000 n 
-0001131787 00000 n 
-0001131964 00000 n 
-0001132141 00000 n 
-0001132318 00000 n 
-0001132495 00000 n 
-0001132671 00000 n 
-0001132848 00000 n 
-0001133080 00000 n 
-0001141910 00000 n 
-0001142086 00000 n 
-0001142263 00000 n 
-0001142440 00000 n 
-0001142617 00000 n 
-0001142795 00000 n 
-0001142972 00000 n 
-0001143149 00000 n 
-0001143326 00000 n 
-0001143550 00000 n 
-0001150651 00000 n 
-0001150801 00000 n 
-0001158958 00000 n 
-0001159108 00000 n 
-0001169933 00000 n 
-0001170083 00000 n 
-0001182090 00000 n 
-0001182240 00000 n 
-0001195676 00000 n 
-0001195826 00000 n 
-0001204252 00000 n 
-0001204402 00000 n 
-0001219765 00000 n 
-0001219915 00000 n 
-0001230580 00000 n 
-0001230730 00000 n 
-0001242407 00000 n 
-0001242585 00000 n 
-0001242763 00000 n 
-0001242940 00000 n 
-0001243117 00000 n 
-0001243295 00000 n 
-0001243473 00000 n 
-0001243649 00000 n 
-0001243824 00000 n 
-0001244048 00000 n 
-0001251989 00000 n 
-0001252166 00000 n 
-0001252343 00000 n 
-0001252519 00000 n 
-0001252696 00000 n 
-0001252874 00000 n 
-0001253052 00000 n 
-0001253229 00000 n 
-0001253406 00000 n 
-0001253583 00000 n 
-0001253759 00000 n 
-0001253999 00000 n 
-0001262187 00000 n 
-0001262365 00000 n 
-0001262542 00000 n 
-0001262720 00000 n 
-0001262898 00000 n 
-0001263090 00000 n 
-0001266748 00000 n 
-0001266898 00000 n 
-0001275261 00000 n 
-0001275411 00000 n 
-0001286110 00000 n 
-0001286260 00000 n 
-0001299692 00000 n 
-0001299842 00000 n 
-0001313984 00000 n 
-0001314134 00000 n 
-0001322676 00000 n 
-0001322826 00000 n 
-0001337636 00000 n 
-0001337786 00000 n 
-0001347588 00000 n 
-0001347738 00000 n 
-0001363541 00000 n 
-0001363718 00000 n 
-0001363895 00000 n 
-0001364073 00000 n 
-0001364251 00000 n 
-0001364428 00000 n 
-0001364604 00000 n 
-0001364812 00000 n 
-0001373733 00000 n 
-0001373910 00000 n 
-0001374088 00000 n 
-0001374265 00000 n 
-0001374442 00000 n 
-0001374620 00000 n 
-0001374797 00000 n 
-0001374974 00000 n 
-0001375152 00000 n 
-0001375328 00000 n 
-0001375503 00000 n 
-0001375743 00000 n 
-0001384225 00000 n 
-0001384401 00000 n 
-0001384578 00000 n 
-0001384756 00000 n 
-0001384934 00000 n 
-0001385112 00000 n 
-0001385290 00000 n 
-0001385498 00000 n 
-0001390414 00000 n 
-0001390564 00000 n 
-0001398789 00000 n 
-0001398939 00000 n 
-0001409346 00000 n 
-0001409496 00000 n 
-0001422958 00000 n 
-0001423108 00000 n 
-0001437075 00000 n 
-0001437225 00000 n 
-0001445735 00000 n 
-0001445885 00000 n 
-0001460722 00000 n 
-0001460872 00000 n 
-0001470084 00000 n 
-0001470234 00000 n 
-0001484866 00000 n 
-0001485043 00000 n 
-0001485220 00000 n 
-0001485398 00000 n 
-0001485576 00000 n 
-0001485753 00000 n 
-0001485930 00000 n 
-0001486107 00000 n 
-0001486323 00000 n 
-0001495735 00000 n 
-0001495912 00000 n 
-0001496089 00000 n 
-0001496266 00000 n 
-0001496442 00000 n 
-0001496620 00000 n 
-0001496797 00000 n 
-0001496974 00000 n 
-0001497151 00000 n 
-0001497328 00000 n 
-0001497505 00000 n 
-0001497683 00000 n 
-0001497931 00000 n 
-0001506524 00000 n 
-0001506702 00000 n 
-0001506879 00000 n 
-0001507057 00000 n 
-0001507235 00000 n 
-0001507427 00000 n 
-0001510757 00000 n 
-0001510972 00000 n 
-0001511150 00000 n 
-0001511328 00000 n 
-0001511504 00000 n 
-0001511681 00000 n 
-0001511857 00000 n 
-0001512034 00000 n 
-0001512212 00000 n 
-0001512389 00000 n 
-0001512566 00000 n 
-0001512741 00000 n 
-0001512917 00000 n 
-0001513173 00000 n 
-0001522842 00000 n 
-0001523020 00000 n 
-0001523197 00000 n 
-0001523373 00000 n 
-0001523550 00000 n 
-0001523727 00000 n 
-0001523905 00000 n 
-0001524083 00000 n 
-0001524260 00000 n 
-0001524437 00000 n 
-0001524614 00000 n 
-0001524791 00000 n 
-0001524968 00000 n 
-0001525146 00000 n 
-0001525323 00000 n 
-0001525500 00000 n 
-0001525676 00000 n 
-0001525853 00000 n 
-0001526031 00000 n 
-0001526208 00000 n 
-0001526385 00000 n 
-0001526562 00000 n 
-0001526739 00000 n 
-0001526917 00000 n 
-0001527092 00000 n 
-0001527270 00000 n 
-0001527447 00000 n 
-0001527624 00000 n 
-0001527801 00000 n 
-0001527977 00000 n 
-0001528155 00000 n 
-0001528333 00000 n 
-0001528512 00000 n 
-0001528690 00000 n 
-0001528867 00000 n 
-0001529044 00000 n 
-0001529221 00000 n 
-0001529398 00000 n 
-0001529575 00000 n 
-0001529751 00000 n 
-0001529928 00000 n 
-0001530106 00000 n 
-0001530284 00000 n 
-0001530461 00000 n 
-0001530636 00000 n 
-0001530814 00000 n 
-0001530991 00000 n 
-0001531168 00000 n 
-0001531344 00000 n 
-0001531518 00000 n 
-0001531693 00000 n 
-0001532253 00000 n 
-0001539862 00000 n 
-0001540040 00000 n 
-0001540218 00000 n 
-0001540393 00000 n 
-0001540569 00000 n 
-0001540747 00000 n 
-0001540925 00000 n 
-0001541102 00000 n 
-0001541279 00000 n 
-0001541456 00000 n 
-0001541634 00000 n 
-0001541811 00000 n 
-0001541987 00000 n 
-0001542164 00000 n 
-0001542340 00000 n 
-0001542517 00000 n 
-0001542694 00000 n 
-0001542871 00000 n 
-0001543048 00000 n 
-0001543225 00000 n 
-0001543402 00000 n 
-0001543579 00000 n 
-0001543755 00000 n 
-0001543931 00000 n 
-0001544108 00000 n 
-0001544284 00000 n 
-0001544461 00000 n 
-0001544638 00000 n 
-0001544815 00000 n 
-0001544992 00000 n 
-0001545169 00000 n 
-0001545347 00000 n 
-0001545524 00000 n 
-0001545701 00000 n 
-0001545878 00000 n 
-0001546056 00000 n 
-0001546233 00000 n 
-0001546411 00000 n 
-0001546587 00000 n 
-0001546764 00000 n 
-0001546941 00000 n 
-0001547118 00000 n 
-0001547294 00000 n 
-0001547470 00000 n 
-0001547647 00000 n 
-0001547825 00000 n 
-0001548003 00000 n 
-0001548181 00000 n 
-0001548357 00000 n 
-0001548533 00000 n 
-0001548708 00000 n 
-0001549268 00000 n 
-0001556891 00000 n 
-0001557068 00000 n 
-0001557244 00000 n 
-0001557421 00000 n 
-0001557598 00000 n 
-0001557775 00000 n 
-0001557952 00000 n 
-0001558129 00000 n 
-0001558306 00000 n 
-0001558483 00000 n 
-0001558660 00000 n 
-0001558837 00000 n 
-0001559014 00000 n 
-0001559191 00000 n 
-0001559368 00000 n 
-0001559545 00000 n 
-0001559721 00000 n 
-0001559898 00000 n 
-0001560076 00000 n 
-0001560253 00000 n 
-0001560431 00000 n 
-0001560609 00000 n 
-0001560787 00000 n 
-0001560964 00000 n 
-0001561141 00000 n 
-0001561317 00000 n 
-0001561493 00000 n 
-0001561670 00000 n 
-0001561847 00000 n 
-0001562024 00000 n 
-0001562201 00000 n 
-0001562378 00000 n 
-0001562553 00000 n 
-0001562730 00000 n 
-0001562908 00000 n 
-0001563086 00000 n 
-0001563264 00000 n 
-0001563441 00000 n 
-0001563618 00000 n 
-0001563795 00000 n 
-0001563972 00000 n 
-0001564148 00000 n 
-0001564325 00000 n 
-0001564501 00000 n 
-0001564678 00000 n 
-0001564855 00000 n 
-0001565032 00000 n 
-0001565210 00000 n 
-0001565387 00000 n 
-0001565562 00000 n 
-0001565737 00000 n 
-0001566297 00000 n 
-0001573941 00000 n 
-0001574119 00000 n 
-0001574297 00000 n 
-0001574473 00000 n 
-0001574650 00000 n 
-0001574827 00000 n 
-0001575004 00000 n 
-0001575180 00000 n 
-0001575357 00000 n 
-0001575535 00000 n 
-0001575713 00000 n 
-0001575890 00000 n 
-0001576067 00000 n 
-0001576244 00000 n 
-0001576422 00000 n 
-0001576600 00000 n 
-0001576777 00000 n 
-0001576955 00000 n 
-0001577133 00000 n 
-0001577310 00000 n 
-0001577487 00000 n 
-0001577664 00000 n 
-0001577842 00000 n 
-0001578019 00000 n 
-0001578196 00000 n 
-0001578374 00000 n 
-0001578551 00000 n 
-0001578728 00000 n 
-0001578906 00000 n 
-0001579082 00000 n 
-0001579258 00000 n 
-0001579434 00000 n 
-0001579611 00000 n 
-0001579789 00000 n 
-0001579967 00000 n 
-0001580145 00000 n 
-0001580323 00000 n 
-0001580500 00000 n 
-0001580677 00000 n 
-0001580854 00000 n 
-0001581031 00000 n 
-0001581208 00000 n 
-0001581385 00000 n 
-0001581561 00000 n 
-0001581739 00000 n 
-0001581916 00000 n 
-0001582093 00000 n 
-0001582269 00000 n 
-0001582444 00000 n 
-0001582619 00000 n 
-0001583171 00000 n 
-0001590832 00000 n 
-0001591010 00000 n 
-0001591188 00000 n 
-0001591365 00000 n 
-0001591543 00000 n 
-0001591721 00000 n 
-0001591921 00000 n 
-0001593222 00000 n 
-0001593372 00000 n 
-0001596615 00000 n 
-0001596693 00000 n 
-0001596795 00000 n 
-0001596924 00000 n 
-0001597082 00000 n 
-0001597258 00000 n 
-0001597436 00000 n 
-0001597597 00000 n 
-0001597772 00000 n 
-0001597947 00000 n 
-0001598121 00000 n 
-0001598296 00000 n 
-0001598461 00000 n 
-0001598626 00000 n 
-0001598800 00000 n 
-0001598980 00000 n 
-0001599147 00000 n 
-0001599304 00000 n 
+0000259986 00000 n 
+0000260162 00000 n 
+0000260338 00000 n 
+0000260514 00000 n 
+0000260692 00000 n 
+0000260869 00000 n 
+0000261046 00000 n 
+0000261222 00000 n 
+0000261399 00000 n 
+0000261577 00000 n 
+0000261754 00000 n 
+0000261991 00000 n 
+0000270277 00000 n 
+0000270454 00000 n 
+0000270631 00000 n 
+0000270808 00000 n 
+0000270986 00000 n 
+0000271161 00000 n 
+0000271339 00000 n 
+0000271547 00000 n 
+0000275902 00000 n 
+0000276052 00000 n 
+0000283982 00000 n 
+0000284132 00000 n 
+0000293634 00000 n 
+0000293784 00000 n 
+0000308055 00000 n 
+0000308205 00000 n 
+0000322629 00000 n 
+0000322779 00000 n 
+0000331659 00000 n 
+0000331809 00000 n 
+0000342442 00000 n 
+0000342592 00000 n 
+0000356612 00000 n 
+0000356762 00000 n 
+0000371349 00000 n 
+0000371499 00000 n 
+0000380853 00000 n 
+0000381031 00000 n 
+0000381208 00000 n 
+0000381385 00000 n 
+0000381560 00000 n 
+0000381737 00000 n 
+0000381914 00000 n 
+0000382091 00000 n 
+0000382267 00000 n 
+0000382445 00000 n 
+0000382623 00000 n 
+0000382800 00000 n 
+0000383048 00000 n 
+0000391572 00000 n 
+0000391750 00000 n 
+0000391927 00000 n 
+0000392104 00000 n 
+0000392281 00000 n 
+0000392458 00000 n 
+0000392635 00000 n 
+0000392811 00000 n 
+0000392988 00000 n 
+0000393166 00000 n 
+0000393344 00000 n 
+0000393584 00000 n 
+0000402067 00000 n 
+0000402244 00000 n 
+0000402412 00000 n 
+0000403579 00000 n 
+0000403729 00000 n 
+0000411885 00000 n 
+0000412035 00000 n 
+0000422482 00000 n 
+0000422632 00000 n 
+0000435885 00000 n 
+0000436035 00000 n 
+0000450423 00000 n 
+0000450573 00000 n 
+0000459038 00000 n 
+0000459188 00000 n 
+0000473922 00000 n 
+0000474072 00000 n 
+0000483995 00000 n 
+0000484145 00000 n 
+0000500032 00000 n 
+0000500209 00000 n 
+0000500386 00000 n 
+0000500563 00000 n 
+0000500741 00000 n 
+0000500915 00000 n 
+0000501115 00000 n 
+0000509625 00000 n 
+0000509803 00000 n 
+0000509980 00000 n 
+0000510157 00000 n 
+0000510334 00000 n 
+0000510510 00000 n 
+0000510687 00000 n 
+0000510865 00000 n 
+0000511043 00000 n 
+0000511218 00000 n 
+0000511394 00000 n 
+0000511634 00000 n 
+0000519672 00000 n 
+0000519850 00000 n 
+0000520028 00000 n 
+0000520205 00000 n 
+0000520382 00000 n 
+0000520559 00000 n 
+0000520737 00000 n 
+0000520914 00000 n 
+0000521130 00000 n 
+0000526549 00000 n 
+0000526699 00000 n 
+0000534978 00000 n 
+0000535128 00000 n 
+0000545850 00000 n 
+0000546000 00000 n 
+0000559355 00000 n 
+0000559505 00000 n 
+0000574354 00000 n 
+0000574504 00000 n 
+0000582858 00000 n 
+0000583008 00000 n 
+0000596646 00000 n 
+0000596796 00000 n 
+0000607810 00000 n 
+0000607960 00000 n 
+0000623167 00000 n 
+0000623344 00000 n 
+0000623521 00000 n 
+0000623698 00000 n 
+0000623875 00000 n 
+0000624051 00000 n 
+0000624228 00000 n 
+0000624436 00000 n 
+0000632962 00000 n 
+0000633138 00000 n 
+0000633315 00000 n 
+0000633492 00000 n 
+0000633669 00000 n 
+0000633846 00000 n 
+0000634023 00000 n 
+0000634200 00000 n 
+0000634377 00000 n 
+0000634553 00000 n 
+0000634785 00000 n 
+0000643621 00000 n 
+0000643797 00000 n 
+0000643974 00000 n 
+0000644150 00000 n 
+0000644327 00000 n 
+0000644504 00000 n 
+0000644681 00000 n 
+0000644858 00000 n 
+0000645074 00000 n 
+0000651179 00000 n 
+0000651329 00000 n 
+0000659717 00000 n 
+0000659867 00000 n 
+0000670590 00000 n 
+0000670740 00000 n 
+0000684283 00000 n 
+0000684433 00000 n 
+0000698435 00000 n 
+0000698585 00000 n 
+0000707228 00000 n 
+0000707378 00000 n 
+0000718874 00000 n 
+0000719024 00000 n 
+0000732018 00000 n 
+0000732168 00000 n 
+0000746531 00000 n 
+0000746681 00000 n 
+0000754752 00000 n 
+0000754929 00000 n 
+0000755106 00000 n 
+0000755282 00000 n 
+0000755460 00000 n 
+0000755637 00000 n 
+0000755815 00000 n 
+0000755992 00000 n 
+0000756169 00000 n 
+0000756346 00000 n 
+0000756524 00000 n 
+0000756764 00000 n 
+0000765238 00000 n 
+0000765415 00000 n 
+0000765593 00000 n 
+0000765769 00000 n 
+0000765946 00000 n 
+0000766123 00000 n 
+0000766300 00000 n 
+0000766476 00000 n 
+0000766652 00000 n 
+0000766829 00000 n 
+0000767007 00000 n 
+0000767247 00000 n 
+0000776061 00000 n 
+0000776239 00000 n 
+0000776417 00000 n 
+0000776593 00000 n 
+0000778499 00000 n 
+0000778649 00000 n 
+0000786684 00000 n 
+0000786834 00000 n 
+0000797255 00000 n 
+0000797405 00000 n 
+0000810847 00000 n 
+0000810997 00000 n 
+0000825910 00000 n 
+0000826060 00000 n 
+0000834643 00000 n 
+0000834793 00000 n 
+0000850246 00000 n 
+0000850396 00000 n 
+0000860887 00000 n 
+0000861037 00000 n 
+0000875353 00000 n 
+0000875530 00000 n 
+0000875707 00000 n 
+0000875883 00000 n 
+0000876061 00000 n 
+0000876238 00000 n 
+0000876416 00000 n 
+0000876593 00000 n 
+0000876770 00000 n 
+0000876944 00000 n 
+0000877176 00000 n 
+0000887443 00000 n 
+0000887620 00000 n 
+0000887797 00000 n 
+0000887974 00000 n 
+0000888151 00000 n 
+0000888328 00000 n 
+0000888505 00000 n 
+0000888682 00000 n 
+0000888859 00000 n 
+0000889036 00000 n 
+0000889213 00000 n 
+0000889453 00000 n 
+0000897973 00000 n 
+0000898150 00000 n 
+0000898327 00000 n 
+0000898503 00000 n 
+0000900140 00000 n 
+0000900290 00000 n 
+0000908698 00000 n 
+0000908848 00000 n 
+0000920098 00000 n 
+0000920248 00000 n 
+0000932617 00000 n 
+0000932767 00000 n 
+0000947279 00000 n 
+0000947429 00000 n 
+0000956069 00000 n 
+0000956219 00000 n 
+0000968414 00000 n 
+0000968564 00000 n 
+0000980233 00000 n 
+0000980383 00000 n 
+0000994503 00000 n 
+0000994681 00000 n 
+0000994849 00000 n 
+0001003536 00000 n 
+0001003713 00000 n 
+0001003891 00000 n 
+0001004068 00000 n 
+0001004245 00000 n 
+0001004421 00000 n 
+0001004598 00000 n 
+0001004776 00000 n 
+0001004953 00000 n 
+0001005131 00000 n 
+0001005309 00000 n 
+0001005549 00000 n 
+0001014225 00000 n 
+0001014403 00000 n 
+0001014580 00000 n 
+0001014757 00000 n 
+0001014933 00000 n 
+0001015109 00000 n 
+0001015286 00000 n 
+0001015463 00000 n 
+0001015640 00000 n 
+0001015817 00000 n 
+0001015994 00000 n 
+0001016234 00000 n 
+0001025028 00000 n 
+0001025203 00000 n 
+0001025371 00000 n 
+0001026378 00000 n 
+0001026528 00000 n 
+0001034666 00000 n 
+0001034816 00000 n 
+0001044392 00000 n 
+0001044542 00000 n 
+0001058371 00000 n 
+0001058521 00000 n 
+0001072821 00000 n 
+0001072971 00000 n 
+0001081497 00000 n 
+0001081647 00000 n 
+0001096227 00000 n 
+0001096377 00000 n 
+0001106072 00000 n 
+0001106222 00000 n 
+0001121749 00000 n 
+0001121926 00000 n 
+0001122104 00000 n 
+0001122281 00000 n 
+0001122459 00000 n 
+0001122634 00000 n 
+0001122834 00000 n 
+0001131657 00000 n 
+0001131835 00000 n 
+0001132013 00000 n 
+0001132191 00000 n 
+0001132368 00000 n 
+0001132545 00000 n 
+0001132722 00000 n 
+0001132899 00000 n 
+0001133075 00000 n 
+0001133251 00000 n 
+0001133483 00000 n 
+0001142229 00000 n 
+0001142405 00000 n 
+0001142582 00000 n 
+0001142759 00000 n 
+0001142936 00000 n 
+0001143114 00000 n 
+0001143291 00000 n 
+0001143468 00000 n 
+0001143645 00000 n 
+0001143869 00000 n 
+0001151135 00000 n 
+0001151285 00000 n 
+0001159442 00000 n 
+0001159592 00000 n 
+0001170417 00000 n 
+0001170567 00000 n 
+0001182574 00000 n 
+0001182724 00000 n 
+0001196160 00000 n 
+0001196310 00000 n 
+0001204736 00000 n 
+0001204886 00000 n 
+0001220249 00000 n 
+0001220399 00000 n 
+0001231064 00000 n 
+0001231214 00000 n 
+0001242891 00000 n 
+0001243069 00000 n 
+0001243247 00000 n 
+0001243424 00000 n 
+0001243601 00000 n 
+0001243779 00000 n 
+0001243957 00000 n 
+0001244133 00000 n 
+0001244308 00000 n 
+0001244532 00000 n 
+0001252473 00000 n 
+0001252650 00000 n 
+0001252827 00000 n 
+0001253003 00000 n 
+0001253180 00000 n 
+0001253358 00000 n 
+0001253536 00000 n 
+0001253713 00000 n 
+0001253890 00000 n 
+0001254067 00000 n 
+0001254243 00000 n 
+0001254483 00000 n 
+0001262671 00000 n 
+0001262849 00000 n 
+0001263026 00000 n 
+0001263204 00000 n 
+0001263382 00000 n 
+0001263574 00000 n 
+0001267232 00000 n 
+0001267382 00000 n 
+0001275745 00000 n 
+0001275895 00000 n 
+0001286594 00000 n 
+0001286744 00000 n 
+0001300176 00000 n 
+0001300326 00000 n 
+0001314468 00000 n 
+0001314618 00000 n 
+0001323160 00000 n 
+0001323310 00000 n 
+0001338120 00000 n 
+0001338270 00000 n 
+0001348072 00000 n 
+0001348222 00000 n 
+0001364025 00000 n 
+0001364202 00000 n 
+0001364379 00000 n 
+0001364557 00000 n 
+0001364735 00000 n 
+0001364912 00000 n 
+0001365087 00000 n 
+0001365295 00000 n 
+0001374121 00000 n 
+0001374298 00000 n 
+0001374476 00000 n 
+0001374653 00000 n 
+0001374830 00000 n 
+0001375008 00000 n 
+0001375185 00000 n 
+0001375362 00000 n 
+0001375540 00000 n 
+0001375716 00000 n 
+0001375890 00000 n 
+0001376130 00000 n 
+0001384529 00000 n 
+0001384705 00000 n 
+0001384882 00000 n 
+0001385060 00000 n 
+0001385238 00000 n 
+0001385416 00000 n 
+0001385594 00000 n 
+0001385802 00000 n 
+0001390897 00000 n 
+0001391047 00000 n 
+0001399272 00000 n 
+0001399422 00000 n 
+0001409829 00000 n 
+0001409979 00000 n 
+0001423441 00000 n 
+0001423591 00000 n 
+0001437558 00000 n 
+0001437708 00000 n 
+0001446218 00000 n 
+0001446368 00000 n 
+0001461205 00000 n 
+0001461355 00000 n 
+0001470567 00000 n 
+0001470717 00000 n 
+0001485349 00000 n 
+0001485526 00000 n 
+0001485703 00000 n 
+0001485881 00000 n 
+0001486059 00000 n 
+0001486236 00000 n 
+0001486413 00000 n 
+0001486590 00000 n 
+0001486806 00000 n 
+0001496218 00000 n 
+0001496395 00000 n 
+0001496572 00000 n 
+0001496749 00000 n 
+0001496925 00000 n 
+0001497103 00000 n 
+0001497280 00000 n 
+0001497457 00000 n 
+0001497634 00000 n 
+0001497811 00000 n 
+0001497988 00000 n 
+0001498166 00000 n 
+0001498414 00000 n 
+0001507007 00000 n 
+0001507185 00000 n 
+0001507362 00000 n 
+0001507540 00000 n 
+0001507718 00000 n 
+0001507910 00000 n 
+0001511240 00000 n 
+0001511455 00000 n 
+0001511633 00000 n 
+0001511811 00000 n 
+0001511987 00000 n 
+0001512164 00000 n 
+0001512340 00000 n 
+0001512517 00000 n 
+0001512695 00000 n 
+0001512872 00000 n 
+0001513049 00000 n 
+0001513224 00000 n 
+0001513400 00000 n 
+0001513656 00000 n 
+0001523325 00000 n 
+0001523503 00000 n 
+0001523680 00000 n 
+0001523856 00000 n 
+0001524033 00000 n 
+0001524210 00000 n 
+0001524388 00000 n 
+0001524566 00000 n 
+0001524743 00000 n 
+0001524920 00000 n 
+0001525097 00000 n 
+0001525274 00000 n 
+0001525451 00000 n 
+0001525629 00000 n 
+0001525806 00000 n 
+0001525983 00000 n 
+0001526159 00000 n 
+0001526336 00000 n 
+0001526514 00000 n 
+0001526691 00000 n 
+0001526868 00000 n 
+0001527045 00000 n 
+0001527222 00000 n 
+0001527400 00000 n 
+0001527575 00000 n 
+0001527753 00000 n 
+0001527930 00000 n 
+0001528107 00000 n 
+0001528284 00000 n 
+0001528460 00000 n 
+0001528638 00000 n 
+0001528816 00000 n 
+0001528995 00000 n 
+0001529173 00000 n 
+0001529350 00000 n 
+0001529527 00000 n 
+0001529704 00000 n 
+0001529881 00000 n 
+0001530058 00000 n 
+0001530234 00000 n 
+0001530411 00000 n 
+0001530589 00000 n 
+0001530767 00000 n 
+0001530944 00000 n 
+0001531119 00000 n 
+0001531297 00000 n 
+0001531474 00000 n 
+0001531651 00000 n 
+0001531827 00000 n 
+0001532001 00000 n 
+0001532176 00000 n 
+0001532736 00000 n 
+0001540345 00000 n 
+0001540523 00000 n 
+0001540701 00000 n 
+0001540876 00000 n 
+0001541052 00000 n 
+0001541230 00000 n 
+0001541408 00000 n 
+0001541585 00000 n 
+0001541762 00000 n 
+0001541939 00000 n 
+0001542117 00000 n 
+0001542294 00000 n 
+0001542470 00000 n 
+0001542647 00000 n 
+0001542823 00000 n 
+0001543000 00000 n 
+0001543177 00000 n 
+0001543354 00000 n 
+0001543531 00000 n 
+0001543708 00000 n 
+0001543885 00000 n 
+0001544062 00000 n 
+0001544238 00000 n 
+0001544414 00000 n 
+0001544591 00000 n 
+0001544767 00000 n 
+0001544944 00000 n 
+0001545121 00000 n 
+0001545298 00000 n 
+0001545475 00000 n 
+0001545652 00000 n 
+0001545830 00000 n 
+0001546007 00000 n 
+0001546184 00000 n 
+0001546361 00000 n 
+0001546539 00000 n 
+0001546716 00000 n 
+0001546894 00000 n 
+0001547070 00000 n 
+0001547247 00000 n 
+0001547424 00000 n 
+0001547601 00000 n 
+0001547777 00000 n 
+0001547953 00000 n 
+0001548130 00000 n 
+0001548308 00000 n 
+0001548486 00000 n 
+0001548664 00000 n 
+0001548840 00000 n 
+0001549016 00000 n 
+0001549191 00000 n 
+0001549751 00000 n 
+0001557374 00000 n 
+0001557551 00000 n 
+0001557727 00000 n 
+0001557904 00000 n 
+0001558081 00000 n 
+0001558258 00000 n 
+0001558435 00000 n 
+0001558612 00000 n 
+0001558789 00000 n 
+0001558966 00000 n 
+0001559143 00000 n 
+0001559320 00000 n 
+0001559497 00000 n 
+0001559674 00000 n 
+0001559851 00000 n 
+0001560028 00000 n 
+0001560204 00000 n 
+0001560381 00000 n 
+0001560559 00000 n 
+0001560736 00000 n 
+0001560914 00000 n 
+0001561092 00000 n 
+0001561270 00000 n 
+0001561447 00000 n 
+0001561624 00000 n 
+0001561800 00000 n 
+0001561976 00000 n 
+0001562153 00000 n 
+0001562330 00000 n 
+0001562507 00000 n 
+0001562684 00000 n 
+0001562861 00000 n 
+0001563036 00000 n 
+0001563213 00000 n 
+0001563391 00000 n 
+0001563569 00000 n 
+0001563747 00000 n 
+0001563924 00000 n 
+0001564101 00000 n 
+0001564278 00000 n 
+0001564455 00000 n 
+0001564631 00000 n 
+0001564808 00000 n 
+0001564984 00000 n 
+0001565161 00000 n 
+0001565338 00000 n 
+0001565515 00000 n 
+0001565693 00000 n 
+0001565870 00000 n 
+0001566045 00000 n 
+0001566220 00000 n 
+0001566780 00000 n 
+0001574424 00000 n 
+0001574602 00000 n 
+0001574780 00000 n 
+0001574956 00000 n 
+0001575133 00000 n 
+0001575310 00000 n 
+0001575487 00000 n 
+0001575663 00000 n 
+0001575840 00000 n 
+0001576018 00000 n 
+0001576196 00000 n 
+0001576373 00000 n 
+0001576550 00000 n 
+0001576727 00000 n 
+0001576905 00000 n 
+0001577083 00000 n 
+0001577260 00000 n 
+0001577438 00000 n 
+0001577616 00000 n 
+0001577793 00000 n 
+0001577970 00000 n 
+0001578147 00000 n 
+0001578325 00000 n 
+0001578502 00000 n 
+0001578679 00000 n 
+0001578857 00000 n 
+0001579034 00000 n 
+0001579211 00000 n 
+0001579389 00000 n 
+0001579565 00000 n 
+0001579741 00000 n 
+0001579917 00000 n 
+0001580094 00000 n 
+0001580272 00000 n 
+0001580450 00000 n 
+0001580628 00000 n 
+0001580806 00000 n 
+0001580983 00000 n 
+0001581160 00000 n 
+0001581337 00000 n 
+0001581514 00000 n 
+0001581691 00000 n 
+0001581868 00000 n 
+0001582044 00000 n 
+0001582222 00000 n 
+0001582399 00000 n 
+0001582576 00000 n 
+0001582752 00000 n 
+0001582927 00000 n 
+0001583102 00000 n 
+0001583654 00000 n 
+0001591315 00000 n 
+0001591493 00000 n 
+0001591671 00000 n 
+0001591848 00000 n 
+0001592026 00000 n 
+0001592204 00000 n 
+0001592404 00000 n 
+0001593705 00000 n 
+0001593855 00000 n 
+0001597190 00000 n 
+0001597268 00000 n 
+0001597370 00000 n 
+0001597499 00000 n 
+0001597657 00000 n 
+0001597833 00000 n 
+0001598011 00000 n 
+0001598172 00000 n 
+0001598347 00000 n 
+0001598522 00000 n 
+0001598696 00000 n 
+0001598871 00000 n 
+0001599036 00000 n 
+0001599201 00000 n 
+0001599375 00000 n 
+0001599555 00000 n 
+0001599722 00000 n 
+0001599879 00000 n 
 trailer
 << /Size 810 /Root 1 0 R >>
 startxref
-1599437
+1600012
 %%EOF

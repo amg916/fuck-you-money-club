@@ -165,6 +165,7 @@ def fill_toc_pages(
 
     saved_pages = pdf.pages
     saved_annots = pdf.annots
+    saved_dests = pdf.page_dests
     saved_left, saved_right, saved_usable, saved_y = pdf.left, pdf.right, pdf.usable, pdf.y
 
     try:
@@ -175,6 +176,7 @@ def fill_toc_pages(
             usable = pdf.w - left - right
             pdf.pages = [saved_pages[page_idx]]
             pdf.annots = [saved_annots[page_idx]]
+            pdf.page_dests = [saved_dests[page_idx]]
             pdf.left, pdf.right, pdf.usable = left, right, usable
 
             y_top = pdf.h - 58.0
@@ -265,6 +267,7 @@ def fill_toc_pages(
 
                 sep_y = row_y - slot_h + 5.0
                 pdf.line_styled(left, sep_y, left + usable, sep_y, rgb=pal['border_light'], line_w=0.45)
+                pdf.add_page_link(left, sep_y, left + usable, row_y + 4.0, pnum)
                 row_y -= slot_h
 
             # Footer callout card on the final TOC page
@@ -297,6 +300,7 @@ def fill_toc_pages(
     finally:
         pdf.pages = saved_pages
         pdf.annots = saved_annots
+        pdf.page_dests = saved_dests
         pdf.left, pdf.right, pdf.usable, pdf.y = saved_left, saved_right, saved_usable, saved_y
 
 
@@ -537,45 +541,98 @@ def render_styled_table(
     ncols = max(1, len(headers) if headers else max((len(r) if isinstance(r, (list, tuple)) else 1 for r in raw_rows), default=1))
     aligned_matrix = [aligned_cells_fn(r, headers, value.get('keys')) for r in raw_rows]
 
-    # Compute smart proportional column widths so wide prose columns breathe and short code columns stay compact
+    # Compute smart proportional column widths (fixing the prior sqrt(95) < 10.0 equal-weight floor)
     weights = []
     for c_i in range(ncols):
         h_len = len(_clean(headers[c_i])) if c_i < len(headers) else 8
         max_cell = max((len(_clean(text_fn(row[c_i]))) for row in aligned_matrix if c_i < len(row)), default=8)
-        eff = max(h_len * 1.15, min(max_cell, 95))
-        weights.append(max(10.0, math.sqrt(eff)))
+        eff = max(h_len * 1.25, min(max_cell, 180))
+        weights.append(max(3.0, math.sqrt(eff)))
     w_sum = sum(weights) or 1.0
-    min_cw = min(44.0 * sc, pdf.usable / ncols)
+    min_cw = min(46.0 * sc, pdf.usable / ncols)
     raw_widths = [max(min_cw, pdf.usable * (wt / w_sum)) for wt in weights]
     scale_w = pdf.usable / sum(raw_widths)
     col_widths = [rw * scale_w for rw in raw_widths]
 
     pad_x = min(6.0 * sc, min(col_widths) * 0.14)
-    cell_sz = (8.6 if ncols <= 4 else (7.9 if ncols <= 6 else 7.2)) * sc
+    cell_sz = max(7.2, (8.6 if ncols <= 4 else 7.9) * sc)
     hdr_sz = cell_sz
     line_h = cell_sz * 1.32
 
     if caption not in (None, ''):
-        cap_lines = pdf._wrap_plain(_clean(text_fn(caption)), 0, 9.5 * sc, pdf.usable)
+        cap_lines = pdf._wrap_plain(_clean(text_fn(caption)), 0, max(7.8, 9.5 * sc), pdf.usable)
         pdf.need(len(cap_lines) * 13.0 + 44.0)
         for cl in cap_lines:
-            pdf.draw_color(cl, pdf.left, pdf.y, 9.5 * sc, 0, pal['dark_ink'])
+            pdf.draw_color(cl, pdf.left, pdf.y, max(7.8, 9.5 * sc), 0, pal['dark_ink'])
             pdf.y -= 12.5 * sc
         pdf.y -= 2.0
 
+    # Content-based stacked fallback whenever any column interior width < 44pt or ncols > 6
+    min_inner_w = min((cw - 2.0 * pad_x) for cw in col_widths)
+    if ncols > 6 or min_inner_w < 44.0:
+        stack_sz = max(7.5, 8.6 * sc)
+        for r_idx, cells in enumerate(aligned_matrix, 1):
+            rec_lines = []
+            for c_i in range(ncols):
+                h_lbl = _clean(headers[c_i]) if c_i < len(headers) else f'Col {c_i + 1}'
+                c_txt = _clean(text_fn(cells[c_i] if c_i < len(cells) else '')).strip()
+                if c_txt:
+                    rec_lines.append(f'{h_lbl}: {c_txt}')
+            if rec_lines:
+                _draw_flowing_text(
+                    pdf,
+                    f'[Row {r_idx:02d}]  ' + '  |  '.join(rec_lines),
+                    size=stack_sz,
+                    indent=10.0,
+                    left_bar_rgb=pal['accent'] if r_idx % 2 else pal['secondary'],
+                    after_gap=4.5,
+                    wrap_links_fn=wrap_links_fn,
+                    width_fn=width_fn,
+                )
+        pdf.y -= 6.0 * sc
+        return
+
     hdr_wrapped = []
     hdr_h = 0.0
+    fresh_page_span = max(160.0, (pdf.h - 74.0) - pdf.bottom_limit)
     if headers:
         for c_i in range(ncols):
             htxt = _clean(headers[c_i]) if c_i < len(headers) else ''
-            hw = max(8.0, col_widths[c_i] - 2.0 * pad_x)
-            hdr_wrapped.append(wrap_links_fn(htxt, pdf.fonts[0], hdr_sz, hw))
+            hw = max(12.0, col_widths[c_i] - 2.0 * pad_x)
+            h_rows = wrap_links_fn(htxt, pdf.fonts[0], hdr_sz, hw)
+            hdr_wrapped.append(h_rows)
         hdr_lines = max((len(x) for x in hdr_wrapped), default=1)
-        hdr_h = hdr_lines * (hdr_sz * 1.28) + 9.0 * sc
+        raw_hdr_h = hdr_lines * (hdr_sz * 1.28) + 9.0 * sc
+        if raw_hdr_h > 0.42 * fresh_page_span:
+            stack_sz = max(7.5, 8.6 * sc)
+            for r_idx, cells in enumerate(aligned_matrix, 1):
+                rec_lines = []
+                for c_i in range(ncols):
+                    h_lbl = _clean(headers[c_i]) if c_i < len(headers) else f'Col {c_i + 1}'
+                    c_txt = _clean(text_fn(cells[c_i] if c_i < len(cells) else '')).strip()
+                    if c_txt:
+                        rec_lines.append(f'{h_lbl}: {c_txt}')
+                if rec_lines:
+                    _draw_flowing_text(
+                        pdf,
+                        f'[Row {r_idx:02d}]  ' + '  |  '.join(rec_lines),
+                        size=stack_sz,
+                        indent=10.0,
+                        left_bar_rgb=pal['accent'] if r_idx % 2 else pal['secondary'],
+                        after_gap=4.5,
+                        wrap_links_fn=wrap_links_fn,
+                        width_fn=width_fn,
+                    )
+            pdf.y -= 6.0 * sc
+            return
+        hdr_h = raw_hdr_h
 
-    def _paint_header() -> None:
+    def _paint_header(cont: bool = False) -> None:
         if not headers:
             return
+        if cont:
+            pdf.draw_color('(Table continued)', pdf.left, pdf.y, max(7.2, 7.6 * sc), 1, pal['sub_ink'])
+            pdf.y -= 10.5 * sc
         top_y = pdf.y
         bot_y = top_y - hdr_h
         cx = pdf.left
@@ -590,33 +647,62 @@ def render_styled_table(
         pdf.y = bot_y
 
     if headers:
-        pdf.need(hdr_h + 28.0)
-        _paint_header()
-
-    max_chunk_lines = max(4, int(((pdf.h - 140.0) - hdr_h) // line_h))
+        if pdf.y - (hdr_h + line_h + 14.0) < pdf.bottom_limit:
+            pdf.new(pdf.title)
+        _paint_header(cont=False)
 
     for r_idx, cells in enumerate(aligned_matrix):
         while len(cells) < ncols:
             cells.append('')
+        col0_ident = _clean(text_fn(cells[0])).strip()
         col_fonts = [
-            0 if (c_i == 0 and ncols >= 2 and len(_clean(text_fn(cells[0]))) <= 48) else 1
+            0 if (c_i == 0 and ncols >= 2 and len(col0_ident) <= 48) else 1
             for c_i in range(ncols)
         ]
         wrapped_cols = [
-            wrap_links_fn(_clean(text_fn(cells[c_i])), pdf.fonts[col_fonts[c_i]], cell_sz, max(8.0, col_widths[c_i] - 2.0 * pad_x))
+            wrap_links_fn(_clean(text_fn(cells[c_i])), pdf.fonts[col_fonts[c_i]], cell_sz, max(12.0, col_widths[c_i] - 2.0 * pad_x))
             for c_i in range(ncols)
         ]
         total_lines = max(1, max((len(w) for w in wrapped_cols), default=1))
         row_bg = pal['zebra_bg'] if (r_idx % 2 == 1) else (1.0, 1.0, 1.0)
 
-        for start_ln in range(0, total_lines, max_chunk_lines):
-            chunk_cols = [w[start_ln:start_ln + max_chunk_lines] for w in wrapped_cols]
-            chunk_n = max(1, max((len(w) for w in chunk_cols), default=1))
-            row_h = chunk_n * line_h + 8.0 * sc
+        def _compute_chunk(st_ln: int, avail_h: float):
+            cap = max(1, int(max(line_h, avail_h - 8.5 * sc) // line_h))
+            cols = [w[st_ln:st_ln + cap] for w in wrapped_cols]
+            if st_ln > 0 and not cols[0] and col0_ident:
+                cont_id = (col0_ident[:30].rstrip() + '... (cont.)') if len(col0_ident) > 33 else f'{col0_ident} (cont.)'
+                cols[0] = wrap_links_fn(cont_id, pdf.fonts[col_fonts[0]], cell_sz, max(12.0, col_widths[0] - 2.0 * pad_x))[:min(2, cap)]
+            cn = max(1, max((len(w) for w in cols), default=1))
+            return cap, cols, cn, (cn * line_h + 8.0 * sc)
+
+        start_ln = 0
+        while start_ln < total_lines:
+            rem_lines = total_lines - start_ln
+            full_rem_h = rem_lines * line_h + 8.0 * sc
+            avail_now = pdf.y - pdf.bottom_limit
+            # Start a fresh page if remaining row fits on a fresh page or < 1 line fits here
+            if avail_now < (line_h + 10.0 * sc) or (
+                start_ln == 0 and full_rem_h > avail_now and full_rem_h <= (fresh_page_span - hdr_h - 14.0)
+            ):
+                pdf.new(pdf.title)
+                if headers:
+                    _paint_header(cont=(start_ln > 0))
+                avail_now = pdf.y - pdf.bottom_limit
+                if avail_now < (line_h + 8.5 * sc):
+                    pdf.new(pdf.title)
+                    avail_now = pdf.y - pdf.bottom_limit
+
+            chunk_cap, chunk_cols, chunk_n, row_h = _compute_chunk(start_ln, avail_now)
             if pdf.y - row_h < pdf.bottom_limit:
                 pdf.new(pdf.title)
                 if headers:
-                    _paint_header()
+                    _paint_header(cont=(start_ln > 0))
+                avail_now = pdf.y - pdf.bottom_limit
+                if avail_now < (line_h + 8.5 * sc):
+                    pdf.new(pdf.title)
+                    avail_now = pdf.y - pdf.bottom_limit
+                chunk_cap, chunk_cols, chunk_n, row_h = _compute_chunk(start_ln, avail_now)
+
             top_y = pdf.y
             bot_y = top_y - row_h
             cx = pdf.left
@@ -634,6 +720,7 @@ def render_styled_table(
                     ly -= line_h
                 cx += cw
             pdf.y = bot_y
+            start_ln += chunk_cap
 
     pdf.y -= 9.0 * sc
 
@@ -813,9 +900,19 @@ def _render_citations_register(
                     seen_notes.add(nv)
                     _draw_flowing_text(pdf, nv, size=8.1 * sc, font=1, rgb=pal['sub_ink'], indent=14.0,
                                        lead=1.32, after_gap=1.5, wrap_links_fn=wrap_links_fn, width_fn=width_fn)
-            if url:
-                _draw_flowing_text(pdf, url, size=7.9 * sc, font=2, rgb=pal['link_ink'], indent=14.0,
-                                   lead=1.28, after_gap=4.5, wrap_links_fn=wrap_links_fn, width_fn=width_fn)
+            if url and url.lower().startswith(('http://', 'https://')):
+                pill_lbl = f'Watch Verified Clip @ {disp_ts} ->' if disp_ts else 'Open Verified Source ->'
+                pill_sz = max(7.2, 7.6 * sc)
+                pw = width_fn(pill_lbl, pdf.fonts[0], pill_sz) + 14.0 * sc
+                ph = 13.5 * sc
+                pdf.need(ph + 14.0 * sc)
+                px = pdf.left + 14.0
+                py = pdf.y + 5.5 * sc - ph
+                pdf.rect(px, py, pw, ph, fill_rgb=pal['tint_bg'], stroke_rgb=pal['secondary'], line_w=0.6)
+                pdf.rect(px, py, 2.8, ph, fill_rgb=pal['accent'])
+                pdf.draw_color(pill_lbl, px + 6.5 * sc, py + 3.8 * sc, pill_sz, 0, pal['link_ink'])
+                pdf.add_link(px, py, px + pw, py + ph, url)
+                pdf.y = py - 12.5 * sc
             else:
                 pdf.y -= 3.0
         else:
@@ -823,23 +920,47 @@ def _render_citations_register(
                                after_gap=3.5, wrap_links_fn=wrap_links_fn, width_fn=width_fn)
 
 
-def _extract_diagram_steps(diagram: dict) -> list[tuple[str, str]]:
+def _parse_numeric_hint(val: object) -> float | None:
+    if isinstance(val, bool):
+        return None
+    if isinstance(val, (int, float)) and math.isfinite(val):
+        return float(val)
+    s = str(val or '').replace(',', '')
+    m = re.search(r'(?<![A-Za-z0-9])[-+]?\d+(?:\.\d+)?', s)
+    if not m:
+        return None
+    num = float(m.group(0))
+    after = s[m.end():m.end() + 12].lower()
+    if re.match(r'^\s*(?:bn|billion)\b', after):
+        num *= 1_000_000_000.0
+    elif re.match(r'^\s*(?:mm|mn|million|m(?![a-z]))', after):
+        num *= 1_000_000.0
+    elif re.match(r'^\s*(?:thousand|k(?![a-z]))', after):
+        num *= 1_000.0
+    return num if math.isfinite(num) else None
+
+
+def _extract_diagram_steps(diagram: dict) -> list[tuple[str, str, float | None]]:
     if not isinstance(diagram, dict):
-        return [('01. RESEARCH', 'Verify Corpus'), ('02. VALIDATE', 'Screen Deal'), ('03. EXECUTE', 'Deploy SOP')]
-    for key in ('stages', 'nodes', 'bars', 'buckets', 'spokes', 'weeks'):
+        return [('01. RESEARCH', 'Verify Corpus', None), ('02. VALIDATE', 'Screen Deal', None), ('03. EXECUTE', 'Deploy SOP', None)]
+    for key in ('stages', 'bars', 'buckets', 'nodes', 'spokes', 'weeks'):
         items = diagram.get(key)
         if isinstance(items, list) and items:
             out = []
-            for idx, it in enumerate(items[:5], 1):
+            for idx, it in enumerate(items, 1):
                 if isinstance(it, dict):
                     lbl = _clean(it.get('label') or it.get('title') or it.get('name') or it.get('phase') or it.get('week') or f'Stage {idx}')
-                    val = _clean(it.get('value') or it.get('detail') or it.get('metric') or it.get('summary') or it.get('target') or '')
-                    out.append((lbl, val))
+                    raw_v = it.get('value') if it.get('value') not in (None, '') else (
+                        it.get('detail') or it.get('metric') or it.get('summary') or it.get('target') or ''
+                    )
+                    val_s = _clean(raw_v)
+                    num_v = _parse_numeric_hint(it.get('numeric_value', it.get('amount', it.get('pct', it.get('value')))))
+                    out.append((lbl, val_s, num_v))
                 else:
-                    out.append((f'Stage {idx}', _clean(it)))
+                    out.append((f'Stage {idx}', _clean(it), None))
             if out:
                 return out
-    return [('01. RESEARCH', 'Source Intelligence'), ('02. VERIFY', 'Run Gate Check'), ('03. EXECUTE', 'Deploy SOP')]
+    return [('01. RESEARCH', 'Source Intelligence', None), ('02. VERIFY', 'Run Gate Check', None), ('03. EXECUTE', 'Deploy SOP', None)]
 
 
 def _render_diagram_exhibit(pdf, index: int, record: dict, diagrams: list[dict], *, pal: dict, sc: float, wrap_fn, width_fn) -> None:
@@ -850,57 +971,275 @@ def _render_diagram_exhibit(pdf, index: int, record: dict, diagrams: list[dict],
         diagram = diagrams[(index - 1) % len(diagrams)] if isinstance(diagrams[(index - 1) % len(diagrams)], dict) else {}
     diagram = diagram or {}
 
+    ctype = _clean(diagram.get('chart_type') or 'process_flow').lower().strip()
+    ctype_tag = ctype.replace('_', ' ').upper()
     d_title = _clean(diagram.get('title') or record.get('diagram') or f'Chapter {index:02d} Operating Sequence')
     d_sub = _clean(diagram.get('subtitle') or diagram.get('caption') or diagram.get('note') or diagram.get('assumptions_note') or '')
     steps = _extract_diagram_steps(diagram)
     n_steps = max(1, len(steps))
-    gap = 7.0 * sc
-    cw = (pdf.usable - 18.0 - gap * (n_steps - 1)) / n_steps
-
-    wrapped_steps = []
-    max_lines = 1
-    for lbl, val in steps:
-        lw = wrap_fn(lbl.upper(), pdf.fonts[0], 7.4 * sc, max(24.0, cw - 10.0))[:3]
-        vw = wrap_fn(val, pdf.fonts[1], 7.2 * sc, max(24.0, cw - 10.0))[:3] if val else []
-        wrapped_steps.append((lw, vw))
-        max_lines = max(max_lines, len(lw) + len(vw))
-
-    cards_h = max(40.0 * sc, (max_lines * 9.8 + 16.0) * sc)
-    sub_lines = wrap_fn(d_sub, pdf.fonts[1], 7.6 * sc, pdf.usable - 20.0)[:2] if d_sub else []
-    total_h = (30.0 + len(sub_lines) * 10.0) * sc + cards_h + 12.0 * sc
-
-    pdf.need(total_h + 10.0)
-    bot_y = pdf.y - total_h
-    pdf.rect(pdf.left, bot_y, pdf.usable, total_h, fill_rgb=pal['tint_bg'], stroke_rgb=pal['secondary'], line_w=0.7)
+    sub_lines = wrap_fn(d_sub, pdf.fonts[1], max(7.2, 7.6 * sc), pdf.usable - 20.0)[:2] if d_sub else []
     hdr_h = 21.0 * sc
-    pdf.rect(pdf.left, pdf.y - hdr_h, pdf.usable, hdr_h, fill_rgb=pal['inner_banner'])
-    pdf.rect(pdf.left, pdf.y - hdr_h, 4.0, hdr_h, fill_rgb=pal['accent'])
-    ex_head = f'EXHIBIT {index:02d}  -  {d_title.upper()}'
-    pdf.draw_color(ex_head[:78], pdf.left + 10.0, pdf.y - 14.2 * sc, 8.0 * sc, 0, pal['accent'])
+    foot_h = (len(sub_lines) * 10.0 + 8.0) * sc if sub_lines else 6.0 * sc
 
-    cards_top = pdf.y - hdr_h - 7.0 * sc
-    cards_bot = cards_top - cards_h
-    for s_i, (lw, vw) in enumerate(wrapped_steps):
-        sx = pdf.left + 9.0 + s_i * (cw + gap)
-        pdf.rect(sx, cards_bot, cw, cards_h, fill_rgb=(1.0, 1.0, 1.0), stroke_rgb=pal['border_light'], line_w=0.6)
-        pdf.rect(sx, cards_top - 2.4, cw, 2.4, fill_rgb=pal['accent'])
-        ly = cards_top - 11.5 * sc
-        for ln in lw:
-            pdf.draw_color(ln, sx + 5.0, ly, 7.4 * sc, 0, pal['dark_ink'])
-            ly -= 9.5 * sc
-        ly -= 1.5 * sc
-        for vn in vw:
-            pdf.draw_color(vn, sx + 5.0, ly, 7.2 * sc, 1, pal['sub_ink'])
-            ly -= 9.2 * sc
-        if s_i < n_steps - 1:
-            mid_y = cards_bot + cards_h / 2.0
-            ax1 = sx + cw + 1.0
-            ax2 = sx + cw + gap - 1.0
-            pdf.line_styled(ax1, mid_y, ax2, mid_y, rgb=pal['secondary'], line_w=1.1)
+    if ctype == 'funnel':
+        row_h = 22.0 * sc
+        gap_y = 3.5 * sc
+        body_h = n_steps * row_h + max(0, n_steps - 1) * gap_y + 14.0 * sc
+        total_h = hdr_h + body_h + foot_h
+        pdf.need(total_h + 10.0)
+        bot_y = pdf.y - total_h
+        pdf.rect(pdf.left, bot_y, pdf.usable, total_h, fill_rgb=pal['tint_bg'], stroke_rgb=pal['secondary'], line_w=0.7)
+        pdf.rect(pdf.left, pdf.y - hdr_h, pdf.usable, hdr_h, fill_rgb=pal['inner_banner'])
+        pdf.rect(pdf.left, pdf.y - hdr_h, 4.0, hdr_h, fill_rgb=pal['accent'])
+        pdf.draw_color(f'EXHIBIT {index:02d}  -  CHART: FUNNEL  -  {d_title.upper()}'[:78], pdf.left + 10.0, pdf.y - 14.2 * sc, max(7.4, 7.9 * sc), 0, pal['accent'])
 
-    sy = cards_bot - 10.0 * sc
+        cx_mid = pdf.left + pdf.usable / 2.0
+        max_w = pdf.usable - 26.0
+        cur_top = pdf.y - hdr_h - 7.0 * sc
+        acc, ib, bd = pal['accent'], pal['inner_banner'], pal['secondary']
+        for s_i, (lbl, val, _) in enumerate(steps):
+            t_frac = 1.0 - (0.38 * s_i / max(1, n_steps))
+            b_frac = 1.0 - (0.38 * (s_i + 0.85) / max(1, n_steps))
+            wt = max_w * t_frac
+            wb = max_w * b_frac
+            y_hi = cur_top
+            y_lo = cur_top - row_h
+            fill_c = ib if s_i == 0 else (1.0, 1.0, 1.0)
+            txt_c = pal['accent'] if s_i == 0 else pal['dark_ink']
+            pdf.emit(
+                f'q {fill_c[0]:.3f} {fill_c[1]:.3f} {fill_c[2]:.3f} rg {bd[0]:.3f} {bd[1]:.3f} {bd[2]:.3f} RG 0.7 w '
+                f'{cx_mid - wt / 2:.2f} {y_hi:.2f} m {cx_mid + wt / 2:.2f} {y_hi:.2f} l '
+                f'{cx_mid + wb / 2:.2f} {y_lo:.2f} l {cx_mid - wb / 2:.2f} {y_lo:.2f} l h B Q'
+            )
+            comb = f'{s_i + 1}. {lbl.upper()}' + (f'  ({val})' if val else '')
+            clines = wrap_fn(comb, pdf.fonts[0], max(7.2, 7.5 * sc), wb - 14.0)
+            ct = clines[0] if clines else comb[:48]
+            cw_t = width_fn(ct, pdf.fonts[0], max(7.2, 7.5 * sc))
+            pdf.draw_color(ct, cx_mid - cw_t / 2.0, y_lo + 7.2 * sc, max(7.2, 7.5 * sc), 0, txt_c)
+            cur_top = y_lo - gap_y
+        sy = bot_y + foot_h - 9.0 * sc
+
+    elif ctype in ('horizontal_bars', 'waterfall', 'stacked_comparison'):
+        has_any_num = any(n is not None for _, _, n in steps)
+        extra_bar_h = 22.0 * sc if (ctype == 'stacked_comparison' and any((n or 0.0) > 0 for _, _, n in steps)) else 0.0
+        row_h = 20.0 * sc
+        gap_y = 4.0 * sc
+        body_h = extra_bar_h + n_steps * row_h + max(0, n_steps - 1) * gap_y + 14.0 * sc
+        total_h = hdr_h + body_h + foot_h
+        pdf.need(total_h + 10.0)
+        bot_y = pdf.y - total_h
+        pdf.rect(pdf.left, bot_y, pdf.usable, total_h, fill_rgb=pal['tint_bg'], stroke_rgb=pal['secondary'], line_w=0.7)
+        pdf.rect(pdf.left, pdf.y - hdr_h, pdf.usable, hdr_h, fill_rgb=pal['inner_banner'])
+        pdf.rect(pdf.left, pdf.y - hdr_h, 4.0, hdr_h, fill_rgb=pal['accent'])
+        pdf.draw_color(f'EXHIBIT {index:02d}  -  CHART: {ctype_tag}  -  {d_title.upper()}'[:78], pdf.left + 10.0, pdf.y - 14.2 * sc, max(7.4, 7.9 * sc), 0, pal['accent'])
+
+        lbl_col_w = pdf.usable * 0.36
+        bar_area_w = pdf.usable - lbl_col_w - 28.0
+        bx = pdf.left + 12.0 + lbl_col_w
+        cur_top = pdf.y - hdr_h - 8.0 * sc
+
+        if not has_any_num:
+            # Explicit non-quantitative categorical comparison strip (zero fabricated ratios)
+            for s_i, (lbl, val, _) in enumerate(steps):
+                by = cur_top - row_h
+                pdf.rect(pdf.left + 9.0, by + 2.0 * sc, pdf.usable - 18.0, row_h - 4.0 * sc,
+                         fill_rgb=(1.0, 1.0, 1.0), stroke_rgb=pal['border_light'], line_w=0.5)
+                pdf.rect(pdf.left + 9.0, by + 2.0 * sc, 3.2, row_h - 4.0 * sc, fill_rgb=pal['accent'])
+                l_str = (wrap_fn(f'{s_i + 1:02d}. {lbl}', pdf.fonts[0], max(7.2, 7.4 * sc), lbl_col_w - 6.0) or [lbl])[0]
+                pdf.draw_color(l_str, pdf.left + 16.0, by + 6.5 * sc, max(7.2, 7.4 * sc), 0, pal['dark_ink'])
+                pdf.line_styled(bx - 4.0, by + 4.0 * sc, bx - 4.0, by + row_h - 4.0 * sc, rgb=pal['secondary'], line_w=0.6)
+                if val:
+                    v_str = (wrap_fn(val, pdf.fonts[1], max(7.0, 7.2 * sc), bar_area_w - 6.0) or [val])[0]
+                    pdf.draw_color(v_str, bx + 2.0, by + 6.5 * sc, max(7.0, 7.2 * sc), 1, pal['body_ink'])
+                cur_top = by - gap_y
+        elif ctype == 'waterfall':
+            # Cumulative running-delta waterfall geometry
+            cum_pts = [0.0]
+            running = 0.0
+            deltas = []
+            for _, _, n in steps:
+                d = 0.0 if n is None else float(n)
+                start_v = running
+                running += d
+                deltas.append((start_v, running, n))
+                cum_pts.append(running)
+            min_v, max_v = min(cum_pts), max(cum_pts)
+            span_v = (max_v - min_v) if max_v > min_v else 1.0
+            prev_end_x = None
+            for s_i, (lbl, val, _) in enumerate(steps):
+                start_v, end_v, raw_n = deltas[s_i]
+                by = cur_top - row_h
+                l_str = (wrap_fn(lbl, pdf.fonts[0], max(7.2, 7.4 * sc), lbl_col_w - 8.0) or [lbl])[0]
+                pdf.draw_color(l_str, pdf.left + 10.0, by + 6.5 * sc, max(7.2, 7.4 * sc), 0, pal['dark_ink'])
+                pdf.rect(bx, by + 3.5 * sc, bar_area_w, row_h - 7.0 * sc, fill_rgb=(1.0, 1.0, 1.0), stroke_rgb=pal['border_light'], line_w=0.45)
+                if raw_n is not None:
+                    x0 = bx + bar_area_w * ((min(start_v, end_v) - min_v) / span_v)
+                    x1 = bx + bar_area_w * ((max(start_v, end_v) - min_v) / span_v)
+                    seg_w = x1 - x0
+                    if raw_n == 0 or seg_w <= 0.0:
+                        pdf.line_styled(x0, by + 3.5 * sc, x0, by + row_h - 3.5 * sc, rgb=pal['secondary'], line_w=1.2)
+                    else:
+                        seg_fill = pal['secondary'] if raw_n < 0 else pal['inner_banner']
+                        pdf.rect(x0, by + 3.5 * sc, seg_w, row_h - 7.0 * sc, fill_rgb=seg_fill)
+                        if seg_w < 0.75:
+                            pdf.line_styled(x0, by + 3.5 * sc, x0, by + row_h - 3.5 * sc, rgb=seg_fill, line_w=0.75)
+                        elif raw_n > 0 and seg_w >= 4.0:
+                            pdf.rect(x0 + seg_w - 3.5, by + 3.5 * sc, 3.5, row_h - 7.0 * sc, fill_rgb=pal['accent'])
+                    curr_anchor_x = bx + bar_area_w * ((end_v - min_v) / span_v)
+                    if prev_end_x is not None:
+                        pdf.line_styled(prev_end_x, by + row_h + gap_y - 3.5 * sc, prev_end_x, by + row_h - 3.5 * sc, rgb=pal['secondary'], line_w=0.75)
+                    prev_end_x = curr_anchor_x
+                if val:
+                    v_str = (wrap_fn(val, pdf.fonts[0], max(7.0, 7.1 * sc), bar_area_w - 10.0) or [val])[0]
+                    pdf.draw_color(v_str, bx + 5.0, by + 6.5 * sc, max(7.0, 7.1 * sc), 0, pal['accent'] if (raw_n or 0) > 0 and span_v > 0 and (x1 - x0) > width_fn(v_str, pdf.fonts[0], max(7.0, 7.1 * sc)) + 14.0 else pal['dark_ink'])
+                cur_top = by - gap_y
+        else:
+            # horizontal_bars & stacked_comparison (strictly proportional zero-preserving widths)
+            if ctype == 'stacked_comparison' and extra_bar_h > 0:
+                pos_vals = [max(0.0, float(n or 0.0)) for _, _, n in steps]
+                tot_pos = sum(pos_vals) or 1.0
+                sb_y = cur_top - 15.0 * sc
+                sx_cur = pdf.left + 10.0
+                full_sw = pdf.usable - 20.0
+                seg_palette = [pal['inner_banner'], pal['accent'], pal['secondary'], pal['border_light']]
+                for seg_i, pv in enumerate(pos_vals):
+                    if pv <= 0:
+                        continue
+                    sw = full_sw * (pv / tot_pos)
+                    pdf.rect(sx_cur, sb_y, sw, 12.5 * sc, fill_rgb=seg_palette[seg_i % len(seg_palette)], stroke_rgb=(1.0, 1.0, 1.0), line_w=0.6)
+                    sx_cur += sw
+                cur_top = sb_y - 7.0 * sc
+
+            abs_nums = [abs(float(n)) for _, _, n in steps if n is not None]
+            max_abs = max(abs_nums) if abs_nums and max(abs_nums) > 0 else 1.0
+            for s_i, (lbl, val, num_v) in enumerate(steps):
+                by = cur_top - row_h
+                l_str = (wrap_fn(lbl, pdf.fonts[0], max(7.2, 7.4 * sc), lbl_col_w - 8.0) or [lbl])[0]
+                pdf.draw_color(l_str, pdf.left + 10.0, by + 6.5 * sc, max(7.2, 7.4 * sc), 0, pal['dark_ink'])
+                pdf.rect(bx, by + 3.5 * sc, bar_area_w, row_h - 7.0 * sc, fill_rgb=(1.0, 1.0, 1.0), stroke_rgb=pal['border_light'], line_w=0.45)
+                bw = 0.0
+                if num_v is not None:
+                    if num_v == 0:
+                        pdf.line_styled(bx + 1.0, by + 3.5 * sc, bx + 1.0, by + row_h - 3.5 * sc, rgb=pal['secondary'], line_w=1.4)
+                    else:
+                        bw = bar_area_w * min(1.0, abs(float(num_v)) / max_abs)
+                        bar_c = pal['secondary'] if num_v < 0 else pal['inner_banner']
+                        pdf.rect(bx, by + 3.5 * sc, bw, row_h - 7.0 * sc, fill_rgb=bar_c)
+                        if bw < 0.75:
+                            pdf.line_styled(bx + bw, by + 3.5 * sc, bx + bw, by + row_h - 3.5 * sc, rgb=bar_c, line_w=0.75)
+                        elif num_v > 0 and bw >= 4.0:
+                            pdf.rect(bx + bw - 3.5, by + 3.5 * sc, 3.5, row_h - 7.0 * sc, fill_rgb=pal['accent'])
+                if val:
+                    v_str = (wrap_fn(val, pdf.fonts[0], max(7.0, 7.1 * sc), bar_area_w - 10.0) or [val])[0]
+                    txt_x = bx + 5.0 if (bw == 0.0 or bw > width_fn(v_str, pdf.fonts[0], max(7.0, 7.1 * sc)) + 12.0) else min(bx + bar_area_w - width_fn(v_str, pdf.fonts[0], max(7.0, 7.1 * sc)) - 4.0, bx + bw + 5.0)
+                    txt_rgb = pal['white'] if bw > width_fn(v_str, pdf.fonts[0], max(7.0, 7.1 * sc)) + 12.0 else pal['dark_ink']
+                    pdf.draw_color(v_str, txt_x, by + 6.5 * sc, max(7.0, 7.1 * sc), 0, txt_rgb)
+                cur_top = by - gap_y
+        sy = bot_y + foot_h - 9.0 * sc
+
+    elif ctype in ('decision_tree', 'org_architecture'):
+        root_lbl, root_val, _ = steps[0]
+        children = steps[1:] if len(steps) > 1 else steps
+        child_rows = [children[i:i + 4] for i in range(0, len(children), 4)] or [children]
+        ch_h = 38.0 * sc
+        row_step_h = ch_h + 14.0 * sc
+        body_h = 44.0 * sc + len(child_rows) * row_step_h
+        total_h = hdr_h + body_h + foot_h
+        pdf.need(total_h + 10.0)
+        bot_y = pdf.y - total_h
+        pdf.rect(pdf.left, bot_y, pdf.usable, total_h, fill_rgb=pal['tint_bg'], stroke_rgb=pal['secondary'], line_w=0.7)
+        pdf.rect(pdf.left, pdf.y - hdr_h, pdf.usable, hdr_h, fill_rgb=pal['inner_banner'])
+        pdf.rect(pdf.left, pdf.y - hdr_h, 4.0, hdr_h, fill_rgb=pal['accent'])
+        pdf.draw_color(f'EXHIBIT {index:02d}  -  CHART: {ctype_tag}  -  {d_title.upper()}'[:78], pdf.left + 10.0, pdf.y - 14.2 * sc, max(7.4, 7.9 * sc), 0, pal['accent'])
+
+        rw = min(pdf.usable * 0.56, 260.0 * sc)
+        rh = 22.0 * sc
+        rx = pdf.left + (pdf.usable - rw) / 2.0
+        ry = pdf.y - hdr_h - 6.0 * sc - rh
+        pdf.rect(rx, ry, rw, rh, fill_rgb=pal['inner_banner'], stroke_rgb=pal['accent'], line_w=0.85)
+        rt = (wrap_fn(f'{root_lbl.upper()}' + (f': {root_val}' if root_val else ''), pdf.fonts[0], max(7.2, 7.5 * sc), rw - 12.0) or [root_lbl])[0]
+        rt_w = width_fn(rt, pdf.fonts[0], max(7.2, 7.5 * sc))
+        pdf.draw_color(rt, rx + max(4.0, (rw - rt_w) / 2.0), ry + 7.2 * sc, max(7.2, 7.5 * sc), 0, pal['accent'])
+
+        root_cx = rx + rw / 2.0
+        cur_anchor_y = ry
+        gap = 7.0 * sc
+        for row_children in child_rows:
+            n_ch = max(1, len(row_children))
+            bus_y = cur_anchor_y - 7.0 * sc
+            pdf.line_styled(root_cx, cur_anchor_y, root_cx, bus_y, rgb=pal['secondary'], line_w=1.0)
+            cw = (pdf.usable - 18.0 - gap * (n_ch - 1)) / n_ch
+            ch_bot = bus_y - 7.0 * sc - ch_h
+            first_cx = pdf.left + 9.0 + cw / 2.0
+            last_cx = pdf.left + 9.0 + (n_ch - 1) * (cw + gap) + cw / 2.0
+            span_lo = min(first_cx, root_cx)
+            span_hi = max(last_cx, root_cx)
+            if span_hi > span_lo:
+                pdf.line_styled(span_lo, bus_y, span_hi, bus_y, rgb=pal['secondary'], line_w=1.0)
+            for c_i, (clbl, cval, _) in enumerate(row_children):
+                cx = pdf.left + 9.0 + c_i * (cw + gap)
+                ccx = cx + cw / 2.0
+                pdf.line_styled(ccx, bus_y, ccx, ch_bot + ch_h, rgb=pal['secondary'], line_w=1.0)
+                pdf.rect(cx, ch_bot, cw, ch_h, fill_rgb=(1.0, 1.0, 1.0), stroke_rgb=pal['border_light'], line_w=0.6)
+                pdf.rect(cx, ch_bot + ch_h - 2.4, cw, 2.4, fill_rgb=pal['accent'])
+                for l_idx, ln in enumerate(wrap_fn(clbl.upper(), pdf.fonts[0], max(7.0, 7.2 * sc), max(20.0, cw - 8.0))[:2]):
+                    pdf.draw_color(ln, cx + 4.5, ch_bot + ch_h - (11.0 + l_idx * 8.8) * sc, max(7.0, 7.2 * sc), 0, pal['dark_ink'])
+                if cval:
+                    vln = (wrap_fn(cval, pdf.fonts[1], max(6.8, 7.0 * sc), max(20.0, cw - 8.0)) or [''])[0]
+                    pdf.draw_color(vln, cx + 4.5, ch_bot + 5.5 * sc, max(6.8, 7.0 * sc), 1, pal['sub_ink'])
+            cur_anchor_y = ch_bot
+        sy = bot_y + foot_h - 9.0 * sc
+
+    else:
+        # process_flow / timeline_roadmap (connected milestone cards with filled vector arrowheads)
+        gap = 8.5 * sc
+        cw = (pdf.usable - 18.0 - gap * (n_steps - 1)) / n_steps
+        wrapped_steps = []
+        max_lines = 1
+        for lbl, val, _ in steps:
+            lw = wrap_fn(lbl.upper(), pdf.fonts[0], max(7.1, 7.4 * sc), max(24.0, cw - 10.0))[:3]
+            vw = wrap_fn(val, pdf.fonts[1], max(7.0, 7.2 * sc), max(24.0, cw - 10.0))[:3] if val else []
+            wrapped_steps.append((lw, vw))
+            max_lines = max(max_lines, len(lw) + len(vw))
+
+        cards_h = max(42.0 * sc, (max_lines * 9.8 + 16.0) * sc)
+        total_h = hdr_h + cards_h + 14.0 * sc + foot_h
+        pdf.need(total_h + 10.0)
+        bot_y = pdf.y - total_h
+        pdf.rect(pdf.left, bot_y, pdf.usable, total_h, fill_rgb=pal['tint_bg'], stroke_rgb=pal['secondary'], line_w=0.7)
+        pdf.rect(pdf.left, pdf.y - hdr_h, pdf.usable, hdr_h, fill_rgb=pal['inner_banner'])
+        pdf.rect(pdf.left, pdf.y - hdr_h, 4.0, hdr_h, fill_rgb=pal['accent'])
+        pdf.draw_color(f'EXHIBIT {index:02d}  -  CHART: TIMELINE / FLOW  -  {d_title.upper()}'[:78], pdf.left + 10.0, pdf.y - 14.2 * sc, max(7.4, 7.9 * sc), 0, pal['accent'])
+
+        cards_top = pdf.y - hdr_h - 7.0 * sc
+        cards_bot = cards_top - cards_h
+        sec = pal['secondary']
+        for s_i, (lw, vw) in enumerate(wrapped_steps):
+            sx = pdf.left + 9.0 + s_i * (cw + gap)
+            pdf.rect(sx, cards_bot, cw, cards_h, fill_rgb=(1.0, 1.0, 1.0), stroke_rgb=pal['border_light'], line_w=0.6)
+            pdf.rect(sx, cards_top - 2.4, cw, 2.4, fill_rgb=pal['accent'])
+            ly = cards_top - 11.5 * sc
+            for ln in lw:
+                pdf.draw_color(ln, sx + 5.0, ly, max(7.1, 7.4 * sc), 0, pal['dark_ink'])
+                ly -= 9.5 * sc
+            ly -= 1.5 * sc
+            for vn in vw:
+                pdf.draw_color(vn, sx + 5.0, ly, max(7.0, 7.2 * sc), 1, pal['sub_ink'])
+                ly -= 9.2 * sc
+            if s_i < n_steps - 1:
+                mid_y = cards_bot + cards_h / 2.0
+                ax1 = sx + cw + 0.8
+                ax2 = sx + cw + gap - 1.0
+                pdf.line_styled(ax1, mid_y, ax2, mid_y, rgb=sec, line_w=1.1)
+                pdf.emit(
+                    f'q {sec[0]:.3f} {sec[1]:.3f} {sec[2]:.3f} rg '
+                    f'{ax2:.2f} {mid_y:.2f} m {ax2 - 3.6:.2f} {mid_y + 2.4:.2f} l '
+                    f'{ax2 - 3.6:.2f} {mid_y - 2.4:.2f} l h f Q'
+                )
+        sy = cards_bot - 10.0 * sc
+
     for sl in sub_lines:
-        pdf.draw_color(sl, pdf.left + 10.0, sy, 7.6 * sc, 1, pal['sub_ink'])
+        pdf.draw_color(sl, pdf.left + 10.0, sy, max(7.2, 7.6 * sc), 1, pal['sub_ink'])
         sy -= 9.6 * sc
 
     pdf.y = bot_y - 9.0
@@ -1396,18 +1735,29 @@ def render_appendix_pages(
     pdf.y = ban_bot - 12.0
 
     summary = appendix_data.get('practitioner_corpus_summary')
-    comp_url = appendix_data.get('interactive_companion_url')
+    comp_url = str(appendix_data.get('interactive_companion_url') or '').strip()
     if summary:
         _render_callout_cards(
             pdf,
-            [{'title': 'CORPUS PROVENANCE SUMMARY', 'body': f'{summary}\nInteractive Companion: {comp_url}' if comp_url else summary}],
+            [{'title': 'CORPUS PROVENANCE SUMMARY', 'body': summary}],
             pal=pal, sc=sc, text_fn=text_fn, wrap_links_fn=wrap_links_fn, width_fn=width_fn,
         )
+        if comp_url.lower().startswith(('http://', 'https://')):
+            pill_lbl = 'Open Interactive Companion Edition ->'
+            pw = width_fn(pill_lbl, pdf.fonts[0], max(7.4, 8.0 * sc)) + 16.0 * sc
+            ph = 15.0 * sc
+            pdf.need(ph + 15.0 * sc)
+            py = pdf.y + 4.5 * sc - ph
+            pdf.rect(pdf.left, py, pw, ph, fill_rgb=pal['tint_bg'], stroke_rgb=pal['secondary'], line_w=0.65)
+            pdf.rect(pdf.left, py, 3.0, ph, fill_rgb=pal['accent'])
+            pdf.draw_color(pill_lbl, pdf.left + 7.5 * sc, py + 4.4 * sc, max(7.4, 8.0 * sc), 0, pal['link_ink'])
+            pdf.add_link(pdf.left, py, pdf.left + pw, py + ph, comp_url)
+            pdf.y = py - 14.0 * sc
 
     channels = appendix_data.get('cited_practitioner_channels')
     if channels:
         _draw_sub_label(pdf, 'Cited Practitioner Channels', pal=pal, sc=sc)
-        _draw_flowing_text(pdf, str(channels), size=9.0 * sc, indent=8.0, left_bar_rgb=pal['secondary'],
+        _draw_flowing_text(pdf, str(channels), size=max(7.6, 9.0 * sc), indent=8.0, left_bar_rgb=pal['secondary'],
                            wrap_links_fn=wrap_links_fn, width_fn=width_fn)
 
     reg = appendix_data.get('complete_chapter_reference_register')
@@ -1417,15 +1767,33 @@ def render_appendix_pages(
             entry_s = _clean(str(entry))
             if ']: ' in entry_s:
                 head_p, rest_p = entry_s.split(']: ', 1)
-                _draw_flowing_text(pdf, head_p + ']', size=8.8 * sc, font=0, rgb=pal['dark_ink'],
-                                   after_gap=2.0, wrap_links_fn=wrap_links_fn, width_fn=width_fn)
+                _draw_flowing_text(pdf, head_p + ']', size=max(7.6, 8.8 * sc), font=0, rgb=pal['dark_ink'],
+                                   after_gap=2.5, wrap_links_fn=wrap_links_fn, width_fn=width_fn)
                 for ref_item in rest_p.split(' | '):
-                    _draw_flowing_text(pdf, f'* {ref_item.strip()}', size=8.0 * sc, font=1, rgb=pal['body_ink'],
-                                       indent=10.0, lead=1.30, after_gap=2.0,
-                                       wrap_links_fn=wrap_links_fn, width_fn=width_fn)
+                    ri = ref_item.strip()
+                    m_u = re.search(r'\s+(https?://\S+)\s*$', ri)
+                    if m_u:
+                        cite_lbl = ri[:m_u.start()].strip()
+                        cite_url = m_u.group(1).strip()
+                        disp_line = f'* {cite_lbl}   [Watch Clip ->]'
+                        rows_r = wrap_links_fn(disp_line, pdf.fonts[1], max(7.3, 8.0 * sc), pdf.usable - 12.0)
+                        lh = max(7.3, 8.0 * sc) * 1.32
+                        for r_i, (ln, _) in enumerate(rows_r):
+                            pdf.need(lh + 2.0)
+                            tx = pdf.left + 10.0
+                            pdf.draw_color(ln, tx, pdf.y, max(7.3, 8.0 * sc), 1, pal['body_ink'])
+                            if r_i == len(rows_r) - 1:
+                                lw_ln = width_fn(ln, pdf.fonts[1], max(7.3, 8.0 * sc))
+                                pdf.add_link(tx, pdf.y - 2.0, tx + max(24.0, lw_ln), pdf.y + max(7.3, 8.0 * sc), cite_url)
+                            pdf.y -= lh
+                        pdf.y -= 1.5
+                    else:
+                        _draw_flowing_text(pdf, f'* {ri}', size=max(7.3, 8.0 * sc), font=1, rgb=pal['body_ink'],
+                                           indent=10.0, lead=1.30, after_gap=2.0,
+                                           wrap_links_fn=wrap_links_fn, width_fn=width_fn)
                 pdf.y -= 3.0
             else:
-                _draw_flowing_text(pdf, entry_s, size=8.4 * sc, wrap_links_fn=wrap_links_fn, width_fn=width_fn)
+                _draw_flowing_text(pdf, entry_s, size=max(7.4, 8.4 * sc), wrap_links_fn=wrap_links_fn, width_fn=width_fn)
 
     for extra_k in ('supplementary_appendix', 'supplementary_sources'):
         if appendix_data.get(extra_k) not in (None, '', [], {}):
@@ -1433,3 +1801,110 @@ def render_appendix_pages(
             _render_generic_projected_value(pdf, appendix_data[extra_k], pal=pal, sc=sc,
                                             aligned_cells_fn=aligned_cells_fn, text_fn=text_fn,
                                             width_fn=width_fn, wrap_links_fn=wrap_links_fn)
+
+
+def render_colophon_page(
+    pdf,
+    *,
+    concept_id: str,
+    fmt: str,
+    metadata: dict,
+    manuscript: dict,
+    workbook_data: dict,
+    scorecard: dict,
+    is_approved_master: bool,
+    width_fn,
+    wrap_fn,
+) -> None:
+    """Append a restrained interior Edition Colophon & Verification Summary Page using strictly verified metadata."""
+    pal = get_palette(concept_id)
+    sc = 0.85 if pdf.print_mode else 1.0
+    is_wb = fmt == 'workbook_pdf'
+    raw_num = metadata.get('volume_number', '001')
+    vol_num = f'{int(str(raw_num)):03d}' if str(raw_num).strip().isdigit() else str(raw_num or '001')
+    vol_title = _clean(metadata.get('title') or 'Operator Playbook')
+
+    pdf.new('Edition Colophon')
+    col_page = len(pdf.pages)
+    pdf.toc.append(('Edition Colophon & Provenance', col_page))
+    pdf.toc_items.append({
+        'badge': 'CL',
+        'title': 'Edition Colophon & Provenance',
+        'subtitle': 'Verified corpus statistics, edition format specifications, and publisher imprint.',
+        'page': col_page,
+    })
+
+    ban_h = 52.0 * sc
+    ban_bot = pdf.y - ban_h + 10.0
+    pdf.rect(pdf.left, ban_bot, pdf.usable, ban_h, fill_rgb=pal['inner_banner'])
+    pdf.rect(pdf.left, ban_bot, 4.8, ban_h, fill_rgb=pal['accent'])
+    pdf.draw_color(f'EDITION PROVENANCE & IMPRINT  -  VOLUME {vol_num}', pdf.left + 14.0, pdf.y - 6.0 * sc, max(7.4, 7.8 * sc), 0, pal['accent'])
+    pdf.draw_color('COLOPHON & CORPUS VERIFICATION', pdf.left + 14.0, pdf.y - 25.0 * sc, 14.2 * sc, 0, pal['white'])
+    pdf.draw_color('FYMC Press  -  The Big Money Playbooks', pdf.left + 14.0, ban_bot + 9.0 * sc, max(7.4, 8.2 * sc), 1, pal['muted'])
+    pdf.y = ban_bot - 16.0
+
+    chapters = manuscript.get('chapters') if isinstance(manuscript, dict) and isinstance(manuscript.get('chapters'), list) else []
+    worksheets = workbook_data.get('worksheets') if isinstance(workbook_data, dict) and isinstance(workbook_data.get('worksheets'), list) else []
+    vids, chans, refs = set(), set(), 0
+    for ch in chapters:
+        if isinstance(ch, dict):
+            for cit in (ch.get('source_citations') or []):
+                if isinstance(cit, dict):
+                    if cit.get('video_id'):
+                        vids.add(str(cit['video_id']))
+                    if cit.get('channel') or cit.get('author'):
+                        chans.add(_clean(cit.get('channel') or cit.get('author')))
+                    refs += 1
+    words = int(metadata.get('total_word_count') or manuscript.get('total_word_count') or 0)
+    sc_total = (scorecard or {}).get('total_score', (scorecard or {}).get('composite_score'))
+    score_lbl = f'{float(sc_total):g} / 100' if (not isinstance(sc_total, bool) and isinstance(sc_total, (int, float)) and math.isfinite(sc_total)) else 'See Scorecard'
+    fmt_lbl = {
+        'digital_pdf': '8.5 x 11 in Executive Digital Edition (Interactive Outlines & TOC)',
+        'print_6x9_pdf': '6.0 x 9.0 in Trade Paperback Interior (Mirrored Verso/Recto Folios)',
+        'workbook_pdf': '8.5 x 11 in Companion Operator Workbook',
+    }.get(fmt, fmt)
+    ed_state = f"Owner-Approved Master ({concept_id.upper().replace('_', ' ')})" if is_approved_master else 'Concept Preview Edition'
+
+    struct_lbl = (
+        f'{len(worksheets)} Operator Worksheets' if (is_wb and len(worksheets) > 0)
+        else ('Workbook Edition' if is_wb else (f'{len(chapters)} Q1-Q12 Chapters' if len(chapters) > 0 else 'Manuscript Edition'))
+    )
+    spec_rows = [
+        ('Volume Title', f'Vol. {vol_num}: {vol_title}'),
+        ('Series & Imprint', 'The Big Money Playbooks  -  FYMC Press'),
+        ('Edition Format', fmt_lbl),
+        ('Edition Status', ed_state),
+        ('Structure', struct_lbl),
+        ('Manuscript Length', f'{words:,} Words' if words > 0 else 'Practitioner Corpus Edition'),
+        ('Practitioner Provenance', f'{refs:,} Timestamped Receipts across {len(vids)} Videos & {len(chans)} Channels'),
+        ('Money-to-Manpower Score', score_lbl),
+    ]
+
+    key_w = pdf.usable * 0.34
+    val_sz = max(7.6, 8.5 * sc)
+    val_lh = val_sz * 1.28
+    wrapped_specs = []
+    total_rows_h = 0.0
+    for rk, rv in spec_rows:
+        rv_lines = wrap_fn(rv, pdf.fonts[0], val_sz, pdf.usable - key_w - 18.0) or [rv]
+        rh = max(22.0 * sc, len(rv_lines) * val_lh + 11.0 * sc)
+        wrapped_specs.append((rk, rv_lines, rh))
+        total_rows_h += rh
+
+    card_h = total_rows_h + 14.0 * sc
+    pdf.need(card_h + 16.0)
+    bot_c = pdf.y - card_h
+    pdf.rect(pdf.left, bot_c, pdf.usable, card_h, fill_rgb=pal['tint_bg'], stroke_rgb=pal['border_light'], line_w=0.7)
+    pdf.rect(pdf.left, bot_c, 4.0, card_h, fill_rgb=pal['accent'])
+    ry_top = pdf.y - 7.0 * sc
+    for idx_r, (rk, rv_lines, rh) in enumerate(wrapped_specs):
+        base_y = ry_top - 10.5 * sc
+        pdf.draw_color(rk.upper(), pdf.left + 12.0, base_y, max(7.2, 7.6 * sc), 0, pal['sub_ink'])
+        vy = base_y
+        for rln in rv_lines:
+            pdf.draw_color(rln, pdf.left + key_w, vy, val_sz, 0, pal['dark_ink'])
+            vy -= val_lh
+        ry_top -= rh
+        if idx_r < len(wrapped_specs) - 1:
+            pdf.line_styled(pdf.left + 12.0, ry_top + 3.0 * sc, pdf.left + pdf.usable - 12.0, ry_top + 3.0 * sc, rgb=pal['border_light'], line_w=0.45)
+    pdf.y = bot_c - 18.0 * sc

@@ -217,13 +217,13 @@ def draw_pdf_cover(
     w, h = float(pdf.w), float(pdf.h)
     is_print = bool(pdf.print_mode)
     is_workbook = fmt == 'workbook_pdf'
-    sc = 0.79 if is_print else 1.0
-    pad = 28.0 if is_print else 36.0
+    sc = 0.77 if is_print else 1.0
+    pad = 34.0 if is_print else 36.0
     inner_w = w - 2.0 * pad
 
-    # 1. Full-bleed dark cover canvas + inset trim frame
+    # 1. Full-bleed dark cover canvas + inset trim frame (inside [27,27,423,639] KDP live-safe box on 6x9)
     pdf.rect(0, 0, w, h, fill_rgb=pal['bg'])
-    frame_in = 16.0 if is_print else 18.0
+    frame_in = 28.0 if is_print else 18.0
     pdf.rect(frame_in, frame_in, w - 2.0 * frame_in, h - 2.0 * frame_in, stroke_rgb=pal['secondary'], line_w=0.65)
 
     raw_num = metadata.get('volume_number', '001')
@@ -420,7 +420,8 @@ def draw_pdf_cover(
         ('AUTO', 'automation_potential', 'Automation potential', 15),
     ]
     card2_h = 42.0 * sc
-    card2_y = max(62.0 * sc, card1_y - card2_h - 8.0 * sc)
+    min_c2_y = 69.0 if is_print else 62.0
+    card2_y = max(min_c2_y, card1_y - card2_h - 8.0 * sc)
     pdf.rect(pad, card2_y, inner_w, card2_h, fill_rgb=pal['panel'], stroke_rgb=pal['accent'], line_w=0.85)
     sc_bar_title = f'MONEY-TO-MANPOWER SCORE: {score_str} / 100' if has_score else 'MONEY-TO-MANPOWER 5-FACTOR RUBRIC'
     pdf.draw_color(sc_bar_title, pad + 10.0 * sc, card2_y + card2_h - 13.5 * sc, 9.2 * sc, 0, pal['accent'])
@@ -441,16 +442,18 @@ def draw_pdf_cover(
         if fv > 0:
             pdf.rect(sx, card2_y + 5.5 * sc, bar_w * (fv / max_v), 4.2 * sc, fill_rgb=pal['accent'])
 
-    # Bottom Series Colophon (Page 1 of N sits cleanly at y=14 via _PDF.finish)
+    # Bottom Series Colophon (all print baselines >= 31pt inside [27,27,423,639] KDP safe box)
     bot_brand = 'THE BIG MONEY PLAYBOOKS'
     bb_sz = 10.5 * sc
     bb_w = width_fn(bot_brand, pdf.fonts[0], bb_sz)
-    pdf.draw_color(bot_brand, (w - bb_w) / 2.0, 38.0 * sc, bb_sz, 0, pal['white'])
+    bb_y = 53.0 if is_print else 38.0
+    pdf.draw_color(bot_brand, (w - bb_w) / 2.0, bb_y, bb_sz, 0, pal['white'])
 
     sub_brand = 'FYMC PRESS  -  ONLINE EXPERT EDITION  -  ZERO AI FILLER'
     sb_sz = 6.8 * sc
     sb_w = width_fn(sub_brand, pdf.fonts[0], sb_sz)
-    pdf.draw_color(sub_brand, (w - sb_w) / 2.0, 27.0 * sc, sb_sz, 0, pal['accent'])
+    sb_y = 41.5 if is_print else 27.0
+    pdf.draw_color(sub_brand, (w - sb_w) / 2.0, sb_y, sb_sz, 0, pal['accent'])
 
 
 BRAND_FALLBACK_SUB = 'Practitioner-sourced operating manual with clickable YouTube timestamp citations.'
