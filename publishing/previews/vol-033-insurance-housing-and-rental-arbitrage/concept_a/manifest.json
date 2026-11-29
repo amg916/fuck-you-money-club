@@ -4,24 +4,24 @@
   "approved": false,
   "edition_status": "concept_preview",
   "preview_only": true,
-  "renderer_revision": "b50dbcedf1616713",
+  "renderer_revision": "99072d147cad241a",
   "source_inputs_sha256": "c202f0c7f335d590654492907badae2b9ce0adb528976501ff19b6ccf2eef25e",
   "files": {
     "digital_pdf.pdf": {
-      "bytes": 1513414,
-      "sha256": "d0de514a3b3cd96c549516df801c5aa79f8f75af0e2a0e3c69d5c51472d887f3"
+      "bytes": 1546554,
+      "sha256": "7a9a06e6b2950972b2e02b47e979962bf4664f147b952b6843522c8dcbba097e"
     },
     "print_6x9_pdf.pdf": {
-      "bytes": 1724949,
-      "sha256": "258b9aee6f2060a8c42b354110566fcfcb3968e59e0405327ce7a426a7f09add"
+      "bytes": 1731246,
+      "sha256": "fc0e4dd52b4dccc9dab74bf23661748f546395f580691999496ba8f29a320b85"
     },
     "workbook_pdf.pdf": {
-      "bytes": 352015,
-      "sha256": "07db97a82c3214ba5d3e398647cc50c1b002eea8f71e4cd73b29dd7d26daa2df"
+      "bytes": 386973,
+      "sha256": "83e45ff9c1a307f67dfdd8c7274a586d4fcabcbf86407a82c41dbf1e54076ece"
     },
     "book.epub": {
-      "bytes": 215231,
-      "sha256": "70db1c88ad7833b7bc330f265d4a5e7f653096f82fd0bb7c9160c0266421f60d"
+      "bytes": 216136,
+      "sha256": "a8d1bd412fd18a0632cf96011a0781ea6fb9f7212ea4f9d62b6e3d509bf6cf5b"
     },
     "art/cover.svg": {
       "bytes": 4446,
