@@ -122,7 +122,8 @@ def _render_metrics_xhtml(metrics_val, escape_fn, linkify_fn, markup_fn) -> str:
         if isinstance(m, dict):
             lbl = str(m.get('label') or m.get('metric') or 'Benchmark').strip()
             met = str(m.get('metric') or '').strip()
-            val = str(m.get('value') or '').strip()
+            raw_v = m.get('value')
+            val = '' if raw_v is None else str(raw_v).strip()
             head_txt = escape_fn(lbl)
             if met and met.lower() != lbl.lower():
                 head_txt += f' &#8212; {escape_fn(met)}'
@@ -242,8 +243,10 @@ def render_epub_chapter_body(
                 continue
             sec_title = sec.get('heading') or sec.get('title') or sec.get('name') or f'Section {sec_i}'
             sec_out = [f'<section class="sec-block"><h2>{escape_fn(sec_title)}</h2>']
+            sec_done = {'heading', 'title', 'name'}
             for pk in ('paragraphs', 'body', 'text', 'content'):
                 if sec.get(pk) not in (None, ''):
+                    sec_done.add(pk)
                     pv = sec[pk]
                     if isinstance(pv, (list, tuple)):
                         sec_out.extend(f'<p>{linkify_fn(str(p))}</p>' for p in pv if p not in (None, ''))
@@ -251,20 +254,28 @@ def render_epub_chapter_body(
                         sec_out.append(markup_fn(pv))
             for bk in ('bullets', 'points', 'takeaways'):
                 if sec.get(bk):
+                    sec_done.add(bk)
                     sec_out.append(markup_fn(sec[bk]))
             for tk in ('tables', 'table'):
                 if sec.get(tk):
+                    sec_done.add(tk)
                     tlist = sec[tk] if isinstance(sec[tk], (list, tuple)) else [sec[tk]]
                     for tbl in tlist:
                         sec_out.append(markup_fn(tbl))
             for sk in ('sop_steps', 'sops', 'sop', 'procedures'):
                 if sec.get(sk):
+                    sec_done.add(sk)
                     sec_out.append(_render_sops_xhtml(sec[sk], escape_fn, markup_fn))
             for ck in ('callouts', 'callout'):
                 if sec.get(ck):
+                    sec_done.add(ck)
                     sec_out.append(_render_callouts_xhtml(sec[ck], escape_fn, linkify_fn, markup_fn))
-            if sec.get('notes'):
+            if sec.get('notes') not in (None, '', [], {}):
+                sec_done.add('notes')
                 sec_out.append(markup_fn(sec['notes']))
+            for extra_k, extra_v in sec.items():
+                if extra_k not in sec_done and extra_v not in (None, '', [], {}):
+                    sec_out.append(markup_fn(extra_v))
             sec_out.append('</section>')
             parts.append(''.join(sec_out))
 

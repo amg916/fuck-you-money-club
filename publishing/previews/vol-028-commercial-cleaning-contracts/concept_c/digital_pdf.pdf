@@ -1011,10 +1011,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 255.93 Tm (@ 00:00:57]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 183.62 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 213.87 Tm (Recurring contracts compound) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 213.87 Tm (Recurring contracts) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 202.52 Tm (into new contracts) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 202.52 Tm (compound into new contracts) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 183.62 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -1386,10 +1386,10 @@ BT /F0 8.6 Tf 1 0 0 1 438.00 691.40 Tm (Expert Source) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 641.44 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 671.69 Tm (CBN membership as the launch) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 671.69 Tm (CBN membership as the) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 660.34 Tm (hub) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 660.34 Tm (launch hub) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 641.44 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -1504,10 +1504,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 534.17 Tm (@ 00:06:17]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 473.21 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 503.47 Tm (Cleaning business cost structure) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 503.47 Tm (Cleaning business cost) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 492.12 Tm (benchmark) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 492.12 Tm (structure benchmark) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 473.21 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -1833,7 +1833,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 14740 >>
+<< /Length 14811 >>
 stream
 q 0.320 0.390 0.350 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 028) Tj ET
@@ -2015,7 +2015,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 487.81 Tm (j3l2-xKJKb8 @ 00:07:11]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 426.85 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 468.46 Tm (How to scope a commercial bid) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 468.46 Tm (How to scope a commercial) Tj ET
+Q
+q 0.090 0.140 0.120 rg
+BT /F0 8.6 Tf 1 0 0 1 60.00 457.10 Tm (bid) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 426.85 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -2192,7 +2195,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 27 0 R >>
 endobj
 27 0 obj
-<< /Length 12974 >>
+<< /Length 13045 >>
 stream
 q 0.320 0.390 0.350 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 028) Tj ET
@@ -2333,7 +2336,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 366.18 Tm (@ 00:08:47]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 305.22 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 335.48 Tm (Subcontractor misclassification) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 335.48 Tm (Subcontractor) Tj ET
+Q
+q 0.090 0.140 0.120 rg
+BT /F0 8.6 Tf 1 0 0 1 60.00 324.12 Tm (misclassification) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 305.22 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -2392,10 +2398,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 282.07 Tm (du4OAGZv9AE @ 00:06:12]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 221.11 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 251.36 Tm (Slow proposal turnaround after) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 251.36 Tm (Slow proposal turnaround) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 240.01 Tm (walkthrough) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 240.01 Tm (after walkthrough) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 221.11 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -2457,10 +2463,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 197.96 Tm (IgZO8_dFaeU @ 00:03:14]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 137.00 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 167.25 Tm (Seasonal and pandemic revenue) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 167.25 Tm (Seasonal and pandemic) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 155.90 Tm (drops) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 155.90 Tm (revenue drops) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 137.00 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -3409,10 +3415,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 199.62 Tm (XySWgKh0nEY @ 00:00:17]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 138.66 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 168.91 Tm (Lowest-bid buyers are not worth) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 168.91 Tm (Lowest-bid buyers are not) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 157.56 Tm (chasing at all) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 157.56 Tm (worth chasing at all) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 138.66 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -3440,10 +3446,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 157.56 Tm (1tf8JMWxi98 @ 00:01:04]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 96.60 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 126.86 Tm (Start with small, reachable local) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 126.86 Tm (Start with small, reachable) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 115.50 Tm (accounts first) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 115.50 Tm (local accounts first) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 96.60 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -3781,10 +3787,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 660.34 Tm (ZDdd0TDbbFo @ 00:03:56]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 610.73 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 640.99 Tm (Appointment booking script on) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 640.99 Tm (Appointment booking script) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 629.64 Tm (the first call) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 629.64 Tm (on the first call) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 610.73 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -7137,10 +7143,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 298.70 Tm (VNrAGY4xXig @ 00:05:25]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 237.74 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 267.99 Tm (Sloppy conduct in the prospect's) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 267.99 Tm (Sloppy conduct in the) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 256.64 Tm (own parking lot) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 256.64 Tm (prospect's own parking lot) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 237.74 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -8362,10 +8368,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 674.84 Tm (45JohGIULbI @ 00:00:54]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 591.18 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 632.78 Tm (Measure every room yourself on) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 632.78 Tm (Measure every room yourself) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 621.43 Tm (the walkthrough) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 621.43 Tm (on the walkthrough) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 591.18 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -9114,10 +9120,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 616.88 Tm (@ 00:00:15]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 555.92 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 597.53 Tm (How to settle a gap between two) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 597.53 Tm (How to settle a gap between) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 586.18 Tm (methods) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 586.18 Tm (two methods) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 555.92 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -9154,10 +9160,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 563.47 Tm (00:03:46]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 502.51 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 544.12 Tm (Whose production rates go into) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 544.12 Tm (Whose production rates go) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 532.77 Tm (the bid) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 532.77 Tm (into the bid) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 502.51 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -9271,10 +9277,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 403.25 Tm (SXNq_81x8SY @ 00:05:09]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 342.29 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 383.90 Tm (How visit frequency changes the) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 383.90 Tm (How visit frequency changes) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 372.54 Tm (bid numbers) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 372.54 Tm (the bid numbers) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 342.29 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -9564,10 +9570,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 297.80 Tm (9ojOIxznBUc @ 00:01:04]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 225.49 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 255.75 Tm (Ignoring density inside the same) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 255.75 Tm (Ignoring density inside the) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 244.40 Tm (square footage) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 244.40 Tm (same square footage) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 225.49 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -9744,10 +9750,10 @@ BT /F0 8.6 Tf 1 0 0 1 438.00 705.90 Tm (Expert Source) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 644.93 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 675.18 Tm (No in-house price floor on small) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 675.18 Tm (No in-house price floor on) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 663.83 Tm (accounts) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 663.83 Tm (small accounts) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 644.93 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -11580,10 +11586,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 510.06 Tm (PmZvMyhPjCM @ 00:03:49]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 460.46 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 490.71 Tm (How profit gets entered into the) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 490.71 Tm (How profit gets entered into) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 479.36 Tm (calculator) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 479.36 Tm (the calculator) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 460.46 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -11654,10 +11660,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 414.60 Tm (skflEiwVHxw @ 00:04:16]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 353.64 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 395.25 Tm (Whether the owner-operator bids) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 395.25 Tm (Whether the owner-operator) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 383.90 Tm (their own labor) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 383.90 Tm (bids their own labor) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 353.64 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -11694,10 +11700,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 361.19 Tm (Ey7iPjW1uZQ @ 00:15:04]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 300.23 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 341.84 Tm (Fast quote shortcut without a full) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 341.84 Tm (Fast quote shortcut without a) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 330.49 Tm (takeoff) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 330.49 Tm (full takeoff) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 300.23 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -13279,7 +13285,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 228 0 R >>
 endobj
 228 0 obj
-<< /Length 13507 >>
+<< /Length 13578 >>
 stream
 q 0.320 0.390 0.350 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 028) Tj ET
@@ -13350,10 +13356,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 625.33 Tm (1c9Ty46MQbg @ 00:01:28]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 564.37 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 594.62 Tm (Day porter markup and fixed-fee) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 594.62 Tm (Day porter markup and) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 583.27 Tm (options) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 583.27 Tm (fixed-fee options) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 564.37 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -13483,7 +13489,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 457.10 Tm (-IxCGolievQ @ 00:21:40]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 396.14 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 426.40 Tm (Restroom supply resale markup) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 426.40 Tm (Restroom supply resale) Tj ET
+Q
+q 0.090 0.140 0.120 rg
+BT /F0 8.6 Tf 1 0 0 1 60.00 415.05 Tm (markup) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 396.14 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -13821,10 +13830,10 @@ BT /F0 8.6 Tf 1 0 0 1 438.00 613.62 Tm (Expert Source) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 552.30 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 593.91 Tm (How much markup a day porter) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 593.91 Tm (How much markup a day) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 582.56 Tm (should carry) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 582.56 Tm (porter should carry) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 552.30 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -15790,10 +15799,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 554.05 Tm (uARedcLLS5c @ 00:02:12]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 493.09 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 523.34 Tm (Production-rate labor build from) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 523.34 Tm (Production-rate labor build) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 511.99 Tm (square footage) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 511.99 Tm (from square footage) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 493.09 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -16356,10 +16365,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 374.55 Tm (5htVyehKCRo @ 01:11:05]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 324.94 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 355.20 Tm (Pricing unit used to build the bid) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 355.20 Tm (Pricing unit used to build the) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 343.84 Tm (number) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 343.84 Tm (bid number) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 324.94 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -16393,10 +16402,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 332.49 Tm (3vr4bkvaByo @ 00:03:08]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 271.53 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 313.14 Tm (Subcontracting as the entry route) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 313.14 Tm (Subcontracting as the entry) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 301.79 Tm (for newcomers) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 301.79 Tm (route for newcomers) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 271.53 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -16439,10 +16448,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 279.08 Tm (@ 00:41:34]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 218.12 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 259.73 Tm (Where to hunt for the very first) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 259.73 Tm (Where to hunt for the very) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 248.38 Tm (contract) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 248.38 Tm (first contract) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 218.12 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -16525,10 +16534,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 183.62 Tm (dOj6rxt15uE @ 00:48:56]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 111.31 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 152.92 Tm (Profit target over the life of the) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 152.92 Tm (Profit target over the life of) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 141.56 Tm (contract) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 141.56 Tm (the contract) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 111.31 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -16710,10 +16719,10 @@ BT /F0 8.6 Tf 1 0 0 1 438.00 160.58 Tm (Expert Source) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 110.62 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 140.87 Tm (Toilet brushes left at every toilet) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 140.87 Tm (Toilet brushes left at every) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 129.52 Tm (in a school) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 129.52 Tm (toilet in a school) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 110.62 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -18013,10 +18022,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 663.83 Tm (9TymiXPWhyY @ 00:07:23]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 602.87 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 633.13 Tm (Room-by-room sign-off protects) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 633.13 Tm (Room-by-room sign-off) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 621.78 Tm (the final invoice) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 621.78 Tm (protects the final invoice) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 602.87 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -18254,10 +18263,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 660.34 Tm (gTK5pzrNCqg @ 00:01:23]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 599.38 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 629.64 Tm (Phase pricing bands quoted per) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 629.64 Tm (Phase pricing bands quoted) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 618.28 Tm (square foot) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 618.28 Tm (per square foot) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 599.38 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -18793,10 +18802,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 561.52 Tm (gTK5pzrNCqg @ 00:01:23]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 500.56 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 542.17 Tm (Crew speed assumption on detail) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 542.17 Tm (Crew speed assumption on) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 530.82 Tm (final cleans) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 530.82 Tm (detail final cleans) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 500.56 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -18833,10 +18842,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 508.12 Tm (YE3spKAx9HI @ 00:01:42]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 447.16 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 488.76 Tm (VCT strip chemistry and number) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 488.76 Tm (VCT strip chemistry and) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 477.41 Tm (of finish coats) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 477.41 Tm (number of finish coats) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 447.16 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -19252,10 +19261,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 266.76 Tm (@ 00:02:49]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 183.09 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 224.70 Tm (No workers compensation policy) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 224.70 Tm (No workers compensation) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 213.35 Tm (on file) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 213.35 Tm (policy on file) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 183.09 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -19289,10 +19298,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 213.35 Tm (vx1fwmFh0zM @ 00:02:16]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 129.68 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 171.29 Tm (Botched strip or wrong stripper) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 171.29 Tm (Botched strip or wrong) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 159.94 Tm (chemistry) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 159.94 Tm (stripper chemistry) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 129.68 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -19332,10 +19341,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 137.24 Tm (X3MX2xOshA4 @ 00:01:56]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 76.28 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 117.88 Tm (Windows left uncovered during) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 117.88 Tm (Windows left uncovered) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 106.53 Tm (construction) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 106.53 Tm (during construction) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 76.28 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -19379,7 +19388,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Annots [318 0 R] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 320 0 R >>
 endobj
 320 0 obj
-<< /Length 11231 >>
+<< /Length 11302 >>
 stream
 q 0.320 0.390 0.350 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 028) Tj ET
@@ -19407,7 +19416,10 @@ BT /F0 8.6 Tf 1 0 0 1 438.00 705.90 Tm (Expert Source) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 644.58 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 686.19 Tm (Job priced off a guessed duration) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 686.19 Tm (Job priced off a guessed) Tj ET
+Q
+q 0.090 0.140 0.120 rg
+BT /F0 8.6 Tf 1 0 0 1 60.00 674.84 Tm (duration) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 644.58 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -20352,10 +20364,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 174.01 Tm (@ 00:01:36]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 90.34 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 131.95 Tm (Know about failures before the) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 131.95 Tm (Know about failures before) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 120.60 Tm (client calls you) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 120.60 Tm (the client calls you) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 90.34 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -20424,10 +20436,10 @@ BT /F0 8.6 Tf 1 0 0 1 438.00 705.90 Tm (Expert Source) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 644.58 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 686.19 Tm (Owners see only a sliver of real) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 686.19 Tm (Owners see only a sliver of) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 674.84 Tm (site problems) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 674.84 Tm (real site problems) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 644.58 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -22967,10 +22979,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 674.84 Tm (@ 00:00:42]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 602.53 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 632.78 Tm (A written exposure control plan) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 632.78 Tm (A written exposure control) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 621.43 Tm (exists per site) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 621.43 Tm (plan exists per site) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 602.53 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -23282,10 +23294,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 529.15 Tm (jf-dh46niMw @ 00:04:00]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 479.54 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 509.80 Tm (Fluid solidifier powder for larger) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 509.80 Tm (Fluid solidifier powder for) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 498.45 Tm (pooled spills) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 498.45 Tm (larger pooled spills) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 479.54 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -23319,10 +23331,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 487.10 Tm (jf-dh46niMw @ 00:02:01]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 437.49 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 467.74 Tm (Germicidal wipes from the BBP) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 467.74 Tm (Germicidal wipes from the) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 456.39 Tm (kit box) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 456.39 Tm (BBP kit box) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 437.49 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -23418,10 +23430,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 372.28 Tm (AxPTARAhtdA @ 00:03:29]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 311.32 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 341.58 Tm (Pink incident form packed inside) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 341.58 Tm (Pink incident form packed) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 330.22 Tm (the kit) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 330.22 Tm (inside the kit) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 311.32 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -23679,7 +23691,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 399 0 R >>
 endobj
 399 0 obj
-<< /Length 14874 >>
+<< /Length 14945 >>
 stream
 q 0.320 0.390 0.350 rg
 BT /F0 7.2 Tf 1 0 0 1 54.00 757.00 Tm (THE BIG MONEY PLAYBOOKS  -  VOL. 028) Tj ET
@@ -23722,10 +23734,10 @@ BT /F0 8.6 Tf 1 0 0 1 438.00 627.88 Tm (Expert Source) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 555.21 126.00 64.76 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 608.17 Tm (How long the disinfectant must) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 608.17 Tm (How long the disinfectant) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 596.82 Tm (dwell) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 596.82 Tm (must dwell) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 555.21 126.00 64.76 re B Q
 q 0.090 0.140 0.120 rg
@@ -23765,10 +23777,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 562.76 Tm (jf-dh46niMw @ 00:04:59]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 490.45 126.00 64.76 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 543.41 Tm (Bleach mix strength and where it) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 543.41 Tm (Bleach mix strength and) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 532.06 Tm (goes) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 532.06 Tm (where it goes) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 490.45 126.00 64.76 re B Q
 q 0.090 0.140 0.120 rg
@@ -23811,10 +23823,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 498.00 Tm (00:08:40]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 437.04 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 478.65 Tm (Whether vomit and urine trigger) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 478.65 Tm (Whether vomit and urine) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 467.30 Tm (the kit) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 467.30 Tm (trigger the kit) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 437.04 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -23851,7 +23863,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 444.59 Tm (@ 00:01:11]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 372.28 126.00 64.76 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 425.24 Tm (How to absorb the bulk of a spill) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 425.24 Tm (How to absorb the bulk of a) Tj ET
+Q
+q 0.090 0.140 0.120 rg
+BT /F0 8.6 Tf 1 0 0 1 60.00 413.89 Tm (spill) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 372.28 126.00 64.76 re B Q
 q 0.090 0.140 0.120 rg
@@ -24313,10 +24328,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 138.47 Tm (tCz-yNw0WBo @ 00:05:19]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 88.86 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 119.12 Tm (Wiping a large spill straight off) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 119.12 Tm (Wiping a large spill straight) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 107.77 Tm (the floor) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 107.77 Tm (off the floor) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 88.86 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -26201,10 +26216,10 @@ BT /F0 8.6 Tf 1 0 0 1 438.00 670.64 Tm (Expert Source) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 609.33 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 650.94 Tm (Crew model for building a large) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 650.94 Tm (Crew model for building a) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 639.58 Tm (cleaning brand) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 639.58 Tm (large cleaning brand) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 609.33 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -26746,10 +26761,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 261.56 Tm (@ 00:01:08]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 200.60 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 242.20 Tm (Calling a single-client part-timer) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 242.20 Tm (Calling a single-client) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 230.85 Tm (a contractor) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 230.85 Tm (part-timer a contractor) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 200.60 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -26854,10 +26869,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 124.04 Tm (PaYgE9PgaO4 @ 00:03:05]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 63.08 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 93.33 Tm (Underpricing workers comp on) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 93.33 Tm (Underpricing workers comp) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 81.98 Tm (growing W2 payrolls) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 81.98 Tm (on growing W2 payrolls) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 63.08 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -27686,10 +27701,10 @@ BT /F0 8.6 Tf 1 0 0 1 438.00 272.73 Tm (Expert Source) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 222.77 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 253.02 Tm (The recurring account is the real) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 253.02 Tm (The recurring account is the) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 241.67 Tm (asset) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 241.67 Tm (real asset) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 222.77 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -27913,10 +27928,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 632.78 Tm (fs86ZhCBfJ8 @ 01:00:50]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 571.82 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 602.08 Tm (Master operators never touch a) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 602.08 Tm (Master operators never touch) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 590.73 Tm (mop) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 590.73 Tm (a mop) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 571.82 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -28111,10 +28126,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 660.34 Tm (xqw9zag57Uk @ 00:05:18]) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 54.00 599.38 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 629.64 Tm (Jani-King disclosure document) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 629.64 Tm (Jani-King disclosure) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 618.28 Tm (fees) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 618.28 Tm (document fees) Tj ET
 Q
 q 0.953 0.945 0.918 rg 0.780 0.800 0.760 RG 0.50 w 180.00 599.38 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -28641,10 +28656,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 525.36 Tm (xqw9zag57Uk @ 00:06:27]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 464.40 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 506.01 Tm (Should a new owner ever buy a) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 506.01 Tm (Should a new owner ever buy) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 494.66 Tm (cleaning franchise) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 494.66 Tm (a cleaning franchise) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 464.40 126.00 53.41 re B Q
 q 0.090 0.140 0.120 rg
@@ -28721,10 +28736,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 418.55 Tm (xqw9zag57Uk @ 00:18:07]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 368.94 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 399.20 Tm (Remote residential cleaning as a) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 399.20 Tm (Remote residential cleaning as) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 387.84 Tm (laptop business) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 387.84 Tm (a laptop business) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 368.94 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -29116,10 +29131,10 @@ BT /F1 8.6 Tf 1 0 0 1 438.00 207.54 Tm (BK0p3k8OpRo @ 00:18:22]) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 54.00 146.58 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 176.84 Tm (Percentage fee charged against a) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 176.84 Tm (Percentage fee charged against) Tj ET
 Q
 q 0.090 0.140 0.120 rg
-BT /F0 8.6 Tf 1 0 0 1 60.00 165.48 Tm (thin net margin) Tj ET
+BT /F0 8.6 Tf 1 0 0 1 60.00 165.48 Tm (a thin net margin) Tj ET
 Q
 q 1.000 1.000 1.000 rg 0.780 0.800 0.760 RG 0.50 w 180.00 146.58 126.00 42.06 re B Q
 q 0.090 0.140 0.120 rg
@@ -31270,715 +31285,715 @@ xref
 0000076985 00000 n 
 0000085893 00000 n 
 0000086041 00000 n 
-0000100835 00000 n 
-0000100983 00000 n 
-0000114011 00000 n 
-0000114187 00000 n 
-0000114363 00000 n 
-0000114539 00000 n 
-0000114718 00000 n 
-0000124420 00000 n 
-0000124596 00000 n 
-0000124772 00000 n 
-0000124948 00000 n 
-0000125123 00000 n 
-0000125299 00000 n 
-0000125475 00000 n 
-0000125651 00000 n 
-0000125827 00000 n 
-0000126002 00000 n 
-0000126178 00000 n 
-0000126353 00000 n 
-0000126588 00000 n 
-0000134403 00000 n 
-0000134580 00000 n 
-0000134757 00000 n 
-0000134934 00000 n 
-0000135111 00000 n 
-0000135287 00000 n 
-0000135463 00000 n 
-0000135640 00000 n 
-0000135816 00000 n 
-0000136030 00000 n 
-0000141227 00000 n 
-0000141375 00000 n 
-0000149778 00000 n 
-0000149926 00000 n 
-0000163116 00000 n 
-0000163264 00000 n 
-0000173587 00000 n 
-0000173735 00000 n 
-0000187360 00000 n 
-0000187508 00000 n 
-0000196363 00000 n 
-0000196511 00000 n 
-0000211890 00000 n 
-0000212038 00000 n 
-0000226580 00000 n 
-0000226756 00000 n 
-0000226931 00000 n 
-0000227107 00000 n 
-0000227281 00000 n 
-0000227467 00000 n 
-0000237481 00000 n 
-0000237657 00000 n 
-0000237832 00000 n 
-0000238007 00000 n 
-0000238184 00000 n 
-0000238360 00000 n 
-0000238536 00000 n 
-0000238712 00000 n 
-0000238888 00000 n 
-0000239064 00000 n 
-0000239241 00000 n 
-0000239417 00000 n 
-0000239592 00000 n 
-0000239834 00000 n 
-0000247861 00000 n 
-0000248037 00000 n 
-0000248213 00000 n 
-0000248389 00000 n 
-0000248565 00000 n 
-0000248741 00000 n 
-0000248917 00000 n 
-0000249117 00000 n 
-0000253161 00000 n 
-0000253309 00000 n 
-0000261597 00000 n 
-0000261747 00000 n 
-0000273957 00000 n 
-0000274107 00000 n 
-0000285621 00000 n 
-0000285771 00000 n 
-0000299316 00000 n 
-0000299466 00000 n 
-0000308378 00000 n 
-0000308528 00000 n 
-0000323940 00000 n 
-0000324090 00000 n 
-0000336970 00000 n 
-0000337144 00000 n 
-0000337312 00000 n 
-0000348819 00000 n 
-0000348996 00000 n 
-0000349173 00000 n 
-0000349350 00000 n 
-0000349526 00000 n 
-0000349703 00000 n 
-0000349881 00000 n 
-0000350058 00000 n 
-0000350235 00000 n 
-0000350412 00000 n 
-0000350589 00000 n 
-0000350766 00000 n 
-0000350942 00000 n 
-0000351198 00000 n 
-0000359206 00000 n 
-0000359384 00000 n 
-0000359561 00000 n 
-0000359738 00000 n 
-0000359916 00000 n 
-0000360093 00000 n 
-0000360270 00000 n 
-0000360446 00000 n 
-0000360623 00000 n 
-0000360847 00000 n 
-0000365909 00000 n 
-0000366059 00000 n 
-0000374412 00000 n 
-0000374562 00000 n 
-0000385421 00000 n 
-0000385571 00000 n 
-0000397729 00000 n 
-0000397879 00000 n 
-0000411226 00000 n 
-0000411376 00000 n 
-0000420110 00000 n 
-0000420260 00000 n 
-0000434731 00000 n 
-0000434881 00000 n 
-0000448137 00000 n 
-0000448315 00000 n 
-0000448491 00000 n 
-0000448667 00000 n 
-0000459251 00000 n 
-0000459427 00000 n 
-0000459604 00000 n 
-0000459782 00000 n 
-0000459960 00000 n 
-0000460137 00000 n 
-0000460314 00000 n 
-0000460491 00000 n 
-0000460668 00000 n 
-0000460845 00000 n 
-0000461021 00000 n 
-0000461197 00000 n 
-0000461445 00000 n 
-0000469935 00000 n 
-0000470111 00000 n 
-0000470288 00000 n 
-0000470463 00000 n 
-0000470639 00000 n 
-0000470816 00000 n 
-0000470992 00000 n 
-0000471169 00000 n 
-0000471346 00000 n 
-0000471570 00000 n 
-0000477377 00000 n 
-0000477527 00000 n 
-0000485931 00000 n 
-0000486081 00000 n 
-0000498709 00000 n 
-0000498859 00000 n 
-0000509160 00000 n 
-0000509310 00000 n 
-0000523579 00000 n 
-0000523729 00000 n 
-0000532570 00000 n 
-0000532720 00000 n 
-0000547390 00000 n 
-0000547540 00000 n 
-0000560729 00000 n 
-0000560906 00000 n 
-0000561083 00000 n 
-0000561260 00000 n 
-0000561436 00000 n 
-0000561628 00000 n 
-0000570954 00000 n 
-0000571131 00000 n 
-0000571308 00000 n 
-0000571486 00000 n 
-0000571662 00000 n 
-0000571839 00000 n 
-0000572016 00000 n 
-0000572193 00000 n 
-0000572370 00000 n 
-0000572547 00000 n 
-0000572723 00000 n 
-0000572900 00000 n 
-0000573077 00000 n 
-0000573333 00000 n 
-0000581610 00000 n 
-0000581787 00000 n 
-0000581964 00000 n 
-0000582141 00000 n 
-0000582318 00000 n 
-0000582494 00000 n 
-0000582694 00000 n 
-0000586785 00000 n 
-0000586935 00000 n 
-0000595354 00000 n 
-0000595504 00000 n 
-0000608140 00000 n 
-0000608290 00000 n 
-0000619900 00000 n 
-0000620050 00000 n 
-0000633612 00000 n 
-0000633762 00000 n 
-0000642627 00000 n 
-0000642777 00000 n 
-0000658075 00000 n 
-0000658225 00000 n 
-0000671919 00000 n 
-0000672097 00000 n 
-0000672272 00000 n 
-0000672448 00000 n 
-0000683486 00000 n 
-0000683663 00000 n 
-0000683840 00000 n 
-0000684018 00000 n 
-0000684195 00000 n 
-0000684373 00000 n 
-0000684550 00000 n 
-0000684727 00000 n 
-0000684904 00000 n 
-0000685081 00000 n 
-0000685258 00000 n 
-0000685435 00000 n 
-0000685612 00000 n 
-0000685868 00000 n 
-0000693985 00000 n 
-0000694163 00000 n 
-0000694339 00000 n 
-0000694515 00000 n 
-0000694692 00000 n 
-0000694869 00000 n 
-0000695045 00000 n 
-0000695222 00000 n 
-0000695438 00000 n 
-0000699866 00000 n 
-0000700016 00000 n 
-0000708496 00000 n 
-0000708646 00000 n 
-0000719953 00000 n 
-0000720103 00000 n 
-0000732386 00000 n 
-0000732536 00000 n 
-0000746212 00000 n 
-0000746362 00000 n 
-0000755292 00000 n 
-0000755442 00000 n 
-0000770337 00000 n 
-0000770487 00000 n 
-0000781188 00000 n 
-0000781338 00000 n 
-0000793814 00000 n 
-0000793991 00000 n 
-0000794169 00000 n 
-0000794346 00000 n 
-0000794523 00000 n 
-0000794700 00000 n 
-0000794877 00000 n 
-0000795053 00000 n 
-0000795230 00000 n 
-0000795407 00000 n 
-0000795583 00000 n 
-0000795823 00000 n 
-0000805367 00000 n 
-0000805544 00000 n 
-0000805721 00000 n 
-0000805898 00000 n 
-0000806076 00000 n 
-0000806252 00000 n 
-0000806430 00000 n 
-0000806608 00000 n 
-0000806786 00000 n 
-0000806963 00000 n 
-0000807140 00000 n 
-0000807317 00000 n 
-0000807492 00000 n 
-0000807748 00000 n 
-0000815503 00000 n 
-0000815653 00000 n 
-0000823973 00000 n 
-0000824123 00000 n 
-0000836367 00000 n 
-0000836517 00000 n 
-0000848269 00000 n 
-0000848419 00000 n 
-0000862038 00000 n 
-0000862188 00000 n 
-0000870864 00000 n 
-0000871014 00000 n 
-0000886416 00000 n 
-0000886566 00000 n 
-0000900237 00000 n 
-0000900413 00000 n 
-0000900581 00000 n 
-0000911867 00000 n 
-0000912044 00000 n 
-0000912221 00000 n 
-0000912398 00000 n 
-0000912574 00000 n 
-0000912750 00000 n 
-0000912927 00000 n 
-0000913103 00000 n 
-0000913280 00000 n 
-0000913457 00000 n 
-0000913634 00000 n 
-0000913811 00000 n 
-0000913985 00000 n 
-0000914241 00000 n 
-0000922766 00000 n 
-0000922943 00000 n 
-0000923120 00000 n 
-0000923296 00000 n 
-0000923473 00000 n 
-0000923650 00000 n 
-0000923827 00000 n 
-0000924003 00000 n 
-0000924180 00000 n 
-0000924357 00000 n 
-0000924589 00000 n 
-0000931349 00000 n 
-0000931499 00000 n 
-0000940114 00000 n 
-0000940264 00000 n 
-0000951736 00000 n 
-0000951886 00000 n 
-0000964357 00000 n 
-0000964507 00000 n 
-0000979011 00000 n 
-0000979161 00000 n 
-0000987872 00000 n 
-0000988022 00000 n 
-0001003636 00000 n 
-0001003786 00000 n 
-0001016330 00000 n 
-0001016480 00000 n 
-0001028538 00000 n 
-0001028715 00000 n 
-0001028892 00000 n 
-0001029070 00000 n 
-0001029248 00000 n 
-0001029424 00000 n 
-0001029601 00000 n 
-0001029777 00000 n 
-0001029953 00000 n 
-0001030131 00000 n 
-0001030309 00000 n 
-0001030485 00000 n 
-0001030662 00000 n 
-0001030918 00000 n 
-0001039311 00000 n 
-0001039487 00000 n 
-0001039663 00000 n 
-0001039840 00000 n 
-0001040016 00000 n 
-0001040193 00000 n 
-0001040370 00000 n 
-0001040547 00000 n 
-0001040723 00000 n 
-0001040901 00000 n 
-0001041079 00000 n 
-0001041319 00000 n 
-0001048510 00000 n 
-0001048660 00000 n 
-0001056969 00000 n 
-0001057119 00000 n 
-0001068312 00000 n 
-0001068462 00000 n 
-0001080737 00000 n 
-0001080887 00000 n 
-0001095367 00000 n 
-0001095517 00000 n 
-0001104463 00000 n 
-0001104613 00000 n 
-0001119542 00000 n 
-0001119692 00000 n 
-0001132844 00000 n 
-0001133019 00000 n 
-0001133187 00000 n 
-0001145338 00000 n 
-0001145515 00000 n 
+0000100906 00000 n 
+0000101054 00000 n 
+0000114153 00000 n 
+0000114329 00000 n 
+0000114505 00000 n 
+0000114681 00000 n 
+0000114860 00000 n 
+0000124562 00000 n 
+0000124738 00000 n 
+0000124914 00000 n 
+0000125090 00000 n 
+0000125265 00000 n 
+0000125441 00000 n 
+0000125617 00000 n 
+0000125793 00000 n 
+0000125969 00000 n 
+0000126144 00000 n 
+0000126320 00000 n 
+0000126495 00000 n 
+0000126730 00000 n 
+0000134545 00000 n 
+0000134722 00000 n 
+0000134899 00000 n 
+0000135076 00000 n 
+0000135253 00000 n 
+0000135429 00000 n 
+0000135605 00000 n 
+0000135782 00000 n 
+0000135958 00000 n 
+0000136172 00000 n 
+0000141369 00000 n 
+0000141517 00000 n 
+0000149920 00000 n 
+0000150068 00000 n 
+0000163258 00000 n 
+0000163406 00000 n 
+0000173729 00000 n 
+0000173877 00000 n 
+0000187502 00000 n 
+0000187650 00000 n 
+0000196505 00000 n 
+0000196653 00000 n 
+0000212032 00000 n 
+0000212180 00000 n 
+0000226722 00000 n 
+0000226898 00000 n 
+0000227073 00000 n 
+0000227249 00000 n 
+0000227423 00000 n 
+0000227609 00000 n 
+0000237623 00000 n 
+0000237799 00000 n 
+0000237974 00000 n 
+0000238149 00000 n 
+0000238326 00000 n 
+0000238502 00000 n 
+0000238678 00000 n 
+0000238854 00000 n 
+0000239030 00000 n 
+0000239206 00000 n 
+0000239383 00000 n 
+0000239559 00000 n 
+0000239734 00000 n 
+0000239976 00000 n 
+0000248003 00000 n 
+0000248179 00000 n 
+0000248355 00000 n 
+0000248531 00000 n 
+0000248707 00000 n 
+0000248883 00000 n 
+0000249059 00000 n 
+0000249259 00000 n 
+0000253303 00000 n 
+0000253451 00000 n 
+0000261739 00000 n 
+0000261889 00000 n 
+0000274099 00000 n 
+0000274249 00000 n 
+0000285763 00000 n 
+0000285913 00000 n 
+0000299458 00000 n 
+0000299608 00000 n 
+0000308520 00000 n 
+0000308670 00000 n 
+0000324082 00000 n 
+0000324232 00000 n 
+0000337112 00000 n 
+0000337286 00000 n 
+0000337454 00000 n 
+0000348961 00000 n 
+0000349138 00000 n 
+0000349315 00000 n 
+0000349492 00000 n 
+0000349668 00000 n 
+0000349845 00000 n 
+0000350023 00000 n 
+0000350200 00000 n 
+0000350377 00000 n 
+0000350554 00000 n 
+0000350731 00000 n 
+0000350908 00000 n 
+0000351084 00000 n 
+0000351340 00000 n 
+0000359348 00000 n 
+0000359526 00000 n 
+0000359703 00000 n 
+0000359880 00000 n 
+0000360058 00000 n 
+0000360235 00000 n 
+0000360412 00000 n 
+0000360588 00000 n 
+0000360765 00000 n 
+0000360989 00000 n 
+0000366051 00000 n 
+0000366201 00000 n 
+0000374554 00000 n 
+0000374704 00000 n 
+0000385563 00000 n 
+0000385713 00000 n 
+0000397871 00000 n 
+0000398021 00000 n 
+0000411368 00000 n 
+0000411518 00000 n 
+0000420252 00000 n 
+0000420402 00000 n 
+0000434873 00000 n 
+0000435023 00000 n 
+0000448279 00000 n 
+0000448457 00000 n 
+0000448633 00000 n 
+0000448809 00000 n 
+0000459393 00000 n 
+0000459569 00000 n 
+0000459746 00000 n 
+0000459924 00000 n 
+0000460102 00000 n 
+0000460279 00000 n 
+0000460456 00000 n 
+0000460633 00000 n 
+0000460810 00000 n 
+0000460987 00000 n 
+0000461163 00000 n 
+0000461339 00000 n 
+0000461587 00000 n 
+0000470077 00000 n 
+0000470253 00000 n 
+0000470430 00000 n 
+0000470605 00000 n 
+0000470781 00000 n 
+0000470958 00000 n 
+0000471134 00000 n 
+0000471311 00000 n 
+0000471488 00000 n 
+0000471712 00000 n 
+0000477519 00000 n 
+0000477669 00000 n 
+0000486073 00000 n 
+0000486223 00000 n 
+0000498851 00000 n 
+0000499001 00000 n 
+0000509302 00000 n 
+0000509452 00000 n 
+0000523721 00000 n 
+0000523871 00000 n 
+0000532712 00000 n 
+0000532862 00000 n 
+0000547532 00000 n 
+0000547682 00000 n 
+0000560871 00000 n 
+0000561048 00000 n 
+0000561225 00000 n 
+0000561402 00000 n 
+0000561578 00000 n 
+0000561770 00000 n 
+0000571096 00000 n 
+0000571273 00000 n 
+0000571450 00000 n 
+0000571628 00000 n 
+0000571804 00000 n 
+0000571981 00000 n 
+0000572158 00000 n 
+0000572335 00000 n 
+0000572512 00000 n 
+0000572689 00000 n 
+0000572865 00000 n 
+0000573042 00000 n 
+0000573219 00000 n 
+0000573475 00000 n 
+0000581752 00000 n 
+0000581929 00000 n 
+0000582106 00000 n 
+0000582283 00000 n 
+0000582460 00000 n 
+0000582636 00000 n 
+0000582836 00000 n 
+0000586927 00000 n 
+0000587077 00000 n 
+0000595496 00000 n 
+0000595646 00000 n 
+0000608282 00000 n 
+0000608432 00000 n 
+0000620042 00000 n 
+0000620192 00000 n 
+0000633825 00000 n 
+0000633975 00000 n 
+0000642840 00000 n 
+0000642990 00000 n 
+0000658288 00000 n 
+0000658438 00000 n 
+0000672132 00000 n 
+0000672310 00000 n 
+0000672485 00000 n 
+0000672661 00000 n 
+0000683699 00000 n 
+0000683876 00000 n 
+0000684053 00000 n 
+0000684231 00000 n 
+0000684408 00000 n 
+0000684586 00000 n 
+0000684763 00000 n 
+0000684940 00000 n 
+0000685117 00000 n 
+0000685294 00000 n 
+0000685471 00000 n 
+0000685648 00000 n 
+0000685825 00000 n 
+0000686081 00000 n 
+0000694198 00000 n 
+0000694376 00000 n 
+0000694552 00000 n 
+0000694728 00000 n 
+0000694905 00000 n 
+0000695082 00000 n 
+0000695258 00000 n 
+0000695435 00000 n 
+0000695651 00000 n 
+0000700079 00000 n 
+0000700229 00000 n 
+0000708709 00000 n 
+0000708859 00000 n 
+0000720166 00000 n 
+0000720316 00000 n 
+0000732599 00000 n 
+0000732749 00000 n 
+0000746425 00000 n 
+0000746575 00000 n 
+0000755505 00000 n 
+0000755655 00000 n 
+0000770550 00000 n 
+0000770700 00000 n 
+0000781401 00000 n 
+0000781551 00000 n 
+0000794027 00000 n 
+0000794204 00000 n 
+0000794382 00000 n 
+0000794559 00000 n 
+0000794736 00000 n 
+0000794913 00000 n 
+0000795090 00000 n 
+0000795266 00000 n 
+0000795443 00000 n 
+0000795620 00000 n 
+0000795796 00000 n 
+0000796036 00000 n 
+0000805580 00000 n 
+0000805757 00000 n 
+0000805934 00000 n 
+0000806111 00000 n 
+0000806289 00000 n 
+0000806465 00000 n 
+0000806643 00000 n 
+0000806821 00000 n 
+0000806999 00000 n 
+0000807176 00000 n 
+0000807353 00000 n 
+0000807530 00000 n 
+0000807705 00000 n 
+0000807961 00000 n 
+0000815716 00000 n 
+0000815866 00000 n 
+0000824186 00000 n 
+0000824336 00000 n 
+0000836580 00000 n 
+0000836730 00000 n 
+0000848482 00000 n 
+0000848632 00000 n 
+0000862251 00000 n 
+0000862401 00000 n 
+0000871077 00000 n 
+0000871227 00000 n 
+0000886629 00000 n 
+0000886779 00000 n 
+0000900450 00000 n 
+0000900626 00000 n 
+0000900794 00000 n 
+0000912151 00000 n 
+0000912328 00000 n 
+0000912505 00000 n 
+0000912682 00000 n 
+0000912858 00000 n 
+0000913034 00000 n 
+0000913211 00000 n 
+0000913387 00000 n 
+0000913564 00000 n 
+0000913741 00000 n 
+0000913918 00000 n 
+0000914095 00000 n 
+0000914269 00000 n 
+0000914525 00000 n 
+0000923050 00000 n 
+0000923227 00000 n 
+0000923404 00000 n 
+0000923580 00000 n 
+0000923757 00000 n 
+0000923934 00000 n 
+0000924111 00000 n 
+0000924287 00000 n 
+0000924464 00000 n 
+0000924641 00000 n 
+0000924873 00000 n 
+0000931633 00000 n 
+0000931783 00000 n 
+0000940398 00000 n 
+0000940548 00000 n 
+0000952020 00000 n 
+0000952170 00000 n 
+0000964641 00000 n 
+0000964791 00000 n 
+0000979295 00000 n 
+0000979445 00000 n 
+0000988156 00000 n 
+0000988306 00000 n 
+0001003920 00000 n 
+0001004070 00000 n 
+0001016614 00000 n 
+0001016764 00000 n 
+0001028822 00000 n 
+0001028999 00000 n 
+0001029176 00000 n 
+0001029354 00000 n 
+0001029532 00000 n 
+0001029708 00000 n 
+0001029885 00000 n 
+0001030061 00000 n 
+0001030237 00000 n 
+0001030415 00000 n 
+0001030593 00000 n 
+0001030769 00000 n 
+0001030946 00000 n 
+0001031202 00000 n 
+0001039595 00000 n 
+0001039771 00000 n 
+0001039947 00000 n 
+0001040124 00000 n 
+0001040300 00000 n 
+0001040477 00000 n 
+0001040654 00000 n 
+0001040831 00000 n 
+0001041007 00000 n 
+0001041185 00000 n 
+0001041363 00000 n 
+0001041603 00000 n 
+0001048794 00000 n 
+0001048944 00000 n 
+0001057253 00000 n 
+0001057403 00000 n 
+0001068596 00000 n 
+0001068746 00000 n 
+0001081021 00000 n 
+0001081171 00000 n 
+0001095651 00000 n 
+0001095801 00000 n 
+0001104747 00000 n 
+0001104897 00000 n 
+0001119897 00000 n 
+0001120047 00000 n 
+0001133199 00000 n 
+0001133374 00000 n 
+0001133542 00000 n 
 0001145693 00000 n 
 0001145870 00000 n 
-0001146046 00000 n 
-0001146223 00000 n 
-0001146400 00000 n 
-0001146577 00000 n 
-0001146754 00000 n 
-0001146931 00000 n 
-0001147107 00000 n 
-0001147284 00000 n 
-0001147461 00000 n 
-0001147636 00000 n 
-0001147900 00000 n 
-0001156324 00000 n 
-0001156501 00000 n 
-0001156678 00000 n 
-0001156855 00000 n 
+0001146048 00000 n 
+0001146225 00000 n 
+0001146401 00000 n 
+0001146578 00000 n 
+0001146755 00000 n 
+0001146932 00000 n 
+0001147109 00000 n 
+0001147286 00000 n 
+0001147462 00000 n 
+0001147639 00000 n 
+0001147816 00000 n 
+0001147991 00000 n 
+0001148255 00000 n 
+0001156679 00000 n 
+0001156856 00000 n 
 0001157033 00000 n 
-0001157211 00000 n 
-0001157387 00000 n 
-0001157564 00000 n 
-0001157780 00000 n 
-0001163275 00000 n 
-0001163425 00000 n 
-0001171863 00000 n 
-0001172013 00000 n 
-0001184171 00000 n 
-0001184321 00000 n 
-0001196071 00000 n 
-0001196221 00000 n 
-0001210926 00000 n 
-0001211076 00000 n 
-0001219981 00000 n 
-0001220131 00000 n 
-0001235531 00000 n 
-0001235681 00000 n 
-0001250327 00000 n 
-0001250503 00000 n 
-0001250679 00000 n 
-0001250856 00000 n 
-0001251031 00000 n 
-0001251223 00000 n 
-0001260489 00000 n 
-0001260666 00000 n 
-0001260843 00000 n 
-0001261020 00000 n 
-0001261197 00000 n 
-0001261374 00000 n 
-0001261550 00000 n 
-0001261727 00000 n 
-0001261903 00000 n 
-0001262080 00000 n 
-0001262257 00000 n 
-0001262433 00000 n 
-0001262681 00000 n 
-0001271084 00000 n 
-0001271260 00000 n 
-0001271436 00000 n 
-0001271613 00000 n 
-0001271790 00000 n 
-0001271966 00000 n 
-0001272142 00000 n 
-0001272350 00000 n 
-0001276881 00000 n 
-0001277031 00000 n 
-0001285489 00000 n 
-0001285639 00000 n 
-0001297361 00000 n 
-0001297511 00000 n 
-0001308663 00000 n 
-0001308813 00000 n 
-0001321656 00000 n 
-0001321806 00000 n 
-0001330565 00000 n 
-0001330715 00000 n 
-0001345513 00000 n 
-0001345663 00000 n 
-0001360324 00000 n 
-0001360502 00000 n 
+0001157210 00000 n 
+0001157388 00000 n 
+0001157566 00000 n 
+0001157742 00000 n 
+0001157919 00000 n 
+0001158135 00000 n 
+0001163630 00000 n 
+0001163780 00000 n 
+0001172218 00000 n 
+0001172368 00000 n 
+0001184526 00000 n 
+0001184676 00000 n 
+0001196426 00000 n 
+0001196576 00000 n 
+0001211281 00000 n 
+0001211431 00000 n 
+0001220336 00000 n 
+0001220486 00000 n 
+0001235886 00000 n 
+0001236036 00000 n 
+0001250682 00000 n 
+0001250858 00000 n 
+0001251034 00000 n 
+0001251211 00000 n 
+0001251386 00000 n 
+0001251578 00000 n 
+0001260844 00000 n 
+0001261021 00000 n 
+0001261198 00000 n 
+0001261375 00000 n 
+0001261552 00000 n 
+0001261729 00000 n 
+0001261905 00000 n 
+0001262082 00000 n 
+0001262258 00000 n 
+0001262435 00000 n 
+0001262612 00000 n 
+0001262788 00000 n 
+0001263036 00000 n 
+0001271439 00000 n 
+0001271615 00000 n 
+0001271791 00000 n 
+0001271968 00000 n 
+0001272145 00000 n 
+0001272321 00000 n 
+0001272497 00000 n 
+0001272705 00000 n 
+0001277236 00000 n 
+0001277386 00000 n 
+0001285844 00000 n 
+0001285994 00000 n 
+0001297716 00000 n 
+0001297866 00000 n 
+0001309018 00000 n 
+0001309168 00000 n 
+0001322011 00000 n 
+0001322161 00000 n 
+0001330920 00000 n 
+0001331070 00000 n 
+0001345868 00000 n 
+0001346018 00000 n 
 0001360679 00000 n 
 0001360857 00000 n 
-0001361033 00000 n 
-0001361225 00000 n 
-0001370702 00000 n 
-0001370879 00000 n 
-0001371055 00000 n 
-0001371231 00000 n 
-0001371408 00000 n 
+0001361034 00000 n 
+0001361212 00000 n 
+0001361388 00000 n 
+0001361580 00000 n 
+0001371057 00000 n 
+0001371234 00000 n 
+0001371410 00000 n 
 0001371586 00000 n 
 0001371763 00000 n 
-0001371939 00000 n 
-0001372116 00000 n 
-0001372293 00000 n 
-0001372470 00000 n 
-0001372647 00000 n 
-0001372824 00000 n 
-0001373080 00000 n 
-0001381412 00000 n 
-0001381590 00000 n 
+0001371941 00000 n 
+0001372118 00000 n 
+0001372294 00000 n 
+0001372471 00000 n 
+0001372648 00000 n 
+0001372825 00000 n 
+0001373002 00000 n 
+0001373179 00000 n 
+0001373435 00000 n 
 0001381767 00000 n 
-0001381944 00000 n 
-0001382120 00000 n 
-0001382297 00000 n 
-0001382474 00000 n 
-0001382682 00000 n 
-0001386459 00000 n 
-0001386658 00000 n 
-0001386836 00000 n 
-0001387014 00000 n 
+0001381945 00000 n 
+0001382122 00000 n 
+0001382299 00000 n 
+0001382475 00000 n 
+0001382652 00000 n 
+0001382829 00000 n 
+0001383037 00000 n 
+0001386814 00000 n 
+0001387013 00000 n 
 0001387191 00000 n 
 0001387369 00000 n 
-0001387547 00000 n 
-0001387725 00000 n 
-0001387903 00000 n 
+0001387546 00000 n 
+0001387724 00000 n 
+0001387902 00000 n 
 0001388080 00000 n 
 0001388258 00000 n 
-0001388436 00000 n 
-0001388615 00000 n 
-0001388794 00000 n 
-0001388973 00000 n 
-0001389152 00000 n 
-0001389330 00000 n 
-0001389508 00000 n 
-0001389687 00000 n 
-0001389865 00000 n 
-0001390041 00000 n 
-0001390361 00000 n 
-0001399908 00000 n 
-0001400085 00000 n 
-0001400262 00000 n 
-0001400441 00000 n 
-0001400619 00000 n 
-0001400797 00000 n 
-0001400975 00000 n 
-0001401153 00000 n 
-0001401331 00000 n 
-0001401510 00000 n 
-0001401688 00000 n 
-0001401866 00000 n 
-0001402044 00000 n 
-0001402222 00000 n 
-0001402400 00000 n 
-0001402578 00000 n 
-0001402756 00000 n 
-0001402934 00000 n 
+0001388435 00000 n 
+0001388613 00000 n 
+0001388791 00000 n 
+0001388970 00000 n 
+0001389149 00000 n 
+0001389328 00000 n 
+0001389507 00000 n 
+0001389685 00000 n 
+0001389863 00000 n 
+0001390042 00000 n 
+0001390220 00000 n 
+0001390396 00000 n 
+0001390716 00000 n 
+0001400263 00000 n 
+0001400440 00000 n 
+0001400617 00000 n 
+0001400796 00000 n 
+0001400974 00000 n 
+0001401152 00000 n 
+0001401330 00000 n 
+0001401508 00000 n 
+0001401686 00000 n 
+0001401865 00000 n 
+0001402043 00000 n 
+0001402221 00000 n 
+0001402399 00000 n 
+0001402577 00000 n 
+0001402755 00000 n 
+0001402933 00000 n 
 0001403111 00000 n 
 0001403289 00000 n 
-0001403468 00000 n 
-0001403646 00000 n 
-0001403824 00000 n 
-0001404002 00000 n 
-0001404180 00000 n 
-0001404358 00000 n 
+0001403466 00000 n 
+0001403644 00000 n 
+0001403823 00000 n 
+0001404001 00000 n 
+0001404179 00000 n 
+0001404357 00000 n 
 0001404535 00000 n 
-0001404714 00000 n 
-0001404892 00000 n 
-0001405070 00000 n 
-0001405249 00000 n 
-0001405427 00000 n 
-0001405605 00000 n 
+0001404713 00000 n 
+0001404890 00000 n 
+0001405069 00000 n 
+0001405247 00000 n 
+0001405425 00000 n 
+0001405604 00000 n 
 0001405782 00000 n 
 0001405960 00000 n 
-0001406139 00000 n 
-0001406318 00000 n 
-0001406496 00000 n 
-0001406674 00000 n 
-0001406852 00000 n 
-0001407030 00000 n 
-0001407208 00000 n 
+0001406137 00000 n 
+0001406315 00000 n 
+0001406494 00000 n 
+0001406673 00000 n 
+0001406851 00000 n 
+0001407029 00000 n 
+0001407207 00000 n 
 0001407385 00000 n 
-0001407562 00000 n 
-0001407739 00000 n 
+0001407563 00000 n 
+0001407740 00000 n 
 0001407917 00000 n 
-0001408093 00000 n 
-0001408270 00000 n 
-0001408447 00000 n 
-0001408622 00000 n 
-0001408798 00000 n 
-0001409358 00000 n 
-0001418524 00000 n 
-0001418702 00000 n 
-0001418880 00000 n 
-0001419058 00000 n 
-0001419237 00000 n 
-0001419414 00000 n 
+0001408094 00000 n 
+0001408272 00000 n 
+0001408448 00000 n 
+0001408625 00000 n 
+0001408802 00000 n 
+0001408977 00000 n 
+0001409153 00000 n 
+0001409713 00000 n 
+0001418879 00000 n 
+0001419057 00000 n 
+0001419235 00000 n 
+0001419413 00000 n 
 0001419592 00000 n 
-0001419770 00000 n 
-0001419948 00000 n 
-0001420126 00000 n 
-0001420304 00000 n 
+0001419769 00000 n 
+0001419947 00000 n 
+0001420125 00000 n 
+0001420303 00000 n 
 0001420481 00000 n 
 0001420659 00000 n 
-0001420837 00000 n 
-0001421015 00000 n 
-0001421193 00000 n 
-0001421371 00000 n 
-0001421549 00000 n 
+0001420836 00000 n 
+0001421014 00000 n 
+0001421192 00000 n 
+0001421370 00000 n 
+0001421548 00000 n 
 0001421726 00000 n 
-0001421905 00000 n 
-0001422083 00000 n 
-0001422262 00000 n 
-0001422440 00000 n 
-0001422618 00000 n 
-0001422796 00000 n 
-0001422974 00000 n 
-0001423152 00000 n 
-0001423330 00000 n 
-0001423508 00000 n 
-0001423687 00000 n 
-0001423864 00000 n 
-0001424041 00000 n 
+0001421904 00000 n 
+0001422081 00000 n 
+0001422260 00000 n 
+0001422438 00000 n 
+0001422617 00000 n 
+0001422795 00000 n 
+0001422973 00000 n 
+0001423151 00000 n 
+0001423329 00000 n 
+0001423507 00000 n 
+0001423685 00000 n 
+0001423863 00000 n 
+0001424042 00000 n 
 0001424219 00000 n 
-0001424397 00000 n 
+0001424396 00000 n 
 0001424574 00000 n 
 0001424752 00000 n 
-0001424930 00000 n 
-0001425108 00000 n 
+0001424929 00000 n 
+0001425107 00000 n 
 0001425285 00000 n 
 0001425463 00000 n 
-0001425641 00000 n 
-0001425820 00000 n 
-0001425998 00000 n 
-0001426176 00000 n 
-0001426354 00000 n 
-0001426533 00000 n 
+0001425640 00000 n 
+0001425818 00000 n 
+0001425996 00000 n 
+0001426175 00000 n 
+0001426353 00000 n 
+0001426531 00000 n 
 0001426709 00000 n 
-0001426886 00000 n 
-0001427063 00000 n 
-0001427607 00000 n 
-0001436667 00000 n 
-0001436846 00000 n 
-0001437024 00000 n 
-0001437202 00000 n 
-0001437380 00000 n 
+0001426888 00000 n 
+0001427064 00000 n 
+0001427241 00000 n 
+0001427418 00000 n 
+0001427962 00000 n 
+0001437022 00000 n 
+0001437201 00000 n 
+0001437379 00000 n 
 0001437557 00000 n 
-0001437734 00000 n 
-0001437911 00000 n 
+0001437735 00000 n 
+0001437912 00000 n 
 0001438089 00000 n 
 0001438266 00000 n 
 0001438444 00000 n 
-0001438622 00000 n 
-0001438800 00000 n 
-0001438978 00000 n 
+0001438621 00000 n 
+0001438799 00000 n 
+0001438977 00000 n 
 0001439155 00000 n 
 0001439333 00000 n 
-0001439511 00000 n 
+0001439510 00000 n 
 0001439688 00000 n 
 0001439866 00000 n 
-0001440044 00000 n 
-0001440222 00000 n 
+0001440043 00000 n 
+0001440221 00000 n 
 0001440399 00000 n 
 0001440577 00000 n 
-0001440755 00000 n 
+0001440754 00000 n 
 0001440932 00000 n 
 0001441110 00000 n 
 0001441287 00000 n 
-0001441464 00000 n 
-0001441643 00000 n 
-0001441822 00000 n 
-0001441999 00000 n 
+0001441465 00000 n 
+0001441642 00000 n 
+0001441819 00000 n 
+0001441998 00000 n 
 0001442177 00000 n 
 0001442354 00000 n 
-0001442531 00000 n 
+0001442532 00000 n 
 0001442709 00000 n 
 0001442886 00000 n 
 0001443064 00000 n 
-0001443242 00000 n 
-0001443420 00000 n 
+0001443241 00000 n 
+0001443419 00000 n 
 0001443597 00000 n 
-0001443776 00000 n 
-0001443955 00000 n 
-0001444132 00000 n 
+0001443775 00000 n 
+0001443952 00000 n 
+0001444131 00000 n 
 0001444310 00000 n 
-0001444488 00000 n 
-0001444666 00000 n 
-0001444844 00000 n 
+0001444487 00000 n 
+0001444665 00000 n 
+0001444843 00000 n 
 0001445021 00000 n 
-0001445196 00000 n 
-0001445372 00000 n 
-0001445924 00000 n 
-0001455066 00000 n 
-0001455244 00000 n 
-0001455422 00000 n 
-0001455600 00000 n 
-0001455778 00000 n 
-0001455956 00000 n 
-0001456135 00000 n 
-0001456314 00000 n 
-0001456491 00000 n 
+0001445199 00000 n 
+0001445376 00000 n 
+0001445551 00000 n 
+0001445727 00000 n 
+0001446279 00000 n 
+0001455421 00000 n 
+0001455599 00000 n 
+0001455777 00000 n 
+0001455955 00000 n 
+0001456133 00000 n 
+0001456311 00000 n 
+0001456490 00000 n 
 0001456669 00000 n 
-0001456847 00000 n 
-0001457025 00000 n 
-0001457203 00000 n 
-0001457381 00000 n 
-0001457559 00000 n 
+0001456846 00000 n 
+0001457024 00000 n 
+0001457202 00000 n 
+0001457380 00000 n 
+0001457558 00000 n 
 0001457736 00000 n 
 0001457914 00000 n 
 0001458091 00000 n 
 0001458269 00000 n 
-0001458447 00000 n 
-0001458625 00000 n 
+0001458446 00000 n 
+0001458624 00000 n 
 0001458802 00000 n 
-0001458979 00000 n 
+0001458980 00000 n 
 0001459157 00000 n 
-0001459335 00000 n 
+0001459334 00000 n 
 0001459512 00000 n 
-0001459689 00000 n 
+0001459690 00000 n 
 0001459867 00000 n 
 0001460044 00000 n 
-0001460221 00000 n 
+0001460222 00000 n 
 0001460399 00000 n 
-0001460578 00000 n 
-0001460756 00000 n 
+0001460576 00000 n 
+0001460754 00000 n 
 0001460933 00000 n 
 0001461111 00000 n 
-0001461289 00000 n 
-0001461467 00000 n 
-0001461645 00000 n 
-0001461824 00000 n 
-0001462003 00000 n 
-0001462181 00000 n 
-0001462359 00000 n 
+0001461288 00000 n 
+0001461466 00000 n 
+0001461644 00000 n 
+0001461822 00000 n 
+0001462000 00000 n 
+0001462179 00000 n 
+0001462358 00000 n 
 0001462536 00000 n 
 0001462714 00000 n 
-0001462892 00000 n 
-0001463404 00000 n 
+0001462891 00000 n 
+0001463069 00000 n 
+0001463247 00000 n 
+0001463759 00000 n 
 trailer
 << /Size 733 /Root 1 0 R >>
 startxref
-1471842
+1472197
 %%EOF

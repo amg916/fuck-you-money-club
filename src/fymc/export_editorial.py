@@ -598,8 +598,12 @@ def render_styled_table(
     for r_idx, cells in enumerate(aligned_matrix):
         while len(cells) < ncols:
             cells.append('')
+        col_fonts = [
+            0 if (c_i == 0 and ncols >= 2 and len(_clean(text_fn(cells[0]))) <= 48) else 1
+            for c_i in range(ncols)
+        ]
         wrapped_cols = [
-            wrap_links_fn(_clean(text_fn(cells[c_i])), pdf.fonts[1], cell_sz, max(8.0, col_widths[c_i] - 2.0 * pad_x))
+            wrap_links_fn(_clean(text_fn(cells[c_i])), pdf.fonts[col_fonts[c_i]], cell_sz, max(8.0, col_widths[c_i] - 2.0 * pad_x))
             for c_i in range(ncols)
         ]
         total_lines = max(1, max((len(w) for w in wrapped_cols), default=1))
@@ -620,7 +624,7 @@ def render_styled_table(
                 cw = col_widths[c_i]
                 pdf.rect(cx, bot_y, cw, row_h, fill_rgb=row_bg, stroke_rgb=pal['border_light'], line_w=0.5)
                 ly = top_y - cell_sz - 3.2 * sc
-                col_font = 0 if (c_i == 0 and ncols >= 2 and len(_clean(text_fn(cells[0]))) <= 48) else 1
+                col_font = col_fonts[c_i]
                 for ln, links in (chunk_cols[c_i] or [('', [])]):
                     pdf.draw_color(ln, cx + pad_x, ly, cell_sz, col_font, pal['body_ink'])
                     for s_i, e_i, uri in links:
@@ -724,7 +728,8 @@ def _render_metric_cards(pdf, metrics_val: object, *, pal: dict, sc: float, text
         if isinstance(m, dict):
             lbl = _clean(m.get('label') or m.get('metric') or 'Benchmark').strip()
             met = _clean(m.get('metric') or '').strip()
-            val = _clean(m.get('value') or '').strip()
+            raw_mv = m.get('value')
+            val = '' if raw_mv is None else _clean(raw_mv).strip()
             head = f'{lbl} - {met}' if (met and met.lower() != lbl.lower()) else lbl
             if val:
                 head = f'{head}: {val}'
@@ -1230,8 +1235,8 @@ def render_worksheet_pages(
                 raw_fname = _clean(fld.get('label') or fld.get('name') or f'Field {f_idx}').strip()
                 fname = raw_fname.replace('_', ' ').title() if ('_' in raw_fname and raw_fname == raw_fname.lower()) else raw_fname
                 ftype = _clean(fld.get('type') or 'input').upper()
-                fprompt = _clean(fld.get('prompt') or fld.get('description') or '')
-                fex = _clean(fld.get('example') or '')
+                fprompt = '' if fld.get('prompt') is None and fld.get('description') is None else _clean(fld.get('prompt') if fld.get('prompt') is not None else fld.get('description'))
+                fex = '' if fld.get('example') is None else _clean(fld.get('example'))
                 inner_w = pdf.usable - 20.0
                 p_rows = wrap_links_fn(fprompt, pdf.fonts[1], 8.9 * sc, inner_w) if fprompt else []
                 e_rows = wrap_links_fn(f'Benchmark / Example: {fex}', pdf.fonts[1], 8.0 * sc, inner_w) if fex else []
