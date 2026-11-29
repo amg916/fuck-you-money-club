@@ -313,10 +313,7 @@ def draw_pdf_cover(
     sash_txt_x = pad
     sash_txt_y = sash_y_left + 44.0 * sc
     sash_main = 'CAPITAL / LEVERAGE / FREEDOM'
-    sash_sub = (
-        f'{len(vid_ids)} PRACTITIONER BRIEFINGS  -  {len(channels)} CHANNELS  -  ZERO AI FILLER'
-        if vid_ids else 'PRACTITIONER SOURCED  -  TIMESTAMP VERIFIED  -  ZERO AI FILLER'
-    )
+    sash_sub = '100% VETTED HUMAN EXPERTS  -  ZERO AI SLOP  -  ZERO AI KNOWLEDGE'
     s_main_sz = 15.2 * sc
     s_sub_sz = 7.6 * sc
     pdf.emit(
@@ -404,7 +401,7 @@ def draw_pdf_cover(
     card1_y = max(112.0 * sc, y_cur - card1_h - 6.0 * sc)
     pdf.rect(pad, card1_y, inner_w, card1_h, fill_rgb=pal['panel'], stroke_rgb=pal['secondary'], line_w=0.7)
     pdf.rect(pad, card1_y, 3.5 * sc, card1_h, fill_rgb=pal['accent'])
-    hdr_receipts = f'INSIDE THIS FIELD MANUAL  -  {ref_count:,} TIMESTAMPED OPERATOR RECEIPTS' if ref_count else 'INSIDE THIS FIELD MANUAL  -  PRACTITIONER SOURCED'
+    hdr_receipts = f'VETTED HUMAN EXPERT ACCOUNTS  -  {ref_count:,} TIMESTAMPED RECEIPTS' if ref_count else 'VETTED HUMAN EXPERT ACCOUNTS  -  PRACTITIONER SOURCED'
     pdf.draw_color(hdr_receipts, pad + 11.0 * sc, card1_y + card1_h - 12.5 * sc, 7.0 * sc, 0, pal['accent'])
     fact_line1 = f'> Startup: {startup}   |   Pod: {pod}   |   1st Deal: {deal_win}'
     pdf.draw_color(fact_line1[:92], pad + 11.0 * sc, card1_y + 19.0 * sc, 8.2 * sc, 0, pal['white'])
@@ -449,8 +446,8 @@ def draw_pdf_cover(
     bb_y = 53.0 if is_print else 38.0
     pdf.draw_color(bot_brand, (w - bb_w) / 2.0, bb_y, bb_sz, 0, pal['white'])
 
-    sub_brand = 'FYMC PRESS  -  ONLINE EXPERT EDITION  -  ZERO AI FILLER'
-    sb_sz = 6.8 * sc
+    sub_brand = 'FYMC PRESS  -  VETTED HUMAN EXPERTS  -  ZERO AI SLOP  -  ZERO AI KNOWLEDGE'
+    sb_sz = 6.4 * sc
     sb_w = width_fn(sub_brand, pdf.fonts[0], sb_sz)
     sb_y = 41.5 if is_print else 27.0
     pdf.draw_color(sub_brand, (w - sb_w) / 2.0, sb_y, sb_sz, 0, pal['accent'])

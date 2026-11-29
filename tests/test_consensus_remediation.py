@@ -36,6 +36,13 @@ class ConsensusRemediationTests(unittest.TestCase):
             self.assertRegex(txt, r"/Outlines\s+\d+\s+0\s+R")
             self.assertIn("/PageMode /UseOutlines", txt)
             self.assertIn("COLOPHON & CORPUS VERIFICATION", txt)
+            # Human-expert provenance: zero AI slop / zero AI knowledge stated on cover + interior
+            self.assertIn("VETTED HUMAN EXPERTS", txt)
+            self.assertIn("ZERO AI SLOP", txt)
+            self.assertIn("ZERO AI KNOWLEDGE", txt)
+            self.assertIn("VETTED HUMAN EXPERT ACCOUNTS", txt)
+            self.assertIn("HUMAN-EXPERT PURITY", txt)
+            self.assertIn("100% Vetted Human Experts - Zero AI Slop", txt)
             self.assertNotRegex(txt, r"\(https?://www\.youtube\.com/watch\?v=[^)]+\)\s*Tj")
 
             # Verify every /Dest [pid 0 R /XYZ ...] resolves to an actual /Type /Page object ID
@@ -250,6 +257,16 @@ class ConsensusRemediationTests(unittest.TestCase):
             sc = zf.read("OEBPS/scorecard.xhtml").decode("utf-8")
             ch1 = zf.read("OEBPS/chapter_01.xhtml").decode("utf-8")
             opf = zf.read("OEBPS/content.opf").decode("utf-8")
+            nav = zf.read("OEBPS/nav.xhtml").decode("utf-8")
+
+        for doc in (nav, sc):
+            self.assertIn('class="operator-briefing" data-provenance="summary"', doc)
+            self.assertIn("100% Vetted Human Experts", doc)
+            self.assertIn("Zero AI Slop", doc)
+            self.assertIn("Zero AI Knowledge", doc)
+        self.assertIn("zero AI slop and zero synthetic AI knowledge", nav)
+        self.assertIn("never synthetic AI knowledge or AI filler", sc)
+        self.assertLess(sc.index("operator-briefing"), sc.index("<figure>"))
 
         self.assertIn("@media (prefers-color-scheme: dark)", css)
         self.assertIn("break-inside:avoid", css)

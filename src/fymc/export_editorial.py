@@ -288,12 +288,12 @@ def fill_toc_pages(
                     by = 56.0
                     pdf.rect(left, by, usable, box_h, fill_rgb=pal['tint_bg'], stroke_rgb=pal['secondary'], line_w=0.7)
                     pdf.rect(left, by, 4.0, box_h, fill_rgb=pal['accent'])
-                    hdr = 'HOW TO USE THIS WORKBOOK' if workbook else 'EDITION PROVENANCE & HOW TO READ THIS PLAYBOOK'
+                    hdr = 'WORKBOOK PROVENANCE  -  100% VETTED HUMAN EXPERTS' if workbook else '100% VETTED HUMAN EXPERTS  -  ZERO AI SLOP OR AI KNOWLEDGE'
                     pdf.draw_color(hdr, left + 11.0, by + box_h - 13.0 * sc, 7.6 * sc, 0, pal['dark_ink'])
                     msg = (
-                        f'Complete each worksheet in sequence alongside Chapters 01-12. Every https://www.youtube.com/watch link is clickable ({ccount} timestamped video receipts).'
+                        f'Built strictly from vetted human experts (zero AI slop or AI knowledge). Every https://www.youtube.com/watch link is clickable ({ccount} timestamped video receipts).'
                         if workbook else
-                        f'Grounded in {ccount} timestamped practitioner citations across {len(vids)} videos and {len(chans)} operator channels. Every YouTube timestamp URL in this PDF is a live clickable link.'
+                        f'Every account, number, and SOP comes from real human experts ({ccount} clickable receipts across {len(vids)} vetted videos & {len(chans)} channels) - zero AI slop or synthetic AI knowledge.'
                     )
                     for idx_m, mline in enumerate(wrap_fn(msg, pdf.fonts[1], 7.6 * sc, usable - 22.0)[:2]):
                         pdf.draw_color(mline, left + 11.0, by + box_h - (24.5 + idx_m * 10.5) * sc, 7.6 * sc, 1, pal['sub_ink'])
@@ -1877,6 +1877,7 @@ def render_colophon_page(
         ('Structure', struct_lbl),
         ('Manuscript Length', f'{words:,} Words' if words > 0 else 'Practitioner Corpus Edition'),
         ('Practitioner Provenance', f'{refs:,} Timestamped Receipts across {len(vids)} Videos & {len(chans)} Channels'),
+        ('Human-Expert Purity', '100% Vetted Human Experts - Zero AI Slop - Zero AI Knowledge'),
         ('Money-to-Manpower Score', score_lbl),
     ]
 

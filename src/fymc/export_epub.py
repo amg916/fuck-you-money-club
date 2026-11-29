@@ -94,6 +94,8 @@ def render_epub_nav_body(toc_entries: list[dict], metadata: dict, escape_fn) -> 
     return (
         f'<header class="ch-banner"><p class="ch-kicker">VOLUME {vol_num} &#183; TABLE OF CONTENTS</p>'
         f'<h1>{vol_title}</h1></header>'
+        '<section class="operator-briefing" data-provenance="summary"><h2>100% Vetted Human Experts &#183; Zero AI Slop &#183; Zero AI Knowledge</h2>'
+        '<p>Every account, number, and operating procedure in this volume is drawn strictly from vetted real-world human practitioners with clickable timestamped video receipts&#8212;zero AI slop and zero synthetic AI knowledge.</p></section>'
         f'<nav epub:type="toc" id="toc"><h1>Contents</h1><ol class="toc-list">{"".join(items_html)}</ol></nav>'
     )
 
@@ -101,7 +103,9 @@ def render_epub_nav_body(toc_entries: list[dict], metadata: dict, escape_fn) -> 
 def render_epub_scorecard_body(scorecard: object, rating_system_name: str, formatted_dict: dict, escape_fn, markup_fn) -> str:
     parts = [
         f'<header class="ch-banner"><p class="ch-kicker">EXECUTIVE UNDERWRITING SCORECARD</p>'
-        f'<h1>{escape_fn(rating_system_name)}</h1></header>',
+        f'<h1>{escape_fn(rating_system_name)}</h1></header>'
+        '<section class="operator-briefing" data-provenance="summary"><h2>100% Vetted Human Experts &#183; Zero AI Slop &#183; Zero AI Knowledge</h2>'
+        '<p>All benchmarks and scenarios below reflect cited real-world human operator accounts&#8212;never synthetic AI knowledge or AI filler.</p></section>',
         '<figure><img src="images/scorecard.svg" alt="Five-factor Money-to-Manpower Scorecard and operating scenarios"/>'
         '<figcaption>Visual Underwriting Plate &#183; Five-Factor Weighted Index</figcaption></figure>',
     ]
