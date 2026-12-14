@@ -1,0 +1,67 @@
+{
+  "concept_id": "concept_a",
+  "volume_id": "vol-056-deregulated-energy-switching-and-utility-brokerage",
+  "approved": false,
+  "edition_status": "concept_preview",
+  "preview_only": true,
+  "renderer_revision": "0c24848f9d41fa57",
+  "source_inputs_sha256": "1adfc9d3fcb10958c90378bcfb2b80102e5eb2f3c26386c1f3478de8291cc208",
+  "files": {
+    "digital_pdf.pdf": {
+      "bytes": 1495287,
+      "sha256": "45bd29e955b8ce2193f1dace83c58019c63b2ec9f93c2d26505ef8c115fef629"
+    },
+    "print_6x9_pdf.pdf": {
+      "bytes": 1646701,
+      "sha256": "6ea9e61cd5c30b9bbcd30e5216cbe066402f02b089be944e1749c3263145d12a"
+    },
+    "workbook_pdf.pdf": {
+      "bytes": 447663,
+      "sha256": "e8828e5ae00ddfafa80fa0ce79f8aad3e6277cd6d47786b0e4a84e53dabea76f"
+    },
+    "book.epub": {
+      "bytes": 201509,
+      "sha256": "6d7b3a18cedfa10672f6d680483c90d32561346d712a2929fb41bf71233b1394"
+    },
+    "art/cover.svg": {
+      "bytes": 4485,
+      "sha256": "9e8e771448db27079740a4f1330c878340ae22466fcffff6bb31f87920d8f718"
+    },
+    "art/scorecard.svg": {
+      "bytes": 59107,
+      "sha256": "ac98043423f4f2d302fbe2dd2e203dbd40a94e65e6c2c641b57d35eaa2daa563"
+    },
+    "art/diag_01.svg": {
+      "bytes": 9082,
+      "sha256": "dd2bd4b42a747f2786c744b4e6a63d4d21576e7ea55f336b14d1da1adab81255"
+    },
+    "art/diag_02.svg": {
+      "bytes": 6723,
+      "sha256": "2dbf024695c33031af9979a385638ec1c9f1f1a475f209bd97742b3f33650f32"
+    },
+    "art/diag_03.svg": {
+      "bytes": 8499,
+      "sha256": "c94b730b5a8189dada66aded345168bf554b039cc49d10b2b7e97c7185b9d000"
+    },
+    "art/diag_04.svg": {
+      "bytes": 5884,
+      "sha256": "d2100d1e6712af5d983836c8c434646d14044e84ef66a611b4a772f446ffe0b5"
+    },
+    "art/diag_05.svg": {
+      "bytes": 6726,
+      "sha256": "109673ecc6eab0595055546f63111898c62cd1963849838a4fea914013f2a2d2"
+    },
+    "art/diag_06.svg": {
+      "bytes": 3838,
+      "sha256": "0e50d461fd99171b060b1f73bc2cf04e00cff22bc94c2ebe4aa12cd2da85ab37"
+    },
+    "art/diag_07.svg": {
+      "bytes": 3785,
+      "sha256": "86c0d909ad51eb8e741df562be7a932ea899b326441da6b65911eef79c896d9e"
+    },
+    "art/diag_08.svg": {
+      "bytes": 4201,
+      "sha256": "ac39dd3bbb84d4a75d0c07a0b427e468b450a4164b1a106625a859ee24060dee"
+    }
+  }
+}

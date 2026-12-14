@@ -1,0 +1,234 @@
+{
+  "volume_id": "vol-056-deregulated-energy-switching-and-utility-brokerage",
+  "volume_slug": "vol-056-deregulated-energy-switching-and-utility-brokerage",
+  "volume_number": 56,
+  "site_ui": {
+    "cover": [
+      "DEREGULATED",
+      "ENERGY BROKER",
+      "& SOLAR CREDIT"
+    ],
+    "deck": [
+      "TEST BILL CREDITS AGAINST A YEAR OF ACTUAL USAGE",
+      "BUILD MANAGED SWITCHING SERVICES AND COMPARE COMMERCIAL BIDS"
+    ],
+    "lead": "See why one Houston-area plan bills about $185 at 999 kWh but only $60 at 1,000 kWh, then follow how practitioners compare supplier bids and check community solar credits.",
+    "summary": "Across all 12 chapters, the volume synthesizes 192 verbatim YouTube practitioner testimonies with timestamped inline attribution. Practitioners rebuild retail bills from label charges, compare commercial supply bids, and examine how community solar subscriptions and demand response work.",
+    "chapters": [
+      "Power to Choose: Shopping the Texas Retail Electricity Market",
+      "Decoding the Electricity Facts Label",
+      "Auto-Switching Services and the Managed Membership Model",
+      "Becoming an Energy Broker: Opportunity, Onboarding, and Commissions",
+      "Prospecting and Closing Commercial Energy Accounts",
+      "Commercial Energy Procurement Strategy and Bid Analysis",
+      "Community Solar Subscriptions: Structure, Savings, and Billing",
+      "Community Solar Risk, Financing, and Consumer Protection",
+      "Virtual Power Plants and Distributed Resource Aggregation",
+      "Demand Response, Grid Balancing, and Market Fundamentals",
+      "Smart Meters, Interval Data, and Usage Verification",
+      "Move-In Switching, Slamming Defense, and Customer Protection"
+    ],
+    "flow": [
+      [
+        "CHECK THE ZIP CODE",
+        "Enter the service ZIP code on Power to Choose to see whether retail plans are available."
+      ],
+      [
+        "FILTER THE PLANS",
+        "Narrow the list by contract length and rate type; filter out prepaid plans or minimum-usage offers before comparing prices."
+      ],
+      [
+        "READ THE LABEL",
+        "Separate the retail energy charge from regulated delivery charges, then compare the averages at 500, 1,000 and 2,000 kWh."
+      ],
+      [
+        "TEST THE CREDIT",
+        "Calculate the bill just below the usage threshold and again at the threshold to see what one kWh changes."
+      ],
+      [
+        "REBUILD THE YEAR",
+        "Apply each plan to the same 12 months of actual usage in a spreadsheet and compare annual totals."
+      ],
+      [
+        "CHECK THE TERMS",
+        "Scan the Terms of Service for dollar and percentage signs, then check the cancellation fee and what happens if autopay fails."
+      ]
+    ]
+  },
+  "parent_brand": "THE FUCK YOU MONEY CLUB",
+  "book_series": "THE BIG MONEY PLAYBOOKS",
+  "tagline": "Big Money. Small Teams. No Bullshit.",
+  "title": "DEREGULATED ENERGY AUTO-SWITCHING, RETAIL UTILITY BROKERAGE & COMMUNITY SOLAR ARBITRAGE",
+  "subtitle": "Shop the meter reading, not the headline: compare supply bids, price the switch, and check solar credits against the bill.",
+  "chapter_count": 12,
+  "total_word_count": 76956,
+  "expert_youtube_link_count": 259,
+  "min_expert_youtube_links_required": 150,
+  "target_expert_youtube_links": "150-200+",
+  "min_expert_youtube_links_per_chapter": 12,
+  "rating_system": "Money-to-Manpower Score",
+  "composite_score": 93,
+  "formats": [
+    "8.5×11 Executive Digital PDF",
+    "6×9 Print Edition",
+    "Reflowable EPUB 3.0"
+  ],
+  "isbn": null,
+  "publication_status": "approved_master",
+  "public_deploy_approved": false,
+  "paid_sales_approved": false,
+  "updated_at": "2026-12-14T20:49:08Z",
+  "provenance_verification": {
+    "volume_id": "vol-056-deregulated-energy-switching-and-utility-brokerage",
+    "passed": true,
+    "verifier_revision": "21acdb21992419b4",
+    "corpus_sha256": "3ac08ddd5c6ed5b5c64a35200e88813ae04c5245bcf73522b0c9bbb8b4d800f0",
+    "content_sha256": "7f1a2c6d918a8f7d3ebe62efc18d0cd73f3b7bdd1e1ceb15834f0ff1bcfafa9a",
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "ledger_file": "provenance_ledger.json",
+    "total_verified_elements": 746,
+    "verified_counts": {
+      "executive_summary": 12,
+      "pull_quotes": 12,
+      "key_metrics": 44,
+      "action_checklist": 72,
+      "callouts": 120,
+      "paragraphs": 144,
+      "bullets": 0,
+      "tables": 48,
+      "sops": 12,
+      "source_citations": 259,
+      "operator_plays": 8,
+      "diagrams": 8,
+      "workbook_worksheets": 6,
+      "scorecard": 1
+    },
+    "claim_ledger_sha256": "31cf430cad61957f95621186e3c1b0bd3bec106613250494173b4f9114701095",
+    "sample_claim_records": [
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "You can lock in a fixed energy rate for anywhere from one month to four years, depending on how good of a deal you find ",
+        "references": [
+          {
+            "channel": "ElectricityRates.com",
+            "video_id": "nS43Q7je3gA",
+            "cited_sec": 60,
+            "ceil_bound": 299,
+            "lexical_overlap": 26,
+            "supported_tokens": [
+              "anywhere",
+              "bill",
+              "bille",
+              "bills",
+              "deal",
+              "depend",
+              "depende",
+              "depending"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "The site also lacks transparency when it comes to some providers using gimmicks to appear cheaper than their competitors",
+        "references": [
+          {
+            "channel": "ElectricityRates.com",
+            "video_id": "nS43Q7je3gA",
+            "cited_sec": 116,
+            "ceil_bound": 299,
+            "lexical_overlap": 38,
+            "supported_tokens": [
+              "appear",
+              "appeare",
+              "appears",
+              "cheaper",
+              "comes",
+              "company",
+              "competitor",
+              "competitore"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "EFLs allow you to compare plans apples to apples; make sure that you look not only at rates but also at contract length,",
+        "references": [
+          {
+            "channel": "Just Energy United States",
+            "video_id": "eb9whCYj9vk",
+            "cited_sec": 84,
+            "ceil_bound": 137,
+            "lexical_overlap": 25,
+            "supported_tokens": [
+              "additional",
+              "allow",
+              "appl",
+              "apple",
+              "apples",
+              "cancellation",
+              "charg",
+              "charge"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "One complaint that plans displayed the price if you use 500, a 1000 or 2000 kilowatts in a month, but they didn't tell y",
+        "references": [
+          {
+            "channel": "WFAA",
+            "video_id": "iVhpb9QgQ1w",
+            "cited_sec": 53,
+            "ceil_bound": 185,
+            "lexical_overlap": 25,
+            "supported_tokens": [
+              "1000",
+              "2000",
+              "2100",
+              "500",
+              "501",
+              "998",
+              "complaint",
+              "didn"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "source_citations",
+        "chapter_number": 1,
+        "claim_excerpt": "Just know that those brokerages may only be showing you plans from providers who pay them.",
+        "references": [
+          {
+            "channel": "WFAA",
+            "video_id": "iVhpb9QgQ1w",
+            "cited_sec": 159,
+            "ceil_bound": 185,
+            "lexical_overlap": 17,
+            "supported_tokens": [
+              "brokerag",
+              "brokerage",
+              "brokerages",
+              "know",
+              "may",
+              "only",
+              "pay",
+              "plan"
+            ]
+          }
+        ]
+      }
+    ],
+    "builder_source_sha256": "8d446f25096b4c81bfd64257"
+  }
+}

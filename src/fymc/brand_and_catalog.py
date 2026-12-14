@@ -1044,7 +1044,7 @@ def build_default_brand_system() -> dict:
                 ],
                 "includes": [
                     "5-Volume Flagship Boxed/Digital Set (Vols. 001–005)",
-                    "55-Business Money-to-Manpower Atlas",
+                    "56-Business Money-to-Manpower Atlas",
                     "All 5 Flagship Companion Workbooks",
                 ],
                 "hypothesis": True,
@@ -1094,7 +1094,7 @@ def build_default_brand_system() -> dict:
         "editorial_tracks": deepcopy(TRACK_DEFINITIONS),
         "editorial_notes": (
             "OWNER APPROVED: (1) Concept B — Bold Editorial (#09090B / #FFD400 / #FFFFFF) locked as "
-            "Owner-Approved Series Master; (2) All 55 Golden Standard Playbook Volumes (001–055) "
+            "Owner-Approved Series Master; (2) All 56 Golden Standard Playbook Volumes (001–056) "
             "completed through Quality Assurance strictly from attributed English YouTube practitioner "
             "transcripts; (3) Public deploy and paid checkout remain disabled pending final Publication Approval."
         ),

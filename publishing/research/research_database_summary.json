@@ -1,6 +1,6 @@
 {
-  "abridged_video_count": 10426,
-  "raw_video_count": 10426,
+  "abridged_video_count": 10618,
+  "raw_video_count": 10618,
   "summary": {
     "type": "dict",
     "keys": [
@@ -22,11 +22,11 @@
       "coverage": 6
     },
     "values": {
-      "generated_at": "2026-11-28T14:50:07+00:00",
+      "generated_at": "2026-12-14T20:48:42+00:00",
       "schema_version": "1.0"
     }
   },
-  "generated_at": "2026-11-28T14:50:07Z",
+  "generated_at": "2026-12-14T20:48:42Z",
   "counts": {
     "topics": 8
   },
@@ -34,9 +34,9 @@
     {
       "topic_id": "business_model_and_economics",
       "title": "Business Model, Contingency Economics & Deal Scale",
-      "video_count": 8516,
-      "tip_count": 16671,
-      "channel_count": 5265,
+      "video_count": 8678,
+      "tip_count": 16936,
+      "channel_count": 5390,
       "top_sources": [
         {
           "video_id": "LKEn47f67vQ",
@@ -206,8 +206,8 @@
         "Claims Act",
         "form where",
         "form like",
-        "surprises act",
         "form as",
+        "surprises act",
         "HIPAA",
         "form it",
         "form uh",
@@ -217,9 +217,9 @@
         "form I",
         "form if",
         "form an",
+        "form this",
         "form but",
         "form their",
-        "form this",
         "form we",
         "form which",
         "Protection Act",
@@ -275,9 +275,9 @@
     {
       "topic_id": "probate_and_docket_sourcing",
       "title": "County Probate Dockets, Intestate Filings & Estate Leads",
-      "video_count": 8137,
-      "tip_count": 15616,
-      "channel_count": 4936,
+      "video_count": 8294,
+      "tip_count": 15784,
+      "channel_count": 5054,
       "top_sources": [
         {
           "video_id": "Lt0e4PdSMmo",
@@ -457,8 +457,8 @@
         "Form uh",
         "form if",
         "form this",
-        "protection act",
         "form we",
+        "protection act",
         "form an",
         "form um",
         "form I",
@@ -516,9 +516,9 @@
     {
       "topic_id": "unclaimed_property_and_escheat",
       "title": "State Unclaimed Property, Escheated Funds & Treasury Claims",
-      "video_count": 2231,
-      "tip_count": 3631,
-      "channel_count": 1524,
+      "video_count": 2268,
+      "tip_count": 3640,
+      "channel_count": 1555,
       "top_sources": [
         {
           "video_id": "D-PMjgNe-7s",
@@ -674,9 +674,9 @@
         "form that",
         "form of",
         "form for",
+        "form to",
         "Form is",
         "form the",
-        "form to",
         "form a",
         "form you",
         "form or",
@@ -684,8 +684,8 @@
         "form so",
         "form in",
         "form with",
-        "HIPAA",
         "form your",
+        "HIPAA",
         "form as",
         "Form uh",
         "form on",
@@ -719,8 +719,8 @@
         "https://excesselite.com",
         "https://www.facebook.com/groups/assetrecovery",
         "https://www.moneymakingjug.com/inquiry",
-        "https://www.instagram.com/erizzyy/",
         "CSV",
+        "https://www.instagram.com/erizzyy/",
         "https://wise.com/invite/dic/todorivanovk1",
         "https://www.surplusfunds101.com/freecallingscript",
         "https://www.youtube.com/surplusfunds101",
@@ -757,9 +757,9 @@
     {
       "topic_id": "genealogy_and_heirship_proof",
       "title": "Forensic Genealogy, Per-Stirpes Kinship & Proof of Heirship",
-      "video_count": 8278,
-      "tip_count": 14419,
-      "channel_count": 5048,
+      "video_count": 8433,
+      "tip_count": 14911,
+      "channel_count": 5170,
       "top_sources": [
         {
           "video_id": "x6_pU0vjteI",
@@ -942,14 +942,14 @@
         "form we",
         "form their",
         "form but",
-        "form which",
         "form this",
+        "form which",
         "Protection Act",
         "form an",
+        "Reduction Act",
         "form because",
         "quiet title",
         "form they",
-        "Reduction Act",
         "form called"
       ],
       "tools_and_portals": [
@@ -974,9 +974,9 @@
         "https://www.tiktok.com/@pacemorby",
         "https://www.youtube.com/@thepacemorbyshow",
         "PropStream",
+        "https://wise.com/invite/dic/todorivanovk1",
         "http://jointoptiercommunity.com/",
         "http://subto.sjv.io/Y9aome",
-        "https://wise.com/invite/dic/todorivanovk1",
         "https://www.surplusfunds101.com/freecallingscript",
         "https://routegenie.com/get-a-demo/",
         "https://TaxLienSchool.com",
@@ -998,9 +998,9 @@
     {
       "topic_id": "skip_tracing_and_outreach",
       "title": "Skip Tracing, Ethical Heir Contact & Trust Building",
-      "video_count": 5073,
-      "tip_count": 1933,
-      "channel_count": 3094,
+      "video_count": 5147,
+      "tip_count": 1951,
+      "channel_count": 3152,
       "top_sources": [
         {
           "video_id": "DgzklijTLzE",
@@ -1160,12 +1160,12 @@
         "form is",
         "form the",
         "form or",
-        "form a",
         "form you",
+        "form a",
         "form your",
         "form in",
-        "form on",
         "form so",
+        "form on",
         "form where",
         "form with",
         "form like",
@@ -1239,9 +1239,9 @@
     {
       "topic_id": "contracts_and_compensation",
       "title": "Fee Agreements, Assignments of Interest & Escrow Disbursement",
-      "video_count": 7566,
-      "tip_count": 12516,
-      "channel_count": 4572,
+      "video_count": 7677,
+      "tip_count": 12688,
+      "channel_count": 4661,
       "top_sources": [
         {
           "video_id": "VBvaq5etzV4",
@@ -1457,11 +1457,11 @@
         "https://www.tiktok.com/@pacemorby",
         "https://www.youtube.com/@thepacemorbyshow",
         "https://TaxLienSchool.com",
+        "https://wise.com/invite/dic/todorivanovk1",
         "https://www.govconwinners.com/",
         "https://www.youtube.com/@realestateinprobate",
         "https://estateprofessionalsmastermind.buzzsprout.com/share",
         "https://probatemastery.com/earn-attorney-referrals-now-course-pricing/",
-        "https://wise.com/invite/dic/todorivanovk1",
         "https://www.facebook.com/ProbateMastery/",
         "https://www.instagram.com/coachbrucehill/",
         "https://www.surplusfunds101.com/freecallingscript",
@@ -1480,9 +1480,9 @@
     {
       "topic_id": "statutory_caps_and_licensing",
       "title": "State Fee Caps, Waiting Periods, PI Licensing & UPL Rules",
-      "video_count": 9071,
-      "tip_count": 9588,
-      "channel_count": 5431,
+      "video_count": 9241,
+      "tip_count": 9706,
+      "channel_count": 5559,
       "top_sources": [
         {
           "video_id": "ttoT3V6duzU",
@@ -1637,9 +1637,9 @@
         "form of",
         "form and",
         "form that",
+        "form to",
         "form for",
         "form the",
-        "form to",
         "form is",
         "form a",
         "form or",
@@ -1664,9 +1664,9 @@
         "form we",
         "Protection Act",
         "form if",
-        "form their",
         "form this",
         "form an",
+        "form their",
         "form below",
         "form but",
         "reduction act",
@@ -1703,10 +1703,10 @@
         "https://twitter.com/Ringba",
         "https://TaxLienSchool.com",
         "https://facebook.com/RingbaCallTracking",
+        "https://wise.com/invite/dic/todorivanovk1",
         "https://www.youtube.com/@realestateinprobate",
         "https://estateprofessionalsmastermind.buzzsprout.com/share",
         "https://probatemastery.com/earn-attorney-referrals-now-course-pricing/",
-        "https://wise.com/invite/dic/todorivanovk1",
         "https://www.facebook.com/ProbateMastery/",
         "https://www.govconwinners.com/",
         "https://www.instagram.com/coachbrucehill/",
@@ -1721,9 +1721,9 @@
     {
       "topic_id": "automation_and_small_team_ops",
       "title": "Docket Automation, AI Abstracting & Small-Team Operations",
-      "video_count": 7051,
-      "tip_count": 19624,
-      "channel_count": 4449,
+      "video_count": 7157,
+      "tip_count": 19980,
+      "channel_count": 4534,
       "top_sources": [
         {
           "video_id": "zqtx1Soeq5E",
@@ -1879,11 +1879,11 @@
         "form of",
         "form that",
         "form for",
-        "form is",
         "form to",
+        "form is",
         "form the",
-        "form or",
         "form a",
+        "form or",
         "form you",
         "form so",
         "form in",
@@ -1902,8 +1902,8 @@
         "court order",
         "form but",
         "form I",
-        "form this",
         "form we",
+        "form this",
         "form below",
         "form if",
         "form at",
@@ -1912,8 +1912,8 @@
         "form because",
         "form has",
         "form can",
-        "Protection Act",
         "form from",
+        "Protection Act",
         "form their"
       ],
       "tools_and_portals": [
@@ -1950,8 +1950,8 @@
         "https://www.youtube.com/watch?v=EKrBDZYFq2A",
         "https://probatemastery.com/discovery-call/",
         "https://routegenie.com/get-a-demo/",
-        "https://www.boberdoo.com",
         "https://wise.com/invite/dic/todorivanovk1",
+        "https://www.boberdoo.com",
         "https://youtube.com/playlist?list=PLq34PBZ-WZXE0UwJry7DuiNqwxnCnYjvV",
         "PACER",
         "https://twitter.com/theroutegenie",
@@ -1968,9 +1968,9 @@
       "headline": "Heir location is paid on contingency, never on up-front fees.",
       "summary": "Across the corpus, operators converge on a pure contingency model: the heir pays nothing out of pocket, the locator advances all research cost, and the fee is a negotiated percentage released only when the estate or state agency actually disburses funds. Charging an heir an advance fee is treated as the single clearest marker of a predatory or unlicensed operator.",
       "epistemic_status": "Practitioner Consensus",
-      "channel_count": 5265,
-      "video_count": 8516,
-      "corroborating_tip_count": 16671,
+      "channel_count": 5390,
+      "video_count": 8678,
+      "corroborating_tip_count": 16936,
       "supporting_links": [
         {
           "video_title": "Insurance Lawyer vs Public Adjuster: Who Really Protects Homeowners?",
@@ -2018,9 +2018,9 @@
       "headline": "Fresh county probate and intestate dockets outperform purchased lead lists.",
       "summary": "Practitioners consistently build pipeline from newly filed probate and administration matters pulled directly from county clerk portals rather than resold lists. Filings naming an administrator but no located heirs, and estates sitting open past the local notice period, are the recurring high-value signal.",
       "epistemic_status": "Practitioner Consensus",
-      "channel_count": 4936,
-      "video_count": 8137,
-      "corroborating_tip_count": 15616,
+      "channel_count": 5054,
+      "video_count": 8294,
+      "corroborating_tip_count": 15784,
       "supporting_links": [
         {
           "video_title": "Before Your Next Land Deal: 7 Things to Know - REWBCON 2022 with Seth Williams",
@@ -2068,9 +2068,9 @@
       "headline": "State unclaimed-property and escheat databases supply the repeatable volume.",
       "summary": "Every state treasury or controller maintains a searchable unclaimed-property register, and the consensus workflow is to cross-reference deceased owners there against probate filings. Volume comes from systematic register sweeps; size comes from the rarer escheated estate, surplus-funds and safe-deposit categories.",
       "epistemic_status": "Practitioner Consensus",
-      "channel_count": 1524,
-      "video_count": 2231,
-      "corroborating_tip_count": 3631,
+      "channel_count": 1555,
+      "video_count": 2268,
+      "corroborating_tip_count": 3640,
       "supporting_links": [
         {
           "video_title": "How To Claim Surplus Funds From Foreclosure",
@@ -2118,9 +2118,9 @@
       "headline": "The deliverable is a document-backed kinship chain, not a name on a list.",
       "summary": "Operators agree that claims succeed or fail on the evidentiary chain: each generational link supported by vital records, each branch mapped per stirpes, and every gap closed before contact. Tree hints from consumer genealogy sites are treated as leads to verify, never as proof to submit.",
       "epistemic_status": "Practitioner Consensus",
-      "channel_count": 5048,
-      "video_count": 8278,
-      "corroborating_tip_count": 14419,
+      "channel_count": 5170,
+      "video_count": 8433,
+      "corroborating_tip_count": 14911,
       "supporting_links": [
         {
           "video_title": "Understanding Aircraft Brokerage: Standards, Risk, and Trust",
@@ -2168,9 +2168,9 @@
       "headline": "Verify identity before contact, then lead with restraint, not the dollar figure.",
       "summary": "The recurring outreach pattern is: skip trace to a confirmed current address and phone, open by letter or a short calm call, state that funds may be owed to the family without naming an amount, and give the heir a way to independently verify the operator. Pressure tactics and inflated figures are consistently reported as the fastest way to lose a signed file.",
       "epistemic_status": "Practitioner Consensus",
-      "channel_count": 3094,
-      "video_count": 5073,
-      "corroborating_tip_count": 1933,
+      "channel_count": 3152,
+      "video_count": 5147,
+      "corroborating_tip_count": 1951,
       "supporting_links": [
         {
           "video_title": "The Sales System Behind Scaling a Water Damage Restoration Company",
@@ -2218,9 +2218,9 @@
       "headline": "No work proceeds without a signed fee agreement and third-party escrow.",
       "summary": "Consensus practice is a plain-language, notarized or e-signed agreement that names the estate, states the percentage, discloses the heir's right to claim independently, and routes funds through attorney trust or licensed escrow so the locator never holds the heir's money directly.",
       "epistemic_status": "Practitioner Consensus",
-      "channel_count": 4572,
-      "video_count": 7566,
-      "corroborating_tip_count": 12516,
+      "channel_count": 4661,
+      "video_count": 7677,
+      "corroborating_tip_count": 12688,
       "supporting_links": [
         {
           "video_title": "Topical Authority With Koray Tuğberk GÜBÜR",
@@ -2268,9 +2268,9 @@
       "headline": "Fee caps, waiting periods and licensing are decided per state, before the first call.",
       "summary": "Operators repeatedly stress that the governing rules — percentage caps on unclaimed-property recoveries, mandatory waiting periods after escheat or sale, private-investigator licensing triggers, and the line against practicing law — vary by jurisdiction and must be read in the local statute for every file rather than generalized from another state.",
       "epistemic_status": "Practitioner Consensus",
-      "channel_count": 5431,
-      "video_count": 9071,
-      "corroborating_tip_count": 9588,
+      "channel_count": 5559,
+      "video_count": 9241,
+      "corroborating_tip_count": 9706,
       "supporting_links": [
         {
           "video_title": "Insurance Lawyer vs Public Adjuster: Who Really Protects Homeowners?",
@@ -2318,9 +2318,9 @@
       "headline": "Automated docket monitoring plus AI abstracting lets one or two people run real volume.",
       "summary": "The operational consensus is to automate the repetitive layer — scheduled docket and register pulls, structured intake into a sheet or CRM, AI-assisted abstracting of filings — while keeping genealogy judgment, heir contact and contract execution human. That split is what keeps a two-person shop competitive against staffed firms.",
       "epistemic_status": "Practitioner Consensus",
-      "channel_count": 4449,
-      "video_count": 7051,
-      "corroborating_tip_count": 19624,
+      "channel_count": 4534,
+      "video_count": 7157,
+      "corroborating_tip_count": 19980,
       "supporting_links": [
         {
           "video_title": "All Tribes Consultation Webinar on Medicare Provisions for IHS and Tribal Facilities in OPPS Rule",
@@ -2746,8 +2746,8 @@
         "asset_id": "youtube_thumbnails",
         "asset": "https://i.ytimg.com/vi/<video_id>/*.jpg",
         "asset_type": "youtube_thumbnail_image",
-        "source": "YouTube CDN thumbnails for the 10426 corpus videos",
-        "instance_count": 10426,
+        "source": "YouTube CDN thumbnails for the 10618 corpus videos",
+        "instance_count": 10618,
         "instances": [
           {
             "video_id": "9Q4qYeK5DTg",
@@ -75730,6 +75730,1350 @@
             "author": "PBS Wisconsin",
             "thumbnail_url": "https://i.ytimg.com/vi/ngttqI4yzJ0/hqdefault.jpg",
             "source_url": "https://www.youtube.com/watch?v=ngttqI4yzJ0"
+          },
+          {
+            "video_id": "nS43Q7je3gA",
+            "title": "Power to Choose: The Ultimate Guide to Finding Your Ideal Texas Electricity Company!",
+            "author": "ElectricityRates.com",
+            "thumbnail_url": "https://i.ytimg.com/vi/nS43Q7je3gA/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=nS43Q7je3gA"
+          },
+          {
+            "video_id": "jkrwodoFQ_c",
+            "title": "How to Save Money With Energy Ogre",
+            "author": "Energy Attic",
+            "thumbnail_url": "https://i.ytimg.com/vi/jkrwodoFQ_c/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=jkrwodoFQ_c"
+          },
+          {
+            "video_id": "YZYdGrNd_zM",
+            "title": "How to Become an Energy Broker - The Energy Broker Opportunity",
+            "author": "US Energy Broker Services",
+            "thumbnail_url": "https://i.ytimg.com/vi/YZYdGrNd_zM/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=YZYdGrNd_zM"
+          },
+          {
+            "video_id": "F4mG4F5KAl4",
+            "title": "Learn how to take control of your energy bills with EFL!",
+            "author": "Energy Texas",
+            "thumbnail_url": "https://i.ytimg.com/vi/F4mG4F5KAl4/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=F4mG4F5KAl4"
+          },
+          {
+            "video_id": "d22ktcIRfYU",
+            "title": "Business Owners Broker their own electricity bill and save money in DIY deregulated energy markets",
+            "author": "OptionGroupEnergy",
+            "thumbnail_url": "https://i.ytimg.com/vi/d22ktcIRfYU/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=d22ktcIRfYU"
+          },
+          {
+            "video_id": "dGwx_kbLKlM",
+            "title": "How Does Community Solar Work? Answers from SUNation Energy | Solar Energy Subscriptions | New York",
+            "author": "SUNation Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/dGwx_kbLKlM/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=dGwx_kbLKlM"
+          },
+          {
+            "video_id": "cD9aqekDqng",
+            "title": "Virtual Power Plant",
+            "author": "Energy Research Institute at NTU",
+            "thumbnail_url": "https://i.ytimg.com/vi/cD9aqekDqng/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=cD9aqekDqng"
+          },
+          {
+            "video_id": "JPO4wv4tInU",
+            "title": "How Energy Brokers Can Find More Leads Using SalesRadar",
+            "author": "SalesRadar.io",
+            "thumbnail_url": "https://i.ytimg.com/vi/JPO4wv4tInU/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=JPO4wv4tInU"
+          },
+          {
+            "video_id": "uqEDmGwHgl0",
+            "title": "Slamming Scam Exposed: How Scammers Switch Your Energy",
+            "author": "TrixieTricks - Scam Fighter",
+            "thumbnail_url": "https://i.ytimg.com/vi/uqEDmGwHgl0/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=uqEDmGwHgl0"
+          },
+          {
+            "video_id": "eb9whCYj9vk",
+            "title": "Power to Choose TX How-to Guide",
+            "author": "Just Energy United States",
+            "thumbnail_url": "https://i.ytimg.com/vi/eb9whCYj9vk/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=eb9whCYj9vk"
+          },
+          {
+            "video_id": "e8WlB4ueyqg",
+            "title": "What Does Energy Ogre Do? We Find the Right Texas Electricity Plan for You!",
+            "author": "Energy Ogre",
+            "thumbnail_url": "https://i.ytimg.com/vi/e8WlB4ueyqg/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=e8WlB4ueyqg"
+          },
+          {
+            "video_id": "1I0UqkujiPI",
+            "title": "Energy Broker Training",
+            "author": "BidPoint",
+            "thumbnail_url": "https://i.ytimg.com/vi/1I0UqkujiPI/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=1I0UqkujiPI"
+          },
+          {
+            "video_id": "j8zecHOKEJU",
+            "title": "How to Read an Electricity Facts Label (EFL) for Your Texas Energy Plan",
+            "author": "BKV Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/j8zecHOKEJU/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=j8zecHOKEJU"
+          },
+          {
+            "video_id": "geQpF2Hz3-Y",
+            "title": "NYSDPS Energy Brokers and Energy Consultants Registration (PSL 66 t) Technical Conference 8/8/23",
+            "author": "New York State Department of Public Service",
+            "thumbnail_url": "https://i.ytimg.com/vi/geQpF2Hz3-Y/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=geQpF2Hz3-Y"
+          },
+          {
+            "video_id": "e8LktMXjkfQ",
+            "title": "What Is A Community Solar Subscription Manager Bond?",
+            "author": "Rob Freeman | Insuring The Built Environment",
+            "thumbnail_url": "https://i.ytimg.com/vi/e8LktMXjkfQ/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=e8LktMXjkfQ"
+          },
+          {
+            "video_id": "95cFjYJS4ek",
+            "title": "Virtual Power Plants (VPP): How They Work and What They Are - LeRenzo Malcom & Mario Flores, Enpal",
+            "author": "CNCF [Cloud Native Computing Foundation]",
+            "thumbnail_url": "https://i.ytimg.com/vi/95cFjYJS4ek/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=95cFjYJS4ek"
+          },
+          {
+            "video_id": "sKRMan192w4",
+            "title": "DECEMBER ENERGY! HUGE \"5D\" ASCENSION ENERGY WAVE slamming EARTH! \"GREAT SOLAR FLASH\"? - EARTH1111",
+            "author": "EARTH1111",
+            "thumbnail_url": "https://i.ytimg.com/vi/sKRMan192w4/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=sKRMan192w4"
+          },
+          {
+            "video_id": "iVhpb9QgQ1w",
+            "title": "How 2 in '22: How to shop for electricity rates and choose your electric company in Texas",
+            "author": "WFAA",
+            "thumbnail_url": "https://i.ytimg.com/vi/iVhpb9QgQ1w/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=iVhpb9QgQ1w"
+          },
+          {
+            "video_id": "t4c2j79mxvA",
+            "title": "How to Read Your Texas Electricity EFL",
+            "author": "Texas Electricity Ratings",
+            "thumbnail_url": "https://i.ytimg.com/vi/t4c2j79mxvA/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=t4c2j79mxvA"
+          },
+          {
+            "video_id": "gIx4HBvYwEs",
+            "title": "How Smart Meters Work in Texas (And What to Do With the Data)",
+            "author": "Rhythm Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/gIx4HBvYwEs/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=gIx4HBvYwEs"
+          },
+          {
+            "video_id": "Pslqp9QTAv4",
+            "title": "How to Start Vantage Markets IB Program 2026! 🔥 Vantage Refer and Earn Program ✅",
+            "author": "Core Affiliate Hub",
+            "thumbnail_url": "https://i.ytimg.com/vi/Pslqp9QTAv4/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=Pslqp9QTAv4"
+          },
+          {
+            "video_id": "j0myapjsV-k",
+            "title": "Energy Brokers Wanted- Commercial energy brokers wanted -No Experince Necessary",
+            "author": "Mike Healy",
+            "thumbnail_url": "https://i.ytimg.com/vi/j0myapjsV-k/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=j0myapjsV-k"
+          },
+          {
+            "video_id": "S7K0JTQV6NY",
+            "title": "How Does Community Solar Work?",
+            "author": "EnergySage",
+            "thumbnail_url": "https://i.ytimg.com/vi/S7K0JTQV6NY/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=S7K0JTQV6NY"
+          },
+          {
+            "video_id": "liEO2Ks4SCQ",
+            "title": "The power is finally in YOUR hands!",
+            "author": "Just Have a Think",
+            "thumbnail_url": "https://i.ytimg.com/vi/liEO2Ks4SCQ/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=liEO2Ks4SCQ"
+          },
+          {
+            "video_id": "FycpSPs2OXk",
+            "title": "Ryan Serhant’s Lead Generation Strategy for 2026",
+            "author": "Greg Harrelson",
+            "thumbnail_url": "https://i.ytimg.com/vi/FycpSPs2OXk/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=FycpSPs2OXk"
+          },
+          {
+            "video_id": "kXnLrmP-Wm8",
+            "title": "Energy slamming: How you could be signed up for an energy service without approval | FOX43 Finds Out",
+            "author": "FOX43 News",
+            "thumbnail_url": "https://i.ytimg.com/vi/kXnLrmP-Wm8/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=kXnLrmP-Wm8"
+          },
+          {
+            "video_id": "BAO2isAuBpc",
+            "title": "How To Choose Your Texas Electricity Provider",
+            "author": "Houston Real Estate BOSS Leslie Don Wilson",
+            "thumbnail_url": "https://i.ytimg.com/vi/BAO2isAuBpc/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=BAO2isAuBpc"
+          },
+          {
+            "video_id": "kEway82Bz9w",
+            "title": "We Just Processed a \"Blend & Extend\" on Your Account: Here's What You Should Know!",
+            "author": "Energy Ogre",
+            "thumbnail_url": "https://i.ytimg.com/vi/kEway82Bz9w/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=kEway82Bz9w"
+          },
+          {
+            "video_id": "CWRMSZckeZA",
+            "title": "Become an Energy Broker",
+            "author": "MSGPR1",
+            "thumbnail_url": "https://i.ytimg.com/vi/CWRMSZckeZA/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=CWRMSZckeZA"
+          },
+          {
+            "video_id": "yMzcF-qDw2c",
+            "title": "Houston Electricity Plans: How to Read a Texas Electricity Facts Label (EFL)",
+            "author": "Chum",
+            "thumbnail_url": "https://i.ytimg.com/vi/yMzcF-qDw2c/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=yMzcF-qDw2c"
+          },
+          {
+            "video_id": "nmx7g8oKeqY",
+            "title": "How to Read your Texas Electricity Meter",
+            "author": "BounceEnergy",
+            "thumbnail_url": "https://i.ytimg.com/vi/nmx7g8oKeqY/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=nmx7g8oKeqY"
+          },
+          {
+            "video_id": "gd3m0JF01i4",
+            "title": "Brokers of Power: The Financialization of the U.S. Electricity Sector",
+            "author": "Kleinman Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/gd3m0JF01i4/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=gd3m0JF01i4"
+          },
+          {
+            "video_id": "VMB7M5riKuc",
+            "title": "Many Mainers are losing money on community solar subscriptions",
+            "author": "WMTW-TV",
+            "thumbnail_url": "https://i.ytimg.com/vi/VMB7M5riKuc/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=VMB7M5riKuc"
+          },
+          {
+            "video_id": "ExbNHmKT2Ng",
+            "title": "What is a Virtual Power Plant (VPP)? | Solar Victoria",
+            "author": "Solar Victoria",
+            "thumbnail_url": "https://i.ytimg.com/vi/ExbNHmKT2Ng/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=ExbNHmKT2Ng"
+          },
+          {
+            "video_id": "YAytCu_Tyvg",
+            "title": "They're HARVESTING Your ENERGY, How to PROTECT Your ENERGY PERMANENTLY (only video you'll ever need)",
+            "author": "Philosophical Essence",
+            "thumbnail_url": "https://i.ytimg.com/vi/YAytCu_Tyvg/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=YAytCu_Tyvg"
+          },
+          {
+            "video_id": "IUMeu-Rq7BM",
+            "title": "What Is Your Business Worth? Business Valuation | EIN Business Brokers | Enterprise Industry Network",
+            "author": "Enterprise Industry Network",
+            "thumbnail_url": "https://i.ytimg.com/vi/IUMeu-Rq7BM/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=IUMeu-Rq7BM"
+          },
+          {
+            "video_id": "4ORonxG24nA",
+            "title": "How to Find the Best Texas Electricity Provider and Plan",
+            "author": "BKV Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/4ORonxG24nA/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=4ORonxG24nA"
+          },
+          {
+            "video_id": "dMPpnSnFg4Q",
+            "title": "Understanding EFLs Electricity Facts Labels (Texas)",
+            "author": "BounceEnergy",
+            "thumbnail_url": "https://i.ytimg.com/vi/dMPpnSnFg4Q/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=dMPpnSnFg4Q"
+          },
+          {
+            "video_id": "qrkahJqfmYc",
+            "title": "Smart Meter Texas ENGLISH",
+            "author": "EG Solar Pro Club",
+            "thumbnail_url": "https://i.ytimg.com/vi/qrkahJqfmYc/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=qrkahJqfmYc"
+          },
+          {
+            "video_id": "K6YKwQ2rFuo",
+            "title": "10/30 Meeting 12/10/2026",
+            "author": "Energy Ego",
+            "thumbnail_url": "https://i.ytimg.com/vi/K6YKwQ2rFuo/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=K6YKwQ2rFuo"
+          },
+          {
+            "video_id": "RdJeU5gTPcU",
+            "title": "Community Solar Subscriptions for Businesses: What to Expect, Timeline, and More",
+            "author": "Pivot Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/RdJeU5gTPcU/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=RdJeU5gTPcU"
+          },
+          {
+            "video_id": "xCYDRlpPITE",
+            "title": "3 Things I Learned Participating In A VPP - Virtual Power Plant",
+            "author": "SolarQuotes",
+            "thumbnail_url": "https://i.ytimg.com/vi/xCYDRlpPITE/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=xCYDRlpPITE"
+          },
+          {
+            "video_id": "qaq6UwSCySU",
+            "title": "10 Ways Energy Drainers Zap You.",
+            "author": "Edge of Illumination",
+            "thumbnail_url": "https://i.ytimg.com/vi/qaq6UwSCySU/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=qaq6UwSCySU"
+          },
+          {
+            "video_id": "e2v5JZysY54",
+            "title": "Sick of Confusing TEXAS Electric Rates & Plans? WATCH THIS!",
+            "author": "JoinAmbitiousEnergy",
+            "thumbnail_url": "https://i.ytimg.com/vi/e2v5JZysY54/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=e2v5JZysY54"
+          },
+          {
+            "video_id": "at_V7CE7Lj4",
+            "title": "Get The Most Out of Your Energy Ogre Membership",
+            "author": "Energy Ogre",
+            "thumbnail_url": "https://i.ytimg.com/vi/at_V7CE7Lj4/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=at_V7CE7Lj4"
+          },
+          {
+            "video_id": "CaGQpzthfbQ",
+            "title": "Two-Minute Tuesday: How are energy brokers paid?",
+            "author": "Nania Energy Advisors",
+            "thumbnail_url": "https://i.ytimg.com/vi/CaGQpzthfbQ/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=CaGQpzthfbQ"
+          },
+          {
+            "video_id": "fBYRVnlyUI4",
+            "title": "Texas Electricity Facts Label Explained: Why 6¢ Can Mean $185",
+            "author": "FindEnergyRates",
+            "thumbnail_url": "https://i.ytimg.com/vi/fBYRVnlyUI4/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=fBYRVnlyUI4"
+          },
+          {
+            "video_id": "9tesO03gPVg",
+            "title": "How to view your Southern California Edison smart meter usage online",
+            "author": "GardenShop.Pro",
+            "thumbnail_url": "https://i.ytimg.com/vi/9tesO03gPVg/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=9tesO03gPVg"
+          },
+          {
+            "video_id": "h-Hx_COVqTA",
+            "title": "Energy After the Midterms: Policy shifts, market signals, & what customers should watch",
+            "author": "Broker Online Exchange",
+            "thumbnail_url": "https://i.ytimg.com/vi/h-Hx_COVqTA/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=h-Hx_COVqTA"
+          },
+          {
+            "video_id": "ggS4Mm-E6xw",
+            "title": "Community Solar, Explained: Who Benefits from Community Solar?",
+            "author": "Pivot Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/ggS4Mm-E6xw/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=ggS4Mm-E6xw"
+          },
+          {
+            "video_id": "-KQEt5QqPXU",
+            "title": "Powering a real city with a virtual power plant",
+            "author": "Verge Science",
+            "thumbnail_url": "https://i.ytimg.com/vi/-KQEt5QqPXU/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=-KQEt5QqPXU"
+          },
+          {
+            "video_id": "Sb7WZWdwdaI",
+            "title": "How to Generate Loan Broker Leads Using AI",
+            "author": "Oz Konar - Business Lending Blueprint",
+            "thumbnail_url": "https://i.ytimg.com/vi/Sb7WZWdwdaI/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=Sb7WZWdwdaI"
+          },
+          {
+            "video_id": "Dhg5TE2BVno",
+            "title": "How Does Energy Actually Get Transfered?",
+            "author": "The Sleeping Physicist",
+            "thumbnail_url": "https://i.ytimg.com/vi/Dhg5TE2BVno/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=Dhg5TE2BVno"
+          },
+          {
+            "video_id": "WsNl_otPOek",
+            "title": "Business Valuation: Overpricing Hurts Sales | EIN Business Brokers | Enterprise Industry Network",
+            "author": "Enterprise Industry Network",
+            "thumbnail_url": "https://i.ytimg.com/vi/WsNl_otPOek/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=WsNl_otPOek"
+          },
+          {
+            "video_id": "FytEWic_2ZM",
+            "title": "On Your Side: Energy Ogre",
+            "author": "FOX 4 Dallas-Fort Worth",
+            "thumbnail_url": "https://i.ytimg.com/vi/FytEWic_2ZM/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=FytEWic_2ZM"
+          },
+          {
+            "video_id": "08mwXICY4JM",
+            "title": "What Really Happened During the Texas Power Grid Outage?",
+            "author": "Practical Engineering",
+            "thumbnail_url": "https://i.ytimg.com/vi/08mwXICY4JM/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=08mwXICY4JM"
+          },
+          {
+            "video_id": "JYLyjhMR4II",
+            "title": "How to Read a Time-of-Use Smart Meter (DTE)",
+            "author": "Mike Gray Engineering",
+            "thumbnail_url": "https://i.ytimg.com/vi/JYLyjhMR4II/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=JYLyjhMR4II"
+          },
+          {
+            "video_id": "aYyWEl5lCss",
+            "title": "What’s a Virtual Power Plant? - Concept Explained in Two Minutes",
+            "author": "Renewable_Tek",
+            "thumbnail_url": "https://i.ytimg.com/vi/aYyWEl5lCss/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=aYyWEl5lCss"
+          },
+          {
+            "video_id": "a3gUmlqmh2g",
+            "title": "How people steal your energy (energy harvesting)",
+            "author": "awaken-044",
+            "thumbnail_url": "https://i.ytimg.com/vi/a3gUmlqmh2g/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=a3gUmlqmh2g"
+          },
+          {
+            "video_id": "sy_bDVGpgqM",
+            "title": "EBITDA Adjustments & Business Valuation | EIN Business Brokers | Enterprise Industry Network | EINBB",
+            "author": "Enterprise Industry Network",
+            "thumbnail_url": "https://i.ytimg.com/vi/sy_bDVGpgqM/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=sy_bDVGpgqM"
+          },
+          {
+            "video_id": "WuVzGrq1wPc",
+            "title": "What Houston customers should know before signing up for a new electricity plan",
+            "author": "KPRC 2 Click2Houston",
+            "thumbnail_url": "https://i.ytimg.com/vi/WuVzGrq1wPc/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=WuVzGrq1wPc"
+          },
+          {
+            "video_id": "CGrLF-9GmUs",
+            "title": "Energy Ogre on NewsWatch: Finding the Best Electricity Rates",
+            "author": "Energy Ogre",
+            "thumbnail_url": "https://i.ytimg.com/vi/CGrLF-9GmUs/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=CGrLF-9GmUs"
+          },
+          {
+            "video_id": "mxSmCDxiJMo",
+            "title": "Become An Atlantic Energy Broker Start Your Energy Consultant Career Today",
+            "author": "Studio AHL",
+            "thumbnail_url": "https://i.ytimg.com/vi/mxSmCDxiJMo/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=mxSmCDxiJMo"
+          },
+          {
+            "video_id": "wNtkQ5YdofI",
+            "title": "Stop Overpaying for Electricity (Check Your EFL in Seconds)",
+            "author": "Clear Energy Facts",
+            "thumbnail_url": "https://i.ytimg.com/vi/wNtkQ5YdofI/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=wNtkQ5YdofI"
+          },
+          {
+            "video_id": "u21YAMOIV1k",
+            "title": "How to read a CenterPoint Energy smart meter",
+            "author": "CenterPoint Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/u21YAMOIV1k/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=u21YAMOIV1k"
+          },
+          {
+            "video_id": "RUtoYsUpLpg",
+            "title": "How We Buy Power: Our Data Center Energy Procurement Strategy Explained",
+            "author": "Iron Mountain Data Centers",
+            "thumbnail_url": "https://i.ytimg.com/vi/RUtoYsUpLpg/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=RUtoYsUpLpg"
+          },
+          {
+            "video_id": "4lGsFUVJv3Q",
+            "title": "What is community solar? | Maine Explained",
+            "author": "Maine Public",
+            "thumbnail_url": "https://i.ytimg.com/vi/4lGsFUVJv3Q/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=4lGsFUVJv3Q"
+          },
+          {
+            "video_id": "PPD8Nq2Oxw4",
+            "title": "What Is a Virtual Power Plant? Learn from CPower, the Leading VPP Platform",
+            "author": "CPower Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/PPD8Nq2Oxw4/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=PPD8Nq2Oxw4"
+          },
+          {
+            "video_id": "i-tHvg_MFGQ",
+            "title": "Why Your Electric Bill Keeps Going Up (It's Not Your AC)",
+            "author": "Calmly Panicking",
+            "thumbnail_url": "https://i.ytimg.com/vi/i-tHvg_MFGQ/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=i-tHvg_MFGQ"
+          },
+          {
+            "video_id": "TsXXbsLoaUY",
+            "title": "Increase Your Business Valuation Before Selling | EIN Business Brokers | Enterprise Industry Network",
+            "author": "Enterprise Industry Network",
+            "thumbnail_url": "https://i.ytimg.com/vi/TsXXbsLoaUY/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=TsXXbsLoaUY"
+          },
+          {
+            "video_id": "zrYQc8uhc_k",
+            "title": "Power To Choose Texas - How to Get The Best Electricity Rate",
+            "author": "Texas Electricity Ratings",
+            "thumbnail_url": "https://i.ytimg.com/vi/zrYQc8uhc_k/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=zrYQc8uhc_k"
+          },
+          {
+            "video_id": "JGG7pRxPCr8",
+            "title": "Energy Ogre: Houston company helps you find best electric plan",
+            "author": "KPRC 2 Click2Houston",
+            "thumbnail_url": "https://i.ytimg.com/vi/JGG7pRxPCr8/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=JGG7pRxPCr8"
+          },
+          {
+            "video_id": "QpQPYTHBMRs",
+            "title": "Reading a Smart Meter with a Software Defined Radio - The Byte Sized Engineer | DigiKey",
+            "author": "DigiKey",
+            "thumbnail_url": "https://i.ytimg.com/vi/QpQPYTHBMRs/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=QpQPYTHBMRs"
+          },
+          {
+            "video_id": "CVEEdJdWIVI",
+            "title": "June 9, 2026: Can Your Energy Procurement Strategy Handle More Volatility?",
+            "author": "Environ Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/CVEEdJdWIVI/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=CVEEdJdWIVI"
+          },
+          {
+            "video_id": "DIQTlQm2lKw",
+            "title": "What is Community Solar? “Solar Farm” Think+ Short Business Overview",
+            "author": "Mikey Gomez",
+            "thumbnail_url": "https://i.ytimg.com/vi/DIQTlQm2lKw/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=DIQTlQm2lKw"
+          },
+          {
+            "video_id": "MxvtXUuZmEA",
+            "title": "WHAT IS A Virtual Power Plant? (The Ultimate Future Energy Network)",
+            "author": "EV Zone",
+            "thumbnail_url": "https://i.ytimg.com/vi/MxvtXUuZmEA/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=MxvtXUuZmEA"
+          },
+          {
+            "video_id": "GK2pZ_oVU1o",
+            "title": "The Scariest Chart in Electrical Engineering",
+            "author": "Veritasium",
+            "thumbnail_url": "https://i.ytimg.com/vi/GK2pZ_oVU1o/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=GK2pZ_oVU1o"
+          },
+          {
+            "video_id": "FeaYc6JijTo",
+            "title": "Business Valuation & Exit Planning: How to Prepare Your Business for Sale | Richard Mowrey !",
+            "author": "Business Broker Growth",
+            "thumbnail_url": "https://i.ytimg.com/vi/FeaYc6JijTo/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=FeaYc6JijTo"
+          },
+          {
+            "video_id": "qtFMxz3rAPQ",
+            "title": "How to Compare Electricity Plans in Texas",
+            "author": "Power Grid Charted",
+            "thumbnail_url": "https://i.ytimg.com/vi/qtFMxz3rAPQ/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=qtFMxz3rAPQ"
+          },
+          {
+            "video_id": "nO-ympGg8d0",
+            "title": "Energy Ogre Featured on KPRC 2's \"Houston Life\"",
+            "author": "Energy Ogre",
+            "thumbnail_url": "https://i.ytimg.com/vi/nO-ympGg8d0/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=nO-ympGg8d0"
+          },
+          {
+            "video_id": "tyfsgKKSAlo",
+            "title": "Become an Energy Broker",
+            "author": "Kenric Olson",
+            "thumbnail_url": "https://i.ytimg.com/vi/tyfsgKKSAlo/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=tyfsgKKSAlo"
+          },
+          {
+            "video_id": "OBXrkLu1KcQ",
+            "title": "ACOPOWER Affiliate Program",
+            "author": "ACOPOWER Offgrid Life",
+            "thumbnail_url": "https://i.ytimg.com/vi/OBXrkLu1KcQ/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=OBXrkLu1KcQ"
+          },
+          {
+            "video_id": "wD5ol0xhACk",
+            "title": "Flexible Energy for SMEs: How It Works",
+            "author": "Tritility",
+            "thumbnail_url": "https://i.ytimg.com/vi/wD5ol0xhACk/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=wD5ol0xhACk"
+          },
+          {
+            "video_id": "M-RB2dTfStA",
+            "title": "Pros and Cons of Community Solar (AKA Shared Solar) | Do you SAVE money?",
+            "author": "Pivot Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/M-RB2dTfStA/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=M-RB2dTfStA"
+          },
+          {
+            "video_id": "vOGV1Up5vZ4",
+            "title": "How Does a Virtual Power Plant in Texas Work?",
+            "author": "VPP Texas - Home Backup Power",
+            "thumbnail_url": "https://i.ytimg.com/vi/vOGV1Up5vZ4/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=vOGV1Up5vZ4"
+          },
+          {
+            "video_id": "tjo_cZDga9k",
+            "title": "Solar Lead Generation (with Gift Card Bribes?)",
+            "author": "Thanks For Marketing",
+            "thumbnail_url": "https://i.ytimg.com/vi/tjo_cZDga9k/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=tjo_cZDga9k"
+          },
+          {
+            "video_id": "j2e2Gvex6QQ",
+            "title": "Electricity (Finally) Explained in Depth",
+            "author": "Superluminal",
+            "thumbnail_url": "https://i.ytimg.com/vi/j2e2Gvex6QQ/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=j2e2Gvex6QQ"
+          },
+          {
+            "video_id": "tcMfo5TDeRI",
+            "title": "Economic Cycles and Business Valuation | EIN Business Brokers | Enterprise Industry Network | EINBB",
+            "author": "Enterprise Industry Network",
+            "thumbnail_url": "https://i.ytimg.com/vi/tcMfo5TDeRI/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=tcMfo5TDeRI"
+          },
+          {
+            "video_id": "fcgcKTs-RBA",
+            "title": "Here's how you could save HUNDREDS on electricity | What to know when you get a new plan",
+            "author": "KPRC 2 Click2Houston",
+            "thumbnail_url": "https://i.ytimg.com/vi/fcgcKTs-RBA/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=fcgcKTs-RBA"
+          },
+          {
+            "video_id": "aB8hOb5jiJw",
+            "title": "Become An Energy Broker",
+            "author": "Saint Clair Newbern IV",
+            "thumbnail_url": "https://i.ytimg.com/vi/aB8hOb5jiJw/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=aB8hOb5jiJw"
+          },
+          {
+            "video_id": "wvD0Ahx3l4Q",
+            "title": "How To Understand Electricity Bills | Ask This Old House",
+            "author": "This Old House",
+            "thumbnail_url": "https://i.ytimg.com/vi/wvD0Ahx3l4Q/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=wvD0Ahx3l4Q"
+          },
+          {
+            "video_id": "COfHYQrOCXM",
+            "title": "[E:58-1] Hacking Smart Electrical Meters with Hash",
+            "author": "Create Invent Podcast",
+            "thumbnail_url": "https://i.ytimg.com/vi/COfHYQrOCXM/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=COfHYQrOCXM"
+          },
+          {
+            "video_id": "m1Lh9KxVs7U",
+            "title": "Setting up the utilities - water, gas, electric, cable",
+            "author": "Renter Education",
+            "thumbnail_url": "https://i.ytimg.com/vi/m1Lh9KxVs7U/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=m1Lh9KxVs7U"
+          },
+          {
+            "video_id": "YIzf_4DRT_A",
+            "title": "Block & Index Energy Procurement | Buying Energy in Blocks vs Spot Market",
+            "author": "Energy Professionals",
+            "thumbnail_url": "https://i.ytimg.com/vi/YIzf_4DRT_A/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=YIzf_4DRT_A"
+          },
+          {
+            "video_id": "JZSaNs9-SIs",
+            "title": "Community Solar: What is it? Financing, Future, and Risks",
+            "author": "SunCast Media",
+            "thumbnail_url": "https://i.ytimg.com/vi/JZSaNs9-SIs/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=JZSaNs9-SIs"
+          },
+          {
+            "video_id": "E-J5wdAHVqw",
+            "title": "Virtual Power Plants",
+            "author": "Energy: Simply Explained",
+            "thumbnail_url": "https://i.ytimg.com/vi/E-J5wdAHVqw/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=E-J5wdAHVqw"
+          },
+          {
+            "video_id": "GursQUgyeLI",
+            "title": "Every Confusing Thing About Power Grids Explained Slowly (For Sleep)",
+            "author": "Cosmo Explains",
+            "thumbnail_url": "https://i.ytimg.com/vi/GursQUgyeLI/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=GursQUgyeLI"
+          },
+          {
+            "video_id": "6AFQjkl-Mvs",
+            "title": "How Much Is My Business Worth? Understanding Real Business Valuation",
+            "author": "David C Barnett Small Business and Deal Making SMB",
+            "thumbnail_url": "https://i.ytimg.com/vi/6AFQjkl-Mvs/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=6AFQjkl-Mvs"
+          },
+          {
+            "video_id": "NhDmzMtU5Io",
+            "title": "CCM HOW TO BECOME A RELIABLE ENERGY BROKER?",
+            "author": "Tyde Bonaparte",
+            "thumbnail_url": "https://i.ytimg.com/vi/NhDmzMtU5Io/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=NhDmzMtU5Io"
+          },
+          {
+            "video_id": "3G9I1unyOqY",
+            "title": "Reading a Digital Electric Meter & Calculate Usage and Cost",
+            "author": "Doug Haskins",
+            "thumbnail_url": "https://i.ytimg.com/vi/3G9I1unyOqY/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=3G9I1unyOqY"
+          },
+          {
+            "video_id": "wguGXv8YLe0",
+            "title": "How To Connect Smart Meters To Phone (New 2025)",
+            "author": "The Slop Temple",
+            "thumbnail_url": "https://i.ytimg.com/vi/wguGXv8YLe0/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=wguGXv8YLe0"
+          },
+          {
+            "video_id": "CY-Wr3iH5Yw",
+            "title": "Questions Every Home Buyer Should Ask: How Do I Set Up Utilities?",
+            "author": "Zach McDonald Seattle Real Estate",
+            "thumbnail_url": "https://i.ytimg.com/vi/CY-Wr3iH5Yw/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=CY-Wr3iH5Yw"
+          },
+          {
+            "video_id": "nd0_kHUHPAE",
+            "title": "Mastering Energy Procurement: Episode #4 - Delivering an Effective Bid Analysis",
+            "author": "Ecom-Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/nd0_kHUHPAE/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=nd0_kHUHPAE"
+          },
+          {
+            "video_id": "gkuiTczwcT4",
+            "title": "Community Solar 101 with Neighborhood Sun - Utility Territories with Dual Billing",
+            "author": "Neighborhood Sun",
+            "thumbnail_url": "https://i.ytimg.com/vi/gkuiTczwcT4/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=gkuiTczwcT4"
+          },
+          {
+            "video_id": "vfPb0NXs8JU",
+            "title": "What is a Virtual Power Plant (VPP) ? : Green Tech and the Modernization of the Grid- LeRenzo Malcom",
+            "author": "CNCF [Cloud Native Computing Foundation]",
+            "thumbnail_url": "https://i.ytimg.com/vi/vfPb0NXs8JU/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=vfPb0NXs8JU"
+          },
+          {
+            "video_id": "KYs1s5feEzQ",
+            "title": "This $1.5 B Mortgage Broker’s Lead Generation Strategy Breaks All the Rules",
+            "author": "PropertyRadar",
+            "thumbnail_url": "https://i.ytimg.com/vi/KYs1s5feEzQ/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=KYs1s5feEzQ"
+          },
+          {
+            "video_id": "aeaQpuYPsy8",
+            "title": "Professor Jim Al-Khalili Explains What Energy Really Is | Order And Disorder | Spark",
+            "author": "Spark",
+            "thumbnail_url": "https://i.ytimg.com/vi/aeaQpuYPsy8/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=aeaQpuYPsy8"
+          },
+          {
+            "video_id": "lYVP0CDQFPU",
+            "title": "The Reality of Becoming an Energy Broker Consultant",
+            "author": "BetterCostControl",
+            "thumbnail_url": "https://i.ytimg.com/vi/lYVP0CDQFPU/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=lYVP0CDQFPU"
+          },
+          {
+            "video_id": "ZJMFQB6TSl4",
+            "title": "The 3 Best Electricity Providers in Texas in 2026",
+            "author": "All Rankings by Gabi",
+            "thumbnail_url": "https://i.ytimg.com/vi/ZJMFQB6TSl4/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=ZJMFQB6TSl4"
+          },
+          {
+            "video_id": "bLwme7Ep2s8",
+            "title": "Energy Ogre's Free Electricity Savings Calculator",
+            "author": "Energy Ogre",
+            "thumbnail_url": "https://i.ytimg.com/vi/bLwme7Ep2s8/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=bLwme7Ep2s8"
+          },
+          {
+            "video_id": "jvsKBf0GIF0",
+            "title": "Energy Broker Opportunity with Bidpoint",
+            "author": "BidPoint",
+            "thumbnail_url": "https://i.ytimg.com/vi/jvsKBf0GIF0/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=jvsKBf0GIF0"
+          },
+          {
+            "video_id": "-PcSIsngL-M",
+            "title": "Calculating electricity bill given fixed charge and cost for each kwh",
+            "author": "Mathematics Resource Centre",
+            "thumbnail_url": "https://i.ytimg.com/vi/-PcSIsngL-M/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=-PcSIsngL-M"
+          },
+          {
+            "video_id": "XIBXsKjE53k",
+            "title": "Step Four: How to use data from your In-Home Monitor (IHM)",
+            "author": "Oncor",
+            "thumbnail_url": "https://i.ytimg.com/vi/XIBXsKjE53k/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=XIBXsKjE53k"
+          },
+          {
+            "video_id": "vxKr_szXAi0",
+            "title": "The New Rules of Electricity Procurement | Energy Essentials Podcast with Evolve Energy",
+            "author": "Cornwall Insight - Energy Market Insight",
+            "thumbnail_url": "https://i.ytimg.com/vi/vxKr_szXAi0/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=vxKr_szXAi0"
+          },
+          {
+            "video_id": "oNCccLBhfVI",
+            "title": "How a virtual power plant works with your solar battery | AGL VPP",
+            "author": "AGL Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/oNCccLBhfVI/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=oNCccLBhfVI"
+          },
+          {
+            "video_id": "KtQ9nt2ZeGM",
+            "title": "You are being misled about renewable energy technology.",
+            "author": "Technology Connections",
+            "thumbnail_url": "https://i.ytimg.com/vi/KtQ9nt2ZeGM/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=KtQ9nt2ZeGM"
+          },
+          {
+            "video_id": "BVSKLDguRLA",
+            "title": "Energy Broker Jobs - Make money with Electricity and Gas",
+            "author": "EnergyProductsUSA",
+            "thumbnail_url": "https://i.ytimg.com/vi/BVSKLDguRLA/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=BVSKLDguRLA"
+          },
+          {
+            "video_id": "vRz6dowAfZY",
+            "title": "Rhythm Energy | Power to Choose in Texas Explained: Understanding Your Electric Choice in Texas",
+            "author": "Rhythm Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/vRz6dowAfZY/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=vRz6dowAfZY"
+          },
+          {
+            "video_id": "rvwlhesFJ9A",
+            "title": "Digital Power Monitor Meter Usage Energy Watt Amp Volt KWh Electricity - Review",
+            "author": "Goose Reviews",
+            "thumbnail_url": "https://i.ytimg.com/vi/rvwlhesFJ9A/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=rvwlhesFJ9A"
+          },
+          {
+            "video_id": "S9iabHX9tmU",
+            "title": "Register Your Smart Meter at SmartMeterTexas.com",
+            "author": "AEPTexas",
+            "thumbnail_url": "https://i.ytimg.com/vi/S9iabHX9tmU/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=S9iabHX9tmU"
+          },
+          {
+            "video_id": "zJOodoeTv7c",
+            "title": "No More Waiting on Electricity Confirmations at Move-In | Saxon Pond Flats | Spring, TX",
+            "author": "Gatby Energy Choice",
+            "thumbnail_url": "https://i.ytimg.com/vi/zJOodoeTv7c/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=zJOodoeTv7c"
+          },
+          {
+            "video_id": "DmW7iLJUtc4",
+            "title": "How to evaluate Renewable Energy Procurement Options | 5 Essential R's | C&I customer| Infinia Solar",
+            "author": "Gaurav Kawatra",
+            "thumbnail_url": "https://i.ytimg.com/vi/DmW7iLJUtc4/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=DmW7iLJUtc4"
+          },
+          {
+            "video_id": "buv-EE6IYaM",
+            "title": "Get Solar Energy Without Solar Panels On Your Home - Community Solar Explained",
+            "author": "Undecided with Matt Ferrell",
+            "thumbnail_url": "https://i.ytimg.com/vi/buv-EE6IYaM/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=buv-EE6IYaM"
+          },
+          {
+            "video_id": "wt5FOX5L7G0",
+            "title": "How virtual power plants could be the answer to cheaper utility bills",
+            "author": "NBC News",
+            "thumbnail_url": "https://i.ytimg.com/vi/wt5FOX5L7G0/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=wt5FOX5L7G0"
+          },
+          {
+            "video_id": "QLDf6uRU-Ts",
+            "title": "Business Broker Lead Generation",
+            "author": "Business Broker Leads",
+            "thumbnail_url": "https://i.ytimg.com/vi/QLDf6uRU-Ts/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=QLDf6uRU-Ts"
+          },
+          {
+            "video_id": "NBXu6Z9Fw_M",
+            "title": "It's getting harder to balance the power grid. Here's why.",
+            "author": "Tom Scott",
+            "thumbnail_url": "https://i.ytimg.com/vi/NBXu6Z9Fw_M/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=NBXu6Z9Fw_M"
+          },
+          {
+            "video_id": "-Ze3LESWbks",
+            "title": "BROKER TESTIMONIES Get paid on commercial energy",
+            "author": "Kimmy Roberts",
+            "thumbnail_url": "https://i.ytimg.com/vi/-Ze3LESWbks/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=-Ze3LESWbks"
+          },
+          {
+            "video_id": "Xw8DvbvXY3Y",
+            "title": "How to start electric service with Discount Power Texas online",
+            "author": "Life Admin Simplified",
+            "thumbnail_url": "https://i.ytimg.com/vi/Xw8DvbvXY3Y/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=Xw8DvbvXY3Y"
+          },
+          {
+            "video_id": "nLtMaImuoZ0",
+            "title": "How Much Is My Energy Supply Broker's Commission?",
+            "author": "Foster LLC - Energy Supply & Utility Expertise",
+            "thumbnail_url": "https://i.ytimg.com/vi/nLtMaImuoZ0/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=nLtMaImuoZ0"
+          },
+          {
+            "video_id": "mTsm6epGsiA",
+            "title": "How To Read A Digital Electric Meter: The Basics",
+            "author": "O-Town Inspections",
+            "thumbnail_url": "https://i.ytimg.com/vi/mTsm6epGsiA/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=mTsm6epGsiA"
+          },
+          {
+            "video_id": "LFpzcCUvbVY",
+            "title": "The Easiest Part of Her Move? Setting Up Electricity | Pearland, TX | Gatby Review",
+            "author": "Gatby Energy Choice",
+            "thumbnail_url": "https://i.ytimg.com/vi/LFpzcCUvbVY/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=LFpzcCUvbVY"
+          },
+          {
+            "video_id": "r_r2xVllPpQ",
+            "title": "Energy Procurement - The Ultimate 2024 Business Guide",
+            "author": "Direct Global",
+            "thumbnail_url": "https://i.ytimg.com/vi/r_r2xVllPpQ/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=r_r2xVllPpQ"
+          },
+          {
+            "video_id": "3fhxki2OxQo",
+            "title": "When Will You Start Saving with Community Solar?",
+            "author": "Nautilus Solar Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/3fhxki2OxQo/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=3fhxki2OxQo"
+          },
+          {
+            "video_id": "cfa3Po4GejU",
+            "title": "What is a Virtual Power Plant (VPP) & How Do they Work? | Homeowners Guide",
+            "author": "Solar Choice",
+            "thumbnail_url": "https://i.ytimg.com/vi/cfa3Po4GejU/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=cfa3Po4GejU"
+          },
+          {
+            "video_id": "gSXfzAjYBYk",
+            "title": "The Battery Boom Is OVER? Australia's Rebate Disaster Explained",
+            "author": "Your Energy Answers",
+            "thumbnail_url": "https://i.ytimg.com/vi/gSXfzAjYBYk/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=gSXfzAjYBYk"
+          },
+          {
+            "video_id": "bHGOMI9TX5Y",
+            "title": "Energy Broker vs. Energy Advisor",
+            "author": "Nania Energy Advisors",
+            "thumbnail_url": "https://i.ytimg.com/vi/bHGOMI9TX5Y/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=bHGOMI9TX5Y"
+          },
+          {
+            "video_id": "YqCfxkkQt8w",
+            "title": "How do you find the best electricity plan in Texas?",
+            "author": "Power Wizard",
+            "thumbnail_url": "https://i.ytimg.com/vi/YqCfxkkQt8w/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=YqCfxkkQt8w"
+          },
+          {
+            "video_id": "b-1hJKHmkWA",
+            "title": "How to Read Your Electric Meter",
+            "author": "Los Angeles Department of Water and Power",
+            "thumbnail_url": "https://i.ytimg.com/vi/b-1hJKHmkWA/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=b-1hJKHmkWA"
+          },
+          {
+            "video_id": "vn4x4zCcIWY",
+            "title": "Don't Move In Dark: How to Set Up Utilities in Your First Apartment",
+            "author": "Real-Life Ready Entertainment",
+            "thumbnail_url": "https://i.ytimg.com/vi/vn4x4zCcIWY/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=vn4x4zCcIWY"
+          },
+          {
+            "video_id": "ETUrLtkUDqI",
+            "title": "How to create a Winning Procurement Strategy!",
+            "author": "Learning Procurement.",
+            "thumbnail_url": "https://i.ytimg.com/vi/ETUrLtkUDqI/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=ETUrLtkUDqI"
+          },
+          {
+            "video_id": "IzrGXQ4W_h0",
+            "title": "Is Community Solar Worth It? The Real Math Behind the Savings",
+            "author": "Solar Insure",
+            "thumbnail_url": "https://i.ytimg.com/vi/IzrGXQ4W_h0/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=IzrGXQ4W_h0"
+          },
+          {
+            "video_id": "oXknxKsr_po",
+            "title": "All About Virtual Power Plants (Australia)",
+            "author": "SolarQuotes",
+            "thumbnail_url": "https://i.ytimg.com/vi/oXknxKsr_po/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=oXknxKsr_po"
+          },
+          {
+            "video_id": "s3wQgF93ntQ",
+            "title": "The UK's Energy Crisis Explained",
+            "author": "TLDR News",
+            "thumbnail_url": "https://i.ytimg.com/vi/s3wQgF93ntQ/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=s3wQgF93ntQ"
+          },
+          {
+            "video_id": "f9jz9SzqmyU",
+            "title": "Energy Broker Training | Stories of Success in Commercial Energy | BidPoint",
+            "author": "BidPoint",
+            "thumbnail_url": "https://i.ytimg.com/vi/f9jz9SzqmyU/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=f9jz9SzqmyU"
+          },
+          {
+            "video_id": "VLdkHFzaJ6Q",
+            "title": "Choose Texas Power: Compare Electricity Plans and Save in the Texas Energy Market",
+            "author": "ChooseTexasPower",
+            "thumbnail_url": "https://i.ytimg.com/vi/VLdkHFzaJ6Q/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=VLdkHFzaJ6Q"
+          },
+          {
+            "video_id": "eq3U9_00ero",
+            "title": "Who Really Runs Texas Power? PUCT Explained | US Energy ESSENTIALS",
+            "author": "US Energy Weekly",
+            "thumbnail_url": "https://i.ytimg.com/vi/eq3U9_00ero/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=eq3U9_00ero"
+          },
+          {
+            "video_id": "cW3jlJrk0GE",
+            "title": "How to See Electricity / Gas Usage & History on Smart Meter In-Home Display (Chameleon 3)",
+            "author": "Ultra Value Tech",
+            "thumbnail_url": "https://i.ytimg.com/vi/cW3jlJrk0GE/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=cW3jlJrk0GE"
+          },
+          {
+            "video_id": "qyFmC83-PFg",
+            "title": "How to Set Up Utilities When Moving Into a New Rental",
+            "author": "Wolfnest Property Management",
+            "thumbnail_url": "https://i.ytimg.com/vi/qyFmC83-PFg/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=qyFmC83-PFg"
+          },
+          {
+            "video_id": "vtEDno0bx9k",
+            "title": "Energy Procurement - 5 Step Process",
+            "author": "Priority Power",
+            "thumbnail_url": "https://i.ytimg.com/vi/vtEDno0bx9k/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=vtEDno0bx9k"
+          },
+          {
+            "video_id": "H26bd8uAl3U",
+            "title": "What is Community Solar? - Ampion Renewable Energy",
+            "author": "Ampion Renewable Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/H26bd8uAl3U/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=H26bd8uAl3U"
+          },
+          {
+            "video_id": "N-nHt6q7kak",
+            "title": "Energy Production Put Plainly in 12 Minutes",
+            "author": "Put It Plainly",
+            "thumbnail_url": "https://i.ytimg.com/vi/N-nHt6q7kak/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=N-nHt6q7kak"
+          },
+          {
+            "video_id": "JI_XHuvvxYA",
+            "title": "Become An Atlantic Energy Broker | Start Your Energy Consultant Career Today",
+            "author": "Atlantic Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/JI_XHuvvxYA/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=JI_XHuvvxYA"
+          },
+          {
+            "video_id": "yB9-hbGGBdk",
+            "title": "How Arbor Tests the Hardest Parts First",
+            "author": "Field Trips with Schrep",
+            "thumbnail_url": "https://i.ytimg.com/vi/yB9-hbGGBdk/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=yB9-hbGGBdk"
+          },
+          {
+            "video_id": "KdaMEppxm7g",
+            "title": "Texas Sales Agent vs Broker License: TREC Requirements Explained (FREE 2026)",
+            "author": "Open Exam Prep",
+            "thumbnail_url": "https://i.ytimg.com/vi/KdaMEppxm7g/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=KdaMEppxm7g"
+          },
+          {
+            "video_id": "FyAVtuyT3Yo",
+            "title": "How to Read Your Electric Bill | National Grid",
+            "author": "NationalGridUS",
+            "thumbnail_url": "https://i.ytimg.com/vi/FyAVtuyT3Yo/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=FyAVtuyT3Yo"
+          },
+          {
+            "video_id": "XGhHC2DyF8Y",
+            "title": "First-Time Renter? How Emeline Heights Makes Setting Up Electricity Easy | Houston Heights",
+            "author": "Gatby Energy Choice",
+            "thumbnail_url": "https://i.ytimg.com/vi/XGhHC2DyF8Y/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=XGhHC2DyF8Y"
+          },
+          {
+            "video_id": "_EGNe7rBSN0",
+            "title": "Inenco webinar: energy purchasing strategies",
+            "author": "Chris Beck",
+            "thumbnail_url": "https://i.ytimg.com/vi/_EGNe7rBSN0/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=_EGNe7rBSN0"
+          },
+          {
+            "video_id": "TUM_VoYqHFs",
+            "title": "What is Community Solar? (Illinois)",
+            "author": "Citizens Utility Board",
+            "thumbnail_url": "https://i.ytimg.com/vi/TUM_VoYqHFs/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=TUM_VoYqHFs"
+          },
+          {
+            "video_id": "R7YpjNZGD1E",
+            "title": "Virtual Power Plants vs Tesla Powerwall vs Base Power vs Traditional Energy: Texas Comparison",
+            "author": "VPP Texas - Home Backup Power",
+            "thumbnail_url": "https://i.ytimg.com/vi/R7YpjNZGD1E/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=R7YpjNZGD1E"
+          },
+          {
+            "video_id": "jzsObdPmM3E",
+            "title": "Every Type of FUEL Ranked by ENERGY DENSITY",
+            "author": "EGG MAN",
+            "thumbnail_url": "https://i.ytimg.com/vi/jzsObdPmM3E/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=jzsObdPmM3E"
+          },
+          {
+            "video_id": "wPDN40uEs7Y",
+            "title": "Choosing a Texas Electricity Provider - Jeff Garrett September 2022",
+            "author": "Smithfield Methodist Church",
+            "thumbnail_url": "https://i.ytimg.com/vi/wPDN40uEs7Y/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=wPDN40uEs7Y"
+          },
+          {
+            "video_id": "MoPuRcGGWHY",
+            "title": "How Arbor Works",
+            "author": "Gigascale Capital",
+            "thumbnail_url": "https://i.ytimg.com/vi/MoPuRcGGWHY/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=MoPuRcGGWHY"
+          },
+          {
+            "video_id": "7jNXANAzPW8",
+            "title": "How to Start a Real Estate Brokerage in Texas: 6 Essential Steps",
+            "author": "MLS Campus Online Real Estate School",
+            "thumbnail_url": "https://i.ytimg.com/vi/7jNXANAzPW8/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=7jNXANAzPW8"
+          },
+          {
+            "video_id": "0yiLtWl4W6g",
+            "title": "My Electric Bill Skyrocketed! Let's Find Out Why | The Fixit Shed",
+            "author": "The Fixit Shed",
+            "thumbnail_url": "https://i.ytimg.com/vi/0yiLtWl4W6g/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=0yiLtWl4W6g"
+          },
+          {
+            "video_id": "onYWQJsWFpk",
+            "title": "The $94 Million Smart Meter Surveillance Scheme Exposed",
+            "author": "Sam Bent",
+            "thumbnail_url": "https://i.ytimg.com/vi/onYWQJsWFpk/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=onYWQJsWFpk"
+          },
+          {
+            "video_id": "F77BG4uEons",
+            "title": "My Austin Apartment Tour | Building a Home at 30",
+            "author": "Alex Nicoll",
+            "thumbnail_url": "https://i.ytimg.com/vi/F77BG4uEons/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=F77BG4uEons"
+          },
+          {
+            "video_id": "kWtm4cqHXyU",
+            "title": "Procurement Strategies in Construction: Choosing the Right Suppliers and Contractors",
+            "author": "Akash Dalvi",
+            "thumbnail_url": "https://i.ytimg.com/vi/kWtm4cqHXyU/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=kWtm4cqHXyU"
+          },
+          {
+            "video_id": "BNajX6dIBWw",
+            "title": "How Billing Works for Community Solar (Shared Solar)",
+            "author": "Pivot Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/BNajX6dIBWw/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=BNajX6dIBWw"
+          },
+          {
+            "video_id": "Ir2URby8K-8",
+            "title": "How Virtual Power Plants Will Change the Energy Sector Forever",
+            "author": "Green Energy Futures",
+            "thumbnail_url": "https://i.ytimg.com/vi/Ir2URby8K-8/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=Ir2URby8K-8"
+          },
+          {
+            "video_id": "XI_jBuTAtB0",
+            "title": "Texas Energy System 101 - The Energy Academy: ERCOT",
+            "author": "Modo Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/XI_jBuTAtB0/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=XI_jBuTAtB0"
+          },
+          {
+            "video_id": "qHVmlUYNbYg",
+            "title": "Why Arbor's sCO₂ turbine runs at 10x gas turbine pressure",
+            "author": "Arbor Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/qHVmlUYNbYg/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=qHVmlUYNbYg"
+          },
+          {
+            "video_id": "ct9BNGDUb8Y",
+            "title": "How to Calculate Electricity Usage & kWh Step by Step",
+            "author": "ElectroDecoded",
+            "thumbnail_url": "https://i.ytimg.com/vi/ct9BNGDUb8Y/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=ct9BNGDUb8Y"
+          },
+          {
+            "video_id": "gYowTR3Dfdk",
+            "title": "Smart Meter Hacking - Introduction",
+            "author": "RECESSIM",
+            "thumbnail_url": "https://i.ytimg.com/vi/gYowTR3Dfdk/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=gYowTR3Dfdk"
+          },
+          {
+            "video_id": "CgN2Zey3-SM",
+            "title": "How to Prepare for a Power Outage in an Apartment or Condo | Jackery HomePower 3600 Plus",
+            "author": "TheUrbanPrepper",
+            "thumbnail_url": "https://i.ytimg.com/vi/CgN2Zey3-SM/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=CgN2Zey3-SM"
+          },
+          {
+            "video_id": "G9SAQJkPYq8",
+            "title": "UK Energy Procurement 101",
+            "author": "Low Cost Energy Advice",
+            "thumbnail_url": "https://i.ytimg.com/vi/G9SAQJkPYq8/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=G9SAQJkPYq8"
+          },
+          {
+            "video_id": "24pcX8dloDE",
+            "title": "Community Solar Explained: Solar Savings Without Rooftop Panels",
+            "author": "GridState",
+            "thumbnail_url": "https://i.ytimg.com/vi/24pcX8dloDE/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=24pcX8dloDE"
+          },
+          {
+            "video_id": "6XpuBibev4A",
+            "title": "What is Demand Response? | Sympower",
+            "author": "Sympower",
+            "thumbnail_url": "https://i.ytimg.com/vi/6XpuBibev4A/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=6XpuBibev4A"
+          },
+          {
+            "video_id": "vcsINpvD27k",
+            "title": "HOW TO LOWER YOUR UTILITY BILLS AND SAVE MONEY !!!",
+            "author": "Pan The Organizer",
+            "thumbnail_url": "https://i.ytimg.com/vi/vcsINpvD27k/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=vcsINpvD27k"
+          },
+          {
+            "video_id": "qra2jZoaRH0",
+            "title": "How to Become a Commercial Real Estate Agent in Texas (2026)",
+            "author": "MLS Campus Online Real Estate School",
+            "thumbnail_url": "https://i.ytimg.com/vi/qra2jZoaRH0/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=qra2jZoaRH0"
+          },
+          {
+            "video_id": "eRIY7gNm858",
+            "title": "How to Download Green Button Data for SDG&E",
+            "author": "SolHome",
+            "thumbnail_url": "https://i.ytimg.com/vi/eRIY7gNm858/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=eRIY7gNm858"
+          },
+          {
+            "video_id": "bd_8vgtGxAc",
+            "title": "Jens Lievens on energy procurement strategies",
+            "author": "E&C Group",
+            "thumbnail_url": "https://i.ytimg.com/vi/bd_8vgtGxAc/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=bd_8vgtGxAc"
+          },
+          {
+            "video_id": "Q5hM33CXyMo",
+            "title": "How Dual Billing Works with Community Solar (Explained Simply)",
+            "author": "The Solar Soldier",
+            "thumbnail_url": "https://i.ytimg.com/vi/Q5hM33CXyMo/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=Q5hM33CXyMo"
+          },
+          {
+            "video_id": "egnYRsHh-2Q",
+            "title": "Demand Response Explained",
+            "author": "Southern California Edison",
+            "thumbnail_url": "https://i.ytimg.com/vi/egnYRsHh-2Q/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=egnYRsHh-2Q"
+          },
+          {
+            "video_id": "nu6ftMztzfM",
+            "title": "Scared to Make Cold Calls? | Sales Tips with Jeremy Miner",
+            "author": "Jeremy Miner",
+            "thumbnail_url": "https://i.ytimg.com/vi/nu6ftMztzfM/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=nu6ftMztzfM"
+          },
+          {
+            "video_id": "SgGmR9FAUDM",
+            "title": "2026 ERCOT Energy Market Update",
+            "author": "NRG Energy",
+            "thumbnail_url": "https://i.ytimg.com/vi/SgGmR9FAUDM/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=SgGmR9FAUDM"
+          },
+          {
+            "video_id": "OThLZ5_fSWY",
+            "title": "The Last Power Plant to Switch On Sets Everyone's Price",
+            "author": "The Yield",
+            "thumbnail_url": "https://i.ytimg.com/vi/OThLZ5_fSWY/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=OThLZ5_fSWY"
+          },
+          {
+            "video_id": "ZypN7BQ-30s",
+            "title": "How to Read Your Electric Bill, Line by Line, in 3D",
+            "author": "The House Explained",
+            "thumbnail_url": "https://i.ytimg.com/vi/ZypN7BQ-30s/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=ZypN7BQ-30s"
+          },
+          {
+            "video_id": "woH99tBP6Cg",
+            "title": "How to Access SMECO Green Button Data",
+            "author": "Energy Select",
+            "thumbnail_url": "https://i.ytimg.com/vi/woH99tBP6Cg/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=woH99tBP6Cg"
+          },
+          {
+            "video_id": "Cee0JsblIMI",
+            "title": "Energy Procurement Strategies In Volatile Energy Markets",
+            "author": "AcclaimEnergy",
+            "thumbnail_url": "https://i.ytimg.com/vi/Cee0JsblIMI/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=Cee0JsblIMI"
+          },
+          {
+            "video_id": "xawgvYb-Coo",
+            "title": "Community Solar Clearly Explained - Save Money On Electricity",
+            "author": "EV Outdoors | Electrified & Informed",
+            "thumbnail_url": "https://i.ytimg.com/vi/xawgvYb-Coo/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=xawgvYb-Coo"
+          },
+          {
+            "video_id": "aoqfqD3iyos",
+            "title": "What is Demand Response?",
+            "author": "Rob Freeman | Insuring The Built Environment",
+            "thumbnail_url": "https://i.ytimg.com/vi/aoqfqD3iyos/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=aoqfqD3iyos"
+          },
+          {
+            "video_id": "jSSKCrSFnK0",
+            "title": "How to Cold Call in the Energy Business",
+            "author": "NationalPowerBrokers",
+            "thumbnail_url": "https://i.ytimg.com/vi/jSSKCrSFnK0/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=jSSKCrSFnK0"
           }
         ],
         "research_reference_only": true,
@@ -75742,7 +77086,7 @@
         "asset_id": "verbatim_transcript_quotes",
         "asset": "data/transcripts/*.json -> segments[].text",
         "asset_type": "verbatim_transcript_passage",
-        "source": "Spoken content of 10426 third-party videos (93998 captured tips)",
+        "source": "Spoken content of 10618 third-party videos (95596 captured tips)",
         "research_reference_only": true,
         "commercial_republish_allowed": false,
         "commercial_use_allowed": false,
@@ -75758,38 +77102,38 @@
     ]
   },
   "corpus_metrics": {
-    "video_count": 10426,
-    "channel_count": 6144,
-    "total_words": 14899024,
-    "total_hours": 2979.75,
-    "total_pro_tips": 93998,
-    "unique_statutes_and_forms": 3387,
-    "unique_tools_and_portals": 23854
+    "video_count": 10618,
+    "channel_count": 6290,
+    "total_words": 15087604,
+    "total_hours": 3016.85,
+    "total_pro_tips": 95596,
+    "unique_statutes_and_forms": 3414,
+    "unique_tools_and_portals": 24353
   },
   "coverage": {
-    "videos_classified": 10426,
-    "videos_with_multiple_topics": 10426,
-    "tips_classified": 93998,
-    "raw_transcripts_joined": 10426,
+    "videos_classified": 10618,
+    "videos_with_multiple_topics": 10618,
+    "tips_classified": 95596,
+    "raw_transcripts_joined": 10618,
     "topic_video_counts": {
-      "business_model_and_economics": 8516,
-      "probate_and_docket_sourcing": 8137,
-      "unclaimed_property_and_escheat": 2231,
-      "genealogy_and_heirship_proof": 8278,
-      "skip_tracing_and_outreach": 5073,
-      "contracts_and_compensation": 7566,
-      "statutory_caps_and_licensing": 9071,
-      "automation_and_small_team_ops": 7051
+      "business_model_and_economics": 8678,
+      "probate_and_docket_sourcing": 8294,
+      "unclaimed_property_and_escheat": 2268,
+      "genealogy_and_heirship_proof": 8433,
+      "skip_tracing_and_outreach": 5147,
+      "contracts_and_compensation": 7677,
+      "statutory_caps_and_licensing": 9241,
+      "automation_and_small_team_ops": 7157
     },
     "topic_tip_counts": {
-      "business_model_and_economics": 16671,
-      "probate_and_docket_sourcing": 15616,
-      "unclaimed_property_and_escheat": 3631,
-      "genealogy_and_heirship_proof": 14419,
-      "skip_tracing_and_outreach": 1933,
-      "contracts_and_compensation": 12516,
-      "statutory_caps_and_licensing": 9588,
-      "automation_and_small_team_ops": 19624
+      "business_model_and_economics": 16936,
+      "probate_and_docket_sourcing": 15784,
+      "unclaimed_property_and_escheat": 3640,
+      "genealogy_and_heirship_proof": 14911,
+      "skip_tracing_and_outreach": 1951,
+      "contracts_and_compensation": 12688,
+      "statutory_caps_and_licensing": 9706,
+      "automation_and_small_team_ops": 19980
     }
   },
   "schema_version": "1.0",

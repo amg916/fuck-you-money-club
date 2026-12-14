@@ -980,9 +980,26 @@ ALL_VOLUME_SPECS: dict[int, dict] = {
             [['LEGISLATE', 'Act under sovereign authority rather than state permission: decriminalize possession, pass a tribal cannabis ordinance, run a referendum, stand up an in-house regulatory authority, and strip a state rulebook line by line down to the three or four pages that protect tribal liability and consumers.'], ['SIZE', 'Hire an economist to size what the market actually supports before committing square footage, price cultivation, veg labs, and dispensary separately, know the math from the very beginning, and treat a 10, 20, or 30 million dollar consultant proposal as a trigger for a second opinion.'], ['BUILD', 'Put capital in the ground ahead of the open market: convert existing structures such as a bingo hall or a potato chip factory into grow and retail space, sequence medical-first patient cards before adult-use sales, and hold the announced grand opening until seed-to-sale tracking and the compliance list are finished.'], ['POSITION', 'Work the structural arbitrage and the tax stack: document inventory costing and amended returns against section 280E, model the profitability spread versus state-licensed operators, confirm city or local registration before paying, and negotiate compacts, excise spreads, and off-reservation store ceilings.'], ['CLEAR', "Move goods and resources through documented status: manage merchandise status and customs compliance inside a foreign-trade zone with systems and 3PL partners, hold a confident legal position with the U.S. attorney's office, and build the boundary message into every sale because transporting product off the Qualla Boundary is treated as a federal crime."], ['SETTLE', 'Convert claims and land into durable enterprise: litigate Winters rights and paper water, close Arizona settlements, develop forest carbon projects with credit integrity on tribal, community, and family forestland, and govern land back and river restoration through tribal enterprise structures.']],
         ),
     },
+    56: {
+        'volume_number': 56,
+        'volume_id': 'vol-056-deregulated-energy-switching-and-utility-brokerage',
+        'short_slug': 'deregulated-energy-switching-and-utility-brokerage',
+        'candidate_number': 56,
+        'score': 93,
+        'title': 'Deregulated Energy Auto-Switching, Retail Utility Brokerage & Community Solar Arbitrage',
+        'subtitle': 'Shop the meter reading, not the headline: compare supply bids, price the switch, and check solar credits against the bill.',
+        'site_ui': _ui(
+            ['DEREGULATED', 'ENERGY BROKER', '& SOLAR CREDIT'],
+            ['TEST BILL CREDITS AGAINST A YEAR OF ACTUAL USAGE', 'BUILD MANAGED SWITCHING SERVICES AND COMPARE COMMERCIAL BIDS'],
+            'See why one Houston-area plan bills about $185 at 999 kWh but only $60 at 1,000 kWh, then follow how practitioners compare supplier bids and check community solar credits.',
+            'Across all 12 chapters, the volume synthesizes 192 verbatim YouTube practitioner testimonies with timestamped inline attribution. Practitioners rebuild retail bills from label charges, compare commercial supply bids, and examine how community solar subscriptions and demand response work.',
+            ['Power to Choose: Shopping the Texas Retail Electricity Market', 'Decoding the Electricity Facts Label', 'Auto-Switching Services and the Managed Membership Model', 'Becoming an Energy Broker: Opportunity, Onboarding, and Commissions', 'Prospecting and Closing Commercial Energy Accounts', 'Commercial Energy Procurement Strategy and Bid Analysis', 'Community Solar Subscriptions: Structure, Savings, and Billing', 'Community Solar Risk, Financing, and Consumer Protection', 'Virtual Power Plants and Distributed Resource Aggregation', 'Demand Response, Grid Balancing, and Market Fundamentals', 'Smart Meters, Interval Data, and Usage Verification', 'Move-In Switching, Slamming Defense, and Customer Protection'],
+            [['CHECK THE ZIP CODE', 'Enter the service ZIP code on Power to Choose to see whether retail plans are available.'], ['FILTER THE PLANS', 'Narrow the list by contract length and rate type; filter out prepaid plans or minimum-usage offers before comparing prices.'], ['READ THE LABEL', 'Separate the retail energy charge from regulated delivery charges, then compare the averages at 500, 1,000 and 2,000 kWh.'], ['TEST THE CREDIT', 'Calculate the bill just below the usage threshold and again at the threshold to see what one kWh changes.'], ['REBUILD THE YEAR', 'Apply each plan to the same 12 months of actual usage in a spreadsheet and compare annual totals.'], ['CHECK THE TERMS', 'Scan the Terms of Service for dollar and percentage signs, then check the cancellation fee and what happens if autopay fails.']],
+        ),
+    },
 }
 
-ACTIVE_PUBLISHED_NUMBERS: tuple[int, ...] = (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55)
+ACTIVE_PUBLISHED_NUMBERS: tuple[int, ...] = (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56)
 CANDIDATE_TO_VOLUME_NUMBER: dict[int, int] = {
     int(spec["candidate_number"]): num for num, spec in ALL_VOLUME_SPECS.items()
 }

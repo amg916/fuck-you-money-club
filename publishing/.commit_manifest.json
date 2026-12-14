@@ -1,10 +1,10 @@
 {
   "scope": "publishing_store_excluding_previews",
   "sha256": {
-    "audit/existing_work_audit.json": "6611d3acbe7292589704e432412383661ea7890d48d863b57ffcd7c3af59d845",
-    "brand/brand_system.json": "7b09ae447bf4ba359f3dd3907f6ca05f93cdcdc1fd3b1c62fbfe733ae2c9ef2a",
-    "catalog/pipeline_29_candidates.json": "9f5fed71929e8fa5f4125138107c0925015058b43e254eedba3f7f60bc82b636",
-    "research/research_database_summary.json": "c93033f4cae9cc785b23e13ce3aa9f0eab9a1204436bc0f7aaf4782c4e464c46",
+    "audit/existing_work_audit.json": "23ba63dfc49b08096bbea99787e1cd970420ff94dc3dc96ed7390266c00ac8f8",
+    "brand/brand_system.json": "520ee497e1adcc36690506ee03bede201b885acb4f5d9f9030585ffe11ae6977",
+    "catalog/pipeline_29_candidates.json": "4584341a140896daa052bd284c2f299310fd280c244f95279d8766fa5c75a330",
+    "research/research_database_summary.json": "1737403b880d136fc6c96eefe663a9530db57db2fcaed737439c0f46ccc4cb13",
     "site/newsletter_signups.json": "5a97fe09f877c0fccee940246e74f27dc5b6bc83148037af241946b350933794",
     "volumes/vol-001-heir-hunting/chapters/chapter-01.md": "6d4444f8dda93be64ac101405f355ceb14df9f6deb04e0f430a5d897ea307b60",
     "volumes/vol-001-heir-hunting/chapters/chapter-02.md": "266fde6fdeb0833f92b00c21096c99e9d875d739bf45ae8f60fc44dfa2046d5c",
@@ -1050,6 +1050,25 @@
     "volumes/vol-055-tribal-compacts-ftz-cannabis-and-resources/metadata.json": "5f1f514a1f7424163a1c1b50ccba18c772a81e38f0141d14b9abe1176a64e589",
     "volumes/vol-055-tribal-compacts-ftz-cannabis-and-resources/provenance_ledger.json": "975c89fe93bcba1a07dc2bee4d213fb2b3bb793924a34f091a18dd78f381bc2f",
     "volumes/vol-055-tribal-compacts-ftz-cannabis-and-resources/scorecard.json": "aa954361172f9761022564023d1313110b7b1e9e4a261d833fb2b61437691ba0",
-    "volumes/vol-055-tribal-compacts-ftz-cannabis-and-resources/workbook.json": "94c8e431910363c65a76047d76cadb2706078039fbece9eca2e7723eb70b12c2"
+    "volumes/vol-055-tribal-compacts-ftz-cannabis-and-resources/workbook.json": "94c8e431910363c65a76047d76cadb2706078039fbece9eca2e7723eb70b12c2",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/chapters/chapter-01.md": "32eae9fbe3b1a3e6476946025bc2667d627777d6658cda961c8cd8436e9b22f5",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/chapters/chapter-02.md": "a62f090aff9f34d859f4092780db52c4fc9948fa00c11f0af881ee0e8d22db2e",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/chapters/chapter-03.md": "a744f9333b98a4d98fd656b412aca9c9c7e66666551c30eb7e183ddef3179851",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/chapters/chapter-04.md": "43024fe3b0855daf19ce2de792c258e8c4efa634b854a55b046c93bac5695a77",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/chapters/chapter-05.md": "5094259f83331bc8a562015abff587cc0db54219df70ece0d46c651e5d466e37",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/chapters/chapter-06.md": "3dc77fac2d005cfc6248e9b206ecdb14965cf0efb2f075d517a9ba00e10db87e",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/chapters/chapter-07.md": "11d33e80e91c409e5107ebcc4e4db79757b74c875c760b9cd982e0256fbb6d2c",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/chapters/chapter-08.md": "12e4d654828b780c6ad59efccdd78fa3688a3124e3ef83aa21ae949971f6ed53",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/chapters/chapter-09.md": "c5afda96b6fa2023f948a4dbbe77e9e7ed83020fa2fde9906ee5c2409a948460",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/chapters/chapter-10.md": "a7ca3b075fbcc9cbb12b89bfa102d1c918e4718161714fb0f7ea2d188bd148b2",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/chapters/chapter-11.md": "4e6e19502169767389b2a7a7608b90f276244ec53831207a2e5c4b48f9935306",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/chapters/chapter-12.md": "88567ee912baa466687c952e0cf5f488477de0273d52b83e07a7c0730482b8e4",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/diagrams_data.json": "ffd8f3a4bbb04b1537fca8db4a3c0734c19a3dbe4072282d6e536fce9eca9cc7",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/graphics_reviews.json": "dade3c2d70e1d9cfbab815550bce49f748b5ba9f417fb3868dd81cc8c2a3d23d",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/manuscript.json": "5641febc835c342c1bdaa6285ea8059e7614e3fae2dcd1484fda0c1dd304086d",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/metadata.json": "f922387cb08d26b689447217dea5356e83d0a046e611339af2e33469ef6bbca3",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/provenance_ledger.json": "abebcd5bcc6408120d1544e7ab4ff6242ea1209d85ed58dcfa58740c19762ba9",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/scorecard.json": "6aa25386467eddafa7af6085b8d235e5bcca918436621a33c3dfe20a19d92e57",
+    "volumes/vol-056-deregulated-energy-switching-and-utility-brokerage/workbook.json": "25793467e9423602ed4cd080b3c8e1a6948592189590a41aa6f503c81ee4ff7a"
   }
 }

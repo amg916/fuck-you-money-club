@@ -70,6 +70,7 @@ VOLUME_052_ID = ALL_VOLUME_SPECS.get(52, {"volume_id": 'vol-052-tribal-trust-lan
 VOLUME_053_ID = ALL_VOLUME_SPECS.get(53, {"volume_id": 'vol-053-tribal-638-healthcare-340b-and-fmap'})["volume_id"]
 VOLUME_054_ID = ALL_VOLUME_SPECS.get(54, {"volume_id": 'vol-054-igra-class-ii-slots-and-hub-spoke-gaming'})["volume_id"]
 VOLUME_055_ID = ALL_VOLUME_SPECS.get(55, {"volume_id": 'vol-055-tribal-compacts-ftz-cannabis-and-resources'})["volume_id"]
+VOLUME_056_ID = ALL_VOLUME_SPECS.get(56, {"volume_id": "vol-056-deregulated-energy-switching-and-utility-brokerage"})["volume_id"]
 PUBLISHED_VOLUME_IDS = get_published_volume_ids()
 OWNER_APPROVED_CONCEPT_ID = "concept_b"
 MIN_EXPERT_YOUTUBE_LINKS_PER_BOOK = 150

@@ -6,6 +6,5 @@ src/fymc/vol00[5-9]_*.py linguist-generated -diff
 src/fymc/vol0[1-5][0-9]_*.py linguist-generated -diff
 src/fymc/volume_00[5-9]_citations.py linguist-generated -diff
 src/fymc/volume_0[1-5][0-9]_citations.py linguist-generated -diff
-src/fymc/volume_00[7-9]_manuscript.py linguist-generated -diff
+src/fymc/volume_05[0-5]_manuscript.py linguist-generated -diff
 src/fymc/volume_0[1-4][0-9]_manuscript.py linguist-generated -diff
-src/fymc/volume_05[0-4]_manuscript.py linguist-generated -diff

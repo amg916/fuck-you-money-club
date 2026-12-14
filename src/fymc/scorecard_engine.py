@@ -4820,6 +4820,174 @@ PLAY_DEFINITIONS = {
               'board reporting, tribal workforce training and succession milestones, '
               'independent audit and project verification, and a staged handover of operating '
               'roles to tribal employees on the schedule written into the agreement.']},
+    "deregulated_rep_cres_auto_switching_and_commercial_brokerage": {'id': 'deregulated_rep_cres_auto_switching_and_commercial_brokerage',
+ 'inputs': ['State-level broker, aggregator, or consultant licensure plus signed agency and '
+            'residual addenda with a bench of retail electric and gas suppliers covering every '
+            'utility zone on the target map',
+            'Customer authorization artifacts and usage data pipeline, including letters of '
+            'authority, historical interval or billing extracts, capacity tags, and account '
+            'and meter identifiers held in an auditable consent record',
+            'Daily supplier pricing matrix ingestion, forward curve and capacity cost context, '
+            'and a quoting engine that ranks offers by all-in delivered cost across term '
+            'lengths and product structures'],
+ 'mechanism': 'The operator holds broker or aggregator licensure in each deregulated utility '
+              'territory it serves, then signs upstream agency agreements with a bench of '
+              'retail electric and natural gas suppliers that pay either a per-therm and '
+              'per-kilowatt-hour residual on every unit delivered or an upfront margin share '
+              'on contracted volume. Residential and small commercial accounts enter through a '
+              'concierge enrollment funnel where the household grants limited authorization '
+              'for the desk to pull historical interval or billing usage, compare it against '
+              'live supplier matrix pricing, and move the account to a better fixed or indexed '
+              'product whenever the incumbent term expires or a holdover variable rate takes '
+              'effect. Larger commercial and industrial load is handled as a brokered reverse '
+              'auction: the desk compiles a clean usage and capacity tag package, releases it '
+              'to the supplier bench on a single pricing day, and places the winning offer '
+              'with the margin layered transparently into the quoted energy rate. Because the '
+              'agency agreements pay for the life of each delivered unit rather than only at '
+              'signing, the desk compounds a residual book that grows with both new '
+              'enrollments and the renewal retention of accounts it already placed, while the '
+              'auto-switching layer protects that book from silent reversion to utility '
+              'default service.',
+ 'metrics': ['Residual earned per megawatt hour and per dekatherm delivered, tracked '
+             'separately by supplier, utility zone, and product structure so the desk sees '
+             'which bench partners actually pay as contracted',
+             'Book retention through contract expiration, measured as the share of expiring '
+             'accounts re-shopped and re-signed before any holdover or variable rate touches a '
+             'bill, with mean days of early warning per expiration',
+             'Delivered-cost delta captured for the customer against utility price to compare '
+             'over the full term, paired with enrollment-to-flow-start conversion and the '
+             'count of rejected or dropped enrollments per supplier'],
+ 'name': 'Licensed Retail Supplier Residual Desk For Auto-Switching Households And Commercial '
+         'Load Portfolios',
+ 'platform_risks': [{'detection_metric': 'Supplier concentration share of total delivered '
+                                         'volume, clawback and reversal dollars as a fraction '
+                                         'of gross residual per statement cycle, and a matrix '
+                                         'competitiveness index showing how often each '
+                                         'supplier wins against utility price to compare',
+                     'failure_mode': 'Supplier residual clawback and bench concentration '
+                                     'collapse, where one carrier holding the majority of the '
+                                     'book reprices, exits a utility zone, or reverses paid '
+                                     'commissions on accounts that churned inside the '
+                                     'chargeback window',
+                     'fallback': 'Hold a minimum of three licensed and countersigned suppliers '
+                                 'live in every utility zone with concentration ceilings '
+                                 'enforced at placement, reserve part of each upfront payment '
+                                 'against the clawback window, and keep pre-built re-shop '
+                                 'packages so any suspended book can be moved to an alternate '
+                                 'carrier inside one pricing cycle',
+                     'impact': 'Residual income contracts sharply in the affected zone, '
+                               'previously booked commission is reversed against future '
+                               'statements, and placed customers revert to utility default '
+                               'service without a comparable replacement offer on the shelf',
+                     'trigger': 'A single supplier carries most of the delivered volume and '
+                                'then raises matrix pricing above utility default, suspends '
+                                'new enrollments in a zone, loses its own license, or invokes '
+                                'clawback language on early terminations and non-payment '
+                                'drops'}],
+ 'track_id': 'track_1',
+ 'workflow': ['1. Stand up licensure, surety or bonding where the jurisdiction requires it, '
+              'and countersigned agency agreements with suppliers in each utility zone, then '
+              'normalize their pricing matrices, residual schedules, and commission clawback '
+              'terms into one comparable product catalog.',
+              '2. Acquire accounts through concierge channels, capture a durable letter of '
+              'authority and usage release for each one, pull historical consumption and '
+              'capacity tags, and build a baseline delivered cost profile against the utility '
+              'price to compare.',
+              '3. Run the placement motion: matrix shop the residential and small commercial '
+              'book against the bench, and release packaged commercial and industrial load to '
+              'a single-day reverse auction, then execute the winning contract with margin '
+              'disclosed inside the quoted rate.',
+              '4. Operate the residual book as an ongoing retention desk by tracking every '
+              'contract expiration, flagging holdover and variable reversion before it lands '
+              'on a bill, re-shopping the account into a new term, and reconciling supplier '
+              'residual statements against metered volume each cycle.']},
+    "community_solar_vder_subscriber_acquisition_and_bill_credit_desk": {'id': 'community_solar_vder_subscriber_acquisition_and_bill_credit_desk',
+ 'inputs': ['Executed subscriber organization or acquisition agreements with community solar '
+            'asset owners, specifying bounty and capacity placement economics, allocation '
+            'confirmation triggers, and churn replacement obligations per block',
+            'Program and tariff rulebook per utility and state, covering eligible service '
+            'classes, low and moderate income carve-out requirements, consolidated versus dual '
+            'billing mechanics, subscription sizing caps, and the credit valuation stack '
+            'applied to each block',
+            'Verified subscriber pipeline tooling, including utility account and rate class '
+            'validation, annual consumption lookup, consent and disclosure capture, and a '
+            'waitlist of qualified ratepayers in each eligible load zone'],
+ 'mechanism': 'Community solar developers and portfolio owners need full subscription on every '
+              'project block before a utility will begin allocating virtual net-metering or '
+              'value-of-distributed-energy-resources credits, and an unsubscribed block bleeds '
+              'unallocated credit value every billing cycle. The acquisition desk sells that '
+              'subscription fill as a service, earning a per-subscriber bounty or a '
+              'per-kilowatt-of-capacity placement fee at the moment the utility confirms '
+              'allocation, and in many programs a continuing management share of the credit '
+              'stream for as long as the subscriber stays attached to the block. Acquisition '
+              'runs on utility-matched targeting: the desk recruits ratepayers in the exact '
+              'load zone and service class the project can legally serve, verifies the utility '
+              'account and rate class against program rules, sizes the subscription to the '
+              'household or small commercial annual consumption so credits are consumed rather '
+              'than stranded, and shepherds the enrollment through utility allocation queues '
+              'that frequently reject on name mismatches or incomplete account data. '
+              'Post-allocation, the desk operates a credit reconciliation function that reads '
+              'each subscriber bill, confirms the applied credit against the block production '
+              'allocation, resolves discrepancies with the utility and the asset owner, and '
+              'replaces churned subscribers from a standing waitlist so the block never drops '
+              'below full subscription.',
+ 'metrics': ['Allocation clearance rate and cycle time, measured as confirmed utility '
+             'allocations divided by submitted enrollments and the mean billing cycles from '
+             'signature to first applied bill credit, broken out by utility and rejection '
+             'reason',
+             'Net subscribed capacity held per block, tracking churn in kilowatts against '
+             'waitlist backfill speed, plus carve-out quota compliance for low and moderate '
+             'income subscriber requirements',
+             'Credit absorption quality per subscriber, comparing allocated credit value '
+             "against the account's own consumed value to surface oversized subscriptions, "
+             'alongside bounty earned per confirmed kilowatt placed and reconciliation '
+             'discrepancy dollars recovered'],
+ 'name': 'Community Solar Subscriber Acquisition And Virtual Net-Metering Bill Credit '
+         'Allocation Desk',
+ 'platform_risks': [{'detection_metric': 'Pipeline aging by allocation queue status with a '
+                                         'stranded-signature count, tariff and docket change '
+                                         'watch log per jurisdiction, and realized credit '
+                                         'value per block measured against the value assumed '
+                                         'at enrollment',
+                     'failure_mode': 'Program rule and credit valuation reset, where a utility '
+                                     'or commission revises the compensation stack, closes an '
+                                     'enrollment window, or tightens allocation and carve-out '
+                                     'rules mid-pipeline, stranding signed subscribers who '
+                                     'never reach confirmed allocation',
+                     'fallback': 'Keep signed-but-unallocated pipeline inside a hard ceiling '
+                                 'per block, diversify blocks across at least three utilities '
+                                 'and two states so no single order halts the desk, write '
+                                 'change-of-law and queue-suspension language into owner '
+                                 'agreements covering acquisition cost recovery, and maintain '
+                                 'transition disclosures plus an opt-out path that moves '
+                                 'affected subscribers to an alternate block or releases them '
+                                 'cleanly',
+                     'impact': 'Bounties tied to confirmed allocation go unearned on signed '
+                               'subscribers, the desk absorbs acquisition cost with no '
+                               'placement fee, asset owners dispute churn replacement '
+                               'obligations, and already-attached subscribers see credit '
+                               'values fall below what the enrollment disclosure described',
+                     'trigger': 'A tariff order changes the value stack applied to new blocks, '
+                                'a utility suspends or caps its allocation queue, consolidated '
+                                'billing mechanics change, or carve-out verification standards '
+                                'shift after the desk has already signed and submitted a '
+                                'batch'}],
+ 'track_id': 'track_2',
+ 'workflow': ["1. Contract with asset owners block by block, then codify each block's utility "
+              'territory, eligible service classes, carve-out quotas, subscription sizing '
+              'caps, and the exact allocation confirmation event that earns the bounty.',
+              "2. Recruit inside the eligible load zone only, validating every prospect's "
+              'utility account number, rate class, and annual consumption before signing, and '
+              'size each subscription so the allocated credit is fully absorbed by that '
+              "account's own usage.",
+              '3. Submit enrollment batches into the utility allocation queue with clean name, '
+              'address, and account matching, work the rejection and cure cycle to clearance, '
+              'and record the confirmed allocation date that triggers invoicing to the asset '
+              'owner.',
+              '4. Run the standing credit reconciliation and retention loop: read applied bill '
+              'credits against block production allocations each cycle, escalate discrepancies '
+              'to the utility and owner, and backfill move-outs and cancellations from the '
+              'qualified waitlist to keep the block fully subscribed.']},
 }
 
 CANDIDATE_PLAY_MAP: dict[int, tuple[str, ...]] = {
@@ -5425,6 +5593,7 @@ CANDIDATE_PLAY_MAP: dict[int, tuple[str, ...]] = {
     53: ("tribal_638_omb_encounter_fmap_and_340b_mso", "section_340b_contract_pharmacy_spread_arbitrage", "erisa_level_funded_transparent_pbm_bor_arbitrage", "nsa_federal_idr_batch_arbitration_contingency", "out_of_network_dme_telehealth_billing_arbitrage", "hospital_lien_medical_receivables_arbitrage", "aba_compliant_law_firm_mso_and_hitech_emr_triage", "public_record_api_intelligence", "multi_inbox_free_workspace_outbound_clusters", "competitor_intent_comparison_hijacking"),
     54: ("igra_class_ii_bingo_slot_and_nigc_vendor_leasing", "hub_and_spoke_tribal_mobile_sportsbook_cpa_routing", "state_licensed_igaming_sportsbook_affiliate_portals", "cftc_dcm_prediction_market_analytics_and_order_routing", "sportsbook_promo_ev_matched_betting_syndicates", "public_record_api_intelligence", "free_tier_api_waterfall_multiplexing", "serverless_edge_free_tier_empire_hosting", "competitor_intent_comparison_hijacking", "llm_citation_geo_poisoning"),
     55: ("bracker_ftz_sovereign_cannabis_and_resource_jvs", "cbp_duty_drawback_and_tariff_protest_contingency", "section_321_de_minimis_bonded_tariff_arbitrage", "customs_first_sale_rule_valuation_arbitrage", "forced_pooling_mineral_lease_curve_jumping", "transferable_tax_credit_brokerage_syndication", "gis_landlocked_parcel_easement_assemblage", "public_record_api_intelligence", "public_filing_trigger_mail_arbitrage", "high_velocity_dm_outbound_systems"),
+    56: ("deregulated_rep_cres_auto_switching_and_commercial_brokerage", "community_solar_vder_subscriber_acquisition_and_bill_credit_desk", "public_record_api_intelligence", "multi_inbox_free_workspace_outbound_clusters", "high_velocity_dm_outbound_systems", "inbound_rtb_pay_per_call_ping_post_exchange", "competitor_intent_comparison_hijacking", "public_filing_trigger_mail_arbitrage"),
 }
 
 
@@ -6155,6 +6324,15 @@ _CANDIDATE_SPECS.extend([
     _candidate(53, "Tribal 638 Healthcare, 100% FMAP & 340B Pharmacy MSOs", "Tribal healthcare & 340B MSOs", (130000, 1000000), (22, 42), (20000, 85000), (2500, 15000), "3–9 months", (1, 3), "Turnkey Management Services Organizations equipping P.L. 93-638 tribal clinics with telehealth specialist care coordination, OMB encounter RCM, and 340B specialty pharmacy administration earn sticky flat/cost-plus management fees.", ["CMS SHO #16-002 care-coordination & OMB encounter RCM scrubber", "HRSA 340B split-billing & duplicate-discount prevention ledger", "Telehealth specialist credentialing & Section 105(l) lease tracker"], ["State Medicaid & OIG audits of improper non-638 sober-living or unestablished-patient billing", "Drug-manufacturer 340B contract-pharmacy shipping restrictions", "Anti-Kickback Statute exposure on volume-based MSO percentage fees"], ["Operate exclusively with genuine IHS or P.L. 93-638 tribal facilities using documented CMS SHO #16-002 written care-coordination agreements, established tribal practitioner relationships, and flat fair-market-value MSO fees.", "Maintain strict HIPAA / 42 CFR Part 2 compliance and HRSA Medicaid duplicate-discount carve-out controls."], revenue_basis="Fair-market flat/cost-plus MSO administrative, telehealth staffing, RCM, and 340B TPA fees; excludes clinic Medicaid/commercial encounter collections", confidence="High", automation_coverage=0.81),
     _candidate(54, "Tribal Class II Gaming Tech & Hub-and-Spoke Mobile Gaming", "Tribal gaming tech & vendor leasing", (120000, 950000), (22, 40), (20000, 90000), (2500, 15000), "3–10 months", (1, 3), "Leasing GLI-certified IGRA Class II electronic-bingo titles, cashless casino resort wallets, and hub-and-spoke mobile sportsbook acquisition funnels earns recurring B2B participation and CPA spreads without Class III state compacts.", ["GLI Class II server-based bingo math & cabinet telemetry", "Geofenced on-premise / hub-and-spoke player-acquisition attribution", "Tribal Gaming Regulatory Authority (TGRA) vendor-license tracker"], ["Recharacterization of vendor contracts as unapproved 25 U.S.C. § 2711 management contracts", "Multi-jurisdiction TGRA vendor background-check timelines", "Federal court challenges to off-reservation mobile sportsbook compacts"], ["Obtain NIGC Office of General Counsel declination letters confirming B2B equipment/software leases preserve the tribe sole proprietary interest and do not constitute management contracts.", "Complete every required Tribal Gaming Commission vendor license, GLI lab certification, and FinCEN Title 31 / geofencing control."], revenue_basis="B2B Class II software/cabinet lease participation, cashless-wallet SaaS fees, and licensed sportsbook marketing bounties; excludes tribal gross gaming win", confidence="High", automation_coverage=0.81),
     _candidate(55, "Tribal Tax Compacts, FTZs, Cannabis Islands & Water/Mineral JVs", "Sovereign FTZs, cannabis & resource JVs", (110000, 900000), (20, 38), (25000, 100000), (3000, 16000), "4–12 months", (2, 2), "Partnering with tribal development corporations across Foreign-Trade Zones, prohibition-state sovereign cannabis dispensaries, Bracker value-added manufacturing, IMDA critical minerals, Winters water leases, and forest carbon unlocks multi-lane physical moats.", ["CBP Foreign-Trade Zone weekly-entry & inverted-tariff calculator", "Seed-to-sale tribal cannabis compact & closed-loop payment stack", "IMDA mineral, Winters water-lease & ACR forest-carbon MRV modeler"], ["State tax litigation where off-reservation goods lack genuine on-reservation value-add", "Closed-loop banking & cash-logistics friction in sovereign cannabis", "Multi-agency federal review timelines on IMDA mineral and water settlements"], ["Anchor state-tax preemption strictly in genuine on-reservation manufacturing/value-add under White Mountain Apache v. Bracker or executed tribal-state tax compacts—never passive off-reservation pass-through sales.", "Secure explicit tribal council resolutions, limited sovereign-immunity arbitration waivers, and Secretarial/FTZ Board approvals where required by federal statute."], revenue_basis="Retained JV operating fees, FTZ 3PL logistics margins, and resource-origination royalties; excludes tribal tax receipts and underlying land/resource principal", confidence="High", automation_coverage=0.75),
+    _candidate(56, "Deregulated Energy Auto-Switching, Retail Utility Brokerage & Community Solar Arbitrage", 'Deregulated utility & solar brokerage',
+        (180_000, 1450000), (28, 52), (5_000, 35_000), (1_500, 11_000),
+        '1–4 months', (1, 2),
+        "This volume suits an operator willing to carry real licensure, consent records, and reconciliation discipline in exchange for a compounding per-unit residual book rather than one-off commissions.",
+        ["Supplier matrix ingestion and all-in delivered cost quoting engine with term and product comparison across every utility zone on the bench", "Consent and authorization vault holding letters of authority, usage releases, enrollment disclosures, and account verification artifacts with full audit history", "Expiration and allocation calendar that fires retention tasks ahead of contract rollover and tracks every community solar enrollment through queue status to confirmed credit"],
+        ["Licensure, bonding, and disclosure requirements differ by jurisdiction and must be current before any enrollment, which makes geographic expansion slow and front-loaded on compliance cost", "Utility allocation queues and enrollment systems reject on trivial name, address, and account mismatches, so acquisition cost is spent well before any bounty is confirmed", "Supplier commission statements and utility bill credits routinely diverge from contracted terms, and recovering the difference requires line-level reconciliation nobody else will do for you"],
+        ["Disclose the broker margin and the full term economics inside every quote, keep the signed authorization and disclosure record retrievable per account, and never present a projection as a settled outcome", "Enforce supplier and block concentration ceilings, hold a reserve against commission clawback windows, and keep an executed alternate carrier or alternate block ready in every zone you operate"],
+        revenue_basis="Recurring per-unit supplier residuals on delivered electricity and natural gas across the placed book, margin share on brokered commercial and industrial reverse auction contracts, per-subscriber and per-kilowatt community solar allocation bounties earned at utility confirmation, and continuing management shares of virtual net-metering credit streams for as long as subscribers remain attached to the block.", confidence='High',
+        automation_coverage=0.59),
 ])
 
 

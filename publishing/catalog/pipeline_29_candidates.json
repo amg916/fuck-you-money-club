@@ -2,7 +2,7 @@
   "parent_brand": "THE FUCK YOU MONEY CLUB",
   "book_series": "THE BIG MONEY PLAYBOOKS",
   "rating_system": "Money-to-Manpower Score",
-  "candidate_count": 55,
+  "candidate_count": 56,
   "flagship_volume_id": "vol-001-heir-hunting",
   "published_volume_ids": [
     "vol-001-heir-hunting",
@@ -59,7 +59,8 @@
     "vol-052-tribal-trust-land-ai-datacenters-and-energy",
     "vol-053-tribal-638-healthcare-340b-and-fmap",
     "vol-054-igra-class-ii-slots-and-hub-spoke-gaming",
-    "vol-055-tribal-compacts-ftz-cannabis-and-resources"
+    "vol-055-tribal-compacts-ftz-cannabis-and-resources",
+    "vol-056-deregulated-energy-switching-and-utility-brokerage"
   ],
   "editorial_tracks": {
     "track_1": {
@@ -4244,6 +4245,68 @@
         "2. Charter the joint-venture entity and negotiate the governance package: ownership and distribution waterfall, board composition, reserved matters for the development corporation, management scope and fees, employment preference commitments, and exit and buyout mechanics.",
         "3. Build the regulatory and operating foundation for the selected line, standing up cannabis seed-to-sale tracking and testing under tribal code, zone activation and inventory control with customs authorities, mineral permitting and reclamation bonding, or water leasing and carbon project verification protocols.",
         "4. Operate the venture to the agreed scope with transparent books, quarterly board reporting, tribal workforce training and succession milestones, independent audit and project verification, and a staged handover of operating roles to tribal employees on the schedule written into the agreement."
+      ]
+    },
+    "deregulated_rep_cres_auto_switching_and_commercial_brokerage": {
+      "id": "deregulated_rep_cres_auto_switching_and_commercial_brokerage",
+      "inputs": [
+        "State-level broker, aggregator, or consultant licensure plus signed agency and residual addenda with a bench of retail electric and gas suppliers covering every utility zone on the target map",
+        "Customer authorization artifacts and usage data pipeline, including letters of authority, historical interval or billing extracts, capacity tags, and account and meter identifiers held in an auditable consent record",
+        "Daily supplier pricing matrix ingestion, forward curve and capacity cost context, and a quoting engine that ranks offers by all-in delivered cost across term lengths and product structures"
+      ],
+      "mechanism": "The operator holds broker or aggregator licensure in each deregulated utility territory it serves, then signs upstream agency agreements with a bench of retail electric and natural gas suppliers that pay either a per-therm and per-kilowatt-hour residual on every unit delivered or an upfront margin share on contracted volume. Residential and small commercial accounts enter through a concierge enrollment funnel where the household grants limited authorization for the desk to pull historical interval or billing usage, compare it against live supplier matrix pricing, and move the account to a better fixed or indexed product whenever the incumbent term expires or a holdover variable rate takes effect. Larger commercial and industrial load is handled as a brokered reverse auction: the desk compiles a clean usage and capacity tag package, releases it to the supplier bench on a single pricing day, and places the winning offer with the margin layered transparently into the quoted energy rate. Because the agency agreements pay for the life of each delivered unit rather than only at signing, the desk compounds a residual book that grows with both new enrollments and the renewal retention of accounts it already placed, while the auto-switching layer protects that book from silent reversion to utility default service.",
+      "metrics": [
+        "Residual earned per megawatt hour and per dekatherm delivered, tracked separately by supplier, utility zone, and product structure so the desk sees which bench partners actually pay as contracted",
+        "Book retention through contract expiration, measured as the share of expiring accounts re-shopped and re-signed before any holdover or variable rate touches a bill, with mean days of early warning per expiration",
+        "Delivered-cost delta captured for the customer against utility price to compare over the full term, paired with enrollment-to-flow-start conversion and the count of rejected or dropped enrollments per supplier"
+      ],
+      "name": "Licensed Retail Supplier Residual Desk For Auto-Switching Households And Commercial Load Portfolios",
+      "platform_risks": [
+        {
+          "detection_metric": "Supplier concentration share of total delivered volume, clawback and reversal dollars as a fraction of gross residual per statement cycle, and a matrix competitiveness index showing how often each supplier wins against utility price to compare",
+          "failure_mode": "Supplier residual clawback and bench concentration collapse, where one carrier holding the majority of the book reprices, exits a utility zone, or reverses paid commissions on accounts that churned inside the chargeback window",
+          "fallback": "Hold a minimum of three licensed and countersigned suppliers live in every utility zone with concentration ceilings enforced at placement, reserve part of each upfront payment against the clawback window, and keep pre-built re-shop packages so any suspended book can be moved to an alternate carrier inside one pricing cycle",
+          "impact": "Residual income contracts sharply in the affected zone, previously booked commission is reversed against future statements, and placed customers revert to utility default service without a comparable replacement offer on the shelf",
+          "trigger": "A single supplier carries most of the delivered volume and then raises matrix pricing above utility default, suspends new enrollments in a zone, loses its own license, or invokes clawback language on early terminations and non-payment drops"
+        }
+      ],
+      "track_id": "track_1",
+      "workflow": [
+        "1. Stand up licensure, surety or bonding where the jurisdiction requires it, and countersigned agency agreements with suppliers in each utility zone, then normalize their pricing matrices, residual schedules, and commission clawback terms into one comparable product catalog.",
+        "2. Acquire accounts through concierge channels, capture a durable letter of authority and usage release for each one, pull historical consumption and capacity tags, and build a baseline delivered cost profile against the utility price to compare.",
+        "3. Run the placement motion: matrix shop the residential and small commercial book against the bench, and release packaged commercial and industrial load to a single-day reverse auction, then execute the winning contract with margin disclosed inside the quoted rate.",
+        "4. Operate the residual book as an ongoing retention desk by tracking every contract expiration, flagging holdover and variable reversion before it lands on a bill, re-shopping the account into a new term, and reconciling supplier residual statements against metered volume each cycle."
+      ]
+    },
+    "community_solar_vder_subscriber_acquisition_and_bill_credit_desk": {
+      "id": "community_solar_vder_subscriber_acquisition_and_bill_credit_desk",
+      "inputs": [
+        "Executed subscriber organization or acquisition agreements with community solar asset owners, specifying bounty and capacity placement economics, allocation confirmation triggers, and churn replacement obligations per block",
+        "Program and tariff rulebook per utility and state, covering eligible service classes, low and moderate income carve-out requirements, consolidated versus dual billing mechanics, subscription sizing caps, and the credit valuation stack applied to each block",
+        "Verified subscriber pipeline tooling, including utility account and rate class validation, annual consumption lookup, consent and disclosure capture, and a waitlist of qualified ratepayers in each eligible load zone"
+      ],
+      "mechanism": "Community solar developers and portfolio owners need full subscription on every project block before a utility will begin allocating virtual net-metering or value-of-distributed-energy-resources credits, and an unsubscribed block bleeds unallocated credit value every billing cycle. The acquisition desk sells that subscription fill as a service, earning a per-subscriber bounty or a per-kilowatt-of-capacity placement fee at the moment the utility confirms allocation, and in many programs a continuing management share of the credit stream for as long as the subscriber stays attached to the block. Acquisition runs on utility-matched targeting: the desk recruits ratepayers in the exact load zone and service class the project can legally serve, verifies the utility account and rate class against program rules, sizes the subscription to the household or small commercial annual consumption so credits are consumed rather than stranded, and shepherds the enrollment through utility allocation queues that frequently reject on name mismatches or incomplete account data. Post-allocation, the desk operates a credit reconciliation function that reads each subscriber bill, confirms the applied credit against the block production allocation, resolves discrepancies with the utility and the asset owner, and replaces churned subscribers from a standing waitlist so the block never drops below full subscription.",
+      "metrics": [
+        "Allocation clearance rate and cycle time, measured as confirmed utility allocations divided by submitted enrollments and the mean billing cycles from signature to first applied bill credit, broken out by utility and rejection reason",
+        "Net subscribed capacity held per block, tracking churn in kilowatts against waitlist backfill speed, plus carve-out quota compliance for low and moderate income subscriber requirements",
+        "Credit absorption quality per subscriber, comparing allocated credit value against the account's own consumed value to surface oversized subscriptions, alongside bounty earned per confirmed kilowatt placed and reconciliation discrepancy dollars recovered"
+      ],
+      "name": "Community Solar Subscriber Acquisition And Virtual Net-Metering Bill Credit Allocation Desk",
+      "platform_risks": [
+        {
+          "detection_metric": "Pipeline aging by allocation queue status with a stranded-signature count, tariff and docket change watch log per jurisdiction, and realized credit value per block measured against the value assumed at enrollment",
+          "failure_mode": "Program rule and credit valuation reset, where a utility or commission revises the compensation stack, closes an enrollment window, or tightens allocation and carve-out rules mid-pipeline, stranding signed subscribers who never reach confirmed allocation",
+          "fallback": "Keep signed-but-unallocated pipeline inside a hard ceiling per block, diversify blocks across at least three utilities and two states so no single order halts the desk, write change-of-law and queue-suspension language into owner agreements covering acquisition cost recovery, and maintain transition disclosures plus an opt-out path that moves affected subscribers to an alternate block or releases them cleanly",
+          "impact": "Bounties tied to confirmed allocation go unearned on signed subscribers, the desk absorbs acquisition cost with no placement fee, asset owners dispute churn replacement obligations, and already-attached subscribers see credit values fall below what the enrollment disclosure described",
+          "trigger": "A tariff order changes the value stack applied to new blocks, a utility suspends or caps its allocation queue, consolidated billing mechanics change, or carve-out verification standards shift after the desk has already signed and submitted a batch"
+        }
+      ],
+      "track_id": "track_2",
+      "workflow": [
+        "1. Contract with asset owners block by block, then codify each block's utility territory, eligible service classes, carve-out quotas, subscription sizing caps, and the exact allocation confirmation event that earns the bounty.",
+        "2. Recruit inside the eligible load zone only, validating every prospect's utility account number, rate class, and annual consumption before signing, and size each subscription so the allocated credit is fully absorbed by that account's own usage.",
+        "3. Submit enrollment batches into the utility allocation queue with clean name, address, and account matching, work the rejection and cure cycle to clearance, and record the confirmed allocation date that triggers invoicing to the asset owner.",
+        "4. Run the standing credit reconciliation and retention loop: read applied bill credits against block production allocations each cycle, escalate discrepancies to the utility and owner, and backfill move-outs and cancellations from the qualified waitlist to keep the block fully subscribed."
       ]
     }
   },
@@ -12954,6 +13017,453 @@
       "min_expert_youtube_links_per_chapter": 12
     },
     {
+      "candidate_number": 56,
+      "slug": "deregulated-energy-auto-switching,-retail-utility-brokerage-&-community-solar-arbitrage",
+      "title": "Deregulated Energy Auto-Switching, Retail Utility Brokerage & Community Solar Arbitrage",
+      "category": "Deregulated utility & solar brokerage",
+      "production_stage": "approved_master",
+      "scores": {
+        "revenue_potential": 25,
+        "profit_margin_potential": 24,
+        "team_efficiency": 20,
+        "startup_accessibility": 14,
+        "automation_potential": 10
+      },
+      "dimension_max": {
+        "revenue_potential": 25,
+        "profit_margin_potential": 25,
+        "team_efficiency": 20,
+        "startup_accessibility": 15,
+        "automation_potential": 15
+      },
+      "total_score": 93,
+      "tier_label": "Elite Small-Team Cash Machine",
+      "evidence_confidence": "High",
+      "uncertainty_band": "±3 pts",
+      "uncertainty_bounds": {
+        "low": 90,
+        "high": 96
+      },
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
+      "score_rationale": {
+        "revenue_potential": "Revenue Potential: 25/25. Retained fee band $180,000–$1,450,000 USD/yr (gross $180,000–$1,450,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 28–52% (28–52% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 20/20. Pod headcount 3 (1 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 14/15. Startup capital $5,000–$35,000 USD with 1–4 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 10/15. Modeled workflow automation coverage 59%."
+      },
+      "economics": {
+        "gross_revenue_range": "$180,000–$1,450,000 USD annually",
+        "retained_revenue_range": "$180,000–$1,450,000 USD annually",
+        "retained_share": 1.0,
+        "net_profit_margin_range": "28–52%",
+        "retained_profit_margin_range": "28–52%",
+        "owner_net_profit_potential": "$50,400–$754,000 USD annually, before personal taxes and reinvestment",
+        "startup_capital_range": "$5,000–$35,000 USD",
+        "monthly_opex_range": "$1,500–$11,000 USD",
+        "time_to_first_deal": "1–4 months",
+        "automation_coverage": 0.59,
+        "typical_team_size": {
+          "full_time_including_owner": 1,
+          "contractors": 2,
+          "total_people": 3
+        },
+        "includes_contractors_note": "Headcount includes the working owner and recurring contractors as people, not FTE equivalents. Contractors may be part-time. Scaled scenario adds one employee and one contractor; external vendor workforces are not counted as internal team members.",
+        "revenue_basis": "Recurring per-unit supplier residuals on delivered electricity and natural gas across the placed book, margin share on brokered commercial and industrial reverse auction contracts, per-subscriber and per-kilowatt community solar allocation bounties earned at utility confirmation, and continuing management shares of virtual net-metering credit streams for as long as subscribers remain attached to the block.",
+        "cost_basis": "Annual net margins include operating expenses and non-owner labor; monthly opex is fixed/semi-fixed overhead only. No owner salary is deducted. Capital needs may grow beyond startup range.",
+        "estimate_status": "Illustrative assumptions; not verified earnings data"
+      },
+      "scenarios": {
+        "conservative": {
+          "annual_gross_revenue_usd": 180000,
+          "annual_retained_revenue_usd": 180000,
+          "net_profit_margin_pct": 28,
+          "retained_profit_margin_pct": 28.0,
+          "annual_owner_net_profit_usd": 50400,
+          "full_time_including_owner": 1,
+          "contractors": 2,
+          "total_people": 3,
+          "assumption": "Illustrative established-operation run rate, not first-year earnings. Margin includes operating costs and non-owner labor; owner labor is not separately compensated. Scale requires additional demand, working capital and delivery capacity."
+        },
+        "base_case": {
+          "annual_gross_revenue_usd": 815000.0,
+          "annual_retained_revenue_usd": 815000,
+          "net_profit_margin_pct": 40.0,
+          "retained_profit_margin_pct": 40.0,
+          "annual_owner_net_profit_usd": 326000,
+          "full_time_including_owner": 1,
+          "contractors": 2,
+          "total_people": 3,
+          "assumption": "Illustrative established-operation run rate, not first-year earnings. Margin includes operating costs and non-owner labor; owner labor is not separately compensated. Scale requires additional demand, working capital and delivery capacity."
+        },
+        "scaled_small_team": {
+          "annual_gross_revenue_usd": 1450000,
+          "annual_retained_revenue_usd": 1450000,
+          "net_profit_margin_pct": 52,
+          "retained_profit_margin_pct": 52.0,
+          "annual_owner_net_profit_usd": 754000,
+          "full_time_including_owner": 2,
+          "contractors": 3,
+          "total_people": 5,
+          "assumption": "Illustrative established-operation run rate, not first-year earnings. Margin includes operating costs and non-owner labor; owner labor is not separately compensated. Scale requires additional demand, working capital and delivery capacity."
+        }
+      },
+      "automation_levers": [
+        "Supplier matrix ingestion and all-in delivered cost quoting engine with term and product comparison across every utility zone on the bench",
+        "Consent and authorization vault holding letters of authority, usage releases, enrollment disclosures, and account verification artifacts with full audit history",
+        "Expiration and allocation calendar that fires retention tasks ahead of contract rollover and tracks every community solar enrollment through queue status to confirmed credit"
+      ],
+      "key_risks": [
+        "Licensure, bonding, and disclosure requirements differ by jurisdiction and must be current before any enrollment, which makes geographic expansion slow and front-loaded on compliance cost",
+        "Utility allocation queues and enrollment systems reject on trivial name, address, and account mismatches, so acquisition cost is spent well before any bounty is confirmed",
+        "Supplier commission statements and utility bill credits routinely diverge from contracted terms, and recovering the difference requires line-level reconciliation nobody else will do for you"
+      ],
+      "regulatory_notes": [
+        "Disclose the broker margin and the full term economics inside every quote, keep the signed authorization and disclosure record retrievable per account, and never present a projection as a settled outcome",
+        "Enforce supplier and block concentration ceilings, hold a reserve against commission clawback windows, and keep an executed alternate carrier or alternate block ready in every zone you operate"
+      ],
+      "track_ids": [
+        "track_1",
+        "track_2"
+      ],
+      "track_labels": [
+        "Asymmetric & Data-Arbitrage Plays",
+        "Grey-Zone Growth & Traffic Arbitrage"
+      ],
+      "plays": [
+        {
+          "id": "deregulated_rep_cres_auto_switching_and_commercial_brokerage",
+          "inputs": [
+            "State-level broker, aggregator, or consultant licensure plus signed agency and residual addenda with a bench of retail electric and gas suppliers covering every utility zone on the target map",
+            "Customer authorization artifacts and usage data pipeline, including letters of authority, historical interval or billing extracts, capacity tags, and account and meter identifiers held in an auditable consent record",
+            "Daily supplier pricing matrix ingestion, forward curve and capacity cost context, and a quoting engine that ranks offers by all-in delivered cost across term lengths and product structures"
+          ],
+          "mechanism": "The operator holds broker or aggregator licensure in each deregulated utility territory it serves, then signs upstream agency agreements with a bench of retail electric and natural gas suppliers that pay either a per-therm and per-kilowatt-hour residual on every unit delivered or an upfront margin share on contracted volume. Residential and small commercial accounts enter through a concierge enrollment funnel where the household grants limited authorization for the desk to pull historical interval or billing usage, compare it against live supplier matrix pricing, and move the account to a better fixed or indexed product whenever the incumbent term expires or a holdover variable rate takes effect. Larger commercial and industrial load is handled as a brokered reverse auction: the desk compiles a clean usage and capacity tag package, releases it to the supplier bench on a single pricing day, and places the winning offer with the margin layered transparently into the quoted energy rate. Because the agency agreements pay for the life of each delivered unit rather than only at signing, the desk compounds a residual book that grows with both new enrollments and the renewal retention of accounts it already placed, while the auto-switching layer protects that book from silent reversion to utility default service.",
+          "metrics": [
+            "Residual earned per megawatt hour and per dekatherm delivered, tracked separately by supplier, utility zone, and product structure so the desk sees which bench partners actually pay as contracted",
+            "Book retention through contract expiration, measured as the share of expiring accounts re-shopped and re-signed before any holdover or variable rate touches a bill, with mean days of early warning per expiration",
+            "Delivered-cost delta captured for the customer against utility price to compare over the full term, paired with enrollment-to-flow-start conversion and the count of rejected or dropped enrollments per supplier"
+          ],
+          "name": "Licensed Retail Supplier Residual Desk For Auto-Switching Households And Commercial Load Portfolios",
+          "platform_risks": [
+            {
+              "detection_metric": "Supplier concentration share of total delivered volume, clawback and reversal dollars as a fraction of gross residual per statement cycle, and a matrix competitiveness index showing how often each supplier wins against utility price to compare",
+              "failure_mode": "Supplier residual clawback and bench concentration collapse, where one carrier holding the majority of the book reprices, exits a utility zone, or reverses paid commissions on accounts that churned inside the chargeback window",
+              "fallback": "Hold a minimum of three licensed and countersigned suppliers live in every utility zone with concentration ceilings enforced at placement, reserve part of each upfront payment against the clawback window, and keep pre-built re-shop packages so any suspended book can be moved to an alternate carrier inside one pricing cycle",
+              "impact": "Residual income contracts sharply in the affected zone, previously booked commission is reversed against future statements, and placed customers revert to utility default service without a comparable replacement offer on the shelf",
+              "trigger": "A single supplier carries most of the delivered volume and then raises matrix pricing above utility default, suspends new enrollments in a zone, loses its own license, or invokes clawback language on early terminations and non-payment drops"
+            }
+          ],
+          "track_id": "track_1",
+          "workflow": [
+            "1. Stand up licensure, surety or bonding where the jurisdiction requires it, and countersigned agency agreements with suppliers in each utility zone, then normalize their pricing matrices, residual schedules, and commission clawback terms into one comparable product catalog.",
+            "2. Acquire accounts through concierge channels, capture a durable letter of authority and usage release for each one, pull historical consumption and capacity tags, and build a baseline delivered cost profile against the utility price to compare.",
+            "3. Run the placement motion: matrix shop the residential and small commercial book against the bench, and release packaged commercial and industrial load to a single-day reverse auction, then execute the winning contract with margin disclosed inside the quoted rate.",
+            "4. Operate the residual book as an ongoing retention desk by tracking every contract expiration, flagging holdover and variable reversion before it lands on a bill, re-shopping the account into a new term, and reconciling supplier residual statements against metered volume each cycle."
+          ]
+        },
+        {
+          "id": "community_solar_vder_subscriber_acquisition_and_bill_credit_desk",
+          "inputs": [
+            "Executed subscriber organization or acquisition agreements with community solar asset owners, specifying bounty and capacity placement economics, allocation confirmation triggers, and churn replacement obligations per block",
+            "Program and tariff rulebook per utility and state, covering eligible service classes, low and moderate income carve-out requirements, consolidated versus dual billing mechanics, subscription sizing caps, and the credit valuation stack applied to each block",
+            "Verified subscriber pipeline tooling, including utility account and rate class validation, annual consumption lookup, consent and disclosure capture, and a waitlist of qualified ratepayers in each eligible load zone"
+          ],
+          "mechanism": "Community solar developers and portfolio owners need full subscription on every project block before a utility will begin allocating virtual net-metering or value-of-distributed-energy-resources credits, and an unsubscribed block bleeds unallocated credit value every billing cycle. The acquisition desk sells that subscription fill as a service, earning a per-subscriber bounty or a per-kilowatt-of-capacity placement fee at the moment the utility confirms allocation, and in many programs a continuing management share of the credit stream for as long as the subscriber stays attached to the block. Acquisition runs on utility-matched targeting: the desk recruits ratepayers in the exact load zone and service class the project can legally serve, verifies the utility account and rate class against program rules, sizes the subscription to the household or small commercial annual consumption so credits are consumed rather than stranded, and shepherds the enrollment through utility allocation queues that frequently reject on name mismatches or incomplete account data. Post-allocation, the desk operates a credit reconciliation function that reads each subscriber bill, confirms the applied credit against the block production allocation, resolves discrepancies with the utility and the asset owner, and replaces churned subscribers from a standing waitlist so the block never drops below full subscription.",
+          "metrics": [
+            "Allocation clearance rate and cycle time, measured as confirmed utility allocations divided by submitted enrollments and the mean billing cycles from signature to first applied bill credit, broken out by utility and rejection reason",
+            "Net subscribed capacity held per block, tracking churn in kilowatts against waitlist backfill speed, plus carve-out quota compliance for low and moderate income subscriber requirements",
+            "Credit absorption quality per subscriber, comparing allocated credit value against the account's own consumed value to surface oversized subscriptions, alongside bounty earned per confirmed kilowatt placed and reconciliation discrepancy dollars recovered"
+          ],
+          "name": "Community Solar Subscriber Acquisition And Virtual Net-Metering Bill Credit Allocation Desk",
+          "platform_risks": [
+            {
+              "detection_metric": "Pipeline aging by allocation queue status with a stranded-signature count, tariff and docket change watch log per jurisdiction, and realized credit value per block measured against the value assumed at enrollment",
+              "failure_mode": "Program rule and credit valuation reset, where a utility or commission revises the compensation stack, closes an enrollment window, or tightens allocation and carve-out rules mid-pipeline, stranding signed subscribers who never reach confirmed allocation",
+              "fallback": "Keep signed-but-unallocated pipeline inside a hard ceiling per block, diversify blocks across at least three utilities and two states so no single order halts the desk, write change-of-law and queue-suspension language into owner agreements covering acquisition cost recovery, and maintain transition disclosures plus an opt-out path that moves affected subscribers to an alternate block or releases them cleanly",
+              "impact": "Bounties tied to confirmed allocation go unearned on signed subscribers, the desk absorbs acquisition cost with no placement fee, asset owners dispute churn replacement obligations, and already-attached subscribers see credit values fall below what the enrollment disclosure described",
+              "trigger": "A tariff order changes the value stack applied to new blocks, a utility suspends or caps its allocation queue, consolidated billing mechanics change, or carve-out verification standards shift after the desk has already signed and submitted a batch"
+            }
+          ],
+          "track_id": "track_2",
+          "workflow": [
+            "1. Contract with asset owners block by block, then codify each block's utility territory, eligible service classes, carve-out quotas, subscription sizing caps, and the exact allocation confirmation event that earns the bounty.",
+            "2. Recruit inside the eligible load zone only, validating every prospect's utility account number, rate class, and annual consumption before signing, and size each subscription so the allocated credit is fully absorbed by that account's own usage.",
+            "3. Submit enrollment batches into the utility allocation queue with clean name, address, and account matching, work the rejection and cure cycle to clearance, and record the confirmed allocation date that triggers invoicing to the asset owner.",
+            "4. Run the standing credit reconciliation and retention loop: read applied bill credits against block production allocations each cycle, escalate discrepancies to the utility and owner, and backfill move-outs and cancellations from the qualified waitlist to keep the block fully subscribed."
+          ]
+        },
+        {
+          "id": "public_record_api_intelligence",
+          "track_id": "track_1",
+          "name": "Public-Record & API Intelligence",
+          "mechanism": "Ingest fragmented county dockets, probate registries, unclaimed property ledgers, and public APIs to surface uncontested claims or high-intent B2B triggers before manual competitors.",
+          "inputs": [
+            "Court & probate dockets",
+            "State controller ledgers",
+            "Public licensing & entity APIs"
+          ],
+          "workflow": [
+            "Poll and normalize county/state record releases on an automated cadence",
+            "Cross-match entity/kinship/lien records and filter by minimum net fee threshold",
+            "Route verified dossiers into compliant outreach and claim execution"
+          ],
+          "metrics": [
+            "Cost per verified lead",
+            "Docket-to-contact latency (hours)",
+            "Net recovery / conversion rate"
+          ],
+          "platform_risks": [
+            {
+              "failure_mode": "Portal rate-limiting or CAPTCHA gating",
+              "trigger": "High-frequency automated polling against county or agency web portals",
+              "impact": "Delayed lead ingestion or temporary IP block on target registry",
+              "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
+              "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues"
+            }
+          ]
+        },
+        {
+          "id": "multi_inbox_free_workspace_outbound_clusters",
+          "track_id": "track_2",
+          "name": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure",
+          "mechanism": "Provisioning hundreds of isolated secondary domains across subsidized Microsoft 365 developer/partner tenants, Cloudflare Email Routing, and low-cost SMTP relays—sending strictly 15–25 plain-text emails per inbox per day across 300+ free/subsidized mailboxes to deliver 150,000+ monthly B2B cold emails into primary inboxes without paying retail per-seat workspace pricing.",
+          "inputs": [
+            "Lookalike secondary domain portfolio with automated SPF, DKIM (2048-bit), DMARC (`p=quarantine`/`reject`), and custom tracking-free MX records",
+            "Subsidized M365 partner/developer tenants, Cloudflare Email Routing catch-alls, and distributed SMTP sending nodes",
+            "Automated peer-to-peer warmup network and master unibox reply-routing webhook"
+          ],
+          "workflow": [
+            "Provision 100–300 secondary sending domains and bind 2–3 mailboxes per domain via automated DNS and tenant scripts",
+            "Warm every mailbox across multi-stage ramp schedules with realistic thread-depth conversations before introducing live outbound prospects",
+            "Cap daily outbound volume at <=20 zero-link, zero-tracking-pixel plain-text messages per mailbox per day to stay completely beneath ESP volume heuristics",
+            "Aggregate all prospect replies into a single unified AI-triaged inbox that books qualified B2B sales calls on pay-per-show or retainer terms"
+          ],
+          "metrics": [
+            "Primary-inbox placement rate across Gmail and Microsoft 365 seed tests",
+            "All-in monthly infrastructure cost per 10,000 delivered plain-text emails",
+            "Positive reply rate and booked meetings per 1,000 prospects contacted"
+          ],
+          "platform_risks": [
+            {
+              "failure_mode": "Tenant-wide outbound throttling or domain-footprint blacklisting (Spamhaus DBL)",
+              "trigger": "Placing too many domains inside a single tenant, embedding tracking pixels, or exceeding 30 sends/day per mailbox",
+              "impact": "Tenant suspension or domain-level spam-folder routing",
+              "detection_metric": "Daily seed-list inbox placement and bounce rate",
+              "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
+            }
+          ]
+        },
+        {
+          "id": "high_velocity_dm_outbound_systems",
+          "track_id": "track_2",
+          "name": "High-Velocity DM Outbound & Trigger Funnels",
+          "mechanism": "Replace blind cold mass-DM blasts (which die to PeerFloodError and silent Message Request graveyards) with high-velocity comment-to-DM triggers, hand-raiser reaction hooks, and multi-inbox warm signal routing.",
+          "inputs": [
+            "Short-form / community trigger posts ('Comment KEYWORD')",
+            "Signal-verified prospect handles",
+            "Automated DM qualification & booking bridge"
+          ],
+          "workflow": [
+            "Publish high-curiosity teardown or resource posts where prospects comment a trigger keyword or react to unlock a playbook or calculator",
+            "Deliver instant automated DM replies to warm hand-raisers (bypassing cold-DM filters because the user initiated interaction) or send contextual 1-to-1 DMs referencing an active public request",
+            "Qualify budget and timeline inside a 3-message DM micro-funnel and transition immediately to a booked call, checkout link, or owned SMS/email list"
+          ],
+          "metrics": [
+            "Trigger-comment to DM delivery rate",
+            "DM reply-to-qualified-conversation rate",
+            "Revenue per 100 DM threads"
+          ],
+          "platform_risks": [
+            {
+              "failure_mode": "PeerFloodError, shadow-filtering into 'Hidden Requests', or link-domain blacklisting",
+              "trigger": "Sending identical unsolicited cold DMs with raw external URLs across freshly registered or SIM-farmed accounts",
+              "impact": "Near-zero inbox placement, outbound DM block, or permanent account suspension",
+              "detection_metric": "Low seen-to-reply ratio and outbound PeerFloodError / action-block frequency",
+              "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
+            }
+          ]
+        },
+        {
+          "id": "inbound_rtb_pay_per_call_ping_post_exchange",
+          "inputs": [
+            "Authorized inbound traffic sources, accurate ads and landing pages, versioned recipient-specific disclosures, TrustedForm or Jornaya evidence where applicable, suppression records and permitted recording notices.",
+            "Ringba or Retreaver configuration, documented buyer ping-post endpoints, buyer authorization or licensing checks, vertical-specific eligibility rules, capacities and payout terms including any minimum call-duration billing threshold.",
+            "Traffic cost data, call-detail records, transfer and consent events, buyer acceptance receipts, duplicate identifiers, dispute reason codes and restricted-access retention settings."
+          ],
+          "mechanism": "Use Ringba or Retreaver-supported routing and buyer integrations to auction qualified inbound calls through sub-second ping-post trees, earning the spread between accepted buyer payouts and traffic acquisition costs. Operate separate programs for ACA/Medicare, auto/home insurance, mass-tort legal intake and emergency home services, with recipient-specific consent where required, sector-specific transfer restrictions and privacy-minimized bid payloads. TrustedForm or Jornaya records can support evidence of the actual named-recipient disclosure but do not independently establish valid consent; negotiated call-duration triggers qualify payment only alongside genuine caller intent, buyer acceptance and applicable contract terms.",
+          "metrics": [
+            "Net contribution per qualified call: collected buyer revenue minus acquisition, telephony, routing, verification and refund costs.",
+            "Routing quality: p95 auction latency, accepted-connection rate, abandonment rate and buyer capacity rejection rate by vertical.",
+            "Evidence and dispute quality: percentage of transfers with required recipient-specific permission records, duplicate rate, complaint rate and payout reversal rate."
+          ],
+          "name": "Consent-Verified Inbound RTB Pay-Per-Call Exchange Operator",
+          "platform_risks": [
+            {
+              "detection_metric": "Consent-recipient mismatch count, complaint and reversal rates by source, and anomalous clustering of call endings immediately after the billing threshold.",
+              "failure_mode": "A buyer or routing platform rejects calls or suspends the program because consent, marketing representations or traffic quality fails applicable requirements.",
+              "fallback": "Stop affected sources and transfers, preserve evidence securely, refund invalid billings and resume only with corrected disclosures, permitted compensation structures and verified buyer acceptance.",
+              "impact": "Payout reversals, account suspension, consumer complaints and potential regulatory or contractual exposure.",
+              "trigger": "Recipient mismatches, misleading ACA/Medicare advertising, restricted legal-referral fee structures, excessive duplicates or calls padded to cross a duration threshold."
+            }
+          ],
+          "track_id": "track_1",
+          "workflow": [
+            "1. Approve legitimate traffic sources and buyer contracts, segregate verticals, and establish how each caller receives accurate recipient disclosures without misleading benefit claims or prohibited steering.",
+            "2. Screen intent, geography, duplicates and applicable transfer restrictions; obtain required permission before transmitting personal information and send only permitted minimal qualification metadata in bid requests.",
+            "3. Run the supported sub-second auction with timeouts and capacity checks, identify the selected recipient and obtain any required recipient-specific permission before transfer, then connect the caller without artificially extending duration.",
+            "4. Reconcile buyer acceptance and any minimum call-duration billing condition against call records, resolve disputes, suppress invalid sources and settle only genuine, contract-qualified calls."
+          ]
+        },
+        {
+          "id": "competitor_intent_comparison_hijacking",
+          "track_id": "track_2",
+          "name": "Programmatic 'Alternative To / Pricing / Cancel' Intent Hijacking",
+          "mechanism": "Generate programmatic nominative-fair-use comparison matrices, live fee calculators, and migration guides targeting bottom-of-funnel '[Competitor] pricing', '[Competitor] cancel', and '[Competitor] vs [Offer]' queries to intercept high-intent switching buyers.",
+          "inputs": [
+            "Competitor pricing tiers, hidden-fee schedules, & cancellation friction data",
+            "Bottom-of-funnel '[Brand] pricing / alternative / vs' keyword taxonomy",
+            "Interactive side-by-side TCO (Total Cost of Ownership) switching calculator"
+          ],
+          "workflow": [
+            "Ingest verified public pricing, contract lock-in terms, and fee schedules across 100+ incumbent providers in the target vertical",
+            "Publish objective, factual side-by-side comparison matrices and switching calculators under nominative fair use",
+            "Offer a 1-click migration concierge or instant savings quote that routes high-intent switchers into owned SaaS, agency, or high-ticket affiliate offers"
+          ],
+          "metrics": [
+            "Bottom-of-funnel visitor-to-lead conversion rate",
+            "Earnings per click (EPC) on switching-intent queries",
+            "Organic top-3 SERP share across '[Competitor] pricing/alternative' clusters"
+          ],
+          "platform_risks": [
+            {
+              "failure_mode": "UDRP trademark complaint, DMCA notice, or false-advertising cease-and-desist",
+              "trigger": "Impersonating competitor login pages, using trademarked logos deceptively, or publishing fabricated competitor pricing",
+              "impact": "Page takedown demand or affiliate partner account review",
+              "detection_metric": "Quarterly pricing fact-check audit log and legal/compliance inbox alerts",
+              "fallback": "Rely strictly on nominative fair use (text-only brand names, timestamped public pricing citations, and zero logo spoofing)"
+            }
+          ]
+        },
+        {
+          "id": "public_filing_trigger_mail_arbitrage",
+          "track_id": "track_1",
+          "name": "New-LLC & Recorded-Deed Trigger-Mail Arbitrage",
+          "mechanism": "Ingest daily Secretary of State new-LLC filings and County Recorder new-deed/mortgage recordings to trigger programmatic direct mail via API—replacing illegal government-lookalike poster/deed invoices (which violate 39 U.S.C. § 3001 and state deed-solicitation laws) with high-LTV recurring workplace compliance subscriptions, property-tax appeal contingency offers, and exclusive new-mover/B2B lead monetization.",
+          "inputs": [
+            "Daily Secretary of State new-entity (LLC/Corp) bulk feeds",
+            "County Recorder grant/warranty deed & mortgage recording dockets",
+            "Programmatic print-and-mail API (Lob / PostGrid) + QR intake bridge"
+          ],
+          "workflow": [
+            "Pull daily new-LLC formations (filtering for employer/commercial NAICS or multi-member filings) and newly recorded residential deeds with purchase price and loan metadata",
+            "Dispatch transparent, non-governmental trigger mailers shortly after filing with personalized QR codes pre-populating entity or parcel data",
+            "Monetize new LLCs via recurring annual labor-poster/registered-agent compliance memberships and B2B partner referrals; monetize new deeds via contingency property-tax appeal filings or high-ticket homeowner lead sales"
+          ],
+          "metrics": [
+            "Filing-to-mailbox latency (hours)",
+            "QR scan & intake conversion rate per 1,000 mailers",
+            "Annualized LTV / net revenue per mailed piece"
+          ],
+          "platform_risks": [
+            {
+              "failure_mode": "USPS 39 U.S.C. § 3001(h)-(i) mail-stop order, State AG UDAP enforcement, or payment-processor freeze",
+              "trigger": "Styling mailers as fake government penalty notices, invoices, or charging steep markups solely for a nominal-cost public deed copy without statutory disclaimers",
+              "impact": "Civil restitution penalties, merchant account termination, and elevated chargeback rates",
+              "detection_metric": "Refund/elevated chargeback ratio and customer support inquiries mistaking the mailer for a government agency",
+              "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)"
+            }
+          ]
+        }
+      ],
+      "platform_risks": [
+        {
+          "detection_metric": "Supplier concentration share of total delivered volume, clawback and reversal dollars as a fraction of gross residual per statement cycle, and a matrix competitiveness index showing how often each supplier wins against utility price to compare",
+          "failure_mode": "Supplier residual clawback and bench concentration collapse, where one carrier holding the majority of the book reprices, exits a utility zone, or reverses paid commissions on accounts that churned inside the chargeback window",
+          "fallback": "Hold a minimum of three licensed and countersigned suppliers live in every utility zone with concentration ceilings enforced at placement, reserve part of each upfront payment against the clawback window, and keep pre-built re-shop packages so any suspended book can be moved to an alternate carrier inside one pricing cycle",
+          "impact": "Residual income contracts sharply in the affected zone, previously booked commission is reversed against future statements, and placed customers revert to utility default service without a comparable replacement offer on the shelf",
+          "trigger": "A single supplier carries most of the delivered volume and then raises matrix pricing above utility default, suspends new enrollments in a zone, loses its own license, or invokes clawback language on early terminations and non-payment drops",
+          "play_id": "deregulated_rep_cres_auto_switching_and_commercial_brokerage",
+          "play_name": "Licensed Retail Supplier Residual Desk For Auto-Switching Households And Commercial Load Portfolios",
+          "track_id": "track_1"
+        },
+        {
+          "detection_metric": "Pipeline aging by allocation queue status with a stranded-signature count, tariff and docket change watch log per jurisdiction, and realized credit value per block measured against the value assumed at enrollment",
+          "failure_mode": "Program rule and credit valuation reset, where a utility or commission revises the compensation stack, closes an enrollment window, or tightens allocation and carve-out rules mid-pipeline, stranding signed subscribers who never reach confirmed allocation",
+          "fallback": "Keep signed-but-unallocated pipeline inside a hard ceiling per block, diversify blocks across at least three utilities and two states so no single order halts the desk, write change-of-law and queue-suspension language into owner agreements covering acquisition cost recovery, and maintain transition disclosures plus an opt-out path that moves affected subscribers to an alternate block or releases them cleanly",
+          "impact": "Bounties tied to confirmed allocation go unearned on signed subscribers, the desk absorbs acquisition cost with no placement fee, asset owners dispute churn replacement obligations, and already-attached subscribers see credit values fall below what the enrollment disclosure described",
+          "trigger": "A tariff order changes the value stack applied to new blocks, a utility suspends or caps its allocation queue, consolidated billing mechanics change, or carve-out verification standards shift after the desk has already signed and submitted a batch",
+          "play_id": "community_solar_vder_subscriber_acquisition_and_bill_credit_desk",
+          "play_name": "Community Solar Subscriber Acquisition And Virtual Net-Metering Bill Credit Allocation Desk",
+          "track_id": "track_2"
+        },
+        {
+          "failure_mode": "Portal rate-limiting or CAPTCHA gating",
+          "trigger": "High-frequency automated polling against county or agency web portals",
+          "impact": "Delayed lead ingestion or temporary IP block on target registry",
+          "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
+          "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues",
+          "play_id": "public_record_api_intelligence",
+          "play_name": "Public-Record & API Intelligence",
+          "track_id": "track_1"
+        },
+        {
+          "failure_mode": "Tenant-wide outbound throttling or domain-footprint blacklisting (Spamhaus DBL)",
+          "trigger": "Placing too many domains inside a single tenant, embedding tracking pixels, or exceeding 30 sends/day per mailbox",
+          "impact": "Tenant suspension or domain-level spam-folder routing",
+          "detection_metric": "Daily seed-list inbox placement and bounce rate",
+          "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify all leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap",
+          "play_id": "multi_inbox_free_workspace_outbound_clusters",
+          "play_name": "Subsidized / Developer-Tenant Multi-Inbox Cold Outbound Infrastructure",
+          "track_id": "track_2"
+        },
+        {
+          "failure_mode": "PeerFloodError, shadow-filtering into 'Hidden Requests', or link-domain blacklisting",
+          "trigger": "Sending identical unsolicited cold DMs with raw external URLs across freshly registered or SIM-farmed accounts",
+          "impact": "Near-zero inbox placement, outbound DM block, or permanent account suspension",
+          "detection_metric": "Low seen-to-reply ratio and outbound PeerFloodError / action-block frequency",
+          "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies",
+          "play_id": "high_velocity_dm_outbound_systems",
+          "play_name": "High-Velocity DM Outbound & Trigger Funnels",
+          "track_id": "track_2"
+        },
+        {
+          "detection_metric": "Consent-recipient mismatch count, complaint and reversal rates by source, and anomalous clustering of call endings immediately after the billing threshold.",
+          "failure_mode": "A buyer or routing platform rejects calls or suspends the program because consent, marketing representations or traffic quality fails applicable requirements.",
+          "fallback": "Stop affected sources and transfers, preserve evidence securely, refund invalid billings and resume only with corrected disclosures, permitted compensation structures and verified buyer acceptance.",
+          "impact": "Payout reversals, account suspension, consumer complaints and potential regulatory or contractual exposure.",
+          "trigger": "Recipient mismatches, misleading ACA/Medicare advertising, restricted legal-referral fee structures, excessive duplicates or calls padded to cross a duration threshold.",
+          "play_id": "inbound_rtb_pay_per_call_ping_post_exchange",
+          "play_name": "Consent-Verified Inbound RTB Pay-Per-Call Exchange Operator",
+          "track_id": "track_1"
+        },
+        {
+          "failure_mode": "UDRP trademark complaint, DMCA notice, or false-advertising cease-and-desist",
+          "trigger": "Impersonating competitor login pages, using trademarked logos deceptively, or publishing fabricated competitor pricing",
+          "impact": "Page takedown demand or affiliate partner account review",
+          "detection_metric": "Quarterly pricing fact-check audit log and legal/compliance inbox alerts",
+          "fallback": "Rely strictly on nominative fair use (text-only brand names, timestamped public pricing citations, and zero logo spoofing)",
+          "play_id": "competitor_intent_comparison_hijacking",
+          "play_name": "Programmatic 'Alternative To / Pricing / Cancel' Intent Hijacking",
+          "track_id": "track_2"
+        },
+        {
+          "failure_mode": "USPS 39 U.S.C. § 3001(h)-(i) mail-stop order, State AG UDAP enforcement, or payment-processor freeze",
+          "trigger": "Styling mailers as fake government penalty notices, invoices, or charging steep markups solely for a nominal-cost public deed copy without statutory disclaimers",
+          "impact": "Civil restitution penalties, merchant account termination, and elevated chargeback rates",
+          "detection_metric": "Refund/elevated chargeback ratio and customer support inquiries mistaking the mailer for a government agency",
+          "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)",
+          "play_id": "public_filing_trigger_mail_arbitrage",
+          "play_name": "New-LLC & Recorded-Deed Trigger-Mail Arbitrage",
+          "track_id": "track_1"
+        }
+      ],
+      "rank": 14,
+      "min_expert_youtube_links": 150,
+      "target_expert_youtube_links": "150-200+",
+      "min_expert_youtube_links_per_chapter": 12
+    },
+    {
       "candidate_number": 24,
       "slug": "high-ticket-affiliate-marketing",
       "title": "High-Ticket Affiliate Marketing",
@@ -14485,7 +14995,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 14,
+      "rank": 15,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -15056,7 +15566,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 15,
+      "rank": 16,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -15626,7 +16136,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 16,
+      "rank": 17,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -16194,7 +16704,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 17,
+      "rank": 18,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -16803,7 +17313,7 @@
           "track_id": "track_1"
         }
       ],
-      "rank": 18,
+      "rank": 19,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -17411,7 +17921,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 19,
+      "rank": 20,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -18629,7 +19139,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 20,
+      "rank": 21,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -19238,7 +19748,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 21,
+      "rank": 22,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -19726,7 +20236,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 22,
+      "rank": 23,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -20294,7 +20804,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 23,
+      "rank": 24,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -20865,7 +21375,7 @@
           "track_id": "track_1"
         }
       ],
-      "rank": 24,
+      "rank": 25,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -21470,7 +21980,7 @@
           "track_id": "track_1"
         }
       ],
-      "rank": 25,
+      "rank": 26,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -23776,7 +24286,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 26,
+      "rank": 27,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -25079,7 +25589,7 @@
           "track_id": "track_1"
         }
       ],
-      "rank": 27,
+      "rank": 28,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -26410,7 +26920,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 28,
+      "rank": 29,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -27464,7 +27974,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 29,
+      "rank": 30,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -27993,7 +28503,7 @@
           "track_id": "track_1"
         }
       ],
-      "rank": 30,
+      "rank": 31,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -28277,7 +28787,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 31,
+      "rank": 32,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -29253,7 +29763,7 @@
           "track_id": "track_1"
         }
       ],
-      "rank": 32,
+      "rank": 33,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -29784,7 +30294,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 33,
+      "rank": 34,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -30314,7 +30824,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 34,
+      "rank": 35,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -30637,7 +31147,7 @@
           "track_id": "track_1"
         }
       ],
-      "rank": 35,
+      "rank": 36,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -31161,7 +31671,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 36,
+      "rank": 37,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -31486,7 +31996,7 @@
           "track_id": "track_1"
         }
       ],
-      "rank": 37,
+      "rank": 38,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -31975,7 +32485,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 38,
+      "rank": 39,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -32342,7 +32852,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 39,
+      "rank": 40,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -32745,7 +33255,7 @@
           "track_id": "track_1"
         }
       ],
-      "rank": 40,
+      "rank": 41,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -33151,7 +33661,7 @@
           "track_id": "track_1"
         }
       ],
-      "rank": 41,
+      "rank": 42,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -34489,7 +34999,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 42,
+      "rank": 43,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -35019,7 +35529,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 43,
+      "rank": 44,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -35464,7 +35974,7 @@
           "track_id": "track_1"
         }
       ],
-      "rank": 44,
+      "rank": 45,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -35709,7 +36219,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 45,
+      "rank": 46,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -36559,7 +37069,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 46,
+      "rank": 47,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -37005,7 +37515,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 47,
+      "rank": 48,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -37535,7 +38045,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 48,
+      "rank": 49,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -37821,7 +38331,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 49,
+      "rank": 50,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -38106,7 +38616,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 50,
+      "rank": 51,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -38432,7 +38942,7 @@
           "track_id": "track_2"
         }
       ],
-      "rank": 51,
+      "rank": 52,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -38996,7 +39506,7 @@
           "track_id": "track_1"
         }
       ],
-      "rank": 52,
+      "rank": 53,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -39403,7 +39913,7 @@
           "track_id": "track_1"
         }
       ],
-      "rank": 53,
+      "rank": 54,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -40132,7 +40642,7 @@
           "track_id": "track_1"
         }
       ],
-      "rank": 54,
+      "rank": 55,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
@@ -40498,11 +41008,11 @@
           "track_id": "track_1"
         }
       ],
-      "rank": 55,
+      "rank": 56,
       "min_expert_youtube_links": 150,
       "target_expert_youtube_links": "150-200+",
       "min_expert_youtube_links_per_chapter": 12
     }
   ],
-  "generated_at": "2026-11-28T14:42:37Z"
+  "generated_at": "2026-12-14T20:41:29Z"
 }

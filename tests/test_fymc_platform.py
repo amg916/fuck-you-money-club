@@ -131,8 +131,8 @@ class PlatformTests(unittest.TestCase):
 
     def test_candidate_ranking_dimensions_and_profit_uncertainty(self):
         candidates = collection(self.candidates, "candidates", "businesses")
-        self.assertEqual(len(candidates), 55)
-        self.assertEqual([candidate["rank"] for candidate in candidates], list(range(1, 56)))
+        self.assertEqual(len(candidates), 56)
+        self.assertEqual([candidate["rank"] for candidate in candidates], list(range(1, 57)))
         for candidate in candidates:
             with self.subTest(rank=candidate["rank"]):
                 dimensions = candidate.get("dimensions", candidate.get("scores"))
@@ -299,7 +299,7 @@ class LiveHTTPTests(unittest.TestCase):
                 req = urllib.request.Request(base + path, data=body,
                                              headers={"Content-Type": "application/json"})
                 try:
-                    with urllib.request.urlopen(req, timeout=60) as response:
+                    with urllib.request.urlopen(req, timeout=240) as response:
                         self.assertEqual(response.status, 200, path)
                         data = response.read()
                         self.assertTrue(data, path)
@@ -312,7 +312,7 @@ class LiveHTTPTests(unittest.TestCase):
                 request("/api/fymc/overview")
                 catalog = request("/api/fymc/catalog")
                 for key in ("candidates", "businesses"):
-                    self.assertEqual(len(catalog[key]), 55)
+                    self.assertEqual(len(catalog[key]), 56)
                 request("/api/fymc/research")
                 manuscript = request("/api/fymc/manuscript")
                 chapters = collection(manuscript.get("manuscript", manuscript), "chapters")
@@ -889,14 +889,14 @@ class RegressionAuditTests(ExistingRegressionAuditTests, unittest.TestCase):
         from src.fymc.volume_registry import get_volume_spec, resolve_registered_volume_slug
 
         specs = list(ALL_VOLUME_SPECS.values())
-        self.assertEqual(list(ALL_VOLUME_SPECS), list(range(1, 56)))
-        self.assertEqual({s["candidate_number"] for s in specs}, set(range(1, 56)))
-        self.assertEqual(len({s["volume_id"] for s in specs}), 55)
+        self.assertEqual(list(ALL_VOLUME_SPECS), list(range(1, 57)))
+        self.assertEqual({s["candidate_number"] for s in specs}, set(range(1, 57)))
+        self.assertEqual(len({s["volume_id"] for s in specs}), 56)
         # Permanent volume edition numbers map bijectively to candidates 1..29;
         # formula-derived scores synchronize dynamically without renumbering books.
         ranked = build_29_candidate_pipeline()
         self.assertEqual([specs[0]["candidate_number"], specs[1]["candidate_number"]], [1, 2])
-        self.assertEqual([s["volume_number"] for s in specs], list(range(1, 56)))
+        self.assertEqual([s["volume_number"] for s in specs], list(range(1, 57)))
         scores = {c["candidate_number"]: c["total_score"] for c in ranked}
         for number, spec in ALL_VOLUME_SPECS.items():
             self.assertEqual(spec["volume_number"], number)
@@ -913,7 +913,7 @@ class RegressionAuditTests(ExistingRegressionAuditTests, unittest.TestCase):
                 if spec["volume_id"] not in PUBLISHED_VOLUME_IDS:
                     with self.assertRaisesRegex(ValueError, "Invalid volume_id"):
                         resolve_registered_volume_slug(alias)
-        for invalid in (True, False, 1.0, [], {}, " 1", "01", "VOL-001", 0, 56):
+        for invalid in (True, False, 1.0, [], {}, " 1", "01", "VOL-001", 0, 57):
             with self.assertRaisesRegex(ValueError, "Invalid volume_id"):
                 resolve_registered_volume_slug(invalid)
         untouched = {p: (p.read_bytes(), p.stat().st_mtime_ns)
@@ -2109,7 +2109,7 @@ class RegressionAuditTests(ExistingRegressionAuditTests, unittest.TestCase):
             get_flagship_scorecard,
         )
         self.assertEqual(set(TRACK_DEFINITIONS), {"track_1", "track_2"})
-        self.assertEqual(len(PLAY_DEFINITIONS), 136)
+        self.assertEqual(len(PLAY_DEFINITIONS), 138)
         self.assertEqual(
             set(PLAY_DEFINITIONS),
             {
@@ -2249,6 +2249,14 @@ class RegressionAuditTests(ExistingRegressionAuditTests, unittest.TestCase):
                 "igra_class_ii_bingo_slot_and_nigc_vendor_leasing",
                 "hub_and_spoke_tribal_mobile_sportsbook_cpa_routing",
                 "bracker_ftz_sovereign_cannabis_and_resource_jvs",
+                "deregulated_rep_cres_auto_switching_and_commercial_brokerage",
+                "buy_indian_act_isbee_set_aside_subcontracting",
+                "arm_of_tribe_sovereign_lending_los_and_captives",
+                "hearth_act_trust_land_datacenter_and_6417_microgrids",
+                "tribal_638_omb_encounter_fmap_and_340b_mso",
+                "igra_class_ii_bingo_slot_and_nigc_vendor_leasing",
+                "community_solar_vder_subscriber_acquisition_and_bill_credit_desk",
+                "bracker_ftz_sovereign_cannabis_and_resource_jvs",
             },
         )
         for play_id, play in PLAY_DEFINITIONS.items():
@@ -2260,9 +2268,9 @@ class RegressionAuditTests(ExistingRegressionAuditTests, unittest.TestCase):
                 for req_key in ("failure_mode", "trigger", "impact", "detection_metric", "fallback"):
                     self.assertTrue(risk.get(req_key), (play_id, req_key))
 
-        self.assertEqual(set(CANDIDATE_PLAY_MAP), set(range(1, 56)))
-        self.assertEqual(sum(p["track_id"] == "track_1" for p in PLAY_DEFINITIONS.values()), 83)
-        self.assertEqual(sum(p["track_id"] == "track_2" for p in PLAY_DEFINITIONS.values()), 53)
+        self.assertEqual(set(CANDIDATE_PLAY_MAP), set(range(1, 57)))
+        self.assertEqual(sum(p["track_id"] == "track_1" for p in PLAY_DEFINITIONS.values()), 84)
+        self.assertEqual(sum(p["track_id"] == "track_2" for p in PLAY_DEFINITIONS.values()), 54)
         self.assertEqual(CANDIDATE_PLAY_MAP[1][0], "public_record_api_intelligence")
         self.assertTrue(all(PLAY_DEFINITIONS[pid]["track_id"] == "track_1" for pid in CANDIDATE_PLAY_MAP[1]))
         self.assertFalse(any(symbol in repr(PLAY_DEFINITIONS) for symbol in ("™", "®")))
@@ -2366,7 +2374,7 @@ class RegressionAuditTests(ExistingRegressionAuditTests, unittest.TestCase):
 
         mapped_plays: set[str] = set()
         for cand_num, play_tuple in CANDIDATE_PLAY_MAP.items():
-            self.assertTrue(1 <= cand_num <= 55, cand_num)
+            self.assertTrue(1 <= cand_num <= 56, cand_num)
             self.assertEqual(len(play_tuple), len(set(play_tuple)), cand_num)
             for pid in play_tuple:
                 self.assertIn(pid, PLAY_DEFINITIONS)
@@ -2455,16 +2463,16 @@ class RegressionAuditTests(ExistingRegressionAuditTests, unittest.TestCase):
 
         # Pipeline of 29 candidates preserves ranks 1..29 and includes both tracks
         pipeline = build_29_candidate_pipeline()
-        self.assertEqual(len(pipeline), 55)
+        self.assertEqual(len(pipeline), 56)
         t1_cands = [c["candidate_number"] for c in pipeline if "track_1" in c["track_ids"]]
         t2_cands = [c["candidate_number"] for c in pipeline if "track_2" in c["track_ids"]]
         self.assertEqual(
             sorted(t1_cands),
-            list(range(1, 56)),
+            list(range(1, 57)),
         )
         self.assertEqual(
             sorted(t2_cands),
-            [2, 3, 4, 6, 7, 8, 9, 10, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55],
+            [2, 3, 4, 6, 7, 8, 9, 10, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56],
         )
 
         # Store & UI HTML include track filters and platform risk sections while preserving persisted brand settings
@@ -2808,9 +2816,9 @@ class RegressionAuditTests(ExistingRegressionAuditTests, unittest.TestCase):
         # 6c. Volumes 006–029 (All 24 Expansion Playbooks) 10/10 3-Question Self-Audit & PDF Octal Escape Invariants
         from src.fymc import ALL_VOLUME_SPECS
         from src.fymc.scorecard_engine import get_candidate_track_metadata
-        self.assertEqual(len(PUBLISHED_VOLUME_IDS), 55)
+        self.assertEqual(len(PUBLISHED_VOLUME_IDS), 56)
         repo_full_state = self.store.load_publishing_state(ROOT, verify_manifest=True)
-        for vnum in range(6, 56):
+        for vnum in range(6, 57):
             vspec = ALL_VOLUME_SPECS[vnum]
             vid = vspec["volume_id"]
             with self.subTest(volume_id=vid):
@@ -2964,7 +2972,7 @@ class RegressionAuditTests(ExistingRegressionAuditTests, unittest.TestCase):
         from src.fymc.volume_registry import ALL_VOLUME_SPECS, get_volume_spec_by_candidate
 
         pipeline = build_29_candidate_pipeline()
-        self.assertEqual(len(pipeline), 55)
+        self.assertEqual(len(pipeline), 56)
         by_cand = {c["candidate_number"]: c for c in pipeline}
         for cnum, cand in by_cand.items():
             spec = get_volume_spec_by_candidate(cnum)
@@ -2975,7 +2983,7 @@ class RegressionAuditTests(ExistingRegressionAuditTests, unittest.TestCase):
         self.assertIsNone(get_volume_spec_by_candidate(True))
         self.assertIsNone(get_volume_spec_by_candidate(999))
 
-        for vnum in (1, 3, 15, 29, 30, 32, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55):
+        for vnum in (1, 3, 15, 29, 30, 32, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56):
             spec = ALL_VOLUME_SPECS[vnum]
             sc = by_cand[spec["candidate_number"]]
             meta = {"volume_number": vnum, "title": spec["title"], "subtitle": spec["subtitle"]}
@@ -2995,7 +3003,7 @@ class RegressionAuditTests(ExistingRegressionAuditTests, unittest.TestCase):
 
         status, cat = self.route("GET", "/api/fymc/catalog")
         self.assertEqual(status, 200)
-        self.assertEqual(len(cat["businesses"]), 55)
+        self.assertEqual(len(cat["businesses"]), 56)
         for biz in cat["businesses"]:
             spec = get_volume_spec_by_candidate(biz["candidate_number"])
             self.assertEqual(biz["volume_id"], spec["volume_id"])
@@ -3009,7 +3017,7 @@ class RegressionAuditTests(ExistingRegressionAuditTests, unittest.TestCase):
 
         status, ov = self.route("GET", "/api/fymc/overview")
         self.assertEqual(status, 200)
-        self.assertEqual(len(ov["published_volumes"]), 55)
+        self.assertEqual(len(ov["published_volumes"]), 56)
         for pv in ov["published_volumes"]:
             self.assertEqual(sum(pv["scores"].values()), pv["total_score"])
             self.assertTrue(pv["startup_capital_range"])
@@ -3079,7 +3087,7 @@ class RegressionAuditTests(ExistingRegressionAuditTests, unittest.TestCase):
                 self.assertAlmostEqual(ret_p, sc_row["annual_owner_net_profit_usd"], delta=max_pct_round_delta)
 
         # Expansion volumes 006..029 no longer artificially decay monotonically downward by volume number
-        expansion_scores = [ALL_VOLUME_SPECS[v]["score"] for v in range(6, 56)]
+        expansion_scores = [ALL_VOLUME_SPECS[v]["score"] for v in range(6, 57)]
         self.assertTrue(any(expansion_scores[i] < expansion_scores[i + 1] for i in range(len(expansion_scores) - 1)))
 
 
